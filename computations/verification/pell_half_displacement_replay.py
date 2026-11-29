@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Exact small-torus carry/lag replay; no classical or quantum trace asserted."""
+
+if not __debug__:
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+
 from math import gcd
 from fractions import Fraction as F
 
