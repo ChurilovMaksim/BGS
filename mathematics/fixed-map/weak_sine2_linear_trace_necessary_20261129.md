@@ -75,3 +75,78 @@ are a valid refutation route also below the Heisenberg scale, including
 logarithmic arithmetic returns. A finite peak, or failure of an
 unbounded pair-moment criterion without a limiting separation for
 a valid weak test, is not such a refutation.
+
+## A complementary necessary condition on accumulated traces
+
+For every fixed \(\eta>0\), weak Sine₂ also implies
+\[
+ \sum_{1\le n\le \eta N}\frac{|\operatorname{Tr}U_N^n|^2}{n^2}
+ \longrightarrow\infty .
+\]
+Here \(U_N\) may be any unitary with the given spectrum. This test
+accumulates weighted power near frequency zero; it does not follow
+from the uniform normalized-trace condition above.
+
+To prove it, choose a nonnegative Schwartz function \(g\) with
+integral one and \(\widehat g\) supported in \([-\eta,\eta]\), for
+example by normalizing the squared modulus of the inverse transform of a
+smooth bump supported in \([-\eta/2,\eta/2]\). Let
+\(f_L=\mathbf1_{[0,L]}*g\). For each fixed \(L\),
+\(\Xi_N(f_L)\) converges in distribution to the corresponding sine
+statistic: compact cutoffs reduce to local convergence, and the
+expected absolute cutoff errors equal the integrated tails because
+both intensities are one. The common mean is \(L\). Writing
+\(p_n=\operatorname{Tr}U_N^n\), Parseval under the uniform origin
+gives the finite variance
+\[
+ \frac{2}{\pi^2}\sum_{n\ge1}|\widehat g(n/N)|^2
+    \sin^2(\pi nL/N)|p_n|^2/n^2 .
+\]
+Let \(L=|V-W|\) for two independent uniform variables on \([0,R]\)
+with \(R\) fixed. The mean of the sine square is
+\((1-\operatorname{sinc}^2(\pi Rn/N))/2\), with
+\(\operatorname{sinc}(x)=\sin(x)/x\) and value one at zero.
+The resulting averaged variance, multiplied by \(\pi^2\), is at
+most the displayed trace sum since \(|\widehat g|\le1\).
+Lower semicontinuity of the square at each fixed \(L\) and Fatou
+over the law of \(L\) show that the liminf of the trace sum is
+at least
+\[
+ \int_0^\eta |\widehat g(t)|^2
+ (1-\operatorname{sinc}^2(\pi Rt))\frac{\min(t,1)}{t^2}\,dt .
+\]
+This uses the same sine structure factor as in the preceding
+proof. For any fixed \(0<a<\min(1,\eta)\), replace
+\(|\widehat g(t)|^2\) by one on \([0,a]\) at bounded error because
+the difference is \(O_g(t)\). The interval away from zero contributes
+a bounded term. On \([0,1/R]\) the factor
+\(1-\operatorname{sinc}^2(\pi Rt)\) is \(O((Rt)^2)\), and on
+\([1/R,a]\) the integral of \(\operatorname{sinc}^2(\pi Rt)/t\)
+is bounded. The lower bound is therefore \(\log R+O_g(1)\).
+Now let \(R\) grow, after the limit in \(N\). No rate in \(N\)
+or prelimit uniform integrability of count squares is claimed.
+
+### Why vanishing individual traces is not enough
+
+For each \(N\), place one point independently and uniformly in
+each unit cell of the unfolded circle. At every nonzero integer
+frequency the trace has mean zero: summing its expectations
+integrates the exponential over the whole circle. Each summand
+has modulus one, and its variance is at most
+\(\min(1,(2\pi n/N)^2)\), using the squared deviation from the
+deterministic exponential at the cell's left endpoint.
+Consequently the expectation of the entire inverse-square trace
+energy is bounded by an absolute constant: split the sum at
+\(n=N\). By Markov's inequality it is bounded by twice that
+constant with probability at least one half. Meanwhile Hoeffding
+on real and imaginary parts and a union bound up to \(n=N^2\)
+give \(\max_{1\le n\le N^2}|p_n|=O(\sqrt{N\log N})\) with
+probability tending to one. Select one realization in the
+intersection for each sufficiently large \(N\). These are
+deterministic simple spectra with vanishing individual
+normalized traces on every linear band, but bounded
+inverse-square energy. They cannot converge weakly to Sine₂.
+
+**Scope.** Bounded low-frequency trace energy on an infinite odd
+subsequence would refute the literal fixed-coupling local law.
+This paragraph does not prove that bound for the maintained map.
