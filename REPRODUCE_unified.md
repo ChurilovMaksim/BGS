@@ -1,15 +1,19 @@
 # Reproduce the current consolidated research state
 
-## Current gates, 1 November 2026
+## Current verification entry points
 
-The current local gate is the set of 23 checkers listed in the
-[final editorial receipt](evidence/executions/20261101/final_editorial/README.md)
-(registry and repository audits, bibliography audits, every renderer with `--check`, the frozen-packet
-checks, the wave2/wave3 replays and the manuscript reference audit), the maintenance unit tests
-(`python -m unittest discover -s computations/maintenance/tests`), `lake build Bgs` in `formalization/`,
-and `python computations/maintenance/build_unified_manuscript.py --engine auto --output-dir out`.
-The sync checks need pandoc 3.12.1 on `PATH`. The dated sections below record earlier gates and stay valid
-for their own revisions.
+The [Scientific verification workflow](.github/workflows/ci.yml) is the
+implemented CI matrix: metadata and structure, Python/C++ replay and its
+maintenance tests, Lean, manuscript, and the Wave2 portable checks. The
+[Independent manuscript build](.github/workflows/build-manuscript.yml) makes
+a separate PDF artifact for manuscript-facing changes; the main workflow
+supplies the required `manuscript` job. A workflow definition is not an
+execution receipt.
+
+The dated [1 November editorial receipt](evidence/executions/20261101/final_editorial/README.md)
+records what was actually run at that snapshot, not a substitute for the
+current workflow. Dated reproduction sections below stay scoped to their
+own revisions. The manuscript synchronization checks use Pandoc 3.12.1.
 
 ## Trace closure checks, 22 October 2026
 
@@ -133,12 +137,13 @@ channel. If no publisher manifest exists, the recipient can create a local
 baseline before running checks:
 
 ```sh
+logs=$(mktemp -d)
 python computations/maintenance/workspace_sources.py --root . \
-  --output build/archive-source-manifest.json
+  --output "$logs/archive-source-manifest.json"
 python computations/maintenance/verify_workspace.py \
-  --archive-manifest build/archive-source-manifest.json \
-  --build build/cmake --logs build/verification-logs \
-  --output build/workspace-verification.json
+  --archive-manifest "$logs/archive-source-manifest.json" \
+  --build build/cmake --logs "$logs/checks" \
+  --output "$logs/workspace-verification.json"
 ```
 
 Note: `--logs` must point outside the repository (CI uses
@@ -196,6 +201,10 @@ but the workspace runner requires the complete pinned Python environment.
 Missing executables and timeouts are recorded as failed checks, never passes.
 
 Build C++ executables afresh from this source tree before a complete replay.
+The original momentum-phase verifier is byte-pinned and has a hard-wired
+evidence destination. The workspace runner stages that verifier unchanged
+under a new log directory and hashes its fresh result; it does not overwrite
+or restore the retained evidence.
 The runner fingerprints executed binaries/interpreters, sources and logs, but
 does not prove that a preexisting binary was built from a given source. Python
 package artifact hashes and the OS toolchain are not a hermetic lock. Actual
@@ -222,10 +231,11 @@ Build and execute the maintained C++/Python verification surface:
 ```sh
 cmake -S . -B build/cmake -DCMAKE_BUILD_TYPE=Release
 cmake --build build/cmake --parallel
+logs=$(mktemp -d)
 python computations/maintenance/verify_workspace.py \
   --build build/cmake \
-  --logs build/verification-logs \
-  --output build/workspace-verification.json
+  --logs "$logs/checks" \
+  --output "$logs/workspace-verification.json"
 ```
 
 To reproduce only the ten return-law checks (without compiling C++):

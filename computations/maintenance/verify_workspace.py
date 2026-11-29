@@ -60,7 +60,16 @@ def replay_artifact_args(name: str, certificate_directory: Path) -> list[str]:
     return [option, str(certificate_directory / name)] if option else []
 
 
-MOMENTUM_STDOUT='evidence/executions/20261029/momentum-phase-cue/python_stdout.json'
+MOMENTUM_REPLAY = 'momentum_phase_cue'
+MOMENTUM_STDOUT = Path('evidence/executions/20261029/momentum-phase-cue/python_stdout.json')
+
+
+def stage_momentum_replay(source: Path, stage: Path) -> tuple[Path, Path]:
+    """Keep the hash-pinned verifier's hard-wired output outside maintained sources."""
+    staged = stage / 'computations' / 'verification' / source.name
+    staged.parent.mkdir(parents=True)
+    shutil.copyfile(source, staged)
+    return staged, stage / MOMENTUM_STDOUT
 
 def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -391,6 +400,12 @@ def main() -> None:
     def check(item):
         name,cmd,source=item;start=time.monotonic();log=args.logs/(name+'.log')
         source_hash=sha256(source)
+        staged = fresh = None
+        if name == MOMENTUM_REPLAY:
+            staged, fresh = stage_momentum_replay(source, certificate_directory / name)
+            if sha256(staged) != source_hash:
+                raise RuntimeError('Staged momentum verifier differs from its source')
+            cmd = [cmd[0], str(staged), *cmd[2:]]
         executable=Path(cmd[0])
         executable_hash=sha256(executable) if executable.is_file() else None
         with log.open('w') as stream:
@@ -401,7 +416,11 @@ def main() -> None:
             except OSError as exc:
                 stream.write(str(exc)+'\n');code=127
         unchanged=source.is_file() and source_hash==sha256(source)
-        if not unchanged:code=125
+        staged_unchanged = (staged is None or (staged.is_file() and not staged.is_symlink()
+                                              and sha256(staged) == source_hash))
+        fresh_regular = fresh is not None and fresh.is_file() and not fresh.is_symlink()
+        if not unchanged or not staged_unchanged or (staged is not None and code == 0 and not fresh_regular):
+            code=125
         row={'name':name,'source':str(source.relative_to(ROOT)),'sha256':source_hash,
              'source_unchanged':unchanged,'command':cmd,'exit_code':code,
              'execution_status':'passed' if code==0 else 'failed',
@@ -409,6 +428,10 @@ def main() -> None:
              'seconds':round(time.monotonic()-start,3),
              'declared_wall_timeout_seconds':check_timeout_seconds(name),
              'log_sha256':sha256(log)}
+        if staged is not None:
+            row.update(staged_source=str(staged), staged_source_unchanged=staged_unchanged,
+                       output_artifact=str(fresh),
+                       output_artifact_sha256=sha256(fresh) if fresh_regular else None)
         print(name,code,flush=True)
         if code:print(log.read_text(errors='replace')[-4000:],flush=True)
         return row
@@ -426,11 +449,6 @@ def main() -> None:
         rows.append(dependent_replay(('extremal_independent_replay',
                            [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
                            'extremal_resonance',extremal_replay,rows,check,args.logs))
-    if not archive_mode and not initial_status and (ROOT/MOMENTUM_STDOUT).exists():
-        # momentum_phase_cue.py (hash-pinned in its receipt) rewrites its committed
-        # python_stdout.json; the seeded Gaussian mean varies in the last float digit
-        # across BLAS builds. Restore that one file so the worktree check stays strict.
-        subprocess.run(['git','checkout','--',MOMENTUM_STDOUT],cwd=ROOT,check=True)
     source_error=None
     try:
         source_manifest_after=validate(ROOT,expected) if archive_mode else source_manifest()
