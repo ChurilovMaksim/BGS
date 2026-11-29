@@ -97,6 +97,7 @@ jobs:
           python computations/verification/inert_band_two_replay.py | tee "$RUNNER_TEMP/checks/inert-band-two.log"
           python -OO computations/verification/eleven_power_clock_replay.py | tee "$RUNNER_TEMP/checks/eleven-power-clock.log"
           python -OO computations/verification/all_prime_void_replay.py | tee "$RUNNER_TEMP/checks/all-prime-void.log"
+          python -OO computations/verification/finite_poisson_height_replay.py | tee "$RUNNER_TEMP/checks/finite-poisson-height.log"
       - name: Replay growing dyadic Pell lift controls
         run: |
           set -o pipefail
