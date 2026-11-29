@@ -1,3 +1,5 @@
+import Bgs.FrozenWeylCovariance
+import Bgs.PellSphericalTransfer
 import Bgs.OldspaceOutliers
 import Bgs.PellWindowWitness
 import Bgs.AnalyticOrbitKernels

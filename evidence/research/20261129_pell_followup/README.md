@@ -4,6 +4,10 @@ Base: [main after PR #97](https://github.com/ChurilovMaksim/BGS/commit/000c2e241
 The object is the unchanged odd-\(N\) family with \(\tau=10^{-80}\).
 There is no new solution or refutation of BGS-BGS-001 or BGS-TRACE-005.
 
+**Later finite follow-up.** The [u207 certificate](../../../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md)
+now verifies both numerical inputs for that one dimension. The original
+review table below describes the state of its own packet.
+
 ## Maintained outcomes
 
 | Item | Checked boundary |

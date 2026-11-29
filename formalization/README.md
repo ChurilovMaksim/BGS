@@ -1,5 +1,22 @@
 # Lean 4 formalization
 
+**29 November 2026, scoped addition.** [PellSphericalTransfer](Bgs/PellSphericalTransfer.lean)
+proves the spherical comparison for self-adjoint idempotent projections
+in a real inner-product space, the diagonal witness inequality, and the
+published and tightened rational comparisons. The pinned Lean 4.33.1
+module was compiled individually and its public axiom inventory checked.
+It does not verify the physical Weyl moments, ordering estimate or
+roundoff calculation. See the
+[finite certificate](../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md).
+
+[FrozenWeylCovariance](Bgs/FrozenWeylCovariance.lean) proves the exact
+metaplectic matrix covariance in a finite commutative phase ring with
+an inverse of eight and an additive character. The odd composite
+moduli are allowed; no primality assumption is used. The integer
+midpoint parity statement is also checked. This module does not
+formalize the nonlinear pullback or the dynamical symmetry theorem.
+
+
 **Source graph (18 November 2026).** `formalization/Bgs` holds 197 `.lean` files (158 top-level modules and 39 adapted
 modules under `Bgs/Mathlib/`), with 2535 `theorem`/`lemma` declarations (grep count) and no `sorry`. 182 claims that are not
 open link Lean files; the registry records the scope of each link. Legacy

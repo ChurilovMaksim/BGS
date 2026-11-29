@@ -47,6 +47,19 @@ Other packets are discoverable through [index.json](index.json),
 [research record](../record/README.md). These links do not report a new rerun
 of historical suites.
 
+## Relocated evidence cited by hash-pinned notes
+
+Some notes still contain their original relative URLs because their bytes
+are scientific replay inputs. Use these archived destinations without
+altering either the original notes or their receipts:
+
+| Original note | Archived destinations |
+|---|---|
+| [Balanced pair Schur reduction](../mathematics/trace-bridge/balanced_pair_schur_reduction.md) | [Author candidate](../archive/evidence/schur_reduction_20261007/raw/author/candidate_v1.md), [independent review](../archive/evidence/schur_reduction_20261007/raw/review/review.md) |
+| [One-step charge gap](../mathematics/fixed-map/onestep_charge_gap.md) | [Author manifest](../archive/evidence/charge_strengthening_20261007/raw/author/source_manifest.json), [retained author inputs](../archive/evidence/charge_strengthening_20261007/raw/author/inputs) |
+| [Fractional Hamming cancellation](../mathematics/fixed-map/fractional_hamming_cancellation.md) | [Independent reread](../archive/record/fractional_hamming_review.md), [original packet](../archive/evidence/fractional_hamming_20261007/raw) |
+| [Loop test reductions](../supplement/fixed_map/resolvent-flow/loop_test_reductions.md) | [Original provenance](../archive/evidence/loop_reductions_20261006/provenance.json) |
+
 ## Trust rule
 
 Interpret each object at the level stated by its scope, arithmetic, command

@@ -2,9 +2,9 @@
 
 **Verdict:** project proof with exact external theorem input and
 author-level review; no quantitative spectral-gap inference.
-See [`frozen_algebraic_spectral_simplicity.md`](../mathematics/frozen_algebraic_spectral_simplicity.md)
+See [`frozen_algebraic_spectral_simplicity.md`](../mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md)
 for the exact statement and
-[`submitted_article_review_20260924.md`](submitted_article_review_20260924.md)
+[`submitted_article_review_20260924.md`](../archive/record/submitted_article_review_20260924.md)
 for the submitted PDF's hash and original locators §§2.5, 3.1–3.5.
 
 The key proof contract is $N$ odd with $7\nmid N$. The Jacobi generator

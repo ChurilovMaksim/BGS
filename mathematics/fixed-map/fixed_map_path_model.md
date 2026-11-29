@@ -46,7 +46,9 @@ Reducing modulo odd \(N\) and dividing by eight proves
 \(M_NT_N(a,b)=T_N(A,B)M_N\) directly from the kernels, including
 composite dimensions. Since \(S\equiv I\pmod2\), the same identity
 holds for the ordinary operators when \(S(a,b)\) is kept as an
-integer lift.
+integer lift. The [Lean covariance module](../../formalization/Bgs/FrozenWeylCovariance.lean)
+proves the finite-ring matrix identity and the integer parity identity;
+the nonlinear pullback below is not part of that module.
 
 Classical convention: \(X_g=(g_p,-g_q)\),
 \(\Phi=\Phi_g^{\tau/(2\pi)}\),

@@ -21,7 +21,19 @@ subtraction \(q-d\). In particular the right side is increasing in
 \(q\). Also \(\lvert\operatorname{tr}_N V\rvert\le
 \sqrt{1-\|PV\|_{2,N}^2}\) by Cauchy–Schwarz on the diagonal.
 
-## Finite inputs and the strict conclusion they would certify
+The [Lean module](../../formalization/Bgs/PellSphericalTransfer.lean)
+proves the underlying real-inner-product estimate for any self-adjoint
+idempotent projection and the exact rational comparisons. It does not
+instantiate the physical numerical premises.
+
+## Original numerical corollary
+
+The archived inputs in this subsection were stated conditionally. The
+[follow-on finite certificate](pell_u207_spherical_certificate_20261129.md)
+independently establishes the needed inputs at \(N=u_{207}\) and gives
+the sharper bound \(\lvert\operatorname{tr}_N U_N^{414}
+vert<0.689061\).
+Neither statement gives an asymptotic second-return estimate.
 
 Take \(N=u_{207}\), \(R=414\), \(\tau=10^{-80}\), and
 \(V=\rho^{-2}U_N^{R}\) where \(M_N^{207}=\rho I\).
@@ -39,9 +51,8 @@ They concern the order error and the finite commutator test, respectively.
 The Weyl-moment replay accompanying this note checks integer labels
 and recomputes the midpoint moments; it does not provide a new,
 independent floating-point roundoff proof or reproduce the ordered
-product bound. The finite implication below remains conditional on
-the two stated inequalities pending an end-to-end matching of that
-certificate.
+product bound. The derivation below uses only the two input inequalities as hypotheses;
+the follow-on certificate supplies the separate end-to-end check.
 
 Substituting outward rational enclosures
 \(\sqrt L>0.7943465\), \(\sqrt{1-L}<0.607465\) and

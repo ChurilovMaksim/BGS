@@ -2,7 +2,7 @@
 
 This is an executed research route at base
 `4982f8fc3d6303cc2cf7840e608f07d41ba2783e`.
-The scoped stochastic result is [FLOW-014](../mathematics/circular_dyson_actual_start.md);
+The scoped stochastic result is [FLOW-014](../mathematics/fixed-map/circular_dyson_actual_start.md);
 deterministic BGS remains open and priority is unestablished.
 The exact arbitrary-start determinantal mechanism is **prior work**:
 Kieburg, Li, Zhang and Forrester, arXiv:2012.11993v2, Proposition 12,
@@ -77,7 +77,7 @@ They do not simulate Brownian paths or certify a limiting kernel.
 
 ## Local input, closed global implication, and normalization checks
 
-[FM-017](../mathematics/frozen_mesoscopic_regularity.md) supplies the
+[FM-017](../mathematics/fixed-map/frozen_mesoscopic_regularity.md) supplies the
 actual centered initial Herglotz bounds at a logarithmic scale. At
 $t_N=\sqrt{4\log J_N/J_N}$ its local phase has two stationary points
 near $\theta\pm it_N/2$, uniformly in the observation angle, with
@@ -116,7 +116,7 @@ $\varepsilon_N=N^{-9}/\sqrt{t_N}$ and
 $n_N=\lfloor2t_N^3N^{36}\rfloor$ gives the original-chain Sine$_2$ law
 with error $O_f(\sqrt{g_N})$. Its original starting matrix stays $U_N$.
 
-The [independent internal audit](general_start_review_20261004.md) checks
+The [independent internal audit](../archive/record/general_start_review_20261004.md) checks
 the new analytic implications, without upgrading inherited proofs to
 external referee certification. The separately bounded residue verifier
 compares the formula against Fourier inversion on both sides of each

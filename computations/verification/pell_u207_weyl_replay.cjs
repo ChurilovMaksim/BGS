@@ -144,7 +144,12 @@ for(let i=0;i<moments.length;i++){
 const s2=s*s;
 m2*=2*s2/(K*(K-1));
 m4*=2*s2*s2/(K*(K-1));
-if(m2<=3.90784 || m4>=45.92516)throw Error("moment enclosure replay failed");
+if (!Number.isFinite(m2) || !Number.isFinite(m4) || m2 <= 3.90784392 || m4 >= 45.9251528)
+  throw Error("moment midpoint gate failed");
+if (modes.length !== 32 || orbits.length !== 30 || r*orbits.length !== 6210)
+  throw Error("unexpected orbit support for the error budget");
+if (patterns !== 93165 || labels !== 19108999 || nOrbits !== 92315 || maxTerms !== 3105)
+  throw Error("unexpected orbit inventory for the error budget");
 const d=100000n,m2Lower=390774n,m4Upper=4592526n,gap=68702n,err=10732n,upper=72670n;
 const low=32n*(379n*m2Lower*6250n-113n*m4Upper*1000n);
 const den=33n*1000n*6250n*d;

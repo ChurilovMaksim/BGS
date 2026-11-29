@@ -15,6 +15,36 @@ an assertion that every claim was re-proved.
 | TRACE-005 and BGS-001 | Aligned the fixed-family question with the standalone full-spectrum formulation, its established ramp subtraction, and the exact scope of the known reversor exclusion. | Both remain open. Lean's existing Fourier and hierarchy definitions are statements, not a signed comparison proof. |
 | Workspace replay | Reproduced a verifier overwriting retained evidence in source-archive mode. The runner now isolates byte-identical inputs and hashes fresh outputs; added regression tests for the path and refusal to reuse staging. | This addresses the audited verifier, not a certificate of side-effect freedom for every program. |
 
+## Additional finite checks of the model conventions
+
+The [Lean covariance module](../../../formalization/Bgs/FrozenWeylCovariance.lean)
+covers the two kernel products over an arbitrary finite commutative
+phase ring with an inverse of eight, as well as the midpoint parity.
+It was compiled individually with the pinned toolchain. Separately,
+the [independent rational replay](fm001_period_three_replay.py) checks
+the four fixed-point gradients and Hessians and the three published
+period-three intervals. Run it with ordinary Python and assertions
+enabled. It does not prove the nonlinear interval propagation,
+the uniform quadratic remainder, or the centralizer classification.
+
+## Finite Pell certificate and editorial checks
+
+The second-return certificate now verifies the order and moment inputs
+at the single dimension \(N=u_{207}\):
+\(\lvert N^{-1}\operatorname{Tr}U_N^{414}\rvert<0.689061\).
+See the [proof](../../../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md),
+[execution scope](../../../evidence/research/20261129_u207_certificate/README.md)
+and [Lean geometry](../../../formalization/Bgs/PellSphericalTransfer.lean).
+The Lean result is about real inner-product projections and rational
+inequalities; it does not certify the whole numerical pipeline.
+
+Repaired thirteen links in active research records; seven references in
+byte-pinned source notes instead have documented
+[archive destinations](../../../evidence/README.md#relocated-evidence-cited-by-hash-pinned-notes).
+Source checks now cover these active records. The two manuscript jobs
+have distinct names, and their reference audit rejects both duplicate
+and unresolved TeX labels. No DOI or release files changed.
+
 ## Dimension parity
 
 Finite stochastic and Hilbert-space comparisons need not assume \(N\)
