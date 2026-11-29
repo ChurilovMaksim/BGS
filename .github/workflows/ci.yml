@@ -76,6 +76,10 @@ jobs:
           node computations/verification/pell_u207_signed_order_replay.cjs | tee "$RUNNER_TEMP/checks/u207-signed-order.log"
           node --max-old-space-size=3072 computations/verification/pell_u207_weyl_replay.cjs | tee "$RUNNER_TEMP/checks/u207-weyl.log"
           python computations/verification/pell_u207_spherical_rounding.py | tee "$RUNNER_TEMP/checks/u207-outer-arithmetic.log"
+      - name: Replay the finite even r205 Pell certificate
+        run: |
+          set -o pipefail
+          node --max-old-space-size=3072 computations/verification/even_pell_r205_grouped_replay.cjs | tee "$RUNNER_TEMP/checks/even-r205-return.log"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

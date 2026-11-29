@@ -91,3 +91,11 @@ an unconditional converse between these criteria is not asserted.
 The separate [Lean reference algebra](../../../formalization/Bgs/TraceToeplitzAlgebra.lean)
 proves the diagonal sum and Hermitian symmetry from the kernel input,
 not the analytic CUE comparison. Neither open claim changes status.
+
+## Second finite even return and signed generator
+
+The [grouped comparison](../../../mathematics/fixed-map/even_pell_r205_grouped_return_20261129.md)
+bounds the unit-interval void probability above 0.42 at one dimension
+N=2u_205 and the literal coupling. The exact [signed projection](../../../mathematics/fixed-map/even_pell_signed_first_order_projection_20261129.md)
+evaluates the first-order Floquet generator at even Pell dimensions for
+odd r>=7. Neither result proves a fixed-coupling spectral limit.

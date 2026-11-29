@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[EvenPellGroupedCertificateArithmetic](Bgs/EvenPellGroupedCertificateArithmetic.lean) checks the exact
+generator, return and void arithmetic for the [even Pell r=205 certificate](../mathematics/fixed-map/even_pell_r205_grouped_return_20261129.md).
+The operator comparison, sine replay and probability argument are separate.
+
 [TraceToeplitzAlgebra](Bgs/TraceToeplitzAlgebra.lean) checks the finite
 reference sampling matrix diagonal sum and the Hermitian entry relation
 under the Fourier conjugate-symmetry input. This is not a proof of
