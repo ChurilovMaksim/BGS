@@ -503,8 +503,8 @@ joint-trace argument to reach the all-order target.
 
 | Claim ID | Priority / role | Closure condition |
 |---|---|---|
-| `BGS-TRACE-005` | **central fixed-map bottleneck** | Prove the correctly desymmetrized signed weighted Heisenberg-scale joint-trace comparison, with the modulus outside the whole sum, or an equivalent mixed-resolvent hierarchy, on every compact Fourier support. |
-| `BGS-BGS-001` | **terminal microscopic target** | Combine `BGS-TRACE-005` with the exact trace bridge, every-bandwidth extension, fixed unfolding, and correct symmetry-class hypotheses to prove the positive microscopic law for the maintained frozen map. |
+| `BGS-TRACE-005` | **central fixed-map bottleneck** | Prove the signed weighted Heisenberg-scale joint-trace comparison to Haar \(U(N)\) for the prescribed full spectrum, with the modulus outside the whole sum, on every compact Fourier support. A sufficient mixed-resolvent hierarchy is an alternative route. |
+| `BGS-BGS-001` | **terminal microscopic target** | Prove convergence of the full, uniformly shifted and unfolded frozen spectrum to \(\mathrm{Sine}_2\) through all odd dimensions. The signed trace comparison and exact hierarchy-to-process implication provide one route. |
 | `BGS-CAYLEY-005` | arithmetic fourth-moment frontier | Prove centered Cayley energy `(K-1)^4/p + O(K^(2+o(1)))`, or a genuinely equivalent support/divisor theorem in the intended pointwise regime. |
 | `BGS-RES-003` | analytic resonance frontier | Resolve the nonlinear analytic coboundary equation for arbitrary nonconstant real-analytic observables. |
 | `BGS-INFO-001` | information-theory application frontier | Determine matching minimax upper/lower transitions for the full moment class when physical Gaussian-channel noise vanishes with copy budget. |
@@ -549,9 +549,11 @@ statements are equivalent, and their pair/Abel tests differ by
 $O(\tau/\log N)$. The seven path projectors of $A_N^{\rm cut}$ do not
 commute with $V_N$; assume no independent spectra. Algebraic
 simple-spectrum (`BGS-FM-008`, only $7\nmid N$) and common antiunitary
-obstruction (`BGS-FM-009`, except $N=7$) exclude exact degeneracy
+obstruction (`BGS-FM-009`, except $N=7$) exclude particular algebraic
 mechanisms within their scopes but give no quantitative mixed-trace
-cancellation. A concrete pair-moment milestone in the prescribed hierarchy is
+cancellation or ensemble identification. The common obstruction concerns
+the pair $(A_N,M_N)$; for $U_N$ alone the exclusion is only for
+algebraic-entry reversors. A concrete pair-moment milestone in the prescribed hierarchy is
 $N^{-1}\operatorname{Tr}\Gamma_{N,N}^2\to4/3$, where
 $\Gamma_{N,N}=[N^{-1}\operatorname{Tr}U_N^{b-a}]_{0\le a,b<N}$;
 this has not been proved for the model.
@@ -683,7 +685,8 @@ subgroup size is also open. At order `r`, the current averaged error contains
 order. A stronger all-order estimate or a different distributional argument
 is needed to cross this boundary.
 
-For the correct `N x N` spectral block, the deterministic bridge is exact:
+For any `N x N` unitary spectrum with uniform-origin unfolding, the
+deterministic bridge is exact:
 
 ```text
 C_(2,N)(U;phi)
@@ -692,7 +695,13 @@ C_(2,N)(U;phi)
 
 and the higher factorial correlations are partition-Mobius sums of joint traces. Compact Fourier support probes powers `|m|=Theta(N)`.
 
-**Closure condition:** prove the weighted joint-trace comparison with the appropriate GOE/COE/GUE target on the Heisenberg scale for a clearly specified natural deterministic family, with all symmetry reduction and unfolding conventions fixed before the estimate.
+**Fixed-model closure condition:** prove the signed Heisenberg-scale
+comparison to Haar \(U(N)\) for the full spectrum of the prescribed
+\(U_N\), at every fixed order and every compact smooth Fourier bandwidth.
+The [standalone task](../record/remaining_breakthrough_task_20261021.md)
+sets the unfolding and proves sufficiency of the diagonal factorial
+hierarchy for the local law. Comparison in a different symmetry class
+or only in a selected block would be a different statement.
 
 Classical Green--Kubo positivity, global moment laws, recurrence-time normal forms and finite cyclic-module identities do not substitute for this estimate.
 
@@ -746,7 +755,14 @@ The project contains several strong negative and structural lessons:
 - bounded clustering in the Pell critical regime is incompatible with GOE/COE under global unfolding;
 - weak Egorov information alone allows spectral rounding counterexamples.
 
-**Closure condition:** identify a natural fixed chaotic map/quantization family not protected by the known conjugacies, determine the correct desymmetrized ensemble, and prove B on every compact Fourier support with the hypotheses in C. Only then can a positive BGS/GOE/COE/GUE microscopic theorem be asserted.
+**Fixed-model closure condition:** prove \(\mathrm{Sine}_2\) convergence
+for the [full frozen spectrum](../record/remaining_breakthrough_task_20261021.md)
+without changing the coupling or removing odd dimensions. The exact
+[all-order implication](trace-bridge/all_order_process_closure.md) turns
+the signed comparison into the local law without a separate uniform
+integrability premise. An extension to other quantizations or symmetry
+classes would need independently specified unfolding, sectors and
+reference laws.
 
 ## E. All-members analytic resonance nondegeneracy
 

@@ -24,6 +24,9 @@ the ordered pairs related by cyclic rotation. For every fixed 0<a<b,
 sup_(aN<=m<=bN)|Tr P_N^m−1|->0,
 sup_(aN<=m<=bN)|D_m/m−1|->0.
 
+The diagonal error is also absolutely summable uniformly as \(N\to\infty\):
+\(\sum_{m\ge1}|D_m-m|=O(1)\), including all short times. See §4.
+
 In fact the errors are exponentially small up to polynomial prefactors.
 Section3 gives a separate exact MARKED expression and its bound; no
 once-counted trace-pair identification is asserted for that expression.
@@ -107,6 +110,35 @@ N^-2 sum_m w(m/N)R_m -> integral [min(xi,1)−xi]w(xi) dxi.
 In particular the required correction above xi=1 is negative. Exponential
 mixing of P does not estimate this signed interference. The separate
 reversal theorem removes only the explicitly defined reverse-cyclic family.
+
+### The same ramp subtraction for weights touching zero
+
+The dimension factor in the crude trace bound above is unnecessary at
+\(m\ge2\). Put \(F=P-J\) and take \(C\ge1\) with
+\(Nq_N\le C\) for every sufficiently large odd \(N\). The unnormalized
+Frobenius norm satisfies
+\[
+\|F\|_{\mathrm F}^2=\sum_{x,y}P_{xy}^2-1\le Nq_N-1\le C-1.
+\]
+For \(m\ge2\), Schatten Hölder and \(\|F\|_{\mathrm{op}}\le1/2\)
+give \(|\operatorname{Tr}F^m|\le\|F^2\|_1\|F\|_{\mathrm{op}}^{m-2}
+\le(C-1)2^{-(m-2)}\). For \(m=1\) use
+\(0\le\operatorname{Tr}P\le C\). Hence
+\(\sum_{m\ge1}m|\operatorname{Tr}P^m-1|=O(1)\) and
+\(0\le\operatorname{Tr}P^d\le C\) uniformly for \(d\ge1\).
+In the repeated-word estimate, use this last bound instead of \(N\).
+Since the exponent \(m-d\ge\lceil m/2\rceil\), the repetition sum is
+bounded by \(C m^2 q_N^{\lceil m/2\rceil}\) for \(m\ge2\), with no
+repetition term at \(m=1\). This too is absolutely summable (in fact
+\(O(q_N)\) for \(q_N\le1/5\)). Adding the two errors proves the stated
+uniform \(\ell^1\) estimate.
+
+Consequently, for every fixed bounded weight on nonnegative frequencies,
+replacing \(D_m\) by \(m\) in the normalized weighted sum costs at most
+\(O(\|w\|_\infty N^{-2})\). In particular the standalone pair test,
+whose weight does not vanish at zero, is equivalent for the actual model
+to the indicated negative signed plateau correction. This establishes no
+limit for the remainder itself.
 
 ## 5. Why the marked estimate is not an unmarked theorem
 

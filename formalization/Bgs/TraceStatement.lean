@@ -66,8 +66,9 @@ API — see the design report).
   its eigenvalues with multiplicity — the repo's own finite CUE reference
   (determinant identity (3) of `all_order_process_closure.md`).
 
-Sources for every object are tabulated in
-`phase6_trace_statement_design.md` (executor's report, outside the repo).
+The formulas and normalizations used here are recorded in
+`record/remaining_breakthrough_task_20261021.md` and
+`mathematics/trace-bridge/all_order_process_closure.md`.
 -/
 
 open Filter Topology MeasureTheory
@@ -183,16 +184,16 @@ noncomputable def DU (N : ℕ) (k : ℕ) (m : Fin k → ℤ) : ℂ :=
       * ptr N (∑ a ∈ B, m a)
 
 /-- The Fourier transform in the repo's convention:
-`b̂(ξ) = ∫ b(x) e^{-2πiξx} dx`.  (Mathlib's `𝓕` uses the opposite sign in
-the exponent; the repo convention is used throughout this module.) -/
+`b̂(ξ) = ∫ b(x) e^{-2πiξx} dx`. It has the same negative-exponent
+convention as Mathlib's real Fourier transform (`Real.fourier_eq`).
+The integral below fixes the normalization explicitly. -/
 noncomputable def fourierC (b : ℝ → ℝ) (ξ : ℝ) : ℂ :=
   ∫ x : ℝ, (b x : ℂ) * Complex.exp (-(2 * Real.pi * Complex.I) * (ξ : ℂ) * (x : ℂ))
 
 /-- Admissible test functions of the criterion: real Schwartz functions
 `b ≥ 0` with `sup b < 1` and `b̂ ∈ C_c^∞(ℝ)` in the repo Fourier
-convention.  (The smoothness is stated for `fourierC b`; since
-`fourierC b ξ = 𝓕b (-ξ)` up to the sign convention, this is the same class
-as `b̂` smooth in either convention.) -/
+convention.  Compact support and smoothness are stated directly for
+`fourierC b`. -/
 def Admissible (b : SchwartzMap ℝ ℝ) : Prop :=
   (∀ x, 0 ≤ b x) ∧
   (∃ s : ℝ, s < 1 ∧ ∀ x, b x ≤ s) ∧
@@ -262,7 +263,7 @@ noncomputable def phiInv (x : ℝ) : ℂ :=
 
 /-- The first test function `b_* = |F⁻¹φ|² / (2 I²)`.  It is admissible
 (`b_* ≥ 0`, `b_*(0) = 1/2`, band-limited), and
-`ŵ = |b̂_*|² = (φ * φ)² / (4 I⁴)` is supported in `[-2, 2]`. -/
+`w = |b̂_*|² = (φ * φ)² / (4 I⁴)` is supported in `[-2, 2]`. -/
 noncomputable def bstar (x : ℝ) : ℝ :=
   ‖phiInv x‖ ^ 2 / (2 * phiInt ^ 2)
 
@@ -289,13 +290,14 @@ def trace005_k2_test : Prop :=
 
 Canonical task text §5.  With the cyclic-word decomposition
 `|Tr U_N^m|² = D_{m,N} + Y_{m,N}` (diagonal/rotation part plus off-diagonal
-part, defined below), the pair target, *if* the positive intensity estimate
-for the frozen matrices is used, is equivalent to
+part, defined below), the positive intensity bound BGS-FM-021 gives
+absolute summability of the unnormalized ramp error. Consequently the pair target for the
+frozen matrices is equivalent to
 `N^{-2} ∑_{m < 2N} w(m/N) Y_{m,N} → -δ_*` with the strictly positive
 plateau `δ_* = ∫₁² (t - 1) w(t) dt`.  In particular the off-diagonal sum
 must **not** vanish: its limit is the negative constant `-δ_*`.  This is
-an additional (conditional) form of the first goal, not its solution, and
-it is not part of `trace005_statement`. -/
+an equivalent form of the first goal, not its solution. This equivalence
+is not a Lean theorem in this file and is not part of `trace005_statement`. -/
 
 /-- The plateau constant `δ_* = ∫₁² (t - 1) w(t) dt`. -/
 noncomputable def deltaStar : ℝ :=

@@ -1,0 +1,27 @@
+# Full revision: reviewed units and remaining coverage
+
+This is the working scientific audit, starting at main
+[6a4930d](https://github.com/ChurilovMaksim/BGS/commit/6a4930d99001c1f679beb961d6349bb955ed658a).
+The registered baseline has 448 claims. Presence of a registry link, exact
+finite arithmetic, a compiled proposition, and a complete analytic proof
+are different kinds of evidence. This log records reviewed portions, not
+an assertion that every claim was re-proved.
+
+| Unit | Work in this pass | Still outside this pass |
+| --- | --- | --- |
+| FM-001, model and Weyl conventions | Reconstructed the modular matrix-kernel identity and checked lift signs, the ordinary half-shift, and the order of the classical pullback against the raw quantization. | Full classical centralizer and fixed-coupling quantitative audit. Existing Lean proves the coefficient dictionary, not all of FM-001. |
+| FM-021, cyclic diagonals | Reconstructed the unmarked cyclic multiplicity and proper-divisor bound; the Frobenius estimate upgrades diagonal removal to uniform absolute summability and therefore includes weights meeting zero. | This uses the existing FM-021 position-chain estimate; the four-branch parametrix was not re-proved in this pass. No signed nonrotation estimate or Lean proof of the analytic limit is claimed. |
+| RES-006, scalar pair comparison | Checked the Poisson normalization and adjoint pair kernel. Uniform Taylor expansion gives the sharp leading comparison constant \(1/(3N)\) over arbitrary unitary spectra on compact positive \(s\)-sets. | No limit for the fixed model, higher joint traces, or formal proof of the spectral identity. |
+| TRACE-005 and BGS-001 | Aligned the fixed-family question with the standalone full-spectrum formulation, its established ramp subtraction, and the exact scope of the known reversor exclusion. | Both remain open. Lean's existing Fourier and hierarchy definitions are statements, not a signed comparison proof. |
+| Workspace replay | Reproduced a verifier overwriting retained evidence in source-archive mode. The runner now isolates byte-identical inputs and hashes fresh outputs; added regression tests for the path and refusal to reuse staging. | This addresses the audited verifier, not a certificate of side-effect freedom for every program. |
+
+## Dimension parity
+
+Finite stochastic and Hilbert-space comparisons need not assume \(N\)
+odd when their matrix hypotheses are given directly. The maintained
+quantization uses \(2^{-1},8^{-1}\) modulo \(N\) and a parity convention
+for integer Weyl lifts, so its conclusions are still stated on odd
+dimensions, with no primality restriction unless an individual theorem
+says otherwise. An even-dimensional extension would have to specify a
+quantization and check the covariance and symmetry-class hypotheses;
+none is inferred from this audit.

@@ -1,5 +1,11 @@
 # Scientific status and research record
 
+## Full scientific and editorial revision, 29 November 2026
+
+The [scoped audit log](audits/full_revision_20261129/README.md) lists the
+checked parts, corrected claims and remaining proof or formalization gaps.
+The complete claim-status authority remains the registry below.
+
 ## Kick-blind arithmetic spikes, 28 October 2026
 
 [TRACE-118](orbit_orthogonal_spike_20261028.md) records the quadrature spike at \(u_{203}\). [Execution scope](../evidence/executions/20261028/orbit-orthogonal-spike/README.md). [TRACE-117](kick_blind_spike_20261028.md) records the pure cat-map Abel spike and the finite kicked window through \(u_{201}\). [Execution scope](../evidence/executions/20261028/kick-blind-spike/README.md). BGS-TRACE-005 and BGS-BGS-001 remain open.

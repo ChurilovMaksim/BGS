@@ -40,8 +40,18 @@ e^{i\alpha_0}&=(-3+4i)/5.
 \end{split}
 $$
 
-Centering changes only a common spectral rotation. Neither an auxiliary
+Centering changes only a common spectral rotation. The
+[exact midpoint dictionary and ordering](fixed_map_path_model.md) identify
+the same matrices in the ordinary Weyl convention. Neither an auxiliary
 coupling average nor independent phases replace this fixed family.
+
+[The fixed-model target](../../record/remaining_breakthrough_task_20261021.md)
+is the bulk \(\mathrm{Sine}_2\) law of the **full** unfolded spectrum
+after one uniform common origin, along all odd dimensions. Exact symmetry
+findings constrain possible explanations; they are not assumptions about
+an ensemble or a prescription to discard eigenvalues. The full signed
+trace comparison and the mixed-loop criterion below are sufficient
+routes to this target, not statements that it is already known.
 
 Writing $p_m=\operatorname{Tr}U_N^m$, the pair target can be expressed as
 
@@ -110,6 +120,42 @@ comparison. The detailed audit and the companion exact
 [spectral-flow and control identities](frozen_spectral_flow_controls.md)
 also rule out collapsing the actual iterated kicks into an unordered single
 exponential; they do not estimate the ordered product at $m\asymp N$.
+
+## Sharp leading comparison error at fixed resolvent parameter
+
+The comparison (R1) holds for every unitary, and its leading \(1/N\)
+constant can be sharpened. Write
+\[
+ \mathcal E_{N,U}(s)=\frac{1+2L_N(s)}s-T_N(s),\qquad
+ z_{jk}=\frac{s^2}{s^2+y_{jk}}\in[0,1].
+\]
+For \(s\) in a fixed compact subset of \((0,\infty)\), uniformly in
+\(U\),
+\[
+ \mathcal E_{N,U}(s)
+ =\frac{1}{3N^3}\sum_{j,k}(2z_{jk}-z_{jk}^2)+O_K(N^{-3}).
+\]
+To check the order and the coefficient, set \(a=s/N\),
+\(c=\sinh(2a)/(2a)\), and \(v=(\sinh a/a)^2-1\). The difference of the
+two individual kernels before the outer factor \(1/N\) is exactly
+\[
+ \frac{z_{jk}}{s^2}
+ \left(\frac{c}{1+v z_{jk}}-1\right).
+\]
+Use \(c=1+2a^2/3+O(a^4)\), \(v=a^2/3+O(a^4)\); expanding the
+denominator has a uniformly bounded remainder for \(0\le z_{jk}\le1\).
+Each kernel difference is therefore
+\((2z_{jk}-z_{jk}^2)/(3N^2)+O_K(N^{-4})\).
+There are \(N^2\) summands with outer factor \(1/N\).
+
+Since \(2z-z^2=1-(1-z)^2\), the leading term is at most \(1/(3N)\).
+Scalar unitaries have \(z_{jk}=1\) for every pair, so in particular
+\[
+ \sup_{U\in U(N)}\mathcal E_{N,U}(s)=\frac1{3N}+O_K(N^{-3}).
+\]
+The supremum here is over arbitrary finite unitaries, not over the
+pinned family. The sharp uniform comparison does not determine the
+adjoint resolvent limit or the signed trace hierarchy.
 
 ## A universal finite-dimensional Abel floor
 
@@ -256,7 +302,10 @@ propagator, with no claim of independent seven-block spectra. The
 removes exact level multiplicity when $7\nmid N$, while the
 [integer commutator-cube certificate](frozen_common_antireversor_certificate.md)
 excludes a common antiunitary reversal of $(A_N,M_N)$ except at $N=7$.
-These results are qualitative and do not estimate near-degenerate spacings.
+For $U_N$ alone its exclusion is only for algebraic-entry antiunitaries;
+arbitrary finite-dimensional unitary matrices always have an antiunitary
+reversor in a spectral basis. These results are qualitative and do not
+determine the limiting ensemble or estimate near-degenerate spacings.
 The [arithmetic trace identity and rigidity theorem](frozen_arithmetic_trace_rigidity.md)
 also proves exact nonvanishing of every $\operatorname{Tr}U_N^m$
 on the odd sequence and classifies scalar powers. The
