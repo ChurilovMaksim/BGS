@@ -17,6 +17,12 @@ midpoint parity statement is also checked. This module does not
 formalize the nonlinear pullback or the dynamical symmetry theorem.
 
 
+[AllDimensionsChirpArith](Bgs/AllDimensionsChirpArith.lean) checks
+the integer chirp period, phase difference and shear composition behind
+the [midpoint quantization at both parities](../mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md).
+It does not formalize the Fourier transform or an even-dimensional
+spectral limit. The module compiled individually with Lean 4.33.1.
+
 **Source graph (18 November 2026).** `formalization/Bgs` holds 197 `.lean` files (158 top-level modules and 39 adapted
 modules under `Bgs/Mathlib/`), with 2535 `theorem`/`lemma` declarations (grep count) and no `sorry`. 182 claims that are not
 open link Lean files; the registry records the scope of each link. Legacy

@@ -45,13 +45,19 @@ Source checks now cover these active records. The two manuscript jobs
 have distinct names, and their reference audit rejects both duplicate
 and unresolved TeX labels. No DOI or release files changed.
 
-## Dimension parity
+## Dimension parity and scope of possible generalizations
 
-Finite stochastic and Hilbert-space comparisons need not assume \(N\)
-odd when their matrix hypotheses are given directly. The maintained
-quantization uses \(2^{-1},8^{-1}\) modulo \(N\) and a parity convention
-for integer Weyl lifts, so its conclusions are still stated on odd
-dimensions, with no primality restriction unless an individual theorem
-says otherwise. An even-dimensional extension would have to specify a
-quantization and check the covariance and symmetry-class hypotheses;
-none is inferred from this audit.
+The [single midpoint construction](../../../mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md)
+provides a unitary cat quantization at both parities and matches the
+original odd kernel up to scalar. The [Lean arithmetic](../../../formalization/Bgs/AllDimensionsChirpArith.lean)
+checks the integer chirp and shear identities. This does not extend
+any odd-modulus arithmetic or spectral asymptotics to even dimensions.
+The original model document remains a byte-pinned replay input.
+
+The [pressure-preserving lift obstruction](../../../mathematics/fixed-map/pressure_only_universality_obstruction_20261129.md)
+exhibits a different analytic kick with the base pressure and a rigorous
+full-spectrum failure of Sine₂, due to an exact finite tensor factor.
+[Uniform linear-time trace decay](../../../mathematics/fixed-map/weak_sine2_linear_trace_necessary_20261129.md)
+is a necessary consequence of weak Sine₂ on this or any family, using
+only preserved local first moments and the limiting variance. Neither
+result decides BGS-001 for the original symbol.
