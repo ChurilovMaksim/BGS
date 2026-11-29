@@ -150,3 +150,87 @@ inverse-square energy. They cannot converge weakly to Sine₂.
 **Scope.** Bounded low-frequency trace energy on an infinite odd
 subsequence would refute the literal fixed-coupling local law.
 This paragraph does not prove that bound for the maintained map.
+
+## A Poisson-height version and a bounded fixed-height test
+
+Keep the nonnegative normalized bandlimited kernel \(g\) from above.
+Let \(P_R(x)=R/(\pi(x^2+R^2))\), and define
+\(Z_{N,g,R}=\Xi_N(g*P_R)\) and
+\(V_{N,g}(R)=\mathbb E|Z_{N,g,R}-1|^2\), with the common uniform
+origin. This is the imaginary part of the periodic cotangent
+transform smoothed in its origin by \(g\) in unfolded units:
+periodizing \(P_R\) on a circle of length \(N\) produces
+\[
+ \sum_{k\in\mathbb Z}P_R(x+kN)
+ =\frac1N\frac{\sinh(2\pi R/N)}{\cosh(2\pi R/N)-\cos(2\pi x/N)} .
+\]
+Both signs of each nonzero Fourier mode contribute. Parseval and
+the positive Laplace integral give the exact identities
+\[
+ V_{N,g}(R)=\frac{2}{N^2}\sum_{n\ge1}
+ e^{-4\pi R n/N}|\widehat g(n/N)|^2|p_n|^2,
+ \qquad
+ 8\pi^2\int_0^\infty R V_{N,g}(R)\,dR
+ =\sum_{n\ge1}\frac{|\widehat g(n/N)|^2|p_n|^2}{n^2}.
+\]
+The equality of the last two expressions uses
+\(\int_0^\infty R e^{-4\pi R n/N}\,dR=N^2/(16\pi^2 n^2)\).
+
+At each **fixed** \(R>0\), weak Sine₂ implies
+\[
+ \liminf_N V_{N,g}(R)\ge
+ V_{\mathrm{sine},g}(R)
+ :=2\int_0^\eta e^{-4\pi Rt}|\widehat g(t)|^2\min(t,1)\,dt .
+\]
+Indeed compact cutoffs and exact intensity control the absolute
+tail error by the \(L^1\) mass of the omitted kernel. This yields
+convergence in law of the full linear statistic. Apply the lower
+semicontinuity inequality to its nonnegative squared centered
+value and compute the Sine₂ variance from the structure factor.
+Since \(\widehat g(0)=1\), substitution \(s=Rt\) and dominated
+convergence give \(R^2 V_{\mathrm{sine},g}(R)\to1/(8\pi^2)\) as
+\(R\to\infty\). The fixed-height lower bound and this separate
+large-height asymptotic do not justify evaluating the lower bound
+at heights growing with \(N\).
+
+An upper deficit below this integral at a fixed height on an
+infinite subsequence yields a bounded genuinely local witness.
+First clip the centered square at a sufficiently large fixed cap
+\(A\) so that the clipped Sine₂ expectation is still above the
+prelimit upper bound. The clipped square is bounded and
+\(2\sqrt A\)-Lipschitz as a function of the linear statistic.
+Replace \(g*P_R\) by a smooth compact cutoff, using the first
+intensity to make the loss smaller than the gap on both sides.
+No uniform integrability of prelimit squares is required.
+
+For comparison, a bounded low inverse-square energy on a subsequence
+would make all growing-window count densities regular, even though it
+already rules out weak Sine₂. To see this put
+\(E_{N,\eta}=\sum_{1\le n\le\eta N}|p_n|^2/n^2\).
+For the sharp interval count \(C_L\), smoothing by \(g\) changes
+it in mean absolute value by at most \(2\int |x|g(x)\,dx\),
+from the symmetric difference of shifted intervals and exact intensity.
+The centered smoothed count has variance at most \(2 E_{N,\eta}/\pi^2\)
+by the earlier Parseval formula. Therefore
+\[
+ \mathbb E|C_L/L-1|
+ \le (2\int |x|g(x)\,dx+\sqrt{2E_{N,\eta}}/\pi)/L .
+\]
+Likewise the full periodic cotangent transform \(G_N(u,iR)\) of
+the empirical probability measure has
+\(\|G_N(\cdot,iR)-i\|_1\le C_g(1+\sqrt{E_{N,\eta}})/R\)
+when \(1\le R\le N/4\).
+Indeed smoothing over shifts \(x/N\) costs at most
+\(C\int |x|g(x)\,dx/R\) using the \(O(N/R)\) periodic
+\(L^1\) bound on the derivative of the cotangent kernel.
+The squared \(L^2\) distance of the smoothed complex transform
+from \(i\) is at most \(E_{N,\eta}/(\pi^2 e^2 R^2)\), as its
+nonconstant Fourier coefficients occur on one side with modulus
+\(2e^{-2\pi Rn/N}|p_n\widehat g(n/N)|/N\), and
+\(\sup_{t\ge0}t^2 e^{-4\pi Rt}=(2\pi e R)^{-2}\).
+Thus flat averaged density, even at every growing scale, is not
+an adequate substitute for the fixed-height statistical test.
+
+These statements are deterministic spectral criteria. No upper
+bound violating the sine benchmark is proved for an infinite
+sequence of the literal fixed-coupling map.
