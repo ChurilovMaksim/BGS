@@ -193,3 +193,11 @@ The new weak limit is for varying couplings tending to zero; it has no
 implication for the literal fixed-coupling microscopic limit. Exact Python:
 410,496 clustered gap controls, 256,384 lag controls, and 1,120 signed
 quarter cases. Pinned Lean proves exactly the improved norm congruence.
+
+### Odd literal dimension: the prescribed band-two comparison
+
+The [finite signed and bounded deficits](../../../mathematics/fixed-map/inert_band_two_20261129.md)
+use the actual prescribed test and a certified inert odd dimension.
+The exact smoother replay, prime and operator input arithmetic, and
+Lean terminal inequalities are distinct from the analytic arguments.
+No infinite subsequence or Sine₂ claim is asserted.

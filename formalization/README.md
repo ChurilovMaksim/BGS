@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[InertBandTwoRounding](Bgs/InertBandTwoRounding.lean) proves terminal rational comparisons for the
+[prescribed finite band-two deficit](../mathematics/fixed-map/inert_band_two_20261129.md),
+not the prime, operator, interpolation or Haar estimates.
+
 [EvenPellNormCongruence](Bgs/EvenPellNormCongruence.lean) proves the
 strengthened integer quadratic-norm congruence in the
 [nonlinear dyadic return](../mathematics/fixed-map/even_pell_growing_return_20261129.md).
