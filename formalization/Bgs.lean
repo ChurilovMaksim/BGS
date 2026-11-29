@@ -36,6 +36,7 @@ import Bgs.ActiveRankDefect
 import Bgs.CoherenceBudget
 
 import Bgs.TraceStatement
+import Bgs.TraceToeplitzAlgebra
 
 import Bgs.RetTowerGeometry
 import Bgs.Fm009TraceObstruction

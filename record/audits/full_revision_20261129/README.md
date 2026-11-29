@@ -79,3 +79,15 @@ maintained cat (the odd-base, even-index case uses a signed invariant sector).
 It transfers a transformed kick in one specified sector, not the original
 symbol at a changed coupling. The integer determinant and sign identities
 are checked in Lean.
+
+## Canonical scope of the open full-spectrum comparison
+
+Aligned the bilingual README, registry, project frontier, manuscript
+conclusion and Lean statement comments with the standalone model.
+TRACE-005 concerns exact Haar U(N) subtraction on the **full** given
+odd-dimensional family with uniform origin. A block law is a different
+statement. A mixed-resolvent route must prove a sufficient implication;
+an unconditional converse between these criteria is not asserted.
+The separate [Lean reference algebra](../../../formalization/Bgs/TraceToeplitzAlgebra.lean)
+proves the diagonal sum and Hermitian symmetry from the kernel input,
+not the analytic CUE comparison. Neither open claim changes status.

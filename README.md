@@ -92,7 +92,7 @@ L_N(s)=\frac{1}{N^2}\sum_{m\ge1}e^{-2sm/N}
 \qquad s>0.
 ```
 
-The full [BGS-TRACE-005 obligation](mathematics/open_questions.md#b-prove-heisenberg-scale-desymmetrized-joint-trace-estimates) is stronger: a correctly desymmetrized **signed factorial joint-trace comparison** for every fixed order and every compactly supported smooth Fourier test, at powers $m\asymp N$, with the absolute value taken **after the complete Fourier sum**. The [trace-to-local-statistics bridge](mathematics/trace-bridge/trace_to_local_statistics_bridge.md) states the further tightness and extension conditions.
+The full [BGS-TRACE-005 obligation](mathematics/open_questions.md#b-prove-full-spectrum-heisenberg-scale-joint-trace-estimates) is stronger: a **signed factorial joint-trace comparison** of the full prescribed odd-dimensional spectrum to Haar $U(N)$ for every fixed order and every admissible test with smooth compact Fourier support, probing powers up to $O(N)$, with the absolute value taken **after the complete Fourier sum**. The [trace-to-local-statistics bridge](mathematics/trace-bridge/trace_to_local_statistics_bridge.md) states the further tightness and extension conditions.
 
 **Why the signed plateau matters.** For Haar-distributed $V_N$ in the circular unitary ensemble,
 
@@ -150,7 +150,7 @@ A selection across all phases, with registry states. The complete list is [`reco
 | Area | Claim | State | Result | Lean |
 |---|---|---|---|---|
 | **Target** | [BGS-BGS-001](mathematics/fixed-map/fixed_map_resolvent_frontier.md) | **open** | Fixed-strength microscopic BGS universality for the maintained map | — |
-| | [BGS-TRACE-005](mathematics/open_questions.md) | **open** | Signed Heisenberg-scale desymmetrized joint-trace estimate | statement only |
+| | [BGS-TRACE-005](mathematics/open_questions.md) | **open** | Signed Heisenberg-scale full-spectrum joint-trace estimate | statement only |
 | **Cayley arithmetic** (I) | [BGS-CAYLEY-002](mathematics/cayley-arithmetic/cayley_additive_energy.md) | proved | Cayley additive-energy reduction | yes |
 | | [BGS-CAYLEY-006](mathematics/cayley-arithmetic/cayley_trace_gaussian_limit.md) | proved | Gaussian limits of the full Cayley–Jacobi trace | — |
 | | [BGS-CAYLEY-005](mathematics/open_questions.md) | **open** | Sharp centered pointwise Cayley energy target | — |

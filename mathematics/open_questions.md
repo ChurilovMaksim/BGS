@@ -137,7 +137,7 @@ The five claims with `state: open` in
 | Claim | Obligation |
 |---|---|
 | BGS-BGS-001 | Fixed-strength microscopic BGS universality for the maintained frozen map |
-| BGS-TRACE-005 | Model-specific signed Heisenberg-scale desymmetrized joint-trace estimate |
+| BGS-TRACE-005 | Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum |
 | BGS-CAYLEY-005 | Sharp centered pointwise Cayley energy target |
 | BGS-INFO-001 | Full vanishing-noise tomography transition |
 | BGS-RES-003 | All-members analytic resonance nondegeneracy |
@@ -276,7 +276,7 @@ qualifications follow below.
 
 | Role | Precise task | Status / caution |
 |---|---|---|
-| **Main mathematical target** | [BGS-TRACE-005](#b-prove-heisenberg-scale-desymmetrized-joint-trace-estimates): signed, desymmetrized all-fixed-order Heisenberg joint traces at every compact Fourier bandwidth | **Open** for the unchanged frozen propagator; [BGS-BGS-001](#d-positive-microscopic-bgs-universality-for-a-natural-fixed-map) is the terminal local-law claim |
+| **Main mathematical target** | [BGS-TRACE-005](#b-prove-full-spectrum-heisenberg-scale-joint-trace-estimates): signed full-spectrum all-fixed-order Heisenberg joint traces at every compact Fourier bandwidth | **Open** for the unchanged frozen propagator; [BGS-BGS-001](#d-positive-microscopic-bgs-universality-for-a-natural-fixed-map) is the terminal local-law claim |
 | Balanced pair frontier | Evaluate the actual absorbed [phase Ward overlap](trace-bridge/phase_ward_identity.md) or the corresponding microscopic [Schur-energy radial limit](trace-bridge/balanced_pair_schur_reduction.md) | Exact identities and reductions are available; the necessary limits are **unproved** |
 | Signed paths and removal of auxiliary noise | Close the [high-switch/masked residual](trace-bridge/global_switch_transfer.md) and the [deterministic noise-removal defect](fixed-map/microscopic_noise_removal.md) | Partial sector bounds and noisy laws are proved in their regimes; neither gives deterministic all-order universality |
 | Pending physical source hierarchy | Complete the submitted [BGS-TRACE-055](../archive/record/research_checkpoint_20261008.md) hierarchy after the [11 October reconstruction](../archive/record/chat_integration_20261011.md) | Covariance and physical L2 transport are proved. Conditional clock and gap theorems require all-time flatness. TRACE-076 gives unconditional clocks for Haar and the entropy class; TRACE-080 closes the maintained startup's probability and corresponding clocks at log^(4+kappa); physical microscopic cavity identification remains open |
@@ -626,7 +626,9 @@ sum_(q!=0)|1_Ahat(q)|^4 << p K^(2+o(1)).
 
 The remaining material intermediate target is now specifically the sparse/intermediate range: obtain any explicit centered `K^(2+delta)` bound with `delta<2/3` where the complete mixed-Weil `pK` branch is not already stronger. The exact split-prime support machinery, scalar resultants, Frobenius amplification and dyadic averaged theorems remain available inputs. None currently gives that sparse pointwise cancellation.
 
-## B. Prove Heisenberg-scale desymmetrized joint-trace estimates
+<a id="b-prove-heisenberg-scale-desymmetrized-joint-trace-estimates"></a>
+
+## B. Prove full-spectrum Heisenberg-scale joint-trace estimates
 
 The [clustered Abel calculation](trace-bridge/clustered_abel_window_boundary.md) gives a
 quantitative corollary in the existing compensated pinning range, and a
@@ -676,7 +678,7 @@ The September 9 all-order budget now proves a Gaussian distribution theorem
 for the full Cayley--Jacobi trace in logarithmic pointwise and subpolynomial
 dyadic density regimes; see `cayley_trace_gaussian_limit.md`.
 This concerns `Tr M_S(mq)` as an additive parameter varies. The following
-obligation concerns `Tr U^m` for a single correctly desymmetrized propagator.
+obligation concerns `Tr U^m` for the full prescribed propagator, not a selected block.
 No identity transferring the new theorem to that obligation has been proved.
 
 For the arithmetic trace itself, extending the CLT to fixed polynomial
@@ -693,7 +695,7 @@ C_(2,N)(U;phi)
  = N^(-2) sum_m phihat(m/N)(|Tr U^m|^2-N),
 ```
 
-and the higher factorial correlations are partition-Mobius sums of joint traces. Compact Fourier support probes powers `|m|=Theta(N)`.
+and the higher factorial correlations are partition-Mobius sums of joint traces. A fixed compact Fourier support bounds `|m|` by a constant times `N`; it may include sublinear times and zero.
 
 **Fixed-model closure condition:** prove the signed Heisenberg-scale
 comparison to Haar \(U(N)\) for the full spectrum of the prescribed

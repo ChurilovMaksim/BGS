@@ -770,7 +770,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-002` | **PROVED** | Exact Fourier trace representation of microscopic factorial statistics |
 | `BGS-TRACE-003` | **PROVED** | Weighted Heisenberg-scale joint-trace comparison is sufficient for band-limited microscopic RMT correlations |
 | `BGS-TRACE-004` | **PROVED** | Every-compact-bandwidth comparison extends to Schwartz correlation tests |
-| `BGS-TRACE-005` | **OPEN** | Model-specific signed Heisenberg-scale desymmetrized joint-trace estimate |
+| `BGS-TRACE-005` | **OPEN** | Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum |
 | `BGS-TRACE-006` | **PROVED** | Clustered Abel lower bound and simple-spectrum Heisenberg-window falsifier |
 | `BGS-TRACE-007` | **PROVED** | Universal sharp Abel lower bound attained by the clock spectrum |
 | `BGS-TRACE-008` | **PROVED** | Two-clock falsifier for sufficiency of the CUE Gram second moment |

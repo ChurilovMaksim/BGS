@@ -59,7 +59,7 @@ rendered in full in the [claim registry](record/claim_registry.md).
 | `BGS-CAYLEY-005` | Sharp centered pointwise Cayley energy target | [mathematics/open_questions.md](mathematics/open_questions.md) |
 | `BGS-INFO-001` | Full vanishing-noise tomography transition | [mathematics/open_questions.md](mathematics/open_questions.md) |
 | `BGS-RES-003` | All-members analytic resonance nondegeneracy | [mathematics/open_questions.md](mathematics/open_questions.md) |
-| `BGS-TRACE-005` | Model-specific signed Heisenberg-scale desymmetrized joint-trace estimate | [mathematics/open_questions.md](mathematics/open_questions.md) |
+| `BGS-TRACE-005` | Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum | [mathematics/open_questions.md](mathematics/open_questions.md) |
 | `BGS-TRACE-136` | Free-with-parity revival law at even order (conjecture) | [mathematics/fixed-map/revival_closure_law.md](mathematics/fixed-map/revival_closure_law.md) |
 | `BGS-TRACE-137` | Exponential revival law at odd order for generic dimensions (conjecture) | [mathematics/fixed-map/revival_closure_law.md](mathematics/fixed-map/revival_closure_law.md) |
 | `BGS-TRACE-148` | Scaling-limit conjecture for the Haar diagonal-phase cat-map form factor | [mathematics/fixed-map/random_phase_encounter_pairs.md](mathematics/fixed-map/random_phase_encounter_pairs.md) |

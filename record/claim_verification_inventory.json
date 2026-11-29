@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "c049787ff7cd7705ebba1df76d18f9ff5b5cae7e",
+ "source_blob_sha": "ef720c9f2c5cffe8e679ffa81ee57e560e33e840",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -65,7 +65,8 @@
   "1 November 2026 (Lean batch 4, evidence/executions/20261101/lean_batch4/README.md): Lean links and lean_formalization tags added to BGS-TRACE-204, TRACE-293, TRACE-254, TRACE-255, TRACE-273, and further Lean files appended to BGS-TRACE-267, TRACE-259, TRACE-218; all links are partial as stated in formalization_scope. No state changed.",
   "1 November 2026 (Lean batch 5, evidence/executions/20261101/lean_batch5/README.md): Lean links and lean_formalization tags added to BGS-TRACE-222, TRACE-214, TRACE-213, TRACE-317, and further Lean files appended to BGS-TRACE-218 and TRACE-293; all links are partial as stated in formalization_scope. No state changed.",
   "4 November 2026 (Lean batch 6, evidence/executions/20261104/lean_batch6/README.md): Lean file LineI213Disjoint appended to BGS-TRACE-213 (disjointness of nu_rho and M_d(rho) from the congruence definition); the link stays partial as stated in formalization_scope. No state changed.",
-  "4 November 2026 (Lean batch 6b, evidence/executions/20261104/lean_batch6b/README.md): Lean files LineIHorocycleSummable and LineIRegroupSummable appended to BGS-TRACE-214 and BGS-TRACE-218 (summable, infinite-support kicks); coverage as stated in formalization_scope. No state changed."
+  "4 November 2026 (Lean batch 6b, evidence/executions/20261104/lean_batch6b/README.md): Lean files LineIHorocycleSummable and LineIRegroupSummable appended to BGS-TRACE-214 and BGS-TRACE-218 (summable, infinite-support kicks); coverage as stated in formalization_scope. No state changed.",
+  "On 2026-11-29 the inventory title/boundary and source blob were reconciled to the full-spectrum wording of BGS-BGS-001 and BGS-TRACE-005. Methods, risk tags and theorem states were not changed."
  ],
  "claims": [
   {
@@ -87,7 +88,7 @@
    "verifiers": [],
    "formalization": [],
    "ledger_status": "OPEN",
-   "boundary": "No current theorem supplies the model-specific Heisenberg-scale mixed cancellation/joint-trace estimate for the correctly desymmetrized fixed propagator.",
+   "boundary": "No current theorem supplies the model-specific Heisenberg-scale signed cancellation for the full spectrum of the prescribed odd-dimensional propagator. The exclusion of selected inherited symmetries does not by itself prove the CUE local law.",
    "spof": "no_proof_or_receipt_in_tree",
    "spof_detail": "state is open",
    "other_weaknesses": []
@@ -1187,7 +1188,7 @@
   },
   {
    "id": "BGS-TRACE-005",
-   "title": "Model-specific signed Heisenberg-scale desymmetrized joint-trace estimate",
+   "title": "Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum",
    "state": "open",
    "methods": [
     "unevidenced"
@@ -1206,7 +1207,7 @@
     "formalization/Bgs/TraceStatement.lean"
    ],
    "ledger_status": "OPEN",
-   "boundary": "No current theorem proves the signed weighted joint-trace or equivalent mixed-resolvent cancellation for the frozen propagator at powers of order N. The modulus is outside the complete sum; the simultaneous unaveraged all-order absolute strengthening is excluded by TRACE-010. Statement formalized in formalization/Bgs/TraceStatement.lean as definitions and Props only (statement-formalized, proof open): the module states the criterion trace005_statement and its k = 2 test, proves no theorem about the family, and the claim remains open.",
+   "boundary": "No current theorem proves the signed weighted joint-trace cancellation for the full prescribed odd-dimensional propagator up to powers of order N. A mixed-resolvent route must establish a sufficient implication; an unconditional equivalence is not asserted. The modulus is outside the complete sum; the simultaneous unaveraged all-order absolute strengthening is excluded by TRACE-010. Statement formalized in formalization/Bgs/TraceStatement.lean as definitions and Props only (statement-formalized, proof open): the module states the criterion trace005_statement and its k = 2 test, proves no theorem about the family, and the claim remains open.",
    "spof": "no_proof_or_receipt_in_tree",
    "spof_detail": "state is open; listed Lean module is a statement for an open claim, not a proof receipt",
    "other_weaknesses": []

@@ -11,7 +11,7 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 # BGS-TRACE-005 — statement of the open problem (statement formalization only)
 
 This module formalizes the **statement** of the open claim `BGS-TRACE-005`
-("Model-specific signed Heisenberg-scale desymmetrized joint-trace estimate")
+("Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum")
 for the frozen BGS propagator family.  It contains **definitions and `Prop`s
 only**.  Nothing here is a theorem about the family, and no proof of the
 criterion is given or claimed: the claim is OPEN (see `record/claims.json`,
@@ -50,8 +50,7 @@ API — see the design report).
   (status EXACT there) and §3 of the canonical task text ("without
   diagonalization, `D_U` is computed from `p_n = Tr U_N^n`").  The primary
   eigenphase definition (4) of the bridge is thereby avoided; no content is
-  changed, since the identity is exact for every unitary (indeed every
-  square) matrix.
+  changed for each unitary matrix, with negative power traces given by conjugation.
 * `p_{-n} = conj (p_n)`, `p_0 = N`, as fixed in the canonical task text §3.
 * `A_N` is the finite Weyl sum of the symbol's Fourier coefficients: `f`
   is a trigonometric polynomial, so the Fourier series of `f - 1/10` has

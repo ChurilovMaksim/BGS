@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[TraceToeplitzAlgebra](Bgs/TraceToeplitzAlgebra.lean) checks the finite
+reference sampling matrix diagonal sum and the Hermitian entry relation
+under the Fourier conjugate-symmetry input. This is not a proof of
+TRACE-005, the determinantal reference formula or the Sine₂ limit.
+
 [IntertwinerWeylArithmetic](Bgs/IntertwinerWeylArithmetic.lean)
 checks determinant scaling, parity correction, and integer Weyl signs in the
 [integral sector transfer](../mathematics/fixed-map/integral_intertwiner_sector_transfer_20261129.md).

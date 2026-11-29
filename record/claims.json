@@ -44,8 +44,8 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "No current theorem supplies the model-specific Heisenberg-scale mixed cancellation/joint-trace estimate for the correctly desymmetrized fixed propagator.",
-      "closure_condition": "Prove the model-specific signed weighted factorial joint-trace comparison for every fixed k and compact smooth Fourier weight, or an equivalent mixed-resolvent hierarchy, then verify the stated unfolding and symmetry-class hypotheses."
+      "boundary": "No current theorem supplies the model-specific Heisenberg-scale signed cancellation for the full spectrum of the prescribed odd-dimensional propagator. The exclusion of selected inherited symmetries does not by itself prove the CUE local law.",
+      "closure_condition": "Prove weak convergence of the uniform-origin microscopic process for the full prescribed odd-dimensional spectrum to Sine2. The all-order TRACE-005 comparison to Haar U(N), with the stated test class, is a sufficient route; a mixed-resolvent approach must be justified by an appropriate implication."
     },
     {
       "id": "BGS-CAYLEY-001",
@@ -770,7 +770,7 @@
     },
     {
       "id": "BGS-TRACE-005",
-      "title": "Model-specific signed Heisenberg-scale desymmetrized joint-trace estimate",
+      "title": "Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum",
       "state": "open",
       "ledger_status": "OPEN",
       "source": "mathematics/open_questions.md",
@@ -787,8 +787,8 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "No current theorem proves the signed weighted joint-trace or equivalent mixed-resolvent cancellation for the frozen propagator at powers of order N. The modulus is outside the complete sum; the simultaneous unaveraged all-order absolute strengthening is excluded by TRACE-010. Statement formalized in formalization/Bgs/TraceStatement.lean as definitions and Props only (statement-formalized, proof open): the module states the criterion trace005_statement and its k = 2 test, proves no theorem about the family, and the claim remains open.",
-      "closure_condition": "For every fixed k and every compact smooth Fourier weight, prove the CUE/RMT-subtracted factorial joint-trace sum tends to zero, with the modulus outside the complete sum, after correct symmetry reduction and unfolding; or establish an equivalent mixed-resolvent hierarchy."
+      "boundary": "No current theorem proves the signed weighted joint-trace cancellation for the full prescribed odd-dimensional propagator up to powers of order N. A mixed-resolvent route must establish a sufficient implication; an unconditional equivalence is not asserted. The modulus is outside the complete sum; the simultaneous unaveraged all-order absolute strengthening is excluded by TRACE-010. Statement formalized in formalization/Bgs/TraceStatement.lean as definitions and Props only (statement-formalized, proof open): the module states the criterion trace005_statement and its k = 2 test, proves no theorem about the family, and the claim remains open.",
+      "closure_condition": "For every fixed k >= 2 and each admissible real nonnegative Schwartz b with sup b < 1 and smooth compactly supported Fourier transform, prove that the full-spectrum factorial joint-trace discrepancy against exact finite Haar U(N) converges to zero, with the modulus outside the complete sum and uniform-origin unfolding. A mixed-resolvent hierarchy is a route only if it is proved to imply the required comparison."
     },
     {
       "id": "BGS-TRACE-006",
