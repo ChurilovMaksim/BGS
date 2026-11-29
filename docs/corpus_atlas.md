@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**428 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**429 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 229 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 230 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -54,6 +54,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Algebraic-time transfer of simple-eigenvalue counts](../mathematics/fixed-map/algebraic_time_rank_transfer.md) | Consult proof and full ledger |
 | [Uniform finite-power contraction for every nonzero coordinate translation](../mathematics/fixed-map/all_coordinate_translation.md) | Consult proof and full ledger |
 | [One midpoint quantization of the fixed cat in both parities](../mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md) | Consult proof and full ledger |
+| [A unit-spacing void test across prime dimensions and toral kicks](../mathematics/fixed-map/all_prime_void_20261129.md) | Consult proof and full ledger |
 | [BGS-F continuation: scoped integration of the November packet](../mathematics/fixed-map/archive_continuation/README.md) | Consult proof and full ledger |
 | [Once-counted path pairs above half alignment](../mathematics/fixed-map/archive_continuation/alignment/README.md) | `BGS-TRACE-356` (verification-pending) |
 | [Fixed-time contact inputs for the alignment proof](../mathematics/fixed-map/archive_continuation/contacts/README.md) | Consult proof and full ledger |
