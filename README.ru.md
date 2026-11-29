@@ -1,5 +1,7 @@
 # BGS: квантованное отображение кота с толчком, его арифметика и открытый фронт гипотезы BGS
 
+**Продолжение исследования (29 ноября 2026).** В [проверенных материалах](evidence/research/20261129_pell_followup/README.md) уточнены концентрация фаз при первом возврате Пелля и допустимое вычитание траекторий при втором. Построен контрпример к выводу локального закона из парных полос CUE вдали от нуля. Основные задачи BGS остаются открытыми.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23919483.svg)](https://doi.org/10.5281/zenodo.23919483)
 [![CI](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml)
 [![claims](https://img.shields.io/badge/registered_claims-448-informational)](record/claim_registry.md)

@@ -1,5 +1,7 @@
 # BGS: a kicked quantized cat map, its arithmetic, and the open BGS frontier
 
+**Research follow-up (29 November 2026).** The [checked continuation](evidence/research/20261129_pell_followup/README.md) gives a first-return grid constraint, a second-return leading-sum excision, and a counterexample to inferring the local law from CUE pair bands away from zero. The central open claims are unchanged.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23919483.svg)](https://doi.org/10.5281/zenodo.23919483)
 [![CI](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml)
 [![claims](https://img.shields.io/badge/registered_claims-448-informational)](record/claim_registry.md)

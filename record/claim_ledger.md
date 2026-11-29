@@ -1,5 +1,15 @@
 # Claim ledger
 
+## 29 November 2026: first- and second-return follow-up
+
+The [dated review](../evidence/research/20261129_pell_followup/README.md) records
+a family pressure-jet criterion and geometric corollary of the earlier first
+Pell bound, weighted excision for the second Pell leading sum, a finite
+spherical transfer, and a general counterexample to deriving the weak
+local law from CUE pair bands away from zero bypassing compactness.
+These are supplementary results: the registry counts and existing claim
+states, including BGS-BGS-001 and BGS-TRACE-005, are unchanged.
+
 ## 24 November 2026: scoped BGS-F continuation
 
 The [integration index](../mathematics/fixed-map/archive_continuation/README.md)
