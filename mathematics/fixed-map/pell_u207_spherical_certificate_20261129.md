@@ -6,7 +6,7 @@
 
 The pinned quantization uses T_N(l,k)=e_N(k(j+2^{-1}l)) times the periodic shift, W_N(l,k)=(-1)^(lk)T_N(l,k), and U=exp(i tau N A) M. The product law of T is e_N(2^{-1}det(w,w')) times T of the sum. The literal kick coefficients in the raw T basis are Gaussian integers over 4000. For k from -9 to 9 put R_0=4, R_±1=2, R_±6=R_±8=-1, R_±7=-2, otherwise zero. At l=0 the numerators are 2000*1_(|k|=7)+100R_k-400*1_(k=0) and -5(R_(k-1)-R_(k+1)). At l=±1 they are -3R_k and -4lR_k. The translation of r(q+1/2) and the correction W to T each contribute (-1)^k at l=±1, so they cancel. These are the coefficients in both replay inputs.
 
-With P=[[1,2],[1,1]], S=P², the Pell relation S^r-I=2N P^r gives exact scalar M^r=rho I by the bare Weyl covariance and irreducibility. Put B=sum_(j<r) M^j A M^(-j) and t=N tau. Writing \(A_j=M^jAM^{-j}\), one has \(ho^{-1}U^r=e^{itA_0}\cdots e^{itA_{r-1}}\). For self-adjoint \(X,Y\), differentiate \(e^{i(t-u)(X+Y)}e^{iuX}e^{iuY}\) and integrate twice to obtain \(\|e^{itX}e^{itY}-e^{it(X+Y)}\|_{2,N}\le t^2\|[X,Y]\|_{2,N}/2\). Apply this at each node splitting a consecutive interval of times into two halves; the norm is unchanged by unitary factors. Each unordered time pair is counted at exactly one node. For the centered lag determinant D the signed multiplier in a node is 2i(-1)^D sin(pi D/N). This sign agrees with the raw T law above. Retain circular lags \(94\le |j-i|\le103\), with differences centered
+With P=[[1,2],[1,1]], S=P², the Pell relation S^r-I=2N P^r gives exact scalar M^r=rho I by the bare Weyl covariance and irreducibility. Put B=sum_(j<r) M^j A M^(-j) and t=N tau. Writing \(A_j=M^jAM^{-j}\), one has \(\rho^{-1}U^r=e^{itA_0}\cdots e^{itA_{r-1}}\). For self-adjoint \(X,Y\), differentiate \(e^{i(t-u)(X+Y)}e^{iuX}e^{iuY}\) and integrate twice to obtain \(\|e^{itX}e^{itY}-e^{it(X+Y)}\|_{2,N}\le t^2\|[X,Y]\|_{2,N}/2\). Apply this at each node splitting a consecutive interval of times into two halves; the norm is unchanged by unitary factors. Each unordered time pair is counted at exactly one node. For the centered lag determinant D the signed multiplier in a node is 2i(-1)^D sin(pi D/N). This sign agrees with the raw T law above. Retain circular lags \(94\le |j-i|\le103\), with differences centered
 modulo 207. They occur only at the root interval and its two children.
 The replay groups retained terms by output Weyl residue and adds signed
 Gaussian integers on the grid \(1/(4000^2\,10^{12})\). It verifies the
@@ -16,14 +16,14 @@ not a triangle bound on the retained signed sum.
 
 For the multiplier at a retained pair, write \(Q=10^{12}\), take
 \(p=3141592653589793/10^{15}\), and evaluate the sine polynomial through
-degree 17 at \(\lfloor Qp|D|/Nfloor/Q\), rounding each positive term
+degree 17 at \(\lfloor Qp|D|/N\rfloor/Q\), rounding each positive term
 magnitude down to its \(1/Q\) grid before applying its sign. The exact
 Machin bracket in the replay gives \(|p-\pi|<10^{-15}\); the argument is
 less than \(8/5\), so the sine remainder is at most
 \((8/5)^{19}/19!<1/Q\). Including quantization of the argument, the
 alternating terms and the factor two, the multiplier error is
 less than \(24/Q\). Summed over the tree the normalized norm error is at
-most \((24/Q)inom{r}{2}(1.151)^2\), using the replay's upward rational
+most \((24/Q)\binom{r}{2}(1.151)^2\), using the replay's upward rational
 bound on the sum of the input coefficient moduli. For each omitted
 positive circular distance \(d=1,\ldots,93\) there are \(r\) unordered
 pairs with that distance. Conjugation and swapping children preserve

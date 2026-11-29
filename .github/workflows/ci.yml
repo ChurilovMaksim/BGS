@@ -38,6 +38,8 @@ jobs:
           python-version: '3.13'
       - name: Audit canonical repository structure
         run: python computations/verification/repository_audit.py
+      - name: Validate maintained text bytes before computation
+        run: python computations/verification/text_control_audit.py
 
   computation:
     needs: [scientific-registry, repository-structure]
