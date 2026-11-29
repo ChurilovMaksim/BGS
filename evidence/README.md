@@ -56,6 +56,7 @@ altering either the original notes or their receipts:
 | Original note | Archived destinations |
 |---|---|
 | [Balanced pair Schur reduction](../mathematics/trace-bridge/balanced_pair_schur_reduction.md) | [Author candidate](../archive/evidence/schur_reduction_20261007/raw/author/candidate_v1.md), [independent review](../archive/evidence/schur_reduction_20261007/raw/review/review.md) |
+| [Charge-strengthening promotion](../record/charge_strengthening_promotion.md) | [Input integrity](../archive/evidence/charge_strengthening_20261007/input_integrity.json) |
 | [One-step charge gap](../mathematics/fixed-map/onestep_charge_gap.md) | [Author manifest](../archive/evidence/charge_strengthening_20261007/raw/author/source_manifest.json), [retained author inputs](../archive/evidence/charge_strengthening_20261007/raw/author/inputs) |
 | [Fractional Hamming cancellation](../mathematics/fixed-map/fractional_hamming_cancellation.md) | [Independent reread](../archive/record/fractional_hamming_review.md), [original packet](../archive/evidence/fractional_hamming_20261007/raw) |
 | [Loop test reductions](../supplement/fixed_map/resolvent-flow/loop_test_reductions.md) | [Original provenance](../archive/evidence/loop_reductions_20261006/provenance.json) |

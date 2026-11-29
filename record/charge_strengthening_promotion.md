@@ -17,7 +17,7 @@ This outside-canonical overlay curates four independently accepted project proof
 
 The core reviewer froze an earlier author source_manifest.json (a74f7f6895dc1d970a10472212f444b003c3edd4736c697ca934fc35113a4b8d). The final source_manifest.json (4706f70e38ed5c09e7620e2695f48f3740d4e57b12c2b806002fa56a298fcc97) retains all 18 old input entries unchanged and appends only the accepted rounding source. Both original JSON files remain intact. The final independent addenda review covers that rounding input. The actual four reviewed theorem bytes match the acceptance manifest. Current canonical registry bytes have evolved concurrently; this is recorded as live-source provenance, not silently substituted for frozen authority snapshots.
 
-[Input integrity](../archive/evidence/charge_strengthening_20261007/input_integrity.json) records 115 checked hashes plus expected/observed live-source hashes. Canonical BGS was read only. The historical observed HEAD and dirty status are retained exactly and do not assert that a global clean checkout was frozen.
+[Input integrity](../evidence/charge_strengthening_20261007/input_integrity.json) records 115 checked hashes plus expected/observed live-source hashes. Canonical BGS was read only. The historical observed HEAD and dirty status are retained exactly and do not assert that a global clean checkout was frozen.
 
 ## Dependency boundary
 

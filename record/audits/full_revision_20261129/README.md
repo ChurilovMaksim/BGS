@@ -38,7 +38,7 @@ and [Lean geometry](../../../formalization/Bgs/PellSphericalTransfer.lean).
 The Lean result is about real inner-product projections and rational
 inequalities; it does not certify the whole numerical pipeline.
 
-Repaired thirteen links in active research records; seven references in
+Repaired twelve links in active research records; eight references in
 byte-pinned source notes instead have documented
 [archive destinations](../../../evidence/README.md#relocated-evidence-cited-by-hash-pinned-notes).
 Source checks now cover these active records. The two manuscript jobs
