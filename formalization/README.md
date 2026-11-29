@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[IntegralDeckCycleArithmetic](Bgs/IntegralDeckCycleArithmetic.lean)
+checks the index-seven permutation and exact rational gaps in the
+[cover-cycle obstructions](../mathematics/fixed-map/integral_cover_cycles_20261129.md), not the spectral decomposition or probability estimates.
+
 [InvariantDeckParity](Bgs/InvariantDeckParity.lean)
 checks the finite binary refinement, its polarization and invariance for
 the [invariant-character criterion](../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md), not the lattice or Weyl operator proof.

@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**418 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**419 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 219 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 220 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -155,6 +155,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Diagonal phase average for every hyperbolic cat map](../mathematics/fixed-map/hyperbolic_diagonal_form_factor.md) | `BGS-TRACE-131` (proved) |
 | [Fixed-time limits for a general hyperbolic cat map](../mathematics/fixed-map/hyperbolic_short_time_limit.md) | `BGS-TRACE-132` (proved) |
 | [Inserted trace and the exact obstruction to a quantum coboundary](../mathematics/fixed-map/inserted_trace_coboundary.md) | `BGS-TRACE-109` (proved) |
+| [Full integral-cover character cycles and spectral obstructions](../mathematics/fixed-map/integral_cover_cycles_20261129.md) | Consult proof and full ledger |
 | [Exact sector transfer under integral intertwiners](../mathematics/fixed-map/integral_intertwiner_sector_transfer_20261129.md) | Consult proof and full ledger |
 | [Phase-averaged form factor and classical symmetry defects](../mathematics/fixed-map/interaction_phase_form_factor.md) | `BGS-TRACE-126` (proved) |
 | [Intermediate-old-layer rotated returns: exact operator and obstruction](../mathematics/fixed-map/intermediate_return_operator.md) | Consult proof and full ledger |

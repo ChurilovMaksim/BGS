@@ -117,3 +117,11 @@ distinguishes the existence of an invariant sector from the existence
 of a half-period correction. An index-two example has no invariant
 sector and exact pairing, but its CUE obstruction uses two separated
 origins and does not concern the original fixed one-origin Sine2 law.
+
+## All deck cycles and two distinct spectral tests
+
+The [phased orbit decomposition](../../../mathematics/fixed-map/integral_cover_cycles_20261129.md) computes each finite
+cover spectrum, including the relative phases. At index seven the
+cube fails the usual one-window Sine2 test, and the unpowered cover
+fails a different two-window test at separated origins. Neither is
+a one-origin limiting statement for the original fixed map.
