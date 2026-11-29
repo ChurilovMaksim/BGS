@@ -80,6 +80,11 @@ jobs:
         run: |
           set -o pipefail
           node --max-old-space-size=3072 computations/verification/even_pell_r205_grouped_replay.cjs | tee "$RUNNER_TEMP/checks/even-r205-return.log"
+      - name: Replay both odd source returns for the full transformed cover
+        run: |
+          set -o pipefail
+          node --max-old-space-size=3072 computations/verification/odd_r205_full_cover_replay.cjs | tee "$RUNNER_TEMP/checks/full-cover-source.log"
+          node --max-old-space-size=3072 computations/verification/odd_r205_full_cover_replay.cjs half-turn | tee "$RUNNER_TEMP/checks/full-cover-half-turn.log"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**416 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**417 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 217 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 218 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -146,6 +146,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform finite type of translated physical-symbol differences](../mathematics/fixed-map/frozen_phase_finite_type.md) | `BGS-FM-014` (proved) |
 | [Seven-cut reduction at the exact frozen coupling](../mathematics/fixed-map/frozen_seven_cut_reduction.md) | `BGS-FM-007` (proved) |
 | [Spectral flow and exact controls for fixed-map shortcuts](../mathematics/fixed-map/frozen_spectral_flow_controls.md) | Consult proof and full ledger |
+| [Full spectrum of the index-two integral Weyl cover](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md) | Consult proof and full ledger |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |

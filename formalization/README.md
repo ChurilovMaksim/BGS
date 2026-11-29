@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[IndexTwoCompanionArithmetic](Bgs/IndexTwoCompanionArithmetic.lean) checks the exact integer
+relative-phase residue and outer rational bounds for the
+[index-two companion](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md).
+It does not formalize the block decomposition or probability arguments.
+
 [EvenPellGroupedCertificateArithmetic](Bgs/EvenPellGroupedCertificateArithmetic.lean) checks the exact
 generator, return and void arithmetic for the [even Pell r=205 certificate](../mathematics/fixed-map/even_pell_r205_grouped_return_20261129.md).
 The operator comparison, sine replay and probability argument are separate.

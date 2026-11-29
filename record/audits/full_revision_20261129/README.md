@@ -99,3 +99,12 @@ bounds the unit-interval void probability above 0.42 at one dimension
 N=2u_205 and the literal coupling. The exact [signed projection](../../../mathematics/fixed-map/even_pell_signed_first_order_projection_20261129.md)
 evaluates the first-order Floquet generator at even Pell dimensions for
 odd r>=7. Neither result proves a fixed-coupling spectral limit.
+
+## Both sectors of the index-two cover
+
+The [full-cover formula](../../../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md)
+fixes the relative scalar between the two blocks and gives the signed
+bare companion trace table. At one dimension the **transformed** literal
+cover has unit-window void probability greater than 0.62; this is not the
+untransformed certificate at the same dimension or an asymptotic theorem.
+The loop replay checks both source returns separately.
