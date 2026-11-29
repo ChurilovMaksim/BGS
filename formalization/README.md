@@ -1,5 +1,11 @@
 # Lean 4 formalization
 
+[EvenPellVoidArithmetic](Bgs/EvenPellVoidArithmetic.lean) checks the exact
+Pell dimension and rational outer inequalities for the [even finite
+void certificate](../mathematics/fixed-map/even_pell_return_void_certificate_20261129.md).
+It takes the block variances as inputs and does not formalize the
+operator estimate, bare period, or void probability itself.
+
 **29 November 2026, scoped addition.** [PellSphericalTransfer](Bgs/PellSphericalTransfer.lean)
 proves the spherical comparison for self-adjoint idempotent projections
 in a real inner-product space, the diagonal witness inequality, and the

@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**412 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**413 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 213 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 214 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -107,6 +107,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform first-order splitting on the even-depth new sector](../mathematics/fixed-map/even_new_sector_first_jet.md) | Consult proof and full ledger |
 | [Exact failure of first-order cat splitting at every even depth e>=4](../mathematics/fixed-map/even_oldform_first_order_obstruction.md) | Consult proof and full ledger |
 | [Fixed-residue second-order splitting of the three oldform blocks](../mathematics/fixed-map/even_oldform_second_jet.md) | Consult proof and full ledger |
+| [Signed even returns and a finite Pell void certificate](../mathematics/fixed-map/even_pell_return_void_certificate_20261129.md) | Consult proof and full ledger |
 | [Exact Gaussian reciprocity for the complete WKB path sum](../mathematics/fixed-map/exact_gaussian_reciprocity.md) | Consult proof and full ledger |
 | [Exact stationary potential and homoclinic cocycle at the literal coupling](../mathematics/fixed-map/exact_homoclinic_potential.md) | Consult proof and full ledger |
 | [Fixed-order factorial removal of the ordered-diagonal sector](../mathematics/fixed-map/factorial_ordered_diagonal.md) | `BGS-TRACE-020` (proved) |

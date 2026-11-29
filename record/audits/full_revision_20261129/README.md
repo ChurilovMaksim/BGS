@@ -61,3 +61,12 @@ full-spectrum failure of Sine₂, due to an exact finite tensor factor.
 is a necessary consequence of weak Sine₂ on this or any family, using
 only preserved local first moments and the limiting variance. Neither
 result decides BGS-001 for the original symbol.
+
+## Even projective period and finite Pell return
+
+The [signed return calculation](../../../mathematics/fixed-map/even_pell_return_void_certificate_20261129.md)
+gives the exact bare even period and a unit-window void bound
+above 0.73 at the single dimension $N=2u_{203}$ and literal coupling.
+A separate empty weak limit holds only for a stated varying-coupling regime.
+The exact replay recomputes the literal coefficients and both block norms;
+Lean checks the outer rational arithmetic, not the operator estimate.
