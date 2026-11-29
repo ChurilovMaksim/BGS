@@ -409,6 +409,13 @@ def check_bilingual_readmes() -> None:
 def check_active_markdown_links() -> None:
     pat = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
     broken: list[str] = []
+    # This replay input must keep its original bytes. Validate the precise
+    # archived destination instead of allowing arbitrary missing links in it.
+    relocated = {
+        (Path("record/charge_strengthening_promotion.md"),
+         "../evidence/charge_strengthening_20261007/input_integrity.json"):
+         Path("archive/evidence/charge_strengthening_20261007/input_integrity.json"),
+    }
     dynamic = sorted((ROOT / "mathematics" / "topics").rglob("README.md"))
     dynamic += sorted((ROOT / "papers").rglob("README.md"))
     dynamic += sorted((ROOT / "docs").glob("*.md"))
@@ -445,6 +452,11 @@ def check_active_markdown_links() -> None:
             except ValueError:
                 continue
             if not target.exists():
+                alias = relocated.get((p.relative_to(ROOT), dest))
+                if alias is not None:
+                    archived = ROOT / alias
+                    if archived.is_file() and not archived.is_symlink():
+                        continue
                 broken.append(f"{p.relative_to(ROOT)} -> {dest}")
     if broken:
         fail("broken active Markdown link(s): " + "; ".join(broken))
