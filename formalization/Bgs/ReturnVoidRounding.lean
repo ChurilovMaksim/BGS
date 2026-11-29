@@ -19,6 +19,22 @@ theorem chordRows :
     occLower (1-5994/10000) > (442/1000)^2/2 + remainder := by
   norm_num [occLower, pLo, pHi, remainder]
 
+theorem eightfoldChordRows :
+    occLower (1-8933/10000) > (63/1000)^2/2 + remainder ∧
+    occLower (1-6463/10000) > (3699/10000)^2/2 + remainder ∧
+    occLower (1-535/1000) > (54352/100000)^2/2 + remainder := by
+  norm_num [occLower, pLo, pHi, remainder]
+
+theorem eightfoldAngularRow :
+    2 * ((138610/10^6 : ℚ) - (138610/10^6)^3/6) > 27633/10^5 ∧
+    occLower (1-64267/10^5) >
+      (377622/10^6)^2/2 - (377622/10^6)^4/24 +
+      (377622/10^6)^6/720 + remainder := by
+  norm_num [occLower, pLo, pHi, remainder]
+
 end Bgs.ReturnVoidRounding
 
 #print axioms Bgs.ReturnVoidRounding.chordRows
+
+#print axioms Bgs.ReturnVoidRounding.eightfoldChordRows
+#print axioms Bgs.ReturnVoidRounding.eightfoldAngularRow

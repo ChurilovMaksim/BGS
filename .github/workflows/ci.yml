@@ -90,6 +90,11 @@ jobs:
           set -o pipefail
           python computations/verification/return_void_rounding_replay.py | tee "$RUNNER_TEMP/checks/return-void-rounding.log"
           python computations/verification/cue_six_legendre_replay.py | tee "$RUNNER_TEMP/checks/cue-six-legendre.log"
+      - name: Replay the literal eightfold Pell envelopes
+        run: |
+          set -o pipefail
+          python computations/verification/even_pell_eightfold_short_replay.py | tee "$RUNNER_TEMP/checks/even-eightfold-short.log"
+          node --max-old-space-size=1040 computations/verification/even_pell_eightfold_grouped_replay.cjs | tee "$RUNNER_TEMP/checks/even-eightfold-grouped.log"
       - name: Replay the exact index-seven Pell arithmetic
         run: |
           set -o pipefail

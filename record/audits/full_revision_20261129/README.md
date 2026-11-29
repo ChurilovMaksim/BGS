@@ -147,3 +147,13 @@ their return estimates. The [six-polynomial reference](../../../mathematics/fixe
 certifies both sides of the finite Haar unit-window void probability.
 The four applications keep separate the literal, double-cover and
 index-seven symbols and their couplings.
+
+## Finite original-symbol bounds at three eightfold Pell dimensions
+
+For the original symbol and the literal coupling, the
+[eightfold certificate](../../../mathematics/fixed-map/even_pell_eightfold_20261129.md)
+gives void \(>0.8933,0.6463,0.64267\) in dimensions \(8u_{199},8u_{201},8u_{203}\)
+respectively. At \(r=203\) the top two commutator levels use signed
+parity cancellation; two exact implementations agree on every
+retained squared norm. This is not a fixed-coupling asymptotic
+statement.
