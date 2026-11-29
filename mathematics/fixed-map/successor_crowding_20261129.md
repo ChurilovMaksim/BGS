@@ -197,3 +197,86 @@ Round each scalar factor up on the \(10^{-9}\) grid and each \(|a_w|\) up to an 
 | \(8u_{201}\) | 99 | 16877145439722144 | 2017088124926540 |
 
 The resulting exact upper chord enclosures, rounded upward, are \(0.183282567410\) and \(0.480987379095\). The final comparisons use the more generous \(0.18329\) and \(0.48099\).
+
+## Structural refinements of the cap
+
+Use the same normalized uniform-origin measure, folded midpoint angle
+\(\phi\), window count \(C=C_b\), and increasing folded-angle weight
+\(w(\phi)=|1-e^{i\phi}|^{2m}\) as in the capped-return argument. Write
+\(F(p)=\pi^{-1}\int_0^{\pi p}w(\theta)\,d\theta\).
+Let \(p=\mathbb E\min(C,k)/k=(b/k)(1-A_k(b))\) and let \(I\)
+be the indicator of the centered folded sublevel arc of mass \(p\).
+All comparisons below concern the **exact smoothed** spectral weighted
+count \(\mathcal W=(1/k)\mathbb E(Cw)\), rather than its upper envelope
+obtained from the return moment. The earlier smoothing bound still
+applies to that envelope.
+
+### Exact deficit and stability
+
+Set \(f=\min(C,k)/k\) and \(c=w(\pi p)\).
+Because \(\mathbb E(f-I)=0\), and because \(f-I\) has the same sign as
+\(w-c\) on each side of the threshold,
+\[
+ \mathcal W-F(p)
+   =\mathbb E\bigl(|f-I|\,|w-c|\bigr)
+       +\frac1k\mathbb E\bigl((C-k)_+w\bigr).
+\]
+Thus if \(\Delta=\mathcal W-F(p)\), then for all \(\eta>0\),
+\[
+ \mathbb E|f-I|\le \Pr(|w-c|\le\eta)+\Delta/\eta.
+\]
+For \(0<p<1\), sufficiently small \(\eta\) gives
+\(\Pr(|w-c|\le\eta)\le4\eta/(\pi w'(\pi p))\), by the inverse-function
+bound on the two symmetric arcs. Optimizing \(\eta\) proves
+\(\mathbb E|f-I|\le4\sqrt{\Delta/(\pi w'(\pi p))}\) for sufficiently
+small \(\Delta\), uniformly when \(p\) lies in a fixed compact subset
+of \((0,1)\). Further, for \(0<a\le\pi\),
+\[
+ \mathbb E((C-k)_+\mathbf1_{\{|\phi|\ge a\}})
+   \le k\Delta/w(a).
+\]
+This explains the structure required for near saturation: within the
+folded arc the cap is almost full, and excess population is restricted
+near the folded center. It does not say the actual kicked spectrum
+saturates the estimate.
+
+### The finite overflow term
+
+Assume a deterministic cap \(C\le K\) with \(K>k\), using \(K=N\)
+if no stronger information is available. The overflow density
+\(h=(C-k)_+/(K-k)\) is in \([0,1]\), with mean
+\(q=(b-kp)/(K-k)\). Apply the same sublevel comparison to \(h\):
+\[
+ F(p)+\frac{K-k}{k}F(q)\le\mathcal W.
+\]
+Because \(F(q)>0\) for \(q>0\), the original one-cap inequality is
+strict at any finite \(K\) whenever \(b>kp\). If \(b=kp\),
+equality requires \(C=k I\) almost everywhere (for \(0<p<1\)).
+More generally, \(\mathbb E(Cw)\ge\sum_{j=1}^K F(\Pr(C\ge j))\)
+by applying the same comparison to each of the finitely many layers
+\(\mathbf1_{\{C\ge j\}}\). This last statement is a majorization
+constraint on the entire count distribution. The cap inequality
+and its analytic stability are independent of any map-specific
+return estimates; they are not a fixed-coupling universality result.
+
+The [formal module](../../formalization/Bgs/CapSublevelPrinciple.lean) proves the weighted-sublevel comparison for an
+arbitrary positive linear functional on a prescribed subspace of
+real functions, assuming the relevant products belong to that
+subspace. It intentionally leaves the folded-angle identity,
+integrability on the circle and the inverse-function estimate to
+the analytic proof. The [exact synthetic replay](../../computations/verification/capped_return_refinements_replay.py)
+checks the identity and inequalities on finite weighted samples.
+
+The finite-cap refinement can be used even without a hard bound.
+Replace \(C\) by \(\min(C,K)\) only in the overflow term and put
+\(r_K=\mathbb E(C-K)_+\). The same proof gives
+\[
+ F(p)+\frac{K-k}{k}
+       F\!\left(\frac{b-kp-r_K}{K-k}\right)
+ \le\mathcal W.
+\]
+A known upper bound on \(r_K\) can replace it, taking the nonnegative
+part of the resulting argument because \(F\) is increasing. For
+example \(r_K\le\mathbb E C^2/(4K)\) follows from
+\((C-2K)^2\ge0\) on \(C>K\). This version makes clear exactly what
+extra information on local counts improves the return comparison.

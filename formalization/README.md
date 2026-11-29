@@ -7,6 +7,12 @@ checks the drift polynomial inequality and the numerical shear ratio.
 The [CRT obstruction](../mathematics/fixed-map/even_crt_nonfactorization_20261129.md)
 uses separate analytic and finite-matrix arguments.
 
+[CapSublevelPrinciple](Bgs/CapSublevelPrinciple.lean)
+proves the weighted-sublevel comparison for a positive linear functional
+on a linear space of real functions, used in the structural refinements of the
+[capped return](../mathematics/fixed-map/successor_crowding_20261129.md).
+The Fourier identity and analytic stability estimate are separate.
+
 [SuccessorCrowdingRounding](Bgs/SuccessorCrowdingRounding.lean)
 checks selected cap, void and finite Haar Cauchy-product thresholds for
 [the level-rooted crowding comparison](../mathematics/fixed-map/successor_crowding_20261129.md).

@@ -179,3 +179,7 @@ random-level probability below 10⁻⁷³. Twenty successors within two
 spacings have the same literal lower bound versus Haar below 10⁻²⁴².
 These probabilities root at a level, not at a uniform window origin.
 The fixed-coupling limit remains open.
+
+The same note also gives a sublevel stability estimate, a finite overflow
+correction and a full layer-cake constraint. Lean checks the abstract
+positive-linear-functional rearrangement, not the spectral identity.
