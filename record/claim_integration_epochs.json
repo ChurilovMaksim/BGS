@@ -3585,10 +3585,12 @@
       "id": "BGS-BGS-001",
       "historical_row_sha256": "8806290d9cd054ac04b51bfb6990f58cba8a801ce74c501db94825ee8636868c",
       "fields": {
-        "source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md"
+        "source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
+        "boundary": "No current theorem supplies the model-specific Heisenberg-scale signed cancellation for the full spectrum of the prescribed odd-dimensional propagator. The exclusion of selected inherited symmetries does not by itself prove the CUE local law.",
+        "closure_condition": "Prove weak convergence of the uniform-origin microscopic process for the full prescribed odd-dimensional spectrum to Sine2. The all-order TRACE-005 comparison to Haar U(N), with the stated test class, is a sufficient route; a mixed-resolvent approach must be justified by an appropriate implication."
       },
-      "disposition": "Preserve the original sealed input row; admit only the Phase-2 topical relocation (P2-MATH wave 9A): source mathematics/fixed_map_resolvent_frontier.md to mathematics/fixed-map/fixed_map_resolvent_frontier.md (archive/MANIFEST-P2MATH9A.md); no status, content, or other contract-field change.",
-      "review": "archive/MANIFEST-P2MATH9A.md"
+      "disposition": "Preserve the original sealed input row; admit only the Phase-2 topical relocation (P2-MATH wave 9A): source mathematics/fixed_map_resolvent_frontier.md to mathematics/fixed-map/fixed_map_resolvent_frontier.md (archive/MANIFEST-P2MATH9A.md); no status, content, or other contract-field change. The 29 November 2026 full-spectrum audit supersedes only the boundary and closure condition: the target is weak convergence for the full prescribed odd-dimensional family; a mixed-resolvent route requires a proved implication. The state stays open.",
+      "review": "archive/MANIFEST-P2MATH9A.md; record/audits/full_revision_20261129/README.md (Canonical scope of the open full-spectrum comparison)"
     },
     {
       "id": "BGS-FM-001",
@@ -3695,10 +3697,12 @@
         "formalization": [
           "formalization/Bgs/TraceStatement.lean"
         ],
-        "boundary": "No current theorem proves the signed weighted joint-trace or equivalent mixed-resolvent cancellation for the frozen propagator at powers of order N. The modulus is outside the complete sum; the simultaneous unaveraged all-order absolute strengthening is excluded by TRACE-010. Statement formalized in formalization/Bgs/TraceStatement.lean as definitions and Props only (statement-formalized, proof open): the module states the criterion trace005_statement and its k = 2 test, proves no theorem about the family, and the claim remains open."
+        "boundary": "No current theorem proves the signed weighted joint-trace cancellation for the full prescribed odd-dimensional propagator up to powers of order N. A mixed-resolvent route must establish a sufficient implication; an unconditional equivalence is not asserted. The modulus is outside the complete sum; the simultaneous unaveraged all-order absolute strengthening is excluded by TRACE-010. Statement formalized in formalization/Bgs/TraceStatement.lean as definitions and Props only (statement-formalized, proof open): the module states the criterion trace005_statement and its k = 2 test, proves no theorem about the family, and the claim remains open.",
+        "closure_condition": "For every fixed k >= 2 and each admissible real nonnegative Schwartz b with sup b < 1 and smooth compactly supported Fourier transform, prove that the full-spectrum factorial joint-trace discrepancy against exact finite Haar U(N) converges to zero, with the modulus outside the complete sum and uniform-origin unfolding. A mixed-resolvent hierarchy is a route only if it is proved to imply the required comparison.",
+        "title": "Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum"
       },
-      "disposition": "Ф.4 staging stream B: statement-only pointer; no status, title, source, closure-condition or dependency change; claim stays OPEN.",
-      "review": "record/claim_integration_epochs.json (this row) + formalization/Bgs/TraceStatement.lean header + formalization/README.md scope line"
+      "disposition": "Ф.4 staging stream B: statement-only pointer; no status, title, source, closure-condition or dependency change; claim stays OPEN. The 29 November 2026 full-spectrum audit supersedes only the title, boundary and closure condition: the comparison uses the full prescribed odd-dimensional spectrum against exact finite Haar U(N), and no mixed-resolvent converse is assumed. The state stays open.",
+      "review": "record/claim_integration_epochs.json (this row) + formalization/Bgs/TraceStatement.lean header + formalization/README.md scope line; record/audits/full_revision_20261129/README.md (Canonical scope of the open full-spectrum comparison)"
     }
   ]
 }
