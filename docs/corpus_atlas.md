@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**433 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**434 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 234 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 235 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -91,6 +91,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-029: convex weak-noise stability and unsigned deconvolution barrier](../mathematics/fixed-map/convex_pinch_weak_noise_and_deconvolution.md) | `BGS-TRACE-029` (proved) |
 | [Quartic coordinate return for the original fixed kick](../mathematics/fixed-map/coordinate_return_quartic.md) | `BGS-TRACE-108` (proved) |
 | [Coupling scope: how to read the fixed-map results](../mathematics/fixed-map/coupling_scope_audit.md) | Consult proof and full ledger |
+| [The critical \(N^{-5/3}\) scale excludes weak Sine₂ along every odd dimension sequence](../mathematics/fixed-map/critical_all_odd_transport_20261129.md) | Consult proof and full ledger |
 | [Bounded mean spectral transport prevents Sine₂ on every fixed prime-power tower](../mathematics/fixed-map/critical_prime_power_transport_20261129.md) | Consult proof and full ledger |
 | [Chinese product for the cat-map trace square](../mathematics/fixed-map/crt_composite_abel.md) | `BGS-TRACE-122` (proved) |
 | [Distinct eigenvalues for the literal kick at \(N=3\cdot7^k\)](../mathematics/fixed-map/crt_three_seven_distinct_phases.md) | Consult proof and full ledger |
