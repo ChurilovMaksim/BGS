@@ -183,3 +183,13 @@ The fixed-coupling limit remains open.
 The same note also gives a sublevel stability estimate, a finite overflow
 correction and a full layer-cake constraint. Lean checks the abstract
 positive-linear-functional rearrangement, not the spectral identity.
+
+### Growing dyadic Pell towers
+
+The [nonlinear return bound](../../../mathematics/fixed-map/even_pell_growing_return_20261129.md)
+makes the error uniform when the power of two in the dimension grows. The
+modulo-odd reduction and correlated 2-adic lag count are both included.
+The new weak limit is for varying couplings tending to zero; it has no
+implication for the literal fixed-coupling microscopic limit. Exact Python:
+410,496 clustered gap controls, 256,384 lag controls, and 1,120 signed
+quarter cases. Pinned Lean proves exactly the improved norm congruence.

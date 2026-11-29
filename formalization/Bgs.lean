@@ -1,3 +1,4 @@
+import Bgs.EvenPellNormCongruence
 import Bgs.AllDimensionsChirpArith
 import Bgs.EvenPellVoidArithmetic
 import Bgs.EvenPellGroupedCertificateArithmetic

@@ -90,6 +90,10 @@ jobs:
           set -o pipefail
           python computations/verification/return_void_rounding_replay.py | tee "$RUNNER_TEMP/checks/return-void-rounding.log"
           python computations/verification/cue_six_legendre_replay.py | tee "$RUNNER_TEMP/checks/cue-six-legendre.log"
+      - name: Replay growing dyadic Pell lift controls
+        run: |
+          set -o pipefail
+          python computations/verification/even_pell_growing_return_replay.py | tee "$RUNNER_TEMP/checks/even-pell-growing-return.log"
       - name: Replay the literal eightfold Pell envelopes
         run: |
           set -o pipefail

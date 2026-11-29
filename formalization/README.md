@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[EvenPellNormCongruence](Bgs/EvenPellNormCongruence.lean) proves the
+strengthened integer quadratic-norm congruence in the
+[nonlinear dyadic return](../mathematics/fixed-map/even_pell_growing_return_20261129.md).
+The lift count and analytic implications are separate.
+
 [EvenCRTMidpointArithmetic](Bgs/EvenCRTMidpointArithmetic.lean)
 checks the CRT midpoint and rational minor-bound arithmetic.
 [AllTimeTranslationArithmetic](Bgs/AllTimeTranslationArithmetic.lean)
