@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Supplementary first- and second-Pell results, 29 November 2026
+
+See the [checked continuation](../evidence/research/20261129_pell_followup/README.md)
+for the classical pressure jets, the first-return grid bound, the
+weighted second-return excision, and the abstract CUE-band obstruction.
+The signed retained second-return sum, the Heisenberg-scale hierarchy,
+and fixed-map Sine₂ universality are not established.
+
 Sections are newest first. Phases I–V (September to 29 October 2026, Cayley arithmetic through Abel spikes and form
 factors) are further down; Phase VI (Lines B–H) and Phase VII (Lines I–N) are at the top. The target BGS-BGS-001 and the
 signed trace estimate BGS-TRACE-005 are open throughout. [README.md](../README.md) gives the whole programme in one page.

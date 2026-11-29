@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**403 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**408 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 204 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 209 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -91,6 +91,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coupling scope: how to read the fixed-map results](../mathematics/fixed-map/coupling_scope_audit.md) | Consult proof and full ledger |
 | [Chinese product for the cat-map trace square](../mathematics/fixed-map/crt_composite_abel.md) | `BGS-TRACE-122` (proved) |
 | [Distinct eigenvalues for the literal kick at \(N=3\cdot7^k\)](../mathematics/fixed-map/crt_three_seven_distinct_phases.md) | Consult proof and full ledger |
+| [CUE pair bands away from zero do not determine the local law](../mathematics/fixed-map/cue_bands_without_local_limit_20261129.md) | Consult proof and full ledger |
 | [A common jump cutoff for dense signed boundary sums](../mathematics/fixed-map/dense_boundary_jump_folding_20261127.md) | Consult proof and full ledger |
 | [Line B: derandomizing the BGS short-time form factor for the fixed-kick perturbed cat map (phases 1–4)](../mathematics/fixed-map/derandomized_fixed_kick.md) | `BGS-TRACE-163` (proved); `BGS-TRACE-164` (conditional); `BGS-TRACE-165` (proved); `BGS-TRACE-166` (proved); `BGS-TRACE-167` (proved); `BGS-TRACE-168` (proved); `BGS-TRACE-169` (proved); `BGS-TRACE-170` (proved); `BGS-TRACE-171` (proved); `BGS-TRACE-172` (proved); `BGS-TRACE-173` (proved); `BGS-TRACE-174` (conditional); `BGS-TRACE-175` (proved); `BGS-TRACE-176` (conditional); `BGS-TRACE-177` (open); `BGS-TRACE-178` (proved); `BGS-TRACE-179` (refuted); `BGS-TRACE-180` (open); `BGS-TRACE-181` (open); `BGS-TRACE-182` (open); `BGS-TRACE-210` (open) |
 | [BGS derandomization for the fixed-kick perturbed cat map](../mathematics/fixed-map/derandomized_fixed_kick/phase1_trace_formula.md) | Consult proof and full ledger |
@@ -190,8 +191,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Original ordered two-pair channel: logarithmic-loss gap](../mathematics/fixed-map/original_channel_gap.md) | `BGS-FM-020` (proved) |
 | [Actual paired-box coordinates and the exact autocorrelation character](../mathematics/fixed-map/paired_character_identity.md) | Consult proof and full ledger |
 | [A finite signed cubic response at the five-step Pell return](../mathematics/fixed-map/pell_five_signed_cubic_20261127.md) | Consult proof and full ledger |
+| [Carry excision for the second Pell return](../mathematics/fixed-map/pell_half_displacement_excision_20261129.md) | Consult proof and full ledger |
 | [Explicit microscopic witnesses for the fixed kick at Pell dimensions](../mathematics/fixed-map/pell_microscopic_window.md) | Consult proof and full ledger |
+| [Spherical transfer of a finite second-return certificate](../mathematics/fixed-map/pell_two_return_spherical_transfer_20261129.md) | Consult proof and full ledger |
 | [Full weighted gradient, Pell curvature and the forced early inflection](../mathematics/fixed-map/pell_weighted_curvature.md) | `BGS-TRACE-111` (proved) |
+| [Periodic multiplier jets and an arithmetic first-return criterion](../mathematics/fixed-map/periodic_pressure_jet_20261129.md) | Consult proof and full ledger |
 | [Actual phase-map monotonicity, Frostman bound and averaged Fourier squares](../mathematics/fixed-map/phase_map_frostman.md) | Consult proof and full ledger |
 | [Transfer of the Laplace functional and fixed Δ_k to the phase model](../mathematics/fixed-map/phase_model_transfer.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
@@ -231,6 +235,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Scale-normalized positive-quantization bound for the unchanged BGS kick](../mathematics/fixed-map/scaled_weyl_overlap.md) | `BGS-FM-033` (conditional) |
 | [One fully weighted homoclinic coefficient and its cyclic TRACE-005 subsum](../mathematics/fixed-map/selected_weighted_coefficient.md) | `BGS-TRACE-019` (proved) |
 | [The singular spectrum of the sevenfold arithmetic oldspace](../mathematics/fixed-map/seven_oldspace_singular_spectrum.md) | Consult proof and full ledger |
+| [Signed block bounds and exact deck phase information](../mathematics/fixed-map/signed_deck_phase_information_20261129.md) | Consult proof and full ledger |
 | [Local antiunitary for a position-diagonal kick](../mathematics/fixed-map/sixteen_phase_symmetry.md) | `BGS-TRACE-130` (proved) |
 | [Distance to the unperturbed spectral orbit: proved global bounds](../mathematics/fixed-map/spectral_orbit_distance.md) | `BGS-TRACE-110` (proved) |
 | [Square-free products of at least three primes](../mathematics/fixed-map/squarefree_product_abel.md) | `BGS-TRACE-123` (proved) |

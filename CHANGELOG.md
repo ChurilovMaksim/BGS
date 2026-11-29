@@ -1,5 +1,12 @@
 # Scientific changelog
 
+## Unreleased: scoped fixed-map follow-up
+
+The [29 November review](evidence/research/20261129_pell_followup/README.md)
+adds scoped Pell and pair-band results with independent finite replays.
+It does not change the claim registry, the released manuscript, or the
+two principal open BGS statements.
+
 ## research-2026.11.3 — November research snapshot
 
 Research snapshot covering the reviewed November work merged in [#94](https://github.com/ChurilovMaksim/BGS/pull/94) and [#95](https://github.com/ChurilovMaksim/BGS/pull/95) since `research-2026.11.2`.
