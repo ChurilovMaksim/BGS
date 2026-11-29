@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**423 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**424 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 224 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 225 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -104,6 +104,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform classical displacement density and a logarithmic spectral comparison](../mathematics/fixed-map/displacement_density_trace_bound.md) | `BGS-TRACE-112` (proved) |
 | [A low-trace obstruction to prescribed-time Dyson relaxation](../mathematics/fixed-map/dyson_relaxation_obstruction.md) | `BGS-FLOW-013` (proved) |
 | [Egorov overlap rigidity and separation from affine quantizations](../mathematics/fixed-map/egorov_overlap_rigidity.md) | `BGS-FM-016` (proved) |
+| [Exact and asymptotic obstructions to a CRT tensor for the fixed kick](../mathematics/fixed-map/even_crt_nonfactorization_20261129.md) | Consult proof and full ledger |
 | [Uniform first-order splitting on the even-depth new sector](../mathematics/fixed-map/even_new_sector_first_jet.md) | Consult proof and full ledger |
 | [Exact failure of first-order cat splitting at every even depth e>=4](../mathematics/fixed-map/even_oldform_first_order_obstruction.md) | Consult proof and full ledger |
 | [Fixed-residue second-order splitting of the three oldform blocks](../mathematics/fixed-map/even_oldform_second_jet.md) | Consult proof and full ledger |

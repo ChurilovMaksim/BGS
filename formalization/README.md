@@ -1,5 +1,12 @@
 # Lean 4 formalization
 
+[EvenCRTMidpointArithmetic](Bgs/EvenCRTMidpointArithmetic.lean)
+checks the CRT midpoint and rational minor-bound arithmetic.
+[AllTimeTranslationArithmetic](Bgs/AllTimeTranslationArithmetic.lean)
+checks the drift polynomial inequality and the numerical shear ratio.
+The [CRT obstruction](../mathematics/fixed-map/even_crt_nonfactorization_20261129.md)
+uses separate analytic and finite-matrix arguments.
+
 [ReturnVoidRounding](Bgs/ReturnVoidRounding.lean) checks the rational terminal
 inequalities of the [folded return void bounds](../mathematics/fixed-map/folded_return_void_20261129.md),
 not the spectral, rearrangement or Taylor arguments.

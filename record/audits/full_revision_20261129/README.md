@@ -157,3 +157,14 @@ respectively. At \(r=203\) the top two commutator levels use signed
 parity cancellation; two exact implementations agree on every
 retained squared norm. This is not a fixed-coupling asymptotic
 statement.
+
+## CRT factorization and all-time nontranslation of the literal kick
+
+In [the CRT analysis](../../../mathematics/fixed-map/even_crt_nonfactorization_20261129.md),
+the kicked operator in CRT position coordinates does not factor at any
+nonzero real algebraic coupling. Perturbatively there is a quantitative
+normalized distance bound. At every fixed nonzero real coupling, for
+fixed small factor and growing coprime factor, the reduced channel tends
+to the depolarizing channel. The classical input is an all-time
+obstruction to translation symmetry established by two different
+equilibrium shears. This is not a statement about microscopic spacings.
