@@ -85,6 +85,11 @@ jobs:
           set -o pipefail
           node --max-old-space-size=3072 computations/verification/odd_r205_full_cover_replay.cjs | tee "$RUNNER_TEMP/checks/full-cover-source.log"
           node --max-old-space-size=3072 computations/verification/odd_r205_full_cover_replay.cjs half-turn | tee "$RUNNER_TEMP/checks/full-cover-half-turn.log"
+      - name: Check finite void comparisons
+        run: |
+          set -o pipefail
+          python computations/verification/return_void_rounding_replay.py | tee "$RUNNER_TEMP/checks/return-void-rounding.log"
+          python computations/verification/cue_six_legendre_replay.py | tee "$RUNNER_TEMP/checks/cue-six-legendre.log"
       - name: Replay the exact index-seven Pell arithmetic
         run: |
           set -o pipefail

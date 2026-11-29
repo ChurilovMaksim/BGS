@@ -138,3 +138,12 @@ The separate three-origin mixed-occupancy deficit survives a quantified
 sector leakage budget. No original-symbol or one-origin asymptotic
 assertion is made. The [arithmetic replay](../../../computations/verification/index_seven_pell_void_replay.py)
 verifies the finite inputs and all candidate divisors up to r = 999.
+
+## A common finite void comparison
+
+The [folded-phase inequality](../../../mathematics/fixed-map/folded_return_void_20261129.md)
+strengthens four already certified finite results without changing
+their return estimates. The [six-polynomial reference](../../../mathematics/fixed-map/finite_cue_unit_window_enclosure_20261129.md)
+certifies both sides of the finite Haar unit-window void probability.
+The four applications keep separate the literal, double-cover and
+index-seven symbols and their couplings.

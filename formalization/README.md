@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[ReturnVoidRounding](Bgs/ReturnVoidRounding.lean) checks the rational terminal
+inequalities of the [folded return void bounds](../mathematics/fixed-map/folded_return_void_20261129.md),
+not the spectral, rearrangement or Taylor arguments.
+
 [IndexSevenPellArithmetic](Bgs/IndexSevenPellArithmetic.lean) checks the
 integer half-shift parity and the rational rounding and mixed-occupancy
 gaps in the [Pell and leakage bounds](../mathematics/fixed-map/index_seven_pell_void_20261129.md).
