@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**431 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**432 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 232 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 233 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -212,6 +212,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite signed cubic response at the five-step Pell return](../mathematics/fixed-map/pell_five_signed_cubic_20261127.md) | Consult proof and full ledger |
 | [Carry excision for the second Pell return](../mathematics/fixed-map/pell_half_displacement_excision_20261129.md) | Consult proof and full ledger |
 | [Explicit microscopic witnesses for the fixed kick at Pell dimensions](../mathematics/fixed-map/pell_microscopic_window.md) | Consult proof and full ledger |
+| [Odd Pell dimensions delay uniform one-spacing convergence](../mathematics/fixed-map/pell_onset_lower_scale_20261129.md) | Consult proof and full ledger |
 | [Spherical transfer of a finite second-return certificate](../mathematics/fixed-map/pell_two_return_spherical_transfer_20261129.md) | Consult proof and full ledger |
 | [Finite second-return certificate at the literal Pell dimension \(u_{207}\)](../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md) | Consult proof and full ledger |
 | [Full weighted gradient, Pell curvature and the forced early inflection](../mathematics/fixed-map/pell_weighted_curvature.md) | `BGS-TRACE-111` (proved) |
