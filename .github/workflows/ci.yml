@@ -101,6 +101,11 @@ jobs:
           python computations/verification/even_crt_phase_replay.py | tee "$RUNNER_TEMP/checks/even-crt-phases.log"
           python computations/verification/even_crt_minor_replay.py | tee "$RUNNER_TEMP/checks/even-crt-minor.log"
           python computations/verification/linear_translation_rigidity_replay.py | tee "$RUNNER_TEMP/checks/all-time-translation.log"
+      - name: Replay the finite successor crowding comparisons
+        run: |
+          set -o pipefail
+          node --max-old-space-size=960 computations/verification/fourth_return_replay.cjs | tee "$RUNNER_TEMP/checks/fourth-return.log"
+          python computations/verification/successor_crowding_rounding.py | tee "$RUNNER_TEMP/checks/successor-crowding.log"
       - name: Replay the exact index-seven Pell arithmetic
         run: |
           set -o pipefail

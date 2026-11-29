@@ -168,3 +168,14 @@ fixed small factor and growing coprime factor, the reduced channel tends
 to the depolarizing channel. The classical input is an all-time
 obstruction to translation symmetry established by two different
 equilibrium shears. This is not a statement about microscopic spacings.
+
+## Successor crowding at finite literal Pell dimensions
+
+The [level-rooted comparison](../../../mathematics/fixed-map/successor_crowding_20261129.md)
+uses capped window counts, fourth-chord returns and a finite Haar Cauchy
+bound. At dimension 2u203 and literal coupling, over 10.1% of indexed
+levels have ten successors within one mean spacing, versus Haar
+random-level probability below 10⁻⁷³. Twenty successors within two
+spacings have the same literal lower bound versus Haar below 10⁻²⁴².
+These probabilities root at a level, not at a uniform window origin.
+The fixed-coupling limit remains open.

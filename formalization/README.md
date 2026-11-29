@@ -7,6 +7,11 @@ checks the drift polynomial inequality and the numerical shear ratio.
 The [CRT obstruction](../mathematics/fixed-map/even_crt_nonfactorization_20261129.md)
 uses separate analytic and finite-matrix arguments.
 
+[SuccessorCrowdingRounding](Bgs/SuccessorCrowdingRounding.lean)
+checks selected cap, void and finite Haar Cauchy-product thresholds for
+[the level-rooted crowding comparison](../mathematics/fixed-map/successor_crowding_20261129.md).
+The spectral, rearrangement and Gram determinant arguments are separate.
+
 [ReturnVoidRounding](Bgs/ReturnVoidRounding.lean) checks the rational terminal
 inequalities of the [folded return void bounds](../mathematics/fixed-map/folded_return_void_20261129.md),
 not the spectral, rearrangement or Taylor arguments.
