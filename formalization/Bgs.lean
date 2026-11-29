@@ -3,6 +3,7 @@ import Bgs.EvenPellVoidArithmetic
 import Bgs.EvenPellGroupedCertificateArithmetic
 import Bgs.IntertwinerWeylArithmetic
 import Bgs.IndexTwoCompanionArithmetic
+import Bgs.InvariantDeckParity
 import Bgs.FrozenWeylCovariance
 import Bgs.PellSphericalTransfer
 import Bgs.OldspaceOutliers

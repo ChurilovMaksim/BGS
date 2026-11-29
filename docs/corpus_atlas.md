@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**417 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**418 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 218 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 219 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -181,6 +181,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Ordered-diagonal interfaces for several and mismatched cycles](../mathematics/fixed-map/mixed_ordered_diagonal.md) | Consult proof and full ledger |
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (verification-pending) |
 | [Pressure growth of nonlinear brackets in the fixed frozen model](../mathematics/fixed-map/nonlinear_bracket_pressure.md) | `BGS-FM-006` (proved) |
+| [Exact invariant-character criterion for odd-base even Weyl covers](../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md) | Consult proof and full ledger |
 | [Every odd modulus lies above \(3/4\) or below \(5/7\)](../mathematics/fixed-map/odd_modulus_abel.md) | `BGS-TRACE-124` (proved) |
 | [Odd-depth newest-sector first-order splitting](../mathematics/fixed-map/odd_newest_sector_first_jet.md) | Consult proof and full ledger |
 | [Second-order splitting of the deepest odd-depth core](../mathematics/fixed-map/odd_oldform_second_jet.md) | Consult proof and full ledger |

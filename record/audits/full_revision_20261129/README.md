@@ -108,3 +108,12 @@ bare companion trace table. At one dimension the **transformed** literal
 cover has unit-window void probability greater than 0.62; this is not the
 untransformed certificate at the same dimension or an asymptotic theorem.
 The loop replay checks both source returns separately.
+
+## Invariant deck characters beyond the identity-parity hypothesis
+
+The [lattice criterion](../../../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md) gives a necessary and sufficient
+condition for an invariant deck sector at odd base and even lift. It
+distinguishes the existence of an invariant sector from the existence
+of a half-period correction. An index-two example has no invariant
+sector and exact pairing, but its CUE obstruction uses two separated
+origins and does not concern the original fixed one-origin Sine2 law.

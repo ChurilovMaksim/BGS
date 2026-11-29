@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[InvariantDeckParity](Bgs/InvariantDeckParity.lean)
+checks the finite binary refinement, its polarization and invariance for
+the [invariant-character criterion](../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md), not the lattice or Weyl operator proof.
+
 [IndexTwoCompanionArithmetic](Bgs/IndexTwoCompanionArithmetic.lean) checks the exact integer
 relative-phase residue and outer rational bounds for the
 [index-two companion](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md).
