@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[IntertwinerWeylArithmetic](Bgs/IntertwinerWeylArithmetic.lean)
+checks determinant scaling, parity correction, and integer Weyl signs in the
+[integral sector transfer](../mathematics/fixed-map/integral_intertwiner_sector_transfer_20261129.md).
+It does not formalize the Weyl representation or spectral transfer.
+
 [EvenPellVoidArithmetic](Bgs/EvenPellVoidArithmetic.lean) checks the exact
 Pell dimension and rational outer inequalities for the [even finite
 void certificate](../mathematics/fixed-map/even_pell_return_void_certificate_20261129.md).

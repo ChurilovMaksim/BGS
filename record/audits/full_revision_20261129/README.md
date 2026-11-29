@@ -70,3 +70,12 @@ above 0.73 at the single dimension $N=2u_{203}$ and literal coupling.
 A separate empty weak limit holds only for a stated varying-coupling regime.
 The exact replay recomputes the literal coefficients and both block norms;
 Lean checks the outer rational arithmetic, not the operator estimate.
+
+## Integral sector transfer
+
+The [sector identity](../../../mathematics/fixed-map/integral_intertwiner_sector_transfer_20261129.md)
+allows arbitrary nonzero determinant at either dimension parity for the
+maintained cat (the odd-base, even-index case uses a signed invariant sector).
+It transfers a transformed kick in one specified sector, not the original
+symbol at a changed coupling. The integer determinant and sign identities
+are checked in Lean.
