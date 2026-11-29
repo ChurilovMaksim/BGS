@@ -193,3 +193,117 @@ and the exact smoother integrals with
 [`inert_band_two_replay.py`](../../computations/verification/inert_band_two_replay.py).
 The compiled [Lean kernel](../../formalization/Bgs/InertBandTwoRounding.lean)
 checks the rational terminal comparisons from the stated enclosures.
+
+## Uniformity in the dimension and shrinking coupling
+
+The same designated signed and bounded tests separate for every prime
+\(p\ge10^{16}\) for which \(2\) is a quadratic nonresidue and
+\(3+2\sqrt2\) has order \(p+1\) in the norm-one group, and every real
+\(|\tau|\le p^{-7/4}\). More precisely,
+\(S_p-H_p<-10^{-4}\) and the clipped-square discrepancy is below
+\(-7.99\cdot 10^{-6}\).
+The auxiliary primality of \((p+1)/2\) is not required here;
+it was a way to certify the order at the displayed finite point.
+
+In the periodic convention the 32 labels have \(|l|\le1,|k|\le9\),
+and their twelve distinct nonzero integer norms lie between \(-162\)
+and \(1\). No label or conic collision is introduced by reduction
+at these primes. Maximal order supplies the cyclic norm fibers and
+the same half-period map \(u\mapsto-u\); inertia supplies anisotropy.
+Thus the bare clock and the three commutator bounds above are valid
+with the same constants, and the analytic matrix estimate before its
+last numerical inequality applies for all real \(t=p\tau\).
+Use the global chord bound of \(4\) in the spectral comparison,
+without any short-angle hypothesis. The grid RMS is at most
+\[
+ \tfrac14 \big[
+ 0.909\sqrt{1+1/p}\,p^{-1/4}
+ + \tfrac{0.65\cdot0.457}{\sqrt{12}}(1+1/p)^{3/2}
+ + \tfrac{443}{2}(1+1/p)p^{-1/2}
+ \big]<0.02147 .
+\]
+For the bracket use \(|t|\le p^{-3/4}\), \(1+1/p\le1.000001\),
+and \(\sqrt{12}>3.464\). Sorting the cyclic match incurs no larger
+cost. The transport factor \(2.67\) and both Riemann errors of
+\(5/p\) do not depend on the chosen prime. The replay checks
+\(\sqrt{0.00738002+5/10^{16}}<0.085908\) and
+\((0.085908+2.67\cdot0.02147)^2-(0.0206229-5/10^{16})<-10^{-4}\).
+The clipped bound follows by the same signed tail comparison.
+
+The theorem is conditional on the order at each considered prime,
+not on an assertion of infinitude of such primes. At the literal
+coupling \(10^{-80}\) it applies only up to \(p\le10^{320/7}\).
+The fixed-coupling limit is not inferred. The same arithmetic replay
+checks the uniform enclosure. The Lean module cited above checks
+the terminal rational inequalities for both results, not the
+analytic comparison or the order hypothesis.
+
+### Nonmaximal inert order gives the opposite sign
+
+At every other inert prime \(p\ge10^{16}\) in the same coupling
+window the result is instead \(S_p-H_p>0.0356\). Moreover the
+uniform-origin probability of an empty unit window exceeds
+\(0.4067\), versus at most \(e^{-1}\) for finite Haar CUE and
+Sine₂. Thus every inert prime in this range has a bounded local
+discrepancy, with no assumption on the Pell order.
+
+Write \(E=1+\sqrt2\) and \(r=\operatorname{ord}(E^2)\).
+The norm identity \(E^{p+1}=-1\) makes \((p+1)/r\) odd, so
+\(r\le(p+1)/3\) when the order is not maximal. The bare \(M^r\)
+is scalar, say \(\rho I\). Each literal label is nonzero and its
+orbit has length \(r\) because the quadratic ring is a field.
+Orthogonality on each single label orbit and the triangle
+inequality over inputs yield
+\(\|\bar A\|_2\le C/\sqrt r\) and \(\|G\|_2\le C\sqrt{r/12}\),
+using the same ramp with period \(r\). Also
+\(\|A\|_{\rm op},\|\bar A\|_{\rm op}\le C=6/5\).
+In the three-factor Duhamel comparison the two commutator norms
+sum to at most \(4C\|G\|_2+2C^2\). Then telescope the \(r\)-th
+powers of the compared unitaries:
+\[
+ \|\rho^{-1}U_p^r-I\|_2
+ \le C|t|\sqrt r+C^2t^2(2r^{3/2}/\sqrt{12}+r)<0.161 .
+\]
+Indeed for \(|t|\le p^{-3/4}\) the three terms are bounded above
+by \(0.00012\), \(0.16(1+1/p)^{3/2}\), and \(10^{-8}\),
+respectively, using \(r\le(p+1)/3\). The real part of the scalar
+adjusted normalized trace exceeds \(1-0.161^2/2\), by expanding
+the squared normalized Hilbert–Schmidt distance.
+
+The weight is nonincreasing on its positive half-axis: the
+convolution of the symmetric decreasing bump with itself is
+a positive mixture of lengths of intersections of two intervals,
+each decreasing with center separation. Since \(r/p<0.334\),
+the return's contribution to \(S_p\) is at least
+\(w(1/2)(1-0.161^2/2)^2\).
+The same quadrature with outward upper rows gives
+\(w(1/2)>0.05773838\) and
+\(H_p<0.0206353+5/p\). Subtraction proves the signed excess.
+
+For the bounded witness let \(C_1(x)\) be the count in the unfolded
+forward unit window. At frequency \(r\) its centered Fourier
+coefficient has modulus
+\(|\operatorname{tr}_p U_p^r|\sin(\pi r/p)/(\pi r/p)\), by
+integrating the unit indicator around each point. Because the
+count is a nonnegative integer with mean one,
+\(2\Pr(C_1=0)=\mathbb E|C_1-1|\), at least the coefficient
+modulus. The alternating sine series gives
+\(\sin x/x\ge1-x^2/6+x^4/120-x^6/5040\) in this range; the
+right side decreases for \(x^2\in[0,10(0.334)^2]\).
+Using \(\pi^2<10\) and the trace lower bound gives the stated
+void probability. For either determinantal reference, the void
+probability is the product of \(1-\lambda_j\) over the interval
+kernel eigenvalues. This is at most
+\(\exp(-\sum_j\lambda_j)=e^{-1}\).
+
+The two branches disprove weak Sine₂ along any infinite sequence
+of inert primes in the indicated **varying-coupling** window.
+For the maximal branch the bounded clipped-square statistic
+converges under weak local convergence by cutting off the
+Schwartz tails, using exact first intensity one; the Haar
+benchmark converges to the same statistic under the sine limit
+of its unfolded determinantal kernel. For the nonmaximal branch
+the void is a bounded local probability and the reference
+endpoints have zero mass. Either branch, if infinite, contradicts
+the proposed limit. At literal \(\tau=10^{-80}\) the range of this
+conclusion is still a finite interval of dimensions.

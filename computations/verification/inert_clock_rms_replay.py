@@ -68,6 +68,8 @@ def proof():
         gA[q]+=a
         if l>0 or l==0 and k>0: gG[q]+=abs(a)+2*abs(b)
     check(len(coeff)==32 and len(gA)==len(gG)==12,"literal support")
+    check(all(abs(l)<=1 and abs(k)<=9 for l,k in coeff), "literal coordinate bounds")
+    check(0 not in gA and max(gA)-min(gA)==163, "distinct nonzero conic norms")
     check(sum(abs(a)+abs(b) for a,b in coeff.values())==4744,"coefficient mass")
     for lhs,rhs in [(sum(a*a+b*b for a,b in coeff.values()),F(".65")),
                     (sum(a*a for a in gA.values()),F(".909")),
@@ -85,5 +87,23 @@ def proof():
     check(L/F("6.283")<F(".000491"),"physical RMS")
     print(f"{nodes} primality-certificate nodes; L < {float(L):.12f}; RMS < {float(L/F('6.283')):.12f}")
 
+def uniform_terminal_bounds():
+    """Only the rational constants in the parameterized corollary."""
+    p0=10**16
+    q=1+F(1,10**6)
+    root12=F("3.464")
+    check(q>1+F(1,p0) and root12**2<12, "uniform root enclosures")
+    d=(F(".909")*q*F(1,10**4)
+       +F(".65")*F(".457")*q*q/root12
+       +F(443,2)*q*F(1,10**8))/4
+    check(d<F(".02147"), "uniform RMS")
+    root_w=F(".085908")
+    check(root_w**2>F(".00738002")+F(5,p0), "uniform bare root")
+    deficit=(root_w+F("2.67")*F(".02147"))**2-(F(".0206229")-F(5,p0))
+    check(deficit<-F(".0001"), "uniform band-two deficit")
+    check((-F(".0002")+F(4,10**9))/25<-F("0.00000799"), "uniform clipped deficit")
+
+
 if __name__ == "__main__":
     proof()
+    uniform_terminal_bounds()

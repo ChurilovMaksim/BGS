@@ -71,6 +71,19 @@ def proof():
     require(Q(2,25)/e17_lo<Q(4,10**9),"Haar square tail")
     bounded=(2*deficit+Q(4,10**9))/25
     require(bounded<-Q(".001039"),"bounded deficit")
+    j1=(sum((Q(1,2) if k in (0,2*H) else 1)*min(Q(k,H),1)*x*x
+            for k,(_,x) in enumerate(C))/H+Q(8,3*H*H))/dlo
+    w_half=C[H//2][0]**2/dhi
+    q=1+Q(1,10**6)
+    r_bound=Q(".00012")+Q(".16")*q*q+Q(".00000001")
+    require(r_bound<Q(".161"),"nonmaximal return")
+    amplitude=1-Q(".161")**2/2
+    require(w_half>Q(".05773838") and j1<Q(".0206353"),"nonmaximal calibration")
+    require(Q(".05773838")*amplitude**2-Q(".0206353")-Q(5,10**16)>Q(".0356"),
+            "nonmaximal signed excess")
+    tmax=10*Q(".334")**2
+    sinc_lo=1-tmax/6+tmax**2/120-tmax**3/5040
+    require(amplitude*sinc_lo/2>Q(".4067"),"nonmaximal void excess")
     print("I enclosure",float(I0),float(I1))
     print("w(1) upper / CUE lower",float(W1),float(J0))
     print("weighted maximum / Jensen / transport",float(t_weight),float(integral),float(transport))
