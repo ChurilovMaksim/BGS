@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[IndexSevenPellArithmetic](Bgs/IndexSevenPellArithmetic.lean) checks the
+integer half-shift parity and the rational rounding and mixed-occupancy
+gaps in the [Pell and leakage bounds](../mathematics/fixed-map/index_seven_pell_void_20261129.md).
+The matrix-period, analytic spectral and probabilistic arguments are separate.
+
 [IntegralDeckCycleArithmetic](Bgs/IntegralDeckCycleArithmetic.lean)
 checks the index-seven permutation and exact rational gaps in the
 [cover-cycle obstructions](../mathematics/fixed-map/integral_cover_cycles_20261129.md), not the spectral decomposition or probability estimates.

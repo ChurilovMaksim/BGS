@@ -85,6 +85,12 @@ jobs:
           set -o pipefail
           node --max-old-space-size=3072 computations/verification/odd_r205_full_cover_replay.cjs | tee "$RUNNER_TEMP/checks/full-cover-source.log"
           node --max-old-space-size=3072 computations/verification/odd_r205_full_cover_replay.cjs half-turn | tee "$RUNNER_TEMP/checks/full-cover-half-turn.log"
+      - name: Replay the exact index-seven Pell arithmetic
+        run: |
+          set -o pipefail
+          python computations/verification/index_seven_pell_void_replay.py | tee "$RUNNER_TEMP/checks/index-seven-pell-void.log"
+          node --max-old-space-size=400 computations/verification/index_seven_r205_lag_replay.cjs | tee "$RUNNER_TEMP/checks/index-seven-r205-lag.log"
+          node --max-old-space-size=650 computations/verification/index_seven_r205_grouped_replay.cjs | tee "$RUNNER_TEMP/checks/index-seven-r205-grouped.log"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -125,3 +125,16 @@ cover spectrum, including the relative phases. At index seven the
 cube fails the usual one-window Sine2 test, and the unpowered cover
 fails a different two-window test at separated origins. Neither is
 a one-origin limiting statement for the original fixed map.
+
+## Exact index-seven Pell orders and finite full-cover departures
+
+The [index-seven analysis](../../../mathematics/fixed-map/index_seven_pell_void_20261129.md)
+gives the exact bare projective order at every odd index r ≥ 3. At
+r = 199, 201, 203 and cover coupling 10⁻⁸⁰/7 its full transformed
+unit-window void exceeds 0.9837, 0.7765 and 0.4363, respectively. A signed-harmonic
+return extends finite separation to r = 205, with void above 0.47
+versus finite Haar below 0.182.
+The separate three-origin mixed-occupancy deficit survives a quantified
+sector leakage budget. No original-symbol or one-origin asymptotic
+assertion is made. The [arithmetic replay](../../../computations/verification/index_seven_pell_void_replay.py)
+verifies the finite inputs and all candidate divisors up to r = 999.

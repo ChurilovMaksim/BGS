@@ -4,6 +4,7 @@ import Bgs.EvenPellGroupedCertificateArithmetic
 import Bgs.IntertwinerWeylArithmetic
 import Bgs.IndexTwoCompanionArithmetic
 import Bgs.InvariantDeckParity
+import Bgs.IndexSevenPellArithmetic
 import Bgs.IntegralDeckCycleArithmetic
 import Bgs.FrozenWeylCovariance
 import Bgs.PellSphericalTransfer

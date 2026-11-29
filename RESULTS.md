@@ -17,7 +17,7 @@ This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one
 | refuted | 1 | Shown false as stated |
 | **total** | **448** | |
 
-182 non-open claims link Lean 4 files, out of 207 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
+182 non-open claims link Lean 4 files, out of 208 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
 ## Headline results
 
@@ -30,7 +30,7 @@ These are the questions the programme set out to answer. None of them is settled
 | Claim | State | Result (short label) | Lean | Source |
 |---|---|---|---|---|
 | `BGS-BGS-001` | **open** | Fixed-strength microscopic BGS universality for the maintained frozen map | — | [fixed_map_resolvent_frontier.md](mathematics/fixed-map/fixed_map_resolvent_frontier.md) |
-| `BGS-TRACE-005` | **open** | Signed Heisenberg-scale desymmetrized joint-trace estimate (the model-specific gap to BGS) | statement only | [open_questions.md](mathematics/open_questions.md) |
+| `BGS-TRACE-005` | **open** | Signed full-spectrum Heisenberg-scale joint-trace estimate (the model-specific gap to BGS) | statement only | [open_questions.md](mathematics/open_questions.md) |
 | `BGS-TRACE-148` | **open** | Scaling limit of the Haar diagonal-phase cat-map form factor | — | [random_phase_encounter_pairs.md](mathematics/fixed-map/random_phase_encounter_pairs.md) |
 
 ### Post-Phase VIII (24 November): fixed-map BGS-F continuation
