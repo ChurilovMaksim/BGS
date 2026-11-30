@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**443 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**444 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 244 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 245 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -97,6 +97,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Distinct eigenvalues for the literal kick at \(N=3\cdot7^k\)](../mathematics/fixed-map/crt_three_seven_distinct_phases.md) | Consult proof and full ledger |
 | [CUE pair bands away from zero do not determine the local law](../mathematics/fixed-map/cue_bands_without_local_limit_20261129.md) | Consult proof and full ledger |
 | [A common jump cutoff for dense signed boundary sums](../mathematics/fixed-map/dense_boundary_jump_folding_20261127.md) | Consult proof and full ledger |
+| [Empty local spectrum in density under shrinking coupling](../mathematics/fixed-map/density_one_empty_spectrum_20261130.md) | Consult proof and full ledger |
 | [Line B: derandomizing the BGS short-time form factor for the fixed-kick perturbed cat map (phases 1–4)](../mathematics/fixed-map/derandomized_fixed_kick.md) | `BGS-TRACE-163` (proved); `BGS-TRACE-164` (conditional); `BGS-TRACE-165` (proved); `BGS-TRACE-166` (proved); `BGS-TRACE-167` (proved); `BGS-TRACE-168` (proved); `BGS-TRACE-169` (proved); `BGS-TRACE-170` (proved); `BGS-TRACE-171` (proved); `BGS-TRACE-172` (proved); `BGS-TRACE-173` (proved); `BGS-TRACE-174` (conditional); `BGS-TRACE-175` (proved); `BGS-TRACE-176` (conditional); `BGS-TRACE-177` (open); `BGS-TRACE-178` (proved); `BGS-TRACE-179` (refuted); `BGS-TRACE-180` (open); `BGS-TRACE-181` (open); `BGS-TRACE-182` (open); `BGS-TRACE-210` (open) |
 | [BGS derandomization for the fixed-kick perturbed cat map](../mathematics/fixed-map/derandomized_fixed_kick/phase1_trace_formula.md) | Consult proof and full ledger |
 | [Phase 2: arithmetic kernel, exact ramp, coincidence theory, moments (final; referee fixes applied 2026-10-29)](../mathematics/fixed-map/derandomized_fixed_kick/phase2_kernel_ramp_nd.md) | Consult proof and full ledger |
