@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**442 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**443 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 243 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 244 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -233,6 +233,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Position-chain mixing, cyclic ramp and a marked three-link estimate](../mathematics/fixed-map/position_chain_mixing.md) | `BGS-FM-021` (proved) |
 | [Positive-time trace expansion at the Pell dimension \(u_{205}\)](../mathematics/fixed-map/positive_time_spike.md) | `BGS-TRACE-119` (proved) |
 | [A finite lift preserves unstable pressure but obstructs the full quantum local law](../mathematics/fixed-map/pressure_only_universality_obstruction_20261129.md) | Consult proof and full ledger |
+| [Discrete prime-power return bounds at the literal kick](../mathematics/fixed-map/prime_power_chronological_return_20261130.md) | Consult proof and full ledger |
 | [Prime resonant blocks: exact sector criterion and spectral comb](../mathematics/fixed-map/prime_resonant_sector.md) | `BGS-TRACE-009` (proved) |
 | [Quadratic coboundary noise: covariance, ellipticity, and its transfer boundary](../mathematics/fixed-map/quadratic_coboundary_noise.md) | `BGS-FLOW-003` (proved) |
 | [Explicit ambient-space and cycle interface](../mathematics/fixed-map/quadratic_cycle_interface.md) | Consult proof and full ledger |
