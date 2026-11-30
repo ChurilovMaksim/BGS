@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**439 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**440 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 240 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 241 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -192,6 +192,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An actual common-fixed-point outlier rules out strong freeness](../mathematics/fixed-map/literal_strong_freeness_obstruction.md) | Consult proof and full ledger |
 | [Literal-time multiplicity bounds for N=7*5^e](../mathematics/fixed-map/literal_time_multiplicity_bounds.md) | `BGS-FM-026` (proved) |
 | [Transport of local moments without a maximum-displacement estimate](../mathematics/fixed-map/local_moment_transport.md) | `BGS-FLOW-016` (proved) |
+| [Log-free arithmetic returns for hyperbolic toral maps at all odd dimensions](../mathematics/fixed-map/log_free_all_odd_toral_maps_20261130.md) | Consult proof and full ledger |
 | [A log-free chronological trace estimate for every odd dimension](../mathematics/fixed-map/log_free_chronological_return_20261130.md) | Consult proof and full ledger |
 | [A growing low-switch family inside the actual deterministic off-charge defect](../mathematics/fixed-map/low_switch_offcharge_family.md) | Consult proof and full ledger |
 | [Uniform cancellation of macroscopic coordinate-translation path pairs](../mathematics/fixed-map/macroscopic_coordinate_translation.md) | Consult proof and full ledger |
