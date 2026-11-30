@@ -114,6 +114,7 @@ jobs:
           python3 computations/verification/bgs_coordinate_alignment_replay.py | tee "$RUNNER_TEMP/checks/coordinate-alignment-signed-replay.log"
           python3 computations/verification/verify_aligned_logarithmic_arc.py | tee "$RUNNER_TEMP/checks/aligned-logarithmic-arc-replay.log"
           python3 -O computations/verification/folded_phase_occupancy_replay.py | tee "$RUNNER_TEMP/checks/folded-phase-occupancy-replay.log"
+          python3 -O computations/verification/bgs_raw_reconnection_replay.py | tee "$RUNNER_TEMP/checks/raw-reconnection-replay.log"
           node computations/verification/dyadic_joint_gap_law_20261130_replay.cjs | tee "$RUNNER_TEMP/checks/dyadic-joint-gap-law.log"
           node computations/verification/dyadic_exact_multiplicities_20261130_replay.cjs | tee "$RUNNER_TEMP/checks/dyadic-exact-multiplicities.log"
           python -OO computations/verification/ramified_toral_return_replay.py | tee "$RUNNER_TEMP/checks/ramified-toral-return.log"

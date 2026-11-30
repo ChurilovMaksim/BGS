@@ -1,0 +1,21 @@
+{
+  "commands": [
+    "python computations/verification/bgs_raw_reconnection_replay.py",
+    "python -O computations/verification/bgs_raw_reconnection_replay.py",
+    "cmp normal-output.json optimized-output.json"
+  ],
+  "date": "2026-11-30",
+  "outcomes": [
+    "exit 0",
+    "exit 0",
+    "byte-identical stdout"
+  ],
+  "python": "3.12.14",
+  "source_hashes": {
+    "computations/verification/bgs_raw_reconnection_replay.py": "1250a3d040723c419635f5f8f9eb06c2899e5dceb14db81eef5c6bb67e10adb2",
+    "mathematics/fixed-map/raw_reconnection_coverage_and_signed_compensation.md": "3cb800a6bc46712590fd89ed140318896be0e1620ff94b50a1d601be8e3a1f4f",
+    "record/audits/20261130-coordinate-compensation/result.json": "a2e1941cad48b7c80b408a20d4456bd465a58a44bb6b2cd1f49547a3512b91cf",
+    "record/audits/20261130-coordinate-compensation/scope.md": "bc06932c25b66cb4da3403e79a3483030807aa20c102dc7c665b9c9224007c39"
+  },
+  "working_scope": "second staged companion only; no full repository/CI or Lean run"
+}
