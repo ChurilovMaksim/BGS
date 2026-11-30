@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**455 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**456 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 256 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 257 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -215,6 +215,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Every odd modulus lies above \(3/4\) or below \(5/7\)](../mathematics/fixed-map/odd_modulus_abel.md) | `BGS-TRACE-124` (proved) |
 | [Odd-depth newest-sector first-order splitting](../mathematics/fixed-map/odd_newest_sector_first_jet.md) | Consult proof and full ledger |
 | [Second-order splitting of the deepest odd-depth core](../mathematics/fixed-map/odd_oldform_second_jet.md) | Consult proof and full ledger |
+| [The local and nearest-neighbor limits on every odd prime tower](../mathematics/fixed-map/odd_prime_tower_local_law_20261130.md) | Consult proof and full ledger |
 | [Combining the odd newest sector and residual-125 core](../mathematics/fixed-map/odd_sector_count_combination.md) | Consult proof and full ledger |
 | [Off-diagonal digit alphabets: an exact parity classification](../mathematics/fixed-map/offdiagonal_digit_fup.md) | `BGS-FUP-001` (proved) |
 | [Strategy note: the signed off-diagonal sum](../mathematics/fixed-map/offdiagonal_strategy.md) | Consult proof and full ledger |
