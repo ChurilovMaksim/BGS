@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**445 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**446 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 246 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 247 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -257,6 +257,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
 | [Line G: a general resonance law for the fixed-kick cat map, dilution families, and a corrected conjecture R′](../mathematics/fixed-map/resonance_classification_lineG.md) | `BGS-TRACE-203` (proved); `BGS-TRACE-204` (proved); `BGS-TRACE-205` (open); `BGS-TRACE-206` (open) |
 | [Line E: resonant residues of the fixed-kick cat map. An exact transfer-operator law for giant traces, and what it says about Conjecture R](../mathematics/fixed-map/resonant_residue_lineE.md) | `BGS-TRACE-183` (proved); `BGS-TRACE-184` (proved); `BGS-TRACE-185` (proved); `BGS-TRACE-186` (proved); `BGS-TRACE-187` (proved); `BGS-TRACE-188` (conditional); `BGS-TRACE-189` (open); `BGS-TRACE-190` (open); `BGS-TRACE-191` (open); `BGS-TRACE-192` (open); `BGS-TRACE-193` (proved); `BGS-TRACE-194` (proved); `BGS-TRACE-195` (proved); `BGS-TRACE-196` (conditional) |
+| [A smoothing-free return bound for level-centered crowding](../mathematics/fixed-map/return_level_crowding_20261130.md) | Consult proof and full ledger |
 | [Reversed-coordinate-path decay at the fixed physical coupling](../mathematics/fixed-map/reversed_path_decay.md) | `BGS-FM-022` (proved) |
 | [Twisted closure formula and the revival law at the scalar return (diagonal kick)](../mathematics/fixed-map/revival_closure_law.md) | `BGS-TRACE-133` (proved); `BGS-TRACE-134` (proved); `BGS-TRACE-135` (proved); `BGS-TRACE-136` (open); `BGS-TRACE-137` (open) |
 | [BGS-TRACE-028: actual right frame and complete unmasked pinch hierarchy](../mathematics/fixed-map/right_frame_unmasked_pinch_hierarchy.md) | `BGS-TRACE-028` (proved) |
