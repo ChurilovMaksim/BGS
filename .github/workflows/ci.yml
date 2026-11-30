@@ -101,6 +101,7 @@ jobs:
           python -OO computations/verification/fejer_all_odd_void_replay.py | tee "$RUNNER_TEMP/checks/fejer-all-odd-void.log"
           python -OO computations/verification/dyadic_return_envelope_replay.py | tee "$RUNNER_TEMP/checks/dyadic-return-envelope.log"
           node computations/verification/log_free_return_envelope_replay.cjs | tee "$RUNNER_TEMP/checks/log-free-return-envelope.log"
+          node computations/verification/shared_return_order_replay.cjs | tee "$RUNNER_TEMP/checks/shared-return-order.log"
           python -OO computations/verification/ramified_toral_return_replay.py | tee "$RUNNER_TEMP/checks/ramified-toral-return.log"
       - name: Replay growing dyadic Pell lift controls
         run: |
