@@ -119,3 +119,25 @@ guard(2n * 707107n**2n > mil**2n &&
       "cubic coefficient");
 console.log("PASS " + states + " ordered exponent vectors; max d(N)=" + best);
 console.log("PASS weighted Weyl constants, one all-odd and four prime-power gaps");
+
+// Totient-weighted divisor upper bound; all quantities are nonnegative.
+let weightedNum=1n, weightedDen=1n;
+for (const p of ps.slice(0,31).map(BigInt)) {
+  weightedNum *= (p+1n)**2n*(2n*p-1n);
+  weightedDen *= 2n*p**3n;
+}
+const weightedCap=200600n;
+guard(best*weightedNum<weightedCap**2n*weightedDen,"weighted divisor product");
+for (const [N,a,z,g] of [
+  [7n*10n**50n,620n,371600n,512n],
+  [78n*10n**49n,720n,514100n,164n],
+  [8n*10n**50n,750n,555000n,43n],
+]) {
+  const den=1000000n, squareTau=tauDen*tauDen;
+  guard(33n**2n*N**3n*den**2n<100n*a*a*squareTau,"weighted linear");
+  guard(54n*weightedCap*N**3n*den<z*squareTau,"weighted quadratic");
+  const traceScale=4n*den**2n;
+  const traceNumerator=traceScale-2n*a*a-52n*a*z-11n*z*z;
+  guard(1000n*traceNumerator>(104n+g)*traceScale,"weighted gap");
+}
+console.log("PASS totient-weighted divisor product and three strengthened all-odd gaps");
