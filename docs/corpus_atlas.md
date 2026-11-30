@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**457 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**458 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 258 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 259 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -114,6 +114,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform classical displacement density and a logarithmic spectral comparison](../mathematics/fixed-map/displacement_density_trace_bound.md) | `BGS-TRACE-112` (proved) |
 | [Dyadic return stability for a general exact-Weyl hyperbolic toral map](../mathematics/fixed-map/dyadic_commutator_good_dimensions_20261129.md) | Consult proof and full ledger |
 | [Dyadic Weyl commutators preserve the arithmetic return at weaker kicks](../mathematics/fixed-map/dyadic_commutator_named_return_20261129.md) | Consult proof and full ledger |
+| [Exact finite dyadic multiplicities and an inverse-dimension local error](../mathematics/fixed-map/dyadic_exact_multiplicities_20261130.md) | Consult proof and full ledger |
 | [An explicit dyadic nearest-neighbor law](../mathematics/fixed-map/dyadic_gap_law_20261130.md) | Consult proof and full ledger |
 | [A low-trace obstruction to prescribed-time Dyson relaxation](../mathematics/fixed-map/dyson_relaxation_obstruction.md) | `BGS-FLOW-013` (proved) |
 | [Egorov overlap rigidity and separation from affine quantizations](../mathematics/fixed-map/egorov_overlap_rigidity.md) | `BGS-FM-016` (proved) |

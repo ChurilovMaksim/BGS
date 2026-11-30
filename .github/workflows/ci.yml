@@ -110,6 +110,7 @@ jobs:
           node computations/verification/even_pell_literal_replay.cjs | tee "$RUNNER_TEMP/checks/even-pell-literal.log"
           node computations/verification/quadratic_progression_density_replay.cjs | tee "$RUNNER_TEMP/checks/quadratic-progression-density.log"
           node computations/verification/both_parities_one_spacing_replay.cjs | tee "$RUNNER_TEMP/checks/both-parities-one-spacing.log"
+          node computations/verification/dyadic_exact_multiplicities_20261130_replay.cjs | tee "$RUNNER_TEMP/checks/dyadic-exact-multiplicities.log"
           python -OO computations/verification/ramified_toral_return_replay.py | tee "$RUNNER_TEMP/checks/ramified-toral-return.log"
       - name: Replay growing dyadic Pell lift controls
         run: |
