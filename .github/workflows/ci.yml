@@ -103,6 +103,7 @@ jobs:
           node computations/verification/log_free_return_envelope_replay.cjs | tee "$RUNNER_TEMP/checks/log-free-return-envelope.log"
           node computations/verification/shared_return_order_replay.cjs | tee "$RUNNER_TEMP/checks/shared-return-order.log"
           node computations/verification/prime_power_chronological_replay.cjs | tee "$RUNNER_TEMP/checks/prime-power-chronological.log"
+          node computations/verification/composite_microscopic_void_replay.cjs | tee "$RUNNER_TEMP/checks/composite-microscopic-void.log"
           python -OO computations/verification/ramified_toral_return_replay.py | tee "$RUNNER_TEMP/checks/ramified-toral-return.log"
       - name: Replay growing dyadic Pell lift controls
         run: |
