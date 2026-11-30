@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[AdjacentAlignmentAlgebra](Bgs/AdjacentAlignmentAlgebra.lean) proves the
+entrywise lag-one equality filter and its exact combination with the ordinary
+alignment mask. The [two-alignment result](../mathematics/fixed-map/aligned_logarithmic_arc_cancellation.md)
+also requires operator and anchored-cluster estimates not formalized here.
+
 [HeisenbergArcAlgebra](Bgs/HeisenbergArcAlgebra.lean) proves the double-mismatch
 inclusion–exclusion mask and cancellation of the constant common-arc chain
 term from column orthogonality for arbitrary finite matrices over a commutative
