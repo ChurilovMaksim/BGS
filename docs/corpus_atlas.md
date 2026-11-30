@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**450 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**451 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 251 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 252 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -53,6 +53,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual scalar joint commutant in every odd dimension except seven](../mathematics/fixed-map/actual_seven_primary_commutant.md) | `BGS-FM-024` (proved) |
 | [Algebraic-time transfer of simple-eigenvalue counts](../mathematics/fixed-map/algebraic_time_rank_transfer.md) | Consult proof and full ledger |
 | [Uniform finite-power contraction for every nonzero coordinate translation](../mathematics/fixed-map/all_coordinate_translation.md) | Consult proof and full ledger |
+| [The density-one empty local law in all dimensions](../mathematics/fixed-map/all_dimensions_density_one_20261130.md) | Consult proof and full ledger |
 | [One midpoint quantization of the fixed cat in both parities](../mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md) | Consult proof and full ledger |
 | [Log-free return obstruction in all dimensions with exact Weyl covariance](../mathematics/fixed-map/all_dimensions_signed_weyl_20261130.md) | Consult proof and full ledger |
 | [The one-spacing void gap at every odd dimension through \(4.4\cdot10^{51}\)](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md) | Consult proof and full ledger |
