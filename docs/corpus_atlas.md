@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**456 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**457 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 257 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 258 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -138,6 +138,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A two-sided finite Haar CUE unit-window benchmark](../mathematics/fixed-map/finite_cue_unit_window_enclosure_20261129.md) | Consult proof and full ledger |
 | [A finite-grid proof of the original one-step and inserted traces](../mathematics/fixed-map/finite_grid_one_step_trace.md) | Consult proof and full ledger |
 | [Bounded Poisson-height separation at the original odd dimensions](../mathematics/fixed-map/finite_poisson_height_witness_20261129.md) | Consult proof and full ledger |
+| [The local and gap laws along mixed odd prime towers](../mathematics/fixed-map/finite_prime_set_local_law_20261130.md) | Consult proof and full ledger |
 | [BGS finite spectral-pivot certificates](../mathematics/fixed-map/finite_seven_spectral_pivots.md) | Consult proof and full ledger |
 | [Exact classification of even first-old-layer two-mode blocks](../mathematics/fixed-map/first_old_layer_classification.md) | Consult proof and full ledger |
 | [A fixed signed annular test of the Heisenberg cusp](../mathematics/fixed-map/fixed_cusp_annulus_20261127.md) | Consult proof and full ledger |
