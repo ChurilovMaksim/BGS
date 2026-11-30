@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**449 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**450 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 250 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 251 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -120,6 +120,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-residue second-order splitting of the three oldform blocks](../mathematics/fixed-map/even_oldform_second_jet.md) | Consult proof and full ledger |
 | [A finite literal even Pell void certificate at \(8u_{203}\)](../mathematics/fixed-map/even_pell_eightfold_20261129.md) | Consult proof and full ledger |
 | [Growing dyadic Pell towers: a nonlinear signed return bound](../mathematics/fixed-map/even_pell_growing_return_20261129.md) | Consult proof and full ledger |
+| [Finite modulated count and one-spacing bounds in even Pell dimensions](../mathematics/fixed-map/even_pell_literal_20261130.md) | Consult proof and full ledger |
 | [A second finite even-dimensional gap at the literal coupling](../mathematics/fixed-map/even_pell_r205_grouped_return_20261129.md) | Consult proof and full ledger |
 | [Signed even returns and a finite Pell void certificate](../mathematics/fixed-map/even_pell_return_void_certificate_20261129.md) | Consult proof and full ledger |
 | [The 2-adic part of the even Pell return selects the Fourier modes](../mathematics/fixed-map/even_pell_signed_first_order_projection_20261129.md) | Consult proof and full ledger |
