@@ -189,3 +189,47 @@ guard((8n*(4000n*L+1n)+1n)*3n**36n*10n**5n<8n**36n,"union bound");
 guard(1151n*8192n*N<5000n*10n**55n,"short-return telescope");
 console.log("PASS: shared lcm, seven branches, chronological and reference endpoint guards");
 console.log("Branch v7 (11 denotes >=11), arithmetic bound R, 10^5 times b bound: "+JSON.stringify(branches));
+
+// The lag equation only sees the content common to the dimension.
+// Removing powers of two is unconditional; the seven branch removes
+// any power of seven not available in that dimension.
+function conditionalContentZ(j) {
+  let total=0n;
+  const loss=v=>isSeven(v)?[1,3,7][Math.min(2,j)]:v.loss;
+  for(const u of labels)for(const v of labels){
+    let D=gcd(u.a*v.b-u.b*v.a,u.a*v.a-2*u.b*v.b);
+    guard(D>0,"nonzero pair content");
+    while(D%2===0) D/=2;
+    if(j===0) while(D%7===0) D/=7;
+    if(j===1) while(D%49===0) D/=7;
+    let value=BigInt((3*D+4)*Math.min(loss(u),loss(v)))*3000000n;
+    if(isSeven(u)&&isSeven(v)&&j===1) value=(7n*27n*3000000n+13n)/14n;
+    if(isSeven(u)&&isSeven(v)&&j>=2){
+      const full=7n*49n*3000000n;
+      const d=7n+6n*BigInt(j);
+      value=j<7 ? (full*(d-6n)+d-1n)/d : full;
+    }
+    total+=2n*u.mass*v.mass*isqrtUp(value);
+  }
+  return total;
+}
+
+const conditionalLedgers=Array.from({length:12},(_,j)=>orderMaskLedger(j));
+for(const [cap,gap] of [[475n,170n],[485n,69n],[490n,13n]]){
+  const n=cap*10n**49n;
+  const aa=boundBelow(v=>4n*n**3n*grid**2n<v*v*10n**160n,1000n);
+  const den=2n*1000n**2n*7n*Qd*S*S;
+  guard(1151n*8192n*n<5000n*10n**55n,"conditional short return");
+  for(let j=0;j<=11;j++){
+    const R=boundBelow(R=>conditionalLedgers[j].every((v,m)=>
+      R**92n*dpDen>(4n*maskProduct(m))**46n*n**5n*v),20000n);
+    const Z=conditionalContentZ(Math.min(j,7));
+    const b=boundBelow(b=>Z*Z*R*R*n**6n*grid**2n
+      <2n*b*b*10n**320n*denZ*denZ,500000n);
+    const theta=11000n*aa+708n*b;
+    const loss=theta**2n*7n*Qd+920n*aa*b*2000n*7n*Qd
+      +10n*b*b*Qn*2n*1000n**2n;
+    guard(1000n*(den-loss)>(36n+gap)*den,"conditional-content gap");
+  }
+}
+console.log("PASS: 36 conditional-content comparisons through 4.9e51");

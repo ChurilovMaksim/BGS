@@ -72,3 +72,17 @@ The [integer replay](../../computations/verification/shared_return_order_replay.
 For a determinantal reference, center the phase of the complex window Fourier integral at its midpoint, preserving its modulus. On the event that the count \(C\) is at most \(2L\), where \(L=100000\), its derivative in frequency has modulus at most \(5\pi L/2\). The frequency mesh of spacing \(1/(2000L)\) loses less than 0.002. If \(H>0.032\), some mesh modulus exceeds 0.030, and one of eight equally spaced real projections exceeds 0.0275, since \(\cos(\pi/8)>11/12\). For the centered real bounded test, the determinantal generating-functional estimate of the [same witness proof](dyadic_commutator_named_return_20261129.md#one-fixed-bounded-statistic-and-the-explicit-comparison) gives log moment at \(s\in(0,1)\) at most \(Ls^2/(2(1-s))\), by the exponential series. At \(s=0.027\) the tail exponent exceeds 36. The count exception \(C>2L\) has probability at most \(e^{-L/6}\). The resulting union bound is less than \(10^{-5}\) over the mesh and projections. The deficit term has mean at most \(L^{-1/2}\), and \(H\) is capped by 2, so the reference mean is less than \(0.032+2\cdot10^{-5}+L^{-1/2}<0.036\).
 
 The witness controls the modulus of the physical normalized return trace as before because \(r/N\le4/3<2\). All comparisons concern finite \(N\) at the specified coupling. In particular they do not settle the microscopic fixed-coupling limit or the signed Heisenberg-scale trace estimate.
+
+## Conditioning the determinant content on the dimension
+
+The same proof gives a stronger finite comparison by keeping only the part of the determinant content that can actually occur. In the lag estimate \(d'=d/\gcd(d,D_{uv})\), every divisor \(d\) belongs to the current dimension \(N\). Thus \(\gcd(d,D_{uv})\le\gcd(N,D_{uv})\) and the upper-bound coefficient \(D_{uv}\) can be replaced by any upper bound on \(\gcd(N,D_{uv})\). This does not change the primitive equation, the lag classes or their symmetry.
+
+For all odd dimensions remove every factor 2 from \(D_{uv}\). In the 7-free branch remove every factor 7 as well, and in the branch \(v_7(N)=1\) retain at most one. For the four common-seven pairs in the quotient \(N/7\), the content 2 therefore becomes 1 in every branch. These replacements reduce the radical factors in \(Z\), with no change to the arithmetic ledger for \(B\), the chronological estimate or the reference mean. The integer replay compares twelve branches independently at each of the following caps, using the same \(k=121\) and the same reference mean bound. The short-return bound is replayed at each cap as well.
+
+| Upper odd dimension, starting at \(10^{16}\) | Gap strictly greater than |
+|---:|---:|
+| \(4.75\cdot10^{51}\) | 0.170 |
+| \(4.85\cdot10^{51}\) | 0.069 |
+| \(4.90\cdot10^{51}\) | 0.013 |
+
+The observable, reference ensembles and literal coupling are unchanged. These finite comparisons do not assert behavior as \(N\to\infty\).
