@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**448 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**449 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 249 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 250 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -54,6 +54,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Algebraic-time transfer of simple-eigenvalue counts](../mathematics/fixed-map/algebraic_time_rank_transfer.md) | Consult proof and full ledger |
 | [Uniform finite-power contraction for every nonzero coordinate translation](../mathematics/fixed-map/all_coordinate_translation.md) | Consult proof and full ledger |
 | [One midpoint quantization of the fixed cat in both parities](../mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md) | Consult proof and full ledger |
+| [Log-free return obstruction in all dimensions with exact Weyl covariance](../mathematics/fixed-map/all_dimensions_signed_weyl_20261130.md) | Consult proof and full ledger |
 | [The one-spacing void gap at every odd dimension through \(4.4\cdot10^{51}\)](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [A unit-spacing void test across prime dimensions and toral kicks](../mathematics/fixed-map/all_prime_void_20261129.md) | Consult proof and full ledger |
 | [BGS-F continuation: scoped integration of the November packet](../mathematics/fixed-map/archive_continuation/README.md) | Consult proof and full ledger |
