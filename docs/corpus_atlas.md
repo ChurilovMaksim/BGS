@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**467 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**470 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 268 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 271 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -114,6 +114,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Diagonal random-phase form factor at times one, two and three](../mathematics/fixed-map/diagonal_phase_form_factor.md) | `BGS-TRACE-127` (proved) |
 | [Short-time limits of the diagonal-phase form factor](../mathematics/fixed-map/diagonal_phase_short_time.md) | `BGS-TRACE-128` (proved) |
 | [Uniform classical displacement density and a logarithmic spectral comparison](../mathematics/fixed-map/displacement_density_trace_bound.md) | `BGS-TRACE-112` (proved) |
+| [Mixed entrywise kernels of distinct fixed physical powers](../mathematics/fixed-map/distinct_fixed_power_cross_kernels.md) | Consult proof and full ledger |
 | [Dyadic return stability for a general exact-Weyl hyperbolic toral map](../mathematics/fixed-map/dyadic_commutator_good_dimensions_20261129.md) | Consult proof and full ledger |
 | [Dyadic Weyl commutators preserve the arithmetic return at weaker kicks](../mathematics/fixed-map/dyadic_commutator_named_return_20261129.md) | Consult proof and full ledger |
 | [Exact finite dyadic multiplicities and an inverse-dimension local error](../mathematics/fixed-map/dyadic_exact_multiplicities_20261130.md) | Consult proof and full ledger |
@@ -144,6 +145,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Bounded Poisson-height separation at the original odd dimensions](../mathematics/fixed-map/finite_poisson_height_witness_20261129.md) | Consult proof and full ledger |
 | [The local and gap laws along mixed odd prime towers](../mathematics/fixed-map/finite_prime_set_local_law_20261130.md) | Consult proof and full ledger |
 | [BGS finite spectral-pivot certificates](../mathematics/fixed-map/finite_seven_spectral_pivots.md) | Consult proof and full ledger |
+| [Signed logarithmic common arcs across a window of alignments](../mathematics/fixed-map/finite_shift_log_arc_cancellation.md) | Consult proof and full ledger |
 | [Exact classification of even first-old-layer two-mode blocks](../mathematics/fixed-map/first_old_layer_classification.md) | Consult proof and full ledger |
 | [A fixed signed annular test of the Heisenberg cusp](../mathematics/fixed-map/fixed_cusp_annulus_20261127.md) | Consult proof and full ledger |
 | [Every fixed neutral trace degree contributes a vanishing heat defect](../mathematics/fixed-map/fixed_degree_heat_projection.md) | `BGS-FLOW-019` (proved) |
@@ -153,6 +155,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-map spectral statistics: exact reductions and the remaining estimate](../mathematics/fixed-map/fixed_map_resolvent_frontier.md) | `BGS-BGS-001` (open); `BGS-LOOP-001` (conditional); `BGS-RES-006` (proved); `BGS-RES-007` (proved); `BGS-TRACE-007` (proved) |
 | [Full-symbol Gaussian crossover on odd Pell periods](../mathematics/fixed-map/fixed_model_pell_crossover.md) | `BGS-FM-002` (proved) |
 | [Fixed frozen model: exact Weyl dictionary, trivial C1 centralizer, and no C1 reversor](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | `BGS-FM-001` (proved) |
+| [Entrywise flatness for every fixed power by the plane comb](../mathematics/fixed-map/fixed_power_plane_comb_flatness.md) | Consult proof and full ledger |
 | [A fixed-spectrum crowding criterion](../mathematics/fixed-map/fixed_spectrum_crowding_20261127.md) | Consult proof and full ledger |
 | [Fixed-time bounded traces for the unchanged odd-dimensional map](../mathematics/fixed-map/fixed_time_wavepacket_trace_bound.md) | `BGS-FM-013` (proved) |
 | [Folded phase, local intensity loss and sharp realizability](../mathematics/fixed-map/folded_phase_intensity_realizability_20261130.md) | Consult proof and full ledger |
