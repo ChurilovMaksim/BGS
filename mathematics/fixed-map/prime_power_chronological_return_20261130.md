@@ -29,3 +29,20 @@ Cut the return into 12 nearly equal blocks; when \(r\ge8192\) each block and all
  -(10/7)b^2(1/12+1/8192).
 \]
 When \(r<8192\), the direct telescope gives normalized distance less than \(10^{-23}\). The [integer replay](../../computations/verification/prime_power_chronological_replay.cjs) checks the finite prime list, weighted constants, positive radical bounds and the two finite comparisons using outward-rounded integer arithmetic. None of these computations approximates eigenphases.
+
+## Keep the angular distance and the exact constant term
+
+Two refinements give a larger certified range, with no change to the operator or the statistic. First, the divisor calculation gives, before factoring out \(K_p(N/r)\), the coefficient \(1+D_{uv}K_p(N/r)\). Hence after factoring it, use \(D_{uv}+r/(NK_p)\) in place of \(D_{uv}+4/3\). At a prime power the new additive term is at most \(r_p/(p+1)\). This also bounds the additive term in the reduced \(7\)-power modulus of the four dominant pairs, since the local base prime is unchanged. The exact replay rounds each resulting radical upward.
+
+Second, unit vectors on the real Hilbert–Schmidt sphere have spherical distance \(\arccos(\operatorname{Re}\langle v,w\rangle)\), which is at most the length of any piecewise smooth path connecting them. Keep the angle in the proof for the unitary comparison product: if \(\theta=a\sqrt{12}+b/\sqrt2\), its normalized real trace is at least \(\cos\theta\) as long as \(\theta<\pi\). Replay checks the stronger bound \(\theta<2\). For \(0\le\theta\le2\), the alternating cosine series gives the rigorous lower polynomial \(1-\theta^2/2+\theta^4/24-\theta^6/720\); evaluate this using the outward upper angle after using monotonicity of the cosine. Subtract the same trace-norm comparison error as before.
+
+Compute actual orders and greatest feasible sizes for every prime below 4099 to remove a coarse exponent loss. For the remaining prime powers apply the same one-row argument with 4099 in place of 167 and \(r_p/(p+1)\le1\). All label contents remain units in this last row. The exact integer comparisons with no eigensolver give:
+
+| Upper odd prime-power dimension, starting at \(10^{16}\) | Gap strictly greater than |
+|---:|---:|
+| \(7.90\cdot10^{52}\) | 0.139 |
+| \(8.00\cdot10^{52}\) | 0.092 |
+| \(8.10\cdot10^{52}\) | 0.043 |
+| \(8.15\cdot10^{52}\) | 0.018 |
+
+The earlier two comparisons remain in the replay. Like the earlier estimates, these concern finite dimensions at \(\tau=10^{-80}\).
