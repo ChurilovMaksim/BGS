@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**465 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**466 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 266 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 267 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -155,6 +155,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed frozen model: exact Weyl dictionary, trivial C1 centralizer, and no C1 reversor](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | `BGS-FM-001` (proved) |
 | [A fixed-spectrum crowding criterion](../mathematics/fixed-map/fixed_spectrum_crowding_20261127.md) | Consult proof and full ledger |
 | [Fixed-time bounded traces for the unchanged odd-dimensional map](../mathematics/fixed-map/fixed_time_wavepacket_trace_bound.md) | `BGS-FM-013` (proved) |
+| [Folded phase, local intensity loss and sharp realizability](../mathematics/fixed-map/folded_phase_intensity_realizability_20261130.md) | Consult proof and full ledger |
 | [Resonant cubic control by the folded square of the density](../mathematics/fixed-map/folded_quadratic_resonance_control.md) | `BGS-TRACE-012` (proved) |
 | [A return-phase rearrangement for finite spectral voids](../mathematics/fixed-map/folded_return_void_20261129.md) | Consult proof and full ledger |
 | [Once-counted reduced distinct-port four-block cancellation](../mathematics/fixed-map/four_block_unmarking.md) | `BGS-TRACE-016` (proved) |
