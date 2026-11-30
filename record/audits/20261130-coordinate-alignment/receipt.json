@@ -1,0 +1,23 @@
+{
+  "commands": [
+    "python computations/verification/bgs_coordinate_alignment_replay.py",
+    "python -O computations/verification/bgs_coordinate_alignment_replay.py",
+    "cmp normal-output.json optimized-output.json"
+  ],
+  "date": "2026-11-30",
+  "outcomes": [
+    "exit 0",
+    "exit 0",
+    "byte-identical stdout"
+  ],
+  "python": "3.12.14",
+  "source_hashes": {
+    "computations/verification/bgs_coordinate_alignment_replay.py": "eb6ed87c6917ca207fd40afe2e0ca16548ed7e2eed16b151426e4af453e9aa25",
+    "mathematics/fixed-map/maximal_common_arc_dense_edits.md": "b2c9fb15a870a1a7fa5de156cb833bec52a3587fc9d235b5b08ff1906e7249b1",
+    "mathematics/fixed-map/multiarc_majority_alignment_union.md": "8135f29cf08542151ce9f46096b2ff59ff36ecf4c19ab74327a262d8f47967fa",
+    "mathematics/fixed-map/sparse_edits_partial_matching_theorem.md": "a7cd4cba0d2cb38540f9c8407bb885ae99775579cd96b219300f3f51bc65c340",
+    "record/audits/20261130-coordinate-alignment/result.json": "8030f7d3c7e1012f417fe6aec16297e61b97a5eab592dbb36a84d4dc6428d677",
+    "record/audits/20261130-coordinate-alignment/scope.md": "3f5ba827196a9a0278724e24a1eb0fbe00f40b9ad1f1645b9a3dfbdd2d74e776"
+  },
+  "working_scope": "staged new proof files and standalone replay only; no repository/full CI or Lean run"
+}

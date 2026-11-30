@@ -1,5 +1,11 @@
 # Lean 4 formalization
 
+[HeisenbergArcAlgebra](Bgs/HeisenbergArcAlgebra.lean) proves the double-mismatch
+inclusion–exclusion mask and cancellation of the constant common-arc chain
+term from column orthogonality for arbitrary finite matrices over a commutative
+ring. The [common-arc theorem](../mathematics/fixed-map/maximal_common_arc_dense_edits.md)
+also requires operator bounds and rotation-counting arguments not formalized here.
+
 [InertBandTwoRounding](Bgs/InertBandTwoRounding.lean) proves terminal rational comparisons for the
 [prescribed finite band-two deficit](../mathematics/fixed-map/inert_band_two_20261129.md),
 not the prime, operator, interpolation or Haar estimates.
