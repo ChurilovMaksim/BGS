@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**446 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**447 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 247 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 248 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -54,6 +54,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Algebraic-time transfer of simple-eigenvalue counts](../mathematics/fixed-map/algebraic_time_rank_transfer.md) | Consult proof and full ledger |
 | [Uniform finite-power contraction for every nonzero coordinate translation](../mathematics/fixed-map/all_coordinate_translation.md) | Consult proof and full ledger |
 | [One midpoint quantization of the fixed cat in both parities](../mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md) | Consult proof and full ledger |
+| [The one-spacing void gap at every odd dimension through \(4.4\cdot10^{51}\)](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [A unit-spacing void test across prime dimensions and toral kicks](../mathematics/fixed-map/all_prime_void_20261129.md) | Consult proof and full ledger |
 | [BGS-F continuation: scoped integration of the November packet](../mathematics/fixed-map/archive_continuation/README.md) | Consult proof and full ledger |
 | [Once-counted path pairs above half alignment](../mathematics/fixed-map/archive_continuation/alignment/README.md) | `BGS-TRACE-356` (verification-pending) |
@@ -258,7 +259,6 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Line G: a general resonance law for the fixed-kick cat map, dilution families, and a corrected conjecture R′](../mathematics/fixed-map/resonance_classification_lineG.md) | `BGS-TRACE-203` (proved); `BGS-TRACE-204` (proved); `BGS-TRACE-205` (open); `BGS-TRACE-206` (open) |
 | [Line E: resonant residues of the fixed-kick cat map. An exact transfer-operator law for giant traces, and what it says about Conjecture R](../mathematics/fixed-map/resonant_residue_lineE.md) | `BGS-TRACE-183` (proved); `BGS-TRACE-184` (proved); `BGS-TRACE-185` (proved); `BGS-TRACE-186` (proved); `BGS-TRACE-187` (proved); `BGS-TRACE-188` (conditional); `BGS-TRACE-189` (open); `BGS-TRACE-190` (open); `BGS-TRACE-191` (open); `BGS-TRACE-192` (open); `BGS-TRACE-193` (proved); `BGS-TRACE-194` (proved); `BGS-TRACE-195` (proved); `BGS-TRACE-196` (conditional) |
 | [A smoothing-free return bound for level-centered crowding](../mathematics/fixed-map/return_level_crowding_20261130.md) | Consult proof and full ledger |
-| [One-spacing void at all odd dimensions through 4.4 × 10⁵¹](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [Reversed-coordinate-path decay at the fixed physical coupling](../mathematics/fixed-map/reversed_path_decay.md) | `BGS-FM-022` (proved) |
 | [Twisted closure formula and the revival law at the scalar return (diagonal kick)](../mathematics/fixed-map/revival_closure_law.md) | `BGS-TRACE-133` (proved); `BGS-TRACE-134` (proved); `BGS-TRACE-135` (proved); `BGS-TRACE-136` (open); `BGS-TRACE-137` (open) |
 | [BGS-TRACE-028: actual right frame and complete unmasked pinch hierarchy](../mathematics/fixed-map/right_frame_unmasked_pinch_hierarchy.md) | `BGS-TRACE-028` (proved) |
