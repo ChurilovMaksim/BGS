@@ -16,11 +16,11 @@ Let \(R=\mathrm{diag}(1,-1)\). Select *once* the ordered distinct primitive orbi
 
 ## Source and convention audit
 
-The [exact long-time sector model](pinned_long_time_primitive_cross_sign.md)
-gives the original rooted amplitudes; the [signed Heisenberg table](signed_interval_heisenberg_torsion.md)
-gives the uniform modulus comparison. The needed classical inputs are the
-[periodic Gibbs weights](weighted_periodic_equidistribution.md) and
-[uniform spaced concentration](resonant_torsion_gibbs_hellinger.md), §§3–4.
+The [exact odd trace identity](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md)
+and [Gaussian cocycle](../spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md)
+give the rooted amplitudes and their modulus comparison in the stated forward convention.
+The classical input is [weighted periodic equidistribution](weighted_periodic_equidistribution.md);
+the separated-time estimate needed here is proved below.
 The zero-coupling amplitude and winding character use the
 [exact odd trace identity](../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md),
 §§6–9, evaluated on the constant quadratic kernel.
@@ -65,9 +65,72 @@ For a sampled point \(y\), sum
 over these indices. Under the equilibrium for \(y\), its center is given by the Fourier coefficient \(z_k\) at each time. Under the comparison with \(y=Bx+v\), \(x\) sampled by the equilibrium, the center uses \(e(-k\cdot L^jv)z_{B^Tk}\). Indeed
 \(e(-k\cdot L^j y)=e(-k\cdot L^jv)e(-B^Tk\cdot L^{\sigma j}x)\), \(\sigma=\pm1\), and the list for \(\sigma=-1\) is reversed. The centers differ by the sum of the squared gaps, of order at least a constant times \(m\).
 
-Apply the maintained [spaced concentration and periodic transfer](resonant_torsion_gibbs_hellinger.md), §§3–4, separately to the two lists. The coefficients are bounded deterministic functions of the prescribed \(v\), the finitely many test frequencies are fixed, and the separation and threshold constants depend only on the fixed pin. The event cut halfway between the two centers has one bad tail bounded by \(O(e^{-c_\tau m})\) under each opposite periodic law. Cauchy–Schwarz on the event and its complement bounds their Hellinger affinity by the same form with a new exponent. Since \(B\) permutes \(G_m\), the affinity is exactly \(\sum_x\sqrt{\pi_m(x)\pi_m(Bx+v)}\). The uniform physical modulus bound and \(Z_m=O(1)\) give (1). This positive-weight argument never assumes randomness of the physical phases.
+Apply the separated-time estimate proved below separately to the two lists. The coefficients are bounded deterministic functions of the prescribed \(v\), the finitely many test frequencies are fixed, and the separation and threshold constants depend only on the fixed pin. The event cut halfway between the two centers has one bad tail bounded by \(O(e^{-c_\tau m})\) under each opposite periodic law. Cauchy–Schwarz on the event and its complement bounds their Hellinger affinity by the same form with a new exponent. Since \(B\) permutes \(G_m\), the affinity is exactly \(\sum_x\sqrt{\pi_m(x)\pi_m(Bx+v)}\). The uniform physical modulus bound and \(Z_m=O(1)\) give (1). This positive-weight argument never assumes randomness of the physical phases.
 
 As a separate non-invertible example \(y=2x+v\) has the same exponential conclusion from \(k=e_2\) and \(|z_{2e_2}|\ll|z_{e_2}|\). Each fiber has at most four points, so the sum of square roots along the map is at most twice the affinity with its pushforward (Cauchy–Schwarz inside fibers). This is not used in the three-ramp assertion.
+
+### Uniform separated-time estimate
+
+For any uniformly bounded Lipschitz family of real observables \(f_j\)
+and any fixed \(\zeta>0\), there is a fixed gap \(M\) so that for any \(q\)
+times \(0\le j_1<\cdots<j_q<m\) spaced by at least \(M\),
+\[
+ \pi_m\left(\left|\sum_j(f_j(L^j x)-\nu(f_j))\right|\ge\zeta q\right)
+ \le C_\zeta e^{-c_\zeta q}.
+\]
+The sum is over the \(q\) selected times. The constants are uniform in
+the period and in the deterministic coefficients of the observables.
+
+Pull the primitive Markov coding of \(\Psi\) back through \(H^{-1}\), so
+the coded equilibrium projects to \(\nu\). Use the normalized
+one-sided Hölder transfer \(\mathcal L\) for the future potential, with
+\(\mathcal L1=1\) and invariant Gibbs probability \(\widetilde\nu\).
+Use its natural extension on two-sided cylinders. For a prefix
+cylinder \(E=[u]\) of length \(r\), \(\mathcal L^r1_E\) is the exponential
+of the normalized potential sum along the prefix if concatenation is
+admissible, and zero otherwise. On tails with the same first symbol,
+admissibility is constant; summable variations bound logarithmic
+distortion uniformly in \(r\). On a maximizing first-symbol cylinder
+the weight is at least a fixed fraction of its maximum, and these
+finitely many cylinders have uniformly positive measure. Thus the
+Hölder norm of \(\mathcal L^r1_E\) is at most \(C\widetilde\nu(E)\) with
+\(C\) independent of \(r\). Sum over atoms and apply the transfer gap:
+for an event \(E\) of the first \(r\) symbols and any future event \(F\),
+\[
+ |\widetilde\nu(E\cap\sigma^{-(r+d)}F)-\widetilde\nu(E)\widetilde\nu(F)|
+ \le C\theta^d\widetilde\nu(E)\widetilde\nu(F),\qquad \theta<1.
+\]
+By summing over nonnegative simple functions, the expectation of the
+product of \(q\) nonnegative functions of finite windows separated by
+\(d\) symbols is bounded by the product of their expectations times
+\((1+C\theta^d)^{q-1}\).
+
+Approximate each coded observable on a fixed centered coding window
+with uniform error at most \(\zeta/16\); centering at the expectation
+at most doubles the error. The approximation follows from Hölder continuity
+of the coding and the common Lipschitz bound. The product estimate
+and the elementary bound for centered bounded variables give an
+exponential moment at most \(\exp[q(C\theta^d+C't^2)]\) for the sum
+of centered approximants. First choose small fixed \(t>0\), then large
+fixed \(d\), so that \(C't^2+C\theta^d<t\zeta/4\). Exponential Markov
+bounds with both signs of \(t\) give exponential Gibbs tails even at
+threshold \(\zeta q/2\).
+
+For every \(x\in G_m\) choose a symbolic lift, not necessarily
+periodic, and take its cylinder on \([-R,m-1+R]\) with fixed padding
+\(R\). These cylinders are pairwise disjoint for large enough \(R\):
+a shared cylinder forces the two label orbits within expansivity at all
+\(m\) times, hence at all times. Increasing the padding once more
+ensures the centered sum varies by at most \(\zeta q/4\) on each
+cylinder. The Gibbs lower bound at pressure zero bounds the cylinder
+mass below by a uniform constant times \(\Lambda_m(Hx)^{-1}\): the
+extra \(2R\) potential terms are bounded and the unstable multiplier
+is the exponential of the periodic sum of the unstable log Jacobian.
+Also \(Z_m=\sum_x\Lambda_m(Hx)^{-1}\) is bounded away from zero by the
+weighted periodic theorem (the finitely many short periods have
+positive weights). Summing the disjoint cylinders over the periodic
+tail and using the Gibbs tail bound proves the estimate, including
+boundary points.
 
 ## 4. Bare root saturation, stabilizers and normalization
 

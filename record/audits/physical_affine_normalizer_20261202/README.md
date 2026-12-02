@@ -16,3 +16,8 @@ tail. No standalone GitHub Actions step or Lean theorem is added here.
 
 This sector result is not the sign or asymptotic value of the remaining
 physical sum. BGS-TRACE-005 and BGS-BGS-001 remain open.
+
+The maintained proof includes the separated-time concentration argument
+needed for affine partners and points directly to the published stationary
+kernel and Gibbs-coding proofs. This closes the supporting source links
+without relying on a separate staged torsion manuscript.
