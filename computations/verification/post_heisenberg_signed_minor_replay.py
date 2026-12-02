@@ -1,4 +1,8 @@
 """Finite exact replay only; no physical asymptotic or Haar integration."""
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from itertools import product
 from random import Random
 

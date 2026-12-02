@@ -1,4 +1,8 @@
 """Finite λ arithmetic for the 11-power tower. No analytic or limit claims."""
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from itertools import product
 
 p = 11

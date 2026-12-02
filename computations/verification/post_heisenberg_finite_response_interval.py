@@ -4,6 +4,10 @@ Requires SymPy and mpmath. Counts and selected constants are finite.
 No fixed-coupling asymptotic is certified by this script.
 """
 
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
+
 from mpmath import iv
 iv.dps = 35
 D, B = 512, 10**8
