@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**473 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**474 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 274 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 275 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -252,6 +252,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Periodic multiplier jets and an arithmetic first-return criterion](../mathematics/fixed-map/periodic_pressure_jet_20261129.md) | Consult proof and full ledger |
 | [Actual phase-map monotonicity, Frostman bound and averaged Fourier squares](../mathematics/fixed-map/phase_map_frostman.md) | Consult proof and full ledger |
 | [Transfer of the Laplace functional and fixed Δ_k to the phase model](../mathematics/fixed-map/phase_model_transfer.md) | Consult proof and full ledger |
+| [Physical elimination of all nonidentity affine normalizer classes, including the bare parity/time-reversal ramps](../mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [Uniform trace decay of the physical kick](../mathematics/fixed-map/physical_kick_trace_decay.md) | `BGS-TRACE-106` (proved) |
 | [Physical polynomial approximation and its all-order trace error](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | `BGS-TRACE-107` (proved) |
