@@ -32,3 +32,6 @@ distinct-primitive complement or the equivalent physical edge sum. Exact
 Haar covariance verifies the signs of the algebra, not the deterministic
 estimate. No result here implies the physical plateau, general pair law,
 or Sine2.
+
+The isolated finite \(11^{36}\) comparison was subsequently reviewed in the
+[finite response supplement](work_post_heisenberg_finite_response_20261202.md).
