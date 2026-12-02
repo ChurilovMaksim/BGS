@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**477 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**480 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 278 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 279 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -248,6 +248,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Odd Pell dimensions delay uniform one-spacing convergence](../mathematics/fixed-map/pell_onset_lower_scale_20261129.md) | Consult proof and full ledger |
 | [Spherical transfer of a finite second-return certificate](../mathematics/fixed-map/pell_two_return_spherical_transfer_20261129.md) | Consult proof and full ledger |
 | [Finite second-return certificate at the literal Pell dimension \(u_{207}\)](../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md) | Consult proof and full ledger |
+| [A fixed-coupling Pell void bound from weighted level velocities](../mathematics/fixed-map/pell_u207_weighted_level_velocity_20261201.md) | Consult proof and full ledger |
 | [Full weighted gradient, Pell curvature and the forced early inflection](../mathematics/fixed-map/pell_weighted_curvature.md) | `BGS-TRACE-111` (proved) |
 | [Periodic multiplier jets and an arithmetic first-return criterion](../mathematics/fixed-map/periodic_pressure_jet_20261129.md) | Consult proof and full ledger |
 | [Actual phase-map monotonicity, Frostman bound and averaged Fourier squares](../mathematics/fixed-map/phase_map_frostman.md) | Consult proof and full ledger |
@@ -327,7 +328,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Trace identities and microscopic limits
 
-[Reading sequence](../mathematics/topics/trace-bridge/README.md) · 139 notes
+[Reading sequence](../mathematics/topics/trace-bridge/README.md) · 141 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -408,6 +409,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Deterministic maximal microscopic transport along an observable flow](../mathematics/trace-bridge/deterministic_path_transport.md) | `BGS-TRACE-072` (proved) |
 | [Растущий участок спектрального форм-фактора для детерминированного рассеяния](../mathematics/trace-bridge/deterministic_ramp.md) | Consult proof and full ledger |
 | [Exponentially large equal-edge contributions at Heisenberg times](../mathematics/trace-bridge/equal_edge_occupation.md) | `BGS-TRACE-088` (proved) |
+| [The full equal-edge sector for nonflat intensities in a growing window](../mathematics/trace-bridge/equal_edge_relative_growing_window_20261201.md) | Consult proof and full ledger |
 | [Exact fourth cumulants and a sharper all-time comparison](../mathematics/trace-bridge/exact_cumulants.md) | `BGS-TRACE-069` (proved) |
 | [Равномерная конечномерная оценка и порог изотропии хааровской рамы](../mathematics/trace-bridge/finite_stiefel_bounds.md) | Consult proof and full ledger |
 | [Почти равномерные переходы совместимы с заданной локальной полостью](../mathematics/trace-bridge/flat_completion.md) | `BGS-TRACE-062` (proved) |
@@ -420,6 +422,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Global coercivity of the bare bosonic phase action](../mathematics/trace-bridge/global_bosonic_body_coercivity.md) | Consult proof and full ledger |
 | [Global switch transfer and exact undamped boundary obligation](../mathematics/trace-bridge/global_switch_transfer.md) | Consult proof and full ledger |
 | [Green compression and shrinking stopped intensity gaps](../mathematics/trace-bridge/green_compression_gap.md) | `BGS-TRACE-077` (proved) |
+| [Signed occupation sectors from grouped phase averaging](../mathematics/trace-bridge/grouped_phase_occupation_band_20261201.md) | Consult proof and full ledger |
 | [Growing-period residual obstruction with all three coarse gaps](../mathematics/trace-bridge/growing_period_switch_boundary_obstruction.md) | Consult proof and full ledger |
 | [Exact Haar feedback law and an entropy-stable clock class](../mathematics/trace-bridge/haar_feedback_clock_law.md) | `BGS-TRACE-076` (proved) |
 | [Sharp clock extremum and an exact positive remainder for radial secular statistics](../mathematics/trace-bridge/hardy_spectral_remainder.md) | `BGS-TRACE-091` (proved) |
