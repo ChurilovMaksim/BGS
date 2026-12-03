@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**491 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**492 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 290 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 291 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -257,6 +257,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual phase-map monotonicity, Frostman bound and averaged Fourier squares](../mathematics/fixed-map/phase_map_frostman.md) | Consult proof and full ledger |
 | [Transfer of the Laplace functional and fixed Δ_k to the phase model](../mathematics/fixed-map/phase_model_transfer.md) | Consult proof and full ledger |
 | [Physical elimination of all nonidentity affine normalizer classes, including the bare parity/time-reversal ramps](../mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md) | Consult proof and full ledger |
+| [Physical Bloch cross-interference in the original Heisenberg window](../mathematics/fixed-map/physical_bloch_cross_interference_20261203.md) | Consult proof and full ledger |
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
