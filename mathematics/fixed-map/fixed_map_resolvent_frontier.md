@@ -2155,3 +2155,85 @@ endpoint greater than \(s_0\). The limiting measure has the same tail
 property. Away from zero the family of kernels on that compact is
 uniformly approximable by finitely many of its members, completing
 the locally uniform convergence.
+
+## A time-zero obstruction invisible in every positive-time band
+
+The following spectral comparison isolates a missing input. The earlier
+[band obstruction](cue_bands_without_local_limit_20261129.md) allows a
+divergent defect, with a different weak local law and a vanishing trace
+prefix. Here the defect is any prescribed positive constant, the weak
+local law of the reference is preserved when it exists, and the early
+complex traces themselves are preserved. Neither example applies to
+the literal quantizer.
+
+Let \(V_n\) have a simple spectrum and the full prescribed Abel limit.
+Given \(c>0\) and any even \(D=D_n\ge2\) with \(D=o(n)\), there are
+simple spectra \(U_{N(n)}\), where \(N=n+o(n)\), whose first \(D-1\)
+nontrivial traces agree exactly with those of \(V_n\). Their time
+measures have the limit \(\min(t,1)\,dt+c\delta_0\) on \([0,\infty)\).
+Thus every bounded band away from zero has the prescribed limit, while
+the full Abel transform converges to \(L_*(s)+c\).
+
+Set \(M=\sqrt{nD}\), \(K=\lfloor\sqrt{c/\pi}\,n/\sqrt{DM}\rfloor\),
+\(r=DK\), and \(N=n+r\).
+Adjoin the \(r\) phases
+\[
+ \alpha+2\pi j/D+(l-(K-1)/2)/(MK),\qquad 0\le j<D,\quad 0\le l<K .
+\]
+The clusters are disjoint for large \(n\), and the rotation \(\alpha\)
+can avoid the finitely many coincidences with the reference spectrum.
+The added trace \(q_m\) vanishes unless \(D\mid m\). For \(D\mid m\),
+its absolute value divided by \(r\) is
+\[
+ \left|\frac{\sin(m/(2M))}{K\sin(m/(2MK))}\right|.
+\]
+For \(1\le m\le AN\), \(A\) fixed, \(m/(MK)=O_{A,c}(\sqrt{D/M})=o(1)\). Thus the
+square of the ratio equals \(\operatorname{sinc}^2(m/(2M))(1+o_A(1))\),
+including the zeros, where \(\operatorname{sinc}(x)=\sin(x)/x\).
+The positive Riemann sum at step \(D/M\to0\) for
+\(\operatorname{sinc}^2(x/2)\) has integral \(\pi\) over \(x>0\), by
+Parseval for the indicator of \([-1/2,1/2]\). The \(O(x^{-2})\) tail
+justifies truncation at \(AN/M\to\infty\), and the mass between
+\(\delta N/M\) and \(AN/M\) vanishes for each \(\delta>0\).
+Since \(r^2 M/(N^2 D)\to c/\pi\), the added time measure tends locally
+to \(c\delta_0\).
+
+The reference time measure tends locally on \([0,\infty)\) to
+\(\min(t,1)\,dt\), by the preceding positive moment argument; using
+\(N\) in place of \(n\) changes time and mass by factors tending to
+one. The crossed term vanishes against every compactly supported
+continuous test: split at time \(\delta\) and use Cauchy--Schwarz on
+each part. The reference mass on \([0,\delta]\) is \(O(\delta^2)\) in
+the limit, whereas the added mass tends to zero away from this
+interval; then let \(\delta\downarrow0\). This proves the claimed
+local convergence.
+
+For completeness the local convergence also controls the Abel tails
+here. Put \(b_m=\operatorname{Tr}U_N^m/N\). The sequence \(|b_m|^2\)
+is the Fourier sequence of the positive empirical difference measure.
+A translated triangular sum of \(|b_m|^2\), with weights
+\((1-|j|/H)_+\) at \(m=t+j\), is at most the unshifted sum: it is the
+integral of the nonnegative Fejer kernel times \(e^{it\theta}\).
+At \(H=\lfloor N/2\rfloor\) the unshifted sum is bounded by the local
+convergence already proved. Every block of length \(H\) is bounded
+by twice a centered triangular sum. Adding blocks with the Abel
+weight bounds the tail beyond \(AN\) by \(O_s(e^{-2sA})\), uniformly
+in \(N\). This proves convergence of the entire Abel test and
+completes the comparison.
+
+If the reference common-origin local point process has a weak limit,
+the comparison has the same limit. The probability that the added
+points meet any given bounded unfolded observation window is at most
+its length times \(r/N=o(1)\), by a union bound over the added points.
+The reference seen at the same origin differs only by a deterministic
+spatial dilation \(N/n\to1\), which preserves convergence in the
+local vague topology. This statement concerns weak convergence of
+point processes, not convergence of their locally unbounded second
+moments.
+
+Consequently even exact initial traces through an arbitrary sublinear
+prefix of the reference, the correct limit in all compact positive-time
+bands, and the reference weak local law do not alone determine pair
+moments. The construction changes the dimension by \(o(n)\); it neither
+matches the exact physical traces at the enlarged dimension nor
+produces a kicked-cat quantizer.
