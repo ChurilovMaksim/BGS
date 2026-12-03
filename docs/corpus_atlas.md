@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**485 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**487 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 284 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 286 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -262,7 +262,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform trace decay of the physical kick](../mathematics/fixed-map/physical_kick_trace_decay.md) | `BGS-TRACE-106` (proved) |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [The physical secular-parity field: a gap-free transfer to leading orbit amplitudes](../mathematics/fixed-map/physical_secular_parity_surrogate_20261202.md) | Consult proof and full ledger |
+| [Actual complete post-Heisenberg signed window at literal pin through 3^107](../mathematics/fixed-map/physical_ternary_chronological_bessel_20261203.md) | Consult proof and full ledger |
 | [A finite physical negative result for the full original post-Heisenberg mask](../mathematics/fixed-map/physical_ternary_post_heisenberg_negative_20261202.md) | Consult proof and full ledger |
+| [An unmarked microscopic comb void at the physical fixed kick](../mathematics/fixed-map/physical_ternary_unmarked_comb_void_20261203.md) | Consult proof and full ledger |
 | [Physical polynomial approximation and its all-order trace error](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | `BGS-TRACE-107` (proved) |
 | [Principal WKB polar quantization and smooth spectral transport](../mathematics/fixed-map/polar_wkb_quantization_stability.md) | Consult proof and full ledger |
 | [Position-chain mixing, cyclic ramp and a marked three-link estimate](../mathematics/fixed-map/position_chain_mixing.md) | `BGS-FM-021` (proved) |

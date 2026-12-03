@@ -105,6 +105,8 @@ jobs:
           node computations/verification/prime_power_chronological_replay.cjs | tee "$RUNNER_TEMP/checks/prime-power-chronological.log"
           node computations/verification/composite_microscopic_void_replay.cjs | tee "$RUNNER_TEMP/checks/composite-microscopic-void.log"
           node computations/verification/all_odd_one_spacing_void_replay.cjs | tee "$RUNNER_TEMP/checks/all-odd-one-spacing-void.log"
+          python -O computations/verification/replay_ternary_chronological_bessel_20261203.py | tee "$RUNNER_TEMP/checks/physical-ternary-full-window.log"
+          python -O computations/verification/replay_ternary_unmarked_comb_void_20261203.py | tee "$RUNNER_TEMP/checks/physical-ternary-comb-void.log"
           node computations/verification/even_pell_signed_weyl_replay.cjs | tee "$RUNNER_TEMP/checks/even-pell-signed-weyl.log"
           node computations/verification/all_dimensions_signed_weyl_replay.cjs | tee "$RUNNER_TEMP/checks/all-dimensions-signed-weyl.log"
           node computations/verification/even_pell_literal_replay.cjs | tee "$RUNNER_TEMP/checks/even-pell-literal.log"
