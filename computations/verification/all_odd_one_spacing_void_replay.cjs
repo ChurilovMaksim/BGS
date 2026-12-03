@@ -513,7 +513,33 @@ guard(aa<1075300n&&bb<468400n,"signed inputs");
 const a=10753n,z=4684n,s=10n**6n;
 const d=240n*s*s;
 const err=240n*a*a+5304n*a*z+935n*z*z+30n*z*s;
-guard(100000n*(d+6n*err)<(17018n-160n)*6n*d,"signed void gap");
+// The corrected signed gradient has an additional first-order residual.
+const epsDen=10n**25n;
+guard(24n*593n*n109*epsDen<500n*10n**80n,"signed gradient residual");
+guard(100000n*((d+6n*err)*epsDen+6n*d)<(17018n-160n)*6n*d*epsDen,"corrected signed void gap");
+
+// Replay the actual inert support recursion and the sparse Fourier truncation.
+let occupied=[false,true,true,true];
+for(let j=2;j<=11;j++){
+  const R=3*occupied.length;
+  occupied=Array.from({length:R},(_,k)=>k%3!==0||!occupied[k/3]);
+  const hole=k=>!occupied[(k+R)%R];
+  const grad=k=>Number(hole(k-1))-Number(hole(k+1));
+  guard(occupied.filter(x=>x).length===3**j,"simple inert support");
+  guard(occupied.every((x,k)=>x||(k%3===0&&!hole(k-1)&&!hole(k+1))),"isolated holes");
+  if(j===2)guard(occupied[1]&&occupied[4]&&grad(1)!==grad(4),"true gradient not 3-periodic");
+  if(j<4)continue;
+  const P=3**(j-3);
+  const approx=k=>{
+    let x=((k%P)+P)%P, parity=0;
+    if(x===0)return false;
+    while(x%3===0){x/=3;parity^=1;}
+    return parity===1;
+  };
+  guard(occupied.filter((_,k)=>hole(k)!==approx(k)).length<=36,"sparse hole truncation");
+  guard(occupied.filter((x,k)=>x&&grad(k)!==(Number(approx(k-1))-Number(approx(k+1)))).length<=72,
+    "sparse gradient truncation");
+}
 
 })();
 console.log("extended prime-power and signed three-tower: exact comparisons passed");

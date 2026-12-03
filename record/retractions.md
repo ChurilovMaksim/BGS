@@ -231,3 +231,16 @@ Theorem 3 and the kick corollary of BGS-TRACE-122 named a split full-order multi
 ## ERR-063 — Square-free hypothesis on $N=15r$, 29 October 2026
 
 Theorem 2 of BGS-TRACE-123 said $N=15r$ for an odd prime $r$ other than $5$. The prime $r=3$ gives $45=3^2\cdot5$, which is not square-free, and $r=5$ gives $75=3\cdot5^2$. The kick window is $r\ge7$. The modulus $45$ is strongly short by BGS-TRACE-124, since $t(45)=12$ and $8\cdot12\le3\cdot45$. This note does not treat a prime square. BGS-TRACE-124 places every odd modulus, and $315$ is short because its radical $105$ is short.
+
+## ERR-068 — Ternary one-spacing void gradient, 3 December 2026
+
+The actual hole gradient of the full inert ternary bare clock is not
+3-periodic. For example, at N=9 the occupied sites 1 and 4 on the
+aligned 12-clock have different gradients. The corrected argument in
+[the one-spacing proof](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md)
+truncates the exact 3-adic pattern and bounds the contribution from at
+most 72 exceptional occupied sites. The first-order error is below
+10^(-25) throughout the stated range and is now included in the exact
+replay. The finite void margins and the separate post-Heisenberg tests
+are unchanged. The claim that the true first signed trace is exactly
+zero is withdrawn.
