@@ -501,3 +501,79 @@ smooth subspace has no nonzero local commutator term at any order.
 
 Primary references and the limitations of their retrieval are recorded in
 the [companion source audit](../../literature/all_orders_conjugacy_sources.md).
+
+
+# 9. Prescribed finite Fourier data do not exclude the flat branch
+
+Use the full-space convention of (1)–(2), with no parity restriction beyond
+odd quantization dimension. Let \(F\subset\mathbb Z^2\setminus\{0\}\) be any
+finite symmetric set, and prescribe \(d_{-v}=\overline{d_v}\) on \(F\).
+There is a real smooth nonzero mean-zero symbol \(f\) with
+\(\widehat f(v)=d_v\) on \(F\) such that the same \(f\) satisfies (6) and
+(7) for every fixed \(\kappa\). In fact (7) holds uniformly for
+\(|\kappa|\le N^b\) for any prescribed fixed \(b\ge0\), after choosing
+the Taylor order in (15) accordingly. The full-space argument in
+Sections 3–4 does not need the evenness of the bump. No restriction to a
+parity sector is asserted here. This is the finite-data extension of the
+flat construction, supplied by the December 3 signed-Heisenberg handoff,
+Section 20.
+
+To obtain \(f\), choose a small open disk \(D\) with
+\(\overline D\cap S^{-1}\overline D=\varnothing\), and with the complement
+of their union containing an open set. Such a disk exists around any point
+not fixed by \(S\). Seek \(f=g_0-g_0\circ S\), with
+\(g_0\in C^\infty_c(D;\mathbb R)\). On the finite set of vertices
+\(F\cup T^{-1}F\), prescribe the values \(c_v=\widehat g_0(v)\) by solving
+\[
+ c_v-c_{T^{-1}v}=d_v,\qquad v\in F .
+\]
+Each vertex has at most one incoming and one outgoing edge in the directed
+graph \(T^{-1}v\to v\). There are no cycles on nonzero frequencies because
+\(T^j-I\) is invertible over \(\mathbb R\) for \(j\ne0\). The graph consists
+of paths, so one free value on each path determines all the others by
+successive addition. A path and its negative are distinct: a nonzero
+frequency cannot satisfy \(T^jv=-v\), since the eigenvalues of \(T^j\) are
+positive. Set conjugate values on the negative path.
+
+Take a real nonnegative \(\chi\in C^\infty_c(D)\) positive on an open set.
+The finite Gram matrix
+\[
+ G_{v,u}=\int_{\mathbb T^2}\chi(x)e^{2\pi i(u-v)\cdot x}\,dx
+\]
+is positive definite: its quadratic form integrates the squared modulus
+of a trigonometric polynomial, and vanishing on an open set forces the
+polynomial to be zero. Thus solving \(Ga=c\) and setting
+\(g_0(x)=\chi(x)\sum_u a_u e^{2\pi iu\cdot x}\) realizes the required
+moments. Replacing \(g_0\) by its real part preserves them by the conjugate
+symmetry. If all prescribed data vanish, choose a nonzero real element
+of the kernel of this finite list of moment functionals on
+\(C^\infty_c(D;\mathbb R)\), which is infinite-dimensional. Disjointness
+of the supports ensures \(f\ne0\), and area preservation gives
+\(\int f=0\). Equations (13)–(15) now apply without a Fourier cutoff.
+The same proof of (8) gives smooth symplectic conjugacy and the
+nonaffineness argument of Section 2 applies.
+
+For a bounded weight \(w\) in the original open window, denote its
+Heisenberg-window statistic by
+\[
+ \mathcal Q_N(V)=\sum_{N<m<2N}w(m/N)
+      \big(|\operatorname{Tr}(V^m)/N|^2-1/N\big).
+\]
+For unitaries, a squared normalized trace changes by at most twice the
+operator-norm difference of the corresponding powers. By (7), summing
+over fewer than \(N\) times yields
+\(\mathcal Q_N(V_{\kappa,N})=\mathcal Q_N(U_N)+O_{f,w,\kappa,A}(N^{-A})\)
+for every \(A>0\). In the normalization of the original kick
+\(e^{i\tau N\operatorname{Op}_N(f)}\), take \(\kappa=\tau/(2\pi)\).
+In particular, for a continuous nonnegative weight with positive integral,
+the bare growth of order \(N/K\) along the prime-period Pell sequence is
+unchanged. This remains true if \(F\) is the entire nonconstant Fourier
+support of the physical kick and the given coefficients are exactly its
+coefficients.
+
+**Limitation.** The added Fourier modes are essential to this construction.
+The flat symbol is an exact smooth coboundary; matching finitely many
+coefficients does not impose equality of symbols, positive orbit
+variance, or analytic regularity. This is not a counterexample for the
+physical symbol, nor for a class excluding these coboundaries. The
+fixed-map pair limit and microscopic Sine\(_2\) problem remain open.
