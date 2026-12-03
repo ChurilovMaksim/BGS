@@ -2285,3 +2285,56 @@ sinc over those blocks gives the second term. It proves concentration
 on shrinking angular intervals wider than order \(1/\log N\),
 not the fixed-\(L\) estimates above. The two limit orders cannot
 be interchanged on the strength of the pressure estimate alone.
+
+### The time-zero mass is stable under uniformly bounded-rank perturbations
+
+This statement does not require the CUE band profile. Let
+\(A_N(\delta)=\nu_N((0,\delta])\), and assume it is bounded at a fixed
+\(\delta>0\). Denote by \(\mathscr C\) the cluster set of \(\nu_N\) for vague
+convergence on \([0,\infty)\), so a limiting measure can have a time-zero
+atom even though the finite measures have none. The translated Fejer bound
+gives uniformly bounded measure on each unit interval. In particular
+\(\mathscr C\) is nonempty and compact. With \(\sigma_N(L)=\sqrt{V_N(L)}\),
+one has both identities
+\[
+ \begin{split}
+ \lim_{L\to\infty}\limsup_{N\to\infty}\frac{\sigma_N(L)^2}{L^2}
+ &=2\sup_{\nu\in\mathscr C}\nu(\{0\})
+   =2\lim_{\delta\downarrow0}\limsup_{N\to\infty}A_N(\delta),\\
+ \lim_{L\to\infty}\liminf_{N\to\infty}\frac{\sigma_N(L)^2}{L^2}
+ &=2\inf_{\nu\in\mathscr C}\nu(\{0\})
+   =2\lim_{\delta\downarrow0}\liminf_{N\to\infty}A_N(\delta).
+ \end{split}
+\]
+For each fixed \(L\) the kernel \(2\operatorname{sinc}^2(\pi Lt)\)
+is continuous at zero, and uniform tails allow evaluation on cluster
+measures. Each such measure contributes twice its atom at zero and a
+nonnegative remainder. The remainder on \((\delta,\infty)\) is
+\(O_\delta(L^{-2})\) uniformly on the cluster set. As
+\(\delta\downarrow0\) the supremum of the masses of \([0,\delta]\)
+tends to the supremum of time-zero atoms, by compactness and upper
+Portmanteau bounds on fixed closed neighborhoods. This proves the
+upper identity for \(\sigma_N\). For the lower identity, the atom alone
+gives a lower bound, while testing any one fixed cluster measure and
+letting \(L\to\infty\) gives the opposite bound after taking the
+infimum. The two identities for \(A_N\) follow from the same
+Portmanteau bounds: for the upper limit take a subsequence realizing
+the shrinking neighborhoods and bound its mass on any fixed closed
+neighborhood; for the lower limit, any cluster atom dominates the
+limiting lower prefix mass by closed neighborhoods. Conversely,
+for each \(\delta>0\), take a cluster measure along a subsequence
+realizing the lower prefix mass at \(\delta\), and use a smaller
+open neighborhood of zero to bound its atom by that prefix mass.
+
+Suppose two unitary sequences differ by matrices of rank at most
+\(r\) uniformly. For any proper arc choose a Cayley pole outside the
+arc and both spectra. The two Cayley transforms are Hermitian; their
+difference has rank at most \(r\) by the resolvent identity.
+The Hermitian min--max rank inequality bounds half-line count
+differences by \(r\), so the arc counts differ by at most \(2r\).
+Since their uniform-origin means are both \(L\), the difference
+of their standard deviations is also at most \(2r\). Boundedness
+at \(L=1\) thus passes from one sequence to the other, and dividing
+by \(L\) in the two ordered limits proves equality of the extremal
+time-zero masses. This does not establish equality of any positive
+band profile, nor estimate the time-zero mass of the literal map.
