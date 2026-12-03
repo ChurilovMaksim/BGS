@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**487 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**489 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 286 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 288 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -184,6 +184,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
+| [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |
+| [Signed original window through 3^108 and its infinite shrinking-coupling arithmetic law](../mathematics/fixed-map/heis_physical_fractional_transport_ternary_20261203.md) | Consult proof and full ledger |
 | [Exact heat compensation of a Heisenberg pair test](../mathematics/fixed-map/heisenberg_pair_heat_formula.md) | `BGS-FLOW-021` (proved) |
 | [Corrected hook-cycle, tree and phase-current reduction](../mathematics/fixed-map/hook_tree_phase_current_reduction.md) | `BGS-TRACE-026` (proved) |
 | [Diagonal phase average for every hyperbolic cat map](../mathematics/fixed-map/hyperbolic_diagonal_form_factor.md) | `BGS-TRACE-131` (proved) |
