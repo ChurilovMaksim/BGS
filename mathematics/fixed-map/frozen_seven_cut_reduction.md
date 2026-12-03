@@ -316,3 +316,59 @@ combinatorial identities used in (7)/(8)/(13). The finite direct raw-Weyl
 matrix check and full submission audit are documented in
 [`record/frozen_seven_cut_review_20260924.md`](../../archive/record/frozen_seven_cut_review_20260924.md).
 Neither computation proves (9), the all-$N$ statement, or a CUE limit.
+
+## Transfer of the original sharp Heisenberg window
+
+For the fixed physical coupling and every odd \(N\), use the same seven-cut
+propagator \(V_N\). For any fixed bounded-variation time weight \(w\) on
+\([1,2]\), set
+\[
+  Q_N(X)=N^{-2}\sum_{N<m<2N}w(m/N)
+              \left(|\operatorname{Tr}X^m|^2-N\right).
+\]
+In particular this definition includes the prescribed original weight, with
+no smoothing of the open endpoint. Equations (6) and (9) imply
+\[
+       |Q_N(U_N)-Q_N(V_N)|=O_w(|\tau|/\log N).
+\tag{15}
+\]
+This transfers the statistic, not its limit. The kick blocks of \(V_N\) are
+still coupled by \(M_N\).
+
+**Proof.** Match unfolded angles \(x_a\) and \(x_a+d_a\) on the circle of
+length \(N\), with bounded \(\max_a|d_a|=O(|\tau|)\) and
+\(\sum_a|d_a|=O(|\tau|)\) by (2) and (6). Along the affine interpolation
+\(x_a(s)=x_a+s d_a\), define the kernel
+\[
+ K_N(u)=N^{-1}\sum_{N<m<2N} w(m/N)\cos(2\pi m u/N).
+\]
+The trace energy is \(N^{-1}\sum_{a,b} K_N(x_a(s)-x_b(s))\); the subtracted
+background is the same at both endpoints. For the derivative, the discrete
+coefficients \((m/N)w(m/N)\), extended by zero off the window, have
+uniformly bounded total variation. Summation by parts against the geometric
+series, together with the trivial bound near \(u=0\), gives
+\[
+     |K_N'(u)|\le C_w(1+\operatorname{dist}_N(u,0))^{-1}.
+\tag{16}
+\]
+Indeed \(N^{-1}|1-e^{2\pi i u/N}|^{-1}\le
+C/\operatorname{dist}_N(u,0)\) away from zero.
+
+Put \(L=\lfloor c\log N\rfloor\) with \(c\) as in (9). The \(L\)-term positive
+Fejér kernel on turns, convolved with the empirical probability measure of
+\(U_N\), is bounded above by
+\(1+2\sum_{m<L}|\operatorname{Tr}(U_N^m)|/N=O(1)\).
+Since that kernel is at least \(c_0L\) on a central arc of length \(1/L\),
+covering gives at most \(C(R+N/L)\) eigenlevels in each unfolded arc of
+length \(R\le N\). Bounded displacements extend the same bound, uniformly in
+\(s\), to the interpolated configurations: the original arc need only be
+enlarged by \(2\max_a|d_a|\).
+
+For any anchor \(x_a(s)\), apply this count to the ball of radius one and
+then to dyadic shells up to distance \(N/2\). Equation (16) gives
+\(\sum_b |K_N'(x_a(s)-x_b(s))|\le C_w(\log N+N/L)\):
+each shell of outer radius \(2^j\) costs \(O_w(1+N/(2^j L))\).
+Differentiate the trace energy, bound each term by
+\(|K_N'|(|d_a|+|d_b|)\), and integrate \(s\) from zero to one. The total is
+\(O_w(N^{-1}\sum_a|d_a|(\log N+N/L))=O_w(|\tau|/\log N)\).
+No microscopic occupancy estimate is assumed. \(\square\)
