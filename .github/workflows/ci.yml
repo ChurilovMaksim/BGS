@@ -109,6 +109,8 @@ jobs:
           python -O computations/verification/replay_ternary_unmarked_comb_void_20261203.py | tee "$RUNNER_TEMP/checks/physical-ternary-comb-void.log"
           python -O computations/verification/heis_physical_fractional_transport_replay_20261203.py | tee "$RUNNER_TEMP/checks/physical-ternary-fractional-transport.log"
           python -O computations/verification/heis_physical_first_four_ternary_layers_109_replay_20261203.py | tee "$RUNNER_TEMP/checks/physical-ternary-signed-109.log"
+          python -O computations/verification/heis_physical_left_dimension_replay_20261203.py | tee "$RUNNER_TEMP/checks/physical-ternary-left-neighbor.log"
+          python -O computations/verification/heis_physical_consecutive_dimension_replay_20261203.py | tee "$RUNNER_TEMP/checks/physical-ternary-right-neighbor.log"
           node computations/verification/even_pell_signed_weyl_replay.cjs | tee "$RUNNER_TEMP/checks/even-pell-signed-weyl.log"
           node computations/verification/all_dimensions_signed_weyl_replay.cjs | tee "$RUNNER_TEMP/checks/all-dimensions-signed-weyl.log"
           node computations/verification/even_pell_literal_replay.cjs | tee "$RUNNER_TEMP/checks/even-pell-literal.log"
