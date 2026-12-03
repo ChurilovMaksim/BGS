@@ -2237,3 +2237,51 @@ bands, and the reference weak local law do not alone determine pair
 moments. The construction changes the dimension by \(o(n)\); it neither
 matches the exact physical traces at the enlarged dimension nor
 produces a kicked-cat quantizer.
+
+## A count-variance test for the time-zero component
+
+For a uniform circular observation origin, let \(V_N(L)\) denote
+the variance of the count in an interval of unfolded length
+\(0<L<N\). Parseval for its indicator gives, with the time
+measure \(\nu_N=N^{-2}\sum_{m\ge1}|p_m|^2\delta_{m/N}\),
+\[
+ \frac{V_N(L)}{L^2}
+ =2\int_0^\infty \operatorname{sinc}^2(\pi Lt)\,d\nu_N(t).
+\]
+Bounded \(V_N(1)\) is equivalent to bounded \(\nu_N((0,\delta])\)
+at some fixed \(\delta>0\). One direction uses
+\(\operatorname{sinc}^2(\pi t)\ge4/\pi^2\) up to \(t=1/2\);
+the reverse follows from the translated Fejer bound with
+\(H\) a fixed fraction of \(N\) and the quadratic decay at infinity.
+In particular the variance tests have uniform \(O(1/R)\) tails
+after \(t=R\), for \(L\) in any fixed positive compact.
+
+If both this boundedness and the desired positive-time band law
+hold, a subsequential time-zero mass \(c\) adds exactly \(2cL^2\)
+to the limiting count variance. Indeed the kernel is continuous at
+zero and equals one there. The reference variance
+\[
+ V_*(L)=2L^2\int_0^\infty\min(t,1)\operatorname{sinc}^2(\pi Lt)\,dt
+\]
+is \(O(\log(2+L))\) for \(L\ge2\) by splitting at \(1/L\) and 1.
+Thus it would suffice to prove
+\(\liminf_{L\to\infty}\limsup_{N\to\infty}V_N(L)/L^2=0\),
+in this order, in addition to the band law. This hypothesis already
+implies the required boundedness: one fixed \(L\) with bounded
+variance controls the prefix up to \(t=1/(2L)\).
+
+For the literal map the existing pressure bound
+\(|p_m|\le C a^m\) with fixed \(a>1\) gives the weaker unconditional
+estimate
+\[
+ \frac{V_N(L)}{L^2}\le \frac{C'}N+
+       C'\left(\frac{N}{L\log N}\right)^2 .
+\]
+In fact take \(H=\lfloor\log N/(2\log a)\rfloor\). The total
+normalized squared traces through \(H\) are \(O(1/N)\), and every
+later block of length \(H\) has bounded normalized mass by the
+translated Fejer test. Summing the upper envelope of the squared
+sinc over those blocks gives the second term. It proves concentration
+on shrinking angular intervals wider than order \(1/\log N\),
+not the fixed-\(L\) estimates above. The two limit orders cannot
+be interchanged on the strength of the pressure estimate alone.
