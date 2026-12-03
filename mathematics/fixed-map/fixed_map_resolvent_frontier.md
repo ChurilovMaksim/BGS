@@ -2109,3 +2109,49 @@ computation in this chapter supplies that missing estimate.
 ## Operator-resolution continuation
 
 [TRACE-115/116](../trace-bridge/microscopic_unitary_stability_20261027.md) provide direct norm/positive-energy comparison and an original-family compact pair-test transfer through O(N^-2) matrix approximants, using the registered TRACE-113. The [balanced-rounding barrier](balanced_rounding_research_20261027.md) preserves polynomially many short traces at a coarser operator scale while changing the quantizer. Neither result computes the original signed Heisenberg limit.
+
+## It suffices to test the Abel limit at positive integer heights
+
+This is a sampling criterion for the existing pair target, not an
+estimate at a tested height. For any sequence of unitary spectra, suppose
+\(L_N(j)\to (1-e^{-2j})/(4j^2)\) at each positive integer \(j\) held fixed
+as \(N\to\infty\). Then the same limit holds at every positive real height,
+locally uniformly in height.
+
+Let \(p_m=\operatorname{Tr}U_N^m\), and form the finite positive measure
+\[
+ \mu_N=N^{-2}\sum_{m\ge1}|p_m|^2e^{-2m/N}\delta_{\exp(-2m/N)}
+ \quad\text{on }[0,1].
+\]
+Its \(j\)-th moment for \(j\ge0\) is \(L_N(j+1)\). Their prescribed limits
+are the moments of the pushforward of
+\(\min(t,1)e^{-2t}\,dt\) on \(t>0\) by \(y=e^{-2t}\).
+This follows by integrating
+\(\int_0^\infty \min(t,1)e^{-2s t}\,dt=(1-e^{-2s})/(4s^2)\).
+The zeroth moment is bounded, so polynomial approximation on \([0,1]\)
+gives weak convergence of \(\mu_N\) to that measure. Testing with
+\(y^{s-1}\) proves the assertion for \(s\ge1\).
+
+For a fixed \(s_0>0\), one also has a uniform bound on \(L_N(s_0)\)
+from the bound on \(L_N(1)\). To see this, the exact Poisson formula is
+\[
+ 1+2L_N(s)=\frac1{N^2}\sum_{j,k}
+   \frac{\sinh(2s/N)}{\cosh(2s/N)-\cos(\theta_j-\theta_k)} .
+\]
+For \(s=s_0\) and \(s=1\) the ratio of the two kernels is bounded above
+by a constant depending only on \(s_0\), uniformly in \(N\) and in the
+angle difference. Indeed the ratio of the numerators is uniformly
+bounded, and for the denominator write
+\(\cosh(2s/N)-1+(1-\cos(\theta_j-\theta_k))\);
+the ratio of the first terms at the two fixed heights is uniformly
+bounded in either direction. Thus for \(s>s_0\) the missing endpoint tail
+satisfies
+\[
+ \int_{0<y<\delta}y^{s-1}d\mu_N(y)
+ \le \delta^{s-s_0}L_N(s_0).
+\]
+It vanishes uniformly for \(s\) in a fixed real compact with lower
+endpoint greater than \(s_0\). The limiting measure has the same tail
+property. Away from zero the family of kernels on that compact is
+uniformly approximable by finitely many of its members, completing
+the locally uniform convergence.
