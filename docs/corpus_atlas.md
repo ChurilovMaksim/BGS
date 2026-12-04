@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**509 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**510 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 308 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 309 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -276,6 +276,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Maximal-match inclusion–exclusion: all isolated marks cancel; the full second coefficient has a reverse-touch scalar term](../mathematics/fixed-map/physical_maximal_match_connected_second_coefficients_2026-12-04.md) | Consult proof and full ledger |
 | [Actual microscopic log-determinant covariance: diagonal and a disjoint signed protected sector](../mathematics/fixed-map/physical_micro_logdet_covariance_signed_protected_20261204.md) | Consult proof and full ledger |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
+| [Exact shared-support ramp and word-disjoint reduction for the no-match scalar](../mathematics/fixed-map/physical_no_match_ramp_or_word_disjoint_2026-12-04.md) | Consult proof and full ledger |
 | [The one-impulse interblock balance at fixed coupling](../mathematics/fixed-map/physical_one_impulse_interblock_balance_20261203.md) | Consult proof and full ledger |
 | [The physical secular-parity field: a gap-free transfer to leading orbit amplitudes](../mathematics/fixed-map/physical_secular_parity_surrogate_20261202.md) | Consult proof and full ledger |
 | [Actual Bloch energy equidistribution against bounded tests of stretched-exponential degree](../mathematics/fixed-map/physical_signed_winding_multicut_20261204.md) | Consult proof and full ledger |
