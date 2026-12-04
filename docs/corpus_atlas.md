@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**505 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**506 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 304 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 305 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -261,6 +261,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physical elimination of all nonidentity affine normalizer classes, including the bare parity/time-reversal ramps](../mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [The fixed kick suppresses the bare arithmetic radical](../mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md) | Consult proof and full ledger |
 | [Physical Bloch cross-interference in the original Heisenberg window](../mathematics/fixed-map/physical_bloch_cross_interference_20261203.md) | Consult proof and full ledger |
+| [Complete third-order connected maximal-match coefficient on physical Heisenberg bands](../mathematics/fixed-map/physical_complete_third_connected_maximal_match_2026-12-04.md) | Consult proof and full ledger |
 | [A strictly negative unweighted coordinate sector on the original band](../mathematics/fixed-map/physical_coordinate_two_anchor_negative_20261204.md) | Consult proof and full ledger |
 | [Complete physical cancellation for one coordinate word matched anywhere, with no counting by multiplicity](../mathematics/fixed-map/physical_coordinate_unweighted_one_anchor_20261204.md) | Consult proof and full ledger |
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
