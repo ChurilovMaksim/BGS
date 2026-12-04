@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**502 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**503 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 301 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 302 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -274,6 +274,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The one-impulse interblock balance at fixed coupling](../mathematics/fixed-map/physical_one_impulse_interblock_balance_20261203.md) | Consult proof and full ledger |
 | [The physical secular-parity field: a gap-free transfer to leading orbit amplitudes](../mathematics/fixed-map/physical_secular_parity_surrogate_20261202.md) | Consult proof and full ledger |
 | [Actual Bloch energy equidistribution against bounded tests of stretched-exponential degree](../mathematics/fixed-map/physical_signed_winding_multicut_20261204.md) | Consult proof and full ledger |
+| [Two leading size-three maximal-match motifs for the physical coordinate trace](../mathematics/fixed-map/physical_size_three_maximal_match_leading_motifs_2026-12-04.md) | Consult proof and full ledger |
 | [Actual complete post-Heisenberg signed window at literal pin through 3^107](../mathematics/fixed-map/physical_ternary_chronological_bessel_20261203.md) | Consult proof and full ledger |
 | [A finite physical negative result for the full original post-Heisenberg mask](../mathematics/fixed-map/physical_ternary_post_heisenberg_negative_20261202.md) | Consult proof and full ledger |
 | [An unmarked microscopic comb void at the physical fixed kick](../mathematics/fixed-map/physical_ternary_unmarked_comb_void_20261203.md) | Consult proof and full ledger |
