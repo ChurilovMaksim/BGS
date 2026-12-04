@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**496 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**497 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 295 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 296 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -274,6 +274,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An unmarked microscopic comb void at the physical fixed kick](../mathematics/fixed-map/physical_ternary_unmarked_comb_void_20261203.md) | Consult proof and full ledger |
 | [Sharp positive / negative / positive separation at three consecutive admissible dimensions](../mathematics/fixed-map/physical_three_consecutive_odd_dimensions_20261203.md) | Consult proof and full ledger |
 | [Physical polynomial approximation and its all-order trace error](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | `BGS-TRACE-107` (proved) |
+| [Uniform signed displacement decay from packet packing and entropy](../mathematics/fixed-map/physical_uniform_signed_winding_entropy_20261204.md) | Consult proof and full ledger |
 | [Principal WKB polar quantization and smooth spectral transport](../mathematics/fixed-map/polar_wkb_quantization_stability.md) | Consult proof and full ledger |
 | [Position-chain mixing, cyclic ramp and a marked three-link estimate](../mathematics/fixed-map/position_chain_mixing.md) | `BGS-FM-021` (proved) |
 | [Positive-time trace expansion at the Pell dimension \(u_{205}\)](../mathematics/fixed-map/positive_time_spike.md) | `BGS-TRACE-119` (proved) |
