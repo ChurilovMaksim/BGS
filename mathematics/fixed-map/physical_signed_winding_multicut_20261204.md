@@ -25,7 +25,7 @@ Keep the physical definitions above. The alias lemma gives exact product continu
 
 Fix \(r\) distinct offsets \(J\subset\mathbb Z/m\mathbb Z\) with all cyclic gaps \(\ge g\), allow r growing. Let allowed coefficients be \(k_j\in\mathbb Z^2\), \(\|k_j\|_\infty\le H\), and set \(H_*=4r\max(H,2)\) (integer ceiling), \(g=\lceil C_0\log(2H_*)\rceil\). Consider labels
 \(v(\mathbf k)=Q^{-1}\sum_{j\in J}L^j k_j\bmod\mathbb Z^2\).
-They inject in \(\mathbf k\) in this box: the difference of two tuples has size \(\le2H<H_*\), so equality would be a forbidden alias. Let \(S\) be any set of \(M\) distinct nonzero such labels. Define
+They inject in \(\mathbf k\) in this box: the difference of two tuples has size \(\le2H<H_*\), so equality would be a forbidden alias. Let \(S\) be any set of \(M\) distinct nonzero such labels, and write \(d=D(\mu\|\lambda_m)\le\log(CN^2)\) for the original entropy budget. Define
 \[
  \delta_J= d(2g-1)|J-J|/m,\qquad
  \sum_{v\in S}|A(v)|\ll H_2(\sqrt{M\delta_J}+M\delta_J),\qquad
