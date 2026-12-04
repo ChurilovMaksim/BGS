@@ -2,6 +2,8 @@
 """Outward analytic saddle-branch and zero-height enclosure.
 Python standard library only. Run without -O: assertions certify acceptance.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import math,cmath
 from fractions import Fraction
 Q=1<<65

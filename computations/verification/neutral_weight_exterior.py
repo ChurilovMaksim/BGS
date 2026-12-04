@@ -2,6 +2,8 @@
 """Outward exterior and swept-side certificate for the exact original weighted sum.
 Python standard library only. Run without -O: assertions certify acceptance.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import math,functools,sys,time
 Q=1<<46
 class I:
