@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**508 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**509 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 307 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 308 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -258,6 +258,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Periodic winding transfer with a retained quantum angle](../mathematics/fixed-map/periodic_winding_transfer_20261203.md) | Consult proof and full ledger |
 | [Actual phase-map monotonicity, Frostman bound and averaged Fourier squares](../mathematics/fixed-map/phase_map_frostman.md) | Consult proof and full ledger |
 | [Transfer of the Laplace functional and fixed Δ_k to the phase model](../mathematics/fixed-map/phase_model_transfer.md) | Consult proof and full ledger |
+| [Physical elimination of adaptive sparse coordinate-pair masks](../mathematics/fixed-map/physical_adaptive_coordinate_pairs_2026-12-04.md) | Consult proof and full ledger |
 | [Physical elimination of all nonidentity affine normalizer classes, including the bare parity/time-reversal ramps](../mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [The fixed kick suppresses the bare arithmetic radical](../mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md) | Consult proof and full ledger |
 | [Physical Bloch cross-interference in the original Heisenberg window](../mathematics/fixed-map/physical_bloch_cross_interference_20261203.md) | Consult proof and full ledger |
