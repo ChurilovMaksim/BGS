@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**515 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**517 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 314 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 316 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -137,6 +137,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The Pell return obstruction at even dimensions](../mathematics/fixed-map/even_pell_signed_weyl_20261130.md) | Consult proof and full ledger |
 | [Exact Gaussian reciprocity for the complete WKB path sum](../mathematics/fixed-map/exact_gaussian_reciprocity.md) | Consult proof and full ledger |
 | [Exact stationary potential and homoclinic cocycle at the literal coupling](../mathematics/fixed-map/exact_homoclinic_potential.md) | Consult proof and full ledger |
+| [Extensive charge participation in the proper pure-\(J\) sector](../mathematics/fixed-map/extensive_charge_orders.md) | Consult proof and full ledger |
 | [Fixed-order factorial removal of the ordered-diagonal sector](../mathematics/fixed-map/factorial_ordered_diagonal.md) | `BGS-TRACE-020` (proved) |
 | [Fixed-factorial-order reduction to a high-order one-step WKB kernel](../mathematics/fixed-map/factorial_wkb_reduction.md) | `BGS-TRACE-017` (proved) |
 | [Fejér averaging gives a one-spacing witness at all large odd sizes](../mathematics/fixed-map/fejer_all_odd_void_20261129.md) | Consult proof and full ledger |
@@ -348,6 +349,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Torsion-history interference and exceptional vertical channels (18 November 2026)](../mathematics/fixed-map/torsion_interference_vertical_outliers_20261118.md) | Consult proof and full ledger |
 | [Fixed-step partition, transport and lift locality for the scalar torus kick](../mathematics/fixed-map/torus_fixed_step_localization.md) | Consult proof and full ledger |
 | [Totient weighting sharpens the log-free return bound](../mathematics/fixed-map/totient_weighted_return_20261130.md) | Consult proof and full ledger |
+| [A marked determinant for all true intensity-remainder wings](../mathematics/fixed-map/true_e_marked_determinant.md) | Consult proof and full ledger |
 | [Uniform bounded cat eigenspaces on N=7*5^e](../mathematics/fixed-map/uniform_cat_multiplicity.md) | Consult proof and full ledger |
 | [Uniform massive covariance and formal connected coefficients](../mathematics/fixed-map/uniform_cluster_lemma.md) | Consult proof and full ledger |
 | [Actual kick simplicity for N=7*5^e](../mathematics/fixed-map/uniform_five_cluster_simplicity.md) | `BGS-FM-025` (proved) |
