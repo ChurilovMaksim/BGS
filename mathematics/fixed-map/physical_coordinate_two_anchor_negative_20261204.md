@@ -1,0 +1,33 @@
+# A strictly negative unweighted coordinate sector on the original band
+
+This 4 December 2026 result uses the exact [physical coordinate model](fixed_map_path_model.md), not a classical orbit-pair graph. The intensity inputs and the single-anchor cancellation are given in the [companion proof](physical_coordinate_unweighted_one_anchor_20261204.md). Physical \(P_{ij}=|U_{ij}|^2\) obeys \(P_{ij}\le C/N\) and \(\|P-J\|\le\rho<1\). Choose \(k=C_A\log N\), \(t=k-1\), first two disjoint k-words at positions 0 and \(a=2k\) on the first word. Write \(A,B\) for the corresponding occurrence events anywhere on the second word. For \(N<m<2N\) the distinct-cyclic-orbit signed subtotal of the genuine unweighted union \(A\cup B\) is
+\[
+ -\frac{m}{N^2}\sum_{\substack{t\le d\le m-t\\d\ne a}}\left|\operatorname{Tr}U^{a-d}\right|^2+o(N).
+\]
+By the companion proof with logarithmic anchors, both single-anchor unions equal \(m+O(N^{-D})\) for any prescribed fixed D after increasing the constant; the cyclic diagonal union \(m+o(N)\) cancels the zero-frequency term of the intersection. This gives
+\[
+ \operatorname{Re}\mathrm{Subtotal}_{\mathrm{distinct}}(m)
+ \le -\frac{m(m-N)_+}{2N}+o(N),
+ \qquad
+ \limsup_N N^{-2}\sum_{N<m<2N} w(m/N)\,\operatorname{Re}\mathrm{Subtotal}(m)
+ \le -\frac12\int_1^2 x(x-1)w(x)\,dx<-\delta_*/2.
+\]
+Use any fixed weight \(w\ge0\) not vanishing identically on \((1,2)\); exact \(\delta_*=\int_1^2 (x-1)w(x)\,dx\). Reality is not needed for each selected rooted event; bounds are on real parts and a swapping symmetrization represents the same real subtotal.
+
+**One A and one B, disjoint or touching second blocks.** For second-clock spacing \(d\in[t,m-t]\), apply the exact two-disjoint-encounter calculation, allowing zero-length \(U^0=I\) at a touching endpoint. It yields \(|\operatorname{Tr}U^{a-d}|^2/N^2+O(\rho^{t-2})\) uniformly; summing over initial second mark and d gives total error \(O(m^2\rho^{t-2})\). Choose \(C_A\) big enough to make this \(o(1)\).
+
+**One A and B, overlapping.** If the second occurrence starts a positive d<t later, shared interior \(t-d\) edges each have two first-word U factors and one conjugated second-word factor, hence kernel \(K_{ij}=U_{ij}P_{ij}\). The two wings of d edges have kernels \(P^d\), entrywise at most \(C/N\); the free middle first gap kernel is \(U^{a-t}\), and the free outer gaps on both paths are unitary powers. After conditioning on the four wing endpoints, their exact products reproduce \((P^d)_{x_d,x_0}(K^{t-d})_{x_t,x_d}(P^d)_{x_{t+d},x_t}(U^{a-t})_{x_d,x_t}(U^{m-a-t})_{x_0,x_{t+d}}\overline{(U^{m-t-d})_{x_0,x_{t+d}}}\) summed over labels. The absolute Hadamard matrix of K has operator norm at most \(\sqrt{C/N}\) by nonnegative comparison to P. Cauchy over Frobenius norms bounds the inner endpoints by \(N(\sqrt{C/N})^{t-d}\) and outer endpoints by N, giving \(C^2(C/N)^{(t-d)/2}\). Sum both possible overlap directions and the m second origins, \(O(m/\sqrt N)\). For coinciding A and B second starts (d=0), both first blocks identically prescribed by one common word, and at most \(N^k(C/N)^{3t/2}\) after unitary resummation, also negligible.
+
+**Higher inclusion–exclusion terms.** For two nonempty selected occurrence sets and at least three occurrences counted with colors, one label appears twice. Build the equality graph with \(2k\) first-block slot vertices and \(V\) distinct covered second slots, identify equal labels. Each connected component contains at least one first and one second slot; let number of components be c. The defect \(D=2k+V-2c\) is ≥k by looking only at two occurrences of the same word: if disjoint, \(V_0=2k,c_0=k\); if overlapped at distance \(d'<k\), \(V_0=k+d', c_0=d'\) (periodic equalities on the template), so \(D_0\ge k\). Adding edges and vertices with no isolated final vertices cannot decrease D, since only a disconnected component of size≥2 is added afresh, existing components only merge or gain vertices. Also \(c\le2k\) implies \(D\ge V-2k\), hence \(D\ge(k+V)/4\). Let g=# long gaps \(\ge t\) between distinct second starts, and E=# covered second internal edges. \(V-E\le g\); if all gaps short then \(V=E=m\). The absolute bound after resumming every free gap is \(N^c(C/N)^{(2t+E)/2}\), at most \(C^{O(k+V)} N^{1+g/2-k/8-V/8}\). One can absorb \(C^{O(k+V)}\) into \(N^{(k+V)/32}\) for large N. With g≥1, choose g cluster starts (≤\(m^g\) choices), each followed by any list of gaps \(1,\ldots,t-1\), assign colors per start (A, B, or both). The cost \(N^{-3V/32}\) dominates using \(V\ge gt+\sum_{\rm short}d_i\); for each cluster the short-list generating factor is bounded by \((1-3\sum_{\ell=1}^{t-1} N^{-3\ell/32})^{-1}\le2\). The total for g≥1 decays faster than any power in N if \(k\asymp\log N\). For g=0 bound choices by \(4^m\) and use V=m for exponential decay. This gives full higher inclusion-exclusion control, not a sum with multiplicities.
+
+Finally, \(L=m-a-t=m-O(\log N)\) negative frequencies are all represented. The Fejér identity gives
+\[
+  N^2+2\sum_{j=1}^L (1-j/(L+1))|\operatorname{Tr}U^j|^2
+  \ge (L+1)N
+\]
+by retaining only the N diagonal terms of a nonnegative kernel of height \(L+1\). Drop weights to obtain the prefix lower bound, then the displayed genuine sign and original weighting. This rigorously exhibits one nontrivial negative part of the full coordinate-path residual. Other pairs can compensate it; it does not prove a global negative sign or the full pair law. In particular no transfer to the earlier classical one-impulse reference graph is claimed.
+
+**Sharper overlap estimate.** || |K| ||_F²=Σ|Uij|^6≤(C/N)^2 ΣPij=C²/N. Thus the inner absolute sum is ≤√N || |K|^s ||_F≤C(√(C/N))^{s−1}, using s≥1. The wings and outer cost then give C³(√(C/N))^{s−1}/N per partially overlapping mark; total O(1), not O(√N). Choose k=⌈C_A log N⌉ large so disjoint errors and all higher terms are o(1). In particular the first display has an O(1) error uniformly per time in the band. Three disjoint distinct subsets BOTH, ONLY A, ONLY B have +H, −H, −H respectively up to O(1), where H is the positive trace prefix in the display. Coexisting macroscopic signs give a sharper warning against interpreting the partial sign as a fraction of proof completion.
+
+
+The companion exact finite replay is `node computations/verification/replay_physical_coordinate_two_anchor_20261204.js`. It enumerates 172,032 rooted pairs on two explicit arithmetic unitary controls and checks nonoverlap, overlap, rotation and inclusion–exclusion identities; it does not certify the physical asymptotic or replace the analytic estimates. No Lean certificate is claimed. TRACE-005, the full pair law and Sine₂ remain open.
