@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**512 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**515 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 311 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 314 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -192,6 +192,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Diagonal phase average for every hyperbolic cat map](../mathematics/fixed-map/hyperbolic_diagonal_form_factor.md) | `BGS-TRACE-131` (proved) |
 | [Fixed-time limits for a general hyperbolic cat map](../mathematics/fixed-map/hyperbolic_short_time_limit.md) | `BGS-TRACE-132` (proved) |
 | [Bare cat projective orders and finite void bounds for the index-seven cover](../mathematics/fixed-map/index_seven_pell_void_20261129.md) | Consult proof and full ledger |
+| [Indexed-neutral coefficients of the Heisenberg-time packet expansion](../mathematics/fixed-map/indexed_neutral_joint_zero.md) | Consult proof and full ledger |
+| [The indexed-neutral subtotal under the original smooth weight](../mathematics/fixed-map/indexed_neutral_original_weight.md) | Consult proof and full ledger |
 | [A certified deficit in the prescribed band-two test](../mathematics/fixed-map/inert_band_two_20261129.md) | Consult proof and full ledger |
 | [Inserted trace and the exact obstruction to a quantum coboundary](../mathematics/fixed-map/inserted_trace_coboundary.md) | `BGS-TRACE-109` (proved) |
 | [Full integral-cover character cycles and spectral obstructions](../mathematics/fixed-map/integral_cover_cycles_20261129.md) | Consult proof and full ledger |
@@ -297,6 +299,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite lift preserves unstable pressure but obstructs the full quantum local law](../mathematics/fixed-map/pressure_only_universality_obstruction_20261129.md) | Consult proof and full ledger |
 | [Discrete prime-power return bounds at the literal kick](../mathematics/fixed-map/prime_power_chronological_return_20261130.md) | Consult proof and full ledger |
 | [Prime resonant blocks: exact sector criterion and spectral comb](../mathematics/fixed-map/prime_resonant_sector.md) | `BGS-TRACE-009` (proved) |
+| [Charged indices cancel the leading neutral saddle in the proper pure-\(J\) sector](../mathematics/fixed-map/pure_j_charged_neutral_cancellation.md) | Consult proof and full ledger |
 | [Quadratic coboundary noise: covariance, ellipticity, and its transfer boundary](../mathematics/fixed-map/quadratic_coboundary_noise.md) | `BGS-FLOW-003` (proved) |
 | [Explicit ambient-space and cycle interface](../mathematics/fixed-map/quadratic_cycle_interface.md) | Consult proof and full ledger |
 | [Clock relaxation under quadratic noise and the noise-removal boundary](../mathematics/fixed-map/quadratic_noise_clock_limit.md) | `BGS-FLOW-007` (proved) |
