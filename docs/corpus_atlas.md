@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**507 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**508 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 306 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 307 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -270,6 +270,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [An exponentially large physical horizontal interclass family with negligible signed contribution](../mathematics/fixed-map/physical_horizontal_guarded_exponential_interclass_2026-12-04.md) | Consult proof and full ledger |
 | [Uniform trace decay of the physical kick](../mathematics/fixed-map/physical_kick_trace_decay.md) | `BGS-TRACE-106` (proved) |
+| [Signed suppression of winding displacements with logarithmic zero runs](../mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md) | Consult proof and full ledger |
 | [Resummation of every maximal-match diagram whose overlap components have size at most two](../mathematics/fixed-map/physical_maximal_match_all_dimer_cluster_resummation_2026-12-04.md) | Consult proof and full ledger |
 | [Maximal-match inclusion–exclusion: all isolated marks cancel; the full second coefficient has a reverse-touch scalar term](../mathematics/fixed-map/physical_maximal_match_connected_second_coefficients_2026-12-04.md) | Consult proof and full ledger |
 | [Actual microscopic log-determinant covariance: diagonal and a disjoint signed protected sector](../mathematics/fixed-map/physical_micro_logdet_covariance_signed_protected_20261204.md) | Consult proof and full ledger |
