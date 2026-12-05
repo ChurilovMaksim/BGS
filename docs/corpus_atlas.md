@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**526 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**527 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 325 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 326 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -276,6 +276,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete physical cancellation for one coordinate word matched anywhere, with no counting by multiplicity](../mathematics/fixed-map/physical_coordinate_unweighted_one_anchor_20261204.md) | Consult proof and full ledger |
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
+| [No exact spectral reflection of the physical Pell returns](../mathematics/fixed-map/physical_first_pell_exact_spectral_reflection_obstruction.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [An exponentially large physical horizontal interclass family with negligible signed contribution](../mathematics/fixed-map/physical_horizontal_guarded_exponential_interclass_2026-12-04.md) | Consult proof and full ledger |
