@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**517 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**519 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 316 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 318 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -80,6 +80,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Line D — band-limited random kicks on the quantized cat map (v2, after independent referee audit)](../mathematics/fixed-map/band_limited_kick_bridge.md) | `BGS-TRACE-149` (proved); `BGS-TRACE-150` (proved); `BGS-TRACE-151` (proved); `BGS-TRACE-152` (proved); `BGS-TRACE-153` (verification-pending); `BGS-TRACE-154` (proved); `BGS-TRACE-155` (open); `BGS-TRACE-156` (proved); `BGS-TRACE-157` (proved); `BGS-TRACE-158` (conditional); `BGS-TRACE-159` (open); `BGS-TRACE-160` (proved); `BGS-TRACE-161` (open); `BGS-TRACE-162` (open) |
 | [A common one-spacing void separation in both parities](../mathematics/fixed-map/both_parities_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [Conditional boundary-prefix estimates at fixed nonzero coupling](../mathematics/fixed-map/boundary_prefix_audit_20261127.md) | Consult proof and full ledger |
+| [Cancellation bound for the complete low-rank equality projection](../mathematics/fixed-map/canonical_low_rank_word_cancellation.md) | Consult proof and full ledger |
 | [Capped spectral transport and the limiting dyadic lattice](../mathematics/fixed-map/capped_window_count_transfer_20261130.md) | Consult proof and full ledger |
 | [Circular Dyson relaxation from the actual frozen initial spectrum](../mathematics/fixed-map/circular_dyson_actual_start.md) | `BGS-FLOW-014` (proved) |
 | [Classical axial Fourier bounds for a signed interval of small kicks](../mathematics/fixed-map/classical_axial_translation_bound.md) | Consult proof and full ledger |
@@ -195,6 +196,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Bare cat projective orders and finite void bounds for the index-seven cover](../mathematics/fixed-map/index_seven_pell_void_20261129.md) | Consult proof and full ledger |
 | [Indexed-neutral coefficients of the Heisenberg-time packet expansion](../mathematics/fixed-map/indexed_neutral_joint_zero.md) | Consult proof and full ledger |
 | [The indexed-neutral subtotal under the original smooth weight](../mathematics/fixed-map/indexed_neutral_original_weight.md) | Consult proof and full ledger |
+| [The indexed-neutral saddle throughout the post-transition band](../mathematics/fixed-map/indexed_neutral_post_transition_band.md) | Consult proof and full ledger |
 | [A certified deficit in the prescribed band-two test](../mathematics/fixed-map/inert_band_two_20261129.md) | Consult proof and full ledger |
 | [Inserted trace and the exact obstruction to a quantum coboundary](../mathematics/fixed-map/inserted_trace_coboundary.md) | `BGS-TRACE-109` (proved) |
 | [Full integral-cover character cycles and spectral obstructions](../mathematics/fixed-map/integral_cover_cycles_20261129.md) | Consult proof and full ledger |
