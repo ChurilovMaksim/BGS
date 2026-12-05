@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**521 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**523 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 320 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 322 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -365,6 +365,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-027: weighted phase coherence and slow-window Ward covariance](../mathematics/fixed-map/weighted_phase_coherence_covariance.md) | `BGS-TRACE-027` (proved) |
 | [Exact nonlinear winding-defect locality and a finite-group Fourier reduction](../mathematics/fixed-map/winding_defect_locality.md) | `BGS-TRACE-018` (proved) |
 | [Spectral readout by a nonzero physical winding](../mathematics/fixed-map/winding_spectral_readout_20261203.md) | Consult proof and full ledger |
+| [Light one-sided shared-edge overlaps: exact signed determinant](../mathematics/fixed-map/y_unique_light_overlap_determinant.md) | Consult proof and full ledger |
+| [Complete signed pressure bound for one-sided-unique overlaps](../mathematics/fixed-map/y_unique_signed_overlap_pressure.md) | Consult proof and full ledger |
 | [Quantitative exclusion of arithmetic translation algebras](../mathematics/spectral-obstructions/arithmetic_translation_exclusion.md) | `BGS-FM-023` (proved) |
 
 ### Trace identities and microscopic limits
