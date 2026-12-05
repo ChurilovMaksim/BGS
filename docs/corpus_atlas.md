@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**523 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**525 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 322 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 324 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -205,6 +205,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact sector transfer under integral intertwiners](../mathematics/fixed-map/integral_intertwiner_sector_transfer_20261129.md) | Consult proof and full ledger |
 | [Phase-averaged form factor and classical symmetry defects](../mathematics/fixed-map/interaction_phase_form_factor.md) | `BGS-TRACE-126` (proved) |
 | [Intermediate-old-layer rotated returns: exact operator and obstruction](../mathematics/fixed-map/intermediate_return_operator.md) | Consult proof and full ledger |
+| [Signed spectral cycles of isolated one-clock overlaps](../mathematics/fixed-map/isolated_signed_spectral_cycles.md) | Consult proof and full ledger |
+| [Isolated transverse shared edges at Heisenberg time](../mathematics/fixed-map/isolated_transverse_shared_edges.md) | Consult proof and full ledger |
 | [Kick-blind arithmetic spikes of the fixed map](../mathematics/fixed-map/kick_blind_arithmetic_spike.md) | `BGS-TRACE-117` (proved) |
 | [Line F: full-alphabet resonance transfer operators on lifted Hardy spaces, and an all-m failure of the k1-kick analogue of Conjecture R](../mathematics/fixed-map/lifted_transfer_lineF.md) | `BGS-TRACE-197` (proved); `BGS-TRACE-198` (proved); `BGS-TRACE-199` (proved); `BGS-TRACE-200` (proved); `BGS-TRACE-201` (proved); `BGS-TRACE-202` (open) |
 | [Line H: certified 49-state resonance operator for the Line B kick f_B at η = 2, and the failure of Conjecture R](../mathematics/fixed-map/lineH_49state_certificate.md) | `BGS-TRACE-207` (proved); `BGS-TRACE-208` (proved); `BGS-TRACE-209` (proved) |
