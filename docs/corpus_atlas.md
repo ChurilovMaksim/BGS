@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**528 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**529 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 327 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 328 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -290,6 +290,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact shared-support ramp and word-disjoint reduction for the no-match scalar](../mathematics/fixed-map/physical_no_match_ramp_or_word_disjoint_2026-12-04.md) | Consult proof and full ledger |
 | [The one-impulse interblock balance at fixed coupling](../mathematics/fixed-map/physical_one_impulse_interblock_balance_20261203.md) | Consult proof and full ledger |
 | [Sharp interpolation floor for the original full-band BGS pair witness](../mathematics/fixed-map/physical_original_band_sharp_clock_floor_2026-12-04.md) | Consult proof and full ledger |
+| [Actual suppression of reversed coordinate copies by a fourth-order directional flux](../mathematics/fixed-map/physical_reverse_coordinate_copy_gap.md) | Consult proof and full ledger |
 | [The physical secular-parity field: a gap-free transfer to leading orbit amplitudes](../mathematics/fixed-map/physical_secular_parity_surrogate_20261202.md) | Consult proof and full ledger |
 | [Actual Bloch energy equidistribution against bounded tests of stretched-exponential degree](../mathematics/fixed-map/physical_signed_winding_multicut_20261204.md) | Consult proof and full ledger |
 | [True ordinary Abel cancellation for all maximal marks at one displacement](../mathematics/fixed-map/physical_single_shift_complete_renewal_abel_2026-12-04.md) | Consult proof and full ledger |
