@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**531 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**532 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 330 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 331 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -297,6 +297,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual Bloch energy equidistribution against bounded tests of stretched-exponential degree](../mathematics/fixed-map/physical_signed_winding_multicut_20261204.md) | Consult proof and full ledger |
 | [True ordinary Abel cancellation for all maximal marks at one displacement](../mathematics/fixed-map/physical_single_shift_complete_renewal_abel_2026-12-04.md) | Consult proof and full ledger |
 | [Two leading size-three maximal-match motifs for the physical coordinate trace](../mathematics/fixed-map/physical_size_three_maximal_match_leading_motifs_2026-12-04.md) | Consult proof and full ledger |
+| [Full-alphabet, low-branching synchronized displacement words at fixed tau](../mathematics/fixed-map/physical_sparse_displacement_clock_words.md) | Consult proof and full ledger |
 | [Actual complete post-Heisenberg signed window at literal pin through 3^107](../mathematics/fixed-map/physical_ternary_chronological_bessel_20261203.md) | Consult proof and full ledger |
 | [A finite physical negative result for the full original post-Heisenberg mask](../mathematics/fixed-map/physical_ternary_post_heisenberg_negative_20261202.md) | Consult proof and full ledger |
 | [An unmarked microscopic comb void at the physical fixed kick](../mathematics/fixed-map/physical_ternary_unmarked_comb_void_20261203.md) | Consult proof and full ledger |
