@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**529 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**530 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 328 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 329 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -280,6 +280,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [An exponentially large physical horizontal interclass family with negligible signed contribution](../mathematics/fixed-map/physical_horizontal_guarded_exponential_interclass_2026-12-04.md) | Consult proof and full ledger |
+| [Hard kick-energy restrictions for the actual quantum map](../mathematics/fixed-map/physical_kick_energy_jump_tube.md) | Consult proof and full ledger |
 | [Uniform trace decay of the physical kick](../mathematics/fixed-map/physical_kick_trace_decay.md) | `BGS-TRACE-106` (proved) |
 | [Signed suppression of winding displacements with logarithmic zero runs](../mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md) | Consult proof and full ledger |
 | [Universal suppression of large mixed cores by truncated-degree signed replay](../mathematics/fixed-map/physical_macro_core_truncated_degree_replay.md) | Consult proof and full ledger |
