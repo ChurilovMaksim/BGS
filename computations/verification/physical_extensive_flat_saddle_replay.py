@@ -1,3 +1,8 @@
+"""Exact flat-saddle Fourier, sheet, and singleton replay."""
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from fractions import Fraction as Q
 from math import comb, factorial
 
