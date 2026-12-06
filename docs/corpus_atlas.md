@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**534 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**535 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 333 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 334 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -270,6 +270,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physical elimination of adaptive sparse coordinate-pair masks](../mathematics/fixed-map/physical_adaptive_coordinate_pairs_2026-12-04.md) | Consult proof and full ledger |
 | [Physical elimination of all nonidentity affine normalizer classes, including the bare parity/time-reversal ramps](../mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [The fixed kick suppresses the bare arithmetic radical](../mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md) | Consult proof and full ledger |
+| [Sharp entropy boundary for nearly balanced physical clock cycles](../mathematics/fixed-map/physical_balanced_cycle_entropy.md) | Consult proof and full ledger |
 | [Ordinary-time cancellation of short balanced relative three-cycles](../mathematics/fixed-map/physical_balanced_triple_ordinary_cancellation.md) | Consult proof and full ledger |
 | [Physical Bloch cross-interference in the original Heisenberg window](../mathematics/fixed-map/physical_bloch_cross_interference_20261203.md) | Consult proof and full ledger |
 | [Complete third-order connected maximal-match coefficient on physical Heisenberg bands](../mathematics/fixed-map/physical_complete_third_connected_maximal_match_2026-12-04.md) | Consult proof and full ledger |
