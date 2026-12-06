@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**536 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**537 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 335 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 336 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -280,6 +280,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
 | [True ordinary-time cancellation by excess cycle imbalance budget](../mathematics/fixed-map/physical_excess_cycle_charge_budget.md) | Consult proof and full ledger |
+| [Ordinary-time signed clock sums across extensive flat deficits](../mathematics/fixed-map/physical_extensive_flat_clock_saddle.md) | Consult proof and full ledger |
 | [No exact spectral reflection of the physical Pell returns](../mathematics/fixed-map/physical_first_pell_exact_spectral_reflection_obstruction.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
