@@ -1,0 +1,35 @@
+# The genuinely primitive exact triple: true positive mass and a cubic pressure candidate
+
+6 Dec 2026. This handles the precise layout omitted by the new hybrid basis theorem. Proved: actual physical distinct-primitive positive subtotal on a specific genuine nonzero offset has an exact exponential growth RATE given by one six-dimensional pressure, with two-sided Gaussian modulus and twisted cyclic closure checked. The [quantitative companion](physical_exact_tripling_pressure_sign.md) certifies its positive sign at the literal pin. Sign of the complex orbit sum is NOT evaluated even if the positive rate is determined.
+
+## Physical layout and an actual primitive coset
+Let m=3g with N≤m≤2N, N odd, L=S^{-1}, F_m=Fix L^m, P_g=I+L^g+L^{2g}. Define the bare winding offset v_m=(L^m−I)^{-1}e_1 modulo Z²; the physical orbits are the conjugated ones in the established labeling. Then y=P_g x+v_m for x∈F_m. Since (L^g−I)P_g x=0, all z=P_g x are g-periodic. The torus distance of the periodic L^t v_m to zero is bounded by C(λ^{t−m}+λ^{−t}) for 0≤t<m, by direct unstable/stable projections in the given lift. Therefore for the Hölder physical potential φ pulled back to bare labels,
+ |S_m φ(z+v_m)−S_m φ(z)|≤C_φ,
+uniform in m,z (the sum of any fixed positive power of the geometric bounds is finite).
+
+In contrast to v=0, every single point in the entire affine coset Fix(L^g)+v_m is primitive of period m for all sufficiently large m. Otherwise a proper positive divisor d≤m/2 fixes y, hence also w=(L^g−I)y=(L^g−I)v_m=P_g^{-1}e_1 mod lattice. This implies the vector n=(L^d−I)P_g^{-1}e_1 is integral. Its stable projection is uniformly bounded, its unstable projection is O(λ^{d−2g})≤O(λ^{−m/6}), uniformly across all proper divisors d. The bounded possible integers form a finite set, none nonzero on the irrational stable eigenline; consequently n=0 for all sufficiently large m, impossible by invertibility of L^d−I and P_g. Exact BigInt replay m=3,6,…,180, 396 proper-divisor tests, all 60 offsets pass.
+
+Imprimitive x contribute at most C m λ^{m/2}5^{-m} in the positive principal weights (φ≥log 5 in the maintained cone gauge, with bounded endpoints if a coboundary is used). Same-geometric-orbit pairs y=L^r x contribute at most C m λ^g 5^{-m}: applying L^g−I gives L^r(L^g−I)x=w, at most |Fix L^g| labels per r. The entire positive principal mass is at least c λ^m 7^{-m}, by φ≤log7 and |F_m|≈λ^m. Both removed sets are exponentially negligible relative to this, regardless of the sign of the pressure below.
+
+## Exact growth-rate identity and actual Gaussian factors
+Let A=L⊕L⊕L on (T²)^3, R(z_0,z_1,z_2)=(z_1,z_2,z_0), and
+ V(z)=−[φ(z_0)+φ(z_1)+φ(z_2)+3φ(z_0+z_1+z_2)]/2.
+The bijection x↔z=(x,L^gx,L^{2g}x) maps F_m to the genuine twisted periodic locus A^g z=R z. The two principal amplitudes have product exp(S_g V(z)), up to the bounded multiplicative distortion for v_m. Twisted pressure is not inferred by treating three finite blocks as independent periodic samples:
+  lim_(g→∞) g^{-1} log Σ_{A^g z=Rz} exp(S_g V(z)) = P_A(V).
+Upper proof: the twisted fixed set is (g,ε)-separated at fixed expansivity scale, since all subsequent and preceding blocks cycle by the isometry R. Lower proof: choose sufficiently small δ and a high-pressure, orbit-separated family for n=g−M; by topological mixing join each orbit segment to Rz by an M-step δ-jump pseudo-orbit, M uniform from a finite cover at fixed δ. Extend that block to all integer times by R^k, preserving the δ-jump bound. Hyperbolic shadowing and uniqueness within the expansivity radius give a true shadowing orbit with A^g w=R w. Distinct sufficiently separated labels give distinct shadows; the n tracked clocks change potential by at most n times its continuity modulus at the shadow radius, and M omitted clocks by O(M||V||∞). Take g→∞ then shrink δ. Standard separated pressure lower sums can be taken at all large n for a mixing hyperbolic Hölder potential (e.g. Gibbs spanning argument); no extraction of an unknown periodic subsequence.
+
+The two-sided Gaussian modulus used here is verified, not inferred from an upper bound: in the repo's gauss cocycle note (5.11),(6.1),(8.6),(9.5),(9.6), Γ_0=λ^{m/2}Λ_m^{-1/2}, Γ_0≥(.9998)^m, |Γ_h|/Γ_0 is between exp(±Cm/N²) and |R_h|≤.209·.174^{m−1}. Thus the actual |β| divided by Λ_m^{-1/2} lies between exp(−Cm/N²)−C(.174/.9998)^m and exp(Cm/N²)+C(.174/.9998)^m by triangle inequalities. At N≤m≤2N these are bounded above and bounded away from zero uniformly. Source: https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md. It follows unconditionally at the literal pin:
+  lim g^{-1} log Σ_{x∈F_m, x and y distinct primitive geometric orbits} |β_m(x)β_m(P_gx+v_m)| = P_A(V).
+This is the marked pair bound; polynomial reroot choices do not affect the rate. No assertion about the signed subtotal.
+
+## Why a purely positive completion may fail: first nonzero coefficient
+Let the coupling parameter vary in the analytic classical family through 0, with p(t;τ)=P_L(−tφ_τ), h=logλ. For Haar product z_0,z_1,z_2 and z_3=z_0+z_1+z_2, ANY three of the four coordinate processes at ALL integer L-times are independent Haar processes: each three-row torus map is an integral torus automorphism commuting with L. At perturbation order ≤3 no cumulant of the perturbation of V can involve all four distinct coordinate labels. Thus by the usual analytic Hölder pressure derivative/cumulant identities, all mixed terms between different coordinate processes vanish through order 3. Equivalently compare the Taylor expansions of finite-time log moment generating functions first: the independent block moments through third order agree EXACTLY at every length. Passing to the analytic limiting pressure jets (mixing Haar) yields
+ P_A(V_τ)=3p(1/2;τ)+p(3/2;τ)−h+O(τ^4).
+The constant −h adjusts product dimension three versus four independent Haar reference entropies. Each τ Taylor coefficient up to order n of p(t;τ) is a polynomial in t of degree ≤n. All positive Taylor orders vanish at t=0,1 (p(0)=h, p(1)=0). For degree ≤3 polynomials with those two zeros,
+ 3f(1/2)+f(3/2)=−3 f'(1/2)
+(check t²−t and t³−t). Accordingly
+ P_A(V_τ)=3( E_{eq(−φ_τ/2)} φ_τ −h ) + O(τ^4).
+At the bare value both sides vanish. If the positive order-three coefficient of the already studied half-tilt excess is confirmed in the SAME normalization/orientation, exact triple pressure is POSITIVE for all sufficiently small positive τ. Applying this specifically to τ=10^{-80} requires quantitative fourth-order remainder or a separate nonperturbative argument for the six-dimensional pressure; the earlier half-tilt inequality at that point alone does NOT supply it. The literal positive rate is proved separately by the quantitative companion; this argument alone supplies no signed law. A positive rate, if verified, would prove that mere magnitudes cannot bound this genuinely primitive pair family and that cancellation of the actual phases is indispensable.
+
+
+The full pair law remains open. No Lean certificate is claimed.

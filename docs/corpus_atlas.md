@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**540 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**548 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 339 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 347 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -280,6 +280,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Phase-sensitive once-counted union over polynomially many rootings and alternating gaps](../mathematics/fixed-map/physical_crossed_tile_matching.md) | Consult proof and full ledger |
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
+| [All independent relative roots: exact planar Boolean mask has a uniform fiberwise Wiener bound](../mathematics/fixed-map/physical_exact_all_root_no_shadow_planar_arrangement.md) | Consult proof and full ledger |
+| [Exact-thirds primitive collective cancellation on a genuine all-relative-root shadow-free subfamily](../mathematics/fixed-map/physical_exact_tripling_grid_shadow_free.md) | Consult proof and full ledger |
+| [Exact-thirds primitive positive obstruction persists after ALL logarithmic common stretches are removed](../mathematics/fixed-map/physical_exact_tripling_positive_no_shadow.md) | Consult proof and full ledger |
+| [Quantitative cubic pressure of the physical primitive exact triple](../mathematics/fixed-map/physical_exact_tripling_pressure_sign.md) | Consult proof and full ledger |
+| [The genuinely primitive exact triple: true positive mass and a cubic pressure candidate](../mathematics/fixed-map/physical_exact_tripling_primitive_pressure.md) | Consult proof and full ledger |
+| [Actual collective phase cancellation on the primitive exact third, including the no-long-shadow remainder](../mathematics/fixed-map/physical_exact_tripling_signed_cancellation.md) | Consult proof and full ledger |
 | [True ordinary-time cancellation by excess cycle imbalance budget](../mathematics/fixed-map/physical_excess_cycle_charge_budget.md) | Consult proof and full ledger |
 | [Ordinary-time signed clock sums across extensive flat deficits](../mathematics/fixed-map/physical_extensive_flat_clock_saddle.md) | Consult proof and full ledger |
 | [No exact spectral reflection of the physical Pell returns](../mathematics/fixed-map/physical_first_pell_exact_spectral_reflection_obstruction.md) | Consult proof and full ledger |
@@ -309,6 +315,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual complete post-Heisenberg signed window at literal pin through 3^107](../mathematics/fixed-map/physical_ternary_chronological_bessel_20261203.md) | Consult proof and full ledger |
 | [A finite physical negative result for the full original post-Heisenberg mask](../mathematics/fixed-map/physical_ternary_post_heisenberg_negative_20261202.md) | Consult proof and full ledger |
 | [An unmarked microscopic comb void at the physical fixed kick](../mathematics/fixed-map/physical_ternary_unmarked_comb_void_20261203.md) | Consult proof and full ledger |
+| [Actual three-clock interclass correspondences at every lag (6 Dec 2026)](../mathematics/fixed-map/physical_three_clock_arithmetic.md) | Consult proof and full ledger |
+| [Hybrid block Gibbs measures remove genuine arithmetic resonances](../mathematics/fixed-map/physical_three_clock_hybrid_resonances.md) | Consult proof and full ledger |
 | [Sharp positive / negative / positive separation at three consecutive admissible dimensions](../mathematics/fixed-map/physical_three_consecutive_odd_dimensions_20261203.md) | Consult proof and full ledger |
 | [Physical polynomial approximation and its all-order trace error](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | `BGS-TRACE-107` (proved) |
 | [Uniform centered Clifford separation at all physical times](../mathematics/fixed-map/physical_uniform_centered_all_clifford_2026-12-04.md) | Consult proof and full ledger |
