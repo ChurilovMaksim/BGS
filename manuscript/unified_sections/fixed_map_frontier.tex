@@ -2338,6 +2338,20 @@ signed contribution in its localized complement. These cancelling
 parts are of order \(N\); their equality does not give the total
 ramp-to-plateau correction.
 
+The same wire calculation can accommodate a logarithmically growing
+number of anchors. A separate count of the repeated anchors in the
+exclusion polynomial pays for every possible additional target match.
+For odd \(k\le 0.17\log N\), chosen within two of that bound, the
+eligible target orders number \(2(k-1)!/(k+1)\). This yields an actual
+positive signed subtotal at least \(N^{1.05}\) for \(1.9N\le m<2N\).
+In one schedule no relative lag has an exact common forward word of
+length \(8m/k\) or longer. Another schedule has a designated long
+anchor and an explicit opposite-signed companion of the same size.
+The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/physical_logarithmic_switched_exterior_20261208.md}{logarithmic-anchor proof}
+therefore distinguishes a superlinear cancellation from the desired
+order-\(N\) plateau. It does not control the whole exterior.
+
 A different test replaces a kick at a prescribed time by an
 independent uniform Weyl translate. If at least one time is so marked,
 the expected squared ordinary trace is \(o(N)\), uniformly in the

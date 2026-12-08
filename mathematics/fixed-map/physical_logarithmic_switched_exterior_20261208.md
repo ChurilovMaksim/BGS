@@ -1,0 +1,39 @@
+# Logarithmically many switches give superlinear signed Weyl contributions
+
+**Scope.** The literal fixed-coupling propagator, odd dimensions, and the original signed Weyl word-pair expansion `ν` of the squared ordinary trace. No other propagator, coupling average, spectral law, or total exterior estimate is used. A signed contribution means the real part of the ordered complex subtotal; it is not a summandwise sign claim.
+
+Let `F` be the original once-counted ordinary near-match ramp, with the established mismatch threshold `δ<1/88`. Take `1.9N≤m<2N`, and let `k` be the largest odd integer not exceeding `0.17 log N` (natural logarithm). The assertions below are for sufficiently large odd `N` at fixed physical coupling. We use `q_τ<1` for the genuine same-label channel, the original exponentially small absolute overlap of distinct lag thresholds in `F`, and `p_max=O_τ(1/N)`. See the [physical ramp](physical_weyl_dihedral_ramp_20261208.md), [wire contraction and single-anchor bound](physical_modular_switched_exterior_one_cycle_20261208.md), and [sharp peak bound](physical_one_mark_ridge_collective_20261208.md).
+
+## 1. Two actual Boolean families
+
+There are `k` named, disjoint forward source blocks in cyclic order `α`. Select one of these source schedules.
+
+- **Distributed short blocks:** all `k` blocks have length `H=floor(m/(4k))`. Group them consecutively into one triplet and `(k−3)/2` doublets. Distribute the `T=m−kH` remaining clocks in the gaps after groups, with gap lengths differing by at most one.
+- **A long designated block:** the first block has length `B=ceil(m/32)` and the remaining `k−1` blocks have length `H=floor(m/(4(k−1)))`. Put the blocks consecutively, with the `T=m−B−(k−1)H` free clocks at the end.
+
+For each named source block, require that there be exactly one matching target start among all `m` starts, with equality of every forward Weyl label in that block. Require the unique target blocks to be disjoint and their successor permutation `β` to satisfy that `β α^{-1}` is a single `k`-cycle. Finally require the pair to lie outside `F`. Denote the resulting once-counted Boolean event by `E`, with the source schedule understood.
+
+For either schedule, the complex subtotal satisfies
+```text
+ν(E) = m [2(k−1)!/(k+1)] binom(T+k−1,k−1) N^(1−k)
+       + O_τ(exp(−c_τ N/log N)).
+```
+In particular its real part is at least `N^1.05`. For the distributed short schedule, no retained pair has an exact common forward word at any relative lag over a cyclic interval of length at least `ceil(8m/k)`; this is an exclusion at order `m/log N`, not at logarithmic length and not a classical orbit-shadowing assertion. For the long schedule there is an explicit disjoint companion with the negative of the same main term, independently of any estimate for the actual unmarked spectrum.
+
+## 2. Uniqueness and removal of the ordinary ramp
+
+Fix a pure qualifying target tuple. To ensure uniqueness, insert `(1−1_match)` for every other target start of each named source block. Inclusion–exclusion terms duplicating exactly `r` named blocks are at most `binom(k,r)2^(rm)`. In the pure equality graph the `rH` distinct source clocks of these anchors each have at least two distinct target neighbours. A component with `S` source and `J≥2` target vertices contributes at most `p_max^((S+J−2)/2)≤p_max^(S/2)` after taking the absolute coefficient sum; singleton free letters are first summed coherently to the exact unitary `U`. The two ordinary traces cost at most `N²`. Summing the exponents over graph components gives a bound `N² p_max^(rH/2)`. There are at most `m^k` pure tuples, and `(H/2) log(1/p_max) ≥ (1/(8·0.17)+o(1))m`, strictly above `m log 2`. Thus the full uniqueness replacement costs exponentially little even after all tuples.
+
+For `F_j` at an arbitrary relative lag `j`, expand its exact mismatch patterns into at most `3^m` pure equality monomials, each with at least `(1−δ)m` match clocks. Consecutive source anchors with no intervening gap cannot both align at lag `j`: their image starts would be separated by the length of the first named block, forcing a common directed successor of `α` and `β` by target disjointness. A common successor is a fixed point of `β α^{-1}`. For each group of the distributed schedule at least one short block disagrees; there are `(k−1)/2` groups. For the consecutive schedule no two adjacent anchors in the linear short run can both align, so at most `(k−1)/2` short anchors align. In either case at least `(k−1)H/2−δm≥(1/8−δ−o(1))m` distinct source clocks have two present comparisons, one from the target tuple and one from the lag monomial.
+
+The two graph losses may charge the same clocks, so take their maximum, not their sum. For nonnegative exponents `a,b`, `max(a,b)≥0.97a+0.03b`; apply this with the duplicate exponent `rH/2` and the preceding lag exponent divided by two. The first term beats every `2^(rm)` cost because `0.97/(8·0.17)>log 2`; the second beats `3^m`. The remaining `m^k`, `m`, trace factors and binomial sums are negligible. Sum over lag thresholds using their known absolute overlap bounds and the bounded Boolean indicator of the canonical unique family. This removes the actual once-counted `F` rather than a selected lag.
+
+## 3. Exact main term and signs
+
+Replace the genuine common-block moments by the depolarizing first moment. Its error per pure tuple is at most `kN^(2k)q_τ^H` by the [wire formula](physical_modular_switched_exterior_one_cycle_20261208.md), and stays exponentially small after all `m^k` tuples since `k=O(log N)` and `H≍N/log N`. The only wire has total signed time zero, independently of the placement of the free source clocks. The exact ideal value is `N^(1−k)`. A target order and a weak composition of `T` into `k` gaps specify the tuple uniquely once the target start of block 1 is chosen. The number of orders is `2(k−1)!/(k+1)` for odd `k`: the two-full-cycle factorization formula of [Stanley](https://math.mit.edu/~rstan/pubs/pubfiles/47.pdf) gives `((k−1)!/k) Σ_{j=0}^{k−1} (−1)^j / binom(k−1,j)` in this case. For completeness, the display also follows from the central character formula using that only hooks survive on a full cycle, with values `(−1)^j` and hook dimensions `binom(k−1,j)`. The reciprocal binomial beta integral evaluates the sum to `2k/(k+1)` for odd `k`: integrate `k Σ_{j=0}^{k−1}(−x)^j(1−x)^{k−1−j}=k[(1−x)^k−(−x)^k]` over the unit interval.
+
+Thus the main term is `(2m/(k+1))(T/N)^(k−1)(1+O(k²/N))`. For the two schedules `T/N≥1.425` and `T/N≥1.365625−O(1/N)` respectively, and `0.17 log(1.365625)>0.05`. The polynomial lower bound follows after absorbing the logarithmic factor and the bounded error in choosing an odd integer.
+
+For the distributed schedule, from any clock the start of the next whole group is at distance at most one group plus one longest intervening gap. Then its first two blocks fit within an additional `2H` clocks. This is less than `8m/k` for large `N`. Any putative exact run of that length would align two contiguous whole source anchors at the same lag, contradicting uniqueness and the absence of a common successor as above. For the long schedule, let `G` be the all-target match event of the long first block alone, minus `F`. The earlier single macroscopic anchor proof gives `ν(G)=O_τ(e^(−c_τ m))`, since `B>δm` with a fixed margin. Here `E⊂G` literally, so the disjoint set `G\E` has the negative of the displayed main term. This is a genuine unconditional cancellation inside this localized family; it does not sum the exterior outside `G`. In the all-short family no such unconditional opposite companion is identified here.
+
+The [exact replay](../../computations/verification/physical_logarithmic_switched_exterior_replay.py) checks combinatorial identities and schedules. The fixed-coupling estimates used above are analytic, and the complete Heisenberg signed pair law remains open.
