@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**558 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**559 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 357 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 358 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -328,6 +328,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Hybrid block Gibbs measures remove genuine arithmetic resonances](../mathematics/fixed-map/physical_three_clock_hybrid_resonances.md) | Consult proof and full ledger |
 | [Sharp positive / negative / positive separation at three consecutive admissible dimensions](../mathematics/fixed-map/physical_three_consecutive_odd_dimensions_20261203.md) | Consult proof and full ledger |
 | [Physical polynomial approximation and its all-order trace error](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | `BGS-TRACE-107` (proved) |
+| [A single shell of two anchored matches measures the unmarked form factor](../mathematics/fixed-map/physical_two_anchor_shell_pointwise_form_factor_20261208.md) | Consult proof and full ledger |
 | [Uniform centered Clifford separation at all physical times](../mathematics/fixed-map/physical_uniform_centered_all_clifford_2026-12-04.md) | Consult proof and full ledger |
 | [Uniform signed displacement decay from packet packing and entropy](../mathematics/fixed-map/physical_uniform_signed_winding_entropy_20261204.md) | Consult proof and full ledger |
 | [Arbitrary flat twists and exponential damping of exact physical double repeats](../mathematics/fixed-map/physical_uniform_twist_full_primitive_shadow_20261206.md) | Consult proof and full ledger |
