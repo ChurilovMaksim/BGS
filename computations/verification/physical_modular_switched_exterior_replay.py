@@ -5,7 +5,7 @@ and a model wire contraction with exact cyclic permutation matrices. Does
 not certify physical trace estimates or the large-dimension theorem.
 """
 if not __debug__:
-    raise RuntimeError("Verification requires assertions; unset PYTHONOPTIMIZE.")
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 
 from collections import Counter
 from itertools import product
