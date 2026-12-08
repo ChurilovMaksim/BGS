@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**552 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**554 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 351 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 353 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -289,6 +289,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [True ordinary-time cancellation by excess cycle imbalance budget](../mathematics/fixed-map/physical_excess_cycle_charge_budget.md) | Consult proof and full ledger |
 | [Ordinary-time signed clock sums across extensive flat deficits](../mathematics/fixed-map/physical_extensive_flat_clock_saddle.md) | Consult proof and full ledger |
 | [No exact spectral reflection of the physical Pell returns](../mathematics/fixed-map/physical_first_pell_exact_spectral_reflection_obstruction.md) | Consult proof and full ledger |
+| [The complete one-kick Weyl matrix at fixed coupling](../mathematics/fixed-map/physical_full_deck_weyl_matrix_20261208.md) | Consult proof and full ledger |
 | [A nonzero physical correction to the complete balanced D=2 sector, at every ordinary Heisenberg time on the ternary tower](../mathematics/fixed-map/physical_genus_one_centered_nonvanishing.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
@@ -326,6 +327,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform centered Clifford separation at all physical times](../mathematics/fixed-map/physical_uniform_centered_all_clifford_2026-12-04.md) | Consult proof and full ledger |
 | [Uniform signed displacement decay from packet packing and entropy](../mathematics/fixed-map/physical_uniform_signed_winding_entropy_20261204.md) | Consult proof and full ledger |
 | [Arbitrary flat twists and exponential damping of exact physical double repeats](../mathematics/fixed-map/physical_uniform_twist_full_primitive_shadow_20261206.md) | Consult proof and full ledger |
+| [Orientation and the cyclic ramp in the physical Weyl expansion](../mathematics/fixed-map/physical_weyl_dihedral_ramp_20261208.md) | Consult proof and full ledger |
 | [Principal WKB polar quantization and smooth spectral transport](../mathematics/fixed-map/polar_wkb_quantization_stability.md) | Consult proof and full ledger |
 | [Position-chain mixing, cyclic ramp and a marked three-link estimate](../mathematics/fixed-map/position_chain_mixing.md) | `BGS-FM-021` (proved) |
 | [Positive-time trace expansion at the Pell dimension \(u_{205}\)](../mathematics/fixed-map/positive_time_spike.md) | `BGS-TRACE-119` (proved) |
