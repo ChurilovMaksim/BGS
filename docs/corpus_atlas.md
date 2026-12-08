@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**568 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**570 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 367 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 369 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -279,6 +279,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A strictly negative unweighted coordinate sector on the original band](../mathematics/fixed-map/physical_coordinate_two_anchor_negative_20261204.md) | Consult proof and full ledger |
 | [Complete physical cancellation for one coordinate word matched anywhere, with no counting by multiplicity](../mathematics/fixed-map/physical_coordinate_unweighted_one_anchor_20261204.md) | Consult proof and full ledger |
 | [Phase-sensitive once-counted union over polynomially many rootings and alternating gaps](../mathematics/fixed-map/physical_crossed_tile_matching.md) | Consult proof and full ledger |
+| [A power saving at four neutral clocks for the literal fixed kick](../mathematics/fixed-map/physical_deck_fourth_moment_20261208.md) | Consult proof and full ledger |
+| [Four derivatives for the literal deck, and the first absolute-moment bounds for sparse neutral clocks](../mathematics/fixed-map/physical_deck_order_four_sparse_star_20261208.md) | Consult proof and full ledger |
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
 | [Exponential no-shadow cancellation before and after the Heisenberg time](../mathematics/fixed-map/physical_dilute_switches_all_bands_20261208.md) | Consult proof and full ledger |
