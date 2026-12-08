@@ -1,0 +1,41 @@
+# A stretched-exponential signed split of the physical Weyl exterior
+
+**Scope.** The actual fixed-coupling kicked cat, odd dimensions, and integers `1.9N≤m<2N`. Let `ν` be the original complex signed functional on ordered pairs of cyclic Weyl words, and `F` its ordinary near-match ramp. We construct a Boolean set `E⊂F^c` with real signed mass at least `exp(.004√N)` for all sufficiently large odd `N`. The two actual disjoint sets `E` and `F^c∖E` have opposite signed masses to relative `o(1)`. The first set contains no ordinary near-common forward stretch of length at least a constant times `√N`. The proof does not transfer this stretch exclusion to the complementary set, does not exclude logarithmic stretches, and does not evaluate the net signed exterior or the microscopic pair law.
+
+The inputs are the [ordinary near-match ramp](physical_weyl_dihedral_ramp_20261208.md), the [physical wire formula](physical_modular_switched_exterior_one_cycle_20261208.md), the [physical peak bound](physical_one_mark_ridge_collective_20261208.md), and the [full-cycle order count](physical_logarithmic_switched_exterior_20261208.md). In their notation the genuine kick probabilities sum to one, `p_max=O_τ(1/N)`, the common-block moment of length `H` is `D^H` with `‖D^H−J‖≤q_τ^H` for `q_τ<1`, and the ordinary ramp has fixed mismatch threshold `δ<1/88` and `ν(F)=m+O_τ(e^(−c m))`.
+
+## 1. A robust, once-counted family
+
+Take `k` the largest odd integer at most `.01√m`, `H=floor(m/(4k))`, `T=m−kH`, `ρ=.15`, and `L=ceil(.36H)`. The `k` length-`H` source anchors are adjacent within one triplet and `(k−3)/2` doublets; distribute the `T` free clocks evenly up to one between these groups. Write `α` for the cyclic source succession of named anchors.
+
+Require all distinct length-`L` substrings contained wholly in source anchors to have Hamming distance greater than `2ρH`. We call this the dictionary condition. Each anchor must have an exact target match, and there must be no other target start for that anchor with at most `ρH` mismatches. The designated exact target intervals are disjoint, and their cyclic succession `β` satisfies that `β α^{-1}` is a full cycle. Every qualifying pair has a unique designated tuple; let `E` be precisely these pairs.
+
+At any ordinary relative lag, two adjacent source anchors in a group cannot both align to their designated targets: because the target intervals are disjoint, they would give a shared directed successor of `α` and `β`, contrary to the full-cycle condition. Thus each group contributes more than `ρH` mismatches at any lag. The resulting lower bound on the full-circle mismatch fraction tends to `ρ/8=.01875>1/88`, so `E⊂F^c`. More locally, assign the following free gap to each group. Each such cell has length at most `2.5m/k` for large `N`: anchor clocks take at most `3H`, and the largest free gap is at most `ceil(T/((k−1)/2))`. Every cyclic interval of length `h≥40m/k` contains at least `h/(2.5m/k)−2` whole cells. Its mismatch fraction is at least `ρ(Hk/m)(.4−.05)>.013>δ`. This is a statement about the original modular forward Weyl labels, not classical orbit shadowing.
+
+## 2. Removing the dictionary and robust exclusions in the signed sum
+
+For each designated pure tuple, fix its selected source letters and the matching target letters. Their combined coefficient weight is the product of `p_w`; the remaining free singleton letters may be summed first to the actual norm-one propagator. Failure of the dictionary condition costs at most
+```text
+N² (kH)² 2^L p_max^(L−floor(2ρH)).
+```
+For two disjoint substrings the elementary probability bound comes from prescribing a label at each of the forced later positions. For overlapping substrings of one anchor, order the comparisons by increasing later endpoint. Each endpoint is distinct, and the compared earlier variable is already revealed, so each prescribed equality still costs at most `p_max`. The factor `2^L` covers the selection of omitted constraints. This calculation uses the actual probabilities and bounds the complex signed subtotal after the coherent singleton summation.
+
+Keep the dictionary condition while expanding the exclusions of additional near target starts by inclusion–exclusion. If two selected candidate windows, or one candidate and one designated window, overlap in at least `L` clocks, their patterns would put two distinct source length-`L` substrings within distance `2ρH` on the shared segment. These substrings are distinct: different anchors are disjoint, while the same anchor with an identical substring offset would imply the same candidate start. The corresponding whole Boolean term vanishes before expanding individual approximate-match indicators. Among the remaining candidates, each length-`H` window overlaps at most its immediate cyclic neighbours because every overlapping pair has overlap below `L<H/2`. Hence each additional candidate has at least `H−2L` private positions belonging to no other candidate or designated window.
+
+Expand the approximate match indicators into at most `3^H` pure equality monomials per candidate, each retaining at least `H−floor(ρH)` comparisons. In a monomial at least `H−2L−floor(ρH)` private target letters per candidate must match already fixed source letters. Each such forced target coefficient costs at most `√p_max`; remaining unconstrained singleton letters sum to `U`. The dictionary only depends on the fixed selected source letters, whose product probability has total mass at most one. For `s≥1` additional candidates the error is bounded by `N² (km·3^H p_max^((H−2L−floor(ρH))/2))^s`. With `L−2ρH≥.06H` and `H−2L−ρH≥.13H−2`, summation of these errors and the bad dictionaries over all at most `m^k` tuples gives `O_τ(exp(−c√m log N))`. Here `k∼.01√m` and `H∼25√m`. No signed estimate is inferred merely from bounding a Boolean indicator.
+
+## 3. Relative depolarizing approximation and the exact main coefficient
+
+For a pure tuple the all-`J` wire is one cycle, of total free time zero, and so its contraction is exactly `N^(1−k)`. The usual crude absolute depolarizing error would be inadequate after counting all tuples. Instead write every genuine moment as `J+R`, `‖R‖≤q_τ^H`. With `r` residual blocks, expand their superoperators into matrix-unit tensors: at most `N^{4r}` terms, each with coefficient at most `q_τ^{rH}`. Absorb the two matrix units per bad block into the source and target gap products. These gaps have norm at most one and need not commute. With the surviving `k−r` depolarizers the contraction is bounded by `N^(c−(k−r))`, where `c` counts cycles of the shortened relative permutation, by the index wire formula and the bound of one for each normalized trace of a contraction.
+
+On deleting one label from both cyclic successions, first keep it as a fixed point. Each succession changes by one transposition, so left and right transpositions change their relative permutation's cycle count by at most two. Deleting the newly fixed vertex removes one cycle. Therefore `c≤1+r`; with all blocks bad one may use the trivial trace bound. For each tuple the relative replacement error is at most `(1+N^6 q_τ^H)^k−1=o(1)`. Its uniformity lets us multiply by the exact tuple count even though that count is huge.
+
+There are `2(k−1)!/(k+1)` full-cycle target orders for odd `k`, `m` choices of the target root of the first named anchor, and `binom(T+k−1,k−1)` weak compositions of the remaining clocks into target gaps. The counting is bijective. Therefore
+```text
+ν(E) = (1+o(1)) m [2(k−1)!/(k+1)] binom(T+k−1,k−1) N^(1−k),
+```
+where the error is relative in complex modulus to the positive real leading term. Since `T/N≥1.425` and `.01√1.9 log(1.425)>.004`, the leading growth (and hence the real signed subtotal) is eventually at least `exp(.004√N)`.
+
+Finally `ν(F^c)=|Tr U^m|²−ν(F)` and unitarity bounds its modulus by `N²+O(m)`. Hence `ν(F^c∖E)=−ν(E)+O(N²)`. This obtains the opposite mass for the genuine full complementary set, not just for a second selected family. The individual magnitudes are far larger than order `N`; their lower-order net is still unknown.
+
+The [exact replay](../../computations/verification/physical_robust_sqrt_switched_replay.py) checks combinatorial and finite contraction identities only. No Lean certificate or proof of the complete pair law is asserted.

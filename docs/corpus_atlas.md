@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**559 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**560 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 358 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 359 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -314,6 +314,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp interpolation floor for the original full-band BGS pair witness](../mathematics/fixed-map/physical_original_band_sharp_clock_floor_2026-12-04.md) | Consult proof and full ledger |
 | [One-sided completion of the full pair law with a sharp positive taper](../mathematics/fixed-map/physical_pair_one_sided_positive_taper.md) | Consult proof and full ledger |
 | [Actual suppression of reversed coordinate copies by a fourth-order directional flux](../mathematics/fixed-map/physical_reverse_coordinate_copy_gap.md) | Consult proof and full ledger |
+| [A stretched-exponential signed split of the physical Weyl exterior](../mathematics/fixed-map/physical_robust_sqrt_switched_20261208.md) | Consult proof and full ledger |
 | [The physical secular-parity field: a gap-free transfer to leading orbit amplitudes](../mathematics/fixed-map/physical_secular_parity_surrogate_20261202.md) | Consult proof and full ledger |
 | [Bounded signed sum for two prescribed sharp half-return blanks](../mathematics/fixed-map/physical_sharp_disjoint_half_lag_2026-12-08.md) | Consult proof and full ledger |
 | [Mixed-fibre estimates for the sharp disjoint half-return](../mathematics/fixed-map/physical_sharp_disjoint_half_lag_transfer_2026-12-08.md) | Consult proof and full ledger |
