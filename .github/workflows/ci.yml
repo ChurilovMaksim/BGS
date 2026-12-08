@@ -76,6 +76,7 @@ jobs:
           python computations/verification/physical_deck_order_four_symbolic_replay.py | tee "$RUNNER_TEMP/checks/deck-order-four-symbolic.log"
           node computations/verification/physical_deck_order_four_interval_replay.cjs | tee "$RUNNER_TEMP/checks/deck-order-four-interval.log"
           node computations/verification/physical_deck_fourth_jacobian_replay.cjs | tee "$RUNNER_TEMP/checks/deck-fourth-jacobian.log"
+          python computations/verification/physical_neutral_cubic_time_replay.py | tee "$RUNNER_TEMP/checks/neutral-cubic-time.log"
       - name: Replay the finite u207 Pell certificate
         run: |
           set -o pipefail
