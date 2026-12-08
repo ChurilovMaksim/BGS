@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**565 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**566 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 364 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 365 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -281,6 +281,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Phase-sensitive once-counted union over polynomially many rootings and alternating gaps](../mathematics/fixed-map/physical_crossed_tile_matching.md) | Consult proof and full ledger |
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
+| [Exponential no-shadow cancellation before and after the Heisenberg time](../mathematics/fixed-map/physical_dilute_switches_all_bands_20261208.md) | Consult proof and full ledger |
 | [All independent relative roots: exact planar Boolean mask has a uniform fiberwise Wiener bound](../mathematics/fixed-map/physical_exact_all_root_no_shadow_planar_arrangement.md) | Consult proof and full ledger |
 | [Exact-thirds primitive collective cancellation on a genuine all-relative-root shadow-free subfamily](../mathematics/fixed-map/physical_exact_tripling_grid_shadow_free.md) | Consult proof and full ledger |
 | [Exact-thirds primitive positive obstruction persists after ALL logarithmic common stretches are removed](../mathematics/fixed-map/physical_exact_tripling_positive_no_shadow.md) | Consult proof and full ledger |
