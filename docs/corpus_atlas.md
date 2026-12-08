@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**554 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**555 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 353 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 354 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -301,6 +301,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Resummation of every maximal-match diagram whose overlap components have size at most two](../mathematics/fixed-map/physical_maximal_match_all_dimer_cluster_resummation_2026-12-04.md) | Consult proof and full ledger |
 | [Maximal-match inclusion–exclusion: all isolated marks cancel; the full second coefficient has a reverse-touch scalar term](../mathematics/fixed-map/physical_maximal_match_connected_second_coefficients_2026-12-04.md) | Consult proof and full ledger |
 | [Actual microscopic log-determinant covariance: diagonal and a disjoint signed protected sector](../mathematics/fixed-map/physical_micro_logdet_covariance_signed_protected_20261204.md) | Consult proof and full ledger |
+| [Opposite signed block-exchange sectors outside the Weyl ramp](../mathematics/fixed-map/physical_modular_block_exchange_signed_exterior_20261208.md) | Consult proof and full ledger |
 | [Physical loss for moving two-clock interclass correspondences](../mathematics/fixed-map/physical_moving_two_clock_interclass_correspondences.md) | Consult proof and full ledger |
 | [Physical multiset matching with freely switching lags, including positive-density holes](../mathematics/fixed-map/physical_multiset_coset_fold.md) | Consult proof and full ledger |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
