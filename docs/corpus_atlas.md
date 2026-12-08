@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**571 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**572 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 370 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 371 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -298,6 +298,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The complete one-kick Weyl matrix at fixed coupling](../mathematics/fixed-map/physical_full_deck_weyl_matrix_20261208.md) | Consult proof and full ledger |
 | [A nonzero physical correction to the complete balanced D=2 sector, at every ordinary Heisenberg time on the ternary tower](../mathematics/fixed-map/physical_genus_one_centered_nonvanishing.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
+| [All-independent-root long-shadow interference beyond half a clock, and a literal obstruction at half](../mathematics/fixed-map/physical_half_clock_signed_collision_20261208.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [An exponentially large physical horizontal interclass family with negligible signed contribution](../mathematics/fixed-map/physical_horizontal_guarded_exponential_interclass_2026-12-04.md) | Consult proof and full ledger |
 | [Hard kick-energy restrictions for the actual quantum map](../mathematics/fixed-map/physical_kick_energy_jump_tube.md) | Consult proof and full ledger |
