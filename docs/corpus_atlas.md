@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**563 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**564 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 362 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 363 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -287,6 +287,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The genuinely primitive exact triple: true positive mass and a cubic pressure candidate](../mathematics/fixed-map/physical_exact_tripling_primitive_pressure.md) | Consult proof and full ledger |
 | [Actual collective phase cancellation on the primitive exact third, including the no-long-shadow remainder](../mathematics/fixed-map/physical_exact_tripling_signed_cancellation.md) | Consult proof and full ledger |
 | [True ordinary-time cancellation by excess cycle imbalance budget](../mathematics/fixed-map/physical_excess_cycle_charge_budget.md) | Consult proof and full ledger |
+| [Opposite exponential signs inside one constant-window no-shadow class](../mathematics/fixed-map/physical_exponential_no_shadow_host_20261208.md) | Consult proof and full ledger |
 | [Ordinary-time signed clock sums across extensive flat deficits](../mathematics/fixed-map/physical_extensive_flat_clock_saddle.md) | Consult proof and full ledger |
 | [No exact spectral reflection of the physical Pell returns](../mathematics/fixed-map/physical_first_pell_exact_spectral_reflection_obstruction.md) | Consult proof and full ledger |
 | [An exponential signed split at constant matching length](../mathematics/fixed-map/physical_fixed_block_thinned_exterior_20261208.md) | Consult proof and full ledger |
