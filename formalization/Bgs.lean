@@ -7,6 +7,8 @@ import Bgs.AllPrimeVoidRounding
 import Bgs.ElevenPowerClockRounding
 import Bgs.InertBandTwoRounding
 import Bgs.EvenPellNormCongruence
+import Bgs.NegativePellTorusGrid
+import Bgs.PellAntipodalSourceArithmetic
 import Bgs.AllDimensionsChirpArith
 import Bgs.EvenPellVoidArithmetic
 import Bgs.EvenPellGroupedCertificateArithmetic

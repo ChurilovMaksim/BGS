@@ -20,6 +20,11 @@ strengthened integer quadratic-norm congruence in the
 [nonlinear dyadic return](../mathematics/fixed-map/even_pell_growing_return_20261129.md).
 The lift count and analytic implications are separate.
 
+[Pell source arithmetic](pell_source_arithmetic.md) records the exact Lean
+coverage for negative-Pell two-centre coordinates and odd checkerboard
+chirp, and for positive-Pell short antipodal winding labels. Neither
+module certifies oscillatory estimates or spectral limits.
+
 [EvenCRTMidpointArithmetic](Bgs/EvenCRTMidpointArithmetic.lean)
 checks the CRT midpoint and rational minor-bound arithmetic.
 [AllTimeTranslationArithmetic](Bgs/AllTimeTranslationArithmetic.lean)
