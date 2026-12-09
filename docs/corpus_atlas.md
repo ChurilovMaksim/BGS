@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**573 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**575 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 372 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 374 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -398,6 +398,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A once-counted stationary-label residual on the pair normalization](../mathematics/fixed-map/stationary_cyclic_residual.md) | Consult proof and full ledger |
 | [Level-rooted crowding from capped window counts and return moments](../mathematics/fixed-map/successor_crowding_20261129.md) | Consult proof and full ledger |
 | [Half-radius obstruction even with reverse-kernel decay](../mathematics/fixed-map/symplectic_half_radius_obstruction.md) | Consult proof and full ledger |
+| [Complete pair convergence characterizes the square-root-log order of optimal clipped transport from the bare ternary grid (necessary two-sided bound)](../mathematics/fixed-map/ternary_pair_clipped_transport_sharp_order_converse_20261208.md) | Consult proof and full ledger |
+| [Pair convergence alone forces square-root logarithmic truncated transport: exact ternary projection law](../mathematics/fixed-map/ternary_projected_haar_transport_sqrtlog_pair_only_20261208.md) | Consult proof and full ledger |
 | [Once-counted distinct-port three-block cancellation](../mathematics/fixed-map/three_block_unmarking.md) | `BGS-TRACE-015` (proved) |
 | [Three-orientation mixed-loop barrier for the pair transform](../mathematics/fixed-map/three_orientation_resolvent_barrier.md) | `BGS-FM-004` (conditional) |
 | [Torsion-history interference and exceptional vertical channels (18 November 2026)](../mathematics/fixed-map/torsion_interference_vertical_outliers_20261118.md) | Consult proof and full ledger |
