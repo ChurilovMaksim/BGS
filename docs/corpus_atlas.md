@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**575 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**576 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 374 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 375 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -313,6 +313,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Genuine signed exterior: two-clock physical traces and an unconditional one-wire-cycle term of order N](../mathematics/fixed-map/physical_modular_switched_exterior_one_cycle_20261208.md) | Consult proof and full ledger |
 | [Physical loss for moving two-clock interclass correspondences](../mathematics/fixed-map/physical_moving_two_clock_interclass_correspondences.md) | Consult proof and full ledger |
 | [Physical multiset matching with freely switching lags, including positive-density holes](../mathematics/fixed-map/physical_multiset_coset_fold.md) | Consult proof and full ledger |
+| [Uniform linear response in every Fourier mode, and the actual maximizing source orbit](../mathematics/fixed-map/physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208.md) | Consult proof and full ledger |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Signed frequency localization for the actual cubic neutral star](../mathematics/fixed-map/physical_neutral_cubic_time_localization_20261208.md) | Consult proof and full ledger |
 | [Exact shared-support ramp and word-disjoint reduction for the no-match scalar](../mathematics/fixed-map/physical_no_match_ramp_or_word_disjoint_2026-12-04.md) | Consult proof and full ledger |
