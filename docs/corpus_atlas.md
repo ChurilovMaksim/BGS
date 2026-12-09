@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**577 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**579 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 376 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 378 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -338,6 +338,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full-alphabet, low-branching synchronized displacement words at fixed tau](../mathematics/fixed-map/physical_sparse_displacement_clock_words.md) | Consult proof and full ledger |
 | [The signed ramp under affine constraints on the relative Weyl differences](../mathematics/fixed-map/physical_temporal_affine_offset_ramp_20261208.md) | Consult proof and full ledger |
 | [Actual complete post-Heisenberg signed window at literal pin through 3^107](../mathematics/fixed-map/physical_ternary_chronological_bessel_20261203.md) | Consult proof and full ledger |
+| [Analytic inputs for the restored finite depth-111 chronological replay](../mathematics/fixed-map/physical_ternary_j111_restored_proof_inputs_20261209.md) | Consult proof and full ledger |
 | [A finite physical negative result for the full original post-Heisenberg mask](../mathematics/fixed-map/physical_ternary_post_heisenberg_negative_20261202.md) | Consult proof and full ledger |
 | [An unmarked microscopic comb void at the physical fixed kick](../mathematics/fixed-map/physical_ternary_unmarked_comb_void_20261203.md) | Consult proof and full ledger |
 | [Actual three-clock interclass correspondences at every lag (6 Dec 2026)](../mathematics/fixed-map/physical_three_clock_arithmetic.md) | Consult proof and full ledger |
@@ -400,6 +401,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A once-counted stationary-label residual on the pair normalization](../mathematics/fixed-map/stationary_cyclic_residual.md) | Consult proof and full ledger |
 | [Level-rooted crowding from capped window counts and return moments](../mathematics/fixed-map/successor_crowding_20261129.md) | Consult proof and full ledger |
 | [Half-radius obstruction even with reverse-kernel decay](../mathematics/fixed-map/symplectic_half_radius_obstruction.md) | Consult proof and full ledger |
+| [Complete five-sixths signed tail, two-spacing unmarked witness, and collective left packet at N=3^111](../mathematics/fixed-map/ternary_j111_five_sixths_two_spacing_collective_physical_20261209.md) | Consult proof and full ledger |
 | [Complete pair convergence characterizes the square-root-log order of optimal clipped transport from the bare ternary grid (necessary two-sided bound)](../mathematics/fixed-map/ternary_pair_clipped_transport_sharp_order_converse_20261208.md) | Consult proof and full ledger |
 | [Pair convergence alone forces square-root logarithmic truncated transport: exact ternary projection law](../mathematics/fixed-map/ternary_projected_haar_transport_sqrtlog_pair_only_20261208.md) | Consult proof and full ledger |
 | [Once-counted distinct-port three-block cancellation](../mathematics/fixed-map/three_block_unmarking.md) | `BGS-TRACE-015` (proved) |
