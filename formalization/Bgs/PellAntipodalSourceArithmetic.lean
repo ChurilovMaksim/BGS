@@ -51,4 +51,18 @@ theorem odd_index_coefficient (b : Nat → Int) (h0 : b 0 = 2) (h1 : b 1 = 70)
       omega
   exact fun n => (pair n).1
 
+/-- The even-time centered difference acts by off-diagonal integer multiples. -/
+theorem even_centered_difference (a b x y : Int) :
+    ((a * x + 2 * b * y) - (a * x - 2 * b * y),
+      (b * x + a * y) - (-b * x + a * y)) =
+    (4 * b * y, 2 * b * x) := by
+  apply Prod.ext <;> dsimp <;> grind
+
+/-- At odd time the centered difference is a scalar times a fixed integer matrix. -/
+theorem odd_centered_difference (a b x y : Int) :
+    (((3 * a + 4 * b) * x + (4 * a + 6 * b) * y) - (a * x - 2 * b * y),
+      ((2 * a + 3 * b) * x + (3 * a + 4 * b) * y) - (-b * x + a * y)) =
+    (2 * (a + 2 * b) * (x + 2 * y), 2 * (a + 2 * b) * (x + y)) := by
+  apply Prod.ext <;> dsimp <;> grind
+
 end Bgs.PellAntipodalSourceArithmetic

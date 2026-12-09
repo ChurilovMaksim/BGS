@@ -48,6 +48,9 @@ multiplier, and the recurrence-to-residue implication over all \(j\ge0\).
 In coordinates \(X=2bq\), \(Y=4bp\), the first source translates by
 \((a,-2b)\). For odd \(a\), the same module certifies invariance of
 \(Y+2bX\) modulo \(4b\) under every integer multiple of that source.
+The same module checks the two centered integer matrix differences used
+for the even and odd low Weyl charges in the [same-time readout](../mathematics/fixed-map/physical_same_time_low_weyl_mark_readout_20261209.md).
+It does not formalize the quantum trace, the Fourier band, or the stencil.
 The classical group and source conventions are those of the
 [paired-character identity](../mathematics/fixed-map/paired_character_identity.md)
 and [winding locality](../mathematics/fixed-map/winding_defect_locality.md).

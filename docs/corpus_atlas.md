@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**580 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**581 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 379 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 380 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -328,6 +328,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual suppression of reversed coordinate copies by a fourth-order directional flux](../mathematics/fixed-map/physical_reverse_coordinate_copy_gap.md) | Consult proof and full ledger |
 | [Signed exterior cancellation below the logarithmic matching scale](../mathematics/fixed-map/physical_robust_logarithmic_switched_20261208.md) | Consult proof and full ledger |
 | [A stretched-exponential signed split of the physical Weyl exterior](../mathematics/fixed-map/physical_robust_sqrt_switched_20261208.md) | Consult proof and full ledger |
+| [Stable same-time readout of the central return from low Weyl insertions](../mathematics/fixed-map/physical_same_time_low_weyl_mark_readout_20261209.md) | Consult proof and full ledger |
 | [All-clock signed primitive empirical observables and optimal geometric-pressure escape at the true second Pell return](../mathematics/fixed-map/physical_second_pell_full_orbit_signed_empirical_sources_pressure_escape_20261208.md) | Consult proof and full ledger |
 | [The physical secular-parity field: a gap-free transfer to leading orbit amplitudes](../mathematics/fixed-map/physical_secular_parity_surrogate_20261202.md) | Consult proof and full ledger |
 | [Bounded signed sum for two prescribed sharp half-return blanks](../mathematics/fixed-map/physical_sharp_disjoint_half_lag_2026-12-08.md) | Consult proof and full ledger |
