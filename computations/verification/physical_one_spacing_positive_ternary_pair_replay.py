@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Rational guards for the finite ternary one-spacing unmarked pair witness."""
+if not __debug__:
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+
 from fractions import Fraction as Q
 from math import factorial as fac
-
-if not __debug__:
-    raise RuntimeError("Run without -O/-OO or PYTHONOPTIMIZE.")
 
 a, z = Q(".055875"), Q(".127039")
 d = Q(1, 7) + Q(1, 8192)
