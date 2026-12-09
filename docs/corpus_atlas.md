@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**572 maintained proof notes; 10 topic views; 448 core claim IDs.**
+**573 maintained proof notes; 10 topic views; 448 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 371 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 372 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -319,6 +319,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The one-impulse interblock balance at fixed coupling](../mathematics/fixed-map/physical_one_impulse_interblock_balance_20261203.md) | Consult proof and full ledger |
 | [Exact single-mark susceptibility and its actual equal-eigenphase pole on the infinite ternary tower](../mathematics/fixed-map/physical_one_mark_equal_atom_ternary.md) | Consult proof and full ledger |
 | [The one-mark physical form-factor term is o(N), uniformly in time](../mathematics/fixed-map/physical_one_mark_ridge_collective_20261208.md) | Consult proof and full ledger |
+| [A fixed one-spacing factorial-pair witness for the finite ternary tower](../mathematics/fixed-map/physical_one_spacing_positive_ternary_pair_20261208.md) | Consult proof and full ledger |
 | [Sharp interpolation floor for the original full-band BGS pair witness](../mathematics/fixed-map/physical_original_band_sharp_clock_floor_2026-12-04.md) | Consult proof and full ledger |
 | [One-sided completion of the full pair law with a sharp positive taper](../mathematics/fixed-map/physical_pair_one_sided_positive_taper.md) | Consult proof and full ledger |
 | [Haar phase and Gaussian log-modulus for the primitive diagonal orbit measure](../mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md) | Consult proof and full ledger |
