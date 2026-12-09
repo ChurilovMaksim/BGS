@@ -42,7 +42,10 @@ mixed action is exactly
  =uv/4+N\{D(q+ud_0+vd_r)-D(q+ud_0)-D(q+vd_r)+D(q)\}.
 \]
 Averaging its real nonlinear part on any complete \(d_r\)-row gives zero.
-This asserts a real mean, not a phase-averaging limit.
+This asserts a real mean, not a phase-averaging limit. The underlying finite
+row-translation identity, with arbitrary additive vertex values, is checked in
+[Lean](../../formalization/Bgs/PellPhaseFiniteAverages.lean); the Green and
+deck calculations giving the physical bare term are not part of that kernel.
 
 ## 2. Complete folded Fourier identity
 

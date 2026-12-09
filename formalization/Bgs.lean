@@ -9,6 +9,7 @@ import Bgs.InertBandTwoRounding
 import Bgs.EvenPellNormCongruence
 import Bgs.NegativePellTorusGrid
 import Bgs.PellAntipodalSourceArithmetic
+import Bgs.PellPhaseFiniteAverages
 import Bgs.AllDimensionsChirpArith
 import Bgs.EvenPellVoidArithmetic
 import Bgs.EvenPellGroupedCertificateArithmetic

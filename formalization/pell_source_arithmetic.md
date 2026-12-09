@@ -56,5 +56,11 @@ The [exact integer replay](../computations/verification/pell_source_arithmetic_r
 checks 20,000 negative-Pell cases and 128 positive-Pell levels. The sampled
 replay is additional to the universally quantified Lean statements.
 
-Neither module checks the quantum stationary phase, the nonlinear Green
+The [finite-translation module](Bgs/PellPhaseFiniteAverages.lean) separately
+checks that the real mixed correction sums to zero over a complete cyclic
+row, even for two different vertex functions, and that adding a constant
+adds exactly the cardinality times that constant. The bare Green term is a
+separate calculation in the maintained phase note.
+
+These modules do not check the quantum stationary phase, the nonlinear Green
 matrix, its pressure moments, the full signed trace estimate, or Sine₂.
