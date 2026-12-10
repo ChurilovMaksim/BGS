@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Complete equal-occupation polynomial ramp
+
+[TRACE-447](fixed-map/physical_native_equal_occupation_ramp.md)
+evaluates the complete exact equal-occupation sector of the original
+path-pair sum at growing polynomial clocks. Different occupations
+remain uncontrolled and may contribute at the same scale.
+
 ## All sliding records and distant physical time islands
 
 [TRACE-445](fixed-map/physical_native_all_sliding_encounter_records.md)
@@ -951,7 +958,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**529 registered claims: 437 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**530 registered claims: 438 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1117,7 +1124,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (420 claims)
+### TRACE family (421 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1541,5 +1548,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-444` | **PROVED** | Polynomial native low-encounter blocks with exponential Heisenberg trace accuracy |
 | `BGS-TRACE-445` | **PROVED** | Exponential full-record pruning in all overlapping polynomial native windows |
 | `BGS-TRACE-446` | **PROVED** | Native affine encounter suppression between distant polynomial time islands |
+| `BGS-TRACE-447` | **PROVED** | Complete once-counted native equal-occupation sector has the unitary ramp at polynomial clocks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

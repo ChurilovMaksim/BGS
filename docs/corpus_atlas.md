@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**680 maintained proof notes; 10 topic views; 529 core claim IDs.**
+**681 maintained proof notes; 10 topic views; 530 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 437 |
+| proved | 438 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 478 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 479 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -380,6 +380,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
+| [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |

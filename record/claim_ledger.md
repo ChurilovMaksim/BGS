@@ -1854,3 +1854,8 @@ evaluating the remaining path phases.
 **TRACE-445/446.** [Sliding native contact records](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md)
 and [lacunary time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md)
 extend exact path restrictions, without evaluating the surviving phases.
+
+
+**TRACE-447.** [The native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md)
+evaluates one complete native sector at growing polynomial clocks.
+No lower or upper bound for the full native form factor follows alone.
