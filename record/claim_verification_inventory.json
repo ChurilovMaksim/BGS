@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "04df0e1786afe59d583c119d14f5a619fa16d827",
+ "source_blob_sha": "2330e5a08651fd13d1fc19c200f85afd2c579cba",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18190,6 +18190,70 @@
     "independent_review",
     "lean_formalization",
     "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-410",
+   "title": "All-start signed physical endpoint frame and logarithmically improved trace RMS",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Original odd-dimensional unitary at tau=10^-80. Signed centered endpoint insertion average squares have uniform block bound and RMS O(1/log N) on arbitrary observation windows of at least logarithmic length, including Heisenberg starts. Real two-channel covariance Schur constraint and phase-sensitive nuclear bound. Does not estimate scalar identity insertion or order-one full Heisenberg energy; N/log² N upper bound diverges. Lean covers finite inequalities.",
+   "evidence": [
+    "evidence/executions/20261210/signed-source-resolution/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_signed_source_resolution.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/SignedSourceResolutionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-411",
+   "title": "Sharp complete Weyl tomography resolution for weak microscopic spectral law",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Arbitrary finite unitary families. Complete average Weyl tomography RMS o(R/N) transfers weak local point-process laws, and examples show sharp order; artificial order-q returns have resolution R/q. Balanced nearest-root rounding preserves many finite signed inserted words but changes the quantizer and may discard limiting intensity. No such physical echo comparison or Heisenberg scalar bound is supplied. Lean covers finite arithmetic and geometric inequalities.",
+   "evidence": [
+    "evidence/executions/20261210/signed-source-resolution/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_signed_source_resolution.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/SignedSourceResolutionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

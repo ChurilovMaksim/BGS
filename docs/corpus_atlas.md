@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**642 maintained proof notes; 10 topic views; 492 core claim IDs.**
+**644 maintained proof notes; 10 topic views; 494 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 400 |
+| proved | 402 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 440 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 442 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -198,6 +198,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact arithmetic rank transfer and its growth in every coprime odd dimension](../mathematics/fixed-map/frozen_transcendence_rank_transfer.md) | `BGS-TRACE-382` (proved) |
 | [Unique exact readout of the certified spectrum from intensities alone](../mathematics/fixed-map/frozen_unique_intensity_readout.md) | `BGS-TRACE-386` (proved) |
 | [Full spectrum of the index-two integral Weyl cover](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md) | Consult proof and full ledger |
+| [What finite-time signed Weyl data can, and cannot, decide about a microscopic spectrum](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md) | `BGS-TRACE-411` (proved) |
 | [The Gaussian Pell crossover excludes weak Sine₂ and delays void onset](../mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md) | Consult proof and full ledger |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
@@ -351,6 +352,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform trace decay of the physical kick](../mathematics/fixed-map/physical_kick_trace_decay.md) | `BGS-TRACE-106` (proved) |
 | [Signed suppression of winding displacements with logarithmic zero runs](../mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md) | Consult proof and full ledger |
 | [Logarithmically many switches give superlinear signed Weyl contributions](../mathematics/fixed-map/physical_logarithmic_switched_exterior_20261208.md) | Consult proof and full ledger |
+| [A fixed physical Floquet map: joint signed-source budgets on every translated time block](../mathematics/fixed-map/physical_long_time_signed_source_frame.md) | `BGS-TRACE-410` (proved) |
 | [Universal suppression of large mixed cores by truncated-degree signed replay](../mathematics/fixed-map/physical_macro_core_truncated_degree_replay.md) | Consult proof and full ledger |
 | [Resummation of every maximal-match diagram whose overlap components have size at most two](../mathematics/fixed-map/physical_maximal_match_all_dimer_cluster_resummation_2026-12-04.md) | Consult proof and full ledger |
 | [Maximal-match inclusion–exclusion: all isolated marks cancel; the full second coefficient has a reverse-touch scalar term](../mathematics/fixed-map/physical_maximal_match_connected_second_coefficients_2026-12-04.md) | Consult proof and full ledger |

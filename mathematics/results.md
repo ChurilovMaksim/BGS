@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Actual late signed sources and sharp microscopic transfer, 10 December 2026
+
+[TRACE-410](fixed-map/physical_long_time_signed_source_frame.md) bounds
+the centered literal endpoint on every late time block with a joint
+covariance budget. [TRACE-411](fixed-map/full_weyl_word_rounding_and_resolution.md)
+identifies the sharp complete-tomography precision for weak local
+law transfer, without supplying a physical comparison.
+
 ## Higher cumulants and first scalar physical correction, 10 December 2026
 
 [TRACE-408](fixed-map/physical_edge_cumulant_hierarchy.md) certifies
@@ -819,7 +827,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**492 registered claims: 400 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**494 registered claims: 402 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -985,7 +993,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (383 claims)
+### TRACE family (385 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1372,5 +1380,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-407` | **PROVED** | Physical phase commutator fractional form and exact sharp-jump law |
 | `BGS-TRACE-408` | **PROVED** | Effective higher physical edge cumulants with exact finite native resonance comparisons |
 | `BGS-TRACE-409` | **PROVED** | Sharp first scalar physical Edgeworth correction and displaced observation median |
+| `BGS-TRACE-410` | **PROVED** | All-start signed physical endpoint frame and logarithmically improved trace RMS |
+| `BGS-TRACE-411` | **PROVED** | Sharp complete Weyl tomography resolution for weak microscopic spectral law |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

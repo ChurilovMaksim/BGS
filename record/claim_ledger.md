@@ -1757,3 +1757,9 @@ sharp-jump logarithm. This is not a spacing law.
 and [scalar observation quantiles](../mathematics/fixed-map/physical_edge_scalar_quantile.md)
 describe the real fixed-coupling observation spectrum at logarithmic
 time. These are not Floquet phase cumulants or phase spacing asymptotics.
+
+
+**TRACE-410/411.** The [original signed-source frame](../mathematics/fixed-map/physical_long_time_signed_source_frame.md)
+and [sharp Weyl resolution](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md)
+give precise centered trace and information budgets without proving a
+fixed-map microscopic limit.
