@@ -13228,6 +13228,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Same literal relative echo. Short-lag Toeplitz Gram and Fejér positivity control whole log-length relative blocks at arbitrary starts, including Heisenberg, and outside-tube lower bounds in the stated sense. No pointwise trace bound, arbitrary comparison, or self form factor."
+    },
+    {
+      "id": "BGS-TRACE-428",
+      "title": "Physical phase-path velocity and zero mean current localized to the logarithmic resolution",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_mesoscopic_phase_velocity_current.md",
+      "dependencies": [
+        "BGS-TRACE-399",
+        "BGS-TRACE-416",
+        "BGS-TRACE-420",
+        "BGS-TRACE-421"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/mesoscopic-phase-velocity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_mesoscopic_phase_velocity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MesoscopicPhaseVelocityGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Native literal critical phase-family path localized in hard arcs wider than 1/log N, or with any nonnegative normalized log-degree trigonometric origin density down to Fejér width 1/log N. Local Gaussian velocity moments and mean current cancellation; intensity and current in subsequential limits require retention at one marginal. No pathwise zero current, hard critical arc normalization or phase-spacing law. Lean verifies a finite weighted Cauchy inequality."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

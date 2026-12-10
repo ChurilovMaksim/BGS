@@ -1807,3 +1807,8 @@ microscopic spacing law.
 [its shrinking-bin density](../mathematics/fixed-map/physical_parametric_local_density.md)
 and [late relative block bounds](../mathematics/fixed-map/physical_relative_echo_late_blocks.md)
 concern a native two-map comparison, not microscopic self-spacings.
+
+
+**TRACE-428.** [Logarithmically localized velocity and current](../mathematics/fixed-map/physical_mesoscopic_phase_velocity_current.md)
+gives actual conditional phase paths and mean-current cancellation under
+the stated intensity retention condition.

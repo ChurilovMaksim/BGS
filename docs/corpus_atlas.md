@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**660 maintained proof notes; 10 topic views; 510 core claim IDs.**
+**661 maintained proof notes; 10 topic views; 511 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 418 |
+| proved | 419 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 458 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 459 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -364,6 +364,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Universal suppression of large mixed cores by truncated-degree signed replay](../mathematics/fixed-map/physical_macro_core_truncated_degree_replay.md) | Consult proof and full ledger |
 | [Resummation of every maximal-match diagram whose overlap components have size at most two](../mathematics/fixed-map/physical_maximal_match_all_dimer_cluster_resummation_2026-12-04.md) | Consult proof and full ledger |
 | [Maximal-match inclusion–exclusion: all isolated marks cancel; the full second coefficient has a reverse-touch scalar term](../mathematics/fixed-map/physical_maximal_match_connected_second_coefficients_2026-12-04.md) | Consult proof and full ledger |
+| [Mesoscopically uniform microscopic phase transport and asymptotically zero mean current](../mathematics/fixed-map/physical_mesoscopic_phase_velocity_current.md) | `BGS-TRACE-428` (proved) |
 | [Actual microscopic log-determinant covariance: diagonal and a disjoint signed protected sector](../mathematics/fixed-map/physical_micro_logdet_covariance_signed_protected_20261204.md) | Consult proof and full ledger |
 | [Opposite signed block-exchange sectors outside the Weyl ramp](../mathematics/fixed-map/physical_modular_block_exchange_signed_exterior_20261208.md) | Consult proof and full ledger |
 | [Genuine signed exterior: two-clock physical traces and an unconditional one-wire-cycle term of order N](../mathematics/fixed-map/physical_modular_switched_exterior_one_cycle_20261208.md) | Consult proof and full ledger |
