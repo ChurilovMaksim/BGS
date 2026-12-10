@@ -1763,3 +1763,9 @@ time. These are not Floquet phase cumulants or phase spacing asymptotics.
 and [sharp Weyl resolution](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md)
 give precise centered trace and information budgets without proving a
 fixed-map microscopic limit.
+
+
+**TRACE-412/413.** The [Hölder functional and rank theorem](../mathematics/fixed-map/physical_edge_functional_calculus.md)
+and [joint pinching theorem](../mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md)
+give genuine physical observation laws at logarithmic clocks,
+not the microscopic phase conjecture.

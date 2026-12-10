@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**644 maintained proof notes; 10 topic views; 494 core claim IDs.**
+**646 maintained proof notes; 10 topic views; 496 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 402 |
+| proved | 404 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 442 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 444 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -322,6 +322,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The finite-band law of a physical phase compression](../mathematics/fixed-map/physical_edge_compression_crossover_law.md) | `BGS-TRACE-401` (proved) |
 | [Finite connected resonances and effective higher cumulants of the literal edge](../mathematics/fixed-map/physical_edge_cumulant_hierarchy.md) | `BGS-TRACE-408` (proved) |
 | [The complete fixed-coupling edge covariance and its nonzero mixed term](../mathematics/fixed-map/physical_edge_entire_covariance.md) | `BGS-TRACE-398` (proved) |
+| [Arbitrary Hölder functions of the actual unitary edge; quantitative infinite fluctuation rank](../mathematics/fixed-map/physical_edge_functional_calculus.md) | `BGS-TRACE-412` (proved) |
+| [Arbitrary finite-dimensional joint observation laws via a common pinching](../mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md) | `BGS-TRACE-413` (proved) |
 | [Joint quantum statistics of the two literal edge quadratures](../mathematics/fixed-map/physical_edge_joint_law.md) | `BGS-TRACE-394` (proved) |
 | [Nonlattice local limit laws and a strictly positive third cumulant of the physical edge](../mathematics/fixed-map/physical_edge_local_limit_and_skew.md) | `BGS-TRACE-406` (proved) |
 | [A fixed physical edge: Gaussian operator spectrum, global pressure, and large deviations](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | `BGS-TRACE-393` (proved) |

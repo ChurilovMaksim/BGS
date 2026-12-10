@@ -12819,6 +12819,56 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Arbitrary finite unitary families. Complete average Weyl tomography RMS o(R/N) transfers weak local point-process laws, and examples show sharp order; artificial order-q returns have resolution R/q. Balanced nearest-root rounding preserves many finite signed inserted words but changes the quantizer and may discard limiting intensity. No such physical echo comparison or Heisenberg scalar bound is supplied. Lean covers finite arithmetic and geometric inequalities."
+    },
+    {
+      "id": "BGS-TRACE-412",
+      "title": "Hölder functional laws and unbounded covariance rank of the actual unitary edge",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_edge_functional_calculus.md",
+      "dependencies": [
+        "BGS-TRACE-374",
+        "BGS-TRACE-393",
+        "BGS-TRACE-408"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-functional-joint/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_period_two_rank.py",
+        "computations/verification/replay_edge_functional_calculus.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeFunctionalDilationGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original odd-dimensional unitary at tau=10^-80. Real fixed Hölder functions of the actual unitary edge yield logarithmic Hermitian observation laws and joint unsharp sequential history transfer via a common dilation. Positive Green–Kubo rank of trigonometric degree D grows at least D/log D, a fixed-observable theorem not uniform for D growing with N. No concurrent sharp sums or Floquet phase-spacing law. Lean covers exact finite isometry and Pell arithmetic only."
+    },
+    {
+      "id": "BGS-TRACE-413",
+      "title": "Common-pinch joint quantum observation laws in every fixed finite dimension",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md",
+      "dependencies": [
+        "BGS-TRACE-412",
+        "BGS-TRACE-406"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-functional-joint/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_common_quantum_pinching.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Arbitrary fixed finite dimension of the original edge-observation family. Common nested spectral pinching yields commuting approximants power-close in normalized Hilbert–Schmidt norm (not in operator norm). Full joint Gaussian / fixed-box local limit for positive covariance and W2 coupling; full LDP and rotation-set support for the specific pinching approximants. Does not assert joint measurements of the original noncommuting sums or a unitary phase law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
