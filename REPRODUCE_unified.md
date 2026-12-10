@@ -15,6 +15,26 @@ records what was actually run at that snapshot, not a substitute for the
 current workflow. Dated reproduction sections below stay scoped to their
 own revisions. The manuscript synchronization checks use Pandoc 3.12.1.
 
+## December marked-return arithmetic
+
+From the repository root, run:
+
+```sh
+python3 -m unittest discover -s computations/maintenance/tests \
+  -p 'test_december_marked_return_replays.py' -v
+```
+
+This runs the three integer-only Node.js replays used in the
+[marked readout](mathematics/fixed-map/physical_same_time_low_weyl_mark_readout_20261209.md)
+[primitive-mark criterion](mathematics/fixed-map/physical_full_pair_equivalence_two_primitive_marks_20261209.md),
+and [Pell antipodal phase calculation](computations/verification/physical_pell_antipodal_folded_phase_replay_20261209.cjs).
+The expected counts are 3,058 compatible-grid and charge cases and 774
+primitive grid, charge, and phase cases; the antipodal replay checks 472
+shift coefficients, 360 tapers, and 44,448 modular plaquettes. Scientific
+verification runs these tests through its existing maintenance-suite
+discovery. None evaluates the physical marked traces or an asymptotic
+pair limit.
+
 ## Trace closure checks, 22 October 2026
 
 Run `python3 -O computations/verification/trace_closure_checks.py` for the
