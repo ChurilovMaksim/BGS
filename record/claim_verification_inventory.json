@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4388e4c4a36c21449842c5a78f88dfa9f891d9f1",
+ "source_blob_sha": "92326b2224a8c365012324dc1cbbedf8541f384f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18755,6 +18755,37 @@
     "analytic_proof",
     "finite_control",
     "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-428",
+   "title": "Physical phase-path velocity and zero mean current localized to the logarithmic resolution",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Native literal critical phase-family path localized in hard arcs wider than 1/log N, or with any nonnegative normalized log-degree trigonometric origin density down to Fejér width 1/log N. Local Gaussian velocity moments and mean current cancellation; intensity and current in subsequential limits require retention at one marginal. No pathwise zero current, hard critical arc normalization or phase-spacing law. Lean verifies a finite weighted Cauchy inequality.",
+   "evidence": [
+    "evidence/executions/20261210/mesoscopic-phase-velocity/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_mesoscopic_phase_velocity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/MesoscopicPhaseVelocityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
     "independent_review",
     "lean_formalization"
    ],

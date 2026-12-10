@@ -1,5 +1,11 @@
 # Theorem families and their limits
 
+## Localized velocity and mean microscopic current
+
+[TRACE-428](fixed-map/physical_mesoscopic_phase_velocity_current.md)
+gives phase-selected critical paths and local mean-current bounds, including
+positive Fejér origins at logarithmic resolution.
+
 ## Parametric eigenstate Cauchy laws and late relative dephasing
 
 [TRACE-425](fixed-map/physical_parametric_eigenstate_line_shape.md) gives
@@ -888,7 +894,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**510 registered claims: 418 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**511 registered claims: 419 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1054,7 +1060,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (401 claims)
+### TRACE family (402 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1459,5 +1465,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-425` | **PROVED** | Deterministic Cauchy spectrum-overlap law and physical eigenbasis spreading |
 | `BGS-TRACE-426` | **PROVED** | Uniform parametric Cauchy density on shrinking physical phase windows |
 | `BGS-TRACE-427` | **PROVED** | All-start late physical relative echo block dephasing and tangent exclusion |
+| `BGS-TRACE-428` | **PROVED** | Physical phase-path velocity and zero mean current localized to the logarithmic resolution |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

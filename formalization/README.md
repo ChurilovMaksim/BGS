@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[MesoscopicPhaseVelocityGuard](Bgs/MesoscopicPhaseVelocityGuard.lean)
+checks the finite positive-weight Cauchy bound.
+
 [PhysicalLineShapeGuard](Bgs/PhysicalLineShapeGuard.lean)
 checks finite relative-spectrum identities and local-resolution arithmetic.
 
