@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[PellGapPlateau](Bgs/PellGapPlateau.lean) checks fourteen integer statements:
+the actual dimension and width inequalities, cycle and rank counts,
+and exact ordered pair and triple totals. Spectral matching and
+asymptotic Palm laws are not covered by this module.
+
 [MarkedCollisionBins](Bgs/MarkedCollisionBins.lean) checks finite ordered
 collision counting, the pigeonhole lower bound and the weighted real
 Schur estimate used in the long-window proximity criterion. It does

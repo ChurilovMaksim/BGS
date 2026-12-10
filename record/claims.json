@@ -11910,6 +11910,53 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At the literal coupling for odd 7-not-dividing-N, long-window covariance has the stated rank-one and lag limits on effectively super-Heisenberg windows. The explicit floor inherits FM-011 and its external input; the iterated limit does not require the effective floor. Sparse-collision estimates are deterministic; a full-band root transfer is conditional on weighted contact or sublogarithmic occupancy (with two other contact criteria). None of these microscopic hypotheses or the physical order-N signed limit is proved. Lean certifies finite collision counting, the pigeonhole obstruction and the real weighted Schur bound, not the spectral localization or analytic limit."
+    },
+    {
+      "id": "BGS-TRACE-376",
+      "title": "Exact bare Pell clock ranks and the physical finite gap plateau",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; EXACT ARITHMETIC AND FINITE DIAGNOSTICS AS SPECIFIED",
+      "source": "mathematics/fixed-map/pell_physical_gap_plateau.md",
+      "dependencies": [
+        "BGS-TRACE-367"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/pell-palm/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/pell_palm_20261210/pell_palm_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PellGapPlateau.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact bare permutation rank formula on odd Pell clocks, and protected gap, Palm count and factorial plateau at the single literal dimension h105. The bounded hit comparison is finite and inherits the covering argument. Lean checks scalar arithmetic, not the phase geometry or a spectral limit."
+    },
+    {
+      "id": "BGS-TRACE-377",
+      "title": "Weighted Pell Palm clouds and escape across the full bounded return regime",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; EXACT ARITHMETIC AND FINITE DIAGNOSTICS AS SPECIFIED",
+      "source": "mathematics/fixed-map/pell_matched_palm_crossover.md",
+      "dependencies": [
+        "BGS-FM-002",
+        "BGS-TRACE-368"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/pell-palm/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/pell_palm_20261210/pell_palm_replay.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Shrinking coupling only. Weighted Palm measures on microscopic and clock scales, full scaled Abel escape at bounded a, and a distinct ordinary void separation for |a| at most one. These do not assert an unscaled Abel limit, an order-N limit at the literal coupling, or a full unweighted point-process law at nonzero a."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

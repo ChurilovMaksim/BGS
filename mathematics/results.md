@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## Exact Pell rank data and marked Palm clouds, 10 December 2026
+
+[TRACE-376](fixed-map/pell_physical_gap_plateau.md) evaluates all bare
+ranks by a permutation model and the corresponding actual short-gap and
+factorial counts at the literal finite dimension h105.
+[TRACE-377](fixed-map/pell_matched_palm_crossover.md) is a separate
+varying-coupling theorem: weighted Palm limits at two scales and full
+normalized Abel escape across the bounded return regime.
+
 ## Sparse-time transfer and late dephasing, 10 December 2026
 
 [TRACE-374](fixed-map/marked_sparse_heisenberg_quantum_rate.md) bounds
@@ -648,7 +657,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**458 registered claims: 366 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**460 registered claims: 368 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -814,7 +823,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (349 claims)
+### TRACE family (351 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1167,5 +1176,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-373` | **PROVED** | Arbitrary-time stable low-mark readout and a marked endpoint-stability barrier |
 | `BGS-TRACE-374` | **PROVED** | Quantitative diagonal variance of the physical edge and sparse-time transfer |
 | `BGS-TRACE-375` | **PROVED** | Long-window physical mark covariance and robust spectral dephasing |
+| `BGS-TRACE-376` | **PROVED** | Exact bare Pell clock ranks and the physical finite gap plateau |
+| `BGS-TRACE-377` | **PROVED** | Weighted Pell Palm clouds and escape across the full bounded return regime |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
