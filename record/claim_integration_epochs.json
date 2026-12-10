@@ -2213,6 +2213,13 @@
       "source": "mathematics/fixed-map/pell_matched_palm_crossover.md",
       "disposition": "10 December 2026 Pell spectral review: Shrinking coupling only. Weighted Palm measures on microscopic and clock scales, full scaled Abel escape at bounded a, and a distinct ordinary void separation for |a| at most one. These do not assert an unscaled Abel limit, an order-N limit at the literal coupling, or a full unweighted point-process law at nonzero a.",
       "review": "evidence/executions/20261210/pell-palm/README.md"
+    },
+    {
+      "id": "BGS-TRACE-378",
+      "state": "proved",
+      "source": "mathematics/fixed-map/frozen_projective_kronecker.md",
+      "disposition": "10 December 2026 exact finite review: All 43 odd dimensions 3 through 101 not divisible by seven; actual time tends to infinity at each fixed N. Symmetric kick Galois group and exact Floquet projective orbit closure; determinant fibers are addressed separately. Lean checks the cubic and generic affine algebra only, not transcendence or the full finite field table. An exact companion finite lower bound separates the initial fourth moment from its eventual value for the stated windows. No effective onset, unbounded set of dimensions, or prescribed Heisenberg-window limit.",
+      "review": "evidence/executions/20261210/kick-kronecker/README.md"
     }
   ],
   "invariants": [
@@ -2253,9 +2260,10 @@
       "EXT-OSV-2024",
       "EXT-CP-2011",
       "EXT-BOURGAIN-2005",
-      "EXT-HUANG-SERT-2022"
+      "EXT-HUANG-SERT-2022",
+      "EXT-MILNE-2008"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2267,7 +2275,8 @@
       "literature/lineJ_sources_20261031.md",
       "literature/lineK_sources_20261031.md",
       "literature/lineMN_sources_20261031.md",
-      "record/audits/metadata_cache_refresh_20261124/report.md"
+      "record/audits/metadata_cache_refresh_20261124/report.md",
+      "record/audits/metadata_cache_refresh_20261210_kronecker/report.md"
     ]
   },
   "historical_claim_amendments": [

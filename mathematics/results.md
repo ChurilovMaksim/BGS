@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Exact arithmetic time statistics, 10 December 2026
+
+[TRACE-378](fixed-map/frozen_projective_kronecker.md) certifies the full
+symmetric Galois group of the kick in 43 actual finite dimensions.
+It gives exact power-orbit closure and infinite-time trace moments
+at each dimension, not the prescribed first Heisenberg window.
+
 ## Exact Pell rank data and marked Palm clouds, 10 December 2026
 
 [TRACE-376](fixed-map/pell_physical_gap_plateau.md) evaluates all bare
@@ -657,7 +664,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**460 registered claims: 368 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**461 registered claims: 369 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -823,7 +830,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (351 claims)
+### TRACE family (352 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1178,5 +1185,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-375` | **PROVED** | Long-window physical mark covariance and robust spectral dephasing |
 | `BGS-TRACE-376` | **PROVED** | Exact bare Pell clock ranks and the physical finite gap plateau |
 | `BGS-TRACE-377` | **PROVED** | Weighted Pell Palm clouds and escape across the full bounded return regime |
+| `BGS-TRACE-378` | **PROVED** | Exact finite Floquet torus closure from the literal kick Galois action |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

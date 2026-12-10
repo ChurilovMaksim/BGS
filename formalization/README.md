@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[KickKroneckerCubic](Bgs/KickKroneckerCubic.lean) and
+[KickGaloisAffine](Bgs/KickGaloisAffine.lean) check the modular cubic
+example and finite affine averaging statements. The numerical field
+table and analytic time-orbit proof are separate.
+
 [PellGapPlateau](Bgs/PellGapPlateau.lean) checks fourteen integer statements:
 the actual dimension and width inequalities, cycle and rank counts,
 and exact ordered pair and triple totals. Spectral matching and

@@ -68,6 +68,11 @@ The neighboring [Palm and Abel crossover](mathematics/fixed-map/pell_matched_pal
 uses varying coupling only. These estimates cannot be extrapolated
 from the finite plateau to the fixed-strength spectral limit.
 
+A different [finite-dimensional time-orbit calculation](mathematics/fixed-map/frozen_projective_kronecker.md)
+uses exact modular Galois witnesses and algebraic-time nonresonance.
+It gives exact time averages with the dimension held fixed; averaging
+window starts to infinity does not evaluate the first Heisenberg band.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized
