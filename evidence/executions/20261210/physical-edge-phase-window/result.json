@@ -1,0 +1,194 @@
+{
+  "actual_matrices": [
+    {
+      "N": 3,
+      "R": 8,
+      "T": 3,
+      "center_per_clock_norm_bound": "1156*(5/29)^8+1e-31; high precision not interval arithmetic",
+      "complex_and_compressed_jensen_checks": 16,
+      "dirichlet_matrix_max_error": "7.6924e-219",
+      "distinct_nontrivial_arcs": 4,
+      "largest_normalized_leakage": "7.764228088586",
+      "max_thermal_rescaled_trace_error": "1.0086e-218",
+      "raw_unitary_eigenbasis_residual": "6.3396e-221",
+      "scaled": "H/tau^2, center replaced by alpha=(1-mu)/tau^2 up to <1e-31",
+      "tau": "1e-80",
+      "three_way_leakage_max_error": "4.7043e-216"
+    },
+    {
+      "N": 5,
+      "R": 8,
+      "T": 3,
+      "center_per_clock_norm_bound": "1156*(5/29)^8+1e-31; high precision not interval arithmetic",
+      "complex_and_compressed_jensen_checks": 48,
+      "dirichlet_matrix_max_error": "1.3047e-218",
+      "distinct_nontrivial_arcs": 12,
+      "largest_normalized_leakage": "0.10145718802",
+      "max_thermal_rescaled_trace_error": "3.6771e-219",
+      "raw_unitary_eigenbasis_residual": "1.4565e-220",
+      "scaled": "H/tau^2, center replaced by alpha=(1-mu)/tau^2 up to <1e-31",
+      "tau": "1e-80",
+      "three_way_leakage_max_error": "7.7824e-216"
+    },
+    {
+      "N": 7,
+      "R": 8,
+      "T": 3,
+      "center_per_clock_norm_bound": "1156*(5/29)^8+1e-31; high precision not interval arithmetic",
+      "complex_and_compressed_jensen_checks": 24,
+      "dirichlet_matrix_max_error": "4.255e-219",
+      "distinct_nontrivial_arcs": 6,
+      "largest_normalized_leakage": "3.998791031153e-438",
+      "max_thermal_rescaled_trace_error": "7.0866e-220",
+      "raw_unitary_eigenbasis_residual": "3.564e-220",
+      "scaled": "H/tau^2, center replaced by alpha=(1-mu)/tau^2 up to <1e-31",
+      "tau": "1e-80",
+      "three_way_leakage_max_error": "4.5381e-218"
+    },
+    {
+      "N": 9,
+      "R": 8,
+      "T": 3,
+      "center_per_clock_norm_bound": "1156*(5/29)^8+1e-31; high precision not interval arithmetic",
+      "complex_and_compressed_jensen_checks": 48,
+      "dirichlet_matrix_max_error": "3.0327e-218",
+      "distinct_nontrivial_arcs": 12,
+      "largest_normalized_leakage": "436.5456110589",
+      "max_thermal_rescaled_trace_error": "3.2051e-219",
+      "raw_unitary_eigenbasis_residual": "8.3231e-220",
+      "scaled": "H/tau^2, center replaced by alpha=(1-mu)/tau^2 up to <1e-31",
+      "tau": "1e-80",
+      "three_way_leakage_max_error": "5.2124e-216"
+    }
+  ],
+  "boundary": {
+    "boundary_rows": [
+      [
+        32,
+        0.668880159580999,
+        0.37896579286782683
+      ],
+      [
+        128,
+        0.8655256924419721,
+        0.3934628588257628
+      ],
+      [
+        512,
+        1.0621755629442207,
+        0.3973355130043492
+      ],
+      [
+        2048,
+        1.258820761271746,
+        0.3983190818039559
+      ],
+      [
+        8192,
+        1.4554661606584083,
+        0.39856610870518994
+      ]
+    ],
+    "crossover_ratios": [
+      {
+        "T": 31,
+        "Tw": 0.035,
+        "relative_internal": 0.9999986034406204,
+        "w": 0.0011290322580645162
+      },
+      {
+        "T": 127,
+        "Tw": 0.25,
+        "relative_internal": 0.9999959508471149,
+        "w": 0.001968503937007874
+      },
+      {
+        "T": 257,
+        "Tw": 1.2,
+        "relative_internal": 0.9999915247650437,
+        "w": 0.004669260700389105
+      },
+      {
+        "T": 511,
+        "Tw": 4.0,
+        "relative_internal": 0.9999941876361804,
+        "w": 0.007827788649706457
+      },
+      {
+        "T": 1021,
+        "Tw": 8.0,
+        "relative_internal": 0.9999972508530667,
+        "w": 0.007835455435847209
+      },
+      {
+        "T": 2039,
+        "Tw": 8.0,
+        "relative_internal": 0.999999310639195,
+        "w": 0.00392349190779794
+      }
+    ],
+    "expected_boundary_coefficient": 0.14184965709927289,
+    "grid_inside_outside_errors": [
+      0.0007766651074079256,
+      -0.0007766651074075925
+    ],
+    "independent_grid_fourier_residual": 4.90454462513686e-45,
+    "log_slopes": [
+      0.1418497675357468,
+      0.14185289648252544,
+      0.14184952622087368,
+      0.14184967125438372
+    ],
+    "powerspectrum": "S(u)=1+0.3 cos(2 pi u)+0.1 cos(4 pi u), not physical edge",
+    "sinc_crossover_values": [
+      [
+        0.015625,
+        0.015622908626944121,
+        1.4368783081455644e-45
+      ],
+      [
+        0.125,
+        0.12393783559779295,
+        4.3790577010150533e-47
+      ],
+      [
+        0.5,
+        0.4396841272533396,
+        0.0
+      ],
+      [
+        1.0,
+        0.6558374064859618,
+        8.758115402030107e-47
+      ],
+      [
+        2.0,
+        0.7921641937513768,
+        8.758115402030107e-47
+      ],
+      [
+        8.0,
+        0.9304158879232355,
+        8.758115402030107e-47
+      ],
+      [
+        32.0,
+        0.978213400111878,
+        8.758115402030107e-47
+      ]
+    ],
+    "v": 1.4
+  },
+  "exclusions": "Finite tests do not establish Egorov, mixing, boundary asymptotics or the BGS law.",
+  "mpmath": "1.3.0",
+  "phase": {
+    "critical_color_fraction": "2/3 (global 1/2)",
+    "endpoint_tests": 60,
+    "exact_root_subgroup_tests": 126,
+    "max_pointwise_violation": 0.0,
+    "phase_polynomial_tests": 20,
+    "width_times_K": "5/4"
+  },
+  "sha256_script": "259022c1dc8325d81105fbd456dbe94ec3b6f04fbd341622a426bb092f052b1a",
+  "status": "PASS"
+}

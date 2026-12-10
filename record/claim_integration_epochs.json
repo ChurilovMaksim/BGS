@@ -2360,6 +2360,20 @@
       "source": "mathematics/fixed-map/physical_edge_entire_covariance.md",
       "disposition": "10 December 2026 scoped review: Complete normalized Green–Kubo covariance of the two literal logarithmic observation-operator limits at tau=10^-80, with strict negative mixed entry and certified interval for each coefficient. Two finite exact quadratic-field replays use distinct orbit grouping and direct lag algorithms with separate analytic tails; native Lean mixed sum assumes its compiled evaluator, while the sign kernel is axiom-free. The holomorphic pressure transfer is not formalized. Neither eigenbasis diagonal fluctuations nor a Floquet phase covariance or fixed-strength BGS are asserted.",
       "review": "evidence/executions/20261210/physical-edge-entire-covariance/README.md"
+    },
+    {
+      "id": "BGS-TRACE-399",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_phase_localization.md",
+      "disposition": "10 December 2026 scoped review: Original odd-dimensional unitary at tau=10^-80. Relative mixed transform with the true fixed Hermitian edge at logarithmic clocks and lags, polynomial complex tilt radius, positive sequential phase-energy window law. Wide phase arcs give conditional Gaussian law and moments; sharp degree-scale critical arcs give full and moderate deviations and energy-bin overlap but no universal Gaussian class. Lean covers finite window inequalities only; no unitary eigenphase spacing or Heisenberg-time limit.",
+      "review": "evidence/executions/20261210/physical-edge-phase-window/README.md"
+    },
+    {
+      "id": "BGS-TRACE-400",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_phase_boundary.md",
+      "disposition": "10 December 2026 scoped review: Original fixed map and sharp Floquet phase windows. Two-angle weighted correlation yields normalized compression leakage with exact logarithmic coefficient. Actual compressed observable has Gaussian law when Tw→∞ and exact relative compressed variance crossover, including collapse as Tw→0, for sublogarithmic T and wL→∞. No full finite-width law claimed here. Lean covers finite compression and trace window identities; no microscopic phase statement.",
+      "review": "evidence/executions/20261210/physical-edge-phase-window/README.md"
     }
   ],
   "invariants": [
@@ -2408,9 +2422,10 @@
       "EXT-DLMF-BESSEL-TAIL",
       "EXT-BJORKLUND-BYLEHN-2026",
       "EXT-COELHO-PARRY-1990",
-      "EXT-KACHKOVSKIY-SAFAROV-2015"
+      "EXT-KACHKOVSKIY-SAFAROV-2015",
+      "EXT-CHOI-2000-SELBERG-WINDOW"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2427,7 +2442,8 @@
       "record/audits/metadata_cache_refresh_20261210_recovery/report.md",
       "record/audits/metadata_cache_refresh_20261210_revival_witness/report.md",
       "record/audits/metadata_cache_refresh_20261210_bragg_capacity/report.md",
-      "record/audits/metadata_cache_refresh_20261210_edge_thermodynamics/report.md"
+      "record/audits/metadata_cache_refresh_20261210_edge_thermodynamics/report.md",
+      "record/audits/metadata_cache_refresh_20261210_edge_phase_window/report.md"
     ]
   },
   "historical_claim_amendments": [

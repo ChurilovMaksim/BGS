@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[EdgePhaseWindowGuard](Bgs/EdgePhaseWindowGuard.lean) checks four
+finite phase-window and centered compression identities.
+
 [EdgeMixedVariance](Bgs/EdgeMixedVariance.lean) checks the finite norm-
 preserving harmonic aggregation (native evaluator) and the separate
 axiom-free rational-radical sign calculation.
