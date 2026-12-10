@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 10 December 2026: universal spectral recovery and literal arithmetic rigidity
+
+- **BGS-TRACE-381 (proved within the stated scope)**: [sharp finite observation](../mathematics/fixed-map/sharp_finite_form_factor_recovery.md) gives finite ambiguity from a uniform sharp consecutive intensity block, and exact labelled trace-fiber length from the determinant and one linear-size block. This is general, not a reconstruction stability claim.
+- **BGS-TRACE-382 (proved within the stated scope)**: [exact arithmetic rank](../mathematics/fixed-map/frozen_transcendence_rank_transfer.md) grows without bound in all odd dimensions away from multiples of seven. The complete determinant-ideal result and arbitrary-time algebraic independence remain limited to the 43 Galois-certified dimensions.
+- **BGS-TRACE-383 (proved within the stated scope)**: [literal first-band polynomial rigidity](../mathematics/fixed-map/frozen_heisenberg_polynomial_rigidity.md) excludes bounded-degree exact relations among an explicit, growing set of form factors in the original window; absolute size and limiting statistics are not estimated.
+
 ## 10 December 2026: physical Pell contact and complete signed window
 
 - **BGS-TRACE-379 (proved within the stated scope)**: [actual centered contact](../mathematics/fixed-map/pell_centered_mark_contact.md) attains the cluster occupancy factor relative to diagonal variance, while the absolute contact is small. This is a result for the physical complex mark.

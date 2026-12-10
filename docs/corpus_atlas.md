@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**607 maintained proof notes; 10 topic views; 463 core claim IDs.**
+**613 maintained proof notes; 10 topic views; 466 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 371 |
+| proved | 374 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 405 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 411 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -167,6 +167,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Folded phase, local intensity loss and sharp realizability](../mathematics/fixed-map/folded_phase_intensity_realizability_20261130.md) | Consult proof and full ledger |
 | [Resonant cubic control by the folded square of the density](../mathematics/fixed-map/folded_quadratic_resonance_control.md) | `BGS-TRACE-012` (proved) |
 | [A return-phase rearrangement for finite spectral voids](../mathematics/fixed-map/folded_return_void_20261129.md) | Consult proof and full ledger |
+| [An exact good-place norm readout from a block of Laurent form factors](../mathematics/fixed-map/form_factor_valuation_norm.md) | Consult proof and full ledger |
 | [Once-counted reduced distinct-port four-block cancellation](../mathematics/fixed-map/four_block_unmarking.md) | `BGS-TRACE-016` (proved) |
 | [Exact raw metaplectic branches and direct discrete WKB construction](../mathematics/fixed-map/four_branch_parametrix.md) | Consult proof and full ledger |
 | [Rank-two four-cut classification](../mathematics/fixed-map/four_cut_rank_two_classification.md) | `BGS-FORMAL-002` (proved) |
@@ -177,6 +178,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact obstruction to a common antiunitary reversor](../mathematics/fixed-map/frozen_common_antireversor_certificate.md) | `BGS-FM-009` (proved) |
 | [Classical commutator action with an explicit fixed-coupling remainder](../mathematics/fixed-map/frozen_commutator_action.md) | `BGS-FM-015` (proved) |
 | [An effective but submicroscopic gap floor for the frozen propagator](../mathematics/fixed-map/frozen_effective_gap_floor.md) | `BGS-FM-011` (proved) |
+| [The exact algebraic relations among literal eigenvalues and arbitrary trace/form-factor samples](../mathematics/fixed-map/frozen_form_factor_algebraic_freedom.md) | Consult proof and full ledger |
+| [A fourth-moment cyclotomic obstruction to rank one in the literal family](../mathematics/fixed-map/frozen_fourth_rank_floor.md) | Consult proof and full ledger |
+| [All positive-time intensities are linearly independent and the first Heisenberg band has bounded-degree rigidity](../mathematics/fixed-map/frozen_heisenberg_polynomial_rigidity.md) | `BGS-TRACE-383` (proved) |
 | [Frozen kick: an exact full-rank obstruction to sparse comparison](../mathematics/fixed-map/frozen_kick_rank_boundary.md) | `BGS-FM-005` (proved) |
 | [Mesoscopic initial regularity from the existing logarithmic trace window](../mathematics/fixed-map/frozen_mesoscopic_regularity.md) | `BGS-FM-017` (proved) |
 | [Weyl-frequency coercivity and a regularized transfer gap for the actual map](../mathematics/fixed-map/frozen_operator_transfer_coercivity.md) | `BGS-FM-018` (proved) |
@@ -185,6 +189,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The literal Floquet eigenphases generate a projectively Haar orbit in certified dimensions](../mathematics/fixed-map/frozen_projective_kronecker.md) | `BGS-TRACE-378` (proved) |
 | [Seven-cut reduction at the exact frozen coupling](../mathematics/fixed-map/frozen_seven_cut_reduction.md) | `BGS-FM-007` (proved) |
 | [Spectral flow and exact controls for fixed-map shortcuts](../mathematics/fixed-map/frozen_spectral_flow_controls.md) | Consult proof and full ledger |
+| [Exact arithmetic rank transfer and its growth in every coprime odd dimension](../mathematics/fixed-map/frozen_transcendence_rank_transfer.md) | `BGS-TRACE-382` (proved) |
 | [Full spectrum of the index-two integral Weyl cover](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md) | Consult proof and full ledger |
 | [The Gaussian Pell crossover excludes weak Sine₂ and delays void onset](../mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md) | Consult proof and full ledger |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
@@ -419,6 +424,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One fully weighted homoclinic coefficient and its cyclic TRACE-005 subsum](../mathematics/fixed-map/selected_weighted_coefficient.md) | `BGS-TRACE-019` (proved) |
 | [The singular spectrum of the sevenfold arithmetic oldspace](../mathematics/fixed-map/seven_oldspace_singular_spectrum.md) | Consult proof and full ledger |
 | [Shared return orders and time ordering at the literal kick](../mathematics/fixed-map/shared_return_orders_20261130.md) | Consult proof and full ledger |
+| [A sharp universal finite-fiber threshold for consecutive equal-weight spectral intensities](../mathematics/fixed-map/sharp_finite_form_factor_recovery.md) | `BGS-TRACE-381` (proved) |
 | [A period-sensitive Fejér obstruction to the one-spacing void law](../mathematics/fixed-map/short_return_fejer_envelope_20261129.md) | Consult proof and full ledger |
 | [Signed block bounds and exact deck phase information](../mathematics/fixed-map/signed_deck_phase_information_20261129.md) | Consult proof and full ledger |
 | [Local antiunitary for a position-diagonal kick](../mathematics/fixed-map/sixteen_phase_symmetry.md) | `BGS-TRACE-130` (proved) |
