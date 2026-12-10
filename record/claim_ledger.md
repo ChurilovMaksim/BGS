@@ -1699,3 +1699,9 @@ quadratures have a Gaussian fluctuation law and pressure-governed
 deviations at the unchanged pin. Quantitative two-matrix commutation
 and an exact periodic determinant give a nondegenerate joint law.
 This does not settle the eigenphase or signed trace frontier.
+
+
+**TRACE-395.** [Effective fixed edge covariance](../mathematics/fixed-map/physical_edge_sine_variance.md)
+computes the normalized imaginary quadrature variance at the original
+pin to a rigorous absolute error. It uses no numerical fit to
+core quantum eigenphase statistics.

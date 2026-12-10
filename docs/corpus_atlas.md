@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**627 maintained proof notes; 10 topic views; 477 core claim IDs.**
+**628 maintained proof notes; 10 topic views; 478 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 385 |
+| proved | 386 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 425 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 426 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -318,6 +318,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exponential no-shadow cancellation before and after the Heisenberg time](../mathematics/fixed-map/physical_dilute_switches_all_bands_20261208.md) | Consult proof and full ledger |
 | [Joint quantum statistics of the two literal edge quadratures](../mathematics/fixed-map/physical_edge_joint_law.md) | `BGS-TRACE-394` (proved) |
 | [A fixed physical edge: Gaussian operator spectrum, global pressure, and large deviations](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | `BGS-TRACE-393` (proved) |
+| [Exact leading variance and an effective literal-coupling bound for the imaginary quadrature](../mathematics/fixed-map/physical_edge_sine_variance.md) | `BGS-TRACE-395` (proved) |
 | [All independent relative roots: exact planar Boolean mask has a uniform fiberwise Wiener bound](../mathematics/fixed-map/physical_exact_all_root_no_shadow_planar_arrangement.md) | Consult proof and full ledger |
 | [Exact-thirds primitive collective cancellation on a genuine all-relative-root shadow-free subfamily](../mathematics/fixed-map/physical_exact_tripling_grid_shadow_free.md) | Consult proof and full ledger |
 | [Exact-thirds primitive positive obstruction persists after ALL logarithmic common stretches are removed](../mathematics/fixed-map/physical_exact_tripling_positive_no_shadow.md) | Consult proof and full ledger |

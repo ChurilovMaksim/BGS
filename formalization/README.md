@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[EdgeSineVariance](Bgs/EdgeSineVariance.lean) checks exact finite native
+Fourier sums, lag exclusions and the rational Cauchy margins for the
+normalized imaginary-quadrature variance.
+
 [EdgePressurePeriodicGuard](Bgs/EdgePressurePeriodicGuard.lean) checks
 the rational determinant margin used with the two physical periodic
 witnesses. The quantum and thermodynamic limits are analytic.
