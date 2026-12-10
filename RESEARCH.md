@@ -98,6 +98,13 @@ convergence. The zero-mass long-scale estimate is absolute rather
 than relative, and arbitrarily translated short windows can recur.
 It is not a fixed-strength limit.
 
+There are two further independent [spectral observation mechanisms](mathematics/fixed-map/frozen_unique_intensity_readout.md):
+exact phase recovery up to the necessary symmetries in the 43 physical
+certified dimensions, and [quantitative height recovery](mathematics/fixed-map/consecutive_form_factor_heights.md)
+for algebraic nonunit configurations. They distinguish exact algebraic
+identification from numerical conditioning and do not estimate the
+limiting physical spacing law.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized

@@ -12142,6 +12142,53 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Odd Pell dimensions and varying coupling with bounded a_N=N tau_N sqrt(r), not the fixed positive parameter limit. Signed normalized amplitudes and energies converge to a moving clock in weighted norms uniformly over positive resolutions and initial horizon lengths. The atomless matched-profile extension needs the stated rank-squared and moment hypotheses. No arbitrary translated-window uniformity, individual-recurrence bound, unrestricted factorial joint traces or BGS universality. Lean checks the sampled-residue, bin and amplitude-energy inequalities only."
+    },
+    {
+      "id": "BGS-TRACE-385",
+      "title": "Fixed-width spectral intensity windows recover local spread and absolute height",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT EXACT FINITE REPLAYS",
+      "source": "mathematics/fixed-map/consecutive_form_factor_heights.md",
+      "dependencies": [],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/spectral-observation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/spectral_height_replay.py",
+        "computations/verification/adelic_sharpness_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SpectralHeightBudget.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Arbitrary nonzero nodes, including repeats, with exact norm at good finite places, quantitative complex and bad-place bounds, and a sharp logarithmic error in absolute projective height over fixed fields with complex places for N at least 3. Totally real fields and N=2 have the faster stated order. The height concerns algebraic configurations; at the physical unitary complex embedding the modulus spread is one. No numerical phase reconstruction or fixed-strength BGS statistics follow. Lean covers the Fejer mass budget and two-node threshold only."
+    },
+    {
+      "id": "BGS-TRACE-386",
+      "title": "Exact unique recovery and gap-field Galois groups on the certified literal spectra",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT EXACT FINITE REPLAYS",
+      "source": "mathematics/fixed-map/frozen_unique_intensity_readout.md",
+      "dependencies": [
+        "BGS-TRACE-382"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/spectral-observation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_unique_intensity_readout.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FormFactorReadoutStar.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "First N(N-1)/2 positive intensities recover any multiplicative B3 spectrum, against arbitrary complex N-tuples, up to scale, permutation and inversion. This applies to the actual Floquet spectra in exactly the 43 existing certified dimensions at nonzero real algebraic kick time. For certified N at least 3 the exact ratio and unordered cosine-gap splitting fields have the stated finite Galois groups over the field of these intensities. Finite exact identification does not give a stable inversion algorithm, an optimal uniqueness threshold, higher-dimensional physical certificates, or asymptotic spacing statistics. Lean covers only the abstract adjacency and clique kernels."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
