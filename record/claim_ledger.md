@@ -1789,3 +1789,8 @@ unconditional late-time observables.
 **TRACE-418/419.** [The physical Brownian echo theorem](../mathematics/fixed-map/physical_parametric_echo_brownian.md)
 and [the calibrated signed correction](../mathematics/fixed-map/physical_parametric_echo_signed_skew.md)
 are scoped to relative propagators, not microscopic self-spacings.
+
+
+**TRACE-420/421.** [Critical actual phase paths](../mathematics/fixed-map/physical_parametric_eigenphase_path_tightness.md)
+and [their continuity equation](../mathematics/fixed-map/physical_parametric_eigenphase_continuity_equation.md)
+prove path regularity, without identifying one-time or two-time spectra.

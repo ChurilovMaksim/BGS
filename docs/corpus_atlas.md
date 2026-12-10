@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**652 maintained proof notes; 10 topic views; 502 core claim IDs.**
+**654 maintained proof notes; 10 topic views; 504 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 410 |
+| proved | 412 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 450 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 452 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -378,6 +378,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One-sided completion of the full pair law with a sharp positive taper](../mathematics/fixed-map/physical_pair_one_sided_positive_taper.md) | Consult proof and full ledger |
 | [The literal parametric kick echo: a Brownian burst law and an exact microscopic comparison radius](../mathematics/fixed-map/physical_parametric_echo_brownian.md) | `BGS-TRACE-418` (proved) |
 | [A definite first signed correction to the physical Brownian echo process](../mathematics/fixed-map/physical_parametric_echo_signed_skew.md) | `BGS-TRACE-419` (proved) |
+| [Path regularity and a microscopic continuity equation on the critical window](../mathematics/fixed-map/physical_parametric_eigenphase_continuity_equation.md) | `BGS-TRACE-421` (proved) |
+| [Critical-window tightness of the actual eigenphase point-process paths](../mathematics/fixed-map/physical_parametric_eigenphase_path_tightness.md) | `BGS-TRACE-420` (proved) |
 | [Gaussian eigenphase transport and stability of every fixed factorial order](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | `BGS-TRACE-416` (proved) |
 | [The exact antipodal Pell phase average and its short-box obstruction](../mathematics/fixed-map/physical_pell_antipodal_folded_phase_and_short_box_obstruction_20261209.md) | Consult proof and full ledger |
 | [Haar phase and Gaussian log-modulus for the primitive diagonal orbit measure](../mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md) | Consult proof and full ledger |

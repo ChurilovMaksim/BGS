@@ -1,3 +1,4 @@
+import Bgs.CriticalPhasePathGuard
 import Bgs.PhysicalParametricEchoGuard
 import Bgs.EdgeClockCapacity
 import Bgs.ParametricEigenphaseTransportGuard

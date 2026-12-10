@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b13ae9d1f91f0adf675b0326322a2cbec487991c",
+ "source_blob_sha": "6cf6a83a7351f20342b6d932217b4c79b0913dcb",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18503,6 +18503,68 @@
     "analytic_proof",
     "finite_control",
     "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-420",
+   "title": "Critical physical eigenphase path tightness and quantitative compact modulus",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Actual unfolded eigenphase point measures with a single common uniform origin, and coupling shift u sqrt(log N)/N². Tight in continuous vague path topology, translation invariant limit, and expected compact Lipschitz path modulus O(h sqrt(log(1/h))). No simplicity, density hypothesis, unique limit, or nontriviality. Intensity retention is conditional on one marginal UI.",
+   "evidence": [
+    "evidence/executions/20261210/critical-phase-paths/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_critical_path_kinematics.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/CriticalPhasePathGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-421",
+   "title": "Zero quadratic variation and microscopic continuity equation of phase path limits",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Any subsequential actual critical-window eigenphase path law has almost surely absolutely continuous compact Lipschitz statistics with zero quadratic variation, and admits a distributional continuity equation with Gaussian velocity integrability and unique barycentric current in the stated class. No Sine2 marginal or dynamical equation closing the current is supplied. Lean checks finite variation/count inequalities only.",
+   "evidence": [
+    "evidence/executions/20261210/critical-phase-paths/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_critical_path_kinematics.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/CriticalPhasePathGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
     "independent_review",
     "lean_formalization"
    ],
