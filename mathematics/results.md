@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## Sparse-time transfer and late dephasing, 10 December 2026
+
+[TRACE-374](fixed-map/marked_sparse_heisenberg_quantum_rate.md) bounds
+the actual diagonal fluctuation of the coherent edge and transfers
+root energies on a sparse set of selected times. [TRACE-375](fixed-map/marked_long_window_plateau.md)
+gives the rank-one mark covariance and decay at nonzero logarithmic
+lags on sufficiently long, super-Heisenberg windows.
+The [gap-free criterion with sparse collisions](fixed-map/marked_long_window_sparse_collisions.md)
+explains why this dephasing method does not reach order-N windows.
+
 ## Finite coherent marks and arbitrary-time readout, 10 December 2026
 
 [TRACE-372](fixed-map/marked_energy_finite_all_time.md) compares the full
@@ -638,7 +648,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**456 registered claims: 364 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**458 registered claims: 366 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -804,7 +814,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (347 claims)
+### TRACE family (349 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1155,5 +1165,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-371` | **PROVED** | The literal primitive edge is almost everywhere differentiable but residually rough |
 | `BGS-TRACE-372` | **PROVED** | Finite signed physical Weyl-mark energy and sharp early-edge truncation |
 | `BGS-TRACE-373` | **PROVED** | Arbitrary-time stable low-mark readout and a marked endpoint-stability barrier |
+| `BGS-TRACE-374` | **PROVED** | Quantitative diagonal variance of the physical edge and sparse-time transfer |
+| `BGS-TRACE-375` | **PROVED** | Long-window physical mark covariance and robust spectral dephasing |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

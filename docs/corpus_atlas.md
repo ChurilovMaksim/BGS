@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**596 maintained proof notes; 10 topic views; 456 core claim IDs.**
+**601 maintained proof notes; 10 topic views; 458 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 364 |
+| proved | 366 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 394 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 399 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -234,6 +234,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform cancellation of macroscopic coordinate-translation path pairs](../mathematics/fixed-map/macroscopic_coordinate_translation.md) | Consult proof and full ledger |
 | [A finite all-time pair-mark error bound for the original unitary](../mathematics/fixed-map/marked_energy_finite_all_time.md) | `BGS-TRACE-372` (proved) |
 | [An explicit bounded-weight stencil for every return time](../mathematics/fixed-map/marked_explicit_readout_stencil.md) | Consult proof and full ledger |
+| [A log-free dephasing bound for every rectangular marked window](../mathematics/fixed-map/marked_long_window_logfree.md) | Consult proof and full ledger |
+| [A true late-window plateau and signed lag decorrelation of the original coherent marks](../mathematics/fixed-map/marked_long_window_plateau.md) | `BGS-TRACE-375` (proved) |
+| [A dephasing criterion stable under sparse spectral collisions](../mathematics/fixed-map/marked_long_window_sparse_collisions.md) | Consult proof and full ledger |
+| [A signed contact expansion for an arbitrary rectangular spectral window](../mathematics/fixed-map/marked_signed_contact_localization.md) | Consult proof and full ledger |
+| [A sparse-time quantum rate and an operator-norm obstruction for the literal marked edge](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md) | `BGS-TRACE-374` (proved) |
 | [Stable arbitrary-time readout and a microscopic endpoint-stability barrier](../mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md) | `BGS-TRACE-373` (proved) |
 | [Exact signed deletion with a long common block and arbitrarily edited complement](../mathematics/fixed-map/maximal_common_arc_dense_edits.md) | Consult proof and full ledger |
 | [A mesoscopic Toeplitz–Hankel transition for the fixed kicked cat](../mathematics/fixed-map/mesoscopic_kick_toeplitz_hankel_20261208.md) | Consult proof and full ledger |

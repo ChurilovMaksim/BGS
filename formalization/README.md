@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[MarkedCollisionBins](Bgs/MarkedCollisionBins.lean) checks finite ordered
+collision counting, the pigeonhole lower bound and the weighted real
+Schur estimate used in the long-window proximity criterion. It does
+not prove quantum dephasing, Fourier localization, or an asymptotic.
+
 [PrimitiveEdgeFourierVariance](Bgs/PrimitiveEdgeFourierVariance.lean),
 [PrimitiveEdgeFixedJet](Bgs/PrimitiveEdgeFixedJet.lean) and
 [PrimitiveEdgeDiscount](Bgs/PrimitiveEdgeDiscount.lean) check exact

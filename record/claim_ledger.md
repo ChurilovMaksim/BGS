@@ -1,5 +1,10 @@
 # Claim ledger
 
+## 10 December 2026: sparse-time transfer and late marked covariance
+
+- **BGS-TRACE-374 (proved within the stated scope)**: [edge quantum variance](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md), giving sparse Heisenberg sample transfer and an operator-norm short-transfer obstruction. The material does not estimate a full order-N band.
+- **BGS-TRACE-375 (proved within the stated scope)**: [actual late-window covariance](../mathematics/fixed-map/marked_long_window_plateau.md), [log-free dephasing](../mathematics/fixed-map/marked_long_window_logfree.md) and [sparse-collision extension](../mathematics/fixed-map/marked_long_window_sparse_collisions.md). The explicit floor uses the previously reviewed FM-011 theorem and only applies away from multiples of seven. A dephasing time with such control is not a microscopic spacing or trace theorem.
+
 ## 10 December 2026: finite coherent mark energies and stable arbitrary-time readout
 
 - **BGS-TRACE-372 (proved within the stated scope)**: [literal coherent energy](../mathematics/fixed-map/marked_energy_finite_all_time.md). Opposite translations cancel their linear term. Exact older unmarked certificates give a positive, negative, positive open-window sign triple for the actual normalized marked statistic. Operator truncation sharpness is for the early endpoint only.

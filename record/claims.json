@@ -11855,6 +11855,61 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "The stable readout uses noncentral distinct fibres only when the native denominator exceeds twice the cutoff. The rounding obstruction changes the one-step map and is not a counterexample for the literal quantizer. Neither statement evaluates the asymptotic physical marked energy."
+    },
+    {
+      "id": "BGS-TRACE-374",
+      "title": "Quantitative diagonal variance of the physical edge and sparse-time transfer",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND EXACT REPLAY WHERE INDICATED",
+      "source": "mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-006",
+        "BGS-TRACE-369",
+        "BGS-TRACE-371"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/marked-dephasing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/marked_dephasing_20261210/replay_marked_long_window_plateau.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Fixed-small nonzero coupling. Uniform normalized trace error gives root-energy transfer on o(log N) selected Heisenberg times only. The operator coboundary obstruction is for transfer of norm o(log N) and does not rule out scalar signed cancellation. No numerical finite check certifies the analytic asymptotic."
+    },
+    {
+      "id": "BGS-TRACE-375",
+      "title": "Long-window physical mark covariance and robust spectral dephasing",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND EXACT REPLAY WHERE INDICATED",
+      "source": "mathematics/fixed-map/marked_long_window_plateau.md",
+      "dependencies": [
+        "BGS-TRACE-374",
+        "BGS-FM-007",
+        "BGS-FM-008",
+        "BGS-FM-011",
+        "BGS-TRACE-366"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/marked-dephasing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/marked_dephasing_20261210/replay_marked_long_window_plateau.py",
+        "computations/verification/marked_dephasing_20261210/replay_sparse_dephasing.py",
+        "computations/verification/marked_dephasing_20261210/marked_signed_contact_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MarkedCollisionBins.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the literal coupling for odd 7-not-dividing-N, long-window covariance has the stated rank-one and lag limits on effectively super-Heisenberg windows. The explicit floor inherits FM-011 and its external input; the iterated limit does not require the effective floor. Sparse-collision estimates are deterministic; a full-band root transfer is conditional on weighted contact or sublogarithmic occupancy (with two other contact criteria). None of these microscopic hypotheses or the physical order-N signed limit is proved. Lean certifies finite collision counting, the pigeonhole obstruction and the real weighted Schur bound, not the spectral localization or analytic limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
