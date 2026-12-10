@@ -1717,3 +1717,9 @@ law. This is not a physical fixed-coupling spectral theorem.
 has all entries rigorously enclosed at the original kick. The normalized
 Gaussian quadratures have a negative mixed coefficient. The Floquet
 phase statistics and the signed Heisenberg-time limit stay open.
+
+
+**TRACE-399/400.** The [literal phase localization](../mathematics/fixed-map/physical_edge_phase_localization.md)
+and [true compression crossover](../mathematics/fixed-map/physical_edge_phase_boundary.md)
+are explicitly bounded to logarithmic clocks and phase windows, not
+a fixed-strength eigenphase law.

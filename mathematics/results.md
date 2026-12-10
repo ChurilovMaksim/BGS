@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Physical phase windows and sharp compression, 10 December 2026
+
+[TRACE-399](fixed-map/physical_edge_phase_localization.md) localizes the
+logarithmic observation statistics in phase via uniformly relative
+mixed transforms. [TRACE-400](fixed-map/physical_edge_phase_boundary.md)
+computes the actual phase compression boundary logarithm and sharp
+variance crossover. Neither reaches the Heisenberg scale.
+
 ## Complete effective covariance of the physical edge, 10 December 2026
 
 [TRACE-398](fixed-map/physical_edge_entire_covariance.md) encloses all
@@ -772,7 +780,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**481 registered claims: 389 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**483 registered claims: 391 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -938,7 +946,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (372 claims)
+### TRACE family (374 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1314,5 +1322,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-396` | **PROVED** | Complete joint-origin realization and sharp coalescing trace-amplitude bodies |
 | `BGS-TRACE-397` | **PROVED** | Static transport and Toeplitz completion for mixed stationary trace frequencies |
 | `BGS-TRACE-398` | **PROVED** | Certified full covariance and negative mixed Gaussian dependence at the literal edge |
+| `BGS-TRACE-399` | **PROVED** | Relative mixed transforms and phase-conditioned edge laws at the original fixed kick |
+| `BGS-TRACE-400` | **PROVED** | Sharp phase-compression leakage and exact variance crossover for the literal edge |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

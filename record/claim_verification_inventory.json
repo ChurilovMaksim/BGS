@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "8ea27ce8ac486a9505bde32efe4300bc9af272a0",
+ "source_blob_sha": "83f636ebca63d1f4c44eb5fccef006f60944d19b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17851,6 +17851,71 @@
    "methods": [
     "analytic_proof",
     "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-399",
+   "title": "Relative mixed transforms and phase-conditioned edge laws at the original fixed kick",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS AND FORMAL KERNEL",
+   "boundary": "Original odd-dimensional unitary at tau=10^-80. Relative mixed transform with the true fixed Hermitian edge at logarithmic clocks and lags, polynomial complex tilt radius, positive sequential phase-energy window law. Wide phase arcs give conditional Gaussian law and moments; sharp degree-scale critical arcs give full and moderate deviations and energy-bin overlap but no universal Gaussian class. Lean covers finite window inequalities only; no unitary eigenphase spacing or Heisenberg-time limit.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-phase-window/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_phase_localization.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePhaseWindowGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-400",
+   "title": "Sharp phase-compression leakage and exact variance crossover for the literal edge",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS AND FORMAL KERNEL",
+   "boundary": "Original fixed map and sharp Floquet phase windows. Two-angle weighted correlation yields normalized compression leakage with exact logarithmic coefficient. Actual compressed observable has Gaussian law when Tw→∞ and exact relative compressed variance crossover, including collapse as Tw→0, for sublogarithmic T and wL→∞. No full finite-width law claimed here. Lean covers finite compression and trace window identities; no microscopic phase statement.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-phase-window/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_phase_localization.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePhaseWindowGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
     "independent_review",
     "lean_formalization"
    ],
