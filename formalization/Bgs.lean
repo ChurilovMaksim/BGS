@@ -1,3 +1,4 @@
+import Bgs.BraggHarmonicMoments
 import Bgs.EdgeSineVariance
 import Bgs.EdgePressurePeriodicGuard
 import Bgs.BraggAttainment

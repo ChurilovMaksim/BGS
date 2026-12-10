@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**628 maintained proof notes; 10 topic views; 478 core claim IDs.**
+**630 maintained proof notes; 10 topic views; 480 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 386 |
+| proved | 388 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 426 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 428 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -98,6 +98,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact attainment of coherent trace heights in abstract finite spectra](../mathematics/fixed-map/coherent_bragg_attainment.md) | `BGS-TRACE-391` (proved) |
 | [Coherent Bragg capacity in weak local limits of finite spectra](../mathematics/fixed-map/coherent_bragg_capacity.md) | `BGS-TRACE-390` (proved) |
 | [The complete single-frequency envelope, including frequencies tending to zero](../mathematics/fixed-map/coherent_bragg_zero_frequency.md) | `BGS-TRACE-392` (proved) |
+| [Exact joint-origin realization and the complete coalescing trace-amplitude body](../mathematics/fixed-map/coherent_joint_origin_realization.md) | `BGS-TRACE-396` (proved) |
 | [Uniform two-copy collective diffusion and a refined common-noise regulator](../mathematics/fixed-map/collective_diffusion_gap.md) | `BGS-FM-019` (proved) |
 | [Exact collective occupation hierarchy through Heisenberg degree](../mathematics/fixed-map/collective_occupation_hierarchy.md) | Consult proof and full ledger |
 | [Exact projector residual after the collective hierarchy](../mathematics/fixed-map/collective_projector_residual.md) | Consult proof and full ledger |
@@ -256,6 +257,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact signed deletion with a long common block and arbitrarily edited complement](../mathematics/fixed-map/maximal_common_arc_dense_edits.md) | Consult proof and full ledger |
 | [A mesoscopic Toeplitz–Hankel transition for the fixed kicked cat](../mathematics/fixed-map/mesoscopic_kick_toeplitz_hankel_20261208.md) | Consult proof and full ledger |
 | [Exact microscopic noise defect and barriers to deterministic transfer](../mathematics/fixed-map/microscopic_noise_removal.md) | `BGS-FLOW-015` (proved) |
+| [Mixed trace frequencies: reduce joinings to static transport](../mathematics/fixed-map/mixed_frequency_static_transport.md) | `BGS-TRACE-397` (proved) |
 | [Ordered-diagonal interfaces for several and mismatched cycles](../mathematics/fixed-map/mixed_ordered_diagonal.md) | Consult proof and full ledger |
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (verification-pending) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |

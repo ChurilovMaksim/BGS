@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[BraggHarmonicMoments](Bgs/BraggHarmonicMoments.lean) checks the finite
+first-two-harmonics disk bound using complex centered moments.
+
 [EdgeSineVariance](Bgs/EdgeSineVariance.lean) checks exact finite native
 Fourier sums, lag exclusions and the rational Cauchy margins for the
 normalized imaginary-quadrature variance.
