@@ -2717,6 +2717,13 @@
       "source": "mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md",
       "disposition": "10 December 2026 scoped review: A fixed affine flat in any signed collection of original coordinate paths has a modular-kernel Gauss bound with constants exponential in the total steps, when α=Nτ is bounded. Includes signed blocks, pins, open paths and odd composite moduli. Neither a sum over all patterns nor a fixed-nonzero-τ form-factor estimate.",
       "review": "evidence/executions/20261210/native-reversal-crossover/README.md"
+    },
+    {
+      "id": "BGS-TRACE-450",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_native_balanced_trace_moments.md",
+      "disposition": "10 December 2026 scoped review: Complete equal-total-site-occupation sectors of products of original fixed-kick traces have standard joint complex Gaussian moments at distinct clocks with min→∞ and max=o(N^(1/12)); equivalently apply one common iid static diagonal phase preparation to all traces. Diffuse clock bands converge empirically in probability over that phase preparation. No unphased full trace law or Heisenberg claim.",
+      "review": "evidence/executions/20261210/native-balanced-trace-moments/README.md"
     }
   ],
   "invariants": [
@@ -2772,9 +2779,10 @@
       "EXT-FERNANDO-PENE-2022",
       "EXT-WALTERS-1975-BERNOULLI",
       "EXT-NAYAK-1999-RANDOM-ACCESS",
-      "EXT-GROSS-1975-GAUSSIAN-LOGSOBOLEV"
+      "EXT-GROSS-1975-GAUSSIAN-LOGSOBOLEV",
+      "EXT-BROOKS-1941-COLORING"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code. The reviewed Walters and Nayak sources enter only the labeled endpoint information-capacity theorem. Gross enters only one-state band concentration.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code. The reviewed Walters and Nayak sources enter only the labeled endpoint information-capacity theorem. Gross enters only one-state band concentration. Brooks enters the native exclusive-edge conflict packing.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2797,7 +2805,8 @@
       "record/audits/metadata_cache_refresh_20261210_edge_local_limit/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_higher_fluctuations/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_clock_capacity/report.md",
-      "record/audits/metadata_cache_refresh_20261210_native_band_tails_masks/report.md"
+      "record/audits/metadata_cache_refresh_20261210_native_band_tails_masks/report.md",
+      "record/audits/metadata_cache_refresh_20261210_native_balanced_trace_moments/report.md"
     ]
   },
   "historical_claim_amendments": [

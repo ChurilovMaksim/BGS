@@ -1864,3 +1864,9 @@ No lower or upper bound for the full native form factor follows alone.
 **TRACE-448/449.** [The exact weak-kick crossover](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md)
 computes a sector slope from the actual physical generator. [The signed-flat bound](../mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md)
 is a separate modular Hessian estimate only at bounded quantum-scaled coupling.
+
+
+**TRACE-450.** [Joint native balanced-sector moments](../mathematics/fixed-map/physical_native_balanced_trace_moments.md)
+hold for arbitrary distinct growing polynomial clocks in the prescribed range;
+only exact native balanced occupations or the equivalent common external phase
+preparation are evaluated.

@@ -1,0 +1,3 @@
+# Brooks coloring in the native balanced-sector trace argument
+
+[Brooks, opening theorem on p. 194](https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/on-colouring-the-nodes-of-a-network/546AD533E0FDCFD02755AC34B0972D0E) applies at maximum degree twelve after the internal exclusion of K_13. Odd cycle exceptions have degree two and need only three colors. [Diaconis–Shahshahani, §4](https://www.cambridge.org/core/journals/journal-of-applied-probability/article/on-the-eigenvalues-of-random-matrices/EC5E11265679F60B726244B1DF9B35A4) is a comparison for Haar-unitary powers, not an input to the native site-phase proof. The original unphased powers are not claimed to have this law.

@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Joint trace law in the balanced native occupation sectors
+
+[TRACE-450](fixed-map/physical_native_balanced_trace_moments.md)
+evaluates all fixed mixed balanced trace moments at growing polynomial
+clocks, including moments for a common static phase preparation.
+This is not the corresponding law for the unphased traces.
+
 ## Weak-kick symmetry crossover in the equal-occupation sector
 
 [TRACE-448](fixed-map/physical_native_equal_occupation_reversal_crossover.md)
@@ -966,7 +973,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**532 registered claims: 440 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**533 registered claims: 441 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1132,7 +1139,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (423 claims)
+### TRACE family (424 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1559,5 +1566,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-447` | **PROVED** | Complete once-counted native equal-occupation sector has the unitary ramp at polynomial clocks |
 | `BGS-TRACE-448` | **PROVED** | Exact weak-kick coordinate reversal crossover in the native equal-occupation ramp |
 | `BGS-TRACE-449` | **PROVED** | Exact modular Hessian control of signed-affine native flats at bounded quantum-scaled kick |
+| `BGS-TRACE-450` | **PROVED** | All joint polynomial-clock Gaussian trace moments of the complete native balanced-occupation sectors |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "d5add75b0e9de3f13d05c84d0e79c0fe3ceca76d",
+ "source_blob_sha": "9aa99fc6205f115ef9a0f0285b67175cbd05893c",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19454,6 +19454,39 @@
    "methods": [
     "analytic_proof",
     "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-450",
+   "title": "All joint polynomial-clock Gaussian trace moments of the complete native balanced-occupation sectors",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Complete equal-total-site-occupation sectors of products of original fixed-kick traces have standard joint complex Gaussian moments at distinct clocks with min→∞ and max=o(N^(1/12)); equivalently apply one common iid static diagonal phase preparation to all traces. Diffuse clock bands converge empirically in probability over that phase preparation. No unphased full trace law or Heisenberg claim.",
+   "evidence": [
+    "evidence/executions/20261210/native-balanced-trace-moments/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_balanced_moments.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeBalancedMomentsGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "external_theorem",
     "lean_formalization"
    ],
    "unevidenced": false,

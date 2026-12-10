@@ -13787,6 +13787,32 @@
         "computations/verification/replay_native_weak_kick_signed_gauss.py"
       ],
       "boundary": "A fixed affine flat in any signed collection of original coordinate paths has a modular-kernel Gauss bound with constants exponential in the total steps, when α=Nτ is bounded. Includes signed blocks, pins, open paths and odd composite moduli. Neither a sum over all patterns nor a fixed-nonzero-τ form-factor estimate."
+    },
+    {
+      "id": "BGS-TRACE-450",
+      "title": "All joint polynomial-clock Gaussian trace moments of the complete native balanced-occupation sectors",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_balanced_trace_moments.md",
+      "dependencies": [
+        "BGS-TRACE-447"
+      ],
+      "external_dependencies": [
+        "EXT-BROOKS-1941-COLORING"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/native-balanced-trace-moments/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_balanced_moments.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedMomentsGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Complete equal-total-site-occupation sectors of products of original fixed-kick traces have standard joint complex Gaussian moments at distinct clocks with min→∞ and max=o(N^(1/12)); equivalently apply one common iid static diagonal phase preparation to all traces. Diffuse clock bands converge empirically in probability over that phase preparation. No unphased full trace law or Heisenberg claim."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
