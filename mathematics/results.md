@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## The odd Pell Abel statistic, 10 December 2026
+
+[TRACE-367](fixed-map/pinned_abel_second_order.md) separates finite literal
+coupling losses (33 odd Pell indices) from the small varying-coupling
+curvature law. [TRACE-368](fixed-map/pinned_abel_crossover.md) evaluates
+the full scaled Abel transform and localizes its limiting energy to
+clock multiples in a separate varying-coupling regime. Neither result
+implies a fixed-strength pair limit.
+
 ## Sparse-label transfer, 10 December 2026
 
 [TRACE-366](trace-bridge/sparse_factorial_weight_transfer.md) (proved at
@@ -606,7 +615,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**449 registered claims: 357 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**451 registered claims: 359 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -772,7 +781,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (340 claims)
+### TRACE family (342 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1116,5 +1125,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-364` | **PROVED** | Microscopic norm transfer for the designated weight and sharp abstract examples |
 | `BGS-TRACE-365` | **PROVED** | One-sided weak-law constraints and recovery of all second-order tests |
 | `BGS-TRACE-366` | **PROVED** | Sparse-label transfer of repulsive factorial laws at any fixed order |
+| `BGS-TRACE-367` | **PROVED** | Finite pinned Abel losses and the Pell curvature law |
+| `BGS-TRACE-368` | **PROVED** | Full Abel and trace-energy crossover on odd Pell clocks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

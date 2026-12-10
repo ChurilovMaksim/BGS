@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[PinnedAbelPellWindow](Bgs/PinnedAbelPellWindow.lean) checks the finite
+Pell inequalities for 28 indices and two exact lower bounds by kernel
+reduction. Neither the analytic Abel argument nor the sharper
+33-index rational enclosure is verified by Lean.
+
 [SparsePairTransfer](Bgs/SparsePairTransfer.lean) checks universal discrete
 two-scale occupancy and sparse-deletion inequalities at pair order.
 The [factorial transfer theorem](../mathematics/trace-bridge/sparse_factorial_weight_transfer.md)

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**583 maintained proof notes; 10 topic views; 449 core claim IDs.**
+**586 maintained proof notes; 10 topic views; 451 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 357 |
+| proved | 359 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 381 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 384 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -353,6 +353,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform signed displacement decay from packet packing and entropy](../mathematics/fixed-map/physical_uniform_signed_winding_entropy_20261204.md) | Consult proof and full ledger |
 | [Arbitrary flat twists and exponential damping of exact physical double repeats](../mathematics/fixed-map/physical_uniform_twist_full_primitive_shadow_20261206.md) | Consult proof and full ledger |
 | [Orientation and the cyclic ramp in the physical Weyl expansion](../mathematics/fixed-map/physical_weyl_dihedral_ramp_20261208.md) | Consult proof and full ledger |
+| [The full Abel crossover of a Gaussian-broadened Pell clock](../mathematics/fixed-map/pinned_abel_crossover.md) | `BGS-TRACE-368` (proved) |
+| [Signed Abel response of a linear toral quantization and finite checks at the physical pin](../mathematics/fixed-map/pinned_abel_note.md) | Consult proof and full ledger |
+| [A downhill interval for the full Abel statistic at the actual coupling](../mathematics/fixed-map/pinned_abel_second_order.md) | `BGS-TRACE-367` (proved) |
 | [Principal WKB polar quantization and smooth spectral transport](../mathematics/fixed-map/polar_wkb_quantization_stability.md) | Consult proof and full ledger |
 | [Position-chain mixing, cyclic ramp and a marked three-link estimate](../mathematics/fixed-map/position_chain_mixing.md) | `BGS-FM-021` (proved) |
 | [Positive-time trace expansion at the Pell dimension \(u_{205}\)](../mathematics/fixed-map/positive_time_spike.md) | `BGS-TRACE-119` (proved) |
