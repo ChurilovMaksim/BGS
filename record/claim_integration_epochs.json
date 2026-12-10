@@ -2486,6 +2486,13 @@
       "source": "mathematics/fixed-map/physical_parametric_eigenphase_transport.md",
       "disposition": "10 December 2026 scoped review: Actual nearby one-parameter coupling family about tau=10^-80. Global sub-Gaussian eigenphase transport at scale |delta|N²/sqrt(log N) yields pair-law transfer under a uniform v² sqrt(log(2+v)) reference bin moment; this square-root logarithm is sharp for Gaussian transport alone. No benchmark or microscopic limit is supplied. Lean verifies finite two-point convexity and exact pair-count guards.",
       "review": "evidence/executions/20261210/parametric-eigenphase-transport/README.md"
+    },
+    {
+      "id": "BGS-TRACE-417",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_clock_capacity.md",
+      "disposition": "10 December 2026 scoped review: Literal physical kick at tau=10^-80. Exact binary records at 32-clock spacing and actual Lüders recovery in a small logarithmic window. Beyond logarithmic order, any N-dimensional encoding has an adaptive history and random-access obstruction, with genuine area-average lower bound for one smooth detector. Packet-specific one-clock minimax applies to unsqueezed tents in the stated time range only. No obstruction to unconditional scalar trace laws or microscopic phase universality. Lean checks finite arithmetic/word-budget guards.",
+      "review": "evidence/executions/20261210/physical-edge-clock-capacity/README.md"
     }
   ],
   "invariants": [
@@ -2538,9 +2545,11 @@
       "EXT-CHOI-2000-SELBERG-WINDOW",
       "EXT-MELBOURNE-NICOL-2006",
       "EXT-KALININ-2011",
-      "EXT-FERNANDO-PENE-2022"
+      "EXT-FERNANDO-PENE-2022",
+      "EXT-WALTERS-1975-BERNOULLI",
+      "EXT-NAYAK-1999-RANDOM-ACCESS"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code. The reviewed Walters and Nayak sources enter only the labeled endpoint information-capacity theorem.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2561,7 +2570,8 @@
       "record/audits/metadata_cache_refresh_20261210_edge_phase_window/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_compression_crossover/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_local_limit/report.md",
-      "record/audits/metadata_cache_refresh_20261210_edge_higher_fluctuations/report.md"
+      "record/audits/metadata_cache_refresh_20261210_edge_higher_fluctuations/report.md",
+      "record/audits/metadata_cache_refresh_20261210_edge_clock_capacity/report.md"
     ]
   },
   "historical_claim_amendments": [

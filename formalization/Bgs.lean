@@ -1,3 +1,4 @@
+import Bgs.EdgeClockCapacity
 import Bgs.ParametricEigenphaseTransportGuard
 import Bgs.EdgeFunctionalCalculusArithmetic
 import Bgs.FactorialEchoTransferGuard

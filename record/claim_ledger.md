@@ -1779,3 +1779,8 @@ separate physical edge arithmetic from conditional eigenphase pair transfer.
 **TRACE-416.** The [physical parametric phase transport theorem](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md)
 gives global Gaussian tails and sharp logarithmic pair stability; it
 does not establish a microscopic limit for either coupling.
+
+
+**TRACE-417.** The [physical clock theorem](../mathematics/fixed-map/physical_edge_clock_capacity.md)
+separates operational logarithmic trajectory reconstruction from
+unconditional late-time observables.

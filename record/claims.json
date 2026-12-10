@@ -12943,6 +12943,34 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual one-parameter family about tau=10^-80. Global sub-Gaussian eigenphase transport at scale |delta|N²/sqrt(log N) yields O(scale) transfer for compact Lipschitz local factorial tests of every fixed order q, under a uniform reference v^q[log(2+v)]^((q−1)/2) bin moment; exponent and rate sharp under Gaussian transport alone. No benchmark or microscopic limit is supplied. Lean verifies finite two-point convexity and exact pair-count guards."
+    },
+    {
+      "id": "BGS-TRACE-417",
+      "title": "Physical 32-clock endpoint horseshoe and logarithmic information-capacity ceiling",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_edge_clock_capacity.md",
+      "dependencies": [
+        "BGS-TRACE-412",
+        "BGS-TRACE-414"
+      ],
+      "external_dependencies": [
+        "EXT-WALTERS-1975-BERNOULLI",
+        "EXT-NAYAK-1999-RANDOM-ACCESS"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-clock-capacity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_clock_capacity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeClockCapacity.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Literal physical kick at tau=10^-80. Exact binary records at 32-clock spacing and actual Lüders recovery in a small logarithmic window. Beyond logarithmic order, any N-dimensional encoding has an adaptive history and random-access obstruction, with genuine area-average lower bound for one smooth detector. Packet-specific one-clock minimax applies to unsqueezed tents in the stated time range only. No obstruction to unconditional scalar trace laws or microscopic phase universality. Lean checks finite arithmetic/word-budget guards."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
