@@ -12545,6 +12545,34 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map and sharp Floquet phase windows. Two-angle weighted correlation yields normalized compression leakage with exact logarithmic coefficient. Actual compressed observable has Gaussian law when Tw→∞ and exact relative compressed variance crossover, including collapse as Tw→0, for sublogarithmic T and wL→∞. No full finite-width law claimed here. Lean covers finite compression and trace window identities; no microscopic phase statement."
+    },
+    {
+      "id": "BGS-TRACE-401",
+      "title": "Determinate non-Gaussian finite-band spectrum of the literal edge compression",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+      "source": "mathematics/fixed-map/physical_edge_compression_crossover_law.md",
+      "dependencies": [
+        "BGS-TRACE-393",
+        "BGS-TRACE-399",
+        "BGS-TRACE-400"
+      ],
+      "external_dependencies": [
+        "EXT-MELBOURNE-NICOL-2006"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-compression-crossover/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_compression_crossover.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeCompressionCrossoverGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original odd-dimensional unitary at tau=10^-80. Actual Hermitian compression, not the sequential measurement or Floquet diagonal. At T→∞, T=o(log N), wT→ξ∈(0,∞) its full deterministic spectral law is the moving-increment Gaussian Toeplitz compression law, via all Wick-span moments. Provably non-Gaussian in small fixed ξ and sufficiently large finite ξ, not every intermediate ξ. Endpoint comparisons are iterated family limits, not all simultaneous sequences. Lean checks finite moment/kernel identities only. No microscopic eigenphase-spacing law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

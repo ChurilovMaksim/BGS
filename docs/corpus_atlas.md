@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**633 maintained proof notes; 10 topic views; 483 core claim IDs.**
+**634 maintained proof notes; 10 topic views; 484 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 391 |
+| proved | 392 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 431 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 432 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -318,6 +318,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
 | [Exponential no-shadow cancellation before and after the Heisenberg time](../mathematics/fixed-map/physical_dilute_switches_all_bands_20261208.md) | Consult proof and full ledger |
+| [The finite-band law of a physical phase compression](../mathematics/fixed-map/physical_edge_compression_crossover_law.md) | `BGS-TRACE-401` (proved) |
 | [The complete fixed-coupling edge covariance and its nonzero mixed term](../mathematics/fixed-map/physical_edge_entire_covariance.md) | `BGS-TRACE-398` (proved) |
 | [Joint quantum statistics of the two literal edge quadratures](../mathematics/fixed-map/physical_edge_joint_law.md) | `BGS-TRACE-394` (proved) |
 | [A fixed physical edge: Gaussian operator spectrum, global pressure, and large deviations](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | `BGS-TRACE-393` (proved) |

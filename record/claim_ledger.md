@@ -1723,3 +1723,8 @@ phase statistics and the signed Heisenberg-time limit stay open.
 and [true compression crossover](../mathematics/fixed-map/physical_edge_phase_boundary.md)
 are explicitly bounded to logarithmic clocks and phase windows, not
 a fixed-strength eigenphase law.
+
+
+**TRACE-401.** The [full finite-band compression law](../mathematics/fixed-map/physical_edge_compression_crossover_law.md)
+determines every fixed moment at the original kick. Its genuine non-Gaussian
+regimes concern actual compressed observation eigenvalues, not Floquet phase gaps.

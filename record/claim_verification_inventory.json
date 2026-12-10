@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "83f636ebca63d1f4c44eb5fccef006f60944d19b",
+ "source_blob_sha": "87d6137870a2123abc9f3ed9e394c32c8cb6790b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17918,6 +17918,39 @@
     "float_numerics",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-401",
+   "title": "Determinate non-Gaussian finite-band spectrum of the literal edge compression",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "Original odd-dimensional unitary at tau=10^-80. Actual Hermitian compression, not the sequential measurement or Floquet diagonal. At T→∞, T=o(log N), wT→ξ∈(0,∞) its full deterministic spectral law is the moving-increment Gaussian Toeplitz compression law, via all Wick-span moments. Provably non-Gaussian in small fixed ξ and sufficiently large finite ξ, not every intermediate ξ. Endpoint comparisons are iterated family limits, not all simultaneous sequences. Lean checks finite moment/kernel identities only. No microscopic eigenphase-spacing law.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-compression-crossover/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_compression_crossover.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeCompressionCrossoverGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
