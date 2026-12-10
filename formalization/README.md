@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeCoordinateRigidityGuard](Bgs/NativeCoordinateRigidityGuard.lean)
+checks finite modular, quadratic, and residue-field algebra in the native rigidity proofs.
+
 [NativeHighChargePowerGuard](Bgs/NativeHighChargePowerGuard.lean)
 checks local color and support arithmetic for the Fourier-power result.
 

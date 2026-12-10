@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Exact native mask and coordinate rigidity
+
+[TRACE-455](fixed-map/physical_native_coordinate_monomial_rigidity.md),
+[TRACE-456](fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) and
+[TRACE-457](fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md)
+obstruct exact isospectral dephasing in their stated algebraic scopes.
+None of these is a bound for approximate dephasing or spectral statistics.
+
 ## Fourier power of the native form factor
 
 [TRACE-454](fixed-map/physical_native_high_charge_fourier_power.md)
@@ -989,7 +997,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**537 registered claims: 445 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**540 registered claims: 448 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1155,7 +1163,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (428 claims)
+### TRACE family (431 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1587,5 +1595,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-452` | **PROVED** | Uniform marked-hole norm control of the genuine native matrix |
 | `BGS-TRACE-453` | **PROVED** | Explicit growing cutoff for signed unequal-occupation shells in the original physical form factor |
 | `BGS-TRACE-454` | **PROVED** | Absolute native form-factor Fourier-power localization at zero and maximal occupation support |
+| `BGS-TRACE-455` | **PROVED** | Exact coordinate monomial rigidity at the nonzero algebraic native kick |
+| `BGS-TRACE-456` | **PROVED** | Prime-dimensional algebraic-field dephasing obstruction to exact isospectrality |
+| `BGS-TRACE-457` | **PROVED** | Algebraic trace injectivity and exact row-transversal rank of the physical fixed kick |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
