@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## Literal edge observable thermodynamics, 10 December 2026
+
+[TRACE-393](fixed-map/physical_edge_operator_thermodynamics.md) transfers
+the Gaussian, real-pressure and large deviation laws to the original
+fixed-strength logarithmic-time Hermitian edge measurement.
+[TRACE-394](fixed-map/physical_edge_joint_law.md) gives their bivariate
+version, positive covariance and rotation-set support. These are
+operator spectra, not the local eigenphase law of the Floquet map.
+
 ## Sharp trace heights for a prescribed stationary limit, 10 December 2026
 
 [TRACE-391](fixed-map/coherent_bragg_attainment.md) realizes the exact
@@ -740,7 +749,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**475 registered claims: 383 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**477 registered claims: 385 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -906,7 +915,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (366 claims)
+### TRACE family (368 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1276,5 +1285,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-390` | **PROVED** | Coherent Bragg capacity, threshold counts, and marked local-limit budgets |
 | `BGS-TRACE-391` | **PROVED** | Sharp stationary Fourier–Bohr trace envelopes and simultaneous ergodic attainment |
 | `BGS-TRACE-392` | **PROVED** | Exact stationary trace envelope at sublinear times by invariant-density rearrangement |
+| `BGS-TRACE-393` | **PROVED** | Gaussian spectrum and global Gibbs deviations of the literal Hermitian edge operator |
+| `BGS-TRACE-394` | **PROVED** | Joint nondegenerate Gaussian, deviations, and rotation-set support for both physical edge quadratures |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,0 +1,117 @@
+{
+  "exact_tent_invariants": "sum u^2=(2L^3+L)/3, sum |Delta u|^2=2L",
+  "exclusions": "No numerical test of mixing, CLT, LDP, or central BGS.",
+  "frame": [
+    {
+      "N": 3,
+      "cyclotomic_degree": 2,
+      "exact_frame_mode_entries": 117,
+      "native_modes": 13,
+      "squared_integer_norm": 1,
+      "tent_width": 1
+    },
+    {
+      "N": 5,
+      "cyclotomic_degree": 4,
+      "exact_frame_mode_entries": 325,
+      "native_modes": 13,
+      "squared_integer_norm": 6,
+      "tent_width": 2
+    },
+    {
+      "N": 7,
+      "cyclotomic_degree": 6,
+      "exact_frame_mode_entries": 637,
+      "native_modes": 13,
+      "squared_integer_norm": 6,
+      "tent_width": 2
+    },
+    {
+      "N": 9,
+      "cyclotomic_degree": 6,
+      "exact_frame_mode_entries": 1053,
+      "native_modes": 13,
+      "squared_integer_norm": 19,
+      "tent_width": 3
+    },
+    {
+      "N": 11,
+      "cyclotomic_degree": 10,
+      "exact_frame_mode_entries": 1573,
+      "native_modes": 13,
+      "squared_integer_norm": 19,
+      "tent_width": 3
+    },
+    {
+      "N": 15,
+      "cyclotomic_degree": 8,
+      "exact_frame_mode_entries": 2925,
+      "native_modes": 13,
+      "squared_integer_norm": 19,
+      "tent_width": 3
+    }
+  ],
+  "normalized_Hermitian_tail_per_clock_bound": "11289062500/420707233300201",
+  "physical_diagnostic": {
+    "mpmath_version": "1.3.0",
+    "non_claim": "Matrix computations are high-precision regressions, not interval enclosures.",
+    "precision_decimal": 215,
+    "rigorous_truncation_and_center_cost_per_clock": "1156*(5/29)^10+1e-31",
+    "rows": [
+      {
+        "N": 3,
+        "R": 10,
+        "T": 3,
+        "center": "(1-mu)/tau^2 replaced by V/2, error <1e-31",
+        "conditional_second_moment_max_residual": "3.156e-213",
+        "eigmax": "289.67747521947802174",
+        "eigmin": "262.87312637806878357",
+        "hilbert_schmidt": "276.34036543034518987",
+        "log_jensen_gap_tilts_minus_plus_point01": [
+          "0.0007230390926829733",
+          "0.00082549966343727"
+        ],
+        "mean": "276.12353391250903416",
+        "scaled_by": "tau^-2",
+        "tau": "1e-80"
+      },
+      {
+        "N": 5,
+        "R": 10,
+        "T": 3,
+        "center": "(1-mu)/tau^2 replaced by V/2, error <1e-31",
+        "conditional_second_moment_max_residual": "1.021e-212",
+        "eigmax": "270.04362714262846855",
+        "eigmin": "228.44167709032117282",
+        "hilbert_schmidt": "249.62150300533027788",
+        "log_jensen_gap_tilts_minus_plus_point01": [
+          "1.354228956682309e-5",
+          "1.106800410099664e-5"
+        ],
+        "mean": "249.09775129272214211",
+        "scaled_by": "tau^-2",
+        "tau": "1e-80"
+      },
+      {
+        "N": 7,
+        "R": 10,
+        "T": 3,
+        "center": "(1-mu)/tau^2 replaced by V/2, error <1e-31",
+        "conditional_second_moment_max_residual": "4.456e-213",
+        "eigmax": "30.742112426222630027",
+        "eigmin": "-37.984950056722935774",
+        "hilbert_schmidt": "26.327093357806699174",
+        "log_jensen_gap_tilts_minus_plus_point01": [
+          "0.01267718311668848",
+          "0.01115922576231154"
+        ],
+        "mean": "-0.66837005271479292812",
+        "scaled_by": "tau^-2",
+        "tau": "1e-80"
+      }
+    ]
+  },
+  "self_sha256": "c0f97160e1c7f8bc325beaacab9c381013662d62cfcd00c1ff9f45722576a13b",
+  "status": "PASS",
+  "total_exact_matrix_entries": 6630
+}

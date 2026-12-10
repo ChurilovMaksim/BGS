@@ -16,6 +16,14 @@ retained-intensity local limit. It includes a marked matrix version and
 separates fixed-height peaks from shrinking clouds. It does not construct
 a peak for the physical map.
 
+The [literal edge operator laws](mathematics/fixed-map/physical_edge_operator_thermodynamics.md)
+give Gaussian and large-deviation limits for Hermitian Birkhoff
+observation spectra at logarithmic clocks. The
+[joint law](mathematics/fixed-map/physical_edge_joint_law.md) supplies
+two nondegenerate quadratures and their full rotation-set support.
+These are fixed-strength results on operators, not on the Floquet
+eigenphases or the signed Heisenberg-time energies.
+
 Two distinct developments of 9 December change the next test, not the
 status of the conjecture:
 
