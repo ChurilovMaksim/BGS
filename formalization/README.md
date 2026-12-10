@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeReturnConvolutionGuard](Bgs/NativeReturnConvolutionGuard.lean)
+checks finite return-noise and short–long closure controls.
+
 [NativeReturnBandGuard](Bgs/NativeReturnBandGuard.lean)
 checks the scalar variance-absorption step from the native band proof.
 

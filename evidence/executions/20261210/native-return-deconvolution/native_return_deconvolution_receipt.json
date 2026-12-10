@@ -1,0 +1,102 @@
+{
+  "exact": {
+    "exact_second_phase_contractions": 68,
+    "exact_signed_cubic_contractions": 68,
+    "exact_connected_fourth_extra_checks": 68,
+    "exact_coordinate_sample_budget_tests": 176
+  },
+  "native": [
+    {
+      "N": 3,
+      "base_tau": "1e-80",
+      "dps": 165,
+      "quartic_state_count": 9,
+      "exact_Sidon_matches": 15,
+      "signed_true_covariance_checks": 36,
+      "all_start_sparse_dense_frame": 36,
+      "max_residual": "3.09072e-166"
+    },
+    {
+      "N": 5,
+      "base_tau": "1e-80",
+      "dps": 165,
+      "quartic_state_count": 25,
+      "exact_Sidon_matches": 45,
+      "signed_true_covariance_checks": 36,
+      "all_start_sparse_dense_frame": 36,
+      "max_residual": "4.08271e-166"
+    },
+    {
+      "N": 7,
+      "base_tau": "1e-80",
+      "dps": 165,
+      "quartic_state_count": 49,
+      "exact_Sidon_matches": 91,
+      "signed_true_covariance_checks": 36,
+      "all_start_sparse_dense_frame": 36,
+      "max_residual": "8.14649e-166"
+    },
+    {
+      "N": 9,
+      "base_tau": "1e-80",
+      "dps": 165,
+      "quartic_state_count": 121,
+      "exact_Sidon_matches": 153,
+      "signed_true_covariance_checks": 36,
+      "all_start_sparse_dense_frame": 36,
+      "max_residual": "4.07431e-166"
+    },
+    {
+      "N": 13,
+      "base_tau": "1e-80",
+      "dps": 165,
+      "quartic_state_count": 169,
+      "exact_Sidon_matches": 325,
+      "signed_true_covariance_checks": 36,
+      "all_start_sparse_dense_frame": 36,
+      "max_residual": "8.14064e-166"
+    }
+  ],
+  "cubic": {
+    "disjoint_literal_triangle_characteristic_controls": 22,
+    "max_N_times_remainder": "0.039328312379",
+    "sign_margin_controls": [
+      [
+        3,
+        -1,
+        "0.105521147159",
+        "0.08871673787668"
+      ],
+      [
+        384,
+        -1,
+        "0.08882993118016",
+        "0.08871673787668"
+      ],
+      [
+        24576,
+        -1,
+        "0.08871850451265",
+        "0.08871673787668"
+      ],
+      [
+        3,
+        1,
+        "-0.105521147159",
+        "-0.08871673787668"
+      ],
+      [
+        384,
+        1,
+        "-0.08882993118016",
+        "-0.08871673787668"
+      ],
+      [
+        24576,
+        1,
+        "-0.08871850451265",
+        "-0.08871673787668"
+      ]
+    ]
+  }
+}

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "dc24b55b2f88c59fb4bd96961b29f1d13ba999bc",
+ "source_blob_sha": "4d4571e36c106a55fac10c37ee0e3faa31981cc6",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19073,6 +19073,70 @@
    "methods": [
     "analytic_proof",
     "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-438",
+   "title": "One-state self-trace amplitude deconvolution at shrinking smoothed resolution",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original odd-dimensional native position preparation. Uniform bounded Hermitian zero-diagonal quadratic CLT and signed cubic term, plus one-state empirical Gaussian deconvolution at arbitrary starts and stated short distinct offsets. Fourier-smoothed resolution of order 1/sqrt(log log N), no central tightness needed for this comparison. No Gaussianity or CUE law for central amplitudes is asserted.",
+   "evidence": [
+    "evidence/executions/20261210/native-return-deconvolution/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_return_deconvolution.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeReturnConvolutionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-439",
+   "title": "Native short–long contraction and physical endpoint deletion at the BGS scale",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Literal original matrix; the connected short-long bilinear covariance over preparations recovers the central trace vector at natural Heisenberg normalization uniformly over arbitrary late starts. Deterministic short-leg deletion tradeoff and sublinear sampled diagonal returns are scoped as stated. Does not evaluate the surviving off-diagonal path class. Lean verifies finite identities only.",
+   "evidence": [
+    "evidence/executions/20261210/native-return-deconvolution/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_return_deconvolution.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeReturnConvolutionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
     "independent_review",
     "lean_formalization"
    ],

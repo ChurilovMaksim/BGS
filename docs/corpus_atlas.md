@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**671 maintained proof notes; 10 topic views; 520 core claim IDs.**
+**673 maintained proof notes; 10 topic views; 522 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 428 |
+| proved | 430 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 469 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 471 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -406,9 +406,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Bounded signed sum for two prescribed sharp half-return blanks](../mathematics/fixed-map/physical_sharp_disjoint_half_lag_2026-12-08.md) | Consult proof and full ledger |
 | [Mixed-fibre estimates for the sharp disjoint half-return](../mathematics/fixed-map/physical_sharp_disjoint_half_lag_transfer_2026-12-08.md) | Consult proof and full ledger |
 | [Sharp trace simplexes and a positive three-anchor variance](../mathematics/fixed-map/physical_sharp_trace_simplex_20261208.md) | Consult proof and full ledger |
+| [A connected short–long contraction reads the original central trace at its Heisenberg normalization](../mathematics/fixed-map/physical_short_long_covariance_closure.md) | `BGS-TRACE-439` (proved) |
 | [Actual Bloch energy equidistribution against bounded tests of stretched-exponential degree](../mathematics/fixed-map/physical_signed_winding_multicut_20261204.md) | Consult proof and full ledger |
 | [True ordinary Abel cancellation for all maximal marks at one displacement](../mathematics/fixed-map/physical_single_shift_complete_renewal_abel_2026-12-04.md) | Consult proof and full ledger |
 | [All fixed orders: invertible local correlation hierarchy of one prepared spectral measure](../mathematics/fixed-map/physical_single_state_correlation_hierarchy.md) | `BGS-TRACE-436` (proved) |
+| [The original long return of a flat state: Gaussian noise, exact protected scalar and one-state deconvolution](../mathematics/fixed-map/physical_single_state_gaussian_return_noise.md) | `BGS-TRACE-438` (proved) |
 | [A calibrated one-state readout of the original microscopic pairs and Heisenberg band](../mathematics/fixed-map/physical_single_state_pair_readout.md) | `BGS-TRACE-435` (proved) |
 | [The literal fixed spectrum from one phase-only state in its original position coordinates](../mathematics/fixed-map/physical_single_state_spectral_measure.md) | `BGS-TRACE-434` (proved) |
 | [Two leading size-three maximal-match motifs for the physical coordinate trace](../mathematics/fixed-map/physical_size_three_maximal_match_leading_motifs_2026-12-04.md) | Consult proof and full ledger |

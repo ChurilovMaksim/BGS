@@ -1832,3 +1832,8 @@ evaluation of the Heisenberg return or a sine-law proof.
 **TRACE-437.** [The native time-band variance theorem](../mathematics/fixed-map/physical_native_time_band_concentration.md)
 gives an equivalent one-state positive time-energy criterion without
 a local count condition, and a baseline-free two-state cross-check.
+
+
+**TRACE-438/439.** [The native return-noise law](../mathematics/fixed-map/physical_single_state_gaussian_return_noise.md)
+and [short–long connected closure](../mathematics/fixed-map/physical_short_long_covariance_closure.md)
+identify calibrated single-map reductions, not the limiting central trace.
