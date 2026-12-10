@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "9aa99fc6205f115ef9a0f0285b67175cbd05893c",
+ "source_blob_sha": "9633f155f8f9591189efeecf0e67ac54201681c9",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19487,6 +19487,104 @@
     "float_numerics",
     "independent_review",
     "external_theorem",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-451",
+   "title": "Absolute cancellation of the complete first unequal-occupation shell in the native trace square",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Fixed physical unchanged odd-dimensional map. Includes all ordered path pairs whose total-site occupations differ by one transfer, with no exclusion of repeated visits. Their signed sum is o(1) when m→∞ and m=o(N^(1/16)), and o(m) when m=o(N^(1/15)). Neither absolute orbit-pair cancellation nor higher charges nor the full form factor follows.",
+   "evidence": [
+    "evidence/executions/20261210/native-signed-occupation-shells/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_first_unequal_shell.py",
+    "computations/verification/replay_native_first_shell_schur.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFirstUnequalShellGuard.lean",
+    "formalization/Bgs/NativeFirstShellSchurGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 2
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-452",
+   "title": "Uniform marked-hole norm control of the genuine native matrix",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Computes complete once-counted positively marked native occupation norms with uniform errors through a growing number of holes by original unitary powers and retained-path signed cancellations. This is a marked triangular array not itself the unweighted high-charge occupation sum.",
+   "evidence": [
+    "evidence/executions/20261210/native-signed-occupation-shells/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_multihole_shells.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeMultiHoleShellGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-453",
+   "title": "Explicit growing cutoff for signed unequal-occupation shells in the original physical form factor",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For the original signed, unweighted shell F_h, every fixed h≥1 has F_h=o(1) at m→∞ and m=o(N^(1/(5h+26))). At m=N^o(1) growing, the sum of absolute signed-shell values through H=floor min(m^(1/3),log N/(32 log m)) tends to zero. The individual absolute path terms and remaining higher charges are not controlled, including the full original form factor at Heisenberg time. Abstract result under stated native-basis flatness and two operator gaps.",
+   "evidence": [
+    "evidence/executions/20261210/native-signed-occupation-shells/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_multihole_shells.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeMultiHoleShellGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
     "lean_formalization"
    ],
    "unevidenced": false,

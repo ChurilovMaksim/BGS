@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## Cancellation of original signed unequal-occupation shells
+
+[TRACE-451](fixed-map/physical_native_first_unequal_shell.md)
+removes the full signed charge-one shell at polynomial clocks.
+[TRACE-452](fixed-map/physical_native_all_fixed_multihole_derivative_norms.md)
+and [TRACE-453](fixed-map/physical_native_all_fixed_unequal_occupation_shells.md)
+remove any fixed shell in a polynomial range and a growing cutoff at
+subpolynomial clocks. They do not control the complementary high charges.
+
 ## Joint trace law in the balanced native occupation sectors
 
 [TRACE-450](fixed-map/physical_native_balanced_trace_moments.md)
@@ -973,7 +982,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**533 registered claims: 441 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**536 registered claims: 444 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1139,7 +1148,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (424 claims)
+### TRACE family (427 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1567,5 +1576,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-448` | **PROVED** | Exact weak-kick coordinate reversal crossover in the native equal-occupation ramp |
 | `BGS-TRACE-449` | **PROVED** | Exact modular Hessian control of signed-affine native flats at bounded quantum-scaled kick |
 | `BGS-TRACE-450` | **PROVED** | All joint polynomial-clock Gaussian trace moments of the complete native balanced-occupation sectors |
+| `BGS-TRACE-451` | **PROVED** | Absolute cancellation of the complete first unequal-occupation shell in the native trace square |
+| `BGS-TRACE-452` | **PROVED** | Uniform marked-hole norm control of the genuine native matrix |
+| `BGS-TRACE-453` | **PROVED** | Explicit growing cutoff for signed unequal-occupation shells in the original physical form factor |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

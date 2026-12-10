@@ -1870,3 +1870,9 @@ is a separate modular Hessian estimate only at bounded quantum-scaled coupling.
 hold for arbitrary distinct growing polynomial clocks in the prescribed range;
 only exact native balanced occupations or the equivalent common external phase
 preparation are evaluated.
+
+
+**TRACE-451/452/453.** [One-transfer cancellation](../mathematics/fixed-map/physical_native_first_unequal_shell.md),
+[uniform marked norms](../mathematics/fixed-map/physical_native_all_fixed_multihole_derivative_norms.md)
+and [the growing unweighted cutoff](../mathematics/fixed-map/physical_native_all_fixed_unequal_occupation_shells.md)
+address signed low charges of the fixed physical quantization. High charges are not determined.

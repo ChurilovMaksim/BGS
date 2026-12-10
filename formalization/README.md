@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[NativeFirstUnequalShellGuard](Bgs/NativeFirstUnequalShellGuard.lean), [NativeFirstShellSchurGuard](Bgs/NativeFirstShellSchurGuard.lean), and
+[NativeMultiHoleShellGuard](Bgs/NativeMultiHoleShellGuard.lean) certify finite charge,
+Schur, cut-off and Hardy algebra, not the full native form factor.
+
 [NativeBalancedMomentsGuard](Bgs/NativeBalancedMomentsGuard.lean)
 checks five finite parts of native conflict, normalization, and repeat bookkeeping.
 

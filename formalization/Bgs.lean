@@ -1,3 +1,6 @@
+import Bgs.NativeFirstUnequalShellGuard
+import Bgs.NativeFirstShellSchurGuard
+import Bgs.NativeMultiHoleShellGuard
 import Bgs.NativeBalancedMomentsGuard
 import Bgs.NativeReverseCrossoverGuard
 import Bgs.NativeOccupationRampGuard
