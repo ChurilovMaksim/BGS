@@ -118,6 +118,13 @@ individual marked-to-central ratios on each scalar return grid are
 all distinct up to any common normalization. This does not lower-bound
 their differences or decide the signed averaged comparison.
 
+There is a new [bounded local revival witness](mathematics/fixed-map/optimal_bounded_trace_revival_witness.md)
+with explicit compact widths and optimal homogeneous variance
+profiles, and a separate exact Sine₂ variance optimizer. A nonzero
+Heisenberg-band Fourier coefficient can be tested without assuming
+prelimit squared moments. The hard physical premise is a certified
+fixed-strength trace revival; the proof does not supply one.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized

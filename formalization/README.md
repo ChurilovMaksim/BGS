@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[TraceRevivalDeficit](Bgs/TraceRevivalDeficit.lean) checks the
+scalar clipping and positive-part identities and the exact rational
+semicircle Fourier guard. The point-process, fractional and
+determinantal arguments are separate.
+
 [MarkedReturnGridRigidity](Bgs/MarkedReturnGridRigidity.lean)
 checks the symmetric Hilbert-space jet identity, rational shift
 recurrences and the all-index error threshold. Native orbit and

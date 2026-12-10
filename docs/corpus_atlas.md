@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**621 maintained proof notes; 10 topic views; 471 core claim IDs.**
+**622 maintained proof notes; 10 topic views; 472 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 379 |
+| proved | 380 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 419 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 420 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -267,6 +267,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Strategy note: the signed off-diagonal sum](../mathematics/fixed-map/offdiagonal_strategy.md) | Consult proof and full ledger |
 | [The complete oldform tower and its zero first-order blocks](../mathematics/fixed-map/oldform_tower_compression.md) | Consult proof and full ledger |
 | [Strict one-step contraction of every nonzero actual charge block](../mathematics/fixed-map/onestep_charge_gap.md) | Consult proof and full ledger |
+| [Optimal compact variance-budget witnesses for an actual normalized trace revival](../mathematics/fixed-map/optimal_bounded_trace_revival_witness.md) | `BGS-TRACE-389` (proved) |
 | [Orbit-orthogonal kick at the Pell dimension \(u_{203}\)](../mathematics/fixed-map/orbit_orthogonal_kick_spike.md) | `BGS-TRACE-118` (proved) |
 | [The cat-map order governs the Abel statistic](../mathematics/fixed-map/order_ladder_abel.md) | `BGS-TRACE-120` (proved) |
 | [The cat-map order is a trichotomy](../mathematics/fixed-map/order_trichotomy_abel.md) | `BGS-TRACE-121` (proved) |
