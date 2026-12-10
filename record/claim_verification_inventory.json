@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "941c4b83fc42c0e6de87e1a3a5a04070d6fcf0ea",
+ "source_blob_sha": "5d23a82c24c0de6283f91318291c9264a4342bd0",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17005,6 +17005,64 @@
     "analytic_proof",
     "finite_control",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-372",
+   "title": "Finite signed physical Weyl-mark energy and sharp early-edge truncation",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND EXACT REPLAY WHERE INDICATED",
+   "boundary": "Finite quantum comparison for all times at the literal coupling, explicit normalized energy bound for dimensions at most 10^308, and three signed open-window values. Early-end norm sharpness does not control signed scalar errors or the infinite dimension limit.",
+   "evidence": [
+    "evidence/executions/20261210/marked-energy/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/marked_energy_20261210/replay_marked_energy_finite_all_time.py",
+    "computations/verification/marked_energy_20261210/replay_marked_sibling_109.py",
+    "computations/verification/marked_energy_20261210/replay_primitive_edge_operator_tail.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-373",
+   "title": "Arbitrary-time stable low-mark readout and a marked endpoint-stability barrier",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND EXACT REPLAY WHERE INDICATED",
+   "boundary": "The stable readout uses noncentral distinct fibres only when the native denominator exceeds twice the cutoff. The rounding obstruction changes the one-step map and is not a counterexample for the literal quantizer. Neither statement evaluates the asymptotic physical marked energy.",
+   "evidence": [
+    "evidence/executions/20261210/marked-energy/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/marked_energy_20261210/replay_marked_energy_finite_all_time.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## Finite coherent marks and arbitrary-time readout, 10 December 2026
+
+[TRACE-372](fixed-map/marked_energy_finite_all_time.md) compares the full
+normalized marked band energy to the unmarked one at the literal
+coupling and transfers three signed Heisenberg-window certificates.
+[TRACE-373](fixed-map/marked_uniform_readout_and_rounding_barrier.md)
+removes the previous time restriction from stable marked readout and
+shows why even accurate quantum endpoint data alone do not control the
+Heisenberg limit in a class of quantizers larger than the original.
+
 ## The primitive insertion, 10 December 2026
 
 [TRACE-369](fixed-map/primitive_edge_normalization.md) gives the checked
@@ -628,7 +638,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**454 registered claims: 362 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**456 registered claims: 364 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -794,7 +804,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (345 claims)
+### TRACE family (347 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1143,5 +1153,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-369` | **PROVED** | Exact primitive-edge normalization of the literal marked trace |
 | `BGS-TRACE-370` | **PROVED** | Pressure determines critical Sobolev growth of linear toral edge responses |
 | `BGS-TRACE-371` | **PROVED** | The literal primitive edge is almost everywhere differentiable but residually rough |
+| `BGS-TRACE-372` | **PROVED** | Finite signed physical Weyl-mark energy and sharp early-edge truncation |
+| `BGS-TRACE-373` | **PROVED** | Arbitrary-time stable low-mark readout and a marked endpoint-stability barrier |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

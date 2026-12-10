@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**592 maintained proof notes; 10 topic views; 454 core claim IDs.**
+**596 maintained proof notes; 10 topic views; 456 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 362 |
+| proved | 364 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 390 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 394 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -232,6 +232,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A log-free chronological trace estimate for every odd dimension](../mathematics/fixed-map/log_free_chronological_return_20261130.md) | Consult proof and full ledger |
 | [A growing low-switch family inside the actual deterministic off-charge defect](../mathematics/fixed-map/low_switch_offcharge_family.md) | Consult proof and full ledger |
 | [Uniform cancellation of macroscopic coordinate-translation path pairs](../mathematics/fixed-map/macroscopic_coordinate_translation.md) | Consult proof and full ledger |
+| [A finite all-time pair-mark error bound for the original unitary](../mathematics/fixed-map/marked_energy_finite_all_time.md) | `BGS-TRACE-372` (proved) |
+| [An explicit bounded-weight stencil for every return time](../mathematics/fixed-map/marked_explicit_readout_stencil.md) | Consult proof and full ledger |
+| [Stable arbitrary-time readout and a microscopic endpoint-stability barrier](../mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md) | `BGS-TRACE-373` (proved) |
 | [Exact signed deletion with a long common block and arbitrarily edited complement](../mathematics/fixed-map/maximal_common_arc_dense_edits.md) | Consult proof and full ledger |
 | [A mesoscopic Toeplitz–Hankel transition for the fixed kicked cat](../mathematics/fixed-map/mesoscopic_kick_toeplitz_hankel_20261208.md) | Consult proof and full ledger |
 | [Exact microscopic noise defect and barriers to deterministic transfer](../mathematics/fixed-map/microscopic_noise_removal.md) | `BGS-FLOW-015` (proved) |
@@ -367,6 +370,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Prime resonant blocks: exact sector criterion and spectral comb](../mathematics/fixed-map/prime_resonant_sector.md) | `BGS-TRACE-009` (proved) |
 | [The primitive edge is differentiable almost everywhere and rough on a residual set](../mathematics/fixed-map/primitive_edge_area_category_dichotomy.md) | `BGS-TRACE-371` (proved) |
 | [The original primitive-edge normalization: exact quadratic coefficient and literal-coupling bound](../mathematics/fixed-map/primitive_edge_normalization.md) | `BGS-TRACE-369` (proved) |
+| [The geometric cutoff rate is sharp for the actual early-edge operator](../mathematics/fixed-map/primitive_edge_operator_tail_lower.md) | Consult proof and full ledger |
 | [Pressure bounds for the mean translation modulus of the fixed edge](../mathematics/fixed-map/primitive_edge_pressure_modulus.md) | Consult proof and full ledger |
 | [The pressure variance is the critical Sobolev coefficient of the primitive-edge response](../mathematics/fixed-map/primitive_edge_pressure_roughness.md) | Consult proof and full ledger |
 | [Charged indices cancel the leading neutral saddle in the proper pure-\(J\) sector](../mathematics/fixed-map/pure_j_charged_neutral_cancellation.md) | Consult proof and full ledger |
