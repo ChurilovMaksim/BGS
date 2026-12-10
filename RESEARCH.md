@@ -73,6 +73,14 @@ uses exact modular Galois witnesses and algebraic-time nonresonance.
 It gives exact time averages with the dimension held fixed; averaging
 window starts to infinity does not evaluate the first Heisenberg band.
 
+The [original strict-mask Pell response](mathematics/fixed-map/pell_signed_full_band_edge_response.md)
+now gives a positive marked-minus-central correction throughout 30
+literal odd Pell indices. The same masked background appears on both
+sides, and the absolute effect is tiny. The [uniform susceptibility](mathematics/fixed-map/pell_uniform_heisenberg_susceptibility.md)
+isolates a first-order arithmetic boundary functional and proves its
+quadratic successor at shrinking coupling with no lower coupling
+cutoff. Neither result decides the signed comparison to Haar.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized

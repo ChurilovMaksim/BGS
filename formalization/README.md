@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[PellMarkedResponse](Bgs/PellMarkedResponse.lean) checks the exact
+native response coefficient, support filters, three dimensions and 30
+strict integer far-clock guards. It is not a formalization of the
+operator estimates, quadrature or response limit.
+
 [KickKroneckerCubic](Bgs/KickKroneckerCubic.lean) and
 [KickGaloisAffine](Bgs/KickGaloisAffine.lean) check the modular cubic
 example and finite affine averaging statements. The numerical field

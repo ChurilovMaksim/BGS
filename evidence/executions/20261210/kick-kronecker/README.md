@@ -2,9 +2,8 @@
 
 The [power-orbit theorem](../../../../mathematics/fixed-map/frozen_projective_kronecker.md)
 concerns each fixed certified dimension and then a time limit.
-The exact witness table covers all 43 odd dimensions (3le Nle101)
-with (7
-mid N). It does not assert a Heisenberg-time limit.
+The exact witness table covers all 43 odd dimensions from 3 through 101
+that are not divisible by seven. It does not assert a Heisenberg-time limit.
 
 From repository root, an independent exact verifier runs as follows:
 

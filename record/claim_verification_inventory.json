@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e93361617dc6f9ff724cb9c7ec928f419f7f92c0",
+ "source_blob_sha": "e68fb1b1bdab7588f9aaab0a260e72361eae3f9e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17220,6 +17220,68 @@
     "independent_review",
     "lean_formalization",
     "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-379",
+   "title": "Actual centered Pell contact attains the cluster occupancy factor",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY",
+   "boundary": "For odd Pell r at least 23 and 0 < N^2 |tau| <= 1, the actual unit primitive pair has contact-to-diagonal ratio of order N/r, but the absolute contact is small. This concerns the full complex coherent mark, not its Hermitian part. Literal fixed-strength claims have finite coverage, and the large fixed-charge example is not an asymptotic fixed-charge counterexample. No fixed-strength limit or BGS inference.",
+   "evidence": [
+    "evidence/executions/20261210/pell-susceptibility/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_pell_centered_mark_contact.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "computer_certificate",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-380",
+   "title": "Signed entire-band Pell mark response and uniform Heisenberg susceptibility",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY",
+   "boundary": "Original strict mask N<m<2N and opposite unit marks; the comparison is marked minus central with the same Haar background. At literal tau=10^-80 the contrast is positive for the 30 odd Pell indices 47 through 105, with a sharp scaled interval at 83. For N^2 |tau_N| tending to zero, after subtracting the exact linear boundary term, the quadratic coefficient converges with no lower cutoff on |tau_N|. Lean checks coefficient arithmetic, native selection and finite guards only. No fixed nonzero coupling asymptotic or BGS conclusion.",
+   "evidence": [
+    "evidence/executions/20261210/pell-susceptibility/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_pell_signed_full_band_edge_response.py",
+    "computations/verification/replay_pell_original_mask_gevrey.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PellMarkedResponse.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "computer_certificate",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

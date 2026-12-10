@@ -11987,6 +11987,59 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "All 43 odd dimensions 3 through 101 not divisible by seven; actual time tends to infinity at each fixed N. Symmetric kick Galois group and exact Floquet projective orbit closure; determinant fibers are addressed separately. Lean checks the cubic and generic affine algebra only, not transcendence or the full finite field table. An exact companion finite lower bound separates the initial fourth moment from its eventual value for the stated windows. No effective onset, unbounded set of dimensions, or prescribed Heisenberg-window limit."
+    },
+    {
+      "id": "BGS-TRACE-379",
+      "title": "Actual centered Pell contact attains the cluster occupancy factor",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY",
+      "source": "mathematics/fixed-map/pell_centered_mark_contact.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-125",
+        "BGS-TRACE-369",
+        "BGS-TRACE-372"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/pell-susceptibility/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_pell_centered_mark_contact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For odd Pell r at least 23 and 0 < N^2 |tau| <= 1, the actual unit primitive pair has contact-to-diagonal ratio of order N/r, but the absolute contact is small. This concerns the full complex coherent mark, not its Hermitian part. Literal fixed-strength claims have finite coverage, and the large fixed-charge example is not an asymptotic fixed-charge counterexample. No fixed-strength limit or BGS inference."
+    },
+    {
+      "id": "BGS-TRACE-380",
+      "title": "Signed entire-band Pell mark response and uniform Heisenberg susceptibility",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY",
+      "source": "mathematics/fixed-map/pell_uniform_heisenberg_susceptibility.md",
+      "dependencies": [
+        "BGS-TRACE-125",
+        "BGS-TRACE-369",
+        "BGS-TRACE-372",
+        "BGS-TRACE-379"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/pell-susceptibility/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_pell_signed_full_band_edge_response.py",
+        "computations/verification/replay_pell_original_mask_gevrey.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PellMarkedResponse.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original strict mask N<m<2N and opposite unit marks; the comparison is marked minus central with the same Haar background. At literal tau=10^-80 the contrast is positive for the 30 odd Pell indices 47 through 105, with a sharp scaled interval at 83. For N^2 |tau_N| tending to zero, after subtracting the exact linear boundary term, the quadratic coefficient converges with no lower cutoff on |tau_N|. Lean checks coefficient arithmetic, native selection and finite guards only. No fixed nonzero coupling asymptotic or BGS conclusion."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
