@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## One native-coordinate preparation and self-spectral criteria
+
+[TRACE-433](fixed-map/physical_native_coordinate_single_state_bridge.md)
+gives uniform physical eigenstate nonconcentration and an all-start
+contact bound without a companion map. [TRACE-434](fixed-map/physical_single_state_spectral_measure.md),
+[TRACE-435](fixed-map/physical_single_state_pair_readout.md), and
+[TRACE-436](fixed-map/physical_single_state_correlation_hierarchy.md)
+convert one prepared spectral record into equivalent weak, pair, and
+fixed-order original criteria, without evaluating the Heisenberg return.
+
 ## Physical erasure sector, its norm boundary, and copy resources
 
 [TRACE-429](fixed-map/physical_edge_predictive_erased_sector.md)
@@ -904,7 +914,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**515 registered claims: 423 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**519 registered claims: 427 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1070,7 +1080,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (406 claims)
+### TRACE family (410 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1480,5 +1490,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-430` | **PROVED** | Five analytic native scores obstruct operator-norm erasure at the physical cutoff |
 | `BGS-TRACE-431` | **PROVED** | One shared Gaussian erase deadline for fixed physical critical clocks |
 | `BGS-TRACE-432` | **PROVED** | Sharp many-copy predictive resource cutoff and rounded-grid saturation |
+| `BGS-TRACE-433` | **PROVED** | Uniform physical position eigenstate tails and native one-state spectral bridge |
+| `BGS-TRACE-434` | **PROVED** | Invertible weak microscopic law from one original phase-only state |
+| `BGS-TRACE-435` | **PROVED** | One-state microscopic pair and calibrated original Heisenberg-band readout |
+| `BGS-TRACE-436` | **PROVED** | One-state inversion of all fixed original factorial correlation orders |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

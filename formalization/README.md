@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[SingleStateReadoutGuard](Bgs/SingleStateReadoutGuard.lean)
+checks the finite measurement calibration and mark/clock algebra.
+
 [EdgePredictiveErasureSector](Bgs/EdgePredictiveErasureSector.lean),
 [EdgeSharedErasure](Bgs/EdgeSharedErasure.lean) and
 [EdgeCopyClock](Bgs/EdgeCopyClock.lean) check finite compression,

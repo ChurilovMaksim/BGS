@@ -13355,6 +13355,108 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "One genuine original preparation with M identical tent copies of the same rounded coordinate; arbitrary collective POVMs. Optimal predictive center uses b=min(log(NM)/2,log N) and Gaussian width, with actual grid-information saturation; no unrounded oracle, cloning claim, or automatic many-copy predictor spectrum."
+    },
+    {
+      "id": "BGS-TRACE-433",
+      "title": "Uniform physical position eigenstate tails and native one-state spectral bridge",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md",
+      "dependencies": [
+        "BGS-TRACE-410",
+        "BGS-TRACE-427"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-single-state-bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_coordinate_single_state.py",
+        "computations/verification/replay_single_state_readout.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleStateReadoutGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original odd-dimensional position basis, literal tau. Short-power exact plane-comb flatness implies uniform ambient eigenstate delocalization in every basis label and O(1/log N) alignment contact/time bias at arbitrary starts. One flat phase-only physical preparation requires neither a nearby map nor its spectral basis. Does not estimate the central return."
+    },
+    {
+      "id": "BGS-TRACE-434",
+      "title": "Invertible weak microscopic law from one original phase-only state",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_single_state_spectral_measure.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-425"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-single-state-bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_single_state_readout.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleStateReadoutGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Native flat preparation and optional independently specified delocalizing comparison basis. Invertible weak microscopic spectral law through one state and independent exponential marks; validity in probability, also after specified coarse phase origins as scoped, including multiplicities. Does not identify the unweighted or weighted limit."
+    },
+    {
+      "id": "BGS-TRACE-435",
+      "title": "One-state microscopic pair and calibrated original Heisenberg-band readout",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_single_state_pair_readout.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-434"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-single-state-bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_coordinate_single_state.py",
+        "computations/verification/replay_single_state_readout.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleStateReadoutGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Calibrated grouped pair law and original mean Heisenberg band from one state, with universal diagonal subtraction, exact finite bias and no pre-existing local bound for the pair iff. Single-state smooth signed-band concentration requires bounded local pair count. No actual scalar Heisenberg cancellation proved."
+    },
+    {
+      "id": "BGS-TRACE-436",
+      "title": "One-state inversion of all fixed original factorial correlation orders",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_single_state_correlation_hierarchy.md",
+      "dependencies": [
+        "BGS-TRACE-434",
+        "BGS-TRACE-435"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-single-state-bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_single_state_readout.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SingleStateReadoutGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Invertible ordinary/factorial correlation hierarchy of any fixed order, using one native prepared spectral weight record. Native expectations have a uniform tuplewise O(1/log N) approximation to independent exponential marking. Absolute one-state convergence under bounded local top moment without requiring UI or higher moment, with local boundedness forced in the converse. No Sine2 law asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

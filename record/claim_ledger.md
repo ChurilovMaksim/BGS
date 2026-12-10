@@ -1819,3 +1819,11 @@ the stated intensity retention condition.
 [shared clock](../mathematics/fixed-map/physical_edge_shared_erasure_clock.md)
 and [copy cutoff](../mathematics/fixed-map/physical_edge_copy_clock_complexity.md)
 are distinct from a self-eigenphase law.
+
+
+**TRACE-433–436.** [Original native coordinate bridge](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md)
+leads to [weak](../mathematics/fixed-map/physical_single_state_spectral_measure.md),
+[paired](../mathematics/fixed-map/physical_single_state_pair_readout.md) and
+[all fixed-order](../mathematics/fixed-map/physical_single_state_correlation_hierarchy.md)
+one-state criteria. These are actual single-map reductions, not an
+evaluation of the Heisenberg return or a sine-law proof.
