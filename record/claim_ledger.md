@@ -1794,3 +1794,10 @@ are scoped to relative propagators, not microscopic self-spacings.
 **TRACE-420/421.** [Critical actual phase paths](../mathematics/fixed-map/physical_parametric_eigenphase_path_tightness.md)
 and [their continuity equation](../mathematics/fixed-map/physical_parametric_eigenphase_continuity_equation.md)
 prove path regularity, without identifying one-time or two-time spectra.
+
+
+**TRACE-422/423/424.** The [predictive cutoff](../mathematics/fixed-map/physical_edge_predictive_gaussian_cutoff.md),
+[erasure law](../mathematics/fixed-map/physical_edge_predictor_erasure_experiment.md)
+and [physical readout no-go](../mathematics/fixed-map/physical_edge_actual_readout_no_go.md)
+are about continuous physical labels in the actual preparation, not a
+microscopic spacing law.
