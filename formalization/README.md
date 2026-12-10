@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeContactForestGuard](Bgs/NativeContactForestGuard.lean)
+checks finite incidence damping, rank prefactors and graph inequalities.
+
 [NativeBandTailsGuard](Bgs/NativeBandTailsGuard.lean)
 checks two finite no-alias alphabets and root-energy arithmetic.
 

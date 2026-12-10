@@ -1843,3 +1843,9 @@ identify calibrated single-map reductions, not the limiting central trace.
 [model sharpness](../mathematics/fixed-map/native_band_flat_character_sharpness.md),
 and [finite masks](../mathematics/fixed-map/physical_native_finite_phase_masks.md)
 calibrate one-state readout and its limits, not literal BGS.
+
+
+**TRACE-443/444.** [Affine-identified native contours](../mathematics/fixed-map/physical_native_identified_path_kernel.md)
+and [polynomial low-encounter blocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md)
+retain the exact physical Heisenberg trace up to exponential error, without
+evaluating the remaining path phases.
