@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[EdgeCompressionCrossoverGuard](Bgs/EdgeCompressionCrossoverGuard.lean) checks finite arithmetic of the
+specified Wick-span compression law, not its quantum limit.
+
 [EdgePhaseWindowGuard](Bgs/EdgePhaseWindowGuard.lean) checks four
 finite phase-window and centered compression identities.
 

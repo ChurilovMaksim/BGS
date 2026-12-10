@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**483 registered nodes; 992 direct prerequisite edges.**
+**484 registered nodes; 995 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -489,11 +489,12 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-390](../mathematics/fixed-map/coherent_bragg_capacity.md) | proved | `BGS-TRACE-389` | `EXT-BJORKLUND-BYLEHN-2026` | 2 |
 | [BGS-TRACE-391](../mathematics/fixed-map/coherent_bragg_attainment.md) | proved | `BGS-TRACE-390` | None registered | 2 |
 | [BGS-TRACE-392](../mathematics/fixed-map/coherent_bragg_zero_frequency.md) | proved | `BGS-TRACE-391` | None registered | 1 |
-| [BGS-TRACE-393](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | proved | `BGS-TRACE-369`, `BGS-TRACE-374` | `EXT-COELHO-PARRY-1990`, `EXT-PP-1990` | 2 |
+| [BGS-TRACE-393](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | proved | `BGS-TRACE-369`, `BGS-TRACE-374` | `EXT-COELHO-PARRY-1990`, `EXT-PP-1990` | 3 |
 | [BGS-TRACE-394](../mathematics/fixed-map/physical_edge_joint_law.md) | proved | `BGS-TRACE-393` | `EXT-KACHKOVSKIY-SAFAROV-2015`, `EXT-PP-1990` | 2 |
 | [BGS-TRACE-395](../mathematics/fixed-map/physical_edge_sine_variance.md) | proved | `BGS-TRACE-369`, `BGS-TRACE-394` | None registered | 1 |
 | [BGS-TRACE-396](../mathematics/fixed-map/coherent_joint_origin_realization.md) | proved | `BGS-TRACE-390`, `BGS-TRACE-391`, `BGS-TRACE-392` | None registered | 1 |
 | [BGS-TRACE-397](../mathematics/fixed-map/mixed_frequency_static_transport.md) | proved | `BGS-TRACE-396` | None registered | 0 |
 | [BGS-TRACE-398](../mathematics/fixed-map/physical_edge_entire_covariance.md) | proved | `BGS-TRACE-394`, `BGS-TRACE-395` | None registered | 0 |
-| [BGS-TRACE-399](../mathematics/fixed-map/physical_edge_phase_localization.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-393` | `EXT-CHOI-2000-SELBERG-WINDOW` | 1 |
-| [BGS-TRACE-400](../mathematics/fixed-map/physical_edge_phase_boundary.md) | proved | `BGS-TRACE-399` | None registered | 0 |
+| [BGS-TRACE-399](../mathematics/fixed-map/physical_edge_phase_localization.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-393` | `EXT-CHOI-2000-SELBERG-WINDOW` | 2 |
+| [BGS-TRACE-400](../mathematics/fixed-map/physical_edge_phase_boundary.md) | proved | `BGS-TRACE-399` | None registered | 1 |
+| [BGS-TRACE-401](../mathematics/fixed-map/physical_edge_compression_crossover_law.md) | proved | `BGS-TRACE-393`, `BGS-TRACE-399`, `BGS-TRACE-400` | `EXT-MELBOURNE-NICOL-2006` | 0 |

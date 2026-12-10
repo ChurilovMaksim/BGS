@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Non-Gaussian finite-band spectrum of the literal edge compression, 10 December 2026
+
+[TRACE-401](fixed-map/physical_edge_compression_crossover_law.md) gives
+all moments of the actual finite-band Hermitian compression, with a
+positive Wick-span formula and distinct Toeplitz and Gaussian endpoints.
+This is not a law of Floquet spacings.
+
 ## Physical phase windows and sharp compression, 10 December 2026
 
 [TRACE-399](fixed-map/physical_edge_phase_localization.md) localizes the
@@ -780,7 +787,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**483 registered claims: 391 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**484 registered claims: 392 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -946,7 +953,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (374 claims)
+### TRACE family (375 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1324,5 +1331,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-398` | **PROVED** | Certified full covariance and negative mixed Gaussian dependence at the literal edge |
 | `BGS-TRACE-399` | **PROVED** | Relative mixed transforms and phase-conditioned edge laws at the original fixed kick |
 | `BGS-TRACE-400` | **PROVED** | Sharp phase-compression leakage and exact variance crossover for the literal edge |
+| `BGS-TRACE-401` | **PROVED** | Determinate non-Gaussian finite-band spectrum of the literal edge compression |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

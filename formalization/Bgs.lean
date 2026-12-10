@@ -1,3 +1,4 @@
+import Bgs.EdgeCompressionCrossoverGuard
 import Bgs.EdgePhaseWindowGuard
 import Bgs.EdgeMixedVariance
 import Bgs.BraggHarmonicMoments
