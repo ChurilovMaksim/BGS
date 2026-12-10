@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**618 maintained proof notes; 10 topic views; 469 core claim IDs.**
+**621 maintained proof notes; 10 topic views; 471 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 377 |
+| proved | 379 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 416 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 419 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -246,6 +246,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A log-free dephasing bound for every rectangular marked window](../mathematics/fixed-map/marked_long_window_logfree.md) | Consult proof and full ledger |
 | [A true late-window plateau and signed lag decorrelation of the original coherent marks](../mathematics/fixed-map/marked_long_window_plateau.md) | `BGS-TRACE-375` (proved) |
 | [A dephasing criterion stable under sparse spectral collisions](../mathematics/fixed-map/marked_long_window_sparse_collisions.md) | Consult proof and full ledger |
+| [Algebraic-coupling rigidity of the actual coherent marked return intensities](../mathematics/fixed-map/marked_return_intensity_rigidity.md) | `BGS-TRACE-388` (proved) |
 | [A signed contact expansion for an arbitrary rectangular spectral window](../mathematics/fixed-map/marked_signed_contact_localization.md) | Consult proof and full ledger |
 | [A sparse-time quantum rate and an operator-norm obstruction for the literal marked edge](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md) | `BGS-TRACE-374` (proved) |
 | [Stable arbitrary-time readout and a microscopic endpoint-stability barrier](../mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md) | `BGS-TRACE-373` (proved) |
@@ -273,6 +274,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Ordinary compact-stratum centering and fixed-N cutoff](../mathematics/fixed-map/ordinary_compact_stratum_centering.md) | `BGS-FM-031` (proved) |
 | [Original ordered two-pair channel: logarithmic-loss gap](../mathematics/fixed-map/original_channel_gap.md) | `BGS-FM-020` (proved) |
 | [Actual paired-box coordinates and the exact autocorrelation character](../mathematics/fixed-map/paired_character_identity.md) | Consult proof and full ledger |
+| [The Pell linear response is an endpoint effect to all algebraic orders](../mathematics/fixed-map/pell_boundary_jets_and_parity.md) | Consult proof and full ledger |
 | [The actual centered marked contact saturates the clustering factor on short Pell returns](../mathematics/fixed-map/pell_centered_mark_contact.md) | `BGS-TRACE-379` (proved) |
 | [Coupling scale and signed action-velocity profile of the second Pell return](../mathematics/fixed-map/pell_coupling_band_20261130.md) | Consult proof and full ledger |
 | [Smooth insertions in the physical second Pell return](../mathematics/fixed-map/pell_cyclic_marked_trace_20261130.md) | Consult proof and full ledger |
@@ -284,6 +286,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact microscopic gap and close-pair plateau at a physical Pell dimension](../mathematics/fixed-map/pell_physical_gap_plateau.md) | `BGS-TRACE-376` (proved) |
 | [Resolving the return mesh: signed trace amplitudes and the full energy measure](../mathematics/fixed-map/pell_resolved_trace_energy.md) | `BGS-TRACE-384` (proved) |
 | [A signed full-Heisenberg-window response to the primitive physical marks](../mathematics/fixed-map/pell_signed_full_band_edge_response.md) | Consult proof and full ledger |
+| [The exact strict-mask first response and every omitted physical Pell sign](../mathematics/fixed-map/pell_strict_boundary_signs.md) | `BGS-TRACE-387` (proved) |
 | [Spherical transfer of a finite second-return certificate](../mathematics/fixed-map/pell_two_return_spherical_transfer_20261129.md) | Consult proof and full ledger |
 | [Finite second-return certificate at the literal Pell dimension \(u_{207}\)](../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md) | Consult proof and full ledger |
 | [A fixed-coupling Pell void bound from weighted level velocities](../mathematics/fixed-map/pell_u207_weighted_level_velocity_20261201.md) | Consult proof and full ledger |

@@ -12189,6 +12189,60 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "First N(N-1)/2 positive intensities recover any multiplicative B3 spectrum, against arbitrary complex N-tuples, up to scale, permutation and inversion. This applies to the actual Floquet spectra in exactly the 43 existing certified dimensions at nonzero real algebraic kick time. For certified N at least 3 the exact ratio and unordered cosine-gap splitting fields have the stated finite Galois groups over the field of these intensities. Finite exact identification does not give a stable inversion algorithm, an optimal uniqueness threshold, higher-dimensional physical certificates, or asymptotic spacing statistics. Lean covers only the abstract adjacency and clique kernels."
+    },
+    {
+      "id": "BGS-TRACE-387",
+      "title": "Exact finite strict-mask sign classification in the omitted literal Pell dimensions",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH OUTWARD RATIONAL AND FORMAL KERNEL CHECKS",
+      "source": "mathematics/fixed-map/pell_strict_boundary_signs.md",
+      "dependencies": [
+        "BGS-TRACE-125",
+        "BGS-TRACE-372",
+        "BGS-TRACE-380"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/pell-strict-boundary/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_pell_signed_boundary.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PellBoundaryGauss.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original strict mask and two actual opposite unit marks at literal tau=10^-80. Raw Weyl Gauss completion and the signed Bernoulli boundary primitive give exact enclosures at all 22 odd Pell indices 3 through 45, including native aliases in dimension 7 and the full physical quadratic remainder. Together with TRACE-380 this gives exactly ten negative and forty-two positive contrasts at the odd indices 3 through 105. The contrast is marked minus central with the same Haar background. This is finite, not an asymptotic sign of either the marked correction or the BGS statistic. Lean checks the raw adjugate, finite native phases and related arithmetic only. Separately, a Gevrey endpoint expansion determines the zero-coupling derivative up to a stretched-exponential error and supplies finite counterexamples to a modulo-four sign rule; it does not extend the fixed-coupling sign family."
+    },
+    {
+      "id": "BGS-TRACE-388",
+      "title": "Exact algebraic rigidity of actual normalized marked scalar returns on unbounded Pell dimensions",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT EXACT FINITE REPLAY",
+      "source": "mathematics/fixed-map/marked_return_intensity_rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-125",
+        "BGS-TRACE-372",
+        "BGS-TRACE-379"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/pell-marked-algebraic/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_marked_return_intensity_rigidity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MarkedReturnGridRigidity.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Every odd Pell index r at least 23, including N divisible by seven, every positive scalar-return time and any nonzero real algebraic coupling, in particular the literal fixed tau=10^-80. Actual coherent marked-to-central ratios and their pairwise differences are transcendental; any common positive normalization gives at most one exact match over the entire scalar grid. Taylor coefficients have signs at zero only. No lower bound on magnitudes, sign at nonzero coupling, signed full-mask discrepancy, or BGS universality follows."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

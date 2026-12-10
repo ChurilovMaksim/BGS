@@ -1,5 +1,13 @@
 # Claim ledger
 
+## 10 December 2026: all-grid exact algebraic rigidity of the physical unit marks
+
+- **BGS-TRACE-388 (proved within the stated scope)**: [marked scalar-return rigidity](../mathematics/fixed-map/marked_return_intensity_rigidity.md) gives transcendental, pairwise distinct marked-to-central ratios at fixed algebraic coupling in every odd Pell dimension with index at least 23. At most one exact equality may survive any common normalization. This is a fixed-strength nonidentity result, not a signed averaged or magnitude estimate.
+
+## 10 December 2026: complete finite literal Pell mark signs
+
+- **BGS-TRACE-387 (proved within the stated scope)**: [strict-mask Gauss response](../mathematics/fixed-map/pell_strict_boundary_signs.md) evaluates all 22 previously omitted odd indices 3 through 45, retaining aliases and the full quadratic correction. With TRACE-380 the finite literal family has ten negative and forty-two positive signs. This does not evaluate the fixed-strength asymptotic.
+
 ## 10 December 2026: quantitative spectral height and certified exact phase recovery
 
 - **BGS-TRACE-385 (proved within the stated scope)**: [recovering arithmetic height](../mathematics/fixed-map/consecutive_form_factor_heights.md) from a fixed-width window has a sharp logarithmic error on fixed fields with complex places for N at least 3. Good finite places are exact and totally real fields admit a faster bound.
