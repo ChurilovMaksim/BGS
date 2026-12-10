@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e9fe2067f15d824187410bcb72573d1e137ddec7",
+ "source_blob_sha": "5b4d848c53acf9efd82b49434ce8696cf300861d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18315,6 +18315,68 @@
     "finite_control",
     "independent_review",
     "float_numerics"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-414",
+   "title": "Eight exact period-two fluctuation directions at the physical unitary edge",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual unitary edge at literal tau=10^-80. The classical Green–Kubo matrix for the first eight powers of the scaled imaginary endpoint is positive definite; period at most two gives exactly eight affine directions, not an upper bound for longer orbits. Lean checks the finite physical rank certificate and arithmetic, not hyperbolic continuation or the probability limit.",
+   "evidence": [
+    "evidence/executions/20261210/factorial-echo-period-two/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_period_two_rank.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeFunctionalCalculusArithmetic.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-415",
+   "title": "Sharp complete echo criterion for transfer of microscopic factorial pair laws",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Arbitrary comparison unitaries. A uniform third reference microscopic-bin moment and complete echo RMS o(min(R/N,N^(-1/4))) suffice for local second factorial moment transfer, with sharp thresholds in the stated senses. The physical unitary is not shown to meet this echo bound relative to a sine benchmark. Lean verifies selected finite inequalities only.",
+   "evidence": [
+    "evidence/executions/20261210/factorial-echo-period-two/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_factorial_echo_transfer.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/FactorialEchoTransferGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

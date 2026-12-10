@@ -1769,3 +1769,8 @@ fixed-map microscopic limit.
 and [joint pinching theorem](../mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md)
 give genuine physical observation laws at logarithmic clocks,
 not the microscopic phase conjecture.
+
+
+**TRACE-414/415.** [The period-two rank theorem](../mathematics/fixed-map/physical_edge_period_two_rank.md)
+and [factorial echo transfer](../mathematics/fixed-map/factorial_pair_echo_transfer.md)
+separate physical edge arithmetic from conditional eigenphase pair transfer.
