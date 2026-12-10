@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**634 maintained proof notes; 10 topic views; 484 core claim IDs.**
+**638 maintained proof notes; 10 topic views; 488 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 392 |
+| proved | 396 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 432 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 436 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -460,6 +460,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Pair convergence alone forces square-root logarithmic truncated transport: exact ternary projection law](../mathematics/fixed-map/ternary_projected_haar_transport_sqrtlog_pair_only_20261208.md) | Consult proof and full ledger |
 | [Once-counted distinct-port three-block cancellation](../mathematics/fixed-map/three_block_unmarking.md) | `BGS-TRACE-015` (proved) |
 | [Three-orientation mixed-loop barrier for the pair transform](../mathematics/fixed-map/three_orientation_resolvent_barrier.md) | `BGS-FM-004` (conditional) |
+| [Arbitrary polynomial degree: rational Green–Kubo covariances of discounted finite Fourier filters](../mathematics/fixed-map/toral_all_degree_filter_rationality.md) | `BGS-TRACE-403` (proved) |
+| [Summed connected cumulants and full polyspectra for discounted toral Fourier filters](../mathematics/fixed-map/toral_connected_filter_cumulants.md) | `BGS-TRACE-404` (proved) |
+| [Universal leading connected cumulants of the quadratic discounted field](../mathematics/fixed-map/toral_quadratic_catalan_cumulants.md) | `BGS-TRACE-405` (proved) |
+| [Quadratic geometric filters of hyperbolic toral automorphisms: rational variance and the exact cat coefficient](../mathematics/fixed-map/toral_quadratic_filter_rationality.md) | `BGS-TRACE-402` (proved) |
 | [Torsion-history interference and exceptional vertical channels (18 November 2026)](../mathematics/fixed-map/torsion_interference_vertical_outliers_20261118.md) | Consult proof and full ledger |
 | [Fixed-step partition, transport and lift locality for the scalar torus kick](../mathematics/fixed-map/torus_fixed_step_localization.md) | Consult proof and full ledger |
 | [Totient weighting sharpens the log-free return bound](../mathematics/fixed-map/totient_weighted_return_20261130.md) | Consult proof and full ledger |
