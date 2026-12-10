@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**681 maintained proof notes; 10 topic views; 530 core claim IDs.**
+**683 maintained proof notes; 10 topic views; 532 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 438 |
+| proved | 440 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 479 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 481 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -381,11 +381,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
+| [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
+| [Exact bounded-quantum-kick Gauss bound for mixed-sign native path flats](../mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md) | `BGS-TRACE-449` (proved) |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Signed frequency localization for the actual cubic neutral star](../mathematics/fixed-map/physical_neutral_cubic_time_localization_20261208.md) | Consult proof and full ledger |
 | [Exact shared-support ramp and word-disjoint reduction for the no-match scalar](../mathematics/fixed-map/physical_no_match_ramp_or_word_disjoint_2026-12-04.md) | Consult proof and full ledger |

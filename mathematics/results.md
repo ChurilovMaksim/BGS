@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Weak-kick symmetry crossover in the equal-occupation sector
+
+[TRACE-448](fixed-map/physical_native_equal_occupation_reversal_crossover.md)
+gives the coordinate-reversal crossover with exact physical coefficient.
+[TRACE-449](fixed-map/physical_native_weak_kick_signed_gauss_flats.md) controls
+individual mixed affine path flats by a modular Hessian. Neither estimates
+the entire original form factor.
+
 ## Complete equal-occupation polynomial ramp
 
 [TRACE-447](fixed-map/physical_native_equal_occupation_ramp.md)
@@ -958,7 +966,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**530 registered claims: 438 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**532 registered claims: 440 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1124,7 +1132,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (421 claims)
+### TRACE family (423 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1549,5 +1557,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-445` | **PROVED** | Exponential full-record pruning in all overlapping polynomial native windows |
 | `BGS-TRACE-446` | **PROVED** | Native affine encounter suppression between distant polynomial time islands |
 | `BGS-TRACE-447` | **PROVED** | Complete once-counted native equal-occupation sector has the unitary ramp at polynomial clocks |
+| `BGS-TRACE-448` | **PROVED** | Exact weak-kick coordinate reversal crossover in the native equal-occupation ramp |
+| `BGS-TRACE-449` | **PROVED** | Exact modular Hessian control of signed-affine native flats at bounded quantum-scaled kick |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -13738,6 +13738,55 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Unnormalized equal-coordinate-occupation contribution of the actual literal odd-dimensional native path pair sum, counted once with repetitions: L/m→1 if m→∞ and m=o(N^(1/16)). Also distinct-only sector and equivalent phase-averaged diagonal model. Other occupations are signed and are not controlled; this is neither a lower or upper bound for the actual full form factor, nor a Heisenberg-time ramp theorem. Two independent finite replay suites and scoped Lean."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-reversal-crossover/README.md"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReverseCrossoverGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "id": "BGS-TRACE-448",
+      "title": "Exact weak-kick coordinate reversal crossover in the native equal-occupation ramp",
+      "source": "mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md",
+      "dependencies": [
+        "BGS-TRACE-447"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_reversal_crossover_exact.py",
+        "computations/verification/replay_native_reverse_crossover_matrix.py"
+      ],
+      "boundary": "For original bare odd-dimensional M and unchanged kick generator A, at shrinking τ_N with α_N=Nτ_N→0, m→∞, m=o(N^(1/16)) and mα_N²→s∈[0,∞], once-counted native equal-occupation and simple sectors divided by m converge to 1+exp(-s/10000). Also a general response coefficient for symmetric flat unitaries. This is not a full native COE/CUE crossover; unequal occupations are uncontrolled."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-reversal-crossover/README.md"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReverseCrossoverGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "id": "BGS-TRACE-449",
+      "title": "Exact modular Hessian control of signed-affine native flats at bounded quantum-scaled kick",
+      "source": "mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md",
+      "dependencies": [
+        "BGS-TRACE-448"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weak_kick_signed_gauss.py"
+      ],
+      "boundary": "A fixed affine flat in any signed collection of original coordinate paths has a modular-kernel Gauss bound with constants exponential in the total steps, when α=Nτ is bounded. Includes signed blocks, pins, open paths and odd composite moduli. Neither a sum over all patterns nor a fixed-nonzero-τ form-factor estimate."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
