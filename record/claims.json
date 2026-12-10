@@ -12468,6 +12468,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Static optimal transport represents the complete mixed-frequency body for arbitrary stationary first-moment targets. Ergodic quotient formula and full finite Toeplitz semidefinite completion for prescribed signed/gapped harmonics, with latent moments retained for invisible carriers. Lean formalizes a finite two-harmonic necessity only. These characterize constructed spectra, not the physical BGS limit."
+    },
+    {
+      "id": "BGS-TRACE-398",
+      "title": "Certified full covariance and negative mixed Gaussian dependence at the literal edge",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH TWO EXACT REPLAYS AND FINITE FORMAL KERNEL",
+      "source": "mathematics/fixed-map/physical_edge_entire_covariance.md",
+      "dependencies": [
+        "BGS-TRACE-394",
+        "BGS-TRACE-395"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-entire-covariance/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_entire_covariance.py",
+        "computations/verification/replay_edge_direct_phase_covariance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeMixedVariance.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Complete normalized Green–Kubo covariance of the two literal logarithmic observation-operator limits at tau=10^-80, with strict negative mixed entry and certified interval for each coefficient. Two finite exact quadratic-field replays use distinct orbit grouping and direct lag algorithms with separate analytic tails; native Lean mixed sum assumes its compiled evaluator, while the sign kernel is axiom-free. The holomorphic pressure transfer is not formalized. Neither eigenbasis diagonal fluctuations nor a Floquet phase covariance or fixed-strength BGS are asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

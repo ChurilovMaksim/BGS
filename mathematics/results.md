@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Complete effective covariance of the physical edge, 10 December 2026
+
+[TRACE-398](fixed-map/physical_edge_entire_covariance.md) encloses all
+three Green–Kubo coefficients of the original fixed-coupling
+logarithmic observation law and certifies a negative correlation
+between its Gaussian quadratures. This is not a phase-spacing law.
+
 ## Joint stationary trace bodies and mixed transport, 10 December 2026
 
 [TRACE-396](fixed-map/coherent_joint_origin_realization.md) realizes
@@ -765,7 +772,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**480 registered claims: 388 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**481 registered claims: 389 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -931,7 +938,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (371 claims)
+### TRACE family (372 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1306,5 +1313,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-395` | **PROVED** | Exact arithmetic and effective physical error for the normalized imaginary edge variance |
 | `BGS-TRACE-396` | **PROVED** | Complete joint-origin realization and sharp coalescing trace-amplitude bodies |
 | `BGS-TRACE-397` | **PROVED** | Static transport and Toeplitz completion for mixed stationary trace frequencies |
+| `BGS-TRACE-398` | **PROVED** | Certified full covariance and negative mixed Gaussian dependence at the literal edge |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
