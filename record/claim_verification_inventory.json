@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b0ad711420e535f071c55b1349ede66f0e675f9c",
+ "source_blob_sha": "dc24b55b2f88c59fb4bd96961b29f1d13ba999bc",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19042,6 +19042,37 @@
     "analytic_proof",
     "finite_control",
     "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-437",
+   "title": "Native one-state form-factor band concentration without a local count hypothesis",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Actual native-coordinate flat preparation. Positive bounded weights supported within O(N) consecutive clocks at arbitrary prescribed start, with O(1/log N) bias and variance at most C E H/log N+C/N. This removes every microscopic count assumption for the true form-factor-band equivalence. Includes an exact baseline-free two-independent-preparation cross-check. Does not evaluate the bare scalar trace or claim a one-state simultaneous supremum over all starts. Lean guard is merely finite scalar absorption.",
+   "evidence": [
+    "evidence/executions/20261210/native-time-band/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_time_band_concentration.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeReturnBandGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
     "independent_review",
     "lean_formalization"
    ],

@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeReturnBandGuard](Bgs/NativeReturnBandGuard.lean)
+checks the scalar variance-absorption step from the native band proof.
+
 [SingleStateReadoutGuard](Bgs/SingleStateReadoutGuard.lean)
 checks the finite measurement calibration and mark/clock algebra.
 
