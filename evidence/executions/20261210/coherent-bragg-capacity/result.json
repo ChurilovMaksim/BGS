@@ -1,0 +1,124 @@
+{
+  "elapsed_seconds": 0.331521,
+  "exact_clipping": {
+    "exact_bessel_and_tail_subsets": 3500,
+    "exact_deficit_identities": 500,
+    "nonzero_tail_equalities": 316,
+    "strict_bessel_bounds": 2791
+  },
+  "exact_splitting": {
+    "exact_alias_parseval": 189,
+    "exact_infinite_tail_guards": 63,
+    "exact_matrix_offdiagonal": 189,
+    "first_signed_amplitudes": [
+      "-1/2",
+      "3/4",
+      "3/8",
+      "3/16"
+    ],
+    "first_three_energy": "61/64",
+    "full_energy": "1"
+  },
+  "finite_measures": {
+    "DFT_alias_comparisons": 77,
+    "exact_marked_quarter_frequency_sign_controls": 100,
+    "finite_size_rows": [
+      {
+        "N": 32,
+        "max_abs_amplitude_error": 0.02067810661
+      },
+      {
+        "N": 64,
+        "max_abs_amplitude_error": 0.01030867895
+      },
+      {
+        "N": 128,
+        "max_abs_amplitude_error": 0.0051461716
+      },
+      {
+        "N": 256,
+        "max_abs_amplitude_error": 0.0025709721
+      },
+      {
+        "N": 512,
+        "max_abs_amplitude_error": 0.00128494868
+      },
+      {
+        "N": 1024,
+        "max_abs_amplitude_error": 0.00064233888
+      },
+      {
+        "N": 2048,
+        "max_abs_amplitude_error": 0.00032113544
+      }
+    ],
+    "local_plaque_displacements": 28448,
+    "max_alias_roundoff": 1.3322924085621726e-15,
+    "max_direct_vs_demodulated_difference": 4.571244166412512e-13,
+    "physical_trace_tests": 462
+  },
+  "script_sha256": "ddd8f48d0bae568700235081eb1cc7f9a19b3be267664c294537fdeced638ccf",
+  "shrinking_cloud": {
+    "direct_complex_replays": 12,
+    "exact_diverging_cloud_controls": 8,
+    "rows": [
+      {
+        "N": 4096,
+        "energy_lower": "259081/32768",
+        "energy_lower_decimal": 7.906525,
+        "individual_upper": "257/2048",
+        "t": 8
+      },
+      {
+        "N": 20736,
+        "energy_lower": "330625/27648",
+        "energy_lower_decimal": 11.95837,
+        "individual_upper": "865/10368",
+        "t": 12
+      },
+      {
+        "N": 65536,
+        "energy_lower": "16752649/1048576",
+        "energy_lower_decimal": 15.976571,
+        "individual_upper": "2049/32768",
+        "t": 16
+      },
+      {
+        "N": 331776,
+        "energy_lower": "21224449/884736",
+        "energy_lower_decimal": 23.989584,
+        "individual_upper": "6913/165888",
+        "t": 24
+      },
+      {
+        "N": 1048576,
+        "energy_lower": "1073545225/33554432",
+        "energy_lower_decimal": 31.994141,
+        "individual_upper": "16385/524288",
+        "t": 32
+      },
+      {
+        "N": 16777216,
+        "energy_lower": "68717903881/1073741824",
+        "energy_lower_decimal": 63.998535,
+        "individual_upper": "131073/8388608",
+        "t": 64
+      },
+      {
+        "N": 268435456,
+        "energy_lower": "4398033928201/34359738368",
+        "energy_lower_decimal": 127.999634,
+        "individual_upper": "1048577/134217728",
+        "t": 128
+      },
+      {
+        "N": 4294967296,
+        "energy_lower": "281474876047369/1099511627776",
+        "energy_lower_decimal": 255.999908,
+        "individual_upper": "8388609/2147483648",
+        "t": 256
+      }
+    ]
+  },
+  "status": "PASS"
+}

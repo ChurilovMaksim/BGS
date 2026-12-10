@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "f091d4d809e8ed09db3aa700cd44211411facaaa",
+ "source_blob_sha": "6bf146e50bccd569f8af62512eb13ee8181df829",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17560,6 +17560,39 @@
    ],
    "formalization": [
     "formalization/Bgs/TraceRevivalDeficit.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-390",
+   "title": "Coherent Bragg capacity, threshold counts, and marked local-limit budgets",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "Deterministic finite spectra with a vague local limit and retained intensity. Distinct nonzero modes landing on one frequency share its centered diffraction atom, with a sharp finite-family estimate and thresholded counting; the unthresholded energy extension is false. Weak mixing needs only a first moment. Bounded vector-valued marks give the matrix budget under joint marked convergence. Sharpness examples are constructed arrays, not the physical map. No prelimit square-moment uniform integrability, fixed-map revival, or fixed-coupling limit is asserted. Lean verifies a finite Hilbert-space kernel only.",
+   "evidence": [
+    "evidence/executions/20261210/coherent-bragg-capacity/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_coherent_bragg_capacity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/BraggCapacity.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

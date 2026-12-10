@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**622 maintained proof notes; 10 topic views; 472 core claim IDs.**
+**623 maintained proof notes; 10 topic views; 473 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 380 |
+| proved | 381 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 420 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 421 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -95,6 +95,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Möbius reduction of repeated Gaussian coboundary steps](../mathematics/fixed-map/coboundary_mobius_diffusion.md) | `BGS-FLOW-009` (proved) |
 | [Polynomial-step limits for the original Gaussian coboundary chain](../mathematics/fixed-map/coboundary_polynomial_limit.md) | `BGS-FLOW-011` (proved) |
 | [Finite coboundary spectral flow: an exact bound and its limitations](../mathematics/fixed-map/coboundary_spectral_flow_bound.md) | `BGS-FLOW-001` (proved); `BGS-FLOW-002` (proved) |
+| [Coherent Bragg capacity in weak local limits of finite spectra](../mathematics/fixed-map/coherent_bragg_capacity.md) | `BGS-TRACE-390` (proved) |
 | [Uniform two-copy collective diffusion and a refined common-noise regulator](../mathematics/fixed-map/collective_diffusion_gap.md) | `BGS-FM-019` (proved) |
 | [Exact collective occupation hierarchy through Heisenberg degree](../mathematics/fixed-map/collective_occupation_hierarchy.md) | Consult proof and full ledger |
 | [Exact projector residual after the collective hierarchy](../mathematics/fixed-map/collective_projector_residual.md) | Consult proof and full ledger |

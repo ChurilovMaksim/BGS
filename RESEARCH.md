@@ -10,6 +10,12 @@ over odd dimensions. The registry leaves **BGS-BGS-001** and
 visible kick, or a phase ensemble with that target without an explicit
 transfer theorem.
 
+The [coherent Bragg capacity theorem](mathematics/fixed-map/coherent_bragg_capacity.md)
+relates simultaneous trace peaks to the centered diffraction of any
+retained-intensity local limit. It includes a marked matrix version and
+separates fixed-height peaks from shrinking clouds. It does not construct
+a peak for the physical map.
+
 Two distinct developments of 9 December change the next test, not the
 status of the conjecture:
 

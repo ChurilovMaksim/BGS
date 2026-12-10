@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[BraggCapacity](Bgs/BraggCapacity.lean) checks finite complex Hilbert-space
+mode sharing and the threshold cardinality bound. Diffraction and weak
+convergence are outside the formalized kernel.
+
 [TraceRevivalDeficit](Bgs/TraceRevivalDeficit.lean) checks the
 scalar clipping and positive-part identities and the exact rational
 semicircle Fourier guard. The point-process, fractional and
