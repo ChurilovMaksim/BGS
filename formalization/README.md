@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[BraggAttainment](Bgs/BraggAttainment.lean) checks finite ordered-mass
+rearrangement and the finite upper-arc exchange inequality.
+
 [BraggCapacity](Bgs/BraggCapacity.lean) checks finite complex Hilbert-space
 mode sharing and the threshold cardinality bound. Diffraction and weak
 convergence are outside the formalized kernel.

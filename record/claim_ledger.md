@@ -1682,3 +1682,11 @@ atom of the centered limiting covariance. No uniform integrability of
 prelimit squares is required. There is a bounded marked extension, and
 an explicit counterexample to removing the height threshold. The
 literal fixed-map comparison remains open.
+
+
+## Sharp stationary trace envelopes, 10 December 2026
+
+**TRACE-391/392** realize sharp envelope heights in arbitrary finite spectral
+arrays retaining a specified intensity-one local limit. The nonzero-frequency
+bound uses first-order Fourier–Bohr amplitude; at zero a distinct invariant
+density rearrangement is necessary. Neither asserts a fixed-coupling revival.

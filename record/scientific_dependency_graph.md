@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**473 registered nodes; 976 direct prerequisite edges.**
+**475 registered nodes; 978 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -486,4 +486,6 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-387](../mathematics/fixed-map/pell_strict_boundary_signs.md) | proved | `BGS-TRACE-125`, `BGS-TRACE-372`, `BGS-TRACE-380` | None registered | 0 |
 | [BGS-TRACE-388](../mathematics/fixed-map/marked_return_intensity_rigidity.md) | proved | `BGS-TRACE-125`, `BGS-TRACE-372`, `BGS-TRACE-379` | `EXT-POPESCU-2023` | 0 |
 | [BGS-TRACE-389](../mathematics/fixed-map/optimal_bounded_trace_revival_witness.md) | proved | `BGS-TRACE-384` | `EXT-DLMF-BESSEL-TAIL`, `EXT-DYDA-2012` | 1 |
-| [BGS-TRACE-390](../mathematics/fixed-map/coherent_bragg_capacity.md) | proved | `BGS-TRACE-389` | `EXT-BJORKLUND-BYLEHN-2026` | 0 |
+| [BGS-TRACE-390](../mathematics/fixed-map/coherent_bragg_capacity.md) | proved | `BGS-TRACE-389` | `EXT-BJORKLUND-BYLEHN-2026` | 1 |
+| [BGS-TRACE-391](../mathematics/fixed-map/coherent_bragg_attainment.md) | proved | `BGS-TRACE-390` | None registered | 1 |
+| [BGS-TRACE-392](../mathematics/fixed-map/coherent_bragg_zero_frequency.md) | proved | `BGS-TRACE-391` | None registered | 0 |

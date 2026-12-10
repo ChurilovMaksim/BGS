@@ -12296,6 +12296,52 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Deterministic finite spectra with a vague local limit and retained intensity. Distinct nonzero modes landing on one frequency share its centered diffraction atom, with a sharp finite-family estimate and thresholded counting; the unthresholded energy extension is false. Weak mixing needs only a first moment. Bounded vector-valued marks give the matrix budget under joint marked convergence. Sharpness examples are constructed arrays, not the physical map. No prelimit square-moment uniform integrability, fixed-map revival, or fixed-coupling limit is asserted. Lean verifies a finite Hilbert-space kernel only."
+    },
+    {
+      "id": "BGS-TRACE-391",
+      "title": "Sharp stationary Fourier–Bohr trace envelopes and simultaneous ergodic attainment",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+      "source": "mathematics/fixed-map/coherent_bragg_attainment.md",
+      "dependencies": [
+        "BGS-TRACE-390"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/coherent-bragg-attainment/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_coherent_bragg_attainment.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Abstract stationary point process targets retaining intensity one; no second moments. Sharp single nonzero frequency height is the L1 Fourier–Bohr magnitude mean. For ergodic targets all visible frequencies can be saturated simultaneously on every dimension, with compatible fixed-offset splitting by one macro-displacement. Arbitrary joint nonergodic splittings and a revival for the original fixed map are not asserted."
+    },
+    {
+      "id": "BGS-TRACE-392",
+      "title": "Exact stationary trace envelope at sublinear times by invariant-density rearrangement",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+      "source": "mathematics/fixed-map/coherent_bragg_zero_frequency.md",
+      "dependencies": [
+        "BGS-TRACE-391"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/coherent-bragg-attainment/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_coherent_bragg_zero.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BraggAttainment.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Abstract stationary targets retaining intensity, with arbitrary prescribed nonzero sublinear or linear carrier; no second moments. Exact sublinear envelope is a Haar rearrangement of the invariant density, attaining its maximum in deterministic spectra, including targets of infinite local variance. This is not a fixed-map revival or identification of its point process. Lean covers finite rearrangement kernels only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

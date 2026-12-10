@@ -1,0 +1,92 @@
+{
+  "elapsed_seconds": 0.135825,
+  "finite_rearrangement": {
+    "event_top_arc_tests": 816,
+    "exact_layer_cake_instances": 6,
+    "exhaustive_distinct_joint_placements": 1632
+  },
+  "infinite_variance_target": {
+    "exact_enclosure_width_upper": "4e-12",
+    "levels": 64,
+    "mean": "1",
+    "second_moment": "infinite; verified exact divergent geometric partial sum",
+    "sharp_B0_outward_decimal_interval": [
+      "0.46874243898",
+      "0.46874243900"
+    ],
+    "unrounded_width": 2.687124855777755e-12
+  },
+  "prescribed": {
+    "contiguous_half_circle": [
+      {
+        "N": 16,
+        "height": 0.63764357734
+      },
+      {
+        "N": 64,
+        "height": 0.63668369273
+      },
+      {
+        "N": 256,
+        "height": 0.63662376713
+      },
+      {
+        "N": 1024,
+        "height": 0.63662002204
+      },
+      {
+        "N": 4096,
+        "height": 0.63661978797
+      }
+    ],
+    "direct_label_sum_controls": 12,
+    "large_gcd_binary_controls": [
+      {
+        "N": 4096,
+        "distinct_phase_grid": 8,
+        "height": 0.6006425185,
+        "k": 8,
+        "target": 0.6366197724
+      },
+      {
+        "N": 16384,
+        "distinct_phase_grid": 16,
+        "height": 0.6274678382,
+        "k": 8,
+        "target": 0.6366197724
+      },
+      {
+        "N": 65536,
+        "distinct_phase_grid": 16,
+        "height": 0.6274677921,
+        "k": 16,
+        "target": 0.6366197724
+      },
+      {
+        "N": 262144,
+        "distinct_phase_grid": 32,
+        "height": 0.6343220386,
+        "k": 16,
+        "target": 0.6366197724
+      },
+      {
+        "N": 1048576,
+        "distinct_phase_grid": 32,
+        "height": 0.6343220378,
+        "k": 32,
+        "target": 0.6366197724
+      },
+      {
+        "N": 4194304,
+        "distinct_phase_grid": 64,
+        "height": 0.6360447318,
+        "k": 32,
+        "target": 0.6366197724
+      }
+    ],
+    "max_direct_discrepancy": 3.775676555050011e-15,
+    "sorted_actual_trace_calculations": 36
+  },
+  "script_sha256": "5082aa28d98a683d03ce0c966de2c6b4f60bd66982021c865cb3039e7c0bb6db",
+  "status": "PASS"
+}
