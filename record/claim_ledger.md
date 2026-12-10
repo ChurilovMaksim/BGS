@@ -1740,3 +1740,14 @@ Neither changes the physical fixed-coupling boundary.
 and [universal Catalan residues](../mathematics/fixed-map/toral_quadratic_catalan_cumulants.md)
 extend the classical rationality mechanism to fixed higher orders.
 These are not an asymptotic law of the original quantum eigenphases.
+
+
+**TRACE-406.** [Nonlattice physical observation LLT and skewness](../mathematics/fixed-map/physical_edge_local_limit_and_skew.md)
+give fixed unscaled windows and a certified strictly positive third
+moment coefficient at the original coupling. Floquet phase spacings
+remain outside the claim.
+
+
+**TRACE-407.** The [physical edge phase commutator](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md)
+has a relative finite-band fractional Fourier symbol and an exact
+sharp-jump logarithm. This is not a spacing law.

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**638 maintained proof notes; 10 topic views; 488 core claim IDs.**
+**640 maintained proof notes; 10 topic views; 490 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 396 |
+| proved | 398 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 436 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 438 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -321,8 +321,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The finite-band law of a physical phase compression](../mathematics/fixed-map/physical_edge_compression_crossover_law.md) | `BGS-TRACE-401` (proved) |
 | [The complete fixed-coupling edge covariance and its nonzero mixed term](../mathematics/fixed-map/physical_edge_entire_covariance.md) | `BGS-TRACE-398` (proved) |
 | [Joint quantum statistics of the two literal edge quadratures](../mathematics/fixed-map/physical_edge_joint_law.md) | `BGS-TRACE-394` (proved) |
+| [Nonlattice local limit laws and a strictly positive third cumulant of the physical edge](../mathematics/fixed-map/physical_edge_local_limit_and_skew.md) | `BGS-TRACE-406` (proved) |
 | [A fixed physical edge: Gaussian operator spectrum, global pressure, and large deviations](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | `BGS-TRACE-393` (proved) |
 | [A Green–Kubo boundary logarithm and the spectrum of the phase compression](../mathematics/fixed-map/physical_edge_phase_boundary.md) | `BGS-TRACE-400` (proved) |
+| [The phase commutator form of the physical edge](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md) | `BGS-TRACE-407` (proved) |
 | [The literal logarithmic edge inside Floquet phase windows](../mathematics/fixed-map/physical_edge_phase_localization.md) | `BGS-TRACE-399` (proved) |
 | [Exact leading variance and an effective literal-coupling bound for the imaginary quadrature](../mathematics/fixed-map/physical_edge_sine_variance.md) | `BGS-TRACE-395` (proved) |
 | [All independent relative roots: exact planar Boolean mask has a uniform fiberwise Wiener bound](../mathematics/fixed-map/physical_exact_all_root_no_shadow_planar_arrangement.md) | Consult proof and full ledger |

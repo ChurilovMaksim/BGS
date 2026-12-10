@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Local observation limits and skewness at the literal kick, 10 December 2026
+
+[TRACE-406](fixed-map/physical_edge_local_limit_and_skew.md) gives
+nonlattice fixed-width scalar and joint local limits, a scalar
+phase-conditioned extension, and the certified positive imaginary-edge
+third cumulant. No unitary phase LLT is asserted.
+
 ## Rational connected cumulants and Catalan leading residues, 10 December 2026
 
 [TRACE-404](fixed-map/toral_connected_filter_cumulants.md) treats all
@@ -803,7 +810,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**488 registered claims: 396 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**490 registered claims: 398 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -969,7 +976,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (379 claims)
+### TRACE family (381 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1352,5 +1359,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-403` | **PROVED** | Rational Green–Kubo for every fixed polynomial degree and sharp variance poles |
 | `BGS-TRACE-404` | **PROVED** | Rational connected cumulants and full polyspectra for discounted toral filters |
 | `BGS-TRACE-405` | **PROVED** | Universal Catalan residues for quadratic connected toral filter cumulants |
+| `BGS-TRACE-406` | **PROVED** | Physical nonlattice local observation limits and certified imaginary-edge skewness |
+| `BGS-TRACE-407` | **PROVED** | Physical phase commutator fractional form and exact sharp-jump law |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

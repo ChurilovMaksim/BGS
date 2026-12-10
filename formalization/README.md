@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[EdgeSkewCoefficient](Bgs/EdgeSkewCoefficient.lean) checks finite native
+third-order clock coefficients and cleared winding and analytic margins.
+
 [ToralDiscountRationalityGuard](Bgs/ToralDiscountRationalityGuard.lean)
 checks finite denominator divisibility and the exact cubic complex pole
 numerator, not the dynamical summation.
