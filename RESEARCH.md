@@ -53,6 +53,15 @@ gives opposite signs at neighboring odd dimensions. The
 controls approximation error, but its altered-quantizer counterexample
 shows why this alone does not control a Heisenberg limit.
 
+The physical [long-window marked covariance](mathematics/fixed-map/marked_long_window_plateau.md)
+is now evaluated away from the seven-divisible subsequence, but only
+after spectral dephasing. The [sparse-collision alternative](mathematics/fixed-map/marked_long_window_sparse_collisions.md)
+shows explicitly that its deterministic error cannot reach order-N
+windows by separation and local pair counting alone. The same note
+keeps the signed close-pair sum and gives conditional full-band
+mark transfer from weighted contact or sublogarithmic occupancy.
+The unsmoothed signed trace problem remains a separate step.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized

@@ -2185,6 +2185,20 @@
       "source": "mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md",
       "disposition": "10 December 2026 quantum mark review: The stable readout uses noncentral distinct fibres only when the native denominator exceeds twice the cutoff. The rounding obstruction changes the one-step map and is not a counterexample for the literal quantizer. Neither statement evaluates the asymptotic physical marked energy.",
       "review": "evidence/executions/20261210/marked-energy/README.md"
+    },
+    {
+      "id": "BGS-TRACE-374",
+      "state": "proved",
+      "source": "mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md",
+      "disposition": "10 December 2026 marked dephasing review: Fixed-small nonzero coupling. Uniform normalized trace error gives root-energy transfer on o(log N) selected Heisenberg times only. The operator coboundary obstruction is for transfer of norm o(log N) and does not rule out scalar signed cancellation. No numerical finite check certifies the analytic asymptotic.",
+      "review": "evidence/executions/20261210/marked-dephasing/README.md"
+    },
+    {
+      "id": "BGS-TRACE-375",
+      "state": "proved",
+      "source": "mathematics/fixed-map/marked_long_window_plateau.md",
+      "disposition": "10 December 2026 marked dephasing review: At the literal coupling for odd 7-not-dividing-N, long-window covariance has the stated rank-one and lag limits on effectively super-Heisenberg windows. The explicit floor inherits FM-011 and its external input; the iterated limit does not require the effective floor. Sparse-collision estimates are deterministic; a full-band root transfer is conditional on weighted contact or sublogarithmic occupancy (with two other contact criteria). None of these microscopic hypotheses or the physical order-N signed limit is proved. Lean certifies finite collision counting, the pigeonhole obstruction and the real weighted Schur bound, not the spectral localization or analytic limit.",
+      "review": "evidence/executions/20261210/marked-dephasing/README.md"
     }
   ],
   "invariants": [
