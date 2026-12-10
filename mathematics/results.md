@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## Higher cumulants and first scalar physical correction, 10 December 2026
+
+[TRACE-408](fixed-map/physical_edge_cumulant_hierarchy.md) certifies
+physical observation cumulants through sixth order and gives an
+effective polynomial-source comparison.
+[TRACE-409](fixed-map/physical_edge_scalar_quantile.md) transfers a
+scalar CDF correction to the original Hermitian observation and
+identifies its nonzero unscaled sine median. Phase statistics are separate.
+
 ## Local observation limits and skewness at the literal kick, 10 December 2026
 
 [TRACE-406](fixed-map/physical_edge_local_limit_and_skew.md) gives
@@ -810,7 +819,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**490 registered claims: 398 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**492 registered claims: 400 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -976,7 +985,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (381 claims)
+### TRACE family (383 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1361,5 +1370,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-405` | **PROVED** | Universal Catalan residues for quadratic connected toral filter cumulants |
 | `BGS-TRACE-406` | **PROVED** | Physical nonlattice local observation limits and certified imaginary-edge skewness |
 | `BGS-TRACE-407` | **PROVED** | Physical phase commutator fractional form and exact sharp-jump law |
+| `BGS-TRACE-408` | **PROVED** | Effective higher physical edge cumulants with exact finite native resonance comparisons |
+| `BGS-TRACE-409` | **PROVED** | Sharp first scalar physical Edgeworth correction and displaced observation median |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

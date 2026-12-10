@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[EdgeScalarQuantileGuard](Bgs/EdgeScalarQuantileGuard.lean) checks exact
+rational median normalization and selected higher Cauchy guards.
+
 [EdgeSkewCoefficient](Bgs/EdgeSkewCoefficient.lean) checks finite native
 third-order clock coefficients and cleared winding and analytic margins.
 

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "c1f12cf86b6cb414ab493312273551cd7c414370",
+ "source_blob_sha": "04df0e1786afe59d583c119d14f5a619fa16d827",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18127,6 +18127,69 @@
     "finite_control",
     "float_numerics",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-408",
+   "title": "Effective higher physical edge cumulants with exact finite native resonance comparisons",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Original odd-dimensional unitary at tau=10^-80. Actual normalized imaginary observation cumulants through sixth are effectively enclosed and have certified signs; all prescribed fixed polynomial source cumulants have an effective classical comparison to an exactly computable bare toral baseline. The scalar Hermitian unscaled order-p cumulant grows as T times its rate plus O(1). Not a joint quantum measurement for arbitrary polynomial sources, no full Edgeworth series or unitary phase law.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-higher-fluctuations/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_cumulant_hierarchy.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeScalarQuantileGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-409",
+   "title": "Sharp first scalar physical Edgeworth correction and displaced observation median",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Original logarithmic Hermitian observation for each fixed nonzero real pencil. First scalar CDF Edgeworth correction, sharp Gaussian error coefficient and uniform bulk quantiles including strictly displaced sine median. Does not assert a density expansion, a shrinking-window LLT, joint or phase-conditioned Edgeworth laws, or Floquet phase statistics. Lean covers rational normalization and finite Cauchy constants only.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-higher-fluctuations/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_scalar_quantile.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeScalarQuantileGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

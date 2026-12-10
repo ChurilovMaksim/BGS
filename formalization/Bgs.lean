@@ -1,3 +1,4 @@
+import Bgs.EdgeScalarQuantileGuard
 import Bgs.EdgeSkewCoefficient
 import Bgs.ToralDiscountRationalityGuard
 import Bgs.EdgeCompressionCrossoverGuard
