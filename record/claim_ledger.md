@@ -1711,3 +1711,9 @@ core quantum eigenphase statistics.
 and [static transport](../mathematics/fixed-map/mixed_frequency_static_transport.md)
 classify admissible normalized trace profiles for a prescribed local
 law. This is not a physical fixed-coupling spectral theorem.
+
+
+**TRACE-398.** [Complete physical observation covariance](../mathematics/fixed-map/physical_edge_entire_covariance.md)
+has all entries rigorously enclosed at the original kick. The normalized
+Gaussian quadratures have a negative mixed coefficient. The Floquet
+phase statistics and the signed Heisenberg-time limit stay open.

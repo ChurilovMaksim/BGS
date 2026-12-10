@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[EdgeMixedVariance](Bgs/EdgeMixedVariance.lean) checks the finite norm-
+preserving harmonic aggregation (native evaluator) and the separate
+axiom-free rational-radical sign calculation.
+
 [BraggHarmonicMoments](Bgs/BraggHarmonicMoments.lean) checks the finite
 first-two-harmonics disk bound using complex centered moments.
 
