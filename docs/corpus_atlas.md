@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**646 maintained proof notes; 10 topic views; 496 core claim IDs.**
+**648 maintained proof notes; 10 topic views; 498 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 404 |
+| proved | 406 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 444 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 446 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -149,6 +149,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact stationary potential and homoclinic cocycle at the literal coupling](../mathematics/fixed-map/exact_homoclinic_potential.md) | Consult proof and full ledger |
 | [Extensive charge participation in the proper pure-\(J\) sector](../mathematics/fixed-map/extensive_charge_orders.md) | Consult proof and full ledger |
 | [Fixed-order factorial removal of the ordered-diagonal sector](../mathematics/fixed-map/factorial_ordered_diagonal.md) | `BGS-TRACE-020` (proved) |
+| [A sharp short-time echo criterion for transfer of the microscopic factorial pair law](../mathematics/fixed-map/factorial_pair_echo_transfer.md) | `BGS-TRACE-415` (proved) |
 | [Fixed-factorial-order reduction to a high-order one-step WKB kernel](../mathematics/fixed-map/factorial_wkb_reduction.md) | `BGS-TRACE-017` (proved) |
 | [Fejér averaging gives a one-spacing witness at all large odd sizes](../mathematics/fixed-map/fejer_all_odd_void_20261129.md) | Consult proof and full ledger |
 | [First-order splitting in actual cat eigenspaces](../mathematics/fixed-map/finite_cat_first_jet.md) | Consult proof and full ledger |
@@ -327,6 +328,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Joint quantum statistics of the two literal edge quadratures](../mathematics/fixed-map/physical_edge_joint_law.md) | `BGS-TRACE-394` (proved) |
 | [Nonlattice local limit laws and a strictly positive third cumulant of the physical edge](../mathematics/fixed-map/physical_edge_local_limit_and_skew.md) | `BGS-TRACE-406` (proved) |
 | [A fixed physical edge: Gaussian operator spectrum, global pressure, and large deviations](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | `BGS-TRACE-393` (proved) |
+| [Exactly eight period-two fluctuation directions at the actual unitary edge](../mathematics/fixed-map/physical_edge_period_two_rank.md) | `BGS-TRACE-414` (proved) |
 | [A Green–Kubo boundary logarithm and the spectrum of the phase compression](../mathematics/fixed-map/physical_edge_phase_boundary.md) | `BGS-TRACE-400` (proved) |
 | [The phase commutator form of the physical edge](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md) | `BGS-TRACE-407` (proved) |
 | [The literal logarithmic edge inside Floquet phase windows](../mathematics/fixed-map/physical_edge_phase_localization.md) | `BGS-TRACE-399` (proved) |

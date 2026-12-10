@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Exact period-two rank and microscopic factorial transfer
+
+[TRACE-414](fixed-map/physical_edge_period_two_rank.md) gives eight
+independent physical fluctuation directions using period two.
+[TRACE-415](fixed-map/factorial_pair_echo_transfer.md) gives sharp
+conditional transfer of local factorial second moments, not a phase limit.
+
 ## General functional and joint edge observations, 10 December 2026
 
 [TRACE-412](fixed-map/physical_edge_functional_calculus.md) treats fixed
@@ -836,7 +843,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**496 registered claims: 404 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**498 registered claims: 406 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1002,7 +1009,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (387 claims)
+### TRACE family (389 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1393,5 +1400,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-411` | **PROVED** | Sharp complete Weyl tomography resolution for weak microscopic spectral law |
 | `BGS-TRACE-412` | **PROVED** | Hölder functional laws and unbounded covariance rank of the actual unitary edge |
 | `BGS-TRACE-413` | **PROVED** | Common-pinch joint quantum observation laws in every fixed finite dimension |
+| `BGS-TRACE-414` | **PROVED** | Eight exact period-two fluctuation directions at the physical unitary edge |
+| `BGS-TRACE-415` | **PROVED** | Sharp complete echo criterion for transfer of microscopic factorial pair laws |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

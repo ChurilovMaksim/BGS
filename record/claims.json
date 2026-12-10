@@ -12869,6 +12869,55 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Arbitrary fixed finite dimension of the original edge-observation family. Common nested spectral pinching yields commuting approximants power-close in normalized Hilbert–Schmidt norm (not in operator norm). Full joint Gaussian / fixed-box local limit for positive covariance and W2 coupling; full LDP and rotation-set support for the specific pinching approximants. Does not assert joint measurements of the original noncommuting sums or a unitary phase law."
+    },
+    {
+      "id": "BGS-TRACE-414",
+      "title": "Eight exact period-two fluctuation directions at the physical unitary edge",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_edge_period_two_rank.md",
+      "dependencies": [
+        "BGS-TRACE-409",
+        "BGS-TRACE-412"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/factorial-echo-period-two/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_period_two_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeFunctionalCalculusArithmetic.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual unitary edge at literal tau=10^-80. The classical Green–Kubo matrix for the first eight powers of the scaled imaginary endpoint is positive definite; period at most two gives exactly eight affine directions, not an upper bound for longer orbits. Lean checks the finite physical rank certificate and arithmetic, not hyperbolic continuation or the probability limit."
+    },
+    {
+      "id": "BGS-TRACE-415",
+      "title": "Sharp complete echo criterion for transfer of microscopic factorial pair laws",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/factorial_pair_echo_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-411"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/factorial-echo-period-two/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_factorial_echo_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FactorialEchoTransferGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Arbitrary comparison unitaries. A uniform third reference microscopic-bin moment and complete echo RMS o(min(R/N,N^(-1/4))) suffice for local second factorial moment transfer, with sharp thresholds in the stated senses. The physical unitary is not shown to meet this echo bound relative to a sine benchmark. Lean verifies selected finite inequalities only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

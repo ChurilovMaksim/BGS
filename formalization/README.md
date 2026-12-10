@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[EdgeFunctionalCalculusArithmetic](Bgs/EdgeFunctionalCalculusArithmetic.lean)
+and [FactorialEchoTransferGuard](Bgs/FactorialEchoTransferGuard.lean)
+provide the finite rank certificate and finite transport inequalities.
+
 [EdgeFunctionalDilationGuard](Bgs/EdgeFunctionalDilationGuard.lean)
 checks finite isometry defect and Pell grid divisibility identities.
 

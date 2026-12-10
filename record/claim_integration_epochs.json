@@ -2465,6 +2465,20 @@
       "source": "mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md",
       "disposition": "10 December 2026 scoped review: Arbitrary fixed finite dimension of the original edge-observation family. Common nested spectral pinching yields commuting approximants power-close in normalized Hilbert–Schmidt norm (not in operator norm). Full joint Gaussian / fixed-box local limit for positive covariance and W2 coupling; full LDP and rotation-set support for the specific pinching approximants. Does not assert joint measurements of the original noncommuting sums or a unitary phase law.",
       "review": "evidence/executions/20261210/physical-edge-functional-joint/README.md"
+    },
+    {
+      "id": "BGS-TRACE-414",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_period_two_rank.md",
+      "disposition": "10 December 2026 scoped review: Actual unitary edge at literal tau=10^-80. The classical Green–Kubo matrix for the first eight powers of the scaled imaginary endpoint is positive definite; period at most two gives exactly eight affine directions, not an upper bound for longer orbits. Lean checks the finite physical rank certificate and arithmetic, not hyperbolic continuation or the probability limit.",
+      "review": "evidence/executions/20261210/factorial-echo-period-two/README.md"
+    },
+    {
+      "id": "BGS-TRACE-415",
+      "state": "proved",
+      "source": "mathematics/fixed-map/factorial_pair_echo_transfer.md",
+      "disposition": "10 December 2026 scoped review: Arbitrary comparison unitaries. A uniform third reference microscopic-bin moment and complete echo RMS o(min(R/N,N^(-1/4))) suffice for local second factorial moment transfer, with sharp thresholds in the stated senses. The physical unitary is not shown to meet this echo bound relative to a sine benchmark. Lean verifies selected finite inequalities only.",
+      "review": "evidence/executions/20261210/factorial-echo-period-two/README.md"
     }
   ],
   "invariants": [
