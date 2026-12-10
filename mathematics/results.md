@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Information ceiling for resolved trajectories
+
+[TRACE-417](fixed-map/physical_edge_clock_capacity.md) gives a binary
+horseshoe with a 32-clock actual observation, logarithmic achievability,
+and a beyond-log trajectory-information obstruction. This does not
+constrain the unconditional Floquet trace.
+
 ## Parametric stability of the physical phase spectrum
 
 [TRACE-416](fixed-map/physical_parametric_eigenphase_transport.md) gives
@@ -850,7 +857,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**499 registered claims: 407 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**500 registered claims: 408 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1016,7 +1023,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (390 claims)
+### TRACE family (391 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1410,5 +1417,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-414` | **PROVED** | Eight exact period-two fluctuation directions at the physical unitary edge |
 | `BGS-TRACE-415` | **PROVED** | Sharp complete echo criterion for transfer of microscopic factorial pair laws |
 | `BGS-TRACE-416` | **PROVED** | Physical Gaussian phase transport and optimal fixed-order factorial stability |
+| `BGS-TRACE-417` | **PROVED** | Physical 32-clock endpoint horseshoe and logarithmic information-capacity ceiling |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

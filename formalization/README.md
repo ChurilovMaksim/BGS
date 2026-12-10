@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[EdgeClockCapacity](Bgs/EdgeClockCapacity.lean)
+checks the finite homoclinic seed, endpoint margins, and count budgets.
+
 [ParametricEigenphaseTransportGuard](Bgs/ParametricEigenphaseTransportGuard.lean)
 checks two-point convexity and elementary ordered-pair identities.
 
