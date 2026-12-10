@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6bf146e50bccd569f8af62512eb13ee8181df829",
+ "source_blob_sha": "2e8157132afdd7aa7a99404008d723e2751da3f1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17606,6 +17606,67 @@
     "independent_review",
     "lean_formalization",
     "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-391",
+   "title": "Sharp stationary Fourier–Bohr trace envelopes and simultaneous ergodic attainment",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "Abstract stationary point process targets retaining intensity one; no second moments. Sharp single nonzero frequency height is the L1 Fourier–Bohr magnitude mean. For ergodic targets all visible frequencies can be saturated simultaneously on every dimension, with compatible fixed-offset splitting by one macro-displacement. Arbitrary joint nonergodic splittings and a revival for the original fixed map are not asserted.",
+   "evidence": [
+    "evidence/executions/20261210/coherent-bragg-attainment/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_coherent_bragg_attainment.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-392",
+   "title": "Exact stationary trace envelope at sublinear times by invariant-density rearrangement",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "Abstract stationary targets retaining intensity, with arbitrary prescribed nonzero sublinear or linear carrier; no second moments. Exact sublinear envelope is a Haar rearrangement of the invariant density, attaining its maximum in deterministic spectra, including targets of infinite local variance. This is not a fixed-map revival or identification of its point process. Lean covers finite rearrangement kernels only.",
+   "evidence": [
+    "evidence/executions/20261210/coherent-bragg-attainment/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_coherent_bragg_zero.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/BraggAttainment.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

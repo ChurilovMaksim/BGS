@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Sharp trace heights for a prescribed stationary limit, 10 December 2026
+
+[TRACE-391](fixed-map/coherent_bragg_attainment.md) realizes the exact
+first-moment Fourier–Bohr heights, with a simultaneous ergodic construction.
+[TRACE-392](fixed-map/coherent_bragg_zero_frequency.md) realizes the sharp
+invariant-density rearrangement for any prescribed sublinear carrier,
+including infinite-variance examples. Neither is a physical-map revival.
+
 ## Coherent Bragg capacity for finite spectra, 10 December 2026
 
 [TRACE-390](fixed-map/coherent_bragg_capacity.md) pools the squared
@@ -732,7 +740,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**473 registered claims: 381 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**475 registered claims: 383 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -898,7 +906,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (364 claims)
+### TRACE family (366 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1266,5 +1274,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-388` | **PROVED** | Exact algebraic rigidity of actual normalized marked scalar returns on unbounded Pell dimensions |
 | `BGS-TRACE-389` | **PROVED** | Optimal compact variance profiles and bounded local tests for normalized trace revivals |
 | `BGS-TRACE-390` | **PROVED** | Coherent Bragg capacity, threshold counts, and marked local-limit budgets |
+| `BGS-TRACE-391` | **PROVED** | Sharp stationary Fourier–Bohr trace envelopes and simultaneous ergodic attainment |
+| `BGS-TRACE-392` | **PROVED** | Exact stationary trace envelope at sublinear times by invariant-density rearrangement |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
