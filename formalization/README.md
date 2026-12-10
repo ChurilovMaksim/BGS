@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[SignedSourceResolutionGuard](Bgs/SignedSourceResolutionGuard.lean)
+checks finite signed source and tomography arithmetic.
+
 [EdgeScalarQuantileGuard](Bgs/EdgeScalarQuantileGuard.lean) checks exact
 rational median normalization and selected higher Cauchy guards.
 
