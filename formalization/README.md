@@ -1,5 +1,13 @@
 # Lean 4 formalization
 
+[FormFactorWindowKernel](Bgs/FormFactorWindowKernel.lean) checks the
+shifted Vandermonde lemma, extreme support budget, good-characteristic
+multiplicity and mixed-radix sharpness arithmetic.
+[HeisenbergDegreeSeparation](Bgs/HeisenbergDegreeSeparation.lean)
+checks the arithmetic clock/offset separation. Algebraic geometry,
+Lindemann–Weierstrass, packing and spectral asymptotics are outside
+both kernels.
+
 [PellMarkedResponse](Bgs/PellMarkedResponse.lean) checks the exact
 native response coefficient, support filters, three dimensions and 30
 strict integer far-clock guards. It is not a formalization of the

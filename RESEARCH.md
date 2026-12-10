@@ -81,6 +81,16 @@ isolates a first-order arithmetic boundary functional and proves its
 quadratic successor at shrinking coupling with no lower coupling
 cutoff. Neither result decides the signed comparison to Haar.
 
+The [sharp finite recovery theorem](mathematics/fixed-map/sharp_finite_form_factor_recovery.md)
+identifies the exact worst-case consecutive intensity window for
+finite ambiguity. It is not a uniqueness or stability theorem.
+The literal [arithmetic rank theorem](mathematics/fixed-map/frozen_transcendence_rank_transfer.md)
+gives unbounded rank over odd dimensions away from multiples of
+seven, and [first-window rigidity](mathematics/fixed-map/frozen_heisenberg_polynomial_rigidity.md)
+excludes low-degree exact identities on a growing chosen subset of
+the original intensities. This does not lower-bound the discrepancy
+from Haar or close the fixed-strength trace estimate.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized

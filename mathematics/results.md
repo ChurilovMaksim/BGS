@@ -1,5 +1,16 @@
 # Theorem families and their limits
 
+## Sharp finite spectral recovery and exact rigidity, 10 December 2026
+
+[TRACE-381](fixed-map/sharp_finite_form_factor_recovery.md) gives the
+sharp uniform finite-fiber observation threshold and exact trace-fiber
+degree. [TRACE-382](fixed-map/frozen_transcendence_rank_transfer.md)
+transfers and lower-bounds the arithmetic rank of the original
+Floquet eigenvalues in all admitted odd dimensions, with a stronger
+finite ideal result. [TRACE-383](fixed-map/frozen_heisenberg_polynomial_rigidity.md)
+gives bounded-degree rigidity on an explicit first-band set of
+intensities, not a distributional limit.
+
 ## Exact signed Pell response, 10 December 2026
 
 [TRACE-379](fixed-map/pell_centered_mark_contact.md) shows that the
@@ -674,7 +685,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**463 registered claims: 371 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**466 registered claims: 374 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -840,7 +851,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (354 claims)
+### TRACE family (357 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1198,5 +1209,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-378` | **PROVED** | Exact finite Floquet torus closure from the literal kick Galois action |
 | `BGS-TRACE-379` | **PROVED** | Actual centered Pell contact attains the cluster occupancy factor |
 | `BGS-TRACE-380` | **PROVED** | Signed entire-band Pell mark response and uniform Heisenberg susceptibility |
+| `BGS-TRACE-381` | **PROVED** | Sharp uniform finite recovery from consecutive spectral intensities |
+| `BGS-TRACE-382` | **PROVED** | Exact arithmetic ranks and finite relation ideals for the literal Floquet eigenvalues |
+| `BGS-TRACE-383` | **PROVED** | Exact intensity rigidity inside the original first Heisenberg window |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

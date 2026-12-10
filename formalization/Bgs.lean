@@ -1,3 +1,5 @@
+import Bgs.FormFactorWindowKernel
+import Bgs.HeisenbergDegreeSeparation
 import Bgs.PellMarkedResponse
 import Bgs.KickKroneckerCubic
 import Bgs.KickGaloisAffine
