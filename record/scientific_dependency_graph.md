@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**500 registered nodes; 1027 direct prerequisite edges.**
+**502 registered nodes; 1035 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -205,7 +205,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-103](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | verification-pending | `BGS-TRACE-101`, `BGS-TRACE-102` | `EXT-STANLEY-1981` | 0 |
 | [BGS-TRACE-104](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | verification-pending | None registered | None registered | 0 |
 | [BGS-TRACE-105](../mathematics/trace-bridge/cauchy_positive_source_boundary.md) | verification-pending | None registered | None registered | 0 |
-| [BGS-TRACE-106](../mathematics/fixed-map/physical_kick_trace_decay.md) | proved | None registered | None registered | 2 |
+| [BGS-TRACE-106](../mathematics/fixed-map/physical_kick_trace_decay.md) | proved | None registered | None registered | 3 |
 | [BGS-TRACE-107](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-108](../mathematics/fixed-map/coordinate_return_quartic.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-109](../mathematics/fixed-map/inserted_trace_coboundary.md) | proved | None registered | None registered | 0 |
@@ -472,7 +472,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-373](../mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-374](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md) | proved | `BGS-FM-001`, `BGS-FM-006`, `BGS-TRACE-369`, `BGS-TRACE-371` | None registered | 5 |
 | [BGS-TRACE-375](../mathematics/fixed-map/marked_long_window_plateau.md) | proved | `BGS-FM-007`, `BGS-FM-008`, `BGS-FM-011`, `BGS-TRACE-366`, `BGS-TRACE-374` | None registered | 0 |
-| [BGS-TRACE-376](../mathematics/fixed-map/pell_physical_gap_plateau.md) | proved | `BGS-TRACE-367` | None registered | 1 |
+| [BGS-TRACE-376](../mathematics/fixed-map/pell_physical_gap_plateau.md) | proved | `BGS-TRACE-367` | None registered | 2 |
 | [BGS-TRACE-377](../mathematics/fixed-map/pell_matched_palm_crossover.md) | proved | `BGS-FM-002`, `BGS-TRACE-368` | None registered | 1 |
 | [BGS-TRACE-378](../mathematics/fixed-map/frozen_projective_kronecker.md) | proved | `BGS-FM-008` | `EXT-MILNE-2008` | 1 |
 | [BGS-TRACE-379](../mathematics/fixed-map/pell_centered_mark_contact.md) | proved | `BGS-FM-001`, `BGS-TRACE-125`, `BGS-TRACE-369`, `BGS-TRACE-372` | None registered | 2 |
@@ -491,7 +491,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-392](../mathematics/fixed-map/coherent_bragg_zero_frequency.md) | proved | `BGS-TRACE-391` | None registered | 1 |
 | [BGS-TRACE-393](../mathematics/fixed-map/physical_edge_operator_thermodynamics.md) | proved | `BGS-TRACE-369`, `BGS-TRACE-374` | `EXT-COELHO-PARRY-1990`, `EXT-PP-1990` | 5 |
 | [BGS-TRACE-394](../mathematics/fixed-map/physical_edge_joint_law.md) | proved | `BGS-TRACE-393` | `EXT-KACHKOVSKIY-SAFAROV-2015`, `EXT-PP-1990` | 4 |
-| [BGS-TRACE-395](../mathematics/fixed-map/physical_edge_sine_variance.md) | proved | `BGS-TRACE-369`, `BGS-TRACE-394` | None registered | 3 |
+| [BGS-TRACE-395](../mathematics/fixed-map/physical_edge_sine_variance.md) | proved | `BGS-TRACE-369`, `BGS-TRACE-394` | None registered | 4 |
 | [BGS-TRACE-396](../mathematics/fixed-map/coherent_joint_origin_realization.md) | proved | `BGS-TRACE-390`, `BGS-TRACE-391`, `BGS-TRACE-392` | None registered | 1 |
 | [BGS-TRACE-397](../mathematics/fixed-map/mixed_frequency_static_transport.md) | proved | `BGS-TRACE-396` | None registered | 0 |
 | [BGS-TRACE-398](../mathematics/fixed-map/physical_edge_entire_covariance.md) | proved | `BGS-TRACE-394`, `BGS-TRACE-395` | None registered | 4 |
@@ -502,15 +502,17 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-403](../mathematics/fixed-map/toral_all_degree_filter_rationality.md) | proved | `BGS-TRACE-402` | None registered | 1 |
 | [BGS-TRACE-404](../mathematics/fixed-map/toral_connected_filter_cumulants.md) | proved | `BGS-TRACE-403` | None registered | 2 |
 | [BGS-TRACE-405](../mathematics/fixed-map/toral_quadratic_catalan_cumulants.md) | proved | `BGS-TRACE-404` | None registered | 0 |
-| [BGS-TRACE-406](../mathematics/fixed-map/physical_edge_local_limit_and_skew.md) | proved | `BGS-TRACE-394`, `BGS-TRACE-395`, `BGS-TRACE-398`, `BGS-TRACE-399` | `EXT-KALININ-2011` | 3 |
+| [BGS-TRACE-406](../mathematics/fixed-map/physical_edge_local_limit_and_skew.md) | proved | `BGS-TRACE-394`, `BGS-TRACE-395`, `BGS-TRACE-398`, `BGS-TRACE-399` | `EXT-KALININ-2011` | 4 |
 | [BGS-TRACE-407](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md) | proved | `BGS-TRACE-400` | None registered | 0 |
-| [BGS-TRACE-408](../mathematics/fixed-map/physical_edge_cumulant_hierarchy.md) | proved | `BGS-TRACE-395`, `BGS-TRACE-398`, `BGS-TRACE-404`, `BGS-TRACE-406` | None registered | 2 |
+| [BGS-TRACE-408](../mathematics/fixed-map/physical_edge_cumulant_hierarchy.md) | proved | `BGS-TRACE-395`, `BGS-TRACE-398`, `BGS-TRACE-404`, `BGS-TRACE-406` | None registered | 3 |
 | [BGS-TRACE-409](../mathematics/fixed-map/physical_edge_scalar_quantile.md) | proved | `BGS-TRACE-394`, `BGS-TRACE-406`, `BGS-TRACE-408` | `EXT-FERNANDO-PENE-2022` | 1 |
 | [BGS-TRACE-410](../mathematics/fixed-map/physical_long_time_signed_source_frame.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-393`, `BGS-TRACE-398` | None registered | 1 |
-| [BGS-TRACE-411](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md) | proved | `BGS-TRACE-410` | None registered | 1 |
+| [BGS-TRACE-411](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md) | proved | `BGS-TRACE-410` | None registered | 2 |
 | [BGS-TRACE-412](../mathematics/fixed-map/physical_edge_functional_calculus.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-393`, `BGS-TRACE-408` | None registered | 3 |
 | [BGS-TRACE-413](../mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md) | proved | `BGS-TRACE-406`, `BGS-TRACE-412` | None registered | 0 |
 | [BGS-TRACE-414](../mathematics/fixed-map/physical_edge_period_two_rank.md) | proved | `BGS-TRACE-409`, `BGS-TRACE-412` | None registered | 1 |
 | [BGS-TRACE-415](../mathematics/fixed-map/factorial_pair_echo_transfer.md) | proved | `BGS-TRACE-411` | None registered | 1 |
-| [BGS-TRACE-416](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-415` | None registered | 0 |
+| [BGS-TRACE-416](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-415` | None registered | 1 |
 | [BGS-TRACE-417](../mathematics/fixed-map/physical_edge_clock_capacity.md) | proved | `BGS-TRACE-412`, `BGS-TRACE-414` | `EXT-NAYAK-1999-RANDOM-ACCESS`, `EXT-WALTERS-1975-BERNOULLI` | 0 |
+| [BGS-TRACE-418](../mathematics/fixed-map/physical_parametric_echo_brownian.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-376`, `BGS-TRACE-395`, `BGS-TRACE-406`, `BGS-TRACE-411`, `BGS-TRACE-416` | `EXT-MELBOURNE-NICOL-2006` | 1 |
+| [BGS-TRACE-419](../mathematics/fixed-map/physical_parametric_echo_signed_skew.md) | proved | `BGS-TRACE-408`, `BGS-TRACE-418` | None registered | 0 |

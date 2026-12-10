@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Parametric relative echo and signed skew
+
+[TRACE-418](fixed-map/physical_parametric_echo_brownian.md) proves circular
+Brownian relative increments and sharp native comparison scaling.
+[TRACE-419](fixed-map/physical_parametric_echo_signed_skew.md) gives
+an invariant signed physical correction. Neither concerns self-spacings.
+
 ## Information ceiling for resolved trajectories
 
 [TRACE-417](fixed-map/physical_edge_clock_capacity.md) gives a binary
@@ -857,7 +864,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**500 registered claims: 408 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**502 registered claims: 410 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1023,7 +1030,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (391 claims)
+### TRACE family (393 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1418,5 +1425,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-415` | **PROVED** | Sharp complete echo criterion for transfer of microscopic factorial pair laws |
 | `BGS-TRACE-416` | **PROVED** | Physical Gaussian phase transport and optimal fixed-order factorial stability |
 | `BGS-TRACE-417` | **PROVED** | Physical 32-clock endpoint horseshoe and logarithmic information-capacity ceiling |
+| `BGS-TRACE-418` | **PROVED** | Physical parametric echo Brownian increments and sharp native comparison tube |
+| `BGS-TRACE-419` | **PROVED** | Calibrated first signed correction to all fixed relative Brownian echo words |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
