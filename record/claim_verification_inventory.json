@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "ef720c9f2c5cffe8e679ffa81ee57e560e33e840",
+ "source_blob_sha": "bba0f24830ad0cb24e364e737aa61d828bd2e020",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -16825,6 +16825,37 @@
    "spof": "unformalized_analytic_chain",
    "other_weaknesses": [],
    "risk_reassessment": "SCOPED_NOVEMBER_PACKET_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-366",
+   "title": "Sparse-label transfer of repulsive factorial laws at any fixed order",
+   "state": "proved",
+   "ledger_status": "PROJECT ANALYTIC PROOF WITH INDEPENDENT INTERNAL CHECK; DISCRETE PAIR KERNEL IN LEAN",
+   "boundary": "General deterministic spectra, each fixed factorial order, bounded positive weights or bounded matched displacements. The complete-contact hole is sufficient and sharp as a universal class threshold. The Lean module checks only discrete pair-occupancy inequalities, not geometry, the order-k proof, or convergence. The fixed-map corollary is equivalence of the pair laws for the original and designated polar quantization; neither limit is proved. No external refereeing or priority claim.",
+   "evidence": [
+    "evidence/executions/20261210/sparse-factorial-transfer/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/sparse_factorial_transfer_20261210.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/SparsePairTransfer.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "independent_review",
+    "lean_formalization",
+    "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
   }
  ],
  "recovery_upgrade": {

@@ -13,6 +13,12 @@ transfer theorem.
 Two distinct developments of 9 December change the next test, not the
 status of the conjecture:
 
+The [10 December sparse-label transfer](mathematics/trace-bridge/sparse_factorial_weight_transfer.md)
+gives an abstract companion: it removes higher-order moment assumptions
+from pair-law transfer to the designated polar WKB unitary. This opens a
+second representation in which to attempt the same pair test; no
+comparison to CUE has yet been evaluated there.
+
 - [Same-time marked readout](mathematics/fixed-map/physical_same_time_low_weyl_mark_readout_20261209.md)
   reconstructs the complex central trace on \(N<m<2N\) from logarithmically
   many coherent low-charge inputs. It does not evaluate that sum. This

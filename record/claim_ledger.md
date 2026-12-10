@@ -1,5 +1,17 @@
 # Claim ledger
 
+## 10 December 2026: sparse-label transfer at fixed factorial order
+
+[BGS-TRACE-366](../mathematics/trace-bridge/sparse_factorial_weight_transfer.md)
+is proved at project scope. A finite two-scale occupancy estimate controls
+tuples touching sparse labels whenever the candidate limit has a
+full-diagonal hole at that order. The contact threshold has an explicit
+general counterexample at its boundary. In particular, bounded spectral
+transport to the designated polar WKB matrix transfers the CUE pair law
+without a higher-order moment assumption. This does not produce either
+pair law. Lean checks the discrete occupancy part at order two only.
+BGS-TRACE-005 and BGS-BGS-001 remain open.
+
 ## 29 November 2026: first- and second-return follow-up
 
 The [dated review](../evidence/research/20261129_pell_followup/README.md) records
