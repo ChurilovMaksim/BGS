@@ -1,5 +1,8 @@
 # Claim ledger
 
+## 10 December 2026: variable-coupling signed Pell clocks at all resolutions
+- **BGS-TRACE-384 (proved within the stated scope)**: [fully resolved signed clocks](../mathematics/fixed-map/pell_resolved_trace_energy.md) control every initial time horizon in the bounded return regime, and give the discrete and continuous resolved energy laws. The abstract atomless profile criterion and two negative controls delimit this statement; the original fixed-strength limit stays open.
+
 ## 10 December 2026: universal spectral recovery and literal arithmetic rigidity
 
 - **BGS-TRACE-381 (proved within the stated scope)**: [sharp finite observation](../mathematics/fixed-map/sharp_finite_form_factor_recovery.md) gives finite ambiguity from a uniform sharp consecutive intensity block, and exact labelled trace-fiber length from the determinant and one linear-size block. This is general, not a reconstruction stability claim.

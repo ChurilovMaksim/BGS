@@ -91,6 +91,13 @@ excludes low-degree exact identities on a growing chosen subset of
 the original intensities. This does not lower-bound the discrepancy
 from Haar or close the fixed-strength trace estimate.
 
+The [resolved Pell signed trace law](mathematics/fixed-map/pell_resolved_trace_energy.md)
+gives an all-resolution prefix comparison to the moving return mesh
+under bounded varying broadening, in a stronger norm than vague weak
+convergence. The zero-mass long-scale estimate is absolute rather
+than relative, and arbitrarily translated short windows can recur.
+It is not a fixed-strength limit.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized
