@@ -2220,6 +2220,20 @@
       "source": "mathematics/fixed-map/frozen_projective_kronecker.md",
       "disposition": "10 December 2026 exact finite review: All 43 odd dimensions 3 through 101 not divisible by seven; actual time tends to infinity at each fixed N. Symmetric kick Galois group and exact Floquet projective orbit closure; determinant fibers are addressed separately. Lean checks the cubic and generic affine algebra only, not transcendence or the full finite field table. An exact companion finite lower bound separates the initial fourth moment from its eventual value for the stated windows. No effective onset, unbounded set of dimensions, or prescribed Heisenberg-window limit.",
       "review": "evidence/executions/20261210/kick-kronecker/README.md"
+    },
+    {
+      "id": "BGS-TRACE-379",
+      "state": "proved",
+      "source": "mathematics/fixed-map/pell_centered_mark_contact.md",
+      "disposition": "10 December 2026 scoped review: For odd Pell r at least 23 and 0 < N^2 |tau| <= 1, the actual unit primitive pair has contact-to-diagonal ratio of order N/r, but the absolute contact is small. This concerns the full complex coherent mark, not its Hermitian part. Literal fixed-strength claims have finite coverage, and the large fixed-charge example is not an asymptotic fixed-charge counterexample. No fixed-strength limit or BGS inference.",
+      "review": "evidence/executions/20261210/pell-susceptibility/README.md"
+    },
+    {
+      "id": "BGS-TRACE-380",
+      "state": "proved",
+      "source": "mathematics/fixed-map/pell_uniform_heisenberg_susceptibility.md",
+      "disposition": "10 December 2026 scoped review: Original strict mask N<m<2N and opposite unit marks; the comparison is marked minus central with the same Haar background. At literal tau=10^-80 the contrast is positive for the 30 odd Pell indices 47 through 105, with a sharp scaled interval at 83. For N^2 |tau_N| tending to zero, after subtracting the exact linear boundary term, the quadratic coefficient converges with no lower cutoff on |tau_N|. Lean checks coefficient arithmetic, native selection and finite guards only. No fixed nonzero coupling asymptotic or BGS conclusion.",
+      "review": "evidence/executions/20261210/pell-susceptibility/README.md"
     }
   ],
   "invariants": [

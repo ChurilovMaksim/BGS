@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## Exact signed Pell response, 10 December 2026
+
+[TRACE-379](fixed-map/pell_centered_mark_contact.md) shows that the
+physical centered contact can attain the Pell occupancy enhancement over
+diagonal variance. [TRACE-380](fixed-map/pell_uniform_heisenberg_susceptibility.md)
+gives the positive response on the complete original strict window at
+each of 30 literal dimensions and, separately, a uniform quadratic
+susceptibility after exact linear subtraction at shrinking coupling.
+Neither estimates the fixed-strength asymptotic.
+
 ## Exact arithmetic time statistics, 10 December 2026
 
 [TRACE-378](fixed-map/frozen_projective_kronecker.md) certifies the full
@@ -664,7 +674,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**461 registered claims: 369 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**463 registered claims: 371 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -830,7 +840,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (352 claims)
+### TRACE family (354 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1186,5 +1196,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-376` | **PROVED** | Exact bare Pell clock ranks and the physical finite gap plateau |
 | `BGS-TRACE-377` | **PROVED** | Weighted Pell Palm clouds and escape across the full bounded return regime |
 | `BGS-TRACE-378` | **PROVED** | Exact finite Floquet torus closure from the literal kick Galois action |
+| `BGS-TRACE-379` | **PROVED** | Actual centered Pell contact attains the cluster occupancy factor |
+| `BGS-TRACE-380` | **PROVED** | Signed entire-band Pell mark response and uniform Heisenberg susceptibility |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

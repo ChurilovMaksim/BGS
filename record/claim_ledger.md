@@ -1,5 +1,10 @@
 # Claim ledger
 
+## 10 December 2026: physical Pell contact and complete signed window
+
+- **BGS-TRACE-379 (proved within the stated scope)**: [actual centered contact](../mathematics/fixed-map/pell_centered_mark_contact.md) attains the cluster occupancy factor relative to diagonal variance, while the absolute contact is small. This is a result for the physical complex mark.
+- **BGS-TRACE-380 (proved within the stated scope)**: [full-mask finite response](../mathematics/fixed-map/pell_signed_full_band_edge_response.md) is positive at 30 consecutive odd Pell indices at the literal kick. The [uniform susceptibility](../mathematics/fixed-map/pell_uniform_heisenberg_susceptibility.md) subtracts the exact linear term and proves a stable quadratic coefficient at varying coupling. The fixed-strength large-dimension limit remains open.
+
 ## 10 December 2026: arithmetic time-orbit closure
 
 - **BGS-TRACE-378 (proved within the stated scope)**: [exact Floquet power orbit](../mathematics/fixed-map/frozen_projective_kronecker.md). All 43 odd dimensions through 101 away from multiples of seven, with 105 verified modular witness roles; exact determinant fibers and infinite-time moments at each dimension. The Lean modules check the cubic certificate and finite affine averaging algebra, not the transcendence step or the time limit. The fixed starting Heisenberg window and a dimension-asymptotic conclusion are not inferred.
