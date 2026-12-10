@@ -13152,6 +13152,82 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Same continuous area labels, original physical tent initially and actual Heisenberg readout. After the half-Lyapunov clock the classical/quantum readouts decouple, the actual outcome squared risk tends to twice the variance, and its difference from the cell-averaged anti-Wick predictor is quantified in finite Schatten norms. Critical optimal unitary-orbit lower bound is not claimed to be attained by the actual U. No unjittered grid or BGS phase claim."
+    },
+    {
+      "id": "BGS-TRACE-425",
+      "title": "Deterministic Cauchy spectrum-overlap law and physical eigenbasis spreading",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_parametric_eigenstate_line_shape.md",
+      "dependencies": [
+        "BGS-TRACE-399",
+        "BGS-TRACE-406",
+        "BGS-TRACE-418"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-parametric-line-shape/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_physical_line_shape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhysicalLineShapeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Literal physical base and same nearby family, conditional either native eigenbasis, including degenerate eigenspaces. Typical-state Cauchy line shape and sharp projector transitions on mesoscopic windows under s→0, s² log N→∞; quantitative grouped participation applies to a bounded frequency band. No microscopic spacings, independently sampled eigenstate, or all-state convergence."
+    },
+    {
+      "id": "BGS-TRACE-426",
+      "title": "Uniform parametric Cauchy density on shrinking physical phase windows",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_parametric_local_density.md",
+      "dependencies": [
+        "BGS-TRACE-425"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-parametric-line-shape/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_physical_line_shape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhysicalLineShapeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Same two-map positive joint spectral overlap measure. Uniform local densities with shrinking mesoscopic bins above the explicit logarithmic resolution, and stronger cutoff for individual states. No relative tail control or spacing-scale claim. Lean checks finite identities rather than the limiting line shape."
+    },
+    {
+      "id": "BGS-TRACE-427",
+      "title": "All-start late physical relative echo block dephasing and tangent exclusion",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_relative_echo_late_blocks.md",
+      "dependencies": [
+        "BGS-TRACE-410",
+        "BGS-TRACE-418",
+        "BGS-TRACE-425"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-parametric-line-shape/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_physical_line_shape.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhysicalLineShapeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Same literal relative echo. Short-lag Toeplitz Gram and Fejér positivity control whole log-length relative blocks at arbitrary starts, including Heisenberg, and outside-tube lower bounds in the stated sense. No pointwise trace bound, arbitrary comparison, or self form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

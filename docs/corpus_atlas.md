@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**657 maintained proof notes; 10 topic views; 507 core claim IDs.**
+**660 maintained proof notes; 10 topic views; 510 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 415 |
+| proved | 418 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 455 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 458 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -384,8 +384,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Path regularity and a microscopic continuity equation on the critical window](../mathematics/fixed-map/physical_parametric_eigenphase_continuity_equation.md) | `BGS-TRACE-421` (proved) |
 | [Critical-window tightness of the actual eigenphase point-process paths](../mathematics/fixed-map/physical_parametric_eigenphase_path_tightness.md) | `BGS-TRACE-420` (proved) |
 | [Gaussian eigenphase transport and stability of every fixed factorial order](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | `BGS-TRACE-416` (proved) |
+| [A fixed physical kicked cat: typical Breit–Wigner eigenstate profiles and a spectral-projector transition kernel](../mathematics/fixed-map/physical_parametric_eigenstate_line_shape.md) | `BGS-TRACE-425` (proved) |
+| [A uniform mesoscopic joint and individual local density law for the literal parametric spectrum](../mathematics/fixed-map/physical_parametric_local_density.md) | `BGS-TRACE-426` (proved) |
 | [The exact antipodal Pell phase average and its short-box obstruction](../mathematics/fixed-map/physical_pell_antipodal_folded_phase_and_short_box_obstruction_20261209.md) | Consult proof and full ledger |
 | [Haar phase and Gaussian log-modulus for the primitive diagonal orbit measure](../mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md) | Consult proof and full ledger |
+| [The literal two-coupling echo at arbitrarily late clocks: shifted energy and a coherent-return deficit](../mathematics/fixed-map/physical_relative_echo_late_blocks.md) | `BGS-TRACE-427` (proved) |
 | [Actual suppression of reversed coordinate copies by a fourth-order directional flux](../mathematics/fixed-map/physical_reverse_coordinate_copy_gap.md) | Consult proof and full ledger |
 | [Signed exterior cancellation below the logarithmic matching scale](../mathematics/fixed-map/physical_robust_logarithmic_switched_20261208.md) | Consult proof and full ledger |
 | [A stretched-exponential signed split of the physical Weyl exterior](../mathematics/fixed-map/physical_robust_sqrt_switched_20261208.md) | Consult proof and full ledger |

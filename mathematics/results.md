@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Parametric eigenstate Cauchy laws and late relative dephasing
+
+[TRACE-425](fixed-map/physical_parametric_eigenstate_line_shape.md) gives
+physical Cauchy overlaps in typical states. [TRACE-426](fixed-map/physical_parametric_local_density.md)
+resolves shrinking mesoscopic bins. [TRACE-427](fixed-map/physical_relative_echo_late_blocks.md)
+controls actual relative echo on arbitrary-start late blocks. None is a
+microscopic self-spacing law.
+
 ## Gaussian predictive cutoff and physical erasure
 
 [TRACE-422](fixed-map/physical_edge_predictive_gaussian_cutoff.md) gives
@@ -880,7 +888,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**507 registered claims: 415 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**510 registered claims: 418 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1046,7 +1054,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (398 claims)
+### TRACE family (401 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1448,5 +1456,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-422` | **PROVED** | Sharp Gaussian predictive cutoff from one physical tent at the literal half-Lyapunov clock |
 | `BGS-TRACE-423` | **PROVED** | Physical predictor spectra and finite-channel equivalence to erasure |
 | `BGS-TRACE-424` | **PROVED** | Actual Heisenberg readout loses continuous trajectory information beyond the literal clock |
+| `BGS-TRACE-425` | **PROVED** | Deterministic Cauchy spectrum-overlap law and physical eigenbasis spreading |
+| `BGS-TRACE-426` | **PROVED** | Uniform parametric Cauchy density on shrinking physical phase windows |
+| `BGS-TRACE-427` | **PROVED** | All-start late physical relative echo block dephasing and tangent exclusion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[PhysicalLineShapeGuard](Bgs/PhysicalLineShapeGuard.lean)
+checks finite relative-spectrum identities and local-resolution arithmetic.
+
 [EdgePredictionCutoff](Bgs/EdgePredictionCutoff.lean)
 checks the finite squared-estimator excess and literal arithmetic margins.
 

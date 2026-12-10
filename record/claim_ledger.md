@@ -1801,3 +1801,9 @@ prove path regularity, without identifying one-time or two-time spectra.
 and [physical readout no-go](../mathematics/fixed-map/physical_edge_actual_readout_no_go.md)
 are about continuous physical labels in the actual preparation, not a
 microscopic spacing law.
+
+
+**TRACE-425/426/427.** [The physical Cauchy law](../mathematics/fixed-map/physical_parametric_eigenstate_line_shape.md),
+[its shrinking-bin density](../mathematics/fixed-map/physical_parametric_local_density.md)
+and [late relative block bounds](../mathematics/fixed-map/physical_relative_echo_late_blocks.md)
+concern a native two-map comparison, not microscopic self-spacings.

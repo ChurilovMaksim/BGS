@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b5e8620f7afa4bd1cd044de21cc39f3556223459",
+ "source_blob_sha": "4388e4c4a36c21449842c5a78f88dfa9f891d9f1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18659,6 +18659,102 @@
    "methods": [
     "analytic_proof",
     "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-425",
+   "title": "Deterministic Cauchy spectrum-overlap law and physical eigenbasis spreading",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Literal physical base and same nearby family, conditional either native eigenbasis, including degenerate eigenspaces. Typical-state Cauchy line shape and sharp projector transitions on mesoscopic windows under s→0, s² log N→∞; quantitative grouped participation applies to a bounded frequency band. No microscopic spacings, independently sampled eigenstate, or all-state convergence.",
+   "evidence": [
+    "evidence/executions/20261210/physical-parametric-line-shape/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_physical_line_shape.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PhysicalLineShapeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-426",
+   "title": "Uniform parametric Cauchy density on shrinking physical phase windows",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Same two-map positive joint spectral overlap measure. Uniform local densities with shrinking mesoscopic bins above the explicit logarithmic resolution, and stronger cutoff for individual states. No relative tail control or spacing-scale claim. Lean checks finite identities rather than the limiting line shape.",
+   "evidence": [
+    "evidence/executions/20261210/physical-parametric-line-shape/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_physical_line_shape.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PhysicalLineShapeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-427",
+   "title": "All-start late physical relative echo block dephasing and tangent exclusion",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Same literal relative echo. Short-lag Toeplitz Gram and Fejér positivity control whole log-length relative blocks at arbitrary starts, including Heisenberg, and outside-tube lower bounds in the stated sense. No pointwise trace bound, arbitrary comparison, or self form factor.",
+   "evidence": [
+    "evidence/executions/20261210/physical-parametric-line-shape/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_physical_line_shape.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PhysicalLineShapeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
     "independent_review",
     "lean_formalization"
    ],
