@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## Quantitative height and exact phase observation, 10 December 2026
+
+[TRACE-385](fixed-map/consecutive_form_factor_heights.md) recovers local
+modulus spread and projective height from fixed-width moving intensity
+windows, including the precise distinction between totally real and
+complex-place uniform rates. [TRACE-386](fixed-map/frozen_unique_intensity_readout.md)
+gives exact spectral uniqueness on the multiplicative B3 locus,
+with certified physical dimensions and gap observation fields.
+
 ## All-resolution signed Pell trace comparison, 10 December 2026
 
 [TRACE-384](fixed-map/pell_resolved_trace_energy.md) gives a uniform
@@ -693,7 +702,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**467 registered claims: 375 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**469 registered claims: 377 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -859,7 +868,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (358 claims)
+### TRACE family (360 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1221,5 +1230,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-382` | **PROVED** | Exact arithmetic ranks and finite relation ideals for the literal Floquet eigenvalues |
 | `BGS-TRACE-383` | **PROVED** | Exact intensity rigidity inside the original first Heisenberg window |
 | `BGS-TRACE-384` | **PROVED** | Uniform initial-window and fully resolved Pell trace-energy laws at varying coupling |
+| `BGS-TRACE-385` | **PROVED** | Fixed-width spectral intensity windows recover local spread and absolute height |
+| `BGS-TRACE-386` | **PROVED** | Exact unique recovery and gap-field Galois groups on the certified literal spectra |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

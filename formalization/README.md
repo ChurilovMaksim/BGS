@@ -1,5 +1,12 @@
 # Lean 4 formalization
 
+[SpectralHeightBudget](Bgs/SpectralHeightBudget.lean) checks an
+arithmetic Fejér mass budget and the two-node threshold.
+[FormFactorReadoutStar](Bgs/FormFactorReadoutStar.lean) checks the
+abstract multiplicative-three-product adjacency and clique kernels.
+The analytic power-sum estimates, adelic arguments and the physical
+relation ideal are separate.
+
 [ResolvedTraceSampling](Bgs/ResolvedTraceSampling.lean) checks
 the finite residue-bin width, finite weighted amplitude-to-energy
 comparison, and the sample sum across bounded fibers.

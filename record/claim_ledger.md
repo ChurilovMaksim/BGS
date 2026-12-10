@@ -1,5 +1,10 @@
 # Claim ledger
 
+## 10 December 2026: quantitative spectral height and certified exact phase recovery
+
+- **BGS-TRACE-385 (proved within the stated scope)**: [recovering arithmetic height](../mathematics/fixed-map/consecutive_form_factor_heights.md) from a fixed-width window has a sharp logarithmic error on fixed fields with complex places for N at least 3. Good finite places are exact and totally real fields admit a faster bound.
+- **BGS-TRACE-386 (proved within the stated scope)**: [exact intensity inversion](../mathematics/fixed-map/frozen_unique_intensity_readout.md) uniquely recovers multiplicative B3 spectra modulo rotation, permutation and inversion in the unitary case. In the 43 certified literal dimensions the associated fields and degrees are exact. No stability or statistical limit is inferred.
+
 ## 10 December 2026: variable-coupling signed Pell clocks at all resolutions
 - **BGS-TRACE-384 (proved within the stated scope)**: [fully resolved signed clocks](../mathematics/fixed-map/pell_resolved_trace_energy.md) control every initial time horizon in the bounded return regime, and give the discrete and continuous resolved energy laws. The abstract atomless profile criterion and two negative controls delimit this statement; the original fixed-strength limit stays open.
 
