@@ -1728,3 +1728,15 @@ a fixed-strength eigenphase law.
 **TRACE-401.** The [full finite-band compression law](../mathematics/fixed-map/physical_edge_compression_crossover_law.md)
 determines every fixed moment at the original kick. Its genuine non-Gaussian
 regimes concern actual compressed observation eigenvalues, not Floquet phase gaps.
+
+
+**TRACE-402/403.** [Exact quadratic discount](../mathematics/fixed-map/toral_quadratic_filter_rationality.md)
+and [all-degree rationality](../mathematics/fixed-map/toral_all_degree_filter_rationality.md)
+identify the bare coefficients and the general classical denominator.
+Neither changes the physical fixed-coupling boundary.
+
+
+**TRACE-404/405.** [Exact connected cumulants](../mathematics/fixed-map/toral_connected_filter_cumulants.md)
+and [universal Catalan residues](../mathematics/fixed-map/toral_quadratic_catalan_cumulants.md)
+extend the classical rationality mechanism to fixed higher orders.
+These are not an asymptotic law of the original quantum eigenphases.

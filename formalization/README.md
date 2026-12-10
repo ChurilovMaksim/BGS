@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[ToralDiscountRationalityGuard](Bgs/ToralDiscountRationalityGuard.lean)
+checks finite denominator divisibility and the exact cubic complex pole
+numerator, not the dynamical summation.
+
 [EdgeCompressionCrossoverGuard](Bgs/EdgeCompressionCrossoverGuard.lean) checks finite arithmetic of the
 specified Wick-span compression law, not its quantum limit.
 
