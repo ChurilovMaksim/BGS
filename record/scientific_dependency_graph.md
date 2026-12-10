@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**515 registered nodes; 1062 direct prerequisite edges.**
+**519 registered nodes; 1070 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -506,7 +506,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-407](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md) | proved | `BGS-TRACE-400` | None registered | 0 |
 | [BGS-TRACE-408](../mathematics/fixed-map/physical_edge_cumulant_hierarchy.md) | proved | `BGS-TRACE-395`, `BGS-TRACE-398`, `BGS-TRACE-404`, `BGS-TRACE-406` | None registered | 3 |
 | [BGS-TRACE-409](../mathematics/fixed-map/physical_edge_scalar_quantile.md) | proved | `BGS-TRACE-394`, `BGS-TRACE-406`, `BGS-TRACE-408` | `EXT-FERNANDO-PENE-2022` | 1 |
-| [BGS-TRACE-410](../mathematics/fixed-map/physical_long_time_signed_source_frame.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-393`, `BGS-TRACE-398` | None registered | 2 |
+| [BGS-TRACE-410](../mathematics/fixed-map/physical_long_time_signed_source_frame.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-393`, `BGS-TRACE-398` | None registered | 3 |
 | [BGS-TRACE-411](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md) | proved | `BGS-TRACE-410` | None registered | 2 |
 | [BGS-TRACE-412](../mathematics/fixed-map/physical_edge_functional_calculus.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-393`, `BGS-TRACE-408` | None registered | 3 |
 | [BGS-TRACE-413](../mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md) | proved | `BGS-TRACE-406`, `BGS-TRACE-412` | None registered | 0 |
@@ -521,11 +521,15 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-422](../mathematics/fixed-map/physical_edge_predictive_gaussian_cutoff.md) | proved | `BGS-TRACE-393`, `BGS-TRACE-395`, `BGS-TRACE-417` | `EXT-MELBOURNE-NICOL-2006` | 5 |
 | [BGS-TRACE-423](../mathematics/fixed-map/physical_edge_predictor_erasure_experiment.md) | proved | `BGS-TRACE-422` | None registered | 3 |
 | [BGS-TRACE-424](../mathematics/fixed-map/physical_edge_actual_readout_no_go.md) | proved | `BGS-TRACE-422`, `BGS-TRACE-423` | None registered | 1 |
-| [BGS-TRACE-425](../mathematics/fixed-map/physical_parametric_eigenstate_line_shape.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-406`, `BGS-TRACE-418` | None registered | 2 |
+| [BGS-TRACE-425](../mathematics/fixed-map/physical_parametric_eigenstate_line_shape.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-406`, `BGS-TRACE-418` | None registered | 3 |
 | [BGS-TRACE-426](../mathematics/fixed-map/physical_parametric_local_density.md) | proved | `BGS-TRACE-425` | None registered | 0 |
-| [BGS-TRACE-427](../mathematics/fixed-map/physical_relative_echo_late_blocks.md) | proved | `BGS-TRACE-410`, `BGS-TRACE-418`, `BGS-TRACE-425` | None registered | 0 |
+| [BGS-TRACE-427](../mathematics/fixed-map/physical_relative_echo_late_blocks.md) | proved | `BGS-TRACE-410`, `BGS-TRACE-418`, `BGS-TRACE-425` | None registered | 1 |
 | [BGS-TRACE-428](../mathematics/fixed-map/physical_mesoscopic_phase_velocity_current.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-416`, `BGS-TRACE-420`, `BGS-TRACE-421` | None registered | 0 |
 | [BGS-TRACE-429](../mathematics/fixed-map/physical_edge_predictive_erased_sector.md) | proved | `BGS-TRACE-422`, `BGS-TRACE-423` | None registered | 1 |
 | [BGS-TRACE-430](../mathematics/fixed-map/physical_edge_predictive_fourier_norm_gap.md) | proved | `BGS-TRACE-424`, `BGS-TRACE-429` | None registered | 0 |
 | [BGS-TRACE-431](../mathematics/fixed-map/physical_edge_shared_erasure_clock.md) | proved | `BGS-TRACE-422`, `BGS-TRACE-423` | None registered | 1 |
 | [BGS-TRACE-432](../mathematics/fixed-map/physical_edge_copy_clock_complexity.md) | proved | `BGS-TRACE-422`, `BGS-TRACE-431` | None registered | 0 |
+| [BGS-TRACE-433](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | proved | `BGS-TRACE-410`, `BGS-TRACE-427` | None registered | 2 |
+| [BGS-TRACE-434](../mathematics/fixed-map/physical_single_state_spectral_measure.md) | proved | `BGS-TRACE-425`, `BGS-TRACE-433` | None registered | 2 |
+| [BGS-TRACE-435](../mathematics/fixed-map/physical_single_state_pair_readout.md) | proved | `BGS-TRACE-433`, `BGS-TRACE-434` | None registered | 1 |
+| [BGS-TRACE-436](../mathematics/fixed-map/physical_single_state_correlation_hierarchy.md) | proved | `BGS-TRACE-434`, `BGS-TRACE-435` | None registered | 0 |

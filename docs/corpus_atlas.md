@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**666 maintained proof notes; 10 topic views; 515 core claim IDs.**
+**670 maintained proof notes; 10 topic views; 519 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 423 |
+| proved | 427 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 464 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 468 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -376,6 +376,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physical loss for moving two-clock interclass correspondences](../mathematics/fixed-map/physical_moving_two_clock_interclass_correspondences.md) | Consult proof and full ledger |
 | [Physical multiset matching with freely switching lags, including positive-density holes](../mathematics/fixed-map/physical_multiset_coset_fold.md) | Consult proof and full ledger |
 | [Uniform linear response in every Fourier mode, and the actual maximizing source orbit](../mathematics/fixed-map/physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208.md) | Consult proof and full ledger |
+| [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Signed frequency localization for the actual cubic neutral star](../mathematics/fixed-map/physical_neutral_cubic_time_localization_20261208.md) | Consult proof and full ledger |
 | [Exact shared-support ramp and word-disjoint reduction for the no-match scalar](../mathematics/fixed-map/physical_no_match_ramp_or_word_disjoint_2026-12-04.md) | Consult proof and full ledger |
@@ -406,6 +407,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp trace simplexes and a positive three-anchor variance](../mathematics/fixed-map/physical_sharp_trace_simplex_20261208.md) | Consult proof and full ledger |
 | [Actual Bloch energy equidistribution against bounded tests of stretched-exponential degree](../mathematics/fixed-map/physical_signed_winding_multicut_20261204.md) | Consult proof and full ledger |
 | [True ordinary Abel cancellation for all maximal marks at one displacement](../mathematics/fixed-map/physical_single_shift_complete_renewal_abel_2026-12-04.md) | Consult proof and full ledger |
+| [All fixed orders: invertible local correlation hierarchy of one prepared spectral measure](../mathematics/fixed-map/physical_single_state_correlation_hierarchy.md) | `BGS-TRACE-436` (proved) |
+| [A calibrated one-state readout of the original microscopic pairs and Heisenberg band](../mathematics/fixed-map/physical_single_state_pair_readout.md) | `BGS-TRACE-435` (proved) |
+| [The literal fixed spectrum from one phase-only state in its original position coordinates](../mathematics/fixed-map/physical_single_state_spectral_measure.md) | `BGS-TRACE-434` (proved) |
 | [Two leading size-three maximal-match motifs for the physical coordinate trace](../mathematics/fixed-map/physical_size_three_maximal_match_leading_motifs_2026-12-04.md) | Consult proof and full ledger |
 | [Full-alphabet, low-branching synchronized displacement words at fixed tau](../mathematics/fixed-map/physical_sparse_displacement_clock_words.md) | Consult proof and full ledger |
 | [The signed ramp under affine constraints on the relative Weyl differences](../mathematics/fixed-map/physical_temporal_affine_offset_ramp_20261208.md) | Consult proof and full ledger |
