@@ -1,5 +1,18 @@
 # Theorem families and their limits
 
+## The primitive insertion, 10 December 2026
+
+[TRACE-369](fixed-map/primitive_edge_normalization.md) gives the checked
+classical normalization coefficient for the literal primitive mark.
+[TRACE-370](fixed-map/all_cat_edge_pressure_roughness.md) gives a
+Green–Kubo law for the zero-coupling derivative for every hyperbolic
+toral automorphism in dimension two. Separately, [TRACE-371](fixed-map/primitive_edge_area_category_dichotomy.md)
+proves that the fixed-strength physical mark is differentiable at area
+almost every point, but fails to be differentiable on a residual set.
+The [pointwise exponent](fixed-map/literal_primitive_edge_holder_exponent.md)
+and [area translation bounds](fixed-map/primitive_edge_pressure_modulus.md)
+have different scopes. None is a bound for signed quantum trace energy.
+
 ## The odd Pell Abel statistic, 10 December 2026
 
 [TRACE-367](fixed-map/pinned_abel_second_order.md) separates finite literal
@@ -615,7 +628,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**451 registered claims: 359 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**454 registered claims: 362 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -781,7 +794,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (342 claims)
+### TRACE family (345 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1127,5 +1140,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-366` | **PROVED** | Sparse-label transfer of repulsive factorial laws at any fixed order |
 | `BGS-TRACE-367` | **PROVED** | Finite pinned Abel losses and the Pell curvature law |
 | `BGS-TRACE-368` | **PROVED** | Full Abel and trace-energy crossover on odd Pell clocks |
+| `BGS-TRACE-369` | **PROVED** | Exact primitive-edge normalization of the literal marked trace |
+| `BGS-TRACE-370` | **PROVED** | Pressure determines critical Sobolev growth of linear toral edge responses |
+| `BGS-TRACE-371` | **PROVED** | The literal primitive edge is almost everywhere differentiable but residually rough |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

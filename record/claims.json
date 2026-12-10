@@ -11737,6 +11737,80 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "All times and levels, with an explicit limit and clock-residue localization for the scaled trace energy under a varying coupling. The escape statement concerns only the scaled Abel statistic. The physical fixed-coupling asymptotic and BGS remain open. No Lean proof of this theorem or priority claim."
+    },
+    {
+      "id": "BGS-TRACE-369",
+      "title": "Exact primitive-edge normalization of the literal marked trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND SYMBOLIC CHECKS AS SPECIFIED",
+      "source": "mathematics/fixed-map/primitive_edge_normalization.md",
+      "dependencies": [
+        "BGS-FM-001"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/primitive-edge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/primitive_edge_20261210/replay_primitive_edge_normalization.py",
+        "computations/verification/primitive_edge_20261210/check_primitive_gradient_quadrature.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PrimitiveEdgeFourierVariance.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The fixed-point edge coefficient and error apply to the original classical principal mark at the literal coupling, not to quantum trace energies. Lean checks Fourier support, nonoverlap and finite coefficient arithmetic, not Egorov or the infinite-tail analytic argument."
+    },
+    {
+      "id": "BGS-TRACE-370",
+      "title": "Pressure determines critical Sobolev growth of linear toral edge responses",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND SYMBOLIC CHECKS AS SPECIFIED",
+      "source": "mathematics/fixed-map/all_cat_edge_pressure_roughness.md",
+      "dependencies": [],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/primitive-edge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/primitive_edge_20261210/replay_primitive_edge_pressure_roughness.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Every hyperbolic A in SL(2,Z) and smooth toral kick, for the zero-coupling derivative only. The finite replay is for the literal model and does not formalize the all-matrix theorem. No novelty is claimed for the classical Fourier coboundary obstruction, and there is no nonzero-coupling Sobolev endpoint conclusion."
+    },
+    {
+      "id": "BGS-TRACE-371",
+      "title": "The literal primitive edge is almost everywhere differentiable but residually rough",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND SYMBOLIC CHECKS AS SPECIFIED",
+      "source": "mathematics/fixed-map/primitive_edge_area_category_dichotomy.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-006",
+        "BGS-TRACE-369",
+        "BGS-TRACE-370"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/primitive-edge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/primitive_edge_20261210/replay_literal_primitive_edge_holder.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PrimitiveEdgeFixedJet.lean",
+        "formalization/Bgs/PrimitiveEdgeDiscount.lean",
+        "formalization/Bgs/PointwiseHolderMeagre.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual continuous principal mark at fixed nonzero coupling: exact pointwise Hölder exponent at the specified fixed point, residual roughness and area-a.e. differentiability, including separate mean translation estimates. Lean checks fixed jets, discount arithmetic and the generic Baire implication, not the invariant-manifold, Gibbs, or differentiability arguments. No quantum trace asymptotic or W^(1,1) conclusion."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

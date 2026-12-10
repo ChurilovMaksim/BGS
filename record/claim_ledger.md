@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 10 December 2026: primitive insertion regularity at and away from zero coupling
+
+- **BGS-TRACE-369 (proved within the stated scope)**: [literal normalization](../mathematics/fixed-map/primitive_edge_normalization.md), with exact Fourier coefficient checks and explicit finite-horizon error.
+- **BGS-TRACE-370 (proved within the stated scope)**: [general two-dimensional pressure/Sobolev law](../mathematics/fixed-map/all_cat_edge_pressure_roughness.md) for the linear response only, not for the fixed-nonzero symbol.
+- **BGS-TRACE-371 (proved within the stated scope)**: [area/category dichotomy](../mathematics/fixed-map/primitive_edge_area_category_dichotomy.md) for the actual symbol, with an [exact point exponent](../mathematics/fixed-map/literal_primitive_edge_holder_exponent.md) and separate [area moduli](../mathematics/fixed-map/primitive_edge_pressure_modulus.md). The Lean modules check jets, integer discounts and the generic Baire implication; they do not prove the physical regularity theorems. There is no claim of a fixed-strength quantum limit.
+
 ## 10 December 2026: literal Pell losses and a varying-coupling crossover
 
 - **BGS-TRACE-367 (proved within the stated scope)**: [Pell curvature and finite Abel losses](../mathematics/fixed-map/pinned_abel_second_order.md). Rational replay certifies loss at 33 odd indices, gain at 29, and no certified direction at 97. Lean checks the sufficient inequalities for a coarser window, not the analytic chain. A separate varying-coupling estimate distinguishes absolute from relative loss.

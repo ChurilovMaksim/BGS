@@ -2150,6 +2150,27 @@
       "source": "mathematics/fixed-map/pinned_abel_crossover.md",
       "disposition": "10 December 2026 crossover review: admits the full scaled Abel and trace-energy laws only for varying coupling, with no transfer to the fixed-map limit.",
       "review": "evidence/executions/20261210/pinned-abel-pell/README.md"
+    },
+    {
+      "id": "BGS-TRACE-369",
+      "state": "proved",
+      "source": "mathematics/fixed-map/primitive_edge_normalization.md",
+      "disposition": "10 December 2026 edge review: The fixed-point edge coefficient and error apply to the original classical principal mark at the literal coupling, not to quantum trace energies. Lean checks Fourier support, nonoverlap and finite coefficient arithmetic, not Egorov or the infinite-tail analytic argument.",
+      "review": "evidence/executions/20261210/primitive-edge/README.md"
+    },
+    {
+      "id": "BGS-TRACE-370",
+      "state": "proved",
+      "source": "mathematics/fixed-map/all_cat_edge_pressure_roughness.md",
+      "disposition": "10 December 2026 edge review: Every hyperbolic A in SL(2,Z) and smooth toral kick, for the zero-coupling derivative only. The finite replay is for the literal model and does not formalize the all-matrix theorem. No novelty is claimed for the classical Fourier coboundary obstruction, and there is no nonzero-coupling Sobolev endpoint conclusion.",
+      "review": "evidence/executions/20261210/primitive-edge/README.md"
+    },
+    {
+      "id": "BGS-TRACE-371",
+      "state": "proved",
+      "source": "mathematics/fixed-map/primitive_edge_area_category_dichotomy.md",
+      "disposition": "10 December 2026 edge review: Actual continuous principal mark at fixed nonzero coupling: exact pointwise Hölder exponent at the specified fixed point, residual roughness and area-a.e. differentiability, including separate mean translation estimates. Lean checks fixed jets, discount arithmetic and the generic Baire implication, not the invariant-manifold, Gibbs, or differentiability arguments. No quantum trace asymptotic or W^(1,1) conclusion.",
+      "review": "evidence/executions/20261210/primitive-edge/README.md"
     }
   ],
   "invariants": [
