@@ -11811,6 +11811,50 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual continuous principal mark at fixed nonzero coupling: exact pointwise Hölder exponent at the specified fixed point, residual roughness and area-a.e. differentiability, including separate mean translation estimates. Lean checks fixed jets, discount arithmetic and the generic Baire implication, not the invariant-manifold, Gibbs, or differentiability arguments. No quantum trace asymptotic or W^(1,1) conclusion."
+    },
+    {
+      "id": "BGS-TRACE-372",
+      "title": "Finite signed physical Weyl-mark energy and sharp early-edge truncation",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND EXACT REPLAY WHERE INDICATED",
+      "source": "mathematics/fixed-map/marked_energy_finite_all_time.md",
+      "dependencies": [
+        "BGS-TRACE-369"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/marked-energy/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/marked_energy_20261210/replay_marked_energy_finite_all_time.py",
+        "computations/verification/marked_energy_20261210/replay_marked_sibling_109.py",
+        "computations/verification/marked_energy_20261210/replay_primitive_edge_operator_tail.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Finite quantum comparison for all times at the literal coupling, explicit normalized energy bound for dimensions at most 10^308, and three signed open-window values. Early-end norm sharpness does not control signed scalar errors or the infinite dimension limit."
+    },
+    {
+      "id": "BGS-TRACE-373",
+      "title": "Arbitrary-time stable low-mark readout and a marked endpoint-stability barrier",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND EXACT REPLAY WHERE INDICATED",
+      "source": "mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md",
+      "dependencies": [],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/marked-energy/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/marked_energy_20261210/replay_marked_energy_finite_all_time.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The stable readout uses noncentral distinct fibres only when the native denominator exceeds twice the cutoff. The rounding obstruction changes the one-step map and is not a counterexample for the literal quantizer. Neither statement evaluates the asymptotic physical marked energy."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

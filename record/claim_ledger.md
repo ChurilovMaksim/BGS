@@ -1,5 +1,10 @@
 # Claim ledger
 
+## 10 December 2026: finite coherent mark energies and stable arbitrary-time readout
+
+- **BGS-TRACE-372 (proved within the stated scope)**: [literal coherent energy](../mathematics/fixed-map/marked_energy_finite_all_time.md). Opposite translations cancel their linear term. Exact older unmarked certificates give a positive, negative, positive open-window sign triple for the actual normalized marked statistic. Operator truncation sharpness is for the early endpoint only.
+- **BGS-TRACE-373 (proved within the stated scope)**: [uniform-time bounded-weight readout](../mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md). The exact translated word avoids a factor growing with time. The separate rounded propagator preserves translated relative kicks but is not the literal quantizer. No infinite-sequence marked energy comparison with Haar follows for the maintained model.
+
 ## 10 December 2026: primitive insertion regularity at and away from zero coupling
 
 - **BGS-TRACE-369 (proved within the stated scope)**: [literal normalization](../mathematics/fixed-map/primitive_edge_normalization.md), with exact Fourier coefficient checks and explicit finite-horizon error.

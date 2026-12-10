@@ -45,6 +45,14 @@ is differentiable at area almost every point. The companion
 gives an area-mean Fourier tail. Justifying a growing-cutoff quantum
 transfer of this estimate remains a separate problem.
 
+For literal finite dimensions the coherent pair of inserted marks
+can also be evaluated on explicit weighted windows:
+[the signed comparison](mathematics/fixed-map/marked_energy_finite_all_time.md)
+gives opposite signs at neighboring odd dimensions. The
+[arbitrary-time readout](mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md)
+controls approximation error, but its altered-quantizer counterexample
+shows why this alone does not control a Heisenberg limit.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized
