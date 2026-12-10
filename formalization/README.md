@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[EdgeFunctionalDilationGuard](Bgs/EdgeFunctionalDilationGuard.lean)
+checks finite isometry defect and Pell grid divisibility identities.
+
 [SignedSourceResolutionGuard](Bgs/SignedSourceResolutionGuard.lean)
 checks finite signed source and tomography arithmetic.
 

@@ -1,3 +1,4 @@
+import Bgs.EdgeFunctionalDilationGuard
 import Bgs.SignedSourceResolutionGuard
 import Bgs.EdgeScalarQuantileGuard
 import Bgs.EdgeSkewCoefficient

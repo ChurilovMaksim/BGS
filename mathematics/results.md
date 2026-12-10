@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## General functional and joint edge observations, 10 December 2026
+
+[TRACE-412](fixed-map/physical_edge_functional_calculus.md) treats fixed
+Hölder functions of the actual unitary edge and proves unbounded fluctuation
+rank. [TRACE-413](fixed-map/physical_edge_high_dimensional_joint_law.md)
+gives an actual common commuting approximation and full joint laws in
+every fixed finite dimension. These are observation laws, not Floquet phase
+spacing laws.
+
 ## Actual late signed sources and sharp microscopic transfer, 10 December 2026
 
 [TRACE-410](fixed-map/physical_long_time_signed_source_frame.md) bounds
@@ -827,7 +836,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**494 registered claims: 402 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**496 registered claims: 404 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -993,7 +1002,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (385 claims)
+### TRACE family (387 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1382,5 +1391,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-409` | **PROVED** | Sharp first scalar physical Edgeworth correction and displaced observation median |
 | `BGS-TRACE-410` | **PROVED** | All-start signed physical endpoint frame and logarithmically improved trace RMS |
 | `BGS-TRACE-411` | **PROVED** | Sharp complete Weyl tomography resolution for weak microscopic spectral law |
+| `BGS-TRACE-412` | **PROVED** | Hölder functional laws and unbounded covariance rank of the actual unitary edge |
+| `BGS-TRACE-413` | **PROVED** | Common-pinch joint quantum observation laws in every fixed finite dimension |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
