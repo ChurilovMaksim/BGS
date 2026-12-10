@@ -1,3 +1,4 @@
+import Bgs.NativeReturnBandGuard
 import Bgs.SingleStateReadoutGuard
 import Bgs.EdgePredictiveErasureSector
 import Bgs.EdgeSharedErasure

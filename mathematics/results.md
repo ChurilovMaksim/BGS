@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Native one-state time-band concentration
+
+[TRACE-437](fixed-map/physical_native_time_band_concentration.md)
+removes the microscopic-count assumption for the original form-factor
+band criterion. The calibrated state criterion is not an evaluation
+of the single-map trace.
+
 ## One native-coordinate preparation and self-spectral criteria
 
 [TRACE-433](fixed-map/physical_native_coordinate_single_state_bridge.md)
@@ -914,7 +921,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**519 registered claims: 427 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**520 registered claims: 428 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1080,7 +1087,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (410 claims)
+### TRACE family (411 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1494,5 +1501,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-434` | **PROVED** | Invertible weak microscopic law from one original phase-only state |
 | `BGS-TRACE-435` | **PROVED** | One-state microscopic pair and calibrated original Heisenberg-band readout |
 | `BGS-TRACE-436` | **PROVED** | One-state inversion of all fixed original factorial correlation orders |
+| `BGS-TRACE-437` | **PROVED** | Native one-state form-factor band concentration without a local count hypothesis |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
