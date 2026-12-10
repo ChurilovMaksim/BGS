@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[PhysicalParametricEchoGuard](Bgs/PhysicalParametricEchoGuard.lean)
+checks the arbitrary-start conjugacy, weights and selected arithmetic.
+
 [EdgeClockCapacity](Bgs/EdgeClockCapacity.lean)
 checks the finite homoclinic seed, endpoint margins, and count budgets.
 
