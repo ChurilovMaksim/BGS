@@ -8,8 +8,10 @@ from math import gcd,isqrt,ceil,factorial,lcm
 from functools import lru_cache
 import hashlib,json
 from pathlib import Path
-from replay_pell_signed_full_band_edge_response import raw,pell,need
-from replay_pell_original_mask_gevrey import atan,weights,ceilp
+import replay_pell_signed_full_band_edge_response as response
+import replay_pell_original_mask_gevrey as mask
+raw, pell, need = response.raw, response.pell, response.need
+atan, weights, ceilp = mask.atan, mask.weights, mask.ceilp
 D=10**26; TR=10**21
 def down(x,d=D):return Q((x.numerator*d)//x.denominator,d)
 a,A=atan(5,35);b,B=atan(239,13)
