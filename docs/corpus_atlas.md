@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**613 maintained proof notes; 10 topic views; 466 core claim IDs.**
+**614 maintained proof notes; 10 topic views; 467 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 374 |
+| proved | 375 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 411 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 412 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -279,6 +279,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Explicit microscopic witnesses for the fixed kick at Pell dimensions](../mathematics/fixed-map/pell_microscopic_window.md) | Consult proof and full ledger |
 | [Odd Pell dimensions delay uniform one-spacing convergence](../mathematics/fixed-map/pell_onset_lower_scale_20261129.md) | Consult proof and full ledger |
 | [Exact microscopic gap and close-pair plateau at a physical Pell dimension](../mathematics/fixed-map/pell_physical_gap_plateau.md) | `BGS-TRACE-376` (proved) |
+| [Resolving the return mesh: signed trace amplitudes and the full energy measure](../mathematics/fixed-map/pell_resolved_trace_energy.md) | `BGS-TRACE-384` (proved) |
 | [A signed full-Heisenberg-window response to the primitive physical marks](../mathematics/fixed-map/pell_signed_full_band_edge_response.md) | Consult proof and full ledger |
 | [Spherical transfer of a finite second-return certificate](../mathematics/fixed-map/pell_two_return_spherical_transfer_20261129.md) | Consult proof and full ledger |
 | [Finite second-return certificate at the literal Pell dimension \(u_{207}\)](../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md) | Consult proof and full ledger |

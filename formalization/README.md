@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[ResolvedTraceSampling](Bgs/ResolvedTraceSampling.lean) checks
+the finite residue-bin width, finite weighted amplitude-to-energy
+comparison, and the sample sum across bounded fibers.
+The Sobolev, phase matching and uniform-limit arguments are separate.
+
 [FormFactorWindowKernel](Bgs/FormFactorWindowKernel.lean) checks the
 shifted Vandermonde lemma, extreme support budget, good-characteristic
 multiplicity and mixed-radix sharpness arithmetic.

@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## All-resolution signed Pell trace comparison, 10 December 2026
+
+[TRACE-384](fixed-map/pell_resolved_trace_energy.md) gives a uniform
+initial-window comparison and weighted total variation to a moving
+return clock under bounded, varying broadening. It includes a
+profile-independent atomless theorem and excludes the literal
+fixed-strength dimension limit.
+
 ## Sharp finite spectral recovery and exact rigidity, 10 December 2026
 
 [TRACE-381](fixed-map/sharp_finite_form_factor_recovery.md) gives the
@@ -685,7 +693,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**466 registered claims: 374 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**467 registered claims: 375 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -851,7 +859,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (357 claims)
+### TRACE family (358 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1212,5 +1220,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-381` | **PROVED** | Sharp uniform finite recovery from consecutive spectral intensities |
 | `BGS-TRACE-382` | **PROVED** | Exact arithmetic ranks and finite relation ideals for the literal Floquet eigenvalues |
 | `BGS-TRACE-383` | **PROVED** | Exact intensity rigidity inside the original first Heisenberg window |
+| `BGS-TRACE-384` | **PROVED** | Uniform initial-window and fully resolved Pell trace-energy laws at varying coupling |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

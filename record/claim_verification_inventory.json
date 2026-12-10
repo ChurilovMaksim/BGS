@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e40ade17957cfda64fd3febf42aba2de2a0d5da0",
+ "source_blob_sha": "2b2be43929fb5be86d6b4c6f480d3ee0999825c9",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17376,6 +17376,38 @@
     "analytic_proof",
     "finite_control",
     "computer_certificate",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-384",
+   "title": "Uniform initial-window and fully resolved Pell trace-energy laws at varying coupling",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH DENSE AND FORMAL KERNEL CHECKS",
+   "boundary": "Odd Pell dimensions and varying coupling with bounded a_N=N tau_N sqrt(r), not the fixed positive parameter limit. Signed normalized amplitudes and energies converge to a moving clock in weighted norms uniformly over positive resolutions and initial horizon lengths. The atomless matched-profile extension needs the stated rank-squared and moment hypotheses. No arbitrary translated-window uniformity, individual-recurrence bound, unrestricted factorial joint traces or BGS universality. Lean checks the sampled-residue, bin and amplitude-energy inequalities only.",
+   "evidence": [
+    "evidence/executions/20261210/pell-resolved-time/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_pell_resolved_trace.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/ResolvedTraceSampling.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
     "independent_review",
     "lean_formalization"
    ],
