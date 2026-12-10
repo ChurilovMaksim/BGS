@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Optimal compact variance and bounded trace-revival tests, 10 December 2026
+
+[TRACE-389](fixed-map/optimal_bounded_trace_revival_witness.md) gives
+optimal beta profiles for a homogeneous structure-factor bound, the
+true finite-width sine variance resolver, and bounded continuous
+witnesses with explicit finite constants. The premise is a separately
+certified normalized trace revival.
+
 ## Algebraic rigidity on arbitrarily large physical Pell fibres, 10 December 2026
 
 [TRACE-388](fixed-map/marked_return_intensity_rigidity.md) excludes
@@ -716,7 +724,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**471 registered claims: 379 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**472 registered claims: 380 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -882,7 +890,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (362 claims)
+### TRACE family (363 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1248,5 +1256,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-386` | **PROVED** | Exact unique recovery and gap-field Galois groups on the certified literal spectra |
 | `BGS-TRACE-387` | **PROVED** | Exact finite strict-mask sign classification in the omitted literal Pell dimensions |
 | `BGS-TRACE-388` | **PROVED** | Exact algebraic rigidity of actual normalized marked scalar returns on unbounded Pell dimensions |
+| `BGS-TRACE-389` | **PROVED** | Optimal compact variance profiles and bounded local tests for normalized trace revivals |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

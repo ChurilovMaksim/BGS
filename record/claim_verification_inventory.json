@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "cbc99a58036477d41393f14fcc88c0b618f2a8e1",
+ "source_blob_sha": "f091d4d809e8ed09db3aa700cd44211411facaaa",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17540,6 +17540,39 @@
     "independent_review",
     "external_theorem",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-389",
+   "title": "Optimal compact variance profiles and bounded local tests for normalized trace revivals",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH DENSE AND FORMAL KERNEL CHECKS",
+   "boundary": "Universally sharp mass-one fixed-support profile for the homogeneous variance budget |s|^alpha, 0<alpha<=2, plus bounded continuous unmodulated and frequency-matched tests from an independently certified normalized trace peak. Quantitative finite coefficients and no prelimit squared-moment assumption. Applied to the previously proved bounded varying-coupling Pell revival, not an actual new fixed-strength revival. Does not optimize all nonlinear bounded tests or prove/refute the literal fixed-coupling limit. Lean covers clipping identities and an exact rational Fourier guard only. Includes the exact sine variance resolvent, the sharp first-order size of the relative approach to the homogeneous constant, and a quantitative rescaled-profile convergence bound. The beta tail gives a trial coefficient, not the optimal second coefficient.",
+   "evidence": [
+    "evidence/executions/20261210/optimal-revival-witness/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_optimal_trace_revival_witness.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/TraceRevivalDeficit.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

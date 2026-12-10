@@ -12243,6 +12243,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Every odd Pell index r at least 23, including N divisible by seven, every positive scalar-return time and any nonzero real algebraic coupling, in particular the literal fixed tau=10^-80. Actual coherent marked-to-central ratios and their pairwise differences are transcendental; any common positive normalization gives at most one exact match over the entire scalar grid. Taylor coefficients have signs at zero only. No lower bound on magnitudes, sign at nonzero coupling, signed full-mask discrepancy, or BGS universality follows."
+    },
+    {
+      "id": "BGS-TRACE-389",
+      "title": "Optimal compact variance profiles and bounded local tests for normalized trace revivals",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH DENSE AND FORMAL KERNEL CHECKS",
+      "source": "mathematics/fixed-map/optimal_bounded_trace_revival_witness.md",
+      "dependencies": [
+        "BGS-TRACE-384"
+      ],
+      "external_dependencies": [
+        "EXT-DYDA-2012",
+        "EXT-DLMF-BESSEL-TAIL"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/optimal-revival-witness/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_optimal_trace_revival_witness.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TraceRevivalDeficit.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Universally sharp mass-one fixed-support profile for the homogeneous variance budget |s|^alpha, 0<alpha<=2, plus bounded continuous unmodulated and frequency-matched tests from an independently certified normalized trace peak. Quantitative finite coefficients and no prelimit squared-moment assumption. Applied to the previously proved bounded varying-coupling Pell revival, not an actual new fixed-strength revival. Does not optimize all nonlinear bounded tests or prove/refute the literal fixed-coupling limit. Lean covers clipping identities and an exact rational Fourier guard only. Includes the exact sine variance resolvent, the sharp first-order size of the relative approach to the homogeneous constant, and a quantitative rescaled-profile convergence bound. The beta tail gives a trial coefficient, not the optimal second coefficient."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

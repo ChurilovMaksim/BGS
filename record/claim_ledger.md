@@ -1,5 +1,9 @@
 # Claim ledger
 
+## 10 December 2026: quantitative local witnesses from genuine trace peaks
+
+- **BGS-TRACE-389 (proved within the stated scope)**: [optimal compact witness and true Sine₂ variance](../mathematics/fixed-map/optimal_bounded_trace_revival_witness.md) proves the fixed-support homogeneous optimum, the exact sine variance resolvent with sharp width asymptotics, and an explicit bounded continuous finite-origin test, valid without a prelimit squared-moment assumption. Applied to existing varying-coupling Pell revivals, not an actual new fixed-strength revival.
+
 ## 10 December 2026: all-grid exact algebraic rigidity of the physical unit marks
 
 - **BGS-TRACE-388 (proved within the stated scope)**: [marked scalar-return rigidity](../mathematics/fixed-map/marked_return_intensity_rigidity.md) gives transcendental, pairwise distinct marked-to-central ratios at fixed algebraic coupling in every odd Pell dimension with index at least 23. At most one exact equality may survive any common normalization. This is a fixed-strength nonidentity result, not a signed averaged or magnitude estimate.

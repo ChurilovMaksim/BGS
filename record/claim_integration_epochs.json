@@ -2290,6 +2290,13 @@
       "source": "mathematics/fixed-map/marked_return_intensity_rigidity.md",
       "disposition": "10 December 2026 scoped review: Every odd Pell index r at least 23, including N divisible by seven, every positive scalar-return time and any nonzero real algebraic coupling, in particular the literal fixed tau=10^-80. Actual coherent marked-to-central ratios and their pairwise differences are transcendental; any common positive normalization gives at most one exact match over the entire scalar grid. Taylor coefficients have signs at zero only. No lower bound on magnitudes, sign at nonzero coupling, signed full-mask discrepancy, or BGS universality follows.",
       "review": "evidence/executions/20261210/pell-marked-algebraic/README.md"
+    },
+    {
+      "id": "BGS-TRACE-389",
+      "state": "proved",
+      "source": "mathematics/fixed-map/optimal_bounded_trace_revival_witness.md",
+      "disposition": "10 December 2026 scoped review: Universally sharp mass-one fixed-support profile for the homogeneous variance budget |s|^alpha, 0<alpha<=2, plus bounded continuous unmodulated and frequency-matched tests from an independently certified normalized trace peak. Quantitative finite coefficients and no prelimit squared-moment assumption. Applied to the previously proved bounded varying-coupling Pell revival, not an actual new fixed-strength revival. Does not optimize all nonlinear bounded tests or prove/refute the literal fixed-coupling limit. Lean covers clipping identities and an exact rational Fourier guard only. Includes the exact sine variance resolvent, the sharp first-order size of the relative approach to the homogeneous constant, and a quantitative rescaled-profile convergence bound. The beta tail gives a trial coefficient, not the optimal second coefficient.",
+      "review": "evidence/executions/20261210/optimal-revival-witness/README.md"
     }
   ],
   "invariants": [
@@ -2333,9 +2340,11 @@
       "EXT-HUANG-SERT-2022",
       "EXT-MILNE-2008",
       "EXT-STACKS-01WN",
-      "EXT-EISENBUD-HARRIS-SCHEMES"
+      "EXT-EISENBUD-HARRIS-SCHEMES",
+      "EXT-DYDA-2012",
+      "EXT-DLMF-BESSEL-TAIL"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2349,7 +2358,8 @@
       "literature/lineMN_sources_20261031.md",
       "record/audits/metadata_cache_refresh_20261124/report.md",
       "record/audits/metadata_cache_refresh_20261210_kronecker/report.md",
-      "record/audits/metadata_cache_refresh_20261210_recovery/report.md"
+      "record/audits/metadata_cache_refresh_20261210_recovery/report.md",
+      "record/audits/metadata_cache_refresh_20261210_revival_witness/report.md"
     ]
   },
   "historical_claim_amendments": [
