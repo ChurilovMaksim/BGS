@@ -13482,6 +13482,58 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual native-coordinate flat preparation. Positive bounded weights supported within O(N) consecutive clocks at arbitrary prescribed start, with O(1/log N) bias and variance at most C E H/log N+C/N. This removes every microscopic count assumption for the true form-factor-band equivalence. Includes an exact baseline-free two-independent-preparation cross-check. Does not evaluate the bare scalar trace or claim a one-state simultaneous supremum over all starts. Lean guard is merely finite scalar absorption."
+    },
+    {
+      "id": "BGS-TRACE-438",
+      "title": "One-state self-trace amplitude deconvolution at shrinking smoothed resolution",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_single_state_gaussian_return_noise.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-435",
+        "BGS-TRACE-437"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-return-deconvolution/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_return_deconvolution.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReturnConvolutionGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original odd-dimensional native position preparation. Uniform bounded Hermitian zero-diagonal quadratic CLT and signed cubic term, plus one-state empirical Gaussian deconvolution at arbitrary starts and stated short distinct offsets. Fourier-smoothed resolution of order 1/sqrt(log log N), no central tightness needed for this comparison. No Gaussianity or CUE law for central amplitudes is asserted."
+    },
+    {
+      "id": "BGS-TRACE-439",
+      "title": "Native short–long contraction and physical endpoint deletion at the BGS scale",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_short_long_covariance_closure.md",
+      "dependencies": [
+        "BGS-TRACE-410",
+        "BGS-TRACE-433",
+        "BGS-TRACE-435"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-return-deconvolution/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_return_deconvolution.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReturnConvolutionGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Literal original matrix; the connected short-long bilinear covariance over preparations recovers the central trace vector at natural Heisenberg normalization uniformly over arbitrary late starts. Deterministic short-leg deletion tradeoff and sublinear sampled diagonal returns are scoped as stated. Does not evaluate the surviving off-diagonal path class. Lean verifies finite identities only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
