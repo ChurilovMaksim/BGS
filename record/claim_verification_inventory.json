@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "2e8157132afdd7aa7a99404008d723e2751da3f1",
+ "source_blob_sha": "2f46f32dfe8ce8d8f946cb8b5c994893befa0a5c",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17666,6 +17666,69 @@
     "finite_control",
     "float_numerics",
     "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-393",
+   "title": "Gaussian spectrum and global Gibbs deviations of the literal Hermitian edge operator",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "The original finite odd-dimensional family at fixed tau=10^-80. Empirical eigenvalues of the self-adjoint observable Birkhoff operator at logarithmic clock, not the unitary eigenphase law. Power-accurate coherent probability coupling and global real pressure comparison; scalar Gaussian with Berry–Esseen, full and moderate deviations, eigenbasis diagonal upper bounds only, protected spectral extremes. The finite actual matrices do not certify an asymptotic; the 215-digit eigensolves are not interval arithmetic.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-thermodynamics/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_tight_frame.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-394",
+   "title": "Joint nondegenerate Gaussian, deviations, and rotation-set support for both physical edge quadratures",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "The original two edge quadratures at fixed tau=10^-80, with power-accurate commuting approximants to their logarithmic Birkhoff operators, not a simultaneous diagonalization of the original propagator. Nondegenerate two-dimensional Gaussian, global and moderate deviation laws and Hausdorff convergence of joint support to the classical rotation set. Strict periodic separation via exact arithmetic; Lean covers that deterministic sign kernel only. No fixed-strength phase limit or signed Heisenberg-time cancellation.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-thermodynamics/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_joint_periodic_witness.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePressurePeriodicGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "external_theorem",
     "lean_formalization"
    ],
    "unevidenced": false,

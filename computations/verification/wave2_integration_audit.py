@@ -92,7 +92,7 @@ def check_external_epoch(root, epoch):
              'EXT-RS-1962','EXT-BHV-2001','EXT-CARMICHAEL-1913',
              'EXT-VINOGRADOV-1937','EXT-WEYL-1916','EXT-DAVENPORT-1980',
              'EXT-WEIL-1948',
-             'EXT-OSV-2023','EXT-OSV-2024','EXT-CP-2011','EXT-BOURGAIN-2005','EXT-HUANG-SERT-2022','EXT-MILNE-2008','EXT-STACKS-01WN','EXT-EISENBUD-HARRIS-SCHEMES','EXT-DYDA-2012','EXT-DLMF-BESSEL-TAIL','EXT-BJORKLUND-BYLEHN-2026'}
+             'EXT-OSV-2023','EXT-OSV-2024','EXT-CP-2011','EXT-BOURGAIN-2005','EXT-HUANG-SERT-2022','EXT-MILNE-2008','EXT-STACKS-01WN','EXT-EISENBUD-HARRIS-SCHEMES','EXT-DYDA-2012','EXT-DLMF-BESSEL-TAIL','EXT-BJORKLUND-BYLEHN-2026','EXT-COELHO-PARRY-1990','EXT-KACHKOVSKIY-SAFAROV-2015'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

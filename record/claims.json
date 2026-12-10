@@ -12342,6 +12342,59 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Abstract stationary targets retaining intensity, with arbitrary prescribed nonzero sublinear or linear carrier; no second moments. Exact sublinear envelope is a Haar rearrangement of the invariant density, attaining its maximum in deterministic spectra, including targets of infinite local variance. This is not a fixed-map revival or identification of its point process. Lean covers finite rearrangement kernels only."
+    },
+    {
+      "id": "BGS-TRACE-393",
+      "title": "Gaussian spectrum and global Gibbs deviations of the literal Hermitian edge operator",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+      "source": "mathematics/fixed-map/physical_edge_operator_thermodynamics.md",
+      "dependencies": [
+        "BGS-TRACE-369",
+        "BGS-TRACE-374"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-COELHO-PARRY-1990"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-thermodynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_tight_frame.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The original finite odd-dimensional family at fixed tau=10^-80. Empirical eigenvalues of the self-adjoint observable Birkhoff operator at logarithmic clock, not the unitary eigenphase law. Power-accurate coherent probability coupling and global real pressure comparison; scalar Gaussian with Berry–Esseen, full and moderate deviations, eigenbasis diagonal upper bounds only, protected spectral extremes. The finite actual matrices do not certify an asymptotic; the 215-digit eigensolves are not interval arithmetic."
+    },
+    {
+      "id": "BGS-TRACE-394",
+      "title": "Joint nondegenerate Gaussian, deviations, and rotation-set support for both physical edge quadratures",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+      "source": "mathematics/fixed-map/physical_edge_joint_law.md",
+      "dependencies": [
+        "BGS-TRACE-393"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-KACHKOVSKIY-SAFAROV-2015"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-thermodynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_joint_periodic_witness.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgePressurePeriodicGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The original two edge quadratures at fixed tau=10^-80, with power-accurate commuting approximants to their logarithmic Birkhoff operators, not a simultaneous diagonalization of the original propagator. Nondegenerate two-dimensional Gaussian, global and moderate deviation laws and Hausdorff convergence of joint support to the classical rotation set. Strict periodic separation via exact arithmetic; Lean covers that deterministic sign kernel only. No fixed-strength phase limit or signed Heisenberg-time cancellation."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

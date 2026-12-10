@@ -2318,6 +2318,20 @@
       "source": "mathematics/fixed-map/coherent_bragg_zero_frequency.md",
       "disposition": "10 December 2026 scoped review: Abstract stationary targets retaining intensity, with arbitrary prescribed nonzero sublinear or linear carrier; no second moments. Exact sublinear envelope is a Haar rearrangement of the invariant density, attaining its maximum in deterministic spectra, including targets of infinite local variance. This is not a fixed-map revival or identification of its point process. Lean covers finite rearrangement kernels only.",
       "review": "evidence/executions/20261210/coherent-bragg-attainment/README.md"
+    },
+    {
+      "id": "BGS-TRACE-393",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_operator_thermodynamics.md",
+      "disposition": "10 December 2026 scoped review: The original finite odd-dimensional family at fixed tau=10^-80. Empirical eigenvalues of the self-adjoint observable Birkhoff operator at logarithmic clock, not the unitary eigenphase law. Power-accurate coherent probability coupling and global real pressure comparison; scalar Gaussian with Berry–Esseen, full and moderate deviations, eigenbasis diagonal upper bounds only, protected spectral extremes. The finite actual matrices do not certify an asymptotic; the 215-digit eigensolves are not interval arithmetic.",
+      "review": "evidence/executions/20261210/physical-edge-thermodynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-394",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_joint_law.md",
+      "disposition": "10 December 2026 scoped review: The original two edge quadratures at fixed tau=10^-80, with power-accurate commuting approximants to their logarithmic Birkhoff operators, not a simultaneous diagonalization of the original propagator. Nondegenerate two-dimensional Gaussian, global and moderate deviation laws and Hausdorff convergence of joint support to the classical rotation set. Strict periodic separation via exact arithmetic; Lean covers that deterministic sign kernel only. No fixed-strength phase limit or signed Heisenberg-time cancellation.",
+      "review": "evidence/executions/20261210/physical-edge-thermodynamics/README.md"
     }
   ],
   "invariants": [
@@ -2364,9 +2378,11 @@
       "EXT-EISENBUD-HARRIS-SCHEMES",
       "EXT-DYDA-2012",
       "EXT-DLMF-BESSEL-TAIL",
-      "EXT-BJORKLUND-BYLEHN-2026"
+      "EXT-BJORKLUND-BYLEHN-2026",
+      "EXT-COELHO-PARRY-1990",
+      "EXT-KACHKOVSKIY-SAFAROV-2015"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2382,7 +2398,8 @@
       "record/audits/metadata_cache_refresh_20261210_kronecker/report.md",
       "record/audits/metadata_cache_refresh_20261210_recovery/report.md",
       "record/audits/metadata_cache_refresh_20261210_revival_witness/report.md",
-      "record/audits/metadata_cache_refresh_20261210_bragg_capacity/report.md"
+      "record/audits/metadata_cache_refresh_20261210_bragg_capacity/report.md",
+      "record/audits/metadata_cache_refresh_20261210_edge_thermodynamics/report.md"
     ]
   },
   "historical_claim_amendments": [

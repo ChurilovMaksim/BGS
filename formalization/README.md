@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[EdgePressurePeriodicGuard](Bgs/EdgePressurePeriodicGuard.lean) checks
+the rational determinant margin used with the two physical periodic
+witnesses. The quantum and thermodynamic limits are analytic.
+
 [BraggAttainment](Bgs/BraggAttainment.lean) checks finite ordered-mass
 rearrangement and the finite upper-arc exchange inequality.
 

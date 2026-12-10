@@ -1690,3 +1690,12 @@ literal fixed-map comparison remains open.
 arrays retaining a specified intensity-one local limit. The nonzero-frequency
 bound uses first-order Fourier–Bohr amplitude; at zero a distinct invariant
 density rearrangement is necessary. Neither asserts a fixed-coupling revival.
+
+
+## Original edge operator thermodynamics, 10 December 2026
+
+**TRACE-393/394.** Logarithmic sums of the actual Hermitian edge
+quadratures have a Gaussian fluctuation law and pressure-governed
+deviations at the unchanged pin. Quantitative two-matrix commutation
+and an exact periodic determinant give a nondegenerate joint law.
+This does not settle the eigenphase or signed trace frontier.
