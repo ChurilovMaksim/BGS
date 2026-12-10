@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Actual polynomial low-encounter paths at the Heisenberg clock
+
+[TRACE-443](fixed-map/physical_native_identified_path_kernel.md)
+gives convex contour cancellation after native affine identifications.
+[TRACE-444](fixed-map/physical_native_polynomial_contact_suppression.md)
+removes high-rank within-block encounters at exponential trace accuracy.
+The remaining phases and cross-block contacts are not controlled.
+
 ## Native band tails and finite preparation resources
 
 [TRACE-440](fixed-map/physical_native_band_exponential_tails.md)
@@ -936,7 +944,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**525 registered claims: 433 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**527 registered claims: 435 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1102,7 +1110,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (416 claims)
+### TRACE family (418 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1522,5 +1530,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-440` | **PROVED** | Exponential native return-band tails and uniform bounded-Lipschitz readout |
 | `BGS-TRACE-441` | **PROVED** | Explicit full-flatness sharpness countermodel for growing native-type band energies |
 | `BGS-TRACE-442` | **PROVED** | Finite native phase-mask alphabets and logarithmic seed readout |
+| `BGS-TRACE-443` | **PROVED** | Native affine-identified coordinate path kernels by convex contour cancellation |
+| `BGS-TRACE-444` | **PROVED** | Polynomial native low-encounter blocks with exponential Heisenberg trace accuracy |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
