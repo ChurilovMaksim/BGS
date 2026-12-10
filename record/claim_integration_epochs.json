@@ -2647,6 +2647,27 @@
       "source": "mathematics/fixed-map/physical_short_long_covariance_closure.md",
       "disposition": "10 December 2026 scoped review: Literal original matrix; the connected short-long bilinear covariance over preparations recovers the central trace vector at natural Heisenberg normalization uniformly over arbitrary late starts. Deterministic short-leg deletion tradeoff and sublinear sampled diagonal returns are scoped as stated. Does not evaluate the surviving off-diagonal path class. Lean verifies finite identities only.",
       "review": "evidence/executions/20261210/native-return-deconvolution/README.md"
+    },
+    {
+      "id": "BGS-TRACE-440",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_native_band_exponential_tails.md",
+      "disposition": "10 December 2026 scoped review: Original odd-dimensional native preparation. Exponential concentration for the square root of the positive return energy, many prescribed bands on one fixed random vector, and full bounded-Lipschitz time-band comparison including all smooth shifted starts on bounded macroscopic ranges at bounded central energy. No simultaneous jagged weights or absolute guarantee when central energy diverges.",
+      "review": "evidence/executions/20261210/native-band-tails-masks/README.md"
+    },
+    {
+      "id": "BGS-TRACE-441",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_band_flat_character_sharpness.md",
+      "disposition": "10 December 2026 scoped review: An explicit different deterministic finite-field-character unitary and coordinate basis, satisfying the full 200^r/√N short-power flatness input. The original upper-band variance scale is sharp with growing central energy in this abstract class. This is not a counterexample to the literal physical map or its microscopic spacing conjecture.",
+      "review": "evidence/executions/20261210/native-band-tails-masks/README.md"
+    },
+    {
+      "id": "BGS-TRACE-442",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_native_finite_phase_masks.md",
+      "disposition": "10 December 2026 scoped review: Original native-position phase-only preparation can use O(log N) seed entropy for fixed temporal moments and O(p log N) seed at specified confidence, exact finite cyclic alphabets and binary construction as scoped. Arbitrarily slowly diverging limited independence also transfers the marked local weak law. One fixed vector across clocks, not one projective readout; no actual scalar spectral limit asserted.",
+      "review": "evidence/executions/20261210/native-band-tails-masks/README.md"
     }
   ],
   "invariants": [
@@ -2701,9 +2722,10 @@
       "EXT-KALININ-2011",
       "EXT-FERNANDO-PENE-2022",
       "EXT-WALTERS-1975-BERNOULLI",
-      "EXT-NAYAK-1999-RANDOM-ACCESS"
+      "EXT-NAYAK-1999-RANDOM-ACCESS",
+      "EXT-GROSS-1975-GAUSSIAN-LOGSOBOLEV"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code. The reviewed Walters and Nayak sources enter only the labeled endpoint information-capacity theorem.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code. The reviewed Walters and Nayak sources enter only the labeled endpoint information-capacity theorem. Gross enters only one-state band concentration.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2725,7 +2747,8 @@
       "record/audits/metadata_cache_refresh_20261210_edge_compression_crossover/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_local_limit/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_higher_fluctuations/report.md",
-      "record/audits/metadata_cache_refresh_20261210_edge_clock_capacity/report.md"
+      "record/audits/metadata_cache_refresh_20261210_edge_clock_capacity/report.md",
+      "record/audits/metadata_cache_refresh_20261210_native_band_tails_masks/report.md"
     ]
   },
   "historical_claim_amendments": [

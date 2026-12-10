@@ -1,3 +1,4 @@
+import Bgs.NativeBandTailsGuard
 import Bgs.NativeReturnConvolutionGuard
 import Bgs.NativeReturnBandGuard
 import Bgs.SingleStateReadoutGuard

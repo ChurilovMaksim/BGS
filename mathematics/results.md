@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Native band tails and finite preparation resources
+
+[TRACE-440](fixed-map/physical_native_band_exponential_tails.md)
+gives tails for one-state band data. [TRACE-441](fixed-map/native_band_flat_character_sharpness.md)
+proves full-flatness sharpness only in a different model.
+[TRACE-442](fixed-map/physical_native_finite_phase_masks.md)
+reduces seed and phase-alphabet resources without a spectral basis.
+
 ## Native central-amplitude deconvolution and closure
 
 [TRACE-438](fixed-map/physical_single_state_gaussian_return_noise.md)
@@ -928,7 +936,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**522 registered claims: 430 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**525 registered claims: 433 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1094,7 +1102,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (413 claims)
+### TRACE family (416 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1511,5 +1519,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-437` | **PROVED** | Native one-state form-factor band concentration without a local count hypothesis |
 | `BGS-TRACE-438` | **PROVED** | One-state self-trace amplitude deconvolution at shrinking smoothed resolution |
 | `BGS-TRACE-439` | **PROVED** | Native short–long contraction and physical endpoint deletion at the BGS scale |
+| `BGS-TRACE-440` | **PROVED** | Exponential native return-band tails and uniform bounded-Lipschitz readout |
+| `BGS-TRACE-441` | **PROVED** | Explicit full-flatness sharpness countermodel for growing native-type band energies |
+| `BGS-TRACE-442` | **PROVED** | Finite native phase-mask alphabets and logarithmic seed readout |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
