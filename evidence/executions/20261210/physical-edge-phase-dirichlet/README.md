@@ -1,0 +1,7 @@
+# Finite checks for the phase commutator form
+
+`computations/verification/replay_edge_phase_dirichlet.py` reproduces the numbers in `phase_dirichlet_receipt.json` with NumPy and mpmath. These are independent reference-function calculations, not a second convergence proof.
+
+* The symmetric covariance multiplier \(d_{T,n}\) for the positive synthetic spectrum \(1+0.3\cos(2\pi u)+0.1\cos(4\pi u)\) has 1,024 exact rational lag/horizon, swap and strict positivity checks. A direct positive sum on a 179-point circle for 25 complex trigonometric-polynomial tests agrees with the independently assembled diagonal form within \(9\times10^{-14}\), including constants.
+* The complex test \(f(\theta)=(1+i)\{\theta\}+(2+i){\bf1}_{[0,1/3)}(\theta)+e^{4\pi i\theta}\) has jumps \(1,-(2+i)\), total squared jump size 6. For the white reference, the slope between \(T=1024,4096\) is \(0.607927026\), versus \(6/\pi^2=0.607927102\). The infinite Fourier tail is evaluated by exact period-three grouping and the numerical Hurwitz zeta function, rather than a fixed cutoff. The order-one finite-part formula for the smooth synthetic spectrum is checked at three clocks with residual \(6.8\times10^{-9}\) at \(T=1024\).
+* Genuine small-dimensional operators, off-block Dirichlet transport and the Hilbert–Schmidt comparison are independently tested in [the phase packet](phase_localization_verification.md). None of these finite computations proves the inserted trace estimate, the physical \(H^{1/2}\) law or the microscopic BGS conjecture.

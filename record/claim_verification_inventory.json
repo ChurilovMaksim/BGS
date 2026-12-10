@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e8c0f9b374bea731dee15e95477e031ee4823741",
+ "source_blob_sha": "c1f12cf86b6cb414ab493312273551cd7c414370",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18065,6 +18065,67 @@
    "methods": [
     "analytic_proof",
     "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-406",
+   "title": "Physical nonlattice local observation limits and certified imaginary-edge skewness",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Original odd-dimensional unitary at tau=10^-80. Nonlattice scalar and joint fixed-width uniform local limits for logarithmic observation-operator sums; scalar sequential phase-conditioned extension on wide arcs. No shrinking energy boxes, compression LLT or phase spacing limit. The normalized sine has certified nonzero third cumulant and first skewness moment, not a joint Edgeworth expansion. Lean checks finite Fourier and rational winding/Cauchy guards only.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-local-limit/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_local_limit_skew.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeSkewCoefficient.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-407",
+   "title": "Physical phase commutator fractional form and exact sharp-jump law",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "Original actual Floquet phase and fixed Hermitian edge, odd dimensions, at logarithmic clocks only. Uniform relative commutator quadratic form through logarithmic bandwidth, convergence to a precise H^{1/2}-equivalent form for fixed Hölder tests and exact logarithmic cost per sharp jump. Includes a sublogarithmic arc boundary finite part. Finite tests are synthetic and exact algebraic controls; no microscopic phase law.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-phase-dirichlet/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_phase_dirichlet.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
     "independent_review"
    ],
    "unevidenced": false,
