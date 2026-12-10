@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[NativeSlidingContactGuard](Bgs/NativeSlidingContactGuard.lean)
+and [NativeLacunaryContactGuard](Bgs/NativeLacunaryContactGuard.lean)
+check finite contact geometry, inclusion–exclusion and exponent bounds.
+
 [NativeContactForestGuard](Bgs/NativeContactForestGuard.lean)
 checks finite incidence damping, rank prefactors and graph inequalities.
 

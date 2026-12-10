@@ -13660,6 +13660,56 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For actual U at fixed physical tau, sums of Frobenius norms over exact affine encounter patterns are exponentially small above O(r/log N) rank on polynomial blocks of length r=N^gamma with gamma+delta<1/2. Product applies to whole original Heisenberg trace for disjoint blocks. Included exact rank-one correction for self-avoiding logarithmic prefixes. Cross-block global encounters and surviving BGS phase cancellations are not evaluated."
+    },
+    {
+      "id": "BGS-TRACE-445",
+      "title": "Exponential full-record pruning in all overlapping polynomial native windows",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_native_all_sliding_encounter_records.md",
+      "dependencies": [
+        "BGS-TRACE-443",
+        "BGS-TRACE-444"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-sliding-lacunary/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_sliding_contacts.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSlidingContactGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Literal physical paths; exponentially small Frobenius sum of exact exceptional global records of all overlapping polynomial windows under common per-pair envelopes. Holds up to stretched-exponential clocks with cutoff tradeoff, permits arbitrary bounded exceptional-record weights. Controls only short lags or the recorded patterns, not surviving amplitudes or BGS universality."
+    },
+    {
+      "id": "BGS-TRACE-446",
+      "title": "Native affine encounter suppression between distant polynomial time islands",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_native_lacunary_encounter_islands.md",
+      "dependencies": [
+        "BGS-TRACE-443",
+        "BGS-TRACE-444"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-sliding-lacunary/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_lacunary_contacts.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLacunaryContactGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Literal physical paths on specified disjoint polynomial islands with arbitrary native long opaque powers between them. High-rank prescribed within- or cross-island encounters are exponentially suppressed with the stated total test bound. Does not impose all arbitrary distant island pairs at once and does not evaluate phases of the surviving paths."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
