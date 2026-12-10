@@ -12395,6 +12395,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "The original two edge quadratures at fixed tau=10^-80, with power-accurate commuting approximants to their logarithmic Birkhoff operators, not a simultaneous diagonalization of the original propagator. Nondegenerate two-dimensional Gaussian, global and moderate deviation laws and Hausdorff convergence of joint support to the classical rotation set. Strict periodic separation via exact arithmetic; Lean covers that deterministic sign kernel only. No fixed-strength phase limit or signed Heisenberg-time cancellation."
+    },
+    {
+      "id": "BGS-TRACE-395",
+      "title": "Exact arithmetic and effective physical error for the normalized imaginary edge variance",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT REPLAY AND FINITE FORMAL KERNEL",
+      "source": "mathematics/fixed-map/physical_edge_sine_variance.md",
+      "dependencies": [
+        "BGS-TRACE-369",
+        "BGS-TRACE-394"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-sine-variance/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_sine_variance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeSineVariance.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed tau=10^-80. The effective normalized imaginary-quadrature Green–Kubo variance differs from its exact zero-coupling arithmetic baseline by less than 1.3e-34; the actual smooth force comparison is finer. Exact cohomology pertains to the normalized phase, not its sine. Lean checks the finite Fourier support and arithmetic margins, not the holomorphic pressure. Does not compute the other covariance entries or an eigenphase variance."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Effective fixed edge covariance entry, 10 December 2026
+
+[TRACE-395](fixed-map/physical_edge_sine_variance.md) evaluates the
+normalized imaginary-quadrature covariance to absolute error below
+1.3e-34 at the original coupling, via an exact Fourier baseline and
+a fixed-code analytic pressure disk. The unitary phase law is separate.
+
 ## Literal edge observable thermodynamics, 10 December 2026
 
 [TRACE-393](fixed-map/physical_edge_operator_thermodynamics.md) transfers
@@ -749,7 +756,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**477 registered claims: 385 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**478 registered claims: 386 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -915,7 +922,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (368 claims)
+### TRACE family (369 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1287,5 +1294,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-392` | **PROVED** | Exact stationary trace envelope at sublinear times by invariant-density rearrangement |
 | `BGS-TRACE-393` | **PROVED** | Gaussian spectrum and global Gibbs deviations of the literal Hermitian edge operator |
 | `BGS-TRACE-394` | **PROVED** | Joint nondegenerate Gaussian, deviations, and rotation-set support for both physical edge quadratures |
+| `BGS-TRACE-395` | **PROVED** | Exact arithmetic and effective physical error for the normalized imaginary edge variance |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

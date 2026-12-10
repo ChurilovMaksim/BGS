@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "2f46f32dfe8ce8d8f946cb8b5c994893befa0a5c",
+ "source_blob_sha": "17cd156ff3ab7c88f41afbed5dfc99f92aabd885",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17729,6 +17729,37 @@
     "float_numerics",
     "independent_review",
     "external_theorem",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-395",
+   "title": "Exact arithmetic and effective physical error for the normalized imaginary edge variance",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT REPLAY AND FINITE FORMAL KERNEL",
+   "boundary": "Original fixed tau=10^-80. The effective normalized imaginary-quadrature Green–Kubo variance differs from its exact zero-coupling arithmetic baseline by less than 1.3e-34; the actual smooth force comparison is finer. Exact cohomology pertains to the normalized phase, not its sine. Lean checks the finite Fourier support and arithmetic margins, not the holomorphic pressure. Does not compute the other covariance entries or an eigenphase variance.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-sine-variance/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_sine_variance.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeSineVariance.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
     "lean_formalization"
    ],
    "unevidenced": false,

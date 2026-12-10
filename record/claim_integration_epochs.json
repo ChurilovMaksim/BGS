@@ -2332,6 +2332,13 @@
       "source": "mathematics/fixed-map/physical_edge_joint_law.md",
       "disposition": "10 December 2026 scoped review: The original two edge quadratures at fixed tau=10^-80, with power-accurate commuting approximants to their logarithmic Birkhoff operators, not a simultaneous diagonalization of the original propagator. Nondegenerate two-dimensional Gaussian, global and moderate deviation laws and Hausdorff convergence of joint support to the classical rotation set. Strict periodic separation via exact arithmetic; Lean covers that deterministic sign kernel only. No fixed-strength phase limit or signed Heisenberg-time cancellation.",
       "review": "evidence/executions/20261210/physical-edge-thermodynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-395",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_sine_variance.md",
+      "disposition": "10 December 2026 scoped review: Original fixed tau=10^-80. The effective normalized imaginary-quadrature Green–Kubo variance differs from its exact zero-coupling arithmetic baseline by less than 1.3e-34; the actual smooth force comparison is finer. Exact cohomology pertains to the normalized phase, not its sine. Lean checks the finite Fourier support and arithmetic margins, not the holomorphic pressure. Does not compute the other covariance entries or an eigenphase variance.",
+      "review": "evidence/executions/20261210/physical-edge-sine-variance/README.md"
     }
   ],
   "invariants": [
