@@ -13534,6 +13534,82 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Literal original matrix; the connected short-long bilinear covariance over preparations recovers the central trace vector at natural Heisenberg normalization uniformly over arbitrary late starts. Deterministic short-leg deletion tradeoff and sublinear sampled diagonal returns are scoped as stated. Does not evaluate the surviving off-diagonal path class. Lean verifies finite identities only."
+    },
+    {
+      "id": "BGS-TRACE-440",
+      "title": "Exponential native return-band tails and uniform bounded-Lipschitz readout",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_band_exponential_tails.md",
+      "dependencies": [
+        "BGS-TRACE-437"
+      ],
+      "external_dependencies": [
+        "EXT-GROSS-1975-GAUSSIAN-LOGSOBOLEV"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/native-band-tails-masks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_band_tails.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBandTailsGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original odd-dimensional native preparation. Exponential concentration for the square root of the positive return energy, many prescribed bands on one fixed random vector, and full bounded-Lipschitz time-band comparison including all smooth shifted starts on bounded macroscopic ranges at bounded central energy. No simultaneous jagged weights or absolute guarantee when central energy diverges."
+    },
+    {
+      "id": "BGS-TRACE-441",
+      "title": "Explicit full-flatness sharpness countermodel for growing native-type band energies",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_band_flat_character_sharpness.md",
+      "dependencies": [
+        "BGS-TRACE-440"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-band-tails-masks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_band_tails.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBandTailsGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An explicit different deterministic finite-field-character unitary and coordinate basis, satisfying the full 200^r/√N short-power flatness input. The original upper-band variance scale is sharp with growing central energy in this abstract class. This is not a counterexample to the literal physical map or its microscopic spacing conjecture."
+    },
+    {
+      "id": "BGS-TRACE-442",
+      "title": "Finite native phase-mask alphabets and logarithmic seed readout",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_finite_phase_masks.md",
+      "dependencies": [
+        "BGS-TRACE-434",
+        "BGS-TRACE-437",
+        "BGS-TRACE-440"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-band-tails-masks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_masks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBandTailsGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original native-position phase-only preparation can use O(log N) seed entropy for fixed temporal moments and O(p log N) seed at specified confidence, exact finite cyclic alphabets and binary construction as scoped. Arbitrarily slowly diverging limited independence also transfers the marked local weak law. One fixed vector across clocks, not one projective readout; no actual scalar spectral limit asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

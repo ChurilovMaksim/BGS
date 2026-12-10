@@ -1837,3 +1837,9 @@ a local count condition, and a baseline-free two-state cross-check.
 **TRACE-438/439.** [The native return-noise law](../mathematics/fixed-map/physical_single_state_gaussian_return_noise.md)
 and [short–long connected closure](../mathematics/fixed-map/physical_short_long_covariance_closure.md)
 identify calibrated single-map reductions, not the limiting central trace.
+
+
+**TRACE-440/441/442.** [Native tails](../mathematics/fixed-map/physical_native_band_exponential_tails.md),
+[model sharpness](../mathematics/fixed-map/native_band_flat_character_sharpness.md),
+and [finite masks](../mathematics/fixed-map/physical_native_finite_phase_masks.md)
+calibrate one-state readout and its limits, not literal BGS.

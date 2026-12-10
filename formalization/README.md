@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeBandTailsGuard](Bgs/NativeBandTailsGuard.lean)
+checks two finite no-alias alphabets and root-energy arithmetic.
+
 [NativeReturnConvolutionGuard](Bgs/NativeReturnConvolutionGuard.lean)
 checks finite return-noise and short–long closure controls.
 

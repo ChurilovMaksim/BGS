@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "results": {
+    "field_design": {
+      "5": {
+        "extension_size": 25,
+        "checked_ranks": 400,
+        "exhaustively_balanced_two_site_outcomes": 25,
+        "seed_count_for_two_site_test": 625
+      },
+      "8": {
+        "extension_size": 64,
+        "checked_ranks": 400,
+        "exhaustively_balanced_two_site_outcomes": 64,
+        "seed_count_for_two_site_test": 4096
+      }
+    },
+    "exact_moment_matching": {
+      "native_cyclic_dimension": 9,
+      "degree_four_distinct_characters": 163,
+      "degree_eight_distinct_characters": 5851,
+      "exact_mean": "4/9",
+      "exact_second_moment": "212/729",
+      "constrained_ninth_site": "product of first eight, hence genuinely eight-wise but not iid",
+      "transposition_minimality": {
+        "1": {
+          "2": "5/9",
+          "3": "1/3",
+          "4": "1/3",
+          "5": "1/3",
+          "8": "1/3",
+          "16": "1/3",
+          "circle": "1/3"
+        },
+        "2": {
+          "2": "41/81",
+          "3": "1/3",
+          "4": "7/27",
+          "5": "19/81",
+          "8": "19/81",
+          "16": "19/81",
+          "circle": "19/81"
+        },
+        "4": {
+          "2": "3281/6561",
+          "3": "1/3",
+          "4": "547/2187",
+          "5": "1331/6561",
+          "8": "1109/6561",
+          "16": "41/243",
+          "circle": "41/243"
+        }
+      }
+    }
+  },
+  "source_sha256": "1b6880d2572c6b38573490602d59572956a1014a868b75932c84ace9c224a6d2",
+  "scope": "Exact finite mask and sparse-moment controls; no computation of the physical central energy."
+}

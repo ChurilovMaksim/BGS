@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4d4571e36c106a55fac10c37ee0e3faa31981cc6",
+ "source_blob_sha": "7fac3708483ad3cf94614895556c2d13ccb75529",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19137,6 +19137,101 @@
     "analytic_proof",
     "finite_control",
     "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-440",
+   "title": "Exponential native return-band tails and uniform bounded-Lipschitz readout",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original odd-dimensional native preparation. Exponential concentration for the square root of the positive return energy, many prescribed bands on one fixed random vector, and full bounded-Lipschitz time-band comparison including all smooth shifted starts on bounded macroscopic ranges at bounded central energy. No simultaneous jagged weights or absolute guarantee when central energy diverges.",
+   "evidence": [
+    "evidence/executions/20261210/native-band-tails-masks/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_band_tails.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeBandTailsGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-441",
+   "title": "Explicit full-flatness sharpness countermodel for growing native-type band energies",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "An explicit different deterministic finite-field-character unitary and coordinate basis, satisfying the full 200^r/√N short-power flatness input. The original upper-band variance scale is sharp with growing central energy in this abstract class. This is not a counterexample to the literal physical map or its microscopic spacing conjecture.",
+   "evidence": [
+    "evidence/executions/20261210/native-band-tails-masks/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_band_tails.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeBandTailsGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization",
+    "float_numerics"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-442",
+   "title": "Finite native phase-mask alphabets and logarithmic seed readout",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original native-position phase-only preparation can use O(log N) seed entropy for fixed temporal moments and O(p log N) seed at specified confidence, exact finite cyclic alphabets and binary construction as scoped. Arbitrarily slowly diverging limited independence also transfers the marked local weak law. One fixed vector across clocks, not one projective readout; no actual scalar spectral limit asserted.",
+   "evidence": [
+    "evidence/executions/20261210/native-band-tails-masks/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_finite_masks.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeBandTailsGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
     "independent_review",
     "lean_formalization"
    ],
