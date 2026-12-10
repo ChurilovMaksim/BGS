@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "ab7f837a1373f63eb2655b24b7f9235f9be14f8d",
+ "source_blob_sha": "e93361617dc6f9ff724cb9c7ec928f419f7f92c0",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17183,6 +17183,43 @@
     "analytic_proof",
     "finite_control",
     "float_numerics"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-378",
+   "title": "Exact finite Floquet torus closure from the literal kick Galois action",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT EXACT FINITE FIELD CERTIFICATES",
+   "boundary": "All 43 odd dimensions 3 through 101 not divisible by seven; actual time tends to infinity at each fixed N. Symmetric kick Galois group and exact Floquet projective orbit closure; determinant fibers are addressed separately. Lean checks the cubic and generic affine algebra only, not transcendence or the full finite field table. An exact companion finite lower bound separates the initial fourth moment from its eventual value for the stated windows. No effective onset, unbounded set of dimensions, or prescribed Heisenberg-window limit.",
+   "evidence": [
+    "evidence/executions/20261210/kick-kronecker/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/kick_kronecker_20261210/kick_kronecker_cert.py",
+    "computations/verification/kick_kronecker_20261210/kick_full_symmetric_cert.py",
+    "computations/verification/kick_kronecker_20261210/audit_kick_kronecker.py",
+    "computations/verification/kick_kronecker_20261210/replay_preasymptotic_fourth.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/KickKroneckerCubic.lean",
+    "formalization/Bgs/KickGaloisAffine.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 4,
+    "formalization": 2
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "computer_certificate",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

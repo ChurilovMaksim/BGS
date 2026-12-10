@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**603 maintained proof notes; 10 topic views; 460 core claim IDs.**
+**604 maintained proof notes; 10 topic views; 461 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 368 |
+| proved | 369 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 401 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 402 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -182,6 +182,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Weyl-frequency coercivity and a regularized transfer gap for the actual map](../mathematics/fixed-map/frozen_operator_transfer_coercivity.md) | `BGS-FM-018` (proved) |
 | [Exact periodic-point grids and Fourier annihilators for the fixed cat](../mathematics/fixed-map/frozen_periodic_point_annihilator.md) | `BGS-FM-012` (proved) |
 | [Uniform finite type of translated physical-symbol differences](../mathematics/fixed-map/frozen_phase_finite_type.md) | `BGS-FM-014` (proved) |
+| [The literal Floquet eigenphases generate a projectively Haar orbit in certified dimensions](../mathematics/fixed-map/frozen_projective_kronecker.md) | `BGS-TRACE-378` (proved) |
 | [Seven-cut reduction at the exact frozen coupling](../mathematics/fixed-map/frozen_seven_cut_reduction.md) | `BGS-FM-007` (proved) |
 | [Spectral flow and exact controls for fixed-map shortcuts](../mathematics/fixed-map/frozen_spectral_flow_controls.md) | Consult proof and full ledger |
 | [Full spectrum of the index-two integral Weyl cover](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md) | Consult proof and full ledger |

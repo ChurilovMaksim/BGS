@@ -1,5 +1,9 @@
 # Claim ledger
 
+## 10 December 2026: arithmetic time-orbit closure
+
+- **BGS-TRACE-378 (proved within the stated scope)**: [exact Floquet power orbit](../mathematics/fixed-map/frozen_projective_kronecker.md). All 43 odd dimensions through 101 away from multiples of seven, with 105 verified modular witness roles; exact determinant fibers and infinite-time moments at each dimension. The Lean modules check the cubic certificate and finite affine averaging algebra, not the transcendence step or the time limit. The fixed starting Heisenberg window and a dimension-asymptotic conclusion are not inferred.
+
 ## 10 December 2026: literal Pell ranks and varying-coupling Palm cloud limits
 
 - **BGS-TRACE-376 (proved within the stated scope)**: [exact bare clock and literal finite plateau](../mathematics/fixed-map/pell_physical_gap_plateau.md). The split coordinate permutation evaluates every rank at h105; the protected clusters give exact ordered pairs, triples, and other falling-factorial counts. Lean checks the arithmetic, not the spectral geometry.

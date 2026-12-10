@@ -11957,6 +11957,36 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Shrinking coupling only. Weighted Palm measures on microscopic and clock scales, full scaled Abel escape at bounded a, and a distinct ordinary void separation for |a| at most one. These do not assert an unscaled Abel limit, an order-N limit at the literal coupling, or a full unweighted point-process law at nonzero a."
+    },
+    {
+      "id": "BGS-TRACE-378",
+      "title": "Exact finite Floquet torus closure from the literal kick Galois action",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT EXACT FINITE FIELD CERTIFICATES",
+      "source": "mathematics/fixed-map/frozen_projective_kronecker.md",
+      "dependencies": [
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [
+        "EXT-MILNE-2008"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/kick-kronecker/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/kick_kronecker_20261210/kick_kronecker_cert.py",
+        "computations/verification/kick_kronecker_20261210/kick_full_symmetric_cert.py",
+        "computations/verification/kick_kronecker_20261210/audit_kick_kronecker.py",
+        "computations/verification/kick_kronecker_20261210/replay_preasymptotic_fourth.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/KickKroneckerCubic.lean",
+        "formalization/Bgs/KickGaloisAffine.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "All 43 odd dimensions 3 through 101 not divisible by seven; actual time tends to infinity at each fixed N. Symmetric kick Galois group and exact Floquet projective orbit closure; determinant fibers are addressed separately. Lean checks the cubic and generic affine algebra only, not transcendence or the full finite field table. An exact companion finite lower bound separates the initial fourth moment from its eventual value for the stated windows. No effective onset, unbounded set of dimensions, or prescribed Heisenberg-window limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

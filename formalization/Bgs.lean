@@ -1,3 +1,5 @@
+import Bgs.KickKroneckerCubic
+import Bgs.KickGaloisAffine
 import Bgs.PellGapPlateau
 import Bgs.MarkedCollisionBins
 import Bgs.PointwiseHolderMeagre
