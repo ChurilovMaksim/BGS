@@ -1774,3 +1774,8 @@ not the microscopic phase conjecture.
 **TRACE-414/415.** [The period-two rank theorem](../mathematics/fixed-map/physical_edge_period_two_rank.md)
 and [factorial echo transfer](../mathematics/fixed-map/factorial_pair_echo_transfer.md)
 separate physical edge arithmetic from conditional eigenphase pair transfer.
+
+
+**TRACE-416.** The [physical parametric phase transport theorem](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md)
+gives global Gaussian tails and sharp logarithmic pair stability; it
+does not establish a microscopic limit for either coupling.

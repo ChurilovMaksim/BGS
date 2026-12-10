@@ -12918,6 +12918,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Arbitrary comparison unitaries. A uniform third reference microscopic-bin moment and complete echo RMS o(min(R/N,N^(-1/4))) suffice for local second factorial moment transfer, with sharp thresholds in the stated senses. The physical unitary is not shown to meet this echo bound relative to a sine benchmark. Lean verifies selected finite inequalities only."
+    },
+    {
+      "id": "BGS-TRACE-416",
+      "title": "Physical Gaussian phase transport and optimal fixed-order factorial stability",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_parametric_eigenphase_transport.md",
+      "dependencies": [
+        "BGS-TRACE-399",
+        "BGS-TRACE-415"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/parametric-eigenphase-transport/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_parametric_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ParametricEigenphaseTransportGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual one-parameter family about tau=10^-80. Global sub-Gaussian eigenphase transport at scale |delta|N²/sqrt(log N) yields O(scale) transfer for compact Lipschitz local factorial tests of every fixed order q, under a uniform reference v^q[log(2+v)]^((q−1)/2) bin moment; exponent and rate sharp under Gaussian transport alone. No benchmark or microscopic limit is supplied. Lean verifies finite two-point convexity and exact pair-count guards."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

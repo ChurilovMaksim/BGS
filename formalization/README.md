@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[ParametricEigenphaseTransportGuard](Bgs/ParametricEigenphaseTransportGuard.lean)
+checks two-point convexity and elementary ordered-pair identities.
+
 [EdgeFunctionalCalculusArithmetic](Bgs/EdgeFunctionalCalculusArithmetic.lean)
 and [FactorialEchoTransferGuard](Bgs/FactorialEchoTransferGuard.lean)
 provide the finite rank certificate and finite transport inequalities.
