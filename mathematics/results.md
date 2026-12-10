@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## Gaussian predictive cutoff and physical erasure
+
+[TRACE-422](fixed-map/physical_edge_predictive_gaussian_cutoff.md) gives
+the sharp true continuous-label single-copy risk.
+[TRACE-423](fixed-map/physical_edge_predictor_erasure_experiment.md) proves
+finite-alphabet erasure and predictor spectral moments.
+[TRACE-424](fixed-map/physical_edge_actual_readout_no_go.md) applies
+beyond the transition to the actual Floquet readout and anti-Wick predictor.
+
 ## Actual critical phase paths and kinetics
 
 [TRACE-420](fixed-map/physical_parametric_eigenphase_path_tightness.md)
@@ -871,7 +880,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**504 registered claims: 412 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**507 registered claims: 415 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1037,7 +1046,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (395 claims)
+### TRACE family (398 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1436,5 +1445,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-419` | **PROVED** | Calibrated first signed correction to all fixed relative Brownian echo words |
 | `BGS-TRACE-420` | **PROVED** | Critical physical eigenphase path tightness and quantitative compact modulus |
 | `BGS-TRACE-421` | **PROVED** | Zero quadratic variation and microscopic continuity equation of phase path limits |
+| `BGS-TRACE-422` | **PROVED** | Sharp Gaussian predictive cutoff from one physical tent at the literal half-Lyapunov clock |
+| `BGS-TRACE-423` | **PROVED** | Physical predictor spectra and finite-channel equivalence to erasure |
+| `BGS-TRACE-424` | **PROVED** | Actual Heisenberg readout loses continuous trajectory information beyond the literal clock |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

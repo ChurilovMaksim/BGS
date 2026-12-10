@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6cf6a83a7351f20342b6d932217b4c79b0913dcb",
+ "source_blob_sha": "b5e8620f7afa4bd1cd044de21cc39f3556223459",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18556,6 +18556,100 @@
    ],
    "formalization": [
     "formalization/Bgs/CriticalPhasePathGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-422",
+   "title": "Sharp Gaussian predictive cutoff from one physical tent at the literal half-Lyapunov clock",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Original odd-dimensional tent preparation at literal tau=10^-80, true continuous area labels, and one copy. Optimal squared prediction risk for F^j x has Gaussian profile at the literal half-Lyapunov clock; early strategy is an initial physical POVM plus classical rollout, late converse covers all POVMs. The dimension needed to resolve one critical clock unit is astronomical. No grid-only or unconditional trace law. Lean checks finite estimator arithmetic.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-predictive-cutoff/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_prediction_cutoff.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePredictionCutoff.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization",
+    "external_theorem"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-423",
+   "title": "Physical predictor spectra and finite-channel equivalence to erasure",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Same critical-window preparation. Actual optimal predictor operators have an erasure-mixture spectral law in all fixed mixed words; the fixed finite classical target alphabet experiment is equivalent in both channel directions to erasure. No uniformity over growing/continuous target alphabets, quantum-input equivalence, or operator-norm block decomposition.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-predictive-cutoff/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_prediction_cutoff.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePredictionCutoff.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-424",
+   "title": "Actual Heisenberg readout loses continuous trajectory information beyond the literal clock",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Same continuous area labels, original physical tent initially and actual Heisenberg readout. After the half-Lyapunov clock the classical/quantum readouts decouple, the actual outcome squared risk tends to twice the variance, and its difference from the cell-averaged anti-Wick predictor is quantified in finite Schatten norms. Critical optimal unitary-orbit lower bound is not claimed to be attained by the actual U. No unjittered grid or BGS phase claim.",
+   "evidence": [
+    "evidence/executions/20261210/physical-edge-predictive-cutoff/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_prediction_cutoff.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePredictionCutoff.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

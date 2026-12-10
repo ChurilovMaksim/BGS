@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[EdgePredictionCutoff](Bgs/EdgePredictionCutoff.lean)
+checks the finite squared-estimator excess and literal arithmetic margins.
+
 [CriticalPhasePathGuard](Bgs/CriticalPhasePathGuard.lean)
 checks the finite variation and visitor/current bounds.
 

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**654 maintained proof notes; 10 topic views; 504 core claim IDs.**
+**657 maintained proof notes; 10 topic views; 507 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 412 |
+| proved | 415 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 452 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 455 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -320,6 +320,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
 | [Physical half-entropy cancellation and positive-mass localization on the full dense no-blank complement](../mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md) | Consult proof and full ledger |
 | [Exponential no-shadow cancellation before and after the Heisenberg time](../mathematics/fixed-map/physical_dilute_switches_all_bands_20261208.md) | Consult proof and full ledger |
+| [Actual Floquet endpoint readouts versus jittered positive transport](../mathematics/fixed-map/physical_edge_actual_readout_no_go.md) | `BGS-TRACE-424` (proved) |
 | [An explicit 32-clock endpoint horseshoe and the information ceiling for a quantum trajectory](../mathematics/fixed-map/physical_edge_clock_capacity.md) | `BGS-TRACE-417` (proved) |
 | [The finite-band law of a physical phase compression](../mathematics/fixed-map/physical_edge_compression_crossover_law.md) | `BGS-TRACE-401` (proved) |
 | [Finite connected resonances and effective higher cumulants of the literal edge](../mathematics/fixed-map/physical_edge_cumulant_hierarchy.md) | `BGS-TRACE-408` (proved) |
@@ -333,6 +334,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A Green–Kubo boundary logarithm and the spectrum of the phase compression](../mathematics/fixed-map/physical_edge_phase_boundary.md) | `BGS-TRACE-400` (proved) |
 | [The phase commutator form of the physical edge](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md) | `BGS-TRACE-407` (proved) |
 | [The literal logarithmic edge inside Floquet phase windows](../mathematics/fixed-map/physical_edge_phase_localization.md) | `BGS-TRACE-399` (proved) |
+| [A Gaussian threshold for optimal one-copy prediction from the physical tent packets](../mathematics/fixed-map/physical_edge_predictive_gaussian_cutoff.md) | `BGS-TRACE-422` (proved) |
+| [The optimized predictor matrix and the limiting one-erasure experiment](../mathematics/fixed-map/physical_edge_predictor_erasure_experiment.md) | `BGS-TRACE-423` (proved) |
 | [First scalar distributional correction: an actual displaced median and a sharp Gaussian error](../mathematics/fixed-map/physical_edge_scalar_quantile.md) | `BGS-TRACE-409` (proved) |
 | [Exact leading variance and an effective literal-coupling bound for the imaginary quadrature](../mathematics/fixed-map/physical_edge_sine_variance.md) | `BGS-TRACE-395` (proved) |
 | [All independent relative roots: exact planar Boolean mask has a uniform fiberwise Wiener bound](../mathematics/fixed-map/physical_exact_all_root_no_shadow_planar_arrangement.md) | Consult proof and full ledger |
