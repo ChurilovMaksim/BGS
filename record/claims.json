@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-11-24",
+  "updated": "2026-12-10",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<NNN>",
@@ -11662,6 +11662,28 @@
         "manuscript/unified_sections/november_fixed_map_continuation.tex"
       ],
       "boundary": "General phases with uniform common shift; implications only. Weak Sine2 forces a nonnegative liminf defect on every continuous nonnegative pair test and vanishing normalized traces uniformly to C N. One designated pair equality plus the weak law yields all second-order statistics. Neither hypothesis is established for the exact map."
+    },
+    {
+      "id": "BGS-TRACE-366",
+      "title": "Sparse-label transfer of repulsive factorial laws at any fixed order",
+      "state": "proved",
+      "ledger_status": "PROJECT ANALYTIC PROOF WITH INDEPENDENT INTERNAL CHECK; DISCRETE PAIR KERNEL IN LEAN",
+      "source": "mathematics/trace-bridge/sparse_factorial_weight_transfer.md",
+      "dependencies": [],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/sparse-factorial-transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/sparse_factorial_transfer_20261210.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SparsePairTransfer.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "General deterministic spectra, each fixed factorial order, bounded positive weights or bounded matched displacements. The complete-contact hole is sufficient and sharp as a universal class threshold. The Lean module checks only discrete pair-occupancy inequalities, not geometry, the order-k proof, or convergence. The fixed-map corollary is equivalence of the pair laws for the original and designated polar quantization; neither limit is proved. No external refereeing or priority claim."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

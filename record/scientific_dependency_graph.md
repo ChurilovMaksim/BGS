@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**448 registered nodes; 927 direct prerequisite edges.**
+**449 registered nodes; 927 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -462,3 +462,4 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-363](../mathematics/fixed-map/archive_continuation/pell/README.md) | verification-pending | `BGS-FM-001`, `BGS-TRACE-113` | None registered | 0 |
 | [BGS-TRACE-364](../mathematics/fixed-map/archive_continuation/resolution_precision/README.md) | proved | `BGS-TRACE-115` | None registered | 0 |
 | [BGS-TRACE-365](../mathematics/fixed-map/archive_continuation/pair_implications/README.md) | proved | `BGS-RES-006`, `BGS-TRACE-003` | None registered | 0 |
+| [BGS-TRACE-366](../mathematics/trace-bridge/sparse_factorial_weight_transfer.md) | proved | None registered | None registered | 0 |

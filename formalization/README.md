@@ -1,5 +1,11 @@
 # Lean 4 formalization
 
+[SparsePairTransfer](Bgs/SparsePairTransfer.lean) checks universal discrete
+two-scale occupancy and sparse-deletion inequalities at pair order.
+The [factorial transfer theorem](../mathematics/trace-bridge/sparse_factorial_weight_transfer.md)
+also uses circle geometry, general-order convexity, and vague convergence,
+none of which is part of this Lean statement.
+
 [AdjacentAlignmentAlgebra](Bgs/AdjacentAlignmentAlgebra.lean) proves the
 entrywise lag-one equality filter and its exact combination with the ordinary
 alignment mask. The [two-alignment result](../mathematics/fixed-map/aligned_logarithmic_arc_cancellation.md)
@@ -165,6 +171,7 @@ imports Mathlib, which this project does not vendor as in-repo sources (`lake-ma
 
 | Module | Maintained scope |
 |---|---|
+| SparsePairTransfer | discrete occupancy inequalities at order two only; no spectral or asymptotic assertion |
 | `PhaseFrameWitness.lean` | integer determinant-one witness only |
 | `TorusDimensionBound.lean` | natural-number dimension inequality only |
 | `ActiveRankDefect.lean` | two natural-number rank/dimension inequalities only |

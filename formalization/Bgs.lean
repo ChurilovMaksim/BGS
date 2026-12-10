@@ -1,3 +1,4 @@
+import Bgs.SparsePairTransfer
 import Bgs.AdjacentAlignmentAlgebra
 import Bgs.HeisenbergArcAlgebra
 import Bgs.PellOnsetRounding
