@@ -1,3 +1,4 @@
+import Bgs.PhysicalLineShapeGuard
 import Bgs.EdgePredictionCutoff
 import Bgs.CriticalPhasePathGuard
 import Bgs.PhysicalParametricEchoGuard
