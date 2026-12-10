@@ -2614,3 +2614,19 @@ See the
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/trace-bridge/sparse_factorial_weight_transfer.md}{finite bound and transfer proof}
 for the sharp contact qualification and the discrete pair-order
 formalization boundary.
+
+\paragraph{Finite Pell Abel loss and a separate crossover.}
+At the literal \(\tau=10^{-80}\), the full Abel statistic decreases
+relative to the bare cat at each odd Pell index \(31\le r\le95\) in the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/pinned_abel_second_order.md}{finite enclosure}.
+The sign is opposite at \(r=29\); the enclosure at \(r=97\) is
+inconclusive. In contrast, with varying coupling such that
+\(N^2\tau_N/\sqrt r\to\kappa\), the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/pinned_abel_crossover.md}{full scaled Abel limit} is
+\[
+ \lim_{r\to\infty}\frac rN L_N(\tau_N;s)
+ =\int_0^\infty e^{-2su-\sigma^2\kappa^2u^2}\,\mathrm{d}u,
+ \qquad \sigma^2=\frac{1650797}{4000000}.
+\]
+At this scale the same trace-energy measure is obtained from the clock
+multiples alone. No infinite fixed-strength estimate follows.

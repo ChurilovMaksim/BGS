@@ -1,5 +1,10 @@
 # Claim ledger
 
+## 10 December 2026: literal Pell losses and a varying-coupling crossover
+
+- **BGS-TRACE-367 (proved within the stated scope)**: [Pell curvature and finite Abel losses](../mathematics/fixed-map/pinned_abel_second_order.md). Rational replay certifies loss at 33 odd indices, gain at 29, and no certified direction at 97. Lean checks the sufficient inequalities for a coarser window, not the analytic chain. A separate varying-coupling estimate distinguishes absolute from relative loss.
+- **BGS-TRACE-368 (proved within the stated scope)**: [full Abel crossover and clock localization](../mathematics/fixed-map/pinned_abel_crossover.md). The limit follows from the registered Gaussian moments with a uniform block argument and a multiplicative full-resolvent comparison. Numerical tests are diagnostics, not the proof. Neither the literal fixed-coupling asymptotic nor BGS has been changed.
+
 ## 10 December 2026: sparse-label transfer at fixed factorial order
 
 [BGS-TRACE-366](../mathematics/trace-bridge/sparse_factorial_weight_transfer.md)

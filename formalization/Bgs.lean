@@ -1,3 +1,4 @@
+import Bgs.PinnedAbelPellWindow
 import Bgs.SparsePairTransfer
 import Bgs.AdjacentAlignmentAlgebra
 import Bgs.HeisenbergArcAlgebra

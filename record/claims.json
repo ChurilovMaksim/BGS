@@ -11684,6 +11684,59 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "General deterministic spectra, each fixed factorial order, bounded positive weights or bounded matched displacements. The complete-contact hole is sufficient and sharp as a universal class threshold. The Lean module checks only discrete pair-occupancy inequalities, not geometry, the order-k proof, or convergence. The fixed-map corollary is equivalence of the pair laws for the original and designated polar quantization; neither limit is proved. No external refereeing or priority claim."
+    },
+    {
+      "id": "BGS-TRACE-367",
+      "title": "Finite pinned Abel losses and the Pell curvature law",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; RATIONAL FINITE CERTIFICATES AND LEAN ARITHMETIC",
+      "source": "mathematics/fixed-map/pinned_abel_second_order.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-111",
+        "BGS-FM-002"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/pinned-abel-pell/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/pinned_abel_20261210/pinned_abel_replay.py",
+        "computations/verification/pinned_abel_20261210/pinned_abel_sparse_replay.py",
+        "computations/verification/pinned_abel_20261210/pinned_abel_hessian_replay.py",
+        "computations/verification/pinned_abel_20261210/pinned_abel_loss_enclosure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PinnedAbelPellWindow.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The pinned loss signs are finite on the literal odd Pell dimensions. Relative and second-order asymptotics concern only a varying coupling. Lean certifies the coarser sufficient arithmetic window, not the analytic estimates or the tighter rational interval replay. No fixed-strength limit, external review, or priority claim."
+    },
+    {
+      "id": "BGS-TRACE-368",
+      "title": "Full Abel and trace-energy crossover on odd Pell clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF FROM THE REGISTERED PELL MOMENT THEOREM; FINITE FLOATING DIAGNOSTICS",
+      "source": "mathematics/fixed-map/pinned_abel_crossover.md",
+      "dependencies": [
+        "BGS-TRACE-367",
+        "BGS-FM-002"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/pinned-abel-pell/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/pinned_abel_20261210/pinned_abel_crossover_replay.py",
+        "computations/verification/pinned_abel_20261210/abel_resolvent_comparison.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "All times and levels, with an explicit limit and clock-residue localization for the scaled trace energy under a varying coupling. The escape statement concerns only the scaled Abel statistic. The physical fixed-coupling asymptotic and BGS remain open. No Lean proof of this theorem or priority claim."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

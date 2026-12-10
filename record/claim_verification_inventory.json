@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "bba0f24830ad0cb24e364e737aa61d828bd2e020",
+ "source_blob_sha": "d6036745e099fc09dc81582986d124e9cea8e74e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -16851,6 +16851,70 @@
     "independent_review",
     "lean_formalization",
     "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-367",
+   "title": "Finite pinned Abel losses and the Pell curvature law",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; RATIONAL FINITE CERTIFICATES AND LEAN ARITHMETIC",
+   "boundary": "The pinned loss signs are finite on the literal odd Pell dimensions. Relative and second-order asymptotics concern only a varying coupling. Lean certifies the coarser sufficient arithmetic window, not the analytic estimates or the tighter rational interval replay. No fixed-strength limit, external review, or priority claim.",
+   "evidence": [
+    "evidence/executions/20261210/pinned-abel-pell/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/pinned_abel_20261210/pinned_abel_replay.py",
+    "computations/verification/pinned_abel_20261210/pinned_abel_sparse_replay.py",
+    "computations/verification/pinned_abel_20261210/pinned_abel_hessian_replay.py",
+    "computations/verification/pinned_abel_20261210/pinned_abel_loss_enclosure.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PinnedAbelPellWindow.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 4,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "lean_formalization",
+    "computer_certificate"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-368",
+   "title": "Full Abel and trace-energy crossover on odd Pell clocks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF FROM THE REGISTERED PELL MOMENT THEOREM; FINITE FLOATING DIAGNOSTICS",
+   "boundary": "All times and levels, with an explicit limit and clock-residue localization for the scaled trace energy under a varying coupling. The escape statement concerns only the scaled Abel statistic. The physical fixed-coupling asymptotic and BGS remain open. No Lean proof of this theorem or priority claim.",
+   "evidence": [
+    "evidence/executions/20261210/pinned-abel-pell/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/pinned_abel_20261210/pinned_abel_crossover_replay.py",
+    "computations/verification/pinned_abel_20261210/abel_resolvent_comparison.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
