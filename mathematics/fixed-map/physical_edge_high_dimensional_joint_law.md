@@ -32,8 +32,7 @@ Classical area is the
 original mixing Anosov Hölder equilibrium. Suppose the d-by-d
 Green--Kubo covariance is positive definite when making the
 nondegenerate Gaussian/local-limit assertions; the pressure and
-support result do not require this hypothesis except that rotation-set
-interior simplifies the LDP argument.
+support result do not require this hypothesis.
 
 For each fixed d and all sufficiently small c, there exist commuting
 Hermitian C_i, each at normalized Hilbert--Schmidt distance
@@ -69,11 +68,11 @@ Use a uniform random offset for the mesh of spectral bins of length
 eta, the same offset in all blocks, and refine by the corresponding
 spectral projectors. For another unprocessed Hermitian matrix D
 the expected squared discarded Hilbert--Schmidt norm satisfies
-[
-  mathbb E|D-mathcal E_{P'}D|_{2,N}^2
-  le rac{1}{Neta}sum_{a,b}|lambda_a-lambda_b||D_{ab}|^2
-  le eta^{-1}|[A_i^{mathrm{current}},D]|_{2,N}|D|_{2,N}.
-]
+\[
+  \mathbb{E}\|D-\mathcal E_{P'} D\|_{2,N}^2
+  \le \frac{1}{N\eta}\sum_{a,b}|\lambda_a-\lambda_b|\,|D_{ab}|^2
+  \le \eta^{-1}\|[A_i^{\mathrm{current}},D]\|_{2,N}\|D\|_{2,N}.
+\]
 The sum only uses entries within current blocks. The first step
 uses the probability that a random translated grid separates two
 real points, at most their distance divided by bin length. Choose
@@ -97,17 +96,17 @@ If A'_i was its current unrounded value at rounding, its op distance
 to that rounded matrix is at most the spectral bin size, and
 E(A'_i)=E(A_i). Consequently, for the commuting unscaled
 approximants and the one common final pinching,
-[
-  |C_i-B_i|_{2,N}=O(N^{-epsilon}),qquad
-  |C_i-mathcal E(B_i)|=O(N^{-epsilon}).
-]
+\[
+  \|C_i-B_i\|_{2,N}=O(N^{-\epsilon}),\qquad
+  \|C_i-\mathcal E(B_i)\|=O(N^{-\epsilon}).
+\]
 The second statement is NOT operator closeness to B_i. All factors
 T and constants are absorbed by decreasing the exponent. Since
 pinching is positive and unital, for every real vector z,
-[
-  lambda_{max}(	extstylesum_i z_i C_i)
-      lelambda_{max}(	extstylesum_i z_i B_i)+O(|z|N^{-epsilon}).
-]
+\[
+  \lambda_{\max}\!\left(\textstyle\sum_i z_i C_i\right)
+      \le \lambda_{\max}\!\left(\textstyle\sum_i z_i B_i\right)+O(|z|N^{-\epsilon}).
+\]
 The analogous lower endpoint follows by using -z. The normalized
 HS simultaneous approximation alone is classical; compare
 [Glebsky's primary paper](https://arxiv.org/abs/1002.3082).
@@ -122,11 +121,10 @@ of that eigenvector and a coherent frame vector v_x by
 |<psi_j,v_x>|^2/N^2. The two marginals are uniform. The summed
 squared displacement of the vector relative to (b_{1,N}(x),...,b_{d,N}(x))
 has mean
-[
-  rac1{N^2}sum_xsum_i
-     |(C_i-b_{i,N}(x))v_x|^2
-   le 2sum_i |C_i-B_i|_{2,N}^2+O(N^{-2epsilon}).
-]
+\[
+  \frac1{N^2}\sum_x\sum_i \|(C_i-b_{i,N}(x))v_x\|^2
+   \le 2\sum_i \|C_i-B_i\|_{2,N}^2+O(N^{-2\epsilon}).
+\]
 This uses the tight frame to average the difference, not
 pointwise HS control. The coherent residual for B_i is
 operator-cutoff power small by the single-mode estimates. Jitter
@@ -147,25 +145,24 @@ sum z_i b_i(x). The coherent anti-Wick comparison gives
 lambda_max(B_z)<=S_z+O(|z|N^-epsilon), uniformly for the sign of z.
 The common pinching gives the same one-sided bound for C_z. Trace
 Duhamel with normalized Schatten norms therefore gives
-[
- |operatorname{tr}_N e^{C_z}-operatorname{tr}_N e^{B_z}|
-    le O(|z|N^{-epsilon})
-       expig(S_z+O(|z|N^{-epsilon})ig).
-]
+\[
+ \big|\operatorname{tr}_N e^{C_z}-\operatorname{tr}_N e^{B_z}\big|
+    \le O(|z|N^{-\epsilon})
+       \exp\big(S_z+O(|z|N^{-\epsilon})\big).
+\]
 Only a power estimate for ||C_z-B_z||_{1,N} is used here. If
 beta>0 is a common Hölder exponent and D0>1 bounds the dynamical
 Lipschitz growth, a ball of radius c D0^-T(1+|z|)^(-1/beta)
 around a maximizer of the classical sum loses at most one unit of
 its exponent. In phase dimension two this shows
-[
- rac{e^{S_z}}{int e^{sum_i z_i b_i(x)}dx}
-      le C D_0^{2T}(1+|z|)^{2/eta}.
-]
+\[
+ \frac{e^{S_z}}{\int e^{\sum_i z_i b_i(x)}\,dx}
+      \le C D_0^{2T}(1+|z|)^{2/\beta}.
+\]
 Choose c sufficiently small, depending on d, so this D0^{2T}
 cost is dominated by the HS approximation power (the initial
 commutator power stays bounded below as c decreases). The
-preceding comparison is then relative for every fixed real z,
-and even for |z|≤N^a with a fixed sufficiently small a. The
+preceding comparison is then relative for every fixed real z. The
 global scalar Hermitian pencil pressure comparison for B_z
 applies simultaneously with these fixed-order derivative
 estimates. The normalized log mgf therefore converges on all
