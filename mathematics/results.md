@@ -1,5 +1,19 @@
 # Theorem families and their limits
 
+## Algebraic rigidity on arbitrarily large physical Pell fibres, 10 December 2026
+
+[TRACE-388](fixed-map/marked_return_intensity_rigidity.md) excludes
+a common exact match of the marked and central energies at two
+different scalar returns at the same nonzero algebraic coupling.
+This excludes exact identities only, not a limiting closeness.
+
+## Complete finite signed Pell mask classification, 10 December 2026
+
+[TRACE-387](fixed-map/pell_strict_boundary_signs.md) resolves every
+odd literal Pell index 3 through 45 in the original strict mask.
+Together with TRACE-380 it gives 52 exact marked-minus-central signs,
+not a fixed-strength limit.
+
 ## Quantitative height and exact phase observation, 10 December 2026
 
 [TRACE-385](fixed-map/consecutive_form_factor_heights.md) recovers local
@@ -702,7 +716,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**469 registered claims: 377 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**471 registered claims: 379 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -868,7 +882,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (360 claims)
+### TRACE family (362 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1232,5 +1246,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-384` | **PROVED** | Uniform initial-window and fully resolved Pell trace-energy laws at varying coupling |
 | `BGS-TRACE-385` | **PROVED** | Fixed-width spectral intensity windows recover local spread and absolute height |
 | `BGS-TRACE-386` | **PROVED** | Exact unique recovery and gap-field Galois groups on the certified literal spectra |
+| `BGS-TRACE-387` | **PROVED** | Exact finite strict-mask sign classification in the omitted literal Pell dimensions |
+| `BGS-TRACE-388` | **PROVED** | Exact algebraic rigidity of actual normalized marked scalar returns on unbounded Pell dimensions |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

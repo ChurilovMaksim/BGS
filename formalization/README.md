@@ -1,5 +1,14 @@
 # Lean 4 formalization
 
+[MarkedReturnGridRigidity](Bgs/MarkedReturnGridRigidity.lean)
+checks the symmetric Hilbert-space jet identity, rational shift
+recurrences and the all-index error threshold. Native orbit and
+transcendence arguments are outside this module.
+
+[PellBoundaryGauss](Bgs/PellBoundaryGauss.lean) checks the raw
+quadratic adjugate pairing and small-fibre/native arithmetic;
+quadrature and the physical sign inequalities are outside this module.
+
 [SpectralHeightBudget](Bgs/SpectralHeightBudget.lean) checks an
 arithmetic Fejér mass budget and the two-node threshold.
 [FormFactorReadoutStar](Bgs/FormFactorReadoutStar.lean) checks the

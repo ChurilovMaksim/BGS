@@ -105,6 +105,19 @@ for algebraic nonunit configurations. They distinguish exact algebraic
 identification from numerical conditioning and do not estimate the
 limiting physical spacing law.
 
+The [strict-mask Gauss classification](mathematics/fixed-map/pell_strict_boundary_signs.md)
+resolves the previously omitted finite odd Pell indices 3 through 45
+at the original kick. The signed boundary term is a cyclic primitive,
+not simply a count of the returning modes. Including the earlier
+range, there are ten negative and forty-two positive *mark corrections*
+among odd indices 3 through 105, with the central Haar comparison separate.
+
+An exact [marked-return rigidity theorem](mathematics/fixed-map/marked_return_intensity_rigidity.md)
+works at the literal coupling on an unbounded Pell sequence. The
+individual marked-to-central ratios on each scalar return grid are
+all distinct up to any common normalization. This does not lower-bound
+their differences or decide the signed averaged comparison.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized

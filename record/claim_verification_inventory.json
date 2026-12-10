@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "be327ae43888cd566da0765e404136099fe66931",
+ "source_blob_sha": "cbc99a58036477d41393f14fcc88c0b618f2a8e1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17474,6 +17474,71 @@
     "finite_control",
     "computer_certificate",
     "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-387",
+   "title": "Exact finite strict-mask sign classification in the omitted literal Pell dimensions",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH OUTWARD RATIONAL AND FORMAL KERNEL CHECKS",
+   "boundary": "Original strict mask and two actual opposite unit marks at literal tau=10^-80. Raw Weyl Gauss completion and the signed Bernoulli boundary primitive give exact enclosures at all 22 odd Pell indices 3 through 45, including native aliases in dimension 7 and the full physical quadratic remainder. Together with TRACE-380 this gives exactly ten negative and forty-two positive contrasts at the odd indices 3 through 105. The contrast is marked minus central with the same Haar background. This is finite, not an asymptotic sign of either the marked correction or the BGS statistic. Lean checks the raw adjugate, finite native phases and related arithmetic only. Separately, a Gevrey endpoint expansion determines the zero-coupling derivative up to a stretched-exponential error and supplies finite counterexamples to a modulo-four sign rule; it does not extend the fixed-coupling sign family.",
+   "evidence": [
+    "evidence/executions/20261210/pell-strict-boundary/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_pell_signed_boundary.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PellBoundaryGauss.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "computer_certificate",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-388",
+   "title": "Exact algebraic rigidity of actual normalized marked scalar returns on unbounded Pell dimensions",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT EXACT FINITE REPLAY",
+   "boundary": "Every odd Pell index r at least 23, including N divisible by seven, every positive scalar-return time and any nonzero real algebraic coupling, in particular the literal fixed tau=10^-80. Actual coherent marked-to-central ratios and their pairwise differences are transcendental; any common positive normalization gives at most one exact match over the entire scalar grid. Taylor coefficients have signs at zero only. No lower bound on magnitudes, sign at nonzero coupling, signed full-mask discrepancy, or BGS universality follows.",
+   "evidence": [
+    "evidence/executions/20261210/pell-marked-algebraic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_marked_return_intensity_rigidity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/MarkedReturnGridRigidity.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "computer_certificate",
+    "independent_review",
+    "external_theorem",
     "lean_formalization"
    ],
    "unevidenced": false,
