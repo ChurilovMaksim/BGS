@@ -1,5 +1,14 @@
 # Lean 4 formalization
 
+[PrimitiveEdgeFourierVariance](Bgs/PrimitiveEdgeFourierVariance.lean),
+[PrimitiveEdgeFixedJet](Bgs/PrimitiveEdgeFixedJet.lean) and
+[PrimitiveEdgeDiscount](Bgs/PrimitiveEdgeDiscount.lean) check exact
+Fourier support and sums, fixed-point jets, and the integer discount
+budget. [PointwiseHolderMeagre](Bgs/PointwiseHolderMeagre.lean) verifies
+the abstract Baire implication from the no-uniform-patch hypothesis.
+These checks do not formalize the invariant-manifold,
+thermodynamic, or Sobolev proofs.
+
 [PinnedAbelPellWindow](Bgs/PinnedAbelPellWindow.lean) checks the finite
 Pell inequalities for 28 indices and two exact lower bounds by kernel
 reduction. Neither the analytic Abel argument nor the sharper

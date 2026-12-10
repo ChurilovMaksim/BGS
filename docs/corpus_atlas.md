@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**586 maintained proof notes; 10 topic views; 451 core claim IDs.**
+**592 maintained proof notes; 10 topic views; 454 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 359 |
+| proved | 362 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 384 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 390 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -54,6 +54,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual scalar joint commutant in every odd dimension except seven](../mathematics/fixed-map/actual_seven_primary_commutant.md) | `BGS-FM-024` (proved) |
 | [Algebraic-time transfer of simple-eigenvalue counts](../mathematics/fixed-map/algebraic_time_rank_transfer.md) | Consult proof and full ledger |
 | [Signed cancellation of logarithmic common arcs](../mathematics/fixed-map/aligned_logarithmic_arc_cancellation.md) | Consult proof and full ledger |
+| [A basis-independent pressure–regularity identity for every hyperbolic toral automorphism in SL₂](../mathematics/fixed-map/all_cat_edge_pressure_roughness.md) | `BGS-TRACE-370` (proved) |
 | [Uniform finite-power contraction for every nonzero coordinate translation](../mathematics/fixed-map/all_coordinate_translation.md) | Consult proof and full ledger |
 | [The density-one empty local law in all dimensions](../mathematics/fixed-map/all_dimensions_density_one_20261130.md) | Consult proof and full ledger |
 | [One midpoint quantization of the fixed cat in both parities](../mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md) | Consult proof and full ledger |
@@ -223,6 +224,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-word freeness of the literal kick and cat factors](../mathematics/fixed-map/literal_fixed_word_freeness.md) | Consult proof and full ledger |
 | [An explicit triple-logarithmic window for the literal mixed-word traces](../mathematics/fixed-map/literal_growing_word_window.md) | Consult proof and full ledger |
 | [Literal kick-phase law and post-wrapping cat-comparison obstruction](../mathematics/fixed-map/literal_kick_phase_law.md) | Consult proof and full ledger |
+| [Exact pointwise Hölder exponent of the original primitive edge at nonzero coupling](../mathematics/fixed-map/literal_primitive_edge_holder_exponent.md) | Consult proof and full ledger |
 | [An actual common-fixed-point outlier rules out strong freeness](../mathematics/fixed-map/literal_strong_freeness_obstruction.md) | Consult proof and full ledger |
 | [Literal-time multiplicity bounds for N=7*5^e](../mathematics/fixed-map/literal_time_multiplicity_bounds.md) | `BGS-FM-026` (proved) |
 | [Transport of local moments without a maximum-displacement estimate](../mathematics/fixed-map/local_moment_transport.md) | `BGS-FLOW-016` (proved) |
@@ -363,6 +365,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite lift preserves unstable pressure but obstructs the full quantum local law](../mathematics/fixed-map/pressure_only_universality_obstruction_20261129.md) | Consult proof and full ledger |
 | [Discrete prime-power return bounds at the literal kick](../mathematics/fixed-map/prime_power_chronological_return_20261130.md) | Consult proof and full ledger |
 | [Prime resonant blocks: exact sector criterion and spectral comb](../mathematics/fixed-map/prime_resonant_sector.md) | `BGS-TRACE-009` (proved) |
+| [The primitive edge is differentiable almost everywhere and rough on a residual set](../mathematics/fixed-map/primitive_edge_area_category_dichotomy.md) | `BGS-TRACE-371` (proved) |
+| [The original primitive-edge normalization: exact quadratic coefficient and literal-coupling bound](../mathematics/fixed-map/primitive_edge_normalization.md) | `BGS-TRACE-369` (proved) |
+| [Pressure bounds for the mean translation modulus of the fixed edge](../mathematics/fixed-map/primitive_edge_pressure_modulus.md) | Consult proof and full ledger |
+| [The pressure variance is the critical Sobolev coefficient of the primitive-edge response](../mathematics/fixed-map/primitive_edge_pressure_roughness.md) | Consult proof and full ledger |
 | [Charged indices cancel the leading neutral saddle in the proper pure-\(J\) sector](../mathematics/fixed-map/pure_j_charged_neutral_cancellation.md) | Consult proof and full ledger |
 | [Quadratic coboundary noise: covariance, ellipticity, and its transfer boundary](../mathematics/fixed-map/quadratic_coboundary_noise.md) | `BGS-FLOW-003` (proved) |
 | [Explicit ambient-space and cycle interface](../mathematics/fixed-map/quadratic_cycle_interface.md) | Consult proof and full ledger |

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "d6036745e099fc09dc81582986d124e9cea8e74e",
+ "source_blob_sha": "941c4b83fc42c0e6de87e1a3a5a04070d6fcf0ea",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -16915,6 +16915,96 @@
     "analytic_proof",
     "finite_control",
     "float_numerics"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-369",
+   "title": "Exact primitive-edge normalization of the literal marked trace",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND SYMBOLIC CHECKS AS SPECIFIED",
+   "boundary": "The fixed-point edge coefficient and error apply to the original classical principal mark at the literal coupling, not to quantum trace energies. Lean checks Fourier support, nonoverlap and finite coefficient arithmetic, not Egorov or the infinite-tail analytic argument.",
+   "evidence": [
+    "evidence/executions/20261210/primitive-edge/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/primitive_edge_20261210/replay_primitive_edge_normalization.py",
+    "computations/verification/primitive_edge_20261210/check_primitive_gradient_quadrature.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PrimitiveEdgeFourierVariance.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-370",
+   "title": "Pressure determines critical Sobolev growth of linear toral edge responses",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND SYMBOLIC CHECKS AS SPECIFIED",
+   "boundary": "Every hyperbolic A in SL(2,Z) and smooth toral kick, for the zero-coupling derivative only. The finite replay is for the literal model and does not formalize the all-matrix theorem. No novelty is claimed for the classical Fourier coboundary obstruction, and there is no nonzero-coupling Sobolev endpoint conclusion.",
+   "evidence": [
+    "evidence/executions/20261210/primitive-edge/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/primitive_edge_20261210/replay_primitive_edge_pressure_roughness.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-371",
+   "title": "The literal primitive edge is almost everywhere differentiable but residually rough",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; FINITE AND SYMBOLIC CHECKS AS SPECIFIED",
+   "boundary": "Actual continuous principal mark at fixed nonzero coupling: exact pointwise Hölder exponent at the specified fixed point, residual roughness and area-a.e. differentiability, including separate mean translation estimates. Lean checks fixed jets, discount arithmetic and the generic Baire implication, not the invariant-manifold, Gibbs, or differentiability arguments. No quantum trace asymptotic or W^(1,1) conclusion.",
+   "evidence": [
+    "evidence/executions/20261210/primitive-edge/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/primitive_edge_20261210/replay_literal_primitive_edge_holder.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PrimitiveEdgeFixedJet.lean",
+    "formalization/Bgs/PrimitiveEdgeDiscount.lean",
+    "formalization/Bgs/PointwiseHolderMeagre.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 3
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

@@ -1,3 +1,7 @@
+import Bgs.PointwiseHolderMeagre
+import Bgs.PrimitiveEdgeFourierVariance
+import Bgs.PrimitiveEdgeFixedJet
+import Bgs.PrimitiveEdgeDiscount
 import Bgs.PinnedAbelPellWindow
 import Bgs.SparsePairTransfer
 import Bgs.AdjacentAlignmentAlgebra

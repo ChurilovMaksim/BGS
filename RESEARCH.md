@@ -37,6 +37,14 @@ concern a varying coupling. They show where trace energy sits in
 that window, not how it behaves for fixed positive coupling as
 the dimensions grow.
 
+The physical [primitive endpoint](mathematics/fixed-map/primitive_edge_area_category_dichotomy.md)
+has contrasting topological and area regularity. It is not a smooth
+global symbol: no open patch supports a uniform Lipschitz bound, yet it
+is differentiable at area almost every point. The companion
+[pressure translation estimate](mathematics/fixed-map/primitive_edge_pressure_modulus.md)
+gives an area-mean Fourier tail. Justifying a growing-cutoff quantum
+transfer of this estimate remains a separate problem.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized
