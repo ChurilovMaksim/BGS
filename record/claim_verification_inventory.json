@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "92326b2224a8c365012324dc1cbbedf8541f384f",
+ "source_blob_sha": "5d65288742f3fa164da571d6975cb64b1eddf898",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -18777,6 +18777,132 @@
    ],
    "formalization": [
     "formalization/Bgs/MesoscopicPhaseVelocityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-429",
+   "title": "Common physical erased-sector projection and conditional channel flag",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At the original physical one-copy continuous-area critical clock, an explicit projection of one physical predictor defect supplies a common operational erased-sector flag, with vectorwise integrated estimates and tracial covariance. Finite alphabet equivalence and mutual information hold for fixed input partitions, not growing alphabets or operator-norm block equivalence.",
+   "evidence": [
+    "evidence/executions/20261210/predictive-erasure-resources/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_predictive_erased_sector.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePredictiveErasureSector.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization",
+    "float_numerics"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-430",
+   "title": "Five analytic native scores obstruct operator-norm erasure at the physical cutoff",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "The actual physical tent predictor in the stated interpolation band has no universal operator-norm erasure flag for five fixed analytic finite-Fourier scores, including arbitrary candidate effects as scoped. The obstruction uses a physically intermediate unstable stretch, not a surrogate direct sum. This is compatible with trace-level erasure. Borel alternative is recorded separately.",
+   "evidence": [
+    "evidence/executions/20261210/predictive-erasure-resources/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_predictive_erased_sector.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgePredictiveErasureSector.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization",
+    "float_numerics"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-431",
+   "title": "One shared Gaussian erase deadline for fixed physical critical clocks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Any fixed finite set of distinct critical times with diverging physical separations. The native one-copy experiment on fixed finite target partitions has a shared Gaussian erasure deadline, with prefix labels and suffix product in the stated two-way channel sense. The native measured deadline has exponential additive-error control. No all-times path law or invasive measurements.",
+   "evidence": [
+    "evidence/executions/20261210/predictive-erasure-resources/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_shared_erasure.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeSharedErasure.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-432",
+   "title": "Sharp many-copy predictive resource cutoff and rounded-grid saturation",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "One genuine original preparation with M identical tent copies of the same rounded coordinate; arbitrary collective POVMs. Optimal predictive center uses b=min(log(NM)/2,log N) and Gaussian width, with actual grid-information saturation; no unrounded oracle, cloning claim, or automatic many-copy predictor spectrum.",
+   "evidence": [
+    "evidence/executions/20261210/predictive-erasure-resources/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_edge_copy_clock.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/EdgeCopyClock.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

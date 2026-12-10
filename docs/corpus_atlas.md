@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**661 maintained proof notes; 10 topic views; 511 core claim IDs.**
+**666 maintained proof notes; 10 topic views; 515 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 419 |
+| proved | 423 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 459 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 464 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -323,6 +323,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual Floquet endpoint readouts versus jittered positive transport](../mathematics/fixed-map/physical_edge_actual_readout_no_go.md) | `BGS-TRACE-424` (proved) |
 | [An explicit 32-clock endpoint horseshoe and the information ceiling for a quantum trajectory](../mathematics/fixed-map/physical_edge_clock_capacity.md) | `BGS-TRACE-417` (proved) |
 | [The finite-band law of a physical phase compression](../mathematics/fixed-map/physical_edge_compression_crossover_law.md) | `BGS-TRACE-401` (proved) |
+| [Copy complexity of the critical clock, up to exact rounded-coordinate saturation](../mathematics/fixed-map/physical_edge_copy_clock_complexity.md) | `BGS-TRACE-432` (proved) |
 | [Finite connected resonances and effective higher cumulants of the literal edge](../mathematics/fixed-map/physical_edge_cumulant_hierarchy.md) | `BGS-TRACE-408` (proved) |
 | [The complete fixed-coupling edge covariance and its nonzero mixed term](../mathematics/fixed-map/physical_edge_entire_covariance.md) | `BGS-TRACE-398` (proved) |
 | [Arbitrary Hölder functions of the actual unitary edge; quantitative infinite fluctuation rank](../mathematics/fixed-map/physical_edge_functional_calculus.md) | `BGS-TRACE-412` (proved) |
@@ -334,9 +335,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A Green–Kubo boundary logarithm and the spectrum of the phase compression](../mathematics/fixed-map/physical_edge_phase_boundary.md) | `BGS-TRACE-400` (proved) |
 | [The phase commutator form of the physical edge](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md) | `BGS-TRACE-407` (proved) |
 | [The literal logarithmic edge inside Floquet phase windows](../mathematics/fixed-map/physical_edge_phase_localization.md) | `BGS-TRACE-399` (proved) |
+| [The predictive erasure sector: mixed physical observable algebra at the critical clock](../mathematics/fixed-map/physical_edge_predictive_erased_sector.md) | `BGS-TRACE-429` (proved) |
+| [A fixed five-Fourier-score obstruction at every large dimension](../mathematics/fixed-map/physical_edge_predictive_fourier_norm_gap.md) | `BGS-TRACE-430` (proved) |
 | [A Gaussian threshold for optimal one-copy prediction from the physical tent packets](../mathematics/fixed-map/physical_edge_predictive_gaussian_cutoff.md) | `BGS-TRACE-422` (proved) |
+| [A fixed physical binary score forbids a universal operator-norm erasure splitting](../mathematics/fixed-map/physical_edge_predictive_operator_norm_obstruction.md) | Consult proof and full ledger |
 | [The optimized predictor matrix and the limiting one-erasure experiment](../mathematics/fixed-map/physical_edge_predictor_erasure_experiment.md) | `BGS-TRACE-423` (proved) |
 | [First scalar distributional correction: an actual displaced median and a sharp Gaussian error](../mathematics/fixed-map/physical_edge_scalar_quantile.md) | `BGS-TRACE-409` (proved) |
+| [One shared Gaussian erasure time at separated critical clocks](../mathematics/fixed-map/physical_edge_shared_erasure_clock.md) | `BGS-TRACE-431` (proved) |
 | [Exact leading variance and an effective literal-coupling bound for the imaginary quadrature](../mathematics/fixed-map/physical_edge_sine_variance.md) | `BGS-TRACE-395` (proved) |
 | [All independent relative roots: exact planar Boolean mask has a uniform fiberwise Wiener bound](../mathematics/fixed-map/physical_exact_all_root_no_shadow_planar_arrangement.md) | Consult proof and full ledger |
 | [Exact-thirds primitive collective cancellation on a genuine all-relative-root shadow-free subfamily](../mathematics/fixed-map/physical_exact_tripling_grid_shadow_free.md) | Consult proof and full ledger |
