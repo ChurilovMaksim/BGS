@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Coherent Bragg capacity for finite spectra, 10 December 2026
+
+[TRACE-390](fixed-map/coherent_bragg_capacity.md) pools the squared
+heights of distinct macroscopic modes into one centered diffraction atom.
+Threshold counts and a marked matrix extension do not use convergence
+of prelimit second moments. An explicit shrinking cloud disproves the
+unthresholded enhancement. These are abstract spectral arrays.
+
 ## Optimal compact variance and bounded trace-revival tests, 10 December 2026
 
 [TRACE-389](fixed-map/optimal_bounded_trace_revival_witness.md) gives
@@ -724,7 +732,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**472 registered claims: 380 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**473 registered claims: 381 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -890,7 +898,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (363 claims)
+### TRACE family (364 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1257,5 +1265,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-387` | **PROVED** | Exact finite strict-mask sign classification in the omitted literal Pell dimensions |
 | `BGS-TRACE-388` | **PROVED** | Exact algebraic rigidity of actual normalized marked scalar returns on unbounded Pell dimensions |
 | `BGS-TRACE-389` | **PROVED** | Optimal compact variance profiles and bounded local tests for normalized trace revivals |
+| `BGS-TRACE-390` | **PROVED** | Coherent Bragg capacity, threshold counts, and marked local-limit budgets |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

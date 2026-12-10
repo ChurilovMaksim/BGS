@@ -12270,6 +12270,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Universally sharp mass-one fixed-support profile for the homogeneous variance budget |s|^alpha, 0<alpha<=2, plus bounded continuous unmodulated and frequency-matched tests from an independently certified normalized trace peak. Quantitative finite coefficients and no prelimit squared-moment assumption. Applied to the previously proved bounded varying-coupling Pell revival, not an actual new fixed-strength revival. Does not optimize all nonlinear bounded tests or prove/refute the literal fixed-coupling limit. Lean covers clipping identities and an exact rational Fourier guard only. Includes the exact sine variance resolvent, the sharp first-order size of the relative approach to the homogeneous constant, and a quantitative rescaled-profile convergence bound. The beta tail gives a trial coefficient, not the optimal second coefficient."
+    },
+    {
+      "id": "BGS-TRACE-390",
+      "title": "Coherent Bragg capacity, threshold counts, and marked local-limit budgets",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+      "source": "mathematics/fixed-map/coherent_bragg_capacity.md",
+      "dependencies": [
+        "BGS-TRACE-389"
+      ],
+      "external_dependencies": [
+        "EXT-BJORKLUND-BYLEHN-2026"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/coherent-bragg-capacity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_coherent_bragg_capacity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BraggCapacity.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Deterministic finite spectra with a vague local limit and retained intensity. Distinct nonzero modes landing on one frequency share its centered diffraction atom, with a sharp finite-family estimate and thresholded counting; the unthresholded energy extension is false. Weak mixing needs only a first moment. Bounded vector-valued marks give the matrix budget under joint marked convergence. Sharpness examples are constructed arrays, not the physical map. No prelimit square-moment uniform integrability, fixed-map revival, or fixed-coupling limit is asserted. Lean verifies a finite Hilbert-space kernel only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

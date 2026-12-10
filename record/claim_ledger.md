@@ -1672,3 +1672,13 @@ analytic arguments from finite Python/C++/Wolfram controls. No new analytic
 Lean formalization or world-priority claim is made. TRACE-055's complete
 hierarchy, TRACE-005 and BGS remain open.
 
+
+
+## Coherent diffraction capacity, 10 December 2026
+
+**TRACE-390**: [Coherent Bragg capacity](../mathematics/fixed-map/coherent_bragg_capacity.md)
+bounds pooled fixed-height normalized trace energy by the corresponding
+atom of the centered limiting covariance. No uniform integrability of
+prelimit squares is required. There is a bounded marked extension, and
+an explicit counterexample to removing the height threshold. The
+literal fixed-map comparison remains open.

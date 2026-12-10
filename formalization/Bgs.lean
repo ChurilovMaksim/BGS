@@ -1,3 +1,4 @@
+import Bgs.BraggCapacity
 import Bgs.TraceRevivalDeficit
 import Bgs.MarkedReturnGridRigidity
 import Bgs.PellBoundaryGauss
