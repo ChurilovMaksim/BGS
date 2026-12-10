@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**502 registered nodes; 1035 direct prerequisite edges.**
+**504 registered nodes; 1037 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -512,7 +512,9 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-413](../mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md) | proved | `BGS-TRACE-406`, `BGS-TRACE-412` | None registered | 0 |
 | [BGS-TRACE-414](../mathematics/fixed-map/physical_edge_period_two_rank.md) | proved | `BGS-TRACE-409`, `BGS-TRACE-412` | None registered | 1 |
 | [BGS-TRACE-415](../mathematics/fixed-map/factorial_pair_echo_transfer.md) | proved | `BGS-TRACE-411` | None registered | 1 |
-| [BGS-TRACE-416](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-415` | None registered | 1 |
+| [BGS-TRACE-416](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-415` | None registered | 2 |
 | [BGS-TRACE-417](../mathematics/fixed-map/physical_edge_clock_capacity.md) | proved | `BGS-TRACE-412`, `BGS-TRACE-414` | `EXT-NAYAK-1999-RANDOM-ACCESS`, `EXT-WALTERS-1975-BERNOULLI` | 0 |
 | [BGS-TRACE-418](../mathematics/fixed-map/physical_parametric_echo_brownian.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-376`, `BGS-TRACE-395`, `BGS-TRACE-406`, `BGS-TRACE-411`, `BGS-TRACE-416` | `EXT-MELBOURNE-NICOL-2006` | 1 |
 | [BGS-TRACE-419](../mathematics/fixed-map/physical_parametric_echo_signed_skew.md) | proved | `BGS-TRACE-408`, `BGS-TRACE-418` | None registered | 0 |
+| [BGS-TRACE-420](../mathematics/fixed-map/physical_parametric_eigenphase_path_tightness.md) | proved | `BGS-TRACE-416` | None registered | 1 |
+| [BGS-TRACE-421](../mathematics/fixed-map/physical_parametric_eigenphase_continuity_equation.md) | proved | `BGS-TRACE-420` | None registered | 0 |

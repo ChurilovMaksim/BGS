@@ -13027,6 +13027,54 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Literal conditional relative echo between nearby members of the physical family. The first signed multitime term is a calibrated cubic derivative, with a phase-invariant balanced witness and exact native replay. No first signed cubic term is claimed for a real RMS, nor any microscopic self-phase skew."
+    },
+    {
+      "id": "BGS-TRACE-420",
+      "title": "Critical physical eigenphase path tightness and quantitative compact modulus",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_parametric_eigenphase_path_tightness.md",
+      "dependencies": [
+        "BGS-TRACE-416"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/critical-phase-paths/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_critical_path_kinematics.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalPhasePathGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual unfolded eigenphase point measures with a single common uniform origin, and coupling shift u sqrt(log N)/N². Tight in continuous vague path topology, translation invariant limit, and expected compact Lipschitz path modulus O(h sqrt(log(1/h))). No simplicity, density hypothesis, unique limit, or nontriviality. Intensity retention is conditional on one marginal UI."
+    },
+    {
+      "id": "BGS-TRACE-421",
+      "title": "Zero quadratic variation and microscopic continuity equation of phase path limits",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_parametric_eigenphase_continuity_equation.md",
+      "dependencies": [
+        "BGS-TRACE-420"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/critical-phase-paths/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_critical_path_kinematics.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalPhasePathGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Any subsequential actual critical-window eigenphase path law has almost surely absolutely continuous compact Lipschitz statistics with zero quadratic variation, and admits a distributional continuity equation with Gaussian velocity integrability and unique barycentric current in the stated class. No Sine2 marginal or dynamical equation closing the current is supplied. Lean checks finite variation/count inequalities only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

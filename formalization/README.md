@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[CriticalPhasePathGuard](Bgs/CriticalPhasePathGuard.lean)
+checks the finite variation and visitor/current bounds.
+
 [PhysicalParametricEchoGuard](Bgs/PhysicalParametricEchoGuard.lean)
 checks the arbitrary-start conjugacy, weights and selected arithmetic.
 

@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Actual critical phase paths and kinetics
+
+[TRACE-420](fixed-map/physical_parametric_eigenphase_path_tightness.md)
+proves whole path tightness. [TRACE-421](fixed-map/physical_parametric_eigenphase_continuity_equation.md)
+identifies limiting zero quadratic variation and a unique barycentric current
+in the stated dominated class, not a phase spacing law.
+
 ## Parametric relative echo and signed skew
 
 [TRACE-418](fixed-map/physical_parametric_echo_brownian.md) proves circular
@@ -864,7 +871,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**502 registered claims: 410 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**504 registered claims: 412 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1030,7 +1037,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (393 claims)
+### TRACE family (395 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1427,5 +1434,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-417` | **PROVED** | Physical 32-clock endpoint horseshoe and logarithmic information-capacity ceiling |
 | `BGS-TRACE-418` | **PROVED** | Physical parametric echo Brownian increments and sharp native comparison tube |
 | `BGS-TRACE-419` | **PROVED** | Calibrated first signed correction to all fixed relative Brownian echo words |
+| `BGS-TRACE-420` | **PROVED** | Critical physical eigenphase path tightness and quantitative compact modulus |
+| `BGS-TRACE-421` | **PROVED** | Zero quadratic variation and microscopic continuity equation of phase path limits |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
