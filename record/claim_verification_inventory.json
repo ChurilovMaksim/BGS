@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4a35190673192d31cb6a26d10025a856291245fe",
+ "source_blob_sha": "a1cde4dafdb077b95a4540282aa3ab639e659c66",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19715,6 +19715,71 @@
     "float_numerics",
     "independent_review",
     "external_theorem",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-458",
+   "title": "Coherent cancellation of every nonzero even native occupation charge",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual odd-dimensional physical matrix at fixed coupling. Absolute coherent original sum across all nonzero charges whose every component is even is O((Cm)^27/N) in the stated polynomial range, including arbitrarily large mass. Equivalent one-bit site-mask ramp consequence. Odd components and full original form factor uncontrolled.",
+   "evidence": [
+    "evidence/executions/20261210/native-parity-coherent-charge/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_even_charge.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeEvenChargeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-459",
+   "title": "Uniform indefinite native parity contour through the full balanced polynomial clock range",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "The dimension-uniform radial contour and coupled signed Schur complement yield absolute O((Cm)^13/N) for all nonzero even occupation charges combined, uniformly under every native modular linear dipole twist, hence o(1) for m=o(N^(1/13)), o(m) in the full m=o(N^(1/12)) balanced range. All odd-component charges are outside this coherent sum. No general mixed Hessian gap or full original form factor.",
+   "evidence": [
+    "evidence/executions/20261210/native-parity-coherent-charge/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_radial_parity_joint_independent.py",
+    "computations/verification/replay_native_radial_parity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeRadialParityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
     "lean_formalization"
    ],
    "unevidenced": false,

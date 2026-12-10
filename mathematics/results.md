@@ -1,5 +1,13 @@
 # Theorem families and their limits
 
+## Native coherent cancellation on the even occupation-charge lattice
+
+[TRACE-458](fixed-map/physical_native_even_charge_cancellation.md) and
+[TRACE-459](fixed-map/physical_native_radial_parity_hessian.md)
+remove all nonzero even components combined, including high transfer,
+with the stronger polynomial rate from the radial mixed contour.
+Odd components and the full original form factor are still open.
+
 ## Exact native mask and coordinate rigidity
 
 [TRACE-455](fixed-map/physical_native_coordinate_monomial_rigidity.md),
@@ -997,7 +1005,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**540 registered claims: 448 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**542 registered claims: 450 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1163,7 +1171,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (431 claims)
+### TRACE family (433 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1598,5 +1606,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-455` | **PROVED** | Exact coordinate monomial rigidity at the nonzero algebraic native kick |
 | `BGS-TRACE-456` | **PROVED** | Prime-dimensional algebraic-field dephasing obstruction to exact isospectrality |
 | `BGS-TRACE-457` | **PROVED** | Algebraic trace injectivity and exact row-transversal rank of the physical fixed kick |
+| `BGS-TRACE-458` | **PROVED** | Coherent cancellation of every nonzero even native occupation charge |
+| `BGS-TRACE-459` | **PROVED** | Uniform indefinite native parity contour through the full balanced polynomial clock range |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

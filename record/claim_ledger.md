@@ -1886,3 +1886,8 @@ separates the actual maximal-support power from the original coherent high-charg
 [prime finite-phase](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md)
 and [single-trace algebraic](../mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md)
 rigidity are exact native obstructions in three different scopes.
+
+
+**TRACE-458/459.** [Exact parity coherent cancellation](../mathematics/fixed-map/physical_native_even_charge_cancellation.md)
+and [the coupled radial contour](../mathematics/fixed-map/physical_native_radial_parity_hessian.md)
+bound the full nonzero even sector, not any charge with an odd component.
