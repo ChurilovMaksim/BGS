@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**601 maintained proof notes; 10 topic views; 458 core claim IDs.**
+**603 maintained proof notes; 10 topic views; 460 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 366 |
+| proved | 368 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 399 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 401 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -268,8 +268,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Smooth insertions in the physical second Pell return](../mathematics/fixed-map/pell_cyclic_marked_trace_20261130.md) | Consult proof and full ledger |
 | [A finite signed cubic response at the five-step Pell return](../mathematics/fixed-map/pell_five_signed_cubic_20261127.md) | Consult proof and full ledger |
 | [Carry excision for the second Pell return](../mathematics/fixed-map/pell_half_displacement_excision_20261129.md) | Consult proof and full ledger |
+| [Eigenphase matching, microscopic Palm clouds and escape across the full bounded Pell return regime](../mathematics/fixed-map/pell_matched_palm_crossover.md) | `BGS-TRACE-377` (proved) |
 | [Explicit microscopic witnesses for the fixed kick at Pell dimensions](../mathematics/fixed-map/pell_microscopic_window.md) | Consult proof and full ledger |
 | [Odd Pell dimensions delay uniform one-spacing convergence](../mathematics/fixed-map/pell_onset_lower_scale_20261129.md) | Consult proof and full ledger |
+| [Exact microscopic gap and close-pair plateau at a physical Pell dimension](../mathematics/fixed-map/pell_physical_gap_plateau.md) | `BGS-TRACE-376` (proved) |
 | [Spherical transfer of a finite second-return certificate](../mathematics/fixed-map/pell_two_return_spherical_transfer_20261129.md) | Consult proof and full ledger |
 | [Finite second-return certificate at the literal Pell dimension \(u_{207}\)](../mathematics/fixed-map/pell_u207_spherical_certificate_20261129.md) | Consult proof and full ledger |
 | [A fixed-coupling Pell void bound from weighted level velocities](../mathematics/fixed-map/pell_u207_weighted_level_velocity_20261201.md) | Consult proof and full ledger |

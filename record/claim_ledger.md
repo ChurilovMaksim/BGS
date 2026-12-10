@@ -1,5 +1,10 @@
 # Claim ledger
 
+## 10 December 2026: literal Pell ranks and varying-coupling Palm cloud limits
+
+- **BGS-TRACE-376 (proved within the stated scope)**: [exact bare clock and literal finite plateau](../mathematics/fixed-map/pell_physical_gap_plateau.md). The split coordinate permutation evaluates every rank at h105; the protected clusters give exact ordered pairs, triples, and other falling-factorial counts. Lean checks the arithmetic, not the spectral geometry.
+- **BGS-TRACE-377 (proved within the stated scope)**: [Pell matched Palm limits](../mathematics/fixed-map/pell_matched_palm_crossover.md), including the scaled Abel escape and a bounded void separation at varying coupling. The fixed positive coupling limit remains open.
+
 ## 10 December 2026: sparse-time transfer and late marked covariance
 
 - **BGS-TRACE-374 (proved within the stated scope)**: [edge quantum variance](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md), giving sparse Heisenberg sample transfer and an operator-norm short-transfer obstruction. The material does not estimate a full order-N band.

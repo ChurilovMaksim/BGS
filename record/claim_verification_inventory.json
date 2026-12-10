@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "af69637d6b625e3aa7c15fe794b812e0494767fe",
+ "source_blob_sha": "ab7f837a1373f63eb2655b24b7f9235f9be14f8d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17124,6 +17124,65 @@
     "finite_control",
     "float_numerics",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-376",
+   "title": "Exact bare Pell clock ranks and the physical finite gap plateau",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; EXACT ARITHMETIC AND FINITE DIAGNOSTICS AS SPECIFIED",
+   "boundary": "Exact bare permutation rank formula on odd Pell clocks, and protected gap, Palm count and factorial plateau at the single literal dimension h105. The bounded hit comparison is finite and inherits the covering argument. Lean checks scalar arithmetic, not the phase geometry or a spectral limit.",
+   "evidence": [
+    "evidence/executions/20261210/pell-palm/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/pell_palm_20261210/pell_palm_replay.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PellGapPlateau.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-377",
+   "title": "Weighted Pell Palm clouds and escape across the full bounded return regime",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF; EXACT ARITHMETIC AND FINITE DIAGNOSTICS AS SPECIFIED",
+   "boundary": "Shrinking coupling only. Weighted Palm measures on microscopic and clock scales, full scaled Abel escape at bounded a, and a distinct ordinary void separation for |a| at most one. These do not assert an unscaled Abel limit, an order-N limit at the literal coupling, or a full unweighted point-process law at nonzero a.",
+   "evidence": [
+    "evidence/executions/20261210/pell-palm/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/pell_palm_20261210/pell_palm_replay.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

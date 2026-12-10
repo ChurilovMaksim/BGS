@@ -62,6 +62,12 @@ keeps the signed close-pair sum and gives conditional full-band
 mark transfer from weighted contact or sublogarithmic occupancy.
 The unsmoothed signed trace problem remains a separate step.
 
+The [finite Pell rank and gap plateau](mathematics/fixed-map/pell_physical_gap_plateau.md)
+retains the original coupling and gives exact counts at \(h_{105}\).
+The neighboring [Palm and Abel crossover](mathematics/fixed-map/pell_matched_palm_crossover.md)
+uses varying coupling only. These estimates cannot be extrapolated
+from the finite plateau to the fixed-strength spectral limit.
+
 ### The two tests to pursue first
 
 1. **Convergence route.** For the exact fixed map, estimate the normalized
