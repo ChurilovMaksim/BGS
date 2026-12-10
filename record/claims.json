@@ -13889,6 +13889,31 @@
         "formalization/Bgs/NativeMultiHoleShellGuard.lean"
       ],
       "boundary": "For the original signed, unweighted shell F_h, every fixed h≥1 has F_h=o(1) at m→∞ and m=o(N^(1/(5h+26))). At m=N^o(1) growing, the sum of absolute signed-shell values through H=floor min(m^(1/3),log N/(32 log m)) tends to zero. The individual absolute path terms and remaining higher charges are not controlled, including the full original form factor at Heisenberg time. Abstract result under stated native-basis flatness and two operator gaps."
+    },
+    {
+      "id": "BGS-TRACE-454",
+      "title": "Absolute native form-factor Fourier-power localization at zero and maximal occupation support",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_high_charge_fourier_power.md",
+      "dependencies": [
+        "BGS-TRACE-450",
+        "BGS-TRACE-451"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-high-charge-fourier-power/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_high_charge_power.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHighChargePowerGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact polynomial-clock Fourier-power localization for the literal native matrix: intermediate nonzero supports have total squared coefficient power O((Cm)^14/N), hence o(1) when m=o(N^(1/14)), and o(m²) through o(N^(1/12)). Zero and maximally disjoint simple occupations carry the power. Correlated phase-noise transform follows exactly. This does not bound the coherent unphased sum of high charges."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**687 maintained proof notes; 10 topic views; 536 core claim IDs.**
+**688 maintained proof notes; 10 topic views; 537 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 444 |
+| proved | 445 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 485 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 486 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -387,6 +387,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [The complete one-particle unequal-occupation shell cancels in the original fixed-map form factor](../mathematics/fixed-map/physical_native_first_unequal_shell.md) | `BGS-TRACE-451` (proved) |
+| [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |

@@ -1876,3 +1876,7 @@ preparation are evaluated.
 [uniform marked norms](../mathematics/fixed-map/physical_native_all_fixed_multihole_derivative_norms.md)
 and [the growing unweighted cutoff](../mathematics/fixed-map/physical_native_all_fixed_unequal_occupation_shells.md)
 address signed low charges of the fixed physical quantization. High charges are not determined.
+
+
+**TRACE-454.** [Native charge Fourier-power localization](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md)
+separates the actual maximal-support power from the original coherent high-charge sum.
