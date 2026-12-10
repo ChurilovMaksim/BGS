@@ -1751,3 +1751,9 @@ remain outside the claim.
 **TRACE-407.** The [physical edge phase commutator](../mathematics/fixed-map/physical_edge_phase_dirichlet_form.md)
 has a relative finite-band fractional Fourier symbol and an exact
 sharp-jump logarithm. This is not a spacing law.
+
+
+**TRACE-408/409.** [Effective higher physical cumulants](../mathematics/fixed-map/physical_edge_cumulant_hierarchy.md)
+and [scalar observation quantiles](../mathematics/fixed-map/physical_edge_scalar_quantile.md)
+describe the real fixed-coupling observation spectrum at logarithmic
+time. These are not Floquet phase cumulants or phase spacing asymptotics.

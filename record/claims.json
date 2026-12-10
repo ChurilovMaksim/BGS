@@ -12714,6 +12714,61 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original actual Floquet phase and fixed Hermitian edge, odd dimensions, at logarithmic clocks only. Uniform relative commutator quadratic form through logarithmic bandwidth, convergence to a precise H^{1/2}-equivalent form for fixed Hölder tests and exact logarithmic cost per sharp jump. Includes a sublogarithmic arc boundary finite part. Finite tests are synthetic and exact algebraic controls; no microscopic phase law."
+    },
+    {
+      "id": "BGS-TRACE-408",
+      "title": "Effective higher physical edge cumulants with exact finite native resonance comparisons",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_edge_cumulant_hierarchy.md",
+      "dependencies": [
+        "BGS-TRACE-395",
+        "BGS-TRACE-398",
+        "BGS-TRACE-404",
+        "BGS-TRACE-406"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-higher-fluctuations/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_cumulant_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeScalarQuantileGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original odd-dimensional unitary at tau=10^-80. Actual normalized imaginary observation cumulants through sixth are effectively enclosed and have certified signs; all prescribed fixed polynomial source cumulants have an effective classical comparison to an exactly computable bare toral baseline. The scalar Hermitian unscaled order-p cumulant grows as T times its rate plus O(1). Not a joint quantum measurement for arbitrary polynomial sources, no full Edgeworth series or unitary phase law."
+    },
+    {
+      "id": "BGS-TRACE-409",
+      "title": "Sharp first scalar physical Edgeworth correction and displaced observation median",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+      "source": "mathematics/fixed-map/physical_edge_scalar_quantile.md",
+      "dependencies": [
+        "BGS-TRACE-408",
+        "BGS-TRACE-394",
+        "BGS-TRACE-406"
+      ],
+      "external_dependencies": [
+        "EXT-FERNANDO-PENE-2022"
+      ],
+      "evidence": [
+        "evidence/executions/20261210/physical-edge-higher-fluctuations/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_edge_scalar_quantile.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EdgeScalarQuantileGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original logarithmic Hermitian observation for each fixed nonzero real pencil. First scalar CDF Edgeworth correction, sharp Gaussian error coefficient and uniform bulk quantiles including strictly displaced sine median. Does not assert a density expansion, a shrinking-window LLT, joint or phase-conditioned Edgeworth laws, or Floquet phase statistics. Lean covers rational normalization and finite Cauchy constants only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

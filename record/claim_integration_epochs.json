@@ -2423,6 +2423,20 @@
       "source": "mathematics/fixed-map/physical_edge_phase_dirichlet_form.md",
       "disposition": "10 December 2026 scoped review: Original actual Floquet phase and fixed Hermitian edge, odd dimensions, at logarithmic clocks only. Uniform relative commutator quadratic form through logarithmic bandwidth, convergence to a precise H^{1/2}-equivalent form for fixed Hölder tests and exact logarithmic cost per sharp jump. Includes a sublogarithmic arc boundary finite part. Finite tests are synthetic and exact algebraic controls; no microscopic phase law.",
       "review": "evidence/executions/20261210/physical-edge-phase-dirichlet/README.md"
+    },
+    {
+      "id": "BGS-TRACE-408",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_cumulant_hierarchy.md",
+      "disposition": "10 December 2026 scoped review: Original odd-dimensional unitary at tau=10^-80. Actual normalized imaginary observation cumulants through sixth are effectively enclosed and have certified signs; all prescribed fixed polynomial source cumulants have an effective classical comparison to an exactly computable bare toral baseline. The scalar Hermitian unscaled order-p cumulant grows as T times its rate plus O(1). Not a joint quantum measurement for arbitrary polynomial sources, no full Edgeworth series or unitary phase law.",
+      "review": "evidence/executions/20261210/physical-edge-higher-fluctuations/README.md"
+    },
+    {
+      "id": "BGS-TRACE-409",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_edge_scalar_quantile.md",
+      "disposition": "10 December 2026 scoped review: Original logarithmic Hermitian observation for each fixed nonzero real pencil. First scalar CDF Edgeworth correction, sharp Gaussian error coefficient and uniform bulk quantiles including strictly displaced sine median. Does not assert a density expansion, a shrinking-window LLT, joint or phase-conditioned Edgeworth laws, or Floquet phase statistics. Lean covers rational normalization and finite Cauchy constants only.",
+      "review": "evidence/executions/20261210/physical-edge-higher-fluctuations/README.md"
     }
   ],
   "invariants": [
@@ -2474,9 +2488,10 @@
       "EXT-KACHKOVSKIY-SAFAROV-2015",
       "EXT-CHOI-2000-SELBERG-WINDOW",
       "EXT-MELBOURNE-NICOL-2006",
-      "EXT-KALININ-2011"
+      "EXT-KALININ-2011",
+      "EXT-FERNANDO-PENE-2022"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -2496,7 +2511,8 @@
       "record/audits/metadata_cache_refresh_20261210_edge_thermodynamics/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_phase_window/report.md",
       "record/audits/metadata_cache_refresh_20261210_edge_compression_crossover/report.md",
-      "record/audits/metadata_cache_refresh_20261210_edge_local_limit/report.md"
+      "record/audits/metadata_cache_refresh_20261210_edge_local_limit/report.md",
+      "record/audits/metadata_cache_refresh_20261210_edge_higher_fluctuations/report.md"
     ]
   },
   "historical_claim_amendments": [
