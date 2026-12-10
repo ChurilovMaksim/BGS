@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**648 maintained proof notes; 10 topic views; 498 core claim IDs.**
+**649 maintained proof notes; 10 topic views; 499 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 406 |
+| proved | 407 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 446 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 447 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -375,6 +375,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A fixed one-spacing factorial-pair witness for the finite ternary tower](../mathematics/fixed-map/physical_one_spacing_positive_ternary_pair_20261208.md) | Consult proof and full ledger |
 | [Sharp interpolation floor for the original full-band BGS pair witness](../mathematics/fixed-map/physical_original_band_sharp_clock_floor_2026-12-04.md) | Consult proof and full ledger |
 | [One-sided completion of the full pair law with a sharp positive taper](../mathematics/fixed-map/physical_pair_one_sided_positive_taper.md) | Consult proof and full ledger |
+| [Gaussian eigenphase transport and stability of every fixed factorial order](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | `BGS-TRACE-416` (proved) |
 | [The exact antipodal Pell phase average and its short-box obstruction](../mathematics/fixed-map/physical_pell_antipodal_folded_phase_and_short_box_obstruction_20261209.md) | Consult proof and full ledger |
 | [Haar phase and Gaussian log-modulus for the primitive diagonal orbit measure](../mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md) | Consult proof and full ledger |
 | [Actual suppression of reversed coordinate copies by a fourth-order directional flux](../mathematics/fixed-map/physical_reverse_coordinate_copy_gap.md) | Consult proof and full ledger |

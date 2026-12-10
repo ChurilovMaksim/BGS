@@ -1,0 +1,39 @@
+{
+  "exact_even_diagonal_moment_tests": {
+    "total": 640,
+    "strict": 404
+  },
+  "exact_sharp_profile_checks": [
+    {
+      "m": 2,
+      "N_power_of_two": 512,
+      "cloud_width": 8,
+      "exact_pair_mass": "1-2^(-log2(N)/2)",
+      "log_weighted_bin_overflow_upper": "1"
+    },
+    {
+      "m": 3,
+      "N_power_of_two": 13122,
+      "cloud_width": 27,
+      "exact_pair_mass": "1-2^(-log2(N)/2)",
+      "log_weighted_bin_overflow_upper": "2/3"
+    },
+    {
+      "m": 4,
+      "N_power_of_two": 131072,
+      "cloud_width": 64,
+      "exact_pair_mass": "1-2^(-log2(N)/2)",
+      "log_weighted_bin_overflow_upper": "1/2"
+    },
+    {
+      "m": 5,
+      "N_power_of_two": 781250,
+      "cloud_width": 125,
+      "exact_pair_mass": "1-2^(-log2(N)/2)",
+      "log_weighted_bin_overflow_upper": "2/5"
+    }
+  ],
+  "exact_weighted_pair_charge_fixtures": 90,
+  "exact_linear_pair_rate_fixtures": 9,
+  "exact_higher_factorial_fixtures": 30
+}

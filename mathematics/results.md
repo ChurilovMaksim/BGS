@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Parametric stability of the physical phase spectrum
+
+[TRACE-416](fixed-map/physical_parametric_eigenphase_transport.md) gives
+sub-Gaussian global matching of the eigenphases at nearby physical couplings
+and pair-law transfer with a sharp logarithmic reference-bin condition.
+No physical sine benchmark is asserted.
+
 ## Exact period-two rank and microscopic factorial transfer
 
 [TRACE-414](fixed-map/physical_edge_period_two_rank.md) gives eight
@@ -843,7 +850,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**498 registered claims: 406 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**499 registered claims: 407 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1009,7 +1016,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (389 claims)
+### TRACE family (390 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1402,5 +1409,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-413` | **PROVED** | Common-pinch joint quantum observation laws in every fixed finite dimension |
 | `BGS-TRACE-414` | **PROVED** | Eight exact period-two fluctuation directions at the physical unitary edge |
 | `BGS-TRACE-415` | **PROVED** | Sharp complete echo criterion for transfer of microscopic factorial pair laws |
+| `BGS-TRACE-416` | **PROVED** | Physical Gaussian phase transport and optimal fixed-order factorial stability |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
