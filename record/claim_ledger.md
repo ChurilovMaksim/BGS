@@ -1812,3 +1812,10 @@ concern a native two-map comparison, not microscopic self-spacings.
 **TRACE-428.** [Logarithmically localized velocity and current](../mathematics/fixed-map/physical_mesoscopic_phase_velocity_current.md)
 gives actual conditional phase paths and mean-current cancellation under
 the stated intensity retention condition.
+
+
+**TRACE-429–432.** The [common erased flag](../mathematics/fixed-map/physical_edge_predictive_erased_sector.md),
+[analytic norm boundary](../mathematics/fixed-map/physical_edge_predictive_fourier_norm_gap.md),
+[shared clock](../mathematics/fixed-map/physical_edge_shared_erasure_clock.md)
+and [copy cutoff](../mathematics/fixed-map/physical_edge_copy_clock_complexity.md)
+are distinct from a self-eigenphase law.

@@ -1,7 +1,7 @@
 \section*{Appendix A: Claim index}
 This index is generated from \path{record/claims.json} by
 \path{computations/maintenance/render_appendix_a.py}.
-The registry contains 511 claims: 419 proved, 24 verification-pending,
+The registry contains 515 claims: 423 proved, 24 verification-pending,
 25 conditional, 42 open and 1 refuted. ``Proved'' denotes the registered project scope,
 not independent external refereeing. The table maps each ID to its current
 mentions in the manuscript's reachable TeX inputs, excluding this index itself;
@@ -16,21 +16,21 @@ registry-only. File line numbers are navigation, not proof certification.
 \begin{tikzpicture}[x=1cm,y=0.62cm]
 \node[anchor=east,font=\small] at (-0.15,0) {proved};
 \fill[black!60] (0,-0.30) rectangle (9.000,0.30);
-\node[anchor=west,font=\small] at (9.100,0) {419};
+\node[anchor=west,font=\small] at (9.100,0) {423};
 \node[anchor=east,font=\small] at (-0.15,-1) {verification-pending};
-\fill[black!50] (0,-1.30) rectangle (0.516,-0.70);
-\node[anchor=west,font=\small] at (0.616,-1) {24};
+\fill[black!50] (0,-1.30) rectangle (0.511,-0.70);
+\node[anchor=west,font=\small] at (0.611,-1) {24};
 \node[anchor=east,font=\small] at (-0.15,-2) {conditional};
-\fill[black!40] (0,-2.30) rectangle (0.537,-1.70);
-\node[anchor=west,font=\small] at (0.637,-2) {25};
+\fill[black!40] (0,-2.30) rectangle (0.532,-1.70);
+\node[anchor=west,font=\small] at (0.632,-2) {25};
 \node[anchor=east,font=\small] at (-0.15,-3) {open};
-\fill[black!30] (0,-3.30) rectangle (0.902,-2.70);
-\node[anchor=west,font=\small] at (1.002,-3) {42};
+\fill[black!30] (0,-3.30) rectangle (0.894,-2.70);
+\node[anchor=west,font=\small] at (0.994,-3) {42};
 \node[anchor=east,font=\small] at (-0.15,-4) {refuted};
 \fill[black!20] (0,-4.30) rectangle (0.021,-3.70);
 \node[anchor=west,font=\small] at (0.121,-4) {1};
 \end{tikzpicture}
-\caption{Registered claim states (511 claims), drawn from \texttt{record/claims.json}. ``Proved'' is the registered project scope, not external refereeing.}
+\caption{Registered claim states (515 claims), drawn from \texttt{record/claims.json}. ``Proved'' is the registered project scope, not external refereeing.}
 \label{fig:registry-status}
 \end{figure}
 \begin{center}
@@ -553,5 +553,9 @@ Claim ID & State & Manuscript mentions (file:line) \\
 \texttt{BGS-TRACE-426} & proved & \path{unified_sections/fixed_map_frontier.tex}:3004 \\
 \texttt{BGS-TRACE-427} & proved & \path{unified_sections/fixed_map_frontier.tex}:3006 \\
 \texttt{BGS-TRACE-428} & proved & \path{unified_sections/fixed_map_frontier.tex}:3011 \\
+\texttt{BGS-TRACE-429} & proved & \path{unified_sections/fixed_map_frontier.tex}:3018 \\
+\texttt{BGS-TRACE-430} & proved & \path{unified_sections/fixed_map_frontier.tex}:3019 \\
+\texttt{BGS-TRACE-431} & proved & \path{unified_sections/fixed_map_frontier.tex}:3021 \\
+\texttt{BGS-TRACE-432} & proved & \path{unified_sections/fixed_map_frontier.tex}:3022 \\
 \end{longtable}
 \end{center}

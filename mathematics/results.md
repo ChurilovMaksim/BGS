@@ -1,5 +1,15 @@
 # Theorem families and their limits
 
+## Physical erasure sector, its norm boundary, and copy resources
+
+[TRACE-429](fixed-map/physical_edge_predictive_erased_sector.md)
+gives a common physical erased flag;
+[TRACE-430](fixed-map/physical_edge_predictive_fourier_norm_gap.md)
+proves a sharp qualitative contrast in operator norm.
+[TRACE-431](fixed-map/physical_edge_shared_erasure_clock.md)
+and [TRACE-432](fixed-map/physical_edge_copy_clock_complexity.md)
+treat the shared deadline and collective copy complexity.
+
 ## Localized velocity and mean microscopic current
 
 [TRACE-428](fixed-map/physical_mesoscopic_phase_velocity_current.md)
@@ -894,7 +904,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**511 registered claims: 419 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**515 registered claims: 423 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1060,7 +1070,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (402 claims)
+### TRACE family (406 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1466,5 +1476,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-426` | **PROVED** | Uniform parametric Cauchy density on shrinking physical phase windows |
 | `BGS-TRACE-427` | **PROVED** | All-start late physical relative echo block dephasing and tangent exclusion |
 | `BGS-TRACE-428` | **PROVED** | Physical phase-path velocity and zero mean current localized to the logarithmic resolution |
+| `BGS-TRACE-429` | **PROVED** | Common physical erased-sector projection and conditional channel flag |
+| `BGS-TRACE-430` | **PROVED** | Five analytic native scores obstruct operator-norm erasure at the physical cutoff |
+| `BGS-TRACE-431` | **PROVED** | One shared Gaussian erase deadline for fixed physical critical clocks |
+| `BGS-TRACE-432` | **PROVED** | Sharp many-copy predictive resource cutoff and rounded-grid saturation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

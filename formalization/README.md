@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+[EdgePredictiveErasureSector](Bgs/EdgePredictiveErasureSector.lean),
+[EdgeSharedErasure](Bgs/EdgeSharedErasure.lean) and
+[EdgeCopyClock](Bgs/EdgeCopyClock.lean) check finite compression,
+common-clock and copy-resource inequalities.
+
 [MesoscopicPhaseVelocityGuard](Bgs/MesoscopicPhaseVelocityGuard.lean)
 checks the finite positive-weight Cauchy bound.
 

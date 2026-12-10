@@ -1,3 +1,6 @@
+import Bgs.EdgePredictiveErasureSector
+import Bgs.EdgeSharedErasure
+import Bgs.EdgeCopyClock
 import Bgs.MesoscopicPhaseVelocityGuard
 import Bgs.PhysicalLineShapeGuard
 import Bgs.EdgePredictionCutoff
