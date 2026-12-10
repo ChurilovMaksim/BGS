@@ -1,5 +1,14 @@
 # Theorem families and their limits
 
+## Joint stationary trace bodies and mixed transport, 10 December 2026
+
+[TRACE-396](fixed-map/coherent_joint_origin_realization.md) realizes
+all invariant joint origin laws and gives the sharp coalescing body.
+[TRACE-397](fixed-map/mixed_frequency_static_transport.md) removes the
+dynamic constraint from the finite-vector optimization and supplies
+finite harmonic Toeplitz completion. These are inverse results for
+freely constructed arrays.
+
 ## Effective fixed edge covariance entry, 10 December 2026
 
 [TRACE-395](fixed-map/physical_edge_sine_variance.md) evaluates the
@@ -756,7 +765,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**478 registered claims: 386 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**480 registered claims: 388 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -922,7 +931,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (369 claims)
+### TRACE family (371 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1295,5 +1304,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-393` | **PROVED** | Gaussian spectrum and global Gibbs deviations of the literal Hermitian edge operator |
 | `BGS-TRACE-394` | **PROVED** | Joint nondegenerate Gaussian, deviations, and rotation-set support for both physical edge quadratures |
 | `BGS-TRACE-395` | **PROVED** | Exact arithmetic and effective physical error for the normalized imaginary edge variance |
+| `BGS-TRACE-396` | **PROVED** | Complete joint-origin realization and sharp coalescing trace-amplitude bodies |
+| `BGS-TRACE-397` | **PROVED** | Static transport and Toeplitz completion for mixed stationary trace frequencies |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

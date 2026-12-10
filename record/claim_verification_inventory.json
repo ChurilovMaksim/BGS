@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "17cd156ff3ab7c88f41afbed5dfc99f92aabd885",
+ "source_blob_sha": "5615d36570f88ba766b6c24398bbc3911f4202c5",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -17750,6 +17750,66 @@
    ],
    "formalization": [
     "formalization/Bgs/EdgeSineVariance.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-396",
+   "title": "Complete joint-origin realization and sharp coalescing trace-amplitude bodies",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "Abstract stationary point-process law with retained intensity and finitely many prescribed nonzero integer modes along a stabilized exact-relation sequence. Complete joint realization with Haar origin torus, compact convex trace body, and sharp coalescing formulas. The exact two-mode common-height ceiling is 2 b_kappa/pi for an ergodic target, including prescribed nonconstant o(N) gaps. No second-moment requirement or conclusion on the fixed physical family.",
+   "evidence": [
+    "evidence/executions/20261210/joint-stationary-trace-body/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_coherent_joint_origin.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-397",
+   "title": "Static transport and Toeplitz completion for mixed stationary trace frequencies",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT AND FINITE NUMERICAL REPLAY",
+   "boundary": "Static optimal transport represents the complete mixed-frequency body for arbitrary stationary first-moment targets. Ergodic quotient formula and full finite Toeplitz semidefinite completion for prescribed signed/gapped harmonics, with latent moments retained for invisible carriers. Lean formalizes a finite two-harmonic necessity only. These characterize constructed spectra, not the physical BGS limit.",
+   "evidence": [
+    "evidence/executions/20261210/joint-stationary-trace-body/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_mixed_trace_transport.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/BraggHarmonicMoments.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

@@ -1705,3 +1705,9 @@ This does not settle the eigenphase or signed trace frontier.
 computes the normalized imaginary quadrature variance at the original
 pin to a rigorous absolute error. It uses no numerical fit to
 core quantum eigenphase statistics.
+
+
+**TRACE-396/397.** Joint stationary [origin realization](../mathematics/fixed-map/coherent_joint_origin_realization.md)
+and [static transport](../mathematics/fixed-map/mixed_frequency_static_transport.md)
+classify admissible normalized trace profiles for a prescribed local
+law. This is not a physical fixed-coupling spectral theorem.

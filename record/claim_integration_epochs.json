@@ -2339,6 +2339,20 @@
       "source": "mathematics/fixed-map/physical_edge_sine_variance.md",
       "disposition": "10 December 2026 scoped review: Original fixed tau=10^-80. The effective normalized imaginary-quadrature Green–Kubo variance differs from its exact zero-coupling arithmetic baseline by less than 1.3e-34; the actual smooth force comparison is finer. Exact cohomology pertains to the normalized phase, not its sine. Lean checks the finite Fourier support and arithmetic margins, not the holomorphic pressure. Does not compute the other covariance entries or an eigenphase variance.",
       "review": "evidence/executions/20261210/physical-edge-sine-variance/README.md"
+    },
+    {
+      "id": "BGS-TRACE-396",
+      "state": "proved",
+      "source": "mathematics/fixed-map/coherent_joint_origin_realization.md",
+      "disposition": "10 December 2026 scoped review: Abstract stationary point-process law with retained intensity and finitely many prescribed nonzero integer modes along a stabilized exact-relation sequence. Complete joint realization with Haar origin torus, compact convex trace body, and sharp coalescing formulas. The exact two-mode common-height ceiling is 2 b_kappa/pi for an ergodic target, including prescribed nonconstant o(N) gaps. No second-moment requirement or conclusion on the fixed physical family.",
+      "review": "evidence/executions/20261210/joint-stationary-trace-body/README.md"
+    },
+    {
+      "id": "BGS-TRACE-397",
+      "state": "proved",
+      "source": "mathematics/fixed-map/mixed_frequency_static_transport.md",
+      "disposition": "10 December 2026 scoped review: Static optimal transport represents the complete mixed-frequency body for arbitrary stationary first-moment targets. Ergodic quotient formula and full finite Toeplitz semidefinite completion for prescribed signed/gapped harmonics, with latent moments retained for invisible carriers. Lean formalizes a finite two-harmonic necessity only. These characterize constructed spectra, not the physical BGS limit.",
+      "review": "evidence/executions/20261210/joint-stationary-trace-body/README.md"
     }
   ],
   "invariants": [
