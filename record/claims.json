@@ -16486,6 +16486,126 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original literal fixed coupling, pinned trace at m comparable to N. Positive rank-one frame, polynomially accurate coherent tail deletion, per-true-orbit absolute variation envelope and aggregate old packet check. Existing signed double-repeat suppression is prior. No equality to individual semiclassical weights or full primitive interference."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-557",
+      "title": "Conditional four-phase coordinate law of the unmodified one-step matrix",
+      "source": "mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md",
+      "dependencies": [
+        "BGS-TRACE-108",
+        "BGS-TRACE-478",
+        "BGS-TRACE-554"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-four-sheet/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_four_sheet_coordinate_exact.py",
+        "computations/verification/replay_true_coordinate_field.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFourSheetLaw.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual fixed literal coupling, random coordinate cell conditional on macroscopic position, not random eigenphases. One-step coordinate intensities and signed local field only."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-558",
+      "title": "Cyclotomic criterion for finite-deck coordinate phase equidistribution",
+      "source": "mathematics/fixed-map/physical_cyclotomic_sheet_phase_criterion.md",
+      "dependencies": [
+        "BGS-TRACE-557"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-four-sheet/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_four_sheet_coordinate_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A criterion for the stated analytic shifted-action charts and rational quadratic base phases, not arbitrary quantizers or local Floquet spectra."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-559",
+      "title": "Native one-step Schatten and entropy bifurcation at full Planck rank",
+      "source": "mathematics/fixed-map/physical_native_offset_schatten_bifurcation.md",
+      "dependencies": [
+        "BGS-TRACE-478",
+        "BGS-TRACE-554",
+        "BGS-TRACE-557"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-four-sheet/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_true_coordinate_field.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Fixed native offset block and its classical compact limit. Positive escaped Hilbert–Schmidt mass and finite Schatten scales, not the unweighted Floquet form factor."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-560",
+      "title": "Two-scale changing-coupling crossover for native coordinate intensities",
+      "source": "mathematics/fixed-map/physical_native_two_scale_sheet_crossover.md",
+      "dependencies": [
+        "BGS-TRACE-557",
+        "BGS-TRACE-558"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-four-sheet/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_literal_sheet_scales.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Separately varying physical couplings and the stated residue grids. Giant finite-grid checks evaluate classical HJ phases, not giant dense quantum matrices; not the literal fixed-coupling spectrum."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-561",
+      "title": "Native diagonal sheet laws and distinct transposed coordinate phases",
+      "source": "mathematics/fixed-map/physical_native_diagonal_and_transposed_sheet_laws.md",
+      "dependencies": [
+        "BGS-TRACE-108",
+        "BGS-TRACE-557",
+        "BGS-TRACE-558"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-four-sheet/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_diagonal_quartic_sheet_split.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual diagonal/transpose coordinate observables and independent oriented phase fields conditioned on macroscopic base variables. Signed fourth-power split, not eigenphase spacing or matrix Haar."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
