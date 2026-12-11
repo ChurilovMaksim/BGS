@@ -1972,3 +1972,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-543.** Actual pinned Heisenberg weak Jacobi bond shells and microscopic matching. The full coherent no-hit sum and pinned Sine₂ remain open.
+
+
+**TRACE-544.** The original pinned kick spectrum is an unramified inverse target in every admissible dimension, with a second exact unitary profile in the generator eigenbasis.
