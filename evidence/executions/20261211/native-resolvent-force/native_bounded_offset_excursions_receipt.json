@@ -1,0 +1,1162 @@
+{
+  "arithmetic_entropy_margin": [
+    {
+      "H": 1000,
+      "L": 12,
+      "decimal_exponent_floor": -33,
+      "exact_denominator": 1250000000000000000000000000000000000000000000000000000000000000000000000000,
+      "exact_numerator": 12374293021390764769789539821046072864075003,
+      "force_budget_on_main_fixture": 2000,
+      "strict_below_one": true
+    },
+    {
+      "H": 10000,
+      "L": 14,
+      "decimal_exponent_floor": -11,
+      "exact_denominator": 2500000000000000000000000000000000000000000000000000000000000000000000000000,
+      "exact_numerator": 114779784527508695490715917389689005953848057324982932274402030007,
+      "force_budget_on_main_fixture": null,
+      "strict_below_one": true
+    },
+    {
+      "H": 15624,
+      "L": 14,
+      "decimal_exponent_floor": -8,
+      "exact_denominator": 160000000000000000000000000000000000000000000000000000000000000000000000,
+      "exact_numerator": 5926574887896225002627280464577100724495536810797180797848500007,
+      "force_budget_on_main_fixture": null,
+      "strict_below_one": true
+    },
+    {
+      "H": 15625,
+      "L": 16,
+      "decimal_exponent_floor": 1,
+      "exact_denominator": 156250000000000000000000000000000000000000000000000000000000000000000000000,
+      "exact_numerator": 6466071854348068712353808268890530194921891151551235885429391784730469007813,
+      "force_budget_on_main_fixture": null,
+      "strict_below_one": false
+    }
+  ],
+  "classical_mode_compression": {
+    "illustrative_cases": [
+      {
+        "H": 1000,
+        "cutoff_L": 12,
+        "exact_survival": [
+          {
+            "harmonic_labels": 2,
+            "projected_nonzero_initial_pairs": 1001000,
+            "projected_witness": [
+              -1000,
+              -1000
+            ],
+            "transitions": 1,
+            "unrestricted_nonzero_initial_pairs": 4004000,
+            "unrestricted_witness": [
+              -1000,
+              -1000
+            ]
+          },
+          {
+            "harmonic_labels": 3,
+            "projected_nonzero_initial_pairs": 166834,
+            "projected_witness": [
+              -1000,
+              -332,
+              -992
+            ],
+            "transitions": 2,
+            "unrestricted_nonzero_initial_pairs": 667334,
+            "unrestricted_witness": [
+              -1000,
+              -333,
+              -998
+            ]
+          },
+          {
+            "harmonic_labels": 4,
+            "projected_nonzero_initial_pairs": 28600,
+            "projected_witness": [
+              -1000,
+              -200,
+              -200,
+              -1000
+            ],
+            "transitions": 3,
+            "unrestricted_nonzero_initial_pairs": 114400,
+            "unrestricted_witness": [
+              -1000,
+              -200,
+              -200,
+              -1000
+            ]
+          },
+          {
+            "harmonic_labels": 5,
+            "projected_nonzero_initial_pairs": 4906,
+            "projected_witness": [
+              -1000,
+              -176,
+              -56,
+              -160,
+              -904
+            ],
+            "transitions": 4,
+            "unrestricted_nonzero_initial_pairs": 19628,
+            "unrestricted_witness": [
+              -1000,
+              -176,
+              -56,
+              -160,
+              -904
+            ]
+          },
+          {
+            "harmonic_labels": 6,
+            "projected_nonzero_initial_pairs": 842,
+            "projected_witness": [
+              -1000,
+              -172,
+              -32,
+              -20,
+              -88,
+              -508
+            ],
+            "transitions": 5,
+            "unrestricted_nonzero_initial_pairs": 3368,
+            "unrestricted_witness": [
+              -1000,
+              -172,
+              -32,
+              -20,
+              -88,
+              -508
+            ]
+          },
+          {
+            "harmonic_labels": 7,
+            "projected_nonzero_initial_pairs": 146,
+            "projected_witness": [
+              -997,
+              -171,
+              -29,
+              -3,
+              11,
+              69,
+              403
+            ],
+            "transitions": 6,
+            "unrestricted_nonzero_initial_pairs": 576,
+            "unrestricted_witness": [
+              -997,
+              -171,
+              -29,
+              -3,
+              11,
+              69,
+              403
+            ]
+          },
+          {
+            "harmonic_labels": 8,
+            "projected_nonzero_initial_pairs": 24,
+            "projected_witness": [
+              -956,
+              -164,
+              -28,
+              -4,
+              4,
+              28,
+              164,
+              956
+            ],
+            "transitions": 7,
+            "unrestricted_nonzero_initial_pairs": 98,
+            "unrestricted_witness": [
+              -985,
+              -169,
+              -29,
+              -5,
+              -1,
+              -1,
+              -5,
+              -29
+            ]
+          },
+          {
+            "harmonic_labels": 9,
+            "projected_nonzero_initial_pairs": 4,
+            "projected_witness": [
+              -816,
+              -140,
+              -24,
+              -4,
+              0,
+              4,
+              24,
+              140,
+              816
+            ],
+            "transitions": 8,
+            "unrestricted_nonzero_initial_pairs": 18,
+            "unrestricted_witness": [
+              -985,
+              -169,
+              -29,
+              -5,
+              -1,
+              -1,
+              -5,
+              -29,
+              -169
+            ]
+          },
+          {
+            "harmonic_labels": 10,
+            "projected_nonzero_initial_pairs": 0,
+            "projected_witness": null,
+            "transitions": 9,
+            "unrestricted_nonzero_initial_pairs": 2,
+            "unrestricted_witness": [
+              -985,
+              -169,
+              -29,
+              -5,
+              -1,
+              -1,
+              -5,
+              -29,
+              -169,
+              -985
+            ]
+          },
+          {
+            "harmonic_labels": 11,
+            "projected_nonzero_initial_pairs": 0,
+            "projected_witness": null,
+            "transitions": 10,
+            "unrestricted_nonzero_initial_pairs": 0,
+            "unrestricted_witness": null
+          },
+          {
+            "harmonic_labels": 12,
+            "projected_nonzero_initial_pairs": 0,
+            "projected_witness": null,
+            "transitions": 11,
+            "unrestricted_nonzero_initial_pairs": 0,
+            "unrestricted_witness": null
+          },
+          {
+            "harmonic_labels": 13,
+            "projected_nonzero_initial_pairs": 0,
+            "projected_witness": null,
+            "transitions": 12,
+            "unrestricted_nonzero_initial_pairs": 0,
+            "unrestricted_witness": null
+          }
+        ],
+        "integer_log5_ceiling": 5,
+        "maximum_number_of_projected_harmonic_labels": 9
+      },
+      {
+        "H": 10000,
+        "cutoff_L": 14,
+        "exact_survival": [
+          {
+            "harmonic_labels": 2,
+            "projected_nonzero_initial_pairs": 100010000,
+            "projected_witness": [
+              -10000,
+              -10000
+            ],
+            "transitions": 1,
+            "unrestricted_nonzero_initial_pairs": 400040000,
+            "unrestricted_witness": [
+              -10000,
+              -10000
+            ]
+          },
+          {
+            "harmonic_labels": 3,
+            "projected_nonzero_initial_pairs": 16668334,
+            "projected_witness": [
+              -10000,
+              -3332,
+              -9992
+            ],
+            "transitions": 2,
+            "unrestricted_nonzero_initial_pairs": 66673334,
+            "unrestricted_witness": [
+              -10000,
+              -3333,
+              -9998
+            ]
+          },
+          {
+            "harmonic_labels": 4,
+            "projected_nonzero_initial_pairs": 2857428,
+            "projected_witness": [
+              -10000,
+              -2000,
+              -2000,
+              -10000
+            ],
+            "transitions": 3,
+            "unrestricted_nonzero_initial_pairs": 11429712,
+            "unrestricted_witness": [
+              -10000,
+              -2000,
+              -2000,
+              -10000
+            ]
+          },
+          {
+            "harmonic_labels": 5,
+            "projected_nonzero_initial_pairs": 490244,
+            "projected_witness": [
+              -10000,
+              -1764,
+              -584,
+              -1740,
+              -9856
+            ],
+            "transitions": 4,
+            "unrestricted_nonzero_initial_pairs": 1960980,
+            "unrestricted_witness": [
+              -10000,
+              -1764,
+              -584,
+              -1740,
+              -9856
+            ]
+          },
+          {
+            "harmonic_labels": 6,
+            "projected_nonzero_initial_pairs": 84114,
+            "projected_witness": [
+              -10000,
+              -1724,
+              -344,
+              -340,
+              -1696,
+              -9836
+            ],
+            "transitions": 5,
+            "unrestricted_nonzero_initial_pairs": 336450,
+            "unrestricted_witness": [
+              -10000,
+              -1724,
+              -344,
+              -340,
+              -1696,
+              -9836
+            ]
+          },
+          {
+            "harmonic_labels": 7,
+            "projected_nonzero_initial_pairs": 14432,
+            "projected_witness": [
+              -10000,
+              -1716,
+              -296,
+              -60,
+              -64,
+              -324,
+              -1880
+            ],
+            "transitions": 6,
+            "unrestricted_nonzero_initial_pairs": 57724,
+            "unrestricted_witness": [
+              -10000,
+              -1717,
+              -302,
+              -95,
+              -268,
+              -1513,
+              -8810
+            ]
+          },
+          {
+            "harmonic_labels": 8,
+            "projected_nonzero_initial_pairs": 2476,
+            "projected_witness": [
+              -9997,
+              -1715,
+              -293,
+              -43,
+              35,
+              253,
+              1483,
+              8645
+            ],
+            "transitions": 7,
+            "unrestricted_nonzero_initial_pairs": 9900,
+            "unrestricted_witness": [
+              -9997,
+              -1715,
+              -293,
+              -43,
+              35,
+              253,
+              1483,
+              8645
+            ]
+          },
+          {
+            "harmonic_labels": 9,
+            "projected_nonzero_initial_pairs": 426,
+            "projected_witness": [
+              -9990,
+              -1714,
+              -294,
+              -50,
+              -6,
+              14,
+              90,
+              526,
+              3066
+            ],
+            "transitions": 8,
+            "unrestricted_nonzero_initial_pairs": 1700,
+            "unrestricted_witness": [
+              -9996,
+              -1715,
+              -294,
+              -49,
+              0,
+              49,
+              294,
+              1715,
+              9996
+            ]
+          },
+          {
+            "harmonic_labels": 10,
+            "projected_nonzero_initial_pairs": 72,
+            "projected_witness": [
+              -9850,
+              -1690,
+              -290,
+              -50,
+              -10,
+              -10,
+              -50,
+              -290,
+              -1690,
+              -9850
+            ],
+            "transitions": 9,
+            "unrestricted_nonzero_initial_pairs": 290,
+            "unrestricted_witness": [
+              -9920,
+              -1702,
+              -292,
+              -50,
+              -8,
+              2,
+              20,
+              118,
+              688,
+              4010
+            ]
+          },
+          {
+            "harmonic_labels": 11,
+            "projected_nonzero_initial_pairs": 12,
+            "projected_witness": [
+              -9512,
+              -1632,
+              -280,
+              -48,
+              -8,
+              0,
+              8,
+              48,
+              280,
+              1632,
+              9512
+            ],
+            "transitions": 10,
+            "unrestricted_nonzero_initial_pairs": 48,
+            "unrestricted_witness": [
+              -9512,
+              -1632,
+              -280,
+              -48,
+              -8,
+              0,
+              8,
+              48,
+              280,
+              1632,
+              9512
+            ]
+          },
+          {
+            "harmonic_labels": 12,
+            "projected_nonzero_initial_pairs": 2,
+            "projected_witness": [
+              -8119,
+              -1393,
+              -239,
+              -41,
+              -7,
+              -1,
+              1,
+              7,
+              41,
+              239,
+              1393,
+              8119
+            ],
+            "transitions": 11,
+            "unrestricted_nonzero_initial_pairs": 8,
+            "unrestricted_witness": [
+              -8119,
+              -1393,
+              -239,
+              -41,
+              -7,
+              -1,
+              1,
+              7,
+              41,
+              239,
+              1393,
+              8119
+            ]
+          },
+          {
+            "harmonic_labels": 13,
+            "projected_nonzero_initial_pairs": 0,
+            "projected_witness": null,
+            "transitions": 12,
+            "unrestricted_nonzero_initial_pairs": 2,
+            "unrestricted_witness": [
+              -6930,
+              -1189,
+              -204,
+              -35,
+              -6,
+              -1,
+              0,
+              1,
+              6,
+              35,
+              204,
+              1189,
+              6930
+            ]
+          },
+          {
+            "harmonic_labels": 14,
+            "projected_nonzero_initial_pairs": 0,
+            "projected_witness": null,
+            "transitions": 13,
+            "unrestricted_nonzero_initial_pairs": 0,
+            "unrestricted_witness": null
+          },
+          {
+            "harmonic_labels": 15,
+            "projected_nonzero_initial_pairs": 0,
+            "projected_witness": null,
+            "transitions": 14,
+            "unrestricted_nonzero_initial_pairs": 0,
+            "unrestricted_witness": null
+          }
+        ],
+        "integer_log5_ceiling": 6,
+        "maximum_number_of_projected_harmonic_labels": 12
+      }
+    ],
+    "independent_small_integer_pair_counts": 224,
+    "raw_cat_action_checks": 2601
+  },
+  "examples": {
+    "exact_three_value_aliases": [
+      {
+        "N": 15,
+        "digits": [
+          0,
+          5,
+          0,
+          -5
+        ],
+        "forces": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "N": 21,
+        "digits": [
+          0,
+          7,
+          0,
+          -7
+        ],
+        "forces": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "N": 27,
+        "digits": [
+          0,
+          9,
+          0,
+          -9
+        ],
+        "forces": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "N": 51,
+        "digits": [
+          0,
+          17,
+          0,
+          -17
+        ],
+        "forces": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "N": 81,
+        "digits": [
+          0,
+          27,
+          0,
+          -27
+        ],
+        "forces": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "N": 99,
+        "digits": [
+          0,
+          33,
+          0,
+          -33
+        ],
+        "forces": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "N": 303,
+        "digits": [
+          0,
+          101,
+          0,
+          -101
+        ],
+        "forces": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "force_five_positive_entropy_words": [
+      {
+        "force_five_words": 2,
+        "force_four_words": 2,
+        "rooted_cycle_length": 2
+      },
+      {
+        "force_five_words": 4,
+        "force_four_words": 2,
+        "rooted_cycle_length": 4
+      },
+      {
+        "force_five_words": 16,
+        "force_four_words": 2,
+        "rooted_cycle_length": 8
+      },
+      {
+        "force_five_words": 64,
+        "force_four_words": 2,
+        "rooted_cycle_length": 12
+      },
+      {
+        "force_five_words": 256,
+        "force_four_words": 2,
+        "rooted_cycle_length": 16
+      },
+      {
+        "force_five_words": 4096,
+        "force_four_words": 2,
+        "rooted_cycle_length": 24
+      }
+    ]
+  },
+  "modular_high_geometry": {
+    "actual_wrapped_excursions": [
+      {
+        "N": 15,
+        "R": 2,
+        "centered_forces": [
+          -2,
+          -4,
+          -4
+        ],
+        "digits": [
+          -2,
+          -2,
+          3,
+          1,
+          -1
+        ],
+        "heights": [
+          2,
+          3,
+          3,
+          1
+        ],
+        "peak": 3,
+        "threshold_ceiling": 2
+      },
+      {
+        "N": 27,
+        "R": 2,
+        "centered_forces": [
+          -4,
+          -1,
+          -4
+        ],
+        "digits": [
+          -2,
+          -2,
+          13,
+          -2,
+          -2
+        ],
+        "heights": [
+          2,
+          13,
+          13,
+          2
+        ],
+        "peak": 13,
+        "threshold_ceiling": 3
+      },
+      {
+        "N": 45,
+        "R": 2,
+        "centered_forces": [
+          2,
+          -1,
+          2
+        ],
+        "digits": [
+          -2,
+          -2,
+          -8,
+          -2,
+          -2
+        ],
+        "heights": [
+          2,
+          8,
+          8,
+          2
+        ],
+        "peak": 8,
+        "threshold_ceiling": 6
+      },
+      {
+        "N": 63,
+        "R": 4,
+        "centered_forces": [
+          -3,
+          4,
+          -3
+        ],
+        "digits": [
+          -4,
+          -4,
+          -23,
+          -4,
+          -4
+        ],
+        "heights": [
+          4,
+          23,
+          23,
+          4
+        ],
+        "peak": 23,
+        "threshold_ceiling": 8
+      },
+      {
+        "N": 81,
+        "R": 4,
+        "centered_forces": [
+          -1,
+          3,
+          -1
+        ],
+        "digits": [
+          -4,
+          -3,
+          -15,
+          -3,
+          -4
+        ],
+        "heights": [
+          4,
+          15,
+          15,
+          4
+        ],
+        "peak": 15,
+        "threshold_ceiling": 10
+      },
+      {
+        "N": 121,
+        "R": 3,
+        "centered_forces": [
+          0,
+          1,
+          0
+        ],
+        "digits": [
+          -3,
+          3,
+          21,
+          3,
+          -3
+        ],
+        "heights": [
+          3,
+          21,
+          21,
+          3
+        ],
+        "peak": 21,
+        "threshold_ceiling": 15
+      },
+      {
+        "N": 191,
+        "R": 7,
+        "centered_forces": [
+          1,
+          -1,
+          1
+        ],
+        "digits": [
+          -7,
+          -7,
+          -34,
+          -7,
+          -7
+        ],
+        "heights": [
+          7,
+          34,
+          34,
+          7
+        ],
+        "peak": 34,
+        "threshold_ceiling": 24
+      }
+    ],
+    "exact_subthreshold_modular_edges": 887481,
+    "exhaustive_finite_state_caps": 903,
+    "reachable_subthreshold_high_states": 52208,
+    "sharp_cyclic_family_samples": [
+      {
+        "N": 21,
+        "R": 2,
+        "cyclic_digits": [
+          -2,
+          2,
+          -3,
+          2,
+          -2,
+          3
+        ],
+        "cyclic_forces": [
+          -4,
+          4,
+          1,
+          4,
+          -4,
+          -1
+        ],
+        "cyclic_heights": [
+          2,
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "peak": 3
+      },
+      {
+        "N": 29,
+        "R": 3,
+        "cyclic_digits": [
+          -3,
+          3,
+          -4,
+          3,
+          -3,
+          4
+        ],
+        "cyclic_forces": [
+          -4,
+          4,
+          1,
+          4,
+          -4,
+          -1
+        ],
+        "cyclic_heights": [
+          3,
+          4,
+          4,
+          3,
+          4,
+          4
+        ],
+        "peak": 4
+      },
+      {
+        "N": 37,
+        "R": 4,
+        "cyclic_digits": [
+          -4,
+          4,
+          -5,
+          4,
+          -4,
+          5
+        ],
+        "cyclic_forces": [
+          -4,
+          4,
+          1,
+          4,
+          -4,
+          -1
+        ],
+        "cyclic_heights": [
+          4,
+          5,
+          5,
+          4,
+          5,
+          5
+        ],
+        "peak": 5
+      },
+      {
+        "N": 61,
+        "R": 7,
+        "cyclic_digits": [
+          -7,
+          7,
+          -8,
+          7,
+          -7,
+          8
+        ],
+        "cyclic_forces": [
+          -4,
+          4,
+          1,
+          4,
+          -4,
+          -1
+        ],
+        "cyclic_heights": [
+          7,
+          8,
+          8,
+          7,
+          8,
+          8
+        ],
+        "peak": 8
+      },
+      {
+        "N": 133,
+        "R": 16,
+        "cyclic_digits": [
+          -16,
+          16,
+          -17,
+          16,
+          -16,
+          17
+        ],
+        "cyclic_forces": [
+          -4,
+          4,
+          1,
+          4,
+          -4,
+          -1
+        ],
+        "cyclic_heights": [
+          16,
+          17,
+          17,
+          16,
+          17,
+          17
+        ],
+        "peak": 17
+      },
+      {
+        "N": 797,
+        "R": 99,
+        "cyclic_digits": [
+          -99,
+          99,
+          -100,
+          99,
+          -99,
+          100
+        ],
+        "cyclic_forces": [
+          -4,
+          4,
+          1,
+          4,
+          -4,
+          -1
+        ],
+        "cyclic_heights": [
+          99,
+          100,
+          100,
+          99,
+          100,
+          100
+        ],
+        "peak": 100
+      },
+      {
+        "N": 7999997,
+        "R": 999999,
+        "cyclic_digits": [
+          -999999,
+          999999,
+          -1000000,
+          999999,
+          -999999,
+          1000000
+        ],
+        "cyclic_forces": [
+          -4,
+          4,
+          1,
+          4,
+          -4,
+          -1
+        ],
+        "cyclic_heights": [
+          999999,
+          1000000,
+          1000000,
+          999999,
+          1000000,
+          1000000
+        ],
+        "peak": 1000000
+      }
+    ]
+  },
+  "modular_low_geometry": {
+    "length_controls": [
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 1,
+        "linear_sequences": 3
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 2,
+        "linear_sequences": 9
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 3,
+        "linear_sequences": 11
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 4,
+        "linear_sequences": 11
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 5,
+        "linear_sequences": 11
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 6,
+        "linear_sequences": 11
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 7,
+        "linear_sequences": 11
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 8,
+        "linear_sequences": 11
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 9,
+        "linear_sequences": 11
+      },
+      {
+        "cyclic_sequences": 3,
+        "digit_length": 10,
+        "linear_sequences": 11
+      }
+    ],
+    "modular_low_triple_controls": 3294,
+    "small_modulus_exception": {
+      "N": 11,
+      "centered_force": 3,
+      "raw_force": -8,
+      "triple": [
+        -1,
+        1,
+        -1
+      ]
+    }
+  },
+  "scope": "Deterministic integer arithmetic controls only; no analytic operator-norm convergence asserted."
+}

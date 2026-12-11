@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "a442e51d9b493d9bef3fe8184c7bf414c4755870",
+ "source_blob_sha": "bcef2d4d0d5c7902a8a21b0bc84bb983865de653",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -20310,6 +20310,123 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_partial_affine_pivots.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-478",
+   "title": "Native Heisenberg complexity threshold from bounded-force offset transfers",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At actual m≈N, the sum of absolute full displacement-word residuals beyond the exact identity contribution is exponentially small if at most ηm/log N times have integer force exceeding 20000. Combines with all-time Ward cutoff to constrain the surviving physical trace to an explicitly intermediate annulus; not a claim about arbitrary occupancy subfamilies or its sign.",
+   "evidence": [
+    "evidence/executions/20261211/native-resolvent-force/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_bounded_offset_excursions.py",
+    "computations/verification/replay_sharp_force_geometry.py",
+    "computations/verification/replay_bounded_offset_words.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-479",
+   "title": "Uniform singular gaps of exactly marginalized native two-energy resolvent transport",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "The original forward and reverse Poissonized and exact-marginalized gap transfers have explicit singular contraction on stated spaces and energy separations. Weighted estimates reach microscopic radii with a shrinking gap; not an unweighted trace-log coefficient or local eigenvalue law.",
+   "evidence": [
+    "evidence/executions/20261211/native-resolvent-force/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_resolvent_transport.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeResolventTransportGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-480",
+   "title": "Finite literal forward renewal determinant singularity",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At the original N=3 and physical τ, I+T-plus of the unnormalized renewal pencil has a genuine interior radial singularity; negative determinant margin is certified. Does not assert failure of eventual fixed-compact accretivity at large dimensions.",
+   "evidence": [
+    "evidence/executions/20261211/native-resolvent-force/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_resolvent_transport.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-481",
+   "title": "Uniform classical vertical distortion and eventual compact-bidisk forward renewal accretivity",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "All fixed classical iterate kernels are uniformly near the rank-one transport. On each fixed compact bidisk below one the actual forward gap transfer tends to a strictly accretive classical Koopman compression for I+T, with a p-regularized trace-log limit. No uniformity at N-dependent radii tending to one or unregularized growing-clock coefficient.",
+   "evidence": [
+    "evidence/executions/20261211/native-resolvent-force/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/forward_position_distortion_replay_20261211.py"
    ],
    "formalization": [],
    "receipt_counts": {
