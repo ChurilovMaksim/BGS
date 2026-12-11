@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**768 maintained proof notes; 10 topic views; 616 core claim IDs.**
+**772 maintained proof notes; 10 topic views; 620 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 524 |
+| proved | 528 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 566 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 570 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -393,14 +393,18 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [Two-ended Dirichlet scattering for the whole unmodified quantum evolution](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | `BGS-TRACE-511` (proved) |
 | [A growing logarithmic force floor for the unmodified trace](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | `BGS-TRACE-495` (proved) |
+| [The auxiliary Sine₂ law does not transfer to the pinned spectrum: two actual comparisons](../mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md) | `BGS-TRACE-534` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [Two adjacent finite Heisenberg clocks with very different *true* compatible moments](../mathematics/fixed-map/physical_native_bloch_adjacent_moment_contrast.md) | `BGS-TRACE-524` (proved) |
+| [Literal projective Haar equidistribution of genuine compatible returns at fixed dimension](../mathematics/fixed-map/physical_native_bloch_algebraic_literal_haar.md) | `BGS-TRACE-536` (proved) |
 | [Sine₂ for a different ensemble: shrinking kick, polynomially late compatible returns, random spectral origin](../mathematics/fixed-map/physical_native_bloch_auxiliary_sine2_polynomial_clocks.md) | `BGS-TRACE-530` (proved) |
 | [Generic single-parameter projective Haar law of compatible returns at fixed dimension](../mathematics/fixed-map/physical_native_bloch_generic_projective_haar.md) | `BGS-TRACE-526` (proved) |
 | [Higher moments of native compatible returns: a clock-averaged lower bound, and surviving deck power](../mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md) | `BGS-TRACE-522` (proved) |
+| [Computable delayed clocks for literal compatible Sine₂, with a genuine same-clock exception at the pin](../mathematics/fixed-map/physical_native_bloch_literal_late_clock_sine2.md) | `BGS-TRACE-537` (proved) |
 | [A positive higher-moment floor in each shrinking compatible-twist rectangle](../mathematics/fixed-map/physical_native_bloch_local_moment_floor.md) | `BGS-TRACE-523` (proved) |
 | [Near-grid-scale equidistribution of positive compatible Bloch return energy](../mathematics/fixed-map/physical_native_bloch_near_grid_energy.md) | `BGS-TRACE-502` (proved) |
+| [Compatible Sine₂ in shrinking boundary neighborhoods, including neighborhoods of a recurrent exceptional pin](../mathematics/fixed-map/physical_native_bloch_near_pin_auxiliary_sine2.md) | `BGS-TRACE-535` (proved) |
 | [Damping of the nontrivial compatible-boundary return modes: an explicit fixed-kick fourth-moment limit](../mathematics/fixed-map/physical_native_bloch_peripheral_fgr.md) | `BGS-TRACE-525` (proved) |
 | [What near-grid Bloch equidistribution cannot determine at the pinned point](../mathematics/fixed-map/physical_native_bloch_pinned_nonidentifiability.md) | `BGS-TRACE-504` (proved) |
 | [A degree-explicit mixing theorem on the actual compatible tensor cover](../mathematics/fixed-map/physical_native_bloch_tensor_quantitative_mixing.md) | `BGS-TRACE-529` (proved) |
