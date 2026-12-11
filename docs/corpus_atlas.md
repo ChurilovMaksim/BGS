@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**768 maintained proof notes; 10 topic views; 616 core claim IDs.**
+**777 maintained proof notes; 10 topic views; 625 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 524 |
+| proved | 533 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 566 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 575 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -368,6 +368,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An explicit order-one marked gap response for analytically kicked hyperbolic cats](../mathematics/fixed-map/physical_general_cat_order_one_marked_gap.md) | `BGS-TRACE-533` (proved) |
 | [A nonzero physical correction to the complete balanced D=2 sector, at every ordinary Heisenberg time on the ternary tower](../mathematics/fixed-map/physical_genus_one_centered_nonvanishing.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
+| [Direct finite cutoff: over 70% of the binary transitions stay in a half circle](../mathematics/fixed-map/physical_half_circle_binary_transition_certificate.md) | `BGS-TRACE-539` (proved) |
 | [All-independent-root long-shadow interference beyond half a clock, and a literal obstruction at half](../mathematics/fixed-map/physical_half_clock_signed_collision_20261208.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [An exponentially large physical horizontal interclass family with negligible signed contribution](../mathematics/fixed-map/physical_horizontal_guarded_exponential_interclass_2026-12-04.md) | Consult proof and full ledger |
@@ -393,14 +394,18 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [Two-ended Dirichlet scattering for the whole unmodified quantum evolution](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | `BGS-TRACE-511` (proved) |
 | [A growing logarithmic force floor for the unmodified trace](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | `BGS-TRACE-495` (proved) |
+| [The auxiliary Sine₂ law does not transfer to the pinned spectrum: two actual comparisons](../mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md) | `BGS-TRACE-534` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [Two adjacent finite Heisenberg clocks with very different *true* compatible moments](../mathematics/fixed-map/physical_native_bloch_adjacent_moment_contrast.md) | `BGS-TRACE-524` (proved) |
+| [Literal projective Haar equidistribution of genuine compatible returns at fixed dimension](../mathematics/fixed-map/physical_native_bloch_algebraic_literal_haar.md) | `BGS-TRACE-536` (proved) |
 | [Sine₂ for a different ensemble: shrinking kick, polynomially late compatible returns, random spectral origin](../mathematics/fixed-map/physical_native_bloch_auxiliary_sine2_polynomial_clocks.md) | `BGS-TRACE-530` (proved) |
 | [Generic single-parameter projective Haar law of compatible returns at fixed dimension](../mathematics/fixed-map/physical_native_bloch_generic_projective_haar.md) | `BGS-TRACE-526` (proved) |
 | [Higher moments of native compatible returns: a clock-averaged lower bound, and surviving deck power](../mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md) | `BGS-TRACE-522` (proved) |
+| [Computable delayed clocks for literal compatible Sine₂, with a genuine same-clock exception at the pin](../mathematics/fixed-map/physical_native_bloch_literal_late_clock_sine2.md) | `BGS-TRACE-537` (proved) |
 | [A positive higher-moment floor in each shrinking compatible-twist rectangle](../mathematics/fixed-map/physical_native_bloch_local_moment_floor.md) | `BGS-TRACE-523` (proved) |
 | [Near-grid-scale equidistribution of positive compatible Bloch return energy](../mathematics/fixed-map/physical_native_bloch_near_grid_energy.md) | `BGS-TRACE-502` (proved) |
+| [Compatible Sine₂ in shrinking boundary neighborhoods, including neighborhoods of a recurrent exceptional pin](../mathematics/fixed-map/physical_native_bloch_near_pin_auxiliary_sine2.md) | `BGS-TRACE-535` (proved) |
 | [Damping of the nontrivial compatible-boundary return modes: an explicit fixed-kick fourth-moment limit](../mathematics/fixed-map/physical_native_bloch_peripheral_fgr.md) | `BGS-TRACE-525` (proved) |
 | [What near-grid Bloch equidistribution cannot determine at the pinned point](../mathematics/fixed-map/physical_native_bloch_pinned_nonidentifiability.md) | `BGS-TRACE-504` (proved) |
 | [A degree-explicit mixing theorem on the actual compatible tensor cover](../mathematics/fixed-map/physical_native_bloch_tensor_quantitative_mixing.md) | `BGS-TRACE-529` (proved) |
@@ -421,6 +426,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
+| [A Heisenberg scale times a logarithm suffices for the compatible fourth moment in the inverse-dimension kick window](../mathematics/fixed-map/physical_native_fgr_hyperbolic_fourier_uncertainty.md) | `BGS-TRACE-542` (proved) |
+| [Independent small-dimension check of the compatible-boundary second-order damping](../mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md) | `BGS-TRACE-540` (proved) |
+| [The compatible fourth-return FGR form has sharp all-vector scale N⁻²](../mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md) | `BGS-TRACE-541` (proved) |
 | [Finite-clock dimension dephasing: every stage, and the complete seven-stage second-clock law](../mathematics/fixed-map/physical_native_finite_dimension_action_filtration.md) | `BGS-TRACE-507` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [The complete one-particle unequal-occupation shell cancels in the original fixed-map form factor](../mathematics/fixed-map/physical_native_first_unequal_shell.md) | `BGS-TRACE-451` (proved) |
@@ -522,6 +530,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform centered Clifford separation at all physical times](../mathematics/fixed-map/physical_uniform_centered_all_clifford_2026-12-04.md) | Consult proof and full ledger |
 | [Uniform signed displacement decay from packet packing and entropy](../mathematics/fixed-map/physical_uniform_signed_winding_entropy_20261204.md) | Consult proof and full ledger |
 | [Arbitrary flat twists and exponential damping of exact physical double repeats](../mathematics/fixed-map/physical_uniform_twist_full_primitive_shadow_20261206.md) | Consult proof and full ledger |
+| [An optimal binary shift tests marked gaps of the unmodified Floquet spectrum](../mathematics/fixed-map/physical_unmodified_optimized_marked_gap_witness.md) | `BGS-TRACE-538` (proved) |
 | [Orientation and the cyclic ramp in the physical Weyl expansion](../mathematics/fixed-map/physical_weyl_dihedral_ramp_20261208.md) | Consult proof and full ledger |
 | [The full Abel crossover of a Gaussian-broadened Pell clock](../mathematics/fixed-map/pinned_abel_crossover.md) | `BGS-TRACE-368` (proved) |
 | [Signed Abel response of a linear toral quantization and finite checks at the physical pin](../mathematics/fixed-map/pinned_abel_note.md) | Consult proof and full ledger |
