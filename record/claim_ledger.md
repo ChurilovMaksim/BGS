@@ -1900,3 +1900,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-465.** [The integral Gauss gate](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) removes prime-dimensional restrictions on maximal nonannihilation at the stated short clocks.
+
+
+**TRACE-466–469.** Exact native phase sensitivity, nonmaximal renewal, two-particle pencil, and signed gain-size histogram cancellation at logarithmic clocks. The high unit-only coherent sum remains open.
