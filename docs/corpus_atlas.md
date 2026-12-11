@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**790 maintained proof notes; 10 topic views; 638 core claim IDs.**
+**791 maintained proof notes; 10 topic views; 639 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 546 |
+| proved | 547 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 588 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 589 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -444,6 +444,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform classical position distortion and the compressed forward bidisk](../mathematics/fixed-map/physical_native_forward_position_distortion_20261211.md) | `BGS-TRACE-481` (proved) |
 | [Off-balanced fixed coefficients of the actual forward trace logarithm](../mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md) | `BGS-TRACE-489` (proved) |
 | [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
+| [Near-quantum-resolution true periodic shadows at Heisenberg clocks: absolute Gabor path variation](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | `BGS-TRACE-556` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |

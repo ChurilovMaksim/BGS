@@ -2,6 +2,8 @@
 
 ## 11 December: the original pinned Heisenberg target
 
+The [actual Gabor shadow resolution](mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) localizes the native Heisenberg trace to true periodic-orbit tubes of radius $O(\log N/\sqrt N)$. It controls the absolute fine path variation inside each retained tube, before phase cancellation, and checks intensity compatibility with the earlier winding packets. The coherent primitive sum across those tubes is not evaluated.
+
 A [separate entropy-scale coding](mathematics/fixed-map/physical_native_entropy_scale_position_codes.md) counts the original admissible smooth position itineraries via monotone crossings of translated boundary curves. Time-dependent endpoints within a fixed block give complexity at most the classical entropy plus arbitrary slack. This reorganizes the exact pinned coherent sum but does not estimate its surviving amplitudes.
 
 The [sharp itinerary theorem](mathematics/fixed-map/physical_native_sharp_chain_forbidden_itineraries_20261211.md) excludes every positive density of specified forbidden seven-cell motifs from the original coherent count sectors. A separate [smooth partition](mathematics/fixed-map/physical_native_smooth_chain_forbidden_itineraries_20261211.md) suppresses even one such occurrence, without extending this stronger conclusion to sharp readings. The remaining signed interference, not the enumeration of paths, is now the target.
