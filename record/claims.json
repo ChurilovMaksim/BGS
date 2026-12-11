@@ -16159,6 +16159,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original odd-dimensional operator at fixed literal coupling; only chosen Jacobi hops near quadratic zeros are removed, the full metaplectic map remains. Controls multiple encounters pointwise and all positive sectors in diverging windows; weak local law transfers but remains open for both maps."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-544",
+      "title": "Exact unramified pinned inverse kick fiber and a distinct unitary profile in every admissible dimension",
+      "source": "mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-382"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/native-pinned-isospectral/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_kick_isospectral.py",
+        "computations/verification/replay_native_inverse_literal_three.py",
+        "computations/verification/replay_native_kick_cubic_skew.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual fixed spectrum, arbitrary nonzero algebraic time, odd dimensions not divisible by seven. The alternate unitary profile is in the generator eigenbasis, not the native position basis or another real algebraic scalar kick. Exact isospectrality does not imply any spacing law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "cdb045efbb57f633b250556d4880beddb9bd4f25",
+ "source_blob_sha": "4ae640af97755ded8fcabb7557e56455eeec4c80",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22320,6 +22320,36 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-544",
+   "title": "Exact unramified pinned inverse kick fiber and a distinct unitary profile in every admissible dimension",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed spectrum, arbitrary nonzero algebraic time, odd dimensions not divisible by seven. The alternate unitary profile is in the generator eigenbasis, not the native position basis or another real algebraic scalar kick. Exact isospectrality does not imply any spacing law.",
+   "evidence": [
+    "evidence/executions/20261211/native-pinned-isospectral/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_pinned_kick_isospectral.py",
+    "computations/verification/replay_native_inverse_literal_three.py",
+    "computations/verification/replay_native_kick_cubic_skew.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-544 proves exact unramified inverse kick profiles for the physical pinned spectrum, with a second unitary profile distinct even modulo phase.
+
 TRACE-543 excludes repeated weak Jacobi hops at every pinned Heisenberg clock and transfers possible weak local limits to the corresponding cut map.
 
 TRACE-540–542 give independent FGR controls and a sharper compatible fourth-moment clock bound in the inverse-dimension kick window.
@@ -1059,7 +1061,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**626 registered claims: 534 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**627 registered claims: 535 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1225,7 +1227,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (517 claims)
+### TRACE family (518 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1746,5 +1748,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-541` | **PROVED** | Sharp all-vector inverse-square scale of the native axis damping graph |
 | `BGS-TRACE-542` | **PROVED** | Native compatible fourth moment above a logarithmically enlarged Heisenberg scale |
 | `BGS-TRACE-543` | **PROVED** | Signed weak native bond shells vanish at each pinned Heisenberg clock |
+| `BGS-TRACE-544` | **PROVED** | Exact unramified pinned inverse kick fiber and a distinct unitary profile in every admissible dimension |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
