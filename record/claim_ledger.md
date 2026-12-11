@@ -1969,3 +1969,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-540–542.** Independent native FGR checks, sharp all-vector axis scale, and a logarithmically enlarged Heisenberg fourth-moment threshold with compatible twists and inverse-dimension kick.
+
+
+**TRACE-543.** Actual pinned Heisenberg weak Jacobi bond shells and microscopic matching. The full coherent no-hit sum and pinned Sine₂ remain open.

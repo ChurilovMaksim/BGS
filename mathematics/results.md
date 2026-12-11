@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-543 excludes repeated weak Jacobi hops at every pinned Heisenberg clock and transfers possible weak local limits to the corresponding cut map.
+
 TRACE-540–542 give independent FGR controls and a sharper compatible fourth-moment clock bound in the inverse-dimension kick window.
 
 TRACE-538–539 give explicit dimension-uniform and finite-interval witnesses for weighted gap statistics of the pinned map.

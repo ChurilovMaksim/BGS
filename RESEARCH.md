@@ -1,5 +1,9 @@
 # BGS research brief
 
+## 11 December: the original pinned Heisenberg target
+
+The [weak native bond theorem](mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) removes specified weak Jacobi crossings near quadratic zeros. In the exact original path expansion the coherently summed multiple-hit shells are negligible at each Heisenberg clock; their first-hit companion is negligible over every diverging clock window. The spectral matching transfers weak local laws to the cut map, but the full metaplectic step still couples its Jacobi blocks. The next direct target is the unmarked coherent sum *after* this reduction; neither pinned BGS nor the signed whole trace problem has been settled.
+
 The [coupling-scope guide](mathematics/fixed-map/coupling_scope_audit.md) separates the original fixed parameter, already-parameterized theorems, and open extensions. It does not change the claim registry.
 
 ## 10 December: decision points for the fixed-map programme
