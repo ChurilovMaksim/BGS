@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeBalancedMomentsGuard](Bgs/NativeBalancedMomentsGuard.lean)
+checks five finite parts of native conflict, normalization, and repeat bookkeeping.
+
 [NativeReverseCrossoverGuard](Bgs/NativeReverseCrossoverGuard.lean)
 checks the literal rational response coefficient, transposition frequency arithmetic,
 quadratic polarization, and affine-dimension bookkeeping.
