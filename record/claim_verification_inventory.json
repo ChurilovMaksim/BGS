@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "85237ef34b9e43cd0e5e843d83a3b234b134fb30",
+ "source_blob_sha": "0b6d0ba74545d71bf643ff26ec3f081a45e40718",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -20819,6 +20819,97 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-495",
+   "title": "Growing logarithmic force floor for original Heisenberg trace energy",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A growing integer force floor and logarithmically many exceptional sites are necessary outside the identity, with absolute coherent-bin removal; this does not evaluate the retained Heisenberg signed sum.",
+   "evidence": [
+    "evidence/executions/20261211/native-force-deck-codes/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_anisotropic_force.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeAnisotropicForceGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-496",
+   "title": "Exact uniform exponential absolute bound on the nonidentity Weyl null deck class",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Absolute termwise bound within the exact null class of original finite Weyl–Lie histories, uniform at all clocks; its complement is a genuine signed sum, not claimed small.",
+   "evidence": [
+    "evidence/executions/20261211/native-force-deck-codes/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_weyl_deck_obstruction.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-497",
+   "title": "Four-state winding register and entropy screening of position-shadow codes",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Screens complete Hamming balls near active words and arbitrary low-complexity splices of short-period words in the physical signed bins; does not sum the unrestricted shadow group.",
+   "evidence": [
+    "evidence/executions/20261211/native-force-deck-codes/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_shadow_code_pressure.py",
+    "computations/verification/replay_literal_shadow_code_masses.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PositionShadowCodeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

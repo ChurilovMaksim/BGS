@@ -14908,6 +14908,83 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "On the dimension-first limit coefficient field of the altered probe, construct the circular Gaussian Fourier field coupled with an almost surely analytic remainder beyond unit radius. Finite protected interpolants are allowed. No assertion about untruncated quantum logdet or original pinned phase law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-495",
+      "title": "Growing logarithmic force floor for original Heisenberg trace energy",
+      "source": "mathematics/fixed-map/physical_native_anisotropic_force_floor.md",
+      "dependencies": [
+        "BGS-TRACE-478",
+        "BGS-TRACE-482",
+        "BGS-TRACE-483"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-force-deck-codes/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_anisotropic_force.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAnisotropicForceGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A growing integer force floor and logarithmically many exceptional sites are necessary outside the identity, with absolute coherent-bin removal; this does not evaluate the retained Heisenberg signed sum."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-496",
+      "title": "Exact uniform exponential absolute bound on the nonidentity Weyl null deck class",
+      "source": "mathematics/fixed-map/physical_native_weyl_null_deck_class.md",
+      "dependencies": [
+        "BGS-TRACE-471",
+        "BGS-TRACE-486",
+        "BGS-TRACE-495"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-force-deck-codes/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weyl_deck_obstruction.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Absolute termwise bound within the exact null class of original finite Weyl–Lie histories, uniform at all clocks; its complement is a genuine signed sum, not claimed small."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-497",
+      "title": "Four-state winding register and entropy screening of position-shadow codes",
+      "source": "mathematics/fixed-map/physical_native_shadow_code_pressure.md",
+      "dependencies": [
+        "BGS-TRACE-484",
+        "BGS-TRACE-485",
+        "BGS-TRACE-486"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-force-deck-codes/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_shadow_code_pressure.py",
+        "computations/verification/replay_literal_shadow_code_masses.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PositionShadowCodeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Screens complete Hamming balls near active words and arbitrary low-complexity splices of short-period words in the physical signed bins; does not sum the unrestricted shadow group."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
