@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**732 maintained proof notes; 10 topic views; 580 core claim IDs.**
+**734 maintained proof notes; 10 topic views; 582 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 488 |
+| proved | 490 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 530 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 532 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -416,6 +416,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
 | [Unequal balanced trace clocks: exact one-sided seams and factorial force screening](../mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md) | `BGS-TRACE-490` (proved) |
+| [Mixed trace seams as a finite tensor of physical Dirichlet echoes](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | `BGS-TRACE-498` (proved) |
 | [Negative signed interference of ramp size in the native recurrence-residual detector](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | `BGS-TRACE-473` (proved) |
 | [The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | `BGS-TRACE-474` (proved) |
 | [The full fixed-map charge sector with no unit component cancels coherently](../mathematics/fixed-map/physical_native_no_unit_charge.md) | `BGS-TRACE-460` (proved) |
@@ -424,6 +425,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [At odd primes no nonscalar finite-site-phase dephasing is isospectral](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) | `BGS-TRACE-456` (proved) |
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |
+| [Finite physical seam arcs: a linear-order flatness theorem](../mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md) | `BGS-TRACE-499` (proved) |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |

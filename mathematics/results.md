@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-498–499 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-495–497 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-491–494 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1029,7 +1031,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**580 registered claims: 488 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**582 registered claims: 490 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1195,7 +1197,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (471 claims)
+### TRACE family (473 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1670,5 +1672,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-495` | **PROVED** | Growing logarithmic force floor for original Heisenberg trace energy |
 | `BGS-TRACE-496` | **PROVED** | Exact uniform exponential absolute bound on the nonidentity Weyl null deck class |
 | `BGS-TRACE-497` | **PROVED** | Four-state winding register and entropy screening of position-shadow codes |
+| `BGS-TRACE-498` | **PROVED** | Exact physical Dirichlet echo tensor for mixed clocks |
+| `BGS-TRACE-499` | **PROVED** | Linear Taylor flatness and finite Heisenberg depolarization in the principal physical arc |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1927,3 +1927,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-495–497.** Growing original force threshold, exact native Weyl null class, and entropy screening of structured physical shadows. The original signed Heisenberg sum remains open.
+
+
+**TRACE-498–499.** Native mixed Dirichlet sewing and principal reset. The original signed Heisenberg sum remains open.
