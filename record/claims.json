@@ -15362,6 +15362,114 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Abstract finite comparison preserves Hilbert–Schmidt unitary duals, Hermiticity, interval filters and entire squared-beam transport with distinct pins. It does not impose original native amplitudes or claim a native counterexample."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-513",
+      "title": "Native third-return cubic action splitting and the cycle-type Gram matrix",
+      "source": "mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md",
+      "dependencies": [
+        "BGS-TRACE-507",
+        "BGS-TRACE-509",
+        "BGS-TRACE-510"
+      ],
+      "external_dependencies": [
+        "EXT-DE-2001"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_third_clock_action_splitting.py",
+        "computations/verification/replay_native_third_clock_local_action_jets.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeThirdClockCubicGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual fixed third clock dimension averages, exchange-sector contrasts and successively varying tiny coupling scales; not the Heisenberg-time limit."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-514",
+      "title": "Connected third-return quartets at the fourth action scale",
+      "source": "mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md",
+      "dependencies": [
+        "BGS-TRACE-513"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_third_clock_connected_fourth.py",
+        "computations/verification/replay_native_third_clock_local_action_jets.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeThirdClockQuartetGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Ten native primitive quartets survive the cubic form-factor plateau and split at fourth order; finite named frequency moments and varying coupling windows, not long clocks."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-515",
+      "title": "Sharp effective dimension dephasing with algebraic action jets",
+      "source": "mathematics/fixed-map/physical_native_effective_cyclotomic_dimension_dephasing.md",
+      "dependencies": [
+        "BGS-TRACE-507",
+        "BGS-TRACE-509"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_effective_cyclotomic_dephasing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCyclotomicDephasingSharpnessGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A general sharp small-parameter quantitative bound for fixed spectral clocks, with explicit progression and finite-frequency conditions. Does not assert arbitrary fixed-parameter irrationality."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-516",
+      "title": "Exact exhaustion ranks for the varying-coupling native three-clock action torus",
+      "source": "mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md",
+      "dependencies": [
+        "BGS-TRACE-507",
+        "BGS-TRACE-510",
+        "BGS-TRACE-513",
+        "BGS-TRACE-514",
+        "BGS-TRACE-515"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_joint_clock_exhaustion.py",
+        "computations/verification/replay_native_joint_action_collocation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeThreeClockTorusExhaustionGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Separate fixed spectral clocks and varying coupling limits; full anchored third, absolute third and joint action windows at ranks reached at orders 16, 17 and 23. Not the literal all-frequency law or the fixed-pin microscopic limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
