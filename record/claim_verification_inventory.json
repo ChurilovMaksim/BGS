@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "9633f155f8f9591189efeecf0e67ac54201681c9",
+ "source_blob_sha": "0dec7289f3330e848cd736f97dc987cfaa0ac355",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19574,6 +19574,38 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeMultiHoleShellGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-454",
+   "title": "Absolute native form-factor Fourier-power localization at zero and maximal occupation support",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Exact polynomial-clock Fourier-power localization for the literal native matrix: intermediate nonzero supports have total squared coefficient power O((Cm)^14/N), hence o(1) when m=o(N^(1/14)), and o(m²) through o(N^(1/12)). Zero and maximally disjoint simple occupations carry the power. Correlated phase-noise transform follows exactly. This does not bound the coherent unphased sum of high charges.",
+   "evidence": [
+    "evidence/executions/20261210/native-high-charge-fourier-power/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_high_charge_power.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeHighChargePowerGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeHighChargePowerGuard](Bgs/NativeHighChargePowerGuard.lean)
+checks local color and support arithmetic for the Fourier-power result.
+
 [NativeFirstUnequalShellGuard](Bgs/NativeFirstUnequalShellGuard.lean), [NativeFirstShellSchurGuard](Bgs/NativeFirstShellSchurGuard.lean), and
 [NativeMultiHoleShellGuard](Bgs/NativeMultiHoleShellGuard.lean) certify finite charge,
 Schur, cut-off and Hardy algebra, not the full native form factor.

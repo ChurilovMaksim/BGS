@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## Fourier power of the native form factor
+
+[TRACE-454](fixed-map/physical_native_high_charge_fourier_power.md)
+localizes all but an absolutely small power to zero and maximal occupation
+support in the stated polynomial range. The high-charge signed sum at
+the original phase origin is not determined.
+
 ## Cancellation of original signed unequal-occupation shells
 
 [TRACE-451](fixed-map/physical_native_first_unequal_shell.md)
@@ -982,7 +989,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**536 registered claims: 444 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**537 registered claims: 445 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1148,7 +1155,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (427 claims)
+### TRACE family (428 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1579,5 +1586,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-451` | **PROVED** | Absolute cancellation of the complete first unequal-occupation shell in the native trace square |
 | `BGS-TRACE-452` | **PROVED** | Uniform marked-hole norm control of the genuine native matrix |
 | `BGS-TRACE-453` | **PROVED** | Explicit growing cutoff for signed unequal-occupation shells in the original physical form factor |
+| `BGS-TRACE-454` | **PROVED** | Absolute native form-factor Fourier-power localization at zero and maximal occupation support |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
