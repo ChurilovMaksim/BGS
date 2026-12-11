@@ -1,5 +1,11 @@
 # Lean 4 formalization
 
+[NativeRadialParityGuard](Bgs/NativeRadialParityGuard.lean)
+checks Schur weights, diagonal bounds and bookkeeping for the radial estimate.
+
+[NativeEvenChargeGuard](Bgs/NativeEvenChargeGuard.lean)
+checks finite parity refinements and normalization parts, not the entire native contour.
+
 [NativeCoordinateRigidityGuard](Bgs/NativeCoordinateRigidityGuard.lean)
 checks finite modular, quadratic, and residue-field algebra in the native rigidity proofs.
 
