@@ -1945,3 +1945,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-513–516.** Native fixed third and joint short-clock action scales, with a sharp quantitative dephasing theorem; no native Heisenberg conclusion.
+
+
+**TRACE-517–518.** Literal action-lattice certification, bounded-resolution native short-clock laws and quantitative rare support; no native Heisenberg conclusion.

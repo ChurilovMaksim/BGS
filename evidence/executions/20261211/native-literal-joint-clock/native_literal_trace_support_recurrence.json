@@ -1,0 +1,72 @@
+{
+  "input_ledger": "native_pinned_joint_phase_law.json",
+  "all_start_length": "1e3120 progression steps",
+  "frequency": {
+    "joint": {
+      "dimension_count": 73,
+      "H": "988262412017910382020",
+      "K": "6768920630259660150",
+      "arc_normalized_width": "1e-15",
+      "full_Haar_box_mass": "1e-1095",
+      "relative_finite_lower": "0.989042337602933442562846536",
+      "relative_finite_upper": "1.01084214308827902132321283",
+      "finite_fourier_factor": "1.44902928585235428490162318E-66"
+    },
+    "third_relative": {
+      "dimension_count": 64,
+      "H": "1444718218401751401070721",
+      "K": "11286861081263682820865",
+      "arc_normalized_width": "1e-18",
+      "full_Haar_box_mass": "1e-1152",
+      "relative_finite_lower": "0.994282069906863880966745244",
+      "relative_finite_upper": "1.00568616392034127983337802",
+      "finite_fourier_factor": "1.05599545157246722076938032E-35"
+    }
+  },
+  "support": {
+    "raw_Hausdorff_bound": "1.43298474451574577944066243E-17",
+    "anchored_Hausdorff_bound": "1.41251353387980655402008154E-16",
+    "energy_flat_upper_edge": "9409/49",
+    "upper_edge_error": "4.40609056644704123312382735E-42",
+    "lower_edge_error": "6.92056109913147837663428390E-44",
+    "rare_aligned_box_edge_error": "1.87713785922532278217409413E-33"
+  },
+  "exact_triangular_kernel_durations": 36,
+  "independent_small_proper_group_checks": {
+    "cases": 234,
+    "grids": [
+      {
+        "cyclic_order": 223,
+        "vector": [
+          1,
+          15
+        ],
+        "d": 2,
+        "bandwidth": 12,
+        "box_cases": 78
+      },
+      {
+        "cyclic_order": 257,
+        "vector": [
+          1,
+          16
+        ],
+        "d": 2,
+        "bandwidth": 14,
+        "box_cases": 78
+      },
+      {
+        "cyclic_order": 1231,
+        "vector": [
+          1,
+          11,
+          121
+        ],
+        "d": 3,
+        "bandwidth": 9,
+        "box_cases": 78
+      }
+    ],
+    "exact_phase_extremal_identities": 4
+  }
+}
