@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Exact finite frequency and bilinear checks; not verification of the ramp limit."""
-from fractions import Fraction as Q
 if not __debug__:
     raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 
+from fractions import Fraction as Q
 import itertools as it
 import json
 
