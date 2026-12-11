@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e1ef54574907c1b6e9e055071fafb09e48ac4ffd",
+ "source_blob_sha": "914f72f0d8c9c5fcb0ff9b4f032db1601c28ca8e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22530,6 +22530,66 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-551",
+   "title": "Superexponential signed deletion of positive-density forbidden sharp itineraries",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed physical map and original seven-cut map on pinned Heisenberg clocks. Coherent addition within each sharp-reading count sector, not absolute fine paths or the remaining coherent sum.",
+   "evidence": [
+    "evidence/executions/20261211/native-forbidden-itineraries/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/physical_native_sharp_itinerary_replay.py",
+    "computations/verification/physical_native_sharp_itinerary_numeric.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSharpItineraryGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-552",
+   "title": "All-order removal of any forbidden occurrences for smooth native readings",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original unmodified U and fixed smooth partition of unity; overlaps and cyclic trace included on stated horizons. Does not extend that stronger conclusion to sharp readings or to the cut-map Egorov series.",
+   "evidence": [
+    "evidence/executions/20261211/native-forbidden-itineraries/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/physical_native_sharp_itinerary_replay.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
