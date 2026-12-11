@@ -1880,3 +1880,9 @@ address signed low charges of the fixed physical quantization. High charges are 
 
 **TRACE-454.** [Native charge Fourier-power localization](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md)
 separates the actual maximal-support power from the original coherent high-charge sum.
+
+
+**TRACE-455/456/457.** [Coordinate monomial](../mathematics/fixed-map/physical_native_coordinate_monomial_rigidity.md),
+[prime finite-phase](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md)
+and [single-trace algebraic](../mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md)
+rigidity are exact native obstructions in three different scopes.

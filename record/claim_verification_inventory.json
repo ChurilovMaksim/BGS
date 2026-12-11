@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "0dec7289f3330e848cd736f97dc987cfaa0ac355",
+ "source_blob_sha": "4a35190673192d31cb6a26d10025a856291245fe",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19617,6 +19617,104 @@
     "finite_control",
     "float_numerics",
     "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-455",
+   "title": "Exact coordinate monomial rigidity at the nonzero algebraic native kick",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "All odd N>100, every nonzero real algebraic scaled coupling, actual native matrix: only identity simultaneous intensity permutation; even independent coordinate permutations cannot generate intensity transpose. All entries nonzero. No coordinate monomial dephasing conjugacy except scalar; no arbitrary-basis or quantitative assertion.",
+   "evidence": [
+    "evidence/executions/20261210/native-coordinate-symmetry-rigidity/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_coordinate_rigidity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCoordinateRigidityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "external_theorem",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-456",
+   "title": "Prime-dimensional algebraic-field dephasing obstruction to exact isospectrality",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "All prime N≥7, finite q coprime to N, or unit phases in a number field linearly disjoint from the native prime cyclotomic field. At any real algebraic scaled coupling (including zero), exact isospectrality modulo arbitrary global phase forces a scalar phase mask. The bare Nth-root example makes the fixed-field scope relevant; no approximate distance asserted.",
+   "evidence": [
+    "evidence/executions/20261210/native-coordinate-symmetry-rigidity/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_prime_phase_rigidity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCoordinateRigidityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "external_theorem",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-457",
+   "title": "Algebraic trace injectivity and exact row-transversal rank of the physical fixed kick",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "All odd N, any nonzero real algebraic scaled coupling: every one-per-row subset has algebraic-linear rank exactly the number of distinct eigenvalues of the frozen generator. For 7∤N (and separately certified simple cases) the native diagonal trace is injective for all algebraic masks and arbitrary scalar isospectral rotations force identity. No numerical stability, spectral-gap estimate or BGS value.",
+   "evidence": [
+    "evidence/executions/20261210/native-coordinate-symmetry-rigidity/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_diagonal_trace_injectivity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCoordinateRigidityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "external_theorem",
     "lean_formalization"
    ],
    "unevidenced": false,
