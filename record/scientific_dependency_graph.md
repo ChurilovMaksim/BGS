@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**527 registered nodes; 1087 direct prerequisite edges.**
+**529 registered nodes; 1091 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -539,5 +539,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-440](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | proved | `BGS-TRACE-437` | `EXT-GROSS-1975-GAUSSIAN-LOGSOBOLEV` | 2 |
 | [BGS-TRACE-441](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | proved | `BGS-TRACE-440` | None registered | 0 |
 | [BGS-TRACE-442](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | proved | `BGS-TRACE-434`, `BGS-TRACE-437`, `BGS-TRACE-440` | None registered | 0 |
-| [BGS-TRACE-443](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | proved | `BGS-TRACE-433`, `BGS-TRACE-439` | None registered | 1 |
-| [BGS-TRACE-444](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | proved | `BGS-TRACE-439`, `BGS-TRACE-443` | None registered | 0 |
+| [BGS-TRACE-443](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | proved | `BGS-TRACE-433`, `BGS-TRACE-439` | None registered | 3 |
+| [BGS-TRACE-444](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | proved | `BGS-TRACE-439`, `BGS-TRACE-443` | None registered | 2 |
+| [BGS-TRACE-445](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | proved | `BGS-TRACE-443`, `BGS-TRACE-444` | None registered | 0 |
+| [BGS-TRACE-446](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | proved | `BGS-TRACE-443`, `BGS-TRACE-444` | None registered | 0 |

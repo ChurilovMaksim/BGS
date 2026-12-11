@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "68381a18235b0ca7cfa332fdaf130ee5b7fff40e",
+ "source_blob_sha": "78c299bc23efe3701463be8dcddc2690b5df20e0",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19296,6 +19296,68 @@
     "analytic_proof",
     "finite_control",
     "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-445",
+   "title": "Exponential full-record pruning in all overlapping polynomial native windows",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Literal physical paths; exponentially small Frobenius sum of exact exceptional global records of all overlapping polynomial windows under common per-pair envelopes. Holds up to stretched-exponential clocks with cutoff tradeoff, permits arbitrary bounded exceptional-record weights. Controls only short lags or the recorded patterns, not surviving amplitudes or BGS universality.",
+   "evidence": [
+    "evidence/executions/20261210/native-sliding-lacunary/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_sliding_contacts.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSlidingContactGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-446",
+   "title": "Native affine encounter suppression between distant polynomial time islands",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK",
+   "boundary": "Literal physical paths on specified disjoint polynomial islands with arbitrary native long opaque powers between them. High-rank prescribed within- or cross-island encounters are exponentially suppressed with the stated total test bound. Does not impose all arbitrary distant island pairs at once and does not evaluate phases of the surviving paths.",
+   "evidence": [
+    "evidence/executions/20261210/native-sliding-lacunary/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_lacunary_contacts.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeLacunaryContactGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
     "independent_review",
     "lean_formalization"
    ],

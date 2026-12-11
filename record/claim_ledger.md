@@ -1849,3 +1849,8 @@ calibrate one-state readout and its limits, not literal BGS.
 and [polynomial low-encounter blocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md)
 retain the exact physical Heisenberg trace up to exponential error, without
 evaluating the remaining path phases.
+
+
+**TRACE-445/446.** [Sliding native contact records](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md)
+and [lacunary time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md)
+extend exact path restrictions, without evaluating the surviving phases.

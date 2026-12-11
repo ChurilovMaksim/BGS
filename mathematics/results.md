@@ -1,5 +1,12 @@
 # Theorem families and their limits
 
+## All sliding records and distant physical time islands
+
+[TRACE-445](fixed-map/physical_native_all_sliding_encounter_records.md)
+extends polynomial low-encounter pruning to all sliding windows.
+[TRACE-446](fixed-map/physical_native_lacunary_encounter_islands.md)
+admits selected distant island tests with arbitrary opaque native gaps.
+
 ## Actual polynomial low-encounter paths at the Heisenberg clock
 
 [TRACE-443](fixed-map/physical_native_identified_path_kernel.md)
@@ -944,7 +951,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**527 registered claims: 435 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**529 registered claims: 437 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1110,7 +1117,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (418 claims)
+### TRACE family (420 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1532,5 +1539,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-442` | **PROVED** | Finite native phase-mask alphabets and logarithmic seed readout |
 | `BGS-TRACE-443` | **PROVED** | Native affine-identified coordinate path kernels by convex contour cancellation |
 | `BGS-TRACE-444` | **PROVED** | Polynomial native low-encounter blocks with exponential Heisenberg trace accuracy |
+| `BGS-TRACE-445` | **PROVED** | Exponential full-record pruning in all overlapping polynomial native windows |
+| `BGS-TRACE-446` | **PROVED** | Native affine encounter suppression between distant polynomial time islands |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
