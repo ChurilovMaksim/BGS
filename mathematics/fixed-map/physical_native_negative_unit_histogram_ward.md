@@ -1,0 +1,27 @@
+# The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks
+
+**BGS-TRACE-474 (scoped).**
+
+Use the physical \(\tau=10^{-80}\), the growing smooth temporal detector \(H\) of [the negative Ward ramp](physical_native_negative_rotation_ward_ramp.md), and the signed local-gain histogram \(\boldsymbol n=(n_d)_{d\ne0}\) of [the complete histogram bounds](physical_native_charge_histogram_collapse.md). Write \(S_{\boldsymbol n}(H)\) for the corresponding **actual signed** path subtotal weighted by \(H\); \(H\) depends on the matched time slots, not on the occupancy histogram alone. Let \(L(\boldsymbol n)=\sum_{|d|\ge2}(|d|-1)n_d\). No restrictions on repeated/common visits are imposed.
+
+For some fixed \(c>0\), when \(m\to\infty\) with \(m\le c\log N\),
+\[
+ \sum_{\boldsymbol n:L(\boldsymbol n)>0}|S_{\boldsymbol n}(H)|=o(1),\qquad
+ \sum_{h=1}^m S^{\rm unit}_{m,h}(H)=-m+o(m).                                      \tag{1}
+\]
+Thus in this growing-clock window the *entire* negative contribution of ramp size is carried by true unequal occupation vectors whose nonzero coordinates are **all** \(\pm1\), with equal numbers of both signs. The balanced sector is excluded from the second sum. This does not isolate a specified transfer order \(h\) or show that the maximally supported component itself has this sign or size.
+
+More generally, for each fixed \(0<\gamma<1/30\) and all growing \(m\le N^\gamma\), there are constants \(K_\gamma,c_\gamma>0\) so that
+\[
+ \sum_{\boldsymbol n:L(\boldsymbol n)\ge\max(1,\lceil K_\gamma m/\log N\rceil)}
+       |S_{\boldsymbol n}(H)|=O(e^{-c_\gamma m}).                                    \tag{2}
+\]
+Consequently the remaining unequal low-excess histograms carry \(-m+o(m)\). Equations (1) and (2) refer to the temporal detector. They do not determine the unweighted pure-unit sum in the full native form factor. In particular do not conflate the unweighted low-\(h\) cancellation in the histogram paper with cancellation **after** applying \(H\).
+
+**Proof.** First take one arbitrary time character \(e_N(\sum_i\theta_i(x_i-y_i))\). Use exactly the formal moment/cumulant histogram expansion from the cited theorem, with the time character as an *external* multiplier. The cumulant tags and the structural support bound \(L(\boldsymbol n)\le E\) are unchanged; in particular each diagram with only pure singleton blocks and opposite-sign pairs involves the two unit tags alone. We only need the exceptional/rank estimate (4) and its high-\(L\) refinement, **not** the assertion estimating the dihedral base by an invariant line.
+
+Here are the pertinent uniformity details. A time character multiplies each slot by a unit-modulus linear spatial modulation. In the first of the two rank estimates, fixing mixed positions splits off the true plus and minus one-sign contours on the pure variables. A product of the time characters becomes another linear modulation on those free variables, regardless of high incidence; this only changes the Poisson linear term in the [identified open/closed native flat estimate](physical_native_identified_path_kernel.md). The common outside kernels still have the identical absolute values \(P,P^T\) or \(|U_{ab}U_{ba}|\), and the same substochastic corridor estimates. In the second estimate, summing each pure singleton arc now gives a time-inhomogeneous matrix product \(D_1U\cdots D_aU\), possibly with an exterior diagonal factor. All \(D_i\) are unitary linear characters. This product is unitary, and every entry is bounded by \(A^a/\sqrt N\) with unchanged base \(A\): the same one-sign, full grid open-path proof accepts a different linear spatial character at each internal slot. The endpoint characters have modulus one. In each selected exclusive pair the inner factor is such a contraction and the six exterior entries keep the identical absolute flat bounds; no assumption that the two arcs at separate temporal starting points coincide is used in this estimate. Therefore the position counts and the \(N\)-exponents remain those in the exceptional-diagram proof, with constants independent of the entire time vector \(\theta\).
+
+In particular the sum of absolute histogram coefficients carrying a nonlinear tag is at most \(C^{2m}/\sqrt N\), uniformly for the character, by the same Cauchy extraction on \(|v_d|=2^{|d|}\) and the convergent product \(\prod_{d\ge1}(1-2^{-d})^{-2}\). For \(L\ge L_0\ge1\) only diagrams with rank budget \(I\ge E\ge L_0\) contribute. Their bound and extraction give \(C^{2m}[(Cm)^{15}/\sqrt N]^{L_0}\) uniformly when the ratio is at most \(1/2\). These estimates do not require cyclic homogeneity of gap products. By contrast the forward base with equal gap lengths need **not** preserve the constant line for two different temporal origins of the twists; no such conclusion is used here.
+
+Finally expand \(H\) in time characters with total coefficient norm at most \(1+A_f^k=e^{o(m)}\) as in the negative Ward-ramp proof, where \(k\le1+\sqrt m\) and \(A_f\) is the fixed Wiener norm of its one-site bump. Apply the uniform histogram bounds before this Fourier triangle inequality. Shrinking \(c\) makes \(e^{o(m)}C^{2m}/\sqrt N=o(1)\). For (2) choose \(a>0\) with \((Cm)^{15}/\sqrt N\le N^{-a}\) at large \(N\), and choose \(K_\gamma\) so the tail exponent absorbs \(2m\log C+o(m)\) with margin. Subtract the discarded histograms from the proved detector's unequal subtotal \(-m+o(m)\); both stated clock ranges lie within \(m=o(N^{1/12})\). This proves the claims.

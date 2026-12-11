@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-470–474 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 Short-clock TRACE-466–469 resolve phase sensitivity, true signed renewal, collision-pencil identities and native histogram cancellation for a prescribed low-unit range. The high unit-only coherent sum remains open.
 
 [TRACE-465](fixed-map/physical_native_integral_gauss_clock.md) gives exact nonannihilation of the maximal native coherent sector on all odd dimensions at the stated logarithmic-over-loglog clocks, with a larger charge family for prime powers. No magnitude bound is transferred.
@@ -1013,7 +1015,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**552 registered claims: 460 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**557 registered claims: 465 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1179,7 +1181,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (443 claims)
+### TRACE family (448 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1626,5 +1628,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-467` | **PROVED** | Two-resolvent renewal reduction for all nonmaximal native coherence |
 | `BGS-TRACE-468` | **PROVED** | Projection to collision-free two-particle pencils and explicit return counterterms |
 | `BGS-TRACE-469` | **PROVED** | Coherent gain-histogram collapse with polynomial-clock nonlinear-excess pruning |
+| `BGS-TRACE-470` | **PROVED** | Native common-translation Ward suppression of distant unit-charge dipole bins |
+| `BGS-TRACE-471` | **PROVED** | Matched-time Ward reduction and exact Pell fibers for original two-path interference |
+| `BGS-TRACE-472` | **PROVED** | Uniform local Ward force exclusion and unique bare difference-orbit shadowing |
+| `BGS-TRACE-473` | **PROVED** | Genuine negative coherent interference of ramp size in selected native recurrence residuals |
+| `BGS-TRACE-474` | **PROVED** | Negative ramp-size true interference in detector-selected pure-unit occupation profiles |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

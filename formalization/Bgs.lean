@@ -7,6 +7,8 @@ import Bgs.NativePrimeExtremeGuard
 import Bgs.NativeMaximalDisjointGuard
 import Bgs.NativeDisjointRenewalGuard
 import Bgs.NativeChargeHistogramGuard
+import Bgs.NativeWardResidualGuard
+import Bgs.NativeBlockWardGuard
 import Bgs.NativeGaussIntegralGuard
 import Bgs.NativeCoordinateRigidityGuard
 import Bgs.NativeHighChargePowerGuard
