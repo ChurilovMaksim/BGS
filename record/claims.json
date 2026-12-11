@@ -16133,6 +16133,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual average on each clock's compatible grid with 0<|Nt|≤10^-32; at t=b/N, m≫N log N suffices. Neither pinned nor the original fixed-kick N→∞ problem."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-543",
+      "title": "Signed weak native bond shells vanish at each pinned Heisenberg clock",
+      "source": "mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-433"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-pinned-weak-cut/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weak_cut_coordinate_audit.py",
+        "computations/verification/physical_native_weak_bond_replay_20261211.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHeisenbergWeakBondGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original odd-dimensional operator at fixed literal coupling; only chosen Jacobi hops near quadratic zeros are removed, the full metaplectic map remains. Controls multiple encounters pointwise and all positive sectors in diverging windows; weak local law transfers but remains open for both maps."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

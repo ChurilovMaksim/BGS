@@ -15,6 +15,7 @@ import Bgs.NativeShadowMonodromyGuard
 import Bgs.CoordinateWindingShadowGuard
 import Bgs.NativeSecondClockDephasingGuard
 import Bgs.NativeMixedClockSeamGuard
+import Bgs.NativeHeisenbergWeakBondGuard
 import Bgs.NativeFGRIndependentBudgetGuard
 import Bgs.NativeFGRSharpAxisGuard
 import Bgs.NativeFGRHyperbolicFourierUncertaintyGuard

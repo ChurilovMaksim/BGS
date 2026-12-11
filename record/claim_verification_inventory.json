@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "73390fcbc6adc1097f108128dc4b313878644042",
+ "source_blob_sha": "cdb045efbb57f633b250556d4880beddb9bd4f25",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22281,6 +22281,38 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-543",
+   "title": "Signed weak native bond shells vanish at each pinned Heisenberg clock",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original odd-dimensional operator at fixed literal coupling; only chosen Jacobi hops near quadratic zeros are removed, the full metaplectic map remains. Controls multiple encounters pointwise and all positive sectors in diverging windows; weak local law transfers but remains open for both maps.",
+   "evidence": [
+    "evidence/executions/20261211/native-pinned-weak-cut/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_weak_cut_coordinate_audit.py",
+    "computations/verification/physical_native_weak_bond_replay_20261211.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeHeisenbergWeakBondGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [
