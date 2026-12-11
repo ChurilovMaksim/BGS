@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-487–489 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-482–486 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-478–481 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1021,7 +1023,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**569 registered claims: 477 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**572 registered claims: 480 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1187,7 +1189,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (460 claims)
+### TRACE family (463 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1651,5 +1653,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-484` | **PROVED** | Exact covering monodromy and quantum Weyl gauge of bare difference shadows |
 | `BGS-TRACE-485` | **PROVED** | Exponential suppression of nonliftable physical difference shadows without intertube cancellation |
 | `BGS-TRACE-486` | **PROVED** | Match the actual coordinate-shadow measure to the physical winding autocorrelation |
+| `BGS-TRACE-487` | **PROVED** | Native second-clock dimension mean and two analytic dephasing scales |
+| `BGS-TRACE-488` | **PROVED** | Strictly positive literal cubic balanced forward renewal coefficient |
+| `BGS-TRACE-489` | **PROVED** | Physical fixed-bidegree off-balance selection of the forward trace log |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

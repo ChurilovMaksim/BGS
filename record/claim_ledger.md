@@ -1915,3 +1915,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-482–486.** Force-information pressure, displacement-word gap, shadow gauge, deck alias and winding autocorrelation; the unweighted spectral limit remains open.
+
+
+**TRACE-487–489.** Exact fixed-clock dimension dephasing, balanced coefficient positivity and off-balance selection; the unweighted microscopic spectral limit remains open.
