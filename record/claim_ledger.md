@@ -1918,3 +1918,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-487–489.** Exact fixed-clock dimension dephasing, balanced coefficient positivity and off-balance selection; the unweighted microscopic spectral limit remains open.
+
+
+**TRACE-490.** Exact seam screening for genuine balanced mixed trace products and their factorial Fourier tests; the retained signed CUE comparison remains open.

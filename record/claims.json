@@ -14783,6 +14783,34 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At each fixed unequal bidegree the actual native forward trace-log coefficients vanish in the large-dimension limit, including lengths one and two by exact alias-safe phase separation. Small compact bidisks consequently give angular balance of the total unresolved trace log. Equal growing bidegrees and Heisenberg coefficients are not evaluated."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-490",
+      "title": "Exact optimal mixed-clock seams and native factorial Heisenberg force screening",
+      "source": "mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md",
+      "dependencies": [
+        "BGS-TRACE-471",
+        "BGS-TRACE-472",
+        "BGS-TRACE-476"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-mixed-clock/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_mixed_clock_exact_seams.py",
+        "computations/verification/replay_literal_mixed_factorial_ward.py",
+        "computations/verification/replay_mixed_clock_ward.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMixedClockSeamGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original unweighted, fixed-kick balanced trace products at arbitrary individual clocks have a sharp outgoing-seam count and a local clean Ward reduction. Eigenvalue-label Möbius inversion transfers the exponential additive error to actual signed factorial Heisenberg Fourier tests, even the stated growing orders. It does not evaluate the retained mixed terms or resolve TRACE-005 or Sine2."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
