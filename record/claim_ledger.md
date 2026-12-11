@@ -1894,3 +1894,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-460.** [The signed unit-frequency selector and coupled contour](../mathematics/fixed-map/physical_native_no_unit_charge.md) control the original coherent nonzero sector with no unit entries, including odd magnitudes above one.
+
+
+**TRACE-461–464.** Exact coherent arithmetic, positive aggregate residue, composite pattern test, and finite literal signs. The asymptotic magnitude of the original unit sector and cancellations with the other sectors are open.

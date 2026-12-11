@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+[NativePrimeExtremeGuard](Bgs/NativePrimeExtremeGuard.lean) checks modular adjacency and finite congruences for TRACE-461, not the analytic transfer theorem.
+
 [NativeNoUnitChargeGuard](Bgs/NativeNoUnitChargeGuard.lean) checks finite and counting guards for TRACE-460, not the analytic bound.
 
 [NativeRadialParityGuard](Bgs/NativeRadialParityGuard.lean)

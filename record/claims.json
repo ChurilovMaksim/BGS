@@ -14069,6 +14069,105 @@
         "formalization/Bgs/NativeNoUnitChargeGuard.lean"
       ],
       "boundary": "For the actual fixed-coupling odd-dimensional matrix, all nonzero charges with no component equal to ±1 have combined absolute coherent sum O((Cm)^16/N), including unbounded transfer and magnitude ≥3 odd entries, uniformly under linear dipole twists. The o(m) window is m=o(N^(1/15)). Charges containing ±1, including maximal support, and the full form factor remain open."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-461",
+      "title": "Prime-dimensional nonannihilation of maximal and all-unit native coherent slices",
+      "source": "mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md",
+      "dependencies": [
+        "BGS-TRACE-454",
+        "BGS-TRACE-455"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_prime_extreme.py",
+        "computations/verification/replay_prime_unit_slices.py",
+        "computations/verification/replay_prime_power_patterns.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimeExtremeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the true fixed kick in odd prime dimension p, the original maximal unit sector is nonzero at all but O(L^(2/3)) clocks in each eligible interval of length L below p/2. Includes repeated-occupation all-unit slices with defect r, up to r further uncertified clocks. Exact nonannihilation, not magnitude or BGS universality."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-462",
+      "title": "Positive dimension-independent arithmetic residue for the full native unit-only coherent sum",
+      "source": "mathematics/fixed-map/physical_native_aggregate_unit_charge_residue.md",
+      "dependencies": [
+        "BGS-TRACE-461"
+      ],
+      "external_dependencies": [
+        "EXT-ZAGIER-1997"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_prime_aggregate.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The aggregate over every nonzero unit-only profile has positive integer bare cyclotomic residue R_m. At p>2m not dividing R_m the genuine fixed-kick aggregate is nonzero. Density-one arithmetic certificates across prime-clock pairs for M=o(P/log P), not spectral averaging or a magnitude estimate."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-463",
+      "title": "Composite CRT cut formula for arbitrary fixed native signed occupation patterns",
+      "source": "mathematics/fixed-map/physical_native_composite_unit_crt_residue.md",
+      "dependencies": [
+        "BGS-TRACE-461",
+        "BGS-TRACE-462"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_composite_crt.py",
+        "computations/verification/replay_composite_maximal_runs.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Any exact equality pattern on equal-total-time signed lists admits a two-block CRT reduction retaining the residual q-root; applies also in nonrough dimensions via explicit Gauss sums. Rough composites inherit the prime residue. Nonzero reduction implies literal nonzero, but there is no composite Heisenberg-density or asymptotic magnitude conclusion."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-464",
+      "title": "Exact signed finite maximal-charge certificates at half filling of the original fixed kick",
+      "source": "mathematics/fixed-map/physical_native_half_filling_intensity.md",
+      "dependencies": [
+        "BGS-TRACE-461"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_half_filling_intensity.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At N,m=(13,6),(17,8),(19,9),(23,11) exact bare counts and a rational perturbation error <10^-67 certify the signs and stated narrow intervals of the literal maximal coherent sector. Two negative and two positive values; no growth or universality claim."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

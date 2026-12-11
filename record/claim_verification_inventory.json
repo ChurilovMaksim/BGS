@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4762af744d9a7f53927859270827032f4e1d8f1a",
+ "source_blob_sha": "2ee5c1458e1928125062a3e7c5833f60a1b59e00",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19813,6 +19813,124 @@
     "float_numerics",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-461",
+   "title": "Prime-dimensional nonannihilation of maximal and all-unit native coherent slices",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For the true fixed kick in odd prime dimension p, the original maximal unit sector is nonzero at all but O(L^(2/3)) clocks in each eligible interval of length L below p/2. Includes repeated-occupation all-unit slices with defect r, up to r further uncertified clocks. Exact nonannihilation, not magnitude or BGS universality.",
+   "evidence": [
+    "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_prime_extreme.py",
+    "computations/verification/replay_prime_unit_slices.py",
+    "computations/verification/replay_prime_power_patterns.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePrimeExtremeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-462",
+   "title": "Positive dimension-independent arithmetic residue for the full native unit-only coherent sum",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "The aggregate over every nonzero unit-only profile has positive integer bare cyclotomic residue R_m. At p>2m not dividing R_m the genuine fixed-kick aggregate is nonzero. Density-one arithmetic certificates across prime-clock pairs for M=o(P/log P), not spectral averaging or a magnitude estimate.",
+   "evidence": [
+    "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_prime_aggregate.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-463",
+   "title": "Composite CRT cut formula for arbitrary fixed native signed occupation patterns",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Any exact equality pattern on equal-total-time signed lists admits a two-block CRT reduction retaining the residual q-root; applies also in nonrough dimensions via explicit Gauss sums. Rough composites inherit the prime residue. Nonzero reduction implies literal nonzero, but there is no composite Heisenberg-density or asymptotic magnitude conclusion.",
+   "evidence": [
+    "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_composite_crt.py",
+    "computations/verification/replay_composite_maximal_runs.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-464",
+   "title": "Exact signed finite maximal-charge certificates at half filling of the original fixed kick",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At N,m=(13,6),(17,8),(19,9),(23,11) exact bare counts and a rational perturbation error <10^-67 certify the signs and stated narrow intervals of the literal maximal coherent sector. Two negative and two positive values; no growth or universality claim.",
+   "evidence": [
+    "evidence/executions/20261211/native-coherent-arithmetic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_half_filling_intensity.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
