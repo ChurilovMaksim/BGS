@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The [Dirichlet echo](Bgs/DirichletArcEchoGuard.lean) and [principal reset](Bgs/NativePrincipalArcResetGuard.lean) guards check selected finite and elementary identities for TRACE-498–499, not the analytic channel estimates.
+
 The [anisotropic force](Bgs/NativeAnisotropicForceGuard.lean) and [position-shadow code](Bgs/PositionShadowCodeGuard.lean) guards check finite arithmetic for TRACE-495 and TRACE-497, not the analytic cutoffs.
 
 The active Ward guards certify finite and elementary arithmetic statements only.

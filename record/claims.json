@@ -14985,6 +14985,59 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Screens complete Hamming balls near active words and arbitrary low-complexity splices of short-period words in the physical signed bins; does not sum the unrestricted shadow group."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-498",
+      "title": "Exact physical Dirichlet echo tensor for mixed clocks",
+      "source": "mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md",
+      "dependencies": [
+        "BGS-TRACE-486",
+        "BGS-TRACE-490"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-dirichlet-arc-echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_dirichlet_bare_seams.py",
+        "computations/verification/replay_literal_dirichlet_arc_echo.py",
+        "computations/verification/replay_exact_arc_linear_response.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DirichletArcEchoGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An exact finite cyclic arc transform and two-color sewing rule up to physical alias errors, with bare rank cutoff, literal small-size response and stable fixed low-character seam observables; no long-clock CUE comparison."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-499",
+      "title": "Linear Taylor flatness and finite Heisenberg depolarization in the principal physical arc",
+      "source": "mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md",
+      "dependencies": [
+        "BGS-TRACE-490",
+        "BGS-TRACE-498"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-dirichlet-arc-echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_principal_arc_split.py",
+        "computations/verification/replay_principal_arc_green_reset.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrincipalArcResetGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact vanishing of principal arc Taylor coefficients through a linear cutoff by a Green reset. Exponentially accurate depolarization for sufficiently small N times the kick, not the original fixed-kick N-to-infinity limit or the sum over labels."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

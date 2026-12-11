@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "0b6d0ba74545d71bf643ff26ec3f081a45e40718",
+ "source_blob_sha": "bd64e827b94ace973606cabdb0ee628cf3b3c4e0",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -20906,6 +20906,71 @@
    ],
    "formalization": [
     "formalization/Bgs/PositionShadowCodeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-498",
+   "title": "Exact physical Dirichlet echo tensor for mixed clocks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "An exact finite cyclic arc transform and two-color sewing rule up to physical alias errors, with bare rank cutoff, literal small-size response and stable fixed low-character seam observables; no long-clock CUE comparison.",
+   "evidence": [
+    "evidence/executions/20261211/native-dirichlet-arc-echo/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_dirichlet_bare_seams.py",
+    "computations/verification/replay_literal_dirichlet_arc_echo.py",
+    "computations/verification/replay_exact_arc_linear_response.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/DirichletArcEchoGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-499",
+   "title": "Linear Taylor flatness and finite Heisenberg depolarization in the principal physical arc",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Exact vanishing of principal arc Taylor coefficients through a linear cutoff by a Green reset. Exponentially accurate depolarization for sufficiently small N times the kick, not the original fixed-kick N-to-infinity limit or the sum over labels.",
+   "evidence": [
+    "evidence/executions/20261211/native-dirichlet-arc-echo/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_principal_arc_split.py",
+    "computations/verification/replay_principal_arc_green_reset.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePrincipalArcResetGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
