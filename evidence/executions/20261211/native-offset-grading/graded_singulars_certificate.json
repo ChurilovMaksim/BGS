@@ -1,0 +1,93 @@
+{
+  "scope": "rational coefficient certificate for the large-N one-step operator, not small finite quantum grids or a long-time form factor",
+  "orders": [
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "methods": "independent integer reverse DP; exact unscaled Schur complement; Gaussian rational LDL pivots; outward sqrt by integer root and Machin pi; Cauchy constants certified in companion proof",
+  "pairs": [
+    {
+      "r": 1,
+      "projected_pair": [
+        [
+          "0.702382436353663927896083981589",
+          "0.702382436353663927896083981590"
+        ],
+        [
+          "0.000002036630044368272743057614",
+          "0.000002036630044368272743057615"
+        ]
+      ],
+      "literal_pin_scaled_analytic_error": "+1/100000000000000000000000000000000000000000000000000000000000000",
+      "unprojected_pair_HS_less_than_one": true,
+      "full_scaled_row_min_singular_greater_than_one_millionth": true
+    },
+    {
+      "r": 2,
+      "projected_pair": [
+        [
+          "0.469691371528766822380913026226",
+          "0.469691371528766822380913026227"
+        ],
+        [
+          "0.002615788004174022933220624423",
+          "0.002615788004174022933220624424"
+        ]
+      ],
+      "literal_pin_scaled_analytic_error": "+1/1000000000000000000000000000000000000000000000000",
+      "unprojected_pair_HS_less_than_one": true,
+      "full_scaled_row_min_singular_greater_than_one_millionth": true
+    },
+    {
+      "r": 3,
+      "projected_pair": [
+        [
+          "0.521121432769489949347652570399",
+          "0.521121432769489949347652570400"
+        ],
+        [
+          "0.004267679586344453127052304836",
+          "0.004267679586344453127052304837"
+        ]
+      ],
+      "literal_pin_scaled_analytic_error": "+1/10000000000000000000000000000000000",
+      "unprojected_pair_HS_less_than_one": true,
+      "full_scaled_row_min_singular_greater_than_one_millionth": true
+    },
+    {
+      "r": 4,
+      "projected_pair": [
+        [
+          "0.644256438339129972781446474684",
+          "0.644256438339129972781446474685"
+        ],
+        [
+          "0.006004039672080082219607133608",
+          "0.006004039672080082219607133609"
+        ]
+      ],
+      "literal_pin_scaled_analytic_error": "+1/100000000000000000000",
+      "unprojected_pair_HS_less_than_one": true,
+      "full_scaled_row_min_singular_greater_than_one_millionth": true
+    },
+    {
+      "r": 5,
+      "projected_pair": [
+        [
+          "0.830689520396886143428986919429",
+          "0.830689520396886143428986919430"
+        ],
+        [
+          "0.008211688697465125474799279643",
+          "0.008211688697465125474799279644"
+        ]
+      ],
+      "literal_pin_scaled_analytic_error": "+1/2500000",
+      "unprojected_pair_HS_less_than_one": true,
+      "full_scaled_row_min_singular_greater_than_one_millionth": true
+    }
+  ]
+}

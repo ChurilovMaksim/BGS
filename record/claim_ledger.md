@@ -1987,3 +1987,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-553.** Entropy-scale native coherent position codes with a time-dependent smooth block partition and exact nonlinear boundary crossing count.
+
+
+**TRACE-554–555.** Graded native offset channels and unrestricted rough-mark cusp. The literal singular certificate and generic infinite-rank assertion have different scopes.

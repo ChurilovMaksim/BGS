@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**636 registered claims: 544 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**638 registered claims: 546 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (527 claims)
+### TRACE family (529 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1762,5 +1762,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-551` | **PROVED** | Superexponential signed deletion of positive-density forbidden sharp itineraries |
 | `BGS-TRACE-552` | **PROVED** | All-order removal of any forbidden occurrences for smooth native readings |
 | `BGS-TRACE-553` | **PROVED** | Entropy-scale coherent position itinerary complexity in the native pinned trace |
+| `BGS-TRACE-554` | **PROVED** | Graded singular hierarchy and literal nonzero channels of the native offset kernel |
+| `BGS-TRACE-555` | **PROVED** | Unrestricted native marked-gap optimum and its small-coupling cusp |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

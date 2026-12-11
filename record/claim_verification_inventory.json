@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b2a4eca128b08a325ba15a424ff1757b690b0107",
+ "source_blob_sha": "1fdbc294c73dee5daf43830e99bf178ae4370d67",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22621,6 +22621,67 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-554",
+   "title": "Graded singular hierarchy and literal nonzero channels of the native offset kernel",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original one-step fixed offset after the dimension limit. Eleven effective positive singular channels at literal tau; classical nearby parameter grades and generic infinite rank, not uniform finite quantum scaling or a Heisenberg spectral law.",
+   "evidence": [
+    "evidence/executions/20261211/native-offset-grading/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_offset_leading_rows.py",
+    "computations/verification/certify_offset_graded_singulars.py",
+    "computations/verification/replay_native_offset_kernel.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeOffsetGrading.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-555",
+   "title": "Unrestricted native marked-gap optimum and its small-coupling cusp",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "All rough masks in the one-step fixed-offset marked transition law. Dispersion of the weighted marked gaps, not unweighted eigenphase statistics or exact optimality of one translated binary mask at nonzero parameter.",
+   "evidence": [
+    "evidence/executions/20261211/native-offset-grading/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_rough_mask_cusp.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
