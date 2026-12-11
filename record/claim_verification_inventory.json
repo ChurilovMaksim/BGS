@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "548ef74e6ccb82f27aed6cc0397add9a65d257e6",
+ "source_blob_sha": "7271affdc8f2746d2f0def6f31e566f1ec30fb6b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -21183,6 +21183,125 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-507",
+   "title": "Finite dimensional action filtration and native short-clock torus windows",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "General dimension-first fixed-clock action filtration and exact physical clock-two application. Parameter-dependent windows are not literal arbitrary-frequency irrationality or Heisenberg statistics.",
+   "evidence": [
+    "evidence/executions/20261211/native-low-clock-filtration/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_two_clock_exact_action_filtration.py",
+    "computations/verification/replay_native_two_clock_action_modular_jets.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSecondClockFiltrationGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-508",
+   "title": "Literal fixed-parameter short-clock finite moment transfer",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Pinned clock-two fixed-dimension-family moments through the explicitly proved frequency cutoff; no arbitrary-angle independence.",
+   "evidence": [
+    "evidence/executions/20261211/native-low-clock-filtration/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_two_clock_exact_action_filtration.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-509",
+   "title": "Quantitative dimension-averaged second-clock law at the original literal kick",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Explicit fixed-clock W1/CDF finite frequency estimates and one bounded short-clock deviation from Haar; not CUE/Sine2 at microscopic scale.",
+   "evidence": [
+    "evidence/executions/20261211/native-low-clock-filtration/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_second_clock_literal_quantitative_law.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-510",
+   "title": "Literal mixed trace cycle-type coherence and two-particle exchange-sector gap",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed clocks one and two, protected mixed phase and bounded degree hierarchy after dimension averaging, with separate varying-coupling model. No long-clock conclusion.",
+   "evidence": [
+    "evidence/executions/20261211/native-low-clock-filtration/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_protected_mixed_trace_coherence.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeProtectedMixedTraceGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [

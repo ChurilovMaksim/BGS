@@ -15207,6 +15207,109 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For odd grids coprime to the polarized transfer entry c and sufficiently small fixed analytic kick, integer sheet depolarizes and the principal channel is CP dominated by |c| times depolarization. Full principal depolarization if |c|=1; not a full spectral statistics result."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-507",
+      "title": "Finite dimensional action filtration and native short-clock torus windows",
+      "source": "mathematics/fixed-map/physical_native_finite_dimension_action_filtration.md",
+      "dependencies": [
+        "BGS-TRACE-487"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_two_clock_exact_action_filtration.py",
+        "computations/verification/replay_native_two_clock_action_modular_jets.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSecondClockFiltrationGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "General dimension-first fixed-clock action filtration and exact physical clock-two application. Parameter-dependent windows are not literal arbitrary-frequency irrationality or Heisenberg statistics."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-508",
+      "title": "Literal fixed-parameter short-clock finite moment transfer",
+      "source": "mathematics/fixed-map/physical_native_second_clock_literal_moment_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-487",
+        "BGS-TRACE-507"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_two_clock_exact_action_filtration.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Pinned clock-two fixed-dimension-family moments through the explicitly proved frequency cutoff; no arbitrary-angle independence."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-509",
+      "title": "Quantitative dimension-averaged second-clock law at the original literal kick",
+      "source": "mathematics/fixed-map/physical_native_second_clock_literal_quantitative_law.md",
+      "dependencies": [
+        "BGS-TRACE-487",
+        "BGS-TRACE-507",
+        "BGS-TRACE-508"
+      ],
+      "external_dependencies": [
+        "EXT-DE-2001"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_second_clock_literal_quantitative_law.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Explicit fixed-clock W1/CDF finite frequency estimates and one bounded short-clock deviation from Haar; not CUE/Sine2 at microscopic scale."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-510",
+      "title": "Literal mixed trace cycle-type coherence and two-particle exchange-sector gap",
+      "source": "mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md",
+      "dependencies": [
+        "BGS-TRACE-487",
+        "BGS-TRACE-507",
+        "BGS-TRACE-508",
+        "BGS-TRACE-509"
+      ],
+      "external_dependencies": [
+        "EXT-DE-2001"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_protected_mixed_trace_coherence.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeProtectedMixedTraceGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual fixed clocks one and two, protected mixed phase and bounded degree hierarchy after dimension averaging, with separate varying-coupling model. No long-clock conclusion."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
