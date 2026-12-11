@@ -1,0 +1,56 @@
+{
+  "scope": "actual finite numeric-endpoint echo U^{-150}E_150(a) at literal tau; large dimension crosschecks only the analytic first derivative, not statistical convergence rates",
+  "precision": 165,
+  "dense": [
+    {
+      "N": 3,
+      "a": 1,
+      "length": 150,
+      "direct_relative_trace_divided_by_Ntau": "(0.13226492517234225655290544042568 - 2.7230251681946667903211246483669j)",
+      "independent_finite_dimensional_first_derivative": "(0.13226492517234225655290544042568 - 2.7230251681946667903211246483669j)",
+      "modulus_error": "2.44454e-36"
+    },
+    {
+      "N": 5,
+      "a": 1,
+      "length": 150,
+      "direct_relative_trace_divided_by_Ntau": "(-0.2344001478483551325435105657144 + 0.07889397157593048847800885249048j)",
+      "independent_finite_dimensional_first_derivative": "(-0.2344001478483551325435105657144 + 0.07889397157593048847800885249048j)",
+      "modulus_error": "7.52362e-38"
+    },
+    {
+      "N": 5,
+      "a": 7,
+      "length": 150,
+      "direct_relative_trace_divided_by_Ntau": "(0.06283526455112743795732213097749 - 0.31121255379623083836495003548808j)",
+      "independent_finite_dimensional_first_derivative": "(0.06283526455112743795732213097749 - 0.31121255379623083836495003548808j)",
+      "modulus_error": "3.77273e-36"
+    }
+  ],
+  "continuum": [
+    {
+      "a": 1,
+      "classical": "(-0.18674356328872047488636011934104 + 0.087765495048178389849396505411361j)",
+      "magnitude": "0.20633938196771884034762431747",
+      "dimension_10pow24_plus3_modulus_error": "5.56097e-25"
+    },
+    {
+      "a": 7,
+      "classical": "(-12.007782627646791479446569855111 + 8.7825196310676441292268519728431j)",
+      "magnitude": "14.8768106361176968520399340104",
+      "dimension_10pow24_plus3_modulus_error": "1.62781e-21"
+    },
+    {
+      "a": 42,
+      "classical": "(-72.737164569098887553299902262836 + 54.992601075152025781740778097581j)",
+      "magnitude": "91.1859708648374610165103889933",
+      "dimension_10pow24_plus3_modulus_error": "3.46864e-19"
+    },
+    {
+      "a": 245,
+      "classical": "(-97.159382426282857971117511098551 + 10.836014517087544521255791686002j)",
+      "magnitude": "97.7617757821082864752314311694",
+      "dimension_10pow24_plus3_modulus_error": "1.2652e-17"
+    }
+  ]
+}

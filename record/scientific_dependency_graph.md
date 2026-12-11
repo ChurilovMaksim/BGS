@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**601 registered nodes; 1249 direct prerequisite edges.**
+**604 registered nodes; 1255 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -594,7 +594,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-495](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | proved | `BGS-TRACE-478`, `BGS-TRACE-482`, `BGS-TRACE-483` | None registered | 2 |
 | [BGS-TRACE-496](../mathematics/fixed-map/physical_native_weyl_null_deck_class.md) | proved | `BGS-TRACE-471`, `BGS-TRACE-486`, `BGS-TRACE-495` | None registered | 4 |
 | [BGS-TRACE-497](../mathematics/fixed-map/physical_native_shadow_code_pressure.md) | proved | `BGS-TRACE-484`, `BGS-TRACE-485`, `BGS-TRACE-486` | None registered | 0 |
-| [BGS-TRACE-498](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | proved | `BGS-TRACE-486`, `BGS-TRACE-490` | None registered | 4 |
+| [BGS-TRACE-498](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | proved | `BGS-TRACE-486`, `BGS-TRACE-490` | None registered | 6 |
 | [BGS-TRACE-499](../mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md) | proved | `BGS-TRACE-490`, `BGS-TRACE-498` | None registered | 0 |
 | [BGS-TRACE-500](../mathematics/fixed-map/physical_native_weyl_small_deck_classes.md) | proved | `BGS-TRACE-495`, `BGS-TRACE-496` | None registered | 1 |
 | [BGS-TRACE-501](../mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md) | proved | `BGS-TRACE-496`, `BGS-TRACE-500` | None registered | 3 |
@@ -607,7 +607,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-508](../mathematics/fixed-map/physical_native_second_clock_literal_moment_transfer.md) | proved | `BGS-TRACE-487`, `BGS-TRACE-507` | None registered | 2 |
 | [BGS-TRACE-509](../mathematics/fixed-map/physical_native_second_clock_literal_quantitative_law.md) | proved | `BGS-TRACE-487`, `BGS-TRACE-507`, `BGS-TRACE-508` | `EXT-DE-2001` | 4 |
 | [BGS-TRACE-510](../mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md) | proved | `BGS-TRACE-487`, `BGS-TRACE-507`, `BGS-TRACE-508`, `BGS-TRACE-509` | `EXT-DE-2001` | 3 |
-| [BGS-TRACE-511](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | proved | `BGS-TRACE-498`, `BGS-TRACE-505`, `BGS-TRACE-506` | None registered | 1 |
+| [BGS-TRACE-511](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | proved | `BGS-TRACE-498`, `BGS-TRACE-505`, `BGS-TRACE-506` | None registered | 2 |
 | [BGS-TRACE-512](../mathematics/fixed-map/physical_native_centered_beam_information_boundary.md) | proved | `BGS-TRACE-504`, `BGS-TRACE-511` | None registered | 0 |
 | [BGS-TRACE-513](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | proved | `BGS-TRACE-507`, `BGS-TRACE-509`, `BGS-TRACE-510` | `EXT-DE-2001` | 3 |
 | [BGS-TRACE-514](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | proved | `BGS-TRACE-513` | None registered | 2 |
@@ -615,3 +615,6 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-516](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | proved | `BGS-TRACE-507`, `BGS-TRACE-510`, `BGS-TRACE-513`, `BGS-TRACE-514`, `BGS-TRACE-515` | None registered | 2 |
 | [BGS-TRACE-517](../mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md) | proved | `BGS-TRACE-507`, `BGS-TRACE-509`, `BGS-TRACE-510`, `BGS-TRACE-513`, `BGS-TRACE-514`, `BGS-TRACE-516` | `EXT-DE-2001` | 1 |
 | [BGS-TRACE-518](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | proved | `BGS-TRACE-516`, `BGS-TRACE-517` | `EXT-CHOI-2000-SELBERG-WINDOW` | 0 |
+| [BGS-TRACE-519](../mathematics/fixed-map/physical_native_smooth_dirichlet_boundary_calculus.md) | proved | `BGS-TRACE-498`, `BGS-TRACE-511` | None registered | 2 |
+| [BGS-TRACE-520](../mathematics/fixed-map/physical_native_dirichlet_boundary_lacunary_response.md) | proved | `BGS-TRACE-519` | None registered | 1 |
+| [BGS-TRACE-521](../mathematics/fixed-map/physical_native_single_echo_boundary_law.md) | proved | `BGS-TRACE-498`, `BGS-TRACE-519`, `BGS-TRACE-520` | None registered | 0 |
