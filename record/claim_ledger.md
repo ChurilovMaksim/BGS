@@ -1960,3 +1960,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-531–533.** Original coherent two-end mixing and genuine marked Floquet statistics; unweighted pinned BGS remains open.
+
+
+**TRACE-534–537.** Literal compatible projective Haar rigidity and delayed microscopic Sine₂; true pinned collapse at selected late clocks does not address the pinned Heisenberg limit.

@@ -1,0 +1,529 @@
+{
+  "exact_native_covariance_exponent_checks": 138927,
+  "prime_scalar_and_gap_guards": {
+    "absolute_Wiener_mass_bound": "593/500",
+    "checked_cyclic_grid_gap_bins": 76002,
+    "exemplars": [
+      {
+        "Legendre_2": -1,
+        "p": 3,
+        "scalar_power": 4
+      },
+      {
+        "Legendre_2": -1,
+        "p": 5,
+        "scalar_power": 6
+      },
+      {
+        "Legendre_2": 1,
+        "p": 7,
+        "scalar_power": 6
+      },
+      {
+        "Legendre_2": 1,
+        "p": 31,
+        "scalar_power": 30
+      },
+      {
+        "Legendre_2": -1,
+        "p": 37,
+        "scalar_power": 38
+      },
+      {
+        "Legendre_2": 1,
+        "p": 97,
+        "scalar_power": 96
+      },
+      {
+        "Legendre_2": -1,
+        "p": 997,
+        "scalar_power": 998
+      }
+    ],
+    "individual_angular_error_in_turns": "3/(10 p^2)",
+    "inert_primes": 87,
+    "odd_primes_through_997": 167,
+    "pair_error_in_unfolded_units": "3/(5p)",
+    "split_primes": 80,
+    "tested_exclusion_window": [
+      "2/5",
+      "3/5"
+    ]
+  },
+  "rational_Dirichlet_toys": [
+    {
+      "K": 8,
+      "N": 2,
+      "centered_phase_displacements": [
+        "1/11",
+        "2/17"
+      ],
+      "exact_rational_period": 187,
+      "first_index": 0,
+      "pigeonhole_limit": 64,
+      "recurrence_power": 12,
+      "second_index": 12
+    },
+    {
+      "K": 27,
+      "N": 3,
+      "centered_phase_displacements": [
+        "-1/31",
+        "1/37",
+        "-1/41"
+      ],
+      "exact_rational_period": 47027,
+      "first_index": 555,
+      "pigeonhole_limit": 19683,
+      "recurrence_power": 316,
+      "second_index": 871
+    },
+    {
+      "K": 64,
+      "N": 4,
+      "centered_phase_displacements": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "exact_rational_period": 23,
+      "first_index": 0,
+      "pigeonhole_limit": 16777216,
+      "recurrence_power": 23,
+      "second_index": 23
+    },
+    {
+      "K": 125,
+      "N": 5,
+      "centered_phase_displacements": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "exact_rational_period": 77,
+      "first_index": 0,
+      "pigeonhole_limit": 30517578125,
+      "recurrence_power": 77,
+      "second_index": 77
+    },
+    {
+      "K": 5,
+      "N": 4,
+      "centered_phase_displacements": [
+        "1/9",
+        "2/17",
+        "-1/19",
+        "0"
+      ],
+      "exact_rational_period": 2907,
+      "first_index": 15,
+      "pigeonhole_limit": 625,
+      "recurrence_power": 46,
+      "second_index": 61
+    }
+  ],
+  "scope": "exact prime Weyl/grid arithmetic and rational toy scope checks; no kicked finite experiment",
+  "status": "pass",
+  "uniform_origin_interval_law": [
+    {
+      "case": "recurrence_12",
+      "hit_bound": "3/4",
+      "hit_probability": "197/374",
+      "irrelevant_endpoint_count": 4,
+      "mean_count": "1",
+      "window": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    {
+      "case": "recurrence_12",
+      "hit_bound": "5/8",
+      "hit_probability": "601/1496",
+      "irrelevant_endpoint_count": 4,
+      "mean_count": "3/4",
+      "window": [
+        "0",
+        "3/4"
+      ]
+    },
+    {
+      "case": "recurrence_12",
+      "hit_bound": "7/20",
+      "hit_probability": "237/1870",
+      "irrelevant_endpoint_count": 4,
+      "mean_count": "1/5",
+      "window": [
+        "2/5",
+        "3/5"
+      ]
+    },
+    {
+      "case": "recurrence_12",
+      "hit_bound": "3/4",
+      "hit_probability": "197/374",
+      "irrelevant_endpoint_count": 4,
+      "mean_count": "1",
+      "window": [
+        "-9/2",
+        "-7/2"
+      ]
+    },
+    {
+      "case": "recurrence_12",
+      "hit_bound": "1/4",
+      "hit_probability": "0",
+      "irrelevant_endpoint_count": 0,
+      "mean_count": "0",
+      "window": [
+        "11/30",
+        "11/30"
+      ]
+    },
+    {
+      "case": "recurrence_12",
+      "hit_bound": "1",
+      "hit_probability": "1",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "14",
+      "window": [
+        "-5",
+        "9"
+      ]
+    },
+    {
+      "case": "recurrence_316",
+      "hit_bound": "11/27",
+      "hit_probability": "1351/3441",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "1",
+      "window": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    {
+      "case": "recurrence_316",
+      "hit_bound": "35/108",
+      "hit_probability": "1419/4588",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "3/4",
+      "window": [
+        "0",
+        "3/4"
+      ]
+    },
+    {
+      "case": "recurrence_316",
+      "hit_bound": "19/135",
+      "hit_probability": "2167/17205",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "1/5",
+      "window": [
+        "2/5",
+        "3/5"
+      ]
+    },
+    {
+      "case": "recurrence_316",
+      "hit_bound": "11/27",
+      "hit_probability": "1351/3441",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "1",
+      "window": [
+        "-9/2",
+        "-7/2"
+      ]
+    },
+    {
+      "case": "recurrence_316",
+      "hit_bound": "2/27",
+      "hit_probability": "0",
+      "irrelevant_endpoint_count": 0,
+      "mean_count": "0",
+      "window": [
+        "11/30",
+        "11/30"
+      ]
+    },
+    {
+      "case": "recurrence_316",
+      "hit_bound": "1",
+      "hit_probability": "1",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "14",
+      "window": [
+        "-5",
+        "9"
+      ]
+    },
+    {
+      "case": "recurrence_23",
+      "hit_bound": "9/32",
+      "hit_probability": "1/4",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "1",
+      "window": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    {
+      "case": "recurrence_23",
+      "hit_bound": "7/32",
+      "hit_probability": "3/16",
+      "irrelevant_endpoint_count": 1,
+      "mean_count": "3/4",
+      "window": [
+        "0",
+        "3/4"
+      ]
+    },
+    {
+      "case": "recurrence_23",
+      "hit_bound": "13/160",
+      "hit_probability": "1/20",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "1/5",
+      "window": [
+        "2/5",
+        "3/5"
+      ]
+    },
+    {
+      "case": "recurrence_23",
+      "hit_bound": "9/32",
+      "hit_probability": "1/4",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "1",
+      "window": [
+        "-9/2",
+        "-7/2"
+      ]
+    },
+    {
+      "case": "recurrence_23",
+      "hit_bound": "1/32",
+      "hit_probability": "0",
+      "irrelevant_endpoint_count": 0,
+      "mean_count": "0",
+      "window": [
+        "11/30",
+        "11/30"
+      ]
+    },
+    {
+      "case": "recurrence_23",
+      "hit_bound": "1",
+      "hit_probability": "1",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "14",
+      "window": [
+        "-5",
+        "9"
+      ]
+    },
+    {
+      "case": "recurrence_77",
+      "hit_bound": "27/125",
+      "hit_probability": "1/5",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "1",
+      "window": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    {
+      "case": "recurrence_77",
+      "hit_bound": "83/500",
+      "hit_probability": "3/20",
+      "irrelevant_endpoint_count": 1,
+      "mean_count": "3/4",
+      "window": [
+        "0",
+        "3/4"
+      ]
+    },
+    {
+      "case": "recurrence_77",
+      "hit_bound": "7/125",
+      "hit_probability": "1/25",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "1/5",
+      "window": [
+        "2/5",
+        "3/5"
+      ]
+    },
+    {
+      "case": "recurrence_77",
+      "hit_bound": "27/125",
+      "hit_probability": "1/5",
+      "irrelevant_endpoint_count": 2,
+      "mean_count": "1",
+      "window": [
+        "-9/2",
+        "-7/2"
+      ]
+    },
+    {
+      "case": "recurrence_77",
+      "hit_bound": "2/125",
+      "hit_probability": "0",
+      "irrelevant_endpoint_count": 0,
+      "mean_count": "0",
+      "window": [
+        "11/30",
+        "11/30"
+      ]
+    },
+    {
+      "case": "recurrence_77",
+      "hit_bound": "1",
+      "hit_probability": "1",
+      "irrelevant_endpoint_count": 1,
+      "mean_count": "14",
+      "window": [
+        "-5",
+        "9"
+      ]
+    },
+    {
+      "case": "recurrence_46",
+      "hit_bound": "13/20",
+      "hit_probability": "543/1292",
+      "irrelevant_endpoint_count": 8,
+      "mean_count": "1",
+      "window": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    {
+      "case": "recurrence_46",
+      "hit_bound": "47/80",
+      "hit_probability": "1849/5168",
+      "irrelevant_endpoint_count": 7,
+      "mean_count": "3/4",
+      "window": [
+        "0",
+        "3/4"
+      ]
+    },
+    {
+      "case": "recurrence_46",
+      "hit_bound": "9/20",
+      "hit_probability": "479/3060",
+      "irrelevant_endpoint_count": 8,
+      "mean_count": "1/5",
+      "window": [
+        "2/5",
+        "3/5"
+      ]
+    },
+    {
+      "case": "recurrence_46",
+      "hit_bound": "13/20",
+      "hit_probability": "543/1292",
+      "irrelevant_endpoint_count": 8,
+      "mean_count": "1",
+      "window": [
+        "-9/2",
+        "-7/2"
+      ]
+    },
+    {
+      "case": "recurrence_46",
+      "hit_bound": "2/5",
+      "hit_probability": "0",
+      "irrelevant_endpoint_count": 0,
+      "mean_count": "0",
+      "window": [
+        "11/30",
+        "11/30"
+      ]
+    },
+    {
+      "case": "recurrence_46",
+      "hit_bound": "1",
+      "hit_probability": "1",
+      "irrelevant_endpoint_count": 8,
+      "mean_count": "14",
+      "window": [
+        "-5",
+        "9"
+      ]
+    },
+    {
+      "case": "exact_boundary_cluster",
+      "hit_bound": "11/27",
+      "hit_probability": "11/27",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "1",
+      "window": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    {
+      "case": "exact_boundary_cluster",
+      "hit_bound": "35/108",
+      "hit_probability": "35/108",
+      "irrelevant_endpoint_count": 5,
+      "mean_count": "3/4",
+      "window": [
+        "0",
+        "3/4"
+      ]
+    },
+    {
+      "case": "exact_boundary_cluster",
+      "hit_bound": "19/135",
+      "hit_probability": "19/135",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "1/5",
+      "window": [
+        "2/5",
+        "3/5"
+      ]
+    },
+    {
+      "case": "exact_boundary_cluster",
+      "hit_bound": "11/27",
+      "hit_probability": "11/27",
+      "irrelevant_endpoint_count": 6,
+      "mean_count": "1",
+      "window": [
+        "-9/2",
+        "-7/2"
+      ]
+    },
+    {
+      "case": "exact_boundary_cluster",
+      "hit_bound": "2/27",
+      "hit_probability": "0",
+      "irrelevant_endpoint_count": 0,
+      "mean_count": "0",
+      "window": [
+        "11/30",
+        "11/30"
+      ]
+    },
+    {
+      "case": "exact_boundary_cluster",
+      "hit_bound": "1",
+      "hit_probability": "1",
+      "irrelevant_endpoint_count": 5,
+      "mean_count": "14",
+      "window": [
+        "-5",
+        "9"
+      ]
+    }
+  ],
+  "verifier_sha256": "2b40d45a23caa4e71e33ad6d143439d9776f3c684b5bc893faea04f86287c07b"
+}

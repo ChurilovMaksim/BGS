@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4e6e34b6cbf0474fd512cf2301b1328ee1846846",
+ "source_blob_sha": "8429807514d8307e05e3117d6ebcce34caf60751",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22012,6 +22012,127 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-534",
+   "title": "Actual pinned-scope contrast for the shrinking native Sine2 family",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A real finite cat-map comparison and a genuine same-clock Dirichlet recurrence sequence show why auxiliary compatible Sine2 does not determine the distinguished pinned return. Not a statement about the fixed literal Heisenberg limit.",
+   "evidence": [
+    "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_auxiliary_scope_comparison.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-535",
+   "title": "Auxiliary microscopic Sine2 in shrinking neighborhoods of any compatible boundary center",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Conditional auxiliary point process with t_N=N^-3 and polynomially late clocks, and shrinking compatible boundary windows, not the individual distinguished twist.",
+   "evidence": [
+    "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_bloch_conditional_boxes.py",
+    "computations/verification/replay_native_fgr_twisted_resolvent.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFGRTwistedResolventGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-536",
+   "title": "Literal projective Haar equidistribution of actual compatible returns at fixed dimension",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Every fixed odd dimension at original tau=10^-80, actual compatible-twist average at individual clock m→∞. No pin, uniform clock rate or Heisenberg limit.",
+   "evidence": [
+    "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_algebraic_parameter_rigidity.py",
+    "computations/verification/replay_native_bloch_block_cover_holonomy.py",
+    "computations/verification/replay_affine_block_cover_gauges.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeAlgebraicParameterRigidityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-537",
+   "title": "Computable delayed literal compatible Sine2 with an actual same-clock pinned exception",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal coupling but dimension-dependent extremely delayed clock, averaged compatible boundary and independent origin. Gives explicit computability without useful onset bound and an exact pinned-collapse sequence, not m∼N.",
+   "evidence": [
+    "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_literal_clock_search.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

@@ -1,0 +1,134 @@
+{
+  "fixtures": [
+    {
+      "certificate": {
+        "certified_power_norm_upper": "8373361081/9663676416",
+        "cutoff_columns": 4,
+        "cutoff_error": "1/4294967296",
+        "dovetail_budget": 31,
+        "exact_true_power_norm": "13286025/16777216",
+        "power": 12,
+        "series_error": "1/28697814",
+        "series_order": 15,
+        "uniform_contraction": "7/8"
+      },
+      "dimension": 9,
+      "missed_candidates": {
+        "error_alone_too_large": 2330,
+        "power_plus_error_too_large": 962
+      },
+      "number_of_cutoff_pairs": 243,
+      "repeated_stable_eigenvalue": "3/4",
+      "thresholds": [
+        {
+          "area": "1/77",
+          "checked_clocks": [
+            1,
+            11,
+            12,
+            13,
+            1800,
+            1801,
+            1802,
+            1813,
+            1839
+          ],
+          "normalized_tolerance": "1/23",
+          "threshold": 1801,
+          "widths": [
+            "1/7",
+            "1/11"
+          ]
+        },
+        {
+          "area": "1/77",
+          "checked_clocks": [
+            1,
+            11,
+            12,
+            13,
+            2556,
+            2557,
+            2558,
+            2569,
+            2595
+          ],
+          "normalized_tolerance": "1/100000",
+          "threshold": 2557,
+          "widths": [
+            "1/7",
+            "1/11"
+          ]
+        }
+      ],
+      "transient_norm": "9/4"
+    },
+    {
+      "certificate": {
+        "certified_power_norm_upper": "371313509003700165322075898513/428456067194880000000000000000",
+        "cutoff_columns": 4,
+        "cutoff_error": "1/4294967296",
+        "dovetail_budget": 41,
+        "exact_true_power_norm": "122406567936/152587890625",
+        "power": 16,
+        "series_error": "1/20920706406",
+        "series_order": 21,
+        "uniform_contraction": "7/8"
+      },
+      "dimension": 10,
+      "missed_candidates": {
+        "error_alone_too_large": 4611,
+        "power_plus_error_too_large": 2063
+      },
+      "number_of_cutoff_pairs": 365,
+      "repeated_stable_eigenvalue": "4/5",
+      "thresholds": [
+        {
+          "area": "1/1643",
+          "checked_clocks": [
+            1,
+            15,
+            16,
+            17,
+            3280,
+            3281,
+            3282,
+            3297,
+            3331
+          ],
+          "normalized_tolerance": "1/23",
+          "threshold": 3281,
+          "widths": [
+            "1/31",
+            "1/53"
+          ]
+        },
+        {
+          "area": "1/1643",
+          "checked_clocks": [
+            1,
+            15,
+            16,
+            17,
+            4288,
+            4289,
+            4290,
+            4305,
+            4339
+          ],
+          "normalized_tolerance": "1/100000",
+          "threshold": 4289,
+          "widths": [
+            "1/31",
+            "1/53"
+          ]
+        }
+      ],
+      "transient_norm": "87/40"
+    }
+  ],
+  "method": "norm of q-power + exact telescoping error, then trace-class factor and all-subsequent-powers envelope",
+  "scope": "synthetic exact rational/nonnormal cutoff search and left trace twists; not a native analytic estimate",
+  "status": "pass",
+  "verifier_sha256": "9563cd314947cbdd6913e91e2f2338de65ceee39ec56eac30082989f0e09d5eb"
+}

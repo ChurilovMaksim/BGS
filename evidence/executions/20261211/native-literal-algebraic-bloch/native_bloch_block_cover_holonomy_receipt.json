@@ -1,0 +1,243 @@
+{
+  "cover_fixtures": [
+    {
+      "case": "two degree-49 components swapped, degree-9 component fixed",
+      "clocks": [
+        {
+          "base_fixed": 4,
+          "clock": 1,
+          "fixed_sheets_over_every_base_root": 4,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        },
+        {
+          "base_fixed": 32,
+          "clock": 2,
+          "fixed_sheets_over_every_base_root": 96,
+          "normalized_fixed_sheet_count": 3,
+          "preserved_components": 3
+        },
+        {
+          "base_fixed": 196,
+          "clock": 3,
+          "fixed_sheets_over_every_base_root": 196,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        }
+      ],
+      "component_permutation": [
+        1,
+        0,
+        2
+      ],
+      "coordinate_integer_shears": [
+        [
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          7,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          2,
+          3
+        ]
+      ],
+      "counts": {
+        "separately_solved_affine_roots": 296,
+        "sheet_gauge_conjugacies": 24824
+      },
+      "degrees": [
+        49,
+        49,
+        9
+      ]
+    },
+    {
+      "case": "degree-63 affine shear fixed, two labels swapped",
+      "clocks": [
+        {
+          "base_fixed": 4,
+          "clock": 1,
+          "fixed_sheets_over_every_base_root": 4,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        },
+        {
+          "base_fixed": 32,
+          "clock": 2,
+          "fixed_sheets_over_every_base_root": 96,
+          "normalized_fixed_sheet_count": 3,
+          "preserved_components": 3
+        },
+        {
+          "base_fixed": 196,
+          "clock": 3,
+          "fixed_sheets_over_every_base_root": 196,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        }
+      ],
+      "component_permutation": [
+        0,
+        2,
+        1
+      ],
+      "coordinate_integer_shears": [
+        [
+          3,
+          4,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          7,
+          2,
+          5
+        ]
+      ],
+      "counts": {
+        "separately_solved_affine_roots": 296,
+        "sheet_gauge_conjugacies": 15080
+      },
+      "degrees": [
+        63,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "connected degree-25 affine wrap",
+      "clocks": [
+        {
+          "base_fixed": 4,
+          "clock": 1,
+          "fixed_sheets_over_every_base_root": 4,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        },
+        {
+          "base_fixed": 32,
+          "clock": 2,
+          "fixed_sheets_over_every_base_root": 32,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        },
+        {
+          "base_fixed": 196,
+          "clock": 3,
+          "fixed_sheets_over_every_base_root": 196,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        },
+        {
+          "base_fixed": 1152,
+          "clock": 4,
+          "fixed_sheets_over_every_base_root": 1152,
+          "normalized_fixed_sheet_count": 1,
+          "preserved_components": 1
+        }
+      ],
+      "component_permutation": [
+        0
+      ],
+      "coordinate_integer_shears": [
+        [
+          3,
+          4,
+          2,
+          3
+        ]
+      ],
+      "counts": {
+        "separately_solved_affine_roots": 1384,
+        "sheet_gauge_conjugacies": 34600
+      },
+      "degrees": [
+        25
+      ]
+    },
+    {
+      "case": "two globally labeled sheets, nontrivial component permutation",
+      "clocks": [
+        {
+          "base_fixed": 4,
+          "clock": 1,
+          "fixed_sheets_over_every_base_root": 0,
+          "normalized_fixed_sheet_count": 0,
+          "preserved_components": 0
+        },
+        {
+          "base_fixed": 32,
+          "clock": 2,
+          "fixed_sheets_over_every_base_root": 64,
+          "normalized_fixed_sheet_count": 2,
+          "preserved_components": 2
+        },
+        {
+          "base_fixed": 196,
+          "clock": 3,
+          "fixed_sheets_over_every_base_root": 0,
+          "normalized_fixed_sheet_count": 0,
+          "preserved_components": 0
+        },
+        {
+          "base_fixed": 1152,
+          "clock": 4,
+          "fixed_sheets_over_every_base_root": 2304,
+          "normalized_fixed_sheet_count": 2,
+          "preserved_components": 2
+        }
+      ],
+      "component_permutation": [
+        1,
+        0
+      ],
+      "coordinate_integer_shears": [
+        [
+          3,
+          4,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          2,
+          3
+        ]
+      ],
+      "counts": {
+        "separately_solved_affine_roots": 2368,
+        "sheet_gauge_conjugacies": 2768
+      },
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  ],
+  "holonomy": {
+    "exact_holonomy_eigenvalues_with_multiplicity": 2940,
+    "monomial_block_holonomies": 168,
+    "primitive_block_root_ratio_checks": 2633
+  },
+  "scope": "synthetic exact finite covers/monomial holonomies; no native Haar inference",
+  "status": "pass",
+  "subsequence_warning": "all sheets fixed on all even clocks does not force the component permutation to be trivial",
+  "verifier_sha256": "c46d37d5d8ef3c8d252b9a9cc3d8482980f4bb3237fdf4aa378ad08d0e6f41b3"
+}

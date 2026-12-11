@@ -1,0 +1,162 @@
+{
+  "finite_cover_fixtures": [
+    {
+      "N": 3,
+      "clock": 1,
+      "determinant": 4,
+      "different_finite_cutoff_orders": 4,
+      "exact_noncommutation_counterexample": true,
+      "finite_exact_supported_diagonal_indices": 279,
+      "flat_weighted_twisted_averages": 5,
+      "gauge_alias_counts": [
+        {
+          "alias_count": 1,
+          "bandwidth": 1,
+          "nonzero_alias_count": 0
+        },
+        {
+          "alias_count": 9,
+          "bandwidth": 3,
+          "nonzero_alias_count": 8
+        },
+        {
+          "alias_count": 81,
+          "bandwidth": 8,
+          "nonzero_alias_count": 80
+        }
+      ],
+      "gcd": 1,
+      "ker_A_alias_tests": 855,
+      "partial_trace_reindex_identities": 5
+    },
+    {
+      "N": 7,
+      "clock": 3,
+      "determinant": 196,
+      "different_finite_cutoff_orders": 4,
+      "exact_noncommutation_counterexample": true,
+      "finite_exact_supported_diagonal_indices": 735,
+      "flat_weighted_twisted_averages": 5,
+      "gauge_alias_counts": [
+        {
+          "alias_count": 1,
+          "bandwidth": 1,
+          "nonzero_alias_count": 0
+        },
+        {
+          "alias_count": 1,
+          "bandwidth": 3,
+          "nonzero_alias_count": 0
+        },
+        {
+          "alias_count": 1,
+          "bandwidth": 8,
+          "nonzero_alias_count": 0
+        }
+      ],
+      "gcd": 7,
+      "ker_A_alias_tests": 4655,
+      "partial_trace_reindex_identities": 5
+    },
+    {
+      "N": 9,
+      "clock": 2,
+      "determinant": 32,
+      "different_finite_cutoff_orders": 1,
+      "exact_noncommutation_counterexample": true,
+      "finite_exact_supported_diagonal_indices": 1215,
+      "flat_weighted_twisted_averages": 5,
+      "gauge_alias_counts": [
+        {
+          "alias_count": 1,
+          "bandwidth": 1,
+          "nonzero_alias_count": 0
+        },
+        {
+          "alias_count": 1,
+          "bandwidth": 3,
+          "nonzero_alias_count": 0
+        },
+        {
+          "alias_count": 15,
+          "bandwidth": 8,
+          "nonzero_alias_count": 14
+        }
+      ],
+      "gcd": 1,
+      "ker_A_alias_tests": 7695,
+      "partial_trace_reindex_identities": 5
+    }
+  ],
+  "positive_box_fixtures": [
+    {
+      "empty_trimmed_boxes": 2,
+      "full_side_boxes": 3,
+      "grid": 6,
+      "kernel": "sampled_powered_Fejer_1",
+      "margin": 1,
+      "normalized_convolutions": 14,
+      "pointwise_sandwich_checks": 252,
+      "positive_measure_sandwich_checks": 7,
+      "product_tail": "11/36"
+    },
+    {
+      "empty_trimmed_boxes": 2,
+      "full_side_boxes": 3,
+      "grid": 6,
+      "kernel": "sampled_powered_Fejer_3",
+      "margin": 1,
+      "normalized_convolutions": 14,
+      "pointwise_sandwich_checks": 252,
+      "positive_measure_sandwich_checks": 7,
+      "product_tail": "119/3600"
+    },
+    {
+      "empty_trimmed_boxes": 2,
+      "full_side_boxes": 3,
+      "grid": 6,
+      "kernel": "sampled_powered_Fejer_6",
+      "margin": 1,
+      "normalized_convolutions": 14,
+      "pointwise_sandwich_checks": 252,
+      "positive_measure_sandwich_checks": 7,
+      "product_tail": "5555/7717284"
+    },
+    {
+      "empty_trimmed_boxes": 2,
+      "full_side_boxes": 3,
+      "grid": 11,
+      "kernel": "positive_rational_fixture",
+      "margin": 1,
+      "normalized_convolutions": 14,
+      "pointwise_sandwich_checks": 847,
+      "positive_measure_sandwich_checks": 7,
+      "product_tail": "149849400280065/1275749307122689"
+    },
+    {
+      "empty_trimmed_boxes": 5,
+      "full_side_boxes": 3,
+      "grid": 17,
+      "kernel": "positive_rational_fixture",
+      "margin": 2,
+      "normalized_convolutions": 14,
+      "pointwise_sandwich_checks": 2023,
+      "positive_measure_sandwich_checks": 7,
+      "product_tail": "1424678412725603335429365686327115777/385571569194566290604629606107346698241"
+    },
+    {
+      "empty_trimmed_boxes": 5,
+      "full_side_boxes": 3,
+      "grid": 23,
+      "kernel": "positive_rational_fixture",
+      "margin": 3,
+      "normalized_convolutions": 14,
+      "pointwise_sandwich_checks": 3703,
+      "positive_measure_sandwich_checks": 7,
+      "product_tail": "230031066743092430017210067726008897452916081096900846562324762329089/8008008189877161877440987366289731809734525738186210442046362159035711489"
+    }
+  ],
+  "scope": "synthetic exact Fourier and positive-box fixtures, not a native conditional-law simulation",
+  "status": "pass",
+  "verifier_sha256": "76c7f85a154829d34982182b645b1381520b770cf081a9ef6acb6d5fdec8250c"
+}
