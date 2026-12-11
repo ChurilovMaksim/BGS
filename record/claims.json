@@ -14709,6 +14709,80 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Controlled character and ℓ²/ℓ¹ comparison of genuine coordinate shadow sectors to the original physical winding autocorrelation, including the terminal Weyl phase. On the stated post-Heisenberg compact band the exact identity shadow tends to one and each individual nonzero sector is negligible; exponentially many sectors can still contribute together."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-487",
+      "title": "Native second-clock dimension mean and two analytic dephasing scales",
+      "source": "mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md",
+      "dependencies": [
+        "BGS-TRACE-443",
+        "BGS-TRACE-481"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-fixed-second-clock/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_second_clock_dephasing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSecondClockDephasingGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed physical τ=10^-80, m=2: each odd mod-16 dimension-Cesàro mean differs from 3/2 by <10^-68, with two persistent frequencies and an explicit variance lower bound. Separately, common varying τ_X has two exact dephasing scales. Neither statement determines microscopic BGS at the genuinely Heisenberg clock."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-488",
+      "title": "Strictly positive literal cubic balanced forward renewal coefficient",
+      "source": "mathematics/fixed-map/physical_native_forward_balanced_two_two_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-467",
+        "BGS-TRACE-481"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-fixed-second-clock/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_forward_two_two_replay_20261211.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ForwardBalancedTwoTwoNumerals20261211.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The limiting mean-zero native forward trace-log coefficient [z^2 w^2] lies between .0015 τ^3 and .0017 τ^3 at the literal fixed coupling. Its exact cubic Fourier coefficient is checked. No growing-clock or whole unweighted form-factor assertion."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-489",
+      "title": "Physical fixed-bidegree off-balance selection of the forward trace log",
+      "source": "mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-467",
+        "BGS-TRACE-481",
+        "BGS-TRACE-488"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-fixed-second-clock/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_forward_two_two_replay_20261211.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At each fixed unequal bidegree the actual native forward trace-log coefficients vanish in the large-dimension limit, including lengths one and two by exact alias-safe phase separation. Small compact bidisks consequently give angular balance of the total unresolved trace log. Equal growing bidegrees and Heisenberg coefficients are not evaluated."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "565638648a5b826f91a918371e3ba52be1e6e33b",
+ "source_blob_sha": "63f81ea68c2872bf59fb097510abdc91ca733b88",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -20585,6 +20585,96 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-487",
+   "title": "Native second-clock dimension mean and two analytic dephasing scales",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed physical τ=10^-80, m=2: each odd mod-16 dimension-Cesàro mean differs from 3/2 by <10^-68, with two persistent frequencies and an explicit variance lower bound. Separately, common varying τ_X has two exact dephasing scales. Neither statement determines microscopic BGS at the genuinely Heisenberg clock.",
+   "evidence": [
+    "evidence/executions/20261211/native-fixed-second-clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_second_clock_dephasing.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSecondClockDephasingGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-488",
+   "title": "Strictly positive literal cubic balanced forward renewal coefficient",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "The limiting mean-zero native forward trace-log coefficient [z^2 w^2] lies between .0015 τ^3 and .0017 τ^3 at the literal fixed coupling. Its exact cubic Fourier coefficient is checked. No growing-clock or whole unweighted form-factor assertion.",
+   "evidence": [
+    "evidence/executions/20261211/native-fixed-second-clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/native_forward_two_two_replay_20261211.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/ForwardBalancedTwoTwoNumerals20261211.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-489",
+   "title": "Physical fixed-bidegree off-balance selection of the forward trace log",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At each fixed unequal bidegree the actual native forward trace-log coefficients vanish in the large-dimension limit, including lengths one and two by exact alias-safe phase separation. Small compact bidisks consequently give angular balance of the total unresolved trace log. Equal growing bidegrees and Heisenberg coefficients are not evaluated.",
+   "evidence": [
+    "evidence/executions/20261211/native-fixed-second-clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/native_forward_two_two_replay_20261211.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

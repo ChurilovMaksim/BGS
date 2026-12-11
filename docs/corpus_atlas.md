@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**721 maintained proof notes; 10 topic views; 569 core claim IDs.**
+**724 maintained proof notes; 10 topic views; 572 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 477 |
+| proved | 480 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 519 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 522 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -403,7 +403,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [The complete one-particle unequal-occupation shell cancels in the original fixed-map form factor](../mathematics/fixed-map/physical_native_first_unequal_shell.md) | `BGS-TRACE-451` (proved) |
 | [A positive information budget for native force discrepancies at arbitrary growing clocks](../mathematics/fixed-map/physical_native_force_information_budget.md) | `BGS-TRACE-482` (proved) |
+| [A positive balanced two-step coefficient of the physical forward renewal log](../mathematics/fixed-map/physical_native_forward_balanced_two_two_20261211.md) | `BGS-TRACE-488` (proved) |
 | [Uniform classical position distortion and the compressed forward bidisk](../mathematics/fixed-map/physical_native_forward_position_distortion_20261211.md) | `BGS-TRACE-481` (proved) |
+| [Off-balanced fixed coefficients of the actual forward trace logarithm](../mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md) | `BGS-TRACE-489` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
@@ -420,6 +422,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
+| [The genuine second-clock dimension mean and its two distinct dephasing scales](../mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md) | `BGS-TRACE-487` (proved) |
 | [Exact deck holonomy and a moving Weyl frame for individual bare-difference shadows](../mathematics/fixed-map/physical_native_shadow_monodromy_gauge.md) | `BGS-TRACE-484` (proved) |
 | [A uniform one-step offset gap, coherent-word entropy floor, and measured-register predictability](../mathematics/fixed-map/physical_native_single_step_offset_entropy.md) | `BGS-TRACE-483` (proved) |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
