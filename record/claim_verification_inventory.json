@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b9ebc7a57b51ecf041e5bf857f99b5c5b37837dd",
+ "source_blob_sha": "4c54a8d5364fb89d4e92bdda8fb483222e39c041",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -21563,6 +21563,94 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-519",
+   "title": "Physical long-arc Dirichlet angular boundary functional calculus",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A single original interaction-picture HS boundary phase controls all smooth centered filters with a genuine limiting scalar angle. Does not evaluate the full signed channel or the Floquet spectrum.",
+   "evidence": [
+    "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_boundary_finite.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-520",
+   "title": "Physical non-Haar centered angular law and a lacunary quadratic boundary response",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed-kick boundary-angle moment is nonzero; its coefficientwise small-coupling response is not a finite signed measure and gives a TV lower bound. This is not a native Floquet phase law.",
+   "evidence": [
+    "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_boundary_lacunary_response.py",
+    "computations/verification/certify_boundary_harmonic_constants.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/DirichletBoundaryResponseGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-521",
+   "title": "Non-Haar fixed-phase law of an actual single-copy relative Dirichlet echo",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Numerical endpoint convention and fixed-phase unwrapped echo yield a genuine relative evolution with non-Haar eigenvalues. The operator is U^{-ell}E_ell, not U itself.",
+   "evidence": [
+    "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_numeric_endpoint_echo.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

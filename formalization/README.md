@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The [Dirichlet boundary response guard](Bgs/DirichletBoundaryResponseGuard.lean) checks exact finite arithmetic for TRACE-520, not Egorov or the full analytic phase law.
+
 The [literal joint lattice](Bgs/NativeLiteralJointPhaseLatticeGuard.lean) and [trace support](Bgs/NativeLiteralTraceSupportRecurrenceGuard.lean) guards check selected exact finite inequalities for TRACE-517–518, not the analytic dimension-average theorems.
 
 Third-clock, cyclotomic, and joint exhaustion guards check selected exact finite identities for TRACE-513–516, not the analytic dimension-average theorems.

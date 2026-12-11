@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-519–521 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-517–518 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-513–516 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1043,7 +1045,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**601 registered claims: 509 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**604 registered claims: 512 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1209,7 +1211,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (492 claims)
+### TRACE family (495 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1705,5 +1707,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-516` | **PROVED** | Exact exhaustion ranks for the varying-coupling native three-clock action torus |
 | `BGS-TRACE-517` | **PROVED** | Named-parameter joint native trace law through exact action-lattice nonresonance |
 | `BGS-TRACE-518` | **PROVED** | Rare native fixed-clock recurrence and quantitative attainable trace support |
+| `BGS-TRACE-519` | **PROVED** | Physical long-arc Dirichlet angular boundary functional calculus |
+| `BGS-TRACE-520` | **PROVED** | Physical non-Haar centered angular law and a lacunary quadratic boundary response |
+| `BGS-TRACE-521` | **PROVED** | Non-Haar fixed-phase law of an actual single-copy relative Dirichlet echo |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
