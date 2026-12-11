@@ -15131,6 +15131,82 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "A separate nonzero-class bound before summing individual terms, with a sharp lattice variational criterion; not a full form-factor estimate."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-504",
+      "title": "Compatible Bloch low-mode control cannot alone determine the pinned return",
+      "source": "mathematics/fixed-map/physical_native_bloch_pinned_nonidentifiability.md",
+      "dependencies": [
+        "BGS-TRACE-502"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-sheet-dominance/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_bloch_nonidentifiability.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Sharp abstract information obstruction, including time-consistent comparatively nonuniform analytic cocycles. These are not the physical native map and are not counterexamples to its BGS claim."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-505",
+      "title": "Actual fixed-kick long arc four-sheet Choi dominance and mixed-skeleton bound",
+      "source": "mathematics/fixed-map/physical_native_four_sheet_principal_channel.md",
+      "dependencies": [
+        "BGS-TRACE-496",
+        "BGS-TRACE-498",
+        "BGS-TRACE-501"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-sheet-dominance/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_four_sheet_taylor.py",
+        "computations/verification/replay_literal_four_choi.py",
+        "computations/verification/replay_quarter_register_geometry.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FourSheetPrincipalGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For original closed quantization, integer open sheet depolarizes, full principal Choi is dominated by four copies, and all individual mixed skeletons are controlled. Does not sum all skeletons or settle Sine2."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-506",
+      "title": "Logarithmic-clock sheet dominance for general analytically kicked hyperbolic cats",
+      "source": "mathematics/fixed-map/physical_general_cat_dirichlet_sheet_dominance.md",
+      "dependencies": [
+        "BGS-TRACE-498",
+        "BGS-TRACE-505"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-sheet-dominance/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_general_dirichlet_sheet.py",
+        "computations/verification/replay_general_dirichlet_channel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GeneralDirichletSheetGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For odd grids coprime to the polarized transfer entry c and sufficiently small fixed analytic kick, integer sheet depolarizes and the principal channel is CP dominated by |c| times depolarization. Full principal depolarization if |c|=1; not a full spectral statistics result."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

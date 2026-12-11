@@ -1933,3 +1933,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-500–503.** Exact original Weyl deck cutoffs, near-grid compatible Bloch means, and an individual-history Pell action bound. The original signed Heisenberg sum remains open.
+
+
+**TRACE-504–506.** Fixed-kick long principal arc channel bounds and general sheet theorem; compatible Bloch low-mode nonidentifiability in abstract comparators. The original signed Heisenberg sum remains open.

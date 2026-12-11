@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**738 maintained proof notes; 10 topic views; 586 core claim IDs.**
+**741 maintained proof notes; 10 topic views; 589 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 494 |
+| proved | 497 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 536 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 539 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -363,6 +363,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exponential signed split at constant matching length](../mathematics/fixed-map/physical_fixed_block_thinned_exterior_20261208.md) | Consult proof and full ledger |
 | [The complete one-kick Weyl matrix at fixed coupling](../mathematics/fixed-map/physical_full_deck_weyl_matrix_20261208.md) | Consult proof and full ledger |
 | [The microscopic pair law is equivalent to one two-mark energy law](../mathematics/fixed-map/physical_full_pair_equivalence_two_primitive_marks_20261209.md) | Consult proof and full ledger |
+| [Finite sheet dominance for genuine Dirichlet arc channels of analytic kicked cats](../mathematics/fixed-map/physical_general_cat_dirichlet_sheet_dominance.md) | `BGS-TRACE-506` (proved) |
 | [A nonzero physical correction to the complete balanced D=2 sector, at every ordinary Heisenberg time on the ternary tower](../mathematics/fixed-map/physical_genus_one_centered_nonvanishing.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
 | [All-independent-root long-shadow interference beyond half a clock, and a literal obstruction at half](../mathematics/fixed-map/physical_half_clock_signed_collision_20261208.md) | Consult proof and full ledger |
@@ -392,6 +393,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [Near-grid-scale equidistribution of positive compatible Bloch return energy](../mathematics/fixed-map/physical_native_bloch_near_grid_energy.md) | `BGS-TRACE-502` (proved) |
+| [What near-grid Bloch equidistribution cannot determine at the pinned point](../mathematics/fixed-map/physical_native_bloch_pinned_nonidentifiability.md) | `BGS-TRACE-504` (proved) |
 | [A full signed path Ward identity with exact Pell fibers](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | `BGS-TRACE-471` (proved) |
 | [The nontrivial native Heisenberg return requires many integer-force discrepancies larger than 20,000](../mathematics/fixed-map/physical_native_bounded_integer_force_escape.md) | `BGS-TRACE-478` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
@@ -411,6 +413,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A positive balanced two-step coefficient of the physical forward renewal log](../mathematics/fixed-map/physical_native_forward_balanced_two_two_20261211.md) | `BGS-TRACE-488` (proved) |
 | [Uniform classical position distortion and the compressed forward bidisk](../mathematics/fixed-map/physical_native_forward_position_distortion_20261211.md) | `BGS-TRACE-481` (proved) |
 | [Off-balanced fixed coefficients of the actual forward trace logarithm](../mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md) | `BGS-TRACE-489` (proved) |
+| [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
