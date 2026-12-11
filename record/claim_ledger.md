@@ -1909,3 +1909,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-475–477.** Variable-incidence histogram suppression, general exact-bin Ward screening, and absolute clean partial-reorder removal; the unweighted spectral limit remains open.
+
+
+**TRACE-478–481.** Bounded native force annulus and actual two-resolvent transport; the unweighted spectral limit remains open.

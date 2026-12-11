@@ -10,6 +10,7 @@ import Bgs.NativeChargeHistogramGuard
 import Bgs.NativeWardResidualGuard
 import Bgs.NativeHistogramJointSaddleGuard
 import Bgs.GeneralCatExactBinGuard
+import Bgs.NativeResolventTransportGuard
 import Bgs.NativeBlockWardGuard
 import Bgs.NativeGaussIntegralGuard
 import Bgs.NativeCoordinateRigidityGuard
