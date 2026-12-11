@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The three new native FGR guards check selected exact finite estimates in the coordinate, dyadic axis, and position/Fourier arguments.
+
 BinaryShiftGapGuard checks the exact modular and sign-count pieces of the binary transition law.
 
 The twisted resolvent and algebraic-parameter guards certify finite pieces, not the analytic peripheral exclusion or microscopic limit.

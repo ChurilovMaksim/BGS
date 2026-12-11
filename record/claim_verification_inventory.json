@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "714afec214fa85db407edb0f399abb166e9f7ce7",
+ "source_blob_sha": "73390fcbc6adc1097f108128dc4b313878644042",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22194,6 +22194,100 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-540",
+   "title": "Independent native coordinate and cyclotomic FGR controls",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Directional finite FGR checks, exact at selected probes and rounded in explicitly labeled dense independent tests; not full finite-coupling eigenvalue or spectral-gap certificates.",
+   "evidence": [
+    "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_fgr_coordinate_audit.py",
+    "computations/verification/replay_native_fgr_exact_cyclotomic_probe.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFGRIndependentBudgetGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-541",
+   "title": "Sharp all-vector inverse-square scale of the native axis damping graph",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A sharp scale for the graph and general second-order form on the relative label space, not necessarily an attained eigenvalue of the compatible transfer.",
+   "evidence": [
+    "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_fgr_sharp_axis_poincare.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFGRSharpAxisGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-542",
+   "title": "Native compatible fourth moment above a logarithmically enlarged Heisenberg scale",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual average on each clock's compatible grid with 0<|Nt|≤10^-32; at t=b/N, m≫N log N suffices. Neither pinned nor the original fixed-kick N→∞ problem.",
+   "evidence": [
+    "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_fgr_hyperbolic_fourier_uncertainty.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFGRHyperbolicFourierUncertaintyGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

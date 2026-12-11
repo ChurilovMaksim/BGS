@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-540–542 give independent FGR controls and a sharper compatible fourth-moment clock bound in the inverse-dimension kick window.
+
 TRACE-538–539 give explicit dimension-uniform and finite-interval witnesses for weighted gap statistics of the pinned map.
 
 TRACE-534–537 separate pinned and compatible returns, including literal projective Haar rigidity at each fixed odd dimension.
@@ -1055,7 +1057,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**622 registered claims: 530 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**625 registered claims: 533 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1221,7 +1223,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (513 claims)
+### TRACE family (516 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1738,5 +1740,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-537` | **PROVED** | Computable delayed literal compatible Sine2 with an actual same-clock pinned exception |
 | `BGS-TRACE-538` | **PROVED** | Exact optimal binary-shift witness for marked gaps of the original spectrum |
 | `BGS-TRACE-539` | **PROVED** | Certified half-circle transition probabilities for the physical binary mark |
+| `BGS-TRACE-540` | **PROVED** | Independent native coordinate and cyclotomic FGR controls |
+| `BGS-TRACE-541` | **PROVED** | Sharp all-vector inverse-square scale of the native axis damping graph |
+| `BGS-TRACE-542` | **PROVED** | Native compatible fourth moment above a logarithmically enlarged Heisenberg scale |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
