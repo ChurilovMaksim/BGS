@@ -1,5 +1,9 @@
 # Lean 4 formalization
 
+[NativeReverseCrossoverGuard](Bgs/NativeReverseCrossoverGuard.lean)
+checks the literal rational response coefficient, transposition frequency arithmetic,
+quadratic polarization, and affine-dimension bookkeeping.
+
 [NativeOccupationRampGuard](Bgs/NativeOccupationRampGuard.lean)
 checks the finite native occupation and signed saddle bookkeeping.
 
