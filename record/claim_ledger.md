@@ -1975,3 +1975,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-544.** The original pinned kick spectrum is an unramified inverse target in every admissible dimension, with a second exact unitary profile in the generator eigenbasis.
+
+
+**TRACE-545.** Dressed short-power flatness and arbitrary localized weak-kick stability, with a stated uniform physical coupling interval and no pinned Sine₂ conclusion.

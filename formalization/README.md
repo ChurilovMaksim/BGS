@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+NativeDressedCombGuard checks the raw integer Weyl covariance used by the endpoint dressing.
+
 The native weak bond guard checks selected exact finite arithmetic estimates, not the analytic Heisenberg estimate.
 
 The three new native FGR guards check selected exact finite estimates in the coordinate, dyadic axis, and position/Fourier arguments.
