@@ -15,6 +15,10 @@ import Bgs.NativeShadowMonodromyGuard
 import Bgs.CoordinateWindingShadowGuard
 import Bgs.NativeSecondClockDephasingGuard
 import Bgs.NativeMixedClockSeamGuard
+import Bgs.NativeThirdClockCubicGuard
+import Bgs.NativeThirdClockQuartetGuard
+import Bgs.NativeCyclotomicDephasingSharpnessGuard
+import Bgs.NativeThreeClockTorusExhaustionGuard
 import Bgs.WeylDirichletScatteringGuard
 import Bgs.CenteredBeamBoundaryGuard
 import Bgs.NativeSecondClockFiltrationGuard

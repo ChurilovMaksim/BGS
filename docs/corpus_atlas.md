@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**747 maintained proof notes; 10 topic views; 595 core claim IDs.**
+**751 maintained proof notes; 10 topic views; 599 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 503 |
+| proved | 507 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 545 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 549 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -406,6 +406,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [A true two-resolvent renewal reduction for all nonmaximal native interference](../mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md) | `BGS-TRACE-467` (proved) |
+| [Effective finite-clock dimension dephasing at all small couplings, including exceptional ones](../mathematics/fixed-map/physical_native_effective_cyclotomic_dimension_dephasing.md) | `BGS-TRACE-515` (proved) |
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
@@ -444,6 +445,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Four-state winding register and absolute screening of position-shadow codes](../mathematics/fixed-map/physical_native_shadow_code_pressure.md) | `BGS-TRACE-497` (proved) |
 | [Exact deck holonomy and a moving Weyl frame for individual bare-difference shadows](../mathematics/fixed-map/physical_native_shadow_monodromy_gauge.md) | `BGS-TRACE-484` (proved) |
 | [A uniform one-step offset gap, coherent-word entropy floor, and measured-register predictability](../mathematics/fixed-map/physical_native_single_step_offset_entropy.md) | `BGS-TRACE-483` (proved) |
+| [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
+| [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |
+| [Complete primitive phase laws of clocks one through three in common coupling windows](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | `BGS-TRACE-516` (proved) |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
 | [Collision-free two-particle pencils for the native coherent trace remainder](../mathematics/fixed-map/physical_native_two_particle_collision_pencil.md) | `BGS-TRACE-468` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |

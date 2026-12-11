@@ -1942,3 +1942,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-511–512.** Original centered all-mode beam geometry and positive scattering power. Their abstract information boundary does not identify the native pinned return.
+
+
+**TRACE-513–516.** Native fixed third and joint short-clock action scales, with a sharp quantitative dephasing theorem; no native Heisenberg conclusion.

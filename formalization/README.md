@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+Third-clock, cyclotomic, and joint exhaustion guards check selected exact finite identities for TRACE-513–516, not the analytic dimension-average theorems.
+
 The [Weyl scattering](Bgs/WeylDirichletScatteringGuard.lean) and [beam-comparator](Bgs/CenteredBeamBoundaryGuard.lean) guards check selected integer equations for TRACE-511–512, not the analytic physical estimates.
 
 The [clock-two filtration](Bgs/NativeSecondClockFiltrationGuard.lean) and [protected mixed trace](Bgs/NativeProtectedMixedTraceGuard.lean) guards check selected exact finite identities for TRACE-507–510, not analytic dimension limits.
