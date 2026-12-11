@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "2ee5c1458e1928125062a3e7c5833f60a1b59e00",
+ "source_blob_sha": "4f3fcf20903a3669bff05131e83e08fb939eded7",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19931,6 +19931,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-465",
+   "title": "Integral Gauss divisibility gate for all odd native dimensions and arbitrary same-parity unit patterns",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Uniform exact physical nonannihilation for m≤(1/4−ε)log N/loglog N on every odd N for arbitrary nonempty same-neutral-parity families of exact unit-charge occupation patterns with h≥2, including maximal. For all odd prime powers and appropriate trivial small torsion dimensions, also the entire unit-only sum and every complete repeated-occupation h≥2 slice. No quantitative physical magnitude or arbitrary composite Heisenberg limit.",
+   "evidence": [
+    "evidence/executions/20261211/native-integral-gauss/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_prime_power_gaussian_slab.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeGaussIntegralGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

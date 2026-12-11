@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+[TRACE-465](fixed-map/physical_native_integral_gauss_clock.md) gives exact nonannihilation of the maximal native coherent sector on all odd dimensions at the stated logarithmic-over-loglog clocks, with a larger charge family for prime powers. No magnitude bound is transferred.
+
 [Prime cyclotomic occupation arithmetic (TRACE-461)](fixed-map/physical_native_prime_unit_charge_nonvanishing.md), its [aggregate residue](fixed-map/physical_native_aggregate_unit_charge_residue.md), [composite extension](fixed-map/physical_native_composite_unit_crt_residue.md), and [finite literal signs](fixed-map/physical_native_half_filling_intensity.md) rule out exact sector annihilation on the stated ranges without proving an asymptotic physical magnitude.
 
 [TRACE-460](fixed-map/physical_native_no_unit_charge.md) cancels, coherently, all true unequal charges with no unit entry, including odd entries of magnitude at least three. It leaves unit-component charges open.
@@ -1009,7 +1011,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**547 registered claims: 455 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**548 registered claims: 456 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1175,7 +1177,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (438 claims)
+### TRACE family (439 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1617,5 +1619,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-462` | **PROVED** | Positive dimension-independent arithmetic residue for the full native unit-only coherent sum |
 | `BGS-TRACE-463` | **PROVED** | Composite CRT cut formula for arbitrary fixed native signed occupation patterns |
 | `BGS-TRACE-464` | **PROVED** | Exact signed finite maximal-charge certificates at half filling of the original fixed kick |
+| `BGS-TRACE-465` | **PROVED** | Integral Gauss divisibility gate for all odd native dimensions and arbitrary same-parity unit patterns |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
