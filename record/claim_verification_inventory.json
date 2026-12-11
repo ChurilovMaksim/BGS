@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "0988ca5ff84bcc49da276d154f17e5b05b6aa307",
+ "source_blob_sha": "7257d3d1beab42e8afe3d2d92b53233029c2340f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22971,6 +22971,183 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-566",
+   "title": "Sandwiched compatible twist frequencies and forced complementary estimates",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual equivariant transfers with independently stated spectral gap or forced inverse. The insertion sandwich controls twist frequencies, not a single pinned boundary or an unconditional fixed-map local law.",
+   "evidence": [
+    "evidence/executions/20261211/native-optimal-mesh/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_weyl_mean_sandwich_near_mesh.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-567",
+   "title": "Conditional auxiliary local Sine2 at exponentially small compatible rectangles",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "The previously justified varying-kick balanced tensor regime and its delayed clocks. Uniform over the stated positive-width compatible windows, not the fixed-kick Heisenberg limit or a single pin.",
+   "evidence": [
+    "evidence/executions/20261211/native-optimal-mesh/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_weyl_mean_sandwich_near_mesh.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-568",
+   "title": "Mean trace-norm sandwich for true compatible conditional laws near mesh scale",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "True twisted transfer, relative L1 bandwidth cost, for each stated representation and kick/clock regime. Conditional fourth, auxiliary sine, and delayed literal conclusions are separate; an individual pin is not recovered.",
+   "evidence": [
+    "evidence/executions/20261211/native-optimal-mesh/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_weyl_mean_sandwich_near_mesh.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/HyperbolicWeylMeanSandwichGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-569",
+   "title": "Sharp literal fixed-dimensional compatible mesh threshold and growing-dimension sufficient resolution",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Fixed odd N exact projective Haar iff the window contains diverging cells across the grid. The growing-N delayed factorial and weak statements require their stated computable much larger scale. Neither is the pinned Heisenberg limit.",
+   "evidence": [
+    "evidence/executions/20261211/native-optimal-mesh/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_optimal_conditional_twist_mesh.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-570",
+   "title": "Literal fixed-coupling first compatible energy near the mesh at m at least N",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed physical coupling and genuine near-grid rectangular averaging; first raw trace energy tends to one at the stated scales. No fourth moment, full spectral law, or single pinned value follows.",
+   "evidence": [
+    "evidence/executions/20261211/native-optimal-mesh/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_literal_first_energy_near_mesh.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFirstEnergyNearMeshGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-571",
+   "title": "Recurrent pinned obstructions to uniform growing-dimensional mesh moments",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Arbitrarily late literal native recurrence clocks. Conditional moment lower bounds and a separate bounded-cell weak obstruction; no necessary superpolynomial scale for weak tests or obstruction at Heisenberg clocks is inferred.",
+   "evidence": [
+    "evidence/executions/20261211/native-optimal-mesh/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_recurrent_mesh_moment_obstructions.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeRecurrentMeshMomentGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [

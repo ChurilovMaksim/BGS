@@ -1999,3 +1999,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-562–565.** Directed native coordinate arrays and the one-link oriented determinant; dominant oscillatory, subleading alternating, and next positive corrections to the distinct original dihedral sector, not the full form factor.
+
+
+**TRACE-566–571.** True compatible conditional trace and microscopic comparisons, an optimal fixed-dimensional mesh threshold, a literal near-mesh first energy, and separate recurrent-pin lower scales for moments at arbitrarily late clocks.

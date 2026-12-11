@@ -1,0 +1,141 @@
+{
+  "aliases_exact": 69440,
+  "exact": {
+    "exact_negative_eigenvalue_sign_cases": 960,
+    "exact_positive_eigenvalue_sign_cases": 960,
+    "largest_q": 207,
+    "max_input_digits": 205,
+    "negative_contour_component_cases": 1278
+  },
+  "native": [
+    {
+      "N": 3,
+      "contour_identity_error": 5.004008247652293e-16,
+      "forbidden_nonzero_modes": 556,
+      "input_base": [
+        0,
+        1
+      ],
+      "lattice_quadrature": 257,
+      "native_first_Taylor_block_real": [
+        -0.008855109753696066,
+        0.0011258330249193438
+      ],
+      "native_first_Taylor_block_shifted": [
+        -0.008855109753696324,
+        0.0011258330249189154
+      ],
+      "output_base": [
+        22,
+        29
+      ],
+      "q": 1,
+      "real_mean_abs_h": 1.0,
+      "shifted_mean_abs_h": 1.0005185097470313,
+      "slope": 26,
+      "sum_imaginary_offsets": 0.02413591546890513,
+      "test_harmonic": [
+        1,
+        0
+      ],
+      "true_complex_multiplier_log_norm_sum": 0.5949874814912314
+    },
+    {
+      "N": 5,
+      "contour_identity_error": 5.400676460230075e-17,
+      "forbidden_nonzero_modes": 580,
+      "input_base": [
+        2,
+        -1
+      ],
+      "lattice_quadrature": 257,
+      "native_first_Taylor_block_real": [
+        -0.014408506221871635,
+        0.0012363734711837958
+      ],
+      "native_first_Taylor_block_shifted": [
+        -0.014408506221871589,
+        0.0012363734711838227
+      ],
+      "output_base": [
+        33,
+        46
+      ],
+      "q": 1,
+      "real_mean_abs_h": 1.0,
+      "shifted_mean_abs_h": 1.001447889778181,
+      "slope": 15,
+      "sum_imaginary_offsets": 0.02413591546890513,
+      "test_harmonic": [
+        0,
+        1
+      ],
+      "true_complex_multiplier_log_norm_sum": 0.6569598476646352
+    },
+    {
+      "N": 9,
+      "contour_identity_error": 5.655431746744764e-17,
+      "forbidden_nonzero_modes": 1354,
+      "input_base": [
+        -1,
+        1
+      ],
+      "lattice_quadrature": 257,
+      "native_first_Taylor_block_real": [
+        0.006840402866513426,
+        -0.0006840402866512593
+      ],
+      "native_first_Taylor_block_shifted": [
+        0.006840402866513405,
+        -0.0006840402866513119
+      ],
+      "output_base": [
+        -123,
+        -176
+      ],
+      "q": 2,
+      "real_mean_abs_h": 1.0,
+      "shifted_mean_abs_h": 1.0002126416063175,
+      "slope": 171,
+      "sum_imaginary_offsets": 0.028110504545415,
+      "test_harmonic": [
+        1,
+        -1
+      ],
+      "true_complex_multiplier_log_norm_sum": 0.8436270247270492
+    },
+    {
+      "N": 15,
+      "contour_identity_error": 5.727913034162679e-17,
+      "forbidden_nonzero_modes": 704,
+      "input_base": [
+        2,
+        1
+      ],
+      "lattice_quadrature": 257,
+      "native_first_Taylor_block_real": [
+        -0.00813473286151599,
+        0.0008134732861515639
+      ],
+      "native_first_Taylor_block_shifted": [
+        -0.008134732861516046,
+        0.000813473286151562
+      ],
+      "output_base": [
+        32,
+        50
+      ],
+      "q": 1,
+      "real_mean_abs_h": 1.0,
+      "shifted_mean_abs_h": 1.0231331534016181,
+      "slope": 5,
+      "sum_imaginary_offsets": 0.027306671197132974,
+      "test_harmonic": [
+        -1,
+        1
+      ],
+      "true_complex_multiplier_log_norm_sum": 0.982062393467285
+    }
+  ],
+  "scope": "Exact Q(sqrt2) endpoint decay signs and exact counting aliases, plus genuine native odd-matrix complex midpoint contour first-Taylor identity via no-alias quadrature. No finite empirical Sine-law inference."
+}

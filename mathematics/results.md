@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**648 registered claims: 556 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**654 registered claims: 562 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (539 claims)
+### TRACE family (545 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1774,5 +1774,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-563` | **PROVED** | Native one-link oriented determinant and a coordinate phase-probe limit |
 | `BGS-TRACE-564` | **PROVED** | Dominant signed oscillatory correction of the complete actual dihedral trajectory family |
 | `BGS-TRACE-565` | **PROVED** | Opposite-sign subleading real resonances of the actual dihedral form-factor sector |
+| `BGS-TRACE-566` | **PROVED** | Sandwiched compatible twist frequencies and forced complementary estimates |
+| `BGS-TRACE-567` | **PROVED** | Conditional auxiliary local Sine2 at exponentially small compatible rectangles |
+| `BGS-TRACE-568` | **PROVED** | Mean trace-norm sandwich for true compatible conditional laws near mesh scale |
+| `BGS-TRACE-569` | **PROVED** | Sharp literal fixed-dimensional compatible mesh threshold and growing-dimension sufficient resolution |
+| `BGS-TRACE-570` | **PROVED** | Literal fixed-coupling first compatible energy near the mesh at m at least N |
+| `BGS-TRACE-571` | **PROVED** | Recurrent pinned obstructions to uniform growing-dimensional mesh moments |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

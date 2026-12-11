@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The mesh guards check exact scale and packing arithmetic, not the all-dimensional analytic transfer.
+
 The native dihedral guards check finite rational resonance grades and the exact Farey denominator obstruction.
 
 NativeFourSheetLaw checks selected integer deck obstructions, finite coefficient extremity, and moment counts.
