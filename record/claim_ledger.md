@@ -1903,3 +1903,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-466–469.** Exact native phase sensitivity, nonmaximal renewal, two-particle pencil, and signed gain-size histogram cancellation at logarithmic clocks. The high unit-only coherent sum remains open.
+
+
+**TRACE-470–474.** Exact Ward selection for native coherent paths and physical signed ramp-sized interference in an explicit recurrence-residual test; the unweighted spectral limit remains open.

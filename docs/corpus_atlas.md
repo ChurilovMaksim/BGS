@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**703 maintained proof notes; 10 topic views; 552 core claim IDs.**
+**708 maintained proof notes; 10 topic views; 557 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 460 |
+| proved | 465 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 501 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 506 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -385,7 +385,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
+| [A full signed path Ward identity with exact Pell fibers](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | `BGS-TRACE-471` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
+| [Exponentially small remote dipole bins of the genuine unit-charge coherent subtotal](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | `BGS-TRACE-470` (proved) |
 | [Prime-power and composite arithmetic obstruction for any exact signed native occupation pattern](../mathematics/fixed-map/physical_native_composite_unit_crt_residue.md) | `BGS-TRACE-463` (proved) |
 | [Exact coordinate monomial rigidity at every nonzero algebraic kick](../mathematics/fixed-map/physical_native_coordinate_monomial_rigidity.md) | `BGS-TRACE-455` (proved) |
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
@@ -400,6 +402,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
+| [Negative signed interference of ramp size in the native recurrence-residual detector](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | `BGS-TRACE-473` (proved) |
+| [The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | `BGS-TRACE-474` (proved) |
 | [The full fixed-map charge sector with no unit component cancels coherently](../mathematics/fixed-map/physical_native_no_unit_charge.md) | `BGS-TRACE-460` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [At odd primes no nonscalar finite-site-phase dephasing is isospectral](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) | `BGS-TRACE-456` (proved) |
@@ -407,6 +411,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
 | [Collision-free two-particle pencils for the native coherent trace remainder](../mathematics/fixed-map/physical_native_two_particle_collision_pencil.md) | `BGS-TRACE-468` (proved) |
+| [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Exact bounded-quantum-kick Gauss bound for mixed-sign native path flats](../mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md) | `BGS-TRACE-449` (proved) |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Signed frequency localization for the actual cubic neutral star](../mathematics/fixed-map/physical_neutral_cubic_time_localization_20261208.md) | Consult proof and full ledger |

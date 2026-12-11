@@ -14294,6 +14294,126 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Literal fixed native kick. At m≤c log N every nonlinear histogram and all low pure-unit counts h≤ηm have vanishing total absolute whole-histogram residual; only extensive pure-unit charges remain. At polynomial clocks m≤N^γ for any γ<1/30, all excess beyond Kγ m/log N gives exponentially small combined absolute histogram subtotal with unrestricted unit counts. Fixed or slowly growing low unit counts also cancel in their stated windows; no Heisenberg or full sign claim."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-470",
+      "title": "Native common-translation Ward suppression of distant unit-charge dipole bins",
+      "source": "mathematics/fixed-map/physical_native_common_dipole_ward_tail.md",
+      "dependencies": [
+        "BGS-TRACE-461",
+        "BGS-TRACE-469"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-ward-interference/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_common_dipole_ward.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original coherent unit-only shells including the maximal shell. Distant dipole bins obey a factorial Taylor tail and explicit exp(-N/5) or exp(-N/6) aggregate bounds in the stated enormous finite Heisenberg bands at literal coupling. It does not bound the near bins or supply an asymptotic fixed-coupling Heisenberg limit."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-471",
+      "title": "Matched-time Ward reduction and exact Pell fibers for original two-path interference",
+      "source": "mathematics/fixed-map/physical_native_block_ward_pell_fibers.md",
+      "dependencies": [
+        "BGS-TRACE-470"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-ward-interference/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_block_ward_pell_fibers.py",
+        "computations/verification/replay_block_shift_ward.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWardResidualGuard.lean",
+        "formalization/Bgs/NativeBlockWardGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact native two-time force and image conditions, recurrence fibers g^2 in every odd dimension, and exponential suppression of extensive recurrence-residual sectors even for growing m asymptotic to N. Applies to raw two-path sums and stated common-shift-invariant selectors, not to an arbitrary occupation or distinctness constraint."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-472",
+      "title": "Uniform local Ward force exclusion and unique bare difference-orbit shadowing",
+      "source": "mathematics/fixed-map/physical_native_uniform_force_shadowing.md",
+      "dependencies": [
+        "BGS-TRACE-471"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-ward-interference/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_uniform_force_shadowing.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original physical trace square can discard all paths with even one large matched-time residual at exponentially small signed cost, with censored-profile bounds and a unique nearby periodic bare difference orbit for each retained path. No unsigned path weight bound or full spectral-statistics limit. For open paths, the same screening approximates the actual quantum channel in Hilbert–Schmidt operator norm and diamond norm."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-473",
+      "title": "Genuine negative coherent interference of ramp size in selected native recurrence residuals",
+      "source": "mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md",
+      "dependencies": [
+        "BGS-TRACE-451",
+        "BGS-TRACE-454",
+        "BGS-TRACE-470",
+        "BGS-TRACE-471"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-ward-interference/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_ward_interference.py",
+        "computations/verification/replay_rotation_residual.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For fixed literal kick, an extensive raw residual selector yields -(m-1)+o(1) from nonrotational pairs including m asymptotic to N. A smooth local detector yields -m+o(m) from unequal occupations throughout growing m=o(N^(1/12)). The complementary signal and whole native form factor remain unestimated."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-474",
+      "title": "Negative ramp-size true interference in detector-selected pure-unit occupation profiles",
+      "source": "mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md",
+      "dependencies": [
+        "BGS-TRACE-469",
+        "BGS-TRACE-473"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-ward-interference/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_ward_interference.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At m≤c log N, arbitrary temporal linear twists preserve the exceptional-only histogram estimates. The specified smooth detector's pure unit-only unequal subtotal is -m+o(m); its nonlinear histograms total o(1) even after histogramwise absolute values. At polynomial m≤N^γ for γ<1/30, only near-unit histograms can carry the detector subtotal. No single h or unweighted charge sum is evaluated."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

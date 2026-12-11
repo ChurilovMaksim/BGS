@@ -553,7 +553,12 @@
     "BGS-TRACE-466",
     "BGS-TRACE-467",
     "BGS-TRACE-468",
-    "BGS-TRACE-469"
+    "BGS-TRACE-469",
+    "BGS-TRACE-470",
+    "BGS-TRACE-471",
+    "BGS-TRACE-472",
+    "BGS-TRACE-473",
+    "BGS-TRACE-474"
   ],
   "edges": [
     {
@@ -6132,6 +6137,11 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-451",
+      "to": "BGS-TRACE-473",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-452",
       "to": "BGS-TRACE-453",
       "type": "scientific-prerequisite"
@@ -6144,6 +6154,11 @@
     {
       "from": "BGS-TRACE-454",
       "to": "BGS-TRACE-466",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-454",
+      "to": "BGS-TRACE-473",
       "type": "scientific-prerequisite"
     },
     {
@@ -6192,6 +6207,11 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-461",
+      "to": "BGS-TRACE-470",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-462",
       "to": "BGS-TRACE-463",
       "type": "scientific-prerequisite"
@@ -6214,6 +6234,41 @@
     {
       "from": "BGS-TRACE-467",
       "to": "BGS-TRACE-469",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-469",
+      "to": "BGS-TRACE-470",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-469",
+      "to": "BGS-TRACE-474",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-470",
+      "to": "BGS-TRACE-471",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-470",
+      "to": "BGS-TRACE-473",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-471",
+      "to": "BGS-TRACE-472",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-471",
+      "to": "BGS-TRACE-473",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-473",
+      "to": "BGS-TRACE-474",
       "type": "scientific-prerequisite"
     }
   ],
