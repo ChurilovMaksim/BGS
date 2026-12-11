@@ -15725,6 +15725,106 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "A common co-countable set of real kick strengths gives convergence of compatible projective class averages at each fixed odd N as the individual clock grows. It does not settle the literal pin for all N or the original pinned Heisenberg limit."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-527",
+      "title": "Uniform small inverse-dimension kick window for genuine compatible fourth moments",
+      "source": "mathematics/fixed-map/physical_native_bloch_uniform_fourth_mixing.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-525"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fgr_relative_window.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFGRRelativeWindowGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A quantitative simultaneous N and clock mixing estimate for the actual compatible fourth moment when 0<|Nt| is sufficiently small, not the pinned Heisenberg limit."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-528",
+      "title": "Polynomial Lie coercivity from adjacent Weyl gaps at arbitrary tensor degree",
+      "source": "mathematics/fixed-map/physical_bloch_polynomial_lie_coercivity.md",
+      "dependencies": [
+        "BGS-TRACE-525"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_polynomial_lie_coercivity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PolynomialLieCoercivityGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Elementary finite-dimensional clock/shift control with a polynomial, degree-uniform loss; analytic gap and spectral consequences require the separate native FGR estimate."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-529",
+      "title": "Polynomial native compatible-tensor damping for growing balanced trace degree",
+      "source": "mathematics/fixed-map/physical_native_bloch_tensor_quantitative_mixing.md",
+      "dependencies": [
+        "BGS-TRACE-525",
+        "BGS-TRACE-527",
+        "BGS-TRACE-528"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fgr_phase_alignment.py",
+        "computations/verification/replay_native_sparse_commutant_bound.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFGRPhaseAlignmentGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Uniform quantitative mixing of balanced trace products in the genuine compatible-twist ensemble at sufficiently small dimension-dependent coupling; no pinned Heisenberg claim."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-530",
+      "title": "Auxiliary microscopic Sine2 at polynomially late clocks with a shrinking native kick",
+      "source": "mathematics/fixed-map/physical_native_bloch_auxiliary_sine2_polynomial_clocks.md",
+      "dependencies": [
+        "BGS-TRACE-526",
+        "BGS-TRACE-529"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_auxiliary_microscopic_rmt.py",
+        "computations/verification/replay_balanced_projective_tensor.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Full point-process Sine2 for t_N=N^-3 and m_N=N^20 with compatible twist averaging and an independent uniform origin, plus a density-one conditional statement. Not the literal fixed-coupling pinned BGS law, and no implication at m∼N."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
