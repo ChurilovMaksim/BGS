@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**745 maintained proof notes; 10 topic views; 593 core claim IDs.**
+**747 maintained proof notes; 10 topic views; 595 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 501 |
+| proved | 503 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 543 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 545 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -389,6 +389,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Every fixed unequal-occupation shell cancels in the literal signed trace square](../mathematics/fixed-map/physical_native_all_fixed_unequal_occupation_shells.md) | `BGS-TRACE-453` (proved) |
 | [Uniform linear response in every Fourier mode, and the actual maximizing source orbit](../mathematics/fixed-map/physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208.md) | Consult proof and full ledger |
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
+| [Two-ended Dirichlet scattering for the whole unmodified quantum evolution](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | `BGS-TRACE-511` (proved) |
 | [A growing logarithmic force floor for the unmodified trace](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | `BGS-TRACE-495` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
@@ -396,6 +397,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [What near-grid Bloch equidistribution cannot determine at the pinned point](../mathematics/fixed-map/physical_native_bloch_pinned_nonidentifiability.md) | `BGS-TRACE-504` (proved) |
 | [A full signed path Ward identity with exact Pell fibers](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | `BGS-TRACE-471` (proved) |
 | [The nontrivial native Heisenberg return requires many integer-force discrepancies larger than 20,000](../mathematics/fixed-map/physical_native_bounded_integer_force_escape.md) | `BGS-TRACE-478` (proved) |
+| [Geometric beam support and dual Hilbert--Schmidt unitarity do not determine the pinned trace](../mathematics/fixed-map/physical_native_centered_beam_information_boundary.md) | `BGS-TRACE-512` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
 | [On the true native Heisenberg scale the clean force region discards low-complexity partial reorders in absolute path mass](../mathematics/fixed-map/physical_native_clean_partial_reorders.md) | `BGS-TRACE-477` (proved) |
 | [Exponentially small remote dipole bins of the genuine unit-charge coherent subtotal](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | `BGS-TRACE-470` (proved) |

@@ -15310,6 +15310,58 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual fixed clocks one and two, protected mixed phase and bounded degree hierarchy after dimension averaging, with separate varying-coupling model. No long-clock conclusion."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-511",
+      "title": "Actual centered Dirichlet beam reconstruction on every Weyl carrier",
+      "source": "mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md",
+      "dependencies": [
+        "BGS-TRACE-498",
+        "BGS-TRACE-505",
+        "BGS-TRACE-506"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-centered-beam/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_weyl_dirichlet_scattering.py",
+        "computations/verification/replay_literal_weyl_scattering.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/WeylDirichletScatteringGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed-coupling adjoint reconstructed from simultaneous two-ended narrow sets of true geometric labels at Heisenberg clocks. Exact positive transport probabilities and uniform Weyl marginals, not an evaluation of surviving signed amplitudes or the pinned point process."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-512",
+      "title": "Exact centered-beam geometry and squared transport do not identify a pinned return",
+      "source": "mathematics/fixed-map/physical_native_centered_beam_information_boundary.md",
+      "dependencies": [
+        "BGS-TRACE-504",
+        "BGS-TRACE-511"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-centered-beam/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_centered_beam_boundary.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CenteredBeamBoundaryGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Abstract finite comparison preserves Hilbert–Schmidt unitary duals, Hermiticity, interval filters and entire squared-beam transport with distinct pins. It does not impose original native amplitudes or claim a native counterexample."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
