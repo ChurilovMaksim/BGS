@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "7257d3d1beab42e8afe3d2d92b53233029c2340f",
+ "source_blob_sha": "f94c49bb93d215b0619e9494fedd216d878cd8e3",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23148,6 +23148,70 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-572",
+   "title": "Exact positive Gabor tube variation rate and within-orbit destructive interference",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed physical Gabor frame and fixed stride on pinned Heisenberg bands. Lower and upper variation and almost-everywhere weighted internal phase cancellation; no full inter-orbit signed estimate or Sine2.",
+   "evidence": [
+    "evidence/executions/20261211/native-physical-reversal/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_gabor_reverse_cubature.py",
+    "computations/verification/replay_gabor_absolute_numeric.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeGaborAbsolute.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-573",
+   "title": "Exponential absolute suppression of physically near-reversed original Gabor pairs",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At original fixed coupling and Heisenberg clocks, pairs matched under one fixed momentum reflection on at least 99 percent of dates with the stated tolerance. Exact complete Gabor absolute mass, not arbitrary reversors, coordinate-only reversal or generic remaining primitive pair interference.",
+   "evidence": [
+    "evidence/executions/20261211/native-physical-reversal/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/physical_native_reversal_coincidence_exact.py",
+    "computations/verification/physical_native_reversal_coincidence_numeric.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeReversalCoincidenceGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

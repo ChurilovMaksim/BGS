@@ -16859,6 +16859,58 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Arbitrarily late literal native recurrence clocks. Conditional moment lower bounds and a separate bounded-cell weak obstruction; no necessary superpolynomial scale for weak tests or obstruction at Heisenberg clocks is inferred."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-572",
+      "title": "Exact positive Gabor tube variation rate and within-orbit destructive interference",
+      "source": "mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-556"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-physical-reversal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_gabor_reverse_cubature.py",
+        "computations/verification/replay_gabor_absolute_numeric.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGaborAbsolute.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed physical Gabor frame and fixed stride on pinned Heisenberg bands. Lower and upper variation and almost-everywhere weighted internal phase cancellation; no full inter-orbit signed estimate or Sine2."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-573",
+      "title": "Exponential absolute suppression of physically near-reversed original Gabor pairs",
+      "source": "mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-556",
+        "BGS-TRACE-572"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-physical-reversal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/physical_native_reversal_coincidence_exact.py",
+        "computations/verification/physical_native_reversal_coincidence_numeric.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeReversalCoincidenceGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At original fixed coupling and Heisenberg clocks, pairs matched under one fixed momentum reflection on at least 99 percent of dates with the stated tolerance. Exact complete Gabor absolute mass, not arbitrary reversors, coordinate-only reversal or generic remaining primitive pair interference."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

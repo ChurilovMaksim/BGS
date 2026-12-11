@@ -2,6 +2,8 @@
 
 ## 11 December: the original pinned Heisenberg target
 
+The [original absolute Gabor tube lower bound](mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) detects exponential internal phase cancellation on typical true periodic labels. The [fixed physical momentum reversal](mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) additionally excludes the complete strongly matched pair family in absolute fine variation, in contrast to the bare map. Neither estimates the general coherent primitive pairs.
+
 The complete distinct [cyclic and reversed trajectory sector](mathematics/fixed-map/physical_native_dominant_dihedral_resonance.md) now has a signed first correction. [Two further real resonances](mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) give an alternating and then positive correction after exact finite-eigenvalue subtraction. These effects do not estimate the non-dihedral coherent part.
 
 The [actual Gabor shadow resolution](mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) localizes the native Heisenberg trace to true periodic-orbit tubes of radius $O(\log N/\sqrt N)$. It controls the absolute fine path variation inside each retained tube, before phase cancellation, and checks intensity compatibility with the earlier winding packets. The coherent primitive sum across those tubes is not evaluated.

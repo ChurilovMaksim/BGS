@@ -2002,3 +2002,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-566–571.** True compatible conditional trace and microscopic comparisons, an optimal fixed-dimensional mesh threshold, a literal near-mesh first energy, and separate recurrent-pin lower scales for moments at arbitrarily late clocks.
+
+
+**TRACE-572–573.** Native Gabor absolute variation lower rate and internal coherent loss; full physical near-reversal micropath pair exclusion at the literal kick. Unrelated primitive interference remains open.
