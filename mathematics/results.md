@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-527–530 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-522–526 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-519–521 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1047,7 +1049,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**609 registered claims: 517 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**613 registered claims: 521 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1213,7 +1215,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (500 claims)
+### TRACE family (504 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1717,5 +1719,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-524` | **PROVED** | Literal finite neighboring Heisenberg clocks can have very different compatible fourth moments |
 | `BGS-TRACE-525` | **PROVED** | Physical compact-cocycle Fermi golden rule and a literal finite-dimensional fourth-moment law |
 | `BGS-TRACE-526` | **PROVED** | Generic single-parameter projective Haar conjugacy law for compatible returns at fixed dimension |
+| `BGS-TRACE-527` | **PROVED** | Uniform small inverse-dimension kick window for genuine compatible fourth moments |
+| `BGS-TRACE-528` | **PROVED** | Polynomial Lie coercivity from adjacent Weyl gaps at arbitrary tensor degree |
+| `BGS-TRACE-529` | **PROVED** | Polynomial native compatible-tensor damping for growing balanced trace degree |
+| `BGS-TRACE-530` | **PROVED** | Auxiliary microscopic Sine2 at polynomially late clocks with a shrinking native kick |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

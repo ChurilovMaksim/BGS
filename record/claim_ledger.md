@@ -1954,3 +1954,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-522–526.** Compatible-boundary higher moments and fixed-dimension peripheral damping; no native pinned Heisenberg conclusion.
+
+
+**TRACE-527–530.** Auxiliary Sine₂ under shrinking kick, polynomially late clocks, and compatible twists; the fixed-coupling pinned BGS law remains open.

@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The relative-window, polynomial Lie and phase-alignment guards check selected exact finite inequalities for TRACE-527–529, not the auxiliary Sine₂ limit.
+
 The [Bloch moment](Bgs/NativeBlochMomentGuard.lean) and [FGR graph](Bgs/NativeFGRGraphGuard.lean) guards check selected exact finite inequalities for TRACE-524–525, not the analytic long-clock results.
 
 The [Dirichlet boundary response guard](Bgs/DirichletBoundaryResponseGuard.lean) checks exact finite arithmetic for TRACE-520, not Egorov or the full analytic phase law.
