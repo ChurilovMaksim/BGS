@@ -16055,6 +16055,84 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "A fixed finite-mode analytic certificate for all sufficiently large odd dimensions plus exact interval values for N=5,41. Weighted phase transitions after a native coordinate operation, not unweighted gaps."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-540",
+      "title": "Independent native coordinate and cyclotomic FGR controls",
+      "source": "mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md",
+      "dependencies": [
+        "BGS-TRACE-525",
+        "BGS-TRACE-527"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fgr_coordinate_audit.py",
+        "computations/verification/replay_native_fgr_exact_cyclotomic_probe.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFGRIndependentBudgetGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Directional finite FGR checks, exact at selected probes and rounded in explicitly labeled dense independent tests; not full finite-coupling eigenvalue or spectral-gap certificates."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-541",
+      "title": "Sharp all-vector inverse-square scale of the native axis damping graph",
+      "source": "mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md",
+      "dependencies": [
+        "BGS-TRACE-525",
+        "BGS-TRACE-527",
+        "BGS-TRACE-540"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fgr_sharp_axis_poincare.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFGRSharpAxisGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A sharp scale for the graph and general second-order form on the relative label space, not necessarily an attained eigenvalue of the compatible transfer."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-542",
+      "title": "Native compatible fourth moment above a logarithmically enlarged Heisenberg scale",
+      "source": "mathematics/fixed-map/physical_native_fgr_hyperbolic_fourier_uncertainty.md",
+      "dependencies": [
+        "BGS-TRACE-525",
+        "BGS-TRACE-527",
+        "BGS-TRACE-541"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fgr_hyperbolic_fourier_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFGRHyperbolicFourierUncertaintyGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual average on each clock's compatible grid with 0<|Nt|≤10^-32; at t=b/N, m≫N log N suffices. Neither pinned nor the original fixed-kick N→∞ problem."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

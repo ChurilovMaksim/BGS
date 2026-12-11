@@ -1966,3 +1966,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-538–539.** Optimized physical binary shift and certified half-circle gap-transition probabilities. No inference about unweighted statistics.
+
+
+**TRACE-540–542.** Independent native FGR checks, sharp all-vector axis scale, and a logarithmically enlarged Heisenberg fourth-moment threshold with compatible twists and inverse-dimension kick.

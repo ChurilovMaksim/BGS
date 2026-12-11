@@ -1,0 +1,541 @@
+{
+  "perturbation_coordinate": "beta=Nt; fixed odd N then compatible-twist clock m, not pinned spectral mixing",
+  "mode_count": 32,
+  "true_active_orbit_pairs": [
+    [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ]
+  ],
+  "fgr": [
+    {
+      "N": 3,
+      "dimension_of_nonconstant_sector": 7,
+      "bare_phases": {
+        "0": {
+          "multiplicity": 1,
+          "real_damping_min": "1.234300875",
+          "real_damping_max": "1.234300875",
+          "largest_imaginary_shift": "1.12561978527e-20"
+        },
+        "1/4": {
+          "multiplicity": 2,
+          "real_damping_min": "0.391385654672",
+          "real_damping_max": "1.46006565783",
+          "largest_imaginary_shift": "1.10219460946e-16"
+        },
+        "1/2": {
+          "multiplicity": 2,
+          "real_damping_min": "0.6172981875",
+          "real_damping_max": "1.8513035625",
+          "largest_imaginary_shift": "1.02697683803e-20"
+        },
+        "3/4": {
+          "multiplicity": 2,
+          "real_damping_min": "0.391385654672",
+          "real_damping_max": "1.46006565783",
+          "largest_imaginary_shift": "8.75589183455e-17"
+        }
+      },
+      "minimum_compressed_damping": "0.391385654672",
+      "maximum_compressed_damping": "1.8513035625",
+      "minimum_full_singleton_coercivity": "0.00026249598737",
+      "unweighted_axis_graph_gap": "3.80384757729",
+      "invariant_pair_residual": "2.55331908868e-15",
+      "dense_bare_permutation_error": "5.05439844498e-16",
+      "all_z_sample_nonnegative_excess_lower_floor": "1.7132694117e-05",
+      "independent_base_cubature": {
+        "rank_one_grid": [
+          257,
+          210
+        ],
+        "probe_half_zero_lag": "0.6172875",
+        "probe_one_lag_real": "1.575e-05",
+        "probe_one_lag_imag": "2.83645663041e-18",
+        "scalar_native_coefficient_at_phase_0713": "0.617299413347",
+        "maximum_all_lag_discrepancy": "3.33066907388e-16",
+        "nonreal_oriented_probe": {
+          "half_zero_lag": "0.3088125",
+          "lag_one_real": "2.625e-06",
+          "lag_one_imaginary": "-1.05e-05",
+          "loss_z_plus_i": "0.308802",
+          "loss_z_minus_i": "0.308823"
+        },
+        "central_finite_kick_readout": [
+          {
+            "beta": "0.06",
+            "observed_real": "-0.616240723449",
+            "predicted_real": "-0.617299413347",
+            "absolute_complex_error": "0.00105868991462",
+            "error_over_beta_squared": "0.29408053184"
+          },
+          {
+            "beta": "0.02",
+            "observed_real": "-0.617181699027",
+            "predicted_real": "-0.617299413347",
+            "absolute_complex_error": "0.000117714321863",
+            "error_over_beta_squared": "0.294285804659"
+          },
+          {
+            "beta": "0.006",
+            "observed_real": "-0.617288818217",
+            "predicted_real": "-0.617299413347",
+            "absolute_complex_error": "1.05951299592e-05",
+            "error_over_beta_squared": "0.294309165532"
+          },
+          {
+            "beta": "0.002",
+            "observed_real": "-0.617298236102",
+            "predicted_real": "-0.617299413347",
+            "absolute_complex_error": "1.17724487708e-06",
+            "error_over_beta_squared": "0.294311219269"
+          },
+          {
+            "beta": "0.0005",
+            "observed_real": "-0.617299339769",
+            "predicted_real": "-0.617299413347",
+            "absolute_complex_error": "7.35778650747e-08",
+            "error_over_beta_squared": "0.294311460299"
+          }
+        ]
+      }
+    },
+    {
+      "N": 5,
+      "dimension_of_nonconstant_sector": 23,
+      "bare_phases": {
+        "0": {
+          "multiplicity": 3,
+          "real_damping_min": "0.232961014013",
+          "real_damping_max": "1.5230247665",
+          "largest_imaginary_shift": "6.55023579688e-21"
+        },
+        "1/6": {
+          "multiplicity": 4,
+          "real_damping_min": "0.231553634672",
+          "real_damping_max": "1.47108230298",
+          "largest_imaginary_shift": "2.67845829224e-16"
+        },
+        "1/3": {
+          "multiplicity": 4,
+          "real_damping_min": "0.439369794145",
+          "real_damping_max": "1.74555178796",
+          "largest_imaginary_shift": "4.71787915894e-17"
+        },
+        "1/2": {
+          "multiplicity": 4,
+          "real_damping_min": "0.576920040969",
+          "real_damping_max": "0.988899724288",
+          "largest_imaginary_shift": "5.49448493347e-17"
+        },
+        "2/3": {
+          "multiplicity": 4,
+          "real_damping_min": "0.439369794145",
+          "real_damping_max": "1.74555178796",
+          "largest_imaginary_shift": "2.33931557848e-17"
+        },
+        "5/6": {
+          "multiplicity": 4,
+          "real_damping_min": "0.231553634672",
+          "real_damping_max": "1.47108230298",
+          "largest_imaginary_shift": "3.36294063001e-17"
+        }
+      },
+      "minimum_compressed_damping": "0.231553634672",
+      "maximum_compressed_damping": "1.74555178796",
+      "minimum_full_singleton_coercivity": "0.000110944002241",
+      "unweighted_axis_graph_gap": "1.4858672124",
+      "invariant_pair_residual": "2.12831215704e-15",
+      "dense_bare_permutation_error": "2.77555756156e-16",
+      "all_z_sample_nonnegative_excess_lower_floor": "1.03812057046e-05",
+      "independent_base_cubature": {
+        "rank_one_grid": [
+          257,
+          210
+        ],
+        "probe_half_zero_lag": "1.03168483093",
+        "probe_one_lag_real": "1.89946784409e-05",
+        "probe_one_lag_imag": "-7.13194095221e-19",
+        "scalar_native_coefficient_at_phase_0713": "1.03169919856",
+        "maximum_all_lag_discrepancy": "2.22044604925e-16",
+        "nonreal_oriented_probe": {
+          "half_zero_lag": "1.62274585164",
+          "lag_one_real": "6.33155948031e-06",
+          "lag_one_imaginary": "-1.58288987008e-05",
+          "loss_z_plus_i": "1.62273002274",
+          "loss_z_minus_i": "1.62276168053"
+        },
+        "central_finite_kick_readout": [
+          {
+            "beta": "0.06",
+            "observed_real": "-1.02996940198",
+            "predicted_real": "-1.03169919856",
+            "absolute_complex_error": "0.00172979658226",
+            "error_over_beta_squared": "0.480499050628"
+          },
+          {
+            "beta": "0.02",
+            "observed_real": "-1.03150684034",
+            "predicted_real": "-1.03169919856",
+            "absolute_complex_error": "0.000192358227475",
+            "error_over_beta_squared": "0.480895568687"
+          },
+          {
+            "beta": "0.006",
+            "observed_real": "-1.0316818847",
+            "predicted_real": "-1.03169919856",
+            "absolute_complex_error": "1.73138651544e-05",
+            "error_over_beta_squared": "0.480940698732"
+          },
+          {
+            "beta": "0.002",
+            "observed_real": "-1.03169727478",
+            "predicted_real": "-1.03169919856",
+            "absolute_complex_error": "1.92377866527e-06",
+            "error_over_beta_squared": "0.480944666318"
+          },
+          {
+            "beta": "0.0005",
+            "observed_real": "-1.03169907833",
+            "predicted_real": "-1.03169919856",
+            "absolute_complex_error": "1.20236282542e-07",
+            "error_over_beta_squared": "0.480945130169"
+          }
+        ]
+      }
+    },
+    {
+      "N": 7,
+      "dimension_of_nonconstant_sector": 47,
+      "bare_phases": {
+        "0": {
+          "multiplicity": 15,
+          "real_damping_min": "0.00374548921494",
+          "real_damping_max": "0.0305852430283",
+          "largest_imaginary_shift": "7.45734649542e-19"
+        },
+        "1/3": {
+          "multiplicity": 16,
+          "real_damping_min": "0.00292928609298",
+          "real_damping_max": "0.0298375951423",
+          "largest_imaginary_shift": "1.22683587163e-18"
+        },
+        "2/3": {
+          "multiplicity": 16,
+          "real_damping_min": "0.00292928609298",
+          "real_damping_max": "0.0298375951423",
+          "largest_imaginary_shift": "1.9684456454e-18"
+        }
+      },
+      "minimum_compressed_damping": "0.00292928609298",
+      "maximum_compressed_damping": "0.0305852430283",
+      "minimum_full_singleton_coercivity": "5.68717920687e-05",
+      "unweighted_axis_graph_gap": "0.582458324484",
+      "invariant_pair_residual": "3.95655366146e-15",
+      "dense_bare_permutation_error": "9.43689570931e-16",
+      "all_z_sample_nonnegative_excess_lower_floor": "5.11527063782e-06",
+      "independent_base_cubature": {
+        "rank_one_grid": [
+          257,
+          210
+        ],
+        "probe_half_zero_lag": "0.0238810084777",
+        "probe_one_lag_real": "1.9960173113e-05",
+        "probe_one_lag_imag": "-2.06629493684e-21",
+        "scalar_native_coefficient_at_phase_0713": "0.0238961064119",
+        "maximum_all_lag_discrepancy": "1.83880688454e-16",
+        "nonreal_oriented_probe": {
+          "half_zero_lag": "0.0213255060603",
+          "lag_one_real": "7.97117673115e-06",
+          "lag_one_imaginary": "-1.79512632876e-05",
+          "loss_z_plus_i": "0.0213075547971",
+          "loss_z_minus_i": "0.0213434573236"
+        },
+        "central_finite_kick_readout": [
+          {
+            "beta": "0.06",
+            "observed_real": "-0.0238945234627",
+            "predicted_real": "-0.0238961064119",
+            "absolute_complex_error": "1.58295399229e-06",
+            "error_over_beta_squared": "0.000439709442304"
+          },
+          {
+            "beta": "0.02",
+            "observed_real": "-0.0238959305225",
+            "predicted_real": "-0.0238961064119",
+            "absolute_complex_error": "1.75889892688e-07",
+            "error_over_beta_squared": "0.000439724731721"
+          },
+          {
+            "beta": "0.006",
+            "observed_real": "-0.0238960905818",
+            "predicted_real": "-0.0238961064119",
+            "absolute_complex_error": "1.58301527753e-08",
+            "error_over_beta_squared": "0.00043972646598"
+          },
+          {
+            "beta": "0.002",
+            "observed_real": "-0.023896104653",
+            "predicted_real": "-0.0238961064119",
+            "absolute_complex_error": "1.75890630687e-09",
+            "error_over_beta_squared": "0.000439726576717"
+          },
+          {
+            "beta": "0.0005",
+            "observed_real": "-0.0238961063019",
+            "predicted_real": "-0.0238961064119",
+            "absolute_complex_error": "1.09931472442e-10",
+            "error_over_beta_squared": "0.000439725889768"
+          }
+        ]
+      }
+    },
+    {
+      "N": 9,
+      "dimension_of_nonconstant_sector": 79,
+      "bare_phases": {
+        "0": {
+          "multiplicity": 7,
+          "real_damping_min": "0.229362065851",
+          "real_damping_max": "1.71376839155",
+          "largest_imaginary_shift": "5.84476655832e-22"
+        },
+        "1/12": {
+          "multiplicity": 6,
+          "real_damping_min": "0.403616566128",
+          "real_damping_max": "1.44372304358",
+          "largest_imaginary_shift": "1.45399895964e-17"
+        },
+        "1/6": {
+          "multiplicity": 6,
+          "real_damping_min": "0.606245818244",
+          "real_damping_max": "1.46153409442",
+          "largest_imaginary_shift": "2.06767460697e-17"
+        },
+        "1/4": {
+          "multiplicity": 8,
+          "real_damping_min": "0.591962498806",
+          "real_damping_max": "1.60772794239",
+          "largest_imaginary_shift": "1.28781576273e-16"
+        },
+        "1/3": {
+          "multiplicity": 6,
+          "real_damping_min": "0.606279228164",
+          "real_damping_max": "1.46155143627",
+          "largest_imaginary_shift": "1.11508934093e-16"
+        },
+        "5/12": {
+          "multiplicity": 6,
+          "real_damping_min": "0.40361952314",
+          "real_damping_max": "1.44371981817",
+          "largest_imaginary_shift": "1.11051516605e-16"
+        },
+        "1/2": {
+          "multiplicity": 8,
+          "real_damping_min": "0.303239329541",
+          "real_damping_max": "1.30693933755",
+          "largest_imaginary_shift": "2.18701719288e-16"
+        },
+        "7/12": {
+          "multiplicity": 6,
+          "real_damping_min": "0.40361952314",
+          "real_damping_max": "1.44371981817",
+          "largest_imaginary_shift": "1.11050766361e-16"
+        },
+        "2/3": {
+          "multiplicity": 6,
+          "real_damping_min": "0.606279228164",
+          "real_damping_max": "1.46155143627",
+          "largest_imaginary_shift": "1.11476543859e-16"
+        },
+        "3/4": {
+          "multiplicity": 8,
+          "real_damping_min": "0.591962498806",
+          "real_damping_max": "1.60772794239",
+          "largest_imaginary_shift": "1.56439761396e-16"
+        },
+        "5/6": {
+          "multiplicity": 6,
+          "real_damping_min": "0.606245818244",
+          "real_damping_max": "1.46153409442",
+          "largest_imaginary_shift": "4.48230019568e-17"
+        },
+        "11/12": {
+          "multiplicity": 6,
+          "real_damping_min": "0.403616566128",
+          "real_damping_max": "1.44372304358",
+          "largest_imaginary_shift": "2.77347751363e-17"
+        }
+      },
+      "minimum_compressed_damping": "0.229362065851",
+      "maximum_compressed_damping": "1.71376839155",
+      "minimum_full_singleton_coercivity": "3.56233765855e-05",
+      "unweighted_axis_graph_gap": "0.301766804962",
+      "invariant_pair_residual": "6.97533683475e-15",
+      "dense_bare_permutation_error": "8.95090418262e-16",
+      "all_z_sample_nonnegative_excess_lower_floor": "3.30835397335e-06",
+      "independent_base_cubature": {
+        "rank_one_grid": [
+          257,
+          210
+        ],
+        "probe_half_zero_lag": "0.72608485648",
+        "probe_one_lag_real": "2.03667725183e-05",
+        "probe_one_lag_imag": "-4.01230442254e-19",
+        "scalar_native_coefficient_at_phase_0713": "0.726100261967",
+        "maximum_all_lag_discrepancy": "2.55351295664e-15",
+        "nonreal_oriented_probe": {
+          "half_zero_lag": "1.28388494574",
+          "lag_one_real": "6.78892417275e-06",
+          "lag_one_imaginary": "-1.69723104319e-05",
+          "loss_z_plus_i": "1.28386797343",
+          "loss_z_minus_i": "1.28390191805"
+        },
+        "central_finite_kick_readout": [
+          {
+            "beta": "0.06",
+            "observed_real": "-0.725028320018",
+            "predicted_real": "-0.726100261967",
+            "absolute_complex_error": "0.00107194194969",
+            "error_over_beta_squared": "0.297761652692"
+          },
+          {
+            "beta": "0.02",
+            "observed_real": "-0.725981070148",
+            "predicted_real": "-0.726100261967",
+            "absolute_complex_error": "0.000119191819438",
+            "error_over_beta_squared": "0.297979548595"
+          },
+          {
+            "beta": "0.006",
+            "observed_real": "-0.726089533811",
+            "predicted_real": "-0.726100261967",
+            "absolute_complex_error": "1.0728156477e-05",
+            "error_over_beta_squared": "0.298004346584"
+          },
+          {
+            "beta": "0.002",
+            "observed_real": "-0.726099069941",
+            "predicted_real": "-0.726100261967",
+            "absolute_complex_error": "1.19202610648e-06",
+            "error_over_beta_squared": "0.298006526621"
+          },
+          {
+            "beta": "0.0005",
+            "observed_real": "-0.726100187465",
+            "predicted_real": "-0.726100261967",
+            "absolute_complex_error": "7.45016948755e-08",
+            "error_over_beta_squared": "0.298006779502"
+          }
+        ]
+      }
+    },
+    {
+      "N": 15,
+      "dimension_of_nonconstant_sector": 223,
+      "bare_phases": {
+        "0": {
+          "multiplicity": 21,
+          "real_damping_min": "0.335293795424",
+          "real_damping_max": "1.50017280292",
+          "largest_imaginary_shift": "7.43186707921e-18"
+        },
+        "1/12": {
+          "multiplicity": 16,
+          "real_damping_min": "0.432744081416",
+          "real_damping_max": "1.25934487339",
+          "largest_imaginary_shift": "9.5114814545e-17"
+        },
+        "1/6": {
+          "multiplicity": 20,
+          "real_damping_min": "0.353830883244",
+          "real_damping_max": "1.33519247945",
+          "largest_imaginary_shift": "8.65960328794e-17"
+        },
+        "1/4": {
+          "multiplicity": 18,
+          "real_damping_min": "0.469862240241",
+          "real_damping_max": "1.36383775265",
+          "largest_imaginary_shift": "9.00996312716e-17"
+        },
+        "1/3": {
+          "multiplicity": 20,
+          "real_damping_min": "0.347612598079",
+          "real_damping_max": "1.32111002377",
+          "largest_imaginary_shift": "1.09608114217e-16"
+        },
+        "5/12": {
+          "multiplicity": 16,
+          "real_damping_min": "0.512729820498",
+          "real_damping_max": "1.15529346745",
+          "largest_imaginary_shift": "1.02453246608e-16"
+        },
+        "1/2": {
+          "multiplicity": 22,
+          "real_damping_min": "0.39128540229",
+          "real_damping_max": "1.38179869466",
+          "largest_imaginary_shift": "8.40979479524e-17"
+        },
+        "7/12": {
+          "multiplicity": 16,
+          "real_damping_min": "0.512729820498",
+          "real_damping_max": "1.15529346745",
+          "largest_imaginary_shift": "1.05250054617e-16"
+        },
+        "2/3": {
+          "multiplicity": 20,
+          "real_damping_min": "0.347612598079",
+          "real_damping_max": "1.32111002377",
+          "largest_imaginary_shift": "1.11085480265e-16"
+        },
+        "3/4": {
+          "multiplicity": 18,
+          "real_damping_min": "0.469862240241",
+          "real_damping_max": "1.36383775265",
+          "largest_imaginary_shift": "9.3094908459e-17"
+        },
+        "5/6": {
+          "multiplicity": 20,
+          "real_damping_min": "0.353830883244",
+          "real_damping_max": "1.33519247945",
+          "largest_imaginary_shift": "7.20355502518e-17"
+        },
+        "11/12": {
+          "multiplicity": 16,
+          "real_damping_min": "0.432744081416",
+          "real_damping_max": "1.25934487339",
+          "largest_imaginary_shift": "8.30967584192e-17"
+        }
+      },
+      "minimum_compressed_damping": "0.335293795424",
+      "maximum_compressed_damping": "1.50017280292",
+      "minimum_full_singleton_coercivity": "1.35554895631e-05",
+      "unweighted_axis_graph_gap": "0.0858458529871",
+      "invariant_pair_residual": "2.1982189185e-14",
+      "dense_bare_permutation_error": "7.94798730346e-16",
+      "all_z_sample_nonnegative_excess_lower_floor": "1.16423756807e-06"
+    }
+  ],
+  "absolute_schur_budget": {
+    "G2_exact": "3627/250",
+    "cubic_remainder_beta3": "6379875",
+    "normalized_norm_squared_cubic": "7/62500",
+    "normalized_norm_squared_quartic": "2e-20"
+  }
+}
