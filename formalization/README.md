@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The [Bloch moment](Bgs/NativeBlochMomentGuard.lean) and [FGR graph](Bgs/NativeFGRGraphGuard.lean) guards check selected exact finite inequalities for TRACE-524–525, not the analytic long-clock results.
+
 The [Dirichlet boundary response guard](Bgs/DirichletBoundaryResponseGuard.lean) checks exact finite arithmetic for TRACE-520, not Egorov or the full analytic phase law.
 
 The [literal joint lattice](Bgs/NativeLiteralJointPhaseLatticeGuard.lean) and [trace support](Bgs/NativeLiteralTraceSupportRecurrenceGuard.lean) guards check selected exact finite inequalities for TRACE-517–518, not the analytic dimension-average theorems.

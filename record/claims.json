@@ -15602,6 +15602,129 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Numerical endpoint convention and fixed-phase unwrapped echo yield a genuine relative evolution with non-Haar eigenvalues. The operator is U^{-ell}E_ell, not U itself."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-522",
+      "title": "Higher native compatible-return moments from equivariant Fejer and permutation invariants",
+      "source": "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+      "dependencies": [
+        "BGS-TRACE-496",
+        "BGS-TRACE-501",
+        "BGS-TRACE-502"
+      ],
+      "external_dependencies": [
+        "EXT-DE-2001"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_equivariant_cocycle_trace.py",
+        "computations/verification/replay_native_adaptive_cutoff.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A quantitative lower floor for actual compatible-twist moments under polynomially longer clock averaging, and positive high-deck squared mass. Not the pinned trace, equality to Haar, or a Heisenberg-time limit."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-523",
+      "title": "Local higher compatible-return moment floor on shrinking twist rectangles",
+      "source": "mathematics/fixed-map/physical_native_bloch_local_moment_floor.md",
+      "dependencies": [
+        "BGS-TRACE-522"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weighted_adaptive_cutoff.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Long-clock positive moment floor local in compatible twist, with controlled band-width; not a pinned or individual Heisenberg-clock assertion."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-524",
+      "title": "Literal finite neighboring Heisenberg clocks can have very different compatible fourth moments",
+      "source": "mathematics/fixed-map/physical_native_bloch_adjacent_moment_contrast.md",
+      "dependencies": [
+        "BGS-TRACE-502",
+        "BGS-TRACE-522"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_bloch_adjacent_moments.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBlochMomentGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An exact bare comparison and certified finite literal range for the genuine full compatible grids. Not an asymptotic fixed-coupling counterexample."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-525",
+      "title": "Physical compact-cocycle Fermi golden rule and a literal finite-dimensional fourth-moment law",
+      "source": "mathematics/fixed-map/physical_native_bloch_peripheral_fgr.md",
+      "dependencies": [
+        "BGS-TRACE-495",
+        "BGS-TRACE-522",
+        "BGS-TRACE-524"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fgr_graph.py",
+        "computations/verification/replay_native_fgr_quantitative.py",
+        "computations/verification/replay_native_fgr_phase_free.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFGRGraphGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At each fixed odd dimension a sufficiently small nonzero explicit native kick damps all non-Schur unit modes for each fixed tensor degree. A quantitative literal r=2 range gives long-clock compatible fourth-moment equality, not pinned spectral statistics."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-526",
+      "title": "Generic single-parameter projective Haar conjugacy law for compatible returns at fixed dimension",
+      "source": "mathematics/fixed-map/physical_native_bloch_generic_projective_haar.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-525"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A common co-countable set of real kick strengths gives convergence of compatible projective class averages at each fixed odd N as the individual clock grows. It does not settle the literal pin for all N or the original pinned Heisenberg limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
