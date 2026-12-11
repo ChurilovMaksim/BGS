@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "58dd811bbe2db66b66eb740efe5476aa6502076a",
+ "source_blob_sha": "a442e51d9b493d9bef3fe8184c7bf414c4755870",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -20220,6 +20220,96 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_ward_interference.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-475",
+   "title": "Variable-incidence joint saddle for nonlinear-rich physical charge histograms",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Literal fixed native kick and m=o(N^(1/12)): the sum of absolute whole-histogram subtotals with L≥2q/3+1 is O(m^(11/2)/sqrt N), with no cap on unit count. Fixed-q and joint modular dipole conclusions have their stated windows; many near-unit sectors and the Heisenberg limit remain open.",
+   "evidence": [
+    "evidence/executions/20261211/native-ward-followon/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_histogram_joint_saddle.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeHistogramJointSaddleGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-476",
+   "title": "General exact-bin Ward screening of analytic kicked cat channels in diamond norm",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Odd N and invertible b for the specified integer cat quadratic kernel; uniformly analytic time-dependent Weyl kicks, including distinct specified left/right families. Each kick monomial occupies one resonant force bin, eliminating all polynomial prefactors in the open diamond-norm screening estimate. Hyperbolic shadows are canonical in their explicit tubes; no local spectral statistics are inferred.",
+   "evidence": [
+    "evidence/executions/20261211/native-ward-followon/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_general_cat_exact_bins.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/GeneralCatExactBinGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-477",
+   "title": "Absolute removal of low-complexity affine partial reorders from the native clean Heisenberg sector",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "In the actual clean recurrence-force region at m≈N, a pattern with q unmatched pairs and s moved or reflected slots has absolute original path mass bounded by C N^q times an exponential in (s−2q)+. Uniform over numerical coincidences, prescribed signs and offsets. Quantified unions of low-break highly moved families are exponentially small; arbitrary high-break or near-synchronous histories remain.",
+   "evidence": [
+    "evidence/executions/20261211/native-ward-followon/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_partial_affine_pivots.py"
    ],
    "formalization": [],
    "receipt_counts": {

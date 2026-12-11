@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**708 maintained proof notes; 10 topic views; 557 core claim IDs.**
+**712 maintained proof notes; 10 topic views; 560 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 465 |
+| proved | 468 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 506 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 510 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -201,6 +201,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full spectrum of the index-two integral Weyl cover](../mathematics/fixed-map/full_index_two_cover_and_companion_20261129.md) | Consult proof and full ledger |
 | [What finite-time signed Weyl data can, and cannot, decide about a microscopic spectrum](../mathematics/fixed-map/full_weyl_word_rounding_and_resolution.md) | `BGS-TRACE-411` (proved) |
 | [The Gaussian Pell crossover excludes weak Sine₂ and delays void onset](../mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md) | Consult proof and full ledger |
+| [A fixed insertion history selects one force bin: uniform screening for cat channels](../mathematics/fixed-map/general_cat_exact_bin_ward_screening.md) | `BGS-TRACE-476` (proved) |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
@@ -265,6 +266,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (verification-pending) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
+| [Reading the fixed-map Ward frontier](../mathematics/fixed-map/native_ward_frontier_reading_order.md) | Consult proof and full ledger |
 | [Pressure growth of nonlinear brackets in the fixed frozen model](../mathematics/fixed-map/nonlinear_bracket_pressure.md) | `BGS-FM-006` (proved) |
 | [Exact invariant-character criterion for odd-base even Weyl covers](../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md) | Consult proof and full ledger |
 | [Every odd modulus lies above \(3/4\) or below \(5/7\)](../mathematics/fixed-map/odd_modulus_abel.md) | `BGS-TRACE-124` (proved) |
@@ -387,6 +389,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [A full signed path Ward identity with exact Pell fibers](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | `BGS-TRACE-471` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
+| [On the true native Heisenberg scale the clean force region discards low-complexity partial reorders in absolute path mass](../mathematics/fixed-map/physical_native_clean_partial_reorders.md) | `BGS-TRACE-477` (proved) |
 | [Exponentially small remote dipole bins of the genuine unit-charge coherent subtotal](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | `BGS-TRACE-470` (proved) |
 | [Prime-power and composite arithmetic obstruction for any exact signed native occupation pattern](../mathematics/fixed-map/physical_native_composite_unit_crt_residue.md) | `BGS-TRACE-463` (proved) |
 | [Exact coordinate monomial rigidity at every nonzero algebraic kick](../mathematics/fixed-map/physical_native_coordinate_monomial_rigidity.md) | `BGS-TRACE-455` (proved) |
@@ -405,6 +408,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Negative signed interference of ramp size in the native recurrence-residual detector](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | `BGS-TRACE-473` (proved) |
 | [The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | `BGS-TRACE-474` (proved) |
 | [The full fixed-map charge sector with no unit component cancels coherently](../mathematics/fixed-map/physical_native_no_unit_charge.md) | `BGS-TRACE-460` (proved) |
+| [A joint variable-incidence saddle suppresses nonlinear-rich native charges at polynomial time](../mathematics/fixed-map/physical_native_nonlinear_histogram_joint_saddle.md) | `BGS-TRACE-475` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [At odd primes no nonscalar finite-site-phase dephasing is isospectral](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) | `BGS-TRACE-456` (proved) |
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |

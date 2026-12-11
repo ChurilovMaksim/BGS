@@ -8,6 +8,8 @@ import Bgs.NativeMaximalDisjointGuard
 import Bgs.NativeDisjointRenewalGuard
 import Bgs.NativeChargeHistogramGuard
 import Bgs.NativeWardResidualGuard
+import Bgs.NativeHistogramJointSaddleGuard
+import Bgs.GeneralCatExactBinGuard
 import Bgs.NativeBlockWardGuard
 import Bgs.NativeGaussIntegralGuard
 import Bgs.NativeCoordinateRigidityGuard
