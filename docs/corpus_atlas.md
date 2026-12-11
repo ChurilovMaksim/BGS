@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**699 maintained proof notes; 10 topic views; 548 core claim IDs.**
+**703 maintained proof notes; 10 topic views; 552 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 456 |
+| proved | 460 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 497 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 501 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -257,6 +257,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A sparse-time quantum rate and an operator-norm obstruction for the literal marked edge](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md) | `BGS-TRACE-374` (proved) |
 | [Stable arbitrary-time readout and a microscopic endpoint-stability barrier](../mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md) | `BGS-TRACE-373` (proved) |
 | [Exact signed deletion with a long common block and arbitrarily edited complement](../mathematics/fixed-map/maximal_common_arc_dense_edits.md) | Consult proof and full ledger |
+| [The maximally supported signed sector is sensitive to phases even when its complete Fourier power is known](../mathematics/fixed-map/maximal_simple_disjoint_phase_witness.md) | `BGS-TRACE-466` (proved) |
 | [A mesoscopic Toeplitz–Hankel transition for the fixed kicked cat](../mathematics/fixed-map/mesoscopic_kick_toeplitz_hankel_20261208.md) | Consult proof and full ledger |
 | [Exact microscopic noise defect and barriers to deterministic transfer](../mathematics/fixed-map/microscopic_noise_removal.md) | `BGS-FLOW-015` (proved) |
 | [Mixed trace frequencies: reduce joinings to static transport](../mathematics/fixed-map/mixed_frequency_static_transport.md) | `BGS-TRACE-397` (proved) |
@@ -384,9 +385,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
+| [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
 | [Prime-power and composite arithmetic obstruction for any exact signed native occupation pattern](../mathematics/fixed-map/physical_native_composite_unit_crt_residue.md) | `BGS-TRACE-463` (proved) |
 | [Exact coordinate monomial rigidity at every nonzero algebraic kick](../mathematics/fixed-map/physical_native_coordinate_monomial_rigidity.md) | `BGS-TRACE-455` (proved) |
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
+| [A true two-resolvent renewal reduction for all nonmaximal native interference](../mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md) | `BGS-TRACE-467` (proved) |
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
@@ -403,6 +406,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
+| [Collision-free two-particle pencils for the native coherent trace remainder](../mathematics/fixed-map/physical_native_two_particle_collision_pencil.md) | `BGS-TRACE-468` (proved) |
 | [Exact bounded-quantum-kick Gauss bound for mixed-sign native path flats](../mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md) | `BGS-TRACE-449` (proved) |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Signed frequency localization for the actual cubic neutral star](../mathematics/fixed-map/physical_neutral_cubic_time_localization_20261208.md) | Consult proof and full ledger |

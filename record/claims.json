@@ -14194,6 +14194,106 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Uniform exact physical nonannihilation for m≤(1/4−ε)log N/loglog N on every odd N for arbitrary nonempty same-neutral-parity families of exact unit-charge occupation patterns with h≥2, including maximal. For all odd prime powers and appropriate trivial small torsion dimensions, also the entire unit-only sum and every complete repeated-occupation h≥2 slice. No quantitative physical magnitude or arbitrary composite Heisenberg limit."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-466",
+      "title": "Phase-sensitive native maximal coherence despite invariant Fourier power",
+      "source": "mathematics/fixed-map/maximal_simple_disjoint_phase_witness.md",
+      "dependencies": [
+        "BGS-TRACE-450",
+        "BGS-TRACE-454"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-renewal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_maximal_disjoint_witness.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMaximalDisjointGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The same P and reversal spectrum and all maximal Fourier powers can coexist with opposite signed coherent maximal contributions after deterministic site twists; exact typical-phase law and a finite pinned diagnostic. Does not determine the unshifted physical contribution."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-467",
+      "title": "Two-resolvent renewal reduction for all nonmaximal native coherence",
+      "source": "mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md",
+      "dependencies": [
+        "BGS-TRACE-443",
+        "BGS-TRACE-447"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-renewal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_disjoint_renewal_bridge.py",
+        "computations/verification/replay_native_disjoint_renewal_packing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDisjointRenewalGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Literal fixed coupling and m≤c log N. The full complement of maximal disjoint support equals an explicit m plus a mean-zero forward gap trace-log and a reverse gap trace-log, with raw error O(C^(2m)/sqrt N). The two residuals and maximal sum remain open."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-468",
+      "title": "Projection to collision-free two-particle pencils and explicit return counterterms",
+      "source": "mathematics/fixed-map/physical_native_two_particle_collision_pencil.md",
+      "dependencies": [
+        "BGS-TRACE-467"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-renewal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_two_particle_pencil.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For m≤c log N, complementary-minor identity and diagonal trace-log correction realize the nonmaximal native coherent term as two mixed collision-free determinant coefficients and two explicit nonnegative counterterms, up to raw O(C^(2m)/sqrt N). No determinant asymptotics is asserted."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-469",
+      "title": "Coherent gain-histogram collapse with polynomial-clock nonlinear-excess pruning",
+      "source": "mathematics/fixed-map/physical_native_charge_histogram_collapse.md",
+      "dependencies": [
+        "BGS-TRACE-447",
+        "BGS-TRACE-460",
+        "BGS-TRACE-467"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-renewal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_charge_histogram_collapse.py",
+        "computations/verification/replay_histogram_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeChargeHistogramGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Literal fixed native kick. At m≤c log N every nonlinear histogram and all low pure-unit counts h≤ηm have vanishing total absolute whole-histogram residual; only extensive pure-unit charges remain. At polynomial clocks m≤N^γ for any γ<1/30, all excess beyond Kγ m/log N gives exponentially small combined absolute histogram subtotal with unrestricted unit counts. Fixed or slowly growing low unit counts also cancel in their stated windows; no Heisenberg or full sign claim."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
