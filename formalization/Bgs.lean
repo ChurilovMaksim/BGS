@@ -2,6 +2,7 @@ import Bgs.NativeFirstUnequalShellGuard
 import Bgs.NativeFirstShellSchurGuard
 import Bgs.NativeRadialParityGuard
 import Bgs.NativeEvenChargeGuard
+import Bgs.NativeNoUnitChargeGuard
 import Bgs.NativeCoordinateRigidityGuard
 import Bgs.NativeHighChargePowerGuard
 import Bgs.NativeMultiHoleShellGuard

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "a1cde4dafdb077b95a4540282aa3ab639e659c66",
+ "source_blob_sha": "4762af744d9a7f53927859270827032f4e1d8f1a",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19773,6 +19773,38 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-460",
+   "title": "Coherent cancellation of the complete native occupation-charge sector without unit entries",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For the actual fixed-coupling odd-dimensional matrix, all nonzero charges with no component equal to ±1 have combined absolute coherent sum O((Cm)^16/N), including unbounded transfer and magnitude ≥3 odd entries, uniformly under linear dipole twists. The o(m) window is m=o(N^(1/15)). Charges containing ±1, including maximal support, and the full form factor remain open.",
+   "evidence": [
+    "evidence/executions/20261211/native-coherent-unit-free/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_no_unit_charge.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeNoUnitChargeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [

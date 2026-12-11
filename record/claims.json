@@ -14044,6 +14044,31 @@
         "formalization/Bgs/NativeRadialParityGuard.lean"
       ],
       "boundary": "The dimension-uniform radial contour and coupled signed Schur complement yield absolute O((Cm)^13/N) for all nonzero even occupation charges combined, uniformly under every native modular linear dipole twist, hence o(1) for m=o(N^(1/13)), o(m) in the full m=o(N^(1/12)) balanced range. All odd-component charges are outside this coherent sum. No general mixed Hessian gap or full original form factor."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-coherent-unit-free/README.md"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "id": "BGS-TRACE-460",
+      "title": "Coherent cancellation of the complete native occupation-charge sector without unit entries",
+      "source": "mathematics/fixed-map/physical_native_no_unit_charge.md",
+      "dependencies": [
+        "BGS-TRACE-451",
+        "BGS-TRACE-459"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_no_unit_charge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeNoUnitChargeGuard.lean"
+      ],
+      "boundary": "For the actual fixed-coupling odd-dimensional matrix, all nonzero charges with no component equal to ±1 have combined absolute coherent sum O((Cm)^16/N), including unbounded transfer and magnitude ≥3 odd entries, uniformly under linear dipole twists. The o(m) window is m=o(N^(1/15)). Charges containing ±1, including maximal support, and the full form factor remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
