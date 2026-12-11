@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The [clock-two filtration](Bgs/NativeSecondClockFiltrationGuard.lean) and [protected mixed trace](Bgs/NativeProtectedMixedTraceGuard.lean) guards check selected exact finite identities for TRACE-507–510, not analytic dimension limits.
+
 The [native four-sheet](Bgs/FourSheetPrincipalGuard.lean) and [general Dirichlet](Bgs/GeneralDirichletSheetGuard.lean) guards check selected exact finite identities for TRACE-505–506, not the analytic channel estimates.
 
 The [strong Weyl/Bloch guard](Bgs/NativeStrongDeckBlochGuard.lean) checks exact arithmetic for TRACE-501 and TRACE-502, not the analytic transfer or mixing theorem.

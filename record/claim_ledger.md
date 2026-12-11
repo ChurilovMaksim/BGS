@@ -1936,3 +1936,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-504–506.** Fixed-kick long principal arc channel bounds and general sheet theorem; compatible Bloch low-mode nonidentifiability in abstract comparators. The original signed Heisenberg sum remains open.
+
+
+**TRACE-507–510.** Native low-clock action filtration, bounded-resolution dimension laws and protected mixed cycle-type coherence; no native Heisenberg conclusion.

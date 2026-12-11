@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**741 maintained proof notes; 10 topic views; 589 core claim IDs.**
+**745 maintained proof notes; 10 topic views; 593 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 497 |
+| proved | 501 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 539 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 543 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -407,6 +407,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
+| [Finite-clock dimension dephasing: every stage, and the complete seven-stage second-clock law](../mathematics/fixed-map/physical_native_finite_dimension_action_filtration.md) | `BGS-TRACE-507` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [The complete one-particle unequal-occupation shell cancels in the original fixed-map form factor](../mathematics/fixed-map/physical_native_first_unequal_shell.md) | `BGS-TRACE-451` (proved) |
 | [A positive information budget for native force discrepancies at arbitrary growing clocks](../mathematics/fixed-map/physical_native_force_information_budget.md) | `BGS-TRACE-482` (proved) |
@@ -431,10 +432,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [At odd primes no nonscalar finite-site-phase dephasing is isospectral](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) | `BGS-TRACE-456` (proved) |
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |
 | [Finite physical seam arcs: a linear-order flatness theorem](../mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md) | `BGS-TRACE-499` (proved) |
+| [Mixed native traces: protected cycle-type coherence and a boson–fermion return gap](../mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md) | `BGS-TRACE-510` (proved) |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
 | [The genuine second-clock dimension mean and its two distinct dephasing scales](../mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md) | `BGS-TRACE-487` (proved) |
+| [Actual fixed coupling: finite moments of the second-clock dimension law](../mathematics/fixed-map/physical_native_second_clock_literal_moment_transfer.md) | `BGS-TRACE-508` (proved) |
+| [The pinned, unmasked second-clock dimension law at bounded resolution](../mathematics/fixed-map/physical_native_second_clock_literal_quantitative_law.md) | `BGS-TRACE-509` (proved) |
 | [Four-state winding register and absolute screening of position-shadow codes](../mathematics/fixed-map/physical_native_shadow_code_pressure.md) | `BGS-TRACE-497` (proved) |
 | [Exact deck holonomy and a moving Weyl frame for individual bare-difference shadows](../mathematics/fixed-map/physical_native_shadow_monodromy_gauge.md) | `BGS-TRACE-484` (proved) |
 | [A uniform one-step offset gap, coherent-word entropy floor, and measured-register predictability](../mathematics/fixed-map/physical_native_single_step_offset_entropy.md) | `BGS-TRACE-483` (proved) |
