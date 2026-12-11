@@ -1957,3 +1957,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-527–530.** Auxiliary Sine₂ under shrinking kick, polynomially late clocks, and compatible twists; the fixed-coupling pinned BGS law remains open.
+
+
+**TRACE-531–533.** Original coherent two-end mixing and genuine marked Floquet statistics; unweighted pinned BGS remains open.

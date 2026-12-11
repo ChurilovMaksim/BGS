@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e67eca6474630fa1e660b88d07c99b209a30f490",
+ "source_blob_sha": "4e6e34b6cbf0474fd512cf2301b1328ee1846846",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -21921,6 +21921,97 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-531",
+   "title": "Actual two-end Dirichlet phase mixing in shifted Heisenberg clock windows",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Coherent original phase selectors have a two-end quantum transport interpretation and density-one/averaged clock mixing by fixed-time semiclassical controls. Does not evaluate unweighted spectral gaps or the original full signed sum.",
+   "evidence": [
+    "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_two_end_exact.py",
+    "computations/verification/replay_two_end_unitaries.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/TwoEndClockMixingGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-532",
+   "title": "True native marked eigenphase-gap law from a relative Dirichlet echo",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A marked gap probability of actual original Floquet eigenphases and density-one eigenstates, including degenerate blocks. No claim for unweighted gaps.",
+   "evidence": [
+    "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_marked_spectral_blocks.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-533",
+   "title": "Explicit order-one nonuniform marked gaps for analytic kicks of general hyperbolic cats",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "An exact finite bare maximum and dimension-uniform actual kick error for a prescribed displacement mark; conditional marked eigenstate statement under ordinary ergodicity and Egorov. Not unweighted CUE.",
+   "evidence": [
+    "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_general_marked_gap.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/GeneralMarkedGapGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

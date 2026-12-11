@@ -15825,6 +15825,82 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Full point-process Sine2 for t_N=N^-3 and m_N=N^20 with compatible twist averaging and an independent uniform origin, plus a density-one conditional statement. Not the literal fixed-coupling pinned BGS law, and no implication at m∼N."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-531",
+      "title": "Actual two-end Dirichlet phase mixing in shifted Heisenberg clock windows",
+      "source": "mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md",
+      "dependencies": [
+        "BGS-TRACE-498",
+        "BGS-TRACE-511",
+        "BGS-TRACE-519",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_two_end_exact.py",
+        "computations/verification/replay_two_end_unitaries.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TwoEndClockMixingGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Coherent original phase selectors have a two-end quantum transport interpretation and density-one/averaged clock mixing by fixed-time semiclassical controls. Does not evaluate unweighted spectral gaps or the original full signed sum."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-532",
+      "title": "True native marked eigenphase-gap law from a relative Dirichlet echo",
+      "source": "mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md",
+      "dependencies": [
+        "BGS-TRACE-521",
+        "BGS-TRACE-531"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_marked_spectral_blocks.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A marked gap probability of actual original Floquet eigenphases and density-one eigenstates, including degenerate blocks. No claim for unweighted gaps."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-533",
+      "title": "Explicit order-one nonuniform marked gaps for analytic kicks of general hyperbolic cats",
+      "source": "mathematics/fixed-map/physical_general_cat_order_one_marked_gap.md",
+      "dependencies": [
+        "BGS-TRACE-506",
+        "BGS-TRACE-532"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_general_marked_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GeneralMarkedGapGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An exact finite bare maximum and dimension-uniform actual kick error for a prescribed displacement mark; conditional marked eigenstate statement under ordinary ergodicity and Egorov. Not unweighted CUE."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
