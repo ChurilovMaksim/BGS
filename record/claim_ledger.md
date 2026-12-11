@@ -1930,3 +1930,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-498–499.** Native mixed Dirichlet sewing and principal reset. The original signed Heisenberg sum remains open.
+
+
+**TRACE-500–503.** Exact original Weyl deck cutoffs, near-grid compatible Bloch means, and an individual-history Pell action bound. The original signed Heisenberg sum remains open.

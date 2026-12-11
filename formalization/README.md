@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The [strong Weyl/Bloch guard](Bgs/NativeStrongDeckBlochGuard.lean) checks exact arithmetic for TRACE-501 and TRACE-502, not the analytic transfer or mixing theorem.
+
 The [Dirichlet echo](Bgs/DirichletArcEchoGuard.lean) and [principal reset](Bgs/NativePrincipalArcResetGuard.lean) guards check selected finite and elementary identities for TRACE-498–499, not the analytic channel estimates.
 
 The [anisotropic force](Bgs/NativeAnisotropicForceGuard.lean) and [position-shadow code](Bgs/PositionShadowCodeGuard.lean) guards check finite arithmetic for TRACE-495 and TRACE-497, not the analytic cutoffs.
