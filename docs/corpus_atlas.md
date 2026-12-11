@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**780 maintained proof notes; 10 topic views; 628 core claim IDs.**
+**785 maintained proof notes; 10 topic views; 633 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 536 |
+| proved | 541 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 578 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 583 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -214,7 +214,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact heat compensation of a Heisenberg pair test](../mathematics/fixed-map/heisenberg_pair_heat_formula.md) | `BGS-FLOW-021` (proved) |
 | [Corrected hook-cycle, tree and phase-current reduction](../mathematics/fixed-map/hook_tree_phase_current_reduction.md) | `BGS-TRACE-026` (proved) |
 | [Diagonal phase average for every hyperbolic cat map](../mathematics/fixed-map/hyperbolic_diagonal_form_factor.md) | `BGS-TRACE-131` (proved) |
+| [A near-Heisenberg sufficient horizon for a robust class of analytic kicks on every hyperbolic toral automorphism](../mathematics/fixed-map/hyperbolic_modular_weyl_compatible_fourth_mixing.md) | `BGS-TRACE-547` (proved) |
+| [Orbit sums, rather than small tails, suffice: an open dense class of analytic modular Weyl kicks](../mathematics/fixed-map/hyperbolic_modular_weyl_orbit_sum_damping.md) | `BGS-TRACE-548` (proved) |
 | [Fixed-time limits for a general hyperbolic cat map](../mathematics/fixed-map/hyperbolic_short_time_limit.md) | `BGS-TRACE-132` (proved) |
+| [A finite Weyl uncertainty alternative for every hyperbolic toral automorphism](../mathematics/fixed-map/hyperbolic_weyl_fourier_uncertainty_and_routing.md) | `BGS-TRACE-546` (proved) |
+| [Escape before wrapping: a sub-Heisenberg compatible fourth-moment horizon](../mathematics/fixed-map/hyperbolic_weyl_subheisenberg_escape.md) | `BGS-TRACE-549` (proved) |
+| [A polylogarithmic compatible fourth-moment horizon from wrapped irrational strips](../mathematics/fixed-map/hyperbolic_weyl_wrapped_strip_polylog_escape.md) | `BGS-TRACE-550` (proved) |
 | [Bare cat projective orders and finite void bounds for the index-seven cover](../mathematics/fixed-map/index_seven_pell_void_20261129.md) | Consult proof and full ledger |
 | [Indexed-neutral coefficients of the Heisenberg-time packet expansion](../mathematics/fixed-map/indexed_neutral_joint_zero.md) | Consult proof and full ledger |
 | [The indexed-neutral subtotal under the original smooth weight](../mathematics/fixed-map/indexed_neutral_original_weight.md) | Consult proof and full ledger |

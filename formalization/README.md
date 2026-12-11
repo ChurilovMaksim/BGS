@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The three hyperbolic routing and escape guards check selected exact integer arithmetic or finite recurrence identities.
+
 NativeDressedCombGuard checks the raw integer Weyl covariance used by the endpoint dressing.
 
 The native weak bond guard checks selected exact finite arithmetic estimates, not the analytic Heisenberg estimate.
