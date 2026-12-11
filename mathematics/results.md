@@ -1055,7 +1055,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**616 registered claims: 524 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**622 registered claims: 530 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1221,7 +1221,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (507 claims)
+### TRACE family (513 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1732,5 +1732,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-531` | **PROVED** | Actual two-end Dirichlet phase mixing in shifted Heisenberg clock windows |
 | `BGS-TRACE-532` | **PROVED** | True native marked eigenphase-gap law from a relative Dirichlet echo |
 | `BGS-TRACE-533` | **PROVED** | Explicit order-one nonuniform marked gaps for analytic kicks of general hyperbolic cats |
+| `BGS-TRACE-534` | **PROVED** | Actual pinned-scope contrast for the shrinking native Sine2 family |
+| `BGS-TRACE-535` | **PROVED** | Auxiliary microscopic Sine2 in shrinking neighborhoods of any compatible boundary center |
+| `BGS-TRACE-536` | **PROVED** | Literal projective Haar equidistribution of actual compatible returns at fixed dimension |
+| `BGS-TRACE-537` | **PROVED** | Computable delayed literal compatible Sine2 with an actual same-clock pinned exception |
+| `BGS-TRACE-538` | **PROVED** | Exact optimal binary-shift witness for marked gaps of the original spectrum |
+| `BGS-TRACE-539` | **PROVED** | Certified half-circle transition probabilities for the physical binary mark |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
