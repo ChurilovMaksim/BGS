@@ -1912,3 +1912,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-478–481.** Bounded native force annulus and actual two-resolvent transport; the unweighted spectral limit remains open.
+
+
+**TRACE-482–486.** Force-information pressure, displacement-word gap, shadow gauge, deck alias and winding autocorrelation; the unweighted spectral limit remains open.

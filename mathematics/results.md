@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-482–486 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-478–481 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-475–477 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1019,7 +1021,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**564 registered claims: 472 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**569 registered claims: 477 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1185,7 +1187,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (455 claims)
+### TRACE family (460 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1644,5 +1646,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-479` | **PROVED** | Uniform singular gaps of exactly marginalized native two-energy resolvent transport |
 | `BGS-TRACE-480` | **PROVED** | Finite literal forward renewal determinant singularity |
 | `BGS-TRACE-481` | **PROVED** | Uniform classical vertical distortion and eventual compact-bidisk forward renewal accretivity |
+| `BGS-TRACE-482` | **PROVED** | Dimension-free pressure bound for the actual native force-information budget |
+| `BGS-TRACE-483` | **PROVED** | Uniform one-step shifted-fiber gap and an entropy floor for native displacement records |
+| `BGS-TRACE-484` | **PROVED** | Exact covering monodromy and quantum Weyl gauge of bare difference shadows |
+| `BGS-TRACE-485` | **PROVED** | Exponential suppression of nonliftable physical difference shadows without intertube cancellation |
+| `BGS-TRACE-486` | **PROVED** | Match the actual coordinate-shadow measure to the physical winding autocorrelation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
