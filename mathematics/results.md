@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-538–539 give explicit dimension-uniform and finite-interval witnesses for weighted gap statistics of the pinned map.
+
 TRACE-534–537 separate pinned and compatible returns, including literal projective Haar rigidity at each fixed odd dimension.
 
 TRACE-531–533 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1053,7 +1055,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**620 registered claims: 528 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**622 registered claims: 530 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1219,7 +1221,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (511 claims)
+### TRACE family (513 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1734,5 +1736,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-535` | **PROVED** | Auxiliary microscopic Sine2 in shrinking neighborhoods of any compatible boundary center |
 | `BGS-TRACE-536` | **PROVED** | Literal projective Haar equidistribution of actual compatible returns at fixed dimension |
 | `BGS-TRACE-537` | **PROVED** | Computable delayed literal compatible Sine2 with an actual same-clock pinned exception |
+| `BGS-TRACE-538` | **PROVED** | Exact optimal binary-shift witness for marked gaps of the original spectrum |
+| `BGS-TRACE-539` | **PROVED** | Certified half-circle transition probabilities for the physical binary mark |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

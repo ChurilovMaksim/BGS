@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**772 maintained proof notes; 10 topic views; 620 core claim IDs.**
+**774 maintained proof notes; 10 topic views; 622 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 528 |
+| proved | 530 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 570 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 572 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -368,6 +368,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An explicit order-one marked gap response for analytically kicked hyperbolic cats](../mathematics/fixed-map/physical_general_cat_order_one_marked_gap.md) | `BGS-TRACE-533` (proved) |
 | [A nonzero physical correction to the complete balanced D=2 sector, at every ordinary Heisenberg time on the ternary tower](../mathematics/fixed-map/physical_genus_one_centered_nonvanishing.md) | Consult proof and full ledger |
 | [Arbitrarily long physical winding packets: uniform half-density Fourier decay](../mathematics/fixed-map/physical_guard_free_compact_packet_20261202.md) | Consult proof and full ledger |
+| [Direct finite cutoff: over 70% of the binary transitions stay in a half circle](../mathematics/fixed-map/physical_half_circle_binary_transition_certificate.md) | `BGS-TRACE-539` (proved) |
 | [All-independent-root long-shadow interference beyond half a clock, and a literal obstruction at half](../mathematics/fixed-map/physical_half_clock_signed_collision_20261208.md) | Consult proof and full ledger |
 | [Physical homoclinic phase and the actual leading-weight dictionary](../mathematics/fixed-map/physical_homoclinic_weights.md) | Consult proof and full ledger |
 | [An exponentially large physical horizontal interclass family with negligible signed contribution](../mathematics/fixed-map/physical_horizontal_guarded_exponential_interclass_2026-12-04.md) | Consult proof and full ledger |
@@ -526,6 +527,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform centered Clifford separation at all physical times](../mathematics/fixed-map/physical_uniform_centered_all_clifford_2026-12-04.md) | Consult proof and full ledger |
 | [Uniform signed displacement decay from packet packing and entropy](../mathematics/fixed-map/physical_uniform_signed_winding_entropy_20261204.md) | Consult proof and full ledger |
 | [Arbitrary flat twists and exponential damping of exact physical double repeats](../mathematics/fixed-map/physical_uniform_twist_full_primitive_shadow_20261206.md) | Consult proof and full ledger |
+| [An optimal binary shift tests marked gaps of the unmodified Floquet spectrum](../mathematics/fixed-map/physical_unmodified_optimized_marked_gap_witness.md) | `BGS-TRACE-538` (proved) |
 | [Orientation and the cyclic ramp in the physical Weyl expansion](../mathematics/fixed-map/physical_weyl_dihedral_ramp_20261208.md) | Consult proof and full ledger |
 | [The full Abel crossover of a Gaussian-broadened Pell clock](../mathematics/fixed-map/pinned_abel_crossover.md) | `BGS-TRACE-368` (proved) |
 | [Signed Abel response of a linear toral quantization and finite checks at the physical pin](../mathematics/fixed-map/pinned_abel_note.md) | Consult proof and full ledger |

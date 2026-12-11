@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "8429807514d8307e05e3117d6ebcce34caf60751",
+ "source_blob_sha": "714afec214fa85db407edb0f399abb166e9f7ce7",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22127,6 +22127,67 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-538",
+   "title": "Exact optimal binary-shift witness for marked gaps of the original spectrum",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed coupling and pinned spectrum at every odd dimension; gap probabilities after a specified unitary shift. Gives an optimized first moment in the stated variation class, not an ordinary spacing law.",
+   "evidence": [
+    "evidence/executions/20261211/native-binary-transition/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_binary_shift_exact.py",
+    "computations/verification/replay_binary_shift_literal.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/BinaryShiftGapGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-539",
+   "title": "Certified half-circle transition probabilities for the physical binary mark",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A fixed finite-mode analytic certificate for all sufficiently large odd dimensions plus exact interval values for N=5,41. Weighted phase transitions after a native coordinate operation, not unweighted gaps.",
+   "evidence": [
+    "evidence/executions/20261211/native-binary-transition/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_binary_minorant.py",
+    "computations/verification/certify_binary_half_circle.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [
