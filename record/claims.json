@@ -15038,6 +15038,99 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Exact vanishing of principal arc Taylor coefficients through a linear cutoff by a Green reset. Exponentially accurate depolarization for sufficiently small N times the kick, not the original fixed-kick N-to-infinity limit or the sum over labels."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-500",
+      "title": "Exponential Weyl deck radius by exact lifted unitary cap compression",
+      "source": "mathematics/fixed-map/physical_native_weyl_small_deck_classes.md",
+      "dependencies": [
+        "BGS-TRACE-495",
+        "BGS-TRACE-496"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weyl_deck_cap.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A first dimension-uniform exponential radius of original Weyl return classes is negligible, carrier-resolved after coherent kick sums; no estimate on the complement."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-501",
+      "title": "Native signed Weyl deck returns screened at nearly the Bloch grid scale",
+      "source": "mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md",
+      "dependencies": [
+        "BGS-TRACE-496",
+        "BGS-TRACE-500"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_strong_deck_bloch.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStrongDeckBlochGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original unaveraged map at fixed coupling, the aggregate absolute carrier-resolved error in an exponential family of exact deck classes tends to zero; the remaining original signed sum is not bounded."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-502",
+      "title": "Mean energy one in exponentially narrow compatible Bloch windows",
+      "source": "mathematics/fixed-map/physical_native_bloch_near_grid_energy.md",
+      "dependencies": [
+        "BGS-TRACE-501"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_strong_deck_bloch.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The exact positive Bloch fiber family has mean return energy one in sufficiently wide compatible-grid boxes. This averaging result does not determine the original pinned twist."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-503",
+      "title": "Optimized Pell arithmetic action test before individual Weyl insertion cancellation",
+      "source": "mathematics/fixed-map/physical_native_pell_deck_action.md",
+      "dependencies": [
+        "BGS-TRACE-496",
+        "BGS-TRACE-501"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weyl_deck_cap.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A separate nonzero-class bound before summing individual terms, with a sharp lattice variational criterion; not a full form-factor estimate."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

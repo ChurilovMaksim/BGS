@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-500–503 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-498–499 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-495–497 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1031,7 +1033,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**582 registered claims: 490 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**586 registered claims: 494 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1197,7 +1199,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (473 claims)
+### TRACE family (477 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1674,5 +1676,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-497` | **PROVED** | Four-state winding register and entropy screening of position-shadow codes |
 | `BGS-TRACE-498` | **PROVED** | Exact physical Dirichlet echo tensor for mixed clocks |
 | `BGS-TRACE-499` | **PROVED** | Linear Taylor flatness and finite Heisenberg depolarization in the principal physical arc |
+| `BGS-TRACE-500` | **PROVED** | Exponential Weyl deck radius by exact lifted unitary cap compression |
+| `BGS-TRACE-501` | **PROVED** | Native signed Weyl deck returns screened at nearly the Bloch grid scale |
+| `BGS-TRACE-502` | **PROVED** | Mean energy one in exponentially narrow compatible Bloch windows |
+| `BGS-TRACE-503` | **PROVED** | Optimized Pell arithmetic action test before individual Weyl insertion cancellation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
