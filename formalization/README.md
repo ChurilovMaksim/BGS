@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+BinaryShiftGapGuard checks the exact modular and sign-count pieces of the binary transition law.
+
 The twisted resolvent and algebraic-parameter guards certify finite pieces, not the analytic peripheral exclusion or microscopic limit.
 
 The [two-end clock](Bgs/TwoEndClockMixingGuard.lean) and [general marked gap](Bgs/GeneralMarkedGapGuard.lean) guards check selected exact finite identities for TRACE-531–533, not their limit theorems.

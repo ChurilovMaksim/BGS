@@ -16006,6 +16006,55 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed literal coupling but dimension-dependent extremely delayed clock, averaged compatible boundary and independent origin. Gives explicit computability without useful onset bound and an exact pinned-collapse sequence, not m∼N."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-538",
+      "title": "Exact optimal binary-shift witness for marked gaps of the original spectrum",
+      "source": "mathematics/fixed-map/physical_unmodified_optimized_marked_gap_witness.md",
+      "dependencies": [
+        "BGS-TRACE-532",
+        "BGS-TRACE-533"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-binary-transition/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_binary_shift_exact.py",
+        "computations/verification/replay_binary_shift_literal.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BinaryShiftGapGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual fixed coupling and pinned spectrum at every odd dimension; gap probabilities after a specified unitary shift. Gives an optimized first moment in the stated variation class, not an ordinary spacing law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-539",
+      "title": "Certified half-circle transition probabilities for the physical binary mark",
+      "source": "mathematics/fixed-map/physical_half_circle_binary_transition_certificate.md",
+      "dependencies": [
+        "BGS-TRACE-538"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-binary-transition/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_binary_minorant.py",
+        "computations/verification/certify_binary_half_circle.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A fixed finite-mode analytic certificate for all sufficiently large odd dimensions plus exact interval values for N=5,41. Weighted phase transitions after a native coordinate operation, not unweighted gaps."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

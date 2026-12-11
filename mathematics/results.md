@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-538–539 give explicit dimension-uniform and finite-interval witnesses for weighted gap statistics of the pinned map.
+
 TRACE-534–537 separate pinned and compatible returns, including literal projective Haar rigidity at each fixed odd dimension.
 
 TRACE-531–533 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.

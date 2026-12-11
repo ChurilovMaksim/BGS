@@ -1963,3 +1963,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-534–537.** Literal compatible projective Haar rigidity and delayed microscopic Sine₂; true pinned collapse at selected late clocks does not address the pinned Heisenberg limit.
+
+
+**TRACE-538–539.** Optimized physical binary shift and certified half-circle gap-transition probabilities. No inference about unweighted statistics.
