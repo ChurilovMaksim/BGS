@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeOccupationRampGuard](Bgs/NativeOccupationRampGuard.lean)
+checks the finite native occupation and signed saddle bookkeeping.
+
 [NativeSlidingContactGuard](Bgs/NativeSlidingContactGuard.lean)
 and [NativeLacunaryContactGuard](Bgs/NativeLacunaryContactGuard.lean)
 check finite contact geometry, inclusion–exclusion and exponent bounds.

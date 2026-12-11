@@ -13710,6 +13710,34 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Literal physical paths on specified disjoint polynomial islands with arbitrary native long opaque powers between them. High-rank prescribed within- or cross-island encounters are exponentially suppressed with the stated total test bound. Does not impose all arbitrary distant island pairs at once and does not evaluate phases of the surviving paths."
+    },
+    {
+      "id": "BGS-TRACE-447",
+      "title": "Complete once-counted native equal-occupation sector has the unitary ramp at polynomial clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_equal_occupation_ramp.md",
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-FM-022",
+        "BGS-TRACE-443",
+        "BGS-TRACE-444"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261210/native-equal-occupation-ramp/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_occupation_ramp.py",
+        "computations/verification/replay_native_occupation_ramp_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOccupationRampGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Unnormalized equal-coordinate-occupation contribution of the actual literal odd-dimensional native path pair sum, counted once with repetitions: L/m→1 if m→∞ and m=o(N^(1/16)). Also distinct-only sector and equivalent phase-averaged diagonal model. Other occupations are signed and are not controlled; this is neither a lower or upper bound for the actual full form factor, nor a Heisenberg-time ramp theorem. Two independent finite replay suites and scoped Lean."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

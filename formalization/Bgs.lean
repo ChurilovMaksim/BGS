@@ -1,3 +1,4 @@
+import Bgs.NativeOccupationRampGuard
 import Bgs.NativeSlidingContactGuard
 import Bgs.NativeLacunaryContactGuard
 import Bgs.NativeContactForestGuard

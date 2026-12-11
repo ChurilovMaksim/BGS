@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "78c299bc23efe3701463be8dcddc2690b5df20e0",
+ "source_blob_sha": "e8f85a783878f052a7620124d606ae6989727e5b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -19358,6 +19358,39 @@
    "methods": [
     "analytic_proof",
     "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-447",
+   "title": "Complete once-counted native equal-occupation sector has the unitary ramp at polynomial clocks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Unnormalized equal-coordinate-occupation contribution of the actual literal odd-dimensional native path pair sum, counted once with repetitions: L/m→1 if m→∞ and m=o(N^(1/16)). Also distinct-only sector and equivalent phase-averaged diagonal model. Other occupations are signed and are not controlled; this is neither a lower or upper bound for the actual full form factor, nor a Heisenberg-time ramp theorem. Two independent finite replay suites and scoped Lean.",
+   "evidence": [
+    "evidence/executions/20261210/native-equal-occupation-ramp/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_occupation_ramp.py",
+    "computations/verification/replay_native_occupation_ramp_independent.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeOccupationRampGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "float_numerics",
     "independent_review",
     "lean_formalization"
    ],
