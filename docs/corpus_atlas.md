@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**725 maintained proof notes; 10 topic views; 573 core claim IDs.**
+**729 maintained proof notes; 10 topic views; 577 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 481 |
+| proved | 485 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 523 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 527 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -147,6 +147,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The Pell return obstruction at even dimensions](../mathematics/fixed-map/even_pell_signed_weyl_20261130.md) | Consult proof and full ledger |
 | [Exact Gaussian reciprocity for the complete WKB path sum](../mathematics/fixed-map/exact_gaussian_reciprocity.md) | Consult proof and full ledger |
 | [Exact stationary potential and homoclinic cocycle at the literal coupling](../mathematics/fixed-map/exact_homoclinic_potential.md) | Consult proof and full ledger |
+| [The dimension-limit log field is a circular Gaussian field modulo an analytic function](../mathematics/fixed-map/explicit_probe_log_field_analytic_coupling_20261211.md) | `BGS-TRACE-494` (proved) |
+| [Independent circular Gaussian traces in a dimension-first limit on an explicit comparison arc](../mathematics/fixed-map/explicit_probe_odd_trace_gaussian_20261211.md) | `BGS-TRACE-492` (proved) |
+| [An explicit analytic kick with simultaneous independence of primitive actions](../mathematics/fixed-map/explicit_probe_primitive_actions_20261211.md) | `BGS-TRACE-491` (proved) |
 | [Extensive charge participation in the proper pure-\(J\) sector](../mathematics/fixed-map/extensive_charge_orders.md) | Consult proof and full ledger |
 | [Fixed-order factorial removal of the ordered-diagonal sector](../mathematics/fixed-map/factorial_ordered_diagonal.md) | `BGS-TRACE-020` (proved) |
 | [A sharp short-time echo criterion for transfer of the microscopic factorial pair law](../mathematics/fixed-map/factorial_pair_echo_transfer.md) | `BGS-TRACE-415` (proved) |
@@ -515,6 +518,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Random-phase cat map: exact encounter classification and the τ² coefficient (Line C)](../mathematics/fixed-map/random_phase_encounter_pairs.md) | `BGS-TRACE-143` (proved); `BGS-TRACE-144` (proved); `BGS-TRACE-145` (proved); `BGS-TRACE-146` (proved); `BGS-TRACE-147` (verification-pending); `BGS-TRACE-148` (open) |
 | [Finite-cover rigidity removes every fixed rational normalizer correspondence](../mathematics/fixed-map/rational_correspondence_rigidity_20261202.md) | Consult proof and full ledger |
 | [Low-order raw reconnection coverage and the size of signed cancellations](../mathematics/fixed-map/raw_reconnection_coverage_and_signed_compensation.md) | Consult proof and full ledger |
+| [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
 | [Line G: a general resonance law for the fixed-kick cat map, dilution families, and a corrected conjecture R′](../mathematics/fixed-map/resonance_classification_lineG.md) | `BGS-TRACE-203` (proved); `BGS-TRACE-204` (proved); `BGS-TRACE-205` (open); `BGS-TRACE-206` (open) |

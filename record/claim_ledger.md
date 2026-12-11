@@ -1921,3 +1921,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-490.** Exact seam screening for genuine balanced mixed trace products and their factorial Fourier tests; the retained signed CUE comparison remains open.
+
+
+**TRACE-491–494.** Explicit nearby analytic comparison families, dimension-first joint traces and analytic Gaussian log-field coupling; the original pinned Heisenberg limit remains open.
