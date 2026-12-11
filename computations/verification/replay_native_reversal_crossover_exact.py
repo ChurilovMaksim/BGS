@@ -2,7 +2,7 @@
 """Exact finite frequency and bilinear checks; not verification of the ramp limit."""
 from fractions import Fraction as Q
 if not __debug__:
-    raise RuntimeError("Run the exact replay without optimization")
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 
 import itertools as it
 import json
