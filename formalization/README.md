@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+[NativeNoUnitChargeGuard](Bgs/NativeNoUnitChargeGuard.lean) checks finite and counting guards for TRACE-460, not the analytic bound.
+
 [NativeRadialParityGuard](Bgs/NativeRadialParityGuard.lean)
 checks Schur weights, diagonal bounds and bookkeeping for the radial estimate.
 

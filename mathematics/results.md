@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+[TRACE-460](fixed-map/physical_native_no_unit_charge.md) cancels, coherently, all true unequal charges with no unit entry, including odd entries of magnitude at least three. It leaves unit-component charges open.
+
 ## Native coherent cancellation on the even occupation-charge lattice
 
 [TRACE-458](fixed-map/physical_native_even_charge_cancellation.md) and
@@ -1005,7 +1007,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**542 registered claims: 450 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**543 registered claims: 451 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1171,7 +1173,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (433 claims)
+### TRACE family (434 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1608,5 +1610,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-457` | **PROVED** | Algebraic trace injectivity and exact row-transversal rank of the physical fixed kick |
 | `BGS-TRACE-458` | **PROVED** | Coherent cancellation of every nonzero even native occupation charge |
 | `BGS-TRACE-459` | **PROVED** | Uniform indefinite native parity contour through the full balanced polynomial clock range |
+| `BGS-TRACE-460` | **PROVED** | Coherent cancellation of the complete native occupation-charge sector without unit entries |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
