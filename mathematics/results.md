@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+[Prime cyclotomic occupation arithmetic (TRACE-461)](fixed-map/physical_native_prime_unit_charge_nonvanishing.md), its [aggregate residue](fixed-map/physical_native_aggregate_unit_charge_residue.md), [composite extension](fixed-map/physical_native_composite_unit_crt_residue.md), and [finite literal signs](fixed-map/physical_native_half_filling_intensity.md) rule out exact sector annihilation on the stated ranges without proving an asymptotic physical magnitude.
+
 [TRACE-460](fixed-map/physical_native_no_unit_charge.md) cancels, coherently, all true unequal charges with no unit entry, including odd entries of magnitude at least three. It leaves unit-component charges open.
 
 ## Native coherent cancellation on the even occupation-charge lattice
@@ -1007,7 +1009,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**543 registered claims: 451 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**547 registered claims: 455 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1173,7 +1175,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (434 claims)
+### TRACE family (438 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1611,5 +1613,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-458` | **PROVED** | Coherent cancellation of every nonzero even native occupation charge |
 | `BGS-TRACE-459` | **PROVED** | Uniform indefinite native parity contour through the full balanced polynomial clock range |
 | `BGS-TRACE-460` | **PROVED** | Coherent cancellation of the complete native occupation-charge sector without unit entries |
+| `BGS-TRACE-461` | **PROVED** | Prime-dimensional nonannihilation of maximal and all-unit native coherent slices |
+| `BGS-TRACE-462` | **PROVED** | Positive dimension-independent arithmetic residue for the full native unit-only coherent sum |
+| `BGS-TRACE-463` | **PROVED** | Composite CRT cut formula for arbitrary fixed native signed occupation patterns |
+| `BGS-TRACE-464` | **PROVED** | Exact signed finite maximal-charge certificates at half filling of the original fixed kick |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
