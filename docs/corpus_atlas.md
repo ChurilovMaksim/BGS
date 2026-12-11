@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**724 maintained proof notes; 10 topic views; 572 core claim IDs.**
+**725 maintained proof notes; 10 topic views; 573 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 480 |
+| proved | 481 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 522 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 523 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -411,6 +411,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
+| [Unequal balanced trace clocks: exact one-sided seams and factorial force screening](../mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md) | `BGS-TRACE-490` (proved) |
 | [Negative signed interference of ramp size in the native recurrence-residual detector](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | `BGS-TRACE-473` (proved) |
 | [The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | `BGS-TRACE-474` (proved) |
 | [The full fixed-map charge sector with no unit component cancels coherently](../mathematics/fixed-map/physical_native_no_unit_charge.md) | `BGS-TRACE-460` (proved) |

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "63f81ea68c2872bf59fb097510abdc91ca733b88",
+ "source_blob_sha": "0f3e60b3193aa19df33af438c57ef2efa70afc08",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -20675,6 +20675,39 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-490",
+   "title": "Exact optimal mixed-clock seams and native factorial Heisenberg force screening",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original unweighted, fixed-kick balanced trace products at arbitrary individual clocks have a sharp outgoing-seam count and a local clean Ward reduction. Eigenvalue-label Möbius inversion transfers the exponential additive error to actual signed factorial Heisenberg Fourier tests, even the stated growing orders. It does not evaluate the retained mixed terms or resolve TRACE-005 or Sine2.",
+   "evidence": [
+    "evidence/executions/20261211/native-mixed-clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_mixed_clock_exact_seams.py",
+    "computations/verification/replay_literal_mixed_factorial_ward.py",
+    "computations/verification/replay_mixed_clock_ward.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeMixedClockSeamGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
