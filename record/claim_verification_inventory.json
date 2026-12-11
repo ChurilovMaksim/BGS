@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4c54a8d5364fb89d4e92bdda8fb483222e39c041",
+ "source_blob_sha": "405ed7b643da9fcca620f8b26f4d3f961e28273c",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -21645,6 +21645,153 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-522",
+   "title": "Higher native compatible-return moments from equivariant Fejer and permutation invariants",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A quantitative lower floor for actual compatible-twist moments under polynomially longer clock averaging, and positive high-deck squared mass. Not the pinned trace, equality to Haar, or a Heisenberg-time limit.",
+   "evidence": [
+    "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_equivariant_cocycle_trace.py",
+    "computations/verification/replay_native_adaptive_cutoff.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-523",
+   "title": "Local higher compatible-return moment floor on shrinking twist rectangles",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Long-clock positive moment floor local in compatible twist, with controlled band-width; not a pinned or individual Heisenberg-clock assertion.",
+   "evidence": [
+    "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_weighted_adaptive_cutoff.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-524",
+   "title": "Literal finite neighboring Heisenberg clocks can have very different compatible fourth moments",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "An exact bare comparison and certified finite literal range for the genuine full compatible grids. Not an asymptotic fixed-coupling counterexample.",
+   "evidence": [
+    "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_bloch_adjacent_moments.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeBlochMomentGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-525",
+   "title": "Physical compact-cocycle Fermi golden rule and a literal finite-dimensional fourth-moment law",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At each fixed odd dimension a sufficiently small nonzero explicit native kick damps all non-Schur unit modes for each fixed tensor degree. A quantitative literal r=2 range gives long-clock compatible fourth-moment equality, not pinned spectral statistics.",
+   "evidence": [
+    "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_fgr_graph.py",
+    "computations/verification/replay_native_fgr_quantitative.py",
+    "computations/verification/replay_native_fgr_phase_free.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFGRGraphGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-526",
+   "title": "Generic single-parameter projective Haar conjugacy law for compatible returns at fixed dimension",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A common co-countable set of real kick strengths gives convergence of compatible projective class averages at each fixed odd N as the individual clock grows. It does not settle the literal pin for all N or the original pinned Heisenberg limit.",
+   "evidence": [
+    "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+   ],
+   "verifiers": [],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 0,
     "formalization": 0
    },
    "methods": [

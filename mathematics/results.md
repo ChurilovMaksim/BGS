@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-522–526 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-519–521 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-517–518 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1045,7 +1047,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**604 registered claims: 512 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**609 registered claims: 517 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1211,7 +1213,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (495 claims)
+### TRACE family (500 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1710,5 +1712,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-519` | **PROVED** | Physical long-arc Dirichlet angular boundary functional calculus |
 | `BGS-TRACE-520` | **PROVED** | Physical non-Haar centered angular law and a lacunary quadratic boundary response |
 | `BGS-TRACE-521` | **PROVED** | Non-Haar fixed-phase law of an actual single-copy relative Dirichlet echo |
+| `BGS-TRACE-522` | **PROVED** | Higher native compatible-return moments from equivariant Fejer and permutation invariants |
+| `BGS-TRACE-523` | **PROVED** | Local higher compatible-return moment floor on shrinking twist rectangles |
+| `BGS-TRACE-524` | **PROVED** | Literal finite neighboring Heisenberg clocks can have very different compatible fourth moments |
+| `BGS-TRACE-525` | **PROVED** | Physical compact-cocycle Fermi golden rule and a literal finite-dimensional fourth-moment law |
+| `BGS-TRACE-526` | **PROVED** | Generic single-parameter projective Haar conjugacy law for compatible returns at fixed dimension |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

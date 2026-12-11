@@ -1,0 +1,34 @@
+{
+  "perturbation": {
+    "bare_complement_norm_upper": "40/47",
+    "each_resolvent_in_window": 21,
+    "explicit_remainder_constant_21": 3190500,
+    "explicit_remainder_constant_42": 6379875,
+    "explicit_second_order_norm_bound": "9675/2",
+    "kick": "1/100000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "literal_squared_error_ratio_upper": "3/10^68",
+    "maximum_N_literal": 10000000000000000,
+    "normalized_generator_bound": 15,
+    "spectral_radius_upper": "1 - beta^2/(320000 N^3), if radial routing incorporated",
+    "sufficient_scale": "|beta| N^3 <= 10^-16",
+    "worst_remainder_over_FGR_quadratic": "7/125000",
+    "worst_squared_error_over_FGR_quadratic_upper": "3/10^20"
+  },
+  "radial_extension": {
+    "congestion_radius": 800,
+    "difference_energy_domination": 100000000000000000000,
+    "max_path_edges": 800,
+    "max_weight_ratio": 2500,
+    "omitted_mass_domination": 1600000000000000000000,
+    "radial_window": "1/6400000000000000000000"
+  },
+  "scope": "rational constants; not a formalization of the analytic expansion",
+  "status": "pass",
+  "verifier_sha256": "43a0638df25a6d436c1df9716d72e901ed8366366fa7a7e9562d08f54ca7896e",
+  "weighted_graph": {
+    "FGR_coefficient_for_quarter_mass": "1/(80000N^3)",
+    "isolated_mass_coefficient": "1/(20000N^3)",
+    "shell_capacity_checks": 153,
+    "total_resistance_bound": "2 N^3"
+  }
+}
