@@ -4,6 +4,7 @@ import Bgs.NativeRadialParityGuard
 import Bgs.NativeEvenChargeGuard
 import Bgs.NativeNoUnitChargeGuard
 import Bgs.NativePrimeExtremeGuard
+import Bgs.NativeGaussIntegralGuard
 import Bgs.NativeCoordinateRigidityGuard
 import Bgs.NativeHighChargePowerGuard
 import Bgs.NativeMultiHoleShellGuard

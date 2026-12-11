@@ -1897,3 +1897,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-461–464.** Exact coherent arithmetic, positive aggregate residue, composite pattern test, and finite literal signs. The asymptotic magnitude of the original unit sector and cancellations with the other sectors are open.
+
+
+**TRACE-465.** [The integral Gauss gate](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) removes prime-dimensional restrictions on maximal nonannihilation at the stated short clocks.
