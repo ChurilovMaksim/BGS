@@ -2,6 +2,8 @@
 
 The active Ward guards certify finite and elementary arithmetic statements only.
 
+The active Ward guards certify finite and elementary arithmetic statements only.
+
 The native maximal-disjoint, renewal and histogram guards formalize finite identities and counting steps for TRACE-466–469, not the full analytic arguments.
 
 [NativeGaussIntegralGuard](Bgs/NativeGaussIntegralGuard.lean) checks the degree threshold, elementary divisibility and finite Catalan cut weights for TRACE-465.

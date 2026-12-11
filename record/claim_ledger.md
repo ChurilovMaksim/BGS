@@ -1906,3 +1906,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-470–474.** Exact Ward selection for native coherent paths and physical signed ramp-sized interference in an explicit recurrence-residual test; the unweighted spectral limit remains open.
+
+
+**TRACE-475–477.** Variable-incidence histogram suppression, general exact-bin Ward screening, and absolute clean partial-reorder removal; the unweighted spectral limit remains open.
