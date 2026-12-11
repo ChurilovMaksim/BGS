@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-495–497 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-491–494 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-490 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1027,7 +1029,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**577 registered claims: 485 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**580 registered claims: 488 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1193,7 +1195,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (468 claims)
+### TRACE family (471 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1665,5 +1667,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-492` | **PROVED** | Dimension-first joint odd trace law and sequential Gaussian limit for the explicit probe |
 | `BGS-TRACE-493` | **PROVED** | Near-native analytic comparisons preserving finite protected orbit data |
 | `BGS-TRACE-494` | **PROVED** | Gaussian log-field coupling with an analytic remainder for the probe family |
+| `BGS-TRACE-495` | **PROVED** | Growing logarithmic force floor for original Heisenberg trace energy |
+| `BGS-TRACE-496` | **PROVED** | Exact uniform exponential absolute bound on the nonidentity Weyl null deck class |
+| `BGS-TRACE-497` | **PROVED** | Four-state winding register and entropy screening of position-shadow codes |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

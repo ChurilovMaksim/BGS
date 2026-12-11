@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The [anisotropic force](Bgs/NativeAnisotropicForceGuard.lean) and [position-shadow code](Bgs/PositionShadowCodeGuard.lean) guards check finite arithmetic for TRACE-495 and TRACE-497, not the analytic cutoffs.
+
 The active Ward guards certify finite and elementary arithmetic statements only.
 
 The [explicit-probe odd-cover](Bgs/ExplicitProbeOddDeck20261211.lean) and [Gaussian-field radius](Bgs/ExplicitProbeFieldRadius20261211.lean) guards check finite arithmetic for TRACE-491–494. They do not formalize the analytic trace or coupling theorems.

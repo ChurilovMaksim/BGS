@@ -1924,3 +1924,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-491–494.** Explicit nearby analytic comparison families, dimension-first joint traces and analytic Gaussian log-field coupling; the original pinned Heisenberg limit remains open.
+
+
+**TRACE-495–497.** Growing original force threshold, exact native Weyl null class, and entropy screening of structured physical shadows. The original signed Heisenberg sum remains open.
