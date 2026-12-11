@@ -2,6 +2,8 @@
 
 ## 11 December: the original pinned Heisenberg target
 
+The complete distinct [cyclic and reversed trajectory sector](mathematics/fixed-map/physical_native_dominant_dihedral_resonance.md) now has a signed first correction. [Two further real resonances](mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) give an alternating and then positive correction after exact finite-eigenvalue subtraction. These effects do not estimate the non-dihedral coherent part.
+
 The [actual Gabor shadow resolution](mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) localizes the native Heisenberg trace to true periodic-orbit tubes of radius $O(\log N/\sqrt N)$. It controls the absolute fine path variation inside each retained tube, before phase cancellation, and checks intensity compatibility with the earlier winding packets. The coherent primitive sum across those tubes is not evaluated.
 
 A [separate entropy-scale coding](mathematics/fixed-map/physical_native_entropy_scale_position_codes.md) counts the original admissible smooth position itineraries via monotone crossings of translated boundary curves. Time-dependent endpoints within a fixed block give complexity at most the classical entropy plus arbitrary slack. This reorganizes the exact pinned coherent sum but does not estimate its surviving amplitudes.

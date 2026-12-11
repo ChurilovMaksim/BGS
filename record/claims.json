@@ -16606,6 +16606,110 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual diagonal/transpose coordinate observables and independent oriented phase fields conditioned on macroscopic base variables. Signed fourth-power split, not eigenphase spacing or matrix Haar."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-562",
+      "title": "Joint directed coordinate-array law of the unmodified native matrix",
+      "source": "mathematics/fixed-map/physical_native_directed_coordinate_array.md",
+      "dependencies": [
+        "BGS-TRACE-557",
+        "BGS-TRACE-561"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_dihedral_matrix_controls.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Finitely many independently sampled position labels and both orientations, with a specific loop law. Native coordinate field, not spectral universality or control of a growing Heisenberg family."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-563",
+      "title": "Native one-link oriented determinant and a coordinate phase-probe limit",
+      "source": "mathematics/fixed-map/physical_native_one_link_oriented_determinant.md",
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-FM-022",
+        "BGS-TRACE-561",
+        "BGS-TRACE-562"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_dihedral_matrix_controls.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original one-step unnormalized determinant in the forward and reversed coordinate matrices, with a stated independent site-probe law. Does not extend to multistep renewal or Floquet eigenphases."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-564",
+      "title": "Dominant signed oscillatory correction of the complete actual dihedral trajectory family",
+      "source": "mathematics/fixed-map/physical_native_dominant_dihedral_resonance.md",
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-FM-022",
+        "BGS-TRACE-554",
+        "BGS-TRACE-561",
+        "BGS-TRACE-563"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_dihedral_resonance.py",
+        "computations/verification/replay_native_dihedral_matrix_controls.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDihedralResonance.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and complete distinct cyclic/reversed sector, at every m_N growing including Heisenberg. Finite-N resonance must be retained inside the powers. Non-dihedral term and full form factor remain open."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-565",
+      "title": "Opposite-sign subleading real resonances of the actual dihedral form-factor sector",
+      "source": "mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md",
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-FM-022",
+        "BGS-TRACE-564"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_subleading_graded_eigenpair.py",
+        "computations/verification/replay_literal_graded_pencil.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSubleadingResonance.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original literal tau and each growing clock. Exact leading finite resonance subtraction, then alternating and then positive corrections. The unknown non-dihedral term is not estimated."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
