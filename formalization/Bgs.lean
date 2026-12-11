@@ -11,6 +11,8 @@ import Bgs.NativeWardResidualGuard
 import Bgs.NativeHistogramJointSaddleGuard
 import Bgs.GeneralCatExactBinGuard
 import Bgs.NativeResolventTransportGuard
+import Bgs.NativeShadowMonodromyGuard
+import Bgs.CoordinateWindingShadowGuard
 import Bgs.NativeBlockWardGuard
 import Bgs.NativeGaussIntegralGuard
 import Bgs.NativeCoordinateRigidityGuard

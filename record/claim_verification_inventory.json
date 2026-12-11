@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "bcef2d4d0d5c7902a8a21b0bc84bb983865de653",
+ "source_blob_sha": "565638648a5b826f91a918371e3ba52be1e6e33b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -20438,6 +20438,153 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-482",
+   "title": "Dimension-free pressure bound for the actual native force-information budget",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At the original fixed kick and growing clocks, the full displacement-word residual beyond identity is exponentially small in summed absolute value on every low-information budget class defined by the logarithmic size sum of individual forces beyond 20000. Uniform without a power-of-N prefactor or a prescribed Heisenberg band; no statement about the unweighted complementary sign.",
+   "evidence": [
+    "evidence/executions/20261211/native-shadow-pressure/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_causal_pressure.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-483",
+   "title": "Uniform one-step shifted-fiber gap and an entropy floor for native displacement records",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "After the exact identity vector is removed, the native shifted blocks have uniform strict one-step contraction at large odd dimension. Every individual displacement-word residual has an exponential bound at growing m; repeated projective measurement with an entangled reference has the stated record-guessing bound. No unmeasured spectral conclusion or bound for whole shadow tubes follows merely from the word estimate.",
+   "evidence": [
+    "evidence/executions/20261211/native-shadow-pressure/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_causal_pressure.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-484",
+   "title": "Exact covering monodromy and quantum Weyl gauge of bare difference shadows",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Computes terminal deck obstruction of coordinate-difference shadows from the modular force data and identifies their exact lifted Weyl gauge. The count of possible deck types is algebraic; it is not the fraction of physical coherent weight.",
+   "evidence": [
+    "evidence/executions/20261211/native-shadow-pressure/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_shadow_monodromy.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeShadowMonodromyGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-485",
+   "title": "Exponential suppression of nonliftable physical difference shadows without intertube cancellation",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For literal native coupling, sector-wise high-order raw aliases are required for nonliftable deck type. Uniform character estimates give exponential ℓ² over individual tubes and summed absolute lifted-obstruction mass through m≤2.7N. Does not determine the coherent total of liftable shadows.",
+   "evidence": [
+    "evidence/executions/20261211/native-shadow-pressure/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_shadow_alias_partition.py",
+    "computations/verification/replay_literal_shadow_alias.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-486",
+   "title": "Match the actual coordinate-shadow measure to the physical winding autocorrelation",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Controlled character and ℓ²/ℓ¹ comparison of genuine coordinate shadow sectors to the original physical winding autocorrelation, including the terminal Weyl phase. On the stated post-Heisenberg compact band the exact identity shadow tends to one and each individual nonzero sector is negligible; exponentially many sectors can still contribute together.",
+   "evidence": [
+    "evidence/executions/20261211/native-shadow-pressure/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_coordinate_winding_shadow_bridge.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/CoordinateWindingShadowGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
