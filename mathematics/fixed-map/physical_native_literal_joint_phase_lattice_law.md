@@ -1,0 +1,71 @@
+# The literal three-clock joint law to certified bounded resolution
+
+**BGS-TRACE-517 (scoped).**
+
+**Regime.** In this note the physical coupling is exactly τ=10⁻⁸⁰ and is **held fixed** while the odd quantum dimension N tends to infinity on a progression. No parameter averaging, experimental masking or independent phase hypothesis is made. Write p_j=Tr(U_N^j), j=1,2,3. On every odd residue r modulo 112 their limiting joint distribution exists from the finite stationary expansions. We now compare this *actual* law quantitatively with the flat terminal model (4) of [three-clock exhaustion](physical_native_three_clock_joint_torus_exhaustion.md), without asserting equality of the underlying groups:
+
+| Physical observable at fixed τ | Comparison | Distance strictly less than |
+|---|---|---:|
+| joint raw (p₁,p₂,p₃) | raw terminal model (4), maintaining its shared protected phase | W₁ < 10⁻¹⁶ |
+| (p₂ conjugate(p₁)², p₃ conjugate(p₁)³) | product of the two independently shifted planar walks in that note, (2) | W₁ < 10⁻¹⁵ |
+| p₃ conjugate(p₁)³ | 1/7 + (3/14)Σ₁⁶⁴V_i | W₁ < 1.3·10⁻²⁰ |
+| Y₃=|p₃|² | E₃=|(2+3Σ₁⁶⁴V_i)/14|² | W₁ < 4·10⁻¹⁹; uniform CDF difference < 2·10⁻¹⁷ |
+
+Here the V_i are independent uniform unit complex numbers in the *comparison*. Vector Wasserstein costs are sums of Euclidean distances of the complex components. The same bounds hold after matching and mixing odd bare residues; the second comparison remains a product since the second walk's law is independent of r. Thus, for example, the fixed native anchored observables have covariance in absolute value <3·10⁻¹⁵ for arbitrary scalar 1-Lipschitz tests of sup norm ≤1, by applying the joint bound to their product and the separate bounds to their means. This is approximate independence in a specific metric, not exact independence for arbitrary tests. None of these statements concerns growing spectral exponents or establishes the local BGS conjecture.
+
+## Exact finite character exclusion
+
+Use the action angle notation of the joint exhaustion note: the 73-vector A consists of the protected basic τ/10, the eight primitive second-clock increments, and the 64 primitive third-clock increments. The 64-vector A^rel consists of the third-clock increments plus 33τ/10 in each coordinate. On each of the prescribed progressions the following finite-band exclusion holds at the **named** coupling:
+
+    exp(i112 h·A)≠1 for nonzero integer h with ||h||₁≤988262412017910382020;
+    exp(i112 h·A^rel)≠1 for nonzero integer h with ||h||₁≤1444718218401751401070721. (1)
+
+These inequalities follow from actual interval enclosures and exact integer lattice arithmetic below. Analytic rank at τ=0 alone would not prove them. They imply that actual phase averages and full uniform torus averages agree on every Fourier polynomial supported in the corresponding finite band. In particular every joint polynomial moment in p₁,p₂,p₃ and their conjugates of total degree ≤floor(988262412017910382020/33) equals exactly the full-angular zero mode **with the true pinned principal amplitudes and bare phases**; this uses that no trace monomial has frequency ℓ¹ exceeding 33. At the stationary amplitude level, O(N⁻¹) errors do not affect a moment of any fixed degree in this finite range. No equality is asserted with a flat-amplitude law or beyond the certified band.
+
+### 1. Recover exact physical phase jets with a priori integral heights
+
+Let s=2πτ. In the native normalization A_i/τ=Σ_{n≥0}d_{i,n}s^n/(n+1), with d_{i,n} the s^n coefficient of the sum of on-shell potentials along the appropriate closed orbit. Use the Fourier potential and rational periodic-closure matrices of [the exact finite-field integrators](physical_native_three_clock_joint_torus_exhaustion.md). Multiplying each potential Fourier coefficient by E=4000 puts it in Z[i]: products of the three trigonometric factors have denominator at most 8, the mixed coefficient has further denominator 500, and all other terms have denominators dividing 4000. The spatial derivatives multiply Fourier coefficients only by integer multiples of i. Write K_m=8 for m=2, 14 for m=3; the m-fold cyclic closure inverse blocks clear denominators after multiplying by K_m. Then
+
+    Δ_{m,n} d_{i,n} ∈ Z[ξ_m],       Δ_{m,n}=E n! (E K_m)^n,                (2)
+
+where ξ₂=√2 and ξ₃=2cos(π/14), at all n. The protected basic coordinate is explicit and needs no reconstruction.
+
+For proof work first in the cyclotomic integer ring containing all bare roots and i. The j-th Lie derivative coefficient of the kick map, without 1/j!, is obtained from j copies of potential coefficients by differentiations and products, hence is integral after E^j multiplication. Suppose for orbit deviations up to orders below n that k! (E K_m)^k δ_k is integral. After composing an integer Fourier mode exp(ih·δ(s)) with these deviations, (n−j)! (E K_m)^{n−j} clears its order-(n−j) coefficient: use the divided-power exponential formula, where the multinomial partitions (n−j)!/Π_l (l!)^{r_l}r_l! are integers. The factor 1/j! in the Lie flow yields the integer binomial n!/(j!(n−j)!). Consequently n!(E K_m)^n times each nontrivial order-n kick increment has a factor K_m^j, j≥1. Applying the cyclic closure inverse incurs at most one K_m denominator. This proves the induction. Composing a itself contributes the single E in (2). The onsite action derivative is real in its natural embedding. For a primitive root ζ, the real elements of Z[ζ] are Z[ζ+ζ⁻¹]: using ζ²=(ζ+ζ⁻¹)ζ−1 write any element as F(ξ)+ζG(ξ), F,G∈Z[ξ]; equality with the conjugate forces G(ξ)=0. Thus the real integral assertion (2) follows, with monic power bases used in the replays.
+
+The elementary entire-orbit bounds proved in the [second-clock](physical_native_second_clock_literal_quantitative_law.md) and [third-clock](physical_native_third_clock_cubic_splitting_and_cycle_gram.md) calculations give |d_{i,n}|≤18·10^{4n} on the real embedding, from the analytic disk |s|≤10⁻⁴; **each** other field conjugate satisfies the same bound since it is another actual bare-site orbit of the same family. If P is the degree-d minimal polynomial of ξ_m, d=2 or 6, all roots lie in [−2,2]. Its discriminant is a nonzero integer, so |P'(ξ_k)|≥4^{−(d−1)²}, since every other derivative is ≤4^{d−1}. In Lagrange interpolation the numerator Π_{j≠k}(X−ξ_j) has coefficient ℓ¹ norm ≤3^{d−1}. Thus the absolute integer coordinate height of Δ_{m,n}d_{i,n} in the ξ power basis is bounded by
+
+    10²¹ Δ_{m,n} 10^{4n}.                                                   (3)
+
+Through n=22 recover each such integer vector by CRT at 27 distinct primes ≡1 mod 56. Evaluate all split conjugates by the bare-site permutations; finite Vandermonde interpolation at the distinct ξ conjugates gives the power-basis coordinates (after multiplying by the integer Δ). The modulus product exceeds twice (3) at the largest n,m; the symmetric lift therefore equals the genuine integer coefficients, not merely a candidate for rational reconstruction. Additionally **all** 72×23 recovered coefficients are checked against the *other* integration algorithm at two holdout primes outside the reconstruction. Both prior complete low-order real-field tables are compared exactly over Q as well. This computation uses only the native angle normalization and exact modular integer operations.
+
+### 2. Directed enclosures of the actual action numbers
+
+For each coordinate v=A_i/τ (and likewise the anchored relatives), calculate an integer a_i at decimal scale B=10¹⁶⁰⁰ such that |a_i−Bv|<2. The replay uses outward fixed-point interval arithmetic with 40 guard digits. √2 is enclosed by an integer square root. For ξ₃ an optional high-precision cosine proposes a bracket, but its two endpoints are verified by exact signs of the defining monic polynomial and its previously established isolated root on [1.9,2]. π is rigorously enclosed by the Machin identity 16atan(1/5)−4atan(1/239), with outward rounding for every rational alternating term and a signed next-term bound. Thus the procedure does not trust a floating-point action, a chaotic trajectory simulation, or an exact test of decimal equality. Evaluate the signed actual d_{i,n} in their real embeddings by interval Horner arithmetic, then the scalar action series through n=22. The absolute omitted tail is <20(7·10⁻⁷⁶)^23 because s<7·10⁻⁸⁰ and |s|≤10⁻⁴ is the analytic disk. Add this error before rounding. The explicit protected coordinate v₀=1/10 and the anchored shifts +33/10 are included before rounding. The complete interval calculation is regenerated from the native definition.
+
+### 3. Check two finite integer lattices, with no numerical rank premise
+
+For each list of n=73 or 64 integers a=(a_i) construct the rank-n lattice with generating rows (e_i,a_i) in Z^{n+1}. The supplied finite certificates are integer square matrices U. Form the rows R_i=(U_i,U_i·a), their Gram matrix G=RRᵀ and all leading Gram minors g_j by exact symmetric fraction-free elimination; put g_0=1. All g_j>0. The equality
+
+    g_n = 1+Σ_i a_i²
+
+checks det(U)=±1 because G=U(I+aaᵀ)Uᵀ. This confirms equality of the two integer lattices, not merely a sublattice. Each Gram–Schmidt squared length of this basis is g_j/g_{j−1}. Every nonzero lattice vector has squared norm ≥min_j g_j/g_{j−1}, since its coefficient on the last nonzero orthogonal component is a nonzero integer. For each of the two n and H in (1), the exact positive-rational cross-products certify
+
+    5H² < min_j g_j/g_{j−1} ≤ 5(H+1)².                                   (4)
+
+On the other hand h·v=0 with ||h||₁≤H would give |h·a|<2H and therefore ||(h,h·a)||₂²≤5H², a contradiction. Finally |112 h·A|≤112·33Hτ<1 for the joint angles and ≤112·40Hτ<1 for the relative angles, so no nonzero 2π alias is possible. This proves (1). The integer bases were initially *found* by LLL; the proof checks (4), all exact rounded inputs and both determinant identities independently and requires no lattice-reduction package, stochastic hypotheses or lower bound inferred from a failed relation search.
+
+## How the distance and CDF bounds follow
+
+For a dimension-n phase torus use the tensor normalized squared-Fejér kernel as in [the second-clock comparison](physical_native_second_clock_literal_quantitative_law.md), with K=floor(H/(2n)); the finite Fourier support is contained in (1), and the expected absolute displacement of each angular variable is <5/K. The flat and true trace polynomials differ uniformly by <10⁻⁶⁹ in the sum of raw complex distances, by the previous 32- and 196-sector coefficient and one-step amplitude bounds. The same <10⁻⁶⁹ angular sup tolerance suffices for the named anchored products and third energy: e.g. for the largest energy, (2·15)(196·10⁷)τ<10⁻⁶⁹. Hence in computing distances one may smooth the **flat Laurent polynomial at the actual action angles**, not pretend that the fitted subgroup changes when small amplitudes are dropped.
+
+For the joint raw triple the three flat coefficient sums weighted by the ℓ¹ norm of the angular monomial are respectively <12, <24 and <20 (the third q=0 protected group has zero flat coefficient). Thus the error for a 1-Lipschitz joint test is bounded by 560/K+10⁻⁶⁹ including smoothing both measures, giving <10⁻¹⁶. For the anchored pair, the flat first component is a drift plus an angle 40θ₀ with coefficient magnitude 1/2 and eight angles θ_j+22θ₀ with coefficient magnitude 1/√8. The third-clock component is a drift plus 64 angles θ_i+33θ₀ with coefficient magnitudes 3/14. Their combined weighted sum is <552, giving the bound 5520/K+10⁻⁶⁹<10⁻¹⁵. Under full Haar the planar anchored pair factors exactly into two independent shifted walks by conditioning on the protected phase, as proved in the joint exhaustion note.
+
+For the third relative list alone use K'=floor(H_rel/128). Its flat anchored polynomial is a drift of magnitude 1/7 plus 64 terms of magnitude 3/14; the corresponding squared radial statistic agrees with |p₃|² up to the stated amplitude error, directly by removing the common unit protected phase in the flat third trace. The flat polynomial has coefficient ℓ¹ sum 97/7 and frequency-weighted sum 96/7. This yields errors ≤140/K'+10⁻⁶⁹ for the complex anchored return and ≤3810/K'+10⁻⁶⁹ for its energy, proving the displayed W₁ claims.
+
+For the CDF, first compare the flat energy pushed by the *true relative angular law* with E₃. All their moments through D=floor(H_rel/2) coincide by (1), because the m-th power has at most angular degree 2m. The full-angle energy has density at most 175: conditioning on the drift and all but eight independent steps of radius 3/14, the Bessel/annulus proof in the second-clock note gives density ≤8/(3/14)²<175. Both flat energies lie in [0,196]. Symmetrizing y=±arccos(E/98−1) gives a reference ordinary angular density ≤175·196/4 and identical cosine moments through D; sine moments vanish by symmetry. For n=floor(D/16), smooth with the normalized 16th power of the Fejér kernel of duration n. Its bandwidth ≤D and angular tail outside δ=24/n is bounded by ε=25¹⁶/(31·24³¹). Comparing expanded and shrunken arcs gives a uniform CDF error ≤34300δ+2ε. Restoring the physical energy by the pointwise <10⁻⁶⁹ error costs at most 175·10⁻⁶⁹ more in the comparison to E₃. The result is <2·10⁻¹⁷. No density for the actual cyclic subgroup image is assumed.
+
+For a bounded scalar discriminator take exp(−Y₃/3). Let M_n be the unscaled squared-radius moment numerator for 64 steps of length 3 and one of length 2. Adding a step of squared length q updates M_n to Σ_{k=0}^n binom(n,k)² q^k M_{n−k} by angular averaging. Rational alternating Taylor polynomials of degrees 229 and 230 at the scale 588=3·196 enclose the exact walk mean. Including the Wasserstein error times 1/3 gives
+
+    0.502460832169513 < lim avg exp(−|Tr U_N³|²/3) < 0.502460832169516.
+
+An independent numerical Gaussian–Bessel transform gives 0.502460832169514743115259151346… for the comparison walk (this quadrature is a sanity check, not the proof). For Haar U(N) the corresponding large-N mean is 1/2 by the fixed-power Gaussian limit. The bounded tests at powers 2 and 3 discriminate different finite-return phenomena and do not diagnose the local eigenphase process.

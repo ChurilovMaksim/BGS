@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "977e1e8126190fd2145142a569545845350fc5f5",
+ "source_blob_sha": "b9ebc7a57b51ecf041e5bf857f99b5c5b37837dd",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -21492,6 +21492,70 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-517",
+   "title": "Named-parameter joint native trace law through exact action-lattice nonresonance",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed tau and fixed clocks one through three, explicit finite action-band and dimension-Cesàro Wasserstein comparison with the protected-phase law. Not unrestricted phase independence, not local statistics.",
+   "evidence": [
+    "evidence/executions/20261211/native-literal-joint-clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_pinned_joint_phase_law.py",
+    "computations/verification/replay_native_joint_action_integral_lift.py",
+    "computations/verification/native_joint_action_directed_intervals.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeLiteralJointPhaseLatticeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-518",
+   "title": "Rare native fixed-clock recurrence and quantitative attainable trace support",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "From the exact finite-band pin law, bounds relative rare box frequencies and trace support of fixed powers one through three. Long finite dimension blocks apply to exact action rotations before stationary errors, not long physical clocks.",
+   "evidence": [
+    "evidence/executions/20261211/native-literal-joint-clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_literal_trace_support_recurrence.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeLiteralTraceSupportRecurrenceGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [

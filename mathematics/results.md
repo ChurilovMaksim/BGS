@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-517–518 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-513–516 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-511–512 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1041,7 +1043,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**599 registered claims: 507 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**601 registered claims: 509 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1207,7 +1209,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (490 claims)
+### TRACE family (492 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1701,5 +1703,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-514` | **PROVED** | Connected third-return quartets at the fourth action scale |
 | `BGS-TRACE-515` | **PROVED** | Sharp effective dimension dephasing with algebraic action jets |
 | `BGS-TRACE-516` | **PROVED** | Exact exhaustion ranks for the varying-coupling native three-clock action torus |
+| `BGS-TRACE-517` | **PROVED** | Named-parameter joint native trace law through exact action-lattice nonresonance |
+| `BGS-TRACE-518` | **PROVED** | Rare native fixed-clock recurrence and quantitative attainable trace support |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
