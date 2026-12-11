@@ -15,6 +15,8 @@ import Bgs.NativeShadowMonodromyGuard
 import Bgs.CoordinateWindingShadowGuard
 import Bgs.NativeSecondClockDephasingGuard
 import Bgs.NativeMixedClockSeamGuard
+import Bgs.ExplicitProbeOddDeck20261211
+import Bgs.ExplicitProbeFieldRadius20261211
 import Bgs.ForwardBalancedTwoTwoNumerals20261211
 import Bgs.NativeBlockWardGuard
 import Bgs.NativeGaussIntegralGuard

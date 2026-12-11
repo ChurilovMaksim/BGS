@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-491–494 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-490 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-487–489 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1025,7 +1027,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**573 registered claims: 481 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**577 registered claims: 485 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1191,7 +1193,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (464 claims)
+### TRACE family (468 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1659,5 +1661,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-488` | **PROVED** | Strictly positive literal cubic balanced forward renewal coefficient |
 | `BGS-TRACE-489` | **PROVED** | Physical fixed-bidegree off-balance selection of the forward trace log |
 | `BGS-TRACE-490` | **PROVED** | Exact optimal mixed-clock seams and native factorial Heisenberg force screening |
+| `BGS-TRACE-491` | **PROVED** | An explicit analytic cat-map probe with computably chosen independent primitive actions |
+| `BGS-TRACE-492` | **PROVED** | Dimension-first joint odd trace law and sequential Gaussian limit for the explicit probe |
+| `BGS-TRACE-493` | **PROVED** | Near-native analytic comparisons preserving finite protected orbit data |
+| `BGS-TRACE-494` | **PROVED** | Gaussian log-field coupling with an analytic remainder for the probe family |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

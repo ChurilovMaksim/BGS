@@ -14811,6 +14811,103 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original unweighted, fixed-kick balanced trace products at arbitrary individual clocks have a sharp outgoing-seam count and a local clean Ward reduction. Eigenvalue-label Möbius inversion transfers the exponential additive error to actual signed factorial Heisenberg Fourier tests, even the stated growing orders. It does not evaluate the retained mixed terms or resolve TRACE-005 or Sine2."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-491",
+      "title": "An explicit analytic cat-map probe with computably chosen independent primitive actions",
+      "source": "mathematics/fixed-map/explicit_probe_primitive_actions_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-455"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExplicitProbeOddDeck20261211.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Distinct rational bare points give an exact Lindemann-Weierstrass probe which breaks every nontrivial primitive-action character for a computably chosen coupling and generically on an analytic arc through the literal native map. This explicitly alters the map except at its exceptional native endpoint."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-492",
+      "title": "Dimension-first joint odd trace law and sequential Gaussian limit for the explicit probe",
+      "source": "mathematics/fixed-map/explicit_probe_odd_trace_gaussian_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-443",
+        "BGS-TRACE-491"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual quantization of the altered analytic probe, with odd torus deck factors retained, yields independent primitive phase coordinates for finitely many fixed clocks after dimension averaging. A subsequent long-clock limit gives Gaussians. No uniformity at Heisenberg time or assertion at original pinned coupling."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-493",
+      "title": "Near-native analytic comparisons preserving finite protected orbit data",
+      "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-491",
+        "BGS-TRACE-492"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Constructs arbitrarily small computable left-kick perturbations preserving specified finite native short orbit jets and holonomies, and short-clock trace asymptotics. Long-clock-after-dimension Gaussian laws hold for the altered map despite protected finite relations; not an original native Heisenberg theorem."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-494",
+      "title": "Gaussian log-field coupling with an analytic remainder for the probe family",
+      "source": "mathematics/fixed-map/explicit_probe_log_field_analytic_coupling_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-492",
+        "BGS-TRACE-493"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/explicit_probe_log_field_replay_20261211.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExplicitProbeFieldRadius20261211.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the dimension-first limit coefficient field of the altered probe, construct the circular Gaussian Fourier field coupled with an almost surely analytic remainder beyond unit radius. Finite protected interpolants are allowed. No assertion about untruncated quantum logdet or original pinned phase law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,15 +2,7 @@
 
 The active Ward guards certify finite and elementary arithmetic statements only.
 
-The active Ward guards certify finite and elementary arithmetic statements only.
-
-The active Ward guards certify finite and elementary arithmetic statements only.
-
-The active Ward guards certify finite and elementary arithmetic statements only.
-
-The active Ward guards certify finite and elementary arithmetic statements only.
-
-The active Ward guards certify finite and elementary arithmetic statements only.
+The [explicit-probe odd-cover](Bgs/ExplicitProbeOddDeck20261211.lean) and [Gaussian-field radius](Bgs/ExplicitProbeFieldRadius20261211.lean) guards check finite arithmetic for TRACE-491–494. They do not formalize the analytic trace or coupling theorems.
 
 The native maximal-disjoint, renewal and histogram guards formalize finite identities and counting steps for TRACE-466–469, not the full analytic arguments.
 
