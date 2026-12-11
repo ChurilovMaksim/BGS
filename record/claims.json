@@ -16384,6 +16384,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original unmodified U and fixed smooth partition of unity; overlaps and cyclic trace included on stated horizons. Does not extend that stronger conclusion to sharp readings or to the cut-map Egorov series."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-553",
+      "title": "Entropy-scale coherent position itinerary complexity in the native pinned trace",
+      "source": "mathematics/fixed-map/physical_native_entropy_scale_position_codes.md",
+      "dependencies": [
+        "BGS-TRACE-551",
+        "BGS-TRACE-552"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-symbolic-entropy/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_entropy_position_codes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositionEntropyGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original literal fixed coupling, time-dependent near-seven soft partitions for a fixed block, exact signed surviving words at polynomial horizons. Upper complexity log lambda plus any slack, not old identical sharp cuts, weight formula or interference cancellation."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

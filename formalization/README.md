@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+NativePositionEntropyGuard checks selected recurrence and stratum arithmetic, not the nonlinear geometry or Heisenberg time elimination.
+
 NativeSharpItineraryGuard checks finite recurrence, padded margin and combinatorial arithmetic, not the analytic sharp-boundary scattering argument.
 
 The three hyperbolic routing and escape guards check selected exact integer arithmetic or finite recurrence identities.
