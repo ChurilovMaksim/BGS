@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "7271affdc8f2746d2f0def6f31e566f1ec30fb6b",
+ "source_blob_sha": "7b79e62752e622746bad1af072e56c369a4755f5",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -21298,6 +21298,69 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeProtectedMixedTraceGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-511",
+   "title": "Actual centered Dirichlet beam reconstruction on every Weyl carrier",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed-coupling adjoint reconstructed from simultaneous two-ended narrow sets of true geometric labels at Heisenberg clocks. Exact positive transport probabilities and uniform Weyl marginals, not an evaluation of surviving signed amplitudes or the pinned point process.",
+   "evidence": [
+    "evidence/executions/20261211/native-centered-beam/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_weyl_dirichlet_scattering.py",
+    "computations/verification/replay_literal_weyl_scattering.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/WeylDirichletScatteringGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-512",
+   "title": "Exact centered-beam geometry and squared transport do not identify a pinned return",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Abstract finite comparison preserves Hilbert–Schmidt unitary duals, Hermiticity, interval filters and entire squared-beam transport with distinct pins. It does not impose original native amplitudes or claim a native counterexample.",
+   "evidence": [
+    "evidence/executions/20261211/native-centered-beam/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_centered_beam_boundary.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/CenteredBeamBoundaryGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

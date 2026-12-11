@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-511–512 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
+
 TRACE-507–510 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
 
 TRACE-504–506 establish physical signed cancellation in explicitly selected recurrence-residual sectors, without proving the full original ramp.
@@ -1037,7 +1039,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**593 registered claims: 501 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**595 registered claims: 503 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1203,7 +1205,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (484 claims)
+### TRACE family (486 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1691,5 +1693,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-508` | **PROVED** | Literal fixed-parameter short-clock finite moment transfer |
 | `BGS-TRACE-509` | **PROVED** | Quantitative dimension-averaged second-clock law at the original literal kick |
 | `BGS-TRACE-510` | **PROVED** | Literal mixed trace cycle-type coherence and two-particle exchange-sector gap |
+| `BGS-TRACE-511` | **PROVED** | Actual centered Dirichlet beam reconstruction on every Weyl carrier |
+| `BGS-TRACE-512` | **PROVED** | Exact centered-beam geometry and squared transport do not identify a pinned return |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
