@@ -16186,6 +16186,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual fixed spectrum, arbitrary nonzero algebraic time, odd dimensions not divisible by seven. The alternate unitary profile is in the generator eigenbasis, not the native position basis or another real algebraic scalar kick. Exact isospectrality does not imply any spacing law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-545",
+      "title": "Dressed short-power flatness and arbitrary localized weak-kick stability",
+      "source": "mathematics/fixed-map/physical_native_dressed_local_defect_stability.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-543"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-dressed-defect/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_dressed_comb.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDressedCombGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Uniform nonzero real physical coupling |tau|<=10^-25, with the original quantizer. Arbitrary coordinate-supported weak additions at the stated scale, fixed-time Heisenberg trace-shell bounds and weak local law transfer, not unweighted Sine2 or an extension of the stronger trace-pressure theorem."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

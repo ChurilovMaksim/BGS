@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4ae640af97755ded8fcabb7557e56455eeec4c80",
+ "source_blob_sha": "b0b2e3a80175ffbec1b35add2c7f4e5083cbb64b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22350,6 +22350,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-545",
+   "title": "Dressed short-power flatness and arbitrary localized weak-kick stability",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Uniform nonzero real physical coupling |tau|<=10^-25, with the original quantizer. Arbitrary coordinate-supported weak additions at the stated scale, fixed-time Heisenberg trace-shell bounds and weak local law transfer, not unweighted Sine2 or an extension of the stronger trace-pressure theorem.",
+   "evidence": [
+    "evidence/executions/20261211/native-dressed-defect/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dressed_comb.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeDressedCombGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

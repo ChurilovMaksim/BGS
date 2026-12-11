@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+TRACE-545 proves uniform dressed short-power flatness and stability under arbitrary weak supported defects of the original kick.
+
 TRACE-544 proves exact unramified inverse kick profiles for the physical pinned spectrum, with a second unitary profile distinct even modulo phase.
 
 TRACE-543 excludes repeated weak Jacobi hops at every pinned Heisenberg clock and transfers possible weak local limits to the corresponding cut map.
@@ -1061,7 +1063,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**627 registered claims: 535 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**628 registered claims: 536 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1227,7 +1229,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (518 claims)
+### TRACE family (519 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1749,5 +1751,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-542` | **PROVED** | Native compatible fourth moment above a logarithmically enlarged Heisenberg scale |
 | `BGS-TRACE-543` | **PROVED** | Signed weak native bond shells vanish at each pinned Heisenberg clock |
 | `BGS-TRACE-544` | **PROVED** | Exact unramified pinned inverse kick fiber and a distinct unitary profile in every admissible dimension |
+| `BGS-TRACE-545` | **PROVED** | Dressed short-power flatness and arbitrary localized weak-kick stability |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
