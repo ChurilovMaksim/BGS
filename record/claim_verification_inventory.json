@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "c7d3661c9fa8321be398daa55bfaad69125da5ca",
+ "source_blob_sha": "5f9cb144dc541555c356ae6d8f16210d0b937565",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24795,6 +24795,63 @@
    "verifiers": [
     "computations/verification/replay_native_occupation_interaction_adaptive.py",
     "computations/verification/replay_native_natural_support_hall.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-647",
+   "title": "Uniform weak-kick repeated-turn trace expansion and folded law",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original finite operator on the stated odd Pell return dimensions with changing kick t=N tau_N tending to zero. A uniform zero-free repeated-turn expansion gives a folded Gaussian-to-Haar threshold and macroscopic resonance-band behavior. This is not a fixed-tau result or an unfolded microscopic eigenvalue law.",
+   "evidence": [
+    "evidence/executions/20261212/weak-kick-turns-and-quantum-quartic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_weak_kick_zero_free_turns.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-648",
+   "title": "An explicit quantum quartic defect and complete-band consequences under weak kicks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "In the changing-kick regime, chronological antipodal pairings give a strictly nonzero quartic defect to naive multiple-turn rescaling. Explicit exact constants propagate to a complete raw and weighted Heisenberg-band asymptotic in the stated intermediate regime. Cannot be transferred to the original literal fixed kick.",
+   "evidence": [
+    "evidence/executions/20261212/weak-kick-turns-and-quantum-quartic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_weak_kick_antipodal_quartic.py",
+    "computations/verification/replay_native_weak_kick_zero_free_turns.py"
    ],
    "formalization": [],
    "receipt_counts": {
