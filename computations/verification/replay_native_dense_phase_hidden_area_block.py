@@ -14,7 +14,7 @@ analytic Gibbs estimates, the asymptotic conditional Haar law or BGS.
 """
 
 if not __debug__:
-    raise RuntimeError("Run verification without -O/-OO or PYTHONOPTIMIZE.")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 
 import argparse
 from math import gcd

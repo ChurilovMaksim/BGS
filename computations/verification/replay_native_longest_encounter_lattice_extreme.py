@@ -4,6 +4,8 @@
 No assertion about a renewal limit, a Gibbs law or a quantum eigenvalue is tested here.
 Run with standard Python 3 (no third-party dependencies).
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 from itertools import product
 from math import factorial
