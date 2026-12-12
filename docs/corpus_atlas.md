@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**933 maintained proof notes; 10 topic views; 726 core claim IDs.**
+**935 maintained proof notes; 10 topic views; 727 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 634 |
+| proved | 635 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 731 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 733 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -562,6 +562,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
 | [Annular Bessel estimates through the physical square-root frequency](../mathematics/fixed-map/physical_native_raw_annular_bessel.md) | Consult proof and full ledger |
+| [Near-synchronized chord histories in the unmodified fourth moment](../mathematics/fixed-map/physical_native_raw_chord_sector.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
 | [Exact arithmetic rank in the first Heisenberg band and its translates](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank.md) | `BGS-TRACE-661` (proved) |
 | [Short blocks of actual intensities detect an unbounded algebraic rank](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank_initial.md) | Consult proof and full ledger |
@@ -580,6 +581,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A polylogarithmic observation window suffices for the raw diagonal law](../mathematics/fixed-map/physical_native_raw_synchronized_sparse_schedule.md) | Consult proof and full ledger |
 | [Vanishing synchronized damping by exact Weyl escape; a bare obstruction](../mathematics/fixed-map/physical_native_raw_synchronized_vanishing.md) | Consult proof and full ledger |
 | [Direct logarithmic Weyl escape for analytic synchronized observables](../mathematics/fixed-map/physical_native_raw_synchronized_weyl_escape.md) | Consult proof and full ledger |
+| [Uniform translated-chord contraction: eliminating fixed displacement sectors](../mathematics/fixed-map/physical_native_raw_translated_chord_gap.md) | `BGS-TRACE-662` (proved) |
 | [A uniform singular gap for the literal nonlinear Weyl transition](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | `BGS-TRACE-659` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
