@@ -1,5 +1,9 @@
 # BGS research brief
 
+## 12 December: the original short-link boundary
+
+[The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
+
 ## 11 December: the original pinned Heisenberg target
 
 The [original absolute Gabor tube lower bound](mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) detects exponential internal phase cancellation on typical true periodic labels. The [fixed physical momentum reversal](mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) additionally excludes the complete strongly matched pair family in absolute fine variation, in contrast to the bare map. Neither estimates the general coherent primitive pairs.
