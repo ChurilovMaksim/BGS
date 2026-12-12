@@ -18423,6 +18423,29 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original physical map at every fixed quantum radius R/sqrt(N), Heisenberg m. All exact minimum break ranks satisfy a uniform positive factorial bound. Four signed and four absolute residue projections converge locally on the full complex plane, and uniformly on a disk with radius of order sqrt(log m). Neither the unweighted metric event nor the full trace is evaluated."
+    },
+    {
+      "id": "BGS-TRACE-654",
+      "title": "All-turn star-cycle response and opposite complete-band signs in the central weak-kick scale",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_weak_kick_star_cycle_orientation.md",
+      "dependencies": [
+        "BGS-TRACE-647",
+        "BGS-TRACE-648"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/weak-kick-star-cycle-orientation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_star_cycle_orientation.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Changing critical weak kick on odd Pell periods, not fixed literal coupling. Explicit entire signed orientation response uniformly over every turn number, and consequently over all clocks of a bounded-variation Heisenberg band. Nonzero and distinct rigorously bracketed sign thresholds for the raw and canonical statistics. No fixed-map spectral universality assertion."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

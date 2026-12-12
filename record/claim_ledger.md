@@ -2173,3 +2173,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-653.** Original physical map at every fixed quantum radius R/sqrt(N), Heisenberg m. All exact minimum break ranks satisfy a uniform positive factorial bound. Four signed and four absolute residue projections converge locally on the full complex plane, and uniformly on a disk with radius of order sqrt(log m). Neither the unweighted metric event nor the full trace is evaluated.
+
+
+**TRACE-654.** Changing critical weak kick on odd Pell periods, not fixed literal coupling. Explicit entire signed orientation response uniformly over every turn number, and consequently over all clocks of a bounded-variation Heisenberg band. Nonzero and distinct rigorously bracketed sign thresholds for the raw and canonical statistics. No fixed-map spectral universality assertion.

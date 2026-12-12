@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**910 maintained proof notes; 10 topic views; 718 core claim IDs.**
+**913 maintained proof notes; 10 topic views; 719 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 626 |
+| proved | 627 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 708 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 711 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -607,8 +607,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Once-counting unequal physical short links in the annular section](../mathematics/fixed-map/physical_native_two_short_once_counting.md) | `BGS-TRACE-596` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [The first quantum defect between q turns and one turn: a nonzero fourth pressure coefficient](../mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md) | `BGS-TRACE-648` (proved) |
+| [Complete-band orientation: the inverse-kick odd response survives all clocks](../mathematics/fixed-map/physical_native_weak_kick_complete_orientation.md) | Consult proof and full ledger |
 | [A quartic quantum transition in complete Heisenberg bands and in the canonical signed pair test](../mathematics/fixed-map/physical_native_weak_kick_quartic_complete_bands.md) | Consult proof and full ledger |
 | [Exact bounded-quantum-kick Gauss bound for mixed-sign native path flats](../mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md) | `BGS-TRACE-449` (proved) |
+| [The winding response at central width: a signed all-clock law with two different sign changes](../mathematics/fixed-map/physical_native_weak_kick_star_cycle_orientation.md) | `BGS-TRACE-654` (proved) |
+| [A strict all-turn hierarchy, and the finite orientation reversal at Heisenberg returns](../mathematics/fixed-map/physical_native_weak_kick_turn_orientation.md) | Consult proof and full ledger |
 | [Uniform zero-free turns and the supercritical Pell spectrum](../mathematics/fixed-map/physical_native_weak_kick_zero_free_turns.md) | `BGS-TRACE-647` (proved) |
 | [A nearly grid-scale exponential radius for native Weyl deck cancellation](../mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md) | `BGS-TRACE-501` (proved) |
 | [The null deck class of the true Weyl–Lie return has exponentially small absolute nonidentity mass in every finite dimension](../mathematics/fixed-map/physical_native_weyl_null_deck_class.md) | `BGS-TRACE-496` (proved) |

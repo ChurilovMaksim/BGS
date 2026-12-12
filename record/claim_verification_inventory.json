@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "bd57d3fa6e7aa49eb96eae45b79118fcc6500082",
+ "source_blob_sha": "e78e454e30d9786b015687a874c97bc0caa5a41d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25010,6 +25010,34 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-654",
+   "title": "All-turn star-cycle response and opposite complete-band signs in the central weak-kick scale",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Changing critical weak kick on odd Pell periods, not fixed literal coupling. Explicit entire signed orientation response uniformly over every turn number, and consequently over all clocks of a bounded-variation Heisenberg band. Nonzero and distinct rigorously bracketed sign thresholds for the raw and canonical statistics. No fixed-map spectral universality assertion.",
+   "evidence": [
+    "evidence/executions/20261212/weak-kick-star-cycle-orientation/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_star_cycle_orientation.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
