@@ -2008,3 +2008,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-592.** Original exact duplicate shadows for a tracked short link, and a signed one-short-link coefficient with explicit window dependence. Unrestricted once-counting and the pinned law remain open.
+
+
+**TRACE-593–594.** Uniform fourth-power physical area for two encounters outside the synchronous close pass, and a positive absolute bound for actual selected two-short-link sectors at Heisenberg clocks. No net trace-pair cancellation is asserted.

@@ -2,6 +2,8 @@
 
 ## 12 December: the original short-link boundary
 
+[Physical two-encounter volume](mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) has a fourth-power bound outside the synchronous close pass. With relative cyclic block transfer this gives [absolute Heisenberg-scale short-link control](mathematics/fixed-map/physical_native_two_short_links_absolute_bound.md), not a signed law.
+
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
 ## 11 December: the original pinned Heisenberg target
