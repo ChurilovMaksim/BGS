@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "82e88ecdd89f0208c92481eb5e0460b5753d39b5",
+ "source_blob_sha": "3bbb9e73ad3030822bc41c0d00c487a0321a451b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23733,6 +23733,35 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-610",
+   "title": "Exact four-fibre signed winding cross term and arithmetic nonvanishing",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Exact original odd-sector cross-color identity through the four compatible half-character traces. Full-root finite nonvanishing at nonzero real algebraic coupling when I-S^m is invertible modulo the odd dimension and S^m is not -I. Certified opposite signs on the stated finite literal families; no lower bound for the primitive difference or an asymptotic spectral law.",
+   "evidence": [
+    "evidence/executions/20261212/native-four-fibre-cross-color/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_four_fibre_cross_color.py",
+    "computations/verification/replay_native_four_color_derivative_numeric.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [
