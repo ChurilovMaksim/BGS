@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**905 maintained proof notes; 10 topic views; 716 core claim IDs.**
+**908 maintained proof notes; 10 topic views; 717 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 624 |
+| proved | 625 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 703 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 706 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -556,7 +556,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
+| [The geometric first-variation operator and exact anti-Wick drift cancellation](../mathematics/fixed-map/physical_native_raw_geometric_skew_cancellation.md) | Consult proof and full ledger |
 | [Beyond the physical pressure clock: a power saving for the raw pinned trace](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | `BGS-TRACE-651` (proved) |
+| [Raw Heisenberg cancellation with a synchronized analytic observation at every step](../mathematics/fixed-map/physical_native_raw_synchronized_analytic.md) | Consult proof and full ledger |
+| [A raw diagonal law for synchronized products in the true Heisenberg band](../mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) | `BGS-TRACE-652` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |

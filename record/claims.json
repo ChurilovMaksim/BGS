@@ -18377,6 +18377,28 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original, zero-boundary-phase unitary for fixed literal coupling and odd dimensions. Powers of the dimension are saved in the complete trace beyond the absolute-pressure logarithmic prefix, non-effectively. This improves the coefficient, not the order, in the all-start Heisenberg-band bound; it does not yield pointwise Heisenberg-scale power or Sine₂."
+    },
+    {
+      "id": "BGS-TRACE-652",
+      "title": "Raw diagonal law for synchronized analytic physical proximity observables",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md",
+      "dependencies": [
+        "BGS-TRACE-625"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/raw-synchronized-diagonal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_synchronized_analytic.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed literal map at Heisenberg time. The complete raw pair sum marked by analytic synchronized proximity factors converges to the area integral of any fixed bare Wiener test on the diagonal. Distinct primitive orbits give o(1) per offset for D=1 and therefore o(m) after summing all offsets. The weight-one unmarked trace square, an indicator union and Sine₂ are excluded."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "c0199a869c24e289480373931e8b8b314654291e",
+ "source_blob_sha": "5e4f567aadff4db1b8ad3b434c14037b99429282",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24951,6 +24951,34 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-652",
+   "title": "Raw diagonal law for synchronized analytic physical proximity observables",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal map at Heisenberg time. The complete raw pair sum marked by analytic synchronized proximity factors converges to the area integral of any fixed bare Wiener test on the diagonal. Distinct primitive orbits give o(1) per offset for D=1 and therefore o(m) after summing all offsets. The weight-one unmarked trace square, an indicator union and Sine₂ are excluded.",
+   "evidence": [
+    "evidence/executions/20261212/raw-synchronized-diagonal/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_synchronized_analytic.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

@@ -2167,3 +2167,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-651.** Original, zero-boundary-phase unitary for fixed literal coupling and odd dimensions. Powers of the dimension are saved in the complete trace beyond the absolute-pressure logarithmic prefix, non-effectively. This improves the coefficient, not the order, in the all-start Heisenberg-band bound; it does not yield pointwise Heisenberg-scale power or Sine₂.
+
+
+**TRACE-652.** Original fixed literal map at Heisenberg time. The complete raw pair sum marked by analytic synchronized proximity factors converges to the area integral of any fixed bare Wiener test on the diagonal. Distinct primitive orbits give o(1) per offset for D=1 and therefore o(m) after summing all offsets. The weight-one unmarked trace square, an indicator union and Sine₂ are excluded.
