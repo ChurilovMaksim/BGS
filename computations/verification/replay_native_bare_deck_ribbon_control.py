@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact toral deck-action replay for the bare affine model."""
+if not __debug__:
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 from fractions import Fraction as Q
 from itertools import product
 import json

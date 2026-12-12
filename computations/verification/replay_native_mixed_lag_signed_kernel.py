@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Exact rational interface checks, not a proof of analytic asymptotics."""
+if not __debug__:
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 from fractions import Fraction as Q
 from itertools import product
 import json
