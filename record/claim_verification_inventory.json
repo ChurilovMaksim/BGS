@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "caad1a5379bb63b67be93953d831236aec66c48a",
+ "source_blob_sha": "18a7f85a1105e4bd55249488ab61fd9c7c0559b6",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24054,6 +24054,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-621",
+   "title": "Subexponential total signed variation of soft quantum-radius assignment bins",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual original phases at literal kick and m comparable to N. Uniform soft records for unsupported and injective deficits sandwich two true quantum radii in positive pair measure. The signed totals over all soft bins have subexponential total variation while their absolute mass has positive pressure. No hard-event signed transfer, o(N), or spectral law.",
+   "evidence": [
+    "evidence/executions/20261212/native-signed-soft-assignment-variation/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_signed_soft_assignment_variation.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSignedSoftBinGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
