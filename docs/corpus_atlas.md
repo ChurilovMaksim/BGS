@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**829 maintained proof notes; 10 topic views; 674 core claim IDs.**
+**830 maintained proof notes; 10 topic views; 675 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 582 |
+| proved | 583 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 627 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 628 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -454,6 +454,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A positive balanced two-step coefficient of the physical forward renewal log](../mathematics/fixed-map/physical_native_forward_balanced_two_two_20261211.md) | `BGS-TRACE-488` (proved) |
 | [Uniform classical position distortion and the compressed forward bidisk](../mathematics/fixed-map/physical_native_forward_position_distortion_20261211.md) | `BGS-TRACE-481` (proved) |
 | [Off-balanced fixed coefficients of the actual forward trace logarithm](../mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md) | `BGS-TRACE-489` (proved) |
+| [Four compatible fibres and exact nonvanishing of the winding cross term](../mathematics/fixed-map/physical_native_four_fibre_cross_color.md) | `BGS-TRACE-610` (proved) |
 | [Independent branch phases, and the local coordinate field of the unchanged unitary](../mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md) | `BGS-TRACE-557` (proved) |
 | [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
 | [Signed cancellation for four separated links in a fixed classical half-density cell](../mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) | `BGS-TRACE-599` (proved) |

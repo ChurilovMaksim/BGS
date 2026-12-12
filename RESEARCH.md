@@ -17,6 +17,7 @@ The [distinguished directed row](mathematics/fixed-map/physical_native_distingui
 The [stable-wall triangle](mathematics/fixed-map/physical_native_triangle_movable_wall.md) isolates a nonnegligible incomplete-turn contribution and its adjacent completion.
 The [growing stable-cap completion](mathematics/fixed-map/physical_native_exponential_cap_completion.md) proves a localized cancellation of exponentially large alternating signed patterns.
 The [general relinking winding theorem](mathematics/fixed-map/physical_native_general_relinking_winding.md) exposes the cross-color absolute mass that cannot be reached by localized zero-circulation reconnections.
+The [four-fibre identity](mathematics/fixed-map/physical_native_four_fibre_cross_color.md) gives a concrete signed comparison for this complementary class and proves its exact finite arithmetic nonvanishing under the stated conditions.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

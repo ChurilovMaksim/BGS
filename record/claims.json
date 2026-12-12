@@ -17349,6 +17349,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual fixed map and connected forward relinking. Exact normalized integer winding quotient and abstract finite image index for zero circulation; a precise correction for winding cycles. Cross-color absolute primitive pair fraction 3/4+O(N^-2), outside all localized forward reconnections with zero parity circulation. Arbitrary short jumps can wind at valence of order sqrt N. No signed mass or unrestricted spectral law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-610",
+      "title": "Exact four-fibre signed winding cross term and arithmetic nonvanishing",
+      "source": "mathematics/fixed-map/physical_native_four_fibre_cross_color.md",
+      "dependencies": [
+        "BGS-TRACE-609"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/executions/20261212/native-four-fibre-cross-color/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_four_fibre_cross_color.py",
+        "computations/verification/replay_native_four_color_derivative_numeric.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact original odd-sector cross-color identity through the four compatible half-character traces. Full-root finite nonvanishing at nonzero real algebraic coupling when I-S^m is invertible modulo the odd dimension and S^m is not -I. Certified opposite signs on the stated finite literal families; no lower bound for the primitive difference or an asymptotic spectral law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
