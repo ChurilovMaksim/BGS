@@ -2062,3 +2062,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-612.** The exact cap completion extends to all feasible even orders at the common growing separation. The sum of magnitudes of signed schedule subtotals is O(N^(4/5)), without bounding the absolute product mass or the unselected part of the trace.
+
+
+**TRACE-613.** The smoothed four-fibre comparison has order-N positive and negative operator mass after removing equal labels under the microscopic identification. Controlling the signed trace requires cancellation between them; the scalar defect and the full spectral law remain open.
