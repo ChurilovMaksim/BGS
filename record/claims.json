@@ -17723,6 +17723,56 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual complex rooted orbit weights at the literal kick and critical asynchronous sparse radius. All fixed nonzero angular harmonics decouple in conditional L1 from the complete labelled array under normalized absolute pair weight. Fixed smooth probes also have a polynomial raw Wiener bound. The full hard-array remainder is o(Z_m^2), not o(N), and gives no quantum spectral law."
+    },
+    {
+      "id": "BGS-TRACE-625",
+      "title": "Exact Wiener transport of actual geometric sector harmonics",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md",
+      "dependencies": [
+        "BGS-TRACE-598",
+        "BGS-TRACE-610",
+        "BGS-TRACE-624"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/dense-encounter-phase-wiener/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_exact_wiener_sector_harmonics.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact raw angular cap for every integer harmonic and Wiener test at Heisenberg clocks. With a sufficiently small fixed linear cutoff in the harmonic, angular discrepancy for geometric sector phases is O(1/N) in the normalized absolute root law. No eigenangle or scalar trace estimate."
+    },
+    {
+      "id": "BGS-TRACE-626",
+      "title": "Actual phase decoupling from the full labelled comparison matrix at the quantum radius",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md",
+      "dependencies": [
+        "BGS-TRACE-617",
+        "BGS-TRACE-623",
+        "BGS-TRACE-624"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/dense-encounter-phase-wiener/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_dense_phase_hidden_area_block.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDensePhaseActionGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal original map, fixed harmonics in the normalized absolute pair law decouple in conditional L1 from the entire labelled binary comparison matrix at C/sqrt(N), even with the other root as data. This does not control every rare pattern separately, distances or coordinates, a raw o(N) signed remainder, or the spectrum."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

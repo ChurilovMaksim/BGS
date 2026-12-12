@@ -2098,3 +2098,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-624.** Both actual rooted phases decouple from the full labelled rare-encounter array in fixed harmonics in the normalized absolute law. Polynomial raw bounds apply to fixed finite smooth probes, not the full hard trace-scale comparison.
+
+
+**TRACE-625.** Exact raw angular cap for every integer harmonic and Wiener test at Heisenberg clocks. With a sufficiently small fixed linear cutoff in the harmonic, angular discrepancy for geometric sector phases is O(1/N) in the normalized absolute root law. No eigenangle or scalar trace estimate.
+
+**TRACE-626.** For the literal original map, fixed harmonics in the normalized absolute pair law decouple in conditional L1 from the entire labelled binary comparison matrix at C/sqrt(N), even with the other root as data. This does not control every rare pattern separately, distances or coordinates, a raw o(N) signed remainder, or the spectrum.
