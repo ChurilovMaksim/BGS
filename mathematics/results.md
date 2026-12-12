@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**681 registered claims: 589 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**682 registered claims: 590 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (572 claims)
+### TRACE family (573 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1807,5 +1807,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-614` | **PROVED** | Pressure-typical physical orbit assignments have log-scale links and entropy-matched complexity |
 | `BGS-TRACE-615` | **PROVED** | Sharp chronology complexity at polynomial radii under physical absolute weights |
 | `BGS-TRACE-616` | **PROVED** | Equal sharp pressure exponent for unsupported dates and the optimal injective deficit at quantum radius |
+| `BGS-TRACE-617` | **PROVED** | Sharp physical bottleneck-radius exponent and critical logarithmic bracket |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
