@@ -744,3 +744,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 - Added TRACE-616: the equal sharp exponent for unsupported dates and the optimal injective deficit at the physical quantum radius.
 
 - Added TRACE-617: sharp bottleneck radius for complete assignments, with literal fixed-kick constants.
+
+- Added TRACE-618: all odd dimensions and every clock for the exact signed four-fibre scalar arithmetic.
