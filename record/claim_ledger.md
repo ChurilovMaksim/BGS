@@ -2203,3 +2203,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-663.** Original fixed literal map at Heisenberg time. Stochastic time couplings with a gap, their near-synchronous crossover, partial random permutations and prescribed reversed intervals give the stated suppression of the marked diagonal component. The critical unmarked residue is retained and comparisons do not give an unweighted form factor or Sine₂.
+
+
+**TRACE-664.** Original fixed literal map at Heisenberg time. Positive broad-band proximity probes and real displaced saddles recover the unmarked squared trace with additive O(N^(1−δ)) error at fixed δ>0. The comparison does not bound the recovered unmarked value or supply Sine₂; its continuous coherent auxiliary formulas require the specified translated closures, not a hard window.
