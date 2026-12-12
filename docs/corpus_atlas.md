@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**818 maintained proof notes; 10 topic views; 666 core claim IDs.**
+**819 maintained proof notes; 10 topic views; 667 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 574 |
+| proved | 575 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 616 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 617 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -436,6 +436,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The sharp signed correction of the complete cyclic and dihedral return](../mathematics/fixed-map/physical_native_dominant_dihedral_resonance.md) | `BGS-TRACE-564` (proved) |
 | [Removing arbitrary weak coordinate defects of the original kick](../mathematics/fixed-map/physical_native_dressed_local_defect_stability.md) | `BGS-TRACE-545` (proved) |
 | [Effective finite-clock dimension dephasing at all small couplings, including exceptional ones](../mathematics/fixed-map/physical_native_effective_cyclotomic_dimension_dephasing.md) | `BGS-TRACE-515` (proved) |
+| [Eight interleaved cuts: exact winding, hidden recurrences and minimal translated pieces](../mathematics/fixed-map/physical_native_eight_cut_winding.md) | `BGS-TRACE-602` (proved) |
 | [Position itinerary reductions at the classical entropy scale](../mathematics/fixed-map/physical_native_entropy_scale_position_codes.md) | `BGS-TRACE-553` (proved) |
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |

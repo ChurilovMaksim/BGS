@@ -2029,3 +2029,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-601.** Every feasible separated single-cycle matching with a growing number of disjoint transpositions is included in the fixed intrinsic hard-cell family. Exact even-order counts and the packing polynomial give signed $O(N^{-49/50})$ and a smaller tail above two transpositions. This selected sum is not the full form factor.
+
+
+**TRACE-602.** The connected eight-cut winding permits hidden internal recurrence. Two rooted off-diagonal families differing in one local gap have minimal forward matching piece counts four and seven and near-sharp different powers of positive absolute mass. Neither is a signed trace estimate.
