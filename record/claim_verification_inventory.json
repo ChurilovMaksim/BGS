@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "449b6bcd70230382e849d1b53bb3c9082b707502",
+ "source_blob_sha": "4142cfb8aeae2b4a9e079a03726125d4800c8f8b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23457,6 +23457,35 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-600",
+   "title": "Vanishing original fixed-map signed mass in separated classical hard action cells",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "The chosen fixed half-density hard cell and ordered separated primitive pairs of TRACE-599, with the original pre-cell lexicographic timing convention. Opposite one-sided Gaussian jet derivatives give an O(N^-49/50) signed aggregate even through rotational ties. Positive half-cell and absolute leading terms are unchanged. No control of the unselected form factor, the affine cell, or Sine2.",
+   "evidence": [
+    "evidence/executions/20261212/native-dual-graph-intrinsic/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_intrinsic_two_graph.py",
+    "computations/verification/replay_native_intrinsic_lex.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

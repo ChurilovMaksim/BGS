@@ -2023,3 +2023,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-599.** The actual paired classical holonomy supplies a fixed half-density action chart. All logarithmically separated lengths contribute a signed $O(N^{1/100})$ in the selected weight-one hard cell, while its absolute and half-cell signed subtotals are of order $m^5/N^2$. No affine-cell transfer or claim for the full form factor.
+
+
+**TRACE-600.** Left and right Gaussian scalar jets, including the exact central coboundary term, give signed $O(N^{-49/50})$ in the same intrinsic hard cell of TRACE-599. Even the original lexicographic tie contributes below this rate. No affine or unselected trace claim.
