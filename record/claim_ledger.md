@@ -2053,3 +2053,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-609.** Connected localized forward relinkings preserve the two-bit parity. The exact finite index and possible large-valence circulation are distinguished; the excluded cross-color absolute fraction is $3/4+O(N^{-2})$, not a signed lower.
+
+
+**TRACE-610.** The exact four-fibre signed cross-color expression is arithmetically nonzero in the stated odd-dimensional nondegenerate regime at nonzero real algebraic coupling. Finite opposite signs do not give an asymptotic lower bound or the full spectral law.

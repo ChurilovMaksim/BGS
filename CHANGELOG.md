@@ -728,3 +728,5 @@ implementation-only commits need not appear here.
 The permanent correction/retraction record is `record/retractions.md`.
 `ERRATA.md` is the reader-facing index; it never replaces the full record.
 
+
+- Added TRACE-610: exact compatible four-fibre cross-color comparison, scoped nonvanishing, and finite sign witnesses.
