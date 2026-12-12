@@ -2200,3 +2200,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-662.** Original fixed literal unweighted operator. Each nonzero transition between prescribed difference sectors has a uniform singular gap. Each exact cyclic displacement history has an exponentially small error from its stated invariant contribution; the sparse-mismatch cyclic union is m+1 up to exponential error. This bounds selected contributions, not the sum over all histories and not the full fourth moment or Sine₂.
+
+
+**TRACE-663.** Original fixed literal map at Heisenberg time. Stochastic time couplings with a gap, their near-synchronous crossover, partial random permutations and prescribed reversed intervals give the stated suppression of the marked diagonal component. The critical unmarked residue is retained and comparisons do not give an unweighted form factor or Sine₂.
