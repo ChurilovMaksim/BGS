@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6de257dbdaf75a019a7136f7b524e925c6fabb08",
+ "source_blob_sha": "6d906d2953478d5f3d868895d014d0545919b69d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23531,6 +23531,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_eight_cut_winding.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-603",
+   "title": "Critical Gaussian jets give binwise complete-turn cancellation near logarithmic widths",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual pinned odd-dimensional Heisenberg band, same fixed intrinsic chart, separated disjoint transpositions as in TRACE-601, all complete action turns and prescribed bin refinements. Critical exact Gaussian transport gives O(M^2 N^-1 log^4 N) signed variation and o(N) for physical radius o(1/log N). Endpoint only O(N); no partial turns, overlapping cuts, other cycles or full spectral law.",
+   "evidence": [
+    "evidence/executions/20261212/native-critical-gaussian-turns/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_critical_gaussian.py"
    ],
    "formalization": [],
    "receipt_counts": {

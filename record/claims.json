@@ -17179,6 +17179,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map, connected four-transposition eight-cut reconnection at Heisenberg clocks. Winding detects aligned equality, not alternate rotations. In the stated two-paired-lag families a one-date change moves the minimum forward translated-piece count from four to seven and the rooted absolute mass scale from N^-3 to N^-4 up to the tiny exponents. No signed trace or universality claim."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-603",
+      "title": "Critical Gaussian jets give binwise complete-turn cancellation near logarithmic widths",
+      "source": "mathematics/fixed-map/physical_native_critical_gaussian_turns.md",
+      "dependencies": [
+        "BGS-TRACE-599",
+        "BGS-TRACE-600",
+        "BGS-TRACE-601"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-critical-gaussian-turns/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_critical_gaussian.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual pinned odd-dimensional Heisenberg band, same fixed intrinsic chart, separated disjoint transpositions as in TRACE-601, all complete action turns and prescribed bin refinements. Critical exact Gaussian transport gives O(M^2 N^-1 log^4 N) signed variation and o(N) for physical radius o(1/log N). Endpoint only O(N); no partial turns, overlapping cuts, other cycles or full spectral law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

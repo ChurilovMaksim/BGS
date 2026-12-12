@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**667 registered claims: 575 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**668 registered claims: 576 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (558 claims)
+### TRACE family (559 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1793,5 +1793,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-600` | **PROVED** | Vanishing original fixed-map signed mass in separated classical hard action cells |
 | `BGS-TRACE-601` | **PROVED** | Deterministic signed cancellation across a growing number of separated transpositions |
 | `BGS-TRACE-602` | **PROVED** | Eight-cut winding, hidden recurrences and an exact four-to-seven orbit matching change |
+| `BGS-TRACE-603` | **PROVED** | Critical Gaussian jets give binwise complete-turn cancellation near logarithmic widths |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
