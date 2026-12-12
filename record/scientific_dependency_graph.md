@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**717 registered nodes; 1532 direct prerequisite edges.**
+**718 registered nodes; 1533 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -728,6 +728,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-647](../mathematics/fixed-map/physical_native_weak_kick_zero_free_turns.md) | proved | `BGS-TRACE-643` | None registered | 1 |
 | [BGS-TRACE-648](../mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md) | proved | `BGS-TRACE-643`, `BGS-TRACE-647` | None registered | 0 |
 | [BGS-TRACE-649](../mathematics/fixed-map/physical_native_dense_phase_exact_matching.md) | proved | `BGS-TRACE-629`, `BGS-TRACE-637`, `BGS-TRACE-640`, `BGS-TRACE-645`, `BGS-TRACE-646` | None registered | 1 |
-| [BGS-TRACE-650](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | proved | `BGS-TRACE-644`, `BGS-TRACE-649` | None registered | 0 |
+| [BGS-TRACE-650](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | proved | `BGS-TRACE-644`, `BGS-TRACE-649` | None registered | 1 |
 | [BGS-TRACE-651](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | proved | `BGS-FM-006`, `BGS-TRACE-018` | `EXT-LECLERC-2026-FOURIER` | 0 |
 | [BGS-TRACE-652](../mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) | proved | `BGS-TRACE-625` | None registered | 0 |
+| [BGS-TRACE-653](../mathematics/fixed-map/physical_native_factorial_natural_break_law.md) | proved | `BGS-TRACE-650` | None registered | 0 |

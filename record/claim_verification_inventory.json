@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "5e4f567aadff4db1b8ad3b434c14037b99429282",
+ "source_blob_sha": "bd57d3fa6e7aa49eb96eae45b79118fcc6500082",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24979,6 +24979,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-653",
+   "title": "Uniform factorial natural-break bound and entire signed residue laws",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original physical map at every fixed quantum radius R/sqrt(N), Heisenberg m. All exact minimum break ranks satisfy a uniform positive factorial bound. Four signed and four absolute residue projections converge locally on the full complex plane, and uniformly on a disk with radius of order sqrt(log m). Neither the unweighted metric event nor the full trace is evaluated.",
+   "evidence": [
+    "evidence/executions/20261212/factorial-natural-break-law/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_factorial_break_residues.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFactorialBreakResidueGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
