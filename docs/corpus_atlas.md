@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**812 maintained proof notes; 10 topic views; 660 core claim IDs.**
+**814 maintained proof notes; 10 topic views; 662 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 568 |
+| proved | 570 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 610 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 612 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -509,7 +509,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The two genuine Dirichlet angles decorrelate on long clock windows](../mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md) | `BGS-TRACE-531` (proved) |
 | [Collision-free two-particle pencils for the native coherent trace remainder](../mathematics/fixed-map/physical_native_two_particle_collision_pencil.md) | `BGS-TRACE-468` (proved) |
 | [Two different phase-randomization scales in the shrinking-kick family](../mathematics/fixed-map/physical_native_two_scale_sheet_crossover.md) | `BGS-TRACE-560` (proved) |
+| [Stable-window cancellation in the once-counted two-short-link sector](../mathematics/fixed-map/physical_native_two_short_hard_cancellation.md) | `BGS-TRACE-597` (proved) |
 | [Two short links of an interleaved reconnection: an absolute Heisenberg bound](../mathematics/fixed-map/physical_native_two_short_links_absolute_bound.md) | `BGS-TRACE-594` (proved) |
+| [Once-counting unequal physical short links in the annular section](../mathematics/fixed-map/physical_native_two_short_once_counting.md) | `BGS-TRACE-596` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Exact bounded-quantum-kick Gauss bound for mixed-sign native path flats](../mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md) | `BGS-TRACE-449` (proved) |
 | [A nearly grid-scale exponential radius for native Weyl deck cancellation](../mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md) | `BGS-TRACE-501` (proved) |

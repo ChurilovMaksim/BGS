@@ -2014,3 +2014,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-595.** Signed mixed-lag kernel at the original Heisenberg scale. Its Gaussian-window real subtotal is of order $N\log^2 N$ when all qualifying descriptions and target roots are retained. The bound is not a bound for distinct ordered physical pairs or the full form factor.
+
+
+**TRACE-596–597.** The short unequal links admit a unique oriented annular section outside a negligible set. In a wider hard stable box the unweighted once-counted subtotal is $o(N)$ with a stated power version, compensating a positive inner hard patch of order $N\log^2 N$. These remain selected physical pairs, not the completed BGS comparison.

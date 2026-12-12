@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "1c098a00c946aa7c692b9dd44e1e33ffb88d3fa8",
+ "source_blob_sha": "3fe51ed61b2c5fd6f65fc0e899e4981edf98a6bf",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23331,6 +23331,70 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-596",
+   "title": "Unique clock section for unequal short physical interleaved links",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and Heisenberg clocks. In the stated oriented two-unequal-short-link annulus, after deleting an arbitrarily small polynomial absolute exceptional mass, each ordered primitive physical pair has a unique admissible description. The fixed weighted annulus and two separate unweighted inner patches have their stated signed orders, not the unrestricted trace sum. The Lean source is limited to rational sublemmas.",
+   "evidence": [
+    "evidence/executions/20261212/native-once-hard-cancellation/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_two_short_once_counting.py",
+    "computations/verification/replay_native_bare_deck_ribbon_control.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeShortLinkSectionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-597",
+   "title": "Unweighted stable-window cancellation for actual ordered physical short-link pairs",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map, same annular section and compact Heisenberg band. The unweighted broader stable box of selected ordered pairs has signed real and complex sum o(N), with the stated power saving for stricter short lengths. The complement of the narrower positive patch has the opposite leading subtotal. No assertion for unselected sectors or Sine2. The Lean source is limited to rational sublemmas.",
+   "evidence": [
+    "evidence/executions/20261212/native-once-hard-cancellation/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_two_short_once_counting.py",
+    "computations/verification/replay_native_bare_deck_ribbon_control.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeShortLinkSectionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
