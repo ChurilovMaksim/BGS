@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "19b163527dc38d7de42efaff1bd2c3b01cd831df",
+ "source_blob_sha": "c0199a869c24e289480373931e8b8b314654291e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24920,6 +24920,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-651",
+   "title": "Power saving for the full pinned trace beyond the absolute-pressure clock",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original, zero-boundary-phase unitary for fixed literal coupling and odd dimensions. Powers of the dimension are saved in the complete trace beyond the absolute-pressure logarithmic prefix, non-effectively. This improves the coefficient, not the order, in the all-start Heisenberg-band bound; it does not yield pointwise Heisenberg-scale power or Sine₂.",
+   "evidence": [
+    "evidence/executions/20261212/raw-leclerc-pressure-prefix/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_leclerc_pressure_prefix.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeRawPrefixGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

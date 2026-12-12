@@ -324,3 +324,4 @@ import Bgs.NativeSignedSoftBinGuard
 import Bgs.NativeDensePhaseActionGuard
 
 import Bgs.NativeTransverseCriticalFlagGuard
+import Bgs.NativeRawPrefixGuard

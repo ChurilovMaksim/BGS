@@ -18350,6 +18350,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original physical map at the stated quantum radius. The signed generating function over every finite natural break number, with weight t sqrt(N)/m per break, converges analytically on a fixed small t disk to the explicit sinh quotient. Four root-of-unity projections give the first nonzero scaled limits in each residue. This does not evaluate weight one, include unmatched pairs, or estimate the unmasked square trace."
+    },
+    {
+      "id": "BGS-TRACE-651",
+      "title": "Power saving for the full pinned trace beyond the absolute-pressure clock",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-018"
+      ],
+      "external_dependencies": [
+        "EXT-LECLERC-2026-FOURIER"
+      ],
+      "evidence": [
+        "evidence/executions/20261212/raw-leclerc-pressure-prefix/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_raw_leclerc_pressure_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRawPrefixGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original, zero-boundary-phase unitary for fixed literal coupling and odd dimensions. Powers of the dimension are saved in the complete trace beyond the absolute-pressure logarithmic prefix, non-effectively. This improves the coefficient, not the order, in the all-start Heisenberg-band bound; it does not yield pointwise Heisenberg-scale power or Sine₂."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
