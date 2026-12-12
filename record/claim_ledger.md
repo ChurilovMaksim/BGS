@@ -2077,3 +2077,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-617.** The complete-assignment bottleneck is governed by the minimum invariant unstable growth, with polylogarithmic asymptotic brackets. At the literal original kick its critical power lies between 1/2−32 tau and 1/2−31 tau. This is normalized absolute mass only.
+
+
+**TRACE-618.** In every odd dimension the same-N all-clock signed differences plus 1 are linearly independent over algebraic numbers. Fixed admissible rational-sample tests exist arbitrarily near the canonical test. No signed asymptotic or bound on its size follows.
