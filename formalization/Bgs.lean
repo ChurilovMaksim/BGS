@@ -318,3 +318,5 @@ import Bgs.LineNSpanArith
 import Bgs.Mathlib
 
 import Bgs.NativeFourFibreHomometryGuard
+
+import Bgs.NativeSignedSoftBinGuard

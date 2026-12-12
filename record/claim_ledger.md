@@ -2086,3 +2086,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-620.** Around the information radius the two unsupported fractions and the optimal injective deficit share a quantitative Gaussian profile. Interior quantiles have bounded logarithmic error, without a claim about complete matching or the signed form factor.
+
+
+**TRACE-621.** Soft records of the true quantum-radius matching deficit have subexponential total signed variation in the original orbit expansion despite positive pressure mass. The construction is not a hard-event signed approximation and does not give o(N).

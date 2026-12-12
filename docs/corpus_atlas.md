@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**848 maintained proof notes; 10 topic views; 685 core claim IDs.**
+**849 maintained proof notes; 10 topic views; 686 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 593 |
+| proved | 594 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 646 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 647 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -528,6 +528,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact deck holonomy and a moving Weyl frame for individual bare-difference shadows](../mathematics/fixed-map/physical_native_shadow_monodromy_gauge.md) | `BGS-TRACE-484` (proved) |
 | [The signed native sum discards positive-density classically impossible sharp-chain itineraries](../mathematics/fixed-map/physical_native_sharp_chain_forbidden_itineraries_20261211.md) | `BGS-TRACE-551` (proved) |
 | [BGS: one short interleaved link and the triple overlap (2026-12-12)](../mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) | `BGS-TRACE-592` (proved) |
+| [Signed variation of all soft near-date deficit bins at the genuine quantum radius](../mathematics/fixed-map/physical_native_signed_soft_assignment_variation.md) | `BGS-TRACE-621` (proved) |
 | [The ordinary single-copy relative echo has a non-Haar phase law](../mathematics/fixed-map/physical_native_single_echo_boundary_law.md) | `BGS-TRACE-521` (proved) |
 | [A uniform one-step offset gap, coherent-word entropy floor, and measured-register predictability](../mathematics/fixed-map/physical_native_single_step_offset_entropy.md) | `BGS-TRACE-483` (proved) |
 | [Soft native position readings: remove every forbidden occurrence, including overlaps](../mathematics/fixed-map/physical_native_smooth_chain_forbidden_itineraries_20261211.md) | `BGS-TRACE-552` (proved) |
