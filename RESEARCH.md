@@ -15,6 +15,7 @@ The [directed polygon estimate](mathematics/fixed-map/physical_native_separated_
 The [uniform fixed-kick family](mathematics/fixed-map/physical_native_intrinsic_family_scope.md) gives the separated transposition and complete-turn results throughout an explicit real coefficient and coupling neighborhood.
 The [distinguished directed row](mathematics/fixed-map/physical_native_distinguished_polygon_row.md) extends complete-turn bounds to separated encounter cycles of every allowed length.
 The [stable-wall triangle](mathematics/fixed-map/physical_native_triangle_movable_wall.md) isolates a nonnegligible incomplete-turn contribution and its adjacent completion.
+The [growing stable-cap completion](mathematics/fixed-map/physical_native_exponential_cap_completion.md) proves a localized cancellation of exponentially large alternating signed patterns.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

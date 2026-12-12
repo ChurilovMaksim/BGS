@@ -3752,3 +3752,19 @@ $M=o(\sqrt N/(\log N)^2)$; the union of its added pieces therefore
 compensates the cap, not necessarily each piece separately. This
 isolates a nonnegligible endpoint mechanism inside one topology.
 It is not a statement for arbitrary stable walls or the full trace.
+
+\paragraph{Exponentially large canceling cap patterns on the actual map.}
+Use the natural stable-label cap at each of a growing even number
+$S\asymp\sqrt{N/\log N}$ of disjoint separated transpositions, with
+$M=\lfloor N^{1/8}\rfloor$ and the stated common spacing. Completing
+one cap to the next true action turn defines a literal additional
+strip. Each of the $2^S$ disjoint cap/strip patterns has the same
+leading signed size $\Lambda_N$ up to its parity sign, where
+$\log\Lambda_N=(3/8+o(1))S\log N$. These signs are not imposed on
+the orbit weights. The exact all-completed product has signed size
+at most $\exp((-13/80+o(1))S\log N)$; use this product instead of
+summing nonuniform relative errors across patterns. Since
+$|\mathrm{Tr}\,U_N^m|^2\le N^2$, even the full complement of the
+positive inner cap has opposite leading signed subtotal. This
+locates a cancellation; it does not evaluate the value of the full
+trace on the $O(N)$ scale.
