@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**677 registered nodes; 1429 direct prerequisite edges.**
+**678 registered nodes; 1432 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -185,7 +185,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-083](../mathematics/spectral-obstructions/coherent_first_return_pulse.md) | proved | `BGS-TRACE-081`, `BGS-TRACE-082` | None registered | 0 |
 | [BGS-TRACE-084](../mathematics/trace-bridge/resonant_mesoscopic_criterion.md) | proved | `BGS-TRACE-009` | None registered | 0 |
 | [BGS-TRACE-085](../mathematics/trace-bridge/root_lifting_sector_boundary.md) | proved | `BGS-TRACE-001`, `BGS-TRACE-002` | `EXT-DE-2001` | 0 |
-| [BGS-TRACE-086](../mathematics/trace-bridge/all_order_process_closure.md) | proved | `BGS-TRACE-001`, `BGS-TRACE-002`, `BGS-TRACE-004` | None registered | 1 |
+| [BGS-TRACE-086](../mathematics/trace-bridge/all_order_process_closure.md) | proved | `BGS-TRACE-001`, `BGS-TRACE-002`, `BGS-TRACE-004` | None registered | 2 |
 | [BGS-TRACE-087](../mathematics/trace-bridge/parameter_deaveraging.md) | proved | `BGS-TRACE-086` | `EXT-DE-2001` | 0 |
 | [BGS-TRACE-088](../mathematics/trace-bridge/equal_edge_occupation.md) | proved | `BGS-FM-021` | None registered | 1 |
 | [BGS-TRACE-089](../mathematics/trace-bridge/collision_crossover.md) | proved | `BGS-TRACE-088` | `EXT-PITTEL-2016` | 0 |
@@ -688,6 +688,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-607](../mathematics/fixed-map/physical_native_triangle_movable_wall.md) | proved | `BGS-TRACE-603`, `BGS-TRACE-604`, `BGS-TRACE-606` | None registered | 1 |
 | [BGS-TRACE-608](../mathematics/fixed-map/physical_native_exponential_cap_completion.md) | proved | `BGS-TRACE-599`, `BGS-TRACE-601`, `BGS-TRACE-604`, `BGS-TRACE-607` | None registered | 1 |
 | [BGS-TRACE-609](../mathematics/fixed-map/physical_native_general_relinking_winding.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-602`, `BGS-TRACE-604` | None registered | 1 |
-| [BGS-TRACE-610](../mathematics/fixed-map/physical_native_four_fibre_cross_color.md) | proved | `BGS-TRACE-609` | `EXT-POPESCU-2023` | 1 |
-| [BGS-TRACE-611](../mathematics/fixed-map/physical_native_four_fibre_factorial_projection.md) | proved | `BGS-TRACE-610` | None registered | 0 |
+| [BGS-TRACE-610](../mathematics/fixed-map/physical_native_four_fibre_cross_color.md) | proved | `BGS-TRACE-609` | `EXT-POPESCU-2023` | 2 |
+| [BGS-TRACE-611](../mathematics/fixed-map/physical_native_four_fibre_factorial_projection.md) | proved | `BGS-TRACE-610` | None registered | 1 |
 | [BGS-TRACE-612](../mathematics/fixed-map/physical_native_all_orders_cap_completion.md) | proved | `BGS-TRACE-608` | None registered | 0 |
+| [BGS-TRACE-613](../mathematics/fixed-map/physical_native_four_fibre_kernel_separation.md) | proved | `BGS-TRACE-086`, `BGS-TRACE-610`, `BGS-TRACE-611` | None registered | 0 |

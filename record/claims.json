@@ -17420,6 +17420,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map and common growing separation. Completing the stable caps over every feasible even disjoint-transposition order gives O(N^(4/5)) signed variation after source summation. The exponentially large inner class is compensated within this selected union. Close cuts, general reconnections, the unselected signed trace, and the spectral law are not controlled."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-613",
+      "title": "Signed factorial kernel separation under the microscopic fibre identification",
+      "source": "mathematics/fixed-map/physical_native_four_fibre_kernel_separation.md",
+      "dependencies": [
+        "BGS-TRACE-610",
+        "BGS-TRACE-611",
+        "BGS-TRACE-086"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-four-fibre-kernel-separation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_four_fibre_kernel_separation.py",
+        "computations/verification/replay_native_four_fibre_microscopic_numeric.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and genuine compatible fibres under microscopic identifications. Both positive and negative parts of the exact smoothed pair-kernel difference carry order-N lower mass after removing equal labels. A pinned cubic test controls positive-operator overlap. The signed trace can still cancel; no claim for arbitrary eigenbasis alignment or spectral universality."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

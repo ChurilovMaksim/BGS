@@ -734,3 +734,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 - Added TRACE-611: all-order four-fibre factorial projection and an exact cubic information obstruction.
 
 - Added TRACE-612: verified common-gap completion for every feasible separated-transposition order.
+
+- Added TRACE-613: nonperturbative positive and negative smoothed factorial kernel separation on the genuine four fibres.
