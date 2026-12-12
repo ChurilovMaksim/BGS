@@ -2026,3 +2026,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-600.** Left and right Gaussian scalar jets, including the exact central coboundary term, give signed $O(N^{-49/50})$ in the same intrinsic hard cell of TRACE-599. Even the original lexicographic tie contributes below this rate. No affine or unselected trace claim.
+
+
+**TRACE-601.** Every feasible separated single-cycle matching with a growing number of disjoint transpositions is included in the fixed intrinsic hard-cell family. Exact even-order counts and the packing polynomial give signed $O(N^{-49/50})$ and a smaller tail above two transpositions. This selected sum is not the full form factor.

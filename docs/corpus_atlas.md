@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**817 maintained proof notes; 10 topic views; 665 core claim IDs.**
+**818 maintained proof notes; 10 topic views; 666 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 573 |
+| proved | 574 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 615 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 616 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -466,6 +466,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal first return energy near the compatible mesh, including Heisenberg clocks](../mathematics/fixed-map/physical_native_literal_first_energy_near_mesh.md) | `BGS-TRACE-570` (proved) |
 | [The literal three-clock joint law to certified bounded resolution](../mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md) | `BGS-TRACE-517` (proved) |
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
+| [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |
 | [Actual Floquet gap and eigenstate law marked by the coherent boundary echo](../mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md) | `BGS-TRACE-532` (proved) |
 | [Unequal balanced trace clocks: exact one-sided seams and factorial force screening](../mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md) | `BGS-TRACE-490` (proved) |
 | [Mixed trace seams as a finite tensor of physical Dirichlet echoes](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | `BGS-TRACE-498` (proved) |

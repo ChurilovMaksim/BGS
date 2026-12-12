@@ -8,6 +8,7 @@ The [unique annular section](mathematics/fixed-map/physical_native_two_short_onc
 The [interleaved winding identity](mathematics/fixed-map/physical_native_interleaved_winding_threshold.md) separates aligned self-pairs and gives absolute suppression for three short links without any annular mark.
 The [intrinsic action-cell result](mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) gives fixed-map signed cancellation on an all-separated class with macroscopic links, without replacing the actual amplitude by a bare or randomized one.
 The [two-graph refinement](mathematics/fixed-map/physical_native_intrinsic_cell_two_graphs.md) makes this selected signed subtotal vanish without dividing by the dimension.
+The [growing transposition result](mathematics/fixed-map/physical_native_many_separated_transpositions.md) includes all separated single-cycle matchings under a quantified common separation.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
