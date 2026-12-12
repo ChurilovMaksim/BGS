@@ -18468,6 +18468,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed literal map at Heisenberg time. The raw diagonal law survives vanishing analytic damping with strength at least C log²(N)/N, algebraically decaying positive radial marks with no excluded pairs, and separately selected sparse schedules of O(log² N) strongly damped dates. Distinct primitive contribution is o(1) per prescribed offset for each of the specified marks. The unmasked trace square, a sharp union and Sine₂ are excluded."
+    },
+    {
+      "id": "BGS-TRACE-656",
+      "title": "Dimension-adaptive cone escape and critical proximity residue in the true pinned trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md",
+      "dependencies": [
+        "BGS-TRACE-651",
+        "BGS-TRACE-652",
+        "BGS-TRACE-655"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/raw-critical-polynomial-residue/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_raw_angular_rank.py",
+        "computations/verification/replay_native_sparse_critical.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed literal map at Heisenberg time. The inverse-square soft proximity weight has a diagonal limit plus the explicitly retained undamped trace residue, with complex analytic phase-masked extensions. For the unmarked spatial test and native cosine damping the residual vanishes in band mean and clock density, but it is not shown absent at every clock. The unweighted CUE form factor and Sine₂ are excluded."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

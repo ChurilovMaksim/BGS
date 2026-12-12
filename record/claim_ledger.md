@@ -2179,3 +2179,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-655.** Original fixed literal map at Heisenberg time. The raw diagonal law survives vanishing analytic damping with strength at least C log²(N)/N, algebraically decaying positive radial marks with no excluded pairs, and separately selected sparse schedules of O(log² N) strongly damped dates. Distinct primitive contribution is o(1) per prescribed offset for each of the specified marks. The unmasked trace square, a sharp union and Sine₂ are excluded.
+
+
+**TRACE-656.** Original fixed literal map at Heisenberg time. The inverse-square soft proximity weight has a diagonal limit plus the explicitly retained undamped trace residue, with complex analytic phase-masked extensions. For the unmarked spatial test and native cosine damping the residual vanishes in band mean and clock density, but it is not shown absent at every clock. The unweighted CUE form factor and Sine₂ are excluded.

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "d43135922b2ce671d391538af93bde50dcb5e324",
+ "source_blob_sha": "0e8ff9fe66ccb9a5c3ed7aa016252ba9f4ee9549",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25060,6 +25060,35 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-656",
+   "title": "Dimension-adaptive cone escape and critical proximity residue in the true pinned trace",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal map at Heisenberg time. The inverse-square soft proximity weight has a diagonal limit plus the explicitly retained undamped trace residue, with complex analytic phase-masked extensions. For the unmarked spatial test and native cosine damping the residual vanishes in band mean and clock density, but it is not shown absent at every clock. The unweighted CUE form factor and Sine₂ are excluded.",
+   "evidence": [
+    "evidence/executions/20261212/raw-critical-polynomial-residue/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_angular_rank.py",
+    "computations/verification/replay_native_sparse_critical.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [
