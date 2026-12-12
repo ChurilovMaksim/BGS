@@ -3,13 +3,15 @@
 Use a 3x3 asymmetric Q(zeta_3) comparison for fold and signed union checks.
 The literal asymptotic gap enters the analysis separately.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from fractions import Fraction as F
 from math import gcd
 from itertools import product
 
 
-if not __debug__:
-    raise RuntimeError("Assertions required; do not use -O.")
 
 
 # Pairs (a,b) represent a+b*w, w^2=-1-w.

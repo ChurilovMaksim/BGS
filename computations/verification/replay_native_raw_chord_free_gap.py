@@ -4,11 +4,13 @@ Four-letter comparison unitary with sign involution. The seams may be
 arbitrary noncommuting Gaussian-integer matrices divided by powers of 5.
 All contractions and error checks below use integer arithmetic only.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from itertools import permutations, product
 from math import prod
 
-if not __debug__:
-    raise RuntimeError("Assertions required; do not use -O.")
 
 
 D=range(4)

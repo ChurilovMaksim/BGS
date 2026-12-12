@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Independent exact guard for the colored multi-cycle matching term."""
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 import itertools
 from collections import Counter
 from fractions import Fraction

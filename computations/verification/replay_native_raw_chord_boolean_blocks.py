@@ -4,12 +4,14 @@ The rational 4-letter unitary below is a finite comparison. This checks
 Boolean deduplication, the full signed cumulant expansion, its uniform
 pairing term and arc compression. It is not a numerical onset estimate.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from collections import Counter, defaultdict
 from itertools import combinations, permutations, product
 from math import comb, prod
 
-if not __debug__:
-    raise RuntimeError("Assertions required; do not use -O.")
 
 
 D=range(4)

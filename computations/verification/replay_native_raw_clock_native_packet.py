@@ -4,6 +4,10 @@
 The one-parameter diagonal examples are deliberately rank-deficient
 toy tori, not a replacement of the pinned matrix in the theorem.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from collections import Counter
 from itertools import product
 from math import isqrt

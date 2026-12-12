@@ -3,13 +3,15 @@
 The 4-letter unitary is a finite comparison. The large-N estimate uses
 the analytically proved uniform gap for the actual Weyl transfer.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from collections import defaultdict
 from itertools import product
 from math import prod
 
 
-if not __debug__:
-    raise RuntimeError("Assertions required; do not use -O.")
 
 
 D=range(4)
