@@ -5,6 +5,7 @@
 [Physical two-encounter volume](mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) has a fourth-power bound outside the synchronous close pass. With relative cyclic block transfer this gives [absolute Heisenberg-scale short-link control](mathematics/fixed-map/physical_native_two_short_links_absolute_bound.md), not a signed law.
 The [unequal-lag signed kernel](mathematics/fixed-map/physical_native_mixed_lag_signed_kernel.md) evaluates actual orbit phases in selected Gaussian windows, with descriptions counted separately.
 The [unique annular section](mathematics/fixed-map/physical_native_two_short_once_counting.md) and its [hard-window cancellation](mathematics/fixed-map/physical_native_two_short_hard_cancellation.md) remove duplicate descriptions and exhibit compensation inside this selected sector.
+The [interleaved winding identity](mathematics/fixed-map/physical_native_interleaved_winding_threshold.md) separates aligned self-pairs and gives absolute suppression for three short links without any annular mark.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
