@@ -19,6 +19,7 @@ import Bgs.NativeGaborAbsolute
 import Bgs.NativeReversalCoincidenceGuard
 import Bgs.NativeShortLinkSectionGuard
 import Bgs.NativeInterleavedWindingGuard
+import Bgs.NativeIntrinsicCellGuard
 import Bgs.HyperbolicWeylMeanSandwichGuard
 import Bgs.NativeFirstEnergyNearMeshGuard
 import Bgs.NativeRecurrentMeshMomentGuard

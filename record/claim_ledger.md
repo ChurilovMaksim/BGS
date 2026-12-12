@@ -2020,3 +2020,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-598.** Exact integer winding for interleaved physical swaps and nearly sharp positive-mass thresholds. Nonzero winding alone excludes only aligned coincidence. Removing alternate rotations and using the stated count yields an absolute o(N) bound for three lengths up to $N^{0.33}$, without annuli. This is not a signed trace law.
+
+
+**TRACE-599.** The actual paired classical holonomy supplies a fixed half-density action chart. All logarithmically separated lengths contribute a signed $O(N^{1/100})$ in the selected weight-one hard cell, while its absolute and half-cell signed subtotals are of order $m^5/N^2$. No affine-cell transfer or claim for the full form factor.

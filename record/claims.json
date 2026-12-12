@@ -17084,6 +17084,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map and Heisenberg clocks, interleaved two swaps with two microscopic endpoint displacements and a longest final gap. Integer winding detects equality of specifically aligned roots, not all rotations. Without an annulus the off-diagonal positive mass has stated nearly sharp thresholds and power bounds; three gaps up to N^0.33 give o(N) absolute contribution in this pattern. No signed law or full form factor. Lean scope is the scalar-coordinate four-jump identity."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-599",
+      "title": "Signed cancellation of all separated interleaved two-swap lengths in a fixed classical action cell",
+      "source": "mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md",
+      "dependencies": [
+        "BGS-TRACE-594",
+        "BGS-TRACE-596",
+        "BGS-TRACE-597"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-intrinsic-cell/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_four_switches_intrinsic_cell.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeIntrinsicCellGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and compact Heisenberg band, only the prescribed two interleaved swaps with all four gaps above the stated logarithmic threshold. Actual distinct ordered primitive pairs in the weight-one classical half-density cell contribute O(N^0.01) signed, despite positive absolute and half-cell subtotals of order m^5/N^2. The cell is not affine or unsectioned; no inference for unselected patterns, the full form factor or Sine2. Lean scope is finite contraction and normalization arithmetic."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
