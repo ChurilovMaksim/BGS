@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**787 maintained proof notes; 10 topic views; 635 core claim IDs.**
+**788 maintained proof notes; 10 topic views; 636 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 543 |
+| proved | 544 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 585 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 586 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -429,6 +429,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A true two-resolvent renewal reduction for all nonmaximal native interference](../mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md) | `BGS-TRACE-467` (proved) |
 | [Removing arbitrary weak coordinate defects of the original kick](../mathematics/fixed-map/physical_native_dressed_local_defect_stability.md) | `BGS-TRACE-545` (proved) |
 | [Effective finite-clock dimension dephasing at all small couplings, including exceptional ones](../mathematics/fixed-map/physical_native_effective_cyclotomic_dimension_dephasing.md) | `BGS-TRACE-515` (proved) |
+| [Position itinerary reductions at the classical entropy scale](../mathematics/fixed-map/physical_native_entropy_scale_position_codes.md) | `BGS-TRACE-553` (proved) |
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |

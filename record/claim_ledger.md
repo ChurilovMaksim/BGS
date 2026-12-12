@@ -1984,3 +1984,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-551–552.** Genuine pinned sharp-count suppression and separate all-order soft elimination of forbidden itineraries. The unrestricted signed Heisenberg problem is still open.
+
+
+**TRACE-553.** Entropy-scale native coherent position codes with a time-dependent smooth block partition and exact nonlinear boundary crossing count.
