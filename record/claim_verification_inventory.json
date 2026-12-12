@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6c3635378ad5c61236799ca4baa0f577baa83e3d",
+ "source_blob_sha": "0988ca5ff84bcc49da276d154f17e5b05b6aa307",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22858,6 +22858,126 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-562",
+   "title": "Joint directed coordinate-array law of the unmodified native matrix",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Finitely many independently sampled position labels and both orientations, with a specific loop law. Native coordinate field, not spectral universality or control of a growing Heisenberg family.",
+   "evidence": [
+    "evidence/executions/20261211/native-dihedral-corrections/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dihedral_matrix_controls.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-563",
+   "title": "Native one-link oriented determinant and a coordinate phase-probe limit",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original one-step unnormalized determinant in the forward and reversed coordinate matrices, with a stated independent site-probe law. Does not extend to multistep renewal or Floquet eigenphases.",
+   "evidence": [
+    "evidence/executions/20261211/native-dihedral-corrections/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dihedral_matrix_controls.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-564",
+   "title": "Dominant signed oscillatory correction of the complete actual dihedral trajectory family",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and complete distinct cyclic/reversed sector, at every m_N growing including Heisenberg. Finite-N resonance must be retained inside the powers. Non-dihedral term and full form factor remain open.",
+   "evidence": [
+    "evidence/executions/20261211/native-dihedral-corrections/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dihedral_resonance.py",
+    "computations/verification/replay_native_dihedral_matrix_controls.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeDihedralResonance.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-565",
+   "title": "Opposite-sign subleading real resonances of the actual dihedral form-factor sector",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original literal tau and each growing clock. Exact leading finite resonance subtraction, then alternating and then positive corrections. The unknown non-dihedral term is not estimated.",
+   "evidence": [
+    "evidence/executions/20261211/native-dihedral-corrections/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_subleading_graded_eigenpair.py",
+    "computations/verification/replay_literal_graded_pencil.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSubleadingResonance.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

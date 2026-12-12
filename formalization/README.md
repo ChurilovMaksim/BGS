@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+The native dihedral guards check finite rational resonance grades and the exact Farey denominator obstruction.
+
 NativeFourSheetLaw checks selected integer deck obstructions, finite coefficient extremity, and moment counts.
 
 NativeGaborShadowGuard checks the arbitrary-length divisor winding identity and finite native Gram/entropy arithmetic.

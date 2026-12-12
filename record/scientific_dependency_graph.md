@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**644 registered nodes; 1349 direct prerequisite edges.**
+**648 registered nodes; 1363 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -73,8 +73,8 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-FM-018](../mathematics/fixed-map/frozen_operator_transfer_coercivity.md) | proved | `BGS-FM-001`, `BGS-FM-006` | `EXT-PP-1990` | 6 |
 | [BGS-FM-019](../mathematics/fixed-map/collective_diffusion_gap.md) | proved | `BGS-FM-018` | None registered | 1 |
 | [BGS-FM-020](../mathematics/fixed-map/original_channel_gap.md) | proved | `BGS-FM-019` | None registered | 0 |
-| [BGS-FM-021](../mathematics/fixed-map/position_chain_mixing.md) | proved | `BGS-FM-001` | None registered | 19 |
-| [BGS-FM-022](../mathematics/fixed-map/reversed_path_decay.md) | proved | `BGS-FM-001` | None registered | 6 |
+| [BGS-FM-021](../mathematics/fixed-map/position_chain_mixing.md) | proved | `BGS-FM-001` | None registered | 22 |
+| [BGS-FM-022](../mathematics/fixed-map/reversed_path_decay.md) | proved | `BGS-FM-001` | None registered | 9 |
 | [BGS-FM-023](../mathematics/spectral-obstructions/arithmetic_translation_exclusion.md) | proved | `BGS-FM-001`, `BGS-FM-016`, `BGS-FM-018` | None registered | 1 |
 | [BGS-FM-024](../mathematics/fixed-map/actual_seven_primary_commutant.md) | proved | `BGS-FM-001`, `BGS-FM-008` | `EXT-POPESCU-2023` | 0 |
 | [BGS-FM-025](../mathematics/fixed-map/uniform_five_cluster_simplicity.md) | proved | `BGS-FM-001`, `BGS-FM-008` | `EXT-POPESCU-2023` | 0 |
@@ -650,11 +650,15 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-551](../mathematics/fixed-map/physical_native_sharp_chain_forbidden_itineraries_20261211.md) | proved | `BGS-FM-007`, `BGS-TRACE-433`, `BGS-TRACE-543` | None registered | 2 |
 | [BGS-TRACE-552](../mathematics/fixed-map/physical_native_smooth_chain_forbidden_itineraries_20261211.md) | proved | `BGS-TRACE-551` | None registered | 2 |
 | [BGS-TRACE-553](../mathematics/fixed-map/physical_native_entropy_scale_position_codes.md) | proved | `BGS-TRACE-551`, `BGS-TRACE-552` | None registered | 0 |
-| [BGS-TRACE-554](../mathematics/fixed-map/physical_native_offset_graded_singular_hierarchy.md) | proved | `BGS-TRACE-478` | None registered | 3 |
+| [BGS-TRACE-554](../mathematics/fixed-map/physical_native_offset_graded_singular_hierarchy.md) | proved | `BGS-TRACE-478` | None registered | 4 |
 | [BGS-TRACE-555](../mathematics/fixed-map/physical_native_rough_mask_cusp.md) | proved | `BGS-TRACE-478`, `BGS-TRACE-538`, `BGS-TRACE-554` | None registered | 0 |
 | [BGS-TRACE-556](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | proved | `BGS-FM-001`, `BGS-TRACE-522`, `BGS-TRACE-552` | None registered | 0 |
-| [BGS-TRACE-557](../mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md) | proved | `BGS-TRACE-108`, `BGS-TRACE-478`, `BGS-TRACE-554` | None registered | 4 |
+| [BGS-TRACE-557](../mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md) | proved | `BGS-TRACE-108`, `BGS-TRACE-478`, `BGS-TRACE-554` | None registered | 5 |
 | [BGS-TRACE-558](../mathematics/fixed-map/physical_cyclotomic_sheet_phase_criterion.md) | proved | `BGS-TRACE-557` | None registered | 2 |
 | [BGS-TRACE-559](../mathematics/fixed-map/physical_native_offset_schatten_bifurcation.md) | proved | `BGS-TRACE-478`, `BGS-TRACE-554`, `BGS-TRACE-557` | None registered | 0 |
 | [BGS-TRACE-560](../mathematics/fixed-map/physical_native_two_scale_sheet_crossover.md) | proved | `BGS-TRACE-557`, `BGS-TRACE-558` | None registered | 0 |
-| [BGS-TRACE-561](../mathematics/fixed-map/physical_native_diagonal_and_transposed_sheet_laws.md) | proved | `BGS-TRACE-108`, `BGS-TRACE-557`, `BGS-TRACE-558` | None registered | 0 |
+| [BGS-TRACE-561](../mathematics/fixed-map/physical_native_diagonal_and_transposed_sheet_laws.md) | proved | `BGS-TRACE-108`, `BGS-TRACE-557`, `BGS-TRACE-558` | None registered | 3 |
+| [BGS-TRACE-562](../mathematics/fixed-map/physical_native_directed_coordinate_array.md) | proved | `BGS-TRACE-557`, `BGS-TRACE-561` | None registered | 1 |
+| [BGS-TRACE-563](../mathematics/fixed-map/physical_native_one_link_oriented_determinant.md) | proved | `BGS-FM-021`, `BGS-FM-022`, `BGS-TRACE-561`, `BGS-TRACE-562` | None registered | 1 |
+| [BGS-TRACE-564](../mathematics/fixed-map/physical_native_dominant_dihedral_resonance.md) | proved | `BGS-FM-021`, `BGS-FM-022`, `BGS-TRACE-554`, `BGS-TRACE-561`, `BGS-TRACE-563` | None registered | 1 |
+| [BGS-TRACE-565](../mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) | proved | `BGS-FM-021`, `BGS-FM-022`, `BGS-TRACE-564` | None registered | 0 |

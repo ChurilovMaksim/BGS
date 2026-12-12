@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**644 registered claims: 552 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**648 registered claims: 556 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (535 claims)
+### TRACE family (539 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1770,5 +1770,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-559` | **PROVED** | Native one-step Schatten and entropy bifurcation at full Planck rank |
 | `BGS-TRACE-560` | **PROVED** | Two-scale changing-coupling crossover for native coordinate intensities |
 | `BGS-TRACE-561` | **PROVED** | Native diagonal sheet laws and distinct transposed coordinate phases |
+| `BGS-TRACE-562` | **PROVED** | Joint directed coordinate-array law of the unmodified native matrix |
+| `BGS-TRACE-563` | **PROVED** | Native one-link oriented determinant and a coordinate phase-probe limit |
+| `BGS-TRACE-564` | **PROVED** | Dominant signed oscillatory correction of the complete actual dihedral trajectory family |
+| `BGS-TRACE-565` | **PROVED** | Opposite-sign subleading real resonances of the actual dihedral form-factor sector |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
