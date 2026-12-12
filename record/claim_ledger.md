@@ -2153,3 +2153,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-645.** Original physical map at the stated near-quantum cell meshes. A mixed phase from two genuine homoclinic pulses survives every occupation twist, giving strong signed cancellation through full histograms. Includes the natural equal-cell perfect-matching subclass; does not decide the exact full metric Hall event or the unmasked trace.
 
 **TRACE-646.** The normalized geometric phase bound persists under the stated adaptive exact observed Hall cardinalities, sparse row reveals and both low-degree shores, even with full occupation data and the other root. This is a query-budget statement, not an algorithm for all Hall inequalities or a trace-scale bound.
+
+
+**TRACE-647.** Original finite operator on the stated odd Pell return dimensions with changing kick t=N tau_N tending to zero. A uniform zero-free repeated-turn expansion gives a folded Gaussian-to-Haar threshold and macroscopic resonance-band behavior. This is not a fixed-tau result or an unfolded microscopic eigenvalue law.
+
+**TRACE-648.** In the changing-kick regime, chronological antipodal pairings give a strictly nonzero quartic defect to naive multiple-turn rescaling. Explicit exact constants propagate to a complete raw and weighted Heisenberg-band asymptotic in the stated intermediate regime. Cannot be transferred to the original literal fixed kick.

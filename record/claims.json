@@ -18254,6 +18254,52 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "The normalized geometric phase bound persists under the stated adaptive exact observed Hall cardinalities, sparse row reveals and both low-degree shores, even with full occupation data and the other root. This is a query-budget statement, not an algorithm for all Hall inequalities or a trace-scale bound."
+    },
+    {
+      "id": "BGS-TRACE-647",
+      "title": "Uniform weak-kick repeated-turn trace expansion and folded law",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_weak_kick_zero_free_turns.md",
+      "dependencies": [
+        "BGS-TRACE-643"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/weak-kick-turns-and-quantum-quartic/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weak_kick_zero_free_turns.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original finite operator on the stated odd Pell return dimensions with changing kick t=N tau_N tending to zero. A uniform zero-free repeated-turn expansion gives a folded Gaussian-to-Haar threshold and macroscopic resonance-band behavior. This is not a fixed-tau result or an unfolded microscopic eigenvalue law."
+    },
+    {
+      "id": "BGS-TRACE-648",
+      "title": "An explicit quantum quartic defect and complete-band consequences under weak kicks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md",
+      "dependencies": [
+        "BGS-TRACE-647",
+        "BGS-TRACE-643"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/weak-kick-turns-and-quantum-quartic/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weak_kick_antipodal_quartic.py",
+        "computations/verification/replay_native_weak_kick_zero_free_turns.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "In the changing-kick regime, chronological antipodal pairings give a strictly nonzero quartic defect to naive multiple-turn rescaling. Explicit exact constants propagate to a complete raw and weighted Heisenberg-band asymptotic in the stated intermediate regime. Cannot be transferred to the original literal fixed kick."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
