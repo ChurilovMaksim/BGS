@@ -2047,3 +2047,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-607.** Natural stable-label walls in a separated directed triangle leave actual incomplete-turn contributions of order $N^2/M^2$ in the stated nonresonant regime. Adjacent completion exposes an opposite aggregate on its added union. No uncontrolled extrapolation to the full trace.
+
+
+**TRACE-608.** A growing even separated cap family has exponentially large positive signed subtotal; the exact adjacent completion is exponentially small by its direct product, despite all $2^S$ constituent signs at the large scale. Unitarity identifies the leading negative complement but does not estimate the completed $O(N)$ spectral scale.
