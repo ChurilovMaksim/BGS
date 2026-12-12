@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**943 maintained proof notes; 10 topic views; 729 core claim IDs.**
+**945 maintained proof notes; 10 topic views; 730 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 637 |
+| proved | 638 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 741 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 743 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -576,6 +576,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Beyond the physical pressure clock: a power saving for the raw pinned trace](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | `BGS-TRACE-651` (proved) |
 | [Macroscopic chords at the original coupling: off-diagonal coherent tomography from displaced periodic closures](../mathematics/fixed-map/physical_native_raw_macroscopic_chord.md) | Consult proof and full ledger |
 | [Mesoscopic frequency control of the physical Floquet commutant](../mathematics/fixed-map/physical_native_raw_mesoscopic_commutant.md) | Consult proof and full ledger |
+| [A collision-sensitive rotating-basis estimate for the all-multiset moment channel](../mathematics/fixed-map/physical_native_raw_multiset_collision_gap.md) | Consult proof and full ledger |
+| [Native unweighted multiset-matched higher moment sectors from a one-copy gap](../mathematics/fixed-map/physical_native_raw_multiset_moments.md) | `BGS-TRACE-665` (proved) |
 | [Raw signed cancellation for almost every completion of a clock matching](../mathematics/fixed-map/physical_native_raw_permutation_histogram.md) | Consult proof and full ledger |
 | [A pointwise quantum-scale sector parametrix: the physical stable–unstable chirp](../mathematics/fixed-map/physical_native_raw_pointwise_quantum_parametrix.md) | `BGS-TRACE-660` (proved) |
 | [The unmasked one-date difference at the quantum length: coherent covariance and flat local contrasts](../mathematics/fixed-map/physical_native_raw_quantum_local_difference.md) | Consult proof and full ledger |

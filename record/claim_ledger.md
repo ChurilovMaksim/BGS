@@ -2206,3 +2206,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-664.** Original fixed literal map at Heisenberg time. Positive broad-band proximity probes and real displaced saddles recover the unmarked squared trace with additive O(N^(1−δ)) error at fixed δ>0. The comparison does not bound the recovered unmarked value or supply Sine₂; its continuous coherent auxiliary formulas require the specified translated closures, not a hard window.
+
+
+**TRACE-665.** Native unweighted original Heisenberg-clock traces. Multiset matching at every date allows changing pairings and collisions and has a universal selected subtotal, with relative vanishing error at r^3 log N=o(N); a fixed small fraction of mismatches may be included at fixed order. The estimate does not evaluate the complementary signed sum or Sine₂. The flat-kernel Fourier comparison is abstract and not a native counterexample.

@@ -730,7 +730,8 @@
     "BGS-TRACE-661",
     "BGS-TRACE-662",
     "BGS-TRACE-663",
-    "BGS-TRACE-664"
+    "BGS-TRACE-664",
+    "BGS-TRACE-665"
   ],
   "edges": [
     {
@@ -8499,8 +8500,18 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-659",
+      "to": "BGS-TRACE-665",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-660",
       "to": "BGS-TRACE-664",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-662",
+      "to": "BGS-TRACE-665",
       "type": "scientific-prerequisite"
     }
   ],
