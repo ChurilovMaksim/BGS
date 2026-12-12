@@ -2092,3 +2092,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-622.** Losing any sublinear number of dates cannot lower the leading switch cost. The optimal deficit exponent and switch cost can be attained together in the prescribed regime, and the quantum-radius soft certificate controls signed variation without claiming hard-event or spectral cancellation.
+
+
+**TRACE-623.** The transverse Gibbs-pair limit fixes the Weibull minimum-distance constant and asynchronous Poisson mark intensities in the absolute rooted law. The orbit geometry is not a quantum spacing or signed phase result.

@@ -30,6 +30,7 @@ The [partial assignment pressure profile](mathematics/fixed-map/physical_native_
 The [uniform Gaussian information-radius profile](mathematics/fixed-map/physical_native_orbit_matching_gaussian_crossover.md) determines the shape, scale, and interior quantiles of the transition of unmatched fractions.
 The [signed soft assignment bins](mathematics/fixed-map/physical_native_signed_soft_assignment_variation.md) give a separate phase-sensitive estimate without summing a schedule expansion.
 The [joint soft certificate](mathematics/fixed-map/physical_native_signed_joint_assignment_certificate.md) includes the sharp switch cost and injective deficit simultaneously at the actual radius.
+The [asynchronous encounter law](mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) gives fixed limits for the nearest radius and all run-length mark intensities.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
