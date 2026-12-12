@@ -730,3 +730,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 
 
 - Added TRACE-610: exact compatible four-fibre cross-color comparison, scoped nonvanishing, and finite sign witnesses.
+
+- Added TRACE-611: all-order four-fibre factorial projection and an exact cubic information obstruction.
