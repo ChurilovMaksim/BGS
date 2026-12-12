@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "8685936e6c61b36323adcd7b01a2dba0949c0d7a",
+ "source_blob_sha": "235319dadd66d2b5ae24b88e309d49e3f44a7efd",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23873,6 +23873,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_orbit_assignment_entropy.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-615",
+   "title": "Sharp chronology complexity at polynomial radii under physical absolute weights",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and literal coupling, true growing clocks. For radii m^(-alpha+o(1)) in the stated safe polynomial range, both least chronology switch count and least transposition excess concentrate at h_mu/(1-alpha D) times m/log m; fine-neighbour counting supplies a lower outside part of that range. The result is normalized absolute pair mass, not signed cancellation or an assertion of complete matching at radius m^(-1/2).",
+   "evidence": [
+    "evidence/executions/20261212/native-orbit-assignment-polynomial/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_orbit_assignment_polynomial.py"
    ],
    "formalization": [],
    "receipt_counts": {

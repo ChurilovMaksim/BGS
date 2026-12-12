@@ -17471,6 +17471,29 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual unmodified map and fixed coupling, m comparable to N. Normalized absolute root-pair mass gives an exact once-counted chronology partition, a shrinking-radius matched-run lower bound and concentration of the smallest switch and transposition counts at h_mu m/log m for fixed small tolerances. No signed sum, microscopic spacing law or quantum-radius complete assignment is inferred."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-615",
+      "title": "Sharp chronology complexity at polynomial radii under physical absolute weights",
+      "source": "mathematics/fixed-map/physical_native_orbit_assignment_polynomial.md",
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-612"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-orbit-assignment-polynomial/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_orbit_assignment_polynomial.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and literal coupling, true growing clocks. For radii m^(-alpha+o(1)) in the stated safe polynomial range, both least chronology switch count and least transposition excess concentrate at h_mu/(1-alpha D) times m/log m; fine-neighbour counting supplies a lower outside part of that range. The result is normalized absolute pair mass, not signed cancellation or an assertion of complete matching at radius m^(-1/2)."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
