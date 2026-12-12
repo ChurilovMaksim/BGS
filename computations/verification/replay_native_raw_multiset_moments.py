@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Finite exact/float controls for native multiset-sector lemmas; not a physical limit."""
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from itertools import product, permutations
 from collections import Counter, defaultdict
 from math import gcd, factorial
