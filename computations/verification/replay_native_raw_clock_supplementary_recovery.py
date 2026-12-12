@@ -6,6 +6,10 @@ three-point branches over the same pair of base observations. It is not
 a claim of genericity in positive characteristic or spectral conditioning.
 Integer tests below separately check the valuation and exponent budgets.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from itertools import product, permutations
 from math import gcd, factorial
 

@@ -3,13 +3,15 @@
 The n=5, r=4 example tests the combinatorics in a dense collision regime;
 the n=64, r=2 example also obeys n>=16r^2. All arithmetic is integral.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from collections import defaultdict
 from fractions import Fraction as F
 from itertools import permutations, product
 from math import gcd
 
-if not __debug__:
-    raise RuntimeError("Assertions required; do not use -O.")
 
 
 def householder(u):

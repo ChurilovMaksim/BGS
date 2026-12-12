@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Exact finite checks for fixed-pairing unions and the collision-block restriction."""
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from itertools import product, permutations, combinations
 from collections import defaultdict
 import numpy as np

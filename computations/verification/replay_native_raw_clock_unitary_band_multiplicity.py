@@ -5,6 +5,10 @@ The small parameter is t=N*tau. The replay bounds the whole real
 punctured interval for N=5 via Taylor/derivative margins. It does not
 round exp(i*t*A) to the identity or assume floating eigensolver output.
 """
+
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from fractions import Fraction as Q
 from math import isqrt, comb
 
