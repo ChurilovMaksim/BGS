@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e23808cebcd087a430915db7829f8161b777001f",
+ "source_blob_sha": "6f44a2cec64a9453aae1c2e43e35527dde4f0f56",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24171,6 +24171,65 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-625",
+   "title": "Exact Wiener transport of actual geometric sector harmonics",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Exact raw angular cap for every integer harmonic and Wiener test at Heisenberg clocks. With a sufficiently small fixed linear cutoff in the harmonic, angular discrepancy for geometric sector phases is O(1/N) in the normalized absolute root law. No eigenangle or scalar trace estimate.",
+   "evidence": [
+    "evidence/executions/20261212/dense-encounter-phase-wiener/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_exact_wiener_sector_harmonics.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-626",
+   "title": "Actual phase decoupling from the full labelled comparison matrix at the quantum radius",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For the literal original map, fixed harmonics in the normalized absolute pair law decouple in conditional L1 from the entire labelled binary comparison matrix at C/sqrt(N), even with the other root as data. This does not control every rare pattern separately, distances or coordinates, a raw o(N) signed remainder, or the spectrum.",
+   "evidence": [
+    "evidence/executions/20261212/dense-encounter-phase-wiener/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dense_phase_hidden_area_block.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeDensePhaseActionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
