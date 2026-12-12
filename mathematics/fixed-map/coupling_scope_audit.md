@@ -35,6 +35,7 @@ correction in the \(p\)-dependent term.
 | [Exact pinned inverse profiles](physical_native_pinned_isospectral_kick_branches.md) | Exact spectrum at every odd (7\nmid N) and nonzero algebraic matrix-exponential time (t=N\tau) | An alternative diagonal phase profile in the generator eigenbasis, not another native real algebraic scalar kick or a local spectral limit. |
 | [Polynomial auxiliary Sine₂](physical_native_bloch_auxiliary_sine2_polynomial_clocks.md) | Auxiliary physical coupling (\tau_N=N^{-3}), clocks (m_N=N^{20}), compatible boundary twists and uniform origin | Not the original unmodified spectrum at literal fixed coupling. |
 | [Literal delayed compatible Sine₂](physical_native_bloch_literal_late_clock_sine2.md) | Original (\tau=10^{-80}), compatible twists at computably late clocks; at a selected same-clock sequence the actual pin can collapse | The delayed regime has no usable Heisenberg-time threshold. Averaging cannot be replaced by the pinned twist. |
+| [Polylogarithmic compatible fourth moment](hyperbolic_weyl_wrapped_strip_polylog_escape.md) | Small fixed (\beta=N\tau_N), complete compatible twist ensemble at each clock, fourth moment tends to 2 for (m\gg (\log N)^{13}) | The physical kick changes with (N); this is one averaged moment, not a local law or the fixed pinned spectrum. |
 | [BGS-BGS-001 and BGS-TRACE-005](../open_questions.md) | Open for the original fixed map | Showing parameter dependence of preliminary estimates does not settle any microscopic limit. |
 
 ## Research targets, not theorem statements

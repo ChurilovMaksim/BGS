@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b0b2e3a80175ffbec1b35add2c7f4e5083cbb64b",
+ "source_blob_sha": "e1ef54574907c1b6e9e055071fafb09e48ac4ffd",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -22370,6 +22370,155 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeDressedCombGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-546",
+   "title": "Uniform finite Weyl routing for fixed hyperbolic integral automorphisms",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A finite graph and transport inequality, including composite odd quotients. It neither asserts transfer for arbitrary quantizers nor a pinned spectral estimate.",
+   "evidence": [
+    "evidence/executions/20261211/native-polylog-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_hyperbolic_weyl_general_routing.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/HyperbolicWeylGeneralRoutingGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-547",
+   "title": "Compatible fourth mixing for an analytic coefficient class in the exact modular Weyl model",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "An explicitly defined modular torus cocycle and clock-compatible average under the protected-orbit seed dominance condition, in a small range of inverse-dimension physical kicks; not arbitrary quantizers.",
+   "evidence": [
+    "evidence/executions/20261211/native-polylog-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_modular_weyl_compatible_fourth.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-548",
+   "title": "Open dense orbit-sum damping for compatible modular Weyl fourth moments",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Open dense in each stated analytic Wiener space for a fixed explicit model, with constants dependent on the score and no universal lower small-kick radius. Exact coboundary witness concerns vanishing quadratic, not absence of nonlinear mixing.",
+   "evidence": [
+    "evidence/executions/20261211/native-polylog-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_modular_weyl_orbit_sum_damping.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-549",
+   "title": "Native compatible fourth moment at sub-Heisenberg clocks by unwrapped transport",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A genuine compatible averaged fourth moment for inverse-dimension physical kicks, including m near N; no whole Haar law, pinned return or dimension limit at original fixed coupling.",
+   "evidence": [
+    "evidence/executions/20261211/native-polylog-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_weyl_subheisenberg_escape.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/HyperbolicWeylSubHeisenbergEscapeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-550",
+   "title": "Polylogarithmic native and modular compatible fourth mixing from wrapped irrational strips",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "A single fourth trace moment for each genuine clock-dependent compatible ensemble, with weak inverse-dimension physical kicks, not the fixed literal pinned problem. Logarithmic powers are sufficient, not claimed sharp.",
+   "evidence": [
+    "evidence/executions/20261211/native-polylog-fgr/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_weyl_wrapped_strip_polylog_escape.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/HyperbolicWeylWrappedStripGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
