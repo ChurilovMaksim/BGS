@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**948 maintained proof notes; 10 topic views; 731 core claim IDs.**
+**953 maintained proof notes; 10 topic views; 732 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 639 |
+| proved | 640 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 746 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 751 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -564,6 +564,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Annular Bessel estimates through the physical square-root frequency](../mathematics/fixed-map/physical_native_raw_annular_bessel.md) | Consult proof and full ledger |
 | [Raw response to a doubly stochastic coupling of the two clocks](../mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) | `BGS-TRACE-663` (proved) |
 | [Sharp boundary layer for the asynchronous critical response](../mathematics/fixed-map/physical_native_raw_asynchronous_crossover.md) | Consult proof and full ledger |
+| [All block permutations at logarithmic resolution in the native unweighted square](../mathematics/fixed-map/physical_native_raw_chord_boolean_blocks.md) | Consult proof and full ledger |
+| [Colored Ginibre transfer for arbitrary rooted trace products](../mathematics/fixed-map/physical_native_raw_chord_colored_ginibre.md) | `BGS-TRACE-667` (proved) |
+| [A dihedral union in the unweighted second moment: only the even antipode survives](../mathematics/fixed-map/physical_native_raw_chord_dihedral.md) | Consult proof and full ledger |
+| [Free-gap sewing of the native signed square: trace contractions and clock rigidity](../mathematics/fixed-map/physical_native_raw_chord_free_gap.md) | Consult proof and full ledger |
+| [Boolean interval exchanges in the native second moment: seam cancellation](../mathematics/fixed-map/physical_native_raw_chord_interval_exchange.md) | Consult proof and full ledger |
 | [Near-synchronized chord histories in the unmodified fourth moment](../mathematics/fixed-map/physical_native_raw_chord_sector.md) | Consult proof and full ledger |
 | [All-rank completion by one late packet on the native phase torus](../mathematics/fixed-map/physical_native_raw_clock_native_packet.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
