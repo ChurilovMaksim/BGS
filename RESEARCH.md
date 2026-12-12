@@ -49,6 +49,7 @@ The [all-natural-break analytic law](mathematics/fixed-map/physical_native_dense
 The [beyond-pressure raw-trace bound](mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) extends the logarithmic pinned clock and improves an all-start band coefficient without claiming microscopic universality.
 The [raw synchronized diagonal law](mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) evaluates analytic proximity-weighted signed pairs, not the unmarked form factor.
 The [factorial natural-break estimate](mathematics/fixed-map/physical_native_factorial_natural_break_law.md) extends the signed and positive residue limits to a growing complex disk, without removing their small physical fugacity.
+The [central-width star-cycle orientation](mathematics/fixed-map/physical_native_weak_kick_star_cycle_orientation.md) separates the signs of two complete Heisenberg-band observables under a changing kick.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
