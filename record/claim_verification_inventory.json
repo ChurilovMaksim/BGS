@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "f94c49bb93d215b0619e9494fedd216d878cd8e3",
+ "source_blob_sha": "77a9cd38b87b2fd9102f20fd232e7b14c4fe9f0f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23219,6 +23219,34 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-592",
+   "title": "Exact shared original primitive shadows and a signed one-short-link kernel",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed coupling, a prescribed marked interleaved reconnection at Heisenberg clocks, with the three stated long arcs. Exact double/triple shadow equality when the two short strips track; the signed excess depends on the window. No unrestricted once-counting, net form factor or Sine2 law.",
+   "evidence": [
+    "evidence/executions/20261212/native-short-loop/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_short_loop_overlap.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

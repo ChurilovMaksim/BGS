@@ -2005,3 +2005,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-572–573.** Native Gabor absolute variation lower rate and internal coherent loss; full physical near-reversal micropath pair exclusion at the literal kick. Unrelated primitive interference remains open.
+
+
+**TRACE-592.** Original exact duplicate shadows for a tracked short link, and a signed one-short-link coefficient with explicit window dependence. Unrestricted once-counting and the pinned law remain open.
