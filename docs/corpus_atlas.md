@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**852 maintained proof notes; 10 topic views; 687 core claim IDs.**
+**855 maintained proof notes; 10 topic views; 688 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 595 |
+| proved | 596 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 650 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 653 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -406,6 +406,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Explicit separation of the sharp assignment threshold at the literal kick](../mathematics/fixed-map/physical_native_assignment_bottleneck_fixed_constants.md) | Consult proof and full ledger |
 | [Pressure-typical orbit pairs. IV: sharp polynomial threshold via leafwise relay](../mathematics/fixed-map/physical_native_assignment_bottleneck_threshold.md) | `BGS-TRACE-617` (proved) |
 | [Pressure-typical orbit pairs. V: the transport transition for partial matching](../mathematics/fixed-map/physical_native_assignment_deficit_pressure_profile.md) | `BGS-TRACE-619` (proved) |
+| [Asynchronous close encounters at inverse dimension: a marked Poisson approximation](../mathematics/fixed-map/physical_native_asynchronous_poisson_clusters.md) | Consult proof and full ledger |
 | [The auxiliary Sine₂ law does not transfer to the pinned spectrum: two actual comparisons](../mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md) | `BGS-TRACE-534` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
@@ -536,12 +537,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A uniform one-step offset gap, coherent-word entropy floor, and measured-register predictability](../mathematics/fixed-map/physical_native_single_step_offset_entropy.md) | `BGS-TRACE-483` (proved) |
 | [Soft native position readings: remove every forbidden occurrence, including overlaps](../mathematics/fixed-map/physical_native_smooth_chain_forbidden_itineraries_20261211.md) | `BGS-TRACE-552` (proved) |
 | [Long native arcs have a scalar angular boundary calculus](../mathematics/fixed-map/physical_native_smooth_dirichlet_boundary_calculus.md) | `BGS-TRACE-519` (proved) |
+| [Sparse matching beyond the Gaussian information radius](../mathematics/fixed-map/physical_native_sparse_assignment_pressure.md) | Consult proof and full ledger |
 | [Below the first oscillatory return: a negative resonance and then a positive one](../mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) | `BGS-TRACE-565` (proved) |
 | [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
 | [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |
 | [Complete primitive phase laws of clocks one through three in common coupling windows](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | `BGS-TRACE-516` (proved) |
 | [Abstract surface corollary: tilted Gibbs pairs, optimal quantum-radius deficit, and bottleneck power](../mathematics/fixed-map/physical_native_tilted_surface_assignment_corollary.md) | Consult proof and full ledger |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
+| [Actual transverse pair limit, asynchronous Weibull law and marked constants](../mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) | `BGS-TRACE-623` (proved) |
 | [Incomplete action turns at actual stable walls of the directed triangle](../mathematics/fixed-map/physical_native_triangle_movable_wall.md) | `BGS-TRACE-607` (proved) |
 | [Two short-lag encounters under true physical volume: a uniform fourth-power bound](../mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) | `BGS-TRACE-593` (proved) |
 | [The two genuine Dirichlet angles decorrelate on long clock windows](../mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md) | `BGS-TRACE-531` (proved) |
