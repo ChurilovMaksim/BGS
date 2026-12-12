@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6b9ff1bfcfd9a65a31b9673ec70016e2c5ca5026",
+ "source_blob_sha": "82e88ecdd89f0208c92481eb5e0460b5753d39b5",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23700,6 +23700,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_exponential_cap.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-609",
+   "title": "Primitive winding quotient and positive cross-color mass beyond local forward relinkings",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed map and connected forward relinking. Exact normalized integer winding quotient and abstract finite image index for zero circulation; a precise correction for winding cycles. Cross-color absolute primitive pair fraction 3/4+O(N^-2), outside all localized forward reconnections with zero parity circulation. Arbitrary short jumps can wind at valence of order sqrt N. No signed mass or unrestricted spectral law.",
+   "evidence": [
+    "evidence/executions/20261212/native-general-relinking-winding/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_general_relinking_winding.py"
    ],
    "formalization": [],
    "receipt_counts": {
