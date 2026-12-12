@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "d7a69bd910fc2f5a975befb01937781503a5082f",
+ "source_blob_sha": "30ebb1ee64e48da3489f89854b3bdc1c8e367c70",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24597,6 +24597,63 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-640",
+   "title": "Relative actual phase cancellation on natural support and small or complementary Hall tests",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At the true encounter radius and stated neighboring scales, the complete natural full-support event and Hall tests for the specified small and complementary shores have exponentially decaying signed mass relative to their own absolute mass. Uses the whole event, no phase-adapted selection. Does not extend by inclusion to full perfect matching and is not an absolute trace-scale bound.",
+   "evidence": [
+    "evidence/executions/20261212/natural-support-and-explicit-signed-palette/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_natural_support_hall.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-641",
+   "title": "Explicit disjoint incidence-only signed palettes with near-linear raw growth",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For a specified fixed physical radius, explicit disjoint yes/no masks of the binary matrix select distinct-primitive original signed contributions of opposite real signs and raw magnitudes at least exp(c m log log m/log m). The masks are combinatorial and not chosen by the unknown sign of a Fourier total. This does not evaluate the unmasked sum.",
+   "evidence": [
+    "evidence/executions/20261212/natural-support-and-explicit-signed-palette/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dense_phase_maximal_runs_inverse.py",
+    "computations/verification/replay_native_dense_phase_double_wall_fresnel.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [

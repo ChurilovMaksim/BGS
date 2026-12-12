@@ -2135,3 +2135,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-638.** Without the perfect-matching restriction the sharp rarity for labelled binary joint decoding and the corresponding optimal bounded matrix-only tests is exp[-m^(g+o(1))], g=2G_*-1, at the stated radii and harmonic range. Normalized absolute orbit law and adversarial tests, not the unmasked physical trace.
 
 **TRACE-639.** Both actual individual sector arguments may independently occupy prescribed narrow rectangles on the sharply rare, uniquely decoded, perfectly matchable class. Phase-menu localization and finite sumsets give the stated stretched-exponential resolution. This does not assert independence for quantum eigenangles or cancellation for the unrestricted trace.
+
+
+**TRACE-640.** At the true encounter radius and stated neighboring scales, the complete natural full-support event and Hall tests for the specified small and complementary shores have exponentially decaying signed mass relative to their own absolute mass. Uses the whole event, no phase-adapted selection. Does not extend by inclusion to full perfect matching and is not an absolute trace-scale bound.
+
+**TRACE-641.** For a specified fixed physical radius, explicit disjoint yes/no masks of the binary matrix select distinct-primitive original signed contributions of opposite real signs and raw magnitudes at least exp(c m log log m/log m). The masks are combinatorial and not chosen by the unknown sign of a Fourier total. This does not evaluate the unmasked sum.
