@@ -2176,3 +2176,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-654.** Changing critical weak kick on odd Pell periods, not fixed literal coupling. Explicit entire signed orientation response uniformly over every turn number, and consequently over all clocks of a bounded-variation Heisenberg band. Nonzero and distinct rigorously bracketed sign thresholds for the raw and canonical statistics. No fixed-map spectral universality assertion.
+
+
+**TRACE-655.** Original fixed literal map at Heisenberg time. The raw diagonal law survives vanishing analytic damping with strength at least C log²(N)/N, algebraically decaying positive radial marks with no excluded pairs, and separately selected sparse schedules of O(log² N) strongly damped dates. Distinct primitive contribution is o(1) per prescribed offset for each of the specified marks. The unmasked trace square, a sharp union and Sine₂ are excluded.
