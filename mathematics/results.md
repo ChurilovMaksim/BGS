@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**704 registered claims: 612 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**706 registered claims: 614 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (595 claims)
+### TRACE family (597 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1830,5 +1830,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-637` | **PROVED** | Sharp joint orbit decoding from binary incidence on perfectly matchable pairs |
 | `BGS-TRACE-638` | **PROVED** | Sharp unrestricted joint reconstruction and signed observation exponent |
 | `BGS-TRACE-639` | **PROVED** | Arbitrarily prescribed actual phase pairs on the sharp perfectly matchable decoding class |
+| `BGS-TRACE-640` | **PROVED** | Relative actual phase cancellation on natural support and small or complementary Hall tests |
+| `BGS-TRACE-641` | **PROVED** | Explicit disjoint incidence-only signed palettes with near-linear raw growth |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
