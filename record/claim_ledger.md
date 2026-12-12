@@ -2145,3 +2145,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-642.** Exact canonical smoothing and a probability-density moment inequality improve certified finite lower bounds through period 208. The spectral-transport estimate permits overlapping discs. This is a finite calculation and an analytic bound, not an asymptotic spectral counterexample.
 
 **TRACE-643.** Original pinned finite operator at the two exact odd Pell dimensions h_207 and h_209. Signed complex discs for the specified first and second return traces, raw complete finite bands and a canonical lower at h_207. No canonical lower at h_209 is inferred from this result and no fixed-coupling asymptotic is claimed.
+
+
+**TRACE-644.** Original pinned physical map at radius N^(-1/2), with every integer k from 3 to c log m. For the entire natural minimum-break threshold the sign is negative exactly at k=3 mod 4; exact-level sign is positive for even k and k=9, negative at other odd k. Includes precise signed leading coefficients, whole events with no phase-adapted selection, and distinct-primitive versions. This does not evaluate the full signed trace or give an eigenangle limit.

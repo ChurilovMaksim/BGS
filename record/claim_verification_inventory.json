@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "8f6450697bf01b4acd93b53bfd68812933f26eff",
+ "source_blob_sha": "ef5dfe12886656380ef99c9ffc4f3b64744115b1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24711,6 +24711,38 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-644",
+   "title": "Signed asymptotics on all natural minimum broken-run levels and thresholds",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original pinned physical map at radius N^(-1/2), with every integer k from 3 to c log m. For the entire natural minimum-break threshold the sign is negative exactly at k=3 mod 4; exact-level sign is positive for even k and k=9, negative at other odd k. Includes precise signed leading coefficients, whole events with no phase-adapted selection, and distinct-primitive versions. This does not evaluate the full signed trace or give an eigenangle limit.",
+   "evidence": [
+    "evidence/executions/20261212/natural-broken-run-thresholds/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_natural_run_minimum_profiles.py",
+    "computations/verification/replay_native_natural_run_physical_unit_sign.py",
+    "computations/verification/replay_native_natural_run_hexagon_sign.py",
+    "computations/verification/replay_native_natural_run_kernel.py",
+    "computations/verification/replay_native_natural_run_all_signs.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 5,
     "formalization": 0
    },
    "methods": [

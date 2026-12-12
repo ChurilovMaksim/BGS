@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**890 maintained proof notes; 10 topic views; 708 core claim IDs.**
+**894 maintained proof notes; 10 topic views; 709 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 616 |
+| proved | 617 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 688 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 692 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -437,6 +437,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [Arbitrary polynomial angular resolution at the sharp information exponent](../mathematics/fixed-map/physical_native_dense_phase_all_polynomial_harmonics.md) | Consult proof and full ledger |
+| [All exact minimum-run levels and all thresholds at unit radius](../mathematics/fixed-map/physical_native_dense_phase_all_run_signs.md) | Consult proof and full ledger |
 | [Nearly exponential loss of phase information in the full quantum-scale array](../mathematics/fixed-map/physical_native_dense_phase_certified_amplification.md) | Consult proof and full ledger |
 | [A hidden area-tilted interval: sector phases independent of the full dense comparison array](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | `BGS-TRACE-626` (proved) |
 | [An incidence-only obstruction: coherent padded arc permutations](../mathematics/fixed-map/physical_native_dense_phase_incidence_only_obstruction.md) | Consult proof and full ledger |
@@ -445,9 +446,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Joint reconstruction from the matrix alone: a sharp raw obstruction even on perfect matchings](../mathematics/fixed-map/physical_native_dense_phase_joint_reconstruction.md) | `BGS-TRACE-637` (proved) |
 | [Local signed transfer for an adversarial binary-incidence mask](../mathematics/fixed-map/physical_native_dense_phase_local_signed_transfer.md) | Consult proof and full ledger |
 | [Maximal padded runs: a nearly three-quarter exponent obstruction from the binary array alone](../mathematics/fixed-map/physical_native_dense_phase_maximal_runs.md) | `BGS-TRACE-630` (proved) |
+| [Alternating signed thresholds for the actual minimum number of broken successor links](../mathematics/fixed-map/physical_native_dense_phase_natural_run_minimum.md) | `BGS-TRACE-644` (proved) |
 | [Relative phase cancellation on full support and mesoscopic Hall tests](../mathematics/fixed-map/physical_native_dense_phase_natural_support.md) | `BGS-TRACE-640` (proved) |
 | [Near-linear logarithmic size from labelled incidence alone](../mathematics/fixed-map/physical_native_dense_phase_near_linear_signed_transfer.md) | Consult proof and full ledger |
 | [A negative incidence-only subtotal at the full maximal-run rate](../mathematics/fixed-map/physical_native_dense_phase_negative_two_wall.md) | Consult proof and full ledger |
+| [Integer certificate of the physical four- and five-cycle signs](../mathematics/fixed-map/physical_native_dense_phase_run_kernel.md) | Consult proof and full ledger |
 | [Sharp exponent of what the labelled encounter array and the other root reveal](../mathematics/fixed-map/physical_native_dense_phase_sharp_information_exponent.md) | `BGS-TRACE-629` (proved) |
 | [Two signs at the same physical radius in near-linear incidence masks](../mathematics/fixed-map/physical_native_dense_phase_signed_palette.md) | `BGS-TRACE-641` (proved) |
 | [Stretched-exponential conditional angular resolution for the quantum encounter array](../mathematics/fixed-map/physical_native_dense_phase_stretched_angular_resolution.md) | Consult proof and full ledger |
@@ -492,6 +495,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Connected forward relinking: primitive winding, finite charge and circulation](../mathematics/fixed-map/physical_native_general_relinking_winding.md) | `BGS-TRACE-609` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
+| [Exact harmonic expansion for the unpadded three-cycle kernel](../mathematics/fixed-map/physical_native_hexagon_canonical_cycle_kernel.md) | Consult proof and full ledger |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
