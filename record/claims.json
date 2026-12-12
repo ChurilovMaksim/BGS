@@ -17059,6 +17059,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map, same annular section and compact Heisenberg band. The unweighted broader stable box of selected ordered pairs has signed real and complex sum o(N), with the stated power saving for stricter short lengths. The complement of the narrower positive patch has the opposite leading subtotal. No assertion for unselected sectors or Sine2. The Lean source is limited to rational sublemmas."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-598",
+      "title": "Exact winding and lag threshold for genuinely off-diagonal physical interleaved swaps",
+      "source": "mathematics/fixed-map/physical_native_interleaved_winding_threshold.md",
+      "dependencies": [
+        "BGS-TRACE-593",
+        "BGS-TRACE-594"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-interleaved-winding/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_interleaved_winding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeInterleavedWindingGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and Heisenberg clocks, interleaved two swaps with two microscopic endpoint displacements and a longest final gap. Integer winding detects equality of specifically aligned roots, not all rotations. Without an annulus the off-diagonal positive mass has stated nearly sharp thresholds and power bounds; three gaps up to N^0.33 give o(N) absolute contribution in this pattern. No signed law or full form factor. Lean scope is the scalar-coordinate four-jump identity."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

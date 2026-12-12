@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "3fe51ed61b2c5fd6f65fc0e899e4981edf98a6bf",
+ "source_blob_sha": "ea6212b94a5b344dc4ab01b3d0d64f96ccdfe767",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23388,6 +23388,37 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-598",
+   "title": "Exact winding and lag threshold for genuinely off-diagonal physical interleaved swaps",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and Heisenberg clocks, interleaved two swaps with two microscopic endpoint displacements and a longest final gap. Integer winding detects equality of specifically aligned roots, not all rotations. Without an annulus the off-diagonal positive mass has stated nearly sharp thresholds and power bounds; three gaps up to N^0.33 give o(N) absolute contribution in this pattern. No signed law or full form factor. Lean scope is the scalar-coordinate four-jump identity.",
+   "evidence": [
+    "evidence/executions/20261212/native-interleaved-winding/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_interleaved_winding.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeInterleavedWindingGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [

@@ -2017,3 +2017,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-596–597.** The short unequal links admit a unique oriented annular section outside a negligible set. In a wider hard stable box the unweighted once-counted subtotal is $o(N)$ with a stated power version, compensating a positive inner hard patch of order $N\log^2 N$. These remain selected physical pairs, not the completed BGS comparison.
+
+
+**TRACE-598.** Exact integer winding for interleaved physical swaps and nearly sharp positive-mass thresholds. Nonzero winding alone excludes only aligned coincidence. Removing alternate rotations and using the stated count yields an absolute o(N) bound for three lengths up to $N^{0.33}$, without annuli. This is not a signed trace law.

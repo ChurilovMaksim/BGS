@@ -3602,3 +3602,20 @@ once-counted subtotal is thus $o(N)$, with the wider power choice
 $S=N^{1/100}$ giving $O(N^{49/50}(\log N)^2)$ at the stated stricter
 lag threshold. This identifies an actual signed compensation within one
 pair family; the complementary reconnection families remain open.
+
+\paragraph{Integer winding for two interleaved swaps.}
+For three gaps $a,b,c$, write $p=a+b$, $q=b+c$, $T=a+b+c$
+and $g=\gcd(p,q)$. For the two small endpoint displacements $v,w$
+in bare labels, the integer vector
+\[
+ h=L^a\frac{L^q-I}{L^g-I}v-\frac{L^p-I}{L^g-I}w
+\]
+is zero exactly when the two shadows agree at the specified alignment.
+Nonzero winding may still be a rotation of the same orbit and must not
+be counted as a distinct orbit without a separate exclusion.
+The integer stable--unstable product bound and a unimodular
+change of variables give the stated matching-order positive-mass
+bounds with slightly different H\"older exponents. With three gaps
+at most $N^{0.33}$ the indicated off-diagonal family contributes
+$o(N)$ absolutely, without an annulus. This still does not evaluate
+the other signed sectors.
