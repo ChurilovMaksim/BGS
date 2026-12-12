@@ -2011,3 +2011,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-593–594.** Uniform fourth-power physical area for two encounters outside the synchronous close pass, and a positive absolute bound for actual selected two-short-link sectors at Heisenberg clocks. No net trace-pair cancellation is asserted.
+
+
+**TRACE-595.** Signed mixed-lag kernel at the original Heisenberg scale. Its Gaussian-window real subtotal is of order $N\log^2 N$ when all qualifying descriptions and target roots are retained. The bound is not a bound for distinct ordered physical pairs or the full form factor.

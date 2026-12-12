@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4ecc200a6e67c8dfa877cbe4232ba9751770c451",
+ "source_blob_sha": "1c098a00c946aa7c692b9dd44e1e33ffb88d3fa8",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23292,6 +23292,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_cyclic_marked_blocks.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-595",
+   "title": "Signed original physical kernel for two unequal short links",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and Heisenberg clocks, two macroscopic exterior gaps and unequal positive durations with the smaller below the stated logarithmic threshold. Actual marked signed Gaussian or Gaussian-annulus coefficient; the matching logarithmic-order bound sums over all descriptions, not distinct physical pairs or the full form factor.",
+   "evidence": [
+    "evidence/executions/20261212/native-mixed-lag-signed/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_mixed_lag_signed_kernel.py"
    ],
    "formalization": [],
    "receipt_counts": {

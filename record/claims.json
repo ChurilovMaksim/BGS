@@ -16986,6 +16986,29 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map and two short links with separated exterior gaps. Absolute O(N) per fixed lag pair and O(N log^2 N) over the logarithmic range at fixed microscopic width. For distinct orbits the equal-lag synchronous close pass is automatically absent; otherwise it is excluded. No signed form factor or Sine2 law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-595",
+      "title": "Signed original physical kernel for two unequal short links",
+      "source": "mathematics/fixed-map/physical_native_mixed_lag_signed_kernel.md",
+      "dependencies": [
+        "BGS-TRACE-592",
+        "BGS-TRACE-594"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-mixed-lag-signed/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_mixed_lag_signed_kernel.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and Heisenberg clocks, two macroscopic exterior gaps and unequal positive durations with the smaller below the stated logarithmic threshold. Actual marked signed Gaussian or Gaussian-annulus coefficient; the matching logarithmic-order bound sums over all descriptions, not distinct physical pairs or the full form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
