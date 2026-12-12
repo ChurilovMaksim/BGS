@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "efcf350d5edff0e446fc97aecdf8fadbce7dd7c1",
+ "source_blob_sha": "1f1100d1ee020163f386e6b425b4546d720603a4",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25348,6 +25348,39 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeMultisetSectorGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-666",
+   "title": "One late algebraic packet resolves a generic projective Floquet spectrum",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Exact reciprocal inverse. Under algebraically independent normalized levels, N−1 base clocks and one late algebraic packet identify the projective spectrum up to permutation, inversion and clock-gcd roots. For arbitrary native character rank the same-band base and one larger-aperture packet identify the ordered-ratio multiset within native profiles. In dimension five the strict band alone has four unitary spectra. Neither numerical stability nor spectral statistics is implied.",
+   "evidence": [
+    "evidence/executions/20261212/raw-clock-supplementary-recovery/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_clock_supplementary_recovery.py",
+    "computations/verification/replay_native_raw_clock_unitary_band_multiplicity.py",
+    "computations/verification/replay_native_raw_clock_native_packet.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSupplementaryRecoveryGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
