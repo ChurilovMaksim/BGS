@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**861 maintained proof notes; 10 topic views; 693 core claim IDs.**
+**866 maintained proof notes; 10 topic views; 695 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 601 |
+| proved | 603 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 659 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 664 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -436,7 +436,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
+| [Arbitrary polynomial angular resolution at the sharp information exponent](../mathematics/fixed-map/physical_native_dense_phase_all_polynomial_harmonics.md) | Consult proof and full ledger |
+| [Nearly exponential loss of phase information in the full quantum-scale array](../mathematics/fixed-map/physical_native_dense_phase_certified_amplification.md) | Consult proof and full ledger |
 | [A hidden area-tilted interval: sector phases independent of the full dense comparison array](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | `BGS-TRACE-626` (proved) |
+| [An incidence-only obstruction: coherent padded arc permutations](../mathematics/fixed-map/physical_native_dense_phase_incidence_only_obstruction.md) | Consult proof and full ledger |
+| [Maximal padded runs: a nearly three-quarter exponent obstruction from the binary array alone](../mathematics/fixed-map/physical_native_dense_phase_maximal_runs.md) | `BGS-TRACE-630` (proved) |
+| [Sharp exponent of what the labelled encounter array and the other root reveal](../mathematics/fixed-map/physical_native_dense_phase_sharp_information_exponent.md) | `BGS-TRACE-629` (proved) |
 | [Actual diagonal fields and independent opposite orientations at one clock](../mathematics/fixed-map/physical_native_diagonal_and_transposed_sheet_laws.md) | `BGS-TRACE-561` (proved) |
 | [The finite directed-array law of the unmodified matrix](../mathematics/fixed-map/physical_native_directed_coordinate_array.md) | `BGS-TRACE-562` (proved) |
 | [The boundary angle is non-Haar; its quadratic response is not a measure](../mathematics/fixed-map/physical_native_dirichlet_boundary_lacunary_response.md) | `BGS-TRACE-520` (proved) |

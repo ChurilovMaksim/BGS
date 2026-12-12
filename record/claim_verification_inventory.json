@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "a211aaab6dad069852656ec38a8568c1b9ac099a",
+ "source_blob_sha": "7a78a82932b70d71ebbdc30be1fb922c1b2fe012",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24280,6 +24280,63 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-629",
+   "title": "Sharp conditional phase-information exponent and arbitrary fixed polynomial harmonics",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At the true quantum radius and the stated neighboring exponents, the normalized absolute law has a sharp double-log scale for conditional data with the other root. The upper bound and angular control extend uniformly up to N^A for any fixed A. No raw o(N) statement or eigenangle limit.",
+   "evidence": [
+    "evidence/executions/20261212/sharp-incidence-phase-and-maximal-runs/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dense_phase_information_exponent.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-630",
+   "title": "A positive stretched-exponential signed subtotal selected by binary incidence alone",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For the literal original physical map, a binary comparison pattern of maximal padded runs alone identifies a family of distinct primitive orbit pairs with a positive raw real subtotal of stretched-exponential order, exponent close to 3/4. The selected family is not typical and the lower bound is not for the unmasked trace or the spectrum.",
+   "evidence": [
+    "evidence/executions/20261212/sharp-incidence-phase-and-maximal-runs/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_dense_phase_incidence_only_obstruction.py",
+    "computations/verification/replay_native_dense_phase_maximal_runs.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [

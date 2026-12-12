@@ -2108,3 +2108,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-627.** In the normalized absolute pair law at the original fixed kick and delta=C/m, the longest asynchronous run equals (t_sharp/P)log m plus tight fluctuations with lattice-Gumbel subsequential laws. Uniform endpoint renewal, not a rate from the fixed-length Weibull limit. No signed or eigenangle assertion.
 
 **TRACE-628.** At the true quantum radius and neighboring exponents, the absolute law has a sharp double-log cost for full support and matching. Given the binary matrix and the other root, a fully supported source is determined exactly by expansivity, so some bounded tests defeat any uniform raw o(N) bound. No incidence-only obstruction, unmasked trace, or spectral conclusion is claimed here.
+
+
+**TRACE-629.** At the true quantum radius and the stated neighboring exponents, the normalized absolute law has a sharp double-log scale for conditional data with the other root. The upper bound and angular control extend uniformly up to N^A for any fixed A. No raw o(N) statement or eigenangle limit.
+
+**TRACE-630.** For the literal original physical map, a binary comparison pattern of maximal padded runs alone identifies a family of distinct primitive orbit pairs with a positive raw real subtotal of stretched-exponential order, exponent close to 3/4. The selected family is not typical and the lower bound is not for the unmasked trace or the spectrum.
