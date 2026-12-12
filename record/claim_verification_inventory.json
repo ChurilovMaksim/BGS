@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "7a78a82932b70d71ebbdc30be1fb922c1b2fe012",
+ "source_blob_sha": "1eb36357e69f752fb7082990519dfc13e1f27eba",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24337,6 +24337,64 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-631",
+   "title": "Certified actual Heisenberg bands and canonical pair discrepancies at two enormous odd dimensions",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Finite bounds at the literal fixed kick and original boundary pin, with R=105 and R=108 in two specified exact odd dimensions. Includes all positive canonical clocks, the full CUE subtraction, and independent rational certificates. Not a fixed-coupling asymptotic or a record-largest-dimension claim.",
+   "evidence": [
+    "evidence/executions/20261212/literal-raw-clock-and-canonical-pair/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_literal_raw_clock_bands.py",
+    "computations/verification/replay_native_literal_canonical_pair.py",
+    "computations/verification/replay_native_literal_raw_grouped_fourth.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-632",
+   "title": "Raw all-start clock energy and the limitation of the exact logarithmic pressure prefix",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "For the actual unaveraged original trace a Gram bound gives an all-start interval estimate of size N^3/log(N) on macroscopic bands. Exact same-dimension, same-determinant scalar-prefix comparison spectra saturate the leading bound or have O(N^2) band energy; comparisons are not the physical quantization or an asymptotic counterexample.",
+   "evidence": [
+    "evidence/executions/20261212/literal-raw-clock-and-canonical-pair/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_literal_raw_clock_bands.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 0
    },
    "methods": [

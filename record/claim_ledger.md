@@ -2113,3 +2113,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-629.** At the true quantum radius and the stated neighboring exponents, the normalized absolute law has a sharp double-log scale for conditional data with the other root. The upper bound and angular control extend uniformly up to N^A for any fixed A. No raw o(N) statement or eigenangle limit.
 
 **TRACE-630.** For the literal original physical map, a binary comparison pattern of maximal padded runs alone identifies a family of distinct primitive orbit pairs with a positive raw real subtotal of stretched-exponential order, exponent close to 3/4. The selected family is not typical and the lower bound is not for the unmasked trace or the spectrum.
+
+
+**TRACE-631.** Finite bounds at the literal fixed kick and original boundary pin, with R=105 and R=108 in two specified exact odd dimensions. Includes all positive canonical clocks, the full CUE subtraction, and independent rational certificates. Not a fixed-coupling asymptotic or a record-largest-dimension claim.
+
+**TRACE-632.** For the actual unaveraged original trace a Gram bound gives an all-start interval estimate of size N^3/log(N) on macroscopic bands. Exact same-dimension, same-determinant scalar-prefix comparison spectra saturate the leading bound or have O(N^2) band energy; comparisons are not the physical quantization or an asymptotic counterexample.
