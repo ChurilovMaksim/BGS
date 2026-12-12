@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "be8bfaae0ef661d67db28df578c31e72ae424ffa",
+ "source_blob_sha": "0b2d790614e21208c96b1c38dfa5dccb4a1d04a6",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25154,6 +25154,34 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-659",
+   "title": "Uniform singular gap for the physical fixed-kick Weyl transition squares",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed nonzero kick. The one-step matrix of squared Weyl transition coefficients has a singular gap uniformly in odd dimensions off the two invariant directions (with the stated exact finite exception). It gives a fourth-moment and second-channel contraction theorem for iid full uniform Weyl marks. The three-mode finite Fourier class satisfies the same nonlinear criterion. This does not evaluate the unmarked trace or eigenphase statistics.",
+   "evidence": [
+    "evidence/executions/20261212/raw-uniform-chord-gap/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_uniform_chord_gap.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

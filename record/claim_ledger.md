@@ -2188,3 +2188,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-658.** Original fixed literal map at quantum radius. For the positive all-rank natural-break series, the growing physical fugacity reaches the critical triple-appearance range. The Poisson distribution of triple cycles and the absolute weighted angular mixing are relative to that positive partition function. They do not evaluate the signed series at unit weight or the unmasked trace square.
+
+
+**TRACE-659.** Original fixed nonzero kick. The one-step matrix of squared Weyl transition coefficients has a singular gap uniformly in odd dimensions off the two invariant directions (with the stated exact finite exception). It gives a fourth-moment and second-channel contraction theorem for iid full uniform Weyl marks. The three-mode finite Fourier class satisfies the same nonlinear criterion. This does not evaluate the unmarked trace or eigenphase statistics.
