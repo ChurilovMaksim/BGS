@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "603fefe333835884228f7e000dc440d35710533c",
+ "source_blob_sha": "8685936e6c61b36323adcd7b01a2dba0949c0d7a",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23850,6 +23850,34 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-614",
+   "title": "Pressure-typical physical orbit assignments have log-scale links and entropy-matched complexity",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual unmodified map and fixed coupling, m comparable to N. Normalized absolute root-pair mass gives an exact once-counted chronology partition, a shrinking-radius matched-run lower bound and concentration of the smallest switch and transposition counts at h_mu m/log m for fixed small tolerances. No signed sum, microscopic spacing law or quantum-radius complete assignment is inferred.",
+   "evidence": [
+    "evidence/executions/20261212/native-orbit-assignment-entropy/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_orbit_assignment_entropy.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 0
    },
    "methods": [

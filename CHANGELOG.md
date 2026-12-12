@@ -736,3 +736,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 - Added TRACE-612: verified common-gap completion for every feasible separated-transposition order.
 
 - Added TRACE-613: nonperturbative positive and negative smoothed factorial kernel separation on the genuine four fibres.
+
+- Added TRACE-614: complete global date assignments in the physical absolute pair measure at a fixed metric tolerance.
