@@ -2,7 +2,7 @@
 #!/usr/bin/env python3
 """Uniform zero-free turn estimates and exact second and third jets."""
 if not __debug__:
-    raise RuntimeError("Run without -O/-OO and without PYTHONOPTIMIZE.")
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 from fractions import Fraction as Q
 from collections import Counter
 from math import gcd,isqrt,factorial,comb

@@ -2,7 +2,7 @@
 #!/usr/bin/env python3
 """Fourth cumulant and antipodal defect with modular quadruple cross-check."""
 if not __debug__:
-    raise RuntimeError("Run without -O/-OO and without PYTHONOPTIMIZE.")
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 from fractions import Fraction as Q
 from collections import Counter
 from math import gcd,isqrt,factorial,comb
