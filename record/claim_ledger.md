@@ -2194,3 +2194,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-660.** Original fixed literal map at Heisenberg time. Compact-Fourier Schwartz local fields at N^-1/2 physical scale have a pointwise chirped coherent-state parametrix and all-start consecutive-clock mean bound without spatial or temporal damping. Annular frequency control and signed one-date contrasts are included. Neither event counts for a discontinuous window nor an unmarked global trace or Sine₂ law is asserted.
+
+
+**TRACE-661.** Original fixed literal map at positive clocks in odd dimensions not divisible by seven. Every N−1 consecutive unweighted squared traces attain full rational spectral-gap rank, including N<m<2N; projective Floquet ratios are algebraic over the resulting field. Complex traces on arbitrary distinct clocks of one sign have the sharp corresponding rank. This concerns exact arithmetic, not stability, magnitudes, spacings or statistical independence.

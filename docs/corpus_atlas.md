@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**931 maintained proof notes; 10 topic views; 725 core claim IDs.**
+**933 maintained proof notes; 10 topic views; 726 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 633 |
+| proved | 634 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 729 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 731 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -563,6 +563,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
 | [Annular Bessel estimates through the physical square-root frequency](../mathematics/fixed-map/physical_native_raw_annular_bessel.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
+| [Exact arithmetic rank in the first Heisenberg band and its translates](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank.md) | `BGS-TRACE-661` (proved) |
+| [Short blocks of actual intensities detect an unbounded algebraic rank](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank_initial.md) | Consult proof and full ledger |
 | [Angular baselines and the critical raw synchronized kernel](../mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md) | `BGS-TRACE-656` (proved) |
 | [Spatial law of any macroscopic unmarked trace, and the critical two-component mixture](../mathematics/fixed-map/physical_native_raw_critical_spatial_mixture.md) | `BGS-TRACE-657` (proved) |
 | [The geometric first-variation operator and exact anti-Wick drift cancellation](../mathematics/fixed-map/physical_native_raw_geometric_skew_cancellation.md) | Consult proof and full ledger |

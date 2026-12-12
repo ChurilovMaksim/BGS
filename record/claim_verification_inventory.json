@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4223bd68539706582b4bad7fadd6dde51437f2ee",
+ "source_blob_sha": "5d406d3a2fe18b539fd3e62ee892d17840478d23",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25210,6 +25210,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-661",
+   "title": "Full arithmetic rank of unmarked intensities in every strict Heisenberg band",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal map at positive clocks in odd dimensions not divisible by seven. Every N−1 consecutive unweighted squared traces attain full rational spectral-gap rank, including N<m<2N; projective Floquet ratios are algebraic over the resulting field. Complex traces on arbitrary distinct clocks of one sign have the sharp corresponding rank. This concerns exact arithmetic, not stability, magnitudes, spacings or statistical independence.",
+   "evidence": [
+    "evidence/executions/20261212/raw-clock-short-block-rank/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_clock_short_block_rank_sharp.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeShortBlockRankGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
