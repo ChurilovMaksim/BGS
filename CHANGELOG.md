@@ -748,3 +748,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 - Added TRACE-618: all odd dimensions and every clock for the exact signed four-fibre scalar arithmetic.
 
 - Added TRACE-619: a separate affine one-to-one transport cost across a nonempty interval of physical radii.
+
+- Added TRACE-620: uniform Gaussian profile of the unmatched fraction at the information radius.

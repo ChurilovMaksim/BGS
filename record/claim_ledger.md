@@ -2083,3 +2083,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-619.** The unsupported-date and optimal injective deficit powers split on a nonempty interval of physical radii; signed local count imbalances cause a separate affine transport exponent. The results are in normalized absolute pair weight.
+
+
+**TRACE-620.** Around the information radius the two unsupported fractions and the optimal injective deficit share a quantitative Gaussian profile. Interior quantiles have bounded logarithmic error, without a claim about complete matching or the signed form factor.
