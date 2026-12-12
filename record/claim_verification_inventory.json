@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "17ffd70306c220cea6b829869d4f304069e3569b",
+ "source_blob_sha": "06b596ebf174bb2cfec9a65bc791500c23f5ef70",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23621,6 +23621,34 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-606",
+   "title": "Full-turn cancellation for arbitrary separated directed encounter cycles",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated fixed-point-free relinking permutations with a one-cycle partner. One specially flattened classical row per encounter permits conditional complete-turn cancellation at all cycle sizes, with critical signed variation O(M^2 log^4 N/N) for M=o(N/log^2 N). No arbitrary partial turn, unflattened or unselected cells, overlapping cuts, or full spectral law.",
+   "evidence": [
+    "evidence/executions/20261212/native-distinguished-polygon-row/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_distinguished_row.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 0
    },
    "methods": [

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**824 maintained proof notes; 10 topic views; 670 core claim IDs.**
+**825 maintained proof notes; 10 topic views; 671 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 578 |
+| proved | 579 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 622 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 623 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -434,6 +434,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The finite directed-array law of the unmodified matrix](../mathematics/fixed-map/physical_native_directed_coordinate_array.md) | `BGS-TRACE-562` (proved) |
 | [The boundary angle is non-Haar; its quadratic response is not a measure](../mathematics/fixed-map/physical_native_dirichlet_boundary_lacunary_response.md) | `BGS-TRACE-520` (proved) |
 | [A true two-resolvent renewal reduction for all nonmaximal native interference](../mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md) | `BGS-TRACE-467` (proved) |
+| [A distinguished row for full-turn cancellation of separated permutation cycles](../mathematics/fixed-map/physical_native_distinguished_polygon_row.md) | `BGS-TRACE-606` (proved) |
 | [The sharp signed correction of the complete cyclic and dihedral return](../mathematics/fixed-map/physical_native_dominant_dihedral_resonance.md) | `BGS-TRACE-564` (proved) |
 | [Removing arbitrary weak coordinate defects of the original kick](../mathematics/fixed-map/physical_native_dressed_local_defect_stability.md) | `BGS-TRACE-545` (proved) |
 | [Effective finite-clock dimension dephasing at all small couplings, including exceptional ones](../mathematics/fixed-map/physical_native_effective_cyclotomic_dimension_dephasing.md) | `BGS-TRACE-515` (proved) |

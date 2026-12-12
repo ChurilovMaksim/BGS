@@ -17253,6 +17253,29 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "The selected intrinsic chart, two Gaussian graphs, separated disjoint transpositions and critical complete-turn results are uniform for the explicit real midpoint finite Fourier radius-nine family with coefficient l1 norm at most two and fixed |tau|<=10^-28, including zero. The chart and physical coefficients are those of each member. No transfer of winding, symmetry or arithmetic witnesses, no arbitrary analytic map or full form factor."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-606",
+      "title": "Full-turn cancellation for arbitrary separated directed encounter cycles",
+      "source": "mathematics/fixed-map/physical_native_distinguished_polygon_row.md",
+      "dependencies": [
+        "BGS-TRACE-603",
+        "BGS-TRACE-604"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-distinguished-polygon-row/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_distinguished_row.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated fixed-point-free relinking permutations with a one-cycle partner. One specially flattened classical row per encounter permits conditional complete-turn cancellation at all cycle sizes, with critical signed variation O(M^2 log^4 N/N) for M=o(N/log^2 N). No arbitrary partial turn, unflattened or unselected cells, overlapping cuts, or full spectral law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
