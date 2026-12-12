@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**917 maintained proof notes; 10 topic views; 720 core claim IDs.**
+**919 maintained proof notes; 10 topic views; 721 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 628 |
+| proved | 629 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 715 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 717 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -558,9 +558,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
+| [Angular baselines and the critical raw synchronized kernel](../mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md) | `BGS-TRACE-656` (proved) |
 | [The geometric first-variation operator and exact anti-Wick drift cancellation](../mathematics/fixed-map/physical_native_raw_geometric_skew_cancellation.md) | Consult proof and full ledger |
 | [Beyond the physical pressure clock: a power saving for the raw pinned trace](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | `BGS-TRACE-651` (proved) |
 | [Raw Heisenberg cancellation with a synchronized analytic observation at every step](../mathematics/fixed-map/physical_native_raw_synchronized_analytic.md) | Consult proof and full ledger |
+| [Critical inverse-square damping sees precisely the undamped return](../mathematics/fixed-map/physical_native_raw_synchronized_critical_quantitative.md) | Consult proof and full ledger |
 | [A raw diagonal law for synchronized products in the true Heisenberg band](../mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) | `BGS-TRACE-652` (proved) |
 | [A polynomial floor on the whole raw signed pair sum](../mathematics/fixed-map/physical_native_raw_synchronized_polynomial_floor.md) | `BGS-TRACE-655` (proved) |
 | [A polylogarithmic observation window suffices for the raw diagonal law](../mathematics/fixed-map/physical_native_raw_synchronized_sparse_schedule.md) | Consult proof and full ledger |
