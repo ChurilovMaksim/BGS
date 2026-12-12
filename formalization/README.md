@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+NativeGaborShadowGuard checks the arbitrary-length divisor winding identity and finite native Gram/entropy arithmetic.
+
 NativeOffsetGrading checks selected exact row, Gram and Cauchy-budget arithmetic.
 
 NativePositionEntropyGuard checks selected recurrence and stratum arithmetic, not the nonlinear geometry or Heisenberg time elimination.
