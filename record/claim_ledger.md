@@ -2065,3 +2065,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-613.** The smoothed four-fibre comparison has order-N positive and negative operator mass after removing equal labels under the microscopic identification. Controlling the signed trace requires cancellation between them; the scalar defect and the full spectral law remain open.
+
+
+**TRACE-614.** In normalized absolute physical root-pair mass, complete date assignments at fixed small tolerances require asymptotically h_mu m/log m switches and minimal transposition excess. An exact Hultman count and shrinking-radius run estimate delimit the scope. No signed estimate follows.
