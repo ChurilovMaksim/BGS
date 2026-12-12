@@ -1,0 +1,55 @@
+{
+  "bare_lattice_cubature": [
+    {
+      "N": 257,
+      "grid_radius": 61,
+      "positive_gaussian_lattice_tube": 0.30005905260715043,
+      "reference": 0.39528470752104744,
+      "error": 0.095225654913897
+    },
+    {
+      "N": 1009,
+      "grid_radius": 242,
+      "positive_gaussian_lattice_tube": 0.393503338935245,
+      "reference": 0.39528470752104744,
+      "error": 0.0017813685858024675
+    },
+    {
+      "N": 3001,
+      "grid_radius": 720,
+      "positive_gaussian_lattice_tube": 0.3952846022836665,
+      "reference": 0.39528470752104744,
+      "error": 1.0523738092071966e-07
+    },
+    {
+      "N": 7001,
+      "grid_radius": 1369,
+      "positive_gaussian_lattice_tube": 0.3952847074805299,
+      "reference": 0.39528470752104744,
+      "error": 4.0517533772543857e-11
+    }
+  ],
+  "original_fixed_pin_central_diagnostic": [
+    {
+      "N": 9,
+      "closed_central_words": 15,
+      "squared_threshold_integer_margin": 7,
+      "actual_positive_sum": "0.02428040314071510571044",
+      "actual_signed_modulus": "0.02072966125972006798606",
+      "variation_over_modulus": "1.171287983749860209469",
+      "literal_minus_bare_signed_magnitude": "2.16009149757391514e-81",
+      "literal_minus_bare_variation": "-1.65855628715004632e-81"
+    },
+    {
+      "N": 13,
+      "closed_central_words": 67,
+      "squared_threshold_integer_margin": 7,
+      "actual_positive_sum": "0.04103799023300553181423",
+      "actual_signed_modulus": "0.03694326357177003005057",
+      "variation_over_modulus": "1.110838249395065957663",
+      "literal_minus_bare_signed_magnitude": "6.70565158155254351e-82",
+      "literal_minus_bare_variation": "-1.47556798022935332e-83"
+    }
+  ],
+  "scope": "small exact-clock numerical diagnostics, not a proof of long-clock asymptotics; linear plane lattice, or original dense U at 111 digits as explicitly separated"
+}

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**654 registered claims: 562 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**656 registered claims: 564 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (545 claims)
+### TRACE family (547 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1780,5 +1780,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-569` | **PROVED** | Sharp literal fixed-dimensional compatible mesh threshold and growing-dimension sufficient resolution |
 | `BGS-TRACE-570` | **PROVED** | Literal fixed-coupling first compatible energy near the mesh at m at least N |
 | `BGS-TRACE-571` | **PROVED** | Recurrent pinned obstructions to uniform growing-dimensional mesh moments |
+| `BGS-TRACE-572` | **PROVED** | Exact positive Gabor tube variation rate and within-orbit destructive interference |
+| `BGS-TRACE-573` | **PROVED** | Exponential absolute suppression of physically near-reversed original Gabor pairs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
