@@ -2128,3 +2128,10 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-635.** An exact Gaussian-windowed model theorem for arbitrary rectangular or singular phase matrices and unequal weights. Rank defects and nested minimizing flats give sharp powers and logarithms with positive leading coefficients. A separately inserted phase on actual absolute orbit pairs has this model limit. No uniform transfer to the physical signed trace.
 
 **TRACE-636.** In the Gaussian-windowed model at t log K fixed, the inverse support gives an exact crossover and finite support-only evolution. Uniform relative estimates and moving conditioned matrices admit exponentially weak entries. Not a joint physical Planck/kick limit or an unmasked trace estimate.
+
+
+**TRACE-637.** Both original ordered distinct primitive roots are determined by the labelled binary matrix on a rare class with perfect matching, with sharp double-log exponent G_* in the absolute law. This is not a typical reconstruction, an unlabeled-matrix statement, or a full signed trace estimate.
+
+**TRACE-638.** Without the perfect-matching restriction the sharp rarity for labelled binary joint decoding and the corresponding optimal bounded matrix-only tests is exp[-m^(g+o(1))], g=2G_*-1, at the stated radii and harmonic range. Normalized absolute orbit law and adversarial tests, not the unmasked physical trace.
+
+**TRACE-639.** Both actual individual sector arguments may independently occupy prescribed narrow rectangles on the sharply rare, uniquely decoded, perfectly matchable class. Phase-menu localization and finite sumsets give the stated stretched-exponential resolution. This does not assert independence for quantum eigenangles or cancellation for the unrestricted trace.
