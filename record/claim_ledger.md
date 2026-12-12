@@ -2215,3 +2215,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-667.** Original fixed map. In selected Boolean sectors on a prescribed logarithmic block grid, repeated words are counted once, and arbitrary color-compatible block permutations give the real Ginibre word expectation with controlled error. Equal-length blocks give the exact product; mildly super-Heisenberg clocks exhibit forced negative compensation in the remaining signed sector. Arbitrary free gaps are summed coherently into the native signed-difference trace profile. This does not evaluate the full spectral statistics or Sine₂.
+
+
+**TRACE-668.** Original fixed map and actual Heisenberg times. For sufficiently large odd N and 0.1N≤m≤10N, a Boolean matched four-position-block sector within identical occupancies gives at least exp(N/20000); the rest of the same-occupancy sector gives its negative up to O(N²). Gaussian independent-entry comparison is an exact auxiliary moment computation. The net correction at scale N and the Sine₂ limit remain open.
