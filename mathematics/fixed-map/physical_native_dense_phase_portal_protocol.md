@@ -1,0 +1,42 @@
+# Exact bipartite matching through a sublinear interface
+
+**BGS-TRACE-649**. Independently reviewed analytic source.
+
+12 December 2026. **Working communication lemma for audit.** The argument is elementary and deterministic; it is a blocking-flow argument with length charged only for crossing the interface. It is not a claim of literature novelty or a theorem that the required interface exists for physical incidence data.
+
+## 1. Input and claim
+
+A bipartite graph has m left and m right labels. Two parties privately know their own portions of it. All left vertices belong to one or the other party, and each incident edge is known to the party of its left vertex. For every right vertex except at most b public portal labels, all possible incoming edges lie with just one publicly specified party. The allocation of the nonportal labels and the list of portals are public for the current protocol invocation. The parties need only determine the maximum cardinality (in particular whether a perfect matching exists). All local computation is free. Then a deterministic protocol communicates at most
+\[
+                      C(1+b)^{3/2}\log(2+m)
+ \tag{P1}
+\]
+bits. In particular \(b\le m^{.6}\) gives \(O(m^{.9}\log m)\) bits. If the public data are fixed on the whole private-input product, this partitions that product into at most \(2^{C(1+b)^{3/2}\log(2+m)}\) rectangles each carrying a constant decision.
+
+The same proof works for two local directed networks with a shared source s and sink t, otherwise disjoint except for b labelled directed unit-capacity arcs between them. All capacities may be integral with maximum flow and vertex labels bounded by a polynomial in m. No communication charge proportional to the total number of internal vertices or edges is required. The residual orientation of each crossing arc is public throughout.
+
+To obtain this network for bipartite matching give each left vertex one unit source arc, and each right vertex one unit sink arc. For a shared right vertex put a copy on each side, with just one unit connecting arc from the first copy to the second, and put its sink arc only on the second side. Incident edges from each party point to its own copy. A path for a first-party edge uses the crossing arc, one for a second-party edge does not, and the single sink capacity enforces the matching constraint. All nonportal edges are entirely local. Integral flows give matchings and conversely.
+
+## 2. A phase uses linear communication in the number of crossings
+
+Use the directed residual network, suppressing arcs into s and out of t, since they are unnecessary in a simple augmenting path. A crossing arc in either residual orientation has length one, all private arcs have length zero. Initialize by finding a maximum integral flow independently inside each private network with no crossings; exchange the flow values. Thus there is no zero-length augmenting path. Throughout, flow can be updated privately on its local arcs; augmenting paths across portals need only the public sequence of crossing arcs and a unit increment.
+
+At one phase compute the distances \(d(v)\) from s in this length, with \(+\infty\) for unreachable vertices. Each player knows its own private distances; \(D=d(t)\) is shared. Reach all accessible local vertices at distance zero by private searches. Exchange the newly accessible outgoing crossing arcs; their heads seed the next local search at distance one if not already reached. Continue in synchronous layers until exhaustion. Each crossing arc is sent at most once, and every finite simple path uses at most b such arcs. End-of-round flags, labels of crossing arcs and the first reached distances of t cost \(O((b+1)\log(2+m))\) bits altogether. Broadcast the finite-or-infinite distance of each crossing endpoint to its counterpart if needed. Stop with a maximum flow if \(D=\infty\).
+
+Retain only tight residual arcs \(u\to v\) with finite endpoints and
+\[
+                           d(v)=d(u)+{\rm length}(u,v).
+\]
+Use the **fixed** phase labels until no tight augmenting path remains. After augmenting a tight path, a newly reversed crossing arc is not tight and cannot be used again in this phase. A reversed internal arc remains tight. The old labels still give lower bounds on all finite s-distances: every remaining residual arc satisfies the distance inequality, and no new arc to an initially unreachable vertex can appear. In particular a new path of total cost D must consist entirely of tight arcs. These observations allow arbitrary private rerouting within a layer.
+
+Here is a detailed blocking protocol. Regard s and the head of each still usable tight crossing as possible entries into a private network. Starting at s, a player can privately find a simple path of tight internal arcs from the current entry to t, or to the tail of a still usable tight outgoing crossing whose head has not been declared dead. If the former is found, succeed. If the latter is found, place that crossing and its private fragment on a search stack, send the crossing label, and continue on the other side from the new head. If no option exists at an entry, declare the entry dead and backtrack. At s try both parties before concluding failure; a fixed order for all searches, including this choice, makes the protocol deterministic. While a stack is being built there is no flow change. Distance increases strictly at every crossing, so an entry cannot occur twice on the stack, and simple private paths in different layers cannot intersect. No local subpath uses s or t as an intermediate vertex.
+
+On reaching t, augment by one unit along the assembled path, pop the stack with success flags so each party updates its private fragments, and restart from s. No previously dead entry can revive **during this phase**. Indeed before an augmentation a dead entry has no tight path to t, by the exhaustive failure of the depth-first search and induction over previous dead entries. A newly available tight arc could only be the reverse of an internal arc on the successful path. Its tail therefore already had a tight path to t just before the augmentation. If a previously dead vertex could now reach t, the first such newly available arc on that route would show it could already reach t before augmentation, a contradiction. Thus only the previously nondead entries need be searched again. A failed child is never retried. A crossing pushed onto the stack is therefore either popped on failure with a dead head, or consumed by a successful path and no longer tight. This applies even if several crossings share an endpoint. Each crossing is attempted at most once over the **entire** phase. Because \(D\ge1\), every successful path uses at least one crossing. Including all handoffs and restarts, communication is \(O((b+1)\log(2+m))\) bits, even if the internal graph is large and contains many zero-length cycles.
+
+Failure from both sides of s certifies no tight path remains. Consequently the next finite D is strictly larger. In particular a zero-length path never reappears.
+
+## 3. Number of phases
+
+There are at most \(\lceil\sqrt b\rceil\) phases with \(1\le D\le\sqrt b\). At the first larger finite D, compare the current integral flow with a maximum one. Their difference is a feasible integral residual flow of value equal to the remaining gap, after orienting the coordinate differences. Decompose it into unit s–t paths and cycles, dropping cycles. Simple s–t paths suffice, so suppression of arcs into s and out of t is harmless. Every such path uses at least D crossing arcs, and each underlying crossing has residual capacity one in only one direction. Thus the remaining gap is at most \(b/D<\sqrt b\). Every further finite phase increases the value by at least one. Including initialization and the final failure phase this proves (P1); \(b=0\) is immediate.
+
+The rectangle statement follows directly: at each deterministic message its prescribed value restricts only the speaker's private input after the current transcript has been fixed. The complete transcript sets, including the answer, are therefore disjoint rectangles, and the binary worst-case bit bound gives the claimed count after implementing the delimiters. In a weighted application one must account separately for the cost of obtaining the public portal list and ownership data. This lemma by itself does not justify conditioning on input-dependent public data as if the private inputs were still independent.

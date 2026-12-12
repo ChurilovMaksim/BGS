@@ -2158,3 +2158,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-647.** Original finite operator on the stated odd Pell return dimensions with changing kick t=N tau_N tending to zero. A uniform zero-free repeated-turn expansion gives a folded Gaussian-to-Haar threshold and macroscopic resonance-band behavior. This is not a fixed-tau result or an unfolded microscopic eigenvalue law.
 
 **TRACE-648.** In the changing-kick regime, chronological antipodal pairings give a strictly nonzero quartic defect to naive multiple-turn rescaling. Explicit exact constants propagate to a complete raw and weighted Heisenberg-band asymptotic in the stated intermediate regime. Cannot be transferred to the original literal fixed kick.
+
+
+**TRACE-649.** Original pinned map at literal fixed coupling, every fixed quantum radius R/sqrt(N), exact binary metric Hall decision and no phase-adapted selection. Signed mass on the whole perfectly matchable event divided by its own absolute mass is bounded by exp(-m^(G_* - o(1))), with polynomial joint harmonics and scoped adaptive deletion/cardinality queries. No absolute o(N), unmasked trace, or Floquet eigenangle law follows.
