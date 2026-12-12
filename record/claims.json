@@ -17374,6 +17374,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Exact original odd-sector cross-color identity through the four compatible half-character traces. Full-root finite nonvanishing at nonzero real algebraic coupling when I-S^m is invertible modulo the odd dimension and S^m is not -I. Certified opposite signs on the stated finite literal families; no lower bound for the primitive difference or an asymptotic spectral law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-611",
+      "title": "Exact four-fibre factorial projection and pair-information obstruction",
+      "source": "mathematics/fixed-map/physical_native_four_fibre_factorial_projection.md",
+      "dependencies": [
+        "BGS-TRACE-610"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-four-fibre-factorial-projection/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_four_fibre_factorial_projection.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFourFibreHomometryGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "All-order arithmetic identity for zero-sum factorial clock tuples. A synthetic simple odd-dimensional quadruple has identical squared traces at every clock and a nonzero admissible cubic comparison. No asymptotic comparison for the BGS fibres or the Haar mean."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

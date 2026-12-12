@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "3bbb9e73ad3030822bc41c0d00c487a0321a451b",
+ "source_blob_sha": "447b8b78a701d036beb3cf1aef46ae0f30bab47d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23768,6 +23768,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-611",
+   "title": "Exact four-fibre factorial projection and pair-information obstruction",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "All-order arithmetic identity for zero-sum factorial clock tuples. A synthetic simple odd-dimensional quadruple has identical squared traces at every clock and a nonzero admissible cubic comparison. No asymptotic comparison for the BGS fibres or the Haar mean.",
+   "evidence": [
+    "evidence/executions/20261212/native-four-fibre-factorial-projection/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_four_fibre_factorial_projection.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFourFibreHomometryGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
