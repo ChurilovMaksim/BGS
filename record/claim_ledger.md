@@ -2089,3 +2089,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-621.** Soft records of the true quantum-radius matching deficit have subexponential total signed variation in the original orbit expansion despite positive pressure mass. The construction is not a hard-event signed approximation and does not give o(N).
+
+
+**TRACE-622.** Losing any sublinear number of dates cannot lower the leading switch cost. The optimal deficit exponent and switch cost can be attained together in the prescribed regime, and the quantum-radius soft certificate controls signed variation without claiming hard-event or spectral cancellation.
