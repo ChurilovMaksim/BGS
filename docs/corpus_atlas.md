@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**872 maintained proof notes; 10 topic views; 699 core claim IDs.**
+**878 maintained proof notes; 10 topic views; 701 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 607 |
+| proved | 609 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 670 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 676 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -561,7 +561,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete primitive phase laws of clocks one through three in common coupling windows](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | `BGS-TRACE-516` (proved) |
 | [Abstract surface corollary: tilted Gibbs pairs, optimal quantum-radius deficit, and bottleneck power](../mathematics/fixed-map/physical_native_tilted_surface_assignment_corollary.md) | Consult proof and full ledger |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
+| [Transverse bilinear Gibbs integrals: the log exponent is a common-flat flag length](../mathematics/fixed-map/physical_native_transverse_bilinear_critical_flags.md) | `BGS-TRACE-635` (proved) |
+| [The weak-pressure crossover for Gaussian transverse bilinear phases](../mathematics/fixed-map/physical_native_transverse_bilinear_weak_pressure_crossover.md) | `BGS-TRACE-636` (proved) |
+| [An exact logarithmic asymptotic for independently sampled transverse Gibbs displacements](../mathematics/fixed-map/physical_native_transverse_gaussian_leading_constant.md) | Consult proof and full ledger |
+| [Exact leading term for singular, rectangular and weighted transverse Gaussian forms](../mathematics/fixed-map/physical_native_transverse_gaussian_rectangular_constant.md) | Consult proof and full ledger |
+| [Uniform onset of transverse logarithms, down to flat density](../mathematics/fixed-map/physical_native_transverse_gaussian_uniform_onset.md) | Consult proof and full ledger |
 | [Actual transverse pair limit, asynchronous Weibull law and marked constants](../mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) | `BGS-TRACE-623` (proved) |
+| [Cycle thresholds for Gaussian-windowed permutation phases](../mathematics/fixed-map/physical_native_transverse_permutation_cycle_phases.md) | Consult proof and full ledger |
 | [Incomplete action turns at actual stable walls of the directed triangle](../mathematics/fixed-map/physical_native_triangle_movable_wall.md) | `BGS-TRACE-607` (proved) |
 | [Two short-lag encounters under true physical volume: a uniform fourth-power bound](../mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) | `BGS-TRACE-593` (proved) |
 | [The two genuine Dirichlet angles decorrelate on long clock windows](../mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md) | `BGS-TRACE-531` (proved) |

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "152fab3ddad2c2b189ad213e5d1c1b40f2ef9e7f",
+ "source_blob_sha": "099deb5e7f074e039288a4d4f53f239ae90fce74",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24451,6 +24451,68 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-635",
+   "title": "Exact powers, logarithms and positive coefficients for weighted rectangular transverse oscillatory integrals",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "An exact Gaussian-windowed model theorem for arbitrary rectangular or singular phase matrices and unequal weights. Rank defects and nested minimizing flats give sharp powers and logarithms with positive leading coefficients. A separately inserted phase on actual absolute orbit pairs has this model limit. No uniform transfer to the physical signed trace.",
+   "evidence": [
+    "evidence/executions/20261212/transverse-gaussian-flags-and-crossover/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_transverse_critical_flags.py",
+    "computations/verification/replay_native_transverse_gaussian.py",
+    "computations/verification/replay_native_transverse_permutation_cycles.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeTransverseCriticalFlagGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-636",
+   "title": "Exact weak-pressure crossover from the inverse phase support",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "In the Gaussian-windowed model at t log K fixed, the inverse support gives an exact crossover and finite support-only evolution. Uniform relative estimates and moving conditioned matrices admit exponentially weak entries. Not a joint physical Planck/kick limit or an unmasked trace estimate.",
+   "evidence": [
+    "evidence/executions/20261212/transverse-gaussian-flags-and-crossover/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_transverse_weak_pressure.py",
+    "computations/verification/replay_native_transverse_gaussian.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [
