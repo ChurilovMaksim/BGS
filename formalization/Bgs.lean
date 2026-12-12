@@ -322,3 +322,5 @@ import Bgs.NativeFourFibreHomometryGuard
 import Bgs.NativeSignedSoftBinGuard
 
 import Bgs.NativeDensePhaseActionGuard
+
+import Bgs.NativeTransverseCriticalFlagGuard

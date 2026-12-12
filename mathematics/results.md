@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**699 registered claims: 607 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**701 registered claims: 609 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (590 claims)
+### TRACE family (592 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1825,5 +1825,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-632` | **PROVED** | Raw all-start clock energy and the limitation of the exact logarithmic pressure prefix |
 | `BGS-TRACE-633` | **PROVED** | Exact Floquet clock-band transition and canonical pair bounds on 93 literal dimensions |
 | `BGS-TRACE-634` | **PROVED** | Orthogonal-overlap transport past isolated Floquet spectral slabs |
+| `BGS-TRACE-635` | **PROVED** | Exact powers, logarithms and positive coefficients for weighted rectangular transverse oscillatory integrals |
+| `BGS-TRACE-636` | **PROVED** | Exact weak-pressure crossover from the inverse phase support |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

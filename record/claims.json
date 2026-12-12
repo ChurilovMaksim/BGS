@@ -17961,6 +17961,55 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original pinned operator at tau=10^-80, the eight exact selected dimensions at periods 201 to 208. Allows interlacing spectral slabs via orthogonal-overlap coupling. Strict finite canonical bound .022 at period 207, not evidence by itself for or against the fixed-coupling asymptotic."
+    },
+    {
+      "id": "BGS-TRACE-635",
+      "title": "Exact powers, logarithms and positive coefficients for weighted rectangular transverse oscillatory integrals",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_transverse_bilinear_critical_flags.md",
+      "dependencies": [
+        "BGS-TRACE-623"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/transverse-gaussian-flags-and-crossover/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_transverse_critical_flags.py",
+        "computations/verification/replay_native_transverse_gaussian.py",
+        "computations/verification/replay_native_transverse_permutation_cycles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTransverseCriticalFlagGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An exact Gaussian-windowed model theorem for arbitrary rectangular or singular phase matrices and unequal weights. Rank defects and nested minimizing flats give sharp powers and logarithms with positive leading coefficients. A separately inserted phase on actual absolute orbit pairs has this model limit. No uniform transfer to the physical signed trace."
+    },
+    {
+      "id": "BGS-TRACE-636",
+      "title": "Exact weak-pressure crossover from the inverse phase support",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_transverse_bilinear_weak_pressure_crossover.md",
+      "dependencies": [
+        "BGS-TRACE-635"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/transverse-gaussian-flags-and-crossover/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_transverse_weak_pressure.py",
+        "computations/verification/replay_native_transverse_gaussian.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "In the Gaussian-windowed model at t log K fixed, the inverse support gives an exact crossover and finite support-only evolution. Uniform relative estimates and moving conditioned matrices admit exponentially weak entries. Not a joint physical Planck/kick limit or an unmasked trace estimate."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
