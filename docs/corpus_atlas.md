@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**901 maintained proof notes; 10 topic views; 714 core claim IDs.**
+**904 maintained proof notes; 10 topic views; 715 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 622 |
+| proved | 623 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 699 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 702 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -438,9 +438,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [Adaptive exact Hall queries, sparse reports, and a relative signed cut-search theorem](../mathematics/fixed-map/physical_native_dense_phase_adaptive_hall.md) | `BGS-TRACE-646` (proved) |
 | [Arbitrary polynomial angular resolution at the sharp information exponent](../mathematics/fixed-map/physical_native_dense_phase_all_polynomial_harmonics.md) | Consult proof and full ledger |
+| [A natural all-break generating function: uniform analytic control and its physical limit](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | `BGS-TRACE-650` (proved) |
 | [All exact minimum-run levels and all thresholds at unit radius](../mathematics/fixed-map/physical_native_dense_phase_all_run_signs.md) | Consult proof and full ledger |
+| [An all-ranks analytic law for the minimum number of broken links](../mathematics/fixed-map/physical_native_dense_phase_analytic_run_law.md) | Consult proof and full ledger |
 | [Nearly exponential loss of phase information in the full quantum-scale array](../mathematics/fixed-map/physical_native_dense_phase_certified_amplification.md) | Consult proof and full ledger |
 | [Angular cancellation on the entire sharp metric perfect-matching event](../mathematics/fixed-map/physical_native_dense_phase_exact_matching.md) | `BGS-TRACE-649` (proved) |
+| [Four residue projections of the signed all-break generating function](../mathematics/fixed-map/physical_native_dense_phase_four_residue_resummation.md) | Consult proof and full ledger |
 | [A hidden area-tilted interval: sector phases independent of the full dense comparison array](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | `BGS-TRACE-626` (proved) |
 | [An incidence-only obstruction: coherent padded arc permutations](../mathematics/fixed-map/physical_native_dense_phase_incidence_only_obstruction.md) | Consult proof and full ledger |
 | [Explicit incidence masks by packing join records](../mathematics/fixed-map/physical_native_dense_phase_join_record_packing.md) | Consult proof and full ledger |

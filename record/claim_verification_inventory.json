@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "02c3c70687e4ae6d5ea1be096b40e0617b2c5d15",
+ "source_blob_sha": "19b163527dc38d7de42efaff1bd2c3b01cd831df",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24885,6 +24885,35 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-650",
+   "title": "Uniform all-rank natural break bounds and analytic signed residue limits",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original physical map at the stated quantum radius. The signed generating function over every finite natural break number, with weight t sqrt(N)/m per break, converges analytically on a fixed small t disk to the explicit sinh quotient. Four root-of-unity projections give the first nonzero scaled limits in each residue. This does not evaluate weight one, include unmatched pairs, or estimate the unmasked square trace.",
+   "evidence": [
+    "evidence/executions/20261212/all-natural-break-fugacity/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_all_run_fugacity_four_residues.py",
+    "computations/verification/replay_native_natural_run_minimum_profiles.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [
