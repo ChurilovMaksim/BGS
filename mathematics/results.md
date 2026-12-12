@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**660 registered claims: 568 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**662 registered claims: 570 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (551 claims)
+### TRACE family (553 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1786,5 +1786,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-593` | **PROVED** | Uniform physical fourth-power probability for two encounters |
 | `BGS-TRACE-594` | **PROVED** | Absolute Heisenberg bound for two short physical interleaved links |
 | `BGS-TRACE-595` | **PROVED** | Signed original physical kernel for two unequal short links |
+| `BGS-TRACE-596` | **PROVED** | Unique clock section for unequal short physical interleaved links |
+| `BGS-TRACE-597` | **PROVED** | Unweighted stable-window cancellation for actual ordered physical short-link pairs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
