@@ -752,3 +752,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 - Added TRACE-620: uniform Gaussian profile of the unmatched fraction at the information radius.
 
 - Added TRACE-621: subexponential signed soft-bin variation at the genuine quantum radius.
+
+- Added TRACE-622: sharp chronology survives sublinear deletion, with a joint signed soft certificate.

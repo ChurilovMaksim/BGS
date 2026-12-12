@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "18a7f85a1105e4bd55249488ab61fd9c7c0559b6",
+ "source_blob_sha": "cb54a36177a2e600aa9924a60335c4ab5c3185b2",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24085,6 +24085,35 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-622",
+   "title": "Joint signed soft certificate for asymptotically optimal quantum-radius switches and deficit",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual map and literal quantum-radius partial assignments. In the positive law the near-optimal switch cost and optimal deficit exponent can be reached simultaneously; the switch lower survives arbitrary sublinear deletions. A deterministic sufficient certificate with two soft scores admits subexponential signed-bin variation at the actual radius. It is not a hard-event sign estimate, a proof of spectral universality, or a numerical optimization of every pair.",
+   "evidence": [
+    "evidence/executions/20261212/native-signed-joint-assignment-certificate/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_signed_joint_assignment_certificate.py",
+    "computations/verification/replay_native_orbit_assignment_lossy_communication.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
