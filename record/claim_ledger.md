@@ -2103,3 +2103,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-625.** Exact raw angular cap for every integer harmonic and Wiener test at Heisenberg clocks. With a sufficiently small fixed linear cutoff in the harmonic, angular discrepancy for geometric sector phases is O(1/N) in the normalized absolute root law. No eigenangle or scalar trace estimate.
 
 **TRACE-626.** For the literal original map, fixed harmonics in the normalized absolute pair law decouple in conditional L1 from the entire labelled binary comparison matrix at C/sqrt(N), even with the other root as data. This does not control every rare pattern separately, distances or coordinates, a raw o(N) signed remainder, or the spectrum.
+
+
+**TRACE-627.** In the normalized absolute pair law at the original fixed kick and delta=C/m, the longest asynchronous run equals (t_sharp/P)log m plus tight fluctuations with lattice-Gumbel subsequential laws. Uniform endpoint renewal, not a rate from the fixed-length Weibull limit. No signed or eigenangle assertion.
+
+**TRACE-628.** At the true quantum radius and neighboring exponents, the absolute law has a sharp double-log cost for full support and matching. Given the binary matrix and the other root, a fully supported source is determined exactly by expansivity, so some bounded tests defeat any uniform raw o(N) bound. No incidence-only obstruction, unmasked trace, or spectral conclusion is claimed here.

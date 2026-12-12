@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6f44a2cec64a9453aae1c2e43e35527dde4f0f56",
+ "source_blob_sha": "a211aaab6dad069852656ec38a8568c1b9ac099a",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24230,6 +24230,62 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-627",
+   "title": "Logarithmic longest-encounter law and lattice Gumbel subsequences",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "In the normalized absolute pair law at the original fixed kick and delta=C/m, the longest asynchronous run equals (t_sharp/P)log m plus tight fluctuations with lattice-Gumbel subsequential laws. Uniform endpoint renewal, not a rate from the fixed-length Weibull limit. No signed or eigenangle assertion.",
+   "evidence": [
+    "evidence/executions/20261212/longest-encounter-and-conditional-obstruction/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_longest_encounter_lattice_extreme.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-628",
+   "title": "Pressure cost of complete orbit matching and phase-data reconstruction obstruction",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "At the true quantum radius and neighboring exponents, the absolute law has a sharp double-log cost for full support and matching. Given the binary matrix and the other root, a fully supported source is determined exactly by expansivity, so some bounded tests defeat any uniform raw o(N) bound. No incidence-only obstruction, unmasked trace, or spectral conclusion is claimed here.",
+   "evidence": [
+    "evidence/executions/20261212/longest-encounter-and-conditional-obstruction/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_full_support_conditional_phase_obstruction.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

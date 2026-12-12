@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**858 maintained proof notes; 10 topic views; 691 core claim IDs.**
+**861 maintained proof notes; 10 topic views; 693 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 599 |
+| proved | 601 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 656 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 659 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -469,6 +469,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Independent branch phases, and the local coordinate field of the unchanged unitary](../mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md) | `BGS-TRACE-557` (proved) |
 | [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
 | [Signed cancellation for four separated links in a fixed classical half-density cell](../mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) | `BGS-TRACE-599` (proved) |
+| [Pressure-typical orbit pairs. XIV: the cost of full support and the absolute-scale obstruction for conditional phase tests](../mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) | `BGS-TRACE-628` (proved) |
 | [The exact exponential rate of positive Gabor path variation in each native periodic tube](../mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) | `BGS-TRACE-572` (proved) |
 | [Near-quantum-resolution true periodic shadows at Heisenberg clocks: absolute Gabor path variation](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | `BGS-TRACE-556` (proved) |
 | [Connected forward relinking: primitive winding, finite charge and circulation](../mathematics/fixed-map/physical_native_general_relinking_winding.md) | `BGS-TRACE-609` (proved) |
@@ -481,9 +482,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two Gaussian graphs and vanishing signed mass in the intrinsic hard cell](../mathematics/fixed-map/physical_native_intrinsic_cell_two_graphs.md) | `BGS-TRACE-600` (proved) |
 | [A uniform finite-symbol family for intrinsic separated-cell cancellation](../mathematics/fixed-map/physical_native_intrinsic_family_scope.md) | `BGS-TRACE-605` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
+| [Pressure-typical orbit pairs. X: the sharp exponential tail of limiting clump marks](../mathematics/fixed-map/physical_native_limiting_encounter_mark_tail.md) | Consult proof and full ledger |
 | [Literal first return energy near the compatible mesh, including Heisenberg clocks](../mathematics/fixed-map/physical_native_literal_first_energy_near_mesh.md) | `BGS-TRACE-570` (proved) |
 | [The literal three-clock joint law to certified bounded resolution](../mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md) | `BGS-TRACE-517` (proved) |
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
+| [Pressure-typical orbit pairs. XI: bounded-scale endpoint renewals for arbitrarily long encounters and a lattice extreme law](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | `BGS-TRACE-627` (proved) |
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |
 | [Actual Floquet gap and eigenstate law marked by the coherent boundary echo](../mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md) | `BGS-TRACE-532` (proved) |

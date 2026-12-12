@@ -33,6 +33,7 @@ The [joint soft certificate](mathematics/fixed-map/physical_native_signed_joint_
 The [asynchronous encounter law](mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) gives fixed limits for the nearest radius and all run-length mark intensities.
 The [actual angular decoupling theorem](mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) gives a separate phase-sensitive result conditional on the entire critical labelled encounter array.
 The [dense conditional phase theorem](mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) works at the actual quantum encounter radius, while [exact Wiener transport](mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) gives a quantitative unconditional angular bound.
+The [longest run law](mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) gives lattice extreme fluctuations, while the [conditional reconstruction obstruction](mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) rules out uniform trace-scale bounds over all tests of incidence and the other root.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
