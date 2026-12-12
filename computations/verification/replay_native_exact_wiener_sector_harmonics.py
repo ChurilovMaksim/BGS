@@ -4,7 +4,7 @@ The two-dimensional fibre fixture is synthetic. It checks the graph, winding,
 conjugation and residual identities, not the physical analytic estimates.
 """
 if not __debug__:
-    raise RuntimeError("Run without -O/-OO and without PYTHONOPTIMIZE.")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from itertools import product
 

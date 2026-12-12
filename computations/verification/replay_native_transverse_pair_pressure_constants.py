@@ -2,7 +2,7 @@
 Analytic input: the stated pressure disk bound and quadratic jet, not inferred here.
 """
 if not __debug__:
-    raise RuntimeError('Run without -O/-OO and without PYTHONOPTIMIZE.')
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from math import isqrt
 def arc(d):
