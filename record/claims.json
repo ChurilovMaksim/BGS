@@ -17300,6 +17300,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated directed triangle in unflattened normalized coordinates, replacing action walls by the stated stable-label caps. The cap and two-terminal remainder have signed positive leading order N^2/M^2 for the explicit nonresonant range; adjacent complete continuation cancels at the stated stricter size. No arbitrary caps, other topologies, or full form factor."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-608",
+      "title": "Exponentially large signed cap patterns and an exponentially small actual completion",
+      "source": "mathematics/fixed-map/physical_native_exponential_cap_completion.md",
+      "dependencies": [
+        "BGS-TRACE-599",
+        "BGS-TRACE-601",
+        "BGS-TRACE-604",
+        "BGS-TRACE-607"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-exponential-cap-completion/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_exponential_cap.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual pinned odd-dimensional Heisenberg band, growing even S of selected separated disjoint transpositions, stable cap and its literal adjacent full-turn completion. All 2^S signed cap/strip patterns have leading alternating size exp((3/8+o(1))S log N); direct completed sum is exponentially small. The entire true complement of the positive selected cap is negative at that leading order. No implication for the full O(N) trace scale or unselected individual signs."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
