@@ -2074,3 +2074,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-616.** At the true quantum radius, the optimal injective deficit and the number of dates with no target share the same pressure exponent in the absolute root-pair measure. Full matching fails typically, despite a vanishing missed fraction. The signed contribution is not estimated.
+
+
+**TRACE-617.** The complete-assignment bottleneck is governed by the minimum invariant unstable growth, with polylogarithmic asymptotic brackets. At the literal original kick its critical power lies between 1/2−32 tau and 1/2−31 tau. This is normalized absolute mass only.

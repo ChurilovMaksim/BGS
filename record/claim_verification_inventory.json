@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6f400a88e5f4e1643fd82ce7379ff774cf7108b7",
+ "source_blob_sha": "bf7df5fff30953816493c560ff2eac8d75cc1356",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23935,6 +23935,34 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-617",
+   "title": "Sharp physical bottleneck-radius exponent and critical logarithmic bracket",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed map and normalized absolute root-pair mass. Complete-assignment bottleneck has the sharp power m^(-alpha*) governed by minimum invariant unstable growth, with proven endpoint logarithmic bracket and 31 tau<1/2-alpha*<32 tau at the literal kick. Fixed-multiple critical window and all signed or eigenphase conclusions remain open.",
+   "evidence": [
+    "evidence/executions/20261212/native-assignment-bottleneck-threshold/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_assignment_bottleneck_threshold.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 0
    },
    "methods": [
