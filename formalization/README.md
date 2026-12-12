@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+NativeFourSheetLaw checks selected integer deck obstructions, finite coefficient extremity, and moment counts.
+
 NativeGaborShadowGuard checks the arbitrary-length divisor winding identity and finite native Gram/entropy arithmetic.
 
 NativeOffsetGrading checks selected exact row, Gram and Cauchy-budget arithmetic.

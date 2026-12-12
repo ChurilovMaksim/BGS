@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**791 maintained proof notes; 10 topic views; 639 core claim IDs.**
+**796 maintained proof notes; 10 topic views; 644 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 547 |
+| proved | 552 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 589 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 594 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -328,6 +328,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A strictly negative unweighted coordinate sector on the original band](../mathematics/fixed-map/physical_coordinate_two_anchor_negative_20261204.md) | Consult proof and full ledger |
 | [Complete physical cancellation for one coordinate word matched anywhere, with no counting by multiplicity](../mathematics/fixed-map/physical_coordinate_unweighted_one_anchor_20261204.md) | Consult proof and full ledger |
 | [Phase-sensitive once-counted union over polynomially many rootings and alternating gaps](../mathematics/fixed-map/physical_crossed_tile_matching.md) | Consult proof and full ledger |
+| [Exactly when deck-translated analytic sheet phases become independent](../mathematics/fixed-map/physical_cyclotomic_sheet_phase_criterion.md) | `BGS-TRACE-558` (proved) |
 | [A power saving at four neutral clocks for the literal fixed kick](../mathematics/fixed-map/physical_deck_fourth_moment_20261208.md) | Consult proof and full ledger |
 | [Four derivatives for the literal deck, and the first absolute-moment bounds for sparse neutral clocks](../mathematics/fixed-map/physical_deck_order_four_sparse_star_20261208.md) | Consult proof and full ledger |
 | [An exponentially cancelling positive-entropy family of physical winding classes](../mathematics/fixed-map/physical_dense_guarded_core_20261202.md) | Consult proof and full ledger |
@@ -425,6 +426,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact coordinate monomial rigidity at every nonzero algebraic kick](../mathematics/fixed-map/physical_native_coordinate_monomial_rigidity.md) | `BGS-TRACE-455` (proved) |
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
+| [Actual diagonal fields and independent opposite orientations at one clock](../mathematics/fixed-map/physical_native_diagonal_and_transposed_sheet_laws.md) | `BGS-TRACE-561` (proved) |
 | [The boundary angle is non-Haar; its quadratic response is not a measure](../mathematics/fixed-map/physical_native_dirichlet_boundary_lacunary_response.md) | `BGS-TRACE-520` (proved) |
 | [A true two-resolvent renewal reduction for all nonmaximal native interference](../mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md) | `BGS-TRACE-467` (proved) |
 | [Removing arbitrary weak coordinate defects of the original kick](../mathematics/fixed-map/physical_native_dressed_local_defect_stability.md) | `BGS-TRACE-545` (proved) |
@@ -443,6 +445,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A positive balanced two-step coefficient of the physical forward renewal log](../mathematics/fixed-map/physical_native_forward_balanced_two_two_20261211.md) | `BGS-TRACE-488` (proved) |
 | [Uniform classical position distortion and the compressed forward bidisk](../mathematics/fixed-map/physical_native_forward_position_distortion_20261211.md) | `BGS-TRACE-481` (proved) |
 | [Off-balanced fixed coefficients of the actual forward trace logarithm](../mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md) | `BGS-TRACE-489` (proved) |
+| [Independent branch phases, and the local coordinate field of the unchanged unitary](../mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md) | `BGS-TRACE-557` (proved) |
 | [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
 | [Near-quantum-resolution true periodic shadows at Heisenberg clocks: absolute Gabor path variation](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | `BGS-TRACE-556` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
@@ -462,6 +465,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Nonliftable bare-difference shadow tubes require genuine Fourier aliasing](../mathematics/fixed-map/physical_native_nonliftable_shadow_suppression.md) | `BGS-TRACE-485` (proved) |
 | [A joint variable-incidence saddle suppresses nonlinear-rich native charges at polynomial time](../mathematics/fixed-map/physical_native_nonlinear_histogram_joint_saddle.md) | `BGS-TRACE-475` (proved) |
 | [A graded singular spectrum for an original one-step coordinate-offset channel](../mathematics/fixed-map/physical_native_offset_graded_singular_hierarchy.md) | `BGS-TRACE-554` (proved) |
+| [Exactly two mass exponents in every fixed native offset block](../mathematics/fixed-map/physical_native_offset_schatten_bifurcation.md) | `BGS-TRACE-559` (proved) |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
@@ -489,6 +493,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
 | [The two genuine Dirichlet angles decorrelate on long clock windows](../mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md) | `BGS-TRACE-531` (proved) |
 | [Collision-free two-particle pencils for the native coherent trace remainder](../mathematics/fixed-map/physical_native_two_particle_collision_pencil.md) | `BGS-TRACE-468` (proved) |
+| [Two different phase-randomization scales in the shrinking-kick family](../mathematics/fixed-map/physical_native_two_scale_sheet_crossover.md) | `BGS-TRACE-560` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Exact bounded-quantum-kick Gauss bound for mixed-sign native path flats](../mathematics/fixed-map/physical_native_weak_kick_signed_gauss_flats.md) | `BGS-TRACE-449` (proved) |
 | [A nearly grid-scale exponential radius for native Weyl deck cancellation](../mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md) | `BGS-TRACE-501` (proved) |

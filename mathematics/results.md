@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**639 registered claims: 547 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**644 registered claims: 552 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (530 claims)
+### TRACE family (535 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1765,5 +1765,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-554` | **PROVED** | Graded singular hierarchy and literal nonzero channels of the native offset kernel |
 | `BGS-TRACE-555` | **PROVED** | Unrestricted native marked-gap optimum and its small-coupling cusp |
 | `BGS-TRACE-556` | **PROVED** | Original Heisenberg-time periodic Gabor shadows and absolute microscopic path variation |
+| `BGS-TRACE-557` | **PROVED** | Conditional four-phase coordinate law of the unmodified one-step matrix |
+| `BGS-TRACE-558` | **PROVED** | Cyclotomic criterion for finite-deck coordinate phase equidistribution |
+| `BGS-TRACE-559` | **PROVED** | Native one-step Schatten and entropy bifurcation at full Planck rank |
+| `BGS-TRACE-560` | **PROVED** | Two-scale changing-coupling crossover for native coordinate intensities |
+| `BGS-TRACE-561` | **PROVED** | Native diagonal sheet laws and distinct transposed coordinate phases |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
