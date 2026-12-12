@@ -11,6 +11,7 @@ The [two-graph refinement](mathematics/fixed-map/physical_native_intrinsic_cell_
 The [growing transposition result](mathematics/fixed-map/physical_native_many_separated_transpositions.md) includes all separated single-cycle matchings under a quantified common separation.
 The [eight-cut winding theorem](mathematics/fixed-map/physical_native_eight_cut_winding.md) exposes a separate arithmetic multiplicity and minimal-piece obstruction in clustered reconnections.
 The [critical Gaussian turn estimate](mathematics/fixed-map/physical_native_critical_gaussian_turns.md) reaches much wider physical neighborhoods for the selected complete-turn bins.
+The [directed polygon estimate](mathematics/fixed-map/physical_native_separated_polygon_cycles.md) includes separated natural hard cells for longer encounter cycles, without identifying those cells with the whole trace.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
