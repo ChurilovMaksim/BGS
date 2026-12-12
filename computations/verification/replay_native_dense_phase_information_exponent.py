@@ -3,14 +3,14 @@
 No external dependency.  The Hilbert, pressure, Gibbs and geometric estimates
 are analytic inputs, not inferred from these finite computations.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from collections import Counter, defaultdict
 from fractions import Fraction as Q
 from itertools import product
 from math import isqrt
 
 
-if not __debug__:
-    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 
 
 def bare_phase():
