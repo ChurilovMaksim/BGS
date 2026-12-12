@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**788 maintained proof notes; 10 topic views; 636 core claim IDs.**
+**790 maintained proof notes; 10 topic views; 638 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 544 |
+| proved | 546 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 586 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 588 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -460,6 +460,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The full fixed-map charge sector with no unit component cancels coherently](../mathematics/fixed-map/physical_native_no_unit_charge.md) | `BGS-TRACE-460` (proved) |
 | [Nonliftable bare-difference shadow tubes require genuine Fourier aliasing](../mathematics/fixed-map/physical_native_nonliftable_shadow_suppression.md) | `BGS-TRACE-485` (proved) |
 | [A joint variable-incidence saddle suppresses nonlinear-rich native charges at polynomial time](../mathematics/fixed-map/physical_native_nonlinear_histogram_joint_saddle.md) | `BGS-TRACE-475` (proved) |
+| [A graded singular spectrum for an original one-step coordinate-offset channel](../mathematics/fixed-map/physical_native_offset_graded_singular_hierarchy.md) | `BGS-TRACE-554` (proved) |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
@@ -470,6 +471,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
+| [An unrestricted rough-mask optimum has a two-sided cusp at the bare map](../mathematics/fixed-map/physical_native_rough_mask_cusp.md) | `BGS-TRACE-555` (proved) |
 | [The genuine second-clock dimension mean and its two distinct dephasing scales](../mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md) | `BGS-TRACE-487` (proved) |
 | [Actual fixed coupling: finite moments of the second-clock dimension law](../mathematics/fixed-map/physical_native_second_clock_literal_moment_transfer.md) | `BGS-TRACE-508` (proved) |
 | [The pinned, unmasked second-clock dimension law at bounded resolution](../mathematics/fixed-map/physical_native_second_clock_literal_quantitative_law.md) | `BGS-TRACE-509` (proved) |
