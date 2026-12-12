@@ -738,3 +738,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 - Added TRACE-613: nonperturbative positive and negative smoothed factorial kernel separation on the genuine four fibres.
 
 - Added TRACE-614: complete global date assignments in the physical absolute pair measure at a fixed metric tolerance.
+
+- Added TRACE-615: sharp absolute chronology complexity in the case of polynomial radii, including the selected-cap scale.
