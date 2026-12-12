@@ -22,6 +22,7 @@ The [factorial projection](mathematics/fixed-map/physical_native_four_fibre_fact
 The [all-feasible-order strengthening](mathematics/fixed-map/physical_native_all_orders_cap_completion.md) localizes this cancellation to sub-Heisenberg additive precision within the full selected separated-transposition union.
 The [factorial kernel separation](mathematics/fixed-map/physical_native_four_fibre_kernel_separation.md) gives a nonperturbative obstruction to bounding the smoothed pair defect by the trace norm of the naturally identified kernel difference.
 The [physical chronology assignment law](mathematics/fixed-map/physical_native_orbit_assignment_entropy.md) gives the typical entropy scale for global reordering and excludes the low-complexity bins in normalized absolute mass.
+The [polynomial-radius matching law](mathematics/fixed-map/physical_native_orbit_assignment_polynomial.md) includes the scale of the completed caps and computes the leading complexity of a global date assignment in the absolute measure.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

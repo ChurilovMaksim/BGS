@@ -2068,3 +2068,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-614.** In normalized absolute physical root-pair mass, complete date assignments at fixed small tolerances require asymptotically h_mu m/log m switches and minimal transposition excess. An exact Hultman count and shrinking-radius run estimate delimit the scope. No signed estimate follows.
+
+
+**TRACE-615.** At the stated polynomial radii the actual physical absolute pair measure gives matching minima at h_mu/(1−alpha D) times m/log m. The radius N^(−7/16) is included, with no inference for exact quantum radius or signs.
