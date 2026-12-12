@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**908 maintained proof notes; 10 topic views; 717 core claim IDs.**
+**910 maintained proof notes; 10 topic views; 718 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 625 |
+| proved | 626 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 706 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 708 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -477,6 +477,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
 | [Exact real-Planck Wiener transport of actual sector harmonics](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | `BGS-TRACE-625` (proved) |
 | [Exponentially large alternating boundary classes and their small actual completion](../mathematics/fixed-map/physical_native_exponential_cap_completion.md) | `BGS-TRACE-608` (proved) |
+| [Entire resummation at all four break residues](../mathematics/fixed-map/physical_native_factorial_natural_break_law.md) | `BGS-TRACE-653` (proved) |
 | [A Heisenberg scale times a logarithm suffices for the compatible fourth moment in the inverse-dimension kick window](../mathematics/fixed-map/physical_native_fgr_hyperbolic_fourier_uncertainty.md) | `BGS-TRACE-542` (proved) |
 | [Independent small-dimension check of the compatible-boundary second-order damping](../mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md) | `BGS-TRACE-540` (proved) |
 | [The compatible fourth-return FGR form has sharp all-vector scale N⁻²](../mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md) | `BGS-TRACE-541` (proved) |
@@ -526,6 +527,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Unequal balanced trace clocks: exact one-sided seams and factorial force screening](../mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md) | `BGS-TRACE-490` (proved) |
 | [Mixed trace seams as a finite tensor of physical Dirichlet echoes](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | `BGS-TRACE-498` (proved) |
 | [Unequal short physical links: a signed Heisenberg kernel](../mathematics/fixed-map/physical_native_mixed_lag_signed_kernel.md) | `BGS-TRACE-595` (proved) |
+| [Entire minimum-break resummation and a growing fugacity disk](../mathematics/fixed-map/physical_native_natural_break_adaptive_entire_law.md) | Consult proof and full ledger |
 | [Intrinsic unstable lengths without amplitude flattening](../mathematics/fixed-map/physical_native_natural_intrinsic_cell.md) | Consult proof and full ledger |
 | [Negative signed interference of ramp size in the native recurrence-residual detector](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | `BGS-TRACE-473` (proved) |
 | [The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | `BGS-TRACE-474` (proved) |

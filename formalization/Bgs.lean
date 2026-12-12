@@ -325,3 +325,4 @@ import Bgs.NativeDensePhaseActionGuard
 
 import Bgs.NativeTransverseCriticalFlagGuard
 import Bgs.NativeRawPrefixGuard
+import Bgs.NativeFactorialBreakResidueGuard
