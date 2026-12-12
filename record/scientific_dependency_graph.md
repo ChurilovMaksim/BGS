@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**691 registered nodes; 1472 direct prerequisite edges.**
+**693 registered nodes; 1479 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -694,14 +694,16 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-613](../mathematics/fixed-map/physical_native_four_fibre_kernel_separation.md) | proved | `BGS-TRACE-086`, `BGS-TRACE-610`, `BGS-TRACE-611` | None registered | 1 |
 | [BGS-TRACE-614](../mathematics/fixed-map/physical_native_orbit_assignment_entropy.md) | proved | `BGS-TRACE-593`, `BGS-TRACE-594`, `BGS-TRACE-609` | `EXT-BONA-FLYNN-2009-HULTMAN` | 6 |
 | [BGS-TRACE-615](../mathematics/fixed-map/physical_native_orbit_assignment_polynomial.md) | proved | `BGS-TRACE-612`, `BGS-TRACE-614` | None registered | 4 |
-| [BGS-TRACE-616](../mathematics/fixed-map/physical_native_quantum_radius_exact_injective_deficit.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-615` | None registered | 5 |
-| [BGS-TRACE-617](../mathematics/fixed-map/physical_native_assignment_bottleneck_threshold.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-615`, `BGS-TRACE-616` | None registered | 3 |
+| [BGS-TRACE-616](../mathematics/fixed-map/physical_native_quantum_radius_exact_injective_deficit.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-615` | None registered | 6 |
+| [BGS-TRACE-617](../mathematics/fixed-map/physical_native_assignment_bottleneck_threshold.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-615`, `BGS-TRACE-616` | None registered | 5 |
 | [BGS-TRACE-618](../mathematics/fixed-map/physical_native_four_fibre_all_odd_exposed_edge.md) | proved | `BGS-TRACE-610`, `BGS-TRACE-613` | `EXT-POPESCU-2023` | 0 |
 | [BGS-TRACE-619](../mathematics/fixed-map/physical_native_assignment_deficit_pressure_profile.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-615`, `BGS-TRACE-616`, `BGS-TRACE-617` | None registered | 3 |
-| [BGS-TRACE-620](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_crossover.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-616`, `BGS-TRACE-619` | None registered | 1 |
+| [BGS-TRACE-620](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_crossover.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-616`, `BGS-TRACE-619` | None registered | 2 |
 | [BGS-TRACE-621](../mathematics/fixed-map/physical_native_signed_soft_assignment_variation.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-616` | None registered | 2 |
-| [BGS-TRACE-622](../mathematics/fixed-map/physical_native_signed_joint_assignment_certificate.md) | proved | `BGS-TRACE-615`, `BGS-TRACE-616`, `BGS-TRACE-619`, `BGS-TRACE-621` | None registered | 0 |
-| [BGS-TRACE-623](../mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-617`, `BGS-TRACE-619`, `BGS-TRACE-620` | `EXT-POPESCU-2023`, `EXT-PP-1990` | 2 |
+| [BGS-TRACE-622](../mathematics/fixed-map/physical_native_signed_joint_assignment_certificate.md) | proved | `BGS-TRACE-615`, `BGS-TRACE-616`, `BGS-TRACE-619`, `BGS-TRACE-621` | None registered | 1 |
+| [BGS-TRACE-623](../mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-617`, `BGS-TRACE-619`, `BGS-TRACE-620` | `EXT-POPESCU-2023`, `EXT-PP-1990` | 3 |
 | [BGS-TRACE-624](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-621`, `BGS-TRACE-623` | None registered | 2 |
 | [BGS-TRACE-625](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-624` | None registered | 0 |
-| [BGS-TRACE-626](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-623`, `BGS-TRACE-624` | None registered | 0 |
+| [BGS-TRACE-626](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-623`, `BGS-TRACE-624` | None registered | 1 |
+| [BGS-TRACE-627](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-620`, `BGS-TRACE-623` | None registered | 0 |
+| [BGS-TRACE-628](../mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) | proved | `BGS-TRACE-616`, `BGS-TRACE-617`, `BGS-TRACE-622`, `BGS-TRACE-626` | None registered | 0 |

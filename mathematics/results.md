@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**691 registered claims: 599 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**693 registered claims: 601 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (582 claims)
+### TRACE family (584 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1817,5 +1817,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-624` | **PROVED** | Actual angular phase independence conditional on the labelled critical encounter array |
 | `BGS-TRACE-625` | **PROVED** | Exact Wiener transport of actual geometric sector harmonics |
 | `BGS-TRACE-626` | **PROVED** | Actual phase decoupling from the full labelled comparison matrix at the quantum radius |
+| `BGS-TRACE-627` | **PROVED** | Logarithmic longest-encounter law and lattice Gumbel subsequences |
+| `BGS-TRACE-628` | **PROVED** | Pressure cost of complete orbit matching and phase-data reconstruction obstruction |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
