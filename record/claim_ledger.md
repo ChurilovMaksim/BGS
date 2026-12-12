@@ -2095,3 +2095,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-623.** The transverse Gibbs-pair limit fixes the Weibull minimum-distance constant and asynchronous Poisson mark intensities in the absolute rooted law. The orbit geometry is not a quantum spacing or signed phase result.
+
+
+**TRACE-624.** Both actual rooted phases decouple from the full labelled rare-encounter array in fixed harmonics in the normalized absolute law. Polynomial raw bounds apply to fixed finite smooth probes, not the full hard trace-scale comparison.

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "fe0f31a99ef69b9a231fb7747a3f78919d9b0002",
+ "source_blob_sha": "e23808cebcd087a430915db7829f8161b777001f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24137,6 +24137,34 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-624",
+   "title": "Actual angular phase independence conditional on the labelled critical encounter array",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual complex rooted orbit weights at the literal kick and critical asynchronous sparse radius. All fixed nonzero angular harmonics decouple in conditional L1 from the complete labelled array under normalized absolute pair weight. Fixed smooth probes also have a polynomial raw Wiener bound. The full hard-array remainder is o(Z_m^2), not o(N), and gives no quantum spectral law.",
+   "evidence": [
+    "evidence/executions/20261212/native-actual-phase-encounter-array/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_actual_phase_encounter_array.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 0
    },
    "methods": [
