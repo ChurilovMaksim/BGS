@@ -17917,6 +17917,50 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the actual unaveraged original trace a Gram bound gives an all-start interval estimate of size N^3/log(N) on macroscopic bands. Exact same-dimension, same-determinant scalar-prefix comparison spectra saturate the leading bound or have O(N^2) band energy; comparisons are not the physical quantization or an asymptotic counterexample."
+    },
+    {
+      "id": "BGS-TRACE-633",
+      "title": "Exact Floquet clock-band transition and canonical pair bounds on 93 literal dimensions",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_finite_floquet_clock_transition.md",
+      "dependencies": [
+        "BGS-TRACE-631"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/floquet-transition-and-overlap/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_floquet_clock_transition.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original pinned operator at tau=10^-80. The bound runs over 93 specified finite odd dimensions and uses the exact Floquet slow generator and orthogonal return slabs. The canonical CUE-subtracted statistic is greater than 60 at all 93; 89 normalized raw bands are below .58. No fixed-coupling asymptotic inference."
+    },
+    {
+      "id": "BGS-TRACE-634",
+      "title": "Orthogonal-overlap transport past isolated Floquet spectral slabs",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_finite_floquet_overlap_transport.md",
+      "dependencies": [
+        "BGS-TRACE-633"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/floquet-transition-and-overlap/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_floquet_overlap_transport.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original pinned operator at tau=10^-80, the eight exact selected dimensions at periods 201 to 208. Allows interlacing spectral slabs via orthogonal-overlap coupling. Strict finite canonical bound .022 at period 207, not evidence by itself for or against the fixed-coupling asymptotic."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
