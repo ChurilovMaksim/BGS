@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**815 maintained proof notes; 10 topic views; 663 core claim IDs.**
+**816 maintained proof notes; 10 topic views; 664 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 571 |
+| proved | 572 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 613 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 614 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -452,6 +452,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Off-balanced fixed coefficients of the actual forward trace logarithm](../mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md) | `BGS-TRACE-489` (proved) |
 | [Independent branch phases, and the local coordinate field of the unchanged unitary](../mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md) | `BGS-TRACE-557` (proved) |
 | [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
+| [Signed cancellation for four separated links in a fixed classical half-density cell](../mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) | `BGS-TRACE-599` (proved) |
 | [The exact exponential rate of positive Gabor path variation in each native periodic tube](../mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) | `BGS-TRACE-572` (proved) |
 | [Near-quantum-resolution true periodic shadows at Heisenberg clocks: absolute Gabor path variation](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | `BGS-TRACE-556` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
