@@ -2164,3 +2164,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-650.** Original physical map at the stated quantum radius. The signed generating function over every finite natural break number, with weight t sqrt(N)/m per break, converges analytically on a fixed small t disk to the explicit sinh quotient. Four root-of-unity projections give the first nonzero scaled limits in each residue. This does not evaluate weight one, include unmatched pairs, or estimate the unmasked square trace.
+
+
+**TRACE-651.** Original, zero-boundary-phase unitary for fixed literal coupling and odd dimensions. Powers of the dimension are saved in the complete trace beyond the absolute-pressure logarithmic prefix, non-effectively. This improves the coefficient, not the order, in the all-start Heisenberg-band bound; it does not yield pointwise Heisenberg-scale power or Sine₂.

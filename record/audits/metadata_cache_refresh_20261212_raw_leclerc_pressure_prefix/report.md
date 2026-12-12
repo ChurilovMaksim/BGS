@@ -1,0 +1,14 @@
+# Pinned Fourier-decay input for BGS-TRACE-651
+
+**Checked 12 December 2026.** Gaétan Leclerc, [*Fourier decay of equilibrium states and the Fibonacci Hamiltonian*](https://arxiv.org/pdf/2507.23731v2), arXiv:2507.23731v2, 81 pages, author preprint. The [arXiv version history](https://arxiv.org/abs/2507.23731) records 31 July 2025 for v1 and 1 July 2026 for v2. This review refers to the **v2** theorem numbering and PDF pages, not to v1. Direct statement and hypothesis review; no local PDF hash or re-proof of the external paper is claimed.
+
+## Imported content
+
+* Definition 3.1 and Theorem 3.1 (PDF p. 21): on a smooth surface basic set, an equilibrium state of a Hölder potential satisfying the indicated quantitative temporal-distance nonconcentration (QNL) has power Fourier decay against real \(C^{1+\alpha}\) phases. The phase norm and reciprocal lower bound on its unstable derivative over the support of the amplitude may grow together as a sufficiently small power of the frequency. The constant is allowed to depend on the fixed Hölder amplitude, but not on a phase obeying this constraint. The technical theorem, rather than just the maximal-entropy statement in §1, is needed.
+* Propositions 4.1–4.2, Definition 4.1 and Theorem 4.3 (PDF pp. 34–35): for the area-preserving smooth surface map, nonsmooth stable direction yields the one-sided temporal-distance obstruction used in Theorem 4.3, and the unstable Jacobian observable has the requisite directional regularity. Together these give QNL for the equilibrium in question. The expansion and regularity exponent in this step need not equal the amplitude exponent used in Theorem 3.1.
+
+## Internal hypothesis and scope checks
+
+The actual stationary map and its inverse are smooth area-preserving Anosov diffeomorphisms on the closed torus, each mixing by the linear conjugacy. The full torus is a basic set. The project shows that both invariant lines being \(C^2\) would force constant periodic unstable exponent by an invariant torsion-free connection; the literal distinct periodic exponents rule this out. Choose the time direction with nonsmooth stable line. Area preservation identifies both half-potential equilibria, without identifying this law with area or maximal entropy.
+
+The project obtains the linear amplitude-norm bound by uniform boundedness on each fixed compact-support Hölder space. Fixed patch lifts and cutoffs permit the periodic, circle-valued action phases at integer frequency. The growing-word derivative and norm bounds, true homoclinic phase and Jacobian ratios, shortened-time periodic comparison, weighted translation square, and clock Gram estimate are all internal. The external theorem by itself gives no quantum trace statement, numerical cutoff, Heisenberg-scale cancellation or spectral law. The claimed constants are existential.
