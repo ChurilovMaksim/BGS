@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**913 maintained proof notes; 10 topic views; 719 core claim IDs.**
+**917 maintained proof notes; 10 topic views; 720 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 627 |
+| proved | 628 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 711 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 715 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -562,6 +562,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Beyond the physical pressure clock: a power saving for the raw pinned trace](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | `BGS-TRACE-651` (proved) |
 | [Raw Heisenberg cancellation with a synchronized analytic observation at every step](../mathematics/fixed-map/physical_native_raw_synchronized_analytic.md) | Consult proof and full ledger |
 | [A raw diagonal law for synchronized products in the true Heisenberg band](../mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) | `BGS-TRACE-652` (proved) |
+| [A polynomial floor on the whole raw signed pair sum](../mathematics/fixed-map/physical_native_raw_synchronized_polynomial_floor.md) | `BGS-TRACE-655` (proved) |
+| [A polylogarithmic observation window suffices for the raw diagonal law](../mathematics/fixed-map/physical_native_raw_synchronized_sparse_schedule.md) | Consult proof and full ledger |
+| [Vanishing synchronized damping by exact Weyl escape; a bare obstruction](../mathematics/fixed-map/physical_native_raw_synchronized_vanishing.md) | Consult proof and full ledger |
+| [Direct logarithmic Weyl escape for analytic synchronized observables](../mathematics/fixed-map/physical_native_raw_synchronized_weyl_escape.md) | Consult proof and full ledger |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
