@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**709 registered nodes; 1514 direct prerequisite edges.**
+**711 registered nodes; 1519 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -707,7 +707,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-626](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-623`, `BGS-TRACE-624` | None registered | 5 |
 | [BGS-TRACE-627](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-620`, `BGS-TRACE-623` | None registered | 0 |
 | [BGS-TRACE-628](../mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) | proved | `BGS-TRACE-616`, `BGS-TRACE-617`, `BGS-TRACE-622`, `BGS-TRACE-626` | None registered | 3 |
-| [BGS-TRACE-629](../mathematics/fixed-map/physical_native_dense_phase_sharp_information_exponent.md) | proved | `BGS-TRACE-623`, `BGS-TRACE-625`, `BGS-TRACE-626`, `BGS-TRACE-628` | None registered | 4 |
+| [BGS-TRACE-629](../mathematics/fixed-map/physical_native_dense_phase_sharp_information_exponent.md) | proved | `BGS-TRACE-623`, `BGS-TRACE-625`, `BGS-TRACE-626`, `BGS-TRACE-628` | None registered | 5 |
 | [BGS-TRACE-630](../mathematics/fixed-map/physical_native_dense_phase_maximal_runs.md) | proved | `BGS-TRACE-622`, `BGS-TRACE-626`, `BGS-TRACE-628` | None registered | 2 |
 | [BGS-TRACE-631](../mathematics/fixed-map/physical_native_literal_canonical_pair_discrepancy.md) | proved | None registered | None registered | 4 |
 | [BGS-TRACE-632](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-631` | None registered | 0 |
@@ -716,10 +716,12 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-635](../mathematics/fixed-map/physical_native_transverse_bilinear_critical_flags.md) | proved | `BGS-TRACE-623` | None registered | 1 |
 | [BGS-TRACE-636](../mathematics/fixed-map/physical_native_transverse_bilinear_weak_pressure_crossover.md) | proved | `BGS-TRACE-635` | None registered | 0 |
 | [BGS-TRACE-637](../mathematics/fixed-map/physical_native_dense_phase_joint_reconstruction.md) | proved | `BGS-TRACE-626`, `BGS-TRACE-628`, `BGS-TRACE-629` | None registered | 3 |
-| [BGS-TRACE-638](../mathematics/fixed-map/physical_native_dense_phase_joint_bootstrap.md) | proved | `BGS-TRACE-629`, `BGS-TRACE-637` | None registered | 0 |
+| [BGS-TRACE-638](../mathematics/fixed-map/physical_native_dense_phase_joint_bootstrap.md) | proved | `BGS-TRACE-629`, `BGS-TRACE-637` | None registered | 1 |
 | [BGS-TRACE-639](../mathematics/fixed-map/physical_native_dense_phase_two_angles_full.md) | proved | `BGS-TRACE-629`, `BGS-TRACE-637` | None registered | 0 |
-| [BGS-TRACE-640](../mathematics/fixed-map/physical_native_dense_phase_natural_support.md) | proved | `BGS-TRACE-626`, `BGS-TRACE-629`, `BGS-TRACE-637` | None registered | 2 |
+| [BGS-TRACE-640](../mathematics/fixed-map/physical_native_dense_phase_natural_support.md) | proved | `BGS-TRACE-626`, `BGS-TRACE-629`, `BGS-TRACE-637` | None registered | 4 |
 | [BGS-TRACE-641](../mathematics/fixed-map/physical_native_dense_phase_signed_palette.md) | proved | `BGS-TRACE-630`, `BGS-TRACE-640` | None registered | 1 |
 | [BGS-TRACE-642](../mathematics/fixed-map/physical_native_literal_parabolic_canonical_lower.md) | proved | `BGS-TRACE-631`, `BGS-TRACE-634` | None registered | 1 |
 | [BGS-TRACE-643](../mathematics/fixed-map/physical_native_literal_signed_carry_turns.md) | proved | `BGS-TRACE-631`, `BGS-TRACE-633`, `BGS-TRACE-634`, `BGS-TRACE-642` | None registered | 0 |
 | [BGS-TRACE-644](../mathematics/fixed-map/physical_native_dense_phase_natural_run_minimum.md) | proved | `BGS-TRACE-601`, `BGS-TRACE-630`, `BGS-TRACE-640`, `BGS-TRACE-641` | None registered | 0 |
+| [BGS-TRACE-645](../mathematics/fixed-map/physical_native_dense_phase_occupation_interaction.md) | proved | `BGS-TRACE-629`, `BGS-TRACE-638`, `BGS-TRACE-640` | None registered | 1 |
+| [BGS-TRACE-646](../mathematics/fixed-map/physical_native_dense_phase_adaptive_hall.md) | proved | `BGS-TRACE-640`, `BGS-TRACE-645` | None registered | 0 |

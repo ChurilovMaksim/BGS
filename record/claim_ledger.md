@@ -2148,3 +2148,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-644.** Original pinned physical map at radius N^(-1/2), with every integer k from 3 to c log m. For the entire natural minimum-break threshold the sign is negative exactly at k=3 mod 4; exact-level sign is positive for even k and k=9, negative at other odd k. Includes precise signed leading coefficients, whole events with no phase-adapted selection, and distinct-primitive versions. This does not evaluate the full signed trace or give an eigenangle limit.
+
+
+**TRACE-645.** Original physical map at the stated near-quantum cell meshes. A mixed phase from two genuine homoclinic pulses survives every occupation twist, giving strong signed cancellation through full histograms. Includes the natural equal-cell perfect-matching subclass; does not decide the exact full metric Hall event or the unmasked trace.
+
+**TRACE-646.** The normalized geometric phase bound persists under the stated adaptive exact observed Hall cardinalities, sparse row reveals and both low-degree shores, even with full occupation data and the other root. This is a query-budget statement, not an algorithm for all Hall inequalities or a trace-scale bound.
