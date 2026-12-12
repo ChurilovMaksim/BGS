@@ -2038,3 +2038,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-604.** Directed polygons and finite-resolution row separation control all selected separated cycle profiles, not only transpositions, with the stated signed logarithmic and higher-cut bounds. Fixed cuts and the full spectral law are outside the claim.
+
+
+**TRACE-605.** The selected intrinsic-cell cancellation results are uniform for the explicit radius-nine real symbol family at fixed $|\tau|\le 10^{-28}$, including zero. No blanket analytic-map, winding-statistic or full form-factor transfer.

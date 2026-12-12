@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**823 maintained proof notes; 10 topic views; 669 core claim IDs.**
+**824 maintained proof notes; 10 topic views; 670 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 577 |
+| proved | 578 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 621 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 622 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -464,6 +464,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
 | [Interleaved two swaps: exact winding, an exclusion threshold, and the mass above it](../mathematics/fixed-map/physical_native_interleaved_winding_threshold.md) | `BGS-TRACE-598` (proved) |
 | [Two Gaussian graphs and vanishing signed mass in the intrinsic hard cell](../mathematics/fixed-map/physical_native_intrinsic_cell_two_graphs.md) | `BGS-TRACE-600` (proved) |
+| [A uniform finite-symbol family for intrinsic separated-cell cancellation](../mathematics/fixed-map/physical_native_intrinsic_family_scope.md) | `BGS-TRACE-605` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
 | [Literal first return energy near the compatible mesh, including Heisenberg clocks](../mathematics/fixed-map/physical_native_literal_first_energy_near_mesh.md) | `BGS-TRACE-570` (proved) |
 | [The literal three-clock joint law to certified bounded resolution](../mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md) | `BGS-TRACE-517` (proved) |
