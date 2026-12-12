@@ -2161,3 +2161,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-649.** Original pinned map at literal fixed coupling, every fixed quantum radius R/sqrt(N), exact binary metric Hall decision and no phase-adapted selection. Signed mass on the whole perfectly matchable event divided by its own absolute mass is bounded by exp(-m^(G_* - o(1))), with polynomial joint harmonics and scoped adaptive deletion/cardinality queries. No absolute o(N), unmasked trace, or Floquet eigenangle law follows.
+
+
+**TRACE-650.** Original physical map at the stated quantum radius. The signed generating function over every finite natural break number, with weight t sqrt(N)/m per break, converges analytically on a fixed small t disk to the explicit sinh quotient. Four root-of-unity projections give the first nonzero scaled limits in each residue. This does not evaluate weight one, include unmatched pairs, or estimate the unmasked square trace.

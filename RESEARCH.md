@@ -45,6 +45,7 @@ The [natural broken-run thresholds](mathematics/fixed-map/physical_native_dense_
 The [occupation interaction bound](mathematics/fixed-map/physical_native_dense_phase_occupation_interaction.md) gives natural signed cancellation in the equal-cell matching subclass; an [adaptive Hall bound](mathematics/fixed-map/physical_native_dense_phase_adaptive_hall.md) quantifies which additional exact tests can be retained.
 The [weak-kick repeated-turn law](mathematics/fixed-map/physical_native_weak_kick_zero_free_turns.md) and [quantum quartic defect](mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md) are asymptotic in a different, explicitly changing-coupling regime.
 The [whole exact metric matching event](mathematics/fixed-map/physical_native_dense_phase_exact_matching.md) now has its own relative cancellation estimate at the quantum radius, distinct from equal-cell matching and from the full trace.
+The [all-natural-break analytic law](mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) sums all finite break counts at a small break weight, including all four residue projections; weight one lies outside the result.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
