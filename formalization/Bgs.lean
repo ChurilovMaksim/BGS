@@ -316,3 +316,5 @@ import Bgs.LineIHorocycleSummable
 import Bgs.LineNSpanArith
 
 import Bgs.Mathlib
+
+import Bgs.NativeFourFibreHomometryGuard

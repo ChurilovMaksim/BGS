@@ -2056,3 +2056,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-610.** The exact four-fibre signed cross-color expression is arithmetically nonzero in the stated odd-dimensional nondegenerate regime at nonzero real algebraic coupling. Finite opposite signs do not give an asymptotic lower bound or the full spectral law.
+
+
+**TRACE-611.** The four compatible fibres project complete factorial clock sums onto the nonzero total color. Synthetic simple odd-dimensional spectra with identical squared traces at every clock separate the cubic test. Neither BGS comparison is established.
