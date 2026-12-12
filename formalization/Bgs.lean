@@ -15,6 +15,9 @@ import Bgs.NativeShadowMonodromyGuard
 import Bgs.CoordinateWindingShadowGuard
 import Bgs.NativeSecondClockDephasingGuard
 import Bgs.NativeMixedClockSeamGuard
+import Bgs.HyperbolicWeylMeanSandwichGuard
+import Bgs.NativeFirstEnergyNearMeshGuard
+import Bgs.NativeRecurrentMeshMomentGuard
 import Bgs.NativeDihedralResonance
 import Bgs.NativeSubleadingResonance
 import Bgs.NativeFourSheetLaw

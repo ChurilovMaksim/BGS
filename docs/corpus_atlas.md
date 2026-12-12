@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**800 maintained proof notes; 10 topic views; 648 core claim IDs.**
+**806 maintained proof notes; 10 topic views; 654 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 556 |
+| proved | 562 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 598 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 604 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -218,6 +218,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Orbit sums, rather than small tails, suffice: an open dense class of analytic modular Weyl kicks](../mathematics/fixed-map/hyperbolic_modular_weyl_orbit_sum_damping.md) | `BGS-TRACE-548` (proved) |
 | [Fixed-time limits for a general hyperbolic cat map](../mathematics/fixed-map/hyperbolic_short_time_limit.md) | `BGS-TRACE-132` (proved) |
 | [A finite Weyl uncertainty alternative for every hyperbolic toral automorphism](../mathematics/fixed-map/hyperbolic_weyl_fourier_uncertainty_and_routing.md) | `BGS-TRACE-546` (proved) |
+| [A mean trace-norm sandwich: compatible correlation laws down to the grid exponent](../mathematics/fixed-map/hyperbolic_weyl_mean_sandwich_near_mesh.md) | `BGS-TRACE-568` (proved) |
+| [A twist character costs polynomial frequency after a two-sided transfer sandwich](../mathematics/fixed-map/hyperbolic_weyl_sandwiched_twist_frequency.md) | `BGS-TRACE-566` (proved) |
 | [Escape before wrapping: a sub-Heisenberg compatible fourth-moment horizon](../mathematics/fixed-map/hyperbolic_weyl_subheisenberg_escape.md) | `BGS-TRACE-549` (proved) |
 | [A polylogarithmic compatible fourth-moment horizon from wrapped irrational strips](../mathematics/fixed-map/hyperbolic_weyl_wrapped_strip_polylog_escape.md) | `BGS-TRACE-550` (proved) |
 | [Bare cat projective orders and finite void bounds for the index-seven cover](../mathematics/fixed-map/index_seven_pell_void_20261129.md) | Consult proof and full ledger |
@@ -423,6 +425,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [On the true native Heisenberg scale the clean force region discards low-complexity partial reorders in absolute path mass](../mathematics/fixed-map/physical_native_clean_partial_reorders.md) | `BGS-TRACE-477` (proved) |
 | [Exponentially small remote dipole bins of the genuine unit-charge coherent subtotal](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | `BGS-TRACE-470` (proved) |
 | [Prime-power and composite arithmetic obstruction for any exact signed native occupation pattern](../mathematics/fixed-map/physical_native_composite_unit_crt_residue.md) | `BGS-TRACE-463` (proved) |
+| [Microscopic statistics of compatible returns in exponentially shrinking twist rectangles](../mathematics/fixed-map/physical_native_conditional_microscopy_exponential_twists.md) | `BGS-TRACE-567` (proved) |
 | [Exact coordinate monomial rigidity at every nonzero algebraic kick](../mathematics/fixed-map/physical_native_coordinate_monomial_rigidity.md) | `BGS-TRACE-455` (proved) |
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
@@ -456,6 +459,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
+| [Literal first return energy near the compatible mesh, including Heisenberg clocks](../mathematics/fixed-map/physical_native_literal_first_energy_near_mesh.md) | `BGS-TRACE-570` (proved) |
 | [The literal three-clock joint law to certified bounded resolution](../mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md) | `BGS-TRACE-517` (proved) |
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
 | [Actual Floquet gap and eigenstate law marked by the coherent boundary echo](../mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md) | `BGS-TRACE-532` (proved) |
@@ -469,6 +473,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A graded singular spectrum for an original one-step coordinate-offset channel](../mathematics/fixed-map/physical_native_offset_graded_singular_hierarchy.md) | `BGS-TRACE-554` (proved) |
 | [Exactly two mass exponents in every fixed native offset block](../mathematics/fixed-map/physical_native_offset_schatten_bifurcation.md) | `BGS-TRACE-559` (proved) |
 | [The unregularized one-link forward/reverse determinant and its Gaussian factor](../mathematics/fixed-map/physical_native_one_link_oriented_determinant.md) | `BGS-TRACE-563` (proved) |
+| [The exact compatible-grid resolution for literal fixed-dimensional projective Haar](../mathematics/fixed-map/physical_native_optimal_conditional_twist_mesh.md) | `BGS-TRACE-569` (proved) |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
@@ -477,6 +482,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Finite physical seam arcs: a linear-order flatness theorem](../mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md) | `BGS-TRACE-499` (proved) |
 | [Mixed native traces: protected cycle-type coherence and a boson–fermion return gap](../mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md) | `BGS-TRACE-510` (proved) |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
+| [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
 | [An unrestricted rough-mask optimum has a two-sided cusp at the bare map](../mathematics/fixed-map/physical_native_rough_mask_cusp.md) | `BGS-TRACE-555` (proved) |
