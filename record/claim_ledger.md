@@ -2050,3 +2050,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-608.** A growing even separated cap family has exponentially large positive signed subtotal; the exact adjacent completion is exponentially small by its direct product, despite all $2^S$ constituent signs at the large scale. Unitarity identifies the leading negative complement but does not estimate the completed $O(N)$ spectral scale.
+
+
+**TRACE-609.** Connected localized forward relinkings preserve the two-bit parity. The exact finite index and possible large-valence circulation are distinguished; the excluded cross-color absolute fraction is $3/4+O(N^{-2})$, not a signed lower.

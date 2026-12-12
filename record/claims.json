@@ -17325,6 +17325,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual pinned odd-dimensional Heisenberg band, growing even S of selected separated disjoint transpositions, stable cap and its literal adjacent full-turn completion. All 2^S signed cap/strip patterns have leading alternating size exp((3/8+o(1))S log N); direct completed sum is exponentially small. The entire true complement of the positive selected cap is negative at that leading order. No implication for the full O(N) trace scale or unselected individual signs."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-609",
+      "title": "Primitive winding quotient and positive cross-color mass beyond local forward relinkings",
+      "source": "mathematics/fixed-map/physical_native_general_relinking_winding.md",
+      "dependencies": [
+        "BGS-TRACE-598",
+        "BGS-TRACE-602",
+        "BGS-TRACE-604"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-general-relinking-winding/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_general_relinking_winding.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual fixed map and connected forward relinking. Exact normalized integer winding quotient and abstract finite image index for zero circulation; a precise correction for winding cycles. Cross-color absolute primitive pair fraction 3/4+O(N^-2), outside all localized forward reconnections with zero parity circulation. Arbitrary short jumps can wind at valence of order sqrt N. No signed mass or unrestricted spectral law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
