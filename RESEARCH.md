@@ -9,6 +9,7 @@ The [interleaved winding identity](mathematics/fixed-map/physical_native_interle
 The [intrinsic action-cell result](mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) gives fixed-map signed cancellation on an all-separated class with macroscopic links, without replacing the actual amplitude by a bare or randomized one.
 The [two-graph refinement](mathematics/fixed-map/physical_native_intrinsic_cell_two_graphs.md) makes this selected signed subtotal vanish without dividing by the dimension.
 The [growing transposition result](mathematics/fixed-map/physical_native_many_separated_transpositions.md) includes all separated single-cycle matchings under a quantified common separation.
+The [eight-cut winding theorem](mathematics/fixed-map/physical_native_eight_cut_winding.md) exposes a separate arithmetic multiplicity and minimal-piece obstruction in clustered reconnections.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

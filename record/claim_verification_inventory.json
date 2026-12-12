@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "349454e3938cd1d3fa0d6cc396c13ce52505e24c",
+ "source_blob_sha": "6de257dbdaf75a019a7136f7b524e925c6fabb08",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23503,6 +23503,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_many_transpositions.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-602",
+   "title": "Eight-cut winding, hidden recurrences and an exact four-to-seven orbit matching change",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map, connected four-transposition eight-cut reconnection at Heisenberg clocks. Winding detects aligned equality, not alternate rotations. In the stated two-paired-lag families a one-date change moves the minimum forward translated-piece count from four to seven and the rooted absolute mass scale from N^-3 to N^-4 up to the tiny exponents. No signed trace or universality claim.",
+   "evidence": [
+    "evidence/executions/20261212/native-eight-cut-winding/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_eight_cut_winding.py"
    ],
    "formalization": [],
    "receipt_counts": {
