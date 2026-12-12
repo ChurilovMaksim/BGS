@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "447b8b78a701d036beb3cf1aef46ae0f30bab47d",
+ "source_blob_sha": "2723b2dd10cfd034948fea1e483cd2686b1c065e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23799,6 +23799,34 @@
     "finite_control",
     "independent_review",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-612",
+   "title": "Sub-Heisenberg signed completion for all feasible separated transposition orders",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and common growing separation. Completing the stable caps over every feasible even disjoint-transposition order gives O(N^(4/5)) signed variation after source summation. The exponentially large inner class is compensated within this selected union. Close cuts, general reconnections, the unselected signed trace, and the spectral law are not controlled.",
+   "evidence": [
+    "evidence/executions/20261212/native-all-orders-cap-completion/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_all_orders_cap_completion.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
