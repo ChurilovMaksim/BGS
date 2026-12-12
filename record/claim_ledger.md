@@ -2118,3 +2118,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-631.** Finite bounds at the literal fixed kick and original boundary pin, with R=105 and R=108 in two specified exact odd dimensions. Includes all positive canonical clocks, the full CUE subtraction, and independent rational certificates. Not a fixed-coupling asymptotic or a record-largest-dimension claim.
 
 **TRACE-632.** For the actual unaveraged original trace a Gram bound gives an all-start interval estimate of size N^3/log(N) on macroscopic bands. Exact same-dimension, same-determinant scalar-prefix comparison spectra saturate the leading bound or have O(N^2) band energy; comparisons are not the physical quantization or an asymptotic counterexample.
+
+
+**TRACE-633.** Original pinned operator at tau=10^-80. The bound runs over 93 specified finite odd dimensions and uses the exact Floquet slow generator and orthogonal return slabs. The canonical CUE-subtracted statistic is greater than 60 at all 93; 89 normalized raw bands are below .58. No fixed-coupling asymptotic inference.
+
+**TRACE-634.** Original pinned operator at tau=10^-80, the eight exact selected dimensions at periods 201 to 208. Allows interlacing spectral slabs via orthogonal-overlap coupling. Strict finite canonical bound .022 at period 207, not evidence by itself for or against the fixed-coupling asymptotic.

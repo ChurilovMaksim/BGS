@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**870 maintained proof notes; 10 topic views; 697 core claim IDs.**
+**872 maintained proof notes; 10 topic views; 699 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 605 |
+| proved | 607 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 668 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 670 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -461,6 +461,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Independent small-dimension check of the compatible-boundary second-order damping](../mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md) | `BGS-TRACE-540` (proved) |
 | [The compatible fourth-return FGR form has sharp all-vector scale N⁻²](../mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md) | `BGS-TRACE-541` (proved) |
 | [Finite-clock dimension dephasing: every stage, and the complete seven-stage second-clock law](../mathematics/fixed-map/physical_native_finite_dimension_action_filtration.md) | `BGS-TRACE-507` (proved) |
+| [Exact Floquet slabs: loss of coherent return across a finite 93-period corridor](../mathematics/fixed-map/physical_native_finite_floquet_clock_transition.md) | `BGS-TRACE-633` (proved) |
+| [Overlapping return clusters: an actual transport bound through the period 207 case](../mathematics/fixed-map/physical_native_finite_floquet_overlap_transport.md) | `BGS-TRACE-634` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [The complete one-particle unequal-occupation shell cancels in the original fixed-map form factor](../mathematics/fixed-map/physical_native_first_unequal_shell.md) | `BGS-TRACE-451` (proved) |
 | [A positive information budget for native force discrepancies at arbitrary growing clocks](../mathematics/fixed-map/physical_native_force_information_budget.md) | `BGS-TRACE-482` (proved) |
