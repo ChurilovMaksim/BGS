@@ -2059,3 +2059,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-611.** The four compatible fibres project complete factorial clock sums onto the nonzero total color. Synthetic simple odd-dimensional spectra with identical squared traces at every clock separate the cubic test. Neither BGS comparison is established.
+
+
+**TRACE-612.** The exact cap completion extends to all feasible even orders at the common growing separation. The sum of magnitudes of signed schedule subtotals is O(N^(4/5)), without bounding the absolute product mass or the unselected part of the trace.

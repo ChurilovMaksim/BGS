@@ -19,6 +19,7 @@ The [growing stable-cap completion](mathematics/fixed-map/physical_native_expone
 The [general relinking winding theorem](mathematics/fixed-map/physical_native_general_relinking_winding.md) exposes the cross-color absolute mass that cannot be reached by localized zero-circulation reconnections.
 The [four-fibre identity](mathematics/fixed-map/physical_native_four_fibre_cross_color.md) gives a concrete signed comparison for this complementary class and proves its exact finite arithmetic nonvanishing under the stated conditions.
 The [factorial projection](mathematics/fixed-map/physical_native_four_fibre_factorial_projection.md) extends the exact comparison to every fixed order and gives an explicit synthetic obstruction to deducing cubic comparison from all pair clocks.
+The [all-feasible-order strengthening](mathematics/fixed-map/physical_native_all_orders_cap_completion.md) localizes this cancellation to sub-Heisenberg additive precision within the full selected separated-transposition union.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

@@ -17398,6 +17398,28 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "All-order arithmetic identity for zero-sum factorial clock tuples. A synthetic simple odd-dimensional quadruple has identical squared traces at every clock and a nonzero admissible cubic comparison. No asymptotic comparison for the BGS fibres or the Haar mean."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-612",
+      "title": "Sub-Heisenberg signed completion for all feasible separated transposition orders",
+      "source": "mathematics/fixed-map/physical_native_all_orders_cap_completion.md",
+      "dependencies": [
+        "BGS-TRACE-608"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-all-orders-cap-completion/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_all_orders_cap_completion.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and common growing separation. Completing the stable caps over every feasible even disjoint-transposition order gives O(N^(4/5)) signed variation after source summation. The exponentially large inner class is compensated within this selected union. Close cuts, general reconnections, the unselected signed trace, and the spectral law are not controlled."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
