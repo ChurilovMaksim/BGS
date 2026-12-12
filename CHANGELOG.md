@@ -740,3 +740,5 @@ The permanent correction/retraction record is `record/retractions.md`.
 - Added TRACE-614: complete global date assignments in the physical absolute pair measure at a fixed metric tolerance.
 
 - Added TRACE-615: sharp absolute chronology complexity in the case of polynomial radii, including the selected-cap scale.
+
+- Added TRACE-616: the equal sharp exponent for unsupported dates and the optimal injective deficit at the physical quantum radius.

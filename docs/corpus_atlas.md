@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**836 maintained proof notes; 10 topic views; 680 core claim IDs.**
+**839 maintained proof notes; 10 topic views; 681 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 588 |
+| proved | 589 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 634 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 637 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -502,6 +502,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |
 | [Finite physical seam arcs: a linear-order flatness theorem](../mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md) | `BGS-TRACE-499` (proved) |
 | [Mixed native traces: protected cycle-type coherence and a boson–fermion return gap](../mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md) | `BGS-TRACE-510` (proved) |
+| [Exact pressure exponent for the optimal injective deficit at the quantum radius](../mathematics/fixed-map/physical_native_quantum_radius_exact_injective_deficit.md) | `BGS-TRACE-616` (proved) |
+| [Pressure law for unsupported dates at the quantum radius and almost-full assignments](../mathematics/fixed-map/physical_native_quantum_radius_pressure_deficit.md) | Consult proof and full ledger |
+| [An absolute assignment obstruction at the physical quantum radius](../mathematics/fixed-map/physical_native_quantum_radius_rare_centers.md) | Consult proof and full ledger |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "235319dadd66d2b5ae24b88e309d49e3f44a7efd",
+ "source_blob_sha": "6f400a88e5f4e1643fd82ce7379ff774cf7108b7",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23906,6 +23906,35 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-616",
+   "title": "Equal sharp pressure exponent for unsupported dates and the optimal injective deficit at quantum radius",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "True fixed map at literal coupling and m compared to N. At distance m^(-1/2+o(1)), both unsupported dates and optimal injective matching deficit have the same explicit pressure exponent in probability under normalized absolute pair mass. Full matching fails typically while the fraction missed tends to zero. No signed sum or law of quantum eigenphases follows.",
+   "evidence": [
+    "evidence/executions/20261212/native-quantum-radius-injective-deficit/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_quantum_radius_injective_deficit.py",
+    "computations/verification/replay_native_quantum_radius_pressure_guard.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [

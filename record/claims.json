@@ -17494,6 +17494,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map and literal coupling, true growing clocks. For radii m^(-alpha+o(1)) in the stated safe polynomial range, both least chronology switch count and least transposition excess concentrate at h_mu/(1-alpha D) times m/log m; fine-neighbour counting supplies a lower outside part of that range. The result is normalized absolute pair mass, not signed cancellation or an assertion of complete matching at radius m^(-1/2)."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-616",
+      "title": "Equal sharp pressure exponent for unsupported dates and the optimal injective deficit at quantum radius",
+      "source": "mathematics/fixed-map/physical_native_quantum_radius_exact_injective_deficit.md",
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-615"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-quantum-radius-injective-deficit/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_quantum_radius_injective_deficit.py",
+        "computations/verification/replay_native_quantum_radius_pressure_guard.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "True fixed map at literal coupling and m compared to N. At distance m^(-1/2+o(1)), both unsupported dates and optimal injective matching deficit have the same explicit pressure exponent in probability under normalized absolute pair mass. Full matching fails typically while the fraction missed tends to zero. No signed sum or law of quantum eigenphases follows."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

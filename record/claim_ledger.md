@@ -2071,3 +2071,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-615.** At the stated polynomial radii the actual physical absolute pair measure gives matching minima at h_mu/(1−alpha D) times m/log m. The radius N^(−7/16) is included, with no inference for exact quantum radius or signs.
+
+
+**TRACE-616.** At the true quantum radius, the optimal injective deficit and the number of dates with no target share the same pressure exponent in the absolute root-pair measure. Full matching fails typically, despite a vanishing missed fraction. The signed contribution is not estimated.
