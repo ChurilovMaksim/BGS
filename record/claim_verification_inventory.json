@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "06b596ebf174bb2cfec9a65bc791500c23f5ef70",
+ "source_blob_sha": "1ec981f7937cdf9dee17ecaefa24d941c366f8dd",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23644,6 +23644,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_distinguished_row.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-607",
+   "title": "Incomplete action turns at actual stable walls of the original directed triangle",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated directed triangle in unflattened normalized coordinates, replacing action walls by the stated stable-label caps. The cap and two-terminal remainder have signed positive leading order N^2/M^2 for the explicit nonresonant range; adjacent complete continuation cancels at the stated stricter size. No arbitrary caps, other topologies, or full form factor.",
+   "evidence": [
+    "evidence/executions/20261212/native-triangle-stable-wall/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_triangle_movable_wall.py"
    ],
    "formalization": [],
    "receipt_counts": {
