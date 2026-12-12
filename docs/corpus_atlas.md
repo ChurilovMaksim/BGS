@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**846 maintained proof notes; 10 topic views; 684 core claim IDs.**
+**848 maintained proof notes; 10 topic views; 685 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 592 |
+| proved | 593 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 644 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 646 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -500,6 +500,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Pressure-typical orbit pairs. II: the fine-neighbor obstruction](../mathematics/fixed-map/physical_native_orbit_assignment_fine_neighbors.md) | Consult proof and full ledger |
 | [Pressure-typical orbit pairs. III: sharp matching at polynomial radii, including every date](../mathematics/fixed-map/physical_native_orbit_assignment_polynomial.md) | `BGS-TRACE-615` (proved) |
 | [Histogram lower bound for two actual periodic Gibbs samples](../mathematics/fixed-map/physical_native_orbit_histogram_anticancellation.md) | Consult proof and full ledger |
+| [Gaussian transition of the unmatched fraction at the information radius](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_crossover.md) | `BGS-TRACE-620` (proved) |
+| [Uniform information-radius profile with bounded-error log quantiles](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_uniform.md) | Consult proof and full ledger |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |

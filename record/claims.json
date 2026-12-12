@@ -17593,6 +17593,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual fixed map in normalized absolute rooted pair measure. Throughout the specified polynomial radius interval the unsupported-date exponent follows the pressure saddle, while the injective deficit has a genuinely distinct affine transport branch before merging with that exponent. Sharp threshold regimes outside the interval are separated. No signed or spectral law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-620",
+      "title": "Uniform Gaussian profile and bounded log-quantile errors at the information radius",
+      "source": "mathematics/fixed-map/physical_native_orbit_matching_gaussian_crossover.md",
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-616",
+        "BGS-TRACE-619"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-orbit-matching-gaussian-crossover/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_orbit_matching_gaussian_crossover.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual physical orbit pairs in the normalized absolute law. Unsupported and optimal injective deficit fractions acquire the same Gaussian information-radius profile, uniformly over fixed-polynomial radii with O(log(m)^(-1/2)) error. Interior radius quantiles agree up to fixed factors. Neither complete-coverage constant window nor a signed spectral statistic is asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
