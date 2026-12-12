@@ -2032,3 +2032,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-602.** The connected eight-cut winding permits hidden internal recurrence. Two rooted off-diagonal families differing in one local gap have minimal forward matching piece counts four and seven and near-sharp different powers of positive absolute mass. Neither is a signed trace estimate.
+
+
+**TRACE-603.** The actual critical degree-one Gaussian multiplier telescopes. With complete classical turns and the stated binwise variation, the signed selected mass is $o(N)$ up to physical radii $o(1/\log N)$ under the separation and one-cycle conditions. Partial turns and the full form factor remain separate.
