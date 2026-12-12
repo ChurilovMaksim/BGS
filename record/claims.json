@@ -17872,6 +17872,51 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the literal original physical map, a binary comparison pattern of maximal padded runs alone identifies a family of distinct primitive orbit pairs with a positive raw real subtotal of stretched-exponential order, exponent close to 3/4. The selected family is not typical and the lower bound is not for the unmasked trace or the spectrum."
+    },
+    {
+      "id": "BGS-TRACE-631",
+      "title": "Certified actual Heisenberg bands and canonical pair discrepancies at two enormous odd dimensions",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_literal_canonical_pair_discrepancy.md",
+      "dependencies": [],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/literal-raw-clock-and-canonical-pair/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_literal_raw_clock_bands.py",
+        "computations/verification/replay_native_literal_canonical_pair.py",
+        "computations/verification/replay_native_literal_raw_grouped_fourth.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Finite bounds at the literal fixed kick and original boundary pin, with R=105 and R=108 in two specified exact odd dimensions. Includes all positive canonical clocks, the full CUE subtraction, and independent rational certificates. Not a fixed-coupling asymptotic or a record-largest-dimension claim."
+    },
+    {
+      "id": "BGS-TRACE-632",
+      "title": "Raw all-start clock energy and the limitation of the exact logarithmic pressure prefix",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md",
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-631"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/literal-raw-clock-and-canonical-pair/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_literal_raw_clock_bands.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the actual unaveraged original trace a Gram bound gives an all-start interval estimate of size N^3/log(N) on macroscopic bands. Exact same-dimension, same-determinant scalar-prefix comparison spectra saturate the leading bound or have O(N^2) band energy; comparisons are not the physical quantization or an asymptotic counterexample."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

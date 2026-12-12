@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**866 maintained proof notes; 10 topic views; 695 core claim IDs.**
+**870 maintained proof notes; 10 topic views; 697 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 603 |
+| proved | 605 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 664 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 668 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -488,8 +488,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A uniform finite-symbol family for intrinsic separated-cell cancellation](../mathematics/fixed-map/physical_native_intrinsic_family_scope.md) | `BGS-TRACE-605` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
 | [Pressure-typical orbit pairs. X: the sharp exponential tail of limiting clump marks](../mathematics/fixed-map/physical_native_limiting_encounter_mark_tail.md) | Consult proof and full ledger |
+| [The complete canonical signed pair test at two actual odd dimensions](../mathematics/fixed-map/physical_native_literal_canonical_pair_discrepancy.md) | `BGS-TRACE-631` (proved) |
 | [Literal first return energy near the compatible mesh, including Heisenberg clocks](../mathematics/fixed-map/physical_native_literal_first_energy_near_mesh.md) | `BGS-TRACE-570` (proved) |
 | [The literal three-clock joint law to certified bounded resolution](../mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md) | `BGS-TRACE-517` (proved) |
+| [Actual raw return bands at two very large dimensions, and a finite exact-prefix witness](../mathematics/fixed-map/physical_native_literal_raw_clock_bands.md) | Consult proof and full ledger |
+| [Literal Heisenberg bands: independent audit and orbit-grouped fourth-moment improvement](../mathematics/fixed-map/physical_native_literal_raw_clock_grouped_fourth.md) | Consult proof and full ledger |
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
 | [Pressure-typical orbit pairs. XI: bounded-scale endpoint renewals for arbitrarily long encounters and a lattice extreme law](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | `BGS-TRACE-627` (proved) |
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
@@ -527,6 +530,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An absolute assignment obstruction at the physical quantum radius](../mathematics/fixed-map/physical_native_quantum_radius_rare_centers.md) | Consult proof and full ledger |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
+| [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
