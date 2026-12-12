@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**827 maintained proof notes; 10 topic views; 673 core claim IDs.**
+**829 maintained proof notes; 10 topic views; 674 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 581 |
+| proved | 582 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 625 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 627 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -459,6 +459,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed cancellation for four separated links in a fixed classical half-density cell](../mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) | `BGS-TRACE-599` (proved) |
 | [The exact exponential rate of positive Gabor path variation in each native periodic tube](../mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) | `BGS-TRACE-572` (proved) |
 | [Near-quantum-resolution true periodic shadows at Heisenberg clocks: absolute Gabor path variation](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | `BGS-TRACE-556` (proved) |
+| [Connected forward relinking: primitive winding, finite charge and circulation](../mathematics/fixed-map/physical_native_general_relinking_winding.md) | `BGS-TRACE-609` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
@@ -496,6 +497,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Mixed native traces: protected cycle-type coherence and a boson–fermion return gap](../mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md) | `BGS-TRACE-510` (proved) |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
+| [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
 | [The literal kick destroys the complete phase-space near-time-reversal micropath sector](../mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) | `BGS-TRACE-573` (proved) |
