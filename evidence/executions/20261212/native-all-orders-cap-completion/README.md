@@ -1,0 +1,3 @@
+# Fixed-map all-feasible-order cap completion checks
+
+Run `python computations/verification/replay_native_all_orders_cap_completion.py` from the repository root with assertions enabled. It replays 15,046 finite common-spacing rooted packing identities, 162 rational normalized area-model pullbacks, and the exact power arithmetic. See `exact.json`. The rational model is not a sampled orbit of the fixed map and does not certify analytic regularity. An independent proof audit checked joint measure preservation, both inverse phase coordinates, jump discontinuities across the ceiling seams and once-counted partition. The estimate is for signed schedule subtotals, not for individual magnitudes or the full form factor.

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**831 maintained proof notes; 10 topic views; 676 core claim IDs.**
+**832 maintained proof notes; 10 topic views; 677 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 584 |
+| proved | 585 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 629 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 630 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -399,6 +399,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All fixed exact marked-hole bins of the genuine kicked-cat trace](../mathematics/fixed-map/physical_native_all_fixed_multihole_derivative_norms.md) | `BGS-TRACE-452` (proved) |
 | [Every fixed unequal-occupation shell cancels in the literal signed trace square](../mathematics/fixed-map/physical_native_all_fixed_unequal_occupation_shells.md) | `BGS-TRACE-453` (proved) |
 | [Uniform linear response in every Fourier mode, and the actual maximizing source orbit](../mathematics/fixed-map/physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208.md) | Consult proof and full ledger |
+| [All feasible separated transpositions: the whole completed union is o(N)](../mathematics/fixed-map/physical_native_all_orders_cap_completion.md) | `BGS-TRACE-612` (proved) |
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [Two-ended Dirichlet scattering for the whole unmodified quantum evolution](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | `BGS-TRACE-511` (proved) |
 | [A growing logarithmic force floor for the unmodified trace](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | `BGS-TRACE-495` (proved) |
