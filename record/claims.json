@@ -18128,6 +18128,55 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For a specified fixed physical radius, explicit disjoint yes/no masks of the binary matrix select distinct-primitive original signed contributions of opposite real signs and raw magnitudes at least exp(c m log log m/log m). The masks are combinatorial and not chosen by the unknown sign of a Fourier total. This does not evaluate the unmasked sum."
+    },
+    {
+      "id": "BGS-TRACE-642",
+      "title": "Sharp parabolic lower functional for the finite canonical pair transport",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_literal_parabolic_canonical_lower.md",
+      "dependencies": [
+        "BGS-TRACE-631",
+        "BGS-TRACE-634"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/signed-carry-turns-and-parabolic-transport/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_literal_parabolic_canonical_lower.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact canonical smoothing and a probability-density moment inequality improve certified finite lower bounds through period 208. The spectral-transport estimate permits overlapping discs. This is a finite calculation and an analytic bound, not an asymptotic spectral counterexample."
+    },
+    {
+      "id": "BGS-TRACE-643",
+      "title": "Certified physical half-lattice carry turns through period 209",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_literal_signed_carry_turns.md",
+      "dependencies": [
+        "BGS-TRACE-631",
+        "BGS-TRACE-633",
+        "BGS-TRACE-634",
+        "BGS-TRACE-642"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/signed-carry-turns-and-parabolic-transport/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_literal_signed_carry_turns.py",
+        "computations/verification/replay_native_literal_parabolic_canonical_lower.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original pinned finite operator at the two exact odd Pell dimensions h_207 and h_209. Signed complex discs for the specified first and second return traces, raw complete finite bands and a canonical lower at h_207. No canonical lower at h_209 is inferred from this result and no fixed-coupling asymptotic is claimed."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

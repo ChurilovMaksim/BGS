@@ -2140,3 +2140,8 @@ bound the full nonzero even sector, not any charge with an odd component.
 **TRACE-640.** At the true encounter radius and stated neighboring scales, the complete natural full-support event and Hall tests for the specified small and complementary shores have exponentially decaying signed mass relative to their own absolute mass. Uses the whole event, no phase-adapted selection. Does not extend by inclusion to full perfect matching and is not an absolute trace-scale bound.
 
 **TRACE-641.** For a specified fixed physical radius, explicit disjoint yes/no masks of the binary matrix select distinct-primitive original signed contributions of opposite real signs and raw magnitudes at least exp(c m log log m/log m). The masks are combinatorial and not chosen by the unknown sign of a Fourier total. This does not evaluate the unmasked sum.
+
+
+**TRACE-642.** Exact canonical smoothing and a probability-density moment inequality improve certified finite lower bounds through period 208. The spectral-transport estimate permits overlapping discs. This is a finite calculation and an analytic bound, not an asymptotic spectral counterexample.
+
+**TRACE-643.** Original pinned finite operator at the two exact odd Pell dimensions h_207 and h_209. Signed complex discs for the specified first and second return traces, raw complete finite bands and a canonical lower at h_207. No canonical lower at h_209 is inferred from this result and no fixed-coupling asymptotic is claimed.

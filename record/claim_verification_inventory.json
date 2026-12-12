@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "30ebb1ee64e48da3489f89854b3bdc1c8e367c70",
+ "source_blob_sha": "8f6450697bf01b4acd93b53bfd68812933f26eff",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -24649,6 +24649,63 @@
    "verifiers": [
     "computations/verification/replay_native_dense_phase_maximal_runs_inverse.py",
     "computations/verification/replay_native_dense_phase_double_wall_fresnel.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-642",
+   "title": "Sharp parabolic lower functional for the finite canonical pair transport",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Exact canonical smoothing and a probability-density moment inequality improve certified finite lower bounds through period 208. The spectral-transport estimate permits overlapping discs. This is a finite calculation and an analytic bound, not an asymptotic spectral counterexample.",
+   "evidence": [
+    "evidence/executions/20261212/signed-carry-turns-and-parabolic-transport/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_literal_parabolic_canonical_lower.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-643",
+   "title": "Certified physical half-lattice carry turns through period 209",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original pinned finite operator at the two exact odd Pell dimensions h_207 and h_209. Signed complex discs for the specified first and second return traces, raw complete finite bands and a canonical lower at h_207. No canonical lower at h_209 is inferred from this result and no fixed-coupling asymptotic is claimed.",
+   "evidence": [
+    "evidence/executions/20261212/signed-carry-turns-and-parabolic-transport/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_literal_signed_carry_turns.py",
+    "computations/verification/replay_native_literal_parabolic_canonical_lower.py"
    ],
    "formalization": [],
    "receipt_counts": {

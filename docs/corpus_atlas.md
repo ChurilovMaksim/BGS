@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**888 maintained proof notes; 10 topic views; 706 core claim IDs.**
+**890 maintained proof notes; 10 topic views; 708 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 614 |
+| proved | 616 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 686 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 688 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -503,8 +503,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The complete canonical signed pair test at two actual odd dimensions](../mathematics/fixed-map/physical_native_literal_canonical_pair_discrepancy.md) | `BGS-TRACE-631` (proved) |
 | [Literal first return energy near the compatible mesh, including Heisenberg clocks](../mathematics/fixed-map/physical_native_literal_first_energy_near_mesh.md) | `BGS-TRACE-570` (proved) |
 | [The literal three-clock joint law to certified bounded resolution](../mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md) | `BGS-TRACE-517` (proved) |
+| [Angular transport and the canonical parabolic Poisson bound](../mathematics/fixed-map/physical_native_literal_parabolic_canonical_lower.md) | `BGS-TRACE-642` (proved) |
 | [Actual raw return bands at two very large dimensions, and a finite exact-prefix witness](../mathematics/fixed-map/physical_native_literal_raw_clock_bands.md) | Consult proof and full ledger |
 | [Literal Heisenberg bands: independent audit and orbit-grouped fourth-moment improvement](../mathematics/fixed-map/physical_native_literal_raw_clock_grouped_fourth.md) | Consult proof and full ledger |
+| [Signed half-lattice returns, a two-turn chirp, and a residue-sensitive clock filter](../mathematics/fixed-map/physical_native_literal_signed_carry_turns.md) | `BGS-TRACE-643` (proved) |
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
 | [Pressure-typical orbit pairs. XI: bounded-scale endpoint renewals for arbitrarily long encounters and a lattice extreme law](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | `BGS-TRACE-627` (proved) |
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
