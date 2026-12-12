@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "7f738ec16955050415120e7f3827bd8b83e70298",
+ "source_blob_sha": "b7f998978a89f5770f0a9fcaa0026f03c75ad44e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23992,6 +23992,34 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-619",
+   "title": "Pressure and transport transition of the optimal partial matching deficit",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual fixed map in normalized absolute rooted pair measure. Throughout the specified polynomial radius interval the unsupported-date exponent follows the pressure saddle, while the injective deficit has a genuinely distinct affine transport branch before merging with that exponent. Sharp threshold regimes outside the interval are separated. No signed or spectral law.",
+   "evidence": [
+    "evidence/executions/20261212/native-assignment-deficit-pressure-profile/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_assignment_deficit_pressure_profile.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 0
    },
    "methods": [

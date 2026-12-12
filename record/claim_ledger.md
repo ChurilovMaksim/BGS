@@ -2080,3 +2080,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-618.** In every odd dimension the same-N all-clock signed differences plus 1 are linearly independent over algebraic numbers. Fixed admissible rational-sample tests exist arbitrarily near the canonical test. No signed asymptotic or bound on its size follows.
+
+
+**TRACE-619.** The unsupported-date and optimal injective deficit powers split on a nonempty interval of physical radii; signed local count imbalances cause a separate affine transport exponent. The results are in normalized absolute pair weight.

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**683 registered claims: 591 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**684 registered claims: 592 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (574 claims)
+### TRACE family (575 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1809,5 +1809,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-616` | **PROVED** | Equal sharp pressure exponent for unsupported dates and the optimal injective deficit at quantum radius |
 | `BGS-TRACE-617` | **PROVED** | Sharp physical bottleneck-radius exponent and critical logarithmic bracket |
 | `BGS-TRACE-618` | **PROVED** | Exact all-clock scalar independence of the signed four-fibre winding subtotal |
+| `BGS-TRACE-619` | **PROVED** | Pressure and transport transition of the optimal partial matching deficit |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

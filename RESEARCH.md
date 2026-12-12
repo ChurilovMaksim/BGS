@@ -26,6 +26,7 @@ The [polynomial-radius matching law](mathematics/fixed-map/physical_native_orbit
 At the exact quantum radius, the [pressure deficit law](mathematics/fixed-map/physical_native_quantum_radius_exact_injective_deficit.md) gives the same exponent for unsupported dates and optimal partial matching.
 The [bottleneck-radius threshold](mathematics/fixed-map/physical_native_assignment_bottleneck_threshold.md) gives the exact power for existence of complete assignments and a literal fixed-coupling bound.
 The [all-odd exposed frequency](mathematics/fixed-map/physical_native_four_fibre_all_odd_exposed_edge.md) proves exact nonvanishing for all nontrivial algebraic-weight signed combinations, without any quantitative Heisenberg conclusion.
+The [partial assignment pressure profile](mathematics/fixed-map/physical_native_assignment_deficit_pressure_profile.md) separates the cost of having no neighbour from a larger, genuine one-to-one transport deficit.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

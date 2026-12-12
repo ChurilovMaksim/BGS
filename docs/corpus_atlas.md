@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**843 maintained proof notes; 10 topic views; 683 core claim IDs.**
+**846 maintained proof notes; 10 topic views; 684 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 591 |
+| proved | 592 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 641 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 644 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -405,6 +405,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A growing logarithmic force floor for the unmodified trace](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | `BGS-TRACE-495` (proved) |
 | [Explicit separation of the sharp assignment threshold at the literal kick](../mathematics/fixed-map/physical_native_assignment_bottleneck_fixed_constants.md) | Consult proof and full ledger |
 | [Pressure-typical orbit pairs. IV: sharp polynomial threshold via leafwise relay](../mathematics/fixed-map/physical_native_assignment_bottleneck_threshold.md) | `BGS-TRACE-617` (proved) |
+| [Pressure-typical orbit pairs. V: the transport transition for partial matching](../mathematics/fixed-map/physical_native_assignment_deficit_pressure_profile.md) | `BGS-TRACE-619` (proved) |
 | [The auxiliary Sine₂ law does not transfer to the pinned spectrum: two actual comparisons](../mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md) | `BGS-TRACE-534` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
@@ -498,6 +499,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Pressure-typical orbit pairs require logarithmic, not mesoscopic, links. I: counting and fixed radii](../mathematics/fixed-map/physical_native_orbit_assignment_entropy.md) | `BGS-TRACE-614` (proved) |
 | [Pressure-typical orbit pairs. II: the fine-neighbor obstruction](../mathematics/fixed-map/physical_native_orbit_assignment_fine_neighbors.md) | Consult proof and full ledger |
 | [Pressure-typical orbit pairs. III: sharp matching at polynomial radii, including every date](../mathematics/fixed-map/physical_native_orbit_assignment_polynomial.md) | `BGS-TRACE-615` (proved) |
+| [Histogram lower bound for two actual periodic Gibbs samples](../mathematics/fixed-map/physical_native_orbit_histogram_anticancellation.md) | Consult proof and full ledger |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
@@ -532,6 +534,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
 | [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |
 | [Complete primitive phase laws of clocks one through three in common coupling windows](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | `BGS-TRACE-516` (proved) |
+| [Abstract surface corollary: tilted Gibbs pairs, optimal quantum-radius deficit, and bottleneck power](../mathematics/fixed-map/physical_native_tilted_surface_assignment_corollary.md) | Consult proof and full ledger |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
 | [Incomplete action turns at actual stable walls of the directed triangle](../mathematics/fixed-map/physical_native_triangle_movable_wall.md) | `BGS-TRACE-607` (proved) |
 | [Two short-lag encounters under true physical volume: a uniform fourth-power bound](../mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) | `BGS-TRACE-593` (proved) |
