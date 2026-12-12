@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "77a9cd38b87b2fd9102f20fd232e7b14c4fe9f0f",
+ "source_blob_sha": "4ecc200a6e67c8dfa877cbe4232ba9751770c451",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23236,6 +23236,62 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_short_loop_overlap.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-593",
+   "title": "Uniform physical fourth-power probability for two encounters",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Two independent area starting points of the stated pinched classical map, for all unequal integer lags, and equal lag outside the genuine close pass. No quantum or signed assertion.",
+   "evidence": [
+    "evidence/executions/20261212/native-two-short-links/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_gibbs_stopping_control.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-594",
+   "title": "Absolute Heisenberg bound for two short physical interleaved links",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and two short links with separated exterior gaps. Absolute O(N) per fixed lag pair and O(N log^2 N) over the logarithmic range at fixed microscopic width. For distinct orbits the equal-lag synchronous close pass is automatically absent; otherwise it is excluded. No signed form factor or Sine2 law.",
+   "evidence": [
+    "evidence/executions/20261212/native-two-short-links/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_cyclic_marked_blocks.py"
    ],
    "formalization": [],
    "receipt_counts": {
