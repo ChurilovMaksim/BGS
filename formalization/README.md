@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+NativeSharpItineraryGuard checks finite recurrence, padded margin and combinatorial arithmetic, not the analytic sharp-boundary scattering argument.
+
 The three hyperbolic routing and escape guards check selected exact integer arithmetic or finite recurrence identities.
 
 NativeDressedCombGuard checks the raw integer Weyl covariance used by the endpoint dressing.

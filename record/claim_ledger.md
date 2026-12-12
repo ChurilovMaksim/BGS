@@ -1981,3 +1981,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-546–550.** Finite hyperbolic routing and analytic-score compatible fourth mixing; wrapped irrational strips give the sufficient polylogarithmic horizon in the stated inverse-dimension physical kick window.
+
+
+**TRACE-551–552.** Genuine pinned sharp-count suppression and separate all-order soft elimination of forbidden itineraries. The unrestricted signed Heisenberg problem is still open.

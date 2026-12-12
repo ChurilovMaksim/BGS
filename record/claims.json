@@ -16335,6 +16335,55 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "A single fourth trace moment for each genuine clock-dependent compatible ensemble, with weak inverse-dimension physical kicks, not the fixed literal pinned problem. Logarithmic powers are sufficient, not claimed sharp."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-551",
+      "title": "Superexponential signed deletion of positive-density forbidden sharp itineraries",
+      "source": "mathematics/fixed-map/physical_native_sharp_chain_forbidden_itineraries_20261211.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-433",
+        "BGS-TRACE-543"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-forbidden-itineraries/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/physical_native_sharp_itinerary_replay.py",
+        "computations/verification/physical_native_sharp_itinerary_numeric.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSharpItineraryGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed physical map and original seven-cut map on pinned Heisenberg clocks. Coherent addition within each sharp-reading count sector, not absolute fine paths or the remaining coherent sum."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-552",
+      "title": "All-order removal of any forbidden occurrences for smooth native readings",
+      "source": "mathematics/fixed-map/physical_native_smooth_chain_forbidden_itineraries_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-551"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261211/native-forbidden-itineraries/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/physical_native_sharp_itinerary_replay.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original unmodified U and fixed smooth partition of unity; overlaps and cyclic trace included on stated horizons. Does not extend that stronger conclusion to sharp readings or to the cut-map Egorov series."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
