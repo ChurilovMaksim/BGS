@@ -2041,3 +2041,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-605.** The selected intrinsic-cell cancellation results are uniform for the explicit radius-nine real symbol family at fixed $|\tau|\le 10^{-28}$, including zero. No blanket analytic-map, winding-statistic or full form-factor transfer.
+
+
+**TRACE-606.** A conditionally flattened first row in each directed polygon supplies the extra gain for every separated cycle profile in the selected complete-turn family. At one turn critical variation is $O(N^{-1}(\log N)^4)$; the wider logarithmic regime and its conditions are stated separately from the full trace.
