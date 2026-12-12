@@ -2044,3 +2044,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-606.** A conditionally flattened first row in each directed polygon supplies the extra gain for every separated cycle profile in the selected complete-turn family. At one turn critical variation is $O(N^{-1}(\log N)^4)$; the wider logarithmic regime and its conditions are stated separately from the full trace.
+
+
+**TRACE-607.** Natural stable-label walls in a separated directed triangle leave actual incomplete-turn contributions of order $N^2/M^2$ in the stated nonresonant regime. Adjacent completion exposes an opposite aggregate on its added union. No uncontrolled extrapolation to the full trace.
