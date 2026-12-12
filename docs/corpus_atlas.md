@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**833 maintained proof notes; 10 topic views; 678 core claim IDs.**
+**834 maintained proof notes; 10 topic views; 679 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 586 |
+| proved | 587 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 631 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 632 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -492,6 +492,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exactly two mass exponents in every fixed native offset block](../mathematics/fixed-map/physical_native_offset_schatten_bifurcation.md) | `BGS-TRACE-559` (proved) |
 | [The unregularized one-link forward/reverse determinant and its Gaussian factor](../mathematics/fixed-map/physical_native_one_link_oriented_determinant.md) | `BGS-TRACE-563` (proved) |
 | [The exact compatible-grid resolution for literal fixed-dimensional projective Haar](../mathematics/fixed-map/physical_native_optimal_conditional_twist_mesh.md) | `BGS-TRACE-569` (proved) |
+| [Pressure-typical orbit pairs require logarithmic, not mesoscopic, links. I: counting and fixed radii](../mathematics/fixed-map/physical_native_orbit_assignment_entropy.md) | `BGS-TRACE-614` (proved) |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |

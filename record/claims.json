@@ -17445,6 +17445,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map and genuine compatible fibres under microscopic identifications. Both positive and negative parts of the exact smoothed pair-kernel difference carry order-N lower mass after removing equal labels. A pinned cubic test controls positive-operator overlap. The signed trace can still cancel; no claim for arbitrary eigenbasis alignment or spectral universality."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-614",
+      "title": "Pressure-typical physical orbit assignments have log-scale links and entropy-matched complexity",
+      "source": "mathematics/fixed-map/physical_native_orbit_assignment_entropy.md",
+      "dependencies": [
+        "BGS-TRACE-593",
+        "BGS-TRACE-594",
+        "BGS-TRACE-609"
+      ],
+      "external_dependencies": [
+        "EXT-BONA-FLYNN-2009-HULTMAN"
+      ],
+      "evidence": [
+        "evidence/executions/20261212/native-orbit-assignment-entropy/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_orbit_assignment_entropy.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual unmodified map and fixed coupling, m comparable to N. Normalized absolute root-pair mass gives an exact once-counted chronology partition, a shrinking-radius matched-run lower bound and concentration of the smallest switch and transposition counts at h_mu m/log m for fixed small tolerances. No signed sum, microscopic spacing law or quantum-radius complete assignment is inferred."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
