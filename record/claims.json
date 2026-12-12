@@ -18493,6 +18493,29 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed literal map at Heisenberg time. The inverse-square soft proximity weight has a diagonal limit plus the explicitly retained undamped trace residue, with complex analytic phase-masked extensions. For the unmarked spatial test and native cosine damping the residual vanishes in band mean and clock density, but it is not shown absent at every clock. The unweighted CUE form factor and Sine₂ are excluded."
+    },
+    {
+      "id": "BGS-TRACE-657",
+      "title": "Spatially flat raw trace peaks and the critical two-component area law",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_critical_spatial_mixture.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-656"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/raw-critical-spatial-mixture/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_mesoscopic_commutant.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed literal map at Heisenberg time. Any macroscopic unmarked trace peak has the spatial product-area profile in fixed Wiener tests; the critical soft pair law has separate diagonal and product-area components. Growing centered physical frequency bands have a mesoscopic Hilbert--Schmidt estimate. No new bound on the scalar trace at prescribed Heisenberg clocks, no full form factor or Sine₂."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
