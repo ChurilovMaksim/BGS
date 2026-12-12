@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "aa5973bb5746a04b4dcbed04e94193ceb0a09b2e",
+ "source_blob_sha": "be8bfaae0ef661d67db28df578c31e72ae424ffa",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25123,6 +25123,37 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-658",
+   "title": "Poisson onset of triple cycles in the uncut positive natural-break ensemble",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal map at quantum radius. For the positive all-rank natural-break series, the growing physical fugacity reaches the critical triple-appearance range. The Poisson distribution of triple cycles and the absolute weighted angular mixing are relative to that positive partition function. They do not evaluate the signed series at unit weight or the unmasked trace square.",
+   "evidence": [
+    "evidence/executions/20261212/uncut-natural-triple-crossover/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_uncut_triples.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeUncutTripleGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
