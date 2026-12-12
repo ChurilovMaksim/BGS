@@ -2035,3 +2035,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-603.** The actual critical degree-one Gaussian multiplier telescopes. With complete classical turns and the stated binwise variation, the signed selected mass is $o(N)$ up to physical radii $o(1/\log N)$ under the separation and one-cycle conditions. Partial turns and the full form factor remain separate.
+
+
+**TRACE-604.** Directed polygons and finite-resolution row separation control all selected separated cycle profiles, not only transpositions, with the stated signed logarithmic and higher-cut bounds. Fixed cuts and the full spectral law are outside the claim.

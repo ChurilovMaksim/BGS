@@ -17203,6 +17203,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Actual pinned odd-dimensional Heisenberg band, same fixed intrinsic chart, separated disjoint transpositions as in TRACE-601, all complete action turns and prescribed bin refinements. Critical exact Gaussian transport gives O(M^2 N^-1 log^4 N) signed variation and o(N) for physical radius o(1/log N). Endpoint only O(N); no partial turns, overlapping cuts, other cycles or full spectral law."
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "id": "BGS-TRACE-604",
+      "title": "Directed polygon cancellation of all selected separated cycle profiles",
+      "source": "mathematics/fixed-map/physical_native_separated_polygon_cycles.md",
+      "dependencies": [
+        "BGS-TRACE-599",
+        "BGS-TRACE-601",
+        "BGS-TRACE-603"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/native-polygon-cycles/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_polygon_cycles.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated natural polygon action cells, fixed-point-free arbitrary cycle profiles and single-cycle targets, growing cut count under the stated common gap. Signed topology magnitude sum O(log^6 N), longer cycles O(log^4 N), five or more cuts O(N^-1 log^12 N). Excludes overlap, unmatched windows, the normalized full trace and Sine2."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

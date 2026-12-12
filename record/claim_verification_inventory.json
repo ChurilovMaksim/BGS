@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6d906d2953478d5f3d868895d014d0545919b69d",
+ "source_blob_sha": "414bdfeba9d501507ba866688896a5d545b9f586",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -23559,6 +23559,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_critical_gaussian.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-604",
+   "title": "Directed polygon cancellation of all selected separated cycle profiles",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated natural polygon action cells, fixed-point-free arbitrary cycle profiles and single-cycle targets, growing cut count under the stated common gap. Signed topology magnitude sum O(log^6 N), longer cycles O(log^4 N), five or more cuts O(N^-1 log^12 N). Excludes overlap, unmatched windows, the normalized full trace and Sine2.",
+   "evidence": [
+    "evidence/executions/20261212/native-polygon-cycles/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_polygon_cycles.py"
    ],
    "formalization": [],
    "receipt_counts": {
