@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**956 maintained proof notes; 10 topic views; 735 core claim IDs.**
+**957 maintained proof notes; 10 topic views; 736 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 643 |
+| proved | 644 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 754 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 755 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -605,6 +605,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform translated-chord contraction: eliminating fixed displacement sectors](../mathematics/fixed-map/physical_native_raw_translated_chord_gap.md) | `BGS-TRACE-662` (proved) |
 | [A uniform singular gap for the literal nonlinear Weyl transition](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | `BGS-TRACE-659` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
+| [A displaced form-factor excess as a local-law obstruction](../mathematics/fixed-map/physical_native_relative_plateau_excess.md) | `BGS-TRACE-673` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |

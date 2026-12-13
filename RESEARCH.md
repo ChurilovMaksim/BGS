@@ -66,6 +66,7 @@ The [colored Ginibre block transfer](mathematics/fixed-map/physical_native_raw_c
 The [native position-block cancellation](mathematics/fixed-map/physical_native_raw_position_ginibre_blocks.md) forces exponential signed compensation inside identical site counts at physical Heisenberg clocks.
 The [adjacent centered readout](mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) preserves phases at the right precision and excludes magnitude-only inference in an exact bare control.
 The [finite strict plateau deficit](mathematics/fixed-map/physical_native_plateau_deficit_7power.md) compares the original 7-power finite window with the whole plateau benchmark; it is not an asymptotic obstruction.
+The [relative plateau excess test](mathematics/fixed-map/physical_native_relative_plateau_excess.md) finds both signs on that band at the certified finite sizes and explains when a high-frequency excess itself obstructs weak Sine₂.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
