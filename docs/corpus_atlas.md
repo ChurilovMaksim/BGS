@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1001 maintained proof notes; 10 topic views; 769 core claim IDs.**
+**1003 maintained proof notes; 10 topic views; 771 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 677 |
+| proved | 679 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 799 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 801 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -403,6 +403,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The chronological term lifts an exact first-order protected state](../mathematics/fixed-map/physical_native_7power_protected_second_order.md) | Consult proof and full ledger |
 | [A positive-rank exact kernel of the entire literal turn average](../mathematics/fixed-map/physical_native_7power_protected_turn.md) | `BGS-TRACE-674` (proved) |
 | [Exact arithmetic curvature of the physical 7-power Floquet trace](../mathematics/fixed-map/physical_native_7power_twirl_curvature.md) | Consult proof and full ledger |
+| [The two persistent critical circles and the sharp activation deficit](../mathematics/fixed-map/physical_native_activation_two_circles.md) | `BGS-TRACE-708` (proved) |
 | [Actual sector phases conditioned on the entire critical encounter array](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | `BGS-TRACE-624` (proved) |
 | [Arbitrarily oriented full-sheet tubes by a block Hilbert–Schmidt estimate](../mathematics/fixed-map/physical_native_adjacent_block_dispersion.md) | `BGS-TRACE-691` (proved) |
 | [Recovering the raw trace without discarding phases](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | `BGS-TRACE-671` (proved) |
@@ -536,6 +537,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
+| [Joint exact-support law on a growing grid of physical dates](../mathematics/fixed-map/physical_native_interior_activation_law.md) | `BGS-TRACE-707` (proved) |
 | [An extensive negative signed family at a single scalar-return clock](../mathematics/fixed-map/physical_native_interior_central_star.md) | `BGS-TRACE-705` (proved) |
 | [A single active interior date: geometric suppression and resonant mass](../mathematics/fixed-map/physical_native_interior_one_date_geometry.md) | Consult proof and full ledger |
 | [A central mark resolves the translated operator and the actual higher-support compensation](../mathematics/fixed-map/physical_native_interior_one_hole_operator.md) | `BGS-TRACE-706` (proved) |
