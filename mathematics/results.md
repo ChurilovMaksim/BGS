@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**747 registered claims: 655 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**750 registered claims: 658 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (638 claims)
+### TRACE family (641 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1873,5 +1873,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-682` | **PROVED** | Explicit adjoint gap with sharp logarithmic weak-kick crossover |
 | `BGS-TRACE-683` | **PROVED** | Sharp sign-blind comparison barrier at the canonical Heisenberg plateau |
 | `BGS-TRACE-684` | **PROVED** | Deterministic split-line Fejer representation of the signed Heisenberg band |
+| `BGS-TRACE-685` | **PROVED** | Sharp physical-root phase-precision obstruction for centered packet tests |
+| `BGS-TRACE-686` | **PROVED** | Short-rotation packet energy and a local signed diagnostic |
+| `BGS-TRACE-687` | **PROVED** | One unconditional real quadrature of the original signed physical plateau |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

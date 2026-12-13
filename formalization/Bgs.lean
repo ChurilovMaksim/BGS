@@ -355,3 +355,5 @@ import Bgs.NativeTwoGeneratorGapGuard
 
 import Bgs.PlateauSignedBarrierGuard
 import Bgs.SplitLineFejerGuard
+
+import Bgs.LocalPhasePrecisionGuard
