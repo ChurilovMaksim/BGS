@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**975 maintained proof notes; 10 topic views; 747 core claim IDs.**
+**978 maintained proof notes; 10 topic views; 750 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 655 |
+| proved | 658 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 773 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 776 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -532,6 +532,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal Heisenberg bands: independent audit and orbit-grouped fourth-moment improvement](../mathematics/fixed-map/physical_native_literal_raw_clock_grouped_fourth.md) | Consult proof and full ledger |
 | [Signed half-lattice returns, a two-turn chirp, and a residue-sensitive clock filter](../mathematics/fixed-map/physical_native_literal_signed_carry_turns.md) | `BGS-TRACE-643` (proved) |
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
+| [A local packet-energy diagnostic for the short-lag physical plateau](../mathematics/fixed-map/physical_native_local_packet_energy_diagnostic.md) | `BGS-TRACE-686` (proved) |
+| [A sharp phase-precision obstruction for centered local packet tests](../mathematics/fixed-map/physical_native_local_phase_precision_barrier.md) | `BGS-TRACE-685` (proved) |
 | [Pressure-typical orbit pairs. XI: bounded-scale endpoint renewals for arbitrarily long encounters and a lattice extreme law](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | `BGS-TRACE-627` (proved) |
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |
@@ -642,6 +644,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sparse matching beyond the Gaussian information radius](../mathematics/fixed-map/physical_native_sparse_assignment_pressure.md) | Consult proof and full ledger |
 | [A sparse split orbit reads the physical unweighted return](../mathematics/fixed-map/physical_native_sparse_split_orbit_echo.md) | `BGS-TRACE-678` (proved) |
 | [A deterministic local signed-orbit test for the original unweighted trace](../mathematics/fixed-map/physical_native_split_line_fejer_bridge.md) | `BGS-TRACE-684` (proved) |
+| [One signed quadrature of the original Heisenberg graph](../mathematics/fixed-map/physical_native_split_line_quadrature_signed.md) | `BGS-TRACE-687` (proved) |
 | [Below the first oscillatory return: a negative resonance and then a positive one](../mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) | `BGS-TRACE-565` (proved) |
 | [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
 | [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |

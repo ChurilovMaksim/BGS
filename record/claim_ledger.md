@@ -2260,3 +2260,12 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-684.** At literal fixed coupling on the seven-power tower, a common deterministic spatial center and a split-line short-lag Fejer test on distinct untracked primitive pairs recover the original weighted trace-band comparison up to o(1) total error. The same-orbit term is m/N^2; the CUE plateau correction is +(m-N)_+/N^2, so the canonical weighted remaining signed target is -4/3. No estimate attaining this target or microscopic law is claimed.
+
+
+**TRACE-685.** An exponentially small cyclic phase-only change of the actual primitive root coefficients can retune the centered-blind scalar plateau while preserving exact moduli and centered physical Fourier responses to exponential accuracy even through a growing exponential bandwidth. The weighted chordal optimizer and counting RMS threshold are sharp. Retaining the pre-plateau clocks makes the nontrivial modified arrays inconsistent with a single matrix by Newton identities. This is an information obstruction for centered local packet data, not a second quantization or a contradiction to physical CUE.
+
+
+**TRACE-686.** The periodic Gibbs weight has uniform shifted-return small-ball bounds and sharp short-rotation two-target packet upper bounds. The known positive same-orbit local energy is ||K||_2^2/N+m/N^2 up to O(log N/N^2); an upper bound on the total remaining signed co-local packet energy would permit arbitrarily slowly diverging lags in the fixed-map plateau transfer. This signed input is not proved.
+
+
+**TRACE-687.** For the actual root phases the same-orbit matrix of two real quadratures is asymptotically isotropic. The smaller per-clock quadrature eigenvalue has weighted sum -2+o(1) on the canonical plateau, independently of the scalar trace. The larger one has value V_N-2+o(1) under the same center transfer and must reach +2/3 for CUE. This is not a fixed phase projection over all clocks and does not prove the larger component.
