@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**765 registered nodes; 1673 direct prerequisite edges.**
+**766 registered nodes; 1678 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -771,11 +771,12 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-692](../mathematics/fixed-map/physical_native_adjacent_rotation_summability.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-688`, `BGS-TRACE-690` | None registered | 3 |
 | [BGS-TRACE-693](../mathematics/fixed-map/physical_native_adjacent_rotation_constant.md) | proved | `BGS-TRACE-671`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-692` | None registered | 1 |
 | [BGS-TRACE-694](../mathematics/fixed-map/physical_native_log_clock_insertion_span.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-625`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-692`, `BGS-TRACE-693` | None registered | 1 |
-| [BGS-TRACE-695](../mathematics/fixed-map/physical_native_adjacent_translated_ramp.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-625`, `BGS-TRACE-671`, `BGS-TRACE-688`, `BGS-TRACE-690`, `BGS-TRACE-692` | None registered | 5 |
-| [BGS-TRACE-696](../mathematics/fixed-map/physical_native_adjacent_dirichlet_operator.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-694`, `BGS-TRACE-695` | None registered | 2 |
+| [BGS-TRACE-695](../mathematics/fixed-map/physical_native_adjacent_translated_ramp.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-625`, `BGS-TRACE-671`, `BGS-TRACE-688`, `BGS-TRACE-690`, `BGS-TRACE-692` | None registered | 6 |
+| [BGS-TRACE-696](../mathematics/fixed-map/physical_native_adjacent_dirichlet_operator.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-694`, `BGS-TRACE-695` | None registered | 3 |
 | [BGS-TRACE-697](../mathematics/fixed-map/physical_native_general_translated_ramp.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-695`, `BGS-TRACE-696` | None registered | 1 |
 | [BGS-TRACE-698](../mathematics/fixed-map/physical_native_balanced_deck_obstruction.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-671`, `BGS-TRACE-695` | None registered | 3 |
 | [BGS-TRACE-699](../mathematics/fixed-map/physical_native_degree_zero_signed_cancellation.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-113`, `BGS-TRACE-671`, `BGS-TRACE-695`, `BGS-TRACE-698` | None registered | 2 |
-| [BGS-TRACE-700](../mathematics/fixed-map/physical_native_degree_zero_uniform_kick_crossover.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-113`, `BGS-TRACE-697`, `BGS-TRACE-699` | None registered | 2 |
-| [BGS-TRACE-701](../mathematics/fixed-map/physical_native_degree_zero_midpoint_modes.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-113`, `BGS-TRACE-698`, `BGS-TRACE-699`, `BGS-TRACE-700` | None registered | 1 |
-| [BGS-TRACE-702](../mathematics/fixed-map/physical_native_degree_zero_true_complement.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-698`, `BGS-TRACE-700`, `BGS-TRACE-701` | None registered | 0 |
+| [BGS-TRACE-700](../mathematics/fixed-map/physical_native_degree_zero_uniform_kick_crossover.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-113`, `BGS-TRACE-697`, `BGS-TRACE-699` | None registered | 3 |
+| [BGS-TRACE-701](../mathematics/fixed-map/physical_native_degree_zero_midpoint_modes.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-113`, `BGS-TRACE-698`, `BGS-TRACE-699`, `BGS-TRACE-700` | None registered | 2 |
+| [BGS-TRACE-702](../mathematics/fixed-map/physical_native_degree_zero_true_complement.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-698`, `BGS-TRACE-700`, `BGS-TRACE-701` | None registered | 1 |
+| [BGS-TRACE-703](../mathematics/fixed-map/physical_native_degree_zero_packet_true_complement.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-700`, `BGS-TRACE-701`, `BGS-TRACE-702` | None registered | 0 |

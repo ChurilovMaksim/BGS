@@ -2314,3 +2314,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-702.** For the literal original map on dimensions supported on any fixed finite set of odd primes, the actual complement after deleting translated pairs and same-orbit and imprimitive shores has power-small signed degree-zero band. The explicitly balanced sharp subset from the absolute obstruction also has signed power saving. Long-return coarse Weyl support bounds the spectral groups entering the deleted translated lags. This does not bound higher Lie orders, arbitrary deck masks, or the full fixed-kick spectral law.
+
+
+**TRACE-703.** On the actual primitive distinct-orbit complement, every fixed finite system of allowed dates at bounded distance from the ends has the exact support crossover from signed Möbius multipliers at sufficiently small couplings. For the literal two endpoints the singleton supports give the bare complementary limit, and the support requiring both endpoints gives minus twice that limit, so these nonzero terms cancel to leading order. The degree-zero true complement has the uniform classical multiplier. No arbitrary lengthening active packet, higher-order sum, or full form-factor law is inferred.

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "0345dc164e2372832115a92261c0c8cca9857d24",
+ "source_blob_sha": "ba5dab3716869ef333bb190c96e5f663a1d8931a",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -26398,6 +26398,40 @@
     "evidence": 1,
     "verifiers": 1,
     "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-703",
+   "title": "Exact active endpoint supports in the actual translated and complementary sets",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "On the actual primitive distinct-orbit complement, every fixed finite system of allowed dates at bounded distance from the ends has the exact support crossover from signed Möbius multipliers at sufficiently small couplings. For the literal two endpoints the singleton supports give the bare complementary limit, and the support requiring both endpoints gives minus twice that limit, so these nonzero terms cancel to leading order. The degree-zero true complement has the uniform classical multiplier. No arbitrary lengthening active packet, higher-order sum, or full form-factor law is inferred.",
+   "evidence": [
+    "evidence/research/20261214_degree_zero_endpoint_support/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_degree_zero_crossover.py",
+    "computations/verification/replay_native_physical_degree_zero_all_midpoint_masks.py",
+    "computations/verification/replay_native_physical_degree_zero_endpoint_support.py",
+    "computations/verification/replay_native_degree_zero_finite_packets.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/DegreeZeroGuard.lean",
+    "formalization/Bgs/WeylCoarseGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 4,
+    "formalization": 2
    },
    "methods": [
     "analytic_proof",

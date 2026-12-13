@@ -766,7 +766,8 @@
     "BGS-TRACE-699",
     "BGS-TRACE-700",
     "BGS-TRACE-701",
-    "BGS-TRACE-702"
+    "BGS-TRACE-702",
+    "BGS-TRACE-703"
   ],
   "edges": [
     {
@@ -9080,6 +9081,11 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-695",
+      "to": "BGS-TRACE-703",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-696",
       "to": "BGS-TRACE-697",
       "type": "scientific-prerequisite"
@@ -9087,6 +9093,11 @@
     {
       "from": "BGS-TRACE-696",
       "to": "BGS-TRACE-702",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-696",
+      "to": "BGS-TRACE-703",
       "type": "scientific-prerequisite"
     },
     {
@@ -9130,8 +9141,23 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-700",
+      "to": "BGS-TRACE-703",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-701",
       "to": "BGS-TRACE-702",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-701",
+      "to": "BGS-TRACE-703",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-702",
+      "to": "BGS-TRACE-703",
       "type": "scientific-prerequisite"
     }
   ],

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**993 maintained proof notes; 10 topic views; 765 core claim IDs.**
+**996 maintained proof notes; 10 topic views; 766 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 673 |
+| proved | 674 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 791 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 794 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -456,7 +456,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
+| [Complete finite kick packets and signed support at the two ends](../mathematics/fixed-map/physical_native_degree_zero_finite_kick_packets.md) | Consult proof and full ledger |
 | [Power saving for the signed midpoint modes of the bare-flight term](../mathematics/fixed-map/physical_native_degree_zero_midpoint_modes.md) | `BGS-TRACE-701` (proved) |
+| [Power bound for all finite packets, including changing phase rank](../mathematics/fixed-map/physical_native_degree_zero_packet_power.md) | Consult proof and full ledger |
+| [Active endpoints after the actual primitive and translated deletions](../mathematics/fixed-map/physical_native_degree_zero_packet_true_complement.md) | `BGS-TRACE-703` (proved) |
 | [The full folded degree-zero contribution has vanishing signed band energy](../mathematics/fixed-map/physical_native_degree_zero_signed_cancellation.md) | `BGS-TRACE-699` (proved) |
 | [The actual complementary degree-zero band is signed negligible](../mathematics/fixed-map/physical_native_degree_zero_true_complement.md) | `BGS-TRACE-702` (proved) |
 | [Uniform kick crossover for the signed full-folded degree-zero term](../mathematics/fixed-map/physical_native_degree_zero_uniform_kick_crossover.md) | `BGS-TRACE-700` (proved) |
