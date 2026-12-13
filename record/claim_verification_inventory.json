@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "c9ecf346a7a830c2e08aded971c7572d463ea310",
+ "source_blob_sha": "3861ab6793f34e2a83e68885bacee12811fca63d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25577,6 +25577,37 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 5,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-675",
+   "title": "Conditional signs of the full second chronological coefficient",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For protected character residue classes on the literal 7-power tower, the full chronological second Taylor coefficient has an explicit, bounded finite-alphabet conditional mean up to a decaying tail, including nonunit channels. Three classes have negative conditional means and one positive, for sufficiently large dimensions. No claim concerns individual signs, higher orders, or the actual fixed nonzero coupling asymptotic. A uniform lower bound on the quartic Taylor dephasing coefficient holds for the corresponding physical protected multiplet; the remainder is not uniform in dimension. Under an explicit shrinking-coupling condition, the actual projected ordered return loses at least kappa_N^4/300 coherence versus its exactly protected linear average. At every nonzero algebraic strength the actual projected traces are pairwise distinct and coherence strictly less than one for sufficiently large sizes, with no uniform separation. The global second-chronology Hilbert–Schmidt estimate transfers a rank release of order at least N/(n+1) to the actual return at every nonzero algebraic strength on all sufficiently large tower sizes, giving an exact multiplicity mismatch versus the averaged return but no microscopic closeness estimate.",
+   "evidence": [
+    "evidence/research/20261214_seven_cotangent_means/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/certify_7power_unit_cotangent_signs.py",
+    "computations/verification/certify_7power_full_cotangent_signs.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSevenCotangentSignsGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

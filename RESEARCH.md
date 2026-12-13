@@ -68,6 +68,7 @@ The [adjacent centered readout](mathematics/fixed-map/physical_native_adjacent_c
 The [finite strict plateau deficit](mathematics/fixed-map/physical_native_plateau_deficit_7power.md) compares the original 7-power finite window with the whole plateau benchmark; it is not an asymptotic obstruction.
 The [relative plateau excess test](mathematics/fixed-map/physical_native_relative_plateau_excess.md) finds both signs on that band at the certified finite sizes and explains when a high-frequency excess itself obstructs weak Sine₂.
 The [protected turn and chronological splitting](mathematics/fixed-map/physical_native_7power_protected_turn.md) isolates an exact atom of the full linearized return and certifies a finite obstruction to preserving that protected block under ordering.
+The [conditional signed means](mathematics/fixed-map/physical_native_7power_full_cotangent_conditional.md) include all nonunit channels and detect a persistent Taylor splitting; the ordered fixed-strength limit remains open.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
