@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "370816bc8112b5dc7556c29f59ccc6b6862d49f3",
+ "source_blob_sha": "c9ecf346a7a830c2e08aded971c7572d463ea310",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25543,6 +25543,40 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-674",
+   "title": "A protected sector of the linearized 7-power turn and its chronological splitting",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "On the literal 7-power tower N≥7^4 the first turn average of the full kick has an exact kernel of rank at least 24N/343, so its exponential is non-Haar at any coupling; the dominant average also has an explicit split-torus grid law. For N=2401 one protected primitive phase block is lifted by the ordered second cumulant, verified by outward intervals and an analytic cubic tail at the literal coupling. This does not settle the ordered physical law at unbounded N.",
+   "evidence": [
+    "evidence/research/20261213_seven_protected_turn/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/native_7power_twirl_curvature.py",
+    "computations/verification/replay_native_7power_primitive_twirl.py",
+    "computations/verification/replay_7power_fixed_tau_grid_scales.py",
+    "computations/verification/replay_7power_full_twirl_kernel.py",
+    "computations/verification/certify_7power_protected_second_order.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSevenProtectedTurn.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 5,
     "formalization": 1
    },
    "methods": [
