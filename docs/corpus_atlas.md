@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**978 maintained proof notes; 10 topic views; 750 core claim IDs.**
+**980 maintained proof notes; 10 topic views; 752 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 658 |
+| proved | 660 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 776 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 778 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -405,6 +405,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact arithmetic curvature of the physical 7-power Floquet trace](../mathematics/fixed-map/physical_native_7power_twirl_curvature.md) | Consult proof and full ledger |
 | [Actual sector phases conditioned on the entire critical encounter array](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | `BGS-TRACE-624` (proved) |
 | [Recovering the raw trace without discarding phases](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | `BGS-TRACE-671` (proved) |
+| [Arbitrary bounded-fibre tube removal in the adjacent physical plateau](../mathematics/fixed-map/physical_native_adjacent_tube_removal.md) | `BGS-TRACE-688` (proved) |
 | [Optional stronger form: every fixed affine rational correspondence](../mathematics/fixed-map/physical_native_affine_packet_independence.md) | Consult proof and full ledger |
 | [The entire native nonzero unit-only coherent sum has a positive integer obstruction](../mathematics/fixed-map/physical_native_aggregate_unit_charge_residue.md) | `BGS-TRACE-462` (proved) |
 | [A single trace separates all algebraic site masks at the fixed physical kick](../mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md) | `BGS-TRACE-457` (proved) |
@@ -438,6 +439,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A full signed path Ward identity with exact Pell fibers](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | `BGS-TRACE-471` (proved) |
 | [The nontrivial native Heisenberg return requires many integer-force discrepancies larger than 20,000](../mathematics/fixed-map/physical_native_bounded_integer_force_escape.md) | `BGS-TRACE-478` (proved) |
 | [Geometric beam support and dual Hilbert--Schmidt unitarity do not determine the pinned trace](../mathematics/fixed-map/physical_native_centered_beam_information_boundary.md) | `BGS-TRACE-512` (proved) |
+| [Full centered Weyl data force the physical clock band](../mathematics/fixed-map/physical_native_centered_clock_consistency.md) | `BGS-TRACE-689` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
 | [On the true native Heisenberg scale the clean force region discards low-complexity partial reorders in absolute path mass](../mathematics/fixed-map/physical_native_clean_partial_reorders.md) | `BGS-TRACE-477` (proved) |
 | [Exponentially small remote dipole bins of the genuine unit-charge coherent subtotal](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | `BGS-TRACE-470` (proved) |
