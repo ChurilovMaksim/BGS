@@ -2341,3 +2341,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-711.** For fixed physical smooth endpoint observables on the original kicked map, the actual true-complementary signed matrix is the Gram of ordinary physical trace vectors with those Weyl insertions minus 8γ times their area means, with unconditional O(1/log N) squared-band error. The separated integer pulses give O(1/N) all-fibre normalized Hilbert--Schmidt insertion accuracy and preserve the centered sum before any character bound. On a fixed finite set of nonconstant physical Weyl tests the explicit negative subtraction vanishes. No conclusion for the unmarked spectral energy, arbitrary N-dependent masks, or the full spectral law is inferred.
+
+
+**TRACE-712.** The unmodified zero-boundary physical map at fixed tau=10^-80 has canonical strict-plateau second moment below 2 for all 59 finite seven-power dimensions 3<=n<=61. Bistochastic overlap transport and the exact signed periodic kernel give a two-sided limit 187432/114095 when the coupling instead varies with |tau_N| N^(3/2) sqrt(log N)->0. No fixed nonzero coupling subsequence or limiting Sine2 claim is made.

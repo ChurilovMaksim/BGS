@@ -1,5 +1,56 @@
 # BGS research brief
 
+## Current fixed-map proof route
+
+The target is the unmodified zero-boundary \(U_N=e^{iN\tau A_N}M_N\),
+\(\tau=10^{-80}\), at \(m\asymp N\). BGS-TRACE-005 and BGS-BGS-001
+remain open. The primary two-point test is the canonical adjacent
+Heisenberg-band window; convergence of the full factorial hierarchy
+and weak Sine₂ are separately scoped tasks.
+
+**What is now a theorem.** In this window the explicit once-counted
+translated family of distinct primitive bare orbit pairs contributes
+\(8\gamma\) with \(\gamma=1/2-10^{-50}\); CUE predicts \(8/3\) for the
+whole window. After actual geometric deletions the complementary
+matrix on any fixed finite family of physical smooth endpoint tests
+is the Gram matrix of ordinary observed physical traces minus
+\(8\gamma\) times the product of their ordinary area means, with
+unconditional \(O(1/\log N)\) squared-band error. Thus the explicit
+subtraction lies only in the constant physical direction. Nothing
+in this formula evaluates the constant spectral Gram entry.
+
+The direct proof stack is:
+
+1. Exact adjacent labels and normalization: TRACE-671; translated
+   family and common clock operator: TRACE-695–696.
+2. Actual physical endpoint characters and the localized unitary
+   insertion: TRACE-709; mixed geometric complement: TRACE-710;
+   ordinary smooth physical endpoints and constant-only
+   subtraction: TRACE-711.
+3. Structural cancellation, not dependencies of the preceding full
+   Gram formula: degree-zero and sharp mask suppression (TRACE-699–702);
+   exact endpoint and growing resonant signs (TRACE-703–704);
+   extensive negative star and its actual higher-support
+   compensation (TRACE-705–706); growing activation and oscillatory
+   inactivity weight (TRACE-707–708).
+
+**Finite calibration, not the limiting theorem.** [The signed overlap comparison](mathematics/fixed-map/physical_native_plateau_signed_transport.md) bounds the full physical plateau by 2 from `N=7^3` through `N=7^61` at literal `tau=10^-80`. If the coupling instead shrinks with `|tau_N| N^(3/2) sqrt(log N) -> 0`, this unmarked energy tends to the bare rational `187432/114095`. Neither result settles the fixed nonzero limit.
+
+**Next decisive step.** Evaluate the constant-mark physical
+Heisenberg energy, or rigorously rule out the CUE band on an infinite
+sequence with an independently justified consequence for weak Sine₂.
+Account for cancellation in the remaining exact signed supports;
+do not infer the answer from their absolute mass, from short or
+marked traces, or from finite very weak-kick regimes. A useful
+simulation or Lean artifact must discriminate a direct candidate
+estimate, not merely reproduce a comparison family.
+
+**Read the history as supporting work.** The date-organized
+catalog below keeps established partial results discoverable.
+Evidence from a changed coupling, phase average, finite Pell/prime
+powers, selected signs, or synthetic comparator never silently
+flows into the fixed unweighted theorem.
+
 ## 12 December: the original short-link boundary
 
 [Physical two-encounter volume](mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) has a fourth-power bound outside the synchronous close pass. With relative cyclic block transfer this gives [absolute Heisenberg-scale short-link control](mathematics/fixed-map/physical_native_two_short_links_absolute_bound.md), not a signed law.

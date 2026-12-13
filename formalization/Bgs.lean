@@ -381,3 +381,4 @@ import Bgs.ActivationLawGuard
 import Bgs.MidpointHolonomyGuard
 
 import Bgs.PulseMeshGuard
+import Bgs.NativePlateauTransportGuard
