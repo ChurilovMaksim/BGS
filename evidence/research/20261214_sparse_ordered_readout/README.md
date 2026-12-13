@@ -1,0 +1,4 @@
+# Sparse physical split-orbit readout: evidence
+
+Canonical proof: [TRACE-678](../../../mathematics/fixed-map/physical_native_sparse_split_orbit_echo.md).
+Exact replays cover 76,683 small echo pairs, 470,568 stationary lifts, 6,258 repeated differences, 43,132 cutoff ranges, 2,424 primitive Kloosterman magnitudes, 192 independent signed echo fixtures and 600 exact binomial coefficient tests for the explicit-mean-value specialization. The explicit thinner distribution also has 4,669 exact reciprocal phase factorizations, 2,736 nonpaired cases and 120 exact near-relation witnesses; independent replay verified the same rational filter. The complex coherent-echo identity has 139 additional numerical finite-matrix controls. Lean certifies three finite arithmetic consequences of the setup. None of these replays estimates the actual return at a Heisenberg clock.

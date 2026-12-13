@@ -342,3 +342,9 @@ import Bgs.NativeRelativePlateauGuard
 import Bgs.NativeSevenProtectedTurn
 
 import Bgs.NativeSevenCotangentSignsGuard
+
+import Bgs.NativeProtectedLiftDensityGuard
+
+import Bgs.NativeOrderedAverageGapGuard
+
+import Bgs.NativeSplitOrbitEchoGuard
