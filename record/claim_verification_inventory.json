@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "0b2d790614e21208c96b1c38dfa5dccb4a1d04a6",
+ "source_blob_sha": "4223bd68539706582b4bad7fadd6dde51437f2ee",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25171,6 +25171,34 @@
    ],
    "verifiers": [
     "computations/verification/replay_native_raw_uniform_chord_gap.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-660",
+   "title": "Pointwise local fields for the pinned propagator at the coherent scale",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal map at Heisenberg time. Compact-Fourier Schwartz local fields at N^-1/2 physical scale have a pointwise chirped coherent-state parametrix and all-start consecutive-clock mean bound without spatial or temporal damping. Annular frequency control and signed one-date contrasts are included. Neither event counts for a discontinuous window nor an unmarked global trace or Sine₂ law is asserted.",
+   "evidence": [
+    "evidence/executions/20261212/raw-pointwise-quantum-parametrix/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_quantum_local.py"
    ],
    "formalization": [],
    "receipt_counts": {

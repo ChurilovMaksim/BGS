@@ -2191,3 +2191,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-659.** Original fixed nonzero kick. The one-step matrix of squared Weyl transition coefficients has a singular gap uniformly in odd dimensions off the two invariant directions (with the stated exact finite exception). It gives a fourth-moment and second-channel contraction theorem for iid full uniform Weyl marks. The three-mode finite Fourier class satisfies the same nonlinear criterion. This does not evaluate the unmarked trace or eigenphase statistics.
+
+
+**TRACE-660.** Original fixed literal map at Heisenberg time. Compact-Fourier Schwartz local fields at N^-1/2 physical scale have a pointwise chirped coherent-state parametrix and all-start consecutive-clock mean bound without spatial or temporal damping. Annular frequency control and signed one-date contrasts are included. Neither event counts for a discontinuous window nor an unmarked global trace or Sine₂ law is asserted.
