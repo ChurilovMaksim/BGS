@@ -42,7 +42,7 @@ The directed, single-lag formula (G4) also holds when
 the once-counted distinct-primitive family gives
 \(2H(1-|z_1|^2)+O(\log N)\) before normalizing, and (R2) follows
 on the same adjacently shifted band with \(H=\lfloor\gamma k\rfloor\)
-and a band range containing it (for \(H=\lfloor\gamma kfloor\) take the fixed lower cutoff slightly below \(\gamma\)). The selected contribution does
+and a band range containing it (for \(H=\lfloor\gamma k\rfloor\) take the fixed lower cutoff slightly below \(\gamma\)). The selected contribution does
 not imply the CUE band; the bare case itself is included.
 
 Subtracting the first line from the **unrestricted** product gives
