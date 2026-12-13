@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "054d26691a10928f41a828305081a6790f007624",
+ "source_blob_sha": "d8caf1d617f4120e458b351be176ced7a518a0eb",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -26311,6 +26311,38 @@
    "methods": [
     "analytic_proof",
     "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-700",
+   "title": "Uniform physical-insertion degree-zero kick crossover on fixed odd prime sets",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For every fixed parity-compatible hyperbolic linear part and finite real nonconstant Fourier kick, uniformly at sufficiently small couplings and along dimensions supported on any fixed finite set of odd primes, the complete folded degree-zero trace vector equals the bare one times the classical characteristic function at N times the kick, with O(1/log N) squared band error. The original signed canonical bare calibration is 187432/114095. Split, inert, and ramified odd primes are included. Lean checks the integer valuation, adjugate divisibility and rational coefficient, not the analytic estimate. Neither separately masked nor higher-order or full physical plateaux are inferred.",
+   "evidence": [
+    "evidence/research/20261214_degree_zero_crossover/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_degree_zero_shell_characters_general.py",
+    "computations/verification/replay_native_physical_degree_zero_crossover.py",
+    "computations/verification/replay_native_physical_kick_classical_multiplier.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/DegreeZeroGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

@@ -367,3 +367,5 @@ import Bgs.AdjacentEndpointGuard
 import Bgs.TranslatedRampGuard
 
 import Bgs.DirichletOperatorGuard
+
+import Bgs.DegreeZeroGuard

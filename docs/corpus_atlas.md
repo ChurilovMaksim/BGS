@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**990 maintained proof notes; 10 topic views; 762 core claim IDs.**
+**991 maintained proof notes; 10 topic views; 763 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 670 |
+| proved | 671 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 788 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 789 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -457,6 +457,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
 | [The full folded degree-zero contribution has vanishing signed band energy](../mathematics/fixed-map/physical_native_degree_zero_signed_cancellation.md) | `BGS-TRACE-699` (proved) |
+| [Uniform kick crossover for the signed full-folded degree-zero term](../mathematics/fixed-map/physical_native_degree_zero_uniform_kick_crossover.md) | `BGS-TRACE-700` (proved) |
 | [Adaptive exact Hall queries, sparse reports, and a relative signed cut-search theorem](../mathematics/fixed-map/physical_native_dense_phase_adaptive_hall.md) | `BGS-TRACE-646` (proved) |
 | [Arbitrary polynomial angular resolution at the sharp information exponent](../mathematics/fixed-map/physical_native_dense_phase_all_polynomial_harmonics.md) | Consult proof and full ledger |
 | [A natural all-break generating function: uniform analytic control and its physical limit](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | `BGS-TRACE-650` (proved) |
