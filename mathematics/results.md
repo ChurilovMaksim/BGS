@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**729 registered claims: 637 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**732 registered claims: 640 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (620 claims)
+### TRACE family (623 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1855,5 +1855,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-662` | **PROVED** | Uniform translated chord-sector contraction for the unweighted pinned fourth trace |
 | `BGS-TRACE-663` | **PROVED** | Temporal alignment controls the diagonal term of original proximity-weighted raw pairs |
 | `BGS-TRACE-664` | **PROVED** | Positive broad-band physical probes recover the unweighted trace at sub-form-factor error |
+| `BGS-TRACE-665` | **PROVED** | All-order multiset-matched sectors of the native unweighted trace |
+| `BGS-TRACE-666` | **PROVED** | One late algebraic packet resolves a generic projective Floquet spectrum |
+| `BGS-TRACE-667` | **PROVED** | Colored Ginibre transfer for logarithmic block sectors of the native traces |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
