@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**731 registered nodes; 1558 direct prerequisite edges.**
+**732 registered nodes; 1561 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -737,11 +737,12 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-656](../mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md) | proved | `BGS-TRACE-651`, `BGS-TRACE-652`, `BGS-TRACE-655` | None registered | 3 |
 | [BGS-TRACE-657](../mathematics/fixed-map/physical_native_raw_critical_spatial_mixture.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-656` | None registered | 1 |
 | [BGS-TRACE-658](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | proved | `BGS-TRACE-653` | None registered | 0 |
-| [BGS-TRACE-659](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | proved | `BGS-FM-010`, `BGS-TRACE-625` | None registered | 2 |
+| [BGS-TRACE-659](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | proved | `BGS-FM-010`, `BGS-TRACE-625` | None registered | 3 |
 | [BGS-TRACE-660](../mathematics/fixed-map/physical_native_raw_pointwise_quantum_parametrix.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-657` | None registered | 1 |
 | [BGS-TRACE-661](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank.md) | proved | `BGS-FM-008`, `BGS-FM-010` | `EXT-POPESCU-2023` | 1 |
-| [BGS-TRACE-662](../mathematics/fixed-map/physical_native_raw_translated_chord_gap.md) | proved | `BGS-TRACE-659` | None registered | 1 |
+| [BGS-TRACE-662](../mathematics/fixed-map/physical_native_raw_translated_chord_gap.md) | proved | `BGS-TRACE-659` | None registered | 2 |
 | [BGS-TRACE-663](../mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) | proved | `BGS-TRACE-652`, `BGS-TRACE-656` | None registered | 0 |
 | [BGS-TRACE-664](../mathematics/fixed-map/physical_native_raw_synchronized_broad_packets.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-656`, `BGS-TRACE-660` | None registered | 0 |
-| [BGS-TRACE-665](../mathematics/fixed-map/physical_native_raw_multiset_moments.md) | proved | `BGS-TRACE-659`, `BGS-TRACE-662` | `EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010` | 0 |
+| [BGS-TRACE-665](../mathematics/fixed-map/physical_native_raw_multiset_moments.md) | proved | `BGS-TRACE-659`, `BGS-TRACE-662` | `EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010` | 1 |
 | [BGS-TRACE-666](../mathematics/fixed-map/physical_native_raw_clock_supplementary_recovery.md) | proved | `BGS-FM-008`, `BGS-TRACE-661` | None registered | 0 |
+| [BGS-TRACE-667](../mathematics/fixed-map/physical_native_raw_chord_colored_ginibre.md) | proved | `BGS-TRACE-659`, `BGS-TRACE-662`, `BGS-TRACE-665` | None registered | 0 |

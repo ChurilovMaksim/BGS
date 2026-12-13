@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "1f1100d1ee020163f386e6b425b4546d720603a4",
+ "source_blob_sha": "9fcdba969a87ddd7b27b549cfe980d3108d78111",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25385,6 +25385,41 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-667",
+   "title": "Colored Ginibre transfer for logarithmic block sectors of the native traces",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map. In selected Boolean sectors on a prescribed logarithmic block grid, repeated words are counted once, and arbitrary color-compatible block permutations give the real Ginibre word expectation with controlled error. Equal-length blocks give the exact product; mildly super-Heisenberg clocks exhibit forced negative compensation in the remaining signed sector. Arbitrary free gaps are summed coherently into the native signed-difference trace profile. This does not evaluate the full spectral statistics or Sine₂.",
+   "evidence": [
+    "evidence/executions/20261212/raw-colored-ginibre-block-transfer/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_chord_dihedral.py",
+    "computations/verification/replay_native_raw_chord_interval_exchange.py",
+    "computations/verification/replay_native_raw_chord_boolean_blocks.py",
+    "computations/verification/replay_native_raw_chord_colored_ginibre.py",
+    "computations/verification/replay_native_raw_chord_free_gap.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeGinibreMatchingGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 5,
     "formalization": 1
    },
    "methods": [

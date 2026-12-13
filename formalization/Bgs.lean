@@ -330,3 +330,4 @@ import Bgs.NativeUncutTripleGuard
 import Bgs.NativeShortBlockRankGuard
 import Bgs.NativeMultisetSectorGuard
 import Bgs.NativeSupplementaryRecoveryGuard
+import Bgs.NativeGinibreMatchingGuard
