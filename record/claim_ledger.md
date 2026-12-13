@@ -2233,3 +2233,15 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-675.** For protected character residue classes on the literal 7-power tower, the full chronological second Taylor coefficient has an explicit, bounded finite-alphabet conditional mean up to a decaying tail, including nonunit channels. Three classes have negative conditional means and one positive, for sufficiently large dimensions. No claim concerns individual signs, higher orders, or the actual fixed nonzero coupling asymptotic. A uniform lower bound on the quartic Taylor dephasing coefficient holds for the corresponding physical protected multiplet; the remainder is not uniform in dimension. Under an explicit shrinking-coupling condition, the actual projected ordered return loses at least kappa_N^4/300 coherence versus its exactly protected linear average. At every nonzero algebraic strength the actual projected traces are pairwise distinct and coherence strictly less than one for sufficiently large sizes, with no uniform separation. The global second-chronology Hilbert–Schmidt estimate transfers a rank release of order at least N/(n+1) to the actual return at every nonzero algebraic strength on all sufficiently large tower sizes, giving an exact multiplicity mismatch versus the averaged return but no microscopic closeness estimate.
+
+
+**TRACE-676.** On the c=4 mod 7 primitive residue sector, the full-symbol averaged return at fixed nonzero coupling contributes phase measure (39/392) times the unit atom plus (9/392) times Haar as a subprobability of all states. A finite abelian Weyl readout is exact for each truncated protected projection at the actual return; cancellation of the unweighted physical traces is not asserted.
+
+
+**TRACE-677.** At the literal fixed coupling on the 7-power tower, the full turn-averaged exponential stays at normalized Hilbert--Schmidt distance >0.20799 and operator norm distance >0.92838 from every physical commuting unitary, including the actual turn, up to arbitrary phase. This extends to all nonzero powers in any prescribed polynomial range. It does not settle the ordered physical spectral law or spacing.
+
+
+**TRACE-678.** For the actual fixed map on the 7-power tower, mean squared discrepancy between Weyl echoes on every sufficiently long single split unit-pair orbit segment and the squared normalized unmarked trace tends to zero, uniformly in the clock. The elementary segment bound is subpolynomial; the explicit Vinogradov estimate allows log length divided by n^(2/3) tending to infinity. An explicit thinner equal-weight multiset uses O(n^76) carriers. This is macroscopic readout, not echo decay or CUE-scale precision.
+
+
+**TRACE-679.** Comparison families only, not the physical map or 7-power tower. Deterministic unitary models can have simple spectra, bounded fixed-power unnormalized traces and qualitative Clifford separation, while every signed Weyl echo differs by O(1/N) and their leading form factors differ by order one throughout any compact interior Heisenberg band. Mean absolute o(1/N) error is sufficient; signed cancellation may allow other methods.

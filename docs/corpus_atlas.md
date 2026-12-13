@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**964 maintained proof notes; 10 topic views; 738 core claim IDs.**
+**968 maintained proof notes; 10 topic views; 742 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 646 |
+| proved | 650 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 762 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 766 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -397,7 +397,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact arithmetic averaging of inter-character transition kernels](../mathematics/fixed-map/physical_native_7power_character_transition_orthogonality.md) | Consult proof and full ledger |
 | [Nonperturbative fixed-strength behavior of the dominant *linearized* return](../mathematics/fixed-map/physical_native_7power_fixed_tau_linearized_haar.md) | Consult proof and full ledger |
 | [The full conditional signed second-turn coefficient, including nonunit channels](../mathematics/fixed-map/physical_native_7power_full_cotangent_conditional.md) | `BGS-TRACE-675` (proved) |
+| [A fixed-strength norm gap between the ordered turn and its full average](../mathematics/fixed-map/physical_native_7power_ordered_average_gap.md) | `BGS-TRACE-677` (proved) |
 | [Exact p-adic spectral law on the primitive unit-character part of the dominant turn average](../mathematics/fixed-map/physical_native_7power_primitive_twirl.md) | Consult proof and full ledger |
+| [Fixed-strength folded phase law on a full-symbol averaged character sector](../mathematics/fixed-map/physical_native_7power_protected_fold.md) | `BGS-TRACE-676` (proved) |
 | [The chronological term lifts an exact first-order protected state](../mathematics/fixed-map/physical_native_7power_protected_second_order.md) | Consult proof and full ledger |
 | [A positive-rank exact kernel of the entire literal turn average](../mathematics/fixed-map/physical_native_7power_protected_turn.md) | `BGS-TRACE-674` (proved) |
 | [Exact arithmetic curvature of the physical 7-power Floquet trace](../mathematics/fixed-map/physical_native_7power_twirl_curvature.md) | Consult proof and full ledger |
@@ -634,6 +636,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Soft native position readings: remove every forbidden occurrence, including overlaps](../mathematics/fixed-map/physical_native_smooth_chain_forbidden_itineraries_20261211.md) | `BGS-TRACE-552` (proved) |
 | [Long native arcs have a scalar angular boundary calculus](../mathematics/fixed-map/physical_native_smooth_dirichlet_boundary_calculus.md) | `BGS-TRACE-519` (proved) |
 | [Sparse matching beyond the Gaussian information radius](../mathematics/fixed-map/physical_native_sparse_assignment_pressure.md) | Consult proof and full ledger |
+| [A sparse split orbit reads the physical unweighted return](../mathematics/fixed-map/physical_native_sparse_split_orbit_echo.md) | `BGS-TRACE-678` (proved) |
 | [Below the first oscillatory return: a negative resonance and then a positive one](../mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) | `BGS-TRACE-565` (proved) |
 | [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
 | [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |
@@ -803,6 +806,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Weak Sine₂ implies uniform vanishing of individual linear-time traces](../mathematics/fixed-map/weak_sine2_linear_trace_necessary_20261129.md) | Consult proof and full ledger |
 | [Stability-weighted periodic equidistribution for the actual frozen map](../mathematics/fixed-map/weighted_periodic_equidistribution.md) | Consult proof and full ledger |
 | [BGS-TRACE-027: weighted phase coherence and slow-window Ward covariance](../mathematics/fixed-map/weighted_phase_coherence_covariance.md) | `BGS-TRACE-027` (proved) |
+| [Sharp pair-scale accuracy of the signed Weyl carrier array](../mathematics/fixed-map/weyl_carrier_pair_precision.md) | `BGS-TRACE-679` (proved) |
 | [Exact nonlinear winding-defect locality and a finite-group Fourier reduction](../mathematics/fixed-map/winding_defect_locality.md) | `BGS-TRACE-018` (proved) |
 | [Spectral readout by a nonzero physical winding](../mathematics/fixed-map/winding_spectral_readout_20261203.md) | Consult proof and full ledger |
 | [Light one-sided shared-edge overlaps: exact signed determinant](../mathematics/fixed-map/y_unique_light_overlap_determinant.md) | Consult proof and full ledger |
