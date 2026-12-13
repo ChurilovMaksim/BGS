@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**773 registered nodes; 1712 direct prerequisite edges.**
+**774 registered nodes; 1717 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -747,7 +747,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-666](../mathematics/fixed-map/physical_native_raw_clock_supplementary_recovery.md) | proved | `BGS-FM-008`, `BGS-TRACE-661` | None registered | 0 |
 | [BGS-TRACE-667](../mathematics/fixed-map/physical_native_raw_chord_colored_ginibre.md) | proved | `BGS-TRACE-659`, `BGS-TRACE-662`, `BGS-TRACE-665` | None registered | 1 |
 | [BGS-TRACE-668](../mathematics/fixed-map/physical_native_raw_position_ginibre_blocks.md) | proved | `BGS-FM-021`, `BGS-TRACE-447`, `BGS-TRACE-667` | None registered | 0 |
-| [BGS-TRACE-671](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | proved | `BGS-TRACE-109`, `BGS-TRACE-664` | None registered | 10 |
+| [BGS-TRACE-671](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | proved | `BGS-TRACE-109`, `BGS-TRACE-664` | None registered | 11 |
 | [BGS-TRACE-672](../mathematics/fixed-map/physical_native_plateau_deficit_7power.md) | proved | `BGS-TRACE-671` | None registered | 3 |
 | [BGS-TRACE-673](../mathematics/fixed-map/physical_native_relative_plateau_excess.md) | proved | `BGS-TRACE-672` | None registered | 2 |
 | [BGS-TRACE-674](../mathematics/fixed-map/physical_native_7power_protected_turn.md) | proved | `BGS-TRACE-672`, `BGS-TRACE-673` | None registered | 3 |
@@ -772,7 +772,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-693](../mathematics/fixed-map/physical_native_adjacent_rotation_constant.md) | proved | `BGS-TRACE-671`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-692` | None registered | 1 |
 | [BGS-TRACE-694](../mathematics/fixed-map/physical_native_log_clock_insertion_span.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-625`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-692`, `BGS-TRACE-693` | None registered | 1 |
 | [BGS-TRACE-695](../mathematics/fixed-map/physical_native_adjacent_translated_ramp.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-625`, `BGS-TRACE-671`, `BGS-TRACE-688`, `BGS-TRACE-690`, `BGS-TRACE-692` | None registered | 12 |
-| [BGS-TRACE-696](../mathematics/fixed-map/physical_native_adjacent_dirichlet_operator.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-694`, `BGS-TRACE-695` | None registered | 7 |
+| [BGS-TRACE-696](../mathematics/fixed-map/physical_native_adjacent_dirichlet_operator.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-689`, `BGS-TRACE-690`, `BGS-TRACE-694`, `BGS-TRACE-695` | None registered | 8 |
 | [BGS-TRACE-697](../mathematics/fixed-map/physical_native_general_translated_ramp.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-695`, `BGS-TRACE-696` | None registered | 1 |
 | [BGS-TRACE-698](../mathematics/fixed-map/physical_native_balanced_deck_obstruction.md) | proved | `BGS-TRACE-501`, `BGS-TRACE-671`, `BGS-TRACE-695` | None registered | 4 |
 | [BGS-TRACE-699](../mathematics/fixed-map/physical_native_degree_zero_signed_cancellation.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-113`, `BGS-TRACE-671`, `BGS-TRACE-695`, `BGS-TRACE-698` | None registered | 3 |
@@ -782,8 +782,9 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-703](../mathematics/fixed-map/physical_native_degree_zero_packet_true_complement.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-700`, `BGS-TRACE-701`, `BGS-TRACE-702` | None registered | 4 |
 | [BGS-TRACE-704](../mathematics/fixed-map/physical_native_resonant_two_date_compensation.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-700`, `BGS-TRACE-701`, `BGS-TRACE-702`, `BGS-TRACE-703` | None registered | 1 |
 | [BGS-TRACE-705](../mathematics/fixed-map/physical_native_interior_central_star.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-701`, `BGS-TRACE-702`, `BGS-TRACE-703`, `BGS-TRACE-704` | None registered | 1 |
-| [BGS-TRACE-706](../mathematics/fixed-map/physical_native_interior_one_hole_operator.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-702`, `BGS-TRACE-703`, `BGS-TRACE-705` | None registered | 4 |
+| [BGS-TRACE-706](../mathematics/fixed-map/physical_native_interior_one_hole_operator.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-702`, `BGS-TRACE-703`, `BGS-TRACE-705` | None registered | 5 |
 | [BGS-TRACE-707](../mathematics/fixed-map/physical_native_interior_activation_law.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-703`, `BGS-TRACE-706` | None registered | 1 |
 | [BGS-TRACE-708](../mathematics/fixed-map/physical_native_activation_two_circles.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-699`, `BGS-TRACE-706`, `BGS-TRACE-707` | None registered | 0 |
-| [BGS-TRACE-709](../mathematics/fixed-map/physical_native_midpoint_holonomy.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-701`, `BGS-TRACE-702`, `BGS-TRACE-706` | None registered | 1 |
-| [BGS-TRACE-710](../mathematics/fixed-map/physical_native_midpoint_holonomy_complement.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-698`, `BGS-TRACE-702`, `BGS-TRACE-706`, `BGS-TRACE-709` | None registered | 0 |
+| [BGS-TRACE-709](../mathematics/fixed-map/physical_native_midpoint_holonomy.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-701`, `BGS-TRACE-702`, `BGS-TRACE-706` | None registered | 2 |
+| [BGS-TRACE-710](../mathematics/fixed-map/physical_native_midpoint_holonomy_complement.md) | proved | `BGS-TRACE-695`, `BGS-TRACE-696`, `BGS-TRACE-698`, `BGS-TRACE-702`, `BGS-TRACE-706`, `BGS-TRACE-709` | None registered | 1 |
+| [BGS-TRACE-711](../mathematics/fixed-map/physical_native_midpoint_physical_tests.md) | proved | `BGS-TRACE-671`, `BGS-TRACE-696`, `BGS-TRACE-706`, `BGS-TRACE-709`, `BGS-TRACE-710` | None registered | 0 |

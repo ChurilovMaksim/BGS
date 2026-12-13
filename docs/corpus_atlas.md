@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1007 maintained proof notes; 10 topic views; 773 core claim IDs.**
+**1009 maintained proof notes; 10 topic views; 774 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 681 |
+| proved | 682 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 805 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 807 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -565,6 +565,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual midpoint characters are single physical insertions](../mathematics/fixed-map/physical_native_midpoint_holonomy.md) | `BGS-TRACE-709` (proved) |
 | [Mixed physical midpoint modes on the actual complementary family](../mathematics/fixed-map/physical_native_midpoint_holonomy_complement.md) | `BGS-TRACE-710` (proved) |
 | [physical_native_midpoint_holonomy_symbol](../mathematics/fixed-map/physical_native_midpoint_holonomy_symbol.md) | Consult proof and full ledger |
+| [Smooth physical endpoint tests and the ordinary marked Gram](../mathematics/fixed-map/physical_native_midpoint_physical_tests.md) | `BGS-TRACE-711` (proved) |
+| [Physical midpoint tests beyond fixed Fourier lists](../mathematics/fixed-map/physical_native_midpoint_wiener.md) | Consult proof and full ledger |
 | [Three Fourier directions already give a uniform fixed-kick chord gap](../mathematics/fixed-map/physical_native_minimal_three_mode_chord_gap.md) | Consult proof and full ledger |
 | [Unequal balanced trace clocks: exact one-sided seams and factorial force screening](../mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md) | `BGS-TRACE-490` (proved) |
 | [Mixed trace seams as a finite tensor of physical Dirichlet echoes](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | `BGS-TRACE-498` (proved) |

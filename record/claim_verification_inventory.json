@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "f3a1342f47ed84e2c6368a7f562cd9a80d72f3dc",
+ "source_blob_sha": "95dc12b8bd2625b18b643ab1364fbc041445033d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -26645,6 +26645,37 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-711",
+   "title": "Unconditional physical smooth endpoint Gram and constant-only subtraction",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For fixed physical smooth endpoint observables on the original kicked map, the actual true-complementary signed matrix is the Gram of ordinary physical trace vectors with those Weyl insertions minus 8γ times their area means, with unconditional O(1/log N) squared-band error. The separated integer pulses give O(1/N) all-fibre normalized Hilbert--Schmidt insertion accuracy and preserve the centered sum before any character bound. On a fixed finite set of nonconstant physical Weyl tests the explicit negative subtraction vanishes. No conclusion for the unmarked spectral energy, arbitrary N-dependent masks, or the full spectral law is inferred.",
+   "evidence": [
+    "evidence/research/20261214_physical_endpoint_tests/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_midpoint_physical_tests.py",
+    "computations/verification/replay_native_physical_endpoint_pulse_mesh.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PulseMeshGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [
