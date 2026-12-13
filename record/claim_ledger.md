@@ -2185,3 +2185,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-657.** Original fixed literal map at Heisenberg time. Any macroscopic unmarked trace peak has the spatial product-area profile in fixed Wiener tests; the critical soft pair law has separate diagonal and product-area components. Growing centered physical frequency bands have a mesoscopic Hilbert--Schmidt estimate. No new bound on the scalar trace at prescribed Heisenberg clocks, no full form factor or Sine₂.
+
+
+**TRACE-658.** Original fixed literal map at quantum radius. For the positive all-rank natural-break series, the growing physical fugacity reaches the critical triple-appearance range. The Poisson distribution of triple cycles and the absolute weighted angular mixing are relative to that positive partition function. They do not evaluate the signed series at unit weight or the unmasked trace square.

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**921 maintained proof notes; 10 topic views; 722 core claim IDs.**
+**925 maintained proof notes; 10 topic views; 723 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 630 |
+| proved | 631 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 719 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 723 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -528,6 +528,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Mixed trace seams as a finite tensor of physical Dirichlet echoes](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | `BGS-TRACE-498` (proved) |
 | [Unequal short physical links: a signed Heisenberg kernel](../mathematics/fixed-map/physical_native_mixed_lag_signed_kernel.md) | `BGS-TRACE-595` (proved) |
 | [Entire minimum-break resummation and a growing fugacity disk](../mathematics/fixed-map/physical_native_natural_break_adaptive_entire_law.md) | Consult proof and full ledger |
+| [The first critical triple scale in the natural minimum-run ensemble](../mathematics/fixed-map/physical_native_natural_break_critical_triples.md) | Consult proof and full ledger |
+| [A strict global entropy gap beyond the square-root ranks](../mathematics/fixed-map/physical_native_natural_break_global_entropy_gap.md) | Consult proof and full ledger |
+| [A sharp triple crossover for the actual minimum, up to the square-root scale with logarithmic clearance](../mathematics/fixed-map/physical_native_natural_break_square_root_triples.md) | Consult proof and full ledger |
 | [Intrinsic unstable lengths without amplitude flattening](../mathematics/fixed-map/physical_native_natural_intrinsic_cell.md) | Consult proof and full ledger |
 | [Negative signed interference of ramp size in the native recurrence-residual detector](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | `BGS-TRACE-473` (proved) |
 | [The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | `BGS-TRACE-474` (proved) |
@@ -613,6 +616,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Stable-window cancellation in the once-counted two-short-link sector](../mathematics/fixed-map/physical_native_two_short_hard_cancellation.md) | `BGS-TRACE-597` (proved) |
 | [Two short links of an interleaved reconnection: an absolute Heisenberg bound](../mathematics/fixed-map/physical_native_two_short_links_absolute_bound.md) | `BGS-TRACE-594` (proved) |
 | [Once-counting unequal physical short links in the annular section](../mathematics/fixed-map/physical_native_two_short_once_counting.md) | `BGS-TRACE-596` (proved) |
+| [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [The first quantum defect between q turns and one turn: a nonzero fourth pressure coefficient](../mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md) | `BGS-TRACE-648` (proved) |
 | [Complete-band orientation: the inverse-kick odd response survives all clocks](../mathematics/fixed-map/physical_native_weak_kick_complete_orientation.md) | Consult proof and full ledger |
