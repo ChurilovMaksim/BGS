@@ -340,3 +340,5 @@ import Bgs.NativeBandDeficitGuard
 import Bgs.NativeRelativePlateauGuard
 
 import Bgs.NativeSevenProtectedTurn
+
+import Bgs.NativeSevenCotangentSignsGuard
