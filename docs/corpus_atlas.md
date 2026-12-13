@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**925 maintained proof notes; 10 topic views; 723 core claim IDs.**
+**927 maintained proof notes; 10 topic views; 724 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 631 |
+| proved | 632 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 723 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 725 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -524,6 +524,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |
 | [Actual Floquet gap and eigenstate law marked by the coherent boundary echo](../mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md) | `BGS-TRACE-532` (proved) |
+| [Three Fourier directions already give a uniform fixed-kick chord gap](../mathematics/fixed-map/physical_native_minimal_three_mode_chord_gap.md) | Consult proof and full ledger |
 | [Unequal balanced trace clocks: exact one-sided seams and factorial force screening](../mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md) | `BGS-TRACE-490` (proved) |
 | [Mixed trace seams as a finite tensor of physical Dirichlet echoes](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | `BGS-TRACE-498` (proved) |
 | [Unequal short physical links: a signed Heisenberg kernel](../mathematics/fixed-map/physical_native_mixed_lag_signed_kernel.md) | `BGS-TRACE-595` (proved) |
@@ -573,6 +574,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A polylogarithmic observation window suffices for the raw diagonal law](../mathematics/fixed-map/physical_native_raw_synchronized_sparse_schedule.md) | Consult proof and full ledger |
 | [Vanishing synchronized damping by exact Weyl escape; a bare obstruction](../mathematics/fixed-map/physical_native_raw_synchronized_vanishing.md) | Consult proof and full ledger |
 | [Direct logarithmic Weyl escape for analytic synchronized observables](../mathematics/fixed-map/physical_native_raw_synchronized_weyl_escape.md) | Consult proof and full ledger |
+| [A uniform singular gap for the literal nonlinear Weyl transition](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | `BGS-TRACE-659` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
