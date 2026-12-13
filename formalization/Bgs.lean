@@ -359,3 +359,7 @@ import Bgs.SplitLineFejerGuard
 import Bgs.LocalPhasePrecisionGuard
 
 import Bgs.FullClockConsistencyGuard
+
+import Bgs.CyclicInsertionFrameGuard
+
+import Bgs.AdjacentEndpointGuard

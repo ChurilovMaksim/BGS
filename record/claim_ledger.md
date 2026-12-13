@@ -2275,3 +2275,12 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-689.** For one unitary comparator on the same Heisenberg band, small total centered Hilbert-Schmidt error S controls scalar error by O((kappa_N+S/N)S), where kappa_N=O(1/log N) for the actual reference. The full inserted Weyl frame has exponential Gram error by the signed deck bound, so a shared rooted phase modification at each clock with mean counting-norm squared o(N log N) cannot move between distinct finite plateaux if it represents full centered moments of one comparator unitary. This does not evaluate the original scalar or imply that local centered packets determine full matrices.
+
+
+**TRACE-690.** For the actual physical cyclic Weyl-insertion frame, exact rotated fibre transport gives the compressed integer-cover Dirichlet Gram and sharp operator norm of order log(N)/N. Centered data with cyclic marks need mean squared counting cost at least order N^2 to change finite plateaux of one comparator unitary. In the actual adjacent signed representation the full same-primitive-orbit subtotal costs only O(log(N)/N) over the canonical band; the remaining distinct primitive pairs are not evaluated.
+
+
+**TRACE-691.** In the adjacent signed Weyl-pair expansion of the literal physical map, arbitrary oriented full-sheet apertures of area N with shorter width R tending to infinity have removable bounded-fibre graph subtotals O(sqrt(D/log R)) for smooth masks, or o(1) for the stated hard domains. The proof uses the short physical modified-forward-edge Gram rather than an approximation of the Heisenberg return. The remaining signed distinct-orbit contribution is not evaluated.
+
+
+**TRACE-692.** For the actual adjacent insertion Pi U*, the absolute sum of rotation correlations over the full clock is O(1), from the exact lifted double-endpoint map and polynomially early escape. The same-orbit weighted subtotal costs O(1/N) over the band, and even source-dependent collections of o(N) disjoint lag intervals are removable under the stated coefficient condition. This does not estimate pairs from distinct primitive orbits.
