@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**954 maintained proof notes; 10 topic views; 733 core claim IDs.**
+**955 maintained proof notes; 10 topic views; 734 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 641 |
+| proved | 642 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 752 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 753 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -395,6 +395,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physical loss for moving two-clock interclass correspondences](../mathematics/fixed-map/physical_moving_two_clock_interclass_correspondences.md) | Consult proof and full ledger |
 | [Physical multiset matching with freely switching lags, including positive-density holes](../mathematics/fixed-map/physical_multiset_coset_fold.md) | Consult proof and full ledger |
 | [Actual sector phases conditioned on the entire critical encounter array](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | `BGS-TRACE-624` (proved) |
+| [Recovering the raw trace without discarding phases](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | `BGS-TRACE-671` (proved) |
 | [The entire native nonzero unit-only coherent sum has a positive integer obstruction](../mathematics/fixed-map/physical_native_aggregate_unit_charge_residue.md) | `BGS-TRACE-462` (proved) |
 | [A single trace separates all algebraic site masks at the fixed physical kick](../mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md) | `BGS-TRACE-457` (proved) |
 | [All fixed exact marked-hole bins of the genuine kicked-cat trace](../mathematics/fixed-map/physical_native_all_fixed_multihole_derivative_norms.md) | `BGS-TRACE-452` (proved) |

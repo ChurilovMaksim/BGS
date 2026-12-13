@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "2063e2792efc8cd87f0eda69bc4ac9f867f12e2f",
+ "source_blob_sha": "d2c701885eb58efb14d20dfd2d8072bacdebaed4",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25458,6 +25458,36 @@
     "analytic_proof",
     "finite_control",
     "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-671",
+   "title": "Stable adjacent-clock trace recovery and a phase-blind Weyl obstruction",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original fixed map an adjacent centered field recovers the raw trace with O(N^-1) normalized amplitude error; the one-step Weyl weights permit arbitrary o(N)-label excision. For the separate bare cat, identical labeled Weyl magnitudes at two strict Heisenberg clocks can yield predecessor squared traces N and 1 on prime-power towers. No full kicked form-factor or Sine₂ law is asserted.",
+   "evidence": [
+    "evidence/research/20261213_adjacent_centered_gate/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_adjacent_coherent_phase_gate.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeAdjacentCoherentGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
     "lean_formalization"
    ],
    "unevidenced": false,

@@ -18796,6 +18796,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map and actual Heisenberg times. For sufficiently large odd N and 0.1N≤m≤10N, a Boolean matched four-position-block sector within identical occupancies gives at least exp(N/20000); the rest of the same-occupancy sector gives its negative up to O(N²). Gaussian independent-entry comparison is an exact auxiliary moment computation. The net correction at scale N and the Sine₂ limit remain open."
+    },
+    {
+      "id": "BGS-TRACE-671",
+      "title": "Stable adjacent-clock trace recovery and a phase-blind Weyl obstruction",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md",
+      "dependencies": [
+        "BGS-TRACE-109",
+        "BGS-TRACE-664"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261213_adjacent_centered_gate/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_adjacent_coherent_phase_gate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAdjacentCoherentGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed map an adjacent centered field recovers the raw trace with O(N^-1) normalized amplitude error; the one-step Weyl weights permit arbitrary o(N)-label excision. For the separate bare cat, identical labeled Weyl magnitudes at two strict Heisenberg clocks can yield predecessor squared traces N and 1 on prime-power towers. No full kicked form-factor or Sine₂ law is asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

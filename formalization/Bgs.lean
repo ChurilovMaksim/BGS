@@ -332,3 +332,5 @@ import Bgs.NativeMultisetSectorGuard
 import Bgs.NativeSupplementaryRecoveryGuard
 import Bgs.NativeGinibreMatchingGuard
 import Bgs.NativePositionBlockGuard
+
+import Bgs.NativeAdjacentCoherentGuard

@@ -64,6 +64,7 @@ The [all-order multiset sectors](mathematics/fixed-map/physical_native_raw_multi
 The [exact supplementary-clock inverse](mathematics/fixed-map/physical_native_raw_clock_supplementary_recovery.md) is arithmetic and exact, not a reconstruction stability result. The strict band alone can have multiple unitary spectra.
 The [colored Ginibre block transfer](mathematics/fixed-map/physical_native_raw_chord_colored_ginibre.md) evaluates a deterministic signed subset of trace histories, not the complementary sector.
 The [native position-block cancellation](mathematics/fixed-map/physical_native_raw_position_ginibre_blocks.md) forces exponential signed compensation inside identical site counts at physical Heisenberg clocks.
+The [adjacent centered readout](mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) preserves phases at the right precision and excludes magnitude-only inference in an exact bare control.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 
