@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "632c112a34cdffa122d77d28f3f859eaa3c0c96c",
+ "source_blob_sha": "ef82ec8915bd84b6b8ef12fbdacdef9a9ce8a0f7",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25292,6 +25292,34 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-664",
+   "title": "Positive broad-band physical probes recover the unweighted trace at sub-form-factor error",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal map at Heisenberg time. Positive broad-band proximity probes and real displaced saddles recover the unmarked squared trace with additive O(N^(1−δ)) error at fixed δ>0. The comparison does not bound the recovered unmarked value or supply Sine₂; its continuous coherent auxiliary formulas require the specified translated closures, not a hard window.",
+   "evidence": [
+    "evidence/executions/20261212/raw-synchronized-broad-packets/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_broad_packets.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 0
    },
    "methods": [

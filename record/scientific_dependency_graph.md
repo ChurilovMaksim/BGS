@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**728 registered nodes; 1551 direct prerequisite edges.**
+**729 registered nodes; 1554 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -703,7 +703,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-622](../mathematics/fixed-map/physical_native_signed_joint_assignment_certificate.md) | proved | `BGS-TRACE-615`, `BGS-TRACE-616`, `BGS-TRACE-619`, `BGS-TRACE-621` | None registered | 2 |
 | [BGS-TRACE-623](../mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-617`, `BGS-TRACE-619`, `BGS-TRACE-620` | `EXT-POPESCU-2023`, `EXT-PP-1990` | 5 |
 | [BGS-TRACE-624](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-621`, `BGS-TRACE-623` | None registered | 2 |
-| [BGS-TRACE-625](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-624` | None registered | 5 |
+| [BGS-TRACE-625](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-624` | None registered | 6 |
 | [BGS-TRACE-626](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-623`, `BGS-TRACE-624` | None registered | 5 |
 | [BGS-TRACE-627](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-620`, `BGS-TRACE-623` | None registered | 0 |
 | [BGS-TRACE-628](../mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) | proved | `BGS-TRACE-616`, `BGS-TRACE-617`, `BGS-TRACE-622`, `BGS-TRACE-626` | None registered | 3 |
@@ -734,11 +734,12 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-653](../mathematics/fixed-map/physical_native_factorial_natural_break_law.md) | proved | `BGS-TRACE-650` | None registered | 1 |
 | [BGS-TRACE-654](../mathematics/fixed-map/physical_native_weak_kick_star_cycle_orientation.md) | proved | `BGS-TRACE-647`, `BGS-TRACE-648` | None registered | 0 |
 | [BGS-TRACE-655](../mathematics/fixed-map/physical_native_raw_synchronized_polynomial_floor.md) | proved | `BGS-TRACE-652` | None registered | 1 |
-| [BGS-TRACE-656](../mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md) | proved | `BGS-TRACE-651`, `BGS-TRACE-652`, `BGS-TRACE-655` | None registered | 2 |
+| [BGS-TRACE-656](../mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md) | proved | `BGS-TRACE-651`, `BGS-TRACE-652`, `BGS-TRACE-655` | None registered | 3 |
 | [BGS-TRACE-657](../mathematics/fixed-map/physical_native_raw_critical_spatial_mixture.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-656` | None registered | 1 |
 | [BGS-TRACE-658](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | proved | `BGS-TRACE-653` | None registered | 0 |
 | [BGS-TRACE-659](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | proved | `BGS-FM-010`, `BGS-TRACE-625` | None registered | 1 |
-| [BGS-TRACE-660](../mathematics/fixed-map/physical_native_raw_pointwise_quantum_parametrix.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-657` | None registered | 0 |
+| [BGS-TRACE-660](../mathematics/fixed-map/physical_native_raw_pointwise_quantum_parametrix.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-657` | None registered | 1 |
 | [BGS-TRACE-661](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank.md) | proved | `BGS-FM-008`, `BGS-FM-010` | `EXT-POPESCU-2023` | 0 |
 | [BGS-TRACE-662](../mathematics/fixed-map/physical_native_raw_translated_chord_gap.md) | proved | `BGS-TRACE-659` | None registered | 0 |
 | [BGS-TRACE-663](../mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) | proved | `BGS-TRACE-652`, `BGS-TRACE-656` | None registered | 0 |
+| [BGS-TRACE-664](../mathematics/fixed-map/physical_native_raw_synchronized_broad_packets.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-656`, `BGS-TRACE-660` | None registered | 0 |
