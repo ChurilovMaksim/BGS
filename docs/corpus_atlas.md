@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**983 maintained proof notes; 10 topic views; 755 core claim IDs.**
+**986 maintained proof notes; 10 topic views; 758 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 663 |
+| proved | 666 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 781 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 784 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -406,7 +406,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual sector phases conditioned on the entire critical encounter array](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | `BGS-TRACE-624` (proved) |
 | [Arbitrarily oriented full-sheet tubes by a block Hilbert–Schmidt estimate](../mathematics/fixed-map/physical_native_adjacent_block_dispersion.md) | `BGS-TRACE-691` (proved) |
 | [Recovering the raw trace without discarding phases](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | `BGS-TRACE-671` (proved) |
+| [The leading same-orbit constant for the physical adjacent insertion](../mathematics/fixed-map/physical_native_adjacent_rotation_constant.md) | `BGS-TRACE-693` (proved) |
 | [Summable rotations for the physical adjacent insertion](../mathematics/fixed-map/physical_native_adjacent_rotation_summability.md) | `BGS-TRACE-692` (proved) |
+| [A once-counted nearly full ramp on distinct primitive bare labels](../mathematics/fixed-map/physical_native_adjacent_translated_ramp.md) | `BGS-TRACE-695` (proved) |
 | [Arbitrary bounded-fibre tube removal in the adjacent physical plateau](../mathematics/fixed-map/physical_native_adjacent_tube_removal.md) | `BGS-TRACE-688` (proved) |
 | [Optional stronger form: every fixed affine rational correspondence](../mathematics/fixed-map/physical_native_affine_packet_independence.md) | Consult proof and full ledger |
 | [The entire native nonzero unit-only coherent sum has a positive integer obstruction](../mathematics/fixed-map/physical_native_aggregate_unit_charge_residue.md) | `BGS-TRACE-462` (proved) |
@@ -539,6 +541,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
 | [A local packet-energy diagnostic for the short-lag physical plateau](../mathematics/fixed-map/physical_native_local_packet_energy_diagnostic.md) | `BGS-TRACE-686` (proved) |
 | [A sharp phase-precision obstruction for centered local packet tests](../mathematics/fixed-map/physical_native_local_phase_precision_barrier.md) | `BGS-TRACE-685` (proved) |
+| [A uniform logarithmic clock span and three-length covariance recovery](../mathematics/fixed-map/physical_native_log_clock_insertion_span.md) | `BGS-TRACE-694` (proved) |
 | [Pressure-typical orbit pairs. XI: bounded-scale endpoint renewals for arbitrarily long encounters and a lattice extreme law](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | `BGS-TRACE-627` (proved) |
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |

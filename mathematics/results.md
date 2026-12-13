@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**755 registered claims: 663 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**758 registered claims: 666 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (646 claims)
+### TRACE family (649 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1881,5 +1881,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-690` | **PROVED** | Sharp cyclic insertion frame and removal of the adjacent same-orbit band |
 | `BGS-TRACE-691` | **PROVED** | Arbitrarily oriented signed Weyl tubes from short physical block dispersion |
 | `BGS-TRACE-692` | **PROVED** | Summable physical adjacent rotations by double endpoint escape |
+| `BGS-TRACE-693` | **PROVED** | Leading constant of the actual adjacent same-primitive-orbit subtotal |
+| `BGS-TRACE-694` | **PROVED** | Logarithmic clock-polynomial span and the actual same-orbit covariance diagonal |
+| `BGS-TRACE-695` | **PROVED** | A once-counted nearly full signed ramp on distinct primitive physical labels |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

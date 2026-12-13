@@ -2284,3 +2284,12 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-692.** For the actual adjacent insertion Pi U*, the absolute sum of rotation correlations over the full clock is O(1), from the exact lifted double-endpoint map and polynomially early escape. The same-orbit weighted subtotal costs O(1/N) over the band, and even source-dependent collections of o(N) disjoint lag intervals are removable under the stated coefficient condition. This does not estimate pairs from distinct primitive orbits.
+
+
+**TRACE-693.** The unmasked same-primitive-orbit subtotal of the actual adjacent band equals (8/3)c/N+o(N^-1), with c enclosed within 10^-28 of 1.60057764229914422383586211494. The exact fixed-lag limit uses localized tests of the invariant amplitude field, with no illicit infinite-vector norm. This is a lower-order subtotal, not a subleading expansion of the complete raw form factor.
+
+
+**TRACE-694.** A logarithmically growing entire span of neighboring physical clock insertions has uniform rotation summability; three root lengths recover the actual neighboring-clock covariance with O(1/N) total operator-norm error from distinct primitive pairs. At each clock the same-orbit matrix is asymptotically diagonal with constants within 10^-29 of the stated physical reference. All but one eigenvalue of the remaining normalized matrix after multiplying by N^2 are near the negative constant, not an estimate of the top scalar band or of any off-diagonal covariance limit.
+
+
+**TRACE-695.** An exact translated-lag family in the adjacent physical expansion, after retaining only distinct primitive bare orbits and counting every ordered pair once, gives canonical signed band limit 8 gamma, for fixed gamma at most 1/2-10^-50. In particular it takes a positive value nearly 4 even though CUE would require total 8/3. The other signed distinct-orbit contribution would have to be negative, and is not evaluated.
