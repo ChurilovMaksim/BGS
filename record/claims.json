@@ -18613,6 +18613,28 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed literal map at positive clocks in odd dimensions not divisible by seven. Every N−1 consecutive unweighted squared traces attain full rational spectral-gap rank, including N<m<2N; projective Floquet ratios are algebraic over the resulting field. Complex traces on arbitrary distinct clocks of one sign have the sharp corresponding rank. This concerns exact arithmetic, not stability, magnitudes, spacings or statistical independence."
+    },
+    {
+      "id": "BGS-TRACE-662",
+      "title": "Uniform translated chord-sector contraction for the unweighted pinned fourth trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_translated_chord_gap.md",
+      "dependencies": [
+        "BGS-TRACE-659"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/raw-translated-chord-gap/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_raw_chord_translated.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed literal unweighted operator. Each nonzero transition between prescribed difference sectors has a uniform singular gap. Each exact cyclic displacement history has an exponentially small error from its stated invariant contribution; the sparse-mismatch cyclic union is m+1 up to exponential error. This bounds selected contributions, not the sum over all histories and not the full fourth moment or Sine₂."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

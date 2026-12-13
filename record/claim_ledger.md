@@ -2197,3 +2197,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-661.** Original fixed literal map at positive clocks in odd dimensions not divisible by seven. Every N−1 consecutive unweighted squared traces attain full rational spectral-gap rank, including N<m<2N; projective Floquet ratios are algebraic over the resulting field. Complex traces on arbitrary distinct clocks of one sign have the sharp corresponding rank. This concerns exact arithmetic, not stability, magnitudes, spacings or statistical independence.
+
+
+**TRACE-662.** Original fixed literal unweighted operator. Each nonzero transition between prescribed difference sectors has a uniform singular gap. Each exact cyclic displacement history has an exponentially small error from its stated invariant contribution; the sparse-mismatch cyclic union is m+1 up to exponential error. This bounds selected contributions, not the sum over all histories and not the full fourth moment or Sine₂.

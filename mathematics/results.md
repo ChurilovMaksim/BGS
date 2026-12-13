@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**726 registered claims: 634 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**727 registered claims: 635 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (617 claims)
+### TRACE family (618 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1852,5 +1852,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-659` | **PROVED** | Uniform singular gap for the physical fixed-kick Weyl transition squares |
 | `BGS-TRACE-660` | **PROVED** | Pointwise local fields for the pinned propagator at the coherent scale |
 | `BGS-TRACE-661` | **PROVED** | Full arithmetic rank of unmarked intensities in every strict Heisenberg band |
+| `BGS-TRACE-662` | **PROVED** | Uniform translated chord-sector contraction for the unweighted pinned fourth trace |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
