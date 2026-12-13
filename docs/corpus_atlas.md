@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**973 maintained proof notes; 10 topic views; 745 core claim IDs.**
+**975 maintained proof notes; 10 topic views; 747 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 653 |
+| proved | 655 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 771 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 773 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -564,6 +564,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [A strict plateau deficit in the physical 7-power tower](../mathematics/fixed-map/physical_native_plateau_deficit_7power.md) | `BGS-TRACE-672` (proved) |
+| [Sharp loss of sign-blind spectral comparison on the physical plateau](../mathematics/fixed-map/physical_native_plateau_unsigned_barrier.md) | `BGS-TRACE-683` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [At odd primes no nonscalar finite-site-phase dephasing is isospectral](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) | `BGS-TRACE-456` (proved) |
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |
@@ -640,6 +641,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Long native arcs have a scalar angular boundary calculus](../mathematics/fixed-map/physical_native_smooth_dirichlet_boundary_calculus.md) | `BGS-TRACE-519` (proved) |
 | [Sparse matching beyond the Gaussian information radius](../mathematics/fixed-map/physical_native_sparse_assignment_pressure.md) | Consult proof and full ledger |
 | [A sparse split orbit reads the physical unweighted return](../mathematics/fixed-map/physical_native_sparse_split_orbit_echo.md) | `BGS-TRACE-678` (proved) |
+| [A deterministic local signed-orbit test for the original unweighted trace](../mathematics/fixed-map/physical_native_split_line_fejer_bridge.md) | `BGS-TRACE-684` (proved) |
 | [Below the first oscillatory return: a negative resonance and then a positive one](../mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) | `BGS-TRACE-565` (proved) |
 | [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
 | [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |
