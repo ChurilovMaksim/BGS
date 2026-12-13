@@ -2326,3 +2326,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-706.** The translated-pair operator on tracer and central mark is a Dirichlet operator tensored with the single integer zero central mode, up to bounded logarithmic error, at the literal kick and a central position with fixed margin. Consequently a single missing kick erases the translated limit, with a uniform classical crossover. At the exact odd scalar-return star clock the true complementary supports containing the central date and at least three active dates contribute +12N/7+o(N), compensating the extensive negative star. This is a fixed-clock higher-support identity and comparison-word operator, not an evaluation of the full physical plateau.
+
+
+**TRACE-707.** The true once-counted translated family at fixed literal kick has a power-close signed joint activation marginal on a growing separated central date grid, in the sum of absolute errors over all subsets. The comparison weights are independent Bernoulli factors with inactivity probability equal to the squared integer zero-mode of the kick. Requiring all O(N/log²N) prescribed dates active retains the canonical translated limit when only o(N) lags are omitted. No positivity of original terms, breakpoint ensemble, result for arbitrary date meshes, or full signed complement is claimed.
+
+
+**TRACE-708.** At the literal fixed nonzero kick the inactivity parameter in the growing signed activation law is of exact order 1/N, with leading coefficient an explicit two-circle interference term oscillating in 2Nτ. It gives the sharp h/N deficit for the selected all-active profile. The coefficient has the arcsine limit under empirical odd-dimension sampling and infinitely many accumulation values on the seven-power tower; tower equidistribution and the full physical spectral law are not asserted.
