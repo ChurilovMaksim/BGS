@@ -19453,6 +19453,108 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "An exact translated-lag family in the adjacent physical expansion, after retaining only distinct primitive bare orbits and counting every ordered pair once, gives canonical signed band limit 8 gamma, for fixed gamma at most 1/2-10^-50. In particular it takes a positive value nearly 4 even though CUE would require total 8/3. The other signed distinct-orbit contribution would have to be negative, and is not evaluated."
+    },
+    {
+      "id": "BGS-TRACE-696",
+      "title": "Exact full Dirichlet operator and directed common-root spectral clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_adjacent_dirichlet_operator.md",
+      "dependencies": [
+        "BGS-TRACE-501",
+        "BGS-TRACE-689",
+        "BGS-TRACE-690",
+        "BGS-TRACE-694",
+        "BGS-TRACE-695"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_adjacent_dirichlet_operator/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_dirichlet_operator.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DirichletOperatorGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "With the original fixed physical map, the selected translated and same-primitive-orbit pairs carry the full traceless Dirichlet operator up to exponential error, and the complement is exactly its negative plus one rank-one direction to that accuracy. At the single root length 4N, disjoint directed strip families recover the physical clock supertraces and the stated neighboring covariances. This represents but does not estimate the uncontrolled spectral direction."
+    },
+    {
+      "id": "BGS-TRACE-697",
+      "title": "The positive translated-family operator for a class of small analytic kicks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_general_translated_ramp.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-695",
+        "BGS-TRACE-696"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_general_translated_ramp/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_general_translated_ramp.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For every fixed positive-trace hyperbolic unimodular integer L congruent to the identity mod 2, either sign of the nonzero twist entry, and each fixed finite real Fourier kick at sufficiently small strength, the selected translated family plus primitive rotations carries the traceless Dirichlet operator to exponential accuracy. The proof includes the exact centered transverse amplitude bound. It controls the selected family, not the general full signed band or mixed imprimitive shores."
+    },
+    {
+      "id": "BGS-TRACE-698",
+      "title": "Balanced complementary decks obstruct absolute degree-zero estimates",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_balanced_deck_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-501",
+        "BGS-TRACE-671",
+        "BGS-TRACE-695"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_balanced_deck_obstruction/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_balanced_deck_obstruction.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal original map, polynomially many canonical balanced deck classes represent complementary lag-zero subtotals to exponential signed accuracy, while their degree-zero ordered Lie terms alone have canonical-band absolute mass of order at least N. This is a method obstruction to taking absolute values, not a lower bound for the signed residual."
+    },
+    {
+      "id": "BGS-TRACE-699",
+      "title": "Signed degree-zero band cancellation at the literal kick on seven powers",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_degree_zero_signed_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-113",
+        "BGS-TRACE-671",
+        "BGS-TRACE-695",
+        "BGS-TRACE-698"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_degree_zero_signed/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_degree_zero_signed_cancellation.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the literal fixed nonzero kick along seven-power dimensions the full folded lag-zero degree-zero adjacent subtotal tends to zero, with O(1/log N) total signed band energy. The proof uses the exact short-time Weyl symbol, fixed stable-line finite type, ordinary alias Parseval and the bare valuation-shell spectrum. It gives no bound for a separately masked balanced subtotal, higher-order words, or the full physical plateau."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
