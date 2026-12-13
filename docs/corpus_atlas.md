@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**919 maintained proof notes; 10 topic views; 721 core claim IDs.**
+**921 maintained proof notes; 10 topic views; 722 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 629 |
+| proved | 630 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 717 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 719 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -559,8 +559,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
 | [Angular baselines and the critical raw synchronized kernel](../mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md) | `BGS-TRACE-656` (proved) |
+| [Spatial law of any macroscopic unmarked trace, and the critical two-component mixture](../mathematics/fixed-map/physical_native_raw_critical_spatial_mixture.md) | `BGS-TRACE-657` (proved) |
 | [The geometric first-variation operator and exact anti-Wick drift cancellation](../mathematics/fixed-map/physical_native_raw_geometric_skew_cancellation.md) | Consult proof and full ledger |
 | [Beyond the physical pressure clock: a power saving for the raw pinned trace](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | `BGS-TRACE-651` (proved) |
+| [Mesoscopic frequency control of the physical Floquet commutant](../mathematics/fixed-map/physical_native_raw_mesoscopic_commutant.md) | Consult proof and full ledger |
 | [Raw Heisenberg cancellation with a synchronized analytic observation at every step](../mathematics/fixed-map/physical_native_raw_synchronized_analytic.md) | Consult proof and full ledger |
 | [Critical inverse-square damping sees precisely the undamped return](../mathematics/fixed-map/physical_native_raw_synchronized_critical_quantitative.md) | Consult proof and full ledger |
 | [A raw diagonal law for synchronized products in the true Heisenberg band](../mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) | `BGS-TRACE-652` (proved) |

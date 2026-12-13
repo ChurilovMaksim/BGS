@@ -2182,3 +2182,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-656.** Original fixed literal map at Heisenberg time. The inverse-square soft proximity weight has a diagonal limit plus the explicitly retained undamped trace residue, with complex analytic phase-masked extensions. For the unmarked spatial test and native cosine damping the residual vanishes in band mean and clock density, but it is not shown absent at every clock. The unweighted CUE form factor and Sine₂ are excluded.
+
+
+**TRACE-657.** Original fixed literal map at Heisenberg time. Any macroscopic unmarked trace peak has the spatial product-area profile in fixed Wiener tests; the critical soft pair law has separate diagonal and product-area components. Growing centered physical frequency bands have a mesoscopic Hilbert--Schmidt estimate. No new bound on the scalar trace at prescribed Heisenberg clocks, no full form factor or Sine₂.
