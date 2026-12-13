@@ -2224,3 +2224,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-672.** For the literal fixed-strength map at N=7^n, 3≤n≤46, the complete weighted raw trace energy on 5N/4 to 7N/4 is less than 9/4. One bounded fixed compact local observable separates these spectra from both finite CUE and Sine₂ by at least 1/845. The first chronological norm has a matching square-root lower order; no infinite-subsequence or fixed-coupling asymptotic comparison is established.
+
+
+**TRACE-673.** For any fixed positive tent width and shift, a strictly larger translated excess than at zero yields a bounded local obstruction to weak Sine₂, without prelimit second-moment control; under the weak law, one matched low-frequency tent suffices for the full pair law. At literal fixed strength the 43 sizes N=7^3 through 7^45 exhibit opposite CUE signs on the same plateau for the tent and its square. No infinite physical comparison is established. Separate disjoint plateau windows show opposite signs at all 44 sizes through N=7^46.

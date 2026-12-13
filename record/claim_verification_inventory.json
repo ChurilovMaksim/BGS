@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "121eb02681603a41f4471c3d76a01f5cd2cfc1f3",
+ "source_blob_sha": "370816bc8112b5dc7556c29f59ccc6b6862d49f3",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25509,6 +25509,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeBandDeficitGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-673",
+   "title": "Relative plateau excess and a bounded weak-law obstruction",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For any fixed positive tent width and shift, a strictly larger translated excess than at zero yields a bounded local obstruction to weak Sine₂, without prelimit second-moment control; under the weak law, one matched low-frequency tent suffices for the full pair law. At literal fixed strength the 43 sizes N=7^3 through 7^45 exhibit opposite CUE signs on the same plateau for the tent and its square. No infinite physical comparison is established. Separate disjoint plateau windows show opposite signs at all 44 sizes through N=7^46.",
+   "evidence": [
+    "evidence/research/20261213_relative_plateau_excess/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_relative_plateau_excess.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeRelativePlateauGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

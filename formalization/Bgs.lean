@@ -336,3 +336,5 @@ import Bgs.NativePositionBlockGuard
 import Bgs.NativeAdjacentCoherentGuard
 
 import Bgs.NativeBandDeficitGuard
+
+import Bgs.NativeRelativePlateauGuard
