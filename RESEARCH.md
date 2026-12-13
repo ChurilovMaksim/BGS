@@ -60,6 +60,7 @@ The [short-block arithmetic rank](mathematics/fixed-map/physical_native_raw_cloc
 The [translated chord-sector gap](mathematics/fixed-map/physical_native_raw_translated_chord_gap.md) controls exact displacement records and the union of near-coincident loops inside the unweighted fourth trace.
 The [asynchronous alignment laws](mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) separate the diagonal contribution from the surviving actual critical raw residue.
 The [broad positive packet recovery](mathematics/fixed-map/physical_native_raw_synchronized_broad_packets.md) compares a smooth positive marked statistic with the full unweighted intensity at error below N.
+The [all-order multiset sectors](mathematics/fixed-map/physical_native_raw_multiset_moments.md) bound physical trace contributions even when equal-time pairings switch and labels collide. The complementary signed sector remains open.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

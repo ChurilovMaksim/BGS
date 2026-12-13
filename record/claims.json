@@ -18683,6 +18683,35 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed literal map at Heisenberg time. Positive broad-band proximity probes and real displaced saddles recover the unmarked squared trace with additive O(N^(1−δ)) error at fixed δ>0. The comparison does not bound the recovered unmarked value or supply Sine₂; its continuous coherent auxiliary formulas require the specified translated closures, not a hard window."
+    },
+    {
+      "id": "BGS-TRACE-665",
+      "title": "All-order multiset-matched sectors of the native unweighted trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_multiset_moments.md",
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-662"
+      ],
+      "external_dependencies": [
+        "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010"
+      ],
+      "evidence": [
+        "evidence/executions/20261212/raw-multiset-moments/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_raw_multiset_moments.py",
+        "computations/verification/replay_native_raw_multiset_collisions.py",
+        "computations/verification/replay_native_raw_multiset_switches.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMultisetSectorGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Native unweighted original Heisenberg-clock traces. Multiset matching at every date allows changing pairings and collisions and has a universal selected subtotal, with relative vanishing error at r^3 log N=o(N); a fixed small fraction of mismatches may be included at fixed order. The estimate does not evaluate the complementary signed sum or Sine₂. The flat-kernel Fourier comparison is abstract and not a native counterexample. Genuine switching, when no single pairing suffices, has vanishing signed subtotal."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

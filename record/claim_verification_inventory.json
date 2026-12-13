@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "ef82ec8915bd84b6b8ef12fbdacdef9a9ce8a0f7",
+ "source_blob_sha": "efcf350d5edff0e446fc97aecdf8fadbce7dd7c1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25326,6 +25326,39 @@
     "analytic_proof",
     "finite_control",
     "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-665",
+   "title": "All-order multiset-matched sectors of the native unweighted trace",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Native unweighted original Heisenberg-clock traces. Multiset matching at every date allows changing pairings and collisions and has a universal selected subtotal, with relative vanishing error at r^3 log N=o(N); a fixed small fraction of mismatches may be included at fixed order. The estimate does not evaluate the complementary signed sum or Sine₂. The flat-kernel Fourier comparison is abstract and not a native counterexample. Genuine switching, when no single pairing suffices, has vanishing signed subtotal.",
+   "evidence": [
+    "evidence/executions/20261212/raw-multiset-moments/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_multiset_moments.py",
+    "computations/verification/replay_native_raw_multiset_collisions.py",
+    "computations/verification/replay_native_raw_multiset_switches.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeMultisetSectorGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
