@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "97699fe326142e0bbdcf032bf615b8b4e681b565",
+ "source_blob_sha": "632c112a34cdffa122d77d28f3f859eaa3c0c96c",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25263,6 +25263,35 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-663",
+   "title": "Temporal alignment controls the diagonal term of original proximity-weighted raw pairs",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed literal map at Heisenberg time. Stochastic time couplings with a gap, their near-synchronous crossover, partial random permutations and prescribed reversed intervals give the stated suppression of the marked diagonal component. The critical unmarked residue is retained and comparisons do not give an unweighted form factor or Sine₂.",
+   "evidence": [
+    "evidence/executions/20261212/raw-asynchronous-couplings/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_asynchronous.py",
+    "computations/verification/replay_native_raw_permutation_reverse.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 0
    },
    "methods": [

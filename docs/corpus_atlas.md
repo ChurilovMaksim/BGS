@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**935 maintained proof notes; 10 topic views; 727 core claim IDs.**
+**939 maintained proof notes; 10 topic views; 728 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 635 |
+| proved | 636 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 733 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 737 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -562,6 +562,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
 | [Annular Bessel estimates through the physical square-root frequency](../mathematics/fixed-map/physical_native_raw_annular_bessel.md) | Consult proof and full ledger |
+| [Raw response to a doubly stochastic coupling of the two clocks](../mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) | `BGS-TRACE-663` (proved) |
+| [Sharp boundary layer for the asynchronous critical response](../mathematics/fixed-map/physical_native_raw_asynchronous_crossover.md) | Consult proof and full ledger |
 | [Near-synchronized chord histories in the unmodified fourth moment](../mathematics/fixed-map/physical_native_raw_chord_sector.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
 | [Exact arithmetic rank in the first Heisenberg band and its translates](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank.md) | `BGS-TRACE-661` (proved) |
@@ -571,9 +573,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The geometric first-variation operator and exact anti-Wick drift cancellation](../mathematics/fixed-map/physical_native_raw_geometric_skew_cancellation.md) | Consult proof and full ledger |
 | [Beyond the physical pressure clock: a power saving for the raw pinned trace](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | `BGS-TRACE-651` (proved) |
 | [Mesoscopic frequency control of the physical Floquet commutant](../mathematics/fixed-map/physical_native_raw_mesoscopic_commutant.md) | Consult proof and full ledger |
+| [Raw signed cancellation for almost every completion of a clock matching](../mathematics/fixed-map/physical_native_raw_permutation_histogram.md) | Consult proof and full ledger |
 | [A pointwise quantum-scale sector parametrix: the physical stable–unstable chirp](../mathematics/fixed-map/physical_native_raw_pointwise_quantum_parametrix.md) | `BGS-TRACE-660` (proved) |
 | [The unmasked one-date difference at the quantum length: coherent covariance and flat local contrasts](../mathematics/fixed-map/physical_native_raw_quantum_local_difference.md) | Consult proof and full ledger |
 | [Physical local fields and their macroscopic marks](../mathematics/fixed-map/physical_native_raw_quantum_local_fields.md) | Consult proof and full ledger |
+| [A deterministic reverse interval forces raw signed cancellation](../mathematics/fixed-map/physical_native_raw_reversed_interval.md) | Consult proof and full ledger |
 | [Raw Heisenberg cancellation with a synchronized analytic observation at every step](../mathematics/fixed-map/physical_native_raw_synchronized_analytic.md) | Consult proof and full ledger |
 | [Critical inverse-square damping sees precisely the undamped return](../mathematics/fixed-map/physical_native_raw_synchronized_critical_quantitative.md) | Consult proof and full ledger |
 | [A raw diagonal law for synchronized products in the true Heisenberg band](../mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) | `BGS-TRACE-652` (proved) |
