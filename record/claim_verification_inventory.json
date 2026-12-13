@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "689600fa7a5ee439c5f0e1a5792d085181c57dd6",
+ "source_blob_sha": "9cde10b49ddac7ce6f5a0d1141307fae5a9ffb75",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25726,6 +25726,64 @@
    ],
    "verifiers": [
     "computations/verification/replay_weyl_carrier_pair_precision.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-680",
+   "title": "Exponential physical removal for long relinked grid tracks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "At fixed literal strength, exact nonzero finite-prime-support grid shifts, and soft long signed block exchanges tracking piecewise offsets of that support, carry exponentially small absolute rooted-pair mass. The soft result allows sparse arbitrary defects and even offsets chosen separately for each pair; block lengths are at least exp(A (log N)^(2/3)). This is a true physical selected-sector estimate, not the full trace.",
+   "evidence": [
+    "evidence/research/20261214_relinked_grid_partner/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_relinked_grid_partner_prime_masks.py",
+    "computations/verification/replay_relinked_grid_partner_7power_orbits.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeGridPartnerMargins.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-681",
+   "title": "Physical signed packet decorrelation at fixed nonzero translations",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For any fixed finite vector of physical clocks and a compact set of nonzero macroscopic spatial translations, the actual diagonal coherent fields decorrelate into the product of their scalar means, uniformly over clocks. The original signed two-root translated graph law follows at linear clocks, including after removal of all long relinked nonzero grid tracks. This extends to fixed full-rank affine integer covers with the correct coincident inverse-branch covariance; it does not evaluate the scalar trace or the raw individual Weyl echo.",
+   "evidence": [
+    "evidence/research/20261214_translated_packet_independence/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_translated_packet_independence.py"
    ],
    "formalization": [],
    "receipt_counts": {

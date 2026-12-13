@@ -348,3 +348,5 @@ import Bgs.NativeProtectedLiftDensityGuard
 import Bgs.NativeOrderedAverageGapGuard
 
 import Bgs.NativeSplitOrbitEchoGuard
+
+import Bgs.NativeGridPartnerMargins

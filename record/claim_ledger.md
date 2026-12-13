@@ -2245,3 +2245,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-679.** Comparison families only, not the physical map or 7-power tower. Deterministic unitary models can have simple spectra, bounded fixed-power unnormalized traces and qualitative Clifford separation, while every signed Weyl echo differs by O(1/N) and their leading form factors differ by order one throughout any compact interior Heisenberg band. Mean absolute o(1/N) error is sufficient; signed cancellation may allow other methods.
+
+
+**TRACE-680.** At fixed literal strength, exact nonzero finite-prime-support grid shifts, and soft long signed block exchanges tracking piecewise offsets of that support, carry exponentially small absolute rooted-pair mass. The soft result allows sparse arbitrary defects and even offsets chosen separately for each pair; block lengths are at least exp(A (log N)^(2/3)). This is a true physical selected-sector estimate, not the full trace.
+
+
+**TRACE-681.** For any fixed finite vector of physical clocks and a compact set of nonzero macroscopic spatial translations, the actual diagonal coherent fields decorrelate into the product of their scalar means, uniformly over clocks. The original signed two-root translated graph law follows at linear clocks, including after removal of all long relinked nonzero grid tracks. This extends to fixed full-rank affine integer covers with the correct coincident inverse-branch covariance; it does not evaluate the scalar trace or the raw individual Weyl echo.
