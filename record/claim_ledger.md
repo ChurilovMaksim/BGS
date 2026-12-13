@@ -2323,3 +2323,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-705.** At the literal seven-power clock m=12N/7 and central date b=6N/7, the exact supports with only b and one other date active give total signed −12N/7+o(N) on the true complementary pair set, while the actual translated subtotal of this family is o(N). The canonical weighted contribution is −192N/343+o(N). All remaining true-complement supports together compensate it to leading order. Localization to size at least three containing b holds only before geometric restriction. No full plateau or alternate law is inferred.
+
+
+**TRACE-706.** The translated-pair operator on tracer and central mark is a Dirichlet operator tensored with the single integer zero central mode, up to bounded logarithmic error, at the literal kick and a central position with fixed margin. Consequently a single missing kick erases the translated limit, with a uniform classical crossover. At the exact odd scalar-return star clock the true complementary supports containing the central date and at least three active dates contribute +12N/7+o(N), compensating the extensive negative star. This is a fixed-clock higher-support identity and comparison-word operator, not an evaluation of the full physical plateau.
