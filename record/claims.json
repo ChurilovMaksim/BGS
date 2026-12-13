@@ -18769,6 +18769,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Original fixed map. In selected Boolean sectors on a prescribed logarithmic block grid, repeated words are counted once, and arbitrary color-compatible block permutations give the real Ginibre word expectation with controlled error. Equal-length blocks give the exact product; mildly super-Heisenberg clocks exhibit forced negative compensation in the remaining signed sector. Arbitrary free gaps are summed coherently into the native signed-difference trace profile. This does not evaluate the full spectral statistics or Sine₂."
+    },
+    {
+      "id": "BGS-TRACE-668",
+      "title": "Exponential native Heisenberg cancellation within identical site counts",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_position_ginibre_blocks.md",
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-TRACE-447",
+        "BGS-TRACE-667"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/raw-position-ginibre-blocks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_raw_position_ginibre_blocks.py",
+        "computations/verification/replay_native_raw_position_bipartite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositionBlockGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Original fixed map and actual Heisenberg times. For sufficiently large odd N and 0.1N≤m≤10N, a Boolean matched four-position-block sector within identical occupancies gives at least exp(N/20000); the rest of the same-occupancy sector gives its negative up to O(N²). Gaussian independent-entry comparison is an exact auxiliary moment computation. The net correction at scale N and the Sine₂ limit remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

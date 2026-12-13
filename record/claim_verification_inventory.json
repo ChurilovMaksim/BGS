@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "9fcdba969a87ddd7b27b549cfe980d3108d78111",
+ "source_blob_sha": "2063e2792efc8cd87f0eda69bc4ac9f867f12e2f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25420,6 +25420,38 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 5,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-668",
+   "title": "Exponential native Heisenberg cancellation within identical site counts",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+   "boundary": "Original fixed map and actual Heisenberg times. For sufficiently large odd N and 0.1N≤m≤10N, a Boolean matched four-position-block sector within identical occupancies gives at least exp(N/20000); the rest of the same-occupancy sector gives its negative up to O(N²). Gaussian independent-entry comparison is an exact auxiliary moment computation. The net correction at scale N and the Sine₂ limit remain open.",
+   "evidence": [
+    "evidence/executions/20261212/raw-position-ginibre-blocks/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_raw_position_ginibre_blocks.py",
+    "computations/verification/replay_native_raw_position_bipartite.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePositionBlockGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**953 maintained proof notes; 10 topic views; 732 core claim IDs.**
+**954 maintained proof notes; 10 topic views; 733 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 640 |
+| proved | 641 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 751 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 752 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -588,6 +588,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native unweighted multiset-matched higher moment sectors from a one-copy gap](../mathematics/fixed-map/physical_native_raw_multiset_moments.md) | `BGS-TRACE-665` (proved) |
 | [Raw signed cancellation for almost every completion of a clock matching](../mathematics/fixed-map/physical_native_raw_permutation_histogram.md) | Consult proof and full ledger |
 | [A pointwise quantum-scale sector parametrix: the physical stable–unstable chirp](../mathematics/fixed-map/physical_native_raw_pointwise_quantum_parametrix.md) | `BGS-TRACE-660` (proved) |
+| [Exponential cancellation inside native site occupation: independent block entries and the complex Ginibre moment](../mathematics/fixed-map/physical_native_raw_position_ginibre_blocks.md) | `BGS-TRACE-668` (proved) |
 | [The unmasked one-date difference at the quantum length: coherent covariance and flat local contrasts](../mathematics/fixed-map/physical_native_raw_quantum_local_difference.md) | Consult proof and full ledger |
 | [Physical local fields and their macroscopic marks](../mathematics/fixed-map/physical_native_raw_quantum_local_fields.md) | Consult proof and full ledger |
 | [A deterministic reverse interval forces raw signed cancellation](../mathematics/fixed-map/physical_native_raw_reversed_interval.md) | Consult proof and full ledger |
