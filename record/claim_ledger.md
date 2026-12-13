@@ -2305,3 +2305,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-699.** At the literal fixed nonzero kick along seven-power dimensions the full folded lag-zero degree-zero adjacent subtotal tends to zero, with O(1/log N) total signed band energy. The proof uses the exact short-time Weyl symbol, fixed stable-line finite type, ordinary alias Parseval and the bare valuation-shell spectrum. It gives no bound for a separately masked balanced subtotal, higher-order words, or the full physical plateau.
+
+
+**TRACE-700.** For every fixed parity-compatible hyperbolic linear part and finite real nonconstant Fourier kick, uniformly at sufficiently small couplings and along dimensions supported on any fixed finite set of odd primes, the complete folded degree-zero trace vector equals the bare one times the classical characteristic function at N times the kick, with O(1/log N) squared band error. The original signed canonical bare calibration is 187432/114095. Split, inert, and ramified odd primes are included. Lean checks the integer valuation, adjugate divisibility and rational coefficient, not the analytic estimate. Neither separately masked nor higher-order or full physical plateaux are inferred.

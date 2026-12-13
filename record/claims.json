@@ -19555,6 +19555,35 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At the literal fixed nonzero kick along seven-power dimensions the full folded lag-zero degree-zero adjacent subtotal tends to zero, with O(1/log N) total signed band energy. The proof uses the exact short-time Weyl symbol, fixed stable-line finite type, ordinary alias Parseval and the bare valuation-shell spectrum. It gives no bound for a separately masked balanced subtotal, higher-order words, or the full physical plateau."
+    },
+    {
+      "id": "BGS-TRACE-700",
+      "title": "Uniform physical-insertion degree-zero kick crossover on fixed odd prime sets",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_degree_zero_uniform_kick_crossover.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-113",
+        "BGS-TRACE-697",
+        "BGS-TRACE-699"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_degree_zero_crossover/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_degree_zero_shell_characters_general.py",
+        "computations/verification/replay_native_physical_degree_zero_crossover.py",
+        "computations/verification/replay_native_physical_kick_classical_multiplier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DegreeZeroGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For every fixed parity-compatible hyperbolic linear part and finite real nonconstant Fourier kick, uniformly at sufficiently small couplings and along dimensions supported on any fixed finite set of odd primes, the complete folded degree-zero trace vector equals the bare one times the classical characteristic function at N times the kick, with O(1/log N) squared band error. The original signed canonical bare calibration is 187432/114095. Split, inert, and ramified odd primes are included. Lean checks the integer valuation, adjugate divisibility and rational coefficient, not the analytic estimate. Neither separately masked nor higher-order or full physical plateaux are inferred."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

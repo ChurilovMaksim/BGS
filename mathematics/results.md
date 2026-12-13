@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**762 registered claims: 670 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**763 registered claims: 671 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (653 claims)
+### TRACE family (654 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1888,5 +1888,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-697` | **PROVED** | The positive translated-family operator for a class of small analytic kicks |
 | `BGS-TRACE-698` | **PROVED** | Balanced complementary decks obstruct absolute degree-zero estimates |
 | `BGS-TRACE-699` | **PROVED** | Signed degree-zero band cancellation at the literal kick on seven powers |
+| `BGS-TRACE-700` | **PROVED** | Uniform physical-insertion degree-zero kick crossover on fixed odd prime sets |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
