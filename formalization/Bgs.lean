@@ -363,3 +363,5 @@ import Bgs.FullClockConsistencyGuard
 import Bgs.CyclicInsertionFrameGuard
 
 import Bgs.AdjacentEndpointGuard
+
+import Bgs.TranslatedRampGuard

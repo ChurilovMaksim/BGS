@@ -19372,6 +19372,87 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the actual adjacent insertion Pi U*, the absolute sum of rotation correlations over the full clock is O(1), from the exact lifted double-endpoint map and polynomially early escape. The same-orbit weighted subtotal costs O(1/N) over the band, and even source-dependent collections of o(N) disjoint lag intervals are removable under the stated coefficient condition. This does not estimate pairs from distinct primitive orbits."
+    },
+    {
+      "id": "BGS-TRACE-693",
+      "title": "Leading constant of the actual adjacent same-primitive-orbit subtotal",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_adjacent_rotation_constant.md",
+      "dependencies": [
+        "BGS-TRACE-671",
+        "BGS-TRACE-689",
+        "BGS-TRACE-690",
+        "BGS-TRACE-692"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_adjacent_rotation_constant/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_rotation_constant.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The unmasked same-primitive-orbit subtotal of the actual adjacent band equals (8/3)c/N+o(N^-1), with c enclosed within 10^-28 of 1.60057764229914422383586211494. The exact fixed-lag limit uses localized tests of the invariant amplitude field, with no illicit infinite-vector norm. This is a lower-order subtotal, not a subleading expansion of the complete raw form factor."
+    },
+    {
+      "id": "BGS-TRACE-694",
+      "title": "Logarithmic clock-polynomial span and the actual same-orbit covariance diagonal",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_log_clock_insertion_span.md",
+      "dependencies": [
+        "BGS-TRACE-501",
+        "BGS-TRACE-625",
+        "BGS-TRACE-689",
+        "BGS-TRACE-690",
+        "BGS-TRACE-692",
+        "BGS-TRACE-693"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_log_clock_insertion_span/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_log_clock_span.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A logarithmically growing entire span of neighboring physical clock insertions has uniform rotation summability; three root lengths recover the actual neighboring-clock covariance with O(1/N) total operator-norm error from distinct primitive pairs. At each clock the same-orbit matrix is asymptotically diagonal with constants within 10^-29 of the stated physical reference. All but one eigenvalue of the remaining normalized matrix after multiplying by N^2 are near the negative constant, not an estimate of the top scalar band or of any off-diagonal covariance limit."
+    },
+    {
+      "id": "BGS-TRACE-695",
+      "title": "A once-counted nearly full signed ramp on distinct primitive physical labels",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_adjacent_translated_ramp.md",
+      "dependencies": [
+        "BGS-TRACE-501",
+        "BGS-TRACE-625",
+        "BGS-TRACE-671",
+        "BGS-TRACE-688",
+        "BGS-TRACE-690",
+        "BGS-TRACE-692"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_adjacent_translated_ramp/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_translated_ramp.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TranslatedRampGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An exact translated-lag family in the adjacent physical expansion, after retaining only distinct primitive bare orbits and counting every ordered pair once, gives canonical signed band limit 8 gamma, for fixed gamma at most 1/2-10^-50. In particular it takes a positive value nearly 4 even though CUE would require total 8/3. The other signed distinct-orbit contribution would have to be negative, and is not evaluated."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
