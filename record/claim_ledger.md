@@ -2308,3 +2308,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-700.** For every fixed parity-compatible hyperbolic linear part and finite real nonconstant Fourier kick, uniformly at sufficiently small couplings and along dimensions supported on any fixed finite set of odd primes, the complete folded degree-zero trace vector equals the bare one times the classical characteristic function at N times the kick, with O(1/log N) squared band error. The original signed canonical bare calibration is 187432/114095. Split, inert, and ramified odd primes are included. Lean checks the integer valuation, adjugate divisibility and rational coefficient, not the analytic estimate. Neither separately masked nor higher-order or full physical plateaux are inferred.
+
+
+**TRACE-701.** With the original nonzero kick and actual adjacent insertion, every fixed-in-clock Fourier mode of the midpoint deck label has power-small fully folded degree-zero signed band, uniformly in the mode, even at singular clocks, on dimensions supported on any fixed finite set of odd primes. The proof uses commuting coarse Weyl projectors and a translated action finite-type estimate. No higher-Lie-order conclusion. Lean covers the coarse annihilator, isotropy and midpoint parity only.
+
+
+**TRACE-702.** For the literal original map on dimensions supported on any fixed finite set of odd primes, the actual complement after deleting translated pairs and same-orbit and imprimitive shores has power-small signed degree-zero band. The explicitly balanced sharp subset from the absolute obstruction also has signed power saving. Long-return coarse Weyl support bounds the spectral groups entering the deleted translated lags. This does not bound higher Lie orders, arbitrary deck masks, or the full fixed-kick spectral law.
