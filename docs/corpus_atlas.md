@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**980 maintained proof notes; 10 topic views; 752 core claim IDs.**
+**983 maintained proof notes; 10 topic views; 755 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 660 |
+| proved | 663 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 778 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 781 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -404,7 +404,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A positive-rank exact kernel of the entire literal turn average](../mathematics/fixed-map/physical_native_7power_protected_turn.md) | `BGS-TRACE-674` (proved) |
 | [Exact arithmetic curvature of the physical 7-power Floquet trace](../mathematics/fixed-map/physical_native_7power_twirl_curvature.md) | Consult proof and full ledger |
 | [Actual sector phases conditioned on the entire critical encounter array](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | `BGS-TRACE-624` (proved) |
+| [Arbitrarily oriented full-sheet tubes by a block Hilbert–Schmidt estimate](../mathematics/fixed-map/physical_native_adjacent_block_dispersion.md) | `BGS-TRACE-691` (proved) |
 | [Recovering the raw trace without discarding phases](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | `BGS-TRACE-671` (proved) |
+| [Summable rotations for the physical adjacent insertion](../mathematics/fixed-map/physical_native_adjacent_rotation_summability.md) | `BGS-TRACE-692` (proved) |
 | [Arbitrary bounded-fibre tube removal in the adjacent physical plateau](../mathematics/fixed-map/physical_native_adjacent_tube_removal.md) | `BGS-TRACE-688` (proved) |
 | [Optional stronger form: every fixed affine rational correspondence](../mathematics/fixed-map/physical_native_affine_packet_independence.md) | Consult proof and full ledger |
 | [The entire native nonzero unit-only coherent sum has a positive integer obstruction](../mathematics/fixed-map/physical_native_aggregate_unit_charge_residue.md) | `BGS-TRACE-462` (proved) |
@@ -449,6 +451,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
+| [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
 | [Adaptive exact Hall queries, sparse reports, and a relative signed cut-search theorem](../mathematics/fixed-map/physical_native_dense_phase_adaptive_hall.md) | `BGS-TRACE-646` (proved) |
 | [Arbitrary polynomial angular resolution at the sharp information exponent](../mathematics/fixed-map/physical_native_dense_phase_all_polynomial_harmonics.md) | Consult proof and full ledger |
 | [A natural all-break generating function: uniform analytic control and its physical limit](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | `BGS-TRACE-650` (proved) |
