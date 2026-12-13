@@ -56,6 +56,7 @@ The [critical two-component spatial law](mathematics/fixed-map/physical_native_r
 The [uncut positive triple crossover](mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) reaches the first rank scale where triple cycles survive, with their Poisson law and no artificial upper-rank truncation.
 The [uniform physical Weyl transition gap](mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) yields the marked fourth moment in the true Heisenberg band, not the unmarked form factor.
 The [pointwise coherent-scale parametrix](mathematics/fixed-map/physical_native_raw_pointwise_quantum_parametrix.md) evaluates local fields on the original map without temporal damping, and bounds their consecutive-clock mean at every center.
+The [short-block arithmetic rank](mathematics/fixed-map/physical_native_raw_clock_short_block_rank.md) increases the number of provably independent unmarked intensity values inside the genuine Heisenberg band, without turning arithmetic rank into statistics.
 
 [The exact short-loop overlap and signed kernel](mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) separate duplicate descriptions of one exact partner from phase cancellation. The signed marked short-link excess depends on the window. A full nonovercounting formula and the pinned Heisenberg law remain open.
 

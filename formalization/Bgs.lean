@@ -327,3 +327,4 @@ import Bgs.NativeTransverseCriticalFlagGuard
 import Bgs.NativeRawPrefixGuard
 import Bgs.NativeFactorialBreakResidueGuard
 import Bgs.NativeUncutTripleGuard
+import Bgs.NativeShortBlockRankGuard
