@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**971 maintained proof notes; 10 topic views; 744 core claim IDs.**
+**973 maintained proof notes; 10 topic views; 745 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 652 |
+| proved | 653 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 769 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 771 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -512,6 +512,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The exact exponential rate of positive Gabor path variation in each native periodic tube](../mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) | `BGS-TRACE-572` (proved) |
 | [Near-quantum-resolution true periodic shadows at Heisenberg clocks: absolute Gabor path variation](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | `BGS-TRACE-556` (proved) |
 | [Connected forward relinking: primitive winding, finite charge and circulation](../mathematics/fixed-map/physical_native_general_relinking_winding.md) | `BGS-TRACE-609` (proved) |
+| [A general finite-band toral-kick criterion for a two-generator adjoint gap](../mathematics/fixed-map/physical_native_generic_two_generator_gap.md) | Consult proof and full ledger |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
 | [Exact harmonic expansion for the unpadded three-cycle kernel](../mathematics/fixed-map/physical_native_hexagon_canonical_cycle_kernel.md) | Consult proof and full ledger |
@@ -656,6 +657,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Incomplete action turns at actual stable walls of the directed triangle](../mathematics/fixed-map/physical_native_triangle_movable_wall.md) | `BGS-TRACE-607` (proved) |
 | [Two short-lag encounters under true physical volume: a uniform fourth-power bound](../mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) | `BGS-TRACE-593` (proved) |
 | [The two genuine Dirichlet angles decorrelate on long clock windows](../mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md) | `BGS-TRACE-531` (proved) |
+| [A physical two-generator adjoint gap with sharp logarithmic crossover](../mathematics/fixed-map/physical_native_two_generator_gap.md) | `BGS-TRACE-682` (proved) |
 | [Collision-free two-particle pencils for the native coherent trace remainder](../mathematics/fixed-map/physical_native_two_particle_collision_pencil.md) | `BGS-TRACE-468` (proved) |
 | [Two different phase-randomization scales in the shrinking-kick family](../mathematics/fixed-map/physical_native_two_scale_sheet_crossover.md) | `BGS-TRACE-560` (proved) |
 | [Stable-window cancellation in the once-counted two-short-link sector](../mathematics/fixed-map/physical_native_two_short_hard_cancellation.md) | `BGS-TRACE-597` (proved) |

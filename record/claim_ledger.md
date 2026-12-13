@@ -2251,3 +2251,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-681.** For any fixed finite vector of physical clocks and a compact set of nonzero macroscopic spatial translations, the actual diagonal coherent fields decorrelate into the product of their scalar means, uniformly over clocks. The original signed two-root translated graph law follows at linear clocks, including after removal of all long relinked nonzero grid tracks. This extends to fixed full-rank affine integer covers with the correct coincident inverse-branch covariance; it does not evaluate the scalar trace or the raw individual Weyl echo.
+
+
+**TRACE-682.** At the literal kick one explicit split-orbit Weyl detector and the actual map have a dimension-uniform joint adjoint gap on all traceless Hilbert--Schmidt unit matrices, uniformly in both eigenphases. At small real coupling the explicit lower bound is proportional to tau squared. Jointly as a=|tau|+1/N tends to zero, including zero kick, the optimized gap is comparable to log(1/a)^(-2) for this detector. The generic finite-band criterion separates the intervention channel from the unweighted physical spectral problem.
