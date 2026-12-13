@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1003 maintained proof notes; 10 topic views; 771 core claim IDs.**
+**1007 maintained proof notes; 10 topic views; 773 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 679 |
+| proved | 681 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 801 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 805 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -535,6 +535,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
 | [Exact harmonic expansion for the unpadded three-cycle kernel](../mathematics/fixed-map/physical_native_hexagon_canonical_cycle_kernel.md) | Consult proof and full ledger |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
+| [The first geometric holonomy mean is nonzero at the literal kick](../mathematics/fixed-map/physical_native_holonomy_nonuniform_mean.md) | Consult proof and full ledger |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
 | [Joint exact-support law on a growing grid of physical dates](../mathematics/fixed-map/physical_native_interior_activation_law.md) | `BGS-TRACE-707` (proved) |
@@ -561,6 +562,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |
 | [Actual Floquet gap and eigenstate law marked by the coherent boundary echo](../mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md) | `BGS-TRACE-532` (proved) |
+| [Actual midpoint characters are single physical insertions](../mathematics/fixed-map/physical_native_midpoint_holonomy.md) | `BGS-TRACE-709` (proved) |
+| [Mixed physical midpoint modes on the actual complementary family](../mathematics/fixed-map/physical_native_midpoint_holonomy_complement.md) | `BGS-TRACE-710` (proved) |
+| [physical_native_midpoint_holonomy_symbol](../mathematics/fixed-map/physical_native_midpoint_holonomy_symbol.md) | Consult proof and full ledger |
 | [Three Fourier directions already give a uniform fixed-kick chord gap](../mathematics/fixed-map/physical_native_minimal_three_mode_chord_gap.md) | Consult proof and full ledger |
 | [Unequal balanced trace clocks: exact one-sided seams and factorial force screening](../mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md) | `BGS-TRACE-490` (proved) |
 | [Mixed trace seams as a finite tensor of physical Dirichlet echoes](../mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md) | `BGS-TRACE-498` (proved) |
