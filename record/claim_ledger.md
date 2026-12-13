@@ -2227,3 +2227,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-673.** For any fixed positive tent width and shift, a strictly larger translated excess than at zero yields a bounded local obstruction to weak Sine₂, without prelimit second-moment control; under the weak law, one matched low-frequency tent suffices for the full pair law. At literal fixed strength the 43 sizes N=7^3 through 7^45 exhibit opposite CUE signs on the same plateau for the tent and its square. No infinite physical comparison is established. Separate disjoint plateau windows show opposite signs at all 44 sizes through N=7^46.
+
+
+**TRACE-674.** On the literal 7-power tower N≥7^4 the first turn average of the full kick has an exact kernel of rank at least 24N/343, so its exponential is non-Haar at any coupling; the dominant average also has an explicit split-torus grid law. For N=2401 one protected primitive phase block is lifted by the ordered second cumulant, verified by outward intervals and an analytic cubic tail at the literal coupling. This does not settle the ordered physical law at unbounded N.
