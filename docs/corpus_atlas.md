@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**986 maintained proof notes; 10 topic views; 758 core claim IDs.**
+**990 maintained proof notes; 10 topic views; 762 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 666 |
+| proved | 670 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 784 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 788 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -406,6 +406,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual sector phases conditioned on the entire critical encounter array](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | `BGS-TRACE-624` (proved) |
 | [Arbitrarily oriented full-sheet tubes by a block Hilbert–Schmidt estimate](../mathematics/fixed-map/physical_native_adjacent_block_dispersion.md) | `BGS-TRACE-691` (proved) |
 | [Recovering the raw trace without discarding phases](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | `BGS-TRACE-671` (proved) |
+| [The complete traceless operator carried by translated strips](../mathematics/fixed-map/physical_native_adjacent_dirichlet_operator.md) | `BGS-TRACE-696` (proved) |
 | [The leading same-orbit constant for the physical adjacent insertion](../mathematics/fixed-map/physical_native_adjacent_rotation_constant.md) | `BGS-TRACE-693` (proved) |
 | [Summable rotations for the physical adjacent insertion](../mathematics/fixed-map/physical_native_adjacent_rotation_summability.md) | `BGS-TRACE-692` (proved) |
 | [A once-counted nearly full ramp on distinct primitive bare labels](../mathematics/fixed-map/physical_native_adjacent_translated_ramp.md) | `BGS-TRACE-695` (proved) |
@@ -425,6 +426,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Pressure-typical orbit pairs. V: the transport transition for partial matching](../mathematics/fixed-map/physical_native_assignment_deficit_pressure_profile.md) | `BGS-TRACE-619` (proved) |
 | [Asynchronous close encounters at inverse dimension: a marked Poisson approximation](../mathematics/fixed-map/physical_native_asynchronous_poisson_clusters.md) | Consult proof and full ledger |
 | [The auxiliary Sine₂ law does not transfer to the pinned spectrum: two actual comparisons](../mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md) | `BGS-TRACE-534` (proved) |
+| [Balanced complementary classes obstruct absolute column bounds](../mathematics/fixed-map/physical_native_balanced_deck_obstruction.md) | `BGS-TRACE-698` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [Two adjacent finite Heisenberg clocks with very different *true* compatible moments](../mathematics/fixed-map/physical_native_bloch_adjacent_moment_contrast.md) | `BGS-TRACE-524` (proved) |
@@ -454,6 +456,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
+| [The full folded degree-zero contribution has vanishing signed band energy](../mathematics/fixed-map/physical_native_degree_zero_signed_cancellation.md) | `BGS-TRACE-699` (proved) |
 | [Adaptive exact Hall queries, sparse reports, and a relative signed cut-search theorem](../mathematics/fixed-map/physical_native_dense_phase_adaptive_hall.md) | `BGS-TRACE-646` (proved) |
 | [Arbitrary polynomial angular resolution at the sharp information exponent](../mathematics/fixed-map/physical_native_dense_phase_all_polynomial_harmonics.md) | Consult proof and full ledger |
 | [A natural all-break generating function: uniform analytic control and its physical limit](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | `BGS-TRACE-650` (proved) |
@@ -519,6 +522,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The exact exponential rate of positive Gabor path variation in each native periodic tube](../mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) | `BGS-TRACE-572` (proved) |
 | [Near-quantum-resolution true periodic shadows at Heisenberg clocks: absolute Gabor path variation](../mathematics/fixed-map/physical_native_gabor_shadow_variation_20261211.md) | `BGS-TRACE-556` (proved) |
 | [Connected forward relinking: primitive winding, finite charge and circulation](../mathematics/fixed-map/physical_native_general_relinking_winding.md) | `BGS-TRACE-609` (proved) |
+| [Generality boundary: fixed linear part and a small finite Fourier kick](../mathematics/fixed-map/physical_native_general_translated_ramp.md) | `BGS-TRACE-697` (proved) |
 | [A general finite-band toral-kick criterion for a two-generator adjoint gap](../mathematics/fixed-map/physical_native_generic_two_generator_gap.md) | Consult proof and full ledger |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |

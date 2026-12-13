@@ -365,3 +365,5 @@ import Bgs.CyclicInsertionFrameGuard
 import Bgs.AdjacentEndpointGuard
 
 import Bgs.TranslatedRampGuard
+
+import Bgs.DirichletOperatorGuard

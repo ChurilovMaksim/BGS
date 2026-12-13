@@ -2293,3 +2293,15 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-695.** An exact translated-lag family in the adjacent physical expansion, after retaining only distinct primitive bare orbits and counting every ordered pair once, gives canonical signed band limit 8 gamma, for fixed gamma at most 1/2-10^-50. In particular it takes a positive value nearly 4 even though CUE would require total 8/3. The other signed distinct-orbit contribution would have to be negative, and is not evaluated.
+
+
+**TRACE-696.** With the original fixed physical map, the selected translated and same-primitive-orbit pairs carry the full traceless Dirichlet operator up to exponential error, and the complement is exactly its negative plus one rank-one direction to that accuracy. At the single root length 4N, disjoint directed strip families recover the physical clock supertraces and the stated neighboring covariances. This represents but does not estimate the uncontrolled spectral direction.
+
+
+**TRACE-697.** For every fixed positive-trace hyperbolic unimodular integer L congruent to the identity mod 2, either sign of the nonzero twist entry, and each fixed finite real Fourier kick at sufficiently small strength, the selected translated family plus primitive rotations carries the traceless Dirichlet operator to exponential accuracy. The proof includes the exact centered transverse amplitude bound. It controls the selected family, not the general full signed band or mixed imprimitive shores.
+
+
+**TRACE-698.** For the literal original map, polynomially many canonical balanced deck classes represent complementary lag-zero subtotals to exponential signed accuracy, while their degree-zero ordered Lie terms alone have canonical-band absolute mass of order at least N. This is a method obstruction to taking absolute values, not a lower bound for the signed residual.
+
+
+**TRACE-699.** At the literal fixed nonzero kick along seven-power dimensions the full folded lag-zero degree-zero adjacent subtotal tends to zero, with O(1/log N) total signed band energy. The proof uses the exact short-time Weyl symbol, fixed stable-line finite type, ordinary alias Parseval and the bare valuation-shell spectrum. It gives no bound for a separately masked balanced subtotal, higher-order words, or the full physical plateau.
