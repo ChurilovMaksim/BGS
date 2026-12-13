@@ -1,0 +1,8 @@
+# The deterministic split-line Fejer bridge
+
+- Claim: BGS-TRACE-684. [Analytic proof](../../../mathematics/fixed-map/physical_native_split_line_fejer_bridge.md).
+- Independent review checked the Gibbs comparisons for both windows with uniform errors over linear clocks and the distinction between absolute summed band error and individual-clock precision. It separately checked exact kernel sampling, the phase covariance, the finite Fejer identity and the sign of the plateau correction. The proof does not estimate the remaining signed pairs.
+- Run `python3 computations/verification/replay_native_physical_split_line_fejer_bridge.py`. The finite replay covers the split orbit and Fourier/quadrature/variance relations and the exact Fejer band constants; nothing in the replay certifies the analytic periodic-root approximation.
+- Lean 4.33.1 compiles `formalization/Bgs/SplitLineFejerGuard.lean`; it checks the mod-49 seeds, tame characters and the exact plateau subtraction constant, not the asymptotic proof.
+- The signed imprimitive sharpening compares the exact repeated winding amplitudes with the auxiliary integer-plane families, including even dimensions. Independent rational replay checked 5,415 repeated closures, 43,320 deck-edge equalities and 21,660 odd-dimensional character signs; the sector comparison relies on the proved all-character plane cap, not on treating an even-dimensional auxiliary matrix as the pinned map.
+- Exact split-line replay: 215,540 nonzero low frequencies, 53,932 inner frequencies, 21 effective orders, 411,768 variance lengths, and 1,197 integer Fejer identities. Ordinary and `-OO` modes pass.

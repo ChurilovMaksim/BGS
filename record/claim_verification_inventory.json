@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "cbe1653862f22d215ba8b0ea430b7c67b694fae5",
+ "source_blob_sha": "bd624d0d72e0fc9d4066adc3dde8a68dba220330",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25819,6 +25819,66 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-683",
+   "title": "Sharp sign-blind comparison barrier at the canonical Heisenberg plateau",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the canonical nonnegative window and every odd-dimensional spectrum, the clipped positive real pair mass is at least half the signed mass plus 4(1-2/N)^2. The CUE scalar limit requires cancellation of at least half the positive part, sharp among general spectra. Weak Sine2 separately gives an explicit larger negative-mass lower bound. These are comparison barriers, not an actual fixed-map CUE obstruction.",
+   "evidence": [
+    "evidence/research/20261214_plateau_unsigned_barrier/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_plateau_unsigned_barrier.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/PlateauSignedBarrierGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-684",
+   "title": "Deterministic split-line Fejer representation of the signed Heisenberg band",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "At literal fixed coupling on the seven-power tower, a common deterministic spatial center and a split-line short-lag Fejer test on distinct untracked primitive pairs recover the original weighted trace-band comparison up to o(1) total error. The same-orbit term is m/N^2; the CUE plateau correction is +(m-N)_+/N^2, so the canonical weighted remaining signed target is -4/3. No estimate attaining this target or microscopic law is claimed.",
+   "evidence": [
+    "evidence/research/20261214_split_line_fejer_bridge/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_split_line_fejer_bridge.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/SplitLineFejerGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [

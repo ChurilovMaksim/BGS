@@ -2254,3 +2254,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-682.** At the literal kick one explicit split-orbit Weyl detector and the actual map have a dimension-uniform joint adjoint gap on all traceless Hilbert--Schmidt unit matrices, uniformly in both eigenphases. At small real coupling the explicit lower bound is proportional to tau squared. Jointly as a=|tau|+1/N tends to zero, including zero kick, the optimized gap is comparable to log(1/a)^(-2) for this detector. The generic finite-band criterion separates the intervention channel from the unweighted physical spectral problem.
+
+
+**TRACE-683.** For the canonical nonnegative window and every odd-dimensional spectrum, the clipped positive real pair mass is at least half the signed mass plus 4(1-2/N)^2. The CUE scalar limit requires cancellation of at least half the positive part, sharp among general spectra. Weak Sine2 separately gives an explicit larger negative-mass lower bound. These are comparison barriers, not an actual fixed-map CUE obstruction.
+
+
+**TRACE-684.** At literal fixed coupling on the seven-power tower, a common deterministic spatial center and a split-line short-lag Fejer test on distinct untracked primitive pairs recover the original weighted trace-band comparison up to o(1) total error. The same-orbit term is m/N^2; the CUE plateau correction is +(m-N)_+/N^2, so the canonical weighted remaining signed target is -4/3. No estimate attaining this target or microscopic law is claimed.

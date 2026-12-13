@@ -352,3 +352,6 @@ import Bgs.NativeSplitOrbitEchoGuard
 import Bgs.NativeGridPartnerMargins
 
 import Bgs.NativeTwoGeneratorGapGuard
+
+import Bgs.PlateauSignedBarrierGuard
+import Bgs.SplitLineFejerGuard

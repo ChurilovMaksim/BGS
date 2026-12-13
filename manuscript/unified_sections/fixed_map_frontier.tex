@@ -4435,3 +4435,25 @@ to $\log^{-2}(1/a)$, including the bare return. The proof uses
 finite Weyl filters and hyperbolic transport of the Weyl
 coefficients; its gap is for the channel with the additional
 intervention, not for the unweighted spectral law.
+
+\paragraph{Why the plateau requires a signed estimate.}
+TRACE-683 shows that taking entrywise magnitudes, or even merely
+dropping negative real terms, cannot reach the canonical plateau
+comparison. On the odd-dimensional spectrum the positive part is
+at least half the signed sum plus $4(1-2/N)^2$. If the signed sum
+tends to the CUE value $8/3$, at least half the positive part must
+cancel; deterministic four-point motifs show that the scalar threshold
+is sharp. This is a restriction on the proof method, not a spectral
+counterexample to CUE for the physical map.
+
+\paragraph{The local signed sum with the plateau correction.}
+TRACE-684 gives an exact split-line quadrature and a Fejer restriction
+to distinct, untracked primitive pairs on the seven-power tower.
+With lag length $H=\lfloor N/\sqrt{\log N}\rfloor$, the physical
+sum over a fixed Heisenberg band is represented, up to an $o(1)$
+total error, by the minimum over a finite list of common spatial
+centers. Same-orbit terms give $m/N^2$, not the CUE plateau.
+One must therefore add $(m-N)_+/N^2$ to the retained signed term.
+For the canonical plateau window the required limiting signed subtotal
+is $-4/3$, not zero. The result identifies the missing signed
+estimate; it does not prove that the subtotal has this limit.
