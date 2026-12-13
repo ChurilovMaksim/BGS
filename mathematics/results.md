@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**742 registered claims: 650 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**744 registered claims: 652 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (633 claims)
+### TRACE family (635 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1868,5 +1868,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-677` | **PROVED** | Fixed-strength ordered-versus-averaged unitary norm separation |
 | `BGS-TRACE-678` | **PROVED** | Sparse deterministic split-orbit readout of physical return peaks |
 | `BGS-TRACE-679` | **PROVED** | Uniform order-one-over-N Weyl echo error loses the leading plateau |
+| `BGS-TRACE-680` | **PROVED** | Exponential physical removal for long relinked grid tracks |
+| `BGS-TRACE-681` | **PROVED** | Physical signed packet decorrelation at fixed nonzero translations |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

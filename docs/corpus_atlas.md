@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**968 maintained proof notes; 10 topic views; 742 core claim IDs.**
+**971 maintained proof notes; 10 topic views; 744 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 650 |
+| proved | 652 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 766 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 769 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -405,6 +405,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact arithmetic curvature of the physical 7-power Floquet trace](../mathematics/fixed-map/physical_native_7power_twirl_curvature.md) | Consult proof and full ledger |
 | [Actual sector phases conditioned on the entire critical encounter array](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | `BGS-TRACE-624` (proved) |
 | [Recovering the raw trace without discarding phases](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | `BGS-TRACE-671` (proved) |
+| [Optional stronger form: every fixed affine rational correspondence](../mathematics/fixed-map/physical_native_affine_packet_independence.md) | Consult proof and full ledger |
 | [The entire native nonzero unit-only coherent sum has a positive integer obstruction](../mathematics/fixed-map/physical_native_aggregate_unit_charge_residue.md) | `BGS-TRACE-462` (proved) |
 | [A single trace separates all algebraic site masks at the fixed physical kick](../mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md) | `BGS-TRACE-457` (proved) |
 | [All fixed exact marked-hole bins of the genuine kicked-cat trace](../mathematics/fixed-map/physical_native_all_fixed_multihole_derivative_norms.md) | `BGS-TRACE-452` (proved) |
@@ -615,6 +616,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A uniform singular gap for the literal nonlinear Weyl transition](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | `BGS-TRACE-659` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [A displaced form-factor excess as a local-law obstruction](../mathematics/fixed-map/physical_native_relative_plateau_excess.md) | `BGS-TRACE-673` (proved) |
+| [Physical exponential suppression of relinked grid-translation partners](../mathematics/fixed-map/physical_native_relinked_grid_partner_damping.md) | `BGS-TRACE-680` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
@@ -643,6 +645,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete primitive phase laws of clocks one through three in common coupling windows](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | `BGS-TRACE-516` (proved) |
 | [Abstract surface corollary: tilted Gibbs pairs, optimal quantum-radius deficit, and bottleneck power](../mathematics/fixed-map/physical_native_tilted_surface_assignment_corollary.md) | Consult proof and full ledger |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
+| [Physical signed packet decorrelation at fixed nonzero translations](../mathematics/fixed-map/physical_native_translated_packet_independence.md) | `BGS-TRACE-681` (proved) |
 | [Transverse bilinear Gibbs integrals: the log exponent is a common-flat flag length](../mathematics/fixed-map/physical_native_transverse_bilinear_critical_flags.md) | `BGS-TRACE-635` (proved) |
 | [The weak-pressure crossover for Gaussian transverse bilinear phases](../mathematics/fixed-map/physical_native_transverse_bilinear_weak_pressure_crossover.md) | `BGS-TRACE-636` (proved) |
 | [An exact logarithmic asymptotic for independently sampled transverse Gibbs displacements](../mathematics/fixed-map/physical_native_transverse_gaussian_leading_constant.md) | Consult proof and full ledger |
