@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**750 registered claims: 658 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**752 registered claims: 660 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (641 claims)
+### TRACE family (643 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1876,5 +1876,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-685` | **PROVED** | Sharp physical-root phase-precision obstruction for centered packet tests |
 | `BGS-TRACE-686` | **PROVED** | Short-rotation packet energy and a local signed diagnostic |
 | `BGS-TRACE-687` | **PROVED** | One unconditional real quadrature of the original signed physical plateau |
+| `BGS-TRACE-688` | **PROVED** | Uniform signed adjacent Weyl tube removal on the original clock band |
+| `BGS-TRACE-689` | **PROVED** | Full centered unitary clock consistency obstructs independent plateau retuning |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

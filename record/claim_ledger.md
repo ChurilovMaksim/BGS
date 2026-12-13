@@ -2269,3 +2269,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-687.** For the actual root phases the same-orbit matrix of two real quadratures is asymptotically isotropic. The smaller per-clock quadrature eigenvalue has weighted sum -2+o(1) on the canonical plateau, independently of the scalar trace. The larger one has value V_N-2+o(1) under the same center transfer and must reach +2/3 for CUE. This is not a fixed phase projection over all clocks and does not prove the larger component.
+
+
+**TRACE-688.** In the adjacent signed Weyl-pair expansion of the actual band, all square-root-scale tubes around any bounded-fibre graph, including clock-dependent permutations, have absolute total row contribution o(1) after the inner signed summation. The smooth bound is O(sqrt(D/log N)); fixed hard domains have a uniform boundary estimate. This removes actual Weyl-label pairs, not all primitive orbit pairs or the remaining larger quadrature.
+
+
+**TRACE-689.** For one unitary comparator on the same Heisenberg band, small total centered Hilbert-Schmidt error S controls scalar error by O((kappa_N+S/N)S), where kappa_N=O(1/log N) for the actual reference. The full inserted Weyl frame has exponential Gram error by the signed deck bound, so a shared rooted phase modification at each clock with mean counting-norm squared o(N log N) cannot move between distinct finite plateaux if it represents full centered moments of one comparator unitary. This does not evaluate the original scalar or imply that local centered packets determine full matrices.
