@@ -2209,3 +2209,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-665.** Native unweighted original Heisenberg-clock traces. Multiset matching at every date allows changing pairings and collisions and has a universal selected subtotal, with relative vanishing error at r^3 log N=o(N); a fixed small fraction of mismatches may be included at fixed order. The estimate does not evaluate the complementary signed sum or Sine₂. The flat-kernel Fourier comparison is abstract and not a native counterexample.
+
+
+**TRACE-666.** Exact reciprocal inverse. Under algebraically independent normalized levels, N−1 base clocks and one late algebraic packet identify the projective spectrum up to permutation, inversion and clock-gcd roots. For arbitrary native character rank the same-band base and one larger-aperture packet identify the ordered-ratio multiset within native profiles. In dimension five the strict band alone has four unitary spectra. Neither numerical stability nor spectral statistics is implied.

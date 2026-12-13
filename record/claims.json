@@ -18712,6 +18712,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Native unweighted original Heisenberg-clock traces. Multiset matching at every date allows changing pairings and collisions and has a universal selected subtotal, with relative vanishing error at r^3 log N=o(N); a fixed small fraction of mismatches may be included at fixed order. The estimate does not evaluate the complementary signed sum or Sine₂. The flat-kernel Fourier comparison is abstract and not a native counterexample. Genuine switching, when no single pairing suffices, has vanishing signed subtotal."
+    },
+    {
+      "id": "BGS-TRACE-666",
+      "title": "One late algebraic packet resolves a generic projective Floquet spectrum",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_clock_supplementary_recovery.md",
+      "dependencies": [
+        "BGS-TRACE-661",
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/executions/20261212/raw-clock-supplementary-recovery/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_raw_clock_supplementary_recovery.py",
+        "computations/verification/replay_native_raw_clock_unitary_band_multiplicity.py",
+        "computations/verification/replay_native_raw_clock_native_packet.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSupplementaryRecoveryGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact reciprocal inverse. Under algebraically independent normalized levels, N−1 base clocks and one late algebraic packet identify the projective spectrum up to permutation, inversion and clock-gcd roots. For arbitrary native character rank the same-band base and one larger-aperture packet identify the ordered-ratio multiset within native profiles. In dimension five the strict band alone has four unitary spectra. Neither numerical stability nor spectral statistics is implied."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

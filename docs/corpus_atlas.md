@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**945 maintained proof notes; 10 topic views; 730 core claim IDs.**
+**948 maintained proof notes; 10 topic views; 731 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 638 |
+| proved | 639 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 743 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 746 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -565,9 +565,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Raw response to a doubly stochastic coupling of the two clocks](../mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) | `BGS-TRACE-663` (proved) |
 | [Sharp boundary layer for the asynchronous critical response](../mathematics/fixed-map/physical_native_raw_asynchronous_crossover.md) | Consult proof and full ledger |
 | [Near-synchronized chord histories in the unmodified fourth moment](../mathematics/fixed-map/physical_native_raw_chord_sector.md) | Consult proof and full ledger |
+| [All-rank completion by one late packet on the native phase torus](../mathematics/fixed-map/physical_native_raw_clock_native_packet.md) | Consult proof and full ledger |
 | [An all-start raw clock bound and a sharp obstruction at the exact pinned pressure prefix](../mathematics/fixed-map/physical_native_raw_clock_pressure_prefix.md) | `BGS-TRACE-632` (proved) |
 | [Exact arithmetic rank in the first Heisenberg band and its translates](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank.md) | `BGS-TRACE-661` (proved) |
 | [Short blocks of actual intensities detect an unbounded algebraic rank](../mathematics/fixed-map/physical_native_raw_clock_short_block_rank_initial.md) | Consult proof and full ledger |
+| [One supplementary observation recovers the generic projective spectrum](../mathematics/fixed-map/physical_native_raw_clock_supplementary_recovery.md) | `BGS-TRACE-666` (proved) |
+| [Four-fold real ambiguity at the strict Heisenberg band](../mathematics/fixed-map/physical_native_raw_clock_unitary_band_multiplicity.md) | Consult proof and full ledger |
 | [Continuous coherent reconstruction below the matrix-element scale](../mathematics/fixed-map/physical_native_raw_continuous_coherent_reconstruction.md) | Consult proof and full ledger |
 | [Angular baselines and the critical raw synchronized kernel](../mathematics/fixed-map/physical_native_raw_critical_polynomial_residue.md) | `BGS-TRACE-656` (proved) |
 | [Spatial law of any macroscopic unmarked trace, and the critical two-component mixture](../mathematics/fixed-map/physical_native_raw_critical_spatial_mixture.md) | `BGS-TRACE-657` (proved) |

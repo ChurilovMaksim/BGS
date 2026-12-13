@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**730 registered claims: 638 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**731 registered claims: 639 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (621 claims)
+### TRACE family (622 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1856,5 +1856,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-663` | **PROVED** | Temporal alignment controls the diagonal term of original proximity-weighted raw pairs |
 | `BGS-TRACE-664` | **PROVED** | Positive broad-band physical probes recover the unweighted trace at sub-form-factor error |
 | `BGS-TRACE-665` | **PROVED** | All-order multiset-matched sectors of the native unweighted trace |
+| `BGS-TRACE-666` | **PROVED** | One late algebraic packet resolves a generic projective Floquet spectrum |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
