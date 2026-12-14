@@ -2413,3 +2413,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-735.** For pure equality tests at sufficiently short logarithmic windows, the physical rank-three discarded trace is one explicit cyclic rank-three insertion up to power-small weighted l2 error. Its anchored shapes contain at most six active dates. The rank-three insertion itself is not estimated, and no additive squared-energy bound or form-factor limit is asserted.
+
+**TRACE-736.** An anchored rank-j affine open kernel has normalized overlap with a signed closing power bounded by C^(s+|k|+1) N^(-(j+1)/2), with a further square-root gain for distinct terminal classes. The rank-three insertion has a small signed Fejer projection at short logarithmic bandwidth, not a bound at Heisenberg clocks.
+
+**TRACE-737.** For the physical common-lift comparison stationary at zero position with tied ends and an additional equality, the convex action gap has order two or four. The five-step mirror motif has a strictly positive quartic coefficient. This does not classify different lifts, sum their amplitudes or estimate the plateau.

@@ -4929,3 +4929,24 @@ The coefficient of each admissible shape is one, from the signed
 subset sum over all its covering windows. The resulting single
 insertion has not been shown to vanish. Neither this bound nor the
 geometric mask evaluates the limiting weighted energy.
+
+\paragraph{Short signed overlaps and the exceptional contact.}
+For a rank-\(j\) kernel \(B_\pi\) on \(s\) steps with both endpoints
+in nonsingleton classes, TRACE-736 proves
+\[
+  |\tau_N(B_\pi(U^k)^*)|\le C^{s+|k|+1} N^{-(j+1)/2}.
+\]
+Distinct terminal classes gain a further \(N^{-1/2}\).
+Consequently the integral-one Fej\'er smoothing of the signed
+spectral measure of the TRACE-735 insertion at bandwidth
+\(L\) is \(O_\epsilon(L N^{-2+\epsilon})\) uniformly in the center
+when both \(L\) and the window length are sufficiently small
+multiples of \(\log N\). A tied pair of endpoints can behave
+differently. For the five-step pattern
+\(\{0,5\},\{1,4\},\{2,3\}\), the common zero-image comparison
+at \(k=5\) has a strictly positive quartic leading term in the
+constrained minus free convex action. TRACE-737 classifies the
+quadratic and quartic contacts for common lifts stationary at
+zero position. This local calculation does not sum the images;
+the overlap estimate loses exponentially in the closing length
+and does not control the Heisenberg band.

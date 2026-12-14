@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1032 maintained proof notes; 10 topic views; 798 core claim IDs.**
+**1034 maintained proof notes; 10 topic views; 800 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 706 |
+| proved | 708 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 830 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 832 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -421,6 +421,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All feasible separated transpositions: the whole completed union is o(N)](../mathematics/fixed-map/physical_native_all_orders_cap_completion.md) | `BGS-TRACE-612` (proved) |
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [Two-ended Dirichlet scattering for the whole unmodified quantum evolution](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | `BGS-TRACE-511` (proved) |
+| [Short signed overlaps of anchored physical kernels (BGS-TRACE-736)](../mathematics/fixed-map/physical_native_anchored_short_overlap.md) | `BGS-TRACE-736` (proved) |
 | [A growing logarithmic force floor for the unmodified trace](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | `BGS-TRACE-495` (proved) |
 | [Explicit separation of the sharp assignment threshold at the literal kick](../mathematics/fixed-map/physical_native_assignment_bottleneck_fixed_constants.md) | Consult proof and full ledger |
 | [Pressure-typical orbit pairs. IV: sharp polynomial threshold via leafwise relay](../mathematics/fixed-map/physical_native_assignment_bottleneck_threshold.md) | `BGS-TRACE-617` (proved) |
@@ -734,6 +735,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A nearly grid-scale exponential radius for native Weyl deck cancellation](../mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md) | `BGS-TRACE-501` (proved) |
 | [The null deck class of the true Weyl–Lie return has exponentially small absolute nonidentity mass in every finite dimension](../mathematics/fixed-map/physical_native_weyl_null_deck_class.md) | `BGS-TRACE-496` (proved) |
 | [Exponentially many nonzero Weyl deck classes are negligible in the physical Heisenberg return](../mathematics/fixed-map/physical_native_weyl_small_deck_classes.md) | `BGS-TRACE-500` (proved) |
+| [Contact order for common zero-position lifts (BGS-TRACE-737)](../mathematics/fixed-map/physical_native_zero_lift_contact_order.md) | `BGS-TRACE-737` (proved) |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Signed frequency localization for the actual cubic neutral star](../mathematics/fixed-map/physical_neutral_cubic_time_localization_20261208.md) | Consult proof and full ledger |
 | [Exact shared-support ramp and word-disjoint reduction for the no-match scalar](../mathematics/fixed-map/physical_no_match_ramp_or_word_disjoint_2026-12-04.md) | Consult proof and full ledger |
