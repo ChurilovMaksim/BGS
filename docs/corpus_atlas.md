@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1039 maintained proof notes; 10 topic views; 805 core claim IDs.**
+**1040 maintained proof notes; 10 topic views; 806 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 713 |
+| proved | 714 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 837 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 838 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -398,6 +398,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Nonperturbative fixed-strength behavior of the dominant *linearized* return](../mathematics/fixed-map/physical_native_7power_fixed_tau_linearized_haar.md) | Consult proof and full ledger |
 | [The full conditional signed second-turn coefficient, including nonunit channels](../mathematics/fixed-map/physical_native_7power_full_cotangent_conditional.md) | `BGS-TRACE-675` (proved) |
 | [A fixed-strength norm gap between the ordered turn and its full average](../mathematics/fixed-map/physical_native_7power_ordered_average_gap.md) | `BGS-TRACE-677` (proved) |
+| [Partial-turn quadrature cancellation and a controlled remainder](../mathematics/fixed-map/physical_native_7power_partial_quadrature.md) | `BGS-TRACE-743` (proved) |
 | [Exact p-adic spectral law on the primitive unit-character part of the dominant turn average](../mathematics/fixed-map/physical_native_7power_primitive_twirl.md) | Consult proof and full ledger |
 | [Fixed-strength folded phase law on a full-symbol averaged character sector](../mathematics/fixed-map/physical_native_7power_protected_fold.md) | `BGS-TRACE-676` (proved) |
 | [The chronological term lifts an exact first-order protected state](../mathematics/fixed-map/physical_native_7power_protected_second_order.md) | Consult proof and full ledger |

@@ -20728,6 +20728,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "The original deck generators have Haar Bott current against a positive quantization, whereas the normalized trace sees smoothed physical area. Their operator commutator is at least a constant times N^(-1+.025 tau/log lambda). An unconditional thinning inequality implies concentration on O(N^(1-delta)) actual labels only if E_rho=o(N^kappa); a positive band then forces polynomial crowding. Neither the winding sum nor the plateau is evaluated."
+    },
+    {
+      "id": "BGS-TRACE-743",
+      "title": "Partial-turn quadrature cancellation and a controlled remainder",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_7power_partial_quadrature.md",
+      "dependencies": [
+        "BGS-TRACE-672",
+        "BGS-TRACE-674"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_partial_quadrature/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_partial_7power_quadrature.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePartialQuadratureGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For N=7^n, n>=3, at m=3Ns/49 with s=22 through 27, the dominant quadratic trace term is purely imaginary and cancels in the energy curvature. At literal tau=10^-80 and 3<=n<=56 the six normalized squared-trace changes from bare have signs --++-- and their weighted deficit exceeds .00043 kappa^2, kappa=|tau| N^(3/2). At zero the unnormalized kth trace derivative in t=N tau is bounded by (49/3)(m||A||_W)^k for every k>=1. Lean checks the endpoint and error budget only. This is neither a full-band comparison nor a fixed-strength asymptotic law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

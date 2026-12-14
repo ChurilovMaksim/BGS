@@ -406,3 +406,5 @@ import Bgs.NativeTerminalDefectGuard
 import Bgs.NativeUnmarkedDeckGuard
 import Bgs.NativeUncenteredDeckGuard
 import Bgs.NativeRoughPositivePacketGuard
+
+import Bgs.NativePartialQuadratureGuard
