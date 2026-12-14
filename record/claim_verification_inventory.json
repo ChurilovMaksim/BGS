@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "3bb2a88bb36bee891b5a87a3c472fc5a4e36acc7",
+ "source_blob_sha": "b218943af1ae97dd7e3930cecc373829f0cf56a5",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27399,6 +27399,69 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeIdentifiedPathSchurGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-736",
+   "title": "Signed short-clock overlaps of anchored physical path kernels",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "An anchored rank-j affine open kernel has normalized overlap with a signed closing power bounded by C^(s+|k|+1) N^(-(j+1)/2), with a further square-root gain for distinct terminal classes. The rank-three insertion has a small signed Fejer projection at short logarithmic bandwidth, not a bound at Heisenberg clocks.",
+   "evidence": [
+    "evidence/research/20261214_anchored_contact/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_anchored_profiles.py",
+    "computations/verification/replay_native_anchored_short_overlap_physical.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeAnchoredContactGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-737",
+   "title": "Quadratic and quartic contacts of common zero-position lifts",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the physical common-lift comparison stationary at zero position with tied ends and an additional equality, the convex action gap has order two or four. The five-step mirror motif has a strictly positive quartic coefficient. This does not classify different lifts, sum their amplitudes or estimate the plateau.",
+   "evidence": [
+    "evidence/research/20261214_anchored_contact/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_mirror_pair_quartic_alias.py",
+    "computations/verification/replay_native_quartic_alias_rational.py",
+    "computations/verification/replay_native_zero_lift_contact_order_exact.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeAnchoredContactGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

@@ -64,6 +64,8 @@ The direct proof stack is:
 
 **One remaining short-window insertion.** [The signed rank-three regrouping](mathematics/fixed-map/physical_native_rank_three_single_clump.md) uses sharp native open-kernel norms to isolate a single explicit insertion at logarithmic window length, with a power-small error in the weighted trace norm. Its coefficient is yet to be bounded, and no statement about the limiting band follows.
 
+[Short signed probes of that insertion](mathematics/fixed-map/physical_native_anchored_short_overlap.md) are power-small. The [common-lift contact calculation](mathematics/fixed-map/physical_native_zero_lift_contact_order.md) exhibits a quartic rather than quadratic contact when the two endpoints form a pair. This distinguishes the exceptional local geometry from the unresolved sum over long closing paths.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.
