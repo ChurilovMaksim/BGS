@@ -2344,3 +2344,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-712.** The unmodified zero-boundary physical map at fixed tau=10^-80 has canonical strict-plateau second moment below 2 for all 59 finite seven-power dimensions 3<=n<=61. Bistochastic overlap transport and the exact signed periodic kernel give a two-sided limit 187432/114095 when the coupling instead varies with |tau_N| N^(3/2) sqrt(log N)->0. No fixed nonzero coupling subsequence or limiting Sine2 claim is made.
+
+
+**TRACE-713.** At literal fixed strength and zero boundary, for each fixed lag range the true complementary pair functional on a nonnegative near-unit-area smooth mask separated from all of its encounter graphs equals its mean times V_N minus 8 gamma and a nonnegative physical marked energy, up to O(1/log N). A finite nonnegative product decomposition provides separated windows. Negative liminf for one fixed pair and near-full negative mask aggregate follow if V_N tends to 8/3; the inequality alone does not determine V_N or control lags growing with N.
