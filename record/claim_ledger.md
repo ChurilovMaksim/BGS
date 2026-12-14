@@ -2374,3 +2374,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-722.** For the literal fixed-strength odd-dimensional map, comparison unitaries diagonal in any chosen physical eigenbasis with exact determinant and initial closed and open powers through k with a^(2k)=o(N) can have any prescribed fixed positive strict plateau limit while differing by O(1/N) normalized Hilbert--Schmidt and O(log N/N) in operator norm. A zero limit is possible with any slowly growing extra Hilbert--Schmidt factor. An optional spectral fibre perturbation makes the comparison simple with no algebraic nonconstant monomials. This is a same-basis comparison obstruction, not a result on the actual unmarked limit or the equality of commutants.
+
+
+**TRACE-723.** For every unitary of dimension at least 128, chi_N is the mean square angular unit-bin count of characteristic critical roots within 64/N of the unit circle, with boundary multiplicities. The stationary unit-count defect is at most 1/200+204 chi_N, so chi_N<=1/21000 forces the canonical full band V_N<=927/350<8/3. No bound of this size is established for the literal fixed map; the estimate gives a sufficient target only.

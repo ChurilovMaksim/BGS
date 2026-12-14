@@ -46,6 +46,8 @@ The direct proof stack is:
 
 **Stability at one mean spacing.** [The commuting comparison theorem](mathematics/fixed-map/physical_native_plateau_comoving_blocks.md) preserves a chosen physical eigenbasis, the determinant and an initial closed/open trace range, yet arbitrary positive plateau values remain possible at normalized Hilbert--Schmidt distance of order 1/N. This sets the precision required of an operator replacement; it does not assert such variation for the literal family itself.
 
+**One quantitative spectral target.** [The shallow-shell criterion](mathematics/fixed-map/physical_native_plateau_shallow_critical.md) reduces a strict plateau deficit to a bound on the mean square angular cell count of critical roots within 64/N of the circle. An infinite physical subsequence with the count at most 1/21000 would suffice. The currently proved coarse critical annulus does not give that bound.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.

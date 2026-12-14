@@ -387,3 +387,4 @@ import Bgs.NativeFarClockScaleGuard
 import Bgs.NativeGeoPlanckTubeGuard
 import Bgs.NativeOpenSpectrumGuard
 import Bgs.NativeComovingPlateauGuard
+import Bgs.NativeCriticalShellGuard
