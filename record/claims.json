@@ -20155,6 +20155,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the literal original fixed-strength map along odd dimensions, the open critical roots avoid a fixed disk, have bounded count in the stated intermediate inner disk, total logarithmic depth log N minus log of the physical first trace modulus, and weak empirical Haar law. Coarse annulus and short traces do not determine the microscopic Abel budget or the actual strict plateau. Simple odd-dimensional comparisons can match its exact determinant and all logarithmic closed and open powers through any k with a^k=o(N), yet have opposite canonical plateau behavior; no matching beyond that actual horizon is claimed."
+    },
+    {
+      "id": "BGS-TRACE-722",
+      "title": "Arbitrary closed plateau limits in commuting comparisons one mean spacing away",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_plateau_comoving_blocks.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-672",
+        "BGS-TRACE-719",
+        "BGS-TRACE-721"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_comoving_plateau_barrier/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_plateau_comoving_blocks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeComovingPlateauGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal fixed-strength odd-dimensional map, comparison unitaries diagonal in any chosen physical eigenbasis with exact determinant and initial closed and open powers through k with a^(2k)=o(N) can have any prescribed fixed positive strict plateau limit while differing by O(1/N) normalized Hilbert--Schmidt and O(log N/N) in operator norm. A zero limit is possible with any slowly growing extra Hilbert--Schmidt factor. An optional spectral fibre perturbation makes the comparison simple with no algebraic nonconstant monomials. This is a same-basis comparison obstruction, not a result on the actual unmarked limit or the equality of commutants."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

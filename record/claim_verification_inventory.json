@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "1a15f00576a6ecc5bb5d540908e91aa204edb67b",
+ "source_blob_sha": "6492a8632351ef0f5037033fcb066deed8b6a397",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -26977,6 +26977,36 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-722",
+   "title": "Arbitrary closed plateau limits in commuting comparisons one mean spacing away",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal fixed-strength odd-dimensional map, comparison unitaries diagonal in any chosen physical eigenbasis with exact determinant and initial closed and open powers through k with a^(2k)=o(N) can have any prescribed fixed positive strict plateau limit while differing by O(1/N) normalized Hilbert--Schmidt and O(log N/N) in operator norm. A zero limit is possible with any slowly growing extra Hilbert--Schmidt factor. An optional spectral fibre perturbation makes the comparison simple with no algebraic nonconstant monomials. This is a same-basis comparison obstruction, not a result on the actual unmarked limit or the equality of commutants.",
+   "evidence": [
+    "evidence/research/20261214_comoving_plateau_barrier/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_plateau_comoving_blocks.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeComovingPlateauGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [
