@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "accd4d698263f1ac5b6c0c80cd7805f0959fb490",
+ "source_blob_sha": "532bcfee12584fc4a8132b6428d9cf6ddeb36b9c",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -26732,6 +26732,96 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeFarPlateauGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-714",
+   "title": "Exact holonomy covariance and logarithmically separated signed plateau tests",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the unmodified fixed-strength physical map, exact holonomy covariance in the integer Weyl algebra gives positive smooth midpoint masks separated by at least N^(-1/8)/4 from all prescribed lags up to a constant times log N, at any fixed area loss. Joint lag growth of order sqrt(log N) and area tending to one requires the entire signed gap under the CUE band hypothesis. No scalar limit or claim for all Heisenberg lags is made.",
+   "evidence": [
+    "evidence/research/20261214_logarithmic_far_windows/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_far_log_clocks.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFarClockScaleGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-715",
+   "title": "A fixed pair of separated physical windows with an all-dimension signed identity",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "A measurable marker tower with smooth compactly separated levels constructs one fixed nonnegative product window in any fixed lag range. Its normalized real signed complement equals the physical V_N minus 8 gamma and a nonnegative marked energy up to O(1/log N), hence under CUE has the negative limsup along the complete odd dimension sequence, not merely a subsequential choice of windows. The scalar fixed-coupling plateau is unresolved.",
+   "evidence": [
+    "evidence/research/20261214_logarithmic_far_windows/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_two_windows.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFarClockScaleGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-716",
+   "title": "Two-sided scalar transfer to an almost-full separated physical mask",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal original map, a shrinking exceptional periodic bump has negligible exact marked clock energy. With the stated logarithmic geometry budget the true far smooth mask divided by its area equals V_N minus 8 gamma up to O((log N)^(-1/4)), without assuming bounded band energy, a sign, or a limiting law. The mask is separated on the indicated scales; no unweighted hard-cut or evaluation of the scalar is asserted.",
+   "evidence": [
+    "evidence/research/20261214_logarithmic_far_windows/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_plateau_far_transfer.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFarClockScaleGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
