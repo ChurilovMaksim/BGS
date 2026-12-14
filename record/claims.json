@@ -20583,6 +20583,64 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the physical common-lift comparison stationary at zero position with tied ends and an additional equality, the convex action gap has order two or four. The five-step mirror motif has a strictly positive quartic coefficient. This does not classify different lifts, sum their amplitudes or estimate the plateau."
+    },
+    {
+      "id": "BGS-TRACE-738",
+      "title": "Hard terminal and interior charge screens at Heisenberg times",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_terminal_charge_screen.md",
+      "dependencies": [
+        "BGS-TRACE-443",
+        "BGS-TRACE-733",
+        "BGS-TRACE-734",
+        "BGS-TRACE-735"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_terminal_defect/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_rank3_high_charge_screen_exact.py",
+        "computations/verification/replay_native_rank3_terminal_ttstar_exact.py",
+        "computations/verification/replay_native_rank3_tied_terminal_screen_physical.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTerminalDefectGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the actual rank-three insertion, exclude simultaneously arbitrary terminal and active interior net-charge lists of sizes O(N^(1-delta)) and O(N^(1/2-delta)), respectively, at power-small weighted amplitude cost for sufficiently short logarithmic spans and fixed 0<delta<1/2. This does not evaluate the retained signed sum or the unmarked variance."
+    },
+    {
+      "id": "BGS-TRACE-739",
+      "title": "Universal weighted Weyl defect bound for ordered rank-three words",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_balanced_weyl_defect.md",
+      "dependencies": [
+        "BGS-TRACE-733",
+        "BGS-TRACE-735",
+        "BGS-TRACE-737",
+        "BGS-TRACE-738"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_terminal_defect/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_rank3_balanced_weyl_defect_exact.py",
+        "computations/verification/replay_native_rank3_translated_kick_word.py",
+        "computations/verification/replay_native_rank3_affine_defect_duality.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTerminalDefectGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The exact modular Weyl factor retains translated ordered kicks. Every anchored rank-three shape, including mirror triples, admits normalized HS bound C^s N^(-2) times the counting l2 norm of the defect weight. At sufficiently short logarithmic spans, O(N^(1-delta)) defect labels cost power-small weighted Heisenberg amplitude for fixed 0<delta<1. No arbitrary extra assignment mask is asserted for tied endpoints, and the surviving signed sum is not evaluated."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
