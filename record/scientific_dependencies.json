@@ -795,7 +795,9 @@
     "BGS-TRACE-728",
     "BGS-TRACE-729",
     "BGS-TRACE-730",
-    "BGS-TRACE-731"
+    "BGS-TRACE-731",
+    "BGS-TRACE-732",
+    "BGS-TRACE-733"
   ],
   "edges": [
     {
@@ -6569,6 +6571,16 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-443",
+      "to": "BGS-TRACE-732",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-443",
+      "to": "BGS-TRACE-733",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-444",
       "to": "BGS-TRACE-445",
       "type": "scientific-prerequisite"
@@ -6581,6 +6593,16 @@
     {
       "from": "BGS-TRACE-444",
       "to": "BGS-TRACE-447",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-444",
+      "to": "BGS-TRACE-733",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-445",
+      "to": "BGS-TRACE-733",
       "type": "scientific-prerequisite"
     },
     {
@@ -9529,6 +9551,16 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-711",
+      "to": "BGS-TRACE-732",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-711",
+      "to": "BGS-TRACE-733",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-712",
       "to": "BGS-TRACE-724",
       "type": "scientific-prerequisite"
@@ -9576,6 +9608,11 @@
     {
       "from": "BGS-TRACE-718",
       "to": "BGS-TRACE-725",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-718",
+      "to": "BGS-TRACE-733",
       "type": "scientific-prerequisite"
     },
     {
@@ -9666,6 +9703,16 @@
     {
       "from": "BGS-TRACE-730",
       "to": "BGS-TRACE-731",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-730",
+      "to": "BGS-TRACE-732",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-732",
+      "to": "BGS-TRACE-733",
       "type": "scientific-prerequisite"
     }
   ],

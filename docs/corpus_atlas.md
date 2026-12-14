@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1029 maintained proof notes; 10 topic views; 794 core claim IDs.**
+**1030 maintained proof notes; 10 topic views; 796 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 702 |
+| proved | 704 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 827 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 828 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -458,6 +458,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [Short-gap matching and the pair mass of characteristic roots (BGS-TRACE-726)](../mathematics/fixed-map/physical_native_critical_short_gap_matching.md) | `BGS-TRACE-726` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
+| [Ordered returns and cyclic low-rank pruning at physical Heisenberg times (BGS-TRACE-732 and BGS-TRACE-733)](../mathematics/fixed-map/physical_native_cyclic_short_return_removal.md) | `BGS-TRACE-732` (proved); `BGS-TRACE-733` (proved) |
 | [Complete finite kick packets and signed support at the two ends](../mathematics/fixed-map/physical_native_degree_zero_finite_kick_packets.md) | Consult proof and full ledger |
 | [Power saving for the signed midpoint modes of the bare-flight term](../mathematics/fixed-map/physical_native_degree_zero_midpoint_modes.md) | `BGS-TRACE-701` (proved) |
 | [Power bound for all finite packets, including changing phase rank](../mathematics/fixed-map/physical_native_degree_zero_packet_power.md) | Consult proof and full ledger |

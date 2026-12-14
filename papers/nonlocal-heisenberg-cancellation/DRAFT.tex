@@ -8,6 +8,7 @@
 \usepackage{enumitem,xurl}
 \usepackage[hidelinks]{hyperref}
 \newcommand{\proofrev}{0ae6e662bbeb3b554e7e57adf2eaf07e3df51385}
+\newcommand{\repeatrev}{6a9d1e889d4241db466483dbcb70020a10ff920c}
 \newcommand{\proofrepo}{https://github.com/ChurilovMaksim/BGS}
 \hypersetup{pdftitle={Nonlocal signed cancellation for a fixed kicked cat at Heisenberg times},pdfauthor={Maksim Churilov}}
 \setlength{\emergencystretch}{2em}
@@ -669,6 +670,32 @@ deleted graph in both orientations by applying \(F^{-i}\) or
 \(F^{-j}\). Transposition, \(0\le w_m\le16\), and \eqref{split}
 finish the proof of Theorem~\ref{main}. \hfill\(\square\)
 
+\section{A cyclic restriction on the spectral side}
+
+One can also simplify the exact position expansion of the unmarked
+trace without selecting a geometric orbit pair. Give every cyclic
+window of \(r+1\) successive dates its equality rank, namely \(r+1\)
+minus the number of distinct positions. For sufficiently small fixed
+\(c>0\), restricting the two traces to windows of rank at most three
+at \(r=\lfloor c\log\log N\rfloor\) leaves the weighted squared energy
+unchanged up to \(o(1)\). A rank cap of four works with
+\(r=\lfloor c\Ln\rfloor\), again at additive \(o(1)\) error. A cap of two
+at the double logarithmic length gives \(o(1)\) agreement of the
+square roots of the energies, which is sufficient for equivalence of
+convergence to a finite target.
+
+The proof (TRACE-732--733) expands the union of forbidden windows by
+inclusion--exclusion. Separated clumps are exact open path kernels
+with unrestricted unitary gaps. For one clump, cyclicity gives \(m\)
+locations of a fixed shape, and \eqref{sampling} controls its band
+norm; for multiple clumps use two normalized Hilbert--Schmidt factors.
+A fully covered circle is treated by opening the path for the rank
+count, then imposing the endpoint seam by normalized trace. The same
+argument admits prescribed affine displacement tests with growing
+gain lists, at a correspondingly larger rank threshold. This
+restriction is a scalar comparison, not a way to delete specified
+geometric pairs from the complementary mask.
+
 \section{What remains to be determined}
 The next scalar question is whether, for the zero-center smooth
 product just constructed,
@@ -685,12 +712,16 @@ limits with a varying kick do not evaluate this sum for \eqref{map}.
 
 \paragraph{Proof map and status of this draft.}
 The long analytic inputs are imported from the project proof notes,
-not reproved here. The source is the
+not reproved here. The main geometric chain uses the
 \href{\proofrepo/tree/\proofrev}{\textbf{BGS proof tree, revision \texttt{0ae6e662bbeb}}}
 (PR \#274). The
-\href{\proofrepo/blob/\proofrev/papers/nonlocal-heisenberg-cancellation/paper.json}{\underline{paper manifest}}
+accompanying \texttt{paper.json}
 and \href{\proofrepo/blob/\proofrev/record/claims.json}{\underline{claim registry}}
-identify the sources at that revision. The references below give
+identify the inputs for the main chain at that revision. The cyclic
+restriction is independently documented in the
+\href{\proofrepo/blob/\repeatrev/mathematics/fixed-map/physical_native_cyclic_short_return_removal.md}{\underline{spectral-side proof note}},
+at the revision \texttt{6a9d1e889d42}; its
+\href{\proofrepo/blob/\repeatrev/record/claims.json}{\underline{current proof registry for the spectral inputs}} identifies the separate claims. The references below give
 \texttt{BGS-TRACE-} numbers and equation labels in the
 \href{\proofrepo/tree/\proofrev/mathematics/fixed-map}{\underline{fixed-map notes}},
 starting with the \href{\proofrepo/blob/\proofrev/mathematics/fixed-map/fixed_map_path_model.md}{\underline{model and normalization}}.
