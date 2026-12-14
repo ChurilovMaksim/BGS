@@ -1,0 +1,715 @@
+% Private working draft. No submission or claim of priority.
+% Sources: ChurilovMaksim/BGS, papers/nonlocal-heisenberg-cancellation/paper.json
+% tree 0ae6e662bbeb3b554e7e57adf2eaf07e3df51385 (PR #274). See the proof map below.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage{enumitem,xurl}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\proofrev}{0ae6e662bbeb3b554e7e57adf2eaf07e3df51385}
+\newcommand{\proofrepo}{https://github.com/ChurilovMaksim/BGS}
+\hypersetup{pdftitle={Nonlocal signed cancellation for a fixed kicked cat at Heisenberg times},pdfauthor={Maksim Churilov}}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{inputthm}[theorem]{Input theorem}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Op}{\operatorname{Op}_N}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Sel}{\mathcal R}
+\newcommand{\Rest}{\mathcal C}
+\newcommand{\Ln}{\mathcal L}
+\newcommand{\Cq}{\mathbf C_N}
+\newcommand{\ctr}{\tau_{\mathrm{int}}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\fa}[1]{{#1}^{\flat}}
+\newcommand{\rr}{R_{N,m}}
+\newcommand{\calU}{\mathcal U}
+\title{\vspace{-2.4em}Nonlocal signed cancellation for a fixed kicked cat\\at Heisenberg times}
+\author{Maksim Churilov}
+\date{\small Working draft \(\cdot\) 14 December 2026}
+\begin{document}
+\maketitle
+\vspace{-1.8em}
+\begin{abstract}
+For a deterministic quantized toral map, consider a weighted form factor
+at times between \(5N/4\) and \(7N/4\). In an adjacent-time expansion,
+an explicit family of distinct primitive orbit pairs contributes
+\(8\gamma+o(1)\), for any fixed \(\gamma\) in
+\((1/3,1/2-10^{-50}]\). The circular unitary ensemble (CUE) benchmark
+for the whole sum is only \(8/3\).
+We locate the signed difference. A single pair of fixed smooth windows,
+separated throughout any prescribed finite range of dates, gives an
+upper bound by the difference after normalization. A second construction
+transfers the difference in both directions. Finally, one can delete a
+smooth union of actual encounter tubes of radius
+\(N^{-1/2}(\log N)^{1/2-\epsilon}\) at negligible signed cost.
+The estimates do not assume bounded form factors. Negative compensation
+of a specified size follows \emph{if} the CUE band limit holds; that
+limit remains open.
+\end{abstract}
+
+\section{The discrepancy and the physical map}
+What must cancel if the plateau of a single quantum map has the CUE
+value? This question makes sense before one knows whether the plateau
+exists. We use a particular decomposition of a trace square and label
+its terms by periodic points. After extracting a positive aggregate,
+we ask whether the signed remainder can be localized near encounters of
+the two orbits. We test the physical positions at the middle of the
+orbit, allowing independent offsets in time. The sign of a partial
+sum matters: removing a set of small volume need not have small effect.
+
+Write \(e(t)=\exp(2\pi it)\), \(e_N(t)=e(t/N)\), and let \(N\ge3\)
+be odd. On \(\ell^2(\Z/N\Z)\), with modular inverses in \(e_N\), set
+\[
+ (W_{(a,b)}u)_j=(-1)^{ab}e_N\big(a(j+2^{-1}b)\big)u_{j+b},
+ \qquad
+ M_{jl}=N^{-1/2}e_N\big(-8^{-1}(3j^2-2jl+3l^2)\big).
+\]
+Here the index is in \emph{Fourier} order: \((a,b)\) multiplies
+\((q,p)\). Use \(\Op(a)=\sum_{v\in\Z^2}\widehat a(v)W_v\) with all
+aliases, and the fixed zero-character matrix
+\begin{equation}\label{map}
+\begin{aligned}
+ U&=\exp(iN\tau\,\Op(g))M,\qquad \tau=10^{-80},\qquad e^{i\alpha_0}=(-3+4i)/5,\\
+ r(q)&=(1-\cos 14\pi q)(1+\cos 2\pi q),\\
+ g(q,p)&=\cos 14\pi q+\tfrac1{10}r(q)+\tfrac1{100}r(q)\sin 2\pi q\\
+       &\hspace{4em}+\tfrac1{100}r(q+1/2)\cos(2\pi p-\alpha_0)-\tfrac1{10}.
+\end{aligned}
+\end{equation}
+The translation by \(1/2\) in the last cosine coefficient goes with
+the sign in \(W_v\). No average in \(\tau\), dimension or boundary
+phase is taken.
+
+Use normalized area on \(\T^2=\R^2/\Z^2\), the flat distance \(d\),
+and the classical convention for \(U^{-1}\Op(a)U\):
+\[
+ L=\begin{pmatrix}3&-4\\-2&3\end{pmatrix},\quad T=L^{-\mathsf t},
+ \quad J_0(x_1,x_2)=(x_2,-x_1),\quad F=C_\tau L=HLH^{-1}.
+\]
+Here \(C_t\) is the time-\(t\) flow of \(-J_0\nabla g/(2\pi)\).
+We take the near-identity conjugacy \(H\) with \(FH=HL\) on lifts.
+We use area preservation of \(F\), not of \(H\). Both \(F^{\pm1}\) are \(8\)-Lipschitz and
+\(\|DF-L\|_\infty<10^{-20}\), by the finite Fourier bounds for
+\eqref{map} and the flow equation.
+
+Let \(\tau_N=\tr/N,\ z_m=\tau_N(U^m)\) and set
+\begin{equation}\label{band}
+\begin{gathered}
+ I_N=[5N/4,7N/4]\cap\Z,\qquad w(t)=16(1-4|t-3/2|)_+^2,\quad w_m=w(m/N),\\
+ q_{m,a}=\tau_N(\Op(a)U^m),\qquad
+ G_N(a)=\sum_{m\in I_N} w_m|q_{m,a}|^2,\qquad V_N=G_N(1).
+\end{gathered}
+\end{equation}
+The CUE benchmark uses \(N^{-1}\) for the mean square of the
+normalized trace on this band. Thus its value is
+\(N^{-1}\sum_m w_m\to\int w=8/3\); also \(\int t w(t)\,\dd t=4\).
+The second integral accounts for the different constant in the orbit
+sum. Below \(\Ln=\log N\), all sums in \(m\) run over \(I_N\),
+and \(1/3<\gamma\le 1/2-10^{-50}\) is fixed.
+
+\section{An exact choice of labels and the main assertion}
+Set \(k=m+1,\ h=\lfloor k/2\rfloor,\ G_k^{\rm per}=\Fix(L^k)\).
+The insertion \(A=U^*-\overline{z_1}I\) commutes with \(U\).
+Write \(A=\sum_n a_n W_n\) on the centered square
+\(\{|n|_\infty\le(N-1)/2\}\) without zero, so
+\(a_n=\tau_N(W_n^*A)\). We specify the complex amplitudes to fix,
+in particular, all relative phases.
+
+\paragraph{Finite definition.}
+For \(\theta\in\Fix(T^k)\) take centered real lifts
+\(\theta_i\) of \(T^i\theta\), \(\theta_k=\theta_0\). Put
+\(v_i=\theta_i-T\theta_{i-1}\in\Z^2\),
+\(\sigma(v,u)=v_1u_2-v_2u_1\) and
+\[
+ \kappa(t)=\exp\{iN\tau\,\Op(g(\cdot+J_0t/N))\},\quad
+ B_i=e\big(\sigma(\theta_i,T\theta_{i-1})/(2N)\big)\,
+          \kappa(\theta_i)W_{v_i} M .
+\]
+Define \(\alpha_X\) by finite Fourier inversion:
+\begin{equation}\label{defalpha}
+ \sum_{X\in G_k^{\rm per}}e(\theta\cdot(L^k-I)X)\alpha_X
+ =\tr\left(B_k\cdots B_1\sum_n a_n e((J_0\theta_0)\cdot n/N)W_n\right).
+\end{equation}
+These characters exhaust the dual group since
+\(\Fix(T^k)=\Fix((L^k)^{\mathsf t})\). Formula \eqref{defalpha}
+is the compatible-return identity in the ordinary Weyl convention.
+In the plane representation \(E_v E_u=e(-\sigma(v,u)/(2N))E_{v+u}\);
+conjugating the \(i\)-th step on the left by \(E_{\theta_i}\) and
+on the right by \(E_{-\theta_{i-1}}\) gives exactly \(B_i\) on the
+zero fibre. In fact for periodic integer changes \(\theta_i\mapsto\theta_i+l_i\),
+\[
+ B_i' = e\left(\frac{\sigma(l_i,\theta_i)-\sigma(l_{i-1},\theta_{i-1})}{2N}\right)
+ W_{l_i} B_i W_{-l_{i-1}}.
+\]
+The phases telescope and the initial insertion is conjugated by
+\(W_{l_0}\), so the trace is unchanged. In particular
+one must transport the \emph{same} coefficients \(a_n\) at every
+character, rather than recenter the adjoint of each return. At zero,
+\begin{equation}\label{adj}
+ N^{-1}\sum_X\alpha_X=\tau_N(U^k A)=z_m-\overline{z_1}z_{m+1}.
+\end{equation}
+
+\paragraph{Counting rule.}
+The isomorphism \(\iota(X)=[J_0(L^k-I)X]\) takes \(G_k^{\rm per}\)
+to \(\Z^2/(T^k-I)\Z^2\) and intertwines \(L\) with \(T\). Set
+\(Z_b=\iota^{-1}([b])\), \(\lambda=3+2\sqrt2,\ H_k=\lfloor\gamma k\rfloor\),
+and \(u_\pm(b)=b_1\pm b_2/\sqrt2\).
+A point is primitive if its least period is \(k\). Among ordered pairs of
+primitive points on \emph{different} \(L\)-orbits, let \(\Sel_k\) be
+the union of the following pairs and their transposes:
+\begin{equation}\label{strip}
+ Y=L^j(X+Z_b),\quad 1\le j\le H_k,\quad b\in\Z^2\setminus\{0\},
+ \qquad |u_+(b)|\le4,\quad |u_-(b)|\le4\lambda^j .
+\end{equation}
+Take every offset in the strip and count each pair only once. Write
+\(\Rest_k\) for the complement \emph{within those primitive distinct-orbit
+pairs}. The physical positions of the undisplaced bases at the midpoint
+are \(x_X=HL^hX=F^h HX\). Define
+\begin{equation}\label{remainder}
+ \rr[W]=N^{-2}\!\!\sum_{(X,Y)\in\Rest_k}\!\!
+        \overline{\alpha_X}\alpha_Y W(x_X,x_Y),\qquad
+ R_N[W]=\sum_m w_m\rr[W].
+\end{equation}
+Transposing a real test conjugates the answer. Put
+\(\Delta_J(x,y)=\min_{|i|,|j|\le J}d(F^i x,F^j y)\), with integer dates.
+
+\begin{theorem}[Nonlocality of the discrepancy]\label{main}
+Along all odd dimensions for \eqref{map},
+\begin{equation}\label{split}
+ \frac1{N^2}\sum_m w_m\!\sum_{\Sel_k}\overline{\alpha_X}\alpha_Y
+       =8\gamma+O(N^{-1}),\qquad
+ R_N[1]=V_N-8\gamma+O(\Ln^{-1}).
+\end{equation}
+For each fixed integer \(J\ge0\) there are fixed smooth \(0\le a,b\le
+4J+3\) of integral \(1/2\) each and \(\delta>0\) such that
+\(\Delta_J>\delta\) on \(\supp a\times\supp b\) and
+\begin{equation}\label{fixed}
+ 4\Rea R_N[a\otimes b]=V_N-8\gamma-G_N(a-b)+O_J(\Ln^{-1}).
+\end{equation}
+There is also a direct deletion. Fix \(0<\epsilon<1/4\),
+\(J=\lfloor c_\epsilon\log\log N\rfloor\) with \(c_\epsilon>0\)
+sufficiently small, and \(r_N=N^{-1/2}\Ln^{1/2-\epsilon}\).
+Let \(\zeta_r\) periodize \(\psi(\cdot/r)\) for a fixed smooth
+\(0\le\psi\le1\) equal to one on the unit disk and zero outside radius
+two. With arbitrary \(z_{m,t}\in\T^2\), put
+\[
+ \Phi_m(x,y)=\prod_{|t|\le2J}
+       (1-\zeta_{r_N}(x-F^t y-z_{m,t})) .
+\]
+Then \(\sum_m|\rr[1-\Phi_m]|=O_\epsilon(\Ln^{-\epsilon})\).
+At zero centers the symmetrized masks have support in
+\(\{\Delta_J>N^{-1/2}\Ln^{1/2-2\epsilon}\}\) and retain
+\(V_N-8\gamma+O_\epsilon(\Ln^{-\epsilon})\) in the weighted sum.
+\end{theorem}
+
+Consequently, \emph{if} \(V_N\to8/3\), the left side of \eqref{fixed}
+has limsup at most \(8/3-8\gamma<0\), and the sum retained by direct
+deletion tends to that number. This describes a signed aggregate, not
+the signs of individual pairs. We give the proof in three steps, stating
+separately the analytic inputs from the longer proof notes. Section~\ref{move}
+also treats increasing lags and larger separations by moving part of a
+test, a different operation from direct deletion.
+
+\section{From orbit pairs to the marked Gram matrix}
+\label{gram}
+\paragraph{The selected sum.}
+We use two estimates from the integer Weyl transfer and a modulus
+bound (proof map at the end). First, for each \(j\le H_k\), allow
+\emph{all} roots and include \(b=0\) in \eqref{strip}. The signed sum
+for this one orientation, counting assignments, is
+\(\tau_N(A^*U^{-j}AU^j)+O(e^{-c k})=1-|z_1|^2+O(e^{-c k})\).
+Second, the sum over rotations of the absolute values of the
+zero-offset subtotals is \(O(1)\). The pointwise bound used only for
+counting errors is
+\[
+ |\alpha_X|\ll N(\lambda-10^{-68})^{-k/2}.
+\]
+The first estimate depends on summing the \emph{whole} strip. In the
+lifted adjoint transfer, a nonzero long flight is exponentially small
+after compression between two interior dates. The integer zero on the
+long flight leaves the short reversed transfer; every one of its
+reachable inputs lies in the strip. Folding with
+\(W_{v+Nb}=(-1)^{v_1b_2+v_2b_1+Nb_1b_2}W_v\)
+then gives the displayed matrix element. These transfer estimates are
+inputs, not consequences of the pointwise bound.
+
+Here is why passing to an ordinary set preserves this leading term.
+A nonzero difference \(v=(T^d-I)l\) satisfies
+\(|u_+(v)u_-(v)|\gg\lambda^d\), since
+\(|l_1^2-l_2^2/2|\ge1/2\). Thus a strip of length \(O(\lambda^j)\)
+contains \(O(1+\lambda^{j-d})\) representatives of any class modulo
+\(T^d-I\), and at most one for \(d=k\) and large \(k\). The transpose
+has signed lag \(-j\) and offset \(-T^j b\), interchanging the long
+and short axes. For two distinct signed lags \(a,b'\), put
+\(d=\gcd(k,|a-b'|)\le k/2\) and \(j=\min(|a|,|b'|)\),
+\(l=\max(|a|,|b'|)\). Equal outputs require offsets congruent
+modulo \(T^d-I\); for fixed offsets at most \(|\Fix(L^d)|\le\lambda^d\)
+initial roots work. Hence collisions cost at most
+\[
+ O\big(\lambda^j(1+\lambda^{l-d})\lambda^d\big)
+       =O\big(\lambda^{(\gamma+1/2)k}+\lambda^{2\gamma k}\big)
+\]
+assignments per two dates. A multiplicity \(q\) costs \(q-1\le\binom q2\).
+A proper period divides \(k\) and is at most \(k/2\); each offset is a
+bijection. Coincidence with a different rotation uses the same kernel
+bound, and with the same rotation requires zero offset. Thus all bad
+assignments after removing zero offsets obey the same exponential
+bound up to polynomial factors. The pointwise estimate absorbs these
+because \((1/2-\gamma)\log\lambda>2\cdot10^{-68}\).
+This proves a subtotal \(2H_k(1-|z_1|^2)+O(1)\).
+Since \(|z_1|=O(N^{-1})\) by Input theorem~\ref{inputs} and \(w\) is Lipschitz, summing proves
+the first part of \eqref{split}.
+
+\paragraph{The phase of a midpoint insertion.}
+Write \(e_b(x)=e(b\cdot x)\) and \(\fa a=a\circ H\).
+For a bare mark \(e_b(L^h X)\) choose the real profile
+\[
+ \theta_t^\infty=
+ \begin{cases}-T^t P_u b,&t<0,\\ T^t P_s b,&t\ge0,\end{cases}
+ \qquad \theta_i=\sum_{l\in\Z}\theta_{i-h+lk}^\infty ,
+\]
+where \(P_u,P_s\) project to the expanding and contracting lines of
+\(T\). Then \(\theta_i-T\theta_{i-1}=b\ind_{i=h}\) and
+\(((L^k)^{\mathsf t}-I)\theta_0=(L^h)^{\mathsf t}b\).
+In \eqref{defalpha} this creates exactly the required mark. Only
+the step at \(h\) contributes a scalar.
+
+For precision, in the integer Weyl algebra with generators \(E_v\)
+and product as above, let \(\pi_0 E_v=W_v\), \(\ctr(E_v)=\ind_{v=0}\).
+Use the norm given by the supremum of operator norms over the comb
+fibres, where \(\pi_\eta E_v=e((J_0\eta)\cdot v/N)W_v\).
+Write \(\boldsymbol\kappa\) for the corresponding lifted kick and
+\(\calU\) for \(E_v\mapsto E_{Tv}\) followed by
+\(\Ad_{\boldsymbol\kappa(0)}\). With larger \(t\) on the left put
+\begin{equation}\label{transport}
+ \Cq e_b=e\left(\frac{\sigma(\theta_0^\infty,T\theta_{-1}^\infty)}{2N}\right)
+ \prod_{t\in\Z}^{\leftarrow}\calU^{-t}
+ \left(\boldsymbol\kappa(\theta_t^\infty)
+          E_{b\ind_{t=0}}\boldsymbol\kappa(0)^{-1}\right).
+\end{equation}
+This form uses ordinary Weyls: the two raw parity factors cancel.
+Away from \(t=0\), deviations from identity are
+\(O(|\tau||b|\lambda^{-|t|})\) by Duhamel. Periodizing the product,
+including its seam phase, costs \(O((1+|b|)^2\lambda^{-\min(h,k-h)})\)
+in the normalized trace, using centered Weyl orthogonality also for
+the shift of \(A\). Losing the seam phase by taking a modulus would
+invalidate the comparison of two different marks.
+
+Extend linearly and write \(C_N=\pi_0\Cq,\ c_N=\ctr\Cq\) and
+\(p_{m,f}=\tau_N((C_N f)U^k A)\). In particular \(c_N(1)=1\)
+and \(p_{m,1}\) equals \eqref{adj}. Exact covariance gives
+\begin{equation}\label{cov}
+ \Cq(f\circ L^q)=\calU^{-q}\Cq f,\quad
+ c_N(f\circ L^q)=c_N(f),\quad p_{m,f\circ L^q}=p_{m,f}.
+\end{equation}
+Indeed, for \(b\mapsto Tb\) the profile becomes
+\(\theta_{t+1}^\infty-b\ind_{t=-1}\). The extra Weyls at \(-1,0\)
+cancel in the ordered product by translation covariance of the kick.
+The phase is unchanged since \(T\) preserves \(\sigma\).
+Now \(L^{\mathsf t}=T^{-1}\); use invariance of \(\ctr\) and \(UA=AU\).
+
+\begin{inputthm}[Crossed flights and physical marks]\label{inputs}
+Let \(\nu=1/10\), \(\|f\|_\nu=\sum_b(1+|b|_1)^\nu|\widehat f(b)|\).
+In the notation of \eqref{transport} the proof notes give
+\begin{gather}
+ R_N[\bar a\otimes b]
+ =\sum_m w_m\overline{p_{m,\fa a}}p_{m,\fa b}
+     -8\gamma\overline{c_N(\fa a)}c_N(\fa b)
+     +O\left(\frac{\Ln}{N}\|\fa a\|_\nu\|\fa b\|_\nu\right),\label{cross}\\
+ \|C_N\fa a-\Op(a)\|_\tau+|c_N(\fa a)-\textstyle\int a|
+ \ll N^{-1}\|a\|_{H^6},\qquad
+ \|\fa e_v\|_\nu\ll(1+|v|_1)^{3/2}.\label{phys}
+\end{gather}
+The first estimate uses continuous Fourier representatives with the indicated finite norms; the
+second is for smooth symbols, \(\|B\|_\tau^2=\tau_N(B^*B)\).
+For a mode \(a=e_v\), \(|v|_1\le\sqrt N\), the first bound of \eqref{phys} is
+\(O((1+|v|_1)^2/N)\). Also \(|\tr U^l|\le C A_0^l\) for \(l\ge1\)
+and a fixed \(A_0>1\).
+\end{inputthm}
+The subtraction in \eqref{cross} uses the integer zero coefficient,
+not the zero-fibre trace. It comes from the two marked long-flight
+windows in the translated family. The proof bounds the same-orbit contribution by \(O(\Ln)\) per
+clock before normalization, and removes imprimitive roots by signed
+cancellation. The
+counting argument alone does not remove all imprimitive terms from
+the unrestricted square.
+
+\paragraph{From insertions to physical clocks.}
+Let \(\mu_N\) be the empirical eigenphase measure in turns. The
+Fej\'er kernel of order \(j\asymp\Ln\), \(A_0^j\le\sqrt N\), has
+convolution with \(\mu_N\) bounded by \(1+O(N^{-1}\sum_{l<j}A_0^l)\)
+and height \(\gg j\) on a centered interval of length \(1/N\).
+Thus the mass of any such interval is \(O(\Ln^{-1})\).
+The kernel of order \(4N\) is \(O(N(1+N d(t,0))^{-2})\); its
+Fourier weights dominate \(1/2\) on the band. Summing its row
+integrals on intervals of length \(1/N\), then applying the
+Schur bound in an eigenbasis of \(U\), gives, for \(l=0,1\),
+\begin{equation}\label{sampling}
+ \sum_m|\tau_N(B U^{m+l})|^2\ll (N/\Ln)\|B\|_\tau^2 .
+\end{equation}
+Here the squared mean of diagonal entries is at most \(\|B\|_\tau^2\).
+Since \(p_{m,f}=\tau_N((C_N f)(U^m-\overline{z_1}U^{m+1}))\),
+\eqref{phys} and \eqref{sampling} give
+\(\|p_{\cdot,\fa a}-q_{\cdot,a}\|_2\ll\|a\|_{H^6}/\sqrt{N\Ln}\).
+Each fixed vector has norm \(O_a(\sqrt{N/\Ln})\). Cauchy therefore yields
+\begin{equation}\label{gramid}
+ \boxed{\ R_N[\bar a\otimes b]
+   =\sum_m w_m\overline{q_{m,a}}q_{m,b}
+       -8\gamma\overline{\textstyle\int a}\textstyle\int b
+       +O_{a,b}(\Ln^{-1}).\ }
+\end{equation}
+This proves the second half of \eqref{split} without assuming \(V_N=O(1)\).
+
+For a general smooth \(W\) put \(\fa W=W(H\cdot,H\cdot)\) and let
+\(\|\cdot\|_{\nu,\nu}\) use the product of the two Fourier weights.
+Applying \eqref{phys} to each mode and Cauchy on \(\Z^4\) gives
+\(\|\fa W\|_{\nu,\nu}\ll\|W\|_{H^6}\), since \(6-3>4/2\).
+By \eqref{cov} the leading terms in \eqref{cross} cancel separately
+on either variable under any time shift. Thus
+\begin{equation}\label{movebound}
+ |R_N[W(F^q x,y)-W(x,y)]|
+ \ll 8^{\nu|q|}\|\fa W\|_{\nu,\nu}\Ln/N
+\end{equation}
+and likewise in \(y\). This estimate uses exact covariance before the
+ordinary-symbol approximation, not an iteration of \eqref{gramid}.
+
+\section{Fixed windows and longer separations}\label{move}
+\paragraph{One pair for all dimensions.}
+We prove \eqref{fixed} by constructing \(a+b\) equal to \(1\) modulo
+differences of translates. Put \(r=2J+1,\ t=2r+1,\ K_0=10t\).
+Outside the finite set of points of period below \(K_0\), take a
+countable open cover \(B_i\) whose members miss their own translates
+by \(0<|j|<K_0\); this follows by continuity. Set
+\[
+ E_i=B_i\setminus\bigcup_{|j|<K_0} F^j\left(\bigcup_{l<i}E_l\right),
+ \qquad E=\bigcup_i E_i.
+\]
+There are no returns to \(E\) before \(K_0\), and its translates
+through \(|j|<K_0\) cover the complement. Every string of \(2K_0-1\)
+successive dates contains a visit, by applying the cover at the
+middle date. Partition into first-return columns over \(E\), cut
+each column into full blocks of height \(t\), and discard the final
+incomplete block. The discarded area is at most \(t|E|\le1/10\).
+The middle levels of retained blocks have combined area at least
+\(9/(10t)\) and disjoint translates through \(|i|\le r\).
+Choose a compact subset of area \(>3/(4t)\) and an open neighborhood
+\(D_0\) whose closed translates at those dates remain disjoint.
+
+Take smooth \(0\le\phi,\chi\le1\) supported inside \(D_0\), with
+\(\int\phi=1/(2t)\) and \(\chi=1\) near \(\supp\phi\).
+Write \(u_i=u\circ F^{-i}\) and put
+\[
+ a=t\phi,\qquad b=1-\sum_{i=-r}^r\chi_i+t(\chi-\phi)_r .
+\]
+Disjointness gives \(0\le a,b\le t\), both means are \(1/2\),
+and \(b\) vanishes near each \(F^i\supp a\) for \(|i|\le 2J\).
+Compactness gives strict separation. Moreover
+\[
+ a+b-1=t(\phi-\phi_r)+\sum_{i=-r}^r(\chi_r-\chi_i).
+\]
+Apply \eqref{movebound} on each variable to replace
+\((a+b)\otimes(a+b)\) by \(1\), then subtract the test
+\((a-b)\otimes(a-b)\). Transposition and \eqref{gramid} prove
+\eqref{fixed}, since \(a-b\) has mean zero.
+
+\begin{prop}[Relocation]\label{relocation}
+Write \(c_\Phi=\iint\Phi\). Each of the following masks is smooth,
+real, symmetric, and between zero and one.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For fixed \(J\ge0,\ 0<\epsilon<1\) there is a fixed mask of
+area \(c_\Phi\ge1-\epsilon\) supported on \(\{\Delta_J>\delta\}\)
+for some \(\delta>0\), and a fixed smooth real mean-zero \(f\), such that
+\[
+ c_\Phi^{-1}R_N[\Phi]=V_N-8\gamma-G_N(f)+O_{J,\epsilon}(\Ln^{-1}).
+\]
+\item Take integers \(J,s\ge1\), \(D=2J,\ q_a=a(2D+1)\) for
+\(0\le a\le s,\ M_0=q_s+2D,\ B=8^{M_0}\). If \(B\to\infty\)
+and \(B\le N^{1/32}\), a mask supported on
+\(\{\Delta_J>B^{-4}/4\}\) has \(c_\Phi=(1-O(B^{-1}))/(1+1/s)\)
+and, for some smooth real mean-zero \(f_N\) with \(|f_N|\le1\),
+\[
+ c_\Phi^{-1}R_N[\Phi]\le
+ V_N-8\gamma-(1-N^{-1/4})G_N(f_N)+O(\Ln^{-1}).
+\]
+In particular fixed sufficiently large \(s\) allows
+\(J\asymp_\epsilon\log N\), area at least \(1-\epsilon\) and
+separation at least \(N^{-1/8}/4\).
+\item If \(B\le\Ln^{1/8}\), another mask, supported on
+\(\{\Delta_J>N^{-1/4}\Ln^{-9/8}/4\}\), satisfies
+\[
+ c_\Phi=\frac{1-O(BN^{-1/2}\Ln^{-1/4})}{1+1/s},\qquad
+ c_\Phi^{-1}R_N[\Phi]=V_N-8\gamma+O(\Ln^{-1/4}).
+\]
+\end{enumerate}
+\end{prop}
+In (ii) and (iii) both \(J,s\) may tend to infinity within the stated
+bounds. Even when \(c_\Phi\to1\), (iii) retains the normalization:
+we have not bounded \(V_N\).
+
+\begin{proof}
+Use the same \(D,q_a,M_0\) in (i), choosing \(s\) large but fixed.
+Let \(P=\bigcup_{p=1}^{M_0}\Fix F^p\). This invariant set has
+\(O(B)\) points by conjugacy. Take a smooth \(0\le g_0\le1\)
+equal to one near \(P\), of small mean \(b_0\), and set
+\[
+ f=\frac{g_0-b_0}{1-b_0},\quad K=1-f\otimes f,\quad
+ c=\frac{1-b_0}{1+1/s},\qquad \Psi_a(x,y)=(F^{q_a}x,y).
+\]
+Then \(0\le K\le(1-b_0)^{-1}\), \(\iint K=1\).
+We remove \(W\) equal to \(K\) near the graphs \(x=F^t y\),
+\(|t|\le D\), and symmetrize
+\begin{equation}\label{rel}
+ c\left(K-W+\frac1s\sum_{a=1}^s W\circ\Psi_a\right).
+\end{equation}
+If two exact matches \(F^{q_a}x=F^t y,\ F^{q_{a'}}x=F^{t'}y\)
+occur at distinct indices \((a,t)\), then \(y\in P\), since the
+nonzero period has magnitude \(|q_a-q_{a'}+t'-t|\le M_0\).
+Thus \(K\) vanishes near both matched image pairs. For (i) this
+persists for sufficiently narrow graph neighborhoods by compactness;
+take \(W=K\) times a smooth cutoff there. At most one shifted term
+is nonzero, and none near the original graphs. This proves the
+support and range assertions, and \(c_\Phi=c\) by area preservation.
+Choose \(s\) large and then \(b_0\) small. By \eqref{movebound},
+\(R_N[\Phi]/c=R_N[K]+O(\Ln/N)\) with fixed constants, so
+\eqref{gramid} proves (i).
+
+For quantitative versions we need
+\begin{equation}\label{closing}
+ d(y,\Fix F^p)\le 40\, d(F^p y,y),\qquad p\ge1.
+\end{equation}
+Indeed on cyclic vector sequences the inverse of
+\(v_{i+1}-Lv_i\) has sup norm at most \(20\) by summing the stable
+and unstable geometric series. Repeat the length-\(p\) orbit segment
+with the sole defect at its last step, using the nearest integer
+lift. Correct it by this inverse with the added forcing
+\((F-L)(y_i+v_i)-(F-L)(y_i)\). The derivative bound after
+\eqref{map} gives a contraction and the stated estimate.
+Two matches within \(\eta\) force \(d(F^p y,y)\le 2B\eta\) by
+applying the intervening iterates, ordered to make \(p>0\).
+Both first coordinates are then within \(O(8^D B\eta)\) of \(P\).
+
+For (ii) take \(g_0=1\) within \(1/B\) of \(P\), zero beyond
+\(3/B\), by mollification at scale \(1/(2B)\). Then
+\(b_0=O(B^{-1})\) and \(\|f\|_{H^6}\ll B^6\).
+Take \(\eta=B^{-3}\); since \(8^D\le B^{1/2}\) the two matches
+again lie inside the zero set of \(K\). A bounded-overlap product
+partition of unity of mesh at most \(1/(128B^4)\), with mesh
+comparable to \(B^{-4}\), gives a cutoff by retaining cells meeting
+the \(\eta/2\)-graphs. Its support is inside the \(\eta\)-graphs,
+and multiplying by \(K\) gives \(\|W\|_{H^6}\ll B^{24}\).
+If \(\Delta_J\le B^{-4}/4\), both orientations are strictly inside
+the \(\eta/2\)-graphs by the Lipschitz bound for the inverse iterates.
+By \eqref{movebound} the error of relocation is
+\(O(B^{24+\nu}\Ln/N)\), uniformly after averaging. The replacement of
+\(p_{\cdot,\fa f}\) by \(q_{\cdot,f}\) costs \(O(B^6/\sqrt{N\Ln})\)
+in weighted norm. Using
+\(\|u+v\|^2\ge(1-N^{-1/4})\|u\|^2-N^{1/4}\|v\|^2\)
+and \(|c_N(\fa f)|\ll B^6/N\) in \eqref{cross} gives (ii), since
+\[
+ B^{24+\nu}\Ln/N+B^{12}/N^2+B^{12}N^{-3/4}/\Ln=O(\Ln^{-1}).
+\]
+
+For (iii) take \(r=N^{-1/4}\Ln^{-1/8},\ \eta=N^{-1/4}\Ln^{-1}\)
+and \(g_0=h_0^2\), with \(h_0\) a cutoff as above at radius \(r\).
+Now \(b_0=O(Br^2)\), \(B^2\eta=o(r)\), so we may take
+\(W=K\sum_{|t|\le D}\zeta_{\eta/2}(x-F^t y)\).
+Even two different dates for the same \(a\) force \(K=0\).
+The support assertion follows from \(\eta/(4B)\ge N^{-1/4}\Ln^{-9/8}/4\).
+For \(a=h_0,g_0,f\) we have
+\begin{equation}\label{mom}
+ \sum_v(1+|v|_1)^u|\widehat a(v)|\ll_u \sqrt B\, r^{-u}
+ \qquad(u\ge0).
+\end{equation}
+Indeed the localized part has area \(O(Br^2)\) and derivatives
+\(O_i(r^{-i})\); use weighted Cauchy with \((1+r|v|_1)^j\),
+\(j>u+1\). Composition by \(F^{-t}\), \(|t|\le D\), costs at most
+\(O_j(B^j)\) extra by the chain rule, since
+\(\|D^i F^{\pm t}\|\ll_i8^{i|t|}\) by induction.
+The low-mode estimate in \eqref{phys}, with \eqref{mom} at \(u=2\),
+gives an error \(O(\sqrt B\,r^{-2}/N)\) for \(f\) in both norms of
+\eqref{phys}; above \(\sqrt N\) use the \(3/2\)-power bound and
+\eqref{mom} at \(u=8\).
+
+The ordinary Weyl square is decisive here. Interchanging its two
+frequencies turns the phase into \(\cos(\pi\sigma(v,w)/N)\), so
+\[
+ \|\Op(g_0)-\Op(h_0)^2\|_{\rm op}\ll BN^{-2}r^{-4}=o(Br^2).
+\]
+The square is positive and its normalized trace is \(O(Br^2)\):
+folding aliases by Cauchy with weight \(1+|v|^2/N^2\) gives
+\(\|\Op(h_0)\|_\tau\ll\|h_0\|_2+N^{-2}\|h_0\|_{H^2}\ll\sqrt B\,r\).
+Thus \(|\tau_N(\Op(f)U^l)|\ll Br^2\) at every integer \(l\).
+Applying \eqref{sampling} to the single error matrix yields
+\[
+ \sum_m w_m |p_{m,\fa f}|^2
+    \ll NB^2r^4+B r^{-4}/(N\Ln)\ll B^2\Ln^{-1/2}\le\Ln^{-1/4}.
+\]
+
+Finally \(\|\fa W\|_{\nu,\nu}+\|\fa K\|_{\nu,\nu}
+\ll (1+D)B^{11}\eta^{-3}\). To see this, expand the bump in the
+difference variable. Group the second factor as
+\(((f\circ F^{-t}) e_{-v})\circ F^t\) before pulling back by \(H\).
+By \eqref{mom} with \(j=4\) and \eqref{phys} each unshifted factor
+costs \(O(B^5(1+|v|_1+r^{-1})^{3/2})\); the shift costs \(8^{\nu D}\).
+The scaled bump has absolute Fourier third moment \(O(\eta^{-3})\) and bounded
+Wiener norm. Hence the error in \eqref{movebound} is at most
+\(O((1+D)B^{12}\eta^{-3}\Ln/N)=o(\Ln^{-1})\).
+Use \eqref{cross} on \(K\) with the preceding clock bound and
+\(|c_N(\fa f)|^2\ll B r^{-4}/N^2\). This proves (iii).
+\end{proof}
+
+\newpage
+\section{Deleting the encounter tubes themselves}
+\label{planck}
+The mask \eqref{rel} replaces a removed neighborhood by translates
+elsewhere. We now estimate the removed sum itself.
+At frequencies of order \(\sqrt N\) a termwise application of
+\eqref{cross} with its weighted error would be too costly.
+
+\begin{inputthm}[Packet bounds and merged short windows]\label{packets}
+For \(w\in\Z^2\) put \(P_w=\{v:v/\sqrt N\in w+[0,1)^2\}\) and
+\(D_w=(1+|w|)^p\), with a sufficiently large fixed \(p\).
+Abbreviate \(p_{m,v}=p_{m,\fa e_v}\), \(c_v=c_N(\fa e_v)\),
+\(d_m=2H_k(1-|z_1|^2)/N^2\).
+For \(|w|_\infty,|w'|_\infty\le N^{1/8}\) the estimates are
+\begin{align}
+ \sum_{m}\sum_{v\in P_w}|p_{m,v}|^2 &\ll D_w N/\Ln,\qquad
+ \sum_{v\in P_w}|c_v|^2\ll D_w ,\label{packet}\\
+ \rr[\bar e_u\otimes e_v]
+ &=\overline{p_{m,u}}p_{m,v}-d_m\bar c_u c_v
+          +O(D_wD_{w'}\Ln/N^2),\quad u\in P_w,\ v\in P_{w'} .\label{mixed}
+\end{align}
+For \(u=v\in P_w\), replacing \(e_v(y)\) by \(e_v(F^t y)\) leaves
+the two main terms unchanged and gives error \(O_{C_0}(D_w^2\Ln/N^2)\),
+uniformly for \(|t|\le C_0\Ln\), \(C_0\) fixed. Outside this range
+of packets the Fourier entries have at most polynomial growth in
+\(N\) and the frequencies, with the same lag restriction.
+\end{inputthm}
+The key analytic point in the input is that the full initial insertion
+is summed before using Hilbert--Schmidt duality on a packet. The two
+short windows are merged before taking absolute values. In particular
+the scalar there is the integer trace of a product of the two marks,
+one transported by the adjoint evolution. Bounding the Fourier
+coefficients of the two marks separately loses uniformity at this scale.
+
+\paragraph{One graph.}
+Let \(Z_t=\zeta_r(x-F^t y-z_{m,t})\), \(r=L_*/\sqrt N\), with
+\(1\le L_*\le\Ln^{1/2}\). The Fourier coefficients in the difference
+variable have modulus \(r^2|\widehat\psi(rv)|\). On each packet
+the last factor is \(O_a((1+|w|)^{-a})\) for any fixed \(a\).
+Using \eqref{packet} and the shifted diagonal estimate in
+\eqref{mixed}, and summing over \(O(N)\) labels per packet, yields
+\begin{equation}\label{tube}
+ \sum_m\sup_{|t|\le C_0\Ln,\ z\in\T^2}
+ |\rr[\zeta_r(x-F^t y-z)]|
+ \ll L_*^2(\Ln^{-1}+N^{-1}+\Ln/N).
+\end{equation}
+Indeed, before multiplying by \(r^2\), the respective packet costs
+are \(O(D_w^2)\) times \(N/\Ln,1,\Ln\); phases from \(z\) have
+modulus one, and neither main term depends on \(t\). Rapid decay
+absorbs the outer packets. In particular a single Planck-scale
+graph costs \(O(1/\Ln)\) even at a clock-dependent lag and center.
+
+\paragraph{Controlling overlaps.}
+Take \(L_*=\Ln^{1/2-\epsilon}\), \(J\) as in Theorem~\ref{main},
+\(D=2J\), \(r=r_N\). Set \(W_m=1-\Phi_m-\sum_{|t|\le D}Z_t\).
+Its support requires two tubes. For \(t>t'\), put \(p_0=t-t'\)
+and \(z=F^{t'}y\). The condition forces \(F^{p_0}z-z\) to lie
+within \(4r\) of \(z_{m,t'}-z_{m,t}\).
+The map \(z\mapsto F^{p_0}z-z\) has inverse derivative of norm
+at most \(40\), even away from periodic points: solve the cyclic
+equations of \eqref{closing} with coefficients \(DF(F^i z)\)
+and the sole inhomogeneity at the last edge. The same inverse and
+perturbation bounds apply. Hence it is a covering of absolute degree
+\(|\det(L^{p_0}-I)|\le\lambda^{p_0}\) by compactness and homotopy.
+Changing variables bounds the \(y\)-area by \(O(\lambda^{p_0}r^2)\);
+for each \(y\) the \(x\)-area is \(O(r^2)\). Therefore
+\[
+ |\supp W_m|\le 8^{O(1+D)}r^4,\qquad
+ \|W_m\|_{C^a}\le 8^{O_a(1+D)}r^{-a}.
+\]
+The second inequality follows by the chain rule, since undifferentiated
+factors are bounded by one. Integration by parts through order \(2a\)
+gives
+\[
+ |\widehat W_m(-u,v)|\ll 8^{O_a(1+D)}r^4
+            (1+r|u|)^{-a}(1+r|v|)^{-a}.
+\]
+On \(P_w\) the first weight has \(\ell^2\) norm
+\(O_a(r^{-1}(1+|w|)^{-a/2})\) by extracting half the decay and
+summing the rest on the full lattice. Thus the two Cauchy factors
+leave \(r^2=L_*^2/N\) times packet decay. Apply \eqref{mixed}:
+Cauchy in \(m\) and \eqref{packet} cost \(N/\Ln\) for the first
+term and \(O(1)\) for the second up to packet powers. The error
+matrix on two packets has norm at most \(O(N)\) times its largest
+entry per clock, costing \(O(\Ln)\) after summation, again up to
+packet powers. Fix \(a\) large enough for summability and for the
+outer polynomial tails. We obtain
+\[
+ \sum_m|\rr[W_m]|
+ \ll 8^{O_a(1+D)}L_*^2(\Ln^{-1}+N^{-1}+\Ln/N).
+\]
+Choose \(c_\epsilon\) so the displayed exponential loss is
+\(O_\epsilon(\Ln^\epsilon)\) and \(8^J\le\Ln^{\epsilon/2}\).
+Combining with \eqref{tube} over the \(2D+1\) dates proves the
+claimed union estimate. At zero centers any pair at distance
+\(\Delta_J\le N^{-1/2}\Ln^{1/2-2\epsilon}\) lies strictly inside a
+deleted graph in both orientations by applying \(F^{-i}\) or
+\(F^{-j}\). Transposition, \(0\le w_m\le16\), and \eqref{split}
+finish the proof of Theorem~\ref{main}. \hfill\(\square\)
+
+\section{What remains to be determined}
+The next scalar question is whether, for the zero-center smooth
+product just constructed,
+\[
+ \lim_{N\to\infty,\ N\ {\rm odd}}
+       \sum_{m\in I_N} w_m R_{N,m}[\Phi_m]
+           \ \stackrel{?}{=}\ 8/3-8\gamma .
+\]
+This is equivalent to the prediction for a single band. Even a
+positive answer would not establish the full two-point law. The direct bound is for smooth tests, not indicators
+of the union, and concerns the indicated dates, not all encounters
+along a length-\(k\) orbit. Fixed finite arithmetic ranges and
+limits with a varying kick do not evaluate this sum for \eqref{map}.
+
+\paragraph{Proof map and status of this draft.}
+The long analytic inputs are imported from the project proof notes,
+not reproved here. The source is the
+\href{\proofrepo/tree/\proofrev}{\textbf{BGS proof tree, revision \texttt{0ae6e662bbeb}}}
+(PR \#274). The
+\href{\proofrepo/blob/\proofrev/papers/nonlocal-heisenberg-cancellation/paper.json}{\underline{paper manifest}}
+and \href{\proofrepo/blob/\proofrev/record/claims.json}{\underline{claim registry}}
+identify the sources at that revision. The references below give
+\texttt{BGS-TRACE-} numbers and equation labels in the
+\href{\proofrepo/tree/\proofrev/mathematics/fixed-map}{\underline{fixed-map notes}},
+starting with the \href{\proofrepo/blob/\proofrev/mathematics/fixed-map/fixed_map_path_model.md}{\underline{model and normalization}}.
+\begin{itemize}
+\item Definition and extraction: 690 (B4), 692 (D1), 695 (R3--R8),
+696 (G1--G3). The lifted alias identity and compressed-flight bound
+are needed before the counting argument.
+\item Interaction and Input theorem~\ref{inputs}: 709--711
+(J1--J3, J16--J20, K1--K13), 714 (L3--L7), and 113 (1) for the
+power-trace bound. The displaced-pulse estimate, all-fibre comparison,
+and signed imprimitive removal are essential.
+\item Fixed and moving tests: 713--716 (F1--F4, L1--L9, T1--T5).
+Input theorem~\ref{packets} and overlap estimate: 717--718
+(G2--G10), in particular the packet phase removal and short-window
+trace (G4--G7).
+\end{itemize}
+A standalone version needs the cited transfer, pulse and packet
+proofs or independently citable versions of them, a check of the
+complete argument in the final submission artifact, and comparison
+with the periodic-orbit and semiclassical literature before any
+claim of priority.
+\end{document}
