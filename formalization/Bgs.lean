@@ -404,3 +404,4 @@ import Bgs.NativeIdentifiedPathSchurGuard
 import Bgs.NativeAnchoredContactGuard
 import Bgs.NativeTerminalDefectGuard
 import Bgs.NativeUnmarkedDeckGuard
+import Bgs.NativeUncenteredDeckGuard

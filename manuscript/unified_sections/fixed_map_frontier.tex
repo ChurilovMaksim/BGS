@@ -4995,3 +4995,27 @@ convergence of second moments. If \(E_{\rho,N}=o(N^\kappa)\)
 along a subsequence, every weak local limit there has vanishing
 distributional Fourier transform on \(5/4<|s|<7/4\) almost surely.
 No such upper bound, or value of the unmarked plateau, is proved.
+
+\paragraph{A two-ended threshold for a single winding block.}
+For a prescribed run of zero winding digits the physical
+adjoint product admits a common Weyl aperture of radius
+\(R=N/32\) after trimming only three edges at either end
+(TRACE-741). Write \(B\) for the remaining length and
+\(\lambda=3+\sqrt8\). At \(B=\log_\lambda N+O(1)\) its
+non-scalar compression has at least
+\(cN^{1-O(\tau)}/\log^2(2N)\) singular values tending uniformly
+to one, yet admits a rank-\(O(N^{1+O(\tau)})\) approximation
+to arbitrary inverse-polynomial accuracy. Put
+\[
+ H=\left\lceil\frac{\log R}{|\log(\lambda^{-1}+2\epsilon)|}
+          \right\rceil,\qquad
+ \epsilon=10^5\tau,\qquad W=B-2H .
+\]
+For \(W\ge1\) the non-scalar trace norm is
+\(O_\tau((W+1)^{10}8^{-W})+O(N^{-8})\).
+Thus any divergent excess suffices for signed suppression
+against bounded-Wiener tests supported on that cylinder and
+vanishing at zero. At the shorter length forced in TRACE-740
+one cannot use uniform contraction of the isolated block.
+This does not exclude cancellation against the remaining
+physical propagation.

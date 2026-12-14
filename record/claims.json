@@ -20673,6 +20673,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the unmodified map the local signed Planck-scale winding test E_rho is at least rho^2 V_N - 8/3 - o(1). Weak Sine2 convergence requires E_rho to grow at least as a fixed positive power of N. Failure of this power in the little-o sense forces a Fourier gap in every local limit on that subsequence. Neither an actual small upper bound for E_rho nor a limit for V_N is proved."
+    },
+    {
+      "id": "BGS-TRACE-741",
+      "title": "Two-ended contraction and surviving singular values of a physical winding block",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_clean_blank_threshold.md",
+      "dependencies": [
+        "BGS-TRACE-740"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_blank_threshold/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_uncentered_deck_aperture_exact.py",
+        "computations/verification/replay_native_clean_blank_singular_certificate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUncenteredDeckGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For a single projected winding block of the physical kick, three-edge trims suffice. At one logarithmic length the near-unit singular multiplicity is at least c N^(1-O(tau))/log^2 N and the approximating rank is O(N^(1+O(tau))). At any divergent excess over the explicit two-ended threshold, the non-scalar trace norm and bounded-Wiener signed test of a prescribed cylinder vanish. No upper estimate for the fixed-radius Planck test or spectral limit is asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "9665f23dacb966f279a852e89150e8818aff8bf8",
+ "source_blob_sha": "b14cf8e121c088c7fa6b7b1eda079886ea63dad5",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27562,6 +27562,37 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-741",
+   "title": "Two-ended contraction and surviving singular values of a physical winding block",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For a single projected winding block of the physical kick, three-edge trims suffice. At one logarithmic length the near-unit singular multiplicity is at least c N^(1-O(tau))/log^2 N and the approximating rank is O(N^(1+O(tau))). At any divergent excess over the explicit two-ended threshold, the non-scalar trace norm and bounded-Wiener signed test of a prescribed cylinder vanish. No upper estimate for the fixed-radius Planck test or spectral limit is asserted.",
+   "evidence": [
+    "evidence/research/20261214_blank_threshold/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_uncentered_deck_aperture_exact.py",
+    "computations/verification/replay_native_clean_blank_singular_certificate.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeUncenteredDeckGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

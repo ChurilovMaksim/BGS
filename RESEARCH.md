@@ -21,6 +21,8 @@ in this formula evaluates the constant spectral Gram entry.
 
 **An unmarked necessary condition.** At the original clocks, [the critical winding test](mathematics/fixed-map/physical_native_unmarked_deck_planck_test.md) must carry a positive power of signed mass under weak Sine₂ convergence. It tests a single prescribed Planck-scale displacement window. An upper estimate \(E_{\rho,N}=o(N^\kappa)\) along an infinite subsequence would instead force every corresponding local limit to have a Fourier gap on \(5/4<|s|<7/4\). Such an upper estimate is open. This is separate from the adjacent translated family.
 
+**Why one isolated block does not suffice.** [TRACE-741](mathematics/fixed-map/physical_native_clean_blank_threshold.md) permits a constant three-edge trim at each end. The compressed physical block still retains many near-unit singular values at the single logarithmic length forced by the Planck window. Trace-norm decay holds above a two-ended threshold and gives signed suppression on one prescribed cylinder with bounded Fourier cost. At the shorter length the interaction with the rest of the periodic product remains unresolved.
+
 The direct proof stack is:
 
 1. Exact adjacent labels and normalization: TRACE-671; translated

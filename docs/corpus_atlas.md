@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1037 maintained proof notes; 10 topic views; 803 core claim IDs.**
+**1038 maintained proof notes; 10 topic views; 804 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 711 |
+| proved | 712 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 835 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 836 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -450,6 +450,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Geometric beam support and dual Hilbert--Schmidt unitarity do not determine the pinned trace](../mathematics/fixed-map/physical_native_centered_beam_information_boundary.md) | `BGS-TRACE-512` (proved) |
 | [Full centered Weyl data force the physical clock band](../mathematics/fixed-map/physical_native_centered_clock_consistency.md) | `BGS-TRACE-689` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
+| [Two-ended contraction and surviving singular values of a physical winding block (BGS-TRACE-741)](../mathematics/fixed-map/physical_native_clean_blank_threshold.md) | `BGS-TRACE-741` (proved) |
 | [On the true native Heisenberg scale the clean force region discards low-complexity partial reorders in absolute path mass](../mathematics/fixed-map/physical_native_clean_partial_reorders.md) | `BGS-TRACE-477` (proved) |
 | [Exponentially small remote dipole bins of the genuine unit-charge coherent subtotal](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | `BGS-TRACE-470` (proved) |
 | [Prime-power and composite arithmetic obstruction for any exact signed native occupation pattern](../mathematics/fixed-map/physical_native_composite_unit_crt_residue.md) | `BGS-TRACE-463` (proved) |
