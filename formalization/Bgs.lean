@@ -389,3 +389,4 @@ import Bgs.NativeOpenSpectrumGuard
 import Bgs.NativeComovingPlateauGuard
 import Bgs.NativeCriticalShellGuard
 import Bgs.NativeLiteralShellCalibrationGuard
+import Bgs.NativePlateauLogInverseGuard

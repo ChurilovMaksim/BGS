@@ -50,6 +50,8 @@ The direct proof stack is:
 
 **Calibration against the literal finite deficits.** [The rank-one period-trace lower bounds](mathematics/fixed-map/physical_native_literal_shell_calibration.md) show that neither positive open-spectrum sufficient test explains any of the 59 certified fixed-strength deficits: their shallow-shell mean square exceeds 0.57138 and their Abel open energy at c=1 exceeds 0.137. The test might behave differently beyond that finite range.
 
+**An inverse test at the logarithmic ceiling.** [The inverse plateau theorem](mathematics/fixed-map/physical_native_plateau_log_inverse.md) shows that positive order N/log N energy would force many large literal traces in every polynomial-size clock set and would remove a quantitative amount of intensity from any weak local limit. It does not evaluate the order-one signed residual.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.
