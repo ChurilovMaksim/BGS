@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1041 maintained proof notes; 10 topic views; 807 core claim IDs.**
+**1043 maintained proof notes; 10 topic views; 809 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 715 |
+| proved | 717 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 839 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 841 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -511,6 +511,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
 | [Exact real-Planck Wiener transport of actual sector harmonics](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | `BGS-TRACE-625` (proved) |
+| [Exact three-harmonic zero configurations on the resonant seven-power tower](../mathematics/fixed-map/physical_native_exact_zero_resonant_masks.md) | `BGS-TRACE-746` (proved) |
 | [Exponentially large alternating boundary classes and their small actual completion](../mathematics/fixed-map/physical_native_exponential_cap_completion.md) | `BGS-TRACE-608` (proved) |
 | [Entire resummation at all four break residues](../mathematics/fixed-map/physical_native_factorial_natural_break_law.md) | `BGS-TRACE-653` (proved) |
 | [A Heisenberg scale times a logarithm suffices for the compatible fourth moment in the inverse-dimension kick window](../mathematics/fixed-map/physical_native_fgr_hyperbolic_fourier_uncertainty.md) | `BGS-TRACE-542` (proved) |
@@ -697,6 +698,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Deterministic labels and shrinking radius slack for signed assignment records](../mathematics/fixed-map/physical_native_signed_joint_assignment_refinements.md) | Consult proof and full ledger |
 | [Signed variation of all soft near-date deficit bins at the genuine quantum radius](../mathematics/fixed-map/physical_native_signed_soft_assignment_variation.md) | `BGS-TRACE-621` (proved) |
 | [The ordinary single-copy relative echo has a non-Haar phase law](../mathematics/fixed-map/physical_native_single_echo_boundary_law.md) | `BGS-TRACE-521` (proved) |
+| [Fourth Schatten moment of a signed orbit of one literal kick](../mathematics/fixed-map/physical_native_single_kick_quartic.md) | `BGS-TRACE-745` (proved) |
 | [A uniform one-step offset gap, coherent-word entropy floor, and measured-register predictability](../mathematics/fixed-map/physical_native_single_step_offset_entropy.md) | `BGS-TRACE-483` (proved) |
 | [Soft native position readings: remove every forbidden occurrence, including overlaps](../mathematics/fixed-map/physical_native_smooth_chain_forbidden_itineraries_20261211.md) | `BGS-TRACE-552` (proved) |
 | [Long native arcs have a scalar angular boundary calculus](../mathematics/fixed-map/physical_native_smooth_dirichlet_boundary_calculus.md) | `BGS-TRACE-519` (proved) |
