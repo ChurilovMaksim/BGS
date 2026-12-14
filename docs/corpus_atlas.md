@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1030 maintained proof notes; 10 topic views; 796 core claim IDs.**
+**1032 maintained proof notes; 10 topic views; 798 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 704 |
+| proved | 706 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 828 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 830 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -539,6 +539,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
 | [The first geometric holonomy mean is nonzero at the literal kick](../mathematics/fixed-map/physical_native_holonomy_nonuniform_mean.md) | Consult proof and full ledger |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
+| [Sharp operator norm of identified physical open paths (BGS-TRACE-734)](../mathematics/fixed-map/physical_native_identified_path_operator.md) | `BGS-TRACE-734` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
 | [Joint exact-support law on a growing grid of physical dates](../mathematics/fixed-map/physical_native_interior_activation_law.md) | `BGS-TRACE-707` (proved) |
 | [An extensive negative signed family at a single scalar-return clock](../mathematics/fixed-map/physical_native_interior_central_star.md) | `BGS-TRACE-705` (proved) |
@@ -625,6 +626,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Pressure law for unsupported dates at the quantum radius and almost-full assignments](../mathematics/fixed-map/physical_native_quantum_radius_pressure_deficit.md) | Consult proof and full ledger |
 | [An absolute assignment obstruction at the physical quantum radius](../mathematics/fixed-map/physical_native_quantum_radius_rare_centers.md) | Consult proof and full ledger |
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
+| [Signed logarithmic rank-three remainder as a single six-date insertion (BGS-TRACE-735)](../mathematics/fixed-map/physical_native_rank_three_single_clump.md) | `BGS-TRACE-735` (proved) |
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
 | [Annular Bessel estimates through the physical square-root frequency](../mathematics/fixed-map/physical_native_raw_annular_bessel.md) | Consult proof and full ledger |
 | [Raw response to a doubly stochastic coupling of the two clocks](../mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) | `BGS-TRACE-663` (proved) |

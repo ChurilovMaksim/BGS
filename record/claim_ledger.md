@@ -2407,3 +2407,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-733.** For exact repeats, all cyclic windows of rank at least four at double-logarithmic length or rank at least five at short logarithmic length are removed from the original band at additive o(1) energy cost. Rank three gives square-root energy and finite-target equivalence only. Prescribed relative affine gains with list sizes O(N^delta) obey the corresponding rank exponent. The replacement is spectral-side scalar, not a geometric pair identification or a proof of the plateau.
+
+
+**TRACE-734.** For all physical open lengths and prescribed rank-j affine identifications, the operator norm is at most C^r N^(-j/2). The bound is sharp as a uniform exponent over admissible shifts and extends to exact-pattern inversion. The signed kernels and their original grid aliases are retained.
+
+
+**TRACE-735.** For pure equality tests at sufficiently short logarithmic windows, the physical rank-three discarded trace is one explicit cyclic rank-three insertion up to power-small weighted l2 error. Its anchored shapes contain at most six active dates. The rank-three insertion itself is not estimated, and no additive squared-energy bound or form-factor limit is asserted.
