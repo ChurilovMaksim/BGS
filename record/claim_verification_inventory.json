@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "95dc12b8bd2625b18b643ab1364fbc041445033d",
+ "source_blob_sha": "75f7b938df2c020cd9ca980707518cc924db7385",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -26676,6 +26676,36 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-712",
+   "title": "Exact signed spectral-overlap transport on the full physical plateau",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "The unmodified zero-boundary physical map at fixed tau=10^-80 has canonical strict-plateau second moment below 2 for all 59 finite seven-power dimensions 3<=n<=61. Bistochastic overlap transport and the exact signed periodic kernel give a two-sided limit 187432/114095 when the coupling instead varies with |tau_N| N^(3/2) sqrt(log N)->0. No fixed nonzero coupling subsequence or limiting Sine2 claim is made.",
+   "evidence": [
+    "evidence/research/20261214_plateau_signed_transport/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_plateau_signed_transport.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePlateauTransportGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [
