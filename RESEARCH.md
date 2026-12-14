@@ -58,6 +58,8 @@ The direct proof stack is:
 
 **One-step Weyl spreading and its scope.** [The Weyl-column law](mathematics/fixed-map/physical_native_weyl_column_morse.md) separates the literal kick from [periodic comparisons](mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) that nevertheless satisfy the two coordinate gaps and the nonlinear cuts. The result requires order N tau columns for substantial literal mass; testing how this spreading affects the true long signed weights remains necessary.
 
+**Physical ordered arrivals.** [The sharp row Gram](mathematics/fixed-map/physical_native_ordered_arrival_gram.md) gives power saving in [the marked mixed subtotal](mathematics/fixed-map/physical_native_ordered_arrival_marks.md) for bounded column couplings. It does not control the original all-ones coupling, and does not settle the signed Heisenberg band.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.

@@ -20364,6 +20364,58 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "A conjugated bare Pell comparison has both coordinate gaps, a strict exponential trace base, and the two nonlinear cuts of TRACE-727, yet a canonical band of order N/log N. The translated comparison can put its residual inside the stated annulus. Both fail the literal sharp Weyl-column test. Neither is a counterexample to the original fixed-strength map."
+    },
+    {
+      "id": "BGS-TRACE-730",
+      "title": "Sharp actual joint Weyl arrival Gram by physical mixed-phase estimates",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_ordered_arrival_gram.md",
+      "dependencies": [
+        "BGS-TRACE-728"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_ordered_arrival_gram/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_ordered_arrival.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOrderedArrivalGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The joint row Gram of all literal vertical Weyl-column arrivals has operator norm comparable to N^(-1/2), including its reverse bound from an actual critical zero on the invariant coordinate line. The proof yields uniform suppression on an arbitrary incoming vector. It does not bound the full ordered scalar trace."
+    },
+    {
+      "id": "BGS-TRACE-731",
+      "title": "Suppression of bounded two-return column couplings in the literal mixed marked subtotal",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_ordered_arrival_marks.md",
+      "dependencies": [
+        "BGS-TRACE-469",
+        "BGS-TRACE-475",
+        "BGS-TRACE-727",
+        "BGS-TRACE-728",
+        "BGS-TRACE-730"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_ordered_arrival_marks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_ordered_arrival.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOrderedArrivalGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the specified polynomial short clocks, two consecutive high-count arrivals on one shore with bounded-norm column coupling have negligible first triangular-weighted mixed subtotal. The two discarded histogram cuts are rechecked with all marked-site occurrences pinned. The original all-ones coupling, absolute mixed mass, higher weights, and the Heisenberg band are not controlled."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

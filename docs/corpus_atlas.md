@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1027 maintained proof notes; 10 topic views; 792 core claim IDs.**
+**1029 maintained proof notes; 10 topic views; 794 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 700 |
+| proved | 702 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 825 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 827 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -594,6 +594,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Histogram lower bound for two actual periodic Gibbs samples](../mathematics/fixed-map/physical_native_orbit_histogram_anticancellation.md) | Consult proof and full ledger |
 | [Gaussian transition of the unmatched fraction at the information radius](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_crossover.md) | `BGS-TRACE-620` (proved) |
 | [Uniform information-radius profile with bounded-error log quantiles](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_uniform.md) | Consult proof and full ledger |
+| [Sharp physical ordered arrival Gram (BGS-TRACE-730)](../mathematics/fixed-map/physical_native_ordered_arrival_gram.md) | `BGS-TRACE-730` (proved) |
+| [Two consecutive ordered arrivals on the high-count shore (BGS-TRACE-731)](../mathematics/fixed-map/physical_native_ordered_arrival_marks.md) | `BGS-TRACE-731` (proved) |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [A periodic comparison with both coordinate gaps (BGS-TRACE-729)](../mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) | `BGS-TRACE-729` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
