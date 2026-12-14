@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "90949255517269adb53ae8075e80ce053bb8b5d1",
+ "source_blob_sha": "1a15f00576a6ecc5bb5d540908e91aa204edb67b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -26886,6 +26886,97 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-719",
+   "title": "Microscopic open critical-root energy controls the closed strict plateau",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For every finite unitary, including the original physical one, a Schur-transform shift estimate bounds the canonical strict plateau by Abel-regularized trace power of the equal-weight rank-one compression on radius exp(-c/N), without simplicity or gap assumptions. A small single plateau does not imply small open budget. No actual asymptotic estimate of the open budget is given.",
+   "evidence": [
+    "evidence/research/20261214_open_critical_clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_plateau_open_derivative.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeOpenSpectrumGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-720",
+   "title": "Sharp unit-count modulus and open critical-budget characterization of a clock",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For general finite unitary spectra, vanishing Abel critical-root budget at one fixed microscopic radius is equivalent to vanishing stationary unit-count variance and to the random-origin unit lattice with uniform integrability of local count squares. The finite upper modulus has a sharp square-root exponent and the finite reverse bound is linear. No convergence is proved for the literal fixed map.",
+   "evidence": [
+    "evidence/research/20261214_open_critical_clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_plateau_open_derivative.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeOpenSpectrumGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-721",
+   "title": "Exact determinant and coarse annulus of the literal critical roots",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal original fixed-strength map along odd dimensions, the open critical roots avoid a fixed disk, have bounded count in the stated intermediate inner disk, total logarithmic depth log N minus log of the physical first trace modulus, and weak empirical Haar law. Coarse annulus and short traces do not determine the microscopic Abel budget or the actual strict plateau. Simple odd-dimensional comparisons can match its exact determinant and all logarithmic closed and open powers through any k with a^k=o(N), yet have opposite canonical plateau behavior; no matching beyond that actual horizon is claimed.",
+   "evidence": [
+    "evidence/research/20261214_open_critical_clock/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_physical_plateau_open_derivative.py",
+    "computations/verification/replay_native_physical_plateau_open_matched.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeOpenSpectrumGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

@@ -2362,3 +2362,12 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-718.** In original physical geometric midpoint coordinates, a smooth union through order log log N lags at a polylogarithmically enlarged Planck radius can be removed with o(1) total signed error even with clock-adapted centers. The unscaled retained complement has canonical signed energy V_N minus 8 gamma up to vanishing error. No recentering weights, hard cutoff convergence, or scalar limit are asserted.
+
+
+**TRACE-719.** For every finite unitary, including the original physical one, a Schur-transform shift estimate bounds the canonical strict plateau by Abel-regularized trace power of the equal-weight rank-one compression on radius exp(-c/N), without simplicity or gap assumptions. A small single plateau does not imply small open budget. No actual asymptotic estimate of the open budget is given.
+
+
+**TRACE-720.** For general finite unitary spectra, vanishing Abel critical-root budget at one fixed microscopic radius is equivalent to vanishing stationary unit-count variance and to the random-origin unit lattice with uniform integrability of local count squares. The finite upper modulus has a sharp square-root exponent and the finite reverse bound is linear. No convergence is proved for the literal fixed map.
+
+
+**TRACE-721.** For the literal original fixed-strength map along odd dimensions, the open critical roots avoid a fixed disk, have bounded count in the stated intermediate inner disk, total logarithmic depth log N minus log of the physical first trace modulus, and weak empirical Haar law. Coarse annulus and short traces do not determine the microscopic Abel budget or the actual strict plateau. Simple odd-dimensional comparisons can match its exact determinant and all logarithmic closed and open powers through any k with a^k=o(N), yet have opposite canonical plateau behavior; no matching beyond that actual horizon is claimed.
