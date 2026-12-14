@@ -2377,3 +2377,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-723.** For every unitary of dimension at least 128, chi_N is the mean square angular unit-bin count of characteristic critical roots within 64/N of the unit circle, with boundary multiplicities. The stationary unit-count defect is at most 1/200+204 chi_N, so chi_N<=1/21000 forces the canonical full band V_N<=927/350<8/3. No bound of this size is established for the literal fixed map; the estimate gives a sufficient target only.
+
+
+**TRACE-724.** In all 59 finite original fixed-strength zero-boundary dimensions 7^n, 3<=n<=61, V_N<2 while E_N(1)>0.137 and chi_N>0.57138; the sufficient open-energy threshold fails for every c>0. The comparison-free lower bounds use the physical bare-period trace, rank-one deletion and exact inequalities. Neither positive sufficient test explains these finite deficits; there is no inference outside the finite range.

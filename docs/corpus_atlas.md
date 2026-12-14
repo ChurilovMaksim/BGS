@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1021 maintained proof notes; 10 topic views; 786 core claim IDs.**
+**1022 maintained proof notes; 10 topic views; 787 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 694 |
+| proved | 695 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 819 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 820 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -553,6 +553,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Angular transport and the canonical parabolic Poisson bound](../mathematics/fixed-map/physical_native_literal_parabolic_canonical_lower.md) | `BGS-TRACE-642` (proved) |
 | [Actual raw return bands at two very large dimensions, and a finite exact-prefix witness](../mathematics/fixed-map/physical_native_literal_raw_clock_bands.md) | Consult proof and full ledger |
 | [Literal Heisenberg bands: independent audit and orbit-grouped fourth-moment improvement](../mathematics/fixed-map/physical_native_literal_raw_clock_grouped_fourth.md) | Consult proof and full ledger |
+| [The two open sufficient tests miss all 59 certified 7-power deficits](../mathematics/fixed-map/physical_native_literal_shell_calibration.md) | `BGS-TRACE-724` (proved) |
 | [Signed half-lattice returns, a two-turn chirp, and a residue-sensitive clock filter](../mathematics/fixed-map/physical_native_literal_signed_carry_turns.md) | `BGS-TRACE-643` (proved) |
 | [The literal three-clock trace support, rare phase boxes and all-start recurrence](../mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md) | `BGS-TRACE-518` (proved) |
 | [A local packet-energy diagnostic for the short-lag physical plateau](../mathematics/fixed-map/physical_native_local_packet_energy_diagnostic.md) | `BGS-TRACE-686` (proved) |

@@ -48,6 +48,8 @@ The direct proof stack is:
 
 **One quantitative spectral target.** [The shallow-shell criterion](mathematics/fixed-map/physical_native_plateau_shallow_critical.md) reduces a strict plateau deficit to a bound on the mean square angular cell count of critical roots within 64/N of the circle. An infinite physical subsequence with the count at most 1/21000 would suffice. The currently proved coarse critical annulus does not give that bound.
 
+**Calibration against the literal finite deficits.** [The rank-one period-trace lower bounds](mathematics/fixed-map/physical_native_literal_shell_calibration.md) show that neither positive open-spectrum sufficient test explains any of the 59 certified fixed-strength deficits: their shallow-shell mean square exceeds 0.57138 and their Abel open energy at c=1 exceeds 0.137. The test might behave differently beyond that finite range.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.
