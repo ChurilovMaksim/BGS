@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1025 maintained proof notes; 10 topic views; 790 core claim IDs.**
+**1027 maintained proof notes; 10 topic views; 792 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 698 |
+| proved | 700 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 823 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 825 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -595,6 +595,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Gaussian transition of the unmatched fraction at the information radius](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_crossover.md) | `BGS-TRACE-620` (proved) |
 | [Uniform information-radius profile with bounded-error log quantiles](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_uniform.md) | Consult proof and full ledger |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
+| [A periodic comparison with both coordinate gaps (BGS-TRACE-729)](../mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) | `BGS-TRACE-729` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [Direct Planck-scale graph cancellation on the actual geometric complement](../mathematics/fixed-map/physical_native_planck_graph_cancellation.md) | `BGS-TRACE-717` (proved) |
 | [Direct smooth unions of physical Planck graph tubes](../mathematics/fixed-map/physical_native_planck_graph_union.md) | `BGS-TRACE-718` (proved) |
@@ -724,6 +725,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The winding response at central width: a signed all-clock law with two different sign changes](../mathematics/fixed-map/physical_native_weak_kick_star_cycle_orientation.md) | `BGS-TRACE-654` (proved) |
 | [A strict all-turn hierarchy, and the finite orientation reversal at Heisenberg returns](../mathematics/fixed-map/physical_native_weak_kick_turn_orientation.md) | Consult proof and full ledger |
 | [Uniform zero-free turns and the supercritical Pell spectrum](../mathematics/fixed-map/physical_native_weak_kick_zero_free_turns.md) | `BGS-TRACE-647` (proved) |
+| [Sharp sorted Weyl-column law of the literal kick (BGS-TRACE-728)](../mathematics/fixed-map/physical_native_weyl_column_morse.md) | `BGS-TRACE-728` (proved) |
 | [A nearly grid-scale exponential radius for native Weyl deck cancellation](../mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md) | `BGS-TRACE-501` (proved) |
 | [The null deck class of the true Weyl–Lie return has exponentially small absolute nonidentity mass in every finite dimension](../mathematics/fixed-map/physical_native_weyl_null_deck_class.md) | `BGS-TRACE-496` (proved) |
 | [Exponentially many nonzero Weyl deck classes are negligible in the physical Heisenberg return](../mathematics/fixed-map/physical_native_weyl_small_deck_classes.md) | `BGS-TRACE-500` (proved) |

@@ -20313,6 +20313,57 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For every fixed r at its specified polynomial short-clock range, all but logarithmically many macroscopic literal peaks force large compensating signs within the mixed unit-and-nonunit family alone. Strong positive and negative masses after grouping by total nonunit discrepancy and r-1 stable sign changes follow from the first-return moment identity. This is a necessary restriction at logarithmic plateau scale, not a bound for the signed total or a CUE law. A triangular detector preserves these implications with a polynomial individual gain cutoff and O(h log N) exceptional clocks for cutoff h."
+    },
+    {
+      "id": "BGS-TRACE-728",
+      "title": "Sharp Weyl-column spreading for the original one-step kick residual",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_weyl_column_morse.md",
+      "dependencies": [],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_weyl_column_morse/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_weyl_column_morse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWeylColumnMorseGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal one-step residual, the maximum first Weyl-column squared mass is comparable to log(2+N tau)/(1+N tau); the sorted mass profile shows that constant captured mass requires order N tau columns at large N. This is a fixed-time symbol and Morse statement, not a result on traces or spectral statistics of long unitary powers."
+    },
+    {
+      "id": "BGS-TRACE-729",
+      "title": "Periodic comparison with a strict trace base and both coordinate gaps",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md",
+      "dependencies": [
+        "BGS-TRACE-376",
+        "BGS-TRACE-380",
+        "BGS-TRACE-469",
+        "BGS-TRACE-475",
+        "BGS-TRACE-727",
+        "BGS-TRACE-728"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_periodic_coordinate_comparison/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_periodic_coordinate_comparison.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWeylColumnMorseGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A conjugated bare Pell comparison has both coordinate gaps, a strict exponential trace base, and the two nonlinear cuts of TRACE-727, yet a canonical band of order N/log N. The translated comparison can put its residual inside the stated annulus. Both fail the literal sharp Weyl-column test. Neither is a counterexample to the original fixed-strength map."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

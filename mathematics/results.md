@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**790 registered claims: 698 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**792 registered claims: 700 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (681 claims)
+### TRACE family (683 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1916,5 +1916,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-725` | **PROVED** | Inverse peaks and intensity loss at the logarithmic ceiling of the literal plateau |
 | `BGS-TRACE-726` | **PROVED** | Critical short-gap matching and a thin-shell restriction at the literal logarithmic ceiling |
 | `BGS-TRACE-727` | **PROVED** | First-return moments force robust signed alternation for macroscopic literal peaks |
+| `BGS-TRACE-728` | **PROVED** | Sharp Weyl-column spreading for the original one-step kick residual |
+| `BGS-TRACE-729` | **PROVED** | Periodic comparison with a strict trace base and both coordinate gaps |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
