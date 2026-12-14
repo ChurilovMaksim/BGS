@@ -60,6 +60,8 @@ The direct proof stack is:
 
 **Physical ordered arrivals.** [The sharp row Gram](mathematics/fixed-map/physical_native_ordered_arrival_gram.md) gives power saving in [the marked mixed subtotal](mathematics/fixed-map/physical_native_ordered_arrival_marks.md) for bounded column couplings. It does not control the original all-ones coupling, and does not settle the signed Heisenberg band.
 
+**Exact cyclic pruning on the spectral side.** [The unrooted Heisenberg path replacement](mathematics/fixed-map/physical_native_cyclic_short_return_removal.md) removes saturated short windows from the unmarked band at additive o(1) error at the stated rank thresholds. This replaces the scalar in the retained geometric mask without identifying individual position words with its orbit pairs. The remaining low-contact signed contribution still needs to be evaluated.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.

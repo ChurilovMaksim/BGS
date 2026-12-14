@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "41dad9ff09473b4ea2ddd6b20aa79d48545683b4",
+ "source_blob_sha": "28a1dc2ea858ba6318da109ca5bd41d1b0c3e294",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27277,6 +27277,69 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-732",
+   "title": "Ordered first returns at prescribed roots inside the literal Heisenberg band",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "At actual Heisenberg clocks, fixed rooted first and last short-return gaps factor exactly as a small fixed insertion and an unrestricted physical flight. The combined two-return bins have vanishing total band cost at double logarithmic length and three-return bins have a power saving at sufficiently short logarithmic length. The result is rooted, not arbitrary history deletion.",
+   "evidence": [
+    "evidence/research/20261214_cyclic_heisenberg_returns/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_cyclic_heisenberg.py",
+    "computations/verification/replay_native_cyclic_heisenberg_physical.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCyclicLocalRepeatGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-733",
+   "title": "Cyclic low-rank path replacement for the original unmarked Heisenberg energy",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For exact repeats, all cyclic windows of rank at least four at double-logarithmic length or rank at least five at short logarithmic length are removed from the original band at additive o(1) energy cost. Rank three gives square-root energy and finite-target equivalence only. Prescribed relative affine gains with list sizes O(N^delta) obey the corresponding rank exponent. The replacement is spectral-side scalar, not a geometric pair identification or a proof of the plateau.",
+   "evidence": [
+    "evidence/research/20261214_cyclic_heisenberg_returns/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_cyclic_heisenberg.py",
+    "computations/verification/replay_native_cyclic_direct_windows.py",
+    "computations/verification/replay_native_cyclic_heisenberg_physical.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCyclicLocalRepeatGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
     "formalization": 1
    },
    "methods": [

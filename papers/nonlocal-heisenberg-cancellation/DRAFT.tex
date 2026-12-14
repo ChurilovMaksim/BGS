@@ -669,6 +669,32 @@ deleted graph in both orientations by applying \(F^{-i}\) or
 \(F^{-j}\). Transposition, \(0\le w_m\le16\), and \eqref{split}
 finish the proof of Theorem~\ref{main}. \hfill\(\square\)
 
+\section{A cyclic restriction on the spectral side}
+
+One can also simplify the exact position expansion of the unmarked
+trace without selecting a geometric orbit pair. Give every cyclic
+window of \(r+1\) successive dates its equality rank, namely \(r+1\)
+minus the number of distinct positions. For sufficiently small fixed
+\(c>0\), restricting the two traces to windows of rank at most three
+at \(r=\lfloor c\log\log N\rfloor\) leaves the weighted squared energy
+unchanged up to \(o(1)\). A rank cap of four works with
+\(r=\lfloor c\Ln\rfloor\), again at additive \(o(1)\) error. A cap of two
+at the double logarithmic length gives \(o(1)\) agreement of the
+square roots of the energies, which is sufficient for equivalence of
+convergence to a finite target.
+
+The proof (TRACE-732--733) expands the union of forbidden windows by
+inclusion--exclusion. Separated clumps are exact open path kernels
+with unrestricted unitary gaps. For one clump, cyclicity gives \(m\)
+locations of a fixed shape, and \eqref{sampling} controls its band
+norm; for multiple clumps use two normalized Hilbert--Schmidt factors.
+A fully covered circle is treated by opening the path for the rank
+count, then imposing the endpoint seam by normalized trace. The same
+argument admits prescribed affine displacement tests with growing
+gain lists, at a correspondingly larger rank threshold. This
+restriction is a scalar comparison, not a way to delete specified
+geometric pairs from the complementary mask.
+
 \section{What remains to be determined}
 The next scalar question is whether, for the zero-center smooth
 product just constructed,

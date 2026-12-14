@@ -2401,3 +2401,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-731.** For the specified polynomial short clocks, two consecutive high-count arrivals on one shore with bounded-norm column coupling have negligible first triangular-weighted mixed subtotal. The two discarded histogram cuts are rechecked with all marked-site occurrences pinned. The original all-ones coupling, absolute mixed mass, higher weights, and the Heisenberg band are not controlled.
+
+
+**TRACE-732.** At actual Heisenberg clocks, fixed rooted first and last short-return gaps factor exactly as a small fixed insertion and an unrestricted physical flight. The combined two-return bins have vanishing total band cost at double logarithmic length and three-return bins have a power saving at sufficiently short logarithmic length. The result is rooted, not arbitrary history deletion.
+
+
+**TRACE-733.** For exact repeats, all cyclic windows of rank at least four at double-logarithmic length or rank at least five at short logarithmic length are removed from the original band at additive o(1) energy cost. Rank three gives square-root energy and finite-target equivalence only. Prescribed relative affine gains with list sizes O(N^delta) obey the corresponding rank exponent. The replacement is spectral-side scalar, not a geometric pair identification or a proof of the plateau.
