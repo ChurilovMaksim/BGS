@@ -396,3 +396,5 @@ import Bgs.NativeCriticalShortGapGuard
 import Bgs.NativeFirstReturnWardGuard
 
 import Bgs.NativeWeylColumnMorseGuard
+
+import Bgs.NativeOrderedArrivalGuard

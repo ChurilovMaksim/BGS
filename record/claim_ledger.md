@@ -2395,3 +2395,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-729.** A conjugated bare Pell comparison has both coordinate gaps, a strict exponential trace base, and the two nonlinear cuts of TRACE-727, yet a canonical band of order N/log N. The translated comparison can put its residual inside the stated annulus. Both fail the literal sharp Weyl-column test. Neither is a counterexample to the original fixed-strength map.
+
+
+**TRACE-730.** The joint row Gram of all literal vertical Weyl-column arrivals has operator norm comparable to N^(-1/2), including its reverse bound from an actual critical zero on the invariant coordinate line. The proof yields uniform suppression on an arbitrary incoming vector. It does not bound the full ordered scalar trace.
+
+
+**TRACE-731.** For the specified polynomial short clocks, two consecutive high-count arrivals on one shore with bounded-norm column coupling have negligible first triangular-weighted mixed subtotal. The two discarded histogram cuts are rechecked with all marked-site occurrences pinned. The original all-ones coupling, absolute mixed mass, higher weights, and the Heisenberg band are not controlled.
