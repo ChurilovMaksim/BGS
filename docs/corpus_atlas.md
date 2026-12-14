@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1023 maintained proof notes; 10 topic views; 788 core claim IDs.**
+**1025 maintained proof notes; 10 topic views; 790 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 696 |
+| proved | 698 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 821 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 823 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -456,6 +456,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
+| [Short-gap matching and the pair mass of characteristic roots (BGS-TRACE-726)](../mathematics/fixed-map/physical_native_critical_short_gap_matching.md) | `BGS-TRACE-726` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
 | [Complete finite kick packets and signed support at the two ends](../mathematics/fixed-map/physical_native_degree_zero_finite_kick_packets.md) | Consult proof and full ledger |
 | [Power saving for the signed midpoint modes of the bare-flight term](../mathematics/fixed-map/physical_native_degree_zero_midpoint_modes.md) | `BGS-TRACE-701` (proved) |
@@ -603,6 +604,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two-sided scalar transfer to an almost-full separated mask](../mathematics/fixed-map/physical_native_plateau_far_transfer.md) | `BGS-TRACE-716` (proved) |
 | [A nonlocal cancellation witness for the true unmarked plateau](../mathematics/fixed-map/physical_native_plateau_far_windows.md) | `BGS-TRACE-713` (proved) |
 | [Inverse theorem at the logarithmic ceiling of the actual far band](../mathematics/fixed-map/physical_native_plateau_log_inverse.md) | `BGS-TRACE-725` (proved) |
+| [BGS-TRACE-727: First returns force signed mixed-histogram alternation at physical trace peaks](../mathematics/fixed-map/physical_native_plateau_mixed_alternations.md) | `BGS-TRACE-727` (proved) |
 | [Coarse critical-root control for the literal fixed map](../mathematics/fixed-map/physical_native_plateau_open_annulus.md) | `BGS-TRACE-721` (proved) |
 | [Critical-energy characterization of the unit clock](../mathematics/fixed-map/physical_native_plateau_open_clock_sieve.md) | `BGS-TRACE-720` (proved) |
 | [An off-clock energy estimate from the characteristic derivative](../mathematics/fixed-map/physical_native_plateau_open_derivative.md) | `BGS-TRACE-719` (proved) |

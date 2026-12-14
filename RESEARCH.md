@@ -52,6 +52,10 @@ The direct proof stack is:
 
 **An inverse test at the logarithmic ceiling.** [The inverse plateau theorem](mathematics/fixed-map/physical_native_plateau_log_inverse.md) shows that positive order N/log N energy would force many large literal traces in every polynomial-size clock set and would remove a quantitative amount of intensity from any weak local limit. It does not evaluate the order-one signed residual.
 
+**Critical roots in short gaps.** [The short-gap matching theorem](mathematics/fixed-map/physical_native_critical_short_gap_matching.md) localizes the mass required for energy of order N/log N to a radial layer of width proportional to (log N)^2/N^3. It does not evaluate the order-one signed residual.
+
+**Signed alternation at short physical peaks.** [The first-return moment theorem](mathematics/fixed-map/physical_native_plateau_mixed_alternations.md) forces both signs within the same mixed-charge family and a stable chain of sign changes if the literal energy reaches the logarithmic scale. No bound on the signed total is inferred.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.

@@ -390,3 +390,7 @@ import Bgs.NativeComovingPlateauGuard
 import Bgs.NativeCriticalShellGuard
 import Bgs.NativeLiteralShellCalibrationGuard
 import Bgs.NativePlateauLogInverseGuard
+
+import Bgs.NativeCriticalShortGapGuard
+
+import Bgs.NativeFirstReturnWardGuard
