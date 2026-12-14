@@ -408,3 +408,4 @@ import Bgs.NativeUncenteredDeckGuard
 import Bgs.NativeRoughPositivePacketGuard
 
 import Bgs.NativePartialQuadratureGuard
+import Bgs.NativePartialCubicGuard

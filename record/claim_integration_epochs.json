@@ -4635,6 +4635,13 @@
       "source": "mathematics/fixed-map/physical_native_7power_partial_quadrature.md",
       "disposition": "14 December 2026 scoped verification: For N=7^n, n>=3, at m=3Ns/49 with s=22 through 27, the dominant quadratic trace term is purely imaginary and cancels in the energy curvature. At literal tau=10^-80 and 3<=n<=56 the six normalized squared-trace changes from bare have signs --++-- and their weighted deficit exceeds .00043 kappa^2, kappa=|tau| N^(3/2). At zero the unnormalized kth trace derivative in t=N tau is bounded by (49/3)(m||A||_W)^k for every k>=1. Lean checks the endpoint and error budget only. This is neither a full-band comparison nor a fixed-strength asymptotic law.",
       "review": "evidence/research/20261214_partial_quadrature/README.md"
+    },
+    {
+      "id": "BGS-TRACE-744",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_native_7power_partial_cubic.md",
+      "disposition": "14 December 2026 scoped verification: Under the prescribed normalized Schatten subblock bounds, the ordered product differs from its cubic Taylor polynomial in normalized trace norm by at most 49 z^2. The cubic trace estimate extends the physical six-clock comparison at N=7^n, m=3Ns/49, s=22 through 27, to 3<=n<=59 at tau=10^-80. The normalized squared-trace changes from bare have signs --++--, and their weighted sum is less than -.00363 kappa^2 for kappa=|tau| N^(3/2). Lean checks only the endpoint and cleared error budgets. Neither the full band nor the fixed-strength spectral limit is determined.",
+      "review": "evidence/research/20261214_partial_cubic/README.md"
     }
   ],
   "invariants": [
