@@ -1,0 +1,7 @@
+# Growing actual interior support cancellation
+
+- TRACE-704: [positive one-date resonant list](../../../mathematics/fixed-map/physical_native_resonant_active_interior_dates.md) and [negative matched two-date list](../../../mathematics/fixed-map/physical_native_resonant_two_date_compensation.md). Both analyses pass the true translated and primitive geometric exclusions with the unchanged exterior physical insertion.
+- Exact standard-library replay: 4,410,700 finite gap-pair comparisons with the valuation formulas and 249,710 matching constructions, plus both exact algebraic rational constants. Normal and assertions-stripped runs pass. The direct finite arithmetic is for the bare calibration and matching, not an extrapolation of the signed asymptotic.
+- Lean checks the exact rational convolution and diagonal coefficients and a clock inequality. Nonperturbative action and geometric estimates are analytic and independently checked.
+- The matched opposite contribution does not evaluate arbitrary pairs of active dates, arbitrary interior supports, or the full spectral law.
+- TRACE-705: [extensive true negative layer](../../../mathematics/fixed-map/physical_native_interior_central_star.md). Exact star arithmetic adds 51 scalar-return and support-inclusion controls with both bare scalar times, and Lean checks the rational canonical coefficient. The uniform two-mark geometry and its finite-fold Cauchy estimates were independently audited.

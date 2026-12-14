@@ -371,3 +371,5 @@ import Bgs.DirichletOperatorGuard
 import Bgs.DegreeZeroGuard
 
 import Bgs.WeylCoarseGuard
+
+import Bgs.ResonantInteriorGuard

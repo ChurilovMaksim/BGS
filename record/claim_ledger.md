@@ -2317,3 +2317,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-703.** On the actual primitive distinct-orbit complement, every fixed finite system of allowed dates at bounded distance from the ends has the exact support crossover from signed Möbius multipliers at sufficiently small couplings. For the literal two endpoints the singleton supports give the bare complementary limit, and the support requiring both endpoints gives minus twice that limit, so these nonzero terms cancel to leading order. The degree-zero true complement has the uniform classical multiplier. No arbitrary lengthening active packet, higher-order sum, or full form-factor law is inferred.
+
+
+**TRACE-704.** On the literal fixed-coupling seven-power family, a growing list of exact one-date active interior supports with both gaps at coarse bare returns has positive canonical signed true-complement limit 80600387828744/10071566693925. Adjacent matching within each half selects true two-date supports with the negative of that limit; both selected translated bands vanish. The diagonal matching slice is separately calibrated. This pairs concrete nonzero interior supports, not all higher orders, and does not determine the full residual.
+
+
+**TRACE-705.** At the literal seven-power clock m=12N/7 and central date b=6N/7, the exact supports with only b and one other date active give total signed −12N/7+o(N) on the true complementary pair set, while the actual translated subtotal of this family is o(N). The canonical weighted contribution is −192N/343+o(N). All remaining true-complement supports together compensate it to leading order. Localization to size at least three containing b holds only before geometric restriction. No full plateau or alternate law is inferred.

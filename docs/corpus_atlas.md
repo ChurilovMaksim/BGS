@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**996 maintained proof notes; 10 topic views; 766 core claim IDs.**
+**1000 maintained proof notes; 10 topic views; 768 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 674 |
+| proved | 676 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 794 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 798 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -536,6 +536,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [An integral Gauss obstruction on all odd dimensions for the native maximal unit-charge sector](../mathematics/fixed-map/physical_native_integral_gauss_clock.md) | `BGS-TRACE-465` (proved) |
+| [An extensive negative signed family at a single scalar-return clock](../mathematics/fixed-map/physical_native_interior_central_star.md) | `BGS-TRACE-705` (proved) |
+| [A single active interior date: geometric suppression and resonant mass](../mathematics/fixed-map/physical_native_interior_one_date_geometry.md) | Consult proof and full ledger |
 | [Interleaved two swaps: exact winding, an exclusion threshold, and the mass above it](../mathematics/fixed-map/physical_native_interleaved_winding_threshold.md) | `BGS-TRACE-598` (proved) |
 | [Two Gaussian graphs and vanishing signed mass in the intrinsic hard cell](../mathematics/fixed-map/physical_native_intrinsic_cell_two_graphs.md) | `BGS-TRACE-600` (proved) |
 | [A uniform finite-symbol family for intrinsic separated-cell cancellation](../mathematics/fixed-map/physical_native_intrinsic_family_scope.md) | `BGS-TRACE-605` (proved) |
@@ -642,6 +644,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
+| [A growing resonant interior family with a positive signed complementary limit](../mathematics/fixed-map/physical_native_resonant_active_interior_dates.md) | Consult proof and full ledger |
+| [A negative two-date layer from genuinely interior resonances](../mathematics/fixed-map/physical_native_resonant_two_date_compensation.md) | `BGS-TRACE-704` (proved) |
 | [The literal kick destroys the complete phase-space near-time-reversal micropath sector](../mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) | `BGS-TRACE-573` (proved) |
 | [An unrestricted rough-mask optimum has a two-sided cusp at the bare map](../mathematics/fixed-map/physical_native_rough_mask_cusp.md) | `BGS-TRACE-555` (proved) |
 | [The genuine second-clock dimension mean and its two distinct dephasing scales](../mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md) | `BGS-TRACE-487` (proved) |
