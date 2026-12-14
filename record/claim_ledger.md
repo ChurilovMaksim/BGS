@@ -2389,3 +2389,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-727.** For every fixed r at its specified polynomial short-clock range, all but logarithmically many macroscopic literal peaks force large compensating signs within the mixed unit-and-nonunit family alone. Strong positive and negative masses after grouping by total nonunit discrepancy and r-1 stable sign changes follow from the first-return moment identity. This is a necessary restriction at logarithmic plateau scale, not a bound for the signed total or a CUE law. A triangular detector preserves these implications with a polynomial individual gain cutoff and O(h log N) exceptional clocks for cutoff h.
+
+
+**TRACE-728.** For the literal one-step residual, the maximum first Weyl-column squared mass is comparable to log(2+N tau)/(1+N tau); the sorted mass profile shows that constant captured mass requires order N tau columns at large N. This is a fixed-time symbol and Morse statement, not a result on traces or spectral statistics of long unitary powers.
+
+
+**TRACE-729.** A conjugated bare Pell comparison has both coordinate gaps, a strict exponential trace base, and the two nonlinear cuts of TRACE-727, yet a canonical band of order N/log N. The translated comparison can put its residual inside the stated annulus. Both fail the literal sharp Weyl-column test. Neither is a counterexample to the original fixed-strength map.

@@ -56,6 +56,8 @@ The direct proof stack is:
 
 **Signed alternation at short physical peaks.** [The first-return moment theorem](mathematics/fixed-map/physical_native_plateau_mixed_alternations.md) forces both signs within the same mixed-charge family and a stable chain of sign changes if the literal energy reaches the logarithmic scale. No bound on the signed total is inferred.
 
+**One-step Weyl spreading and its scope.** [The Weyl-column law](mathematics/fixed-map/physical_native_weyl_column_morse.md) separates the literal kick from [periodic comparisons](mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) that nevertheless satisfy the two coordinate gaps and the nonlinear cuts. The result requires order N tau columns for substantial literal mass; testing how this spreading affects the true long signed weights remains necessary.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.

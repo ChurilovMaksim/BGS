@@ -394,3 +394,5 @@ import Bgs.NativePlateauLogInverseGuard
 import Bgs.NativeCriticalShortGapGuard
 
 import Bgs.NativeFirstReturnWardGuard
+
+import Bgs.NativeWeylColumnMorseGuard
