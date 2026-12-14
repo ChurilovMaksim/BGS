@@ -402,3 +402,4 @@ import Bgs.NativeOrderedArrivalGuard
 import Bgs.NativeCyclicLocalRepeatGuard
 import Bgs.NativeIdentifiedPathSchurGuard
 import Bgs.NativeAnchoredContactGuard
+import Bgs.NativeTerminalDefectGuard

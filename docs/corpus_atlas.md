@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1034 maintained proof notes; 10 topic views; 800 core claim IDs.**
+**1036 maintained proof notes; 10 topic views; 802 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 708 |
+| proved | 710 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 832 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 834 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -430,6 +430,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The auxiliary Sine₂ law does not transfer to the pinned spectrum: two actual comparisons](../mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md) | `BGS-TRACE-534` (proved) |
 | [Balanced complementary classes obstruct absolute column bounds](../mathematics/fixed-map/physical_native_balanced_deck_obstruction.md) | `BGS-TRACE-698` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
+| [Balanced Weyl defects of the ordered physical kick word (BGS-TRACE-739)](../mathematics/fixed-map/physical_native_balanced_weyl_defect.md) | `BGS-TRACE-739` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
 | [Two adjacent finite Heisenberg clocks with very different *true* compatible moments](../mathematics/fixed-map/physical_native_bloch_adjacent_moment_contrast.md) | `BGS-TRACE-524` (proved) |
 | [Literal projective Haar equidistribution of genuine compatible returns at fixed dimension](../mathematics/fixed-map/physical_native_bloch_algebraic_literal_haar.md) | `BGS-TRACE-536` (proved) |
@@ -700,6 +701,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A deterministic local signed-orbit test for the original unweighted trace](../mathematics/fixed-map/physical_native_split_line_fejer_bridge.md) | `BGS-TRACE-684` (proved) |
 | [One signed quadrature of the original Heisenberg graph](../mathematics/fixed-map/physical_native_split_line_quadrature_signed.md) | `BGS-TRACE-687` (proved) |
 | [Below the first oscillatory return: a negative resonance and then a positive one](../mathematics/fixed-map/physical_native_subleading_signed_dihedral_resonances.md) | `BGS-TRACE-565` (proved) |
+| [Hard site-charge screens in the physical Heisenberg insertion (BGS-TRACE-738)](../mathematics/fixed-map/physical_native_terminal_charge_screen.md) | `BGS-TRACE-738` (proved) |
 | [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
 | [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |
 | [Complete primitive phase laws of clocks one through three in common coupling windows](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | `BGS-TRACE-516` (proved) |

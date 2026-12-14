@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b218943af1ae97dd7e3930cecc373829f0cf56a5",
+ "source_blob_sha": "fe0df955e03174320eb5d70f37fc82b09c3b8cc4",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27462,6 +27462,70 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeAnchoredContactGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-738",
+   "title": "Hard terminal and interior charge screens at Heisenberg times",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the actual rank-three insertion, exclude simultaneously arbitrary terminal and active interior net-charge lists of sizes O(N^(1-delta)) and O(N^(1/2-delta)), respectively, at power-small weighted amplitude cost for sufficiently short logarithmic spans and fixed 0<delta<1/2. This does not evaluate the retained signed sum or the unmarked variance.",
+   "evidence": [
+    "evidence/research/20261214_terminal_defect/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_rank3_high_charge_screen_exact.py",
+    "computations/verification/replay_native_rank3_terminal_ttstar_exact.py",
+    "computations/verification/replay_native_rank3_tied_terminal_screen_physical.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeTerminalDefectGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-739",
+   "title": "Universal weighted Weyl defect bound for ordered rank-three words",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "The exact modular Weyl factor retains translated ordered kicks. Every anchored rank-three shape, including mirror triples, admits normalized HS bound C^s N^(-2) times the counting l2 norm of the defect weight. At sufficiently short logarithmic spans, O(N^(1-delta)) defect labels cost power-small weighted Heisenberg amplitude for fixed 0<delta<1. No arbitrary extra assignment mask is asserted for tied endpoints, and the surviving signed sum is not evaluated.",
+   "evidence": [
+    "evidence/research/20261214_terminal_defect/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_rank3_balanced_weyl_defect_exact.py",
+    "computations/verification/replay_native_rank3_translated_kick_word.py",
+    "computations/verification/replay_native_rank3_affine_defect_duality.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeTerminalDefectGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

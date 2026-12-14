@@ -66,6 +66,8 @@ The direct proof stack is:
 
 [Short signed probes of that insertion](mathematics/fixed-map/physical_native_anchored_short_overlap.md) are power-small. The [common-lift contact calculation](mathematics/fixed-map/physical_native_zero_lift_contact_order.md) exhibits a quartic rather than quadratic contact when the two endpoints form a pair. This distinguishes the exceptional local geometry from the unresolved sum over long closing paths.
 
+On the actual Heisenberg band, [hard charge tests](mathematics/fixed-map/physical_native_terminal_charge_screen.md) delete small terminal and interior net charges in weighted amplitude. A [weighted Weyl defect bound](mathematics/fixed-map/physical_native_balanced_weyl_defect.md) also removes any prescribed list of \(O(N^{1-\delta})\) defects, even the entire zero-defect mirror contribution, at sufficiently short logarithmic spans. The exact translated kicks remain in the surviving words. Combining the two deletions for tied ends uses site intervals with controlled Fourier cost, not arbitrary simultaneous masks.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.
