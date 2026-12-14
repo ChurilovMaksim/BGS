@@ -20029,6 +20029,59 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the literal original map, a shrinking exceptional periodic bump has negligible exact marked clock energy. With the stated logarithmic geometry budget the true far smooth mask divided by its area equals V_N minus 8 gamma up to O((log N)^(-1/4)), without assuming bounded band energy, a sign, or a limiting law. The mask is separated on the indicated scales; no unweighted hard-cut or evaluation of the scalar is asserted."
+    },
+    {
+      "id": "BGS-TRACE-717",
+      "title": "Direct signed cancellation for adaptive physical Planck graph tubes",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_planck_graph_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-660",
+        "BGS-TRACE-689",
+        "BGS-TRACE-711",
+        "BGS-TRACE-714"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_planck_graph_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_planck_graphs.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGeoPlanckTubeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "In the true complementary actual geometric pair sum at the original fixed strength and zero boundary, the sum over clocks of the absolute signed physical Planck-tube subtotal is O(1/log N), uniformly in a choice of center and any logarithmically bounded lag at each clock. This is separate from finite Weyl-label tubes, does not remove a hard union, and does not determine the unmarked spectral limit."
+    },
+    {
+      "id": "BGS-TRACE-718",
+      "title": "Direct removal of a smooth union of actual Planck graph tubes",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_planck_graph_union.md",
+      "dependencies": [
+        "BGS-TRACE-714",
+        "BGS-TRACE-716",
+        "BGS-TRACE-717"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_planck_graph_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_planck_graphs.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGeoPlanckTubeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "In original physical geometric midpoint coordinates, a smooth union through order log log N lags at a polylogarithmically enlarged Planck radius can be removed with o(1) total signed error even with clock-adapted centers. The unscaled retained complement has canonical signed energy V_N minus 8 gamma up to vanishing error. No recentering weights, hard cutoff convergence, or scalar limit are asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

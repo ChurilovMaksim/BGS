@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1014 maintained proof notes; 10 topic views; 779 core claim IDs.**
+**1016 maintained proof notes; 10 topic views; 781 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 687 |
+| proved | 689 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 812 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 814 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -594,6 +594,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform information-radius profile with bounded-error log quantiles](../mathematics/fixed-map/physical_native_orbit_matching_gaussian_uniform.md) | Consult proof and full ledger |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
+| [Direct Planck-scale graph cancellation on the actual geometric complement](../mathematics/fixed-map/physical_native_planck_graph_cancellation.md) | `BGS-TRACE-717` (proved) |
+| [Direct smooth unions of physical Planck graph tubes](../mathematics/fixed-map/physical_native_planck_graph_union.md) | `BGS-TRACE-718` (proved) |
 | [A strict plateau deficit in the physical 7-power tower](../mathematics/fixed-map/physical_native_plateau_deficit_7power.md) | `BGS-TRACE-672` (proved) |
 | [Quantitative nonlocal cancellation through logarithmically many dates](../mathematics/fixed-map/physical_native_plateau_far_log_clocks.md) | `BGS-TRACE-714` (proved) |
 | [Two-sided scalar transfer to an almost-full separated mask](../mathematics/fixed-map/physical_native_plateau_far_transfer.md) | `BGS-TRACE-716` (proved) |

@@ -40,6 +40,8 @@ The direct proof stack is:
 
 **Three strengthened distant tests.** [Exact holonomy covariance](mathematics/fixed-map/physical_native_plateau_far_log_clocks.md) gives explicit growing logarithmic lag exclusion; [a smooth tower](mathematics/fixed-map/physical_native_plateau_two_windows.md) selects one fixed separated product pair, and [the vanishing-carrier transfer](mathematics/fixed-map/physical_native_plateau_far_transfer.md) relocates the entire scalar difference to a separated smooth mask without assuming bounded energy. The [focused manuscript scope](papers/nonlocal-heisenberg-cancellation/README.md) collects only the direct signed chain; finite transport and auxiliary models are not proof inputs.
 
+**Direct geometric deletion.** [The Planck-graph proof](mathematics/fixed-map/physical_native_planck_graph_cancellation.md) removes clock-dependent smooth tubes from the actual signed complement; [the overlap estimate](mathematics/fixed-map/physical_native_planck_graph_union.md) handles their smooth union without any cohomological compensation or change of total weight. The remaining signed scalar still needs to be evaluated.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.

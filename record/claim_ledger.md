@@ -2356,3 +2356,9 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-716.** For the literal original map, a shrinking exceptional periodic bump has negligible exact marked clock energy. With the stated logarithmic geometry budget the true far smooth mask divided by its area equals V_N minus 8 gamma up to O((log N)^(-1/4)), without assuming bounded band energy, a sign, or a limiting law. The mask is separated on the indicated scales; no unweighted hard-cut or evaluation of the scalar is asserted.
+
+
+**TRACE-717.** In the true complementary actual geometric pair sum at the original fixed strength and zero boundary, the sum over clocks of the absolute signed physical Planck-tube subtotal is O(1/log N), uniformly in a choice of center and any logarithmically bounded lag at each clock. This is separate from finite Weyl-label tubes, does not remove a hard union, and does not determine the unmarked spectral limit.
+
+
+**TRACE-718.** In original physical geometric midpoint coordinates, a smooth union through order log log N lags at a polylogarithmically enlarged Planck radius can be removed with o(1) total signed error even with clock-adapted centers. The unscaled retained complement has canonical signed energy V_N minus 8 gamma up to vanishing error. No recentering weights, hard cutoff convergence, or scalar limit are asserted.

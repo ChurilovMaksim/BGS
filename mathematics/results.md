@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**779 registered claims: 687 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**781 registered claims: 689 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (670 claims)
+### TRACE family (672 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1905,5 +1905,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-714` | **PROVED** | Exact holonomy covariance and logarithmically separated signed plateau tests |
 | `BGS-TRACE-715` | **PROVED** | A fixed pair of separated physical windows with an all-dimension signed identity |
 | `BGS-TRACE-716` | **PROVED** | Two-sided scalar transfer to an almost-full separated physical mask |
+| `BGS-TRACE-717` | **PROVED** | Direct signed cancellation for adaptive physical Planck graph tubes |
+| `BGS-TRACE-718` | **PROVED** | Direct removal of a smooth union of actual Planck graph tubes |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

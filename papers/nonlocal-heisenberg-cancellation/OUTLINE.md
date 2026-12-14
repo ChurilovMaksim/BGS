@@ -17,7 +17,7 @@
    the stronger variants: logarithmically many lags by exact
    covariance and quantitative periodic geometry, a single fixed
    separated pair via a smooth tower and polarization, and two-sided
-   scalar transfer by a carrier with vanishing clock energy.
+   scalar transfer by a carrier with vanishing clock energy. Distinguish this\n   from direct near-tube deletion, which controls smooth actual graph unions\n   at a polylogarithmically enlarged Planck scale without a compensating mask.
 5. **Precisely what remains.**
    The CUE prediction fixes the size of the demanded negative
    contribution, not its existence without that prediction. Write
