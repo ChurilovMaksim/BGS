@@ -23,6 +23,10 @@ in this formula evaluates the constant spectral Gram entry.
 
 **Why one isolated block does not suffice.** [TRACE-741](mathematics/fixed-map/physical_native_clean_blank_threshold.md) permits a constant three-edge trim at each end. The compressed physical block still retains many near-unit singular values at the single logarithmic length forced by the Planck window. Trace-norm decay holds above a two-ended threshold and gives signed suppression on one prescribed cylinder with bounded Fourier cost. At the shorter length the interaction with the rest of the periodic product remains unresolved.
 
+**An unconditional obstruction for the deck operators.** [The Bott current](mathematics/fixed-map/physical_native_rough_positive_packet.md) pairs with Haar area while the normalized trace sees smoothed physical area in conjugacy coordinates. A neighborhood of the physical fixed point gives \(\|[D_{e_1},D_{e_2}]\|_{\rm op}\gg N^{-1+.025\tau/\log\lambda}\). This concerns the two insertions themselves, not a bound on the spectral plateau.
+
+**Where band energy would have to concentrate.** [Positive deck quantization](mathematics/fixed-map/physical_native_rough_positive_packet.md) gives an unconditional selection inequality for actual eigenvalue labels at the same clocks and normalization. If \(E_{\rho,N}=o(N^\kappa)\), a set of \(O(N^{1-\delta})\) exceptional labels carries the band amplitude up to an error tending to zero in weighted norm. If \(V_N\) also stays bounded below by a positive constant, one unfolded unit interval must contain \(\gg N^\delta\) of these labels. Neither condition has been verified for the actual sequence.
+
 The direct proof stack is:
 
 1. Exact adjacent labels and normalization: TRACE-671; translated

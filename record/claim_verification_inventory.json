@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b14cf8e121c088c7fa6b7b1eda079886ea63dad5",
+ "source_blob_sha": "21dd7badd4997bdc66e1ed5d63b7ed7e956b7fa1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27593,6 +27593,38 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-742",
+   "title": "Haar Bott current, a commutator obstruction and spectral thinning for the pinned map",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "The original deck generators have Haar Bott current against a positive quantization, whereas the normalized trace sees smoothed physical area. Their operator commutator is at least a constant times N^(-1+.025 tau/log lambda). An unconditional thinning inequality implies concentration on O(N^(1-delta)) actual labels only if E_rho=o(N^kappa); a positive band then forces polynomial crowding. Neither the winding sum nor the plateau is evaluated.",
+   "evidence": [
+    "evidence/research/20261214_positive_packet/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_rough_positive_packet_probe.py",
+    "computations/verification/replay_native_rough_positive_packet_discrete.py",
+    "computations/verification/replay_native_rough_packet_bott_finite.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeRoughPositivePacketGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
     "formalization": 1
    },
    "methods": [
