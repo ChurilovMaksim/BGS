@@ -19,6 +19,8 @@ unconditional \(O(1/\log N)\) squared-band error. Thus the explicit
 subtraction lies only in the constant physical direction. Nothing
 in this formula evaluates the constant spectral Gram entry.
 
+**An unmarked necessary condition.** At the original clocks, [the critical winding test](mathematics/fixed-map/physical_native_unmarked_deck_planck_test.md) must carry a positive power of signed mass under weak Sine₂ convergence. It tests a single prescribed Planck-scale displacement window. An upper estimate \(E_{\rho,N}=o(N^\kappa)\) along an infinite subsequence would instead force every corresponding local limit to have a Fourier gap on \(5/4<|s|<7/4\). Such an upper estimate is open. This is separate from the adjacent translated family.
+
 The direct proof stack is:
 
 1. Exact adjacent labels and normalization: TRACE-671; translated
