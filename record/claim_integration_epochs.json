@@ -4642,6 +4642,20 @@
       "source": "mathematics/fixed-map/physical_native_7power_partial_cubic.md",
       "disposition": "14 December 2026 scoped verification: Under the prescribed normalized Schatten subblock bounds, the ordered product differs from its cubic Taylor polynomial in normalized trace norm by at most 49 z^2. The cubic trace estimate extends the physical six-clock comparison at N=7^n, m=3Ns/49, s=22 through 27, to 3<=n<=59 at tau=10^-80. The normalized squared-trace changes from bare have signs --++--, and their weighted sum is less than -.00363 kappa^2 for kappa=|tau| N^(3/2). Lean checks only the endpoint and cleared error budgets. Neither the full band nor the fixed-strength spectral limit is determined.",
       "review": "evidence/research/20261214_partial_cubic/README.md"
+    },
+    {
+      "id": "BGS-TRACE-745",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_native_single_kick_quartic.md",
+      "disposition": "15 December 2026 scoped verification: For the literal original single kick, odd q dividing N, and arbitrary unimodular weights on horizontal coarse Weyl conjugates, the normalized fourth Schatten moment is 2/q^2-1/q^3+O_tau(N^(-1/15)). This is not an estimate of all iterates of the kicked map. Lean checks the finite differential filters only.",
+      "review": "evidence/research/20261215_quartic_zero_masks/README.md"
+    },
+    {
+      "id": "BGS-TRACE-746",
+      "state": "proved",
+      "source": "mathematics/fixed-map/physical_native_exact_zero_resonant_masks.md",
+      "disposition": "15 December 2026 scoped verification: For a fixed resonant hybrid schedule with 49b+1 positive kicks, one terminal negative kick, and 49b+2 unit coarse gaps, the exact three-harmonic zero mask has normalized trace O_b(q^(-41b)) for b>=1. All coarse endpoints are included. The cross term, near-zero phases, non-unit gaps and the full signed band are not controlled. Lean checks cleared exponents only.",
+      "review": "evidence/research/20261215_quartic_zero_masks/README.md"
     }
   ],
   "invariants": [

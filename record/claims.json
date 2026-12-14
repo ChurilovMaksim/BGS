@@ -20778,6 +20778,56 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Under the prescribed normalized Schatten subblock bounds, the ordered product differs from its cubic Taylor polynomial in normalized trace norm by at most 49 z^2. The cubic trace estimate extends the physical six-clock comparison at N=7^n, m=3Ns/49, s=22 through 27, to 3<=n<=59 at tau=10^-80. The normalized squared-trace changes from bare have signs --++--, and their weighted sum is less than -.00363 kappa^2 for kappa=|tau| N^(3/2). Lean checks only the endpoint and cleared error budgets. Neither the full band nor the fixed-strength spectral limit is determined."
+    },
+    {
+      "id": "BGS-TRACE-745",
+      "title": "Fourth Schatten moment of a signed orbit of one literal kick",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_single_kick_quartic.md",
+      "dependencies": [
+        "BGS-TRACE-699",
+        "BGS-TRACE-701"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_quartic_zero_masks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_quartic_zero_masks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuadraticQuarticGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal original single kick, odd q dividing N, and arbitrary unimodular weights on horizontal coarse Weyl conjugates, the normalized fourth Schatten moment is 2/q^2-1/q^3+O_tau(N^(-1/15)). This is not an estimate of all iterates of the kicked map. Lean checks the finite differential filters only."
+    },
+    {
+      "id": "BGS-TRACE-746",
+      "title": "Exact three-harmonic zero configurations on the resonant seven-power tower",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_exact_zero_resonant_masks.md",
+      "dependencies": [
+        "BGS-TRACE-701",
+        "BGS-TRACE-704"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_quartic_zero_masks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_quartic_zero_masks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuadraticQuarticGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For a fixed resonant hybrid schedule with 49b+1 positive kicks, one terminal negative kick, and 49b+2 unit coarse gaps, the exact three-harmonic zero mask has normalized trace O_b(q^(-41b)) for b>=1. All coarse endpoints are included. The cross term, near-zero phases, non-unit gaps and the full signed band are not controlled. Lean checks cleared exponents only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

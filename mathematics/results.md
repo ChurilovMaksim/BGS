@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**807 registered claims: 715 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**809 registered claims: 717 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (698 claims)
+### TRACE family (700 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1933,5 +1933,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-742` | **PROVED** | Haar Bott current, a commutator obstruction and spectral thinning for the pinned map |
 | `BGS-TRACE-743` | **PROVED** | Partial-turn quadrature cancellation and a controlled remainder |
 | `BGS-TRACE-744` | **PROVED** | Third-order partial seven-power energy with quartic chronological error |
+| `BGS-TRACE-745` | **PROVED** | Fourth Schatten moment of a signed orbit of one literal kick |
+| `BGS-TRACE-746` | **PROVED** | Exact three-harmonic zero configurations on the resonant seven-power tower |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

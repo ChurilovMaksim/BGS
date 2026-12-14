@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "d2f390f1dd0b77632735eff51d08bb2435bb509d",
+ "source_blob_sha": "48e670aa83865b7bfbf140e156a8d30529b35fa1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27686,6 +27686,66 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-745",
+   "title": "Fourth Schatten moment of a signed orbit of one literal kick",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal original single kick, odd q dividing N, and arbitrary unimodular weights on horizontal coarse Weyl conjugates, the normalized fourth Schatten moment is 2/q^2-1/q^3+O_tau(N^(-1/15)). This is not an estimate of all iterates of the kicked map. Lean checks the finite differential filters only.",
+   "evidence": [
+    "evidence/research/20261215_quartic_zero_masks/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_quartic_zero_masks.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeQuadraticQuarticGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-746",
+   "title": "Exact three-harmonic zero configurations on the resonant seven-power tower",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For a fixed resonant hybrid schedule with 49b+1 positive kicks, one terminal negative kick, and 49b+2 unit coarse gaps, the exact three-harmonic zero mask has normalized trace O_b(q^(-41b)) for b>=1. All coarse endpoints are included. The cross term, near-zero phases, non-unit gaps and the full signed band are not controlled. Lean checks cleared exponents only.",
+   "evidence": [
+    "evidence/research/20261215_quartic_zero_masks/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_quartic_zero_masks.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeQuadraticQuarticGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [
