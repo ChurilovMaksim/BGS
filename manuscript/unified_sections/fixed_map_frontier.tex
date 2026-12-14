@@ -5019,3 +5019,38 @@ vanishing at zero. At the shorter length forced in TRACE-740
 one cannot use uniform contraction of the isolated block.
 This does not exclude cancellation against the remaining
 physical propagation.
+
+\paragraph{The Bott current and spectral thinning.}
+For the original deck generators \(A=D_{e_1}\), \(B=D_{e_2}\)
+put \(Y=ABA^*B^*-I\). Their multiplicative commutator has
+principal trace logarithm \(-2\pi i\) for all sufficiently
+large odd \(N\). TRACE-742 constructs a positive quantization
+\(P(f)\) from the deck insertions. Uniformly for measurable
+\(0\le f\le1\),
+\[
+ \mathrm{Tr}(P(f)Y)=-2\pi i\int f\,dx+O(N^{-.99}),\qquad
+ \tau_N(P(f))=\int g_f\,d\nu+O(N^{-.008}).
+\]
+Here \(dx\) is Haar area, \(\nu=(H^{-1})_*dz\) is the preimage
+of physical area under the conjugacy \(H\), and \(g_f\) is
+the product Fej\'er smoothing of degree \(\lfloor N^{.001}\rfloor\).
+Testing near the physical fixed point and using operator-norm
+almost multiplicativity gives, for \(\lambda=3+\sqrt8\),
+\[
+ N^{-1+.025\tau/\log\lambda}
+ \ll \|[A,B]\|_{\rm op}
+ \ll \log^2(2N)\,N^{-1+3000\tau/(\log\lambda+3000\tau)} .
+\]
+Separately, let \(V_N(S)\) use the actual eigenvalue labels
+in \(S\), with the original clocks and normalization by \(N\).
+For some fixed \(\delta>0\) a deterministic set \(A_N\) satisfies
+\[
+ |A_N|\ll N^{1-\delta},\qquad
+ V_N(A_N^c)\ll_\rho N^{-\kappa}(E_{\rho,N}+4)+N^{-\delta}.
+\]
+If \(E_{\rho,N}=o(N^\kappa)\), the exceptional labels then
+carry the full clock vector up to a vanishing weighted error,
+even though removing them preserves weak local limits.
+If also \(V_N\) stays bounded below by a positive constant,
+some unfolded unit cell contains \(\gg N^\delta\) exceptional
+labels. Neither the winding sum nor the plateau is evaluated.

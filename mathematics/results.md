@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**804 registered claims: 712 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**805 registered claims: 713 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (695 claims)
+### TRACE family (696 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1930,5 +1930,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-739` | **PROVED** | Universal weighted Weyl defect bound for ordered rank-three words |
 | `BGS-TRACE-740` | **PROVED** | Weak Sine2 requires polynomial signed mass at a critical winding blank |
 | `BGS-TRACE-741` | **PROVED** | Two-ended contraction and surviving singular values of a physical winding block |
+| `BGS-TRACE-742` | **PROVED** | Haar Bott current, a commutator obstruction and spectral thinning for the pinned map |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

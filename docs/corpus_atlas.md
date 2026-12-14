@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1038 maintained proof notes; 10 topic views; 804 core claim IDs.**
+**1039 maintained proof notes; 10 topic views; 805 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 712 |
+| proved | 713 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 836 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 837 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -682,6 +682,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A negative two-date layer from genuinely interior resonances](../mathematics/fixed-map/physical_native_resonant_two_date_compensation.md) | `BGS-TRACE-704` (proved) |
 | [The literal kick destroys the complete phase-space near-time-reversal micropath sector](../mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) | `BGS-TRACE-573` (proved) |
 | [An unrestricted rough-mask optimum has a two-sided cusp at the bare map](../mathematics/fixed-map/physical_native_rough_mask_cusp.md) | `BGS-TRACE-555` (proved) |
+| [Haar Bott current, a commutator obstruction and spectral thinning for the pinned map (BGS-TRACE-742)](../mathematics/fixed-map/physical_native_rough_positive_packet.md) | `BGS-TRACE-742` (proved) |
 | [The genuine second-clock dimension mean and its two distinct dephasing scales](../mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md) | `BGS-TRACE-487` (proved) |
 | [Actual fixed coupling: finite moments of the second-clock dimension law](../mathematics/fixed-map/physical_native_second_clock_literal_moment_transfer.md) | `BGS-TRACE-508` (proved) |
 | [The pinned, unmasked second-clock dimension law at bounded resolution](../mathematics/fixed-map/physical_native_second_clock_literal_quantitative_law.md) | `BGS-TRACE-509` (proved) |
