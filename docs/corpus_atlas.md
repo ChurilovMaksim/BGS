@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1016 maintained proof notes; 10 topic views; 781 core claim IDs.**
+**1019 maintained proof notes; 10 topic views; 784 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 689 |
+| proved | 692 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 814 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 817 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -600,6 +600,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative nonlocal cancellation through logarithmically many dates](../mathematics/fixed-map/physical_native_plateau_far_log_clocks.md) | `BGS-TRACE-714` (proved) |
 | [Two-sided scalar transfer to an almost-full separated mask](../mathematics/fixed-map/physical_native_plateau_far_transfer.md) | `BGS-TRACE-716` (proved) |
 | [A nonlocal cancellation witness for the true unmarked plateau](../mathematics/fixed-map/physical_native_plateau_far_windows.md) | `BGS-TRACE-713` (proved) |
+| [Coarse critical-root control for the literal fixed map](../mathematics/fixed-map/physical_native_plateau_open_annulus.md) | `BGS-TRACE-721` (proved) |
+| [Critical-energy characterization of the unit clock](../mathematics/fixed-map/physical_native_plateau_open_clock_sieve.md) | `BGS-TRACE-720` (proved) |
+| [An off-clock energy estimate from the characteristic derivative](../mathematics/fixed-map/physical_native_plateau_open_derivative.md) | `BGS-TRACE-719` (proved) |
 | [Signed strict-plateau transport from ordered prefixes](../mathematics/fixed-map/physical_native_plateau_signed_transport.md) | `BGS-TRACE-712` (proved) |
 | [One fixed pair of separated windows, at every clock-band dimension](../mathematics/fixed-map/physical_native_plateau_two_windows.md) | `BGS-TRACE-715` (proved) |
 | [Sharp loss of sign-blind spectral comparison on the physical plateau](../mathematics/fixed-map/physical_native_plateau_unsigned_barrier.md) | `BGS-TRACE-683` (proved) |
