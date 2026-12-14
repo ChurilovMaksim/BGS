@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "65b0aa497c9ac074f48314a081a664bcdf90e24d",
+ "source_blob_sha": "8175f31ebd2fe82dfe89d412972b34c020a9b72f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27093,6 +27093,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativePlateauLogInverseGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-726",
+   "title": "Critical short-gap matching and a thin-shell restriction at the literal logarithmic ceiling",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "Every short positive eigenangle gap has a unique shallow critical direction of depth bounded quadratically by the gap. The radial critical and physical smooth bands differ by O(1). On the literal family, positive normalized N/log N energy forces a quantitative fraction of critical roots in a layer of radial thickness proportional to (log N)^2/N^3. There is no order-one BGS limit or plateau estimate.",
+   "evidence": [
+    "evidence/research/20261214_critical_short_gap/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_critical_short_gap.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCriticalShortGapGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

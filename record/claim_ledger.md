@@ -2383,3 +2383,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-725.** For the literal original family an unmarked plateau of positive order N/log N forces many large traces at differences in every specified polynomial-size sub-Heisenberg clock set. Along a local weak point-process limit the same normalized energy requires a quantitative loss of intensity, without any moment uniform integrability hypothesis. The exact smooth far-mask sum shares this ceiling implication, but no estimate of the order-one residual or its limit is proved.
+
+
+**TRACE-726.** Every short positive eigenangle gap has a unique shallow critical direction of depth bounded quadratically by the gap. The radial critical and physical smooth bands differ by O(1). On the literal family, positive normalized N/log N energy forces a quantitative fraction of critical roots in a layer of radial thickness proportional to (log N)^2/N^3. There is no order-one BGS limit or plateau estimate.
