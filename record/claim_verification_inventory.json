@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "fe0df955e03174320eb5d70f37fc82b09c3b8cc4",
+ "source_blob_sha": "9665f23dacb966f279a852e89150e8818aff8bf8",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27526,6 +27526,38 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeTerminalDefectGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-740",
+   "title": "Weak Sine2 requires polynomial signed mass at a critical winding blank",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the unmodified map the local signed Planck-scale winding test E_rho is at least rho^2 V_N - 8/3 - o(1). Weak Sine2 convergence requires E_rho to grow at least as a fixed positive power of N. Failure of this power in the little-o sense forces a Fourier gap in every local limit on that subsequence. Neither an actual small upper bound for E_rho nor a limit for V_N is proved.",
+   "evidence": [
+    "evidence/research/20261214_unmarked_deck/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_planck_deck_window_geometry.py",
+    "computations/verification/replay_native_deck_rare_packet_guard.py",
+    "computations/verification/replay_native_unmarked_deck_planck_test_probe.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeUnmarkedDeckGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
