@@ -38,6 +38,8 @@ The direct proof stack is:
 
 **Where cancellation must occur.** [The distant-window theorem](mathematics/fixed-map/physical_native_plateau_far_windows.md) proves that the true complement has a smooth test separated from every prescribed finite lag family. If the CUE band value holds, this test must carry almost the full negative deficit, and one fixed pair of separated nonnegative windows has negative normalized liminf. In particular it is not sufficient to bound only near-encounter contributions.
 
+**Three strengthened distant tests.** [Exact holonomy covariance](mathematics/fixed-map/physical_native_plateau_far_log_clocks.md) gives explicit growing logarithmic lag exclusion; [a smooth tower](mathematics/fixed-map/physical_native_plateau_two_windows.md) selects one fixed separated product pair, and [the vanishing-carrier transfer](mathematics/fixed-map/physical_native_plateau_far_transfer.md) relocates the entire scalar difference to a separated smooth mask without assuming bounded energy. The [focused manuscript scope](papers/nonlocal-heisenberg-cancellation/README.md) collects only the direct signed chain; finite transport and auxiliary models are not proof inputs.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.
