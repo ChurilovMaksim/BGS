@@ -44,6 +44,8 @@ The direct proof stack is:
 
 **Independent scalar route.** [The derivative of the original characteristic polynomial](mathematics/fixed-map/physical_native_plateau_open_derivative.md) gives a positive open-system budget that controls the closed strict plateau. The [clock criterion](mathematics/fixed-map/physical_native_plateau_open_clock_sieve.md) identifies the zero-budget extreme, and [the actual annulus bounds](mathematics/fixed-map/physical_native_plateau_open_annulus.md) locate the critical roots only coarsely. Matched simple comparison spectra show that the entire controlled logarithmic trace range and the actual determinant do not determine the plateau. The radial-angular statistic at distance of order 1/N is still open; this route does not assume or prove that the physical spectrum is a clock.
 
+**Stability at one mean spacing.** [The commuting comparison theorem](mathematics/fixed-map/physical_native_plateau_comoving_blocks.md) preserves a chosen physical eigenbasis, the determinant and an initial closed/open trace range, yet arbitrary positive plateau values remain possible at normalized Hilbert--Schmidt distance of order 1/N. This sets the precision required of an operator replacement; it does not assert such variation for the literal family itself.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.
