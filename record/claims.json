@@ -20207,6 +20207,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For every unitary of dimension at least 128, chi_N is the mean square angular unit-bin count of characteristic critical roots within 64/N of the unit circle, with boundary multiplicities. The stationary unit-count defect is at most 1/200+204 chi_N, so chi_N<=1/21000 forces the canonical full band V_N<=927/350<8/3. No bound of this size is established for the literal fixed map; the estimate gives a sufficient target only."
+    },
+    {
+      "id": "BGS-TRACE-724",
+      "title": "The positive open criteria miss every certified literal seven-power deficit",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_literal_shell_calibration.md",
+      "dependencies": [
+        "BGS-TRACE-712",
+        "BGS-TRACE-719",
+        "BGS-TRACE-723"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_literal_shell_calibration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_literal_shell_calibration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLiteralShellCalibrationGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "In all 59 finite original fixed-strength zero-boundary dimensions 7^n, 3<=n<=61, V_N<2 while E_N(1)>0.137 and chi_N>0.57138; the sufficient open-energy threshold fails for every c>0. The comparison-free lower bounds use the physical bare-period trace, rank-one deletion and exact inequalities. Neither positive sufficient test explains these finite deficits; there is no inference outside the finite range."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
