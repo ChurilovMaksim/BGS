@@ -2338,3 +2338,6 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-710.** For every fixed finite list of bare endpoint midpoint characters, the actual true-complementary signed matrix equals the positive Gram of clock-independent marked traces of the fixed physical map minus one explicit 8γ rank-one direction from the means of inverse-conjugacy characters, with power-small error. This uses all physical flight orders, actual pair exclusions without an ensemble and an exact all-fibre scalar. The translated profile is nonuniform for the literal symbol, as the first harmonic mean is nonzero. No bound or limit for the unmarked Gram direction and no full plateau are claimed.
+
+
+**TRACE-711.** For fixed physical smooth endpoint observables on the original kicked map, the actual true-complementary signed matrix is the Gram of ordinary physical trace vectors with those Weyl insertions minus 8γ times their area means, with unconditional O(1/log N) squared-band error. The separated integer pulses give O(1/N) all-fibre normalized Hilbert--Schmidt insertion accuracy and preserve the centered sum before any character bound. On a fixed finite set of nonconstant physical Weyl tests the explicit negative subtraction vanishes. No conclusion for the unmarked spectral energy, arbitrary N-dependent masks, or the full spectral law is inferred.
