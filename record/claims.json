@@ -20828,6 +20828,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For a fixed resonant hybrid schedule with 49b+1 positive kicks, one terminal negative kick, and 49b+2 unit coarse gaps, the exact three-harmonic zero mask has normalized trace O_b(q^(-41b)) for b>=1. All coarse endpoints are included. The cross term, near-zero phases, non-unit gaps and the full signed band are not controlled. Lean checks cleared exponents only."
+    },
+    {
+      "id": "BGS-TRACE-747",
+      "title": "Coarse Weyl mixing and consecutive ordered traces of the original map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_ordered_coarse_packets.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-699",
+        "BGS-TRACE-701",
+        "BGS-TRACE-746"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_ordered_coarse_packets/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_ordered_coarse_packets.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOrderedCoarsePacketGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the literal fixed coupling the original U has a power-decaying two-sided coarse Weyl pairing at every fixed lag j, and normalized ordered joint traces of coarse observables factorize through every fixed consecutive r<=80 when q=N^o(1). A fixed physical cluster against a long bare complement has power-decaying band energy on fixed odd prime sets. There is no uniform growing-r estimate or complete kicked Heisenberg comparison. Lean certifies finite arithmetic only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -5099,3 +5099,24 @@ $49b+2$ unit coarse gaps, cyclotomic fibers give $O_b(q^{-41b})$
 per schedule when $b\geq1$. This bound includes all coarse endpoints,
 but applies only to the exact-zero mask, not its cross term,
 near zeros, or the full Heisenberg band.
+
+\paragraph{Coarse observables at consecutive physical times.}
+TRACE-747 uses the unchanged \(U=KM\) with the literal fixed kick.
+For \(q\mid N\), let \(\mathcal A_q\) be the span of Weyls on
+\((N/q)(\mathbb Z/q)^2\), and use normalized Schatten norms.
+Write \(X[i]=U^{-i}XU^i\). For each fixed \(1\le r\le80\),
+\[
+ \left|\tau_N(X_r[r]\cdots X_0[0])-
+             \prod_{i=0}^r\tau_N(X_i)\right|
+ \le C_r q^{r+1}(q/\sqrt N)^{\gamma_r}\prod_{i=0}^r\|X_i\|_2 ,
+ \qquad X_i\in\mathcal A_q .
+\]
+Here \(\gamma_r>0\) need not be uniform in \(r\); the bound
+tends to zero for bounded observables and \(q=N^{o(1)}\).
+The proof propagates Weyl packets along two actual ordered
+trajectories and separates one protected Fourier mode at a date
+of maximal weighted cumulative displacement. No measurements
+are inserted. Separately, a two-sided marked trace decays at
+every fixed physical lag \(j\), with a \(j\)-dependent exponent.
+This controls one fixed physical cluster against a long bare
+complement, not the complete long-time kicked evolution.
