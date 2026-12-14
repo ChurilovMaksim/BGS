@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "48e670aa83865b7bfbf140e156a8d30529b35fa1",
+ "source_blob_sha": "17d0d935f8c4e1ea6776033378a397a995b015f6",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27742,6 +27742,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeQuadraticQuarticGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-747",
+   "title": "Coarse Weyl mixing and consecutive ordered traces of the original map",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "At the literal fixed coupling the original U has a power-decaying two-sided coarse Weyl pairing at every fixed lag j, and normalized ordered joint traces of coarse observables factorize through every fixed consecutive r<=80 when q=N^o(1). A fixed physical cluster against a long bare complement has power-decaying band energy on fixed odd prime sets. There is no uniform growing-r estimate or complete kicked Heisenberg comparison. Lean certifies finite arithmetic only.",
+   "evidence": [
+    "evidence/research/20261215_ordered_coarse_packets/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_ordered_coarse_packets.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeOrderedCoarsePacketGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
