@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**785 registered nodes; 1746 direct prerequisite edges.**
+**786 registered nodes; 1748 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -795,7 +795,8 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-716](../mathematics/fixed-map/physical_native_plateau_far_transfer.md) | proved | `BGS-TRACE-711`, `BGS-TRACE-713`, `BGS-TRACE-714` | None registered | 1 |
 | [BGS-TRACE-717](../mathematics/fixed-map/physical_native_planck_graph_cancellation.md) | proved | `BGS-TRACE-660`, `BGS-TRACE-689`, `BGS-TRACE-711`, `BGS-TRACE-714` | None registered | 1 |
 | [BGS-TRACE-718](../mathematics/fixed-map/physical_native_planck_graph_union.md) | proved | `BGS-TRACE-714`, `BGS-TRACE-716`, `BGS-TRACE-717` | None registered | 0 |
-| [BGS-TRACE-719](../mathematics/fixed-map/physical_native_plateau_open_derivative.md) | proved | None registered | None registered | 3 |
-| [BGS-TRACE-720](../mathematics/fixed-map/physical_native_plateau_open_clock_sieve.md) | proved | `BGS-TRACE-719` | None registered | 0 |
+| [BGS-TRACE-719](../mathematics/fixed-map/physical_native_plateau_open_derivative.md) | proved | None registered | None registered | 4 |
+| [BGS-TRACE-720](../mathematics/fixed-map/physical_native_plateau_open_clock_sieve.md) | proved | `BGS-TRACE-719` | None registered | 1 |
 | [BGS-TRACE-721](../mathematics/fixed-map/physical_native_plateau_open_annulus.md) | proved | `BGS-TRACE-109`, `BGS-TRACE-113`, `BGS-TRACE-719` | None registered | 1 |
 | [BGS-TRACE-722](../mathematics/fixed-map/physical_native_plateau_comoving_blocks.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-672`, `BGS-TRACE-719`, `BGS-TRACE-721` | None registered | 0 |
+| [BGS-TRACE-723](../mathematics/fixed-map/physical_native_plateau_shallow_critical.md) | proved | `BGS-TRACE-719`, `BGS-TRACE-720` | None registered | 0 |

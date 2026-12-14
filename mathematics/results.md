@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**785 registered claims: 693 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**786 registered claims: 694 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (676 claims)
+### TRACE family (677 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1911,5 +1911,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-720` | **PROVED** | Sharp unit-count modulus and open critical-budget characterization of a clock |
 | `BGS-TRACE-721` | **PROVED** | Exact determinant and coarse annulus of the literal critical roots |
 | `BGS-TRACE-722` | **PROVED** | Arbitrary closed plateau limits in commuting comparisons one mean spacing away |
+| `BGS-TRACE-723` | **PROVED** | Fixed outer critical shell sufficient for a strict plateau deficit |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
