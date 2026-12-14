@@ -62,6 +62,8 @@ The direct proof stack is:
 
 **Exact cyclic pruning on the spectral side.** [The unrooted Heisenberg path replacement](mathematics/fixed-map/physical_native_cyclic_short_return_removal.md) removes saturated short windows from the unmarked band at additive o(1) error at the stated rank thresholds. This replaces the scalar in the retained geometric mask without identifying individual position words with its orbit pairs. The remaining low-contact signed contribution still needs to be evaluated.
 
+**One remaining short-window insertion.** [The signed rank-three regrouping](mathematics/fixed-map/physical_native_rank_three_single_clump.md) uses sharp native open-kernel norms to isolate a single explicit insertion at logarithmic window length, with a power-small error in the weighted trace norm. Its coefficient is yet to be bounded, and no statement about the limiting band follows.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.

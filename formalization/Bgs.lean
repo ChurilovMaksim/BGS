@@ -400,3 +400,4 @@ import Bgs.NativeWeylColumnMorseGuard
 import Bgs.NativeOrderedArrivalGuard
 
 import Bgs.NativeCyclicLocalRepeatGuard
+import Bgs.NativeIdentifiedPathSchurGuard

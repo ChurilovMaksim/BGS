@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "28a1dc2ea858ba6318da109ca5bd41d1b0c3e294",
+ "source_blob_sha": "3bb2a88bb36bee891b5a87a3c472fc5a4e36acc7",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27336,6 +27336,69 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeCyclicLocalRepeatGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-734",
+   "title": "Sharp uniform operator norm of identified physical open kernels",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For all physical open lengths and prescribed rank-j affine identifications, the operator norm is at most C^r N^(-j/2). The bound is sharp as a uniform exponent over admissible shifts and extends to exact-pattern inversion. The signed kernels and their original grid aliases are retained.",
+   "evidence": [
+    "evidence/research/20261214_identified_operator_rank_three/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_identified_path_twist.py",
+    "computations/verification/replay_native_identified_path_operator_physical.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeIdentifiedPathSchurGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-735",
+   "title": "Exact single rank-three clock insertion after logarithmic cyclic pruning",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For pure equality tests at sufficiently short logarithmic windows, the physical rank-three discarded trace is one explicit cyclic rank-three insertion up to power-small weighted l2 error. Its anchored shapes contain at most six active dates. The rank-three insertion itself is not estimated, and no additive squared-energy bound or form-factor limit is asserted.",
+   "evidence": [
+    "evidence/research/20261214_identified_operator_rank_three/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_rank_three_single_clump.py",
+    "computations/verification/replay_native_rank_three_single_clump_physical.py",
+    "computations/verification/replay_native_rank_three_single_clump_independent.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeIdentifiedPathSchurGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
