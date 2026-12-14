@@ -382,3 +382,6 @@ import Bgs.MidpointHolonomyGuard
 
 import Bgs.PulseMeshGuard
 import Bgs.NativePlateauTransportGuard
+import Bgs.NativeFarPlateauGuard
+import Bgs.NativeFarClockScaleGuard
+import Bgs.NativeGeoPlanckTubeGuard

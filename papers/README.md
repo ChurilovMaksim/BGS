@@ -9,6 +9,7 @@ automatic independent proof validations or accepted submissions.
 | Potential paper | Central material | Publication boundary |
 |---|---|---|
 | [Fixed-map BGS frontier](fixed-map-bgs-frontier/README.md) | Finite and conditional deterministic reductions and spectral obstructions | Does **not** assert the signed Heisenberg comparison or Sine₂ limit |
+| [Nonlocal Heisenberg cancellation](nonlocal-heisenberg-cancellation/README.md) | Exact signed transport and separated physical tests | Locates necessary cancellation under the CUE band hypothesis; does not prove that hypothesis |
 | [Cayley arithmetic](arithmetic-cayley/README.md) | Finite-field arithmetic and exact Cayley reductions | No automatic local spectral universality |
 | [Return laws](return-laws/README.md) | Return-time and related limit theorems | Do not extrapolate logarithmic/arithmetic subsequences to fixed-strength local laws |
 | [Resonance and cohomology](resonance-cohomology/README.md) | Resonance, normal forms and coboundary analysis | Hypotheses and dynamical regimes remain distinct |

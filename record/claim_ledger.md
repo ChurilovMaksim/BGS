@@ -2344,3 +2344,21 @@ bound the full nonzero even sector, not any charge with an odd component.
 
 
 **TRACE-712.** The unmodified zero-boundary physical map at fixed tau=10^-80 has canonical strict-plateau second moment below 2 for all 59 finite seven-power dimensions 3<=n<=61. Bistochastic overlap transport and the exact signed periodic kernel give a two-sided limit 187432/114095 when the coupling instead varies with |tau_N| N^(3/2) sqrt(log N)->0. No fixed nonzero coupling subsequence or limiting Sine2 claim is made.
+
+
+**TRACE-713.** At literal fixed strength and zero boundary, for each fixed lag range the true complementary pair functional on a nonnegative near-unit-area smooth mask separated from all of its encounter graphs equals its mean times V_N minus 8 gamma and a nonnegative physical marked energy, up to O(1/log N). A finite nonnegative product decomposition provides separated windows. Negative liminf for one fixed pair and near-full negative mask aggregate follow if V_N tends to 8/3; the inequality alone does not determine V_N or control lags growing with N.
+
+
+**TRACE-714.** For the unmodified fixed-strength physical map, exact holonomy covariance in the integer Weyl algebra gives positive smooth midpoint masks separated by at least N^(-1/8)/4 from all prescribed lags up to a constant times log N, at any fixed area loss. Joint lag growth of order sqrt(log N) and area tending to one requires the entire signed gap under the CUE band hypothesis. No scalar limit or claim for all Heisenberg lags is made.
+
+
+**TRACE-715.** A measurable marker tower with smooth compactly separated levels constructs one fixed nonnegative product window in any fixed lag range. Its normalized real signed complement equals the physical V_N minus 8 gamma and a nonnegative marked energy up to O(1/log N), hence under CUE has the negative limsup along the complete odd dimension sequence, not merely a subsequential choice of windows. The scalar fixed-coupling plateau is unresolved.
+
+
+**TRACE-716.** For the literal original map, a shrinking exceptional periodic bump has negligible exact marked clock energy. With the stated logarithmic geometry budget the true far smooth mask divided by its area equals V_N minus 8 gamma up to O((log N)^(-1/4)), without assuming bounded band energy, a sign, or a limiting law. The mask is separated on the indicated scales; no unweighted hard-cut or evaluation of the scalar is asserted.
+
+
+**TRACE-717.** In the true complementary actual geometric pair sum at the original fixed strength and zero boundary, the sum over clocks of the absolute signed physical Planck-tube subtotal is O(1/log N), uniformly in a choice of center and any logarithmically bounded lag at each clock. This is separate from finite Weyl-label tubes, does not remove a hard union, and does not determine the unmarked spectral limit.
+
+
+**TRACE-718.** In original physical geometric midpoint coordinates, a smooth union through order log log N lags at a polylogarithmically enlarged Planck radius can be removed with o(1) total signed error even with clock-adapted centers. The unscaled retained complement has canonical signed energy V_N minus 8 gamma up to vanishing error. No recentering weights, hard cutoff convergence, or scalar limit are asserted.
