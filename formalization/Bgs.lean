@@ -375,3 +375,7 @@ import Bgs.WeylCoarseGuard
 import Bgs.ResonantInteriorGuard
 
 import Bgs.CentralMarkGuard
+
+import Bgs.ActivationLawGuard
+
+import Bgs.MidpointHolonomyGuard
