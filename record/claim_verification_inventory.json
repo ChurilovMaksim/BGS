@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "21dd7badd4997bdc66e1ed5d63b7ed7e956b7fa1",
+ "source_blob_sha": "f689e3c9f611880bc6ab6694b6f8f55c873923fe",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27625,6 +27625,36 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-743",
+   "title": "Partial-turn quadrature cancellation and a controlled remainder",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For N=7^n, n>=3, at m=3Ns/49 with s=22 through 27, the dominant quadratic trace term is purely imaginary and cancels in the energy curvature. At literal tau=10^-80 and 3<=n<=56 the six normalized squared-trace changes from bare have signs --++-- and their weighted deficit exceeds .00043 kappa^2, kappa=|tau| N^(3/2). At zero the unnormalized kth trace derivative in t=N tau is bounded by (49/3)(m||A||_W)^k for every k>=1. Lean checks the endpoint and error budget only. This is neither a full-band comparison nor a fixed-strength asymptotic law.",
+   "evidence": [
+    "evidence/research/20261214_partial_quadrature/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_partial_7power_quadrature.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePartialQuadratureGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [
