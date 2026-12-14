@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**775 registered claims: 683 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**776 registered claims: 684 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (666 claims)
+### TRACE family (667 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1901,5 +1901,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-710` | **PROVED** | True complementary midpoint matrix is a physical Gram minus one explicit direction |
 | `BGS-TRACE-711` | **PROVED** | Unconditional physical smooth endpoint Gram and constant-only subtraction |
 | `BGS-TRACE-712` | **PROVED** | Exact signed spectral-overlap transport on the full physical plateau |
+| `BGS-TRACE-713` | **PROVED** | A necessary nonlocal signed contribution for the actual strict plateau |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

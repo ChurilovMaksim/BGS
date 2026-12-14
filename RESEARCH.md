@@ -36,6 +36,8 @@ The direct proof stack is:
 
 **Finite calibration, not the limiting theorem.** [The signed overlap comparison](mathematics/fixed-map/physical_native_plateau_signed_transport.md) bounds the full physical plateau by 2 from `N=7^3` through `N=7^61` at literal `tau=10^-80`. If the coupling instead shrinks with `|tau_N| N^(3/2) sqrt(log N) -> 0`, this unmarked energy tends to the bare rational `187432/114095`. Neither result settles the fixed nonzero limit.
 
+**Where cancellation must occur.** [The distant-window theorem](mathematics/fixed-map/physical_native_plateau_far_windows.md) proves that the true complement has a smooth test separated from every prescribed finite lag family. If the CUE band value holds, this test must carry almost the full negative deficit, and one fixed pair of separated nonnegative windows has negative normalized liminf. In particular it is not sufficient to bound only near-encounter contributions.
+
 **Next decisive step.** Evaluate the constant-mark physical
 Heisenberg energy, or rigorously rule out the CUE band on an infinite
 sequence with an independently justified consequence for weak Sine₂.
