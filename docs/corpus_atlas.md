@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1023 maintained proof notes; 10 topic views; 788 core claim IDs.**
+**1024 maintained proof notes; 10 topic views; 789 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 696 |
+| proved | 697 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 821 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 822 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -456,6 +456,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
+| [Short-gap matching and the pair mass of characteristic roots (BGS-TRACE-726)](../mathematics/fixed-map/physical_native_critical_short_gap_matching.md) | `BGS-TRACE-726` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
 | [Complete finite kick packets and signed support at the two ends](../mathematics/fixed-map/physical_native_degree_zero_finite_kick_packets.md) | Consult proof and full ledger |
 | [Power saving for the signed midpoint modes of the bare-flight term](../mathematics/fixed-map/physical_native_degree_zero_midpoint_modes.md) | `BGS-TRACE-701` (proved) |
