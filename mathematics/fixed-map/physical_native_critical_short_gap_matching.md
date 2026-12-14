@@ -1,5 +1,17 @@
 # Short-gap matching and the pair mass of characteristic roots (BGS-TRACE-726)
 
+## Related short-gap localization
+
+[Ge and Gonek, *Critical Points of Polynomials With Roots on the Unit Circle*,
+Proposition 1.4 and Theorem 1.5](https://doi.org/10.1093/imrn/rnad152)
+credit the short-gap existence and uniqueness in the associated disk to
+Dueñez and establish a quadratic radial-depth bound. Thus the general
+short-gap quadratic phenomenon predates the calculation here. T1 uses a
+direct Blaschke-phase proof with explicit finite constants and angular
+gap matching; the subsequent claims here concern two-sided cell counts,
+smooth weighted spectral transport, and its application to the original
+fixed-strength map. The cited results are background, not proof inputs.
+
 ## T1. A local rule using the actual equal pole residues
 
 Use [TRACE-723, (S2)](physical_native_plateau_shallow_critical.md).

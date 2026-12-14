@@ -20287,6 +20287,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Every short positive eigenangle gap has a unique shallow critical direction of depth bounded quadratically by the gap. The radial critical and physical smooth bands differ by O(1). On the literal family, positive normalized N/log N energy forces a quantitative fraction of critical roots in a layer of radial thickness proportional to (log N)^2/N^3. There is no order-one BGS limit or plateau estimate."
+    },
+    {
+      "id": "BGS-TRACE-727",
+      "title": "First-return moments force robust signed alternation for macroscopic literal peaks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_plateau_mixed_alternations.md",
+      "dependencies": [
+        "BGS-TRACE-469",
+        "BGS-TRACE-475",
+        "BGS-TRACE-725"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261214_first_return_ward/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_first_return_ward.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFirstReturnWardGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For every fixed r at its specified polynomial short-clock range, all but logarithmically many macroscopic literal peaks force large compensating signs within the mixed unit-and-nonunit family alone. Strong positive and negative masses after grouping by total nonunit discrepancy and r-1 stable sign changes follow from the first-return moment identity. This is a necessary restriction at logarithmic plateau scale, not a bound for the signed total or a CUE law. A triangular detector preserves these implications with a polynomial individual gain cutoff and O(h log N) exceptional clocks for cutoff h."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

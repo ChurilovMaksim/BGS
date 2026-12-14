@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1024 maintained proof notes; 10 topic views; 789 core claim IDs.**
+**1025 maintained proof notes; 10 topic views; 790 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 697 |
+| proved | 698 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 822 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 823 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -604,6 +604,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two-sided scalar transfer to an almost-full separated mask](../mathematics/fixed-map/physical_native_plateau_far_transfer.md) | `BGS-TRACE-716` (proved) |
 | [A nonlocal cancellation witness for the true unmarked plateau](../mathematics/fixed-map/physical_native_plateau_far_windows.md) | `BGS-TRACE-713` (proved) |
 | [Inverse theorem at the logarithmic ceiling of the actual far band](../mathematics/fixed-map/physical_native_plateau_log_inverse.md) | `BGS-TRACE-725` (proved) |
+| [BGS-TRACE-727: First returns force signed mixed-histogram alternation at physical trace peaks](../mathematics/fixed-map/physical_native_plateau_mixed_alternations.md) | `BGS-TRACE-727` (proved) |
 | [Coarse critical-root control for the literal fixed map](../mathematics/fixed-map/physical_native_plateau_open_annulus.md) | `BGS-TRACE-721` (proved) |
 | [Critical-energy characterization of the unit clock](../mathematics/fixed-map/physical_native_plateau_open_clock_sieve.md) | `BGS-TRACE-720` (proved) |
 | [An off-clock energy estimate from the characteristic derivative](../mathematics/fixed-map/physical_native_plateau_open_derivative.md) | `BGS-TRACE-719` (proved) |
