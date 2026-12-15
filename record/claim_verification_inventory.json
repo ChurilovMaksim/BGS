@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "3a52162526d983200c0ca7f6bc5ddaa8bde5f603",
+ "source_blob_sha": "07186bcb698d5b2ee0729617fff18872b8485210",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27832,6 +27832,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeMarkedLogFrameGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-750",
+   "title": "The full position-diagonal frame at the literal kick",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal original map on all odd dimensions, the whole traceless position-diagonal algebra becomes orthogonal in operator norm to every shrinking adjoint spectral arc, uniformly in its center. In any physical eigenbasis the position-probability matrix differs from the uniform matrix by o(1) in operator norm, also for bases within shrinking spectral clusters. The proof uses fixed short lags followed by long-window block bounds; it does not give individual long-gap matrix flatness, relative entrywise probabilities, the full form factor, or Sine2.",
+   "evidence": [
+    "evidence/research/20261215_full_position_frame/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_full_position_frame.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFullPositionFrameGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

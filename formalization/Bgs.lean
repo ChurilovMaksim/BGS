@@ -414,3 +414,5 @@ import Bgs.NativeQuadraticQuarticGuard
 import Bgs.NativeOrderedCoarsePacketGuard
 import Bgs.NativeBareComplementTransportGuard
 import Bgs.NativeMarkedLogFrameGuard
+
+import Bgs.NativeFullPositionFrameGuard

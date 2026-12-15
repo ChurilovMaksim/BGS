@@ -5160,3 +5160,25 @@ coefficient norm for length \(L\). The same estimate holds
 for a single centered bare spectral arc, uniformly in its endpoints.
 At Heisenberg scale this is \(O_\tau(N/\log^2 N)\) and does not
 bound the unmarked plateau; the identity bare power is excluded.
+
+\paragraph{The full position diagonal algebra.}
+For the unmodified fixed-strength map at all odd dimensions,
+TRACE-750 takes \(P_N\) to be the Hilbert--Schmidt projection onto
+all traceless position diagonals, without a frequency cutoff.
+If \(E_N(I_N)\) is the spectral projection of \(\operatorname{Ad}_{U_N}\)
+onto any shrinking angular arc, then
+\[
+  \sup_{\text{arc center}}\|E_N(I_N)P_N\|_{2\to2}=o(1).
+\]
+The fixed-step position matrices from TRACE-481 converge in
+operator norm to classical conditional kernels. On the horizontal
+Fourier axis the anisotropic weights of TRACE-112 are identically
+one, and the linear reference has no horizontal returns except
+the constant. The compressed mean-zero norms therefore have a
+summable fixed-lag bound. A block Schur estimate transfers this
+to arbitrary-clock intervals and shrinking adjoint spectral
+arcs. In particular any physical eigenbasis \((\psi_j)\) satisfies
+\(\|[|\psi_j(x)|^2]_{x,j}-[1/N]_{x,j}\|_{\ell^2\to\ell^2}=o(1)\),
+uniformly over degeneracy resolutions. This is a joint position
+readout bound in operator norm, not relative pointwise
+equidistribution or a result on the spectral form factor.
