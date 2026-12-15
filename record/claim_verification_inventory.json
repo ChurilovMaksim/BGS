@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "1741ffbd53ce9c8dc7f8443ee548f10f9ff9e276",
+ "source_blob_sha": "3a52162526d983200c0ca7f6bc5ddaa8bde5f603",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27802,6 +27802,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeBareComplementTransportGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-749",
+   "title": "A logarithmic frame for the coherent marked Heisenberg band",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "At the literal kick and all odd N the nonzero marked logarithmic-lag entries are O_tau(N^-1/10) for two arbitrary Weyl marks and logarithmic nonzero bare powers. The simultaneous frame is near-isometric if its size is o(N^1/10); one fixed centered bare arc or admissible normalized marked combination has coherent energy O_tau((1+L/log N)/log N) on every length-L interval. The identity bare power and bounded full Heisenberg plateau are not covered. Lean certifies finite arithmetic only.",
+   "evidence": [
+    "evidence/research/20261215_marked_log_frame/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_marked_log_frame.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeMarkedLogFrameGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
