@@ -488,3 +488,5 @@ import Bgs.DimensionWindowPressureCap
 import Bgs.Native41PowerFiniteWindow
 
 import Bgs.NativeMixedReturnFiniteGuard
+
+import Bgs.NativeSqueezedAffinePacketGuard

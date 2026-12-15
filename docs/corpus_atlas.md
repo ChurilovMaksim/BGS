@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1084 maintained proof notes; 10 topic views; 850 core claim IDs.**
+**1085 maintained proof notes; 10 topic views; 851 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 758 |
+| proved | 759 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 882 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 883 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -417,6 +417,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A once-counted nearly full ramp on distinct primitive bare labels](../mathematics/fixed-map/physical_native_adjacent_translated_ramp.md) | `BGS-TRACE-695` (proved) |
 | [Arbitrary bounded-fibre tube removal in the adjacent physical plateau](../mathematics/fixed-map/physical_native_adjacent_tube_removal.md) | `BGS-TRACE-688` (proved) |
 | [Optional stronger form: every fixed affine rational correspondence](../mathematics/fixed-map/physical_native_affine_packet_independence.md) | Consult proof and full ledger |
+| [Affine transversality with squeezed torus packets](../mathematics/fixed-map/physical_native_affine_transversality_squeezed_packets.md) | `BGS-TRACE-788` (proved) |
 | [The entire native nonzero unit-only coherent sum has a positive integer obstruction](../mathematics/fixed-map/physical_native_aggregate_unit_charge_residue.md) | `BGS-TRACE-462` (proved) |
 | [A single trace separates all algebraic site masks at the fixed physical kick](../mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md) | `BGS-TRACE-457` (proved) |
 | [All fixed exact marked-hole bins of the genuine kicked-cat trace](../mathematics/fixed-map/physical_native_all_fixed_multihole_derivative_norms.md) | `BGS-TRACE-452` (proved) |
