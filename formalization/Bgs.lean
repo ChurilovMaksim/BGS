@@ -442,3 +442,5 @@ import Bgs.NativePinnedSingletonWordHoleGuard
 import Bgs.NativePinnedThreeChartGuard
 
 import Bgs.NativePinnedMonitoredStabilityGuard
+
+import Bgs.NativePinnedKilledConeGuard
