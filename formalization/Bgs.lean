@@ -422,3 +422,21 @@ import Bgs.NativeDensePositionMaskGuard
 import Bgs.NativeWeylCrossConeGuard
 
 import Bgs.NativePinnedCayleyPairGuard
+
+import Bgs.NativePinnedFermionicProfileGuard
+
+import Bgs.NativePinnedReturnChannelGuard
+
+import Bgs.NativePinnedOpenSlabGuard
+
+import Bgs.NativePinnedSharpSlabGuard
+
+import Bgs.NativePinnedArbitraryTripleGuard
+
+import Bgs.NativePinnedFineAnchoredGuard
+
+import Bgs.NativePinnedCriticalSparsityGuard
+
+import Bgs.NativePinnedSingletonWordHoleGuard
+
+import Bgs.NativePinnedThreeChartGuard
