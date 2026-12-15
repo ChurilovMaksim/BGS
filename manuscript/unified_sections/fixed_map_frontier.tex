@@ -5786,3 +5786,64 @@ greater than \(2/3\), replacing its chord multiplier by
 \(\chi(0)\) changes the sum over canonical clocks by \(o(1)\).
 This is neither a shrinking-window or hard bare-deck estimate,
 nor a value for the resonant term or the full form factor.
+
+\paragraph{A negative AP primitive family on the unmarked clock (TRACE-768).}
+Three ports of an actual primitive orbit have successive clock
+gaps \(d,d,m-2d\), with \(7m/25\le d\le 3m/10\). Swapping the
+two indicated arcs and taking the true period-\(m\) shadow
+gives a once-counted family of pairs on different primitive
+orbits. In the fixed hard aperture the leading holonomy is
+\(\exp[-2\pi i((u-v)s+vt)]\). Integrating the two stable
+coordinates on a selected negative sinc lobe and using the
+pressure-zero Gibbs weight yields the symmetrized canonical
+contribution
+\[
+ -\frac{363}{1000\pi^2}
+       \int_{4/R^2}^{1/2}\log\frac{2-x}{1-x}\,\frac{dx}{x}.
+\]
+It is strictly below \(-4\) for the one fixed aperture
+\(R=10^{100}\), necessitating compensation outside this
+selected family in the unmarked orbit expansion. This is a
+three-port timing selection, distinct from the four-switch
+hard-cell calculation TRACE-599. It does not imply a
+gap from the CUE value.
+
+\paragraph{Compensating gates in a growing AP box (TRACE-769).}
+At \(R=N^{1/100}\), the actual enlarged Cartesian family
+has signed contribution \(o(1)\). Its two disjoint gates
+near \(D=u-v=0\) and \(v=0\) each tend to
+\(363\log 2/(1000\pi)\); the remaining selected pairs in
+the box compensate them. Within the first gate, the
+tuned half-open aperture is exactly nested, and it and its
+complement contribute respectively
+\[
+ -c\log N+O(1),\qquad c\log N+O(1),\qquad
+ c=\frac{726\log 2}{100000\pi^2}.
+\]
+These estimates use uniform shadow, phase and Gibbs bounds
+at the growing scale. No families from different apertures
+are added together, and no limit for the full band is proved.
+
+\paragraph{Two free macroscopic gaps: intrinsic cancellation and affine compensation
+(TRACE-770, TRACE-771).}
+The lengths \(d_1,d_2\) now vary independently in
+\([7m/25,3m/10]\). In the intrinsic product chart the isolated
+three-seam leaf action and half-density separate exactly.
+A positive conditional coordinate change flattens one factor
+and puts its phase in the form \(D'S'\), including at zero
+action. For the smooth cutoff in these coordinates,
+integration by parts and the localized physical phase
+correction give signed \(O(N^{-41/200})\), where the
+corresponding positive mass is of order \(N^{26/25}\).
+This is a statement about that intrinsic aperture.
+The affine hard gates instead contribute
+\(C_+N+o(N)\) each, with
+\(C_+=46117\log 2/(4200000\pi)\).
+Their broad-box complement, and the full distinct-primitive
+complement outside the two gates using the prior global energy
+bound, each contribute \(-2C_+N+o(N)\).
+A half-open nested piece and its remainder within one gate
+also give opposite leading \(N\log N\) terms. The two
+types of aperture are not termwise equivalents; neither
+calculation evaluates the full band at the scale of the
+CUE comparison.

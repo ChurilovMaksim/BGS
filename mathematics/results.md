@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**830 registered claims: 738 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**834 registered claims: 742 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (721 claims)
+### TRACE family (725 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1956,5 +1956,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-765` | **PROVED** | An explicit corrected analytic band for the actual physical trace |
 | `BGS-TRACE-766` | **PROVED** | Corrected periodic traces with arbitrary fixed Weyl marks |
 | `BGS-TRACE-767` | **PROVED** | Fixed smooth Ward localization for actual crossed midpoint chords |
+| `BGS-TRACE-768` | **PROVED** | A negative AP-relinked primitive family on the unmarked clock |
+| `BGS-TRACE-769` | **PROVED** | Compensating gates in a growing AP-relinked primitive box |
+| `BGS-TRACE-770` | **PROVED** | Intrinsic smooth cancellation for free-time three-port relinking |
+| `BGS-TRACE-771` | **PROVED** | Extensive compensation in free-time hard three-port apertures |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

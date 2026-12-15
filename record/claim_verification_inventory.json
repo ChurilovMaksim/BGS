@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "dd9c40136b965120d205644f63f1e691de7e1715",
+ "source_blob_sha": "8f3aada6513be3658caf89f3898894b4fccf58ac",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28385,6 +28385,126 @@
    "methods": [
     "analytic_proof",
     "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-768",
+   "title": "A negative AP-relinked primitive family on the unmarked clock",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal fixed-coupling odd-dimensional zero-character map, one once-counted family of different primitive orbit pairs with three AP-spaced ports and a fixed negative sinc-lobe aperture has symmetrized canonical contribution (363/1000) I_R < 0 in the unmarked trace. The fixed witness R=10^100 gives a strict subtotal below -4. The known same-orbit baseline forces compensation in the remaining unmarked primitive pairs; neither that remainder nor the form factor is evaluated, and no CUE gap is proved.",
+   "evidence": [
+    "evidence/research/20261215_negative_ap_relinked_primitive_family/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_negative_ap_relinked_primitive_family.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeApRelinkGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-769",
+   "title": "Compensating gates in a growing AP-relinked primitive box",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the same actual unmarked AP reconnections at R=N^(1/100), the signed Cartesian box contribution tends to zero and the two disjoint gates each contribute (363/1000) log(2)/pi in the limit. Within one gate an exact half-open decomposition gives negative and positive logarithmic terms with equal leading magnitude 726 log(2)/(100000 pi^2). This is compensation among selected physical pairs, with no inference about the unmarked sum outside these masks or about CUE.",
+   "evidence": [
+    "evidence/research/20261215_growing_ap_cartesian_degeneracies/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_growing_ap_cartesian_degeneracies.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeApGrowingGateGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-770",
+   "title": "Intrinsic smooth cancellation for free-time three-port relinking",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal unmarked fixed map, an intrinsic smooth three-port window with two independent macroscopic clock gaps has exact isolated leaf action and conditional half-density flattening. Its canonical signed mass is O(N^-41/200), while a nonnegative test of positive integral has absolute mass asymptotic to (46117/4200000) N^(26/25) times that integral. Both exact implicit and explicit corrected unmarked coefficients are covered. This is not a result for a generic affine aperture, unrestricted primitive pairs, or CUE.",
+   "evidence": [
+    "evidence/research/20261215_free_time_intrinsic_macroscopic_cancellation/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_free_time_apertures.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFreeTimeApertureGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-771",
+   "title": "Extensive compensation in free-time hard three-port apertures",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For actual unmarked three-port primitive pairs with free macroscopic gaps at R=N^(1/100), two disjoint affine hard gates each contribute C_+ N+o(N), where C_+=(46117/4200000)log(2)/pi. Their broad-box complement and the full distinct-primitive complement outside the gate union each contribute -2 C_+ N+o(N). A nested half-open piece and its remainder in one gate have opposite leading N log N contributions. A separate stable-dominant aperture has a positive double-resonant core and a negative nested collar of the same order, without a disjointness claim relative to the other gates. This is extensive compensation, not an O(1) value of the full band or a CUE gap.",
+   "evidence": [
+    "evidence/research/20261215_free_time_hard_aperture_compensation/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_free_time_apertures.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFreeTimeApertureGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

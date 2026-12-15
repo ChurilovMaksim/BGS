@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1064 maintained proof notes; 10 topic views; 830 core claim IDs.**
+**1068 maintained proof notes; 10 topic views; 834 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 738 |
+| proved | 742 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 862 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 866 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -538,6 +538,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Independent branch phases, and the local coordinate field of the unchanged unitary](../mathematics/fixed-map/physical_native_four_sheet_coordinate_law.md) | `BGS-TRACE-557` (proved) |
 | [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
 | [Signed cancellation for four separated links in a fixed classical half-density cell](../mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) | `BGS-TRACE-599` (proved) |
+| [Extensive affine hard-aperture compensation with free macroscopic gaps](../mathematics/fixed-map/physical_native_free_time_hard_aperture_extensive_compensation.md) | `BGS-TRACE-771` (proved) |
 | [The full position-diagonal frame at the literal kick](../mathematics/fixed-map/physical_native_full_position_frame.md) | `BGS-TRACE-750` (proved) |
 | [Pressure-typical orbit pairs. XIV: the cost of full support and the absolute-scale obstruction for conditional phase tests](../mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) | `BGS-TRACE-628` (proved) |
 | [The exact exponential rate of positive Gabor path variation in each native periodic tube](../mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) | `BGS-TRACE-572` (proved) |
@@ -545,6 +546,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Connected forward relinking: primitive winding, finite charge and circulation](../mathematics/fixed-map/physical_native_general_relinking_winding.md) | `BGS-TRACE-609` (proved) |
 | [Generality boundary: fixed linear part and a small finite Fourier kick](../mathematics/fixed-map/physical_native_general_translated_ramp.md) | `BGS-TRACE-697` (proved) |
 | [A general finite-band toral-kick criterion for a two-generator adjoint gap](../mathematics/fixed-map/physical_native_generic_two_generator_gap.md) | Consult proof and full ledger |
+| [Two compensating gates in a growing Cartesian AP aperture](../mathematics/fixed-map/physical_native_growing_ap_cartesian_degeneracies.md) | `BGS-TRACE-769` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
 | [Exact harmonic expansion for the unpadded three-cycle kernel](../mathematics/fixed-map/physical_native_hexagon_canonical_cycle_kernel.md) | Consult proof and full ledger |
@@ -560,6 +562,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Interleaved two swaps: exact winding, an exclusion threshold, and the mass above it](../mathematics/fixed-map/physical_native_interleaved_winding_threshold.md) | `BGS-TRACE-598` (proved) |
 | [Two Gaussian graphs and vanishing signed mass in the intrinsic hard cell](../mathematics/fixed-map/physical_native_intrinsic_cell_two_graphs.md) | `BGS-TRACE-600` (proved) |
 | [A uniform finite-symbol family for intrinsic separated-cell cancellation](../mathematics/fixed-map/physical_native_intrinsic_family_scope.md) | `BGS-TRACE-605` (proved) |
+| [Exact three-port leaf action and intrinsic smooth cancellation with two free macroscopic gaps](../mathematics/fixed-map/physical_native_intrinsic_three_port_macroscopic_smooth_cancellation.md) | `BGS-TRACE-770` (proved) |
 | [Prescribed high-rank encounters across physically distant native time islands](../mathematics/fixed-map/physical_native_lacunary_encounter_islands.md) | `BGS-TRACE-446` (proved) |
 | [Pressure-typical orbit pairs. X: the sharp exponential tail of limiting clump marks](../mathematics/fixed-map/physical_native_limiting_encounter_mark_tail.md) | Consult proof and full ledger |
 | [The complete canonical signed pair test at two actual odd dimensions](../mathematics/fixed-map/physical_native_literal_canonical_pair_discrepancy.md) | `BGS-TRACE-631` (proved) |
@@ -593,6 +596,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A strict global entropy gap beyond the square-root ranks](../mathematics/fixed-map/physical_native_natural_break_global_entropy_gap.md) | Consult proof and full ledger |
 | [A sharp triple crossover for the actual minimum, up to the square-root scale with logarithmic clearance](../mathematics/fixed-map/physical_native_natural_break_square_root_triples.md) | Consult proof and full ledger |
 | [Intrinsic unstable lengths without amplitude flattening](../mathematics/fixed-map/physical_native_natural_intrinsic_cell.md) | Consult proof and full ledger |
+| [A negative arithmetic-progression triple-relinking family on the physical unmarked clock](../mathematics/fixed-map/physical_native_negative_ap_relinked_primitive_family.md) | `BGS-TRACE-768` (proved) |
 | [Negative signed interference of ramp size in the native recurrence-residual detector](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | `BGS-TRACE-473` (proved) |
 | [The negative recurrence-detector ramp is carried by pure-unit histograms at logarithmic clocks](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | `BGS-TRACE-474` (proved) |
 | [The full fixed-map charge sector with no unit component cancels coherently](../mathematics/fixed-map/physical_native_no_unit_charge.md) | `BGS-TRACE-460` (proved) |
