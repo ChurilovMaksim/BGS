@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "3df91cf99fa08f70f54473982b1b9e363c702c2f",
+ "source_blob_sha": "8a4872a43765da014c3d6708fbb9c7bed50550f0",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27892,6 +27892,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeDensePositionMaskGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-752",
+   "title": "A nearly full-area two-dimensional Weyl frame for the literal quantum map",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "A literal finite-fiber quantum frame holds over a noncommuting two-dimensional open Weyl cone at every sublinear radius, for J comparable to log(N/(R+log N)), via exact no wrapping on the retained short histories. Over 95 percent angular coverage is available with a bounded frame constant. The compressed signed distinct-primitive complement has O(1/J) operator error to a positive matrix of rank at most N-1 and trace O(N/J); it excludes the scalar plateau and gives no CUE or Sine2 conclusion.",
+   "evidence": [
+    "evidence/research/20261215_open_weyl_cone/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_open_weyl_cone.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeWeylCrossConeGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
