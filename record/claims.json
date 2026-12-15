@@ -20883,6 +20883,35 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "On the original fixed-strength seven-power tower, Heisenberg-scale matching transfer and same-bare-eigenphase weighted trace energy vanish. Bounded-degree bare-label marks vanish in the exact signed distinct-primitive complement, even with varying exterior clocks. At the 44 finite dimensions n=3,...,46 the distinct-bare-phase interference is below -9/2, but its asymptotic liminf is nonnegative. No control of the dense contribution or a full CUE/Sine2 comparison. Lean certifies finite arithmetic only."
+    },
+    {
+      "id": "BGS-TRACE-749",
+      "title": "A logarithmic frame for the coherent marked Heisenberg band",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_marked_log_frame.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-113",
+        "BGS-TRACE-689",
+        "BGS-TRACE-744",
+        "BGS-TRACE-747",
+        "BGS-TRACE-748"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_marked_log_frame/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_marked_log_frame.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMarkedLogFrameGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the literal kick and all odd N the nonzero marked logarithmic-lag entries are O_tau(N^-1/10) for two arbitrary Weyl marks and logarithmic nonzero bare powers. The simultaneous frame is near-isometric if its size is o(N^1/10); one fixed centered bare arc or admissible normalized marked combination has coherent energy O_tau((1+L/log N)/log N) on every length-L interval. The identity bare power and bounded full Heisenberg plateau are not covered. Lean certifies finite arithmetic only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
