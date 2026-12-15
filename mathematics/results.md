@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**816 registered claims: 724 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**823 registered claims: 731 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (707 claims)
+### TRACE family (714 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1942,5 +1942,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-751` | **PROVED** | Spatial testing of the actual signed distinct-primitive complement |
 | `BGS-TRACE-752` | **PROVED** | A nearly full-area two-dimensional Weyl frame for the literal quantum map |
 | `BGS-TRACE-753` | **PROVED** | Pinned two-particle Cayley probe: microscopic transversality and additive transfer |
+| `BGS-TRACE-754` | **PROVED** | Two physical occupation profiles in the post-Heisenberg minor expansion |
+| `BGS-TRACE-755` | **PROVED** | Weak Jacobi layers and short return channels of the actual map |
+| `BGS-TRACE-756` | **PROVED** | Escape from prescribed macroscopic slab sequences in the pinned signed sum |
+| `BGS-TRACE-757` | **PROVED** | Coherent fine-bin matching and a negative one-match sector for the pinned map |
+| `BGS-TRACE-758` | **PROVED** | Critical-scale position anti-sparsity at the pinned kick |
+| `BGS-TRACE-759` | **PROVED** | Exact word-hole determinant and the three-site threshold |
+| `BGS-TRACE-760` | **PROVED** | Uniform critical-scale position anti-sparsity for every physical quasimode |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

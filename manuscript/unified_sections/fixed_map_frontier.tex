@@ -5307,6 +5307,333 @@ distinct-primitive complement as
 \(N^{-1}\mathrm{Tr}\,k_{N,s}(|J|)-8\gamma+o(1)\);
 the rate above concerns reconstruction only.
 
+\paragraph{Two position profiles in the determinant numerator.}
+TRACE-754 keeps the same physical pair band but organizes its
+coherent numerator by the two coordinate shores of the kick.
+For diagonal interval fugacities \(D_o,D_i\), Cauchy--Binet groups
+the coefficient of \(z^r\) in \(\det(I-zD_o K D_i M)\) by the
+numbers of indices of \(I,J\) in their respective slabs, with
+signed summands \((-1)^r\det K_{I,J}\det M_{J,I}\).
+Complementing both index sets pairs the individual terms by
+Jacobi's identity; the two complementary signs cancel.
+The same grouping applies after deleting the marked position row
+and column from the secular determinant. Set
+\(\kappa_N=\sqrt{\log\log N/\log N}\). For each of two interval
+partitions with at most \(N^{1/64}\) cells, count the occupation
+of any consecutive union \(E\) against \(r\) times its grid fraction.
+After coherent summation within each pair of occupancy vectors,
+the total coefficient mass of shells with any discrepancy
+above \(C N\kappa_N\) is at most \(e^{-N\kappa_N}\).
+At each fixed positive relative discrepancy it beats every fixed
+exponential in \(N\). The proof uses a centered physical tilt,
+logarithmic-time packet transfer and the bounded-interval relative
+Gibbs estimate; it does not replace the signed minors by their
+moduli before grouping. Multiplication by the entire reciprocal
+of the original determinant preserves exponential smallness
+through the canonical band, by the original short-trace bound
+(TRACE-113). What remains is the balanced signed numerator
+against the long reciprocal coefficients; no value of the
+CUE comparison or of the distinct-primitive complement follows.
+
+\paragraph{Weak layers and the channels of short returns.}
+TRACE-755 gives three comparisons on the pinned map.
+Deleting any chosen Jacobi bonds within \(L/N\) of its quadratic
+bond zeros changes the normalized trace vector over \(H\) consecutive
+clocks in \([-bN,bN]\) by at most
+\[
+ C_b |\tau|L^3 N^{-1}(1+H/\log N)^{1/2},
+ \qquad L\le C_0(N\log N)^{1/6}.
+\]
+This uses real interpolation and a logarithmic Bessel bound on the
+physical support, not iteration of an approximate short kernel.
+It preserves the square root of the full canonical energy up to \(o(1)\)
+for \(L=o((N\log N)^{1/6})\).
+
+For any selected spatial sites with projection \(P\), put
+\(Q=I-P\), \(\Phi(z)=zPU(I-zQU)^{-1}P\) on \(P\).
+The finite determinant lemma gives the normalized trace shell with
+\(k>0\) cyclic visits as \((m/(Nk))[z^m]\mathrm{Tr}\,\Phi(z)^k\).
+The powers of the matrix inner function \(\Phi\) are orthogonal
+in Hilbert--Schmidt Hardy norm. Cyclically pinning one short gap
+then proves a coherent truncation: for fixed \(\eta>0\) and
+\(d=\mathrm{rank}(P)\le N^{1/6-\eta}\), one may discard all
+histories with more than \(\lceil d^2N^\eta\rceil\) visits or
+a gap at most \(c_\eta\log N\), with trace-vector error
+\(O(N^{-\eta/2})\) in the canonical band.
+
+For a consecutive interval of \(d\asymp N^\beta\) sites, a fixed
+demodulated endpoint contour gives another option. All returns of length
+at most \(r=\lfloor c\log N\rfloor\) can be compressed on both
+ends to a common subspace of rank
+\(O(\lambda^r(1+d/\sqrt N)^2\log N)\), with any prescribed inverse
+power error. For \(c\log\lambda<\min(\beta,1-\beta)\) this rank is
+\(o(d)\). The resulting signed full-band comparison is additive
+without a visit cutoff. The long returns are not compressed or
+evaluated, and no spectral universality assertion follows.
+
+\paragraph{Escape along any prescribed narrow slab schedule.}
+TRACE-756 controls the long restricted products complementary to
+the short-return comparisons. For any prescribed coordinate intervals
+of width at most \(1/7+O(N^{-1})\), let \(Q_i\) be the actual
+coordinate projections and \(D_i=Q_i+u_i(I-Q_i)\), \(|u_i|\le1/2\).
+The physical product obeys
+\[
+ \|D_n U\cdots D_1 U\|\le C\exp[-c n/(\log N)^2].
+\]
+In a block of \(20\log N\) steps, the native lifted Gaussian
+comb has at most two admissible image choices per interior date.
+The true Dirichlet determinant and exact amplitude beat that
+factor of two; the sum over all remaining aliases is controlled
+by Gaussian tails. A norm-loss telescope transfers the smoothed
+comparison to the actual hard and attenuated masks.
+Cauchy extraction excludes almost trapped schedules, and
+cyclic inclusion--exclusion removes the union of all runs of
+length at least \(A\log^3N\) staying in one of the seven native
+slabs, at any fixed inverse-power error in the original weighted
+form factor. These are coherent restrictions without discarding
+individual phases. The unrestricted many-switch sum remains open.
+
+For sharp intervals containing between \(.142N\) and \(.144N\) sites,
+the same pinned map admits a stronger bound
+\[
+ \max_{x,y}|(Q_n U\cdots Q_1 U)_{xy}|\le C N^{-1/2}(.995)^n.
+\]
+Here an exact half-grid contour identity and the integer image
+recurrence exclude three consecutive equal binary choices.
+The remaining Fibonacci factor fits strictly below the Gaussian
+interior plus one-sided endpoint bound. A prefix recurrence for
+cyclic inclusion--exclusion then removes the union of all occurrences
+of any dictionary of at most \(e^{10^{-4}r}\) length-\(r\) words,
+\(r=A\log N\), with any fixed inverse-power error by increasing
+\(A\). Wraparound clumps obey the same prefix estimate.
+This sharp refinement still leaves unrestricted many-switch
+interference, not a value of the full form factor.
+
+For independently chosen disjoint length-\(r\) blocks on the two
+trace shores, the whole union of words occurring at least three
+times may also be removed at arbitrary inverse power, with no
+bound on the number of possible labels. The equal-label contraction
+uses the two completeness identities at its first and last
+occurrences, and fixed exponential escape for every interior
+occurrence. Its exact sieve has exponential generating function
+\(1+x+x^2/2\). An equality block of size two has no suppression
+from this argument.
+
+At the longer length \(H=2\lceil10^6\log N\rceil^3\), no
+disjointness requirement is needed. A sparse three-fold difference
+cover brings any three cyclic starts onto recorded residues with
+one common shift. Two decreasing chains of forward and backward
+equality partitions then encode the exact union, including overlaps
+and both seams. Their Möbius coefficients cost less than the
+fixed exponential suppression of contiguous middle occurrences
+in the controlled multiplication. Thus the original squared-tent
+energy can discard the signed union of all threefold repetitions
+of chronological words of length \(H\), at any prescribed
+inverse-power accuracy. Pair occurrences and their full coherent
+sum are not estimated by this exclusion.
+
+\paragraph{A negative sector of the pinned history sum (TRACE-757).}
+At zero character and fixed \(\tau=10^{-80}\), use the original
+\(U=e^{i\tau N A_N}M_N\) through odd \(N\).
+Partition the sites into bins, each contained in at most
+\(d\le N^{1/6-\eta}\) cyclic consecutive sites, with fixed
+\(0<\eta<1/6\). For the coordinate projections \(Q_a\), put
+\(E=\sum_a Q_a\otimes\overline{Q_a}\),
+\(\mathcal V=U\otimes\overline U\), and
+\(\Pi X=N^{-1}\mathrm{Tr}(X)I\) on Hilbert--Schmidt space.
+For sufficiently large \(N\), even with different admissible
+partitions at successive dates,
+\[
+ \|E_j\mathcal V\cdots E_1\mathcal V-\Pi\|
+ \le 2\exp[-cj/(\log N)^2]\qquad(j\ge1).
+\]
+The key input is loss of high Weyl frequencies on site offsets
+of size at most \(d\): the equal image terms are smooth after
+periodization, while the distinct images have finite type at
+most three in the squared operator, giving
+\(O_\tau(dN^{-1/6})\) in norm. The unmasked Weyl escape estimate
+then forces a squared norm loss of order at least \(1/\log N\)
+on the traceless space every \(O(\log N)\) steps.
+
+For \(5N/4\le m\le7N/4\) let \(\mathcal T_m(B)\) be the sum over
+pairs of cyclic site histories in \(B\), with weight
+\(N^{-2}\prod_{j\bmod m} U_{x_j,x_{j-1}}\overline{U_{y_j,y_{j-1}}}\).
+Fix one common partition and two adjacent, disjoint words of
+length \(r=\lceil C(\log N)^3\rceil\) on \(x\), with \(C\)
+sufficiently large. Let \(A_i\) mean that word \(i\) occurs
+somewhere on \(y\) in forward order. Count each event once,
+including overlapping occurrences. Write \(G\) for full bin
+agreement up to cyclic shift and \(X=A_1\triangle A_2\).
+Then \(X\subset G^c\). With \(z_n=N^{-1}\mathrm{Tr}\,U^n\)
+and \(S(L)=\sum_{n=1}^L |z_n|^2\),
+\[
+ \begin{aligned}
+ \mathcal T_m(A_i),\ \mathcal T_m(G)&\ \text{each equal }m/N^2+O(N^{-10}),\\
+ \mathcal T_m(X)&=-\frac{2m}{N^2}\{S(1)+S(m-2r+1)\}
+                 +O(md/N^{5/2}).
+ \end{aligned}
+\]
+Indeed, Boolean inversion removes repeated witnesses: a repeated
+match forces three equal copies, and the contraction with stored
+letters bounds the sum of all nonminimal terms by \(O_D(N^{-D})\).
+For a pair of starts at forward separation \(g\) on \(y\),
+two rank-one replacements give \(N^{-2}|z_{r-g}|^2\) for
+\(r\le g\le m-r\), up to negligible error. Both endpoints
+extend by one: for a common segment \(T\) of length \(\ell\)
+the overlap operator is \(\sum_T Y_TY_T^*Y_T\), where
+\(Y_T=Q_{T_\ell}U\cdots Q_{T_1}U\). It equals \(U\) at
+\(\ell=1\) and has norm at most \((3d/\sqrt N)^{\ell-1}\)
+by row and column contraction. For \(\ell>r/2\) use the
+three-copy bound directly. Summing over the \(m\) first starts
+gives the formula by subtraction, not by positivity.
+
+Fej\'er's inequality \(2S(L)\ge(L+1)/N-1\) now gives
+\[
+ \Re\mathcal T_m(X)\le-\frac m{N^2}(m/N-1)
+   +O\!\left(\frac m{N^2}(r/N+d/\sqrt N)\right).
+\]
+Use the canonical weight \(w(t)=16(1-4|t-3/2|)_+^2\).
+
+\emph{A single kernel for the whole band.}
+In fact the weighted upper bound improves to
+\[
+ \sum_m w(m/N)\Re\mathcal T_m(X)\le -14/5+o(1).
+\]
+Set \(a_m=mw(m/N)/N^2\), \(K=\lfloor17N/10\rfloor\) and
+\(b_N=\min(4,\sum_m a_m)=4+O(N^{-1})\).
+For all sufficiently large \(N\) and every \(n\ge1\),
+\[
+ \sum_{m\ge n+2r-1}a_m\ \ge\ b_N(1-n/K)_+ .
+\]
+For \(n\le N\) the left side is the whole sum. For \(N<n<K\)
+it is \(F(n/N)+O(r/N)\) uniformly, where
+\(F(t)=\int_t^\infty xw(x)\,dx>4(1-10t/17)\) on
+\([1,17/10]\). Indeed \(F(3/2)>2\); thereafter put
+\(u=7/4-t\), so \(F(t)=256(7/12-u/4)u^3\).
+On \([1/20,1/10]\) and \([1/10,1/4]\) the coefficient of
+\(u^3\) exceeds \(142\) and \(133\), respectively, whereas
+\((40/17)(u-1/20)/u^3\) is below \(140\) and \(118\)
+there (its maximum occurs at \(3/40\)). Compactness gives
+uniform slack. Interchanging the sums and applying Fej\'er once,
+\[
+ 2\sum_m a_m S(m-2r+1)
+ \ge 2b_N\sum_{n=1}^{K-1}(1-n/K)|z_n|^2
+ \ge b_N(K/N-1).
+\]
+Thus no bound on the unweighted trace energy is needed.
+
+These are signed coordinate-history contributions. In particular
+\[
+ \sum_m w(m/N)\mathcal T_m(G^c)
+ =V_N-4+o(1),\qquad V_N=\sum_m w(m/N)|z_m|^2,
+\]
+and the same formula holds for \(A_1^c\). The negative sector
+does not determine either complement, identify a primitive-orbit
+family, or evaluate the pinned form factor.
+
+\paragraph{A three-site threshold for signed anchored matching (TRACE-759).}
+Use individual sites as letters. For an anchored length-\(r\)
+word on the first shore, let \(A_r\) denote finding it
+anywhere on the second shore in forward order. Then
+\[
+ \sum_{5N/4\le m\le7N/4}
+ \sup_{3\le r\le m}\left|\mathcal T_m(A_r)-\frac m{N^2}\right|
+ \longrightarrow0.
+\]
+This covers overlapping occurrences and the true cyclic seam,
+and needs no logarithmic lower bound on \(r\).
+Write \(R=r-1\), let \(C_w(z)\) be the polynomial of
+proper prefix products at periods less than \(R\), and let
+\(c_w\) be the product of the \(R\) specified edges from \(a\)
+to \(b\). The trace removed by forbidding this word is
+\[
+ m[z^m]\log\!\left(1+C_w(z)+
+ c_w z^R[(I-zU)^{-1}]_{a,b}\right).
+\]
+Cyclic inclusion--exclusion orders distinct starts and roots them
+with multiplicity \(m/k\) for \(k\) starts. The flat one-step
+entries bound the multi-return tail; at \(r=3\) the needed
+extra decay is the position purity average of TRACE-750.
+Its interval estimate also controls the single-return baseline
+uniformly in \(r\) using summable trace-norm bounds for powers
+of the doubly stochastic one-step intensity matrix.
+
+Consequently, if \(L\) is the longest match of the anchored site
+word, the entire event \(3\le L<m\) has vanishing weighted signed
+mass. The event \(L=m\) gives \(4+o(1)\), and \(L\le2\) carries
+\(V_N-4+o(1)\). This identifies what remains, but does not bound
+its sign or evaluate the form factor. For \(r=2\) the formal
+logarithm is the determinant ratio for deleting one directed
+entry; the resulting matrix need not be contractive.
+Extending the same coefficient estimate is not justified.
+
+\paragraph{Critical-scale position anti-sparsity (TRACE-758).}
+For the unmodified zero-character map, let \(\psi_N\) be any
+unit quasimode with error \(o(1)\). Along a subsequence let
+\(\nu\) be its limiting position measure, and let \(\sigma\)
+be the limiting portion carried by prescribed sets of at most
+\(D\sqrt N\) sites, for fixed \(D\). If \(\kappa\) is the
+limiting counting measure of those sites normalized by
+\(1/\sqrt N\), then
+\[
+  0\le \sigma\le \nu_{\mathrm{sing}},\qquad \sigma\ll\kappa.
+\]
+Thus every such set loses all mass when the limiting state
+is absolutely continuous. The same vanishing holds for
+\emph{every} quasimode on any such site sets whose counting
+limits are absolutely continuous, in particular on any one
+residue class of modulus comparable to \(\sqrt N\).
+In any orthonormal eigenbasis, the mean of the largest
+position mass on \(D\sqrt N\) sites tends to zero, also
+after rotations inside shrinking spectral clusters.
+
+A nonvanishing mass on a sparse set would force a return
+for a fixed even power, by averaging against the quasimode.
+A quantile split of the original restricted vector puts its
+inputs in sparse intervals and its outputs in clusters of
+the reciprocal scale. Two-sided Sobolev sampling bounds the
+reciprocal-box operator by \(O(M/g)\) for at most \(M\)
+sites per lattice interval of length \(g\). This validates
+smoothing against one bounded common density. Large clustered
+row correlations then contradict oscillatory orthogonality:
+the fixed-power mixed phase derivative is not a product,
+as shown by deck period integrals and the distinct
+fixed-point shears of the nonzero kick. The arithmetically
+resonant bare comb does not satisfy this non-product step.
+The conclusion allows exceptional singular position measures
+and supplies no bound on microscopic eigenphase spacings or
+the scalar form factor.
+
+\paragraph{Every quasimode at the square-root position scale (TRACE-760).}
+The singular exceptions left open by TRACE-758 can be
+excluded on the same physical family. For every fixed \(D\),
+every sequence of unit quasimodes with error \(o(1)\) satisfies
+\[
+  \sup_{|A|\le D\sqrt N}\sum_{a\in A}|\psi_N(a)|^2=o(1).
+\]
+The estimate is uniform over the quasimode and the site set,
+with no prescribed weak limit and no rate claimed.
+It includes every eigenvector and all vectors in any shrinking
+eigenangle arc.
+
+If positive mass persisted, translate its restricted vector by a
+fixed number \(L\) of physical steps. Its positive matrix
+of phase-space measures has total polarized mass at least of
+order \(L^2\). Fixed-time twist and the single-sheet amplitude
+bound imply only \(O(L)\) on any finite set of recurrent phases;
+this excludes an atomic position limit. For a singular
+nonatomic limit, a triangle must occur among the nonzero
+cross measures: without a triangle, neighbor vectors
+are mutually orthogonal and Bessel gives an \(O(L^{3/2})\)
+bound. On the triangle, all three pairs of time coordinates
+are absolutely continuous relative to the products of their
+position marginals. In a chart the third coordinate is a smooth
+function of the first two with both partial derivatives nonzero.
+A monotone quantile and Stieltjes-variation argument
+rules out this configuration when all marginals are singular.
+The proof uses fixed times before the dimension limit and makes
+no inference about microscopic spectral crowding or \(V_N\).
+
 \paragraph{A two-dimensional quantum Weyl cone.}
 TRACE-752 uses the exact weighted integer sine lift and a finite
 no-wrap transfer, rather than a classical comparison. On any

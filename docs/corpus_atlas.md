@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1050 maintained proof notes; 10 topic views; 816 core claim IDs.**
+**1057 maintained proof notes; 10 topic views; 823 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 724 |
+| proved | 731 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 848 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 855 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -613,7 +613,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [A periodic comparison with both coordinate gaps (BGS-TRACE-729)](../mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) | `BGS-TRACE-729` (proved) |
 | [Pinned two-particle Cayley probe: microscopic transversality and additive transfer](../mathematics/fixed-map/physical_native_pinned_cayley_pair_probe.md) | `BGS-TRACE-753` (proved) |
+| [Critical-scale position anti-sparsity at the pinned kick](../mathematics/fixed-map/physical_native_pinned_critical_sparsity.md) | `BGS-TRACE-758` (proved) |
+| [Two physical occupation profiles in the post-Heisenberg minor expansion](../mathematics/fixed-map/physical_native_pinned_fermionic_profile.md) | `BGS-TRACE-754` (proved) |
+| [Coherent fine-bin matching and a negative one-match sector for the pinned map](../mathematics/fixed-map/physical_native_pinned_fine_matching.md) | `BGS-TRACE-757` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
+| [Escape from prescribed macroscopic slab sequences in the pinned signed sum](../mathematics/fixed-map/physical_native_pinned_open_slab_escape.md) | `BGS-TRACE-756` (proved) |
+| [Weak Jacobi layers and short return channels of the actual map](../mathematics/fixed-map/physical_native_pinned_return_channels.md) | `BGS-TRACE-755` (proved) |
+| [Exact word-hole determinant and the three-site threshold](../mathematics/fixed-map/physical_native_pinned_singleton_word_hole.md) | `BGS-TRACE-759` (proved) |
+| [Uniform critical-scale position anti-sparsity for every physical quasimode](../mathematics/fixed-map/physical_native_pinned_three_chart_sparsity.md) | `BGS-TRACE-760` (proved) |
 | [Direct Planck-scale graph cancellation on the actual geometric complement](../mathematics/fixed-map/physical_native_planck_graph_cancellation.md) | `BGS-TRACE-717` (proved) |
 | [Direct smooth unions of physical Planck graph tubes](../mathematics/fixed-map/physical_native_planck_graph_union.md) | `BGS-TRACE-718` (proved) |
 | [Arbitrary plateau limits near the actual map in its own eigenbasis](../mathematics/fixed-map/physical_native_plateau_comoving_blocks.md) | `BGS-TRACE-722` (proved) |

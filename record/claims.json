@@ -21022,6 +21022,193 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "On the unchanged zero-character, fixed-strength physical map through all odd dimensions, weighted physical and bare adjoint shells have vanishing overlap at a logarithmic rate. A second-order pole-safe Cayley correction additively recovers the complete canonical form-factor band from a signed singular-value statistic at the fixed pair center, even without bounded band energy. No evaluation of the statistic, of the full signed primitive complement, or of CUE/Sine2."
+    },
+    {
+      "id": "BGS-TRACE-754",
+      "title": "Two physical occupation profiles in the post-Heisenberg minor expansion",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_fermionic_profile.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-393",
+        "BGS-TRACE-638",
+        "BGS-TRACE-696",
+        "BGS-TRACE-747",
+        "BGS-TRACE-749"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_fermionic_profile/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_fermionic_profile.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedFermionicProfileGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the unchanged zero-character fixed-strength map through all odd dimensions, quantitative two-shore position occupancy concentration holds after signed Cauchy–Binet summation in the fermionic determinant numerator, including principal position marks. Discarding discrepancy above C N sqrt(loglog N/log N) changes the actual canonical form factor negligibly with the entire bosonic reciprocal retained. No evaluation of the balanced contribution, of the full signed primitive complement, or of CUE/Sine2."
+    },
+    {
+      "id": "BGS-TRACE-755",
+      "title": "Weak Jacobi layers and short return channels of the actual map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_return_channels.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-543",
+        "BGS-TRACE-727"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_return_channels/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_return_channels.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedReturnChannelGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original pinned zero-character map, power-sized weak Jacobi layers preserve square roots of full canonical energy, root-free high-visit and short-gap exclusions transfer finite limits, and coherent short first-return ports of consecutive intervals can be reduced to sublinear dimension with additive arbitrary-power band error. Long returns and the actual CUE or Sine2 comparison remain unevaluated."
+    },
+    {
+      "id": "BGS-TRACE-756",
+      "title": "Escape from prescribed macroscopic slab sequences in the pinned signed sum",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_open_slab_escape.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-113",
+        "BGS-TRACE-755"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_open_slab_escape/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_open_slab_escape.py",
+        "computations/verification/replay_native_pinned_sharp_slab_dictionary.py",
+        "computations/verification/replay_native_pinned_arbitrary_triples.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedOpenSlabGuard.lean",
+        "formalization/Bgs/NativePinnedSharpSlabGuard.lean",
+        "formalization/Bgs/NativePinnedArbitraryTripleGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original unmodified fixed-strength map through all odd dimensions, prescribed narrow slab schedules have operator-norm escape. On sharp seven-slab words there is fixed exponential entrywise decay and additive arbitrary-power exclusion of all starts of sufficiently small logarithmic dictionaries. Threefold matching of any word across prescribed disjoint blocks on both trace shores is also negligible without a dictionary-size cutoff. All arbitrary overlapping cyclic triple encounters at a longer logarithmic-cubed word length can also be excluded from the signed full band. These are signed coherent exclusions; the unrestricted many-switch residual and the full CUE or Sine2 comparison remain open."
+    },
+    {
+      "id": "BGS-TRACE-757",
+      "title": "Coherent fine-bin matching and a negative one-match sector for the pinned map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_fine_matching.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-756"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_fine_matching/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_fine_anchored.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedFineAnchoredGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original unmodified fixed-strength zero-character map through all sufficiently large odd dimensions, hard matching of fine position words of log-cubed length induces a rank-one conjugate transfer. Overlap-safe signed once-counting identifies the sector where exactly one of two adjacent anchored words is present on the other history. Its weighted contribution has limit superior at most -14/5. Neither the unmarked form factor, the distinct-primitive complement nor the full CUE or Sine2 comparison is evaluated."
+    },
+    {
+      "id": "BGS-TRACE-758",
+      "title": "Critical-scale position anti-sparsity at the pinned kick",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_critical_sparsity.md",
+      "dependencies": [
+        "BGS-TRACE-481",
+        "BGS-TRACE-750"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_critical_sparsity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_critical_sparsity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedCriticalSparsityGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, any critical position submass on O(square root of N) sites is singular in the limit and absolutely continuous relative to the limiting normalized counts of those sites. Every position residue class of modulus comparable to the square root of N therefore has vanishing mass for all quasimode sequences; typical eigenstates lose all such sparse mass. Singular-limit exceptions remain possible on irregular sets. This does not bound microscopic gaps or evaluate the form factor."
+    },
+    {
+      "id": "BGS-TRACE-759",
+      "title": "Exact word-hole determinant and the three-site threshold",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_singleton_word_hole.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-750",
+        "BGS-TRACE-757"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_singleton_word_hole/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_singleton_word_hole.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedSingletonWordHoleGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, an exact formal hole logarithm and the physical position-frame estimates show that the full signed band changes negligibly when one replaces any anchored site-word match of length at least three by a full aligned match. The longest partial matches of lengths three through m-1 carry vanishing weighted signed mass; the remaining lengths zero, one and two carry V_N-4 plus a vanishing error. No value or sign of that unmarked remainder is asserted."
+    },
+    {
+      "id": "BGS-TRACE-760",
+      "title": "Uniform critical-scale position anti-sparsity for every physical quasimode",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_three_chart_sparsity.md",
+      "dependencies": [
+        "BGS-TRACE-481",
+        "BGS-TRACE-728",
+        "BGS-TRACE-758"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_three_chart_sparsity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_three_chart.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedThreeChartGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, every unit quasimode of vanishing error has vanishing maximum position mass on any fixed multiple of square root of N sites, uniformly over states and sets. The three-chart argument excludes both atomic and singular diffuse exceptional submass. It gives no rate, bound on microscopic cluster rank, or evaluation of the form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
