@@ -444,3 +444,7 @@ import Bgs.NativePinnedThreeChartGuard
 import Bgs.NativePinnedMonitoredStabilityGuard
 
 import Bgs.NativePinnedKilledConeGuard
+
+import Bgs.NativePinnedRelativeChannelGuard
+
+import Bgs.NativePinnedRelativeDeckGuard
