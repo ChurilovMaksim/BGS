@@ -2527,3 +2527,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 15 December 2026: higher-order residue-flat filters
 
 **TRACE-784.** For the unchanged fixed-coupling odd-dimensional map, with smooth odd-dimension averaging and a fixed real C_c^{2r} clock weight, higher-order action filters localize the signed primitive band at widths X^{-1+eta} for any fixed eta>0. Flat Fourier moments in each residue class give the signed soft-cell circulant operator norm estimate without a factor equal to the number of cells. The squared-tent time weight, hard cells, fixed-level statistic, signed diagonal value, and CUE limit remain outside the theorem. [Proof](../mathematics/fixed-map/physical_native_high_order_flat_action_filters.md).
+
+### 15 December 2026: positive action measure and dimension-window pressure
+
+**TRACE-785.** For the original fixed-strength zero-character odd-dimensional map, the normalized full canonical and fixed smooth form factors obey an upper pressure cap 2P(-phi/2)/3 outside a set of odd dimensions with finite harmonic sum. Averaged positive-part bounds hold uniformly in odd-dimension windows; dyadic short-energy estimates extend to clocks below 3/(2P) times log dimension. Even auxiliary levels enter only the classical action Fourier bound. No order-one form-factor estimate, signed complement value, or CUE limit is proved. [Proof](../mathematics/fixed-map/physical_native_dimension_window_pressure_cap.md).

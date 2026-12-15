@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "83e0997e0fa72256b6594895668c777bb6646b26",
+ "source_blob_sha": "2bc56f538f3e1dd7d900b4ccde8da10a4d80c82a",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28885,6 +28885,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeHighOrderFlatActionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-785",
+   "title": "Positive action measure and pressure caps in odd-dimension windows",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original fixed-strength zero-character odd-dimensional map, the normalized full canonical and fixed smooth form factors obey an upper pressure cap 2P(-phi/2)/3 outside a set of odd dimensions with finite harmonic sum. Averaged positive-part bounds hold uniformly in odd-dimension windows; dyadic short-energy estimates extend to clocks below 3/(2P) times log dimension. Even auxiliary levels enter only the classical action Fourier bound. No order-one form-factor estimate, signed complement value, or CUE limit is proved.",
+   "evidence": [
+    "evidence/research/20261215_dimension_window_pressure_cap/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_dimension_window_pressure_cap.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/DimensionWindowPressureCap.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

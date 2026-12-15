@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1081 maintained proof notes; 10 topic views; 847 core claim IDs.**
+**1082 maintained proof notes; 10 topic views; 848 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 755 |
+| proved | 756 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 879 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 880 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -508,6 +508,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two freely prescribed individual phases at the full support exponent](../mathematics/fixed-map/physical_native_dense_phase_two_angles_full.md) | `BGS-TRACE-639` (proved) |
 | [Spatial testing of the actual signed distinct-primitive complement](../mathematics/fixed-map/physical_native_dense_position_primitive_complement.md) | `BGS-TRACE-751` (proved) |
 | [Actual diagonal fields and independent opposite orientations at one clock](../mathematics/fixed-map/physical_native_diagonal_and_transposed_sheet_laws.md) | `BGS-TRACE-561` (proved) |
+| [Positive action measure and pressure caps in odd-dimension windows](../mathematics/fixed-map/physical_native_dimension_window_pressure_cap.md) | `BGS-TRACE-785` (proved) |
 | [The finite directed-array law of the unmodified matrix](../mathematics/fixed-map/physical_native_directed_coordinate_array.md) | `BGS-TRACE-562` (proved) |
 | [The boundary angle is non-Haar; its quadratic response is not a measure](../mathematics/fixed-map/physical_native_dirichlet_boundary_lacunary_response.md) | `BGS-TRACE-520` (proved) |
 | [A true two-resolvent renewal reduction for all nonmaximal native interference](../mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md) | `BGS-TRACE-467` (proved) |
