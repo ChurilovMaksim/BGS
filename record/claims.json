@@ -21235,6 +21235,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Averaged monitored first-return stability follows from exact resolvent factorization with Hilbert-Schmidt or nuclear perturbation costs. For the original fixed-strength zero-character map it transfers the square-root-clock return test to the principal four-sheet kernel and across weak Jacobi layers of sub-square-root width. It does not show decay of first returns, a microscopic phase-counting bound, or a value of the unmarked form factor."
+    },
+    {
+      "id": "BGS-TRACE-762",
+      "title": "Heisenberg-band deletion of a superlinear-rank no-meeting root sector",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_killed_cone.md",
+      "dependencies": [
+        "BGS-TRACE-690",
+        "BGS-TRACE-752"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_killed_cone/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_killed_weyl_cone.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedKilledConeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the unchanged fixed-strength zero-character map, the actual site-no-meeting transfer retains an explicit Weyl cone after the complete-step diagonal selector. Its signed canonical root subtotal and the absolute coherently summed two-ended subtotal are both O(d/(NJ)). At the stated radius d is of order N square root log N and both errors vanish. This does not forbid arbitrary visits to the cone, bound the full killed trace or Schur remainder, or evaluate the form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

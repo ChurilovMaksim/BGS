@@ -5675,3 +5675,26 @@ Its positive comparison has trace \(O(N/J)\), so only
 \(O_\delta(N/J)\) eigenvalues can exceed fixed \(\delta>0\).
 The identity is excluded; this estimate does not evaluate
 the unmarked scalar component or its CUE comparison.
+
+\paragraph{A root sector of the physical no-meeting trace (TRACE-762).}
+Put \(H=Z\operatorname{Ad}_{U_N}Z\), where \(Z\) removes the site
+diagonal. In the exact Weyl basis \(Z\) deletes just the zero-shift
+line. Inserting that selector at each complete step commutes
+with the integer-cover weights in TRACE-752; the retained
+finite paths obey the same no-wrap estimate. For the cross-cone
+projection \(E\) off that line, of rank \(d=2\sqrt2R^2+O(R)\),
+the positive-lag norms \(\|E H^j E\|\) are summable up to \(J\).
+Dilation of the contraction and a short Fej\'er bound then give
+\[
+  \left|N^{-2}\sum_m w_m\operatorname{Tr}_{\mathrm{HS}}(E H^m E)\right|
+  \ll d/(NJ).
+\]
+Using instead the nonnegative correlations
+\(\|E H^j E\|_{\mathrm{HS}}^2/d\) gives the same bound after
+summing \(\left|(H^{\lfloor m/2\rfloor})_{ab}
+(H^{\lceil m/2\rceil})_{ba}\right|\) over two-ended Weyl labels
+\(a,b\) in \(E\). Thus radii of order \(\sqrt N(\log N)^{1/4}\)
+remove more than \(N\) explicit root labels with
+\(O((\log N)^{-1/2})\) error at actual Heisenberg times.
+This does not delete all paths that visit those labels or
+evaluate the rest of the no-meeting trace.

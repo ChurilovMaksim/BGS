@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "8c2c803c1c8af533dffcc2605872e4e79a18132f",
+ "source_blob_sha": "5b657c0d4499d649724e092dabfe6f9d082765d1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28197,6 +28197,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativePinnedMonitoredStabilityGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-762",
+   "title": "Heisenberg-band deletion of a superlinear-rank no-meeting root sector",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the unchanged fixed-strength zero-character map, the actual site-no-meeting transfer retains an explicit Weyl cone after the complete-step diagonal selector. Its signed canonical root subtotal and the absolute coherently summed two-ended subtotal are both O(d/(NJ)). At the stated radius d is of order N square root log N and both errors vanish. This does not forbid arbitrary visits to the cone, bound the full killed trace or Schur remainder, or evaluate the form factor.",
+   "evidence": [
+    "evidence/research/20261215_pinned_killed_cone/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_killed_weyl_cone.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedKilledConeGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
