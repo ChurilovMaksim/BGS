@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "8a4872a43765da014c3d6708fbb9c7bed50550f0",
+ "source_blob_sha": "71d20b8a0bde85e71dc2a31565856d4bc5741270",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27926,6 +27926,37 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-753",
+   "title": "Pinned two-particle Cayley probe: microscopic transversality and additive transfer",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "On the unchanged zero-character, fixed-strength physical map through all odd dimensions, weighted physical and bare adjoint shells have vanishing overlap at a logarithmic rate. A second-order pole-safe Cayley correction additively recovers the complete canonical form-factor band from a signed singular-value statistic at the fixed pair center, even without bounded band energy. No evaluation of the statistic, of the full signed primitive complement, or of CUE/Sine2.",
+   "evidence": [
+    "evidence/research/20261215_pinned_cayley_pair/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_pinned_cayley_pair_probe.py",
+    "computations/verification/replay_native_pinned_cayley_scalar_count.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedCayleyPairGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

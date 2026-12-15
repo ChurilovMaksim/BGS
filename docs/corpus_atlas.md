@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1049 maintained proof notes; 10 topic views; 815 core claim IDs.**
+**1050 maintained proof notes; 10 topic views; 816 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 723 |
+| proved | 724 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 847 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 848 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -612,6 +612,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coarse Weyl mixing and consecutive ordered traces of the original map](../mathematics/fixed-map/physical_native_ordered_coarse_packets.md) | `BGS-TRACE-747` (proved) |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [A periodic comparison with both coordinate gaps (BGS-TRACE-729)](../mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) | `BGS-TRACE-729` (proved) |
+| [Pinned two-particle Cayley probe: microscopic transversality and additive transfer](../mathematics/fixed-map/physical_native_pinned_cayley_pair_probe.md) | `BGS-TRACE-753` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
 | [Direct Planck-scale graph cancellation on the actual geometric complement](../mathematics/fixed-map/physical_native_planck_graph_cancellation.md) | `BGS-TRACE-717` (proved) |
 | [Direct smooth unions of physical Planck graph tubes](../mathematics/fixed-map/physical_native_planck_graph_union.md) | `BGS-TRACE-718` (proved) |

@@ -420,3 +420,5 @@ import Bgs.NativeFullPositionFrameGuard
 import Bgs.NativeDensePositionMaskGuard
 
 import Bgs.NativeWeylCrossConeGuard
+
+import Bgs.NativePinnedCayleyPairGuard
