@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1044 maintained proof notes; 10 topic views; 810 core claim IDs.**
+**1045 maintained proof notes; 10 topic views; 811 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 718 |
+| proved | 719 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 842 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 843 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -434,6 +434,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Balanced Weyl defects of the ordered physical kick word (BGS-TRACE-739)](../mathematics/fixed-map/physical_native_balanced_weyl_defect.md) | `BGS-TRACE-739` (proved) |
 | [Exponential root-energy tails and a simultaneous bounded-Lipschitz Heisenberg readout](../mathematics/fixed-map/physical_native_band_exponential_tails.md) | `BGS-TRACE-440` (proved) |
+| [Vanishing matched bare-block sectors of the fully kicked primitive complement](../mathematics/fixed-map/physical_native_bare_complement_transport.md) | `BGS-TRACE-748` (proved) |
 | [Two adjacent finite Heisenberg clocks with very different *true* compatible moments](../mathematics/fixed-map/physical_native_bloch_adjacent_moment_contrast.md) | `BGS-TRACE-524` (proved) |
 | [Literal projective Haar equidistribution of genuine compatible returns at fixed dimension](../mathematics/fixed-map/physical_native_bloch_algebraic_literal_haar.md) | `BGS-TRACE-536` (proved) |
 | [Sine₂ for a different ensemble: shrinking kick, polynomially late compatible returns, random spectral origin](../mathematics/fixed-map/physical_native_bloch_auxiliary_sine2_polynomial_clocks.md) | `BGS-TRACE-530` (proved) |
