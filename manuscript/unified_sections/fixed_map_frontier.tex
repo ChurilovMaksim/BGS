@@ -5120,3 +5120,25 @@ are inserted. Separately, a two-sided marked trace decays at
 every fixed physical lag \(j\), with a \(j\)-dependent exponent.
 This controls one fixed physical cluster against a long bare
 complement, not the complete long-time kicked evolution.
+
+\paragraph{Vanishing matched bare-block sectors at Heisenberg time.}
+On \(N=7^n\) let \(P_s\) be the spectral projections of the bare
+map, \(d_s=\operatorname{rank}P_s\). TRACE-748 proves
+\[
+  \sup_\Gamma\ N^{-2}\sum_{|m|\le2N}
+       \sum_{(s,t)\in\Gamma}\sqrt{d_s d_t}
+              \|P_tU^mP_s\|_{\mathrm{HS}}^2=o(1),
+\]
+where \(\Gamma\) ranges over all partial matchings and the
+Hilbert--Schmidt norm here is unnormalized. A positive measure
+of physical eigenphase differences dominates the matching measures.
+Its fixed nonzero Fourier coefficients vanish by TRACE-747;
+a Fej\'er majorant then treats the full Heisenberg window.
+Testing TRACE-696 with the traceless parts of \(P_s U^*\)
+eliminates every bounded-degree bare-label graph in the
+actual signed distinct-primitive complement, even if the mask
+changes with the outside clock. The physical same-bare-phase
+sector tends to zero. On the 44 finite sizes \(7^3,\ldots,7^{46}\)
+the signed interference of different bare phases is below
+\(-9/2\), whereas its asymptotic lower limit is nonnegative.
+The dense marked sector and the full plateau are not evaluated.

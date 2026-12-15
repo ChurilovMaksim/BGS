@@ -412,3 +412,4 @@ import Bgs.NativePartialCubicGuard
 import Bgs.NativeQuadraticQuarticGuard
 
 import Bgs.NativeOrderedCoarsePacketGuard
+import Bgs.NativeBareComplementTransportGuard

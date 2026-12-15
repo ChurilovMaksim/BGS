@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "17d0d935f8c4e1ea6776033378a397a995b015f6",
+ "source_blob_sha": "1741ffbd53ce9c8dc7f8443ee548f10f9ff9e276",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -27772,6 +27772,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeOrderedCoarsePacketGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-748",
+   "title": "Vanishing matched bare-block sectors of the fully kicked primitive complement",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "On the original fixed-strength seven-power tower, Heisenberg-scale matching transfer and same-bare-eigenphase weighted trace energy vanish. Bounded-degree bare-label marks vanish in the exact signed distinct-primitive complement, even with varying exterior clocks. At the 44 finite dimensions n=3,...,46 the distinct-bare-phase interference is below -9/2, but its asymptotic liminf is nonnegative. No control of the dense contribution or a full CUE/Sine2 comparison. Lean certifies finite arithmetic only.",
+   "evidence": [
+    "evidence/research/20261215_bare_complement_transport/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_bare_complement_transport.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeBareComplementTransportGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

@@ -20855,6 +20855,34 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At the literal fixed coupling the original U has a power-decaying two-sided coarse Weyl pairing at every fixed lag j, and normalized ordered joint traces of coarse observables factorize through every fixed consecutive r<=80 when q=N^o(1). A fixed physical cluster against a long bare complement has power-decaying band energy on fixed odd prime sets. There is no uniform growing-r estimate or complete kicked Heisenberg comparison. Lean certifies finite arithmetic only."
+    },
+    {
+      "id": "BGS-TRACE-748",
+      "title": "Vanishing matched bare-block sectors of the fully kicked primitive complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_bare_complement_transport.md",
+      "dependencies": [
+        "BGS-TRACE-672",
+        "BGS-TRACE-696",
+        "BGS-TRACE-699",
+        "BGS-TRACE-746",
+        "BGS-TRACE-747"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_bare_complement_transport/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_bare_complement_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareComplementTransportGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original fixed-strength seven-power tower, Heisenberg-scale matching transfer and same-bare-eigenphase weighted trace energy vanish. Bounded-degree bare-label marks vanish in the exact signed distinct-primitive complement, even with varying exterior clocks. At the 44 finite dimensions n=3,...,46 the distinct-bare-phase interference is below -9/2, but its asymptotic liminf is nonnegative. No control of the dense contribution or a full CUE/Sine2 comparison. Lean certifies finite arithmetic only."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
