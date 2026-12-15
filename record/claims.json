@@ -20968,6 +20968,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At literal fixed strength in all odd dimensions the actual signed distinct-primitive complement tested on the entire position grid is the coherent positive Gram minus the explicit uniform rank-one correction, in operator norm after normalization. Outer-clock positional masks of nuclear norm O(N) are allowed. Positive same-cell and soft near-position masks of vanishing spatial mean cannot carry a fixed negative amount. No geometrical orbit-pair exclusion or estimate of the full signed scalar, CUE value, or Sine2 follows. Finite Lean and Python checks do not formalize the limit."
+    },
+    {
+      "id": "BGS-TRACE-752",
+      "title": "A nearly full-area two-dimensional Weyl frame for the literal quantum map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_open_weyl_cone_frame.md",
+      "dependencies": [
+        "BGS-TRACE-496",
+        "BGS-TRACE-501",
+        "BGS-TRACE-690",
+        "BGS-TRACE-696"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_open_weyl_cone/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_open_weyl_cone.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWeylCrossConeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A literal finite-fiber quantum frame holds over a noncommuting two-dimensional open Weyl cone at every sublinear radius, for J comparable to log(N/(R+log N)), via exact no wrapping on the retained short histories. Over 95 percent angular coverage is available with a bounded frame constant. The compressed signed distinct-primitive complement has O(1/J) operator error to a positive matrix of rank at most N-1 and trace O(N/J); it excludes the scalar plateau and gives no CUE or Sine2 conclusion."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
