@@ -468,3 +468,11 @@ import Bgs.NativeHardThreePortFixedRadiusGuard
 import Bgs.NativeHardLastWallIntegerGuard
 
 import Bgs.NativeHardThinShellOrderOneGuard
+
+import Bgs.NativeGlobalOddLevelShiftGuard
+
+import Bgs.NativePinnedAllPowerReflectionGuard
+
+import Bgs.NativeExactFiniteRelinkingPhaseGuard
+
+import Bgs.NativeConstrainedGreenArcGuard
