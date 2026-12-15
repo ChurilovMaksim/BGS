@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1080 maintained proof notes; 10 topic views; 846 core claim IDs.**
+**1081 maintained proof notes; 10 topic views; 847 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 754 |
+| proved | 755 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 878 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 879 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -563,6 +563,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
 | [Exact harmonic expansion for the unpadded three-cycle kernel](../mathematics/fixed-map/physical_native_hexagon_canonical_cycle_kernel.md) | Consult proof and full ledger |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |
+| [Higher-order flat action filters on fixed smooth Heisenberg clock tests](../mathematics/fixed-map/physical_native_high_order_flat_action_filters.md) | `BGS-TRACE-784` (proved) |
 | [The first geometric holonomy mean is nonzero at the literal kick](../mathematics/fixed-map/physical_native_holonomy_nonuniform_mean.md) | Consult proof and full ledger |
 | [Convex contour cancellation on all identified open paths of the literal kicked cat](../mathematics/fixed-map/physical_native_identified_path_kernel.md) | `BGS-TRACE-443` (proved) |
 | [Sharp operator norm of identified physical open paths (BGS-TRACE-734)](../mathematics/fixed-map/physical_native_identified_path_operator.md) | `BGS-TRACE-734` (proved) |

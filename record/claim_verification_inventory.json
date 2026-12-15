@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "e719627b0c9d66d76561781eb4a21c8d17b06456",
+ "source_blob_sha": "83e0997e0fa72256b6594895668c777bb6646b26",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28855,6 +28855,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeHalfTranslationPressureGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-784",
+   "title": "Higher-order flat action filters on fixed smooth Heisenberg clock tests",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the unchanged fixed-coupling odd-dimensional map, with smooth odd-dimension averaging and a fixed real C_c^{2r} clock weight, higher-order action filters localize the signed primitive band at widths X^{-1+eta} for any fixed eta>0. Flat Fourier moments in each residue class give the signed soft-cell circulant operator norm estimate without a factor equal to the number of cells. The squared-tent time weight, hard cells, fixed-level statistic, signed diagonal value, and CUE limit remain outside the theorem.",
+   "evidence": [
+    "evidence/research/20261215_high_order_flat_action_filters/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_high_order_flat_action_filters.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeHighOrderFlatActionGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
