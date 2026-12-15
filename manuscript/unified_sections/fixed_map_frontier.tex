@@ -5201,6 +5201,112 @@ This is a statement about physical position marks on the
 existing primitive pairs, not a new exclusion of geometric
 orbit pairs. The full scalar term is still open.
 
+\paragraph{A Cayley probe for the unmarked pair statistic.}
+The constant direction admits a deterministic reconstruction
+at the original clocks (TRACE-753).
+Keep the pinned \(U=e^{iN\tau A_N}M\), \(\tau=10^{-80}\), through
+all odd \(N\). On the \(N^2\)-dimensional matrix space put
+\(\mathcal U=\operatorname{Ad}_U\), \(\mathcal M=\operatorname{Ad}_M\),
+\(GX=[A_N,X]\). Traces and Schatten norms below are unnormalized.
+For fixed \(s>0\) put \(r=e^{-s/N}\), \(d=(1+r)/(1-r)\).
+With \(T=\operatorname{ord}_N S\), take \(\phi=0\) for odd \(T\)
+and \(\phi=\pi/T\) otherwise. Define
+\[
+ C=\tan\frac{N\tau G+\phi I}{2},\quad
+ D=\tan\frac{\arg\mathcal M-\phi I}{2},\quad
+ R=(e^{-i\phi}\mathcal M)^{1/2},\quad S_0=(R+R^*)/2 ,
+\]
+using the principal root. The bare pole lies halfway between grid
+points since \(\mathcal M^T=I\); algebraicity of the eigenvalues of \(N\tau G\)
+excludes a kick pole. The split phases cancel. From the Hermitian
+matrix \(\mathscr B=S_0(C+D)S_0\) form
+\[
+ \begin{aligned}
+ B&=f(D/d),\quad f(x)=x/(x-i),\qquad
+ Z=R^*(I-id\mathscr B)^{-1}R,\\
+ P&=(I-B)^{-1}(Z-B)(I-B)^{-1},\qquad J=P-PBP .
+ \end{aligned}
+\]
+This construction uses no physical eigenangles. The zero pair
+frequency, including every exact degeneracy, is retained.
+
+\emph{Microscopic transversality.}
+Let \(A=(1-r)(I+\mathcal U)(I-r\mathcal U)^{-1}/2\) and
+\(\eta_N=(\log N)^{-1+\epsilon}\), \(0<\epsilon<1\). Then
+\[
+ N^{-1}\|AB\|_{\rm HS}^2\ll_{\tau,s,\epsilon}\eta_N .
+\]
+This is a weighted overlap of the physical zero-gap window of
+width \(O_s(N^{-1})\) with the bare antipodal shells, not a rank
+bound for the physical window. Here is the mechanism. In any
+bare eigenbasis \(v_j\), averaging \(U^m\) over conjugation by
+the first \(H=\lfloor .004\log N\rfloor\) bare powers preserves
+its diagonal. TRACE-749 (F12) bounds the off-diagonal terms of
+the squared Hilbert--Schmidt norm of this average, giving
+\(\sum_j|\langle v_j,U^m v_j\rangle|^2\ll_\tau N/H\)
+for \(0<|m|\le H\). For the multiplicities \(n_j\) of \(M\) on its rotated grid
+the divisor calculation and Fourier interpolation give
+\[
+ \left(\sum_j n_j^{1+1/\epsilon}\right)^\epsilon
+ \le N^{1+\epsilon}H_\epsilon/T,\qquad
+ H_\epsilon=\prod_{p\mid N}\left(1+\frac{1+1/p}{p^\epsilon-1}\right)
+ \ll_\epsilon N/T .
+\]
+For \(0<|m|\le H\) and any single bare adjoint grid projection \(Q\), Cauchy within
+eigenspaces and H\"older therefore bound
+\(|\mathrm{Tr}(Q\mathcal U^m)|\ll_{\tau,\epsilon}
+ N^2H_\epsilon/(TH^{1-\epsilon})\).
+A Fej\'er majorant of the arc of radius \(1/(2H)\) transfers
+this bound to \(\mathrm{Tr}(QA^*A)\): the zero coefficient
+costs \(O(\mathrm{rank}(Q)/H)\), with
+\(\mathrm{rank}(Q)\le N^2H_\epsilon/T\), and outside the arc
+\(|A|^2\ll_s H^2/N^2\). The squared bare multiplier in shell
+\(h\ge0\), measured in grid spacings from \(\pi+\phi\), is
+\(O_s((T/N)^2(1+h)^{-2})\); at most two grid points occur
+per shell, proving the estimate.
+
+\emph{Additive recovery.}
+For the identity alone replace \(\mathcal U\) by
+\(W=e^{-i\vartheta}\mathcal U\) and \(\phi\) in \(C\) alone
+by \(\phi-\vartheta\). Away from poles put
+\(X=i(W+I)(W-I)^{-1}/d\). Then \(A=f(X)\), \(Z=f(X+D/d)\)
+for the perturbed quantities. Multiplication and continuity at
+\(\vartheta=0\) give \(P=(I-AB)^{-1}A\) on the full space.
+Since \(T=O(N)\) gives \(\|B\|\le\rho_s<1\),
+\[
+ J-A=-(I-AB)^{-2}(AB)^2A,\qquad
+ N^{-1}\|J-A\|_1\ll_{\tau,s,\epsilon}\eta_N .
+\]
+The subtraction of \(PBP\) makes the error additive without
+assuming bounded energy. Put \(w(t)=16(1-4|t-3/2|)_+^2\) and
+\(z_m=N^{-1}\mathrm{Tr}\,U^m\). For \(0\le t\le1\) set
+\[
+ k_{N,s}(t)=\frac1N\Re\sum_{m\ge1}w(m/N)
+ \left(\frac{u+r}{1+ru}\right)^m,\qquad
+ u=e^{2i\arccos t},
+\]
+and extend constantly beyond one. Then
+\[
+ \boxed{\quad V_N=\sum_m w(m/N)|z_m|^2
+   =N^{-1}\mathrm{Tr}\,k_{N,s}(|J|)+O_{\tau,s,\epsilon}(\eta_N).\quad}
+\]
+Indeed \(2A-I=(\mathcal U-rI)(I-r\mathcal U)^{-1}\), so
+the formula with \(|A|\) is exact: the real part removes the
+sign ambiguity of the inverse angle. For \(p_N(\alpha)=N^{-1}\sum_m w(m/N)\cos(m\alpha)\),
+two discrete differences of the sampled \(t w(t)\) give
+\(|p_N'(\alpha)|\ll\min(N,1/(N|1-e^{i\alpha}|^2))\).
+Writing \(u=e^{i\beta}\), \(e^{i\alpha}=(u+r)/(1+ru)\),
+the Jacobian \(d\alpha/d\beta=|1-re^{i\alpha}|^2/(1-r^2)\)
+makes the composed derivative \(O_s(1)\), and \(O_s(\beta)\)
+near zero by evenness and \(\|p_N''\|_\infty\ll N^2\).
+Thus \(\mathrm{Lip}(k_{N,s})=O_s(1)\). The singular-value trace
+inequality now transfers the entire \(5N/4\) to \(7N/4\) band,
+not just a Laplace average. The value of this signed statistic
+remains unknown. In particular TRACE-696 gives the unmarked signed
+distinct-primitive complement as
+\(N^{-1}\mathrm{Tr}\,k_{N,s}(|J|)-8\gamma+o(1)\);
+the rate above concerns reconstruction only.
+
 \paragraph{A two-dimensional quantum Weyl cone.}
 TRACE-752 uses the exact weighted integer sine lift and a finite
 no-wrap transfer, rather than a classical comparison. On any
