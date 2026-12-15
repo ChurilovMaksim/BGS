@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "f5d479deed1e58c7a957ccf07e427a2f0cc00d32",
+ "source_blob_sha": "8c2c803c1c8af533dffcc2605872e4e79a18132f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28167,6 +28167,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativePinnedThreeChartGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-761",
+   "title": "Nuclear and Hilbert-Schmidt stability on the monitored first-return clock",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "Averaged monitored first-return stability follows from exact resolvent factorization with Hilbert-Schmidt or nuclear perturbation costs. For the original fixed-strength zero-character map it transfers the square-root-clock return test to the principal four-sheet kernel and across weak Jacobi layers of sub-square-root width. It does not show decay of first returns, a microscopic phase-counting bound, or a value of the unmarked form factor.",
+   "evidence": [
+    "evidence/research/20261215_pinned_monitored_stability/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_pinned_monitored_stability.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedMonitoredStabilityGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

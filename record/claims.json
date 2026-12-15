@@ -21209,6 +21209,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, every unit quasimode of vanishing error has vanishing maximum position mass on any fixed multiple of square root of N sites, uniformly over states and sets. The three-chart argument excludes both atomic and singular diffuse exceptional submass. It gives no rate, bound on microscopic cluster rank, or evaluation of the form factor."
+    },
+    {
+      "id": "BGS-TRACE-761",
+      "title": "Nuclear and Hilbert-Schmidt stability on the monitored first-return clock",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_pinned_monitored_stability.md",
+      "dependencies": [
+        "BGS-TRACE-017",
+        "BGS-TRACE-481",
+        "BGS-TRACE-755"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_pinned_monitored_stability/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_monitored_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedMonitoredStabilityGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Averaged monitored first-return stability follows from exact resolvent factorization with Hilbert-Schmidt or nuclear perturbation costs. For the original fixed-strength zero-character map it transfers the square-root-clock return test to the principal four-sheet kernel and across weak Jacobi layers of sub-square-root width. It does not show decay of first returns, a microscopic phase-counting bound, or a value of the unmarked form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

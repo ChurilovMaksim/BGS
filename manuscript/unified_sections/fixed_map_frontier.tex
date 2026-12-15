@@ -5634,6 +5634,31 @@ rules out this configuration when all marginals are singular.
 The proof uses fixed times before the dimension limit and makes
 no inference about microscopic spectral crowding or \(V_N\).
 
+\paragraph{Stability of monitored returns on the square-root clock (TRACE-761).}
+For a site \(a\) let \(Q_a=I-|a\rangle\langle a|\). The
+first monitored return series is
+\(f_{U,a}(z)=z\langle a,U(I-z Q_a U)^{-1}a\rangle\), evaluated
+on the circle of radius \(r\). Write \(\mathcal R_N(U;r)\)
+for its squared angular norm averaged over all \(a\).
+Resolvent subtraction factors \(f_{V,a}-f_{U,a}\) through
+\(V-U\). Its left endpoint is bounded by the survival
+identity for a contraction and its right endpoint by the
+diagonal of the ordinary resolvent. Parseval gives
+\[
+ \left|\sqrt{\mathcal R_N(V;r)}-\sqrt{\mathcal R_N(U;r)}\right|
+ \le\frac{2r\|V-U\|_{\rm HS}}{
+ \sqrt{N(1-r^2)(1-r'^2)}},\qquad r'=r b<1,\quad \|V\|\le b .
+\]
+For unitary endpoints there is also a nuclear-norm bound
+\((8r\|V-U\|_1/[N(1-r^2)])^{1/2}\).
+At \(r=e^{-1/\sqrt N}\) the principal four-sheet kernel without
+polar correction therefore preserves this statistic up to \(o(1)\);
+the same holds for cutting the actual weak Jacobi layer with
+\(L=o(\sqrt N)\), by its elementary nuclear estimate.
+The cutoff and the explicit kernel are comparisons only.
+They do not give decay of the monitored return mean or a
+value of the full signed band.
+
 \paragraph{A two-dimensional quantum Weyl cone.}
 TRACE-752 uses the exact weighted integer sine lift and a finite
 no-wrap transfer, rather than a classical comparison. On any

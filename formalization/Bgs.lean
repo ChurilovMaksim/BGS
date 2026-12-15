@@ -440,3 +440,5 @@ import Bgs.NativePinnedCriticalSparsityGuard
 import Bgs.NativePinnedSingletonWordHoleGuard
 
 import Bgs.NativePinnedThreeChartGuard
+
+import Bgs.NativePinnedMonitoredStabilityGuard
