@@ -482,3 +482,5 @@ import Bgs.NativeAllPowerWeylStabilizerGuard
 import Bgs.NativeHalfTranslationPressureGuard
 
 import Bgs.NativeHighOrderFlatActionGuard
+
+import Bgs.DimensionWindowPressureCap

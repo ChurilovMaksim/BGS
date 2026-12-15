@@ -21855,6 +21855,34 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the unchanged fixed-coupling odd-dimensional map, with smooth odd-dimension averaging and a fixed real C_c^{2r} clock weight, higher-order action filters localize the signed primitive band at widths X^{-1+eta} for any fixed eta>0. Flat Fourier moments in each residue class give the signed soft-cell circulant operator norm estimate without a factor equal to the number of cells. The squared-tent time weight, hard cells, fixed-level statistic, signed diagonal value, and CUE limit remain outside the theorem."
+    },
+    {
+      "id": "BGS-TRACE-785",
+      "title": "Positive action measure and pressure caps in odd-dimension windows",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_dimension_window_pressure_cap.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-725",
+        "BGS-TRACE-765",
+        "BGS-TRACE-778",
+        "BGS-TRACE-783"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_dimension_window_pressure_cap/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dimension_window_pressure_cap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DimensionWindowPressureCap.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed-strength zero-character odd-dimensional map, the normalized full canonical and fixed smooth form factors obey an upper pressure cap 2P(-phi/2)/3 outside a set of odd dimensions with finite harmonic sum. Averaged positive-part bounds hold uniformly in odd-dimension windows; dyadic short-energy estimates extend to clocks below 3/(2P) times log dimension. Even auxiliary levels enter only the classical action Fourier bound. No order-one form-factor estimate, signed complement value, or CUE limit is proved."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
