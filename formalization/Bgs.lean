@@ -476,3 +476,7 @@ import Bgs.NativePinnedAllPowerReflectionGuard
 import Bgs.NativeExactFiniteRelinkingPhaseGuard
 
 import Bgs.NativeConstrainedGreenArcGuard
+
+import Bgs.NativeAllPowerWeylStabilizerGuard
+
+import Bgs.NativeHalfTranslationPressureGuard

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1078 maintained proof notes; 10 topic views; 844 core claim IDs.**
+**1080 maintained proof notes; 10 topic views; 846 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 752 |
+| proved | 754 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 876 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 878 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -423,6 +423,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform linear response in every Fourier mode, and the actual maximizing source orbit](../mathematics/fixed-map/physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208.md) | Consult proof and full ledger |
 | [All feasible separated transpositions: the whole completed union is o(N)](../mathematics/fixed-map/physical_native_all_orders_cap_completion.md) | `BGS-TRACE-612` (proved) |
 | [Exact spectral reflection exclusion for all nonzero powers](../mathematics/fixed-map/physical_native_all_power_spectral_reflection.md) | `BGS-TRACE-779` (proved) |
+| [Projective Weyl translations do not stabilize any nonzero physical power outside seven](../mathematics/fixed-map/physical_native_all_power_weyl_stabilizer.md) | `BGS-TRACE-782` (proved) |
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
 | [Two-ended Dirichlet scattering for the whole unmodified quantum evolution](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | `BGS-TRACE-511` (proved) |
 | [Short signed overlaps of anchored physical kernels (BGS-TRACE-736)](../mathematics/fixed-map/physical_native_anchored_short_overlap.md) | `BGS-TRACE-736` (proved) |
@@ -555,6 +556,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Odd-level shifts and smooth global action localization](../mathematics/fixed-map/physical_native_global_odd_level_shift_action_localization.md) | `BGS-TRACE-778` (proved) |
 | [Two compensating gates in a growing Cartesian AP aperture](../mathematics/fixed-map/physical_native_growing_ap_cartesian_degeneracies.md) | `BGS-TRACE-769` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
+| [Physical half-translation separation after odd-level action filtering](../mathematics/fixed-map/physical_native_half_translation_majorant_separation.md) | `BGS-TRACE-783` (proved) |
 | [The literal hard last wall at the integer power radius](../mathematics/fixed-map/physical_native_hard_last_wall_integer_negative.md) | `BGS-TRACE-776` (proved) |
 | [An order-one signed thin shell of the actual hard three-port class](../mathematics/fixed-map/physical_native_hard_thin_shell_order_one.md) | `BGS-TRACE-777` (proved) |
 | [Endpoint oscillation and full exterior of the hard three-port class](../mathematics/fixed-map/physical_native_hard_three_port_oscillatory_exterior.md) | `BGS-TRACE-775` (proved) |

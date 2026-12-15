@@ -21776,6 +21776,60 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the reciprocal linear arc cocycle, contracting any constrained short run gives a weighted relative successor permutation on the remaining paired long cuts. The exact phase rank depends on its cycle weight products; in full rank the paired determinant is the determinant of that relative matrix minus identity. Identical unweighted long order can give either a rank-two phase or an exact null, as explicit rational examples show. These are exact finite algebra and model limitations, not a physical Gibbs law or signed full-band estimate."
+    },
+    {
+      "id": "BGS-TRACE-782",
+      "title": "Projective Weyl translations do not stabilize any nonzero physical power outside seven",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_all_power_weyl_stabilizer.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-FM-010",
+        "BGS-FM-024",
+        "BGS-TRACE-779"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_all_power_weyl_stabilizer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_all_power_weyl_axes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllPowerWeylStabilizerGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Every nonzero power of the original odd-dimensional map at nonzero real algebraic time has trivial projective Weyl translation stabilizer, except for the fully classified dimension seven. A rank-one extreme chain covers the full seven-divisible tail without assuming simple spectra there. Finite Lean guards check the relevant Fourier axes only. There is no quantitative approximate-symmetry or signed form-factor estimate."
+    },
+    {
+      "id": "BGS-TRACE-783",
+      "title": "Physical half-translation separation after odd-level action filtering",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_half_translation_majorant_separation.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-609",
+        "BGS-TRACE-765",
+        "BGS-TRACE-778"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_half_translation_majorant_separation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_half_translation_pressure.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHalfTranslationPressureGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the prescribed fixed coupling the corrected ordered primitive pair weights and each nontrivial simultaneous bare-label half-translate have exponentially small Hellinger overlap. The result survives the pure odd-level action filter, and on odd vertical relative winding it survives the positive average of two consecutive kernels. The exact quadratic pressure coefficients and a rational remainder are checked. Grouping by this involution leaves asymptotically all complex absolute variation; no signed scalar or CUE estimate follows."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
