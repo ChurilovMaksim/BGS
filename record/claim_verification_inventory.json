@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "5b657c0d4499d649724e092dabfe6f9d082765d1",
+ "source_blob_sha": "2730e1119ec41b97b20b2c7c08ec88985631534b",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28231,6 +28231,67 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-763",
+   "title": "Trace-class limit of the complete single-step relative Weyl channel",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original fixed-strength zero-character map, the complete single-step reflection graph compression is an exact relative quantum channel. Its nonidentity part converges in operator norm to a trace-class integer-cover word operator. The finite-word linear term has norm six pi times square root of 202 divided by 25, with a quadratic remainder at the fixed kick. Macroscopic labels are controlled by an actual smooth cutoff and analytic center sublevel argument. This is not a trace-norm limit of the finite channels or a bound on the unmonitored Heisenberg form factor.",
+   "evidence": [
+    "evidence/research/20261215_pinned_relative_channel/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_reflection_graph.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedRelativeChannelGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-764",
+   "title": "Signed reflected relative-deck cutoff at half-Heisenberg clocks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original fixed-strength zero-character map and both reflected graphs, the signed aggregate of the exact hard relative-deck cutoff through exp(1.7627 j) is exponentially small for N/2 through N clocks. A smaller cutoff exp(1.71 j) also permits absolute lifted product summation. The larger estimate uses drifting Fourier characters as a mask inversion, not an ensemble. The far relative decks, complete signed quartic, and unmarked physical form factor are not evaluated.",
+   "evidence": [
+    "evidence/research/20261215_reflected_relative_decks/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_reflected_relative_decks.py",
+    "computations/verification/replay_native_drifting_bloch_decks.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedRelativeDeckGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [

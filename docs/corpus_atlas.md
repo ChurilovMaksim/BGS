@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1059 maintained proof notes; 10 topic views; 825 core claim IDs.**
+**1061 maintained proof notes; 10 topic views; 827 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 733 |
+| proved | 735 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 857 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 859 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -620,6 +620,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A superlinear-rank root sector of the physical no-meeting trace is negligible](../mathematics/fixed-map/physical_native_pinned_killed_cone.md) | `BGS-TRACE-762` (proved) |
 | [Hilbert--Schmidt stability of the physical monitored-return statistic](../mathematics/fixed-map/physical_native_pinned_monitored_stability.md) | `BGS-TRACE-761` (proved) |
 | [Escape from prescribed macroscopic slab sequences in the pinned signed sum](../mathematics/fixed-map/physical_native_pinned_open_slab_escape.md) | `BGS-TRACE-756` (proved) |
+| [A trace-class limit for the full single-step reflection channel](../mathematics/fixed-map/physical_native_pinned_relative_channel.md) | `BGS-TRACE-763` (proved) |
 | [Weak Jacobi layers and short return channels of the actual map](../mathematics/fixed-map/physical_native_pinned_return_channels.md) | `BGS-TRACE-755` (proved) |
 | [Exact word-hole determinant and the three-site threshold](../mathematics/fixed-map/physical_native_pinned_singleton_word_hole.md) | `BGS-TRACE-759` (proved) |
 | [Uniform critical-scale position anti-sparsity for every physical quasimode](../mathematics/fixed-map/physical_native_pinned_three_chart_sparsity.md) | `BGS-TRACE-760` (proved) |
@@ -692,6 +693,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform translated-chord contraction: eliminating fixed displacement sectors](../mathematics/fixed-map/physical_native_raw_translated_chord_gap.md) | `BGS-TRACE-662` (proved) |
 | [A uniform singular gap for the literal nonlinear Weyl transition](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | `BGS-TRACE-659` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
+| [A nearly natural reflected relative-deck cutoff at half-Heisenberg clocks](../mathematics/fixed-map/physical_native_reflected_relative_decks.md) | `BGS-TRACE-764` (proved) |
 | [A displaced form-factor excess as a local-law obstruction](../mathematics/fixed-map/physical_native_relative_plateau_excess.md) | `BGS-TRACE-673` (proved) |
 | [Physical exponential suppression of relinked grid-translation partners](../mathematics/fixed-map/physical_native_relinked_grid_partner_damping.md) | `BGS-TRACE-680` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |

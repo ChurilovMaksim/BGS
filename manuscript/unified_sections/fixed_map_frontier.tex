@@ -5698,3 +5698,42 @@ remove more than \(N\) explicit root labels with
 \(O((\log N)^{-1/2})\) error at actual Heisenberg times.
 This does not delete all paths that visit those labels or
 evaluate the rest of the no-meeting trace.
+
+\paragraph{The complete single-step relative channel (TRACE-763).}
+Reflect raw Weyl labels by \(R(q,p)=(q,-p)\). The doubled
+graph spanned by \(D_b\otimes D_{-b}\) is the exact relative
+matrix algebra tensored with center identity on odd dimensions.
+Compressing the actual doubled unitary adjoint to it gives a
+unital trace-preserving completely positive map \(\Phi_N\).
+After depolarization \(D_N\) is subtracted, that entire channel
+converges in operator norm on centered raw labels to a
+trace-class integer-cover limit. A positive smooth output cutoff
+and the exact center average suppress macroscopic raw chords;
+for the rest, the relative force gives one possible input per
+paired kick word and a summable trace-norm bound.
+Only two input labels contribute to the first Taylor coefficient,
+so that
+\[
+  \lim_N \|\Phi_N-D_N\|_{\mathrm{HS}\to\mathrm{HS}}
+       =\frac{6\pi\sqrt{202}}{25}\tau+O(\tau^2).
+\]
+Here \(\tau\) is the fixed physical kick before taking the
+dimension limit. The result is a compression at the two ends of
+one step, not an estimate of unmonitored Heisenberg-time channels.
+
+\paragraph{Signed reflected relative decks at half-Heisenberg times
+(TRACE-764).}
+Lift two reflected Weyl half-arms to the integer cover and denote their
+relative deck by \(d\), so the second endpoint is \(R_*x+Nd\).
+For \(j\in[N/2,N]\), the physical part selected by
+\(r(Nd)\le e^{1.7627j}\) is exponentially small after summing
+the deck coefficients with their exact zero-character signs and
+then taking absolute values over the finite endpoint pairs.
+A smaller radius \(e^{1.71 j}\) permits absolute summation before
+adding the relative deck phases. The broader signed bound uses
+an exact drifting-character Fourier inversion of the hard diamond,
+whose Wiener norm is quadratic logarithmic, together with a single
+common centered cap on the two actual arms. It is not a boundary-phase
+ensemble. The uncovered far decks still need an estimate; the
+uncut graph trace is a reflected intensity, not the complete
+signed two-half quartic or the physical form factor.
