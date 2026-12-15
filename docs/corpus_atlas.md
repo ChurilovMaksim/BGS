@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1057 maintained proof notes; 10 topic views; 823 core claim IDs.**
+**1058 maintained proof notes; 10 topic views; 824 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 731 |
+| proved | 732 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 855 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 856 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -617,6 +617,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two physical occupation profiles in the post-Heisenberg minor expansion](../mathematics/fixed-map/physical_native_pinned_fermionic_profile.md) | `BGS-TRACE-754` (proved) |
 | [Coherent fine-bin matching and a negative one-match sector for the pinned map](../mathematics/fixed-map/physical_native_pinned_fine_matching.md) | `BGS-TRACE-757` (proved) |
 | [Exactly isospectral unitary changes of the pinned kick at every admissible dimension](../mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md) | `BGS-TRACE-544` (proved) |
+| [Hilbert--Schmidt stability of the physical monitored-return statistic](../mathematics/fixed-map/physical_native_pinned_monitored_stability.md) | `BGS-TRACE-761` (proved) |
 | [Escape from prescribed macroscopic slab sequences in the pinned signed sum](../mathematics/fixed-map/physical_native_pinned_open_slab_escape.md) | `BGS-TRACE-756` (proved) |
 | [Weak Jacobi layers and short return channels of the actual map](../mathematics/fixed-map/physical_native_pinned_return_channels.md) | `BGS-TRACE-755` (proved) |
 | [Exact word-hole determinant and the three-site threshold](../mathematics/fixed-map/physical_native_pinned_singleton_word_hole.md) | `BGS-TRACE-759` (proved) |
