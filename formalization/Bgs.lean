@@ -416,3 +416,5 @@ import Bgs.NativeBareComplementTransportGuard
 import Bgs.NativeMarkedLogFrameGuard
 
 import Bgs.NativeFullPositionFrameGuard
+
+import Bgs.NativeDensePositionMaskGuard

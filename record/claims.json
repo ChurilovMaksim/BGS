@@ -20937,6 +20937,37 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the literal original map on all odd dimensions, the whole traceless position-diagonal algebra becomes orthogonal in operator norm to every shrinking adjoint spectral arc, uniformly in its center. In any physical eigenbasis the position-probability matrix differs from the uniform matrix by o(1) in operator norm, also for bases within shrinking spectral clusters. The proof uses fixed short lags followed by long-window block bounds; it does not give individual long-gap matrix flatness, relative entrywise probabilities, the full form factor, or Sine2."
+    },
+    {
+      "id": "BGS-TRACE-751",
+      "title": "Spatial testing of the actual signed distinct-primitive complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_dense_position_primitive_complement.md",
+      "dependencies": [
+        "BGS-TRACE-112",
+        "BGS-TRACE-113",
+        "BGS-TRACE-433",
+        "BGS-TRACE-481",
+        "BGS-TRACE-689",
+        "BGS-TRACE-696",
+        "BGS-TRACE-728",
+        "BGS-TRACE-750"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_dense_position_masks/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_dense_position_masks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDensePositionMaskGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At literal fixed strength in all odd dimensions the actual signed distinct-primitive complement tested on the entire position grid is the coherent positive Gram minus the explicit uniform rank-one correction, in operator norm after normalization. Outer-clock positional masks of nuclear norm O(N) are allowed. Positive same-cell and soft near-position masks of vanishing spatial mean cannot carry a fixed negative amount. No geometrical orbit-pair exclusion or estimate of the full signed scalar, CUE value, or Sine2 follows. Finite Lean and Python checks do not formalize the limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
