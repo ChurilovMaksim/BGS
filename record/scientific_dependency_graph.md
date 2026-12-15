@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**848 registered nodes; 1970 direct prerequisite edges.**
+**849 registered nodes; 1973 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -205,7 +205,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-103](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | verification-pending | `BGS-TRACE-101`, `BGS-TRACE-102` | `EXT-STANLEY-1981` | 0 |
 | [BGS-TRACE-104](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | verification-pending | None registered | None registered | 0 |
 | [BGS-TRACE-105](../mathematics/trace-bridge/cauchy_positive_source_boundary.md) | verification-pending | None registered | None registered | 0 |
-| [BGS-TRACE-106](../mathematics/fixed-map/physical_kick_trace_decay.md) | proved | None registered | None registered | 12 |
+| [BGS-TRACE-106](../mathematics/fixed-map/physical_kick_trace_decay.md) | proved | None registered | None registered | 13 |
 | [BGS-TRACE-107](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-108](../mathematics/fixed-map/coordinate_return_quartic.md) | proved | None registered | None registered | 2 |
 | [BGS-TRACE-109](../mathematics/fixed-map/inserted_trace_coboundary.md) | proved | None registered | None registered | 2 |
@@ -748,7 +748,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-667](../mathematics/fixed-map/physical_native_raw_chord_colored_ginibre.md) | proved | `BGS-TRACE-659`, `BGS-TRACE-662`, `BGS-TRACE-665` | None registered | 1 |
 | [BGS-TRACE-668](../mathematics/fixed-map/physical_native_raw_position_ginibre_blocks.md) | proved | `BGS-FM-021`, `BGS-TRACE-447`, `BGS-TRACE-667` | None registered | 0 |
 | [BGS-TRACE-671](../mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md) | proved | `BGS-TRACE-109`, `BGS-TRACE-664` | None registered | 11 |
-| [BGS-TRACE-672](../mathematics/fixed-map/physical_native_plateau_deficit_7power.md) | proved | `BGS-TRACE-671` | None registered | 8 |
+| [BGS-TRACE-672](../mathematics/fixed-map/physical_native_plateau_deficit_7power.md) | proved | `BGS-TRACE-671` | None registered | 9 |
 | [BGS-TRACE-673](../mathematics/fixed-map/physical_native_relative_plateau_excess.md) | proved | `BGS-TRACE-672` | None registered | 2 |
 | [BGS-TRACE-674](../mathematics/fixed-map/physical_native_7power_protected_turn.md) | proved | `BGS-TRACE-672`, `BGS-TRACE-673` | None registered | 4 |
 | [BGS-TRACE-675](../mathematics/fixed-map/physical_native_7power_full_cotangent_conditional.md) | proved | `BGS-TRACE-674` | `EXT-POPESCU-2023` | 0 |
@@ -841,7 +841,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-762](../mathematics/fixed-map/physical_native_pinned_killed_cone.md) | proved | `BGS-TRACE-690`, `BGS-TRACE-752` | None registered | 0 |
 | [BGS-TRACE-763](../mathematics/fixed-map/physical_native_pinned_relative_channel.md) | proved | `BGS-FM-001`, `BGS-TRACE-496` | None registered | 0 |
 | [BGS-TRACE-764](../mathematics/fixed-map/physical_native_reflected_relative_decks.md) | proved | `BGS-TRACE-496`, `BGS-TRACE-500`, `BGS-TRACE-501` | None registered | 0 |
-| [BGS-TRACE-765](../mathematics/fixed-map/physical_native_corrected_prequantum_bridge.md) | proved | `BGS-FM-001`, `BGS-TRACE-106`, `BGS-TRACE-115`, `BGS-TRACE-116` | None registered | 12 |
+| [BGS-TRACE-765](../mathematics/fixed-map/physical_native_corrected_prequantum_bridge.md) | proved | `BGS-FM-001`, `BGS-TRACE-106`, `BGS-TRACE-115`, `BGS-TRACE-116` | None registered | 13 |
 | [BGS-TRACE-766](../mathematics/fixed-map/physical_native_corrected_prequantum_marked.md) | proved | `BGS-TRACE-115`, `BGS-TRACE-501`, `BGS-TRACE-747`, `BGS-TRACE-765` | None registered | 1 |
 | [BGS-TRACE-767](../mathematics/fixed-map/physical_native_corrected_crossed_chord_ward.md) | proved | `BGS-TRACE-765`, `BGS-TRACE-766` | None registered | 0 |
 | [BGS-TRACE-768](../mathematics/fixed-map/physical_native_negative_ap_relinked_primitive_family.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-112`, `BGS-TRACE-115`, `BGS-TRACE-594`, `BGS-TRACE-599`, `BGS-TRACE-765` | None registered | 7 |
@@ -862,3 +862,4 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-783](../mathematics/fixed-map/physical_native_half_translation_majorant_separation.md) | proved | `BGS-FM-001`, `BGS-TRACE-609`, `BGS-TRACE-765`, `BGS-TRACE-778` | None registered | 1 |
 | [BGS-TRACE-784](../mathematics/fixed-map/physical_native_high_order_flat_action_filters.md) | proved | `BGS-TRACE-765`, `BGS-TRACE-778` | None registered | 0 |
 | [BGS-TRACE-785](../mathematics/fixed-map/physical_native_dimension_window_pressure_cap.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-725`, `BGS-TRACE-765`, `BGS-TRACE-778`, `BGS-TRACE-783` | None registered | 0 |
+| [BGS-TRACE-786](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-672`, `BGS-TRACE-765` | None registered | 0 |

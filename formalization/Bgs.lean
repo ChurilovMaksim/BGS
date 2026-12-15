@@ -484,3 +484,5 @@ import Bgs.NativeHalfTranslationPressureGuard
 import Bgs.NativeHighOrderFlatActionGuard
 
 import Bgs.DimensionWindowPressureCap
+
+import Bgs.Native41PowerFiniteWindow

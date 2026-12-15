@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "2bc56f538f3e1dd7d900b4ccde8da10a4d80c82a",
+ "source_blob_sha": "7938d9895984bcf69bb00fd35befe07aa5cfe924",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28915,6 +28915,36 @@
    ],
    "formalization": [
     "formalization/Bgs/DimensionWindowPressureCap.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-786",
+   "title": "Opposite finite physical comparisons on the 41-power tower",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "At the original fixed strength and zero character on each of the 25 specified dimensions N=41^n, the full canonical squared-tent form factor exceeds 20 against finite CUE below 3, while one fixed smooth post-Heisenberg weight gives a form factor below 1/3 against finite CUE at least 40/41. Exact chronological last-mark counting saves the endpoint divisor but leaves exponential dependence on tau N squared. This is finite, not an infinite-subsequence or weak-limit comparison.",
+   "evidence": [
+    "evidence/research/20261215_41power_two_clock_weights/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_41power_two_clock_weights.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/Native41PowerFiniteWindow.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
