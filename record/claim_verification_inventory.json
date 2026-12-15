@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "41ddaaba023d3f0bf09bc9362d838d11eaefc5b1",
+ "source_blob_sha": "b2e9a41d085b2e61133d10581195321e623f3939",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28675,6 +28675,126 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeHardThinShellOrderOneGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-778",
+   "title": "A global smooth odd-level action filter for distinct primitive pairs",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "At the literal fixed map, even integer shifts of the odd quantization level mark the exact unmarked action difference while leaving the first scalar correction coefficient fixed. In a smooth dyadic odd-level average the full different-primitive signed band is retained to additive o(1) by the normalized Fejér filter f_K(2 Delta A), K=o(sqrt(X log X)). The aliases are the integer and half-integer action differences. This is a smooth signed test, not a hard cutoff, an unaveraged claim, or a value for the retained residual.",
+   "evidence": [
+    "evidence/research/20261215_global_odd_level_shift_action_localization/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_global_odd_level_shift_action_localization.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeGlobalOddLevelShiftGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-779",
+   "title": "No projective spectral reflection at any actual nonzero power outside seven",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For every odd N≥3 except N=7, every actual nonzero power of exp(it A_N) M_N at nonzero real algebraic t has no projective spectral reflection. The exact N=7 clock powers do have a reflection. The proof uses the centered cubic and two extreme flags away from the seven-divisible tail, and a single simple negative extremum with a nonvanishing cat matrix element on that tail. This does not exclude the ordinary spectral-basis antiunitary reversor or give a quantitative gap, universality class, or form-factor value.",
+   "evidence": [
+    "evidence/research/20261215_all_power_spectral_reflection/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_all_power_reflection_cubic.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedAllPowerReflectionGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-780",
+   "title": "Exact finite-track relinking phase and stable-run endpoint contraction",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For every admitted genuine close-tracking relinking of the literal fixed map, with one common lifted product chart per directed zero-winding cut cycle, nonswitch comparison transports cancel exactly. The true-shadow action has two equivalent one-coordinate row formulas, and its orbit determinant is given by the exact unstable branch products. On a validated product strip each contiguous source arc run telescopes to stable endpoint rows plus a stable-independent constant. No all-pair representation, winding removal, signed covariance estimate, or fixed-map form-factor limit is claimed.",
+   "evidence": [
+    "evidence/research/20261215_exact_finite_relinking_phase/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_nonlinear_chart_seam_identity.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeExactFiniteRelinkingPhaseGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-781",
+   "title": "Weighted short-arc Green contraction of the exact reciprocal linear phase",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the reciprocal linear arc cocycle, contracting any constrained short run gives a weighted relative successor permutation on the remaining paired long cuts. The exact phase rank depends on its cycle weight products; in full rank the paired determinant is the determinant of that relative matrix minus identity. Identical unweighted long order can give either a rank-two phase or an exact null, as explicit rational examples show. These are exact finite algebra and model limitations, not a physical Gibbs law or signed full-band estimate.",
+   "evidence": [
+    "evidence/research/20261215_abstract_constrained_green_arcs/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_constrained_green_arc_compression.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeConstrainedGreenArcGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
