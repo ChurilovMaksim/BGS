@@ -2531,3 +2531,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 15 December 2026: positive action measure and dimension-window pressure
 
 **TRACE-785.** For the original fixed-strength zero-character odd-dimensional map, the normalized full canonical and fixed smooth form factors obey an upper pressure cap 2P(-phi/2)/3 outside a set of odd dimensions with finite harmonic sum. Averaged positive-part bounds hold uniformly in odd-dimension windows; dyadic short-energy estimates extend to clocks below 3/(2P) times log dimension. Even auxiliary levels enter only the classical action Fourier bound. No order-one form-factor estimate, signed complement value, or CUE limit is proved. [Proof](../mathematics/fixed-map/physical_native_dimension_window_pressure_cap.md).
+
+### 15 December 2026: opposite finite physical clock tests on 41-power levels
+
+**TRACE-786.** At the original fixed strength and zero character on each of the 25 specified dimensions N=41^n, the full canonical squared-tent form factor exceeds 20 against finite CUE below 3, while one fixed smooth post-Heisenberg weight gives a form factor below 1/3 against finite CUE at least 40/41. Exact chronological last-mark counting saves the endpoint divisor but leaves exponential dependence on tau N squared. This is finite, not an infinite-subsequence or weak-limit comparison. [Proof](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md).
