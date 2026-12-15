@@ -480,3 +480,5 @@ import Bgs.NativeConstrainedGreenArcGuard
 import Bgs.NativeAllPowerWeylStabilizerGuard
 
 import Bgs.NativeHalfTranslationPressureGuard
+
+import Bgs.NativeHighOrderFlatActionGuard

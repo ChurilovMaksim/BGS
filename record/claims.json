@@ -21830,6 +21830,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At the prescribed fixed coupling the corrected ordered primitive pair weights and each nontrivial simultaneous bare-label half-translate have exponentially small Hellinger overlap. The result survives the pure odd-level action filter, and on odd vertical relative winding it survives the positive average of two consecutive kernels. The exact quadratic pressure coefficients and a rational remainder are checked. Grouping by this involution leaves asymptotically all complex absolute variation; no signed scalar or CUE estimate follows."
+    },
+    {
+      "id": "BGS-TRACE-784",
+      "title": "Higher-order flat action filters on fixed smooth Heisenberg clock tests",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_high_order_flat_action_filters.md",
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-778"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261215_high_order_flat_action_filters/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_high_order_flat_action_filters.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHighOrderFlatActionGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the unchanged fixed-coupling odd-dimensional map, with smooth odd-dimension averaging and a fixed real C_c^{2r} clock weight, higher-order action filters localize the signed primitive band at widths X^{-1+eta} for any fixed eta>0. Flat Fourier moments in each residue class give the signed soft-cell circulant operator norm estimate without a factor equal to the number of cells. The squared-tent time weight, hard cells, fixed-level statistic, signed diagonal value, and CUE limit remain outside the theorem."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
