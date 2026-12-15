@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1083 maintained proof notes; 10 topic views; 849 core claim IDs.**
+**1084 maintained proof notes; 10 topic views; 850 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 757 |
+| proved | 758 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 881 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 882 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -772,6 +772,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Once-counting unequal physical short links in the annular section](../mathematics/fixed-map/physical_native_two_short_once_counting.md) | `BGS-TRACE-596` (proved) |
 | [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
+| [Uniform mixed trace cancellation and coherent return deletion](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md) | `BGS-TRACE-787` (proved) |
 | [Weak Sine₂ requires polynomial signed mass at a single critical winding blank (BGS-TRACE-740)](../mathematics/fixed-map/physical_native_unmarked_deck_planck_test.md) | `BGS-TRACE-740` (proved) |
 | [The first quantum defect between q turns and one turn: a nonzero fourth pressure coefficient](../mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md) | `BGS-TRACE-648` (proved) |
 | [Complete-band orientation: the inverse-kick odd response survives all clocks](../mathematics/fixed-map/physical_native_weak_kick_complete_orientation.md) | Consult proof and full ledger |
