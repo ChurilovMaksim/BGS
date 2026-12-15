@@ -1,0 +1,9 @@
+# Finite verification: endpoint oscillation and fixed-radius signs
+
+The analytic addendum uses the exact hard-section integral, the physical transfer for the original pinned amplitudes, and the prior total-band bound. No numerical sign sampling of finite-\(N\) BGS, density estimate for subsequences, or \(O(1)\) spectral conclusion is part of this receipt.
+
+The fail-closed exact rational replay evaluates 50 harmonic/cosine terms at each of 21 nodes on \([1/6,1/5]\). At \(K=25\), the maximum is at the final node and is strictly below \(-284465/10^8\); the geometric tail is less than \(3\cdot10^{-22}\). The \(3/5\) derivative bound and half grid spacing add at most \(1/2000\). The exact uniform bound is therefore \(I(L,25)<-23/10000\). For \(K=1\) the elementary cosine lower enclosure is \(389/720>1/2\). The optimized rational prefactor is also checked after removing the common Fourier factor. Ordinary and optimized Python runs give identical stdout SHA-256 d98636b84456e764bb1fb56b5df0783c4ddb845d0fdfbc833d5b0c49843ad5b5.
+
+Direct Lean 4.33.1 compilation of the Std-only guard checks the cosine margin, cleared geometric tail, grid halo and net negativity arithmetic, and optimized prefactor. The grid evaluations are independently exact rational Python, not Lean. Replay SHA-256 a46f295f92b9b47810dfc6a0ca520fbb8aed5175c3e1995e7d0a8b15973549a5; Lean guard SHA-256 0f6517d04da9777761dc034fc017f3eaaaf1f395fa7bc8f755abbdf435eb31bf. No manuscript build or full local Lake run is part of this isolated insert.
+
+[Proof](../../../mathematics/fixed-map/physical_native_hard_three_port_oscillatory_exterior.md) · [Python replay](../../../computations/verification/replay_native_hard_three_port_fixed_radius_sign.py) · [Finite Lean guard](../../../formalization/Bgs/NativeHardThreePortFixedRadiusGuard.lean).

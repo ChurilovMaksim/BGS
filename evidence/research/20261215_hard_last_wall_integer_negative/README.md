@@ -1,0 +1,11 @@
+# Finite verification: literal integer-radius hard last wall
+
+The analytic proof uses the actual fixed-\(\tau\) complex unstable plaque contraction, a local single-step jet with leafwise Cauchy bounds, and a phase-wall average. The finite work checks the literal Fourier coefficients, the dominance margin, and the integer scale algebra. It does not formalize the complex graph transform, the oscillatory decay, or physical asymptotics. No finite-dimensional spectral sign is inferred.
+
+The exact replay reconstructs the ordinary midpoint kick by convolution in Gaussian rationals, checks the cancellation of the horizontal sine contribution at the frequency \(7\), and verifies the shifted vertical coefficients using the squared rational magnitude of the unit phase. For the six other horizontal and five vertical magnitude groups it checks the exact normalized derivative envelope \(165792/960400=10362/60025<.174\), using the third power for total raw frequency at most seven and the fourth otherwise. The dominant derivative margin is rigorously \(>.46\). The replay also makes 20 exact hundredth-root boundary checks (at neighboring integers around perfect hundredth powers), verifies the rounded-scale error exponents \(163/200,159/200<196/200\), and the upper-wall rational prefactor apart from \(\pi^{-2}\).
+
+Ordinary and optimized Python runs of the fail-closed replay have identical stdout SHA-256 175a7e1dce4d1e80ac346b160213d25299f65449d0d52bf36a213f23daa8ca49. The Std-only guard compiles directly in pinned Lean 4.33.1 and checks the cleared rational envelope, derivative margin, power separation, and upper endpoint arithmetic. Replay SHA-256 6b93f6049a4ad8515d3ca73222cdf594d2bf2458793f48bcf4fc3fcc5afb739f; Lean guard SHA-256 8dc7b664ef217043ad9ff053af7d1bde5bd9dbd96afa0e97bb78697a8ade891c. No full local Lake or manuscript rebuild is part of this isolated insert.
+
+[Proof](../../../mathematics/fixed-map/physical_native_hard_last_wall_integer_negative.md) · [Python replay](../../../computations/verification/replay_native_hard_last_wall_integer_negative.py) · [Finite Lean guard](../../../formalization/Bgs/NativeHardLastWallIntegerGuard.lean).
+
+The same analytic wall calculation covers rounded logarithmic radii in §5 of the proof. No new finite computation is claimed for that extension.
