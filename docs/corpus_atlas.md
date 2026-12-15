@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1068 maintained proof notes; 10 topic views; 834 core claim IDs.**
+**1074 maintained proof notes; 10 topic views; 840 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 742 |
+| proved | 748 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 866 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 872 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -450,6 +450,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A uniform inverse-dimension kick window and an effective fourth-moment mixing clock](../mathematics/fixed-map/physical_native_bloch_uniform_fourth_mixing.md) | `BGS-TRACE-527` (proved) |
 | [A full signed path Ward identity with exact Pell fibers](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | `BGS-TRACE-471` (proved) |
 | [The nontrivial native Heisenberg return requires many integer-force discrepancies larger than 20,000](../mathematics/fixed-map/physical_native_bounded_integer_force_escape.md) | `BGS-TRACE-478` (proved) |
+| [Canonical comparable three-port relinkings: exact slide weights and signed cancellation](../mathematics/fixed-map/physical_native_canonical_comparable_relinking.md) | `BGS-TRACE-772` (proved) |
+| [A canonical smooth umbrella for all quantum-close three-port unstable orderings](../mathematics/fixed-map/physical_native_canonical_three_port_all_quantum_close_ratios.md) | `BGS-TRACE-773` (proved) |
 | [Geometric beam support and dual Hilbert--Schmidt unitarity do not determine the pinned trace](../mathematics/fixed-map/physical_native_centered_beam_information_boundary.md) | `BGS-TRACE-512` (proved) |
 | [Full centered Weyl data force the physical clock band](../mathematics/fixed-map/physical_native_centered_clock_consistency.md) | `BGS-TRACE-689` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
@@ -539,6 +541,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Four physical Dirichlet sheets: depolarization in the integer sheet and uniform domination in all labels](../mathematics/fixed-map/physical_native_four_sheet_principal_channel.md) | `BGS-TRACE-505` (proved) |
 | [Signed cancellation for four separated links in a fixed classical half-density cell](../mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md) | `BGS-TRACE-599` (proved) |
 | [Extensive affine hard-aperture compensation with free macroscopic gaps](../mathematics/fixed-map/physical_native_free_time_hard_aperture_extensive_compensation.md) | `BGS-TRACE-771` (proved) |
+| [The complete hard local three-port class is subextensive](../mathematics/fixed-map/physical_native_full_hard_quantum_close_three_port_section.md) | `BGS-TRACE-774` (proved) |
 | [The full position-diagonal frame at the literal kick](../mathematics/fixed-map/physical_native_full_position_frame.md) | `BGS-TRACE-750` (proved) |
 | [Pressure-typical orbit pairs. XIV: the cost of full support and the absolute-scale obstruction for conditional phase tests](../mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) | `BGS-TRACE-628` (proved) |
 | [The exact exponential rate of positive Gabor path variation in each native periodic tube](../mathematics/fixed-map/physical_native_gabor_absolute_obstruction.md) | `BGS-TRACE-572` (proved) |
@@ -548,6 +551,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A general finite-band toral-kick criterion for a two-generator adjoint gap](../mathematics/fixed-map/physical_native_generic_two_generator_gap.md) | Consult proof and full ledger |
 | [Two compensating gates in a growing Cartesian AP aperture](../mathematics/fixed-map/physical_native_growing_ap_cartesian_degeneracies.md) | `BGS-TRACE-769` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
+| [The literal hard last wall at the integer power radius](../mathematics/fixed-map/physical_native_hard_last_wall_integer_negative.md) | `BGS-TRACE-776` (proved) |
+| [An order-one signed thin shell of the actual hard three-port class](../mathematics/fixed-map/physical_native_hard_thin_shell_order_one.md) | `BGS-TRACE-777` (proved) |
+| [Endpoint oscillation and full exterior of the hard three-port class](../mathematics/fixed-map/physical_native_hard_three_port_oscillatory_exterior.md) | `BGS-TRACE-775` (proved) |
 | [Actual weak-bond multiple encounters disappear at every Heisenberg clock](../mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md) | `BGS-TRACE-543` (proved) |
 | [Exact harmonic expansion for the unpadded three-cycle kernel](../mathematics/fixed-map/physical_native_hexagon_canonical_cycle_kernel.md) | Consult proof and full ledger |
 | [The native form-factor Fourier power is at zero or maximal occupation discrepancy](../mathematics/fixed-map/physical_native_high_charge_fourier_power.md) | `BGS-TRACE-454` (proved) |

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**834 registered claims: 742 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**840 registered claims: 748 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (725 claims)
+### TRACE family (731 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1960,5 +1960,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-769` | **PROVED** | Compensating gates in a growing AP-relinked primitive box |
 | `BGS-TRACE-770` | **PROVED** | Intrinsic smooth cancellation for free-time three-port relinking |
 | `BGS-TRACE-771` | **PROVED** | Extensive compensation in free-time hard three-port apertures |
+| `BGS-TRACE-772` | **PROVED** | Canonical smooth weights for comparable three-port relinkings |
+| `BGS-TRACE-773` | **PROVED** | A canonical smooth aperture for all close three-port gap ratios |
+| `BGS-TRACE-774` | **PROVED** | The complete hard local three-port class is subextensive |
+| `BGS-TRACE-775` | **PROVED** | Hard three-port endpoint oscillation and full exterior signs |
+| `BGS-TRACE-776` | **PROVED** | A negative literal hard last wall at rounded radii |
+| `BGS-TRACE-777` | **PROVED** | An order-one signed thin shell of actual hard three-port pairs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,0 +1,11 @@
+# Finite verification: actual hard three-port thin shell
+
+The proof proves an order-one limit for the difference of two nested descending hard classes of actual physical pairs, using the literal lower-wall estimate. The finite work checks the mask and flat-coordinate algebra and a scalar coefficient. It does not formalize the dynamical shadow, physical transfer, plaque averaging, or the limiting theorem.
+
+- **Exact rational local masks:** 31,104 cases compare the two-branch shell condition at the larger last section against subtraction of the unchanged and moved last sections. Of these, 21,384 have explicit input on one or more equality faces. The replay checks 4,860 lost old cuts successfully moved by exactly one step. Expansion factors at the previous, current, and next dates vary independently, and both equal threshold and next-date membership conventions are checked. The volume and flat phase are exactly preserved by the common slide in each case.
+- **Exact rational coefficient:** 90 monomial checks verify the endpoint differentiation algebra. An exact alternating-series Machin enclosure of \(\pi\) gives \(0.00667518432 < 6C_*/\pi^2 < 0.00667518433\) for the \(\alpha=1\) magnitude. This is a scalar enclosure, not a finite-\(N\) spectral computation.
+- **Pinned finite Lean:** Lean 4.33.1 compiled the Std-only guard directly. It checks ordered moved-section inequalities, disjoint mask placement, finite subtraction algebra, the squared radius increment, and the cleared normalization sign/factor. No continuum integral or wall averaging is formalized.
+
+The fail-closed replay gives identical stdout with **python -B** and **python -B -OO**, SHA-256 020be13db1d8c9f8555b27255d88d623e1039527ad9b52f96d6d1c27182ae0c2. Replay SHA-256 738ad053f6434df778b8814f9adca913da7e67c9648272acf7ef658c2b739ae6; Lean guard SHA-256 67119db1cba100b253e052745babc1211cf593548565ccdd35c667d6097581da. No full local Lake or manuscript rebuild is part of this isolated insert.
+
+[Proof](../../../mathematics/fixed-map/physical_native_hard_thin_shell_order_one.md) · [Python replay](../../../computations/verification/replay_native_hard_thin_shell_order_one.py) · [Finite Lean guard](../../../formalization/Bgs/NativeHardThinShellOrderOneGuard.lean).

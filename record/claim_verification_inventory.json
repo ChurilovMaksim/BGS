@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "8f3aada6513be3658caf89f3898894b4fccf58ac",
+ "source_blob_sha": "41ddaaba023d3f0bf09bc9362d838d11eaefc5b1",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28495,6 +28495,186 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeFreeTimeApertureGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-772",
+   "title": "Canonical smooth weights for comparable three-port relinkings",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal unmarked fixed map with two independent macroscopic clock gaps, homogeneous conditional references flatten both half-density factors and yield exact pair-level slide weights in the comparable positive unstable-gap branch. The nonnegative smooth invariant selection has signed mass O(N^-41/200), absolute mass of order N^(26/25), and each positive and negative real mass equals the complex modulus mass divided by pi up to the signed error scale. This is not a hard window or a full form-factor estimate.",
+   "evidence": [
+    "evidence/research/20261215_canonical_comparable_relinking/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_canonical_comparable_relinking.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCanonicalComparableRelinkingGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-773",
+   "title": "A canonical smooth aperture for all close three-port gap ratios",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the same actual unmarked pair family, dynamically extended covariant density permits polynomially skew gaps and both unstable orderings after pair orientation. The exact flattened volume is delta^4 dP/P dy dz1 dz2. Smooth invariant weights equal one in an eligible inner close class apart from separate raw span and ratio collars of absolute o(1). The signed O(N^-41/200) bound applies to the whole smooth selection, not the hard inner set, the full band, or CUE.",
+   "evidence": [
+    "evidence/research/20261215_canonical_three_port_all_quantum_close_ratios/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_canonical_three_port_all_ratios.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeCanonicalThreePortAllRatiosGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-774",
+   "title": "The complete hard local three-port class is subextensive",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "In the same timing box the complete hard local actual pair set is counted at its last unstable date. The exact stable hexagon transform bounds the signed canonical contribution by O(delta^-2 log(2+N delta^2)+N^4 delta^(13/2))=o(N) for delta=N^-gamma and 6/13<gamma<1/2. At gamma=8/17 the upper bound is O(N^(16/17) log N) and the complex modulus mass has an explicit leading term of order N^(19/17). Both physical unmarked amplitude versions are covered; neither O(1) nor a spectral limit is asserted.",
+   "evidence": [
+    "evidence/research/20261215_full_hard_quantum_close_three_port/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_full_hard_three_port.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeFullHardThreePortGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-775",
+   "title": "Hard three-port endpoint oscillation and full exterior signs",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "The actual hard class has both signs at order N^(16/17) log N on infinite odd subsequences at the optimized exact scale. At unrounded R=(log N)^(1/4) it and the entire distinct-primitive exterior have opposite leading oscillatory terms, with witnesses of both signs of size N log log N/sqrt(log N) and no density assertion. At fixed K=1 and K=25 the hard class has respectively positive and negative extensive limits and its full exterior the opposite limits. The finite rational certificate concerns the limiting flat scalar integral. No order-one spectral value is proved.",
+   "evidence": [
+    "evidence/research/20261215_hard_three_port_oscillatory_exterior/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_hard_three_port_fixed_radius_sign.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeHardThreePortFixedRadiusGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-776",
+   "title": "A negative literal hard last wall at rounded radii",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "The true unstable plaque of the literal map is analytic along each local leaf and its exact lower hard-wall oscillation has polynomial area decay at fixed coupling. At R=floor(N^(1/100)) the unweighted hard class is asymptotic to -3 C_*/(4 pi^2) N/R^2 and the full distinct-primitive exterior has the corresponding positive normalized liminf only. At R=floor((log N)^(1/4)) the same negative coefficient and the exactly opposite positive full-exterior coefficient hold as asymptotics. Rounding fixes the upper phase; no unrounded sign or order-one spectral claim is made.",
+   "evidence": [
+    "evidence/research/20261215_hard_last_wall_integer_negative/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_hard_last_wall_integer_negative.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeHardLastWallIntegerGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-777",
+   "title": "An order-one signed thin shell of actual hard three-port pairs",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal descending hard pair sets with common free timing and K=2 pi floor((log N)^(1/4))^2+theta_0, increasing delta=sqrt(K/(2 pi N)) by the relative amount alpha/(N log K) gives a genuine nested unweighted shell of signed limit -6 C_* alpha cos(theta_0)/pi^2. The actual entire distinct-primitive exteriors change by the exact opposite difference. It does not evaluate either full exterior individually, the whole form factor, or its CUE value.",
+   "evidence": [
+    "evidence/research/20261215_hard_thin_shell_order_one/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_native_hard_thin_shell_order_one.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeHardThinShellOrderOneGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

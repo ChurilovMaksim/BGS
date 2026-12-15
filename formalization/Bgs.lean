@@ -456,3 +456,15 @@ import Bgs.NativeApRelinkGuard
 import Bgs.NativeApGrowingGateGuard
 
 import Bgs.NativeFreeTimeApertureGuard
+
+import Bgs.NativeCanonicalComparableRelinkingGuard
+
+import Bgs.NativeCanonicalThreePortAllRatiosGuard
+
+import Bgs.NativeFullHardThreePortGuard
+
+import Bgs.NativeHardThreePortFixedRadiusGuard
+
+import Bgs.NativeHardLastWallIntegerGuard
+
+import Bgs.NativeHardThinShellOrderOneGuard
