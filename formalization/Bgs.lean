@@ -450,3 +450,9 @@ import Bgs.NativePinnedRelativeChannelGuard
 import Bgs.NativePinnedRelativeDeckGuard
 
 import Bgs.NativePinnedCorrectedTraceGuard
+
+import Bgs.NativeApRelinkGuard
+
+import Bgs.NativeApGrowingGateGuard
+
+import Bgs.NativeFreeTimeApertureGuard
