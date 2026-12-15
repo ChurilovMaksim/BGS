@@ -448,3 +448,5 @@ import Bgs.NativePinnedKilledConeGuard
 import Bgs.NativePinnedRelativeChannelGuard
 
 import Bgs.NativePinnedRelativeDeckGuard
+
+import Bgs.NativePinnedCorrectedTraceGuard

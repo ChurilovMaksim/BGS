@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1061 maintained proof notes; 10 topic views; 827 core claim IDs.**
+**1064 maintained proof notes; 10 topic views; 830 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 735 |
+| proved | 738 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 859 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 862 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -461,6 +461,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact coordinate monomial rigidity at every nonzero algebraic kick](../mathematics/fixed-map/physical_native_coordinate_monomial_rigidity.md) | `BGS-TRACE-455` (proved) |
 | [One native-coordinate preparation reads the fixed microscopic spectral law without a comparison map](../mathematics/fixed-map/physical_native_coordinate_single_state_bridge.md) | `BGS-TRACE-433` (proved) |
 | [The true coordinate-shadow measure is exponentially close to the rooted winding autocorrelation](../mathematics/fixed-map/physical_native_coordinate_winding_shadow_bridge.md) | `BGS-TRACE-486` (proved) |
+| [Corrected crossed-quartic Ward localization at the actual midpoint chord](../mathematics/fixed-map/physical_native_corrected_crossed_chord_ward.md) | `BGS-TRACE-767` (proved) |
+| [An explicit corrected analytic lift for the physical trace](../mathematics/fixed-map/physical_native_corrected_prequantum_bridge.md) | `BGS-TRACE-765` (proved) |
+| [BGS: corrected orbit trace with raw Weyl marks](../mathematics/fixed-map/physical_native_corrected_prequantum_marked.md) | `BGS-TRACE-766` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [Short-gap matching and the pair mass of characteristic roots (BGS-TRACE-726)](../mathematics/fixed-map/physical_native_critical_short_gap_matching.md) | `BGS-TRACE-726` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |

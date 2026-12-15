@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**827 registered claims: 735 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**830 registered claims: 738 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (718 claims)
+### TRACE family (721 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1953,5 +1953,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-762` | **PROVED** | Heisenberg-band deletion of a superlinear-rank no-meeting root sector |
 | `BGS-TRACE-763` | **PROVED** | Trace-class limit of the complete single-step relative Weyl channel |
 | `BGS-TRACE-764` | **PROVED** | Signed reflected relative-deck cutoff at half-Heisenberg clocks |
+| `BGS-TRACE-765` | **PROVED** | An explicit corrected analytic band for the actual physical trace |
+| `BGS-TRACE-766` | **PROVED** | Corrected periodic traces with arbitrary fixed Weyl marks |
+| `BGS-TRACE-767` | **PROVED** | Fixed smooth Ward localization for actual crossed midpoint chords |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "2730e1119ec41b97b20b2c7c08ec88985631534b",
+ "source_blob_sha": "dd9c40136b965120d205644f63f1e691de7e1715",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28298,6 +28298,93 @@
     "analytic_proof",
     "finite_control",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-765",
+   "title": "An explicit corrected analytic band for the actual physical trace",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the unchanged fixed-strength zero-character map on odd dimensions, an explicit finite contracting analytic lift with a nontrivial unit-modulus periodic phase correction has a rank-N outer band identified with the physical propagator to O(N^-2) operator norm by a uniformly conditioned similarity. The corrected orbit sum transfers the squared-tent energy with additive o(1). TRACE-113 already supplied an all-clock formula with an implicit graph scalar. The unmarked form factor, the CUE limit and its value are not evaluated.",
+   "evidence": [
+    "evidence/research/20261215_corrected_prequantum/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_corrected_prequantum_feedback.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedCorrectedTraceGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-766",
+   "title": "Corrected periodic traces with arbitrary fixed Weyl marks",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the unchanged fixed-strength zero-character map, finitely many raw Weyl marks of arbitrary labels and gaps have a uniform corrected periodic trace formula. At macroscopic clocks the joint single-mark Weyl vector error is O(N^-1) in normalized Hilbert-Schmidt coordinates, which transfers the specified complete signed crossed diagonal with additive o(1). This does not evaluate that diagonal or the unmarked form factor.",
+   "evidence": [
+    "evidence/research/20261215_corrected_prequantum/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_corrected_prequantum_marks.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativePinnedCorrectedTraceGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-767",
+   "title": "Fixed smooth Ward localization for actual crossed midpoint chords",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the corrected periodic representation of the unchanged fixed-strength zero-character crossed quartic, a fixed Gevrey test with Fourier exponent larger than two thirds acts by its value at zero up to additive o(1) over canonical clocks. Fixed cutoffs away from the actual midpoint chord resonance therefore cancel collectively. No shrinking or hard bare-deck cutoff, resonant value, or unmarked form-factor limit is proved.",
+   "evidence": [
+    "evidence/research/20261215_corrected_prequantum/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/replay_corrected_prequantum_marks.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
