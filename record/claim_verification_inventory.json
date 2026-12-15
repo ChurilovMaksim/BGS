@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "db33f5fd862d69cd6f5ecf16f105de3d60b7322e",
+ "source_blob_sha": "abdbe093a4bf69d9c53da57b38dc5699c797850c",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28975,6 +28975,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeMixedReturnFiniteGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-788",
+   "title": "Affine transversality with squeezed torus packets",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "The physical nonlinear classical map has a uniform shifted mismatch sublevel bound against every integer symplectic affine map at every positive physical clock. On original odd-dimensional fixed-strength quantum levels, exact periodized squeezed packets yield power decay of externally Weyl-marked overlap against modular metaplectics when 8^j times the square root of the linear norm is at most N^(1/2-epsilon). This separates operators, not spectra; internal marks, Heisenberg-time signed traces and the CUE limit are not estimated.",
+   "evidence": [
+    "evidence/research/20261215_affine_transversality_squeezed_packets/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_affine_squeezed_packets.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeSqueezedAffinePacketGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

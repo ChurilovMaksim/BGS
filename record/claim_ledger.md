@@ -2539,3 +2539,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 15 December 2026: uniform mixed returns and coherent deletion
 
 **TRACE-787.** The original fixed-strength odd-dimensional map has a uniform classical torus-mismatch sublevel bound at every positive clock, implying power decay of arbitrary externally Weyl-marked mixed physical-bare traces through a fixed logarithmic window. For high-return 41-power clocks one can excise short endpoint returns and, independently in the Schatten supertrace, all visits to one Weyl algebra with additive o(1) squared-band error in the stated range. The residual signed trace, smaller-return clocks, internal marks and CUE limit are not estimated. [Proof](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md).
+
+### 15 December 2026: affine transversality and squeezed packet comparison
+
+**TRACE-788.** The physical nonlinear classical map has a uniform shifted mismatch sublevel bound against every integer symplectic affine map at every positive physical clock. On original odd-dimensional fixed-strength quantum levels, exact periodized squeezed packets yield power decay of externally Weyl-marked overlap against modular metaplectics when 8^j times the square root of the linear norm is at most N^(1/2-epsilon). This separates operators, not spectra; internal marks, Heisenberg-time signed traces and the CUE limit are not estimated. [Proof](../mathematics/fixed-map/physical_native_affine_transversality_squeezed_packets.md).
