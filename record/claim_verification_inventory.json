@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "7938d9895984bcf69bb00fd35befe07aa5cfe924",
+ "source_blob_sha": "db33f5fd862d69cd6f5ecf16f105de3d60b7322e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -28945,6 +28945,36 @@
    ],
    "formalization": [
     "formalization/Bgs/Native41PowerFiniteWindow.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-787",
+   "title": "Uniform mixed trace cancellation and coherent return deletion",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "The original fixed-strength odd-dimensional map has a uniform classical torus-mismatch sublevel bound at every positive clock, implying power decay of arbitrary externally Weyl-marked mixed physical-bare traces through a fixed logarithmic window. For high-return 41-power clocks one can excise short endpoint returns and, independently in the Schatten supertrace, all visits to one Weyl algebra with additive o(1) squared-band error in the stated range. The residual signed trace, smaller-return clocks, internal marks and CUE limit are not estimated.",
+   "evidence": [
+    "evidence/research/20261215_uniform_mixed_trace_and_return_deletion/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_mixed_trace_and_return_deletion.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeMixedReturnFiniteGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

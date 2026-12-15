@@ -2535,3 +2535,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 15 December 2026: opposite finite physical clock tests on 41-power levels
 
 **TRACE-786.** At the original fixed strength and zero character on each of the 25 specified dimensions N=41^n, the full canonical squared-tent form factor exceeds 20 against finite CUE below 3, while one fixed smooth post-Heisenberg weight gives a form factor below 1/3 against finite CUE at least 40/41. Exact chronological last-mark counting saves the endpoint divisor but leaves exponential dependence on tau N squared. This is finite, not an infinite-subsequence or weak-limit comparison. [Proof](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md).
+
+### 15 December 2026: uniform mixed returns and coherent deletion
+
+**TRACE-787.** The original fixed-strength odd-dimensional map has a uniform classical torus-mismatch sublevel bound at every positive clock, implying power decay of arbitrary externally Weyl-marked mixed physical-bare traces through a fixed logarithmic window. For high-return 41-power clocks one can excise short endpoint returns and, independently in the Schatten supertrace, all visits to one Weyl algebra with additive o(1) squared-band error in the stated range. The residual signed trace, smaller-return clocks, internal marks and CUE limit are not estimated. [Proof](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md).
