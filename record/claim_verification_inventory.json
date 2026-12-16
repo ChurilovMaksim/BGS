@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6bd68837651b00aed3366c47f0c0e74e0940a5c0",
+ "source_blob_sha": "02c50ac7070e26112091ab247c0da69cf42fc7d5",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29035,6 +29035,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeLongClockGaussianGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-790",
+   "title": "Macroscopic 41-primary commutant and transverse return cancellation",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For original zero-character levels N=41^n, a five-step Fourier obstruction to order-41 translation symmetry and uniform analytic packet sublevels yield joint macroscopic Weyl cancellation for the entire quantum commutant with error O(sqrt(q/J_*)), where J_* is a short triple-logarithmic scale and q is a 41-power. The protected high-return vectors have only the physical trace direction at leading order for individual q=o(J_*) and in squared sum for q=o(sqrt(J_*)). The physical trace and full form factor are not evaluated.",
+   "evidence": [
+    "evidence/research/20261216_macroscopic_coarse_commutant/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_macroscopic_coarse_commutant.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeMacroscopicCoarseCommutantGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
