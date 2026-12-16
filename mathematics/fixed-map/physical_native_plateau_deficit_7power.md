@@ -2,7 +2,10 @@
 
 **BGS-TRACE-672 (finite physical comparison).** At the maintained fixed
 strength, the full weighted plateau has a strict deficit at each of
-44 specified finite dimensions. This is not a fixed-coupling limit.
+53 specified finite dimensions. The original bound through exponent 46
+and its bounded local witness are retained below; the strengthened
+full-band estimate through exponent 55 is at the end. This is not a
+fixed-coupling limit.
 
 Set `sinc x = sin(pi x)/(pi x)`,
 `g(x) = exp(3 pi i x) sinc(x/4)^2` and
@@ -189,3 +192,122 @@ order sqrt(N) on the plateau. It is not a trace lower bound or an
 estimate on exp(it S_m) at nonperturbative t. The fixed-coupling route
 must use cancellation *after* taking the signed spectral or trace
 observable, not just improve the prefactor in this norm telescope.
+
+## Strengthened finite whole-band bound, through N=7^55
+
+For the unmodified zero-character map with tau=10^-80, put N=7^n.
+On the original squared-tent band the **full** form factor satisfies
+V_N<1.643 for 3<=n<=54 and V_N<5/3 for n=55. The finite CUE expectation
+exceeds V_N by more than one throughout these 53 dimensions. This
+strengthens the preceding whole-band chronological bound through n=46.
+It neither evaluates the fixed-strength limit nor estimates any
+site-killed subset.
+
+Use phase-free modular Weyls (ordinary-midpoint rephasing preserves the
+absolute symbol coefficients) and write s=tau N. The two horizontal
+marks ±(7,0) have mass 9/20 each; the rest have total absolute mass
+.05+.02 sqrt(101)<.251 and 7-content zero. Indeed, with x=2 pi q,
+R=1+cos x−cos 7x−(cos 6x+cos 8x)/2 and
+R sin x=sin x+(sin 2x+sin 6x−sin 8x)/2+(sin 5x−sin 9x)/4.
+The paired nonmajor horizontal masses at 1,6,8 are
+sqrt(101)/100, sqrt(101)/200, sqrt(101)/200; the other horizontal
+masses total 1/100, and the p-dependent part has mass 4/100. Thus
+||A||<=a=1.151, and every nonzero mark has 7-content at most one.
+
+Let d_m=1 if 3 does not divide m, and otherwise
+d_m=7^min(n,1+v_7(m/3)). The split bare eigenvalues have order
+T_r=3*7^(r−1) modulo 7^r. Hence the image of L^m−I is the
+multiples of d_m, and its kernel has size d_m^2. In particular
+|tr_N M^m|=d_m/N. Direct integer summation gives the bare energy
+as 16 N^-4 times
+    B_N(1)+sum_{r=1}^n (7^(2r)−7^(2r−2)) B_N(T_r),
+where B_N(q) sums (4m−5N)^2 on the lower half and (7N−4m)^2 on
+the upper half over multiples of q in the band. The finite CUE
+expectation is 16 B_N(1)/N^3.
+
+### Early levels: affine closure on the full band
+
+Expand the actual m-step adjoint trace in Weyl commutators with
+C=2.302>2 sum |g_c|. Ordered times 0<=t_1<=...<=t_k<m with kick
+slot floor(t_i) realize each Taylor denominator as the product of
+the within-slot simplex volumes. A fixed sequence has an affine
+root equation (L^m−I)v=b, with at most d_m^2 roots, and requires
+the sum of its transported marks to vanish modulo d_m. If d_m>=49,
+once the first k−1 times and all the marks are fixed, the final
+mark restricts the last slot to one residue class modulo a period
+at least 3d_m/49 (its 7-content is at most one). In the band,
+m>=d_m, so the allowed length is at most 50m/d_m. For d_m<=7
+the trivial bound m suffices. Each root contribution is bounded
+by the product of twice the absolute Weyl coefficients. Integration
+over the first k−1 times and summation over k>=1 consequently
+give
+    |Tr_HS Ad(U)^m−Tr_HS Ad(M)^m|/N^2 <= 50 d_m X exp(X)/N^2,
+    X=C m tau N.
+The phase-free convention is not needed for this absolute bound:
+unit Weyl phases do not affect it. On the half-N-wide canonical
+band the layer counts give sum_m d_m <= 2(n+1)N (for layer r use
+at most N/(6*7^(r−1))+1 clocks). Weighting by w<=16 thus gives
+an error <=1600(n+1) X_* exp(X_*)/N, X_*=(7/4)C tau N^2. This
+upper bound increases along the tower; X_*<55 at n=48. The rational
+replay bounds the weighted difference by 10^-6 throughout n<=48,
+and checks the resulting strict inequalities using the exact bare
+square sums. The exponential majorant is not an asymptotic estimate
+at the prescribed fixed coupling.
+
+### Later levels: dyadic weighted trace readout
+
+Put P_m=U^m M^-m and A_j=M^j A M^-j, so
+P_{m+1}=P_m exp(is A_m). For any consecutive interval I of length
+L<=3N/49, each transported mark has no repetitions; the dominant
+opposite marks lie on disjoint orbits since their order is odd, and
+the minor marks have a different valuation. Parseval for each track
+and the triangle inequality for the minor tracks yield the normalized
+Hilbert–Schmidt bound ||sum_{j in I} A_j||_2<=b sqrt(L), with
+b=.685 since 2(.45)^2+(.251)^2<b^2.
+
+For start c, let S_i=sum_{0<=j<i} A_{c+j}. Discrete Abel summation
+rewrites sum_{j<L} P_{c+j} A_{c+j} as
+P_{c+L−1} S_L + sum_{1<=j<L}(P_{c+j−1}−P_{c+j}) S_j.
+The consecutive operator differences are <=a s. The integral Taylor
+remainder in exp(is A_j)−I−is A_j has normalized Hilbert–Schmidt
+norm <=ab s^2/2. Using sum_{j<L} sqrt(j)<=(2/3)L sqrt(L) gives
+    ||P_{c+L}−P_c||_2 <= G(L)
+    = b s sqrt(L)+(2ab/3)s^2 L sqrt(L)+(ab/2)s^2 L.
+For 49<=n<=55 set l=floor(5/(4s))<=3N/49. Split any interval into
+q full l-blocks and r leftover, obtaining Delta(L)=q G(l)+G(r)
+when L=q l+r. This uses unitary products, not truncation of the
+long ordered series.
+
+For J consecutive clocks the Gram of {M^-m} in normalized
+Hilbert–Schmidt space has absolute row sums at most
+    R(J)=1+(2n+1)(J−1)/N.
+Indeed d_d=1+sum_r (6*7^(r−1)) 1_{T_r|d}, and in each row the
+positive and negative distances divisible by T_r total at most
+(J−1)/T_r. Thus sum_m |tr_N(X M^m)|^2<=R(J)||X||_2^2 for fixed X.
+
+Let the canonical integer band start at u and have M_c clocks.
+Write D for the least power of two >=M_c. Split P_m−I into the
+common anchor P_u−I and binary increments from u to m. For level
+L=2^j the kth right cell
+    [(2k+1)L,min((2k+2)L,M_c))
+relative to u has constant increment P_{u+(2k+1)L}−P_{u+2kL};
+the other cells have zero increment at that level. In each nonempty
+cell I use the maximum w_I of the continuous weight between its first
+and last sampled clocks. The weighted trace norm of a level is at
+most Delta(L) sqrt(sum_I w_I R(|I|)), by the local frame and the
+disjoint clock cells. When there are more than 16 cells, use the
+upper bound 16 D R(L)/(2L) inside the square root; otherwise keep
+the exact clipped heights. Add the anchor term
+sqrt(16 R(M_c)) Delta(u) and the contributions of all levels by
+Minkowski. Since tr_N U^m=tr_N(P_m M^m), the resulting bound is an
+additive error on sqrt(V_N), with no separate sqrt(N) applied to a
+fixed increment.
+
+The [exact replay](../../computations/verification/verify_bgs_seven_power_full_trace.py)
+computes the square sums and outward square-root bounds. It gives a
+weighted error below 0.000069564 at n=54 (V_N<1.642950) and below
+0.009080908 at n=55 (V_N<1.666131952211; the finite CUE gap is >1.0005).
+See the [dated evidence](../../evidence/research/20261216_seven_power_dyadic_window/README.md)
+for execution scope. The former bounded-observable and Lean receipts
+retain their original scope; this added analytic comparison is not
+formalized.
