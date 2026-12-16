@@ -2559,3 +2559,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: uniform order-preserving virtual exchanges
 
 **TRACE-792.** For the original fixed-strength odd zero-character canonical band, actual order-preserving virtual exchanges including nonadjacent repeated offsets have signed contribution O((log N)^(-19/5))+O(N^(-1/5)) uniformly through floor(log N/(100 log log N)) long tracks, with the stated short-delay and timing restrictions. A finite reordered-track family also has vanishing signed band when every permutation cycle has nonzero net short delay, with its stated timing margins. Separately, a specified three-track selection has positive limit 0.156653878899... and its complete widened delay shape has signed o(1). The full form factor remains open. [Proof](../mathematics/fixed-map/physical_native_virtual_exchange.md).
+
+### 16 December 2026: all relative times of the pure forward three-cut reversal
+
+**TRACE-793.** For the original fixed-strength zero-character canonical band, a 0-to-1 weighted envelope covers the close pure forward three-cut reversal at any cut lengths, including equal lengths and the cyclic seam, except a subset with absolute band weight o(1). The signed envelope is o(1). Two logarithmically short tracks give O((log N)^2 N^(-33/800))+o(1) absolute weight. Neither an unweighted raw hard-subset bound nor the full form factor is established. [Proof](../mathematics/fixed-map/physical_native_all_times_three_cut.md).
