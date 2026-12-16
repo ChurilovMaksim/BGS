@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "4e293055cce4c49faa6afbbf83a01dba4850c075",
+ "source_blob_sha": "caa1676c65fc9d09f597df4c5dcb7fbd72345a7f",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29099,6 +29099,40 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-792",
+   "title": "Uniform cancellation of growing-order native virtual exchanges",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original fixed-strength odd zero-character canonical band, actual order-preserving virtual exchanges including nonadjacent repeated offsets have signed contribution O((log N)^(-19/5))+O(N^(-1/5)) uniformly through floor(log N/(100 log log N)) long tracks, with the stated short-delay and timing restrictions. A finite reordered-track family also has vanishing signed band when every permutation cycle has nonzero net short delay, with its stated timing margins. Separately, a specified three-track selection has positive limit 0.156653878899... and its complete widened delay shape has signed o(1). The full form factor remains open.",
+   "evidence": [
+    "evidence/research/20261216_native_virtual_exchange/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_native_three_portal_interval.cjs",
+    "computations/verification/verify_bgs_periodic_centre_short_transfer_interval_replay.cjs",
+    "computations/verification/verify_bgs_virtual_fixed_transfer_mode_interval_replay.cjs",
+    "computations/verification/verify_bgs_repeated_offset_chronology.cjs",
+    "computations/verification/verify_bgs_unbalanced_cycle_arithmetic.cjs"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeVirtualExchangeGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 5,
     "formalization": 1
    },
    "methods": [
