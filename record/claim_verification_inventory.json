@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "d5ee522e41e5a7102fb0526b20c11b4520849e94",
+  "source_blob_sha": "1be14afe66cb7b97cffb34d253c6e5acf0512ee6",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29497,6 +29497,36 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_coarse_sector_markers.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-804",
+      "title": "Critical signed directed-sector profile of the unmodified physical trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "At the unchanged fixed-strength physical map and every growing blocked clock, bounded complex directed-transition marks divided by the clock multiply the original normalized signed trace by the explicit product-rank exponential, up to o(1) even in normalized Hilbert–Schmidt comparison. Visits and switch factors are marginals. A normalized visit-twist mean square of order 1/m would force the literal rare return to vanish, but it is not established. This is not a positive itinerary law or a determination of the unmarked trace or canonical form factor.",
+      "evidence": [
+        "evidence/research/20261216_native_critical_directed_profile/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_critical_directed_markers.py"
       ],
       "formalization": [],
       "receipt_counts": {
