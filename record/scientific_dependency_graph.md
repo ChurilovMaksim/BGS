@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**867 registered nodes; 2053 direct prerequisite edges.**
+**868 registered nodes; 2055 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -53,7 +53,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-FLOW-023](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-024](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-025](../mathematics/pell/pell_floquet_normal_form.md) | proved | None registered | None registered | 0 |
-| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 52 |
+| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 53 |
 | [BGS-FM-002](../mathematics/fixed-map/fixed_model_pell_crossover.md) | proved | None registered | None registered | 4 |
 | [BGS-FM-003](../mathematics/fixed-map/fixed_map_moment_control_and_transfer.md) | proved | None registered | None registered | 2 |
 | [BGS-FM-004](../mathematics/fixed-map/three_orientation_resolvent_barrier.md) | conditional | `BGS-FM-003` | None registered | 1 |
@@ -880,4 +880,5 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-800](../mathematics/fixed-map/physical_native_near_code_saturation.md) | proved | `BGS-FM-001`, `BGS-TRACE-497`, `BGS-TRACE-799` | None registered | 1 |
 | [BGS-TRACE-801](../mathematics/fixed-map/physical_native_one_pulse_sharp_discrepancies.md) | proved | `BGS-FM-001`, `BGS-FM-006`, `BGS-TRACE-799` | None registered | 1 |
 | [BGS-TRACE-802](../mathematics/fixed-map/physical_native_full_exterior_action_pressure.md) | proved | `BGS-FM-006`, `BGS-TRACE-625`, `BGS-TRACE-799`, `BGS-TRACE-800`, `BGS-TRACE-801` | None registered | 0 |
-| [BGS-TRACE-803](../mathematics/fixed-map/physical_native_coarse_sector_escape_and_visits.md) | proved | `BGS-FM-001`, `BGS-TRACE-790` | None registered | 0 |
+| [BGS-TRACE-803](../mathematics/fixed-map/physical_native_coarse_sector_escape_and_visits.md) | proved | `BGS-FM-001`, `BGS-TRACE-790` | None registered | 1 |
+| [BGS-TRACE-804](../mathematics/fixed-map/physical_native_critical_directed_sector_profile.md) | proved | `BGS-FM-001`, `BGS-TRACE-803` | None registered | 0 |

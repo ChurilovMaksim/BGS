@@ -1,0 +1,21 @@
+{
+  "claim": "BGS-TRACE-804",
+  "date": "2026-12-16",
+  "staged_base_tree": "5559cbfc301ff3e78854566f07ba6068c1138841",
+  "proof_sha256": "dd197aae708bd49748f10ff0c6e7efb2909fecc404a0dec41105df73a488d878",
+  "verifier_sha256": "0cdcb50ff3377cbb9e1dcaa5e0a5a4de5bc3000509e59b0602a59711700be4f8",
+  "commands": [
+    "python computations/verification/replay_native_critical_directed_markers.py",
+    "python -OO computations/verification/replay_native_critical_directed_markers.py"
+  ],
+  "exact_output": {
+    "directed_jet_checks": 90,
+    "marginal_jet_checks": 90,
+    "sector_trace_checks": 30
+  },
+  "exclusions": [
+    "Finite orthogonal markers only.",
+    "No physical echo simulation.",
+    "No angular L² estimate or unmarked rare-return value."
+  ]
+}

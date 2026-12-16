@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1101 maintained proof notes; 10 topic views; 867 core claim IDs.**
+**1102 maintained proof notes; 10 topic views; 868 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 775 |
+| proved | 776 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 899 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 900 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -474,6 +474,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Corrected crossed-quartic Ward localization at the actual midpoint chord](../mathematics/fixed-map/physical_native_corrected_crossed_chord_ward.md) | `BGS-TRACE-767` (proved) |
 | [An explicit corrected analytic lift for the physical trace](../mathematics/fixed-map/physical_native_corrected_prequantum_bridge.md) | `BGS-TRACE-765` (proved) |
 | [BGS: corrected orbit trace with raw Weyl marks](../mathematics/fixed-map/physical_native_corrected_prequantum_marked.md) | `BGS-TRACE-766` (proved) |
+| [The critical directed-sector profile of the physical trace](../mathematics/fixed-map/physical_native_critical_directed_sector_profile.md) | `BGS-TRACE-804` (proved) |
 | [Critical Gaussian jets and complete-turn cancellation near logarithmic widths](../mathematics/fixed-map/physical_native_critical_gaussian_turns.md) | `BGS-TRACE-603` (proved) |
 | [Short-gap matching and the pair mass of characteristic roots (BGS-TRACE-726)](../mathematics/fixed-map/physical_native_critical_short_gap_matching.md) | `BGS-TRACE-726` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
