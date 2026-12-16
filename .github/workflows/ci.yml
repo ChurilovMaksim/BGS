@@ -97,6 +97,11 @@ jobs:
           set -o pipefail
           python computations/verification/verify_bgs_growing_killed_echo.py | tee "$RUNNER_TEMP/checks/native-killed-echo.log"
           python -OO computations/verification/verify_bgs_growing_killed_echo.py | cmp "$RUNNER_TEMP/checks/native-killed-echo.log" -
+      - name: Replay the native rotation meeting deficit
+        run: |
+          set -o pipefail
+          python computations/verification/verify_bgs_rotation_meeting_deficit.py | tee "$RUNNER_TEMP/checks/native-rotation-meeting.log"
+          python -OO computations/verification/verify_bgs_rotation_meeting_deficit.py | cmp "$RUNNER_TEMP/checks/native-rotation-meeting.log" -
       - name: Replay physical Weyl derivative and Jacobian certificates
         run: |
           set -o pipefail

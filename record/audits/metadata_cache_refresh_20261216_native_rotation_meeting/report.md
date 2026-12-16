@@ -1,0 +1,3 @@
+# Native rotation meeting law: dependency coverage refresh
+
+TRACE-798 changes the inherited dependency closure for EXT-EV-2015, EXT-PESIN-1977, EXT-RUELLE-1978, EXT-PP-1990, EXT-POPESCU-2023, EXT-BR-1975, EXT-DYDA-2012, EXT-DLMF-BESSEL-TAIL, EXT-BJORKLUND-BYLEHN-2026, EXT-COELHO-PARRY-1990, EXT-KACHKOVSKIY-SAFAROV-2015, EXT-CHOI-2000-SELBERG-WINDOW, EXT-MELBOURNE-NICOL-2006, EXT-KALININ-2011, EXT-BROOKS-1941-COLORING, EXT-BONA-FLYNN-2009-HULTMAN, EXT-LECLERC-2026-FOURIER, EXT-FORD-2002-EXPLICIT-VMVT. No external source was re-fetched, changed or used directly by this proof. Cached source observations and metadata fields are unchanged. Coverage is not proof verification.
