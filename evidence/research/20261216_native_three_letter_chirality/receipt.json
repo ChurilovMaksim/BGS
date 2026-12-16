@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-805",
+  "date": "2026-12-16",
+  "staged_base_tree": "2d9771e34a3e5a930bda264280ddd46d91538d00",
+  "proof_sha256": "7f0da2c3c73b282bcdd103d04039ec1503a6a65e8f9ff7da3e40c973f9171953",
+  "verifier_sha256": "9b1c5e40a3f254bf49fa41436302571c7f3a40ce5dc7bf208dd3d4a24a736a3b",
+  "commands": [
+    "python computations/verification/replay_native_three_letter_chirality.py",
+    "python -OO computations/verification/replay_native_three_letter_chirality.py"
+  ],
+  "stdout_sha256": "fc71ecb688104a0e9ac96e704e199fc76e737c51a084aa3e77734a77c379dd59",
+  "exclusions": [
+    "Fourth coefficient only; the remainder and exponential suppression are analytic.",
+    "No claim about the full signed trace or BGS universality."
+  ]
+}
