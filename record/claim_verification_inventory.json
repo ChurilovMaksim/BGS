@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e4d81e1fb52223e2c9717c86c1f8d4b8fd32eb47",
+  "source_blob_sha": "d5ee522e41e5a7102fb0526b20c11b4520849e94",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29374,6 +29374,129 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_seven_code_rigidity.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-800",
+      "title": "Saturated exclusion of almost equal native position codes",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW, EXACT FINITE CONTROLS AND A LEAN GRAMMAR LEAF",
+      "boundary": "An explicit saturated Boolean family of full displacement classes includes every alignment with at most kappa*m/log(2N) different native symbols, at fixed physical coupling. Its exact geometric signed weight is exponentially small, including when intersected with the different-cyclic-code residual. This is not a bound for the unsaturated, root-dependent Hamming selector or for the signed exterior.",
+      "evidence": [
+        "evidence/research/20261216_native_near_code_pulse/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_near_code_and_pulse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSevenCodeGrammar.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-801",
+      "title": "Opposing signed one-impulse sharp-code subtotals",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "In a fixed actual one-impulse direction family, the exact one-symbol synchronized canonical absolute mass tends to a strictly positive constant and the signed mass tends to zero. Allowing any cyclic alignment makes the exact-one absolute mass grow linearly and only gives o(N) for its signed mass. For a fixed logarithm-squared discrepancy budget the actual geometric Boolean halfcircle selections have opposite signed masses of order N, yet their net is smaller than every inverse polynomial. No comparison for the entire different-code residual is established.",
+      "evidence": [
+        "evidence/research/20261216_native_near_code_pulse/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_near_code_and_pulse.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-802",
+      "title": "Exact geometric exterior pressure and classical angle discrepancy",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "At the unchanged fixed physical map, the classical winding-corrected action has exponentially small angular discrepancy under the positive absolute root weights and their full two-root exterior, by an exact harmonic-independent Wiener multiplier. The canonical exterior absolute mass has an explicit leading exponential prefactor depending on odd N modulo four, with opposite actual signed subtotals selected by the classical action halfcircles. The signs cancel at leading order; no new bound for the net unselected order-one signed scalar or the spectral limit follows.",
+      "evidence": [
+        "evidence/research/20261216_native_near_code_pulse/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_near_code_and_pulse.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-803",
+      "title": "Signed coarse-sector escape at every growing physical clock",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "At the unchanged fixed-tau map, signed normalized subtotals with fewer than any fixed number of visits to a prescribed coarse torsion sector vanish at every growing clock, including rare blocked 41-adic clocks. The true switch polynomial vanishes with real attenuation z when m(1-z) diverges, and a two-sided finite-clock bound holds for exactly two switches. The net literal rare trace at z=1, the necessary late defect rate and the full form factor remain open.",
+      "evidence": [
+        "evidence/research/20261216_native_coarse_sector_escape/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_coarse_sector_markers.py"
       ],
       "formalization": [],
       "receipt_counts": {

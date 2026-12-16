@@ -864,7 +864,11 @@
     "BGS-TRACE-796",
     "BGS-TRACE-797",
     "BGS-TRACE-798",
-    "BGS-TRACE-799"
+    "BGS-TRACE-799",
+    "BGS-TRACE-800",
+    "BGS-TRACE-801",
+    "BGS-TRACE-802",
+    "BGS-TRACE-803"
   ],
   "edges": [
     {
@@ -1388,6 +1392,21 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-FM-001",
+      "to": "BGS-TRACE-800",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-FM-001",
+      "to": "BGS-TRACE-801",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-FM-001",
+      "to": "BGS-TRACE-803",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-FM-002",
       "to": "BGS-BGS-001",
       "type": "scientific-prerequisite"
@@ -1485,6 +1504,16 @@
     {
       "from": "BGS-FM-006",
       "to": "BGS-TRACE-799",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-FM-006",
+      "to": "BGS-TRACE-801",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-FM-006",
+      "to": "BGS-TRACE-802",
       "type": "scientific-prerequisite"
     },
     {
@@ -7678,6 +7707,11 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-497",
+      "to": "BGS-TRACE-800",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-498",
       "to": "BGS-TRACE-499",
       "type": "scientific-prerequisite"
@@ -9165,6 +9199,11 @@
     {
       "from": "BGS-TRACE-625",
       "to": "BGS-TRACE-697",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-625",
+      "to": "BGS-TRACE-802",
       "type": "scientific-prerequisite"
     },
     {
@@ -11043,6 +11082,11 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-790",
+      "to": "BGS-TRACE-803",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-791",
       "to": "BGS-TRACE-792",
       "type": "scientific-prerequisite"
@@ -11065,6 +11109,31 @@
     {
       "from": "BGS-TRACE-795",
       "to": "BGS-TRACE-796",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-799",
+      "to": "BGS-TRACE-800",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-799",
+      "to": "BGS-TRACE-801",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-799",
+      "to": "BGS-TRACE-802",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-800",
+      "to": "BGS-TRACE-802",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-801",
+      "to": "BGS-TRACE-802",
       "type": "scientific-prerequisite"
     }
   ],

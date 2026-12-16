@@ -2595,3 +2595,19 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: exact native cyclic-code diagonal subtotal
 
 **TRACE-799.** For the unchanged fixed-strength physical map, two equal two-sided native seven-cell names have bare labels differing by a vertical quarter translate unless both periods divide 12. Explicit literal cut mismatches give a one-to-one name on a full-area set. In the exact unmodified geometric trace expansion the Boolean same-cyclic-code canonical squared-tent subtotal tends to 4, and its distinct-orbit contribution is absolutely exponentially small. This is not an identity for inserted sharp quantum projections and does not determine the signed different-code subtotal, the full form factor or the microscopic law. [Proof](../mathematics/fixed-map/physical_native_exact_seven_code_subtotal.md) · [Evidence](../evidence/research/20261216_native_seven_code/README.md).
+
+### 16 December 2026: Saturated exclusion of almost equal native position codes
+
+**TRACE-800.** An explicit saturated Boolean family of full displacement classes includes every alignment with at most kappa*m/log(2N) different native symbols, at fixed physical coupling. Its exact geometric signed weight is exponentially small, including when intersected with the different-cyclic-code residual. This is not a bound for the unsaturated, root-dependent Hamming selector or for the signed exterior. [Proof](../mathematics/fixed-map/physical_native_near_code_saturation.md) · [Evidence](../evidence/research/20261216_native_near_code_pulse/README.md).
+
+### 16 December 2026: Opposing signed one-impulse sharp-code subtotals
+
+**TRACE-801.** In a fixed actual one-impulse direction family, the exact one-symbol synchronized canonical absolute mass tends to a strictly positive constant and the signed mass tends to zero. Allowing any cyclic alignment makes the exact-one absolute mass grow linearly and only gives o(N) for its signed mass. For a fixed logarithm-squared discrepancy budget the actual geometric Boolean halfcircle selections have opposite signed masses of order N, yet their net is smaller than every inverse polynomial. No comparison for the entire different-code residual is established. [Proof](../mathematics/fixed-map/physical_native_one_pulse_sharp_discrepancies.md) · [Evidence](../evidence/research/20261216_native_near_code_pulse/README.md).
+
+### 16 December 2026: Exact geometric exterior pressure and classical angle discrepancy
+
+**TRACE-802.** At the unchanged fixed physical map, the classical winding-corrected action has exponentially small angular discrepancy under the positive absolute root weights and their full two-root exterior, by an exact harmonic-independent Wiener multiplier. The canonical exterior absolute mass has an explicit leading exponential prefactor depending on odd N modulo four, with opposite actual signed subtotals selected by the classical action halfcircles. The signs cancel at leading order; no new bound for the net unselected order-one signed scalar or the spectral limit follows. [Proof](../mathematics/fixed-map/physical_native_full_exterior_action_pressure.md) · [Evidence](../evidence/research/20261216_native_near_code_pulse/README.md).
+
+### 16 December 2026: Signed coarse-sector escape at every growing physical clock
+
+**TRACE-803.** At the unchanged fixed-tau map, signed normalized subtotals with fewer than any fixed number of visits to a prescribed coarse torsion sector vanish at every growing clock, including rare blocked 41-adic clocks. The true switch polynomial vanishes with real attenuation z when m(1-z) diverges, and a two-sided finite-clock bound holds for exactly two switches. The net literal rare trace at z=1, the necessary late defect rate and the full form factor remain open. [Proof](../mathematics/fixed-map/physical_native_coarse_sector_escape_and_visits.md) · [Evidence](../evidence/research/20261216_native_coarse_sector_escape/README.md).

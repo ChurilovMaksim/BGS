@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**863 registered claims: 771 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**867 registered claims: 775 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (753 claims)
+### TRACE family (757 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1989,5 +1989,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-797` | **PROVED** | Rank-resistant bare replacement obstruction for the physical no-meeting channel |
 | `BGS-TRACE-798` | **PROVED** | Poisson allocation of the physical rotation ramp and signed nonrotation meeting deficits |
 | `BGS-TRACE-799` | **PROVED** | Exact native cyclic-code subtotal for the canonical physical form factor |
+| `BGS-TRACE-800` | **PROVED** | Saturated exclusion of almost equal native position codes |
+| `BGS-TRACE-801` | **PROVED** | Opposing signed one-impulse sharp-code subtotals |
+| `BGS-TRACE-802` | **PROVED** | Exact geometric exterior pressure and classical angle discrepancy |
+| `BGS-TRACE-803` | **PROVED** | Signed coarse-sector escape at every growing physical clock |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
