@@ -1,0 +1,22 @@
+{
+  "claim": "BGS-TRACE-803",
+  "date": "2026-12-16",
+  "staged_base_tree": "d206e29ee209dfcbcbed21fb84a7e88c9a8b2b45",
+  "proof_sha256": "b350b7563c659be68e0adb7fdbb622b848a2b1dfb7dccc08bed30a5f1194d6de",
+  "verifier_sha256": "e024f731fe5d00a4dbc8c5836b5aafe0d5bcc30a07e82d1a2ce31e2ff4003aca",
+  "commands": [
+    "python computations/verification/replay_native_coarse_sector_markers.py",
+    "python -OO computations/verification/replay_native_coarse_sector_markers.py"
+  ],
+  "exact_output": {
+    "cyclic_polynomial": 48,
+    "duhamel": 720,
+    "loss": 480,
+    "two_exit": 66
+  },
+  "exclusions": [
+    "Finite orthogonal matrices only.",
+    "No physical covariance replay.",
+    "No bound for the unattenuated rare return."
+  ]
+}

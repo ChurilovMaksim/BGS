@@ -507,3 +507,5 @@ import Bgs.NativeDiscriminantBandGuard
 
 import Bgs.NativeVarianceBandGuard
 import Bgs.NativeRotationMeetingGuard
+
+import Bgs.NativeSevenCodeGrammar

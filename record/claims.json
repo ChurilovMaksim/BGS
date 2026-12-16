@@ -22301,6 +22301,97 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For the unchanged fixed-strength physical map, two equal two-sided native seven-cell names have bare labels differing by a vertical quarter translate unless both periods divide 12. Explicit literal cut mismatches give a one-to-one name on a full-area set. In the exact unmodified geometric trace expansion the Boolean same-cyclic-code canonical squared-tent subtotal tends to 4, and its distinct-orbit contribution is absolutely exponentially small. This is not an identity for inserted sharp quantum projections and does not determine the signed different-code subtotal, the full form factor or the microscopic law."
+    },
+    {
+      "id": "BGS-TRACE-800",
+      "title": "Saturated exclusion of almost equal native position codes",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW, EXACT FINITE CONTROLS AND A LEAN GRAMMAR LEAF",
+      "source": "mathematics/fixed-map/physical_native_near_code_saturation.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-497",
+        "BGS-TRACE-799"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_near_code_pulse/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_near_code_and_pulse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSevenCodeGrammar.lean"
+      ],
+      "manuscript": [],
+      "boundary": "An explicit saturated Boolean family of full displacement classes includes every alignment with at most kappa*m/log(2N) different native symbols, at fixed physical coupling. Its exact geometric signed weight is exponentially small, including when intersected with the different-cyclic-code residual. This is not a bound for the unsaturated, root-dependent Hamming selector or for the signed exterior."
+    },
+    {
+      "id": "BGS-TRACE-801",
+      "title": "Opposing signed one-impulse sharp-code subtotals",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_one_pulse_sharp_discrepancies.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-006",
+        "BGS-TRACE-799"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_near_code_pulse/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_near_code_and_pulse.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "In a fixed actual one-impulse direction family, the exact one-symbol synchronized canonical absolute mass tends to a strictly positive constant and the signed mass tends to zero. Allowing any cyclic alignment makes the exact-one absolute mass grow linearly and only gives o(N) for its signed mass. For a fixed logarithm-squared discrepancy budget the actual geometric Boolean halfcircle selections have opposite signed masses of order N, yet their net is smaller than every inverse polynomial. No comparison for the entire different-code residual is established."
+    },
+    {
+      "id": "BGS-TRACE-802",
+      "title": "Exact geometric exterior pressure and classical angle discrepancy",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_full_exterior_action_pressure.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-625",
+        "BGS-TRACE-799",
+        "BGS-TRACE-800",
+        "BGS-TRACE-801"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_near_code_pulse/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_near_code_and_pulse.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "At the unchanged fixed physical map, the classical winding-corrected action has exponentially small angular discrepancy under the positive absolute root weights and their full two-root exterior, by an exact harmonic-independent Wiener multiplier. The canonical exterior absolute mass has an explicit leading exponential prefactor depending on odd N modulo four, with opposite actual signed subtotals selected by the classical action halfcircles. The signs cancel at leading order; no new bound for the net unselected order-one signed scalar or the spectral limit follows."
+    },
+    {
+      "id": "BGS-TRACE-803",
+      "title": "Signed coarse-sector escape at every growing physical clock",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_coarse_sector_escape_and_visits.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-790"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_coarse_sector_escape/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_coarse_sector_markers.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "At the unchanged fixed-tau map, signed normalized subtotals with fewer than any fixed number of visits to a prescribed coarse torsion sector vanish at every growing clock, including rare blocked 41-adic clocks. The true switch polynomial vanishes with real attenuation z when m(1-z) diverges, and a two-sided finite-clock bound holds for exactly two switches. The net literal rare trace at z=1, the necessary late defect rate and the full form factor remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

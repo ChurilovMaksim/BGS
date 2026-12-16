@@ -1,0 +1,65 @@
+{
+  "claims": [
+    "BGS-TRACE-800",
+    "BGS-TRACE-801",
+    "BGS-TRACE-802"
+  ],
+  "date": "2026-12-16",
+  "staged_base_tree": "d206e29ee209dfcbcbed21fb84a7e88c9a8b2b45",
+  "proof_sha256": {
+    "mathematics/fixed-map/physical_native_near_code_saturation.md": "5bbb77cddf49703e6287d721eca0ba5eccaea56325ef7fae112819449a90cd54",
+    "mathematics/fixed-map/physical_native_one_pulse_sharp_discrepancies.md": "8808fb7f630c779e1d9b2d0a50fb791c25e0642247cf3e3ca0cc333f41218439",
+    "mathematics/fixed-map/physical_native_full_exterior_action_pressure.md": "5d4555662bb4bf89820475c3b57b7bc7e9d2f74ea8753910c3c844d7157fe899"
+  },
+  "verifier_sha256": "311ad2d3396372bad0df79f78f9e807685a758fa115885005d86b4d155bdf8d5",
+  "commands": [
+    "python computations/verification/replay_native_near_code_and_pulse.py",
+    "python -OO computations/verification/replay_native_near_code_and_pulse.py"
+  ],
+  "exact_output": {
+    "canonical_moments": [
+      "8/3",
+      "4",
+      "361/60"
+    ],
+    "local_green_lower": [
+      "3314115472429469/20214843750000000",
+      "2910936054585719/20214843750000000"
+    ],
+    "pressure_edge": {
+      "edge_checks": 2810,
+      "geometric_tail_checks": 144
+    },
+    "pulse": {
+      "clock_positions": 8228,
+      "one_defect_witness_periods": 31,
+      "periods": 121
+    },
+    "rigidity": {
+      "accepted": 38,
+      "types": {
+        "alternating": 10,
+        "grazing": 18,
+        "zero": 10
+      },
+      "words": 88572
+    }
+  },
+  "exclusions": [
+    "No quantum trace sampling.",
+    "No full canonical residual estimate.",
+    "No formalization of physical/action/pressure estimates."
+  ],
+  "formalization": {
+    "module": "formalization/Bgs/NativeSevenCodeGrammar.lean",
+    "sha256": "4bc7567b1c5d34b3008468e8b0838f564e1e756ed3f3877f649c3fd147dbd708",
+    "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+    "command": "lean formalization/Bgs/NativeSevenCodeGrammar.lean",
+    "classifier_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scope": "Local integer propagation rules as hypotheses; bilateral zero/alternating/three-periodic grammar. No physical trace, Green inequalities or signed limit. Aggregate build not run locally."
+  }
+}

@@ -579,3 +579,13 @@ formalization. At that checkpoint CoherenceBudget remained without a confirmed
 compiler execution; the 20 October follow-up above now supplies one. This does not change the earlier actually compiled
 Std modules. See the [CI observation receipt](../archive/evidence/executions/20261014/first-return/ci_observation.json).
 TRACE-083 adds no Lean operator formalization.
+
+## Native seven-cell grammar kernel, 16 December
+
+[Bgs/NativeSevenCodeGrammar.lean](Bgs/NativeSevenCodeGrammar.lean) proves local
+integer triple propagation and the bilateral zero/alternating/three-periodic
+classification under the two oriented local transition rules. It is the
+discrete leaf of TRACE-800: the Green bounds that supply those rules, the
+actual orbit trace identity, and the signed saturation estimate remain
+analytic. This module was checked directly with Lean 4.33.1; the prospective
+aggregate project build remains a separate CI check.
