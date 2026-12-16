@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**862 registered nodes; 2038 direct prerequisite edges.**
+**863 registered nodes; 2040 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -53,12 +53,12 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-FLOW-023](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-024](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-025](../mathematics/pell/pell_floquet_normal_form.md) | proved | None registered | None registered | 0 |
-| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 48 |
+| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 49 |
 | [BGS-FM-002](../mathematics/fixed-map/fixed_model_pell_crossover.md) | proved | None registered | None registered | 4 |
 | [BGS-FM-003](../mathematics/fixed-map/fixed_map_moment_control_and_transfer.md) | proved | None registered | None registered | 2 |
 | [BGS-FM-004](../mathematics/fixed-map/three_orientation_resolvent_barrier.md) | conditional | `BGS-FM-003` | None registered | 1 |
 | [BGS-FM-005](../mathematics/fixed-map/frozen_kick_rank_boundary.md) | proved | None registered | `EXT-EV-2015` | 4 |
-| [BGS-FM-006](../mathematics/fixed-map/nonlinear_bracket_pressure.md) | proved | `BGS-FM-001` | `EXT-PESIN-1977`, `EXT-PP-1990`, `EXT-RUELLE-1978` | 8 |
+| [BGS-FM-006](../mathematics/fixed-map/nonlinear_bracket_pressure.md) | proved | `BGS-FM-001` | `EXT-PESIN-1977`, `EXT-PP-1990`, `EXT-RUELLE-1978` | 9 |
 | [BGS-FM-007](../mathematics/fixed-map/frozen_seven_cut_reduction.md) | proved | `BGS-FM-001`, `BGS-FM-005`, `BGS-TRACE-001` | None registered | 9 |
 | [BGS-FM-008](../mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md) | proved | `BGS-FM-005` | `EXT-POPESCU-2023` | 17 |
 | [BGS-FM-009](../mathematics/fixed-map/frozen_common_antireversor_certificate.md) | proved | `BGS-FM-001` | `EXT-POPESCU-2023` | 0 |
@@ -876,3 +876,4 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-796](../mathematics/fixed-map/physical_native_variance_band_criterion.md) | proved | `BGS-TRACE-455`, `BGS-TRACE-723`, `BGS-TRACE-795` | None registered | 0 |
 | [BGS-TRACE-797](../mathematics/fixed-map/physical_native_growing_killed_echo_obstruction.md) | proved | `BGS-FM-029`, `BGS-TRACE-112`, `BGS-TRACE-747`, `BGS-TRACE-762`, `BGS-TRACE-765`, `BGS-TRACE-787`, `BGS-TRACE-790` | None registered | 0 |
 | [BGS-TRACE-798](../mathematics/fixed-map/physical_native_rotation_meeting_deficit.md) | proved | `BGS-FM-021`, `BGS-TRACE-762` | None registered | 0 |
+| [BGS-TRACE-799](../mathematics/fixed-map/physical_native_exact_seven_code_subtotal.md) | proved | `BGS-FM-001`, `BGS-FM-006` | None registered | 0 |

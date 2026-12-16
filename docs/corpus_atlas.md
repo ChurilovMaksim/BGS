@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1096 maintained proof notes; 10 topic views; 862 core claim IDs.**
+**1097 maintained proof notes; 10 topic views; 863 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 770 |
+| proved | 771 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 894 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 895 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -527,6 +527,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
 | [Exact finite-track action and short-run compression for the physical map](../mathematics/fixed-map/physical_native_exact_finite_relinking_phase.md) | `BGS-TRACE-780` (proved) |
+| [The exact seven-cell code of the physical map and its geometric form-factor subtotal](../mathematics/fixed-map/physical_native_exact_seven_code_subtotal.md) | `BGS-TRACE-799` (proved) |
 | [Exact real-Planck Wiener transport of actual sector harmonics](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | `BGS-TRACE-625` (proved) |
 | [Exact three-harmonic zero configurations on the resonant seven-power tower](../mathematics/fixed-map/physical_native_exact_zero_resonant_masks.md) | `BGS-TRACE-746` (proved) |
 | [Exponentially large alternating boundary classes and their small actual completion](../mathematics/fixed-map/physical_native_exponential_cap_completion.md) | `BGS-TRACE-608` (proved) |

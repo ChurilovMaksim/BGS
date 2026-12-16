@@ -1,0 +1,43 @@
+{
+  "claim": "BGS-TRACE-799",
+  "date": "2026-12-16",
+  "staged_base_tree": "8f52d16e4f496c895f56825262bf7b6d7d90fb70",
+  "proof_sha256": "c13af85382c3ff7ac245c61350ea9c6c6d1146736553b900224f5089be1c5b4f",
+  "verifier_sha256": "b773505fe547d58fc8a0afe073c934e247cf02c6d2e293a1ee394c1aea5abe52",
+  "commands": [
+    "python computations/verification/replay_native_seven_code_rigidity.py",
+    "python -OO computations/verification/replay_native_seven_code_rigidity.py"
+  ],
+  "exact_output": {
+    "binary_words_positions_constant_collisions_even_necklaces": [
+      16382,
+      196610,
+      13,
+      477
+    ],
+    "deck_response_intervals_in_units_1e-8": [
+      [
+        1342344,
+        1342345
+      ],
+      [
+        397186,
+        397187
+      ],
+      [
+        -1847105,
+        -1847104
+      ],
+      [
+        -901947,
+        -901946
+      ]
+    ],
+    "modular_checks": 16
+  },
+  "exclusions": [
+    "No quantum trace sampling.",
+    "No full canonical residual estimate.",
+    "No formalization."
+  ]
+}
