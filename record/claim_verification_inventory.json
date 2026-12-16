@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "eeb584395880d5b8d52d710fdb4ab5a70d666194",
+  "source_blob_sha": "9dba24787f53b2d9bbe10ba1fb4b931593fe2f1d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29562,6 +29562,37 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-806",
+      "title": "Double Abel bound at the literal 41-adic rare clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the literal original odd zero-character fixed strength, the full canonical squared-tent form factor exceeds 21.2 at each N=41^n, 26≤n≤29, and exceeds 21.19 at N=41^30. Four exact bare revival clocks suffice. At the final level a split-Cartan pair collision bound controls the actual ordered kicks through double Abel summation. The result is finite; it does not extend the separately smoothed comparison, give bounds at larger powers, or determine the BGS limit.",
+      "evidence": [
+        "evidence/research/20261216_native_rare_scalar_cartan/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_rare_scalar_cartan.py",
+        "computations/verification/replay_split_collision_small.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
         "formalization": 0
       },
       "methods": [

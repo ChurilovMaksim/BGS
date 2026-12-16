@@ -1,0 +1,18 @@
+{
+  "claim": "BGS-TRACE-806",
+  "date": "2026-12-16",
+  "staged_base_tree": "f89c9a53e668e739e698a54f18c50c58289bbf86",
+  "proof_sha256": "14950f1c7aaca38fc1f681c4786e38151a2fe80da587a4aaa50717cf24485784",
+  "verifier_sha256": "ae80cbb4974dfe730f2c84a73757fed54db65bd4bc864aef3b168099d41f4d38",
+  "commands": [
+    "python computations/verification/replay_rare_scalar_cartan.py",
+    "python -OO computations/verification/replay_rare_scalar_cartan.py",
+    "python -OO computations/verification/replay_split_collision_small.py"
+  ],
+  "collision_verifier_sha256": "ec6956d37d2e04e7527aa6e083f245347436d154ef10fc4a75485bda015e3f00",
+  "stdout_sha256": "d947ad191932dd3fdc67ffccd7bc742f7bab2c7a480cb7988906b7b442efdea7",
+  "exclusions": [
+    "Finite dimension and comparison guards only; the ordered matrix estimate is analytic.",
+    "No claim about the full signed trace or BGS universality."
+  ]
+}
