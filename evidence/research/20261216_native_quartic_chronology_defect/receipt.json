@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-808",
+  "date": "2026-12-16",
+  "staged_base_tree": "5efdce8cdd8dbd11bfe0025a0b348f4cea99b09e",
+  "proof_sha256": "4adbc57c953360c378983c599edc63c1b7ad41164be5dd281122bf4248d95648",
+  "verifier_sha256": "b2a7f8f06e1be4016fa5c52e84033fb071c7e85c90f1fcd4593c32608afc1dd7",
+  "commands": [
+    "python computations/verification/replay_native_41_n33_quartic_chronology.py",
+    "python -OO computations/verification/replay_native_41_n33_quartic_chronology.py"
+  ],
+  "stdout_sha256": "a40902043a5d03d6f0a76bc8de39c31bf8aa6d789c65cd6e599bf9dc6cd72191",
+  "exclusions": [
+    "Finite phase, count and strict rational guards; the trace rearrangements and lift recurrence are analytic.",
+    "No claim about higher Taylor orders, the full finite signed trace or BGS universality."
+  ]
+}
