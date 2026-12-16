@@ -74,6 +74,7 @@ jobs:
         run: |
           set -o pipefail
           node computations/verification/physical_half_clock_collision_replay.cjs | tee "$RUNNER_TEMP/checks/physical-half-clock-collision.log"
+          node computations/verification/verify_short_imbalance_signed_sector.cjs | tee "$RUNNER_TEMP/checks/short-imbalance-signed-sector.log"
       - name: Replay physical Weyl derivative and Jacobian certificates
         run: |
           set -o pipefail

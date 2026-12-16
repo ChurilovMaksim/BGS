@@ -494,3 +494,5 @@ import Bgs.NativeSqueezedAffinePacketGuard
 import Bgs.NativeLongClockGaussianGuard
 
 import Bgs.NativeMacroscopicCoarseCommutantGuard
+
+import Bgs.NativeShortImbalanceSignedSectorGuard

@@ -2551,3 +2551,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: macroscopic 41-primary commutant cancellation
 
 **TRACE-790.** For original zero-character levels N=41^n, a five-step Fourier obstruction to order-41 translation symmetry and uniform analytic packet sublevels yield joint macroscopic Weyl cancellation for the entire quantum commutant with error O(sqrt(q/J_*)), where J_* is a short triple-logarithmic scale and q is a 41-power. The protected high-return vectors have only the physical trace direction at leading order for individual q=o(J_*) and in squared sum for q=o(sqrt(J_*)). The physical trace and full form factor are not evaluated. [Proof](../mathematics/fixed-map/physical_native_macroscopic_coarse_commutant.md).
+
+### 16 December 2026: negative short-imbalance and positive compensating sectors
+
+**TRACE-791.** For the original fixed-strength odd zero-character canonical band, a once-counted family of different primitive orbit pairs with fixed-point short stays of imbalance one has exact signed limit between -1.57292958839 and -1.57292958837. It is disjoint from the established three-port AP sector. Two exact positive compensating families, obtained by enlargement and subtraction with negligible absolute boundary losses, sum to a limit between 13.27175579182 and 13.27175579183 and cancel precisely those two negative limits. The remaining signed scalar is V_N-4+o(1); its value and the full form factor remain open. [Proof](../mathematics/fixed-map/physical_native_short_imbalance_signed_sector.md).
