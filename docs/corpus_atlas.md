@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1085 maintained proof notes; 10 topic views; 851 core claim IDs.**
+**1086 maintained proof notes; 10 topic views; 852 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 759 |
+| proved | 760 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 883 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 884 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -593,6 +593,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A local packet-energy diagnostic for the short-lag physical plateau](../mathematics/fixed-map/physical_native_local_packet_energy_diagnostic.md) | `BGS-TRACE-686` (proved) |
 | [A sharp phase-precision obstruction for centered local packet tests](../mathematics/fixed-map/physical_native_local_phase_precision_barrier.md) | `BGS-TRACE-685` (proved) |
 | [A uniform logarithmic clock span and three-length covariance recovery](../mathematics/fixed-map/physical_native_log_clock_insertion_span.md) | `BGS-TRACE-694` (proved) |
+| [Complex coupling stability of long physical traces](../mathematics/fixed-map/physical_native_long_clock_gaussian_trace.md) | `BGS-TRACE-789` (proved) |
 | [Pressure-typical orbit pairs. XI: bounded-scale endpoint renewals for arbitrarily long encounters and a lattice extreme law](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | `BGS-TRACE-627` (proved) |
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |

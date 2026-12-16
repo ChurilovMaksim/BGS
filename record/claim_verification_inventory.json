@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "abdbe093a4bf69d9c53da57b38dc5699c797850c",
+ "source_blob_sha": "6bd68837651b00aed3366c47f0c0e74e0940a5c0",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29005,6 +29005,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeSqueezedAffinePacketGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-789",
+   "title": "Complex coupling stability of long physical traces",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original odd-dimensional physical family, a uniform Gaussian bound in the scaled imaginary coupling extends to all integer clocks at least a sufficiently short logarithmic block. A fixed-height trace at the literal coupling forces a polylogarithmic fourth-moment lower bound in each specified shifted microscopic real-coupling interval. Neither smallness in that interval nor the real-axis Heisenberg-band limit is proved.",
+   "evidence": [
+    "evidence/research/20261216_long_clock_gaussian_trace/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_long_clock_gaussian.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeLongClockGaussianGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,

@@ -2543,3 +2543,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 15 December 2026: affine transversality and squeezed packet comparison
 
 **TRACE-788.** The physical nonlinear classical map has a uniform shifted mismatch sublevel bound against every integer symplectic affine map at every positive physical clock. On original odd-dimensional fixed-strength quantum levels, exact periodized squeezed packets yield power decay of externally Weyl-marked overlap against modular metaplectics when 8^j times the square root of the linear norm is at most N^(1/2-epsilon). This separates operators, not spectra; internal marks, Heisenberg-time signed traces and the CUE limit are not estimated. [Proof](../mathematics/fixed-map/physical_native_affine_transversality_squeezed_packets.md).
+
+### 16 December 2026: complex coupling stability of long physical traces
+
+**TRACE-789.** For the original odd-dimensional physical family, a uniform Gaussian bound in the scaled imaginary coupling extends to all integer clocks at least a sufficiently short logarithmic block. A fixed-height trace at the literal coupling forces a polylogarithmic fourth-moment lower bound in each specified shifted microscopic real-coupling interval. Neither smallness in that interval nor the real-axis Heisenberg-band limit is proved. [Proof](../mathematics/fixed-map/physical_native_long_clock_gaussian_trace.md).
