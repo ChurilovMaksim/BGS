@@ -504,3 +504,5 @@ import Bgs.NativeAllTimesThreeCutGuard
 import Bgs.NativeBalancedCycleGuard
 
 import Bgs.NativeDiscriminantBandGuard
+
+import Bgs.NativeVarianceBandGuard
