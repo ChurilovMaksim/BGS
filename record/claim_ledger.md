@@ -2583,3 +2583,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: Poisson allocation and signed coordinate-meeting defeats
 
 **TRACE-798.** For the original pinned map, same-coordinate-cycle rotations have the Poisson aligned-contact law with O(1) unnormalized coefficient error on compact Heisenberg bands. The rotation part of the canonical no-meeting statistic tends to 0.89158400329798... . True distinct-coordinate-cycle pairs with at least one aligned meeting have a normalized signed limsup at most -14/9 for Abel parameter 1/2 and strictly below -11/30 for one fixed smooth compact post-Heisenberg weight. These are literal coordinate histories, not classical same-primitive pairs. The distinct no-meeting signed term, whole canonical band and fixed-pin microscopic limit remain open. [Proof](../mathematics/fixed-map/physical_native_rotation_meeting_deficit.md).
+
+### 16 December 2026: extended finite seven-power whole-band bound
+
+**TRACE-672.** For the literal fixed-strength map at N=7^n, 3≤n≤54, the complete squared-tent plateau form factor is <1.643, and at n=55 it is <5/3; the finite CUE gap is >1 throughout these 53 dimensions. The earlier bounded-observable and Lean receipts retain their original scope. No infinite-subsequence, site-killed, or fixed-coupling asymptotic comparison is established by this extension. [Proof](../mathematics/fixed-map/physical_native_plateau_deficit_7power.md) · [Evidence](../evidence/research/20261216_seven_power_dyadic_window/README.md).

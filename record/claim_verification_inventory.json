@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "2a97f430fb54920ea4a48190e703b558a4696139",
+ "source_blob_sha": "6a3cf1145745bb0232ffefc7bd15eb87fa13915d",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -25500,19 +25500,21 @@
    "title": "A strict plateau deficit in the physical 7-power tower",
    "state": "proved",
    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-   "boundary": "For the literal fixed-strength map at N=7^n, 3≤n≤46, the complete weighted raw trace energy on 5N/4 to 7N/4 is less than 9/4. One bounded fixed compact local observable separates these spectra from both finite CUE and Sine₂ by at least 1/845. The first chronological norm has a matching square-root lower order; no infinite-subsequence or fixed-coupling asymptotic comparison is established.",
+   "boundary": "For the literal fixed-strength map at N=7^n, 3≤n≤54, the complete squared-tent plateau form factor is <1.643, and at n=55 it is <5/3; the finite CUE gap is >1 throughout these 53 dimensions. The earlier bounded-observable and Lean receipts retain their original scope. No infinite-subsequence, site-killed, or fixed-coupling asymptotic comparison is established by this extension.",
    "evidence": [
-    "evidence/research/20261213_plateau_deficit_7power/README.md"
+    "evidence/research/20261213_plateau_deficit_7power/README.md",
+    "evidence/research/20261216_seven_power_dyadic_window/README.md"
    ],
    "verifiers": [
-    "computations/verification/replay_native_plateau_deficit_7power.py"
+    "computations/verification/replay_native_plateau_deficit_7power.py",
+    "computations/verification/verify_bgs_seven_power_full_trace.py"
    ],
    "formalization": [
     "formalization/Bgs/NativeBandDeficitGuard.lean"
    ],
    "receipt_counts": {
-    "evidence": 1,
-    "verifiers": 1,
+    "evidence": 2,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [
