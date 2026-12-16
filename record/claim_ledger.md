@@ -2567,3 +2567,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: cycle-local cancellation with balanced permutation cycles
 
 **TRACE-794.** For the original fixed-strength zero-character canonical band, close permuted long tracks of fixed finite rank and bounded short gaps have a signed o(1) bounded envelope with reduced minimum-length buffers and no longest-length tie restriction, allowing any mixture of balanced and unbalanced permutation cycles. Exact scalar and normalized source laws factor by cycle, and integer invariant-area caps cancel the flat terms, with a reciprocal anchor change in the two-cycle. Separately, genuinely permuted all-unbalanced ranks and bounded short delays can grow through floor((log N)^(1/3)/100) with signed O(N^(-2/5)) under the stated unique-longest timing margin. Hard raw sums, unbuffered timing walls, and the full form factor remain open. [Proof](../mathematics/fixed-map/physical_native_balanced_cycles.md).
+
+### 16 December 2026: whole-band discriminant-deficit inequality
+
+**TRACE-795.** For any simple unitary spectrum, including the actual pinned odd simple subsequence, the unmasked canonical form factor satisfies V_N <= 1152 D_N/N, where D_N is the nonnegative logarithmic discriminant deficit from the clock. A physical D_N=O(N) would give an order-one cap; a strict limsup D_N/N<1/432 gives a strict upper gap from 8/3. The actual discriminant magnitude and the fixed-map limit remain open. [Proof](../mathematics/fixed-map/physical_native_discriminant_band_criterion.md).

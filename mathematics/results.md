@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**857 registered claims: 765 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**858 registered claims: 766 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1231,7 +1231,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (748 claims)
+### TRACE family (749 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1983,5 +1983,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-792` | **PROVED** | Uniform cancellation of growing-order native virtual exchanges |
 | `BGS-TRACE-793` | **PROVED** | All relative times of the native pure three-cut reversal |
 | `BGS-TRACE-794` | **PROVED** | Cycle-local cancellation for fixed permuted long-track topologies |
+| `BGS-TRACE-795` | **PROVED** | Logarithmic discriminant deficit controls the complete canonical form-factor band |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

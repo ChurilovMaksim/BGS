@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "c00086010b818866803616185ba3b216302a30d3",
+ "source_blob_sha": "77c0912aa8fe5f8dc7d7ceb894b1a69156801163",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29197,6 +29197,36 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 3,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-795",
+   "title": "Logarithmic discriminant deficit controls the complete canonical form-factor band",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For any simple unitary spectrum, including the actual pinned odd simple subsequence, the unmasked canonical form factor satisfies V_N <= 1152 D_N/N, where D_N is the nonnegative logarithmic discriminant deficit from the clock. A physical D_N=O(N) would give an order-one cap; a strict limsup D_N/N<1/432 gives a strict upper gap from 8/3. The actual discriminant magnitude and the fixed-map limit remain open.",
+   "evidence": [
+    "evidence/research/20261216_native_discriminant_band/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_bgs_discriminant_band_criterion.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeDiscriminantBandGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
     "formalization": 1
    },
    "methods": [

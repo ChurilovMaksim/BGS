@@ -6145,3 +6145,14 @@ evaluate a general hard raw subset or the full band. In a separate all-unbalance
 the rank and the short delays may both grow up to
 \(\lfloor(\log N)^{1/3}/100\rfloor\); the exact hard-area
 envelope has signed \(O(N^{-2/5})\) under its timing margins.
+
+\paragraph{Exact whole-band discriminant criterion (TRACE-795).}
+For any simple unitary spectrum let \(D_N\) be its logarithmic
+discriminant deficit from the clock. The exact ordered-gap
+Bregman identity and the fully periodized curvature comparison give
+\(V_N\le1152 D_N/N\) on the unmasked canonical band. Consequently an
+actual \(D_N=O(N)\) would give order-one control, and
+\(\limsup D_N/N<1/432\) on a physical subsequence would imply a strict
+gap from \(8/3\). A full fixed-seed Krylov determinant bound would
+suffice for the order-one conclusion. Algebraic simplicity does not
+give the needed magnitude estimate.

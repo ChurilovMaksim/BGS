@@ -89,6 +89,7 @@ jobs:
           node computations/verification/verify_bgs_all_times_three_cut_chronology.cjs | tee "$RUNNER_TEMP/checks/native-three-cut-chronology.log"
           node computations/verification/verify_bgs_two_short_wall_rational.cjs | tee "$RUNNER_TEMP/checks/native-two-short-arithmetic.log"
           python computations/verification/verify_bgs_subgroup_short_returns.py | tee "$RUNNER_TEMP/checks/native-two-short-subgroup.log"
+          python computations/verification/verify_bgs_discriminant_band_criterion.py | tee "$RUNNER_TEMP/checks/native-discriminant-band.log"
       - name: Replay physical Weyl derivative and Jacobian certificates
         run: |
           set -o pipefail

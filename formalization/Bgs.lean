@@ -502,3 +502,5 @@ import Bgs.NativeVirtualExchangeGuard
 import Bgs.NativeAllTimesThreeCutGuard
 
 import Bgs.NativeBalancedCycleGuard
+
+import Bgs.NativeDiscriminantBandGuard
