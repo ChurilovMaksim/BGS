@@ -22114,6 +22114,40 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the original fixed-strength zero-character canonical band, a 0-to-1 weighted envelope covers the close pure forward three-cut reversal at any cut lengths, including equal lengths and the cyclic seam, except a subset with absolute band weight o(1). The signed envelope is o(1). Two logarithmically short tracks give O((log N)^2 N^(-33/800))+o(1) absolute weight. Neither an unweighted raw hard-subset bound nor the full form factor is established."
+    },
+    {
+      "id": "BGS-TRACE-794",
+      "title": "Cycle-local cancellation for fixed permuted long-track topologies",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_balanced_cycles.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-594",
+        "BGS-TRACE-599",
+        "BGS-TRACE-768",
+        "BGS-TRACE-772",
+        "BGS-TRACE-773",
+        "BGS-TRACE-780",
+        "BGS-TRACE-792",
+        "BGS-TRACE-793"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_balanced_cycles/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bgs_balanced_cycles_exact.cjs",
+        "computations/verification/verify_bgs_balanced_two_cycle_anchor_swap.cjs",
+        "computations/verification/verify_bgs_growing_unbalanced_active_area.cjs"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedCycleGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed-strength zero-character canonical band, close permuted long tracks of fixed finite rank and bounded short gaps have a signed o(1) bounded envelope with reduced minimum-length buffers and no longest-length tie restriction, allowing any mixture of balanced and unbalanced permutation cycles. Exact scalar and normalized source laws factor by cycle, and integer invariant-area caps cancel the flat terms, with a reciprocal anchor change in the two-cycle. Separately, genuinely permuted all-unbalanced ranks and bounded short delays can grow through floor((log N)^(1/3)/100) with signed O(N^(-2/5)) under the stated unique-longest timing margin. Hard raw sums, unbuffered timing walls, and the full form factor remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
