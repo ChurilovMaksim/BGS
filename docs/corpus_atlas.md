@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1087 maintained proof notes; 10 topic views; 853 core claim IDs.**
+**1088 maintained proof notes; 10 topic views; 854 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 761 |
+| proved | 762 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 885 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 886 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -736,6 +736,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Four-state winding register and absolute screening of position-shadow codes](../mathematics/fixed-map/physical_native_shadow_code_pressure.md) | `BGS-TRACE-497` (proved) |
 | [Exact deck holonomy and a moving Weyl frame for individual bare-difference shadows](../mathematics/fixed-map/physical_native_shadow_monodromy_gauge.md) | `BGS-TRACE-484` (proved) |
 | [The signed native sum discards positive-density classically impossible sharp-chain itineraries](../mathematics/fixed-map/physical_native_sharp_chain_forbidden_itineraries_20261211.md) | `BGS-TRACE-551` (proved) |
+| [Pinned short-imbalance primitive sector: a negative order-one limit](../mathematics/fixed-map/physical_native_short_imbalance_signed_sector.md) | `BGS-TRACE-791` (proved) |
 | [BGS: one short interleaved link and the triple overlap (2026-12-12)](../mathematics/fixed-map/physical_native_short_loop_overlap_and_signed_kernel.md) | `BGS-TRACE-592` (proved) |
 | [Joint signed soft certificate for near-optimal switch count and injective deficit](../mathematics/fixed-map/physical_native_signed_joint_assignment_certificate.md) | `BGS-TRACE-622` (proved) |
 | [Deterministic labels and shrinking radius slack for signed assignment records](../mathematics/fixed-map/physical_native_signed_joint_assignment_refinements.md) | Consult proof and full ledger |

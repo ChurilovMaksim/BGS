@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "02c50ac7070e26112091ab247c0da69cf42fc7d5",
+ "source_blob_sha": "4e293055cce4c49faa6afbbf83a01dba4850c075",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29065,6 +29065,36 @@
    ],
    "formalization": [
     "formalization/Bgs/NativeMacroscopicCoarseCommutantGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-791",
+   "title": "Signed short-imbalance limit and two exact compensating families",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original fixed-strength odd zero-character canonical band, a once-counted family of different primitive orbit pairs with fixed-point short stays of imbalance one has exact signed limit between -1.57292958839 and -1.57292958837. It is disjoint from the established three-port AP sector. Two exact positive compensating families, obtained by enlargement and subtraction with negligible absolute boundary losses, sum to a limit between 13.27175579182 and 13.27175579183 and cancel precisely those two negative limits. The remaining signed scalar is V_N-4+o(1); its value and the full form factor remain open.",
+   "evidence": [
+    "evidence/research/20261216_short_imbalance_signed_sector/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_short_imbalance_signed_sector.cjs"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeShortImbalanceSignedSectorGuard.lean"
    ],
    "receipt_counts": {
     "evidence": 1,
