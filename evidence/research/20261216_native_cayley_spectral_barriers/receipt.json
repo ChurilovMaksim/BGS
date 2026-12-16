@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-807",
+  "date": "2026-12-16",
+  "staged_base_tree": "27978591a8e7ee70f4f9cf61cd1c33043f50bf13",
+  "proof_sha256": "7d13f95f71d972a9b452d58effeb813f984a7be72e5abd5fcd331915099cb7e6",
+  "verifier_sha256": "2dfd9c0df42be48a02e1abc5bb6a3bc982e1b25b3cf58395a0e15de7671e55b9",
+  "commands": [
+    "python computations/verification/replay_cayley_spectral_barriers.py",
+    "python -OO computations/verification/replay_cayley_spectral_barriers.py"
+  ],
+  "stdout_sha256": "98313323a384eada96143f48e5fb8c68db2050c1850c5f1e5ade32a812e76778",
+  "exclusions": [
+    "Finite dimension and count guards only; the Cayley crossing exclusion is analytic.",
+    "No claim about the full signed trace or BGS universality."
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "9dba24787f53b2d9bbe10ba1fb4b931593fe2f1d",
+  "source_blob_sha": "22cbe296c03f6d74e6512554d8629c093be3c00e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29593,6 +29593,36 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-807",
+      "title": "Cayley spectral barriers at the literal 41-adic rare clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the literal original odd zero-character fixed strength, the full canonical squared-tent form factor exceeds 21.06 at N=41^31 and 9.21 at N=41^32, against finite Haar CUE below 8/3. Four exact bare revival clocks suffice. Averaged weighted Cayley spectral barriers and the exact nonuniform bare degeneracy profile provide the trace lower bounds under the actual kick homotopy. The result is finite; it does not extend the separately smoothed comparison or bound the original fixed-strength infinite sequence.",
+      "evidence": [
+        "evidence/research/20261216_native_cayley_spectral_barriers/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_cayley_spectral_barriers.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
