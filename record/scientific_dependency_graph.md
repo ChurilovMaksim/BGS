@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**851 registered nodes; 1983 direct prerequisite edges.**
+**852 registered nodes; 1985 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -470,7 +470,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-371](../mathematics/fixed-map/primitive_edge_area_category_dichotomy.md) | proved | `BGS-FM-001`, `BGS-FM-006`, `BGS-TRACE-369`, `BGS-TRACE-370` | None registered | 1 |
 | [BGS-TRACE-372](../mathematics/fixed-map/marked_energy_finite_all_time.md) | proved | `BGS-TRACE-369` | None registered | 4 |
 | [BGS-TRACE-373](../mathematics/fixed-map/marked_uniform_readout_and_rounding_barrier.md) | proved | None registered | None registered | 0 |
-| [BGS-TRACE-374](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md) | proved | `BGS-FM-001`, `BGS-FM-006`, `BGS-TRACE-369`, `BGS-TRACE-371` | None registered | 5 |
+| [BGS-TRACE-374](../mathematics/fixed-map/marked_sparse_heisenberg_quantum_rate.md) | proved | `BGS-FM-001`, `BGS-FM-006`, `BGS-TRACE-369`, `BGS-TRACE-371` | None registered | 6 |
 | [BGS-TRACE-375](../mathematics/fixed-map/marked_long_window_plateau.md) | proved | `BGS-FM-007`, `BGS-FM-008`, `BGS-FM-011`, `BGS-TRACE-366`, `BGS-TRACE-374` | None registered | 0 |
 | [BGS-TRACE-376](../mathematics/fixed-map/pell_physical_gap_plateau.md) | proved | `BGS-TRACE-367` | None registered | 3 |
 | [BGS-TRACE-377](../mathematics/fixed-map/pell_matched_palm_crossover.md) | proved | `BGS-FM-002`, `BGS-TRACE-368` | None registered | 1 |
@@ -512,7 +512,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-413](../mathematics/fixed-map/physical_edge_high_dimensional_joint_law.md) | proved | `BGS-TRACE-406`, `BGS-TRACE-412` | None registered | 0 |
 | [BGS-TRACE-414](../mathematics/fixed-map/physical_edge_period_two_rank.md) | proved | `BGS-TRACE-409`, `BGS-TRACE-412` | None registered | 1 |
 | [BGS-TRACE-415](../mathematics/fixed-map/factorial_pair_echo_transfer.md) | proved | `BGS-TRACE-411` | None registered | 1 |
-| [BGS-TRACE-416](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-415` | None registered | 3 |
+| [BGS-TRACE-416](../mathematics/fixed-map/physical_parametric_eigenphase_transport.md) | proved | `BGS-TRACE-399`, `BGS-TRACE-415` | None registered | 4 |
 | [BGS-TRACE-417](../mathematics/fixed-map/physical_edge_clock_capacity.md) | proved | `BGS-TRACE-412`, `BGS-TRACE-414` | `EXT-NAYAK-1999-RANDOM-ACCESS`, `EXT-WALTERS-1975-BERNOULLI` | 1 |
 | [BGS-TRACE-418](../mathematics/fixed-map/physical_parametric_echo_brownian.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-376`, `BGS-TRACE-395`, `BGS-TRACE-406`, `BGS-TRACE-411`, `BGS-TRACE-416` | `EXT-MELBOURNE-NICOL-2006` | 3 |
 | [BGS-TRACE-419](../mathematics/fixed-map/physical_parametric_echo_signed_skew.md) | proved | `BGS-TRACE-408`, `BGS-TRACE-418` | None registered | 0 |
@@ -865,3 +865,4 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-786](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-672`, `BGS-TRACE-765` | None registered | 1 |
 | [BGS-TRACE-787](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md) | proved | `BGS-TRACE-599`, `BGS-TRACE-747`, `BGS-TRACE-765`, `BGS-TRACE-776`, `BGS-TRACE-786` | None registered | 1 |
 | [BGS-TRACE-788](../mathematics/fixed-map/physical_native_affine_transversality_squeezed_packets.md) | proved | `BGS-TRACE-106`, `BGS-TRACE-599`, `BGS-TRACE-747`, `BGS-TRACE-776`, `BGS-TRACE-787` | None registered | 0 |
+| [BGS-TRACE-789](../mathematics/fixed-map/physical_native_long_clock_gaussian_trace.md) | proved | `BGS-TRACE-374`, `BGS-TRACE-416` | None registered | 0 |

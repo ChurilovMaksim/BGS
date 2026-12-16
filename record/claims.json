@@ -21965,6 +21965,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "The physical nonlinear classical map has a uniform shifted mismatch sublevel bound against every integer symplectic affine map at every positive physical clock. On original odd-dimensional fixed-strength quantum levels, exact periodized squeezed packets yield power decay of externally Weyl-marked overlap against modular metaplectics when 8^j times the square root of the linear norm is at most N^(1/2-epsilon). This separates operators, not spectra; internal marks, Heisenberg-time signed traces and the CUE limit are not estimated."
+    },
+    {
+      "id": "BGS-TRACE-789",
+      "title": "Complex coupling stability of long physical traces",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_long_clock_gaussian_trace.md",
+      "dependencies": [
+        "BGS-TRACE-374",
+        "BGS-TRACE-416"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_long_clock_gaussian_trace/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_long_clock_gaussian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLongClockGaussianGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original odd-dimensional physical family, a uniform Gaussian bound in the scaled imaginary coupling extends to all integer clocks at least a sufficiently short logarithmic block. A fixed-height trace at the literal coupling forces a polylogarithmic fourth-moment lower bound in each specified shifted microscopic real-coupling interval. Neither smallness in that interval nor the real-axis Heisenberg-band limit is proved."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
