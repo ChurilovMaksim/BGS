@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1090 maintained proof notes; 10 topic views; 856 core claim IDs.**
+**1091 maintained proof notes; 10 topic views; 857 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 764 |
+| proved | 765 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 888 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 889 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -436,6 +436,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Pressure-typical orbit pairs. V: the transport transition for partial matching](../mathematics/fixed-map/physical_native_assignment_deficit_pressure_profile.md) | `BGS-TRACE-619` (proved) |
 | [Asynchronous close encounters at inverse dimension: a marked Poisson approximation](../mathematics/fixed-map/physical_native_asynchronous_poisson_clusters.md) | Consult proof and full ledger |
 | [The auxiliary Sine₂ law does not transfer to the pinned spectrum: two actual comparisons](../mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md) | `BGS-TRACE-534` (proved) |
+| [Exact signed cancellation for fixed permuted long-track topologies](../mathematics/fixed-map/physical_native_balanced_cycles.md) | `BGS-TRACE-794` (proved) |
 | [Balanced complementary classes obstruct absolute column bounds](../mathematics/fixed-map/physical_native_balanced_deck_obstruction.md) | `BGS-TRACE-698` (proved) |
 | [All fixed joint trace moments of the complete balanced-occupation sector at growing polynomial clocks](../mathematics/fixed-map/physical_native_balanced_trace_moments.md) | `BGS-TRACE-450` (proved) |
 | [Balanced Weyl defects of the ordered physical kick word (BGS-TRACE-739)](../mathematics/fixed-map/physical_native_balanced_weyl_defect.md) | `BGS-TRACE-739` (proved) |

@@ -500,3 +500,5 @@ import Bgs.NativeShortImbalanceSignedSectorGuard
 import Bgs.NativeVirtualExchangeGuard
 
 import Bgs.NativeAllTimesThreeCutGuard
+
+import Bgs.NativeBalancedCycleGuard

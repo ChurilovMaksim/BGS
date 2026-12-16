@@ -83,6 +83,9 @@ jobs:
       - name: Replay the native pure three-cut chronology and periodic subgroups
         run: |
           set -o pipefail
+          node computations/verification/verify_bgs_balanced_cycles_exact.cjs | tee "$RUNNER_TEMP/checks/native-balanced-cycle-algebra.log"
+          node computations/verification/verify_bgs_balanced_two_cycle_anchor_swap.cjs | tee "$RUNNER_TEMP/checks/native-balanced-two-cycle.log"
+          node computations/verification/verify_bgs_growing_unbalanced_active_area.cjs | tee "$RUNNER_TEMP/checks/native-growing-unbalanced-area.log"
           node computations/verification/verify_bgs_all_times_three_cut_chronology.cjs | tee "$RUNNER_TEMP/checks/native-three-cut-chronology.log"
           node computations/verification/verify_bgs_two_short_wall_rational.cjs | tee "$RUNNER_TEMP/checks/native-two-short-arithmetic.log"
           python computations/verification/verify_bgs_subgroup_short_returns.py | tee "$RUNNER_TEMP/checks/native-two-short-subgroup.log"
