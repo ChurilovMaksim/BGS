@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "c2bbaff5cffb43f0c19da2a64d743ff4b345e4e5",
+ "source_blob_sha": "2a97f430fb54920ea4a48190e703b558a4696139",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29291,6 +29291,38 @@
    "methods": [
     "analytic_proof",
     "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [
+    "single_verifier_implementation_only"
+   ],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-798",
+   "title": "Poisson allocation of the physical rotation ramp and signed nonrotation meeting deficits",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the original pinned map, same-coordinate-cycle rotations have the Poisson aligned-contact law with O(1) unnormalized coefficient error on compact Heisenberg bands. The rotation part of the canonical no-meeting statistic tends to 0.89158400329798... . True distinct-coordinate-cycle pairs with at least one aligned meeting have a normalized signed limsup at most -14/9 for Abel parameter 1/2 and strictly below -11/30 for one fixed smooth compact post-Heisenberg weight. These are literal coordinate histories, not classical same-primitive pairs. The distinct no-meeting signed term, whole canonical band and fixed-pin microscopic limit remain open.",
+   "evidence": [
+    "evidence/research/20261216_native_rotation_meeting/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_bgs_rotation_meeting_deficit.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeRotationMeetingGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

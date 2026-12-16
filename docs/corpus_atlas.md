@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1094 maintained proof notes; 10 topic views; 860 core claim IDs.**
+**1095 maintained proof notes; 10 topic views; 861 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 768 |
+| proved | 769 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 892 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 893 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -731,6 +731,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A growing resonant interior family with a positive signed complementary limit](../mathematics/fixed-map/physical_native_resonant_active_interior_dates.md) | Consult proof and full ledger |
 | [A negative two-date layer from genuinely interior resonances](../mathematics/fixed-map/physical_native_resonant_two_date_compensation.md) | `BGS-TRACE-704` (proved) |
 | [The literal kick destroys the complete phase-space near-time-reversal micropath sector](../mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) | `BGS-TRACE-573` (proved) |
+| [Poisson allocation of the physical rotation ramp and a signed nonrotation meeting deficit](../mathematics/fixed-map/physical_native_rotation_meeting_deficit.md) | `BGS-TRACE-798` (proved) |
 | [An unrestricted rough-mask optimum has a two-sided cusp at the bare map](../mathematics/fixed-map/physical_native_rough_mask_cusp.md) | `BGS-TRACE-555` (proved) |
 | [Haar Bott current, a commutator obstruction and spectral thinning for the pinned map (BGS-TRACE-742)](../mathematics/fixed-map/physical_native_rough_positive_packet.md) | `BGS-TRACE-742` (proved) |
 | [The genuine second-clock dimension mean and its two distinct dephasing scales](../mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md) | `BGS-TRACE-487` (proved) |
