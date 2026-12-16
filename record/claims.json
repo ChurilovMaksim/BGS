@@ -22280,6 +22280,27 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For the unchanged zero-character operator there are constants gamma>0 and N_0 such that, for every odd N>=N_0 with 7|N and 5 not dividing N, r=floor(gamma N) and every nonzero algebraic complex t, all physical minors of orders at most r of U_N(t)^m are nonzero for |m|>=2. Every coordinate has r independent Krylov samples at arbitrary r distinct integer clocks, and the site-diagonal power span has rank at least r. For real t, each nonzero power has at least r distinct eigenvalues. The literal t=10^-80 N and sufficiently large N=7^n are included. Prior one-chain order-m=1 and 7-free full-spark results are not claimed as new. No bound on minor sizes, conditioning, eigenphase gaps, full simplicity, or the Heisenberg form-factor limit is inferred."
+    },
+    {
+      "id": "BGS-TRACE-799",
+      "title": "Exact native cyclic-code subtotal for the canonical physical form factor",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_exact_seven_code_subtotal.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-006"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_seven_code/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_seven_code_rigidity.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "For the unchanged fixed-strength physical map, two equal two-sided native seven-cell names have bare labels differing by a vertical quarter translate unless both periods divide 12. Explicit literal cut mismatches give a one-to-one name on a full-area set. In the exact unmodified geometric trace expansion the Boolean same-cyclic-code canonical squared-tent subtotal tends to 4, and its distinct-orbit contribution is absolutely exponentially small. This is not an identity for inserted sharp quantum projections and does not determine the signed different-code subtotal, the full form factor or the microscopic law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
