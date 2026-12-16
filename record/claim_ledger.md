@@ -2575,3 +2575,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: anchored and angular gap variances for the complete band
 
 **TRACE-796.** For any unitary spectrum, including collisions, the unmasked canonical band is bounded by 576 pi^2 times the anchored weighted gap variance, an index-quantile fractional seminorm. It also equals the exact signed integral of the angular window-variance excess against the periodized band curvature on the half-circle. Both statements concern the literal pinned spectrum when applied to it. The physical variance estimates and the fixed-map form-factor limit remain open. [Proof](../mathematics/fixed-map/physical_native_variance_band_criterion.md).
+
+### 16 December 2026: norm obstruction for a bare segment in the no-meeting channel
+
+**TRACE-797.** For the literal original odd pinned map, the physical-minus-bare no-meeting compression has the chord singular-value law uniformly through a short growing window. Replacing a short physical block by its bare counterpart inside arbitrary surroundings totaling at most N/2 costs at least sqrt(2)-o(1) in operator norm even with an optimal rank-o(N^2) repair. The relative-echo Fourier window is prior FM-029; the new consequence is the compression transfer. No high-clock angular eigenvalue law, signed trace estimate, pressure improvement or form-factor limit follows. [Proof](../mathematics/fixed-map/physical_native_growing_killed_echo_obstruction.md).

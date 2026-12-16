@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1093 maintained proof notes; 10 topic views; 859 core claim IDs.**
+**1094 maintained proof notes; 10 topic views; 860 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 767 |
+| proved | 768 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 891 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 892 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -561,6 +561,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A general finite-band toral-kick criterion for a two-generator adjoint gap](../mathematics/fixed-map/physical_native_generic_two_generator_gap.md) | Consult proof and full ledger |
 | [Odd-level shifts and smooth global action localization](../mathematics/fixed-map/physical_native_global_odd_level_shift_action_localization.md) | `BGS-TRACE-778` (proved) |
 | [Two compensating gates in a growing Cartesian AP aperture](../mathematics/fixed-map/physical_native_growing_ap_cartesian_degeneracies.md) | `BGS-TRACE-769` (proved) |
+| [Growing relative echoes and no-meeting compression: a fixed-strength norm obstruction](../mathematics/fixed-map/physical_native_growing_killed_echo_obstruction.md) | `BGS-TRACE-797` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Physical half-translation separation after odd-level action filtering](../mathematics/fixed-map/physical_native_half_translation_majorant_separation.md) | `BGS-TRACE-783` (proved) |
 | [The literal hard last wall at the integer power radius](../mathematics/fixed-map/physical_native_hard_last_wall_integer_negative.md) | `BGS-TRACE-776` (proved) |
