@@ -2571,3 +2571,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: whole-band discriminant-deficit inequality
 
 **TRACE-795.** For any simple unitary spectrum, including the actual pinned odd simple subsequence, the unmasked canonical form factor satisfies V_N <= 1152 D_N/N, where D_N is the nonnegative logarithmic discriminant deficit from the clock. A physical D_N=O(N) would give an order-one cap; a strict limsup D_N/N<1/432 gives a strict upper gap from 8/3. The actual discriminant magnitude and the fixed-map limit remain open. [Proof](../mathematics/fixed-map/physical_native_discriminant_band_criterion.md).
+
+### 16 December 2026: anchored and angular gap variances for the complete band
+
+**TRACE-796.** For any unitary spectrum, including collisions, the unmasked canonical band is bounded by 576 pi^2 times the anchored weighted gap variance, an index-quantile fractional seminorm. It also equals the exact signed integral of the angular window-variance excess against the periodized band curvature on the half-circle. Both statements concern the literal pinned spectrum when applied to it. The physical variance estimates and the fixed-map form-factor limit remain open. [Proof](../mathematics/fixed-map/physical_native_variance_band_criterion.md).

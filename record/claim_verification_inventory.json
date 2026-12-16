@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "77c0912aa8fe5f8dc7d7ceb894b1a69156801163",
+ "source_blob_sha": "b62613021b3fee77620b71c52210a3d8b82f1948",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29227,6 +29227,37 @@
    "receipt_counts": {
     "evidence": 1,
     "verifiers": 1,
+    "formalization": 1
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-796",
+   "title": "Anchored and angular gap variances control the whole canonical form-factor band",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For any unitary spectrum, including collisions, the unmasked canonical band is bounded by 576 pi^2 times the anchored weighted gap variance, an index-quantile fractional seminorm. It also equals the exact signed integral of the angular window-variance excess against the periodized band curvature on the half-circle. Both statements concern the literal pinned spectrum when applied to it. The physical variance estimates and the fixed-map form-factor limit remain open.",
+   "evidence": [
+    "evidence/research/20261216_native_variance_band/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_bgs_variance_gap_band.py",
+    "computations/verification/verify_bgs_variance_native_finite.py"
+   ],
+   "formalization": [
+    "formalization/Bgs/NativeVarianceBandGuard.lean"
+   ],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 2,
     "formalization": 1
    },
    "methods": [
