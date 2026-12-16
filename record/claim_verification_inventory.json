@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "b62613021b3fee77620b71c52210a3d8b82f1948",
+ "source_blob_sha": "c2bbaff5cffb43f0c19da2a64d743ff4b345e4e5",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29268,6 +29268,35 @@
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",
    "other_weaknesses": [],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-TRACE-797",
+   "title": "Rank-resistant bare replacement obstruction for the physical no-meeting channel",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+   "boundary": "For the literal original odd pinned map, the physical-minus-bare no-meeting compression has the chord singular-value law uniformly through a short growing window. Replacing a short physical block by its bare counterpart inside arbitrary surroundings totaling at most N/2 costs at least sqrt(2)-o(1) in operator norm even with an optimal rank-o(N^2) repair. The relative-echo Fourier window is prior FM-029; the new consequence is the compression transfer. No high-clock angular eigenvalue law, signed trace estimate, pressure improvement or form-factor limit follows.",
+   "evidence": [
+    "evidence/research/20261216_native_killed_echo/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_bgs_growing_killed_echo.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [
+    "single_verifier_implementation_only"
+   ],
    "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
   }
  ],
