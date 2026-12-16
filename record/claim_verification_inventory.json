@@ -2,7 +2,7 @@
  "schema": "bgs-claim-verification-inventory-v1",
  "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
  "source": "record/claims.json",
- "source_blob_sha": "6a3cf1145745bb0232ffefc7bd15eb87fa13915d",
+ "source_blob_sha": "6fb364b66f5bc697875a8098ac46ed75dcadd53e",
  "generated": "2026-10-29",
  "method_enumeration": [
   "analytic_proof",
@@ -29325,6 +29325,36 @@
     "analytic_proof",
     "finite_control",
     "lean_formalization"
+   ],
+   "unevidenced": false,
+   "spof": "unformalized_analytic_chain",
+   "other_weaknesses": [
+    "single_verifier_implementation_only"
+   ],
+   "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+  },
+  {
+   "id": "BGS-FM-038",
+   "title": "Linear-rank exterior and coordinate visibility in the seven-divisible frozen family",
+   "state": "proved",
+   "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+   "boundary": "For the unchanged zero-character operator there are constants gamma>0 and N_0 such that, for every odd N>=N_0 with 7|N and 5 not dividing N, r=floor(gamma N) and every nonzero algebraic complex t, all physical minors of orders at most r of U_N(t)^m are nonzero for |m|>=2. Every coordinate has r independent Krylov samples at arbitrary r distinct integer clocks, and the site-diagonal power span has rank at least r. For real t, each nonzero power has at least r distinct eigenvalues. The literal t=10^-80 N and sufficiently large N=7^n are included. Prior one-chain order-m=1 and 7-free full-spark results are not claimed as new. No bound on minor sizes, conditioning, eigenphase gaps, full simplicity, or the Heisenberg form-factor limit is inferred.",
+   "evidence": [
+    "evidence/research/20261216_seven_path_exterior_visibility/README.md"
+   ],
+   "verifiers": [
+    "computations/verification/verify_bgs_seven_path_exterior_visibility.py"
+   ],
+   "formalization": [],
+   "receipt_counts": {
+    "evidence": 1,
+    "verifiers": 1,
+    "formalization": 0
+   },
+   "methods": [
+    "analytic_proof",
+    "finite_control",
+    "independent_review"
    ],
    "unevidenced": false,
    "spof": "unformalized_analytic_chain",

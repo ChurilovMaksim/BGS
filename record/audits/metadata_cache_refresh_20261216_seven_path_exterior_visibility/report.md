@@ -1,0 +1,5 @@
+# Seven-path exterior visibility: dependency impact review
+
+FM-038 adds one direct use of EXT-POPESCU-2023 and one inherited dependency on EXT-EV-2015 via FM-005. The exact added claim-ID sets were recomputed against the full registry; no prior ID or metadata observation was changed or removed. The previous cache remains intact.
+
+[Popescu, arXiv:2306.14352v2, Theorem 3.2](https://arxiv.org/pdf/2306.14352v2) was rechecked for this use. At fixed finite N all entries of the kick and cat and the kick spectral resolution are algebraic. Each worked exterior or observation minor is a finite exponential polynomial with algebraic coefficients and real algebraic frequencies (inverse powers have the same form). Multiplication by i times nonzero algebraic t preserves distinct algebraic exponents; after equal frequencies are collected, the imaginary-time witness gives a nonzero coefficient. The theorem transfers exact nonvanishing, not a modulus lower bound. Evertse is inherited through the Jacobi-chain source only; no new use or change of source metadata is recorded. This coverage review is not an independent proof report.

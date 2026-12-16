@@ -1,0 +1,25 @@
+{
+  "claim": "BGS-FM-038",
+  "base": "75be5ffbd98ff6ed217dca5caf1e485d623ce693",
+  "date": "2026-12-16",
+  "proof_sha256": "9815104511bce7b3cac0fade439a38d657d278fc94d209a994918a6cc66d240d",
+  "verifier_sha256": "6db80e022c3052a690205ce512ff843516b10e3b8b50aae324e1e6130356f687",
+  "commands": [
+    "python computations/verification/verify_bgs_seven_path_exterior_visibility.py",
+    "python -OO computations/verification/verify_bgs_seven_path_exterior_visibility.py"
+  ],
+  "exact_output": {
+    "clock": 150,
+    "deficient": 3,
+    "edge_guard": 9,
+    "fourier": 1152,
+    "sites": 2800
+  },
+  "finite_dimensions": [
+    7,
+    49,
+    343,
+    2401
+  ],
+  "maximum_fourier_order": 5
+}
