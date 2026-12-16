@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1088 maintained proof notes; 10 topic views; 854 core claim IDs.**
+**1089 maintained proof notes; 10 topic views; 855 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 762 |
+| proved | 763 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 886 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 887 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -778,6 +778,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Uniform mixed trace cancellation and coherent return deletion](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md) | `BGS-TRACE-787` (proved) |
 | [Weak Sine₂ requires polynomial signed mass at a single critical winding blank (BGS-TRACE-740)](../mathematics/fixed-map/physical_native_unmarked_deck_planck_test.md) | `BGS-TRACE-740` (proved) |
+| [Growing-order order-preserving virtual exchange envelope](../mathematics/fixed-map/physical_native_virtual_exchange.md) | `BGS-TRACE-792` (proved) |
 | [The first quantum defect between q turns and one turn: a nonzero fourth pressure coefficient](../mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md) | `BGS-TRACE-648` (proved) |
 | [Complete-band orientation: the inverse-kick odd response survives all clocks](../mathematics/fixed-map/physical_native_weak_kick_complete_orientation.md) | Consult proof and full ledger |
 | [A quartic quantum transition in complete Heisenberg bands and in the canonical signed pair test](../mathematics/fixed-map/physical_native_weak_kick_quartic_complete_bands.md) | Consult proof and full ledger |

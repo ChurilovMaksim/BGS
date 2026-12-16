@@ -22047,6 +22047,40 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the original fixed-strength odd zero-character canonical band, a once-counted family of different primitive orbit pairs with fixed-point short stays of imbalance one has exact signed limit between -1.57292958839 and -1.57292958837. It is disjoint from the established three-port AP sector. Two exact positive compensating families, obtained by enlargement and subtraction with negligible absolute boundary losses, sum to a limit between 13.27175579182 and 13.27175579183 and cancel precisely those two negative limits. The remaining signed scalar is V_N-4+o(1); its value and the full form factor remain open."
+    },
+    {
+      "id": "BGS-TRACE-792",
+      "title": "Uniform cancellation of growing-order native virtual exchanges",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_virtual_exchange.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-594",
+        "BGS-TRACE-599",
+        "BGS-TRACE-768",
+        "BGS-TRACE-772",
+        "BGS-TRACE-780",
+        "BGS-TRACE-791"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_virtual_exchange/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_three_portal_interval.cjs",
+        "computations/verification/verify_bgs_periodic_centre_short_transfer_interval_replay.cjs",
+        "computations/verification/verify_bgs_virtual_fixed_transfer_mode_interval_replay.cjs",
+        "computations/verification/verify_bgs_repeated_offset_chronology.cjs",
+        "computations/verification/verify_bgs_unbalanced_cycle_arithmetic.cjs"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeVirtualExchangeGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed-strength odd zero-character canonical band, actual order-preserving virtual exchanges including nonadjacent repeated offsets have signed contribution O((log N)^(-19/5))+O(N^(-1/5)) uniformly through floor(log N/(100 log log N)) long tracks, with the stated short-delay and timing restrictions. A finite reordered-track family also has vanishing signed band when every permutation cycle has nonzero net short delay, with its stated timing margins. Separately, a specified three-track selection has positive limit 0.156653878899... and its complete widened delay shape has signed o(1). The full form factor remains open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
