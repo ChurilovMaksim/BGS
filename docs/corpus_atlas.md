@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1091 maintained proof notes; 10 topic views; 857 core claim IDs.**
+**1092 maintained proof notes; 10 topic views; 858 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 765 |
+| proved | 766 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 889 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 890 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -515,6 +515,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive action measure and pressure caps in odd-dimension windows](../mathematics/fixed-map/physical_native_dimension_window_pressure_cap.md) | `BGS-TRACE-785` (proved) |
 | [The finite directed-array law of the unmodified matrix](../mathematics/fixed-map/physical_native_directed_coordinate_array.md) | `BGS-TRACE-562` (proved) |
 | [The boundary angle is non-Haar; its quadratic response is not a measure](../mathematics/fixed-map/physical_native_dirichlet_boundary_lacunary_response.md) | `BGS-TRACE-520` (proved) |
+| [Logarithmic discriminant deficit controls the full canonical band](../mathematics/fixed-map/physical_native_discriminant_band_criterion.md) | `BGS-TRACE-795` (proved) |
 | [A true two-resolvent renewal reduction for all nonmaximal native interference](../mathematics/fixed-map/physical_native_disjoint_renewal_bridge.md) | `BGS-TRACE-467` (proved) |
 | [A distinguished row for full-turn cancellation of separated permutation cycles](../mathematics/fixed-map/physical_native_distinguished_polygon_row.md) | `BGS-TRACE-606` (proved) |
 | [The sharp signed correction of the complete cyclic and dihedral return](../mathematics/fixed-map/physical_native_dominant_dihedral_resonance.md) | `BGS-TRACE-564` (proved) |

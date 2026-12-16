@@ -22148,6 +22148,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the original fixed-strength zero-character canonical band, close permuted long tracks of fixed finite rank and bounded short gaps have a signed o(1) bounded envelope with reduced minimum-length buffers and no longest-length tie restriction, allowing any mixture of balanced and unbalanced permutation cycles. Exact scalar and normalized source laws factor by cycle, and integer invariant-area caps cancel the flat terms, with a reciprocal anchor change in the two-cycle. Separately, genuinely permuted all-unbalanced ranks and bounded short delays can grow through floor((log N)^(1/3)/100) with signed O(N^(-2/5)) under the stated unique-longest timing margin. Hard raw sums, unbuffered timing walls, and the full form factor remain open."
+    },
+    {
+      "id": "BGS-TRACE-795",
+      "title": "Logarithmic discriminant deficit controls the complete canonical form-factor band",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_discriminant_band_criterion.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-007",
+        "BGS-TRACE-113"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_discriminant_band/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bgs_discriminant_band_criterion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiscriminantBandGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For any simple unitary spectrum, including the actual pinned odd simple subsequence, the unmasked canonical form factor satisfies V_N <= 1152 D_N/N, where D_N is the nonnegative logarithmic discriminant deficit from the clock. A physical D_N=O(N) would give an order-one cap; a strict limsup D_N/N<1/432 gives a strict upper gap from 8/3. The actual discriminant magnitude and the fixed-map limit remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
