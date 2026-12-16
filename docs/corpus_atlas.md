@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1095 maintained proof notes; 10 topic views; 861 core claim IDs.**
+**1096 maintained proof notes; 10 topic views; 862 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 769 |
+| proved | 770 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 893 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 894 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -738,6 +738,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual fixed coupling: finite moments of the second-clock dimension law](../mathematics/fixed-map/physical_native_second_clock_literal_moment_transfer.md) | `BGS-TRACE-508` (proved) |
 | [The pinned, unmasked second-clock dimension law at bounded resolution](../mathematics/fixed-map/physical_native_second_clock_literal_quantitative_law.md) | `BGS-TRACE-509` (proved) |
 | [Arbitrary separated reconnection permutations in fixed polygon action cells](../mathematics/fixed-map/physical_native_separated_polygon_cycles.md) | `BGS-TRACE-604` (proved) |
+| [Linear-rank exterior and coordinate visibility in the seven-divisible frozen family](../mathematics/fixed-map/physical_native_seven_path_exterior_visibility.md) | `BGS-FM-038` (proved) |
 | [Four-state winding register and absolute screening of position-shadow codes](../mathematics/fixed-map/physical_native_shadow_code_pressure.md) | `BGS-TRACE-497` (proved) |
 | [Exact deck holonomy and a moving Weyl frame for individual bare-difference shadows](../mathematics/fixed-map/physical_native_shadow_monodromy_gauge.md) | `BGS-TRACE-484` (proved) |
 | [The signed native sum discards positive-density classically impossible sharp-chain itineraries](../mathematics/fixed-map/physical_native_sharp_chain_forbidden_itineraries_20261211.md) | `BGS-TRACE-551` (proved) |

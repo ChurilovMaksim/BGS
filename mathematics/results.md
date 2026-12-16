@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**861 registered claims: 769 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**862 registered claims: 770 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1126,7 +1126,7 @@ boundaries and closure conditions, is the generated
 | `BGS-FLOW-024` | **PROVED** | Negative microscopic consequences at the second-order coboundary scale |
 | `BGS-FLOW-025` | **PROVED** | Obstruction and necessary kick scale for the kicked Pell family |
 
-### FM family (37 claims)
+### FM family (38 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1167,6 +1167,7 @@ boundaries and closure conditions, is the generated
 | `BGS-FM-035` | **PROVED** | Classical interpretation of the fixed-strength quantized map |
 | `BGS-FM-036` | **PROVED** | Microscopic stability along Pell moduli: K clusters and spacing collapse |
 | `BGS-FM-037` | **PROVED** | Finite torus level sets and branch scales at p=199 (Q = a²-ab-b², cyclic action of order 11) |
+| `BGS-FM-038` | **PROVED** | Linear-rank exterior and coordinate visibility in the seven-divisible frozen family |
 
 ### FORMAL family (3 claims)
 
