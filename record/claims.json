@@ -22081,6 +22081,39 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the original fixed-strength odd zero-character canonical band, actual order-preserving virtual exchanges including nonadjacent repeated offsets have signed contribution O((log N)^(-19/5))+O(N^(-1/5)) uniformly through floor(log N/(100 log log N)) long tracks, with the stated short-delay and timing restrictions. A finite reordered-track family also has vanishing signed band when every permutation cycle has nonzero net short delay, with its stated timing margins. Separately, a specified three-track selection has positive limit 0.156653878899... and its complete widened delay shape has signed o(1). The full form factor remains open."
+    },
+    {
+      "id": "BGS-TRACE-793",
+      "title": "All relative times of the native pure three-cut reversal",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_all_times_three_cut.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-594",
+        "BGS-TRACE-599",
+        "BGS-TRACE-768",
+        "BGS-TRACE-772",
+        "BGS-TRACE-773",
+        "BGS-TRACE-780",
+        "BGS-TRACE-792"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261216_native_all_times_three_cut/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bgs_all_times_three_cut_chronology.cjs",
+        "computations/verification/verify_bgs_two_short_wall_rational.cjs",
+        "computations/verification/verify_bgs_subgroup_short_returns.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllTimesThreeCutGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed-strength zero-character canonical band, a 0-to-1 weighted envelope covers the close pure forward three-cut reversal at any cut lengths, including equal lengths and the cyclic seam, except a subset with absolute band weight o(1). The signed envelope is o(1). Two logarithmically short tracks give O((log N)^2 N^(-33/800))+o(1) absolute weight. Neither an unweighted raw hard-subset bound nor the full form factor is established."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

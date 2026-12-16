@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1089 maintained proof notes; 10 topic views; 855 core claim IDs.**
+**1090 maintained proof notes; 10 topic views; 856 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 763 |
+| proved | 764 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 887 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 888 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -427,6 +427,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact spectral reflection exclusion for all nonzero powers](../mathematics/fixed-map/physical_native_all_power_spectral_reflection.md) | `BGS-TRACE-779` (proved) |
 | [Projective Weyl translations do not stabilize any nonzero physical power outside seven](../mathematics/fixed-map/physical_native_all_power_weyl_stabilizer.md) | `BGS-TRACE-782` (proved) |
 | [All sliding windows at polynomial length: exponentially small variation of the entire high-contact record](../mathematics/fixed-map/physical_native_all_sliding_encounter_records.md) | `BGS-TRACE-445` (proved) |
+| [All relative times of the native pure three-cut reversal](../mathematics/fixed-map/physical_native_all_times_three_cut.md) | `BGS-TRACE-793` (proved) |
 | [Two-ended Dirichlet scattering for the whole unmodified quantum evolution](../mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md) | `BGS-TRACE-511` (proved) |
 | [Short signed overlaps of anchored physical kernels (BGS-TRACE-736)](../mathematics/fixed-map/physical_native_anchored_short_overlap.md) | `BGS-TRACE-736` (proved) |
 | [A growing logarithmic force floor for the unmodified trace](../mathematics/fixed-map/physical_native_anisotropic_force_floor.md) | `BGS-TRACE-495` (proved) |
