@@ -2623,3 +2623,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 16 December 2026: Double Abel bound at the literal 41-adic rare clocks
 
 **TRACE-806.** For the literal original odd zero-character fixed strength, the full canonical squared-tent form factor exceeds 21.2 at each N=41^n, 26≤n≤29, and exceeds 21.19 at N=41^30. Four exact bare revival clocks suffice. At the final level a split-Cartan pair collision bound controls the actual ordered kicks through double Abel summation. The result is finite; it does not extend the separately smoothed comparison, give bounds at larger powers, or determine the BGS limit. [Proof](../mathematics/fixed-map/physical_native_41power_double_abel.md) · [Evidence](../evidence/research/20261216_native_rare_scalar_cartan/README.md).
+
+### 16 December 2026: Cayley spectral barriers at the literal 41-adic rare clocks
+
+**TRACE-807.** For the literal original odd zero-character fixed strength, the full canonical squared-tent form factor exceeds 21.06 at N=41^31 and 9.21 at N=41^32, against finite Haar CUE below 8/3. Four exact bare revival clocks suffice. Averaged weighted Cayley spectral barriers and the exact nonuniform bare degeneracy profile provide the trace lower bounds under the actual kick homotopy. The result is finite; it does not extend the separately smoothed comparison or bound the original fixed-strength infinite sequence. [Proof](../mathematics/fixed-map/physical_native_41_cayley_spectral_barriers.md) · [Evidence](../evidence/research/20261216_native_cayley_spectral_barriers/README.md).
