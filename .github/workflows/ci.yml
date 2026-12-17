@@ -100,6 +100,11 @@ jobs:
           python -B -OO computations/verification/replay_native_41_n33_J200_antecedent_relaxed_HS.py | tee "$RUNNER_TEMP/checks/native-first-period-antecedent-HS.log"
           python -B -OO computations/verification/replay_native_41_n33_J200_noB_long_halo_physical.py | tee "$RUNNER_TEMP/checks/native-first-period-antecedent-halo.log"
           node computations/verification/replay_native_41_n33_J200_first_signed_born_inverse_sine.cjs | tee "$RUNNER_TEMP/checks/native-first-period-signed-Born.log"
+      - name: Replay the literal 41-power late-clock certificates
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_41_late_clock_gaussian_plateau.py | tee "$RUNNER_TEMP/checks/native-41-late-clock.log"
+          python -B -OO computations/verification/replay_native_41_late_clock_gaussian_plateau.py | cmp "$RUNNER_TEMP/checks/native-41-late-clock.log" -
       - name: Replay the native no-meeting echo obstruction
         run: |
           set -o pipefail

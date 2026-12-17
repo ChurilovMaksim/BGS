@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1124 maintained proof notes; 10 topic views; 889 core claim IDs.**
+**1125 maintained proof notes; 10 topic views; 890 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 797 |
+| proved | 798 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 922 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 923 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -400,6 +400,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact dark-cycle compensation on the fixed-strength 41-adic map](../mathematics/fixed-map/physical_native_41_dark_cycle_rare_compensation.md) | `BGS-TRACE-821` (proved) |
 | [All-support exact resummation in the six isolated native prefix families](../mathematics/fixed-map/physical_native_41_full_prefix_bessel.md) | `BGS-TRACE-817` (proved) |
 | [Entire-phase-residue spin echo and finite literal returns](../mathematics/fixed-map/physical_native_41_full_residue_spin_echo.md) | `BGS-TRACE-820` (proved) |
+| [Late-clock Gaussian traces on the literal 41-power tower](../mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md) | `BGS-TRACE-826` (proved) |
 | [Native multiport prefix returns: exact clock support and signed cancellation](../mathematics/fixed-map/physical_native_41_multiport_prefix_returns.md) | `BGS-TRACE-819` (proved) |
 | [Finite literal \(41^{33}\) trace: chronological approximation, pairable component, and signed pruning](../mathematics/fixed-map/physical_native_41_n33_T22_pairable_reduction.md) | `BGS-TRACE-809` (proved) |
 | [BGS-TRACE-811: Signed resummation of T22 mixed parent-ball words by block Jacobi chirps](../mathematics/fixed-map/physical_native_41_n33_T22_projected_ball_resummation.md) | `BGS-TRACE-811` (proved) |

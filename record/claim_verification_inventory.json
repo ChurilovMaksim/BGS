@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f79d14cb77030aff5f03ba9957b6b47dc1b29c4b",
+  "source_blob_sha": "22edbda9209c9e00151c58a53cfc122d3dda2d50",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30158,6 +30158,34 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 4,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-826",
+      "title": "Late-clock Gaussian trace law and shifted plateau on the literal 41-power tower",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the full original zero-character fixed map at N=41^n and tau=10^-80, the kick spectrum has no rationally collinear triples. For every fixed support bound, nontrivial multiplicative eigenphase relations are confined to boundedly many ranks for all sufficiently large n. Cesaro averaging over starts M at each fixed N before taking N to infinity gives the standard complex Gaussian law of Tr U^M/sqrt(N), jointly at distinct fixed lags, and the shifted canonical squared-tent form factor converges in probability to 8/3. No sparse-exception bound uniform in moment order, full projective torus claim, Heisenberg onset estimate, start-zero value, or microscopic Sine2 law is asserted.",
+      "evidence": [
+        "evidence/research/20261217_native_41_late_clock_gaussian_plateau/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_late_clock_gaussian_plateau.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
