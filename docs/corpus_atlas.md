@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1113 maintained proof notes; 10 topic views; 879 core claim IDs.**
+**1114 maintained proof notes; 10 topic views; 880 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 787 |
+| proved | 788 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 911 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 912 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -403,6 +403,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
 | [Signed cutoff for the full original two-level Möbius subtotal at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_two_energy_signed_cutoff.md) | `BGS-TRACE-815` (proved) |
+| [Positive order-\(N\) selected three-energy contribution for the original 41-adic map](../mathematics/fixed-map/physical_native_41_three_energy_switching_SU3.md) | `BGS-TRACE-816` (proved) |
 | [Literal 41^30 full canonical excess through quadratic Cartan collision control](../mathematics/fixed-map/physical_native_41power_double_abel.md) | `BGS-TRACE-806` (proved) |
 | [Opposite finite physical comparisons on the 41-power tower](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md) | `BGS-TRACE-786` (proved) |
 | [Exact arithmetic averaging of inter-character transition kernels](../mathematics/fixed-map/physical_native_7power_character_transition_orthogonality.md) | Consult proof and full ledger |
