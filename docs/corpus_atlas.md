@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1122 maintained proof notes; 10 topic views; 888 core claim IDs.**
+**1124 maintained proof notes; 10 topic views; 889 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 796 |
+| proved | 797 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 920 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 922 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -406,7 +406,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-810: Compensating nonpairable depth families in the literal finite \(41^{33}\) effective trace](../mathematics/fixed-map/physical_native_41_n33_T22_signed_depth_families.md) | `BGS-TRACE-810` (proved) |
 | [BGS-TRACE-812: Central formal second-order drift of the literal original map](../mathematics/fixed-map/physical_native_41_n33_central_second_drift.md) | `BGS-TRACE-812` (proved) |
 | [Literal rare-clock two- and three-switch sums inside the dark-cycle union](../mathematics/fixed-map/physical_native_41_n33_dark_boundary_switches.md) | `BGS-TRACE-822` (proved) |
+| [Deterministic hard \(J=200\) antecedent for the first-period bound](../mathematics/fixed-map/physical_native_41_n33_first_period_hard_band_antecedent.md) | Consult proof and full ledger |
 | [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
+| [Full first rare-period return for the literal 41-adic map](../mathematics/fixed-map/physical_native_41_n33_full_first_period_two_energy_gauges.md) | `BGS-TRACE-825` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
 | [Signed cutoff for the full original two-level Möbius subtotal at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_two_energy_signed_cutoff.md) | `BGS-TRACE-815` (proved) |
 | [Positive order-\(N\) selected three-energy contribution for the original 41-adic map](../mathematics/fixed-map/physical_native_41_three_energy_switching_SU3.md) | `BGS-TRACE-816` (proved) |

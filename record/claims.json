@@ -22858,6 +22858,29 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For the original fixed-strength, zero-character physical map through sufficiently large odd N, for each epsilon>0 and all integer K≥C_epsilon N/log N the signed canonical squared-tent contact tail is O_epsilon(N^(-1+epsilon)), and the sum of absolute clock-summed shell totals is O_epsilon(N^(-1/2+epsilon)). Absolute values are taken after the signed clock sum at each contact count. No bound for individual clocks, microscopic absolute amplitudes, the surviving low counts, or the full form factor is asserted."
+    },
+    {
+      "id": "BGS-TRACE-825",
+      "title": "Full first rare-period return for the literal 41-adic map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_41_n33_full_first_period_two_energy_gauges.md",
+      "dependencies": [
+        "BGS-TRACE-813"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261217_native_41_n33_full_first_period_two_energy_gauges/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_J200_first_period_two_energy_gauges.py",
+        "computations/verification/replay_native_41_n33_J200_antecedent_relaxed_HS.py",
+        "computations/verification/replay_native_41_n33_J200_noB_long_halo_physical.py",
+        "computations/verification/replay_native_41_n33_J200_first_signed_born_inverse_sine.cjs"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "For the full original zero-character fixed map at N=41^33, s=N10^-80, T=5N/41, and bare scalar M^T=omega I, the phase-unwound normalized first-period trace obeys 1-Re(conj(omega) tr_N U^T)<.0751, with exact finite replay upper .07498357860996548. The result uses two exact static energy gauges and all states of the original physical operator. It does not bound any later rare trace, give a form-factor comparison with CUE, or establish a fixed-strength limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

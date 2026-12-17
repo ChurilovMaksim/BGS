@@ -92,6 +92,14 @@ jobs:
           python computations/verification/verify_bgs_discriminant_band_criterion.py | tee "$RUNNER_TEMP/checks/native-discriminant-band.log"
           python computations/verification/verify_bgs_variance_gap_band.py | tee "$RUNNER_TEMP/checks/native-variance-gap-band.log"
           python computations/verification/verify_bgs_variance_native_finite.py | tee "$RUNNER_TEMP/checks/native-variance-finite.log"
+      - name: Replay the full native first-period bound
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_41_n33_J200_first_period_two_energy_gauges.py | tee "$RUNNER_TEMP/checks/native-first-period-two-gauges.log"
+          python -B -OO computations/verification/replay_native_41_n33_J200_first_period_two_energy_gauges.py | cmp "$RUNNER_TEMP/checks/native-first-period-two-gauges.log" -
+          python -B -OO computations/verification/replay_native_41_n33_J200_antecedent_relaxed_HS.py | tee "$RUNNER_TEMP/checks/native-first-period-antecedent-HS.log"
+          python -B -OO computations/verification/replay_native_41_n33_J200_noB_long_halo_physical.py | tee "$RUNNER_TEMP/checks/native-first-period-antecedent-halo.log"
+          node computations/verification/replay_native_41_n33_J200_first_signed_born_inverse_sine.cjs | tee "$RUNNER_TEMP/checks/native-first-period-signed-Born.log"
       - name: Replay the native no-meeting echo obstruction
         run: |
           set -o pipefail
