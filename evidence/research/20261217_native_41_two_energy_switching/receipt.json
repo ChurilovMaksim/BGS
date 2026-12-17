@@ -1,0 +1,27 @@
+{
+  "claim": "BGS-TRACE-814",
+  "date": "2026-12-17",
+  "staged_base_tree": "d990d9506b57ec7c39998520b8ba8cf46779484f",
+  "proof_sha256": "6227035716e284cdc659c49f3e56a957a7f6bcedbf0aade9b14e487263fa8969",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_all_order_two_energy_switching.py",
+      "sha256": "c79f2ada0fce19bf92ee5d04a520be13d75b4a600138889079aea44cc9e205a4",
+      "stdout_sha256": "623172182479f1e1da9490f5b9cd85432179046c771cffb12354553719074908"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_two_energy_onsite_sign.py",
+      "sha256": "4d11e8ce4026a2912630bb252fca555b82e67357b41361db5af78887892ca2c8",
+      "stdout_sha256": "53e0bda1937cde11c99d746a090b55115a2fc135d997aa01d98af3b72989c97a"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_all_order_two_energy_switching.py",
+    "python -OO computations/verification/replay_native_41_all_order_two_energy_switching.py",
+    "python computations/verification/replay_native_41_n33_two_energy_onsite_sign.py",
+    "python -OO computations/verification/replay_native_41_n33_two_energy_onsite_sign.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete physical trace or conclusion about the BGS limit."
+  ]
+}
