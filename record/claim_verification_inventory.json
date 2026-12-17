@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "90755e74b273610a15591f96b73fea3b5e16afe5",
+  "source_blob_sha": "ae81fd3023acb18e10ed2bbfc5ba1d1ce83023cc",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30382,6 +30382,58 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-834",
+      "title": "Full physical four-clock form-factor separation at 41^33",
+      "state": "proved",
+      "ledger_status": "SCOPED FINITE PROOF WITH INDEPENDENT AUDIT AND DIRECTED PHASE-RESIDUE REPLAY",
+      "boundary": "For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established.",
+      "evidence": [
+        "evidence/research/20261218_native_41_n33_full_four_clock/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_linear_two_gauge_Y_norm_mod_p2_bins_20261218.js",
+        "computations/verification/replay_bgs_native_regular_primitive_E_Qdom0_cross_20261218.js",
+        "computations/verification/replay_bgs_native_three_frequency_Born_onsite_J200_20261218.js",
+        "computations/verification/replay_native_41_n33_caustic_cubic_real_test_budget_20261218.py",
+        "computations/verification/replay_native_41_n33_common_diagonal_cosine_tangent_20261218.js",
+        "computations/verification/replay_native_41_n33_common_diagonal_floors_only_20261218.js",
+        "computations/verification/replay_native_41_n33_residual_singular_dominant_cross_20261218.js",
+        "computations/verification/replay_native_41_n33_wide_to_short_J100_certificate_20261218.py",
+        "computations/verification/replay_native_41_width_optimized_physical_stages_20261218.js",
+        "computations/verification/replay_native_J100_Woff_linear_regular_grade5_20261218.py",
+        "computations/verification/replay_native_J100_Woff_untrimmed_multi_caustic_20261218.js",
+        "computations/verification/replay_native_J100_Woff_untrimmed_one_caustic_20261218.js",
+        "computations/verification/replay_native_J100_full_four_clock_sign_from_audited_caps_20261218.py",
+        "computations/verification/replay_native_J100_inherited_common_Born_signed_tail_20261218.js",
+        "computations/verification/replay_native_J100_mixed_Born_p2_offsite_interaction_20261218.js",
+        "computations/verification/replay_native_J100_whole_Q_source_homological_cost_20261218.js",
+        "computations/verification/replay_native_active_Born_Hessian_J200_improvement_20261218.js",
+        "computations/verification/replay_native_four_clock_J200_weighted_onsite_rank_refinement_20261218.js",
+        "computations/verification/replay_native_full_common_Born_weighted_mixed_fibers_20261218.js",
+        "computations/verification/replay_native_joint_common_diagonal_inherited_long_norms_20261218.js",
+        "computations/verification/replay_native_joint_common_diagonal_regular_Gram_and_cross_20261218.js",
+        "computations/verification/replay_native_joint_common_diagonal_regular_derivative_20261218.js",
+        "computations/verification/replay_native_n33_cue_plateau_tail.py",
+        "computations/verification/replay_native_n33_full_four_clock_independent.cjs",
+        "computations/verification/replay_native_wide_to_same_short_padic_norm_bins_20261218.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 25,
         "formalization": 0
       },
       "methods": [
