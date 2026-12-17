@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "55771d155c8768724526a1f5218e8375200a817a",
+  "source_blob_sha": "df67d0b91ff771289fc608a2081b7adfc75b026d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30004,6 +30004,68 @@
         "computations/verification/replay_native_41_full_residue_spin_quartic.py",
         "computations/verification/replay_native_41_full_residue_literal_n32.py",
         "computations/verification/replay_native_41_full_residue_near_swap_order.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 5,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-821",
+      "title": "Exact dark-cycle compensation on the fixed-strength 41-adic map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For original fixed-tau 41-adic rare clocks m=kT, phase-unwound signed intra-kick exits among words whose every step boundary stays in one internally dark bare Zak cycle tend to minus 1431/1681. This is the maximal state mass for partitions into M-reducing sums of these cells with zero compressed generator. Necessarily phase-changing exits on the stronger phase-dark cycles instead tend to minus the exact refinement-dependent mass, with a nonconstructive slowly refining limit minus 31/861. At N=41^33, m=13T the signed exit disk for the internally dark cycles has center -0.119656672664263258738176 and radius less than 2e-18. These are restricted words at the original parameters; no statement about inter-cycle boundary transitions, the full trace, or spectral statistics is made.",
+      "evidence": [
+        "evidence/research/20261217_native_41_dark_cycle_rare_compensation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_dark_cycle_census.py",
+        "computations/verification/replay_native_41_refined_dark_sector_census.py",
+        "computations/verification/replay_native_41_dark_cycle_literal_attenuation.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 3,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-822",
+      "title": "Dressed two- and three-switch rare-clock estimates in the native dark-cycle union",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the literal original N=41^33 map, restrict step boundaries to the 287 internally dark bare cycles and allow all intra-kick insertions. At m=13T the phase-unwound normalized exactly-two-switch coefficient between cycles is in the complex disk centered at -1.184764307688974874727259 of radius 2e-22, with separate opposed signed phase-preserving and phase-changing contributions. At m=16T the exactly-three-switch coefficient has modulus below 1e-16, and the signed real subtotal of all words with at least four switches exceeds 0.2014. This is a finite result in the restricted union, not the complete trace or the fixed-strength infinite comparison.",
+      "evidence": [
+        "evidence/research/20261217_native_41_n33_dark_boundary_switches/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_dark_two_switch_leading.py",
+        "computations/verification/replay_native_41_dark_two_switch_certified.py",
+        "computations/verification/replay_native_41_dark_two_switch_phase_split.py",
+        "computations/verification/replay_native_41_dark_three_switch_undressed.py",
+        "computations/verification/replay_native_41_dark_three_switch_certified.py"
       ],
       "formalization": [],
       "receipt_counts": {

@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**884 registered nodes; 2098 direct prerequisite edges.**
+**886 registered nodes; 2101 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -880,7 +880,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-800](../mathematics/fixed-map/physical_native_near_code_saturation.md) | proved | `BGS-FM-001`, `BGS-TRACE-497`, `BGS-TRACE-799` | None registered | 2 |
 | [BGS-TRACE-801](../mathematics/fixed-map/physical_native_one_pulse_sharp_discrepancies.md) | proved | `BGS-FM-001`, `BGS-FM-006`, `BGS-TRACE-799` | None registered | 1 |
 | [BGS-TRACE-802](../mathematics/fixed-map/physical_native_full_exterior_action_pressure.md) | proved | `BGS-FM-006`, `BGS-TRACE-625`, `BGS-TRACE-799`, `BGS-TRACE-800`, `BGS-TRACE-801` | None registered | 0 |
-| [BGS-TRACE-803](../mathematics/fixed-map/physical_native_coarse_sector_escape_and_visits.md) | proved | `BGS-FM-001`, `BGS-TRACE-790` | None registered | 1 |
+| [BGS-TRACE-803](../mathematics/fixed-map/physical_native_coarse_sector_escape_and_visits.md) | proved | `BGS-FM-001`, `BGS-TRACE-790` | None registered | 2 |
 | [BGS-TRACE-804](../mathematics/fixed-map/physical_native_critical_directed_sector_profile.md) | proved | `BGS-FM-001`, `BGS-TRACE-803` | None registered | 0 |
 | [BGS-TRACE-805](../mathematics/fixed-map/physical_native_three_letter_chirality_reverse_pass.md) | proved | `BGS-FM-001`, `BGS-FM-006`, `BGS-FM-007`, `BGS-TRACE-799`, `BGS-TRACE-800` | None registered | 0 |
 | [BGS-TRACE-806](../mathematics/fixed-map/physical_native_41power_double_abel.md) | proved | `BGS-TRACE-672`, `BGS-TRACE-782`, `BGS-TRACE-786` | None registered | 5 |
@@ -897,4 +897,6 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-817](../mathematics/fixed-map/physical_native_41_full_prefix_bessel.md) | proved | `BGS-TRACE-816` | None registered | 2 |
 | [BGS-TRACE-818](../mathematics/fixed-map/physical_native_41_coarsened_prefix_signed_cancellation.md) | proved | `BGS-TRACE-816`, `BGS-TRACE-817` | None registered | 1 |
 | [BGS-TRACE-819](../mathematics/fixed-map/physical_native_41_multiport_prefix_returns.md) | proved | `BGS-TRACE-817`, `BGS-TRACE-818` | None registered | 1 |
-| [BGS-TRACE-820](../mathematics/fixed-map/physical_native_41_full_residue_spin_echo.md) | proved | `BGS-TRACE-819` | None registered | 0 |
+| [BGS-TRACE-820](../mathematics/fixed-map/physical_native_41_full_residue_spin_echo.md) | proved | `BGS-TRACE-819` | None registered | 1 |
+| [BGS-TRACE-821](../mathematics/fixed-map/physical_native_41_dark_cycle_rare_compensation.md) | proved | `BGS-TRACE-803`, `BGS-TRACE-820` | None registered | 1 |
+| [BGS-TRACE-822](../mathematics/fixed-map/physical_native_41_n33_dark_boundary_switches.md) | proved | `BGS-TRACE-821` | None registered | 0 |

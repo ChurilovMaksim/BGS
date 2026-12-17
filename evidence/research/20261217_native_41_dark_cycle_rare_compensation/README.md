@@ -1,0 +1,7 @@
+# Exact dark-cycle compensation on the fixed-strength 41-adic map
+
+[BGS-TRACE-821 proof](../../../mathematics/fixed-map/physical_native_41_dark_cycle_rare_compensation.md) · [exact replay receipt](receipt.json)
+
+For original fixed-tau 41-adic rare clocks m=kT, phase-unwound signed intra-kick exits among words whose every step boundary stays in one internally dark bare Zak cycle tend to minus 1431/1681. This is the maximal state mass for partitions into M-reducing sums of these cells with zero compressed generator. Necessarily phase-changing exits on the stronger phase-dark cycles instead tend to minus the exact refinement-dependent mass, with a nonconstructive slowly refining limit minus 31/861. At N=41^33, m=13T the signed exit disk for the internally dark cycles has center -0.119656672664263258738176 and radius less than 2e-18. These are restricted words at the original parameters; no statement about inter-cycle boundary transitions, the full trace, or spectral statistics is made.
+
+Exhaustive exact 1681-cell census finds 287 internally dark cycles; refined tangent criterion checked directly in 656 depth-two and 144 depth-three fixtures. Exact rational attenuation encloses all three finite signed centers, and an independent audit checks the maximality argument, the refined cycle counts, fixed-depth quantifier, and normalized trace bounds. The finite verifiers ran in ordinary Python and with -OO; paired stdout was byte-identical. The asymptotic signed estimates are analytic, not fitted to finite data.
