@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-809",
+  "date": "2026-12-16",
+  "staged_base_tree": "31f6c0ee9741db1293e3dc1f355d2e3d42e26d2c",
+  "proof_sha256": "20b9998bd4a7fdd42c44930c1a766028a6c85da4bf53438313c5f0840b838005",
+  "verifier_sha256": "68367f944747684ba657c792eb08a1ef21bb18780dd186818714bcb6a08060e8",
+  "commands": [
+    "python computations/verification/replay_native_41_n33_T22_pairable_reduction.py",
+    "python -OO computations/verification/replay_native_41_n33_T22_pairable_reduction.py"
+  ],
+  "stdout_sha256": "f2b4ff90b554b7ef6b7e2d12564393bd6b41c492eb452d7c6a0a7954d8bf523a",
+  "exclusions": [
+    "Finite phase, count and strict rational guards; the matrix comparisons and all-order bounds are analytic.",
+    "No claim about the full finite signed trace, the nonpairable scalar, or BGS universality."
+  ]
+}
