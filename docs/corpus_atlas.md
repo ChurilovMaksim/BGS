@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1130 maintained proof notes; 10 topic views; 895 core claim IDs.**
+**1132 maintained proof notes; 10 topic views; 897 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 803 |
+| proved | 805 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 928 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 930 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -410,6 +410,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Deterministic hard \(J=200\) antecedent for the first-period bound](../mathematics/fixed-map/physical_native_41_n33_first_period_hard_band_antecedent.md) | Consult proof and full ledger |
 | [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
 | [Full first rare-period return for the literal 41-adic map](../mathematics/fixed-map/physical_native_41_n33_full_first_period_two_energy_gauges.md) | `BGS-TRACE-825` (proved) |
+| [Stronger finite small-gap and two-point witnesses from the grouped first return](../mathematics/fixed-map/physical_native_41_n33_gaps_from_grouped_return.md) | `BGS-TRACE-833` (proved) |
+| [Refined Cartan-orbit grouping and the complete native first return](../mathematics/fixed-map/physical_native_41_n33_grouped_first_return.md) | `BGS-TRACE-832` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
 | [Sharp Cartan packing for short gaps in the native \(41^{33}\) spectrum](../mathematics/fixed-map/physical_native_41_n33_sharp_cartan_small_gaps.md) | `BGS-TRACE-830` (proved) |
 | [Excess small gaps in the original spectrum at N = 41^33](../mathematics/fixed-map/physical_native_41_n33_small_gaps_from_first_return.md) | `BGS-TRACE-829` (proved) |
