@@ -1,0 +1,27 @@
+{
+  "schema": "bgs-scoped-evidence-receipt-v1",
+  "claims": [
+    "BGS-TRACE-830",
+    "BGS-TRACE-831"
+  ],
+  "proof_sha256": {
+    "mathematics/fixed-map/physical_native_41_n33_sharp_cartan_small_gaps.md": "a6a6458a89a7b80153153d3184349a6fa01a81d75e173c0095d252652fcfb18b",
+    "mathematics/fixed-map/physical_native_41_n33_two_return_canonical_sign_certificate.md": "82ca7314cffc1bf186257dddc21b4ac41ff576070927ae69291a23ea712f310d"
+  },
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_n33_sharp_cartan_small_gaps.py",
+      "sha256": "0b264603a01ef48886aba6438e9c20eb52374dbddd127526f401d61e72d3e0b1",
+      "stdout_sha256": "fb6ce7b474af0f188a56e933179c1f4d3bfac206dc48cb795805e2117fc8caec",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_two_return_canonical_sign_certificate.py",
+      "sha256": "c3e7d0367d664b702c179e46e8f3a93cc6e89db8c123b2027f8ab2e090db6ab3",
+      "stdout_sha256": "9b1b2bdd54876b48cacaa96122a21e135e8546a6251a2f0466d28f7326ce31dd",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    }
+  ]
+}

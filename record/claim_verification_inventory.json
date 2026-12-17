@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "91b36604848beddc4116c962494e0638fc92cc2a",
+  "source_blob_sha": "43716877625b12db24a4c62071efe19e9be07bb0",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30265,6 +30265,62 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_41_n33_small_gaps_from_first_return.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-830",
+      "title": "Sharp Cartan packing and native short-gap witnesses",
+      "state": "proved",
+      "ledger_status": "SCOPED PROOF WITH INDEPENDENT REVIEW AND EXACT SCALAR REPLAY",
+      "boundary": "Original fixed-strength zero-character N=41^33: over 0.42129 of consecutive gaps are below half the mean spacing, versus finite CUE expectation below 0.11317; the bounded local expectation gap exceeds 0.154060. At radius 0.7, the analogous gap exceeds 0.190169. These improve a finite spectral comparison. No persistence along the tower or sign of the original canonical form factor is established.",
+      "evidence": [
+        "evidence/research/20261218_native_41_sharp_cartan_gaps_and_two_return_sign/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_sharp_cartan_small_gaps.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-831",
+      "title": "Two-return certificate for the sign of the full native canonical band",
+      "state": "proved",
+      "ledger_status": "SCOPED PROOF WITH INDEPENDENT REVIEW AND EXACT SCALAR REPLAY",
+      "boundary": "Original fixed-strength zero-character N=41^33: the proven first return and the still-unverified full demodulated real normalized trace on 13T being at least 0.5277 imply V_N>8/3 for the complete original unshifted canonical band. Non-Cartan summands are used only through nonnegativity. No proof of the additional trace bound, unconditional finite sign, or infinite physical comparison.",
+      "evidence": [
+        "evidence/research/20261218_native_41_sharp_cartan_gaps_and_two_return_sign/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_two_return_canonical_sign_certificate.py"
       ],
       "formalization": [],
       "receipt_counts": {
