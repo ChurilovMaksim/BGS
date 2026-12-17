@@ -22905,6 +22905,56 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For the full original zero-character fixed map at N=41^n and tau=10^-80, the kick spectrum has no rationally collinear triples. For every fixed support bound, nontrivial multiplicative eigenphase relations are confined to boundedly many ranks for all sufficiently large n. Cesaro averaging over starts M at each fixed N before taking N to infinity gives the standard complex Gaussian law of Tr U^M/sqrt(N), jointly at distinct fixed lags, and the shifted canonical squared-tent form factor converges in probability to 8/3. No sparse-exception bound uniform in moment order, full projective torus claim, Heisenberg onset estimate, start-zero value, or microscopic Sine2 law is asserted."
+    },
+    {
+      "id": "BGS-TRACE-827",
+      "title": "Exact level-one geometric charge amplification at the original clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_exact_geometric_level_one_amplifier.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-802"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261217_native_exact_action_alias_level_one/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_exact_action_alias_level_one.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "On the original fixed-strength zero-boundary physical map at N=41^n, the exact geometric pair charge e((1-N)(A_y-A_x)) has positive endpoint-normalized asymptotic with R>1+38 tau and explicit geometric prefactor, even on distinct primitive cycles and the stated exterior. The contour kernel remains the exact level-N kernel; only the auxiliary charge is level one. No numerical onset near N=41^33, original unmarked form-factor value, or CUE limit."
+    },
+    {
+      "id": "BGS-TRACE-828",
+      "title": "Single raw-action aliases and exact all-alias cancellation at the original clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_raw_action_layers_and_alias_projection.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-006",
+        "BGS-TRACE-113",
+        "BGS-TRACE-115",
+        "BGS-TRACE-116",
+        "BGS-TRACE-625",
+        "BGS-TRACE-802",
+        "BGS-TRACE-827"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261217_native_exact_action_alias_level_one/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_exact_action_alias_level_one.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "On the original fixed-strength odd zero-boundary map at m/N in [5/4,7/4], single raw-action alias layers obey a sharp signed asymptotic with exponentially large opposite signs. An exact alias projection preserves the original unmarked form factor; a distinct residue carries the marked amplifier even after positive smoothing and summing clocks. No estimate of the surviving order-one unmarked residual or CUE limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

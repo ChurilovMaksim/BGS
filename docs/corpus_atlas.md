@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1125 maintained proof notes; 10 topic views; 890 core claim IDs.**
+**1127 maintained proof notes; 10 topic views; 892 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 798 |
+| proved | 800 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 923 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 925 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -551,6 +551,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
 | [Exact finite-track action and short-run compression for the physical map](../mathematics/fixed-map/physical_native_exact_finite_relinking_phase.md) | `BGS-TRACE-780` (proved) |
+| [Level-one amplification of an exact geometric charge at the original clocks](../mathematics/fixed-map/physical_native_exact_geometric_level_one_amplifier.md) | `BGS-TRACE-827` (proved) |
 | [The exact seven-cell code of the physical map and its geometric form-factor subtotal](../mathematics/fixed-map/physical_native_exact_seven_code_subtotal.md) | `BGS-TRACE-799` (proved) |
 | [Exact real-Planck Wiener transport of actual sector harmonics](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | `BGS-TRACE-625` (proved) |
 | [Exact three-harmonic zero configurations on the resonant seven-power tower](../mathematics/fixed-map/physical_native_exact_zero_resonant_masks.md) | `BGS-TRACE-746` (proved) |
@@ -708,6 +709,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A dimension-uniform indefinite contour extends coherent parity cancellation to the full balanced clock window](../mathematics/fixed-map/physical_native_radial_parity_hessian.md) | `BGS-TRACE-459` (proved) |
 | [Signed logarithmic rank-three remainder as a single six-date insertion (BGS-TRACE-735)](../mathematics/fixed-map/physical_native_rank_three_single_clump.md) | `BGS-TRACE-735` (proved) |
 | [Positive bandlimited tests with rational Fourier samples, arbitrarily close to the canonical test](../mathematics/fixed-map/physical_native_rational_admissible_tests.md) | Consult proof and full ledger |
+| [Single action aliases and exact all-alias cancellation at the original clocks](../mathematics/fixed-map/physical_native_raw_action_layers_and_alias_projection.md) | `BGS-TRACE-828` (proved) |
 | [Annular Bessel estimates through the physical square-root frequency](../mathematics/fixed-map/physical_native_raw_annular_bessel.md) | Consult proof and full ledger |
 | [Raw response to a doubly stochastic coupling of the two clocks](../mathematics/fixed-map/physical_native_raw_asynchronous_couplings.md) | `BGS-TRACE-663` (proved) |
 | [Sharp boundary layer for the asynchronous critical response](../mathematics/fixed-map/physical_native_raw_asynchronous_crossover.md) | Consult proof and full ledger |

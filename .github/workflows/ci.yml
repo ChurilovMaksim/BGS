@@ -105,6 +105,11 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_native_41_late_clock_gaussian_plateau.py | tee "$RUNNER_TEMP/checks/native-41-late-clock.log"
           python -B -OO computations/verification/replay_native_41_late_clock_gaussian_plateau.py | cmp "$RUNNER_TEMP/checks/native-41-late-clock.log" -
+      - name: Replay original-clock action alias certificates
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_exact_action_alias_level_one.py | tee "$RUNNER_TEMP/checks/native-action-alias.log"
+          python -B -OO computations/verification/replay_native_exact_action_alias_level_one.py | cmp "$RUNNER_TEMP/checks/native-action-alias.log" -
       - name: Replay the native no-meeting echo obstruction
         run: |
           set -o pipefail
