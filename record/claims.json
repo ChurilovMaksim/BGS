@@ -22816,6 +22816,27 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For the literal original N=41^33 map, restrict step boundaries to the 287 internally dark bare cycles and allow all intra-kick insertions. At m=13T the phase-unwound normalized exactly-two-switch coefficient between cycles is in the complex disk centered at -1.184764307688974874727259 of radius 2e-22, with separate opposed signed phase-preserving and phase-changing contributions. At m=16T the exactly-three-switch coefficient has modulus below 1e-16, and the signed real subtotal of all words with at least four switches exceeds 0.2014. This is a finite result in the restricted union, not the complete trace or the fixed-strength infinite comparison."
+    },
+    {
+      "id": "BGS-TRACE-823",
+      "title": "A signed cutoff for many synchronous site contacts on the original canonical band",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_canonical_high_site_contacts.md",
+      "dependencies": [
+        "BGS-TRACE-755",
+        "BGS-TRACE-798"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261217_native_canonical_high_site_contacts/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_canonical_high_site_contacts.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "For the unchanged fixed-strength, zero-character physical map through sufficiently large odd N, the signed canonical squared-tent subtotal of coordinate-word pairs with more than K synchronous site contacts is O(N/((K+1) log N)), uniformly in K≥1. In particular the cutoff at ceil(N/sqrt(log N)) costs o(1), also after subtracting rotations. The conditional centered measure refinement and unrelated-unitary sharpness example do not estimate the original lower-contact sum or the form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

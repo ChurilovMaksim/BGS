@@ -2687,3 +2687,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ### 17 December 2026: Dressed two- and three-switch rare-clock estimates in the native dark-cycle union
 
 **TRACE-822.** For the literal original N=41^33 map, restrict step boundaries to the 287 internally dark bare cycles and allow all intra-kick insertions. At m=13T the phase-unwound normalized exactly-two-switch coefficient between cycles is in the complex disk centered at -1.184764307688974874727259 of radius 2e-22, with separate opposed signed phase-preserving and phase-changing contributions. At m=16T the exactly-three-switch coefficient has modulus below 1e-16, and the signed real subtotal of all words with at least four switches exceeds 0.2014. This is a finite result in the restricted union, not the complete trace or the fixed-strength infinite comparison. [Proof](../mathematics/fixed-map/physical_native_41_n33_dark_boundary_switches.md) · [Evidence](../evidence/research/20261217_native_41_n33_dark_boundary_switches/README.md).
+
+## 17 December 2026: Canonical high synchronous contacts
+
+**TRACE-823.** For the unchanged physical fixed kick through sufficiently large odd dimensions, the signed canonical subtotal at more than K synchronous site contacts is O(N/((K+1) log N)); the cutoff at ceil(N/sqrt(log N)) costs o(1), including for the nonrotation subtotal. The centered projected-measure refinement is conditional. The separate same-U sharpness example is not the physical map. The lower-contact signed sum and the form factor remain open.

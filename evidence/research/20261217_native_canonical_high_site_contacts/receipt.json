@@ -1,0 +1,21 @@
+{
+  "claim": "BGS-TRACE-823",
+  "date": "2026-12-17",
+  "staged_base_tree": "32ce3a1bf7db8dc7db0e2bb3ef6a875e746edcec",
+  "proof_sha256": "7f4479548cf9a7ec1fc0932fb63ec5917d2c2e9212a5297eb3e73b8366ac2e89",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_canonical_high_site_contacts.py",
+      "sha256": "a316fa74cf96060567c30a3163d71b7596cec01e922484f38b9a9880600f4499",
+      "stdout_sha256": "8ae43a6c1d236bf2d77befe685c14d1dc5f9a851c8db7df6136649fe66497674"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_canonical_high_site_contacts.py",
+    "python -OO computations/verification/replay_native_canonical_high_site_contacts.py"
+  ],
+  "exclusions": [
+    "No finite fixture is claimed to prove the original-map asymptotic or evaluate its signed lower-contact remainder.",
+    "The same-U sharpness appendix uses unrelated unitaries; it is not an obstruction specific to the pinned map or a CUE/BGS counterexample."
+  ]
+}
