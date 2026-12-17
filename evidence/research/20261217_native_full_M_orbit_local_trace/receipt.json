@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-813",
+  "date": "2026-12-17",
+  "staged_base_tree": "64ba15528de4e552312afeefb9efd416c183f592",
+  "proof_sha256": "50d0a38eef20c79bbb4f068a57f53c7cb4bcb18457648a27c7f8c02bf2f5ab8f",
+  "verifier_sha256": "3b91963b43673917a85013e78b23c95e5c1417afb31c2551eb76a416858d0377",
+  "commands": [
+    "python computations/verification/replay_native_41_n33_full_M_orbit_local_trace.py",
+    "python -OO computations/verification/replay_native_41_n33_full_M_orbit_local_trace.py"
+  ],
+  "stdout_sha256": "f1d0d098c1af068af9bc57fcccce808f920aca0c7ee1fc38f40d26cb988c8b3b",
+  "exclusions": [
+    "Finite native Hensel, orbital multiplicity and strict rational guards; the ordered unitary comparison is proved analytically.",
+    "No evaluation of the corrected model or statement about the fixed-strength asymptotic form factor."
+  ]
+}
