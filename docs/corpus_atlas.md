@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1111 maintained proof notes; 10 topic views; 877 core claim IDs.**
+**1113 maintained proof notes; 10 topic views; 879 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 785 |
+| proved | 787 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 909 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 911 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -394,6 +394,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Genuine signed exterior: two-clock physical traces and an unconditional one-wire-cycle term of order N](../mathematics/fixed-map/physical_modular_switched_exterior_one_cycle_20261208.md) | Consult proof and full ledger |
 | [Physical loss for moving two-clock interclass correspondences](../mathematics/fixed-map/physical_moving_two_clock_interclass_correspondences.md) | Consult proof and full ledger |
 | [Physical multiset matching with freely switching lags, including positive-density holes](../mathematics/fixed-map/physical_multiset_coset_fold.md) | Consult proof and full ledger |
+| [Original fixed-coupling rare trace: a divergent all-order two-energy switching sector](../mathematics/fixed-map/physical_native_41_all_order_two_energy_switching.md) | `BGS-TRACE-814` (proved) |
 | [Actual 41-adic rare traces via averaged Cayley spectral barriers](../mathematics/fixed-map/physical_native_41_cayley_spectral_barriers.md) | `BGS-TRACE-807` (proved) |
 | [Finite literal \(41^{33}\) trace: chronological approximation, pairable component, and signed pruning](../mathematics/fixed-map/physical_native_41_n33_T22_pairable_reduction.md) | `BGS-TRACE-809` (proved) |
 | [BGS-TRACE-811: Signed resummation of T22 mixed parent-ball words by block Jacobi chirps](../mathematics/fixed-map/physical_native_41_n33_T22_projected_ball_resummation.md) | `BGS-TRACE-811` (proved) |
@@ -401,6 +402,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-812: Central formal second-order drift of the literal original map](../mathematics/fixed-map/physical_native_41_n33_central_second_drift.md) | `BGS-TRACE-812` (proved) |
 | [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
+| [Signed cutoff for the full original two-level Möbius subtotal at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_two_energy_signed_cutoff.md) | `BGS-TRACE-815` (proved) |
 | [Literal 41^30 full canonical excess through quadratic Cartan collision control](../mathematics/fixed-map/physical_native_41power_double_abel.md) | `BGS-TRACE-806` (proved) |
 | [Opposite finite physical comparisons on the 41-power tower](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md) | `BGS-TRACE-786` (proved) |
 | [Exact arithmetic averaging of inter-character transition kernels](../mathematics/fixed-map/physical_native_7power_character_transition_orthogonality.md) | Consult proof and full ledger |

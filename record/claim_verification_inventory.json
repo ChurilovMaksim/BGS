@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "8c727539ae487e5a9ed7471be775c0103526cd31",
+  "source_blob_sha": "a76bd670efb8dbbabdb9365b0c48f4da0f76bb33",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29815,6 +29815,63 @@
       "other_weaknesses": [
         "single_verifier_implementation_only"
       ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-814",
+      "title": "Linear divergence of the original all-order two-energy switching sector at the literal 41-adic rare clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "At N=41^n, literal fixed tau=10^-80 and zero character, at each fixed positive odd rare multiplier m=kT with T=5*41^(n-1), the exact all-order sector visiting precisely two bare levels and switching at each individual kick insertion is real and nonpositive. Along an infinite even-n subsequence the subtotal is at most -75N/(8*41^4)+O_k(sqrt(N)) after normalization. A separate exact original N=41^33, k=13 fixture has positive real all-onsite two-level Mobius contribution on one specified pair and negative switching-only contribution on that pair. Neither an aggregate onsite compensation nor a complete trace or BGS limit is determined.",
+      "evidence": [
+        "evidence/research/20261217_native_41_two_energy_switching/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_all_order_two_energy_switching.py",
+        "computations/verification/replay_native_41_n33_two_energy_onsite_sign.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-815",
+      "title": "Signed finite cutoff for the full original two-energy Mobius subtotal at N=41^33",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the original N=41^33, m=13(5*41^32), zero-character map with fixed tau=10^-80, the normalized signed Mobius subtotal of unordered two-level pairs beyond centered separation j=40000 has modulus below 0.010 and beyond j=50000 below 0.0089. Every old phase and all within-level kick insertions are included; the remaining shell is not evaluated. This is not a trace over paths visiting three or more levels, a full rare trace, a form factor, or an asymptotic fixed-coupling conclusion.",
+      "evidence": [
+        "evidence/research/20261217_native_41_two_energy_signed_cutoff/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_two_energy_signed_cutoff.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
   ],

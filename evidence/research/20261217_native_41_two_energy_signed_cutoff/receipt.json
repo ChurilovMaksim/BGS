@@ -1,0 +1,20 @@
+{
+  "claim": "BGS-TRACE-815",
+  "date": "2026-12-17",
+  "staged_base_tree": "d990d9506b57ec7c39998520b8ba8cf46779484f",
+  "proof_sha256": "53fa6ef96b7c0a576b52666ed2637d1f2cd5ff4b6f516edce2068911fc9893fc",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_n33_two_energy_signed_cutoff.py",
+      "sha256": "37753d885a84eb6aaab6c1e038f3f20a02ebb554dc393eba1b5b951eb9310b91",
+      "stdout_sha256": "037bd5e4dd4797764d4cb68e0b23ff37f43aef6465b88ef0144d7dbab7694f1b"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_n33_two_energy_signed_cutoff.py",
+    "python -OO computations/verification/replay_native_41_n33_two_energy_signed_cutoff.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete physical trace or conclusion about the BGS limit."
+  ]
+}
