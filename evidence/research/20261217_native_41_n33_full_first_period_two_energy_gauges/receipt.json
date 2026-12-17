@@ -1,0 +1,36 @@
+{
+  "schema": "bgs-scoped-evidence-receipt-v1",
+  "claim": "BGS-TRACE-825",
+  "scope": "Deterministic finite full physical trace at exactly T, N=41^33, fixed tau; not a later clock, CUE comparison or limit.",
+  "proof_sha256": "2bf2bc6fa153f9b5672c295a0df1132f9f531baa5a003c1408c74200b1ebb35b",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_n33_J200_first_period_two_energy_gauges.py",
+      "sha256": "9dc5e70d8277b01a10c06a6bfedfbd43a0dd833aaa32eec81c50661197feb04c",
+      "stdout_sha256": "86bb44639b55ddc6f6678138bca245307b53b9f14ee474e36bba7a560014f30a",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_J200_antecedent_relaxed_HS.py",
+      "sha256": "6f6115cd439dadd47b1096b6649835a102e3f518e61a04357cd49d092d681182",
+      "stdout_sha256": "68bcad21081e6394e36f7b69400de61dc566749467a5070fa6885488180da451",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_J200_noB_long_halo_physical.py",
+      "sha256": "5184614e30dedc3f100efeb8b2c412f3a7a385352a31efd3a62bfa3628464e62",
+      "stdout_sha256": "7a7f827fab56c449dd23fdec65a9455bd5ee63fa8b261de9ed339340704af08d",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_J200_first_signed_born_inverse_sine.cjs",
+      "sha256": "14bd830fe01d7d8c54f39c9de6a6d9ecf1258c3efcf96887289e793bc4c70a91",
+      "stdout_sha256": "91faca4d2bb3f872265d6f64de1db1d8c129bd962895bcea23636979fa636891",
+      "normal_optimized_equal": null,
+      "mode": "node"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f8d540ee60b6672914c895ed90be753949acb8b5",
+  "source_blob_sha": "f79d14cb77030aff5f03ba9957b6b47dc1b29c4b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30127,6 +30127,37 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-825",
+      "title": "Full first rare-period return for the literal 41-adic map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the full original zero-character fixed map at N=41^33, s=N10^-80, T=5N/41, and bare scalar M^T=omega I, the phase-unwound normalized first-period trace obeys 1-Re(conj(omega) tr_N U^T)<.0751, with exact finite replay upper .07498357860996548. The result uses two exact static energy gauges and all states of the original physical operator. It does not bound any later rare trace, give a form-factor comparison with CUE, or establish a fixed-strength limit.",
+      "evidence": [
+        "evidence/research/20261217_native_41_n33_full_first_period_two_energy_gauges/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_J200_first_period_two_energy_gauges.py",
+        "computations/verification/replay_native_41_n33_J200_antecedent_relaxed_HS.py",
+        "computations/verification/replay_native_41_n33_J200_noB_long_halo_physical.py",
+        "computations/verification/replay_native_41_n33_J200_first_signed_born_inverse_sine.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 4,
         "formalization": 0
       },
       "methods": [
