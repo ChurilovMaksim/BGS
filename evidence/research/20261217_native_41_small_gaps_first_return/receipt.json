@@ -1,0 +1,18 @@
+{
+  "schema": "bgs-scoped-evidence-receipt-v1",
+  "claims": [
+    "BGS-TRACE-829"
+  ],
+  "proof_sha256": {
+    "mathematics/fixed-map/physical_native_41_n33_small_gaps_from_first_return.md": "ad40ee03c47332d17cdbefd8e11c17bf9ffbff203dba87044ccb16107b9ba8b6"
+  },
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_n33_small_gaps_from_first_return.py",
+      "sha256": "8206762e1f1b988240bf2bb056e13659ff26a88d98cef4c2e5e941ceab22293f",
+      "stdout_sha256": "bff156884236670c086b15fe22d420dcd520611b1105e8d19bf5c867866f9f6f",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    }
+  ]
+}
