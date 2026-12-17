@@ -119,6 +119,21 @@ jobs:
           node --no-opt computations/verification/replay_native_grouped_first_return_and_quadratic_budget.cjs | cmp "$RUNNER_TEMP/checks/native-41-grouped-return-0.log" -
           node computations/verification/replay_native_n33_gap_packing_and_q12_from_q1_96415.cjs | tee "$RUNNER_TEMP/checks/native-41-grouped-return-1.log"
           node --no-opt computations/verification/replay_native_n33_gap_packing_and_q12_from_q1_96415.cjs | cmp "$RUNNER_TEMP/checks/native-41-grouped-return-1.log" -
+      - name: Replay the full native four-clock form-factor certificate
+        run: |
+          set -o pipefail
+          r=computations/verification
+          ev=evidence/research/20261218_native_41_n33_full_four_clock
+          node "$r/replay_native_wide_to_same_short_padic_norm_bins_20261218.js" 100 2000 | tee "$RUNNER_TEMP/checks/native-four-clock-norm-bins.json" | python -B "$r/replay_native_41_n33_wide_to_short_J100_certificate_20261218.py"
+          cmp "$ev/wide_to_short_J100_L2000.json" "$RUNNER_TEMP/checks/native-four-clock-norm-bins.json"
+          node "$r/replay_native_41_n33_common_diagonal_floors_only_20261218.js"
+          python -B "$r/replay_native_J100_Woff_linear_regular_grade5_20261218.py" 100 all
+          node "$r/replay_native_J100_Woff_untrimmed_one_caustic_20261218.js"
+          node "$r/replay_native_J100_Woff_untrimmed_multi_caustic_20261218.js"
+          python -B "$r/replay_native_J100_full_four_clock_sign_from_audited_caps_20261218.py" | tee "$RUNNER_TEMP/checks/native-four-clock-form-factor.log"
+          python -B -OO "$r/replay_native_J100_full_four_clock_sign_from_audited_caps_20261218.py" | cmp - "$RUNNER_TEMP/checks/native-four-clock-form-factor.log"
+          node "$r/replay_native_n33_full_four_clock_independent.cjs"
+          python -B -OO "$r/replay_native_n33_cue_plateau_tail.py"
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail

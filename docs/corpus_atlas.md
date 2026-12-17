@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1132 maintained proof notes; 10 topic views; 897 core claim IDs.**
+**1137 maintained proof notes; 10 topic views; 898 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 805 |
+| proved | 806 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 930 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 935 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -114,6 +114,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Chinese product for the cat-map trace square](../mathematics/fixed-map/crt_composite_abel.md) | `BGS-TRACE-122` (proved) |
 | [Distinct eigenvalues for the literal kick at \(N=3\cdot7^k\)](../mathematics/fixed-map/crt_three_seven_distinct_phases.md) | Consult proof and full ledger |
 | [CUE pair bands away from zero do not determine the local law](../mathematics/fixed-map/cue_bands_without_local_limit_20261129.md) | Consult proof and full ledger |
+| [Finite CUE plateau covariance and comparison at \(41^{33}\)](../mathematics/fixed-map/cue_plateau_fourth_cumulant_and_tail.md) | Consult proof and full ledger |
 | [A common jump cutoff for dense signed boundary sums](../mathematics/fixed-map/dense_boundary_jump_folding_20261127.md) | Consult proof and full ledger |
 | [Empty local spectrum in density under shrinking coupling](../mathematics/fixed-map/density_one_empty_spectrum_20261130.md) | Consult proof and full ledger |
 | [Line B: derandomizing the BGS short-time form factor for the fixed-kick perturbed cat map (phases 1–4)](../mathematics/fixed-map/derandomized_fixed_kick.md) | `BGS-TRACE-163` (proved); `BGS-TRACE-164` (conditional); `BGS-TRACE-165` (proved); `BGS-TRACE-166` (proved); `BGS-TRACE-167` (proved); `BGS-TRACE-168` (proved); `BGS-TRACE-169` (proved); `BGS-TRACE-170` (proved); `BGS-TRACE-171` (proved); `BGS-TRACE-172` (proved); `BGS-TRACE-173` (proved); `BGS-TRACE-174` (conditional); `BGS-TRACE-175` (proved); `BGS-TRACE-176` (conditional); `BGS-TRACE-177` (open); `BGS-TRACE-178` (proved); `BGS-TRACE-179` (refuted); `BGS-TRACE-180` (open); `BGS-TRACE-181` (open); `BGS-TRACE-182` (open); `BGS-TRACE-210` (open) |
@@ -406,17 +407,21 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-811: Signed resummation of T22 mixed parent-ball words by block Jacobi chirps](../mathematics/fixed-map/physical_native_41_n33_T22_projected_ball_resummation.md) | `BGS-TRACE-811` (proved) |
 | [BGS-TRACE-810: Compensating nonpairable depth families in the literal finite \(41^{33}\) effective trace](../mathematics/fixed-map/physical_native_41_n33_T22_signed_depth_families.md) | `BGS-TRACE-810` (proved) |
 | [BGS-TRACE-812: Central formal second-order drift of the literal original map](../mathematics/fixed-map/physical_native_41_n33_central_second_drift.md) | `BGS-TRACE-812` (proved) |
+| [The common diagonal at \(N=41^{33}\): phase counting, signed Born corrections, and four cosine floors](../mathematics/fixed-map/physical_native_41_n33_common_diagonal_certificate.md) | Consult proof and full ledger |
 | [Literal rare-clock two- and three-switch sums inside the dark-cycle union](../mathematics/fixed-map/physical_native_41_n33_dark_boundary_switches.md) | `BGS-TRACE-822` (proved) |
 | [Deterministic hard \(J=200\) antecedent for the first-period bound](../mathematics/fixed-map/physical_native_41_n33_first_period_hard_band_antecedent.md) | Consult proof and full ledger |
 | [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
 | [Full first rare-period return for the literal 41-adic map](../mathematics/fixed-map/physical_native_41_n33_full_first_period_two_energy_gauges.md) | `BGS-TRACE-825` (proved) |
+| [A full four-clock form-factor bound at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md) | `BGS-TRACE-834` (proved) |
 | [Stronger finite small-gap and two-point witnesses from the grouped first return](../mathematics/fixed-map/physical_native_41_n33_gaps_from_grouped_return.md) | `BGS-TRACE-833` (proved) |
 | [Refined Cartan-orbit grouping and the complete native first return](../mathematics/fixed-map/physical_native_41_n33_grouped_first_return.md) | `BGS-TRACE-832` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
 | [Sharp Cartan packing for short gaps in the native \(41^{33}\) spectrum](../mathematics/fixed-map/physical_native_41_n33_sharp_cartan_small_gaps.md) | `BGS-TRACE-830` (proved) |
+| [Complete short transfer at \(N=41^{33}\): quadratic primitive and cubic branch bounds](../mathematics/fixed-map/physical_native_41_n33_short_transfer_certificate.md) | Consult proof and full ledger |
 | [Excess small gaps in the original spectrum at N = 41^33](../mathematics/fixed-map/physical_native_41_n33_small_gaps_from_first_return.md) | `BGS-TRACE-829` (proved) |
 | [Signed cutoff for the full original two-level Möbius subtotal at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_two_energy_signed_cutoff.md) | `BGS-TRACE-815` (proved) |
 | [Two physical Cartan returns certify the sign of the whole unshifted canonical band](../mathematics/fixed-map/physical_native_41_n33_two_return_canonical_sign_certificate.md) | `BGS-TRACE-831` (proved) |
+| [Same-seam physical comparison from the wide Born model to the appended width-\(100\) model](../mathematics/fixed-map/physical_native_41_n33_wide_to_short_padic_certificate.md) | Consult proof and full ledger |
 | [Positive order-\(N\) selected three-energy contribution for the original 41-adic map](../mathematics/fixed-map/physical_native_41_three_energy_switching_SU3.md) | `BGS-TRACE-816` (proved) |
 | [Literal 41^30 full canonical excess through quadratic Cartan collision control](../mathematics/fixed-map/physical_native_41power_double_abel.md) | `BGS-TRACE-806` (proved) |
 | [Opposite finite physical comparisons on the 41-power tower](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md) | `BGS-TRACE-786` (proved) |

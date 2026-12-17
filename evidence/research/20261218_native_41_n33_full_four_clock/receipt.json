@@ -1,0 +1,195 @@
+{
+  "schema": "bgs-scoped-evidence-receipt-v1",
+  "claims": [
+    "BGS-TRACE-834"
+  ],
+  "scope": {
+    "prime": 41,
+    "n": 33,
+    "fixed_tau": "1e-80",
+    "character": "zero",
+    "native_trace_computations": false,
+    "fixed_strength_limit_proved": false,
+    "canonical_form_factor_exact_lower": [
+      "3668326628445241703",
+      "1278400500000000000"
+    ],
+    "finite_cue_tail_strict_upper": "4e-51"
+  },
+  "proof_sha256": {
+    "mathematics/fixed-map/cue_plateau_fourth_cumulant_and_tail.md": "f06bb6423ffdb5b997f6b4723604bdeb5ce40f503819e7f81c05e39bdd2f083a",
+    "mathematics/fixed-map/physical_native_41_n33_common_diagonal_certificate.md": "db1996024d0fe7b2e85a3b28de5ccda7b499354b08fef5507ae9b05aed1b9942",
+    "mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md": "83d653bba772cf1d57dd173b0a1f62b9eb75adf5ec9fbde23e872951a6944390",
+    "mathematics/fixed-map/physical_native_41_n33_short_transfer_certificate.md": "4c5e9d91bb8bfc9cf6e64994ec29c670b1745f4215a88d00a8df21717d4b2be4",
+    "mathematics/fixed-map/physical_native_41_n33_wide_to_short_padic_certificate.md": "8720b54fc03d9b050d9c47cb7e7e891c0bcfecfb5b234495147a9d103823fecc"
+  },
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_bgs_native_linear_two_gauge_Y_norm_mod_p2_bins_20261218.js",
+      "sha256": "9f952159d2e760e3bf5461984ee462e60566876ce7da7f51c6fde3607a12b91a",
+      "mode": "exact finite verification",
+      "stdout_sha256": "39e45d4b928ef900cf938cd857db708a395fd0b06098a7ba0409c330341b59ec"
+    },
+    {
+      "path": "computations/verification/replay_bgs_native_regular_primitive_E_Qdom0_cross_20261218.js",
+      "sha256": "02334ea75092515eaf11d6bc67b0a4369a115923ecea7001ee418b5b9c4507e1",
+      "mode": "exact finite verification",
+      "stdout_sha256": "4de5523d2b12dab817e65de888ebf2b5f66532b35c8a095314ab8af613284b92"
+    },
+    {
+      "path": "computations/verification/replay_bgs_native_three_frequency_Born_onsite_J200_20261218.js",
+      "sha256": "e19039cd154f55cadf823095cfdb3fc0c4f934e9c15778c62cdde006c35d55b5",
+      "mode": "exact finite verification",
+      "stdout_sha256": "6760071a84cf67f1c5c63193e71e135f12bd2565b3e4c4897bfc58485f849e53"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_caustic_cubic_real_test_budget_20261218.py",
+      "sha256": "a1f76870b6c25e582d07d5dbb9954d1ad343223514e94991e7258c236ef7d2ab",
+      "mode": "exact finite verification",
+      "stdout_sha256_by_job": {
+        "reg": "00d0efd09aca146975e85f69544c2c3eca97125150e8cef59ab3cbcc8d9cb9b7",
+        "cubic": "c7eed3397cf45b9900b5cf9a198987423dec75e019767e4d8a701b14375175b0",
+        "regAKK": "e0b33cca34ffccbfe8de357a4df5601d7f16b7fbf2724cb7c4b1553a7fa6734d",
+        "causticAKK": "cc78055e0485b4cb8221b607f373027a2054762bd6d80b3794d41d4fb0f5e9ff"
+      }
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_common_diagonal_cosine_tangent_20261218.js",
+      "sha256": "42d365233d18bd7112ba5b2adcad71a9c253b21fe9eeb870d9a6e6f793bd7248",
+      "mode": "exact finite verification",
+      "stdout_sha256": "89580ed2ba909bf7351f1206c90f851f49c4e262531d423225148ed40b7b784d"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_common_diagonal_floors_only_20261218.js",
+      "sha256": "32cf179be929c357a66f59171362c0eb7e1a202248e6aabb4b984b7372054e63",
+      "mode": "exact finite verification",
+      "stdout_sha256": "96397e1c8c5e61b637dc5aaa6862f161c36761446bb3183ee45feb317f456275"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_residual_singular_dominant_cross_20261218.js",
+      "sha256": "a4165d3de927ca49be5a507b47eabc04189a75db693aa1983da7a49200970e29",
+      "mode": "exact finite verification",
+      "stdout_sha256": "87f8faa86e755740b5c61e89fd6fd0258e3f2e8dc3779e5790ce1725eb120d96"
+    },
+    {
+      "path": "computations/verification/replay_native_41_n33_wide_to_short_J100_certificate_20261218.py",
+      "sha256": "6453f5cde0c2937073c854410c96c586ca34430bc40d3cc04154c09e03275da8",
+      "mode": "exact finite verification",
+      "stdout_sha256": "a72f4c26f7b9555c63a417a5ed3644d237c50393efe87558ec112e77985e0cc1",
+      "normal_oo_equal": true
+    },
+    {
+      "path": "computations/verification/replay_native_41_width_optimized_physical_stages_20261218.js",
+      "sha256": "e70dbb781cd8522784ee3416fe502cbbf726bd29306ae3c84c183675580a8c7a",
+      "mode": "exact finite verification",
+      "stdout_sha256": "13672767d1022a7b61890714e873fac8617adc0d7639231b77f77bde60a7be9b"
+    },
+    {
+      "path": "computations/verification/replay_native_J100_Woff_linear_regular_grade5_20261218.py",
+      "sha256": "7214f920a67f110113f1aeff177500e326ccec7626fa6886fcfe37a63c634d01",
+      "mode": "bounded floating finite phase arithmetic",
+      "stdout_sha256": "696a30679753b612f3ebdcfed07b8d05f500f468e3a98c0e724fe4f1074fa5ac"
+    },
+    {
+      "path": "computations/verification/replay_native_J100_Woff_untrimmed_multi_caustic_20261218.js",
+      "sha256": "88556aae54039acb7bdae44bb993129aa164c344b44f2d5cb13cf3118c26c7ad",
+      "mode": "bounded floating finite phase arithmetic",
+      "stdout_sha256": "35f21d189372d65ec69ebf84c56739ab2ce1b7dde4651a0fb10d761921c9c911"
+    },
+    {
+      "path": "computations/verification/replay_native_J100_Woff_untrimmed_one_caustic_20261218.js",
+      "sha256": "f80d927fc853708f746ed2b5ced015013516a65902b9038de2c3cc338fc27059",
+      "mode": "bounded floating finite phase arithmetic",
+      "stdout_sha256": "5fa5e6cbd3d21e2305dab83fb2f42729111bc3c4f2d82bbd979e551f37d36282"
+    },
+    {
+      "path": "computations/verification/replay_native_J100_full_four_clock_sign_from_audited_caps_20261218.py",
+      "sha256": "f9aedd8fc4ac7cce3a20f0a753c57d6bec7fc5a53777095aaeb4ec35138c78b5",
+      "mode": "exact finite verification",
+      "stdout_sha256": "d8395263902f9b14dcad929be8a8ffe8105d7d4a216d8d0a9d42a80be9ede2b2",
+      "normal_oo_equal": true
+    },
+    {
+      "path": "computations/verification/replay_native_J100_inherited_common_Born_signed_tail_20261218.js",
+      "sha256": "c14324fdebd1e04a3b6f0de91287402ddb2e1e4e340df6f7de6fe28be5c5b33d",
+      "mode": "exact finite verification",
+      "stdout_sha256": "dfe7683f4e4b187bd9390b0937c3ed457262957084fdd2b2cb8b0c2b70a92fdc"
+    },
+    {
+      "path": "computations/verification/replay_native_J100_mixed_Born_p2_offsite_interaction_20261218.js",
+      "sha256": "114ec8d22e933fe778031b24f2d75f494b27edb24a1aff5c6a0e453917c1f420",
+      "mode": "exact finite verification",
+      "stdout_sha256": "3bbba929af350ea772aebf2d1fea154bf7b982c6476a119ee04dd0fbaa93359b"
+    },
+    {
+      "path": "computations/verification/replay_native_J100_whole_Q_source_homological_cost_20261218.js",
+      "sha256": "195ebd0cfb3314910ca32ff9f6cf79931f88a07303ee42505a206b1f2d428295",
+      "mode": "exact finite verification",
+      "stdout_sha256": "e35f444ca843a6d9afbac10cedad633a50eaa1bcd88cb3e7536b615b0915c1b2"
+    },
+    {
+      "path": "computations/verification/replay_native_active_Born_Hessian_J200_improvement_20261218.js",
+      "sha256": "b240c71fbbc3430b0761410d11b2279cddfcd2908841d816117b68d47cbe77c2",
+      "mode": "exact finite verification",
+      "stdout_sha256": "22cd40bf2c463293c960009996dd435191a3eec7c6494e59526d96bac9f7696d"
+    },
+    {
+      "path": "computations/verification/replay_native_four_clock_J200_weighted_onsite_rank_refinement_20261218.js",
+      "sha256": "2b7550bbce1cb42b45cc47fbce6bbfba4a106c17f25e7facfad0648ec9efd551",
+      "mode": "exact finite verification",
+      "stdout_sha256": "f1e459b14546680af37c9edd7a1f969465f9232c249fe5cdfc1047d9d355a7df"
+    },
+    {
+      "path": "computations/verification/replay_native_full_common_Born_weighted_mixed_fibers_20261218.js",
+      "sha256": "dc97b6b6d9e679b8251c901233e9b2ac348c32e3dfd7508f0ed28d1172fa7468",
+      "mode": "exact finite verification",
+      "stdout_sha256": "d13dddefa1a9078c6b09b4e429f78380e09c6a31ac13e91eb236cb019b761f96"
+    },
+    {
+      "path": "computations/verification/replay_native_joint_common_diagonal_inherited_long_norms_20261218.js",
+      "sha256": "0dd1c407554db4e06c5d96d1a0d1ec0f3a2d70b84ae433b3534b17a52c245d4e",
+      "mode": "exact finite verification",
+      "stdout_sha256": "b8df6816a0a9f98c2de2673525ec9b89bff709ee3941737fa1b077d34ae71df2"
+    },
+    {
+      "path": "computations/verification/replay_native_joint_common_diagonal_regular_Gram_and_cross_20261218.js",
+      "sha256": "d6921bd65182130cea95a5dc04f4771e89b1ca5326a4057b645407d0a0a700f2",
+      "mode": "exact finite verification",
+      "stdout_sha256": "756a260acd34021a770367d8d0ba24d62e436e9d6e103abd9b7cfd0f2bdf5dce"
+    },
+    {
+      "path": "computations/verification/replay_native_joint_common_diagonal_regular_derivative_20261218.js",
+      "sha256": "1cfa45867af2828489887275dcd6dc355db4b383953b8afe1f0f8d52e3006f55",
+      "mode": "exact finite verification",
+      "stdout_sha256": "7e3b37b7fa0377c00ebecba0612a5ab69cadf31fc9925ba1e8b03b283e450ad4"
+    },
+    {
+      "path": "computations/verification/replay_native_n33_cue_plateau_tail.py",
+      "sha256": "c1dd679f2c80c460b166f059d7e6648bd234e3ca56e950cb8de4d5db11e9801b",
+      "mode": "exact finite verification",
+      "stdout_sha256": "ee1f56fbf387e2ad83f8508d1c1e92a95b1eaa765bdf8d2fd9fc1891629332b2",
+      "normal_oo_equal": true
+    },
+    {
+      "path": "computations/verification/replay_native_n33_full_four_clock_independent.cjs",
+      "sha256": "c9d6b3c9509c4e3b102877a71ad7115ed26593185ae38b6ee7dff370ee3acaba",
+      "mode": "exact finite verification",
+      "stdout_sha256": "df02660f1be1896ac3c6494986c93079dbc9fab402634e0a7cdaac472ac2c257"
+    },
+    {
+      "path": "computations/verification/replay_native_wide_to_same_short_padic_norm_bins_20261218.js",
+      "sha256": "7d7c4cc1891a800fc9ee48f96dcea8696bfdbc445eddf1e3e1ce38a66a593dcc",
+      "mode": "exact finite verification",
+      "stdout_sha256": "09832462737ceff00a2a1a781ea23bde8570f4e4ccc433e414c81092605d7487"
+    }
+  ],
+  "input_sha256": {
+    "evidence/research/20261218_native_41_n33_full_four_clock/wide_to_short_J100_L2000.json": "09832462737ceff00a2a1a781ea23bde8570f4e4ccc433e414c81092605d7487"
+  },
+  "local_runtime_environment": {
+    "node": "24.24.0",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "architecture": "x86_64"
+  }
+}
