@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6851f3e8709dfd91983a226617529693e6c7212a",
+  "source_blob_sha": "f8d540ee60b6672914c895ed90be753949acb8b5",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30094,6 +30094,34 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_canonical_high_site_contacts.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-824",
+      "title": "Power-saving pruning of literal high synchronous-site-contact shells",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the original fixed-strength, zero-character physical map through sufficiently large odd N, for each epsilon>0 and all integer K≥C_epsilon N/log N the signed canonical squared-tent contact tail is O_epsilon(N^(-1+epsilon)), and the sum of absolute clock-summed shell totals is O_epsilon(N^(-1/2+epsilon)). Absolute values are taken after the signed clock sum at each contact count. No bound for individual clocks, microscopic absolute amplitudes, the surviving low counts, or the full form factor is asserted.",
+      "evidence": [
+        "evidence/research/20261217_native_canonical_high_site_contact_power_tail/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_uniform_marker_high_contact_power_tail.py"
       ],
       "formalization": [],
       "receipt_counts": {

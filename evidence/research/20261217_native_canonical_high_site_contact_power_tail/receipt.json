@@ -1,0 +1,21 @@
+{
+  "claim": "BGS-TRACE-824",
+  "date": "2026-12-17",
+  "staged_base_tree": "fa46255994e95b8e75a4c2f79fea5b77cad511bc",
+  "proof_sha256": "246291e7ce019034ab60db19aaf98d48a82d34a0554ef3cdd1f42a9cac7d0c92",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_uniform_marker_high_contact_power_tail.py",
+      "sha256": "dd2b5244a63b01d59bf7692701c2d1aca4ad48694ce15c7c78dd86a081ba383b",
+      "stdout_sha256": "f95f98f77c5e2923e6f8f08754af5d84150b365bcd0e169bd6b9c26864a50f0a"
+    }
+  ],
+  "commands": [
+    "python -B computations/verification/replay_uniform_marker_high_contact_power_tail.py",
+    "python -B -OO computations/verification/replay_uniform_marker_high_contact_power_tail.py"
+  ],
+  "exclusions": [
+    "Finite exact controls are synthetic rational cycle/marker arithmetic and do not prove the physical asymptotic.",
+    "No claim is made about smaller contact counts, a fixed-clock sign, absolute microscopic amplitudes, or the form factor."
+  ]
+}

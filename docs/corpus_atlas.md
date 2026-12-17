@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1121 maintained proof notes; 10 topic views; 887 core claim IDs.**
+**1122 maintained proof notes; 10 topic views; 888 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 795 |
+| proved | 796 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 919 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 920 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -475,6 +475,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A full signed path Ward identity with exact Pell fibers](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | `BGS-TRACE-471` (proved) |
 | [The nontrivial native Heisenberg return requires many integer-force discrepancies larger than 20,000](../mathematics/fixed-map/physical_native_bounded_integer_force_escape.md) | `BGS-TRACE-478` (proved) |
 | [Canonical comparable three-port relinkings: exact slide weights and signed cancellation](../mathematics/fixed-map/physical_native_canonical_comparable_relinking.md) | `BGS-TRACE-772` (proved) |
+| [Power-saving pruning of literal high synchronous-site-contact shells](../mathematics/fixed-map/physical_native_canonical_high_site_contact_power_tail.md) | `BGS-TRACE-824` (proved) |
 | [A signed cutoff for many synchronous site contacts on the original canonical band](../mathematics/fixed-map/physical_native_canonical_high_site_contacts.md) | `BGS-TRACE-823` (proved) |
 | [A canonical smooth umbrella for all quantum-close three-port unstable orderings](../mathematics/fixed-map/physical_native_canonical_three_port_all_quantum_close_ratios.md) | `BGS-TRACE-773` (proved) |
 | [Geometric beam support and dual Hilbert--Schmidt unitarity do not determine the pinned trace](../mathematics/fixed-map/physical_native_centered_beam_information_boundary.md) | `BGS-TRACE-512` (proved) |

@@ -2691,3 +2691,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 17 December 2026: Canonical high synchronous contacts
 
 **TRACE-823.** For the unchanged physical fixed kick through sufficiently large odd dimensions, the signed canonical subtotal at more than K synchronous site contacts is O(N/((K+1) log N)); the cutoff at ceil(N/sqrt(log N)) costs o(1), including for the nonrotation subtotal. The centered projected-measure refinement is conditional. The separate same-U sharpness example is not the physical map. The lower-contact signed sum and the form factor remain open.
+
+## 17 December 2026: Power-saving pruning of literal high-contact shells
+
+**TRACE-824.** For the original fixed-strength odd zero-character map, the signed canonical tail above a suitable epsilon-dependent multiple of N/log N is O_epsilon(N^(-1+epsilon)), and the sum of absolute clock-summed shell totals is O_epsilon(N^(-1/2+epsilon)). Absolute values follow the signed clock sum at each shell. No estimate of the surviving low-contact counts, individual clocks, microscopic absolute amplitudes, or the form factor is asserted.

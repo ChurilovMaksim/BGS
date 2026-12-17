@@ -1,0 +1,7 @@
+# Power-saving cutoff for literal high-contact shells
+
+[BGS-TRACE-824 proof](../../../mathematics/fixed-map/physical_native_canonical_high_site_contact_power_tail.md) · [exact replay receipt](receipt.json)
+
+For every epsilon>0, on the original fixed-strength zero-character map through all sufficiently large odd dimensions, a threshold at a suitable epsilon-dependent multiple of N/log N leaves signed canonical high-contact subtotal O_epsilon(N^(-1+epsilon)) and shell l1 tail O_epsilon(N^(-1/2+epsilon)). The shell absolute values follow the signed canonical clock sum; there is no assertion on absolute path amplitudes or absolute shell totals at individual clocks. This strengthens the original signed cutoff of [TRACE-823](../../../mathematics/fixed-map/physical_native_canonical_high_site_contacts.md). It does not estimate the surviving contact shells or the form factor.
+
+Independent analytic review checked uniformity for the complex marker, simultaneous short-return singular-space deletion, exact compression on the unchanged complement, the ordered relative determinant and its log branch, and the extraction of original literal shell coefficients. The standalone exact rational replay checks 272,415 rooted words, 900 retained joint coefficients, 123 nonzero full-marker coefficients and 94 negative retained shells, plus the rational rank and clock-kernel guards. This finite control is synthetic and not a proof of the physical asymptotic. No formalization is claimed.
