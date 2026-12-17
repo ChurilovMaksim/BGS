@@ -2729,3 +2729,11 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 18 December 2026: Full native four-clock spectral form factor
 
 **TRACE-834.** For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established. [Proof](../mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md) · [Evidence](../evidence/research/20261218_native_41_n33_full_four_clock/README.md).
+
+## 18 December 2026: Signed Weyl compensation and local reversal sectors
+
+**TRACE-835.** At the original fixed strength and odd dimension, the specified two-, three-, and growing-fold Boolean classes have signed positive and negative parts with compensating leading coefficients and true union o(1) on the canonical band. This does not evaluate the rest of the form factor. [Proof](../mathematics/fixed-map/physical_native_signed_weyl_fold_compensation.md) · [Evidence](../evidence/research/native_signed_weyl_fold_compensation/README.md).
+
+**TRACE-836.** In the original odd fixed map, the actual optimized two-window occurrence family after deleting the complete near-dihedral ramp and compensated folds gives a negative canonical subtotal with limsup at most -4963/2640. The untouched remainder is not evaluated and a CUE plateau is not claimed. [Proof](../mathematics/fixed-map/physical_native_two_window_negative_boolean_sector.md) · [Evidence](../evidence/research/native_two_window_negative_sector/README.md).
+
+**TRACE-837.** An explicit original Weyl Boolean family has positive canonical subtotal with logarithm asymptotic to 0.00025 sqrt(N) log(N) for all sufficiently large odd N. Its exact complement inside a specified single-dictionary non-dihedral envelope has opposite subtotal up to o(1); this local partition need not be disjoint from the other published sectors. Neither the full order-one form factor nor CUE/Sine2 is determined. [Proof](../mathematics/fixed-map/physical_native_growing_reversal_hierarchy.md) · [Evidence](../evidence/research/native_reversal_hierarchy/README.md).

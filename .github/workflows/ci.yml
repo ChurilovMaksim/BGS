@@ -134,6 +134,21 @@ jobs:
           python -B -OO "$r/replay_native_J100_full_four_clock_sign_from_audited_caps_20261218.py" | cmp - "$RUNNER_TEMP/checks/native-four-clock-form-factor.log"
           node "$r/replay_native_n33_full_four_clock_independent.cjs"
           python -B -OO "$r/replay_native_n33_cue_plateau_tail.py"
+      - name: Replay original Weyl fold, Boolean window, and reversal certificates
+        run: |
+          set -o pipefail
+          node computations/verification/replay_native_growing_rigid_weyl_permutation_compensation_20261218.js
+          node computations/verification/replay_native_rigid_weyl_threefold_signed_exchange_20261218.js
+          node computations/verification/replay_native_rigid_weyl_twofold_exchange_signed_20261218.js
+          node computations/verification/replay_native_threefold_rigid_defect_complement_20261218.js
+          node computations/verification/replay_native_twofold_rigid_defect_complement_20261218.js
+          node computations/verification/replay_native_arbitrary_upper_gap_fejer_sheet_20261218.js
+          node computations/verification/replay_native_two_window_boolean_sheet_independent_20261218.js
+          node computations/verification/replay_native_two_window_overlap_with_compensated_folds_20261218.js
+          node computations/verification/replay_native_remaining_three_cut_reversal_compensation_20261218.js
+          node computations/verification/replay_native_remaining_quartet_hierarchy_compensation_20261218.js
+          node computations/verification/replay_native_quartet_reverse_growing_root_exact_integer_20261218.js
+          node computations/verification/replay_native_enriched_quartet_Harer_Zagier_splicing_20261218.js
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
