@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "69fbd0f8e56cc2bdca0f2c2ba42dab627fe1f11b",
+  "source_blob_sha": "55771d155c8768724526a1f5218e8375200a817a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29949,6 +29949,66 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-819",
+      "title": "Native multiport prefix returns: exact clock support and signed cancellation",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the eight selected flat two-spatial-port components in nonzero residues of the original fixed-tau 41-adic map, the trace has an exact all-clock formula with support on multiples of T/41. The combined normalized phase-unwound trace modulus is at least 10/41^2 at one of kT and 2kT for every even exponent and fixed positive integer k. Two additional dispersive two-rail components have signed normalized cancellation on their own literal regular-sine infinite subsequence. The selected paths include onsite insertions and all support sizes inside the specified fine prefixes. No zero-phase-residue census, all-port comparison, or full form-factor or BGS result is established.",
+      "evidence": [
+        "evidence/research/20261217_native_41_multiport_prefix_returns/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_multiport_two_rail_prefix.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-820",
+      "title": "Entire-phase-residue spin echo and finite literal returns",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "The eight selected original two-spatial-port flat components extend to full nonzero phase residues, including all earlier prefix crossings inside those components and all onsite insertions. An exact two-port Zak spin echo gives explicit signed second and fourth Taylor coefficients and a uniform weak-angle bound. At fixed literal tau for even n from 2 through 32 and 1 <= k <= 16, both native amplitude classes have real return strictly below their bare value. At n=32, k=13, the selected union normalized deficit lies in a rigorously bounded complex disk of radius below 3.2040e-13 centered approximately 4.2635419376106586e-8. At odd k the entire-residue echo has order at least 41^2 at perfect swap in the stay amplitude. No infinite fixed-angle recurrence, complete trace, form factor, or BGS limit is proved.",
+      "evidence": [
+        "evidence/research/20261217_native_41_full_residue_spin_echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_flat_full_residue_zak.py",
+        "computations/verification/replay_native_41_flat_full_residue_hadamard.py",
+        "computations/verification/replay_native_41_full_residue_spin_quartic.py",
+        "computations/verification/replay_native_41_full_residue_literal_n32.py",
+        "computations/verification/replay_native_41_full_residue_near_swap_order.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 5,
         "formalization": 0
       },
       "methods": [

@@ -1,0 +1,48 @@
+{
+  "claim": "BGS-TRACE-820",
+  "date": "2026-12-17",
+  "staged_base_tree": "782c5cfa0348748b5de1b735e32400bb611e6577",
+  "proof_sha256": "c25d5a3e57e40366c2c4c2d1b2b52be867ecfb0b26826710c62829ab0353b893",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_flat_full_residue_zak.py",
+      "sha256": "a9e2aab579d3da6137a8815150b214d39f7118aa3cf3742d2295351772bdc426",
+      "stdout_sha256": "d9c34198e9000afbdb9b898095811fb8237375abe36f9f7c04f005e042c3d01f"
+    },
+    {
+      "path": "computations/verification/replay_native_41_flat_full_residue_hadamard.py",
+      "sha256": "d5670edbc8a22bf9d9630294e4ff732bc0162a3be8c46345dd39327b27a707ae",
+      "stdout_sha256": "f1b998f92cea846aacdac28902fd99feec41c26d00891c48934f50fcea375ae6"
+    },
+    {
+      "path": "computations/verification/replay_native_41_full_residue_spin_quartic.py",
+      "sha256": "80bebd9627c94e538226027366aaf78df26cc244c629e500a4be54597fe779b0",
+      "stdout_sha256": "80ea1d28c687d1d0f27d8bf35feaff91eb2ba9add436342e7381985da767ea09"
+    },
+    {
+      "path": "computations/verification/replay_native_41_full_residue_literal_n32.py",
+      "sha256": "701e59c83ae9e6ffee2d668d0130b64589c9d156f3bcc1a08bd889ac8b17e24f",
+      "stdout_sha256": "798b3791d967cac6cb0e815222a2b0e6e71507fc653bdde97eaa0a322f1c9b17"
+    },
+    {
+      "path": "computations/verification/replay_native_41_full_residue_near_swap_order.py",
+      "sha256": "6488f91929932e1ea118e818b693ec5e4400d21006e8e2e9326901d4f8ee2507",
+      "stdout_sha256": "b25d7b4ff24933762833da02566ee4fb4bafe0b033f03d6f47b6954fe31ca2d1"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_flat_full_residue_zak.py",
+    "python -OO computations/verification/replay_native_41_flat_full_residue_zak.py",
+    "python computations/verification/replay_native_41_flat_full_residue_hadamard.py",
+    "python -OO computations/verification/replay_native_41_flat_full_residue_hadamard.py",
+    "python computations/verification/replay_native_41_full_residue_spin_quartic.py",
+    "python -OO computations/verification/replay_native_41_full_residue_spin_quartic.py",
+    "python computations/verification/replay_native_41_full_residue_literal_n32.py",
+    "python -OO computations/verification/replay_native_41_full_residue_literal_n32.py",
+    "python computations/verification/replay_native_41_full_residue_near_swap_order.py",
+    "python -OO computations/verification/replay_native_41_full_residue_near_swap_order.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete original rare trace or conclusion about the BGS limit."
+  ]
+}
