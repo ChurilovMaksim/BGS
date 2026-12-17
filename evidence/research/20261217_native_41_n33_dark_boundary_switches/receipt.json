@@ -1,0 +1,48 @@
+{
+  "claim": "BGS-TRACE-822",
+  "date": "2026-12-17",
+  "staged_base_tree": "4d3e839aa448da5d3be910fcdb289c4fae3d4a2b",
+  "proof_sha256": "28481bbf5ad59a4d050d3f3a8846cd04311364eeeea98c69217fc640225decc4",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_dark_two_switch_leading.py",
+      "sha256": "1819578a6e63a10b05344bd061539accfa626d3aaf02ac6b1d96ede00d185f0c",
+      "stdout_sha256": "b80ecf4cbb22f046e07fadef4b62fe88c7fd1bd880977ff7da7e59e721e7d6b7"
+    },
+    {
+      "path": "computations/verification/replay_native_41_dark_two_switch_certified.py",
+      "sha256": "343194a005488819788858ea5d63d988294734c42c830cdf9c94345a286fe7ac",
+      "stdout_sha256": "d05a7fb4a95a6cc2e459703ee27aa7d00682e0be49fefb5f79175e166a33e395"
+    },
+    {
+      "path": "computations/verification/replay_native_41_dark_two_switch_phase_split.py",
+      "sha256": "136ea4805cd8ea8b0e20b0f2140a4c26fb046000b4ce4e1346d7061ba76831d3",
+      "stdout_sha256": "dbe6c033e95df7a482ade9964793d8c31709c9bb84657d6a674fa3c2160728db"
+    },
+    {
+      "path": "computations/verification/replay_native_41_dark_three_switch_undressed.py",
+      "sha256": "6a27ad8c7f2d2b9c4e034a9efce1eae2f2cf8b54f2e62dab1cbed448718e5626",
+      "stdout_sha256": "c6bd73cfc59d3d4180dcc17a6c91f076837aec48ccdc7728f24c4bcc09256af0"
+    },
+    {
+      "path": "computations/verification/replay_native_41_dark_three_switch_certified.py",
+      "sha256": "b7dd2e185ba39e8ab9c8906aa5ba38350b9614204d6d9391e6a46db78090e2b3",
+      "stdout_sha256": "be59186829f38057051575c7ff14b81b547457833c6eb512bc8a2d57d8e84158"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_dark_two_switch_leading.py",
+    "python -OO computations/verification/replay_native_41_dark_two_switch_leading.py",
+    "python computations/verification/replay_native_41_dark_two_switch_certified.py",
+    "python -OO computations/verification/replay_native_41_dark_two_switch_certified.py",
+    "python computations/verification/replay_native_41_dark_two_switch_phase_split.py",
+    "python -OO computations/verification/replay_native_41_dark_two_switch_phase_split.py",
+    "python computations/verification/replay_native_41_dark_three_switch_undressed.py",
+    "python -OO computations/verification/replay_native_41_dark_three_switch_undressed.py",
+    "python computations/verification/replay_native_41_dark_three_switch_certified.py",
+    "python -OO computations/verification/replay_native_41_dark_three_switch_certified.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete original rare trace or conclusion about the BGS limit."
+  ]
+}

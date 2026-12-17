@@ -1,0 +1,34 @@
+{
+  "claim": "BGS-TRACE-821",
+  "date": "2026-12-17",
+  "staged_base_tree": "4d3e839aa448da5d3be910fcdb289c4fae3d4a2b",
+  "proof_sha256": "b868d8a724ac827cae902679770d947726db641413cef531ec4f89b8395ae040",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_dark_cycle_census.py",
+      "sha256": "faeb400a5e1358e66b94eb06e135191e1228dda9a2fd5b792288722e0ddb0a7d",
+      "stdout_sha256": "7b7dfc4987650089b1c1c5b7a27cf57b50ffe7776f1de74d06c41538c99519f1"
+    },
+    {
+      "path": "computations/verification/replay_native_41_refined_dark_sector_census.py",
+      "sha256": "4523f992a5829c58ad2ec774b7d371e0a1127a0fdd9b190bfdb02186bf9006ac",
+      "stdout_sha256": "0bdc011c8bdf7d30fe32185ac109ebf6b1c7825468a88e6b44f86e97c7ae4f70"
+    },
+    {
+      "path": "computations/verification/replay_native_41_dark_cycle_literal_attenuation.py",
+      "sha256": "636ecfb13692c755cb7bfcdaf78f719c14847e643a42503fbbe85a4d99892434",
+      "stdout_sha256": "506d3429af63e3fb2fb076027cbf294034992ffcffc52ef76b197036f188d064"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_dark_cycle_census.py",
+    "python -OO computations/verification/replay_native_41_dark_cycle_census.py",
+    "python computations/verification/replay_native_41_refined_dark_sector_census.py",
+    "python -OO computations/verification/replay_native_41_refined_dark_sector_census.py",
+    "python computations/verification/replay_native_41_dark_cycle_literal_attenuation.py",
+    "python -OO computations/verification/replay_native_41_dark_cycle_literal_attenuation.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete original rare trace or conclusion about the BGS limit."
+  ]
+}

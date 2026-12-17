@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1118 maintained proof notes; 10 topic views; 884 core claim IDs.**
+**1120 maintained proof notes; 10 topic views; 886 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 792 |
+| proved | 794 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 916 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 918 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -397,6 +397,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Original fixed-coupling rare trace: a divergent all-order two-energy switching sector](../mathematics/fixed-map/physical_native_41_all_order_two_energy_switching.md) | `BGS-TRACE-814` (proved) |
 | [Actual 41-adic rare traces via averaged Cayley spectral barriers](../mathematics/fixed-map/physical_native_41_cayley_spectral_barriers.md) | `BGS-TRACE-807` (proved) |
 | [Exact coarsened prefix scattering and cancellation across nested prefixes](../mathematics/fixed-map/physical_native_41_coarsened_prefix_signed_cancellation.md) | `BGS-TRACE-818` (proved) |
+| [Exact dark-cycle compensation on the fixed-strength 41-adic map](../mathematics/fixed-map/physical_native_41_dark_cycle_rare_compensation.md) | `BGS-TRACE-821` (proved) |
 | [All-support exact resummation in the six isolated native prefix families](../mathematics/fixed-map/physical_native_41_full_prefix_bessel.md) | `BGS-TRACE-817` (proved) |
 | [Entire-phase-residue spin echo and finite literal returns](../mathematics/fixed-map/physical_native_41_full_residue_spin_echo.md) | `BGS-TRACE-820` (proved) |
 | [Native multiport prefix returns: exact clock support and signed cancellation](../mathematics/fixed-map/physical_native_41_multiport_prefix_returns.md) | `BGS-TRACE-819` (proved) |
@@ -404,6 +405,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-811: Signed resummation of T22 mixed parent-ball words by block Jacobi chirps](../mathematics/fixed-map/physical_native_41_n33_T22_projected_ball_resummation.md) | `BGS-TRACE-811` (proved) |
 | [BGS-TRACE-810: Compensating nonpairable depth families in the literal finite \(41^{33}\) effective trace](../mathematics/fixed-map/physical_native_41_n33_T22_signed_depth_families.md) | `BGS-TRACE-810` (proved) |
 | [BGS-TRACE-812: Central formal second-order drift of the literal original map](../mathematics/fixed-map/physical_native_41_n33_central_second_drift.md) | `BGS-TRACE-812` (proved) |
+| [Literal rare-clock two- and three-switch sums inside the dark-cycle union](../mathematics/fixed-map/physical_native_41_n33_dark_boundary_switches.md) | `BGS-TRACE-822` (proved) |
 | [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
 | [Signed cutoff for the full original two-level Möbius subtotal at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_two_energy_signed_cutoff.md) | `BGS-TRACE-815` (proved) |
