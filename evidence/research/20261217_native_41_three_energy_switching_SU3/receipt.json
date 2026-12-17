@@ -1,0 +1,27 @@
+{
+  "claim": "BGS-TRACE-816",
+  "date": "2026-12-17",
+  "staged_base_tree": "191bbdb5a3db372154fd8332565c009741d81a5f",
+  "proof_sha256": "4722538082eb6bc5df22b394c40bab30c5acf503bb64b861e2f19d3f86104f77",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_three_energy_exact_prefix_SU3.py",
+      "sha256": "f9430d9ab871d8526cb0f6227968804b9dc5ebf764f7e2d480466e8ec8304289",
+      "stdout_sha256": "6c61ab822851b0d7e9c76b7e00c131de5086c0586880836cc9dffc6ea774eac8"
+    },
+    {
+      "path": "computations/verification/replay_native_41_three_energy_six_isolated_prefix_classes.py",
+      "sha256": "81ff113091670a0175b4f028f9194a720a4f20ceb999fc98b4f7a08c91fdbbb3",
+      "stdout_sha256": "fafd381b99d0d93b7943ee3af2d9df22dcf875d19524314e5478b22e163495a2"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_three_energy_exact_prefix_SU3.py",
+    "python -OO computations/verification/replay_native_41_three_energy_exact_prefix_SU3.py",
+    "python computations/verification/replay_native_41_three_energy_six_isolated_prefix_classes.py",
+    "python -OO computations/verification/replay_native_41_three_energy_six_isolated_prefix_classes.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete original rare trace or conclusion about the BGS limit."
+  ]
+}

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a76bd670efb8dbbabdb9365b0c48f4da0f76bb33",
+  "source_blob_sha": "bc7a5d1191f086c9a447d0a37eb976bdfd6e2386",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29862,6 +29862,35 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-816",
+      "title": "Positive order-N selected three-energy switching subtotal at the original 41-adic rare clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For N=41^(2h), zero character, fixed literal tau=10^-80, T=5*41^(2h-1), and m=kT with fixed positive odd k, the real part of the normalized exact all-order three-bare-level Mobius contribution restricted to each specified rank-one-per-level triangle family with only level-changing generator insertions is at least 5*(41-1)*N/(4*41^5)-o(N). The six disjoint families give at least 15*(41-1)*N/(2*41^5)-o(N). No all-onsite or complete three-level sum, cancellation against the known negative two-level subtotal, full trace, form factor, or BGS/CUE conclusion is established.",
+      "evidence": [
+        "evidence/research/20261217_native_41_three_energy_switching_SU3/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_three_energy_exact_prefix_SU3.py",
+        "computations/verification/replay_native_41_three_energy_six_isolated_prefix_classes.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
         "formalization": 0
       },
       "methods": [
