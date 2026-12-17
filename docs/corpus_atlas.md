@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1114 maintained proof notes; 10 topic views; 880 core claim IDs.**
+**1116 maintained proof notes; 10 topic views; 882 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 788 |
+| proved | 790 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 912 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 914 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -396,6 +396,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physical multiset matching with freely switching lags, including positive-density holes](../mathematics/fixed-map/physical_multiset_coset_fold.md) | Consult proof and full ledger |
 | [Original fixed-coupling rare trace: a divergent all-order two-energy switching sector](../mathematics/fixed-map/physical_native_41_all_order_two_energy_switching.md) | `BGS-TRACE-814` (proved) |
 | [Actual 41-adic rare traces via averaged Cayley spectral barriers](../mathematics/fixed-map/physical_native_41_cayley_spectral_barriers.md) | `BGS-TRACE-807` (proved) |
+| [Exact coarsened prefix scattering and cancellation across nested prefixes](../mathematics/fixed-map/physical_native_41_coarsened_prefix_signed_cancellation.md) | `BGS-TRACE-818` (proved) |
+| [All-support exact resummation in the six isolated native prefix families](../mathematics/fixed-map/physical_native_41_full_prefix_bessel.md) | `BGS-TRACE-817` (proved) |
 | [Finite literal \(41^{33}\) trace: chronological approximation, pairable component, and signed pruning](../mathematics/fixed-map/physical_native_41_n33_T22_pairable_reduction.md) | `BGS-TRACE-809` (proved) |
 | [BGS-TRACE-811: Signed resummation of T22 mixed parent-ball words by block Jacobi chirps](../mathematics/fixed-map/physical_native_41_n33_T22_projected_ball_resummation.md) | `BGS-TRACE-811` (proved) |
 | [BGS-TRACE-810: Compensating nonpairable depth families in the literal finite \(41^{33}\) effective trace](../mathematics/fixed-map/physical_native_41_n33_T22_signed_depth_families.md) | `BGS-TRACE-810` (proved) |

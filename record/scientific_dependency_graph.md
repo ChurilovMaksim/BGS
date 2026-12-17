@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**880 registered nodes; 2092 direct prerequisite edges.**
+**882 registered nodes; 2095 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -893,4 +893,6 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-813](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | proved | `BGS-TRACE-786`, `BGS-TRACE-806`, `BGS-TRACE-809` | None registered | 1 |
 | [BGS-TRACE-814](../mathematics/fixed-map/physical_native_41_all_order_two_energy_switching.md) | proved | `BGS-TRACE-786` | None registered | 2 |
 | [BGS-TRACE-815](../mathematics/fixed-map/physical_native_41_n33_two_energy_signed_cutoff.md) | proved | `BGS-TRACE-786`, `BGS-TRACE-813`, `BGS-TRACE-814` | None registered | 0 |
-| [BGS-TRACE-816](../mathematics/fixed-map/physical_native_41_three_energy_switching_SU3.md) | proved | `BGS-TRACE-786`, `BGS-TRACE-814` | None registered | 0 |
+| [BGS-TRACE-816](../mathematics/fixed-map/physical_native_41_three_energy_switching_SU3.md) | proved | `BGS-TRACE-786`, `BGS-TRACE-814` | None registered | 2 |
+| [BGS-TRACE-817](../mathematics/fixed-map/physical_native_41_full_prefix_bessel.md) | proved | `BGS-TRACE-816` | None registered | 1 |
+| [BGS-TRACE-818](../mathematics/fixed-map/physical_native_41_coarsened_prefix_signed_cancellation.md) | proved | `BGS-TRACE-816`, `BGS-TRACE-817` | None registered | 0 |

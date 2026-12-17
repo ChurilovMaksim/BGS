@@ -1,0 +1,7 @@
+# Fixed coarsening preserves the original selected Bessel trace across fine boundaries
+
+[BGS-TRACE-818 proof](../../../mathematics/fixed-map/physical_native_41_coarsened_prefix_signed_cancellation.md) · [exact replay receipt](receipt.json)
+
+For every fixed coarsening depth c, the six selected literal fixed-tau, zero-character 41-adic port families have the same normalized all-support Bessel profile plus o(1) along the whole even tower. Subtracting exact nested supports shows that original onsite-inclusive paths crossing fine boundaries but staying in the same fixed-depth larger prefix and designated spatial port have signed normalized subtotal o(1). The growing-depth weak-angle estimate requires its shrinking-angle and depth constraints. There is no bound for paths leaving those larger prefixes or ports, no general growing-depth result, and no full trace, form factor or BGS assertion.
+
+The native modular replay checks 3150 exact coarse stationary phases across all six rails in three dimension/depth choices. The sewing replay independently checks 48 finite-field determinants and Gaussian Fourier structure. Independent analytic review checked multiplicity at crossings, regular-sine non-affine dispersion, both singular endpoint regimes, and subtraction of genuinely nested original supports. Both finite verifiers ran in ordinary Python and with -OO; paired stdout was byte-identical. The asymptotic signed estimates are analytic, not fitted to finite data.

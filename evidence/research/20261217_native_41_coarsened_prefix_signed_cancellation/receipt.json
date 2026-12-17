@@ -1,0 +1,27 @@
+{
+  "claim": "BGS-TRACE-818",
+  "date": "2026-12-17",
+  "staged_base_tree": "37e8812a7d781d0ba9413d1efd6131e51669d58d",
+  "proof_sha256": "6cc293b274daa53df10061a2f6712ed7140babdc2c1b1ac1eabc9fed1a0751b3",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_coarse_prefix_modular_phase.py",
+      "sha256": "88899c9f9265cac9072ca4ade5473e25b63fdfead7c8f9b0896a0581f4a5bf28",
+      "stdout_sha256": "44c1f4074ea69ac0aa01d55fc05239f5117a1296ebed69822e23d9f12a03c944"
+    },
+    {
+      "path": "computations/verification/replay_native_41_coarsened_prefix_regular_pencil.py",
+      "sha256": "30a0b560bdce09dc1c3942511c6cbdb0ef3a0c366ffb55acc050081653ad035a",
+      "stdout_sha256": "698562c65e1f95b1fa85b16b6f18c90479f8a61c36020bec563b4a2c85925a5f"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_coarse_prefix_modular_phase.py",
+    "python -OO computations/verification/replay_native_41_coarse_prefix_modular_phase.py",
+    "python computations/verification/replay_native_41_coarsened_prefix_regular_pencil.py",
+    "python -OO computations/verification/replay_native_41_coarsened_prefix_regular_pencil.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete original rare trace or conclusion about the BGS limit."
+  ]
+}
