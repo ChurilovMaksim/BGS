@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "df67d0b91ff771289fc608a2081b7adfc75b026d",
+  "source_blob_sha": "6851f3e8709dfd91983a226617529693e6c7212a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30071,6 +30071,34 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 5,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-823",
+      "title": "A signed cutoff for many synchronous site contacts on the original canonical band",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the unchanged fixed-strength, zero-character physical map through sufficiently large odd N, the signed canonical squared-tent subtotal of coordinate-word pairs with more than K synchronous site contacts is O(N/((K+1) log N)), uniformly in K≥1. In particular the cutoff at ceil(N/sqrt(log N)) costs o(1), also after subtracting rotations. The conditional centered measure refinement and unrelated-unitary sharpness example do not estimate the original lower-contact sum or the form factor.",
+      "evidence": [
+        "evidence/research/20261217_native_canonical_high_site_contacts/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_canonical_high_site_contacts.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
