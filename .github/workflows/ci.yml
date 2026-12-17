@@ -105,6 +105,13 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_native_41_n33_small_gaps_from_first_return.py | tee "$RUNNER_TEMP/checks/native-41-small-gaps.log"
           python -B -OO computations/verification/replay_native_41_n33_small_gaps_from_first_return.py | cmp "$RUNNER_TEMP/checks/native-41-small-gaps.log" -
+      - name: Replay the sharp Cartan gap and conditional two-return sign certificates
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_41_n33_sharp_cartan_small_gaps.py | tee "$RUNNER_TEMP/checks/native-41-sharp-return-0.log"
+          python -B -OO computations/verification/replay_native_41_n33_sharp_cartan_small_gaps.py | cmp "$RUNNER_TEMP/checks/native-41-sharp-return-0.log" -
+          python -B computations/verification/replay_native_41_n33_two_return_canonical_sign_certificate.py | tee "$RUNNER_TEMP/checks/native-41-sharp-return-1.log"
+          python -B -OO computations/verification/replay_native_41_n33_two_return_canonical_sign_certificate.py | cmp "$RUNNER_TEMP/checks/native-41-sharp-return-1.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
