@@ -112,6 +112,13 @@ jobs:
           python -B -OO computations/verification/replay_native_41_n33_sharp_cartan_small_gaps.py | cmp "$RUNNER_TEMP/checks/native-41-sharp-return-0.log" -
           python -B computations/verification/replay_native_41_n33_two_return_canonical_sign_certificate.py | tee "$RUNNER_TEMP/checks/native-41-sharp-return-1.log"
           python -B -OO computations/verification/replay_native_41_n33_two_return_canonical_sign_certificate.py | cmp "$RUNNER_TEMP/checks/native-41-sharp-return-1.log" -
+      - name: Replay the grouped first return and strengthened spectral gaps
+        run: |
+          set -o pipefail
+          node computations/verification/replay_native_grouped_first_return_and_quadratic_budget.cjs | tee "$RUNNER_TEMP/checks/native-41-grouped-return-0.log"
+          node --no-opt computations/verification/replay_native_grouped_first_return_and_quadratic_budget.cjs | cmp "$RUNNER_TEMP/checks/native-41-grouped-return-0.log" -
+          node computations/verification/replay_native_n33_gap_packing_and_q12_from_q1_96415.cjs | tee "$RUNNER_TEMP/checks/native-41-grouped-return-1.log"
+          node --no-opt computations/verification/replay_native_n33_gap_packing_and_q12_from_q1_96415.cjs | cmp "$RUNNER_TEMP/checks/native-41-grouped-return-1.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "43716877625b12db24a4c62071efe19e9be07bb0",
+  "source_blob_sha": "90755e74b273610a15591f96b73fea3b5e16afe5",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30321,6 +30321,62 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_41_n33_two_return_canonical_sign_certificate.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-832",
+      "title": "Grouped Cartan-orbit bound for the full native first return",
+      "state": "proved",
+      "ledger_status": "SCOPED PROOF WITH INDEPENDENT REVIEW AND EXACT SCALAR REPLAY",
+      "boundary": "Original fixed-strength zero-character N=41^33: the normalized demodulated real first return at T is strictly above .96415. Exact reduced Cartan-orbit grouping sharpens the two static energy-gauge bounds without changing the prior bridge or replacing any part of the full trace by a sector. No higher physical return or fixed-strength limit is established.",
+      "evidence": [
+        "evidence/research/20261218_native_41_grouped_first_return_and_gaps/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_grouped_first_return_and_quadratic_budget.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-833",
+      "title": "Finite majority of sub-half-spacing gaps after the grouped return bound",
+      "state": "proved",
+      "ledger_status": "SCOPED PROOF WITH INDEPENDENT REVIEW AND EXACT SCALAR REPLAY",
+      "boundary": "Original fixed-strength zero-character N=41^33: over .54879 of consecutive unfolded gaps lie below half the mean spacing, versus finite CUE expectation below .11317; the bounded local expectation gap exceeds .21781. Also, conditionally, the full twelfth return modulus at least .396 implies V_N>8/3; that modulus and the asymptotic spectral law are not established.",
+      "evidence": [
+        "evidence/research/20261218_native_41_grouped_first_return_and_gaps/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n33_gap_packing_and_q12_from_q1_96415.cjs"
       ],
       "formalization": [],
       "receipt_counts": {

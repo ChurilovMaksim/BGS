@@ -1,0 +1,27 @@
+{
+  "schema": "bgs-scoped-evidence-receipt-v1",
+  "claims": [
+    "BGS-TRACE-832",
+    "BGS-TRACE-833"
+  ],
+  "proof_sha256": {
+    "mathematics/fixed-map/physical_native_41_n33_grouped_first_return.md": "2479baae7e7f5f82eec623452a313af296e57c6fd589313248af408c6e427d51",
+    "mathematics/fixed-map/physical_native_41_n33_gaps_from_grouped_return.md": "a53ec0f31a29ca2f0e3825d01b4c4a3e9a2c52ea320353ca37b8590a29a5f89c"
+  },
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_grouped_first_return_and_quadratic_budget.cjs",
+      "sha256": "35876eaf5ea8156dee38323e80b67136c284b16010ccd853527daa996cff41ca",
+      "stdout_sha256": "1067da5f1fd6dc05001b09f29627142f2bd5a4f61f4adec9cb655fb4a1717186",
+      "mode": "Node.js directed integer arithmetic",
+      "normal_no_opt_equal": true
+    },
+    {
+      "path": "computations/verification/replay_native_n33_gap_packing_and_q12_from_q1_96415.cjs",
+      "sha256": "f4bce5bd9b18388e3ddfd98b9e323593a191f1205592dbcbc04779d09ba70fb9",
+      "stdout_sha256": "e4bea235229e21872e244a0c481c38bee8a8311b3f3cdbe652557cb317542d9e",
+      "mode": "Node.js directed integer arithmetic",
+      "normal_no_opt_equal": true
+    }
+  ]
+}
