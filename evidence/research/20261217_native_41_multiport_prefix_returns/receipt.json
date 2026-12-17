@@ -1,0 +1,20 @@
+{
+  "claim": "BGS-TRACE-819",
+  "date": "2026-12-17",
+  "staged_base_tree": "782c5cfa0348748b5de1b735e32400bb611e6577",
+  "proof_sha256": "8c693b05e4aac142b67e156a5dd0f4476c0522ccaa62e98456a5b5d838c525cb",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_multiport_two_rail_prefix.py",
+      "sha256": "5f5b026d9be17178468c10b8993be427c9c5ac16e2207b46b427dba4a7f6edc0",
+      "stdout_sha256": "d2958499ff465e062ab3e34d2fdeaaabc53f4f59b459aca8a562d6c0eec0ada2"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_multiport_two_rail_prefix.py",
+    "python -OO computations/verification/replay_native_41_multiport_two_rail_prefix.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete original rare trace or conclusion about the BGS limit."
+  ]
+}

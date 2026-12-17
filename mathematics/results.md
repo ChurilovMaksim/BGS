@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**882 registered claims: 790 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**884 registered claims: 792 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (772 claims)
+### TRACE family (774 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2008,5 +2008,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-816` | **PROVED** | Positive order-N selected three-energy switching subtotal at the original 41-adic rare clocks |
 | `BGS-TRACE-817` | **PROVED** | Complete original fine-prefix trace and whole-even-tower Bessel crossover |
 | `BGS-TRACE-818` | **PROVED** | Fixed coarsening preserves the original selected Bessel trace across fine boundaries |
+| `BGS-TRACE-819` | **PROVED** | Native multiport prefix returns: exact clock support and signed cancellation |
+| `BGS-TRACE-820` | **PROVED** | Entire-phase-residue spin echo and finite literal returns |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
