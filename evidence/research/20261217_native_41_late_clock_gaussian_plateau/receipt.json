@@ -1,0 +1,15 @@
+{
+  "schema": "bgs-scoped-evidence-receipt-v1",
+  "claim": "BGS-TRACE-826",
+  "scope": "For the full original zero-character fixed map at N=41^n and tau=10^-80, the kick spectrum has no rationally collinear triples. For every fixed support bound, nontrivial multiplicative eigenphase relations are confined to boundedly many ranks for all sufficiently large n. Cesaro averaging over starts M at each fixed N before taking N to infinity gives the standard complex Gaussian law of Tr U^M/sqrt(N), jointly at distinct fixed lags, and the shifted canonical squared-tent form factor converges in probability to 8/3. No sparse-exception bound uniform in moment order, full projective torus claim, Heisenberg onset estimate, start-zero value, or microscopic Sine2 law is asserted.",
+  "proof_sha256": "bc665ef7f507d20026532efe013138084088a60a170d8b29f0a6093b7a089ff3",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_late_clock_gaussian_plateau.py",
+      "sha256": "242dd4cef0d93dab0784b72bff02a6cb8421f5b63dcc4bcc3dffbe92cb98309b",
+      "stdout_sha256": "ef298c34698ea034bfcde5198dff14e050ad6983be475bd4960d1fa660bdfd67",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    }
+  ]
+}
