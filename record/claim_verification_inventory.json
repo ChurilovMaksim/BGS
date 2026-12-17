@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6f002a9bdf80e2763be20783cd201f609ecfdf4d",
+  "source_blob_sha": "8c727539ae487e5a9ed7471be775c0103526cd31",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29768,6 +29768,36 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_41_n33_central_second_drift.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-813",
+      "title": "Literal 41-adic static Stark and unfolded spectral comparison",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the original fixed-strength zero-character map at N=41^33, explicit static Hermitian bare-M grid comparators approximate every normalized trace power for integer 0<=m<=14T at the stated scalar phase. At the primary cutoff 3e30, the corrected Stark model has trace error below 0.00087 and transfers unfolded fixed-index gap laws in W1 and common-origin interval count laws in total variation, both below 0.000255. A fixed-seam iterated gauge with retained corrections gives bandwidth 1e9 with trace error below 0.00191, or bandwidth 3e6 with error below 0.01668. These statements compare finite literal operators; no comparator spectrum or full form factor is evaluated, and no asymptotic point-process conclusion follows.",
+      "evidence": [
+        "evidence/research/20261217_native_full_M_orbit_local_trace/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_full_M_orbit_local_trace.py"
       ],
       "formalization": [],
       "receipt_counts": {

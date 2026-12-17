@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1110 maintained proof notes; 10 topic views; 876 core claim IDs.**
+**1111 maintained proof notes; 10 topic views; 877 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 784 |
+| proved | 785 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 908 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 909 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -399,6 +399,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-811: Signed resummation of T22 mixed parent-ball words by block Jacobi chirps](../mathematics/fixed-map/physical_native_41_n33_T22_projected_ball_resummation.md) | `BGS-TRACE-811` (proved) |
 | [BGS-TRACE-810: Compensating nonpairable depth families in the literal finite \(41^{33}\) effective trace](../mathematics/fixed-map/physical_native_41_n33_T22_signed_depth_families.md) | `BGS-TRACE-810` (proved) |
 | [BGS-TRACE-812: Central formal second-order drift of the literal original map](../mathematics/fixed-map/physical_native_41_n33_central_second_drift.md) | `BGS-TRACE-812` (proved) |
+| [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
 | [Literal 41^30 full canonical excess through quadratic Cartan collision control](../mathematics/fixed-map/physical_native_41power_double_abel.md) | `BGS-TRACE-806` (proved) |
 | [Opposite finite physical comparisons on the 41-power tower](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md) | `BGS-TRACE-786` (proved) |

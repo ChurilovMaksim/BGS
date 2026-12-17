@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**876 registered claims: 784 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**877 registered claims: 785 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (766 claims)
+### TRACE family (767 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2002,5 +2002,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-810` | **PROVED** | Compensating all-order nonpairable depth families in the literal 41-adic trace |
 | `BGS-TRACE-811` | **PROVED** | Signed all-order resummation of nested projected Weyl balls in the literal 41-adic trace |
 | `BGS-TRACE-812` | **PROVED** | Central formal second-order resonant drift for the original 41-adic map |
+| `BGS-TRACE-813` | **PROVED** | Literal 41-adic static Stark and unfolded spectral comparison |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

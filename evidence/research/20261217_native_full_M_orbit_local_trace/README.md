@@ -1,0 +1,3 @@
+# Literal static trace and spectral comparison
+
+This receipt supports [TRACE-813](../../../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md). The exact standard-library verifier replays the native support, inverse-vs-regular orbit classification, weighted Hensel progression checks, uniform modal bound, and strict constant guards for both unitary gauges, static seam and midpoint, unfolded gap transport, intermediate-band deletion and the iterated retained-correction schedule. Normal and optimized Python both produce identical stdout and succeed. The operator comparisons and eigenphase transport are analytic and independently checked. No static spectrum, trace, gap distribution or count law is evaluated here.
