@@ -2,8 +2,13 @@
 from fractions import Fraction as F
 import contextlib,io
 with contextlib.redirect_stdout(io.StringIO()):
-    from replay_native_41_dark_two_switch_leading import raw,edges,samer,coeff,partners,add,mul,scale
-    from replay_native_41_dark_two_switch_certified import p,T,s,a2,bound,exp_enclosure
+    import replay_native_41_dark_two_switch_leading as leading
+    import replay_native_41_dark_two_switch_certified as certified
+raw, edges, samer = leading.raw, leading.edges, leading.samer
+coeff, partners = leading.coeff, leading.partners
+add, mul, scale = leading.add, leading.mul, leading.scale
+p, T, s, a2 = certified.p, certified.T, certified.s, certified.a2
+bound, exp_enclosure = certified.bound, certified.exp_enclosure
 cross=same=(0,0)
 for w in raw:
     l,b,_,_=w
