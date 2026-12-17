@@ -1,0 +1,27 @@
+{
+  "claim": "BGS-TRACE-817",
+  "date": "2026-12-17",
+  "staged_base_tree": "37e8812a7d781d0ba9413d1efd6131e51669d58d",
+  "proof_sha256": "11525060afc82e78b800d9dbd48c1ffab57539e0b854f46dc6e0eb51ddc90fb0",
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_41_full_prefix_rank_two_secular.py",
+      "sha256": "67a70c9dc127451a5f268e141243b323ea2ce55e3e3ae67ad2eed4ff3af365e1",
+      "stdout_sha256": "f175733ab57238a0fd42155c7a14a89c0414a9c03d1064f167ee68b54bf319eb"
+    },
+    {
+      "path": "computations/verification/replay_native_41_full_prefix_slope_census.py",
+      "sha256": "349f84b0211058403e4a695292cbb45d72b35680c950427e40f28433fc1ab72f",
+      "stdout_sha256": "31ac4ea5df11a43643c27cbeaec2c88786531ec1058c48b209bf98a95c4efabd"
+    }
+  ],
+  "commands": [
+    "python computations/verification/replay_native_41_full_prefix_rank_two_secular.py",
+    "python -OO computations/verification/replay_native_41_full_prefix_rank_two_secular.py",
+    "python computations/verification/replay_native_41_full_prefix_slope_census.py",
+    "python -OO computations/verification/replay_native_41_full_prefix_slope_census.py"
+  ],
+  "exclusions": [
+    "No evaluation of the complete original rare trace or conclusion about the BGS limit."
+  ]
+}

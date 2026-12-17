@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "bc7a5d1191f086c9a447d0a37eb976bdfd6e2386",
+  "source_blob_sha": "69fbd0f8e56cc2bdca0f2c2ba42dab627fe1f11b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29886,6 +29886,64 @@
       "verifiers": [
         "computations/verification/replay_native_41_three_energy_exact_prefix_SU3.py",
         "computations/verification/replay_native_41_three_energy_six_isolated_prefix_classes.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-817",
+      "title": "Complete original fine-prefix trace and whole-even-tower Bessel crossover",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "In the six selected original fixed-tau 41-adic rank-one-per-level fine prefix families with onsite insertions and all support sizes retained, the phase-unwound normalized trace has an explicit two-amplitude Bessel profile plus o(1) throughout the even exponent tower. On a simultaneous regular-sine infinite subsequence the trace is O(P^(-1/3)); omitting only zero-generator words subtracts exactly 30*(41-1)/41^3. At fixed odd k the earlier positive selected three-level switching-only order-N subtotal must be offset inside these same chosen blocks by the combined real signed contribution of onsite-containing support-three words and support at least four. No individual sign, transitions leaving these prefixes or ports, full trace, rare-clock CUE comparison, fixed-angle shrinking-target recurrence, or BGS limit is established.",
+      "evidence": [
+        "evidence/research/20261217_native_41_full_prefix_bessel/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_full_prefix_rank_two_secular.py",
+        "computations/verification/replay_native_41_full_prefix_slope_census.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-818",
+      "title": "Fixed coarsening preserves the original selected Bessel trace across fine boundaries",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For every fixed coarsening depth c, the six selected literal fixed-tau, zero-character 41-adic port families have the same normalized all-support Bessel profile plus o(1) along the whole even tower. Subtracting exact nested supports shows that original onsite-inclusive paths crossing fine boundaries but staying in the same fixed-depth larger prefix and designated spatial port have signed normalized subtotal o(1). The growing-depth weak-angle estimate requires its shrinking-angle and depth constraints. There is no bound for paths leaving those larger prefixes or ports, no general growing-depth result, and no full trace, form factor or BGS assertion.",
+      "evidence": [
+        "evidence/research/20261217_native_41_coarsened_prefix_signed_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_coarse_prefix_modular_phase.py",
+        "computations/verification/replay_native_41_coarsened_prefix_regular_pencil.py"
       ],
       "formalization": [],
       "receipt_counts": {

@@ -22681,6 +22681,49 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For N=41^(2h), zero character, fixed literal tau=10^-80, T=5*41^(2h-1), and m=kT with fixed positive odd k, the real part of the normalized exact all-order three-bare-level Mobius contribution restricted to each specified rank-one-per-level triangle family with only level-changing generator insertions is at least 5*(41-1)*N/(4*41^5)-o(N). The six disjoint families give at least 15*(41-1)*N/(2*41^5)-o(N). No all-onsite or complete three-level sum, cancellation against the known negative two-level subtotal, full trace, form factor, or BGS/CUE conclusion is established."
+    },
+    {
+      "id": "BGS-TRACE-817",
+      "title": "Complete original fine-prefix trace and whole-even-tower Bessel crossover",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_41_full_prefix_bessel.md",
+      "dependencies": [
+        "BGS-TRACE-816"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261217_native_41_full_prefix_bessel/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_full_prefix_rank_two_secular.py",
+        "computations/verification/replay_native_41_full_prefix_slope_census.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "In the six selected original fixed-tau 41-adic rank-one-per-level fine prefix families with onsite insertions and all support sizes retained, the phase-unwound normalized trace has an explicit two-amplitude Bessel profile plus o(1) throughout the even exponent tower. On a simultaneous regular-sine infinite subsequence the trace is O(P^(-1/3)); omitting only zero-generator words subtracts exactly 30*(41-1)/41^3. At fixed odd k the earlier positive selected three-level switching-only order-N subtotal must be offset inside these same chosen blocks by the combined real signed contribution of onsite-containing support-three words and support at least four. No individual sign, transitions leaving these prefixes or ports, full trace, rare-clock CUE comparison, fixed-angle shrinking-target recurrence, or BGS limit is established."
+    },
+    {
+      "id": "BGS-TRACE-818",
+      "title": "Fixed coarsening preserves the original selected Bessel trace across fine boundaries",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_41_coarsened_prefix_signed_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-816",
+        "BGS-TRACE-817"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261217_native_41_coarsened_prefix_signed_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_coarse_prefix_modular_phase.py",
+        "computations/verification/replay_native_41_coarsened_prefix_regular_pencil.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "For every fixed coarsening depth c, the six selected literal fixed-tau, zero-character 41-adic port families have the same normalized all-support Bessel profile plus o(1) along the whole even tower. Subtracting exact nested supports shows that original onsite-inclusive paths crossing fine boundaries but staying in the same fixed-depth larger prefix and designated spatial port have signed normalized subtotal o(1). The growing-depth weak-angle estimate requires its shrinking-angle and depth constraints. There is no bound for paths leaving those larger prefixes or ports, no general growing-depth result, and no full trace, form factor or BGS assertion."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
