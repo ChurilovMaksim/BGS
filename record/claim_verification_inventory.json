@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "22edbda9209c9e00151c58a53cfc122d3dda2d50",
+  "source_blob_sha": "6b403e01b2747854bae3361df53df3c56b5aa3d6",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30181,6 +30181,62 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_41_late_clock_gaussian_plateau.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-827",
+      "title": "Exact level-one geometric charge amplification at the original clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "On the original fixed-strength zero-boundary physical map at N=41^n, the exact geometric pair charge e((1-N)(A_y-A_x)) has positive endpoint-normalized asymptotic with R>1+38 tau and explicit geometric prefactor, even on distinct primitive cycles and the stated exterior. The contour kernel remains the exact level-N kernel; only the auxiliary charge is level one. No numerical onset near N=41^33, original unmarked form-factor value, or CUE limit.",
+      "evidence": [
+        "evidence/research/20261217_native_exact_action_alias_level_one/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_exact_action_alias_level_one.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-828",
+      "title": "Single raw-action aliases and exact all-alias cancellation at the original clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "On the original fixed-strength odd zero-boundary map at m/N in [5/4,7/4], single raw-action alias layers obey a sharp signed asymptotic with exponentially large opposite signs. An exact alias projection preserves the original unmarked form factor; a distinct residue carries the marked amplifier even after positive smoothing and summing clocks. No estimate of the surviving order-one unmarked residual or CUE limit.",
+      "evidence": [
+        "evidence/research/20261217_native_exact_action_alias_level_one/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_exact_action_alias_level_one.py"
       ],
       "formalization": [],
       "receipt_counts": {

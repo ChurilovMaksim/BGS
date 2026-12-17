@@ -1,0 +1,20 @@
+{
+  "schema": "bgs-scoped-evidence-receipt-v1",
+  "claims": [
+    "BGS-TRACE-827",
+    "BGS-TRACE-828"
+  ],
+  "proof_sha256": {
+    "mathematics/fixed-map/physical_native_exact_geometric_level_one_amplifier.md": "5d1beaea5702cbc55ceffae9b6b1808b54f83833e4b2913261aacdb852d70658",
+    "mathematics/fixed-map/physical_native_raw_action_layers_and_alias_projection.md": "fe8abc2aae7c640370dfd06de324bab9b1fe5d9053dc5847fd33f6caa292d24c"
+  },
+  "verifiers": [
+    {
+      "path": "computations/verification/replay_native_exact_action_alias_level_one.py",
+      "sha256": "409b04d209476e9986a766971ec1ac915565c773893de748003d0935fc5aa26f",
+      "stdout_sha256": "1ce4b0449d6e3719f342705fb5bc4c01fb39f13faf9929cac693b51388476e39",
+      "normal_optimized_equal": true,
+      "mode": "Python ordinary and -OO"
+    }
+  ]
+}
