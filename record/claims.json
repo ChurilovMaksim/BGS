@@ -22837,6 +22837,27 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For the unchanged fixed-strength, zero-character physical map through sufficiently large odd N, the signed canonical squared-tent subtotal of coordinate-word pairs with more than K synchronous site contacts is O(N/((K+1) log N)), uniformly in K≥1. In particular the cutoff at ceil(N/sqrt(log N)) costs o(1), also after subtracting rotations. The conditional centered measure refinement and unrelated-unitary sharpness example do not estimate the original lower-contact sum or the form factor."
+    },
+    {
+      "id": "BGS-TRACE-824",
+      "title": "Power-saving pruning of literal high synchronous-site-contact shells",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/physical_native_canonical_high_site_contact_power_tail.md",
+      "dependencies": [
+        "BGS-TRACE-755",
+        "BGS-TRACE-823"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/20261217_native_canonical_high_site_contact_power_tail/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_uniform_marker_high_contact_power_tail.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "boundary": "For the original fixed-strength, zero-character physical map through sufficiently large odd N, for each epsilon>0 and all integer K≥C_epsilon N/log N the signed canonical squared-tent contact tail is O_epsilon(N^(-1+epsilon)), and the sum of absolute clock-summed shell totals is O_epsilon(N^(-1/2+epsilon)). Absolute values are taken after the signed clock sum at each contact count. No bound for individual clocks, microscopic absolute amplitudes, the surviving low counts, or the full form factor is asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

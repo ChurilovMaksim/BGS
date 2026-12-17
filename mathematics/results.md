@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**887 registered claims: 795 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**888 registered claims: 796 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (777 claims)
+### TRACE family (778 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2013,5 +2013,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-821` | **PROVED** | Exact dark-cycle compensation on the fixed-strength 41-adic map |
 | `BGS-TRACE-822` | **PROVED** | Dressed two- and three-switch rare-clock estimates in the native dark-cycle union |
 | `BGS-TRACE-823` | **PROVED** | A signed cutoff for many synchronous site contacts on the original canonical band |
+| `BGS-TRACE-824` | **PROVED** | Power-saving pruning of literal high synchronous-site-contact shells |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
