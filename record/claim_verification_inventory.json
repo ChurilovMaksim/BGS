@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "22cbe296c03f6d74e6512554d8629c093be3c00e",
+  "source_blob_sha": "e09e2a03dc94123d1e196edcba0960b37012fb65",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29618,6 +29618,36 @@
       ],
       "verifiers": [
         "computations/verification/replay_cayley_spectral_barriers.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-808",
+      "title": "Real quartic chronology defect at the literal 41-adic rare clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "On the original centered zero-character 41-adic map at N=41^33, compare the phase-unwound real trace at m=kT with the resonant exponential of the bare-period kick sum. At literal scaling s=N*10^-80, the complete scaled fourth Taylor-coefficient difference (ordered trace minus surrogate) is strictly below -0.16, -0.19, -0.23, -0.27 for k=11,12,13,14, respectively, including mixed rails and repeated bare slots. This is a finite coefficient comparison, not a bound for the full rare trace or form factor: higher Taylor orders are not controlled.",
+      "evidence": [
+        "evidence/research/20261216_native_quartic_chronology_defect/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_quartic_chronology.py"
       ],
       "formalization": [],
       "receipt_counts": {
