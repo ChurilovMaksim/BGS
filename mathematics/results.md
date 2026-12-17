@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**873 registered claims: 781 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**876 registered claims: 784 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (763 claims)
+### TRACE family (766 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1999,5 +1999,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-807` | **PROVED** | Cayley spectral barriers at the literal 41-adic rare clocks |
 | `BGS-TRACE-808` | **PROVED** | Real quartic chronology defect at the literal 41-adic rare clocks |
 | `BGS-TRACE-809` | **PROVED** | Literal 41-adic rare traces reduced to the complete nonpairable block scalar |
+| `BGS-TRACE-810` | **PROVED** | Compensating all-order nonpairable depth families in the literal 41-adic trace |
+| `BGS-TRACE-811` | **PROVED** | Signed all-order resummation of nested projected Weyl balls in the literal 41-adic trace |
+| `BGS-TRACE-812` | **PROVED** | Central formal second-order resonant drift for the original 41-adic map |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
