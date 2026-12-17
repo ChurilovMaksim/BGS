@@ -1,0 +1,3 @@
+# Nested projected Weyl balls in the literal T22 trace
+
+This receipt supports [TRACE-811](../../../mathematics/fixed-map/physical_native_41_n33_T22_projected_ball_resummation.md). The standalone verifier uses Python standard-library exact Fraction arithmetic to check the signed subtotal guards, exposed finite unit-lift counts, marked positive subclasses, and strict compensation inequalities. Run it in normal and optimized Python. Both must produce identical stdout and exit successfully. The operator covariance, chronological regrouping and signed conjugation are analytic steps independently checked. This result is finite and projected; it does not estimate the open full physical trace.

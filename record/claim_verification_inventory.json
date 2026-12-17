@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "7a18cfebbb34e5def3f1740c5d9ba15014373b5f",
+  "source_blob_sha": "6f002a9bdf80e2763be20783cd201f609ecfdf4d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29678,6 +29678,96 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_41_n33_T22_pairable_reduction.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-810",
+      "title": "Compensating all-order nonpairable depth families in the literal 41-adic trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the finite literal zero-character T22 effective trace at N=41^33 and m=13T, explicit disjoint nonpairable chronological families have both signs after summing arbitrary allowed balanced baths. Five six-date split-depth sectors together give real part below -4.79e8; one eight-date split-depth sector gives real part above 5.975e16. Unitarity and the independently evaluated pairable part force the real uncounted nonpairable remainder below -5.97e16 after subtraction of all thirteen identified families. This measures cancellation among sectors of the effective expansion, not the magnitude of the full trace, the original finite form factor, or its fixed-coupling asymptotics.",
+      "evidence": [
+        "evidence/research/20261217_native_T22_signed_depth_families/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_T22_signed_depth_families.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-811",
+      "title": "Signed all-order resummation of nested projected Weyl balls in the literal 41-adic trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the finite literal zero-character T22 effective chronological expansion at N=41^33, the signed subtotal of all words on the dominant antipodal rail that stay in one depth-10 parent but touch distinct depth-11 children has modulus below 24 at m=13T and below 26 at the four rare clocks. An explicit no-bath nonpairable subclass within that very mixed selector contributes above 2.12e17 at m=13T; the remaining nonpairable mixed real contribution is below -2.128e17. The estimate uses exact block-Jacobi covariance, signed gauge, and bounded chronological regrouping. It does not control words traversing different depth-10 parents or other rails, the full original trace, or an asymptotic form factor.",
+      "evidence": [
+        "evidence/research/20261217_native_T22_projected_ball_resummation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_T22_projected_ball_resummation.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-812",
+      "title": "Central formal second-order resonant drift for the original 41-adic map",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS",
+      "boundary": "For the original zero-character fixed-coupling map at N=41^33, the conditional scalar component on the 41 coarse chirp bands of the bare-Cartan-resonant FORMAL quadratic logarithmic coefficient has normalized nuclear norm above 0.0691 after scaling by m=13T. Exact fine/coarse gauge consistency and the chronological wrap estimate transfer the effective profile to the original operator. For N=41^{3nu} the corresponding kT-scaled central coefficient equals k*tau^2*N^3*gamma/41 up to k*tau^2*N^{7/3}/20000, where the exact 41-band profile defines gamma in (0.47091636937408,0.47091636937410). The auxiliary expansion is at z=0; it does not control higher orders, the exact trace at z=1, or the fixed-coupling form-factor limit.",
+      "evidence": [
+        "evidence/research/20261217_native_T22_central_second_drift/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_n33_central_second_drift.py"
       ],
       "formalization": [],
       "receipt_counts": {

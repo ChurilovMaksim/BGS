@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-812",
+  "date": "2026-12-17",
+  "staged_base_tree": "e97fbc8567a0e660495311212e99b0c3a3001090",
+  "proof_sha256": "4fd051ad46e8c4e7d3132fa3c8d1ff551ef8046bc882d33f664b923d39c183c1",
+  "verifier_sha256": "44f0f2c2b3280d5f5083b316a7e7d8af959bf514611c1ba06d69adac8563f823",
+  "commands": [
+    "python computations/verification/replay_native_41_n33_central_second_drift.py",
+    "python -OO computations/verification/replay_native_41_n33_central_second_drift.py"
+  ],
+  "stdout_sha256": "a9cf3e2f487e8d767d4b4a6e7ee1d7649b70b86584bdce67bc34e4f804946a3f",
+  "exclusions": [
+    "Exact native counts and cotangent profile guard only; formal conjugation and central scalar reduction are analytic.",
+    "No bound at z=1 or on the full finite trace, and no implication for BGS universality."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-811",
+  "date": "2026-12-17",
+  "staged_base_tree": "c5e8d8b69974d0ed040bf7077ab926e27355d201",
+  "proof_sha256": "78f05adcbac8e9dc8ad04e677b711ee290d155d29ce3d1a8ee5d5bc2f46cbfea",
+  "verifier_sha256": "1422a9abd929f8a869ea8cb04a86b5104bb60c125622428a654c2439f88d359d",
+  "commands": [
+    "python computations/verification/replay_native_41_n33_T22_projected_ball_resummation.py",
+    "python -OO computations/verification/replay_native_41_n33_T22_projected_ball_resummation.py"
+  ],
+  "stdout_sha256": "80db69f27bcb5d8f4c34e132e98e2585f5819cdf9415b96801b34a23f5e56b7e",
+  "exclusions": [
+    "Finite phase, count and strict rational guards; the matrix comparisons and all-order bounds are analytic.",
+    "No claim about the full finite signed trace, the full unresolved nonpairable scalar, or BGS universality."
+  ]
+}

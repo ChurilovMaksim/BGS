@@ -1,0 +1,16 @@
+{
+  "claim": "BGS-TRACE-810",
+  "date": "2026-12-17",
+  "staged_base_tree": "c5e8d8b69974d0ed040bf7077ab926e27355d201",
+  "proof_sha256": "09c5fd938e5968d301998800b37b7fdb89116546534ab3fb0fb0f24ae2dad086",
+  "verifier_sha256": "f1e0ea16c2b0ebd5f46d58f10871e1e383f2684ac2708328910a36213305878d",
+  "commands": [
+    "python computations/verification/replay_native_41_n33_T22_signed_depth_families.py",
+    "python -OO computations/verification/replay_native_41_n33_T22_signed_depth_families.py"
+  ],
+  "stdout_sha256": "7b628de23008f602afb107eb9827a8793b2046a2a1625fd4a30b12429497fada",
+  "exclusions": [
+    "Finite phase, count and strict rational guards; the matrix comparisons and all-order bounds are analytic.",
+    "No claim about the full finite signed trace, the full unresolved nonpairable scalar, or BGS universality."
+  ]
+}
