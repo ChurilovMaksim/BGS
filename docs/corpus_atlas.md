@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1162 maintained proof notes; 10 topic views; 906 core claim IDs.**
+**1163 maintained proof notes; 10 topic views; 907 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 814 |
+| proved | 815 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 960 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 961 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -589,6 +589,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Schedule-uniform fixed-register gap and unmarked isolated nonprotected seam-crossing union](../mathematics/fixed-map/physical_native_fixed_tau_schedule_uniform_register.md) | `BGS-TRACE-840` (proved) |
 | [An unmarked high-pressure signed deletion *inside* the shrinking q-seam complement](../mathematics/fixed-map/physical_native_fixed_tau_shrinking_seam_guard_union.md) | `BGS-TRACE-839` (proved) |
 | [Exact symbolic tensor–Wiener marks of actual shrinking-seam orbit coordinates](../mathematics/fixed-map/physical_native_fixed_tau_smooth_physical_register_marks.md) | `BGS-TRACE-841` (proved) |
+| [Smooth linked and interlaced Planck returns of the physical fixed map](../mathematics/fixed-map/physical_native_fixed_tau_smooth_planck_pairs.md) | `BGS-TRACE-843` (proved) |
 | [Uniform stopped-word WKB and sharp Fourier microlocalization on the actual fixed map](../mathematics/fixed-map/physical_native_fixed_tau_stopped_word_WKB.md) | Consult proof and full ledger |
 | [A positive-pressure short-excursion sector in the true complement, and its exact logarithmic phase-memory obstruction](../mathematics/fixed-map/physical_native_fixed_tau_ternary_language_and_phase_memory.md) | Consult proof and full ledger |
 | [Direct original-torus midpoint and cloud estimates at fixed lengths](../mathematics/fixed-map/physical_native_fixed_tau_torus_midpoint_cloud.md) | Consult proof and full ledger |
