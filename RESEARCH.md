@@ -268,6 +268,11 @@ keeps the signed close-pair sum and gives conditional full-band
 mark transfer from weighted contact or sublogarithmic occupancy.
 The unsmoothed signed trace problem remains a separate step.
 
+The [smooth Planck pair theorem](mathematics/fixed-map/physical_native_fixed_tau_smooth_planck_pairs.md)
+gives vanishing squared bands for two prescribed linked or interlaced
+returns of the actual rooted orbit at the small physical scale. It does
+not sum all starts or evaluate a hard or unmarked trace.
+
 The [finite Pell rank and gap plateau](mathematics/fixed-map/pell_physical_gap_plateau.md)
 retains the original coupling and gives exact counts at \(h_{105}\).
 The neighboring [Palm and Abel crossover](mathematics/fixed-map/pell_matched_palm_crossover.md)

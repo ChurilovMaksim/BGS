@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "61ad9f1fc55481bb1a5bb2af40688f0fd91e2d78",
+  "source_blob_sha": "03c40c6bf321bf4de4b5392b5e60acf5257dbf83",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30675,6 +30675,34 @@
       },
       "methods": [
         "analytic_proof",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-843",
+      "title": "Vanishing bands for actual smooth linked and interlaced Planck pairs",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC THEOREM WITH INDEPENDENT AUDIT AND EXACT FINITE REPLAY",
+      "boundary": "In the original odd fixed map, the squared trace band of two prescribed smooth Planck marks vanishes. The linked band is O(N^(-.884)) for p1,p2 in [.50,.60] log N; the interlaced band is O(N^(-.020)) for p in [.55,.58] log N and .075 log N <= d < p, with stronger typical-clock bounds. No all-start sum, hard event or unmarked limit is established.",
+      "evidence": [
+        "evidence/research/native_smooth_planck_pairs/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_smooth_planck_pairs.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
         "independent_review"
       ],
       "unevidenced": false,
