@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1164 maintained proof notes; 10 topic views; 908 core claim IDs.**
+**1165 maintained proof notes; 10 topic views; 909 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 816 |
+| proved | 817 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 962 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 963 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -584,6 +584,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full ternary folded register: compact trap, two-sided local torus identification, and log-to-linear norm transfer](../mathematics/fixed-map/physical_native_fixed_tau_folded_register_supported_gap.md) | Consult proof and full ledger |
 | [Closed-support FUP adaptation for the exact ternary mask block: a guarded positive-pressure sector](../mathematics/fixed-map/physical_native_fixed_tau_guarded_supported_FUP_geometry.md) | Consult proof and full ledger |
 | [Hard one-clock shrinking-seam event: strict signed pressure drop in a fixed geometric register](../mathematics/fixed-map/physical_native_fixed_tau_hard_rooted_pressure_drop.md) | `BGS-TRACE-842` (proved) |
+| [Actual high scattering preserves microscopic half-arc tests and the canonical form factor](../mathematics/fixed-map/physical_native_fixed_tau_high_scattering_cayley.md) | `BGS-TRACE-845` (proved) |
 | [Any fixed near-full actual absolute pressure via a proper folded finite-type opening](../mathematics/fixed-map/physical_native_fixed_tau_near_full_weighted_pressure_register.md) | `BGS-TRACE-838` (proved) |
 | [An actual nonprotected isolated shrinking-seam crossing, and a high-pressure signed class through it](../mathematics/fixed-map/physical_native_fixed_tau_nonprotected_isolated_seam.md) | Consult proof and full ledger |
 | [Schedule-uniform fixed-register gap and unmarked isolated nonprotected seam-crossing union](../mathematics/fixed-map/physical_native_fixed_tau_schedule_uniform_register.md) | `BGS-TRACE-840` (proved) |
