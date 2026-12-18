@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**901 registered claims: 809 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**906 registered claims: 814 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (791 claims)
+### TRACE family (796 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2027,5 +2027,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-835` | **PROVED** | Signed compensation of fixed and growing original Weyl folds |
 | `BGS-TRACE-836` | **PROVED** | A disjoint negative optimized two-window sector |
 | `BGS-TRACE-837` | **PROVED** | Growing original Weyl reversals and an exact local opposite sector |
+| `BGS-TRACE-838` | **PROVED** | Near-full actual weighted geometric pressure with exponentially small signed trace |
+| `BGS-TRACE-839` | **PROVED** | Unmarked alternating shrinking-seam guards with positive absolute pressure |
+| `BGS-TRACE-840` | **PROVED** | Exact nonprotected seam crossing and schedule-uniform unmarked deletion |
+| `BGS-TRACE-841` | **PROVED** | Exact smooth physical visit marks at a shrinking seam |
+| `BGS-TRACE-842` | **PROVED** | Strict signed pressure drop for the hard rooted shrinking-seam event |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f6af4e21d255a924c631d1b6103b572372e61818",
+  "source_blob_sha": "61ad9f1fc55481bb1a5bb2af40688f0fd91e2d78",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30532,6 +30532,149 @@
       "methods": [
         "analytic_proof",
         "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-838",
+      "title": "Near-full actual weighted geometric pressure with exponentially small signed trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC THEOREM WITH INDEPENDENT AUDIT AND EXACT FINITE REPLAY",
+      "boundary": "For every fixed eta>0 a proper phase-independent geometric register of the literal odd quantizer has signed rooted Fresnel subtotal exponentially small at every canonical band clock and absolute-pressure lower within eta of the true full weighted exponent on multiples of a fixed block. The explicit Green-window subclass has a lower at every sufficiently large clock. Not a relative fraction of the full mass or a BGS limit.",
+      "evidence": [
+        "evidence/research/native_near_full_register/README.md",
+        "evidence/research/native_near_full_register/source_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_fixed_tau_exponential_analytic_mask_bridge_20261218.js",
+        "computations/verification/replay_fixed_tau_ternary_positive_pressure_logarithmic_phase_memory_20261218.js",
+        "computations/verification/replay_native_full_ternary_folded_register_finite_guards_20261218.js",
+        "computations/verification/replay_native_full_five_digit_register_finite_guards_20261218.js",
+        "computations/verification/replay_native_fixed_tau_Green_window_pressure_K2K3_20261218.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 5,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-839",
+      "title": "Unmarked alternating shrinking-seam guards with positive absolute pressure",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC THEOREM WITH INDEPENDENT AUDIT AND EXACT FINITE REPLAY",
+      "boundary": "The actual original cyclic geometric union with sufficiently long zero or alternating two-cycle guard has an exponentially small signed subtotal and absolute-pressure exponent above .87872 on all large band clocks. Alternating visits lie near q=0 and q=1/2, not a contiguous dwell. The matched q=0 core enters the N^-2 seam, without invoking a shrinking quantum coordinate opening. This is not all seam-hit histories.",
+      "evidence": [
+        "evidence/research/native_near_full_register/README.md",
+        "evidence/research/native_near_full_register/source_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fixed_tau_Green_window_pressure_K2K3_20261218.js",
+        "computations/verification/replay_native_full_ternary_folded_register_finite_guards_20261218.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-840",
+      "title": "Exact nonprotected seam crossing and schedule-uniform unmarked deletion",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC THEOREM WITH INDEPENDENT AUDIT AND EXACT FINITE REPLAY",
+      "boundary": "Actual nonlinear half-orbits have a common isolated nonprotected q=0 point. A genuine original cyclic occurrence class of its true logarithmic dictionary has signed subtotal exponentially small and absolute exponent above .7078. The argument works with schedule-uniform subsets of a fixed background register and exact overlap aggregation. It does not evaluate the full isolated seam-hit complement or BGS.",
+      "evidence": [
+        "evidence/research/native_near_full_register/README.md",
+        "evidence/research/native_near_full_register/source_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_unmarked_nonprotected_clump_aggregation_independent_20261218.js",
+        "computations/verification/replay_native_full_five_digit_register_finite_guards_20261218.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-841",
+      "title": "Exact smooth physical visit marks at a shrinking seam",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC THEOREM WITH INDEPENDENT AUDIT",
+      "boundary": "Within any of the stated fixed audited folded backgrounds, the exact geometric Fourier coordinate mark has an at-most-polynomial tensor cost uniform in the period. Exact smooth visits supported at an N^-2 physical seam, with optional momentum and neighbor restrictions, have an exponentially small signed weighted subtotal at a fixed date or as a sum over dates. This is not a sharp indicator, an unweighted occurrence union, or a full BGS result.",
+      "evidence": [
+        "evidence/research/native_near_full_register/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-842",
+      "title": "Strict signed pressure drop for the hard rooted shrinking-seam event",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC THEOREM WITH INDEPENDENT AUDIT",
+      "boundary": "For the actual hard rooted shrinking-seam interval in a stated fixed proper centered register, the weighted absolute exponent equals the full background exponent, whereas the signed upper exponent is strictly smaller. Exact exponentially thin boundary mass and the smooth Fourier estimate control this hard one-clock event. No absolute exponential decay of the hard subtotal or hard unmarked union is asserted.",
+      "evidence": [
+        "evidence/research/native_near_full_register/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
         "independent_review"
       ],
       "unevidenced": false,

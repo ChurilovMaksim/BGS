@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1145 maintained proof notes; 10 topic views; 901 core claim IDs.**
+**1162 maintained proof notes; 10 topic views; 906 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 809 |
+| proved | 814 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 943 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 960 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -575,6 +575,23 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Overlapping return clusters: an actual transport bound through the period 207 case](../mathematics/fixed-map/physical_native_finite_floquet_overlap_transport.md) | `BGS-TRACE-634` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [The complete one-particle unequal-occupation shell cancels in the original fixed-map form factor](../mathematics/fixed-map/physical_native_first_unequal_shell.md) | `BGS-TRACE-451` (proved) |
+| [Exponential-error exact analytic-mask bridge for a hard ternary geometric sector](../mathematics/fixed-map/physical_native_fixed_tau_analytic_mask_contour.md) | Consult proof and full ledger |
+| [Fixed-time middle-block replacement of h^{1/2} analytic masks](../mathematics/fixed-map/physical_native_fixed_tau_analytic_mask_middle_replacement.md) | Consult proof and full ledger |
+| [Local Euclidean realization of the exact smooth torus mask block, and the literal open-tail obstruction](../mathematics/fixed-map/physical_native_fixed_tau_exact_local_sampling.md) | Consult proof and full ledger |
+| [Radius-three fixed Green-window class: explicit near-full exponent on every clock](../mathematics/fixed-map/physical_native_fixed_tau_explicit_Green_window_pressure.md) | Consult proof and full ledger |
+| [Explicit five-digit geometric register: over 80% of unconstrained absolute-pressure exponent](../mathematics/fixed-map/physical_native_fixed_tau_five_digit_register.md) | Consult proof and full ledger |
+| [Full ternary folded register: exact original winding coefficients with an arbitrarily wide plane plateau](../mathematics/fixed-map/physical_native_fixed_tau_folded_register_exact_trace.md) | Consult proof and full ledger |
+| [Full ternary folded register: compact trap, two-sided local torus identification, and log-to-linear norm transfer](../mathematics/fixed-map/physical_native_fixed_tau_folded_register_supported_gap.md) | Consult proof and full ledger |
+| [Closed-support FUP adaptation for the exact ternary mask block: a guarded positive-pressure sector](../mathematics/fixed-map/physical_native_fixed_tau_guarded_supported_FUP_geometry.md) | Consult proof and full ledger |
+| [Hard one-clock shrinking-seam event: strict signed pressure drop in a fixed geometric register](../mathematics/fixed-map/physical_native_fixed_tau_hard_rooted_pressure_drop.md) | `BGS-TRACE-842` (proved) |
+| [Any fixed near-full actual absolute pressure via a proper folded finite-type opening](../mathematics/fixed-map/physical_native_fixed_tau_near_full_weighted_pressure_register.md) | `BGS-TRACE-838` (proved) |
+| [An actual nonprotected isolated shrinking-seam crossing, and a high-pressure signed class through it](../mathematics/fixed-map/physical_native_fixed_tau_nonprotected_isolated_seam.md) | Consult proof and full ledger |
+| [Schedule-uniform fixed-register gap and unmarked isolated nonprotected seam-crossing union](../mathematics/fixed-map/physical_native_fixed_tau_schedule_uniform_register.md) | `BGS-TRACE-840` (proved) |
+| [An unmarked high-pressure signed deletion *inside* the shrinking q-seam complement](../mathematics/fixed-map/physical_native_fixed_tau_shrinking_seam_guard_union.md) | `BGS-TRACE-839` (proved) |
+| [Exact symbolic tensor–Wiener marks of actual shrinking-seam orbit coordinates](../mathematics/fixed-map/physical_native_fixed_tau_smooth_physical_register_marks.md) | `BGS-TRACE-841` (proved) |
+| [Uniform stopped-word WKB and sharp Fourier microlocalization on the actual fixed map](../mathematics/fixed-map/physical_native_fixed_tau_stopped_word_WKB.md) | Consult proof and full ledger |
+| [A positive-pressure short-excursion sector in the true complement, and its exact logarithmic phase-memory obstruction](../mathematics/fixed-map/physical_native_fixed_tau_ternary_language_and_phase_memory.md) | Consult proof and full ledger |
+| [Direct original-torus midpoint and cloud estimates at fixed lengths](../mathematics/fixed-map/physical_native_fixed_tau_torus_midpoint_cloud.md) | Consult proof and full ledger |
 | [A positive information budget for native force discrepancies at arbitrary growing clocks](../mathematics/fixed-map/physical_native_force_information_budget.md) | `BGS-TRACE-482` (proved) |
 | [A positive balanced two-step coefficient of the physical forward renewal log](../mathematics/fixed-map/physical_native_forward_balanced_two_two_20261211.md) | `BGS-TRACE-488` (proved) |
 | [Uniform classical position distortion and the compressed forward bidisk](../mathematics/fixed-map/physical_native_forward_position_distortion_20261211.md) | `BGS-TRACE-481` (proved) |

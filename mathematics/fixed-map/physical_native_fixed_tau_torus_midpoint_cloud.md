@@ -1,0 +1,104 @@
+# Direct original-torus midpoint and cloud estimates at fixed lengths
+
+This proves the fixed-clock original-torus cloud norm and Cotlar step, following the [stopped-word WKB and Fourier cutoff](physical_native_fixed_tau_stopped_word_WKB.md). It neither uses literal global closed tails nor promotes a chart map to a global unitary. Final porous cutoffs and the exact plane-register bridge are separate interfaces.
+
+## 1. Actual uniform rates and fixed logarithmic lengths
+
+Let \(h=(2\pi N)^{-1}\), \(N\) odd, \(U_N\) the literal original operator at \(\tau=10^{-80}\), \(V=U_N^R\) **exactly unitary** on \(\mathbb C^N\), and \(\Phi=F^R\) its canonical map. Work with an adapted **constant** torus metric in the linear cat eigenbasis. Nonlinear one-step potential in the physical Weyl convention is the corrected fixed finite Fourier polynomial of the odd-trace reconstruction, so its first two derivatives are \(O(1)\) with a very large safety margin. For example, all its Fourier frequencies in \(q\) have modulus at most 9, those in \(p\) at most 1, and the sum of coefficient magnitudes is below 10; on either coordinate reciprocal torus convention the eigenbasis has uniformly bounded condition. The actual time is at most \(10^{-80}\), so the derivative of the fixed kick flow and its inverse differ from identity by \(<10^{-70}\), by the elementary variational equation. A slope cone of width \(10^{-3}\) around either linear axis is strictly invariant in the appropriate time direction: the linear slope contraction is \(\lambda^{-2}<.03\), and the perturbation is much smaller than the cone. The actual unstable and stable bundle expansion in forward/backward time, respectively, is at least \(5.8\) per physical step in this metric; the derivative op norm in both time directions is at most \(5.85\). These follow directly from \(\lambda=3+2\sqrt2\), the cone, and \(||DF^{\pm1}-L^{\pm1}||<10^{-68}\) in the adapted coordinates. Thus use \(\ell_-=R\log(5.8)\), \(\ell_+=R\log(5.85)\), so \(\ell_+/\ell_-<1.02\), for the actual fixed block. No step treats these rates as equal. The bundle \(C^{1+\beta}\) estimates in the WKB note allow \(\beta=1/4\) so use \(b=1/(1+\beta)=.80\).
+
+Set, for \(L_h=\log(1/h)\),
+\[
+ n_1=\left\lceil .94 L_h/\ell_-\right\rceil,\quad
+ k=\left\lceil .84 L_h/\ell_-\right\rceil,\quad
+ n_0=\left\lceil .10 L_h/\ell_+\right\rceil.                         \tag{C1}
+\]
+The upper derivative exponents for **full** \(n_1\) and \(k+n_0\) are at most .9588 and .9568, respectively, up to \(O_R(1)/L_h\). These full words are never put into an \(S_\delta\) calculus directly. At a fixed near-equal midpoint of either full length, each half has upper derivative exponent \(<.480\) for sufficiently small \(h\). We will use \(S_{.490}\) on those halves/midpoint. The expansion *lower* bounds give output width \(O(h^{.94})\) for \(n_1\), suffix width \(O(h^{.84})\) for \(k\), and initial stable-plaque thickness at most \(O(h^{.09})\) for \(n_0\). To see the higher derivative scaling in this same constant metric if needed, differentiate the iterated map and isolate the highest derivative carried by \(D\Phi^{\pm1}\); the remaining terms are bounded by \(C_j e^{j\ell_+r}\) at the \(r\)-th iteration by lower-order induction. The resulting geometric sum bounds \(D^j\Phi^{\pm r}\) by \(C'_j e^{j\ell_+r}\) for \(j>1\); \(j=1\) is the derivative norm bound. All \(R\)-dependent constants are fixed, not allowed to grow with \(N\).
+
+Write \(B_0=V A_N\) for the smooth torus mask block from the sampling proof; \(A_N\) is a bounded fixed-symbol torus pseudodifferential operator with all finite expansions, microsupport \(K\), and real principal \(0\le a_R\le1\). Near the trapped set \(\mathcal T\) it equals the identity microlocally because all the masks of exactly one block word equal one. Choose a fixed smooth nonnegative phase-space partition \(\{\chi_j\}\) supported strictly inside small adapted balls \(V_j\) centered in \(\mathcal T\), with \(\sum_j\chi_j=1\) near \(\mathcal T\), \(\sum_j\chi_j\le1\) everywhere. Put \(A_j=\operatorname{Op}_h(\chi_j)\), \(E_j=B_0 A_j\), \(\Pi=\sum_j A_j\), and \(\widehat M=\sum_jE_j=B_0\Pi\). Fixed-symbol sharp Gårding and the physical unitarity give \(\|B_0\|,\|\widehat M\|\le 1+O(h^\epsilon)\) for some \(\epsilon>0\). In particular \(\|\widehat M^{n_0}\|=O(1)\), without a polynomial loss. Each \(E_j=V\operatorname{Op}_h(b_j)\) modulo all-orders expansions has principal \(b_{j,0}=a_R\chi_j\ge0\) and \(\sum_j b_{j,0}\le1\), with coefficients supported inside \(V_j\). A wildcard \(\star\) can denote \(\widehat M\) at fixed dates; it has fixed coefficients and geometric support in the union of the \(V_j\), but wildcard letters are **not** added to the alphabet in the all-word sums.
+
+For any logarithmic \(m\), some fixed end length \(J\) gives
+\[
+ B_0^{m+2J}=B_0^J\widehat M^m B_0^J+O(h^\infty).                 \tag{C2}
+\]
+Indeed compact \(\bigcap_{|i|\le J-1}\Phi^{-i}K\) lies where \(\Pi=I\) microlocally for large fixed \(J\). In the telescoping difference every \(1-\Pi\) has \(J\) surrounding operator-support constraints on each side, including any previously inserted \(\Pi\)'s, which only shrink supports; its fixed-time composition there is \(O(h^\infty)\). Other factors have at worst polynomial combined norm and there are \(O(\log(1/h))\) terms. Formula (C2) uses the full original torus Hilbert space.
+
+## 2. Quantitative short-half calculus on the actual torus
+
+Write \(W_{\mathbf j}=E_{j_{r-1}}\cdots E_{j_0}\) with pre-step dates \(0,\ldots,r-1\). Put \(V_{\mathbf j}^-=\bigcap_{i=0}^{r-1}\Phi^{-i}V_{j_i}\), \(V_{\mathbf j}^+=\Phi^r V_{\mathbf j}^-\). We need both expressions for \(r\ell_+\le .480 L_h\):
+\[
+ W_{\mathbf j}=\operatorname{Op}_h(a_{\mathbf j}^{+})V^r+O(h^\infty)
+     =V^r\operatorname{Op}_h(a_{\mathbf j}^{-})+O(h^\infty),        \tag{C3}
+\]
+with all expansion coefficients \(a_{\mathbf j,j'}^\pm\) supported inside \(V_{\mathbf j}^\pm\). Here and below \(a_{\mathbf j}^\pm\) can be the finite truncation needed for the named \(O(h^P)\); no Borel summation is necessary.
+
+The one-step inputs admit explicit quantitative derivations in the physical odd torus calculus. On combs the plane ordinary Weyl Fourier operators are unitary, with exact star product scalar \(\exp(\pm i\,2\pi^2 h\, k\wedge l)\) for integral Fourier labels \(k,l\), sign fixed by the odd-trace phase convention. This is the ordinary-half convention; the parity correction is already in the fixed kick symbol, not in this star scalar. Taylor expanding this scalar proves the fixed-step Moyal expansion with coefficient order at most \(2j'\) (across the two inputs) at \(h^{j'}\); the error at order \(K'\) is bounded in op norm by \(C_{K'} h^{K'}\) times the product of \(C^{K'+C}\) norms of the input symbols, using \(\|\operatorname{Op}_h(f)\|\le\sum|\widehat f|\) and Fourier summability after a fixed number of extra derivatives. The \(M_N\) part has exact ordinary physical-pullback Egorov by the comb metaplectic identity. For the fixed actual kick, use its exact Heisenberg equation and the same Fourier star scalar: the commutator divided by \(h\) has principal Hamilton vector field and at power \(h^{2j}\) a differential correction of order \(2j+1\) in the unknown symbol. Its truncated remainder at \(h^{2J}\) costs at most \(2J+1+C\) symbol derivatives, directly by sine Taylor and fixed Fourier support of the actual kick Hamiltonian. Solve the classical transport and the finite triangular transport corrections along the *actual* fixed-time flow, then use Duhamel with the exact unitary kick to bound the operator remainder. At total order \(j'\) the resulting differential operators have order at most \(2j'\), since replacing \(2j\) by \(2j+1\) costs at most \(2(2j)\); the order-\(K'\) remainder costs \(2K'+C'\) derivatives. Fixed \(R\)-fold composition preserves this order bound and support transport, with constants allowed to depend on \(R,K'\). This proves the one-step Egorov inputs for \(V\) and \(V^{-1}\) at the literal coupling. Smooth torus symbols with \(|d^\ell a|\le C_\ell h^{-\delta\ell}\), \(\delta<1/2\), have uniformly bounded op norm by the usual local semiclassical Calderón–Vaillancourt estimate in finitely many fixed charts: the local \(C^\ell\) seminorm factor is \(h^{\ell/2}\); the fixed chart periodization has \(O(h^\infty)\) off-alias terms by positive fixed momentum separation, as in the exact sampling proof. No chart estimate is used for the identity of the global \(V^r\)'s.
+
+For the output direction, iterate \(E_j\operatorname{Op}_h(f)=V\operatorname{Op}_h(b_j)\operatorname{Op}_h(f)\) and move the short-edge \(V\) past the resulting symbol by one-step Egorov. At each step the new coefficient of order \(u\) is
+\[
+       \sum_{v=0}^u (D_{j,v} f_{u-v})\circ\Phi^{-1},\qquad
+            \operatorname{ord}D_{j,v}\le2v,\quad D_{j,0}=b_{j,0}. \tag{C4}
+\]
+The coefficients of \(D_{j,v}\) are fixed smooth and vanish outside the fixed cutoff support in \(V_j\). The normalized torus support then gives the asserted \(V^+\) by induction. The input direction is the output direction for the adjoint reversed word and map \(\Phi^{-1}\); the new letter principal is \(b_{j,0}\circ\Phi^{-1}\ge0\) with sum at most 1, and gives the asserted \(V^-\). This uses no approximate unitary outside a small chart.
+
+The following stronger **pointwise absolute all-word** estimate closes summation:
+\[
+ \sup_x\sum_{\mathbf j\in\mathcal A^r}|d^m a_{\mathbf j,u}^\pm(x)|
+   \le C_{u,m}(1+r)^{d_{u,m}}\exp((2u+m)\ell_+ r).                \tag{C5}
+\]
+To prove it, fix the output descriptor \((u,m)\) and use the finite vector of derivative tensors with descriptors \((u',m')\) satisfying \(u'\le u,\ 2u'+m'\le2u+m\), lexicographically ordered. The recursion for these tensors from (C4) is triangular, at the **same** predecessor \(\Phi^{-1}x\). A diagonal entry is exactly the principal \(b_{j,0}(\Phi^{-1}x)\) times \((D\Phi^{-1})^{\otimes m'}\); every other entry is a strict descriptor drop and has bounded coefficient, independent of \(r\) and the letter. For any descending descriptor path, mark the at most \(d_{u,m}\) strict-drop dates. All unmarked factors in its norm bound retain the pointwise nonnegative principal multiplier along the fixed intermediate torus orbit; their derivative norm factors are at most \(e^{m'\ell_+}\le e^{(2u+m)\ell_+}\). The finitely many marked factors cost constants. There are \(O((1+r)^{d_{u,m}})\) descriptor paths. At fixed \(x\), sum the label products for each path **before** taking a supremum: each unmarked date sums to at most one at its fixed orbit point, each marked date costs at most \(|\mathcal A|\). This proves (C5); the input version is identical with the adjoint reversed labels. The special zeroth-order factor has the direct sharper bound \(\sum_{\mathbf j} a_{\mathbf j,0}^\pm(x)\le1\), no polynomial.
+
+On short halves \(r\ell_+\le .480 L_h\), for \(2u+m>0\), absorb the fixed powers of \(\log(1/h)\) in the margin \(.490-.480\). Thus (C5) is bounded by \(C_{u,m}h^{-.490(2u+m)}\). To justify remainders in (C3), truncate at arbitrary order \(K'\). At each iteration, the error for coefficient \(u\) is bounded by \(h^{K'} C_{K'}\|a_{\mathbf j,u}\|_{C^{2(K'-u)+C'}}\), summing over \(u<K'\); the \(h^u\) factor is already included. Bound it using the individual consequence of (C5) by \(h^{K'(1-2\cdot.480)-.480 C'}\) times a fixed polylog, and propagate errors by fixed \(O(1)\) step op norms (even their exponential in \(r=O(L_h)\) is only a polynomial independent of \(K'\)). Choosing \(K'\) sufficiently large gives any output power. The number of words is polynomial, so choosing \(K'\) larger also pays all word summations of the remainders. The same proof for an individual word permits a fixed-date wildcard using its bounded coefficients/principal ≤1, without a sum over additional wildcard choices. This is ordinary \(S_\delta\), strictly \(\delta<1/2\), at every use.
+
+## 3. Exact unitary midpoint cancellation and bounded arbitrary cloud sums
+
+For any length \(r_1+r_2\) in (C1) whose two halves meet the .480 condition, split each word into earlier \(\mathbf s\) and later \(\mathbf t\) at the **same** midpoint \(r_1\), and use plus/output for \(\mathbf s\) and minus/input for \(\mathbf t\). Equation (C3) and the standard midpoint Moyal product give
+\[
+ W_{\mathbf w}=V^{r_2}\operatorname{Op}_h(c_{\mathbf w})V^{r_1}
+                +O(h^\infty),\qquad
+ \operatorname{supp}c_{\mathbf w,u}\subset
+ V_{\mathbf s}^{+}\cap V_{\mathbf t}^{-}
+       =\Phi^{-r_2}V_{\mathbf w}^{+}.                             \tag{C6}
+\]
+The Moyal coefficient of order \(u\) is a finite sum of products of derivatives of \(a^-_{\mathbf t,v}\) and \(a^+_{\mathbf s,v'}\), with total derivative order \(2(u-v-v')\) before any outer differentiations. The letters outside the midpoint are untouched.
+
+For any family \(\mathcal Q\) of these equal-length words and any weights \(|\xi_{\mathbf w}|\le1\), the symbols \(\sum_{\mathbf w\in\mathcal Q}\xi_{\mathbf w} c_{\mathbf w}\) stay uniformly \(S_{.490}\). At each \(x\) bound the absolute sum of each differentiated coefficient product by the product of the two **pointwise** all-word sums from (C5) at the same \(x\), not by sums of symbol suprema. The total exponent is \(.490(2u+m)\) after \(m\) additional derivatives. Zeroth order is bounded by one by its nonnegative partition formula. Truncating high enough and applying the same derivative-count remainder as above to midpoint composition absorbs the polynomial number of words. Consequently
+\[
+       \left\|\sum_{\mathbf w\in\mathcal Q}\xi_{\mathbf w} W_{\mathbf w}\right\|
+                         \le C .                                 \tag{C7}
+\]
+In particular, this is not an \(h^{-C}\) loss in the later FUP gain. This pointwise proof avoids any interchange of sum and supremum in the earlier source's all-word symbol argument.
+
+If two equal-length words have disjoint \(V^+\)'s, their midpoint supports in (C6) are disjoint, and every symbolic coefficient of either product of those pseudodifferentials and their adjoints is zero. The arbitrary-order \(S_{.490}\) calculus therefore gives
+\[
+          W_{\mathbf w}W_{\mathbf w'}^*=O(h^\infty),\qquad
+          W_{\mathbf w}^*W_{\mathbf w'}=O(h^\infty).              \tag{C8}
+\]
+Both cancellations follow from the **exact** global unitarity \(V^{r_i}V^{-r_i}=I\), not from reversing any truncated local FIO or setting a chart partition equal to identity off its support. The chart partition factors \(A_j\) are inside the symbols in (C6); they do not enter the exact unitary cancellation. Empty entire words also vanish \(O(h^\infty)\) by (C6) regardless of adjacent pairs. No upper derivative exponent .9588 is inserted as a pseudodifferential index: only its half .4794 was used.
+
+## 4. Actual tail-box separation and Cotlar at the fixed clocks
+
+Group nonempty full words of length \(n_1\) by their final pre-step letter \(a_0\); their terminal sets lie in \(\Phi(V_{a_0})\). Choose on a fixed enlargement of this small image a local stable transversal through its trapped reference \(\Phi(\rho_{a_0})\). Projection \(z\) along actual local unstable plaques to the transversal is Lipschitz with uniform constants; use the \(C^{1+\beta}\) foliations of the WKB note. Take the reference \(\rho_w\in\mathcal T\) given by trapped shadowing at the terminal date. Its plaque projects to a point \(z_w\) **in** \(\mathcal T\): the local stable/unstable product of two nearby trapped points remains in the local maximality neighborhood for the full respective past/future, hence is trapped. All projections and plaques are from a single fixed small product chart for the letter; stable/unstable folds from global torus wrapping cannot enter it. In detail the centers and shadow references differ by \(O_R(\epsilon)\) in the terminal chart, and the exact stable-arc distortion proof in the WKB note follows each short arc in its unique local lift at every intermediate date. One may shrink \(\epsilon\) after fixing \(R\) to ensure these lifts and holonomy margins.
+
+Apply actual growth lower bound and the same stable-arc distortion from the WKB note to full and suffix words:
+\[
+ \left|z(x)-z_w\right|\le C h^{.94}\quad(x\in V_w^+),\qquad
+ \left|z(x)-z'_w\right|\le C h^{.84}\quad(x\in V_{\operatorname{suffix}_k(w)}^+).
+\]
+Here \(z'_w\) is the trapped reference holonomy of the \(k\)-suffix. Since the full output set is a nonempty subset of the suffix output set, \(|z_w-z'_w|\le C(h^{.94}+h^{.84})\). Thus the **entire** suffix projection is contained in the \(Ch^{.84}\)-interval centered at \(z_w\), not just a projection of its intersections with the full word.
+
+Choose a maximal \(h^{.80}\)-separated subset of the \(z_w\) and assign every word to a center at distance at most \(h^{.80}\). Any two centers at distance \(>4h^{.80}\) have disjoint suffix projection intervals for all words assigned to them, for sufficiently small \(h\), since \(.84>.80\). In particular their full output sets are disjoint. The 1D stable transversal has only boundedly many centers within \(4h^{.80}\) of each center. This argument replaces the first-separation/local-Jacobian stopping lemma by a true uniform suffix thickness estimate; it does not assume exactly equal rates.
+
+Let \(A_i=\widehat M^{n_0}\sum_{w\in\mathcal Q_i}W_w\). For far clouds \(i,i'\), (C8) at length \(n_1\) kills \(A_i A_{i'}^*\) word by word. For the reverse pair, write \(W_w=W_{\operatorname{suffix}_k(w)} W_{\operatorname{prefix}(w)}\) and view \(\widehat M^{n_0}W_{\operatorname{suffix}_k(w)}\) as a word of length \(k+n_0\) with \(n_0\) fixed-position wildcard letters at the end. Its terminal support is contained in \(\Phi^{n_0}V_{\operatorname{suffix}_k(w)}^+\). Distinct far suffix sets are disjoint, and injectivity of the actual map preserves that; (C8) at length \(k+n_0\) now kills \(A_i^* A_{i'}\) prior to multiplying the remaining prefix factors. The latter norms and the sums contain at worst fixed powers of \(1/h\) and are absorbed in \(O(h^\infty)\). In particular no estimate uses that a future opening is unitary. Cotlar–Stein for the finite collection yields
+\[
+ \|\widehat M^{n_0+n_1}\|
+        \le C\sup_{\mathcal Q}\left\|\widehat M^{n_0}
+                                 \sum_{w\in\mathcal Q} W_w\right\|+O(h^\infty),
+                                                                    \tag{C9}
+\]
+where the finite number of terminal letters changes \(C\) only. For far pairs both cross norms are arbitrarily small; for the bounded number of near clouds in each row the square root of either norm is bounded by the maximum one-cloud norm. The total number of cells is polynomial, so the finite Cotlar sums preserve the arbitrary error power.
+
+For each cloud use its T-valued stable-transversal center as the moving strong chart reference. Its actual output points lie within \(Ch^{.80}\) of that unstable reference plaque, so the local WKB lemma applies at full fixed log length \(n_1\), with width \(h^{.94}\); exact sampling/chart inverse need only be inserted **after** the global torus algebra just proved. The future input cutoff at length \(n_0\) is the ordinary short-half expression (C3), with actual stable plaques thickened by \(O(h^{.09})\). Thus (C2), (C7), and (C9) furnish all cloud and norm interfaces for the final FUP cut. They do not themselves assert that the two sharp fractal projections give a gap or that the full literal Gaussian-masked trace result has passed independent audit.
+### Two precise audit pins
+
+1. At midpoint, the actual historical cutoff support of a coefficient lies in the closed \(K_j\Subset V_j\) at every date, with a fixed positive margin. If its midpoint base point moves by at most \(c h^{.490}\), each historical image moves by at most \(C h^{.490-.480}\), because every date is within a sub-Ehrenfest half of the midpoint. For \(h\) small that still lies in the corresponding open \(V_j\). Thus disjoint terminal cylinders imply a quantitative \(h^{.490}\)-separation of the actual coefficient supports at the midpoint. Independently of this margin, all finite Moyal coefficient products vanish exactly by support locality, and the all-order uniform remainder gives (C8). This quantitative version removes any reliance on an unqualified disjoint \(h\)-dependent wavefront assertion; it also permits supports to be padded within their proper history cylinders.
+2. The exact physical Fourier sign in §2 is \(\exp(-i\,2\pi^2 h(k_q l_p-k_p l_q))\): the ordinary Weyl monomial is \(\mathcal T_{(-2\pi h k_p,\,2\pi h k_q)}\) with the odd-trace group's product. The modular Weyl-to-physical half-shift of the kick is already taken before applying this formula. No choice of chart \(B_\rho\) or torus periodization is used in any of the products \(V^{r_i}V^{-r_i}=I\).

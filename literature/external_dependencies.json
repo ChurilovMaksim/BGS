@@ -1711,6 +1711,64 @@
       ],
       "additional_uses": "The first assertion of the same Theorem 3, with k a sufficiently large fixed multiple of R squared depending on the finite prime support, is used in TRACE-680 for a fixed short-block Fourier gap before applying physical Gibbs partner suppression.",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261214_sparse_ordered_readout.json#EXT-FORD-2002-EXPLICIT-VMVT"
+    },
+    {
+      "id": "EXT-VACOSSIN-2024",
+      "authors": [
+        "Lucas Vacossin"
+      ],
+      "title": "Spectral gap for obstacle scattering in dimension 2",
+      "identifier": "DOI:10.2140/apde.2024.17.1019; arXiv:2201.08259; Analysis & PDE 17 (2024), 1019–1126",
+      "pinned_version": "arXiv:2201.08259v1, January 2022; publication identity confirmed independently",
+      "locator": "ArXiv preprint §§6.1–6.2: Lemma 6.1 and Proposition 6.1; §§3–5 local strong-chart and WKB architecture",
+      "dependency_role": "Primary porous transfer and local proof architecture only",
+      "checked_on": "2026-12-18",
+      "mapping": "Use the explicit-scale one-dimensional porous Fourier theorem after localized physically supported torus reductions. Compact two-sided escape, actual-leaf porosity, exact original comb sampling, stopped-word Fourier confinement and direct unitary cloud estimates are supplied within the project. No literal open-domain closed-tail theorem is invoked on the torus or full folded matrix.",
+      "project_sources": [
+        "mathematics/fixed-map/physical_native_fixed_tau_guarded_supported_FUP_geometry.md",
+        "mathematics/fixed-map/physical_native_fixed_tau_folded_register_supported_gap.md",
+        "evidence/research/native_near_full_register/source_review.md"
+      ],
+      "source_url": "https://arxiv.org/pdf/2201.08259v1"
+    },
+    {
+      "id": "EXT-DJN-2022",
+      "authors": [
+        "Semyon Dyatlov",
+        "Long Jin",
+        "Stéphane Nonnenmacher"
+      ],
+      "title": "Control of eigenfunctions on surfaces of variable curvature",
+      "identifier": "arXiv:1906.08923; Journal of the American Mathematical Society 35 (2022), 361–465",
+      "pinned_version": "arXiv:1906.08923v2, 16 March 2021",
+      "locator": "ArXiv v2 Proposition 2.7 (Fourier confinement), Proposition 2.10 (scale-overlap porous FUP), and Lemma 2.11 (fattening)",
+      "dependency_role": "One-dimensional porous FUP and local sharp Fourier estimate",
+      "checked_on": "2026-12-18",
+      "mapping": "Use the positive porosity-scale overlap .015 at the original map on local stable and unstable slices; apply only the stated porous and Fourier inputs, not the paper’s eigenfunction control theorem. The adapted WKB proof pins the actual endpoint derivative hypotheses.",
+      "project_sources": [
+        "mathematics/fixed-map/physical_native_fixed_tau_guarded_supported_FUP_geometry.md",
+        "mathematics/fixed-map/physical_native_fixed_tau_stopped_word_WKB.md",
+        "evidence/research/native_near_full_register/source_review.md"
+      ],
+      "source_url": "https://arxiv.org/pdf/1906.08923v2"
+    },
+    {
+      "id": "EXT-NEWHOUSE-1979",
+      "authors": [
+        "Sheldon E. Newhouse"
+      ],
+      "title": "The abundance of wild hyperbolic sets and non-smooth stable sets for diffeomorphisms",
+      "identifier": "DOI:10.1007/BF02684771; Publications Mathématiques de l’IHÉS 50 (1979), 101–151",
+      "pinned_version": "Numdam archival scan PMIHES_1979__50__101_0",
+      "locator": "Lemma 4, printed page 107; PDF page 8",
+      "dependency_role": "Gap intersection lemma for two actual momentum Cantor sets",
+      "checked_on": "2026-12-18",
+      "mapping": "Neither dynamically defined Cantor set lies in the closure of a gap of the other, and the product of true thickness lower bounds exceeds one. Apply only the intersection lemma after exact nonlinear Dirichlet and quantitative linkedness checks, not the wild hyperbolic set conclusions.",
+      "project_sources": [
+        "mathematics/fixed-map/physical_native_fixed_tau_nonprotected_isolated_seam.md",
+        "evidence/research/native_near_full_register/source_review.md"
+      ],
+      "source_url": "https://www.numdam.org/article/PMIHES_1979__50__101_0.pdf#page=8"
     }
   ]
 }
