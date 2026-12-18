@@ -23452,6 +23452,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At fixed coupling on the original quantized map, the exact graph energy has bounded-parameter signed linearization with remainder O(N/(log N)^2), and the same bound on its second derivative. The genuine feedback responds with exponentially large opposite signs on suitably thin raw action-difference arcs near zero and one half, where the conditional centered mark obeys a nondegenerate Gaussian law. The unmasked first derivative, additive removal and the limit 8/3 remain open."
+    },
+    {
+      "id": "BGS-TRACE-849",
+      "title": "The physical Schur-return diagonal and reverse-coordinate filtering",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-007",
+        "BGS-FM-021",
+        "BGS-TRACE-756"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_port_clock_diagonal_and_reversal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_port_clock_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the exact three-strip Schur return of the original fixed-strength map, the angle-uniform position intensity contracts mean-zero vectors by a factor less than one half for large N. The coherent-hidden-path physical-clock cyclic diagonal equals 4+O(N^-1/2) for the canonical window, and the complete reverse-coordinate class in this return expansion gives o(1). The other signed classes, the canonical value 8/3, and the microscopic spacing law are not determined."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

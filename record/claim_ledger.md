@@ -2773,3 +2773,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 18 December 2026: Signed physical feedback and raw resonance compensation
 
 **TRACE-848.** At fixed coupling on the original quantized map, the exact graph energy has bounded-parameter signed linearization with remainder O(N/(log N)^2), and the same bound on its second derivative. The genuine feedback responds with exponentially large opposite signs on suitably thin raw action-difference arcs near zero and one half, where the conditional centered mark obeys a nondegenerate Gaussian law. The unmasked first derivative, additive removal and the limit 8/3 remain open. [Proof](../mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) · [Evidence](../evidence/research/native_signed_feedback_raw_resonance/README.md).
+
+## 18 December 2026: Physical-clock diagonal and reverse-coordinate filtering
+
+**TRACE-849.** For the exact three-strip Schur return of the original fixed-strength map, the angle-uniform position intensity contracts mean-zero vectors by a factor less than one half for large N. The coherent-hidden-path physical-clock cyclic diagonal equals 4+O(N^-1/2) for the canonical window, and the complete reverse-coordinate class in this return expansion gives o(1). The other signed classes, the canonical value 8/3, and the microscopic spacing law are not determined. [Proof](../mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md) · [Evidence](../evidence/research/native_port_clock_diagonal_and_reversal/README.md).
