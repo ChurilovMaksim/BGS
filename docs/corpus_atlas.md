@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1137 maintained proof notes; 10 topic views; 898 core claim IDs.**
+**1145 maintained proof notes; 10 topic views; 901 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 806 |
+| proved | 809 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 935 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 943 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -599,6 +599,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Odd-level shifts and smooth global action localization](../mathematics/fixed-map/physical_native_global_odd_level_shift_action_localization.md) | `BGS-TRACE-778` (proved) |
 | [Two compensating gates in a growing Cartesian AP aperture](../mathematics/fixed-map/physical_native_growing_ap_cartesian_degeneracies.md) | `BGS-TRACE-769` (proved) |
 | [Growing relative echoes and no-meeting compression: a fixed-strength norm obstruction](../mathematics/fixed-map/physical_native_growing_killed_echo_obstruction.md) | `BGS-TRACE-797` (proved) |
+| [Large opposite signed sectors of the original Weyl-word expansion](../mathematics/fixed-map/physical_native_growing_reversal_hierarchy.md) | `BGS-TRACE-837` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Physical half-translation separation after odd-level action filtering](../mathematics/fixed-map/physical_native_half_translation_majorant_separation.md) | `BGS-TRACE-783` (proved) |
 | [The literal hard last wall at the integer power radius](../mathematics/fixed-map/physical_native_hard_last_wall_integer_negative.md) | `BGS-TRACE-776` (proved) |
@@ -787,6 +788,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Joint signed soft certificate for near-optimal switch count and injective deficit](../mathematics/fixed-map/physical_native_signed_joint_assignment_certificate.md) | `BGS-TRACE-622` (proved) |
 | [Deterministic labels and shrinking radius slack for signed assignment records](../mathematics/fixed-map/physical_native_signed_joint_assignment_refinements.md) | Consult proof and full ledger |
 | [Signed variation of all soft near-date deficit bins at the genuine quantum radius](../mathematics/fixed-map/physical_native_signed_soft_assignment_variation.md) | `BGS-TRACE-621` (proved) |
+| [Signed compensation of growing Weyl-fold sectors](../mathematics/fixed-map/physical_native_signed_weyl_fold_compensation.md) | `BGS-TRACE-835` (proved) |
+| [Heat, restrictions and overlap certificate for signed Weyl folds](../mathematics/fixed-map/physical_native_signed_weyl_fold_heat_and_overlap_certificate.md) | Consult proof and full ledger |
+| [Operator certificate for signed Weyl-fold compensation](../mathematics/fixed-map/physical_native_signed_weyl_fold_operator_certificate.md) | Consult proof and full ledger |
 | [The ordinary single-copy relative echo has a non-Haar phase law](../mathematics/fixed-map/physical_native_single_echo_boundary_law.md) | `BGS-TRACE-521` (proved) |
 | [Fourth Schatten moment of a signed orbit of one literal kick](../mathematics/fixed-map/physical_native_single_kick_quartic.md) | `BGS-TRACE-745` (proved) |
 | [A uniform one-step offset gap, coherent-word entropy floor, and measured-register predictability](../mathematics/fixed-map/physical_native_single_step_offset_entropy.md) | `BGS-TRACE-483` (proved) |
@@ -801,6 +805,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A fourth dephasing scale invisible in the native third-clock form factor](../mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md) | `BGS-TRACE-514` (proved) |
 | [The native third clock: three distinct dephasing scales and the full cubic cycle-type Gram matrix](../mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md) | `BGS-TRACE-513` (proved) |
 | [Complete primitive phase laws of clocks one through three in common coupling windows](../mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md) | `BGS-TRACE-516` (proved) |
+| [Broad positive three-block reversals inside the remaining physical signed sector](../mathematics/fixed-map/physical_native_three_cut_reversal_compensation.md) | Consult proof and full ledger |
 | [Literal three-letter native chirality and suppression of nearly aligned reverse passages](../mathematics/fixed-map/physical_native_three_letter_chirality_reverse_pass.md) | `BGS-TRACE-805` (proved) |
 | [Abstract surface corollary: tilted Gibbs pairs, optimal quantum-radius deficit, and bottleneck power](../mathematics/fixed-map/physical_native_tilted_surface_assignment_corollary.md) | Consult proof and full ledger |
 | [Native one-state Heisenberg energy: absolute concentration with no microscopic count hypothesis](../mathematics/fixed-map/physical_native_time_band_concentration.md) | `BGS-TRACE-437` (proved) |
@@ -821,6 +826,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Stable-window cancellation in the once-counted two-short-link sector](../mathematics/fixed-map/physical_native_two_short_hard_cancellation.md) | `BGS-TRACE-597` (proved) |
 | [Two short links of an interleaved reconnection: an absolute Heisenberg bound](../mathematics/fixed-map/physical_native_two_short_links_absolute_bound.md) | `BGS-TRACE-594` (proved) |
 | [Once-counting unequal physical short links in the annular section](../mathematics/fixed-map/physical_native_two_short_once_counting.md) | `BGS-TRACE-596` (proved) |
+| [Boolean window certificate for a native negative sector](../mathematics/fixed-map/physical_native_two_window_boolean_certificate.md) | Consult proof and full ledger |
+| [Compensated-fold intersections with the negative two-window sector](../mathematics/fixed-map/physical_native_two_window_compensated_intersection_certificate.md) | Consult proof and full ledger |
+| [A negative Boolean sector outside the known Weyl contributions](../mathematics/fixed-map/physical_native_two_window_negative_boolean_sector.md) | `BGS-TRACE-836` (proved) |
 | [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Uniform mixed trace cancellation and coherent return deletion](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md) | `BGS-TRACE-787` (proved) |
