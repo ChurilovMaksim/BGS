@@ -149,6 +149,15 @@ jobs:
           node computations/verification/replay_native_remaining_quartet_hierarchy_compensation_20261218.js
           node computations/verification/replay_native_quartet_reverse_growing_root_exact_integer_20261218.js
           node computations/verification/replay_native_enriched_quartet_Harer_Zagier_splicing_20261218.js
+      - name: Replay exact physical folded-register coding and cyclic overlaps
+        run: |
+          set -o pipefail
+          node computations/verification/replay_fixed_tau_exponential_analytic_mask_bridge_20261218.js
+          node computations/verification/replay_fixed_tau_ternary_positive_pressure_logarithmic_phase_memory_20261218.js
+          node computations/verification/replay_native_fixed_tau_Green_window_pressure_K2K3_20261218.js
+          node computations/verification/replay_native_full_five_digit_register_finite_guards_20261218.js
+          node computations/verification/replay_native_full_ternary_folded_register_finite_guards_20261218.js
+          node computations/verification/replay_native_unmarked_nonprotected_clump_aggregation_independent_20261218.js
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
