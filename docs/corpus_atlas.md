@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1165 maintained proof notes; 10 topic views; 909 core claim IDs.**
+**1166 maintained proof notes; 10 topic views; 910 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 817 |
+| proved | 818 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 963 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 964 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -415,6 +415,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A full four-clock form-factor bound at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md) | `BGS-TRACE-834` (proved) |
 | [Stronger finite small-gap and two-point witnesses from the grouped first return](../mathematics/fixed-map/physical_native_41_n33_gaps_from_grouped_return.md) | `BGS-TRACE-833` (proved) |
 | [Refined Cartan-orbit grouping and the complete native first return](../mathematics/fixed-map/physical_native_41_n33_grouped_first_return.md) | `BGS-TRACE-832` (proved) |
+| [Finite spectral separation by empty windows and the original off-zero Green statistic](../mathematics/fixed-map/physical_native_41_n33_local_void_and_green_cue.md) | `BGS-TRACE-846` (proved) |
 | [Real quartic chronology defect at the literal 41-adic rare clocks](../mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md) | `BGS-TRACE-808` (proved) |
 | [Sharp Cartan packing for short gaps in the native \(41^{33}\) spectrum](../mathematics/fixed-map/physical_native_41_n33_sharp_cartan_small_gaps.md) | `BGS-TRACE-830` (proved) |
 | [Complete short transfer at \(N=41^{33}\): quadratic primitive and cubic branch bounds](../mathematics/fixed-map/physical_native_41_n33_short_transfer_certificate.md) | Consult proof and full ledger |

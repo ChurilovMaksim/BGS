@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**909 registered claims: 817 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**910 registered claims: 818 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (799 claims)
+### TRACE family (800 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2035,5 +2035,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-843` | **PROVED** | Vanishing bands for actual smooth linked and interlaced Planck pairs |
 | `BGS-TRACE-844` | **PROVED** | Uniform classical Fourier dispersion and logarithmic true Weyl comparison |
 | `BGS-TRACE-845` | **PROVED** | Actual high scattering preserves microscopic half-arc tests and the canonical form factor |
+| `BGS-TRACE-846` | **PROVED** | Finite spectral separation by empty windows and the original off-zero Green statistic |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
