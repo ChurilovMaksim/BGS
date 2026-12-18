@@ -287,6 +287,8 @@ the signed nonzero high contribution is still open.
 
 At the literal dimension 41^33, the [local empty-window and unweighted Green comparison](mathematics/fixed-map/physical_native_41_n33_local_void_and_green_cue.md) certifies finite deviations from the same Haar-CUE observables. No persistence along the original tower or signed canonical limit follows.
 
+The [uncorrected physical orbit sum](mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) now has a unitary comparison from finite classical past. It transfers weak local laws and normalized single traces; the full-band removal error is quantitatively smaller than the available absolute envelope, but has not been shown to vanish for the original spectrum.
+
 The [finite Pell rank and gap plateau](mathematics/fixed-map/pell_physical_gap_plateau.md)
 retains the original coupling and gives exact counts at \(h_{105}\).
 The neighboring [Palm and Abel crossover](mathematics/fixed-map/pell_matched_palm_crossover.md)

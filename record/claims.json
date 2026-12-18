@@ -23394,6 +23394,31 @@
       "formalization": [],
       "manuscript": [],
       "boundary": "For the original fixed-strength zero-character map at the literal N=41^33, the unfolded length-two empty-window fraction is >.5253 (finite Haar-CUE mean <.022 and upper tail <20(.3)^((N-1)/2)); the original unweighted off-zero G_N(5) is >.89 (finite Haar-CUE mean <.68 and upper tail <110/N). Both use the exact finite first return, not a new native run. Persistent demodulated floors .587 and .886 would separately obstruct weak Sine2 by this void observable and matching that one radial CUE value, respectively. Neither persistence, an unconditional tower limit nor the original signed canonical band is proved."
+    },
+    {
+      "id": "BGS-TRACE-847",
+      "title": "A unitary realization and spectral response of the uncorrected physical orbit sum",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC COMPARISON WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md",
+      "dependencies": [
+        "BGS-TRACE-115",
+        "BGS-TRACE-416",
+        "BGS-TRACE-765",
+        "BGS-TRACE-778"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_uncorrected_band_response/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_uncorrected_band_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Removing the subprincipal scalar from the same TRACE-765 contracting lift admits a quantitative unitary comparison, preserving weak uniformly based local limits and normalized single traces on m=O(N) after a common phase. The entire canonical energy difference is O(N/(log N)^(3/2)), and is o(1) if squared unit-bin occupancies are uniformly integrable. That occupation criterion, the original signed residual, and the limit 8/3 remain open. No new native numerical run or Lean proof is claimed."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
