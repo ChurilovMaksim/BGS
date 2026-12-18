@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e915e57687e2b529af179009b5b3236dff52fc4a",
+  "source_blob_sha": "74d8973fad1641e767ff6a3c78ec91471fdf50e3",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30777,6 +30777,34 @@
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_n33_local_void_and_green_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-847",
+      "title": "A unitary realization and spectral response of the uncorrected physical orbit sum",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC COMPARISON WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Removing the subprincipal scalar from the same TRACE-765 contracting lift admits a quantitative unitary comparison, preserving weak uniformly based local limits and normalized single traces on m=O(N) after a common phase. The entire canonical energy difference is O(N/(log N)^(3/2)), and is o(1) if squared unit-bin occupancies are uniformly integrable. That occupation criterion, the original signed residual, and the limit 8/3 remain open. No new native numerical run or Lean proof is claimed.",
+      "evidence": [
+        "evidence/research/native_uncorrected_band_response/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_uncorrected_band_exact.py"
       ],
       "formalization": [],
       "receipt_counts": {

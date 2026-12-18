@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1166 maintained proof notes; 10 topic views; 910 core claim IDs.**
+**1167 maintained proof notes; 10 topic views; 911 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 818 |
+| proved | 819 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 964 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 965 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -850,6 +850,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Boolean window certificate for a native negative sector](../mathematics/fixed-map/physical_native_two_window_boolean_certificate.md) | Consult proof and full ledger |
 | [Compensated-fold intersections with the negative two-window sector](../mathematics/fixed-map/physical_native_two_window_compensated_intersection_certificate.md) | Consult proof and full ledger |
 | [A negative Boolean sector outside the known Weyl contributions](../mathematics/fixed-map/physical_native_two_window_negative_boolean_sector.md) | `BGS-TRACE-836` (proved) |
+| [Uncorrected physical orbit sum: a unitary realization and its spectral response](../mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) | `BGS-TRACE-847` (proved) |
 | [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Uniform mixed trace cancellation and coherent return deletion](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md) | `BGS-TRACE-787` (proved) |
