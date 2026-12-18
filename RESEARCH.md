@@ -273,6 +273,13 @@ gives vanishing squared bands for two prescribed linked or interlaced
 returns of the actual rooted orbit at the small physical scale. It does
 not sum all starts or evaluate a hard or unmarked trace.
 
+The [contracting-leaf Weyl theorem](mathematics/fixed-map/physical_native_true_contracting_leaf_weyl_dispersion.md)
+gives a uniform power bound for individual classical Fourier coefficients at
+all nonzero clocks. For the original quantum map it gives an explicit
+logarithmic window, extended to .560 log N for raw compact Planck endpoints
+by the exact two-endpoint clip. It does not estimate the complete Planck
+carrier or a Heisenberg-time trace.
+
 The [finite Pell rank and gap plateau](mathematics/fixed-map/pell_physical_gap_plateau.md)
 retains the original coupling and gives exact counts at \(h_{105}\).
 The neighboring [Palm and Abel crossover](mathematics/fixed-map/pell_matched_palm_crossover.md)
