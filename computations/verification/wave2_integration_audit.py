@@ -52,13 +52,13 @@ def check_external_epoch(root, epoch):
     historical_contract_sha256 (canonical JSON of the sealed row, same
     serializer as check_prior_claims), wave, disposition, review (a
     manifest/review pointer, as in the claims channel). The checker is
-    fail-closed: a row for an unknown id (including any of the 25
+    fail-closed: a row for an unknown id (including the
     admitted-later ids, which are not byte-sealed and need no channel),
     a mismatched old value or contract hash, a vacuous amendment, a
     duplicate (id, field) pair, an attempt to amend 'id' or
     'metadata_audit', or any malformed row fails loudly, never silently.
 
-    The 30 admitted-later ids are NOT byte-compared here, by design of the
+    The admitted-later ids are NOT byte-compared here, by design of the
     pre-existing seal: only their declared set is checked (declared ==
     allowed, total id set == sealed + allowed). Their field values are
     covered instead by scientific_registry_audit.py (require_path on every
@@ -68,8 +68,8 @@ def check_external_epoch(root, epoch):
     reviewed metadata cache (succession there follows the dated-snapshot
     doctrine, e.g. the Pittel refresh). A wave that moves an admitted-later
     row's project_sources therefore still needs the cache-refresh recipe;
-    it needs no row in this store. No hardcoded approved-id set is kept
-    for this channel (unlike the claims channel): the binding guarantees
+    it needs no row in this store. No separate hardcoded per-wave amendment
+    list is kept for the sealed rows (unlike the claims channel): the binding guarantees
     the set provided there — sealed-leaf SHA pin, per-row contract SHA,
     and old-value equality — are all present here, and keeping the code
     free of a per-wave literal keeps the channel testable in scratch
@@ -94,7 +94,8 @@ def check_external_epoch(root, epoch):
              'EXT-WEIL-1948',
              'EXT-OSV-2023','EXT-OSV-2024','EXT-CP-2011','EXT-BOURGAIN-2005','EXT-HUANG-SERT-2022','EXT-MILNE-2008','EXT-STACKS-01WN','EXT-EISENBUD-HARRIS-SCHEMES','EXT-DYDA-2012','EXT-DLMF-BESSEL-TAIL','EXT-BJORKLUND-BYLEHN-2026','EXT-COELHO-PARRY-1990','EXT-KACHKOVSKIY-SAFAROV-2015','EXT-CHOI-2000-SELBERG-WINDOW','EXT-MELBOURNE-NICOL-2006','EXT-KALININ-2011','EXT-FERNANDO-PENE-2022','EXT-WALTERS-1975-BERNOULLI','EXT-NAYAK-1999-RANDOM-ACCESS','EXT-GROSS-1975-GAUSSIAN-LOGSOBOLEV','EXT-BROOKS-1941-COLORING',
              'EXT-BONA-FLYNN-2009-HULTMAN', 'EXT-LECLERC-2026-FOURIER',
-             'EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010','EXT-FORD-2002-EXPLICIT-VMVT'}
+             'EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010','EXT-FORD-2002-EXPLICIT-VMVT',
+             'EXT-VACOSSIN-2024','EXT-DJN-2022','EXT-NEWHOUSE-1979'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
