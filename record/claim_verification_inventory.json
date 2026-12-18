@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "74d8973fad1641e767ff6a3c78ec91471fdf50e3",
+  "source_blob_sha": "c74546231ba215795632efd94880b10dbe237843",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30805,6 +30805,34 @@
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_uncorrected_band_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-848",
+      "title": "Signed linearization and resonance compensation for the physical orbit phase",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC COMPARISON WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "At fixed coupling on the original quantized map, the exact graph energy has bounded-parameter signed linearization with remainder O(N/(log N)^2), and the same bound on its second derivative. The genuine feedback responds with exponentially large opposite signs on suitably thin raw action-difference arcs near zero and one half, where the conditional centered mark obeys a nondegenerate Gaussian law. The unmasked first derivative, additive removal and the limit 8/3 remain open.",
+      "evidence": [
+        "evidence/research/native_signed_feedback_raw_resonance/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_signed_feedback_exact.py"
       ],
       "formalization": [],
       "receipt_counts": {

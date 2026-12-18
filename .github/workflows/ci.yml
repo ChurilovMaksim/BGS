@@ -182,6 +182,11 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_bgs_native_uncorrected_band_exact.py | tee "$RUNNER_TEMP/checks/native-uncorrected-band.log"
           python -B -OO computations/verification/replay_bgs_native_uncorrected_band_exact.py | cmp "$RUNNER_TEMP/checks/native-uncorrected-band.log" -
+      - name: Replay exact signed feedback algebra controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_signed_feedback_exact.py | tee "$RUNNER_TEMP/checks/native-signed-feedback.log"
+          python -B -OO computations/verification/replay_bgs_native_signed_feedback_exact.py | cmp "$RUNNER_TEMP/checks/native-signed-feedback.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail

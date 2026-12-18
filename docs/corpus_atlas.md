@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1167 maintained proof notes; 10 topic views; 911 core claim IDs.**
+**1168 maintained proof notes; 10 topic views; 912 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 819 |
+| proved | 820 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 965 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 966 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -568,6 +568,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact three-harmonic zero configurations on the resonant seven-power tower](../mathematics/fixed-map/physical_native_exact_zero_resonant_masks.md) | `BGS-TRACE-746` (proved) |
 | [Exponentially large alternating boundary classes and their small actual completion](../mathematics/fixed-map/physical_native_exponential_cap_completion.md) | `BGS-TRACE-608` (proved) |
 | [Entire resummation at all four break residues](../mathematics/fixed-map/physical_native_factorial_natural_break_law.md) | `BGS-TRACE-653` (proved) |
+| [Signed linearization and resonance compensation for the physical orbit phase](../mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) | `BGS-TRACE-848` (proved) |
 | [A Heisenberg scale times a logarithm suffices for the compatible fourth moment in the inverse-dimension kick window](../mathematics/fixed-map/physical_native_fgr_hyperbolic_fourier_uncertainty.md) | `BGS-TRACE-542` (proved) |
 | [Independent small-dimension check of the compatible-boundary second-order damping](../mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md) | `BGS-TRACE-540` (proved) |
 | [The compatible fourth-return FGR form has sharp all-vector scale N⁻²](../mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md) | `BGS-TRACE-541` (proved) |
