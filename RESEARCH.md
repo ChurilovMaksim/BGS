@@ -287,6 +287,8 @@ the signed nonzero high contribution is still open.
 
 At the literal dimension 41^33, the [local empty-window and unweighted Green comparison](mathematics/fixed-map/physical_native_41_n33_local_void_and_green_cue.md) certifies finite deviations from the same Haar-CUE observables. No persistence along the original tower or signed canonical limit follows.
 
+The [true physical phase response](mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) isolates the signed linear term and proves opposite exponentially large corrections on two shrinking raw-action windows. The unmasked derivative and signed canonical limit are not evaluated.
+
 The [uncorrected physical orbit sum](mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) now has a unitary comparison from finite classical past. It transfers weak local laws and normalized single traces; the full-band removal error is quantitatively smaller than the available absolute envelope, but has not been shown to vanish for the original spectrum.
 
 The [finite Pell rank and gap plateau](mathematics/fixed-map/pell_physical_gap_plateau.md)
