@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**937 registered nodes; 2277 direct prerequisite edges.**
+**963 registered nodes; 2380 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -570,7 +570,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-470](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | proved | `BGS-TRACE-461`, `BGS-TRACE-469` | None registered | 2 |
 | [BGS-TRACE-471](../mathematics/fixed-map/physical_native_block_ward_pell_fibers.md) | proved | `BGS-TRACE-470` | None registered | 8 |
 | [BGS-TRACE-472](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | proved | `BGS-TRACE-471` | None registered | 7 |
-| [BGS-TRACE-473](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | proved | `BGS-TRACE-451`, `BGS-TRACE-454`, `BGS-TRACE-470`, `BGS-TRACE-471` | None registered | 3 |
+| [BGS-TRACE-473](../mathematics/fixed-map/physical_native_negative_rotation_ward_ramp.md) | proved | `BGS-TRACE-451`, `BGS-TRACE-454`, `BGS-TRACE-470`, `BGS-TRACE-471` | None registered | 6 |
 | [BGS-TRACE-474](../mathematics/fixed-map/physical_native_negative_unit_histogram_ward.md) | proved | `BGS-TRACE-469`, `BGS-TRACE-473` | None registered | 0 |
 | [BGS-TRACE-475](../mathematics/fixed-map/physical_native_nonlinear_histogram_joint_saddle.md) | proved | `BGS-TRACE-459`, `BGS-TRACE-469` | None registered | 3 |
 | [BGS-TRACE-476](../mathematics/fixed-map/general_cat_exact_bin_ward_screening.md) | proved | `BGS-TRACE-471`, `BGS-TRACE-472` | None registered | 3 |
@@ -704,7 +704,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-622](../mathematics/fixed-map/physical_native_signed_joint_assignment_certificate.md) | proved | `BGS-TRACE-615`, `BGS-TRACE-616`, `BGS-TRACE-619`, `BGS-TRACE-621` | None registered | 2 |
 | [BGS-TRACE-623](../mathematics/fixed-map/physical_native_transverse_pair_zoom_weibull.md) | proved | `BGS-TRACE-614`, `BGS-TRACE-617`, `BGS-TRACE-619`, `BGS-TRACE-620` | `EXT-POPESCU-2023`, `EXT-PP-1990` | 5 |
 | [BGS-TRACE-624](../mathematics/fixed-map/physical_native_actual_phase_encounter_array.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-621`, `BGS-TRACE-623` | None registered | 4 |
-| [BGS-TRACE-625](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-624` | None registered | 25 |
+| [BGS-TRACE-625](../mathematics/fixed-map/physical_native_exact_wiener_sector_harmonics.md) | proved | `BGS-TRACE-598`, `BGS-TRACE-610`, `BGS-TRACE-624` | None registered | 36 |
 | [BGS-TRACE-626](../mathematics/fixed-map/physical_native_dense_phase_hidden_area_block.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-623`, `BGS-TRACE-624` | None registered | 5 |
 | [BGS-TRACE-627](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | proved | `BGS-TRACE-617`, `BGS-TRACE-620`, `BGS-TRACE-623` | None registered | 0 |
 | [BGS-TRACE-628](../mathematics/fixed-map/physical_native_full_support_conditional_phase_obstruction.md) | proved | `BGS-TRACE-616`, `BGS-TRACE-617`, `BGS-TRACE-622`, `BGS-TRACE-626` | None registered | 3 |
@@ -926,7 +926,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-846](../mathematics/fixed-map/physical_native_41_n33_local_void_and_green_cue.md) | proved | `BGS-FM-008`, `BGS-TRACE-832` | None registered | 0 |
 | [BGS-TRACE-847](../mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) | proved | `BGS-TRACE-115`, `BGS-TRACE-416`, `BGS-TRACE-765`, `BGS-TRACE-778` | None registered | 1 |
 | [BGS-TRACE-848](../mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) | proved | `BGS-TRACE-115`, `BGS-TRACE-410`, `BGS-TRACE-416`, `BGS-TRACE-625`, `BGS-TRACE-765`, `BGS-TRACE-779`, `BGS-TRACE-802`, `BGS-TRACE-827`, `BGS-TRACE-828`, `BGS-TRACE-847` | `EXT-PP-1990` | 0 |
-| [BGS-TRACE-849](../mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md) | proved | `BGS-FM-001`, `BGS-FM-007`, `BGS-FM-021`, `BGS-TRACE-756` | None registered | 23 |
+| [BGS-TRACE-849](../mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md) | proved | `BGS-FM-001`, `BGS-FM-007`, `BGS-FM-021`, `BGS-TRACE-756` | None registered | 29 |
 | [BGS-TRACE-850](../mathematics/fixed-map/physical_native_port_occupation_compensation.md) | proved | `BGS-FM-007`, `BGS-TRACE-088`, `BGS-TRACE-683`, `BGS-TRACE-849` | None registered | 1 |
 | [BGS-TRACE-851](../mathematics/fixed-map/physical_native_two_cavity_off_chord_feedback.md) | proved | `BGS-TRACE-433`, `BGS-TRACE-478`, `BGS-TRACE-849`, `BGS-TRACE-850` | None registered | 0 |
 | [BGS-TRACE-852](../mathematics/fixed-map/physical_native_marked_rotation_resonant_difference.md) | proved | `BGS-FM-021`, `BGS-TRACE-786`, `BGS-TRACE-804`, `BGS-TRACE-849` | None registered | 8 |
@@ -936,18 +936,44 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-856](../mathematics/fixed-map/physical_native_half_turn_overlap_component.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-852`, `BGS-TRACE-855` | None registered | 2 |
 | [BGS-TRACE-857](../mathematics/fixed-map/physical_native_sharp_port_seam_clock.md) | proved | `BGS-FM-001`, `BGS-FM-007`, `BGS-TRACE-756`, `BGS-TRACE-849` | None registered | 0 |
 | [BGS-TRACE-858](../mathematics/fixed-map/physical_native_general_fixed_maximal_edits.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-852`, `BGS-TRACE-854` | None registered | 0 |
-| [BGS-TRACE-859](../mathematics/fixed-map/physical_native_exact_half_full_fixed_order_overlap.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-852`, `BGS-TRACE-855`, `BGS-TRACE-856` | None registered | 6 |
+| [BGS-TRACE-859](../mathematics/fixed-map/physical_native_exact_half_full_fixed_order_overlap.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-852`, `BGS-TRACE-855`, `BGS-TRACE-856` | None registered | 8 |
 | [BGS-TRACE-860](../mathematics/fixed-map/physical_native_lone_pair_spectator_clocks.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-852`, `BGS-TRACE-856` | None registered | 4 |
-| [BGS-TRACE-861](../mathematics/fixed-map/physical_native_pure_rows_large_order_overlap.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-852`, `BGS-TRACE-859` | None registered | 3 |
+| [BGS-TRACE-861](../mathematics/fixed-map/physical_native_pure_rows_large_order_overlap.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-852`, `BGS-TRACE-859` | None registered | 5 |
 | [BGS-TRACE-862](../mathematics/fixed-map/physical_native_nearest_full_two_lag_half.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-854`, `BGS-TRACE-859` | None registered | 1 |
-| [BGS-TRACE-863](../mathematics/fixed-map/physical_native_static_mixed_all_generators.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-861` | None registered | 3 |
-| [BGS-TRACE-864](../mathematics/fixed-map/physical_native_ward_tagged_spectator.md) | proved | `BGS-TRACE-473`, `BGS-TRACE-798`, `BGS-TRACE-849`, `BGS-TRACE-860` | None registered | 2 |
+| [BGS-TRACE-863](../mathematics/fixed-map/physical_native_static_mixed_all_generators.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-861` | None registered | 4 |
+| [BGS-TRACE-864](../mathematics/fixed-map/physical_native_ward_tagged_spectator.md) | proved | `BGS-TRACE-473`, `BGS-TRACE-798`, `BGS-TRACE-849`, `BGS-TRACE-860` | None registered | 4 |
 | [BGS-TRACE-865](../mathematics/fixed-map/physical_native_three_row_nearest_static.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-861`, `BGS-TRACE-863` | None registered | 2 |
 | [BGS-TRACE-866](../mathematics/fixed-map/physical_native_native_sparsification_barrier.md) | proved | `BGS-TRACE-849` | None registered | 0 |
 | [BGS-TRACE-867](../mathematics/fixed-map/physical_native_signed_gram_joint_abel.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-860`, `BGS-TRACE-864` | None registered | 3 |
-| [BGS-TRACE-868](../mathematics/fixed-map/physical_native_separated_dynamic_strings.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-862`, `BGS-TRACE-863`, `BGS-TRACE-865` | None registered | 1 |
+| [BGS-TRACE-868](../mathematics/fixed-map/physical_native_separated_dynamic_strings.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-862`, `BGS-TRACE-863`, `BGS-TRACE-865` | None registered | 3 |
 | [BGS-TRACE-869](../mathematics/fixed-map/physical_native_negative_nonrotation_contact.md) | proved | `BGS-TRACE-798`, `BGS-TRACE-849`, `BGS-TRACE-864`, `BGS-TRACE-867` | None registered | 2 |
 | [BGS-TRACE-870](../mathematics/fixed-map/physical_native_uncut_positive_no_meet_lower.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-860`, `BGS-TRACE-867`, `BGS-TRACE-869` | None registered | 1 |
 | [BGS-TRACE-871](../mathematics/fixed-map/physical_native_translated_triangle_contact.md) | proved | `BGS-TRACE-798`, `BGS-TRACE-867`, `BGS-TRACE-869` | None registered | 0 |
-| [BGS-TRACE-872](../mathematics/fixed-map/physical_native_functional_contour_large_h.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-861`, `BGS-TRACE-863`, `BGS-TRACE-865`, `BGS-TRACE-868` | None registered | 0 |
-| [BGS-TRACE-873](../mathematics/fixed-map/physical_native_coarea_return_gap_transport.md) | proved | `BGS-FM-001`, `BGS-TRACE-849`, `BGS-TRACE-860`, `BGS-TRACE-870` | None registered | 0 |
+| [BGS-TRACE-872](../mathematics/fixed-map/physical_native_functional_contour_large_h.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-861`, `BGS-TRACE-863`, `BGS-TRACE-865`, `BGS-TRACE-868` | None registered | 5 |
+| [BGS-TRACE-873](../mathematics/fixed-map/physical_native_coarea_return_gap_transport.md) | proved | `BGS-FM-001`, `BGS-TRACE-849`, `BGS-TRACE-860`, `BGS-TRACE-870` | None registered | 1 |
+| [BGS-TRACE-874](../mathematics/fixed-map/physical_native_generic_functional_lags.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-861`, `BGS-TRACE-863`, `BGS-TRACE-868`, `BGS-TRACE-872` | None registered | 0 |
+| [BGS-TRACE-875](../mathematics/fixed-map/physical_native_separated_nil_double_gas.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-859`, `BGS-TRACE-868`, `BGS-TRACE-872` | None registered | 4 |
+| [BGS-TRACE-876](../mathematics/fixed-map/physical_native_third_clock_split_join_ward.md) | proved | `BGS-TRACE-473`, `BGS-TRACE-849`, `BGS-TRACE-864`, `BGS-TRACE-873` | None registered | 1 |
+| [BGS-TRACE-877](../mathematics/fixed-map/physical_native_protected_consecutive_nil_runs.md) | proved | `BGS-TRACE-849`, `BGS-TRACE-872`, `BGS-TRACE-875` | None registered | 3 |
+| [BGS-TRACE-878](../mathematics/fixed-map/physical_native_corrected_local_ward.md) | proved | `BGS-TRACE-473`, `BGS-TRACE-849`, `BGS-TRACE-861`, `BGS-TRACE-864`, `BGS-TRACE-876` | None registered | 2 |
+| [BGS-TRACE-879](../mathematics/fixed-map/physical_native_all_dates_corrected_ward.md) | proved | `BGS-TRACE-878` | None registered | 1 |
+| [BGS-TRACE-880](../mathematics/fixed-map/physical_native_cover_periodic_localization.md) | proved | `BGS-TRACE-473`, `BGS-TRACE-878`, `BGS-TRACE-879` | None registered | 8 |
+| [BGS-TRACE-881](../mathematics/fixed-map/physical_native_guarded_mixed_nil_double_packets.md) | proved | `BGS-TRACE-872`, `BGS-TRACE-875`, `BGS-TRACE-877` | None registered | 3 |
+| [BGS-TRACE-882](../mathematics/fixed-map/physical_native_cover_rotation_paucity.md) | proved | `BGS-TRACE-880` | None registered | 4 |
+| [BGS-TRACE-883](../mathematics/fixed-map/physical_native_cover_green_locality.md) | proved | `BGS-TRACE-880`, `BGS-TRACE-882` | None registered | 6 |
+| [BGS-TRACE-884](../mathematics/fixed-map/physical_native_exact_action_four_corner.md) | proved | `BGS-TRACE-880`, `BGS-TRACE-883` | None registered | 2 |
+| [BGS-TRACE-885](../mathematics/fixed-map/physical_native_cover_green_pair_absolute_mass.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-880`, `BGS-TRACE-882`, `BGS-TRACE-883` | None registered | 8 |
+| [BGS-TRACE-886](../mathematics/fixed-map/physical_native_ranked_contact_green.md) | proved | `BGS-TRACE-880`, `BGS-TRACE-883` | None registered | 2 |
+| [BGS-TRACE-887](../mathematics/fixed-map/physical_native_nearest_two_row_stack.md) | proved | `BGS-TRACE-875`, `BGS-TRACE-877`, `BGS-TRACE-881` | None registered | 2 |
+| [BGS-TRACE-888](../mathematics/fixed-map/physical_native_orbit_phase_regrouping.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-883`, `BGS-TRACE-884`, `BGS-TRACE-885`, `BGS-TRACE-886` | None registered | 1 |
+| [BGS-TRACE-889](../mathematics/fixed-map/physical_native_gibbs_contact_orbit_pairs.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-883`, `BGS-TRACE-885`, `BGS-TRACE-888` | None registered | 3 |
+| [BGS-TRACE-890](../mathematics/fixed-map/physical_native_hard_seam_obstruction.md) | proved | `BGS-TRACE-872`, `BGS-TRACE-881`, `BGS-TRACE-886`, `BGS-TRACE-887` | None registered | 1 |
+| [BGS-TRACE-891](../mathematics/fixed-map/physical_native_open_alias_contact_entropy.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-882`, `BGS-TRACE-883`, `BGS-TRACE-885`, `BGS-TRACE-889` | None registered | 5 |
+| [BGS-TRACE-892](../mathematics/fixed-map/physical_native_all_date_contact_diagonal.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-880`, `BGS-TRACE-889`, `BGS-TRACE-891` | None registered | 3 |
+| [BGS-TRACE-893](../mathematics/fixed-map/physical_native_planck_contact_threshold.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-882`, `BGS-TRACE-885`, `BGS-TRACE-889`, `BGS-TRACE-891`, `BGS-TRACE-892` | None registered | 4 |
+| [BGS-TRACE-894](../mathematics/fixed-map/physical_native_critical_impulse_planck.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-880`, `BGS-TRACE-885`, `BGS-TRACE-891`, `BGS-TRACE-892`, `BGS-TRACE-893` | None registered | 1 |
+| [BGS-TRACE-895](../mathematics/fixed-map/physical_native_connected_overlap_patch.md) | proved | `BGS-TRACE-875`, `BGS-TRACE-877`, `BGS-TRACE-881`, `BGS-TRACE-887`, `BGS-TRACE-890` | None registered | 0 |
+| [BGS-TRACE-896](../mathematics/fixed-map/physical_native_critical_planck_total.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-880`, `BGS-TRACE-884`, `BGS-TRACE-885`, `BGS-TRACE-891`, `BGS-TRACE-892`, `BGS-TRACE-893`, `BGS-TRACE-894` | None registered | 2 |
+| [BGS-TRACE-897](../mathematics/fixed-map/physical_native_canonical_long_encounter.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-849`, `BGS-TRACE-885`, `BGS-TRACE-893`, `BGS-TRACE-896` | None registered | 2 |
+| [BGS-TRACE-898](../mathematics/fixed-map/physical_native_native_q_critical_union.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-885`, `BGS-TRACE-891`, `BGS-TRACE-893`, `BGS-TRACE-896`, `BGS-TRACE-897` | None registered | 0 |
+| [BGS-TRACE-899](../mathematics/fixed-map/physical_native_bare_canonical_complement.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-897` | None registered | 0 |

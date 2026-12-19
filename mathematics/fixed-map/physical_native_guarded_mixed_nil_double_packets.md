@@ -1,0 +1,30 @@
+# Guarded physical mixed null/double packets in the exact-half overlap
+
+Registered scope: **BGS-TRACE-881**.
+
+## Scope and exact charts
+
+Use the literal macro clock k, rank d comparable to N, and tested lags 0 and ℓ. Work in the guarded large-lag regime of the previous functional bound: h=gcd(k,ℓ)≥d^ε for fixed ε>0, q=k/h≥C log d, and guards of size R=R₀ log d, with the same tested rank and exterior angular hypotheses. At each date an ordinary site has exactly one tested match (its old color); a null has neither, and a double has both. Both shift counts are at least ceil(k/2). Writing n_tot for nulls and m_tot for doubles, the exact sum of tested matches is k−n_tot+m_tot. Therefore n_tot≤m_tot, and exact half of both gives equality for even k.
+
+An eligible status chart admits a compatible old functional background, isolated nulls/doubles, and mixed intervals of span L≤C₀(n+m) containing n≥1 nulls and m≥1 doubles, with ordinary holes allowed. Its old color is constant in the packet and all physical and tested collars. The full translated guards for different packets are disjoint, avoid exterior contour dependencies, and are sufficiently short that the tested wraps do not self-intersect. One sufficient form is a guard surrounding the packet and the translates jℓ for |j|≤4, with fixed widened margins as in the paired functional proof, and L+2CR<h; distinct needed translates must really be distinct. Choose one decomposition deterministically by exact combinatorial statuses and compatible old colors. Summing upper bounds over decompositions is allowed after taking absolute chart amplitudes; adding signed contributions from overlapping charts is not.
+
+## Conditioned cap inside one mixed interval
+
+Reindex to old color 0; old color 1 uses the appropriate shift of tested bottom edges. For x_j=z_j, x_(j+ℓ)=u_j and x_(j−ℓ)=v_j, let y_j=p_j. Literal outgoing tests together with the hard test at the ordinary predecessor give:
+* Null: p_j≠z_j,u_j, and z_j≠v_j. No test requires z_j≠u_j.
+* Ordinary: p_j=z_j and z_j≠u_j,v_j.
+* Double: p_j=z_j=u_j and u_j≠v_j.
+
+Condition on external u_j,v_j and common outer old-color endpoints. At every double both chains are pinned to u_j. Cut both at all m pins, including adjacent equal-value pins. Within each of the m+1 intervals maintain ordinary diagonals and expand the off-diagonal condition at each null as identity minus the local equality, keeping all one-label vetoes. Between common-label dates each shore is a masked power with max ≤C^r/√d: expand each veto projection into identity minus the corresponding fixed rank-one projection and use the native flat power estimate on its pieces. Each paired product therefore has max ≤C^r/d and absolute row and column sums ≤C^r. Summing the free intermediate common labels costs one maximum and the remaining row/column bounds. Summation over the nil expansion is absorbed into C^L. For fixed endpoints the full cap is C^L/d^(m+1). Relative to an ordinary paired bridge d^-1 this is C^L d^-m. This d^-m already charges the pin equations; no additional tested rank d^-m is levied. Coincident values of different external pin variables do not alter the conditional tensor bound.
+
+## Exterior and summation
+
+Use the separated-singleton estimate for each lone null: its clean, one-dirty, and two-dirty caps give a(σ)=C(e_R²+ξu_R+ξ²), with e_R=|σ|+N^-1+ρ^R, ξ=CR/d, u_R≤log^C(d)e_R. Isolated doubles cost C/d. Dirty collar witnesses attach only to actual summed collars; one tested edge cannot touch both sides of a packet or cross separated reserves, and compulsory endpoints are not eligible. The old exterior rank and full-cycle completions apply there. Keep all outer cap-dependency knots explicitly, condition exterior arcs on those labels, and replace only caps within declared guards. This costs O(L) ordinary angular steps per packet and no factor C per untouched ordinary edge. The nonconstant exterior contour yields e^G−1 with G≤C₀dσ⁴+log^C(d)(|σ|+d^-1) on its fixed small neighborhood, as in the functional contour theorem.
+
+Write A=Ck a(σ), choose small fixed s₀ and s=s₀/(1+√A). Exact n_tot≤m_tot allows insertion of s^(n_tot−m_tot)≥1 in an upper bound *only after* hard chartwise accounting. Shape counts are C^(n+m) by the span condition, and there is one k-valued anchor per packet. Singleton activities are O(sA) and O(s^-1). The total mixed activity is bounded by
+`k Σ_{m≥1}(C/(ds))^m Σ_{n≥1}(Cs)^n=O(1)`.
+Indeed ds≫1, and the first s cancels the first s^-1. Summing unordered placements by the exponential series gives exp(C(1+√A)). The clean angular interval has √A≤C√d |σ|+o(1).
+
+In the moderate range m_mix≤δ₁k (small fixed δ₁), the separated singleton double count is O(k/R). The exact quota bounds all kills in terms of all doubles, hence the total replaced span is small compared with k. A constant old color would require at least k/2 opposite matches among doubles, impossible here. Keep the nonempty exterior e^G−1. Completing the square and absorbing the quartic term on the small angular window gives C exp(−c'dσ²)G. The actual canonical W_N satisfies |W_N|≤CN/(1+N² dist²); its first weighted absolute moment is O(log d/d), higher Gaussian-weighted moments O(d^{−(j+1)/2}) for j≥2. The resulting per-lag bound is O(polylog(d)/d). Away from this window or in a dense exterior contour the original exponential suppression absorbs exp(C√d).
+
+If instead m_mix≥δ₁k, extract d^(−m_mix/2) before the sum and now use a fixed small s. The remaining mixed activity is O(√d), raw singleton nulls cost O(d) in the exponent, and the remaining crude exterior count is exp(O(d)). These are beaten by exp(−c d log d) from the extracted pin factor; no claim that the angular length survives is needed. The rooted-clock k against normalization k^-2 leaves Σ_(k macro)1/k=O(1). The allowed large-gcd relative gaps number O(d/h) at a given divisor h, and there are d^o(1) divisors, so the stipulated h≥d^ε gives vanishing total. This does not cover internally overlapping translates of different packets, unrestricted packet spans, or a full nonfunctional residual.
