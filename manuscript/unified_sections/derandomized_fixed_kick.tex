@@ -43,11 +43,17 @@ For odd \(N\) with \(\gcd(N,D_m)=1\),
 \[\operatorname{Tr}(K_\eta M)^m=\operatorname{Tr}M^m\sum_{n\in\mathbb Z^m}\hat\Phi(n)\,e(Q(n)/N)\,e(-\nu_N y'_m\operatorname{Nm}(\alpha_n)/g'_m)\]
 with \(\nu_N=N^{-1}\bmod g'_m\) and \(\alpha_n=\sum_j n_j\lambda^j\); hence
 \(\operatorname{Tr}U^m/\operatorname{Tr}M^m=Z_m(\nu_N;\eta)+O(1/N)\), the \(N\)-average equals the \(\nu\)-average \(F_m(\eta)\),
-and \(B_m=2m\) for \(m\le 8\). Pointwise self-averaging in a single \(N\) is false.
+with the Bohr mean obtained by grouping the supported points by equal
+action. Pointwise self-averaging in a single \(N\) is false.
+In particular, the Bohr mean is not identically \(2m\) at small \(m\).
 \end{theorem}
 
 \begin{theorem}[General \(m\) under non-degeneracy, BGS-TRACE-164, conditional on ND\(_m\)]
-Under ND\(_m\), \(0\le 2m-B_m\le 224\,m^2D_m^{-1/2}\). ND\(_m\) is verified exactly for \(m\le 8\) and by float clustering at \(m=9\).
+Under ND\(_m\), \(B_m=B_m^{\mathrm{sym}}\) and
+\(0\le 2m-B_m\le224\,m^2D_m^{-1/2}\).
+The supported-class checks documented in the source use numerical
+clustering for \(m\le9\), except at \(m=6\), where there are two exact
+non-dihedral torsion clusters.
 \end{theorem}
 
 \begin{theorem}[Ramanujan kernel and exact odd-\(m\) ramp, BGS-TRACE-165, proved]

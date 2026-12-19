@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ade69221e31a68b14c5528bc8ed18d5742eea92f",
+  "source_blob_sha": "2e353af6f29b0a1a28d991f20704c03d107b187e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -9286,7 +9286,7 @@
     },
     {
       "id": "BGS-TRACE-163",
-      "title": "Fixed diagonal kick: exact Pell-norm trace formula, orbit form and kernel structure; 2m law at m <= 8",
+      "title": "Fixed diagonal kick: exact Pell-norm trace formula, orbit kernel and Bohr grouping",
       "state": "proved",
       "methods": [
         "analytic_proof",
@@ -9326,8 +9326,8 @@
         "formalization/Bgs/LineBTraceM1.lean",
         "formalization/Bgs/LineBHfib.lean"
       ],
-      "ledger_status": "ANALYTIC PROOF + EXACT FINITE COMPUTATION (m<=8) + LEAN FINITE INSTANCES (H_m X_m = D_m I, tables) + INDEPENDENT REFEREE AUDIT",
-      "boundary": "U = K_eta M_N with K_eta = diag e^{i eta f(q/N)}, f the fixed real 32-mode trigonometric position kick, S=[[3,4],[2,3]], odd N with gcd(N,D_m)=1, fixed m. Theorem 1: Tr(K_eta M)^m = Tr M^m * sum_n Phihat(n) e(Q(n)/N) e(-nu_N y'_m Nm(alpha_n)/g'_m), nu_N = N^{-1} mod g'_m, alpha_n in Z[lambda], lambda=3+2sqrt2; hence Tr U^m / Tr M^m = Z_m(nu_N; eta) + O(1/N). Theorem 3 / Prop R: orbit form over the q-sequence group Fix(T^m), T=[[0,1],[-1,6]], with |k_nu|^2 in {0,|V[4]|/D}. Theorem 2: the N-average equals the nu-average F_m(eta). The eta-Bohr mean B_m equals 2m for m<=8 (m != 6 treated exactly, distinctness of S-classes certified by an exact cyclotomic class computation; F1, F2 wording). Time reversal U^T = K^{-1} U K is the alpha=delta case of BGS-TRACE-131 and is cited, not re-claimed. Pointwise self-averaging in one N is false (|Tr U_N^m|^2 is asymptotically a non-constant function of N^{-1} mod g'_m). Fixed m only; diagonal (l=0) kick only; nothing at tau = m/N = O(1).",
+      "ledger_status": "ANALYTIC PROOF + LEAN FINITE INSTANCES (H_m X_m = D_m I, tables) + INDEPENDENT REFEREE AUDIT",
+      "boundary": "U = K_eta M_N with K_eta = diag e^{i eta f(q/N)}, f the fixed real 32-mode trigonometric position kick, S=[[3,4],[2,3]], odd N with gcd(N,D_m)=1, fixed m. Theorem 1: Tr(K_eta M)^m = Tr M^m * sum_n Phihat(n) e(Q(n)/N) e(-nu_N y'_m Nm(alpha_n)/g'_m), nu_N = N^{-1} mod g'_m, alpha_n in Z[lambda], lambda=3+2sqrt2; hence Tr U^m / Tr M^m = Z_m(nu_N; eta) + O(1/N). Theorem 3 / Prop R: orbit form over the q-sequence group Fix(T^m), T=[[0,1],[-1,6]], with |k_nu|^2 in {0,|V[4]|/D}. Theorem 2: the N-average equals the nu-average F_m(eta). The eta-Bohr mean groups exactly by equal action and equals B_m^sym under ND_m, not necessarily 2m. Already B_1=1 (one supported point, unit weight); see ERR-069. Time reversal U^T = K^{-1} U K is the alpha=delta case of BGS-TRACE-131 and is cited, not re-claimed. Pointwise self-averaging in one N is false (|Tr U_N^m|^2 is asymptotically a non-constant function of N^{-1} mod g'_m). Fixed m only; diagonal (l=0) kick only; nothing at tau = m/N = O(1).",
       "spof": "unformalized_analytic_chain",
       "spof_detail": "Lean certifies finite arithmetic facts only; no analytic statement of Line B is formalised.",
       "other_weaknesses": [],
@@ -9366,8 +9366,8 @@
       "formalization": [
         "formalization/Bgs/LineBDerand.lean"
       ],
-      "ledger_status": "CONDITIONAL PROJECT THEOREM (ON THE FINITELY CHECKABLE NON-DEGENERACY CONDITION ND_m) + FINITE CHECKS (EXACT m<=8, FLOAT CLUSTERING m=9)",
-      "boundary": "Theorem 4: under ND_m, 0 <= 2m - B_m <= 224 m^2 D_m^{-1/2}. Theorem 5: for eta = tau N the N-average over D_eff/(delta_m tau) << X << tau^{-1-1/(m+1)} performs the eta-average; with tau = 1e-80 and the crude constants the window is non-empty only for m <= 6. ND_m is verified exactly for m <= 8 (m != 6, where two torsion coincidences are identified exactly) and by float clustering at m = 9. For general m the statement is conditional on ND_m; for the eleven certified NSW-prime m see BGS-TRACE-168. 2m is the COE diagonal-approximation value at fixed m (tau = m/N -> 0), not a statement at tau = O(1). B_m -> 2m is not claimed.",
+      "ledger_status": "CONDITIONAL PROJECT THEOREM (ON THE FINITELY CHECKABLE NON-DEGENERACY CONDITION ND_m) + NUMERICAL FINITE CHECKS AND AN EXACT m=6 COLLISION",
+      "boundary": "Theorem 4: under ND_m, 0 <= 2m - B_m <= 224 m^2 D_m^{-1/2}. Theorem 5: for eta = tau N the N-average over D_eff/(delta_m tau) << X << tau^{-1-1/(m+1)} performs the eta-average; with tau = 1e-80 and the crude constants the window is non-empty only for m <= 6. Phase 1 section 6 reports numerical clustering through m=9 except m=6, where two non-dihedral torsion clusters are exact. At m=4 the phase-2 collisions are for pairs of actions; phase 1 reports a numerical single-action check (ERR-069). For general m the statement is conditional on ND_m; for the eleven certified NSW-prime m see BGS-TRACE-168. 2m is the COE diagonal-approximation value at fixed m (tau = m/N -> 0), not a statement at tau = O(1). B_m -> 2m is not claimed.",
       "spof": "conditional_on_unproved_input",
       "spof_detail": "Conditional on a hypothesis that is not discharged in this claim.",
       "other_weaknesses": [],
@@ -10014,7 +10014,7 @@
       "verifiers": [],
       "formalization": [],
       "ledger_status": "OPEN",
-      "boundary": "ND_m (hence the unconditional 2m law of BGS-TRACE-164) is open for odd m with composite h_m having prime factors <= 28m (e.g. h_9 = 7 * 199) and for even m (m = 4, 6 fail on small torsion; no even-m deficit formula).",
+      "boundary": "ND_m (hence the unconditional 2m law of BGS-TRACE-164) is open for odd m with composite h_m having prime factors <= 28m (e.g. h_9 = 7 * 199) and for even m (m=6 fails on small torsion; the m=4 pair-sum collision does not imply a single-action collision; no even-m deficit formula).",
       "spof": "no_proof_or_receipt_in_tree",
       "spof_detail": "state is open",
       "other_weaknesses": [],
@@ -33763,6 +33763,314 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-953",
+      "title": "Blockwise large-wrap diversity of the native Heisenberg Weyl transfer",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "At fixed coupling the exact signed clipped Weyl history subtotal with too few large wraps or too few distinct large wrapped jump vectors in any prescribed disjoint block is negligible, even with arbitrary small wraps. Logarithmic blocks give inverse-power accuracy; mesoscopic blocks impose a growing dictionary lower bound. No dense signed cancellation or full pinned echo estimate follows.",
+      "evidence": [
+        "evidence/research/native_large_wrap_diversity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_large_wrap_diversity_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-954",
+      "title": "Signed suppression of native large wraps with a trackable center graph",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Native kick-graph masks can have quadratically many distinct admissible total wrapped jumps while remaining sparse. An exact finite-subset automaton bounds the selected signed subtotal for discrete regular mesh-center tracking, and compressed gaps also cover clustered singular mesh tracking. This does not separately bound a continuous-orbit subfamily or the untracked dense total.",
+      "evidence": [
+        "evidence/research/native_native_wrap_graph_tracking/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_native_wrap_graph_tracking_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-955",
+      "title": "Native two-step Weyl phase detects physical center mismatch",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The exact finite Weyl mesh representation with local regular semiclassical branches gives the intermediate chord derivative as physical center mismatch modulo the torus lattice. Coherent raw decks cancel only endpoint phases. An explicit two-large-wrap chart has a uniform nonstationary derivative and rapid signed cancellation for fixed smooth chart cutoffs. No uniform dense long-time or arbitrary-mask conclusion follows.",
+      "evidence": [
+        "evidence/research/native_weyl_local_center_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_weyl_local_center_phase_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-956",
+      "title": "Native tracked two-wrap Weyl saddle and nonzero Planck annulus",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The exact composite chord Jacobian factorizes the intermediate phase Hessian. An explicit literal regular two-large-wrap chart has a positive nondegenerate saddle, a signed leading term of order (N tau)^(-1), and a nonzero contribution from a Planck annulus outside the thinner tracking window. This concerns localized branches only, not the full return or arbitrary masks.",
+      "evidence": [
+        "evidence/research/native_tracked_weyl_stationary/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_tracked_weyl_stationary_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-957",
+      "title": "Native longer chord Jacobian factorization and classical angular law",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The actual longer classical chord Jacobian is controlled by incoming stable and outgoing unstable angles with an exact uniform normalized error. A native fixed pair is one-step singular yet regular at every later integer time with explicit actual multipliers. Both area direction laws are nonatomic, giving product-area typical regularity and a classical mixing sign law without a rate, a fixed-chord statement, or a quantum Heisenberg estimate.",
+      "evidence": [
+        "evidence/research/native_long_chord_angle_law/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_long_chord_angle_law_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-958",
+      "title": "Exact signed Gaussian frame gluing at polynomial times with smooth native chord tags",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The actual Gaussian product frame gives exact normalized-operator gluing, and nontracking frame edges can be discarded with arbitrary polynomial accuracy for polynomial-length powers. Smooth Weyl chord tags preserve this mechanism; sharp chord tags have a verified center nonlocality obstruction. Sparse seam-clean checkpoints are possible, without an all-date sharp-wrap or dense signed estimate.",
+      "evidence": [
+        "evidence/research/native_center_frame_gluing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_center_frame_gluing_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-959",
+      "title": "Native Gaussian-frame periodic encounter Boolean union has canonical value four",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The exact tracked Gaussian-frame expansion for the original fixed map has periodic shadows. Every long relative-origin close mark has signed trace 1+o(1); the absolute simultaneous hits have a strict Gaussian pressure margin. The Boolean encounter union therefore contributes +4 in canonical normalization, not a termwise W6 equality or an estimate of the signed complement.",
+      "evidence": [
+        "evidence/research/native_frame_encounter_union/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_encounter_union_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-960",
+      "title": "Compatible-fibre bridge from native Gaussian frame roots to W6",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Uniform all-compatible-fibre Gaussian comb comparison gives inverse-polynomially small Fourier-sup and normalized Parseval root-amplitude error. A deterministic periodic coding bound transfers the natural W6 phase-space signed mark and other polynomial operator norm tests to the true frame-shadow roots. No rootwise phase equality, arbitrary dense test, or signed complement bound follows.",
+      "evidence": [
+        "evidence/research/native_frame_winding_bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_winding_bridge_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-961",
+      "title": "Native signed disjoint frame-arc cycle contraction and maximality cancellation",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The actual long close Gaussian-frame arc is a uniform rank-one identity channel. Disjoint paired arcs on both shores with positive gaps contract to exact traces along the relative chronology cycles; any isolated prescribed adjacent non-close maximality tag cancels that leading value. This does not evaluate arbitrary overlapping intersections or the remaining signed canonical complement.",
+      "evidence": [
+        "evidence/research/native_frame_arc_cycle/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_arc_cycle_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-962",
+      "title": "Native short-log high marker moments and complete sparse endpoint trace deletion",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Exact high-order Weyl transport and the native angular regularity law show that an arbitrary single block endpoint mask retaining a fixed polynomially small fraction of entries has negligible complete normalized signed trace after any unmarked clock. Inner Weyl labels are summed without restrictions. No pointwise low-Weyl echo, ordinary mask norm, or multiple-block union bound follows.",
+      "evidence": [
+        "evidence/research/native_log_high_marker/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_log_high_marker_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-963",
+      "title": "Native signed one-shore overlap of two long frame arcs",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Two long native Gaussian-frame encounters with a shared endpoint or logarithmic overlap on only one shore have an explicit signed contraction. A fixed adjacent non-close entrance or exit annihilates its leading term after exact buffer and three-shore gluing; the other shore has positive gaps. Long or two-shore overlaps and the complete canonical complement are not covered.",
+      "evidence": [
+        "evidence/research/native_frame_short_overlap/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_short_overlap_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
   ],
   "recovery_upgrade": {
@@ -34107,5 +34415,6 @@
       "BGS-TRACE-116"
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
-  }
+  },
+  "last_reconciled": "2026-12-19"
 }

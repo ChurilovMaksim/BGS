@@ -27,10 +27,12 @@ the surfaces that use them and must be checked against the SVG by hand.
 | `figures/pell_coboundary_fourth.png` | none recorded | PNG only | **Requires regeneration**: no vector source; see above |
 | `figures/pell_fourth_moment.png` | none recorded | PNG only | **Requires regeneration**: no vector source; see above |
 
-## Manuscript use (blocked conversion)
+## Manuscript figures and historical SVG conversion note
 
-The consolidated manuscript (`manuscript/BGS_unified.tex`) currently
-includes no figures. The three key schemes — `bgs_frontier`,
+The live monograph includes native TeX figures, including the reading map,
+flagship chain and registry-status bars. Its TeX closure does not depend on
+the external SVG files in this index. The inventory below describes their
+conversion status as of the October audit. The three key schemes — `bgs_frontier`,
 `trace_ramp_plateau` and `microscopic_pair_reference` — exist **only as
 SVG**, and no PNG or PDF rendering of them exists anywhere in the
 repository (checked against the full file inventory on 20 October 2026).

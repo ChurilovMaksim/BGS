@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-10",
+  "updated": "2026-12-19",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<NNN>",
@@ -6371,14 +6371,14 @@
     },
     {
       "id": "BGS-TRACE-163",
-      "title": "Fixed diagonal kick: exact Pell-norm trace formula, orbit form and kernel structure; 2m law at m <= 8",
+      "title": "Fixed diagonal kick: exact Pell-norm trace formula, orbit kernel and Bohr grouping",
       "source": "mathematics/fixed-map/derandomized_fixed_kick.md",
       "dependencies": [
         "BGS-TRACE-131"
       ],
-      "boundary": "U = K_eta M_N with K_eta = diag e^{i eta f(q/N)}, f the fixed real 32-mode trigonometric position kick, S=[[3,4],[2,3]], odd N with gcd(N,D_m)=1, fixed m. Theorem 1: Tr(K_eta M)^m = Tr M^m * sum_n Phihat(n) e(Q(n)/N) e(-nu_N y'_m Nm(alpha_n)/g'_m), nu_N = N^{-1} mod g'_m, alpha_n in Z[lambda], lambda=3+2sqrt2; hence Tr U^m / Tr M^m = Z_m(nu_N; eta) + O(1/N). Theorem 3 / Prop R: orbit form over the q-sequence group Fix(T^m), T=[[0,1],[-1,6]], with |k_nu|^2 in {0,|V[4]|/D}. Theorem 2: the N-average equals the nu-average F_m(eta). The eta-Bohr mean B_m equals 2m for m<=8 (m != 6 treated exactly, distinctness of S-classes certified by an exact cyclotomic class computation; F1, F2 wording). Time reversal U^T = K^{-1} U K is the alpha=delta case of BGS-TRACE-131 and is cited, not re-claimed. Pointwise self-averaging in one N is false (|Tr U_N^m|^2 is asymptotically a non-constant function of N^{-1} mod g'_m). Fixed m only; diagonal (l=0) kick only; nothing at tau = m/N = O(1).",
+      "boundary": "U = K_eta M_N with K_eta = diag e^{i eta f(q/N)}, f the fixed real 32-mode trigonometric position kick, S=[[3,4],[2,3]], odd N with gcd(N,D_m)=1, fixed m. Theorem 1: Tr(K_eta M)^m = Tr M^m * sum_n Phihat(n) e(Q(n)/N) e(-nu_N y'_m Nm(alpha_n)/g'_m), nu_N = N^{-1} mod g'_m, alpha_n in Z[lambda], lambda=3+2sqrt2; hence Tr U^m / Tr M^m = Z_m(nu_N; eta) + O(1/N). Theorem 3 / Prop R: orbit form over the q-sequence group Fix(T^m), T=[[0,1],[-1,6]], with |k_nu|^2 in {0,|V[4]|/D}. Theorem 2: the N-average equals the nu-average F_m(eta). The eta-Bohr mean groups exactly by equal action and equals B_m^sym under ND_m, not necessarily 2m. Already B_1=1 (one supported point, unit weight); see ERR-069. Time reversal U^T = K^{-1} U K is the alpha=delta case of BGS-TRACE-131 and is cited, not re-claimed. Pointwise self-averaging in one N is false (|Tr U_N^m|^2 is asymptotically a non-constant function of N^{-1} mod g'_m). Fixed m only; diagonal (l=0) kick only; nothing at tau = m/N = O(1).",
       "state": "proved",
-      "ledger_status": "ANALYTIC PROOF + EXACT FINITE COMPUTATION (m<=8) + LEAN FINITE INSTANCES (H_m X_m = D_m I, tables) + INDEPENDENT REFEREE AUDIT",
+      "ledger_status": "ANALYTIC PROOF + LEAN FINITE INSTANCES (H_m X_m = D_m I, tables) + INDEPENDENT REFEREE AUDIT",
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261029/lineB-derandomized/receipt.json"
@@ -6412,9 +6412,9 @@
         "BGS-TRACE-163",
         "BGS-TRACE-131"
       ],
-      "boundary": "Theorem 4: under ND_m, 0 <= 2m - B_m <= 224 m^2 D_m^{-1/2}. Theorem 5: for eta = tau N the N-average over D_eff/(delta_m tau) << X << tau^{-1-1/(m+1)} performs the eta-average; with tau = 1e-80 and the crude constants the window is non-empty only for m <= 6. ND_m is verified exactly for m <= 8 (m != 6, where two torsion coincidences are identified exactly) and by float clustering at m = 9. For general m the statement is conditional on ND_m; for the eleven certified NSW-prime m see BGS-TRACE-168. 2m is the COE diagonal-approximation value at fixed m (tau = m/N -> 0), not a statement at tau = O(1). B_m -> 2m is not claimed.",
+      "boundary": "Theorem 4: under ND_m, 0 <= 2m - B_m <= 224 m^2 D_m^{-1/2}. Theorem 5: for eta = tau N the N-average over D_eff/(delta_m tau) << X << tau^{-1-1/(m+1)} performs the eta-average; with tau = 1e-80 and the crude constants the window is non-empty only for m <= 6. Phase 1 section 6 reports numerical clustering through m=9 except m=6, where two non-dihedral torsion clusters are exact. At m=4 the phase-2 collisions are for pairs of actions; phase 1 reports a numerical single-action check (ERR-069). For general m the statement is conditional on ND_m; for the eleven certified NSW-prime m see BGS-TRACE-168. 2m is the COE diagonal-approximation value at fixed m (tau = m/N -> 0), not a statement at tau = O(1). B_m -> 2m is not claimed.",
       "state": "conditional",
-      "ledger_status": "CONDITIONAL PROJECT THEOREM (ON THE FINITELY CHECKABLE NON-DEGENERACY CONDITION ND_m) + FINITE CHECKS (EXACT m<=8, FLOAT CLUSTERING m=9)",
+      "ledger_status": "CONDITIONAL PROJECT THEOREM (ON THE FINITELY CHECKABLE NON-DEGENERACY CONDITION ND_m) + NUMERICAL FINITE CHECKS AND AN EXACT m=6 COLLISION",
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261029/lineB-derandomized/receipt.json"
@@ -6430,7 +6430,7 @@
       "manuscript": [
         "manuscript/unified_sections/derandomized_fixed_kick.tex"
       ],
-      "closure_condition": "ND_m is established for general m (beyond the finite checks: exact for m ≤ 8, m ≠ 6, and float clustering at m = 9). Then Theorem 4 (0 ≤ 2m − B_m ≤ 224 m² D_m^(−1/2)) and Theorem 5 (the N-average over the stated window performing the eta-average) hold as stated; 2m remains the COE diagonal-approximation value at fixed m (τ = m/N → 0), not a statement at τ = O(1), and B_m → 2m is not claimed by this closure."
+      "closure_condition": "ND_m is established for general m in a stated regime beyond the documented finite checks. Then Theorem 4 (0 ≤ 2m − B_m ≤ 224 m² D_m^(−1/2)) and Theorem 5 (the N-average over the stated window performing the eta-average) hold as stated; 2m remains the COE diagonal-approximation value at fixed m (τ = m/N → 0), not a statement at τ = O(1), and B_m → 2m is not claimed by this closure."
     },
     {
       "id": "BGS-TRACE-165",
@@ -6878,7 +6878,7 @@
         "BGS-TRACE-164",
         "BGS-TRACE-168"
       ],
-      "boundary": "ND_m (hence the unconditional 2m law of BGS-TRACE-164) is open for odd m with composite h_m having prime factors <= 28m (e.g. h_9 = 7 * 199) and for even m (m = 4, 6 fail on small torsion; no even-m deficit formula).",
+      "boundary": "ND_m (hence the unconditional 2m law of BGS-TRACE-164) is open for odd m with composite h_m having prime factors <= 28m (e.g. h_9 = 7 * 199) and for even m (m=6 fails on small torsion; the m=4 pair-sum collision does not imply a single-action collision; no even-m deficit formula).",
       "state": "open",
       "ledger_status": "OPEN",
       "external_dependencies": [],
@@ -6890,7 +6890,7 @@
       "manuscript": [
         "manuscript/unified_sections/derandomized_fixed_kick.tex"
       ],
-      "closure_condition": "Prove ND_m for odd m with composite h_m having prime factors <= 28m (e.g. h_9 = 7 * 199) and for even m (m = 4, 6 fail on small torsion), or give an even-m deficit formula."
+      "closure_condition": "Prove ND_m for odd m with composite h_m having prime factors <= 28m (e.g. h_9 = 7 * 199) and for even m in the range excluding the documented m=6 failure, or give an even-m deficit formula."
     },
     {
       "id": "BGS-TRACE-182",
@@ -26076,6 +26076,323 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For every fixed nonzero Weyl probe at each of the four actual upper clocks, the exact right-interaction scalar recursion suppresses the aggregate of all earlier coherent sources before its last logarithmic window superpolynomially. The endpoint variables are true fixed-short marks of the actual Heisenberg joining, whose diagonal part remains allowed. No pointwise o(1) top-clock echo, scalar return bound, or canonical plateau follows."
+    },
+    {
+      "id": "BGS-TRACE-953",
+      "title": "Blockwise large-wrap diversity of the native Heisenberg Weyl transfer",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_large_wrap_diversity.md",
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-942",
+        "BGS-TRACE-950",
+        "BGS-TRACE-951"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_large_wrap_diversity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_large_wrap_diversity_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At fixed coupling the exact signed clipped Weyl history subtotal with too few large wraps or too few distinct large wrapped jump vectors in any prescribed disjoint block is negligible, even with arbitrary small wraps. Logarithmic blocks give inverse-power accuracy; mesoscopic blocks impose a growing dictionary lower bound. No dense signed cancellation or full pinned echo estimate follows."
+    },
+    {
+      "id": "BGS-TRACE-954",
+      "title": "Signed suppression of native large wraps with a trackable center graph",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_native_wrap_graph_tracking.md",
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-942",
+        "BGS-TRACE-950",
+        "BGS-TRACE-951",
+        "BGS-TRACE-953"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_native_wrap_graph_tracking/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_native_wrap_graph_tracking_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Native kick-graph masks can have quadratically many distinct admissible total wrapped jumps while remaining sparse. An exact finite-subset automaton bounds the selected signed subtotal for discrete regular mesh-center tracking, and compressed gaps also cover clustered singular mesh tracking. This does not separately bound a continuous-orbit subfamily or the untracked dense total."
+    },
+    {
+      "id": "BGS-TRACE-955",
+      "title": "Native two-step Weyl phase detects physical center mismatch",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_weyl_local_center_phase.md",
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-942",
+        "BGS-TRACE-950",
+        "BGS-TRACE-952",
+        "BGS-TRACE-954",
+        "BGS-FM-013"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_weyl_local_center_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_weyl_local_center_phase_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The exact finite Weyl mesh representation with local regular semiclassical branches gives the intermediate chord derivative as physical center mismatch modulo the torus lattice. Coherent raw decks cancel only endpoint phases. An explicit two-large-wrap chart has a uniform nonstationary derivative and rapid signed cancellation for fixed smooth chart cutoffs. No uniform dense long-time or arbitrary-mask conclusion follows."
+    },
+    {
+      "id": "BGS-TRACE-956",
+      "title": "Native tracked two-wrap Weyl saddle and nonzero Planck annulus",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_tracked_weyl_stationary.md",
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-942",
+        "BGS-TRACE-954",
+        "BGS-TRACE-955",
+        "BGS-FM-013"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_tracked_weyl_stationary/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_tracked_weyl_stationary_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The exact composite chord Jacobian factorizes the intermediate phase Hessian. An explicit literal regular two-large-wrap chart has a positive nondegenerate saddle, a signed leading term of order (N tau)^(-1), and a nonzero contribution from a Planck annulus outside the thinner tracking window. This concerns localized branches only, not the full return or arbitrary masks."
+    },
+    {
+      "id": "BGS-TRACE-957",
+      "title": "Native longer chord Jacobian factorization and classical angular law",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_long_chord_angle_law.md",
+      "dependencies": [
+        "BGS-TRACE-531",
+        "BGS-TRACE-950",
+        "BGS-TRACE-954",
+        "BGS-TRACE-955",
+        "BGS-TRACE-956",
+        "BGS-FM-001",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_long_chord_angle_law/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_long_chord_angle_law_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The actual longer classical chord Jacobian is controlled by incoming stable and outgoing unstable angles with an exact uniform normalized error. A native fixed pair is one-step singular yet regular at every later integer time with explicit actual multipliers. Both area direction laws are nonatomic, giving product-area typical regularity and a classical mixing sign law without a rate, a fixed-chord statement, or a quantum Heisenberg estimate."
+    },
+    {
+      "id": "BGS-TRACE-958",
+      "title": "Exact signed Gaussian frame gluing at polynomial times with smooth native chord tags",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_center_frame_gluing.md",
+      "dependencies": [
+        "BGS-TRACE-747",
+        "BGS-TRACE-786",
+        "BGS-TRACE-788",
+        "BGS-TRACE-950",
+        "BGS-TRACE-955",
+        "BGS-TRACE-956",
+        "BGS-TRACE-957",
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_center_frame_gluing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_center_frame_gluing_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The actual Gaussian product frame gives exact normalized-operator gluing, and nontracking frame edges can be discarded with arbitrary polynomial accuracy for polynomial-length powers. Smooth Weyl chord tags preserve this mechanism; sharp chord tags have a verified center nonlocality obstruction. Sparse seam-clean checkpoints are possible, without an all-date sharp-wrap or dense signed estimate."
+    },
+    {
+      "id": "BGS-TRACE-959",
+      "title": "Native Gaussian-frame periodic encounter Boolean union has canonical value four",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_frame_encounter_union.md",
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-786",
+        "BGS-TRACE-788",
+        "BGS-TRACE-849",
+        "BGS-TRACE-950",
+        "BGS-TRACE-953",
+        "BGS-TRACE-958",
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_frame_encounter_union/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_encounter_union_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The exact tracked Gaussian-frame expansion for the original fixed map has periodic shadows. Every long relative-origin close mark has signed trace 1+o(1); the absolute simultaneous hits have a strict Gaussian pressure margin. The Boolean encounter union therefore contributes +4 in canonical normalization, not a termwise W6 equality or an estimate of the signed complement."
+    },
+    {
+      "id": "BGS-TRACE-960",
+      "title": "Compatible-fibre bridge from native Gaussian frame roots to W6",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_frame_winding_bridge.md",
+      "dependencies": [
+        "BGS-TRACE-378",
+        "BGS-TRACE-786",
+        "BGS-TRACE-849",
+        "BGS-TRACE-950",
+        "BGS-TRACE-952",
+        "BGS-TRACE-958",
+        "BGS-TRACE-959",
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_frame_winding_bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_winding_bridge_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Uniform all-compatible-fibre Gaussian comb comparison gives inverse-polynomially small Fourier-sup and normalized Parseval root-amplitude error. A deterministic periodic coding bound transfers the natural W6 phase-space signed mark and other polynomial operator norm tests to the true frame-shadow roots. No rootwise phase equality, arbitrary dense test, or signed complement bound follows."
+    },
+    {
+      "id": "BGS-TRACE-961",
+      "title": "Native signed disjoint frame-arc cycle contraction and maximality cancellation",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_frame_arc_cycle.md",
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-849",
+        "BGS-TRACE-950",
+        "BGS-TRACE-953",
+        "BGS-TRACE-958",
+        "BGS-TRACE-959",
+        "BGS-TRACE-960",
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_frame_arc_cycle/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_arc_cycle_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The actual long close Gaussian-frame arc is a uniform rank-one identity channel. Disjoint paired arcs on both shores with positive gaps contract to exact traces along the relative chronology cycles; any isolated prescribed adjacent non-close maximality tag cancels that leading value. This does not evaluate arbitrary overlapping intersections or the remaining signed canonical complement."
+    },
+    {
+      "id": "BGS-TRACE-962",
+      "title": "Native short-log high marker moments and complete sparse endpoint trace deletion",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_log_high_marker.md",
+      "dependencies": [
+        "BGS-TRACE-747",
+        "BGS-TRACE-787",
+        "BGS-TRACE-788",
+        "BGS-TRACE-950",
+        "BGS-TRACE-956",
+        "BGS-TRACE-957",
+        "BGS-TRACE-958",
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_log_high_marker/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_log_high_marker_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact high-order Weyl transport and the native angular regularity law show that an arbitrary single block endpoint mask retaining a fixed polynomially small fraction of entries has negligible complete normalized signed trace after any unmarked clock. Inner Weyl labels are summed without restrictions. No pointwise low-Weyl echo, ordinary mask norm, or multiple-block union bound follows."
+    },
+    {
+      "id": "BGS-TRACE-963",
+      "title": "Native signed one-shore overlap of two long frame arcs",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_frame_short_overlap.md",
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-950",
+        "BGS-TRACE-953",
+        "BGS-TRACE-958",
+        "BGS-TRACE-959",
+        "BGS-TRACE-961",
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-FM-018"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_frame_short_overlap/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_frame_short_overlap_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Two long native Gaussian-frame encounters with a shared endpoint or logarithmic overlap on only one shore have an explicit signed contraction. A fixed adjacent non-close entrance or exit annihilates its leading term after exact buffer and three-shore gluing; the other shore has positive gaps. Long or two-shore overlaps and the complete canonical complement are not covered."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

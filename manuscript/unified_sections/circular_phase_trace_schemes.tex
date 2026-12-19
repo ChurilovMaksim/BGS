@@ -28,6 +28,27 @@ the first two global traces with independent CUE traces.  This does not
 by itself decide the local microscopic law.  The polynomial trace-window
 results likewise do not reach microscopic absorption.
 
+\paragraph{A global law with non-Haar secular coefficients.}
+The following is the quantitative part of the \BgsSource{mathematics/trace-bridge/phase_ensemble_continuation.md}{author's fixed-trace and secular calculation}, registered as verification-pending (BGS-TRACE-098). For positive and negative moment exponents \(r_m,s_m\) with equal total length \(L\ge1\), the error from the displayed limiting law is bounded by \(L![1+\binom{L}{2}]/N\), uniformly over odd \(p\) and \(d\). Unequal lengths give an exact zero. In the equal-length case the limiting moment is zero unless \(r_m=s_m\) for \(m\ge3\), in which case it is
+\[
+ (r_1+2r_2)!\prod_{m\ge3}m^{r_m}r_m!.
+\]
+For distinct labels, phase integration permits a sum over bijections between the two index lists. An unrestricted sum over labels overcounts collisions by at most \(L!\binom{L}{2}/N\). For a pair of permutations \(\sigma,\eta\), the symplectic sum equals \(N^{-\operatorname{rank}_{\mathbb F_p}(A_\sigma-A_\eta)/2}\), where \(A_\sigma=P_\sigma-P_\sigma^\mathsf T\) and \(P_\sigma\) is the permutation matrix with entries \(\mathbf1\{j=\sigma(i)\}\). Nonzero ranks cost at least \(1/N\). At rank zero the oriented cycles of length at least three coincide, but fixed points and transpositions are not distinguished by the skew matrix. This accounts for the dependence of the first two traces.
+
+Write \(\det(I-zU)=\sum_{k=0}^N(-z)^k e_k(U)\). Repeated labels give identical rows in the determinant of the symplectic phase matrix and thus vanish exactly; no collision error is needed for
+\[
+ \mathbb E|e_k(U)|^2=
+ \frac1{k!}\sum_{\sigma,\eta\in S_k}
+ \operatorname{sgn}(\sigma)\operatorname{sgn}(\eta)
+ N^{-\operatorname{rank}_{\mathbb F_p}(A_\sigma-A_\eta)/2}.
+\]
+The rank-zero contribution \(C_k=\lim_{N\to\infty}\mathbb E|e_k(U)|^2\) satisfies
+\[
+ \sum_{k\ge0}C_k t^k
+ =\frac{\exp[t/(1+t)-t-t^2/2]}{(1-t)\sqrt{1-t^2}},\qquad |t|<1,
+\]
+with the square root equal to \(1\) at \(0\). In particular \(C_2=0\) and \(C_4=3/4\). The determinant limit derived from the fixed trace hierarchy is locally uniform in distribution on the proved safe disk \(|z|<e^{-1/2}\), using the Hadamard bound \(\mathbb E|e_k(U)|^2\le e^k\). The coefficient identity and this fixed inner-disk result do not address \(z=e^{-s/N}\).
+
 \subsection{Statements of TRACE-095--097 and TRACE-099}
 
 The following statements (canonical source:
@@ -66,6 +87,24 @@ $|z|<1$; they do not reach $z=e^{-s/N}$ or microscopic absorption.
 
 \subsection{Exact schemes and a joint quartic limit}
 
+\paragraph{Why the finite signed expansion is needed.}
+For a list of labels \(I\) with multiplicities \(\alpha_v\), the exact phase matching has a divisor \(\prod_v\alpha_v!\): a bijection of positions counts a repeated label that many times. In the \BgsSource{mathematics/trace-bridge/phase_ensemble_continuation.md}{signed expansion} (BGS-TRACE-100, verification-pending), this reciprocal is the sum over partitions whose blocks enforce equality of labels, weighted by \(\prod_{C\in\Pi}a_{|C|}\), where
+\[
+ \log\!\left(\sum_{n\ge0}\frac{x^n}{(n!)^2}\right)
+   =\sum_{n\ge1}\frac{a_n}{n!}x^n,\qquad
+ (a_1,a_2,a_3,a_4)=(1,-1/2,2/3,-11/8).
+\]
+To see this identity, group the refining partitions separately inside each repeated-label class and exponentiate the generating function. For a fixed \(m\)-cycle \(\sigma\), this gives the exact formula
+\[
+ V_m=m\!\!\sum_{\substack{\eta\in S_m\\\eta\ {\rm an}\ m\text{-cycle}}}
+       \sum_{\Pi\in\mathcal P([m])}
+       \left(\prod_{C\in\Pi}a_{|C|}\right)
+       N^{-\left(m-|\Pi|+\frac12
+       \operatorname{rank}_{\mathbb F_p}\{H_\Pi^\mathsf T
+                      (A_\sigma-A_\eta)H_\Pi\}\right)},
+\]
+where \(H_\Pi\) is the block-incidence matrix. The prefactor \(m\) counts the bijections yielding the same second cycle. The author-checked computer-assisted rank-four enumeration and prime-transfer argument eliminate the stable \(N^{-1}\) and \(N^{-2}\) terms for all odd primes when \(m\ge17\); the explicit bound is \(|V_m-m|\le(m!)^2N^{-3}\). This factorial bound is a fixed-power result and has no macroscopic-time consequence.
+
 The signed phase expansion assigns order
 $j=c+\tfrac12\operatorname{rank}(H_\Pi^{\mathsf T}KH_\Pi)$ and defect
 $\delta=2j-e$ to an open connected cluster with $e$ common-edge ports.
@@ -80,6 +119,29 @@ $z=1$ is $-191/12$.  Together with the earlier primitives this completes
 the total-defect-two sector for $0<\tau<1$, where $m/N\to\tau$.
 For fixed $h\ge3$, the stable coefficient has degree at most $2h-3$
 when $m>8h$; its vanishing is not asserted.
+
+\paragraph{Reconstruction at one fixed total defect.}
+The \BgsSource{mathematics/trace-bridge/phase_neutral_primitives.md}{neutral-peeling calculation} (BGS-TRACE-101, verification-pending) removes a locally cancelling \(K_{2,2}\) and leaves two neutral types, a \(K_{2,4}\) cluster and a passive pair. Removing either lowers order by one and the number of common edges by two, hence preserves \(\delta\). Let \(P_{j,\delta}(z)\) be the weighted primitive polynomial (size-\(q\) weight divided by \(q\)) and \(b_h^{[\delta]}(m;p)\) the defect-\(\delta\) part of the order-\(h\) coefficient of \(V_m/m\). The open primitive has \(2j-\delta\) common ports. Neutral insertions give the following exact coefficient identity for \(\delta\ge1\):
+\[
+ \sum_m b_h^{[\delta]}(m;p)z^m=
+ z\frac d{dz}
+ \sum_{j=\max(1,\lceil\delta/2\rceil)}^{\min(h,2\delta)}
+ \frac{(2j-\delta)_{2(h-j)}}{4^{h-j}(h-j)!}\,
+ \frac{P_{j,\delta}(z)(z^6-z^2)^{h-j}}{(1-z)^{2h-\delta}} .
+\]
+Here \((a)_n\) is the rising factorial, with \((0)_0=1\) and \((0)_n=0\) for \(n>0\), so a closed primitive admits no neutral insertions. Each coefficient of \(z^m\) is finite. This identity does not assert summability over unbounded total defect.
+
+\paragraph{The limit at total defect two.}
+For \(\tau=\lim m/N\) in \(0<\tau<1\), the \BgsSource{mathematics/trace-bridge/phase_second_defect.md}{second-defect calculation} (BGS-TRACE-102, verification-pending) gives
+\[
+ \begin{aligned}
+ R_2(m,N)\longrightarrow{}&
+ \frac{23\tau}{24}\left(1-\frac1{\sqrt{1+4\tau}}\right)
+ -\frac{74\tau}{3}\int_0^\tau\frac{u\,du}{(1+4u)^{5/2}}\\
+ &+\frac{1061\tau}{16}\int_0^\tau\frac{u^2\,du}{(1+4u)^{7/2}} .
+ \end{aligned}
+\]
+This \(R_2\) is the contribution to \(V_m/m\) from \emph{all} original orders at total defect exactly two. In particular it must not be added as a new independent term to the joint quartic family that already contains it.
 
 There is also a different joint family: all neutral additions and arbitrary
 numbers of connected clusters of individual defects one or two.  Its
@@ -116,10 +178,15 @@ the desired CUE answer.
 
 \subsection{What exact Cauchy averaging does not identify}
 
-For any Hermitian involution the local iid-phase problem admits the
-quantitative Cayley comparison with $S-\operatorname{diag}(\mathrm{Cauchy})$
-stated in the maintained source.  Universality of this particular dense
-deterministic hopping model is still required.
+The \BgsSource{mathematics/trace-bridge/phase_cayley_cauchy_transfer.md}{local Cayley comparison} (BGS-TRACE-104, verification-pending) applies to any Hermitian involution \(S\). Set \(H=S-T\), \(D=(T+iI)(T-iI)^{-1}\), \(V=-iDS\), with \(T\) an independent standard Cauchy diagonal. For \(|\theta|<\pi/2\), multiplication by invertible factors identifies \(e^{i\theta}\in\operatorname{Spec}V\), with multiplicity, with a zero of
+\[
+ K(\theta)=H-\tan\theta\,I+(\sec\theta-1)S,\qquad
+ K'(\theta)\le-\frac{I}{1+|\sin\theta|}.
+\]
+Here the explicit factorization is
+\((T-iI)(V-e^{i\theta}I)(S+iI)
+=i(1+e^{i\theta})K(\theta)(I+\tan(\theta/2)S)\).
+An eigenvalue \(|\lambda|\le1/8\) of \(H\) matches a unique ordered root with \(|\theta-\lambda|\le8|\lambda|^2\). In the unfolded coordinates \(N\lambda/(2\pi)\) and \(N\theta/(2\pi)\), this is \(O_R(N^{-1})\) throughout any fixed window \([-R,R]\), including its slightly enlarged boundary for the matching. For a diagonal density bounded by \(M\), rank-one spectral averaging and deletion of principal minors give \(\mathbb E(n_I)_k\le(N)_k(M|I|)^k\) for the falling factorial count of Hermitian eigenvalues in an interval \(I\). Here \(M=1/\pi\); the expected factorial occupancy of the enlarged window is bounded. Telescoping any compactly supported Lipschitz \(k\)-point test over the matched labels therefore gives \(O_{F,k}(N^{-1})\) in expected factorial statistics, for every fixed \(k\), and the analogous Laplace comparison. The density of the one-site disorder is used only for the occupancy estimate, not the deterministic matching. This is an equivalence of local convergence questions for the two auxiliary ensembles, not universality for the deterministic hopping model or transfer to the unchanged frozen propagator.
 
 An exact finite-dimensional consequence of bounded holomorphic averaging
 is useful for separating that requirement.  If $B=B^*$, $E$ is real,

@@ -1,6 +1,6 @@
 {
   "schema": "bgs-errata-v1",
-  "updated": "2026-11-18",
+  "updated": "2026-12-19",
   "status_authority": "record/retractions.md",
   "entries": [
     {
@@ -497,6 +497,13 @@
       "disposition": "Replaced the false periodicity and exact signed zero by a truncated 3-adic gradient, a rank-72 bound and an explicit first-order error.",
       "downstream": "All stated finite void margins survive; no fixed-coupling asymptotic follows.",
       "authority": "mathematics/fixed-map/all_odd_one_spacing_void_20261130.md"
+    },
+    {
+      "id": "ERR-069",
+      "title": "Line B finite Bohr mean is not identically 2m",
+      "disposition": "Use exact action grouping; under ND the mean is the stabilizer-weighted diagonal value, not 2m. Distinguish the m=4 single-action and pair-sum tests.",
+      "downstream": "The exact trace formula, conditional estimate and open general non-degeneracy question retain their statuses.",
+      "authority": "record/retractions.md"
     }
   ]
 }

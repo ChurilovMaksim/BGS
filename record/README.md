@@ -1,5 +1,19 @@
 # Scientific status and research record
 
+## Full manuscript reconciliation, 19 December 2026
+
+The [consolidated source](../manuscript/BGS_unified.tex) has a generated
+claim-to-manuscript [coverage map](manuscript_coverage.json). It lists
+the current status, primary mathematical source, explicit prose locators,
+evidence and formalization links for every registered claim, and separately
+indexes each maintained topical proof note. Some notes are supporting
+work without a distinct registered claim. The [editorial locators](manuscript_semantic_locators.json) are separate from literal prose IDs and
+primary-source links. The [source-cut inventory](audits/manuscript_reconciliation_20261219/corpus_source_cut.json) also
+reconciles mathematics paths outside the active topic map, including the
+historical spectral corpus. Navigation never converts a linked proof or
+a historical attempt into a newly certified theorem.
+
+
 ## Full scientific and editorial revision, 29 November 2026
 
 The [scoped audit log](audits/full_revision_20261129/README.md) lists the
@@ -10,7 +24,7 @@ The complete claim-status authority remains the registry below.
 
 [TRACE-118](orbit_orthogonal_spike_20261028.md) records the quadrature spike at \(u_{203}\). [Execution scope](../evidence/executions/20261028/orbit-orthogonal-spike/README.md). [TRACE-117](kick_blind_spike_20261028.md) records the pure cat-map Abel spike and the finite kicked window through \(u_{201}\). [Execution scope](../evidence/executions/20261028/kick-blind-spike/README.md). BGS-TRACE-005 and BGS-BGS-001 remain open.
 
-[Latest whole-repository recheck](audits/repository_recheck_20261022/report.md):
+[Historical October repository recheck](audits/repository_recheck_20261022/report.md):
 authenticated full checkout, registry and authority repairs, five external
 dependency checks and explicit execution limits.
 

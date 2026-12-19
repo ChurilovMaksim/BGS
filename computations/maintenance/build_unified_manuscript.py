@@ -121,7 +121,13 @@ def main()->None:
     record={'status':'RUNNING','started_utc':dt.datetime.now(dt.timezone.utc).isoformat(),
             'scope':scope+', no horizontal overflow or unresolved references/citations, immutable TeX inputs. Mathematical truth and page-image inspection are separate.',
             'engine_kind':kind,'engine':version,'source_sha256':before,'passes':[]}
-    env=dict(os.environ,SOURCE_DATE_EPOCH='1788652800',FORCE_SOURCE_DATE='1',TZ='UTC')
+    dated = re.search(r"\\date\{Research manuscript --- ([0-9]{1,2} [A-Za-z]+ [0-9]{4})\}",
+                      (MANUSCRIPT/'BGS_unified.tex').read_text(encoding='utf-8'))
+    if dated is None:
+        raise SystemExit('Missing maintained edition date in unified TeX')
+    edition = dt.datetime.strptime(dated[1], '%d %B %Y').replace(tzinfo=dt.timezone.utc)
+    record['edition_date'] = edition.date().isoformat()
+    env=dict(os.environ,SOURCE_DATE_EPOCH=str(int(edition.timestamp())),FORCE_SOURCE_DATE='1',TZ='UTC')
     if kind=='pdflatex':
         runs=[([engine,'-interaction=nonstopmode','-halt-on-error',f'-output-directory={out}','BGS_unified.tex'],90)
               for _ in range(3)]
@@ -137,7 +143,7 @@ def main()->None:
             record['status']='FAIL';(out/'build_manifest.json').write_text(json.dumps(record,indent=2)+'\n')
             raise SystemExit(f'LaTeX pass {number} failed; see {log}')
     text=(out/'BGS_unified.log').read_text(errors='replace')
-    forbidden=['Overfull \\hbox','undefined references','undefined citations','multiply defined','destination with the same identifier']
+    forbidden=['Overfull \\hbox','undefined references','undefined citations','multiply defined','destination with the same identifier', 'Missing character:', 'could not represent character']
     hits=[x for x in forbidden if x in text]
     if re.search(r"LaTeX Warning: (Reference|Citation) .* undefined",text):hits.append('unresolved cross-reference')
     after=inputs()

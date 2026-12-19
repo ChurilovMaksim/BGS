@@ -572,7 +572,7 @@ Limits: [TRACE-206](fixed-map/resonance_classification_lineG.md) (R′) stays op
 
 ## Fixed diagonal kick, 29 October 2026
 
-[TRACE-163](fixed-map/derandomized_fixed_kick.md) is the exact Pell-norm trace formula for the fixed diagonal kick, the orbit form, and $B_m=2m$ at $m\le 8$ (proved). [TRACE-164](fixed-map/derandomized_fixed_kick.md) is conditional on $\mathrm{ND}_m$. [TRACE-165](fixed-map/derandomized_fixed_kick.md) is the Ramanujan kernel and the exact odd-$m$ ramp (proved). [TRACE-166](fixed-map/derandomized_fixed_kick.md) is the $p$-splitting lemma (proved). [TRACE-167](fixed-map/derandomized_fixed_kick.md) is automatic admissibility (proved, after the second reader's repair). [TRACE-168](fixed-map/derandomized_fixed_kick.md) is Theorem N for eleven certified NSW primes (proved; nontrivial from $m=29$). [TRACE-169](fixed-map/derandomized_fixed_kick.md) is the norm-class formula (proved). [TRACE-170](fixed-map/derandomized_fixed_kick.md) is the parity decomposition and the transfer formula (proved). [TRACE-171](fixed-map/derandomized_fixed_kick.md) is the lower bound for odd $m\ge 5$ (proved). [TRACE-172](fixed-map/derandomized_fixed_kick.md) is the majorant framework (proved). [TRACE-173](fixed-map/derandomized_fixed_kick.md) is the certified decay on $\eta\in[1,81.574]$ (proved only with the directed-rounding constants; the authors' float constants are excluded). [TRACE-174](fixed-map/derandomized_fixed_kick.md) is conditional on (I1)–(I3). [TRACE-175](fixed-map/derandomized_fixed_kick.md) is the $N$-average theorem (proved). [TRACE-176](fixed-map/derandomized_fixed_kick.md) is conditional on $\mathrm{ND}^{(\le k)}$. [TRACE-178](fixed-map/derandomized_fixed_kick.md) is the trivial torsion-split identity (proved; the reading is numerical). [TRACE-177](fixed-map/derandomized_fixed_kick.md), [TRACE-179](fixed-map/derandomized_fixed_kick.md), [TRACE-180](fixed-map/derandomized_fixed_kick.md), [TRACE-181](fixed-map/derandomized_fixed_kick.md) and [TRACE-182](fixed-map/derandomized_fixed_kick.md) are open. Nothing is proved at $\tau=m/N=O(1)$. This is not progress on BGS-BGS-001 or BGS-TRACE-148. "$B_m\to 2m$" is not claimed.
+[TRACE-163](fixed-map/derandomized_fixed_kick.md) is the exact Pell-norm trace formula for the fixed diagonal kick, the orbit form, and exact Bohr grouping; even at $m=1$ the mean is $1$, not $2m$ (ERR-069). [TRACE-164](fixed-map/derandomized_fixed_kick.md) is conditional on $\mathrm{ND}_m$. [TRACE-165](fixed-map/derandomized_fixed_kick.md) is the Ramanujan kernel and the exact odd-$m$ ramp (proved). [TRACE-166](fixed-map/derandomized_fixed_kick.md) is the $p$-splitting lemma (proved). [TRACE-167](fixed-map/derandomized_fixed_kick.md) is automatic admissibility (proved, after the second reader's repair). [TRACE-168](fixed-map/derandomized_fixed_kick.md) is Theorem N for eleven certified NSW primes (proved; nontrivial from $m=29$). [TRACE-169](fixed-map/derandomized_fixed_kick.md) is the norm-class formula (proved). [TRACE-170](fixed-map/derandomized_fixed_kick.md) is the parity decomposition and the transfer formula (proved). [TRACE-171](fixed-map/derandomized_fixed_kick.md) is the lower bound for odd $m\ge 5$ (proved). [TRACE-172](fixed-map/derandomized_fixed_kick.md) is the majorant framework (proved). [TRACE-173](fixed-map/derandomized_fixed_kick.md) is the certified decay on $\eta\in[1,81.574]$ (proved only with the directed-rounding constants; the authors' float constants are excluded). [TRACE-174](fixed-map/derandomized_fixed_kick.md) is conditional on (I1)–(I3). [TRACE-175](fixed-map/derandomized_fixed_kick.md) is the $N$-average theorem (proved). [TRACE-176](fixed-map/derandomized_fixed_kick.md) is conditional on $\mathrm{ND}^{(\le k)}$. [TRACE-178](fixed-map/derandomized_fixed_kick.md) is the trivial torsion-split identity (proved; the reading is numerical). [TRACE-177](fixed-map/derandomized_fixed_kick.md), [TRACE-179](fixed-map/derandomized_fixed_kick.md), [TRACE-180](fixed-map/derandomized_fixed_kick.md), [TRACE-181](fixed-map/derandomized_fixed_kick.md) and [TRACE-182](fixed-map/derandomized_fixed_kick.md) are open. Nothing is proved at $\tau=m/N=O(1)$. This is not progress on BGS-BGS-001 or BGS-TRACE-148. "$B_m\to 2m$" is not claimed.
 
 ## Random-phase encounter pairs, 29 October 2026
 
@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1016 registered claims: 924 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1027 registered claims: 935 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (906 claims)
+### TRACE family (917 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -1373,7 +1373,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-160` | **PROVED** | Full-band random kick equals the maximal random-phase ensemble up to p^m exp(-c p) |
 | `BGS-TRACE-161` | **OPEN** | Intermediate band K = kappa N |
 | `BGS-TRACE-162` | **OPEN** | Crossover conjecture: R-scaling of the band-limited deviation and the mode threshold |
-| `BGS-TRACE-163` | **PROVED** | Fixed diagonal kick: exact Pell-norm trace formula, orbit form and kernel structure; 2m law at m <= 8 |
+| `BGS-TRACE-163` | **PROVED** | Fixed diagonal kick: exact Pell-norm trace formula, orbit kernel and Bohr grouping |
 | `BGS-TRACE-164` | **CONDITIONAL** | 2m law for the eta-Bohr mean at general m, conditional on ND_m |
 | `BGS-TRACE-165` | **PROVED** | Ramanujan kernel and exact odd-m diagonal ramp (Prop K, Lemma S + Addendum, Lemma F, Theorem D) |
 | `BGS-TRACE-166` | **PROVED** | p-splitting lemma for vanishing sums and symbol facts (C2, C3) |
@@ -2142,5 +2142,16 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-950` | **PROVED** | Native Heisenberg coherent joining and one-coordinate diagonal criterion |
 | `BGS-TRACE-951` | **PROVED** | Pointwise suppression of low-defect native Weyl echo histories |
 | `BGS-TRACE-952` | **PROVED** | Top-clock native Weyl echo bulk suppression and endpoint identity |
+| `BGS-TRACE-953` | **PROVED** | Blockwise large-wrap diversity of the native Heisenberg Weyl transfer |
+| `BGS-TRACE-954` | **PROVED** | Signed suppression of native large wraps with a trackable center graph |
+| `BGS-TRACE-955` | **PROVED** | Native two-step Weyl phase detects physical center mismatch |
+| `BGS-TRACE-956` | **PROVED** | Native tracked two-wrap Weyl saddle and nonzero Planck annulus |
+| `BGS-TRACE-957` | **PROVED** | Native longer chord Jacobian factorization and classical angular law |
+| `BGS-TRACE-958` | **PROVED** | Exact signed Gaussian frame gluing at polynomial times with smooth native chord tags |
+| `BGS-TRACE-959` | **PROVED** | Native Gaussian-frame periodic encounter Boolean union has canonical value four |
+| `BGS-TRACE-960` | **PROVED** | Compatible-fibre bridge from native Gaussian frame roots to W6 |
+| `BGS-TRACE-961` | **PROVED** | Native signed disjoint frame-arc cycle contraction and maximality cancellation |
+| `BGS-TRACE-962` | **PROVED** | Native short-log high marker moments and complete sparse endpoint trace deletion |
+| `BGS-TRACE-963` | **PROVED** | Native signed one-shore overlap of two long frame arcs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

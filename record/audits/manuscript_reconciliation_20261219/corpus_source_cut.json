@@ -1,0 +1,1190 @@
+{
+  "schema": "bgs-manuscript-source-cut-inventory-v1",
+  "source_cut_tree": "d40316b844210026f103ad083ae697012e2b6ad4",
+  "path_list_sha256": "f1e7210fa4a61a13a95a7c0f0362d8531a3623a687fcb3ae16d41660c9fba536",
+  "recreate_path_list": "git ls-tree -r --name-only -z SOURCE_CUT_TREE",
+  "scope": "Path-level coverage records role, not correctness or prose inclusion. Reviewed historical layers preserve their original status. The exact ordered NUL-delimited list is available from the Git source-cut tree without reproducing 18,599 filenames.",
+  "tracked_paths": 18599,
+  "path_classes_by_top_level": {
+    ".gitattributes": 1,
+    ".github": 10,
+    ".gitignore": 1,
+    ".python-version": 1,
+    ".zenodo.json": 1,
+    "AGENTS.md": 1,
+    "CHANGELOG.md": 1,
+    "CITATION.cff": 1,
+    "CMakeLists.txt": 1,
+    "CONTRIBUTING.md": 1,
+    "ERRATA.md": 1,
+    "LICENSE": 1,
+    "LICENSE-CC-BY-4.0.txt": 1,
+    "LICENSE_POLICY.md": 1,
+    "README.md": 1,
+    "README.ru.md": 1,
+    "RELEASES.md": 1,
+    "REPRODUCE_unified.md": 1,
+    "RESEARCH.md": 1,
+    "RESULTS.md": 1,
+    "REVIEWING.md": 1,
+    "SOURCE_OF_TRUTH.md": 1,
+    "STATUS.md": 1,
+    "archive": 3507,
+    "assets": 24,
+    "computations": 7112,
+    "docs": 11,
+    "environment": 2,
+    "evidence": 4900,
+    "formalization": 496,
+    "literature": 66,
+    "manuscript": 131,
+    "mathematics": 1518,
+    "papers": 17,
+    "record": 662,
+    "requirements-nondegeneracy.txt": 1,
+    "requirements.txt": 1,
+    "supplement": 119
+  },
+  "mathematics_without_registry_or_active_topic_path": [
+    {
+      "path": "mathematics/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/alignment/BGS_Alignment.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/contacts/BGS_Contacts.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/earlier_routes/BGS_Reconnection.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/earlier_routes/BGS_Spectrum.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/earlier_routes/BGS_Symmetries.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/earlier_routes/BGS_Translated.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/earlier_routes/BGS_Weyl.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/earlier_routes/BGS_pressure.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/effective_gaps/BGS_Effective_Gaps.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/exact_splitting/BGS_Exact_Splitting.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/histories/BGS_Histories.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/pell/BGS_F.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/pell/BGS_Spacings.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/relation_rank/BGS_Phase_Rank.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/resolution_precision/BGS_Resolution_Precision.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/torsion_transport/BGS_Torsion_Transport.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Critical_Block.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Critical_Oscillation.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Fourth.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Resolvent.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Second.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Signed_Decay.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Split_Law.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/fixed-map/archive_continuation/weak_kick/BGS_Zero.tex",
+      "role": "standalone companion manuscript, not a second assertion",
+      "navigation": "mathematics/fixed-map/archive_continuation/README.md"
+    },
+    {
+      "path": "mathematics/results.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/results_20260907_addendum.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/README.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/affine_reversal_and_crt_obstructions.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-35"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/classical_trace_and_pair_diagonal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-43"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-44"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_dynamical_determinant.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-45"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_spectral_simplicity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-46"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/finite_identities_and_closure.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-47"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-48"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-50"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/quantitative_transcendence_limits.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-52"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_continuation_2026_10_20/selfinverse_countermechanism.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-54"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round10_2026_10_21/r10_arithmetic_stationary_rational_test.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r10-source-r10-arithmetic-stationary-rational-test"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round10_2026_10_21/r10_mixed_isospectral_twirl_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r10-source-r10-mixed-isospectral-twirl-obstruction"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round10_2026_10_21/r10_mixed_shrinking_isospectral_noise.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r10-source-r10-mixed-shrinking-isospectral-noise"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round10_2026_10_21/r10_weyl_downward_moment_heredity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r10-source-r10-weyl-downward-moment-heredity"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round10_2026_10_21/r10_weyl_orderwise_repulsion_stability.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r10-source-r10-weyl-orderwise-repulsion-stability"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round11_2026_10_21/r11_arithmetic_pell_magnus.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r11-source-r11-arithmetic-pell-magnus-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round11_2026_10_21/r11_resolvent_ward_diagonal_route.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r11-source-r11-resolvent-ward-diagonal-route-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round11_2026_10_21/root_parametric_eigenphase_dynamics.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r11-source-root-parametric-eigenphase-dynamics-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round12_2026_10_21/r12_countersequence_kick_recurrence.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r12-source-r12-countersequence-kick-recurrence-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round12_2026_10_21/r12_full_product_nonperturbative_attempt.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r12-source-r12-full-product-nonperturbative-attempt-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round12_2026_10_21/r12_signed_trace_attempt.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r12-source-r12-signed-trace-attempt-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round12_2026_10_21/r12_signed_trace_explicit_kick_exponent.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r12-source-r12-signed-trace-explicit-kick-exponent-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round13_2026_10_21/counterexample/r13_counterexample_attempt.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r13-source-counterexample-r13-counterexample-attempt-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round13_2026_10_21/orbit_correlations/protected_actions_and_one_step_trace.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r13-source-orbit-correlations-protected-actions-and-one-step-trace-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round13_2026_10_21/root/exact_protected_sector_removal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r13-source-root-exact-protected-sector-removal-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round13_2026_10_21/signed_sum/r13_exact_l2_resummation_test.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r13-source-signed-sum-r13-exact-l2-resummation-test-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/obstruction/r14_final_arithmetic_tau_pell_attempt.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-obstruction-r14-final-arithmetic-tau-pell-attempt-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/obstruction/r14_original_spectral_orbit_barrier.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-obstruction-r14-original-spectral-orbit-barrier-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/obstruction/r14_pell_curvature_inflection_and_analytic_window.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-obstruction-r14-pell-curvature-inflection-and-analytic-window-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/signed_sum/r14_full_weighted_gradient_and_hessian_attempt.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-signed-sum-r14-full-weighted-gradient-and-hessian-attempt-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/signed_sum/r14_inserted_trace_and_two_copy_coboundary.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-signed-sum-r14-inserted-trace-and-two-copy-coboundary-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/structural/r14_heisenberg_sum_attempt.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-structural-r14-heisenberg-sum-attempt-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/structural/r14_original_coordinate_phase_bridge_test.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-structural-r14-original-coordinate-phase-bridge-test-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round14_2026_10_21/structural/r14_quartic_return_addendum.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r14-source-structural-r14-quartic-return-addendum-md"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_cross_class_cancellation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-65"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_endpoint_return_coherence.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-68"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_endpoint_symbols_and_renewal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-70"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_finite_detector_shell_coherence.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-73"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_graph_regularity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-74"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_pair_schur_memory.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-80"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_pair_sector_windows.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-81"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/adversarial_quantum_return_mixed_ward.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-85"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_all_marker_domains_and_renewal_barrier.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-92"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_banded_time_reversal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-94"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_classical_symmetry_rigidity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-96"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_endpoint_cyclicity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-98"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_endpoint_laws_and_sine_compression.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-99"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_iterated_all_oldspaces.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-102"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_iterated_effective_horizon.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-103"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_iterated_logarithmic_horizon.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-104"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_iterated_sector_covariance.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-105"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_iterated_uniform_all_old_logarithmic.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-106"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_oldspace_escape.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-108"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_padic_jacobi_simplicity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-109"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_pressure_analytic_potential.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-110"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_second_order_proof.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-112"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_seven_chain_mod5_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-115"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/arithmetic_transcendental_eigenvalue_ratios.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-118"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_coherent_pair_mass.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-119"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_deck_action_differencing.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-122"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_frequent_shell_coherence.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-125"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_hierarchical_feedback_barrier.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-126"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_homoclinic_and_doubled_transfer.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-127"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_pressure_transfer.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-129"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_pseudoorbit_cutoff.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-130"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_quantitative_pressure.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-131"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_quantum_marker_return.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-132"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_resolvent_frame.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-133"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_signed_three_cell_profile.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-136"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_six_connection_cancellation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-137"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_twisted_pressure.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-138"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/fermionic_weyl_return_windows.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-139"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_all_odd_no_algebraic_eigenvectors.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-140"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_all_time_algebraic_nonrecurrence.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-141"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_exact_marker_fixed_point.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-143"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_exact_pressure_variance.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-144"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_fixed_multiplier_nonlattice.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-146"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_fixed_point_multipliers.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-147"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_gram_permutation_identity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-148"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_quantitative_trace_and_sectors.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-152"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round2_2026_10_20/root_uniform_translation_contact.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-154"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/arithmetic_comb_fixed_order_gap.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-3"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/arithmetic_comb_fourth_difference_gap.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-2"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/arithmetic_comb_rescaled_gap.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-1"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/arithmetic_flat_packet_obstruction_test.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-12"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/arithmetic_monomial_reversal_closure.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-4"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/arithmetic_rational_split_affine_reversal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-5"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/arithmetic_seven_chain_cut_stability.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-13"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/fixed_band_completion_countermodel.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-27"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_all_character_signed_trace_removal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-7"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_comb_signed_trace_removal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-30"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_commutant_integration_discriminator.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-31"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_complex_interpolation_test.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-10"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_dense_transition_attempt.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-9"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_logtime_dispersion_and_missing_modes.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-8"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_planck_hole_time_scale_test.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-32"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/phase_sparse_character_histories.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-6"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round3_2026_10_21/subprincipal_stability_theorem.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-34"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_adjoint_reflection_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-176"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_all_entry_validation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-164"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_center_phase_c17_bound.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-159"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_growing_routing_families.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-190"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_no_exact_scalar_powers.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-174"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_one_step_pinching_hs.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-155"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_relative_character_routes.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-191"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_shrinking_gap_signed_removal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-192"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/counter_subpolynomial_comb_quantitative.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-193"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/dual_all_odd_sparse_cat_history_removal.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-167"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/dual_arbitrary_routes_schatten_tail.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-173"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/dual_coherent_participation_and_fejers.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-194"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/dual_singular_gap_graph_comparison.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-196"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/dual_sparse_cat_schatten_trace_sharpening.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-169"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/dual_weyl_primitivity_and_quantitative_limits.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-197"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/root_all_entry_and_arbitrary_weyl_routes.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-163"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/root_arbitrary_routes_schatten_tail.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-171"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/root_exact_identities_and_closure.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-178"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round4_2026_10_21/root_uniform_analytic_oscillation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "legacy-157"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/arithmetic_cubic_character_pq_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-02"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/arithmetic_endpoint_fourier_valuation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-03"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/arithmetic_endpoint_good_place_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-04"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/arithmetic_macroscopic_trigram_coverage_barrier.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-05"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/arithmetic_mixed_jacobi_minors_good_places.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-06"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/arithmetic_occupation_resummation_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-07"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/arithmetic_trigram_linear_fraction_addendum.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-08"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/dual_collision_moment_phase_cancellation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-27"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/dual_directed_encounter_exact_visit_classes.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-28"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/dual_directed_encounter_growing_order_cancellation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-29"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/dual_directed_encounter_marked_unitarity_resummation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-30"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/dual_original_pointwise_interference.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-31"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/dual_physical_four_branch_kernel.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-32"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/root_exponential_coherent_edge_classes.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-35"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/root_oscillatory_matrix_cancellation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-36"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/root_physical_cycle_classes.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-37"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round5_2026_10_21/root_reconnection_permutation_computation_note.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "round5-source-38"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_dense_bounded_runs_raw49.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-dense-bounded-runs-raw49"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_dense_higher_block_involution.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-dense-higher-block-involution"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_dense_phasechaos_isolated_all_orders.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-dense-phasechaos-isolated-all-orders"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_dense_principal_minors_generic_phase_returns.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-dense-principal-minors-generic-phase-returns"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_dense_renewal_long_return_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-dense-renewal-long-return-obstruction"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_occupation_minami_band_tail.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-occupation-minami-band-tail"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_occupation_rational_inner_kac.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-occupation-rational-inner-kac"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_occupation_twostep_gauss.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-occupation-twostep-gauss"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_original_fixed_powers_49.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-original-fixed-powers-49"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_original_isolated_cross_occupation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-original-isolated-cross-occupation"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_original_principal_minors_jacobian.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-original-principal-minors-jacobian"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/r6_original_twostep_physical_mixing.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-r6-original-twostep-physical-mixing"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/root_all_orders_weighted_occupation_bound.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-root-all-orders-weighted-occupation-bound"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round6_2026_10_21/root_original_gap2_combined.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r6-source-root-original-gap2-combined"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_original_all_odd_component_minors.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-original-all-odd-component-minors"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_original_full_cyclicity_laurent_unit.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-original-full-cyclicity-laurent-unit"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_original_two_endpoint_layers.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-original-two-endpoint-layers"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_return_all_fixed_powers_phase_separation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-return-all-fixed-powers-phase-separation"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_return_generic_microperturbation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-return-generic-microperturbation"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_return_quantitative_sheet_separation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-return-quantitative-sheet-separation"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_return_schur_discriminant_identity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-return-schur-discriminant-identity"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/r7_return_uniform_stationary_dephasing.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-r7-return-uniform-stationary-dephasing"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/root_original_every_power_minors.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-root-original-every-power-minors"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/root_original_intensity_at_prescribed_phase.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-root-original-intensity-at-prescribed-phase"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/root_stationary_projection_countermodel.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-root-stationary-projection-countermodel"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round7_2026_10_21/root_unipotent_flat_clock.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r7-source-root-unipotent-flat-clock"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_original_uniform_antiunitary_clifford_gap.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-original-uniform-antiunitary-clifford-gap"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_original_uniform_clifford_symmetry_gap.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-original-uniform-clifford-symmetry-gap"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_original_uniform_metaplectic_symmetry_gap.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-original-uniform-metaplectic-symmetry-gap"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_original_uniform_weyl_self_overlap.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-original-uniform-weyl-self-overlap"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_return_approximate_eigenoperator_addendum.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-return-approximate-eigenoperator-addendum"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_return_sharp_stability_clock_addendum.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-return-sharp-stability-clock-addendum"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_return_uniform_shrinking_windows.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-return-uniform-shrinking-windows"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_weyl_all_odd_endpoint_fiber_identity.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-weyl-all-odd-endpoint-fiber-identity"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_weyl_explicit_linear_degree_corollary.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-weyl-explicit-linear-degree-corollary"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_weyl_full_weight_relative_path_cancellation.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-weyl-full-weight-relative-path-cancellation"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_weyl_quantitative_band_escape.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-weyl-quantitative-band-escape"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_weyl_sublinear_polynomial_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-weyl-sublinear-polynomial-obstruction"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/r8_weyl_three_time_resonance_and_exact_recursion.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-r8-weyl-three-time-resonance-and-exact-recursion"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round8_2026_10_21/root_sharp_microscopic_perturbation_threshold.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r8-source-root-sharp-microscopic-perturbation-threshold"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round9_2026_10_21/r9_arithmetic_galois_obstruction.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r9-source-r9-arithmetic-galois-obstruction"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round9_2026_10_21/r9_determinant_exact_cue_detdet_counterexample.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r9-source-r9-determinant-exact-cue-detdet-counterexample"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round9_2026_10_21/r9_determinant_nonzero_minors_addendum.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r9-source-r9-determinant-nonzero-minors-addendum"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round9_2026_10_21/r9_sector_continuous_symbol_stability.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r9-source-r9-sector-continuous-symbol-stability"
+    },
+    {
+      "path": "mathematics/spectral_research/proofs/research_round9_2026_10_21/root_diagonal_cocycle_normalization.md",
+      "role": "historical spectral research projection",
+      "catalog_id": "r9-source-root-diagonal-cocycle-normalization"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/algebra.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/approximation.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/arithmetic.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/classical_trace.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/closure.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/dephasing.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/histories.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/pell.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/research_record.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/spectral_research/topics/symmetry.md",
+      "role": "historical spectral corpus navigation",
+      "navigation": "mathematics/spectral_research/README.md"
+    },
+    {
+      "path": "mathematics/topics/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/cayley-arithmetic/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/fixed-map/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/foundations/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/information-theory/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/locality/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/pell/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/resonance-cohomology/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/returns/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/spectral-obstructions/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    },
+    {
+      "path": "mathematics/topics/trace-bridge/README.md",
+      "role": "results view or navigation",
+      "navigation": "mathematics/README.md"
+    }
+  ]
+}

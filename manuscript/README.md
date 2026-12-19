@@ -1,5 +1,35 @@
 # BGS consolidated research manuscript
 
+## 19 December 2026: full source reconciliation
+
+The unified TeX now includes the [December synthesis](unified_sections/december_synthesis.tex)
+and detailed complementary proofs for [earlier and parallel branches](unified_sections/editorial_earlier_parallel.tex),
+[return and orbit assignments](unified_sections/editorial_fixed_map_early.tex), and
+[signed sectors and rare clocks](unified_sections/editorial_fixed_map_late.tex).
+Appendix A locates explicit mentions, including inclusive TRACE ranges. Appendix C
+gives every registered entry its official status, a bounded scope cue, and its
+primary proof source. The [machine-readable coverage map](../record/manuscript_coverage.json)
+also lists all maintained topical notes, including supporting notes without a
+separate registered claim. A prose locator is not a verdict that a full theorem
+is restated, and an appendix-only entry is not an omitted source.
+
+To refresh both manuscript-generated layers after a registered change:
+
+```sh
+python computations/maintenance/render_manuscript_scope.py
+python computations/maintenance/render_appendix_a.py
+python computations/maintenance/audit_manuscript_references.py --check --strict-labels
+python computations/maintenance/build_unified_manuscript.py --output-dir build/unified-paper
+```
+
+The [checked PDF](BGS_unified.pdf) has **680 A4 pages** and SHA-256
+`7d868694cafcfd8aa4a702698d0c54d6e990d1aee31f01b41156c63202759420`.
+The [edition audit](../record/audits/manuscript_reconciliation_20261219/README.md)
+records the exact input scope, the structure and reference checks, and the
+separate page-level checks. These checks do not certify new proofs.
+Historical receipts below refer to their dated artifacts.
+
+
 ## November fixed-map continuation
 
 The unified sources now include
@@ -8,7 +38,7 @@ It distinguishes the new pending high-overlap route, finite Pell witnesses,
 arithmetic exact-spectrum controls, and proved abstract transfer implications.
 The [maintained notes](../mathematics/fixed-map/archive_continuation/README.md)
 contain the detailed statements and reproduction links.
-The current checked-in PDF is the validated 382-page pdfLaTeX build
+The November checked-in snapshot was the validated 382-page pdfLaTeX build
 (SHA-256 af416f17b8d437a4450df27b035a137aec6ee4b1c89367e6cb19b72bf6568ce8). The new section was also reviewed on pages 270–271.
 
 

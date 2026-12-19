@@ -26,6 +26,7 @@ jobs:
           python computations/maintenance/render_status.py --check
           python computations/maintenance/render_results.py --check
           python computations/maintenance/render_appendix_a.py --check
+          python computations/maintenance/render_manuscript_scope.py --check
           python computations/maintenance/frozen_packets.py --check
 
   repository-structure:
@@ -543,6 +544,61 @@ jobs:
           python -B -OO computations/verification/replay_bgs_native_low_defect_weyl_echo_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-951.log" -
           python -B computations/verification/replay_bgs_native_upper_echo_endpoint_exact.py | tee "$RUNNER_TEMP/checks/native-extra-952.log"
           python -B -OO computations/verification/replay_bgs_native_upper_echo_endpoint_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-952.log" -
+      - name: Replay native large-wrap support and disjoint-block telescope
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_large_wrap_diversity_exact.py | tee "$RUNNER_TEMP/checks/native-extra-953.log"
+          python -B -OO computations/verification/replay_bgs_native_large_wrap_diversity_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-953.log" -
+      - name: Replay exact reachable-center set partition and signed graph transfer
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_native_wrap_graph_tracking_exact.py | tee "$RUNNER_TEMP/checks/native-extra-954.log"
+          python -B -OO computations/verification/replay_bgs_native_native_wrap_graph_tracking_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-954.log" -
+      - name: Replay exact deck signs and intermediate midpoint cancellation
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_weyl_local_center_phase_exact.py | tee "$RUNNER_TEMP/checks/native-extra-955.log"
+          python -B -OO computations/verification/replay_bgs_native_weyl_local_center_phase_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-955.log" -
+      - name: Replay the native tracked Hessian and Planck-annulus phase sector
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_tracked_weyl_stationary_exact.py | tee "$RUNNER_TEMP/checks/native-extra-956.log"
+          python -B -OO computations/verification/replay_bgs_native_tracked_weyl_stationary_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-956.log" -
+      - name: Replay the native fixed-pair chord determinant recurrence
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_long_chord_angle_law_exact.py | tee "$RUNNER_TEMP/checks/native-extra-957.log"
+          python -B -OO computations/verification/replay_bgs_native_long_chord_angle_law_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-957.log" -
+      - name: Replay exact frame trace, products and smooth chord tag algebra
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_center_frame_gluing_exact.py | tee "$RUNNER_TEMP/checks/native-extra-958.log"
+          python -B -OO computations/verification/replay_bgs_native_center_frame_gluing_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-958.log" -
+      - name: Replay exact periodic-origin kernels and Boolean pressure guard
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_frame_encounter_union_exact.py | tee "$RUNNER_TEMP/checks/native-extra-959.log"
+          python -B -OO computations/verification/replay_bgs_native_frame_encounter_union_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-959.log" -
+      - name: Replay exact compatible-fibre character and winding cocycle
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_frame_winding_bridge_exact.py | tee "$RUNNER_TEMP/checks/native-extra-960.log"
+          python -B -OO computations/verification/replay_bgs_native_frame_winding_bridge_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-960.log" -
+      - name: Replay exact paired-arc tensor contractions and endpoint extension
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_frame_arc_cycle_exact.py | tee "$RUNNER_TEMP/checks/native-extra-961.log"
+          python -B -OO computations/verification/replay_bgs_native_frame_arc_cycle_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-961.log" -
+      - name: Replay exact Moyal order counts and sparse Frobenius exponent margins
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_log_high_marker_exact.py | tee "$RUNNER_TEMP/checks/native-extra-962.log"
+          python -B -OO computations/verification/replay_bgs_native_log_high_marker_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-962.log" -
+      - name: Replay exact three-shore vacuum and trimmed-gap contractions
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_frame_short_overlap_exact.py | tee "$RUNNER_TEMP/checks/native-extra-963.log"
+          python -B -OO computations/verification/replay_bgs_native_frame_short_overlap_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-963.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail

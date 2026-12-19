@@ -96,6 +96,39 @@ def audit_claims() -> tuple[dict[str, dict], set[str]]:
         fail("BGS-BGS-001 must remain OPEN unless the claim ledger is deliberately revised")
     return by_id, set(by_id)
 
+# From TRACE-938 onward, a newly proved frontier claim needs a visible
+# identifier in the active manuscript, not just a declared file reference.
+# Earlier references remain covered by the generated claim appendix.
+FRONTIER_START = 938
+FRONTIER_TEX = "manuscript/unified_sections/fixed_map_frontier.tex"
+FRONTIER_TRACE_RE = re.compile(
+    r"(?<![A-Z0-9])(?:BGS-)?TRACE-(\d{3})(?![0-9])"
+    r"(?:\s*--\s*(?:BGS-TRACE-)?(\d{3})(?![0-9]))?"
+)
+
+
+def inline_trace_numbers(tex: str) -> set[int]:
+    numbers: set[int] = set()
+    for line in tex.splitlines():
+        # A commented-out identifier does not count as a manuscript link.
+        body = re.split(r"(?<!\\)%", line, maxsplit=1)[0]
+        for match in FRONTIER_TRACE_RE.finditer(body):
+            start = int(match[1])
+            end = int(match[2]) if match[2] else start
+            numbers.update(range(start, end + 1))
+    return numbers
+
+
+def audit_recent_frontier(claims: dict[str, dict]) -> None:
+    numbers = inline_trace_numbers((ROOT / FRONTIER_TEX).read_text(encoding="utf-8"))
+    for cid, row in claims.items():
+        if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
+            continue
+        i = int(cid.rsplit("-", 1)[1])
+        if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
+            fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
+
+
 def audit_ledger_consistency(claim_ids: set[str]) -> None:
     # The ledger coverage rule is documented in record/claims.json
     # ("registry_scope") and in SOURCE_OF_TRUTH.md: the registry controls
@@ -409,6 +442,7 @@ def audit_governance_surface() -> None:
 
 def main() -> int:
     claims, claim_ids = audit_claims()
+    audit_recent_frontier(claims)
     audit_ledger_consistency(claim_ids)
     external_ids = audit_external(claims)
     audit_graph(claims)

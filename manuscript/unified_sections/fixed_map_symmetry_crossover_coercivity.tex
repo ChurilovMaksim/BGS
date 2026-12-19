@@ -31,7 +31,7 @@ linear part.  The actual classical map is
 \]
 Thus inherited smooth classical symmetries are excluded for the frozen model,
 but \(N\)-dependent quantum commutants and Heisenberg-time cancellation are
-not.
+not (BGS-FM-001).
 
 \subsection{Odd-Pell full-symbol crossover}
 
@@ -45,7 +45,7 @@ limit with exact variance
 \]
 Here \(\eta_K\) is the scalar defined by \(M_{N_K}^K=\eta_KI\) on the
 Pell sequence, so \(|\eta_K|=1\) (canonical source:
-\texttt{mathematics/fixed\_model\_pell\_crossover.md}).
+\texttt{mathematics/fixed-map/fixed\_model\_pell\_crossover.md}).
 If \(\epsilon_K\sqrt K\to t\) for
 \(U_{\epsilon,N}=\exp(i\epsilon A_N)M_N\), then, for each fixed \(m\),
 \[
@@ -63,7 +63,7 @@ Consequently
 so CUE pair behaviour along these Pell dimensions requires
 \(|\epsilon_K|\sqrt K\to\infty\).  The frozen choice
 \(\epsilon_K=\tau N_K\) eventually satisfies this necessary condition and is
-therefore outside the proved crossover obstruction.
+therefore outside the proved crossover obstruction (BGS-FM-002).
 
 \subsection{A stronger conditional mixed-loop barrier}
 
@@ -72,6 +72,9 @@ mixed residuals
 \(\mathcal E_{2,N}(w,v)\),
 \(\mathcal E_{3,N}(w,v,v)\), and
 \(\mathcal E_{3,N}(w,w,v)\) at every fixed \(s>0\).
+The respective normalizations are \(1+M_3,1+M_4,1+M_4\),
+where \(M_j=E|s_N(w)|^j\), with \(E\) the uniform angular average.
+These hypotheses (BGS-FM-004) are not known for the physical map.
 The additional orientation gives a derivative identity for
 \(R=E(P^3\bar P)\).  Passing positivity of the limiting real moment matrix
 and using a scalar differential barrier yields
@@ -85,12 +88,79 @@ At \(s=1\) this raises the earlier lower bound from
 \(0.2161661792\ldots\).  Repeated-clock spectra show that arbitrarily many
 one-upper residual tests at one selected height do not suffice.
 
+\paragraph{Finite moment inequalities and a test at a single height.}
+Put \(Z=s_N(w)\), \(P=(Z/i-1)/2\), \(L=E|P|^2\),
+\(C=E(P^2\overline P)\), \(Q=E|P|^4\) and \(r=1/(4s^2)\).
+Bessel's inequality for \(|P|^2\) projected onto \(1,P,\overline P\)
+and Cauchy--Schwarz in the positive measure \((\operatorname{Im} Z)dP_\alpha\)
+give
+\[
+ LQ\ge L^3+2|C|^2,\qquad L+3\operatorname{Re}C\ge2L^2 .
+\]
+In the exact identity \(Q=(1+2r)L-r+g/16-2\operatorname{Re}e\),
+\(g=\mathcal E_{3,N}(w,v,v)\) and \(e=L+C-r\).
+The two normalized loop hypotheses first bound the moments and then remove
+the normalizations. Thus every subsequential limit of \(L\) lies between
+\((\sqrt{1+s^{-2}}-1)/2\) and \((\sqrt{1+3/(2s^2)}-1)/2\).
+The stronger three-orientation lower bound above leaves this upper endpoint
+unchanged.
+
+For any integer \(m\ge2\), let \(x_m>0\) solve \(\sinh x_m=mx_m\)
+and put \(s_m=mx_m\). In the \(m\)-fold \(J\)-clock with \(N=mJ\),
+cotangent multiplication gives \(s_N(w;\alpha)=\cot(-J\alpha/2-w/m)\).
+At \(s=s_m\) all residuals with exactly one upper argument vanish, but
+\[
+ \mathcal E_{3,N}(w,w,v)
+    =\frac{2(m-\sqrt{1+s_m^2})}{m^2s_m^3}<0 .
+\]
+The two-point value is the lower endpoint of the two-loop interval and is
+strictly below the CUE value. The comparison remains valid in the limit
+if the repeated roots are split by \(o(1)\) in unfolded units. It is an
+abstract spectrum, not a realization by the frozen propagator.
+
+\paragraph{Spectral transport with growing perturbation.}
+For a centered Hermitian \(A\), \(\|A\|\le C_A\), set
+\(V=e^{iaA/N}U\) and
+\[
+ v_N(T)=\left\|\frac1T\sum_{j<T}U^{-j}AU^j\right\|_{2,N},
+ \qquad
+ q_N\le\frac{|a|v_N(T)+a^2C_A^2(T-1)/N}{2\pi}.
+\]
+Here \(\|\cdot\|_{2,N}\) is the normalized Hilbert--Schmidt norm and
+\(q_N\) is the root-mean-square displacement of a matching of eigenphases
+in mean-spacing units. Along \(e^{iuaA/N}U\) the diagonal velocity can be
+computed with its instantaneous translated average. Telescoping the
+powers bounds the difference from the average at \(u=0\); integrating
+bounds the matching. If \(T\asymp\log N\) and
+\(v_N(T)=O((\log N)^{-1/2})\), the estimate permits
+\(a=o(\sqrt{\log N})\), not the fixed-strength exponent with \(a=\tau N^2\).
+This bound and the finite moment assertions are distinct parts of
+BGS-FM-003.
+
 \subsection{Sharp Fourier-line resonance coercivity}
 
 Let \(A\in SL(2,\mathbb Z)\), \(|\operatorname{tr}A|>2\), and
 \(g(x)=G(v\cdot x)\) with real nonconstant
 \(G\in H^{1+\beta}(\mathbb T)\).  For
-\(h=\{g,C_Ag\}/(4\pi)\), the selected orbit sums \(J_m\) satisfy
+\(h=\{g,C_Ag\}/(4\pi)\), define
+\(B=\operatorname{sgn}(\operatorname{tr}A)A\), \(T=\operatorname{tr} B\),
+\(D=\det(v,Bv)\) and \(w=v+Bv\).
+Let \(a_0=1,a_1=T+1\), \(a_{j+2}=T a_{j+1}-a_j\);
+with \(d_m=m\widehat G(m)\), put
+\(E_\beta=\sum_{m\ge1}m^{2\beta}|d_m|^2\) and
+\(J_m=\sum_{k\in\mathbb Z}\widehat h(A^k(mw))\).
+The recurrence and the degree-\(|D|\) pair-label covering give
+\[
+ -\frac{J_m}{\pi D}
+ =\begin{cases}
+  d_m^2-2\sum_{j\ge0}\overline{d_{a_jm}}d_{a_{j+1}m},
+            & \operatorname{tr}A>0,\\
+  |d_m|^2-2\sum_{j\ge0}\operatorname{Re}(d_{a_jm}d_{a_{j+1}m}),
+            & \operatorname{tr}A<0.
+ \end{cases}
+\]
+Weighted Cauchy--Schwarz and the triangle inequality give the bounds of
+BGS-RES-001:
 \[
  \pi|D|\kappa_\beta E_\beta
  \le \sum_{m\ge1}m^{2\beta}|J_m|
@@ -114,9 +184,17 @@ one has \(D=4\) and \(\kappa_1=1/\sqrt2\).  If
 
 This solves the all-members resonance question on a complete
 infinite-dimensional Fourier-line class, not for arbitrary analytic
-two-dimensional symbols.  An explicit local polynomial coboundary shows
-that fixed-point Taylor jets alone cannot close that remaining global
-cohomological problem.
+two-dimensional symbols. In eigen-coordinates \(u,z\) with eigenvalues
+\(\lambda,\lambda^{-1}\), the quartic
+\(G=(u^2-z^2+a uz)^2+u^2z^2\), \(a^2=(\lambda^2+\lambda^{-2})/2\),
+exhibits the local obstruction to a jet-only criterion (BGS-RES-002).
+The only possibly resonant degree-six monomial in its bracket with the
+pullback is \(u^3z^3\), whose coefficient is zero; the \(u^6\) coefficient
+\(8a(\lambda^2-\lambda^4)\) is nonzero. Division by
+\(1-\lambda^{r-s}\) on the other monomials \(u^rz^s\) gives a genuine
+local polynomial coboundary. This polynomial is not a periodic observable;
+the example shows why fixed-point Taylor jets by themselves do not
+establish the remaining global cohomological result.
 
 \subsection{Remaining obligation}
 

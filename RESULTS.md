@@ -1,21 +1,21 @@
 # BGS programme: what was achieved
 
-*Generated from [`record/claims.json`](record/claims.json) (registry updated 2026-12-10) and [`record/results_spec.json`](record/results_spec.json) by `computations/maintenance/render_results.py`. Do not edit by hand. This page is a summary for navigation. The registry decides every status; see [SOURCE_OF_TRUTH.md](SOURCE_OF_TRUTH.md).*
+*Generated from [`record/claims.json`](record/claims.json) (registry updated 2026-12-19) and [`record/results_spec.json`](record/results_spec.json) by `computations/maintenance/render_results.py`. Do not edit by hand. This page is a summary for navigation. The registry decides every status; see [SOURCE_OF_TRUTH.md](SOURCE_OF_TRUTH.md).*
 
 ## In one paragraph
 
-This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 1016 precisely scoped claims. 924 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
+This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 1027 precisely scoped claims. 935 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
 
 ## Status at a glance
 
 | Registered state | Claims | Meaning |
 |---|---:|---|
-| proved | 924 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
+| proved | 935 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
 | verification-pending | 24 | Argument or computation exists; an independent check is outstanding |
 | conditional | 25 | Proved implication from stated hypotheses that are themselves open |
 | open | 42 | Conjecture, hypothesis or programme obligation without a proof |
 | refuted | 1 | Shown false as stated |
-| **total** | **1016** | |
+| **total** | **1027** | |
 
 458 non-open claims link Lean 4 files, out of 466 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
@@ -207,6 +207,17 @@ The canonical physical-clock diagonal is four. Reverse-coordinate returns vanish
 | `BGS-TRACE-950` | **proved** | Native Heisenberg coherent joining and one-coordinate diagonal criterion | — | [physical_native_native_coherent_joining.md](mathematics/fixed-map/physical_native_native_coherent_joining.md) |
 | `BGS-TRACE-951` | **proved** | Pointwise suppression of low-defect native Weyl echo histories | — | [physical_native_low_defect_weyl_echo.md](mathematics/fixed-map/physical_native_low_defect_weyl_echo.md) |
 | `BGS-TRACE-952` | **proved** | Top-clock native Weyl echo bulk suppression and endpoint identity | — | [physical_native_upper_echo_endpoint.md](mathematics/fixed-map/physical_native_upper_echo_endpoint.md) |
+| `BGS-TRACE-953` | **proved** | Blockwise large-wrap diversity of the native Heisenberg Weyl transfer | — | [physical_native_large_wrap_diversity.md](mathematics/fixed-map/physical_native_large_wrap_diversity.md) |
+| `BGS-TRACE-954` | **proved** | Signed suppression of native large wraps with a trackable center graph | — | [physical_native_native_wrap_graph_tracking.md](mathematics/fixed-map/physical_native_native_wrap_graph_tracking.md) |
+| `BGS-TRACE-955` | **proved** | Native two-step Weyl phase detects physical center mismatch | — | [physical_native_weyl_local_center_phase.md](mathematics/fixed-map/physical_native_weyl_local_center_phase.md) |
+| `BGS-TRACE-956` | **proved** | Native tracked two-wrap Weyl saddle and nonzero Planck annulus | — | [physical_native_tracked_weyl_stationary.md](mathematics/fixed-map/physical_native_tracked_weyl_stationary.md) |
+| `BGS-TRACE-957` | **proved** | Native longer chord Jacobian factorization and classical angular law | — | [physical_native_long_chord_angle_law.md](mathematics/fixed-map/physical_native_long_chord_angle_law.md) |
+| `BGS-TRACE-958` | **proved** | Exact signed Gaussian frame gluing at polynomial times with smooth native chord tags | — | [physical_native_center_frame_gluing.md](mathematics/fixed-map/physical_native_center_frame_gluing.md) |
+| `BGS-TRACE-959` | **proved** | Native Gaussian-frame periodic encounter Boolean union has canonical value four | — | [physical_native_frame_encounter_union.md](mathematics/fixed-map/physical_native_frame_encounter_union.md) |
+| `BGS-TRACE-960` | **proved** | Compatible-fibre bridge from native Gaussian frame roots to W6 | — | [physical_native_frame_winding_bridge.md](mathematics/fixed-map/physical_native_frame_winding_bridge.md) |
+| `BGS-TRACE-961` | **proved** | Native signed disjoint frame-arc cycle contraction and maximality cancellation | — | [physical_native_frame_arc_cycle.md](mathematics/fixed-map/physical_native_frame_arc_cycle.md) |
+| `BGS-TRACE-962` | **proved** | Native short-log high marker moments and complete sparse endpoint trace deletion | — | [physical_native_log_high_marker.md](mathematics/fixed-map/physical_native_log_high_marker.md) |
+| `BGS-TRACE-963` | **proved** | Native signed one-shore overlap of two long frame arcs | — | [physical_native_frame_short_overlap.md](mathematics/fixed-map/physical_native_frame_short_overlap.md) |
 
 ### Post-Phase VIII (24 November): fixed-map BGS-F continuation
 
