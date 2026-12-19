@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "8a14b8a07696b0b5075832e9e2c82e3254241f32",
+  "source_blob_sha": "b1166a82fe2f6fde69e3e16471d7c932fd220cd6",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -32263,6 +32263,426 @@
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_bare_canonical_complement_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-900",
+      "title": "Literal raw Gaussian position channel dissipation",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The exact raw Gaussian position-difference channel has sublinear relaxation at the fixed literal strength. Hard Fourier-chord compression approaches a smooth classical mixing operator after distinct branch cancellation; soft aperture losses then give a power-rate contraction on traceless states. A single contiguous raw marked trace tends to one, not an orbital coefficient identity or unmarked form factor.",
+      "evidence": [
+        "evidence/research/native_raw_gaussian_channel/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_raw_gaussian_channel_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-901",
+      "title": "Full literal raw Gaussian encounter union",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "All raw relative-origin two-mark products have uniform stretched-exponential signed suppression, while high-order Boolean terms are summable absolutely by edge-disjoint spanning forests. The entire bounded raw position-Gaussian union contributes four in the canonical band, with all distinct coordinate cycles vanishing within it. This is separate from the orbital union and leaves the exact raw complement open.",
+      "evidence": [
+        "evidence/research/native_raw_boolean_encounter_union/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_raw_boolean_encounter_union_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-902",
+      "title": "Sparse carrying and dressed torsion in the true orbital complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The full rerooted sparse carry sector has zero signed canonical contribution after subtracting the natural long-encounter mark. A smaller tube about nonzero polynomial-order torsion has termwise negligible absolute mass. Distinct radii and signed versus absolute scopes are kept separate; the surviving dense nonradical complement is open.",
+      "evidence": [
+        "evidence/research/native_sparse_torsion_complement/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_sparse_torsion_complement_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-903",
+      "title": "Large native relink compensations retained inside the orbital complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The established extensive and growing-order exact rooted relink compensations lie in the actual natural phase-space or position-only long-encounter complements up to exponentially small changes. This proves opposing selected large signed masses inside the complement, not its net or a new estimate on a raw coordinate mark.",
+      "evidence": [
+        "evidence/research/native_relink_compensation_complement/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_relink_compensation_complement_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-904",
+      "title": "Literal raw Boolean complement localized at almost-Planck periodic tubes",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The exact raw Boolean complement survives bilateral cover stationary localization with error exp(-c log squared N), at N^-1/2 log squared N aperture, via exact analytic amplitudes, Gevrey high clusters and finite Boolean degree estimates. No identification of raw versus orbital weights or signed size of the complementary periodic tubes follows.",
+      "evidence": [
+        "evidence/research/native_masked_complement_low_cover/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_masked_complement_low_cover_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-905",
+      "title": "Wider literal raw encounter union removes a complementary slice",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The exact full Boolean raw position-Gaussian union still contributes four for the wider free gap up to m loglog N/(12 log N). The difference from the critical near-full union is a bounded nonnegative multiplier within the original raw complement with vanishing signed normalized contribution. All claims concern raw smooth marks, not the remaining raw complement or an orbital coefficient identity.",
+      "evidence": [
+        "evidence/research/native_wider_raw_complement/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_wider_raw_complement_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-906",
+      "title": "Full literal raw encounter union on a sublinear interval",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For any fixed positive Gaussian strength the exact literal raw Boolean union already tends to the same canonical marked four with only floor(N^.99) observed dates. Low products use conditional multi-strand suppression; high terms use coherent unused arcs and dense-bin graph elimination. This is a raw smooth mask, not the remaining canonical sign.",
+      "evidence": [
+        "evidence/research/native_short_raw_boolean/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_short_raw_boolean_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-907",
+      "title": "Determinant barrier to rare-kick zero-atom extraction",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For sparse random momentum kick channels, exact determinant controls the geometric mean of centered singular values. A dimension-times-operator-norm or trace-norm upper bound divided by the zero-kick atom cannot improve the trivial unmarked trace bound when the accumulated squared noise probabilities vanish. This does not exclude signed scalar trace cancellation.",
+      "evidence": [
+        "evidence/research/native_rare_noise_norm_barrier/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_rare_noise_norm_barrier_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-908",
+      "title": "Large opposite relinks in the surviving dense nonradical region",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Actual prior opposite free-timing and growing-order relink subtotals survive the smooth mark, rerooted sparse and low templates, and dressed nonidentity torsion removals. Stronger source concentration and deterministic schedules put the growing selected pieces in the same typical high carry band for every alignment; no signed estimate of the full survivor follows.",
+      "evidence": [
+        "evidence/research/native_dense_survivor_relink/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_dense_survivor_relink_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-909",
+      "title": "Sublinear raw Boolean complement localized in true cover tubes",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For any fixed positive Gaussian strength, the sublinear literal raw Boolean complement admits joint periodic cover localization at N^-0.45. Coherent degree-threshold elimination with fixed boundary buffers treats weak as well as strong fixed marks. This does not obtain near-Planck-log resolution for the short mark or evaluate its signed remainder.",
+      "evidence": [
+        "evidence/research/native_short_raw_masked_cover/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_short_raw_masked_cover_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-910",
+      "title": "Four winding colours of the natural long-encounter complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The natural phase-space and q-only marks give identity in the exact winding-colour Gram matrix and four times identity in compatible-fibre trace coordinates. The cross-colour complementary canonical score is the actual four-fibre defect, also after specified difference-colour sparse and torsion removals. No sign or asymptotic size of that defect is asserted.",
+      "evidence": [
+        "evidence/research/native_colour_resolved_complement/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_colour_resolved_complement_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-911",
+      "title": "Exact four-fibre contrasts in the physical canonical clock window",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Every nonzero rational zero-sum contrast of the four physical canonical energies is transcendental on N=41^n at the literal coupling. Rigorous finite signs of the pin-minus-mean are negative, negative, positive at the first three levels. No limiting real sign or quantitative plateau separation is proved.",
+      "evidence": [
+        "evidence/research/native_compact_contrast/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_compact_contrast_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-912",
+      "title": "Stable-section cancellations across separated encounter charts",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "In each ordered winding pair the retained separated-chart bulk has vanishing normalized signed mass. The omitted positive mass is small relative only to that same chart, and its signed value is not controlled. Long matched-arc covers beyond the logarithmic threshold are rare in the full positive survivor law.",
+      "evidence": [
+        "evidence/research/native_stable_packing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_stable_packing_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-913",
+      "title": "Negligible absolute coefficient mass near the exposed coupling edge",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "A fixed strip supporting the maximal-clock exposed coupling frequencies has coefficient mass smaller than exp(-A N log N) for any fixed A. The bulk still has a nonzero derivative and literal transcendental value for a fixed rational contrast. No full real sign or size is established.",
+      "evidence": [
+        "evidence/research/native_exposed_strip/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_exposed_strip_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-914",
+      "title": "Typical complete short-clock covers and exact matching quotient",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Below the logarithmic threshold the positive survivor typically has complete true two-length relink covers in all sixteen ordered winding pairs. Hall-flow factorials give an exact labeled quotient, and entropy prevents independent phase turns at every port. This does not estimate signed survivor mass.",
+      "evidence": [
+        "evidence/research/native_short_clock_hall/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_short_clock_hall_exact.py"
       ],
       "formalization": [],
       "receipt_counts": {

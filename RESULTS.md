@@ -4,18 +4,18 @@
 
 ## In one paragraph
 
-This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 963 precisely scoped claims. 871 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
+This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 978 precisely scoped claims. 886 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
 
 ## Status at a glance
 
 | Registered state | Claims | Meaning |
 |---|---:|---|
-| proved | 871 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
+| proved | 886 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
 | verification-pending | 24 | Argument or computation exists; an independent check is outstanding |
 | conditional | 25 | Proved implication from stated hypotheses that are themselves open |
 | open | 42 | Conjecture, hypothesis or programme obligation without a proof |
 | refuted | 1 | Shown false as stated |
-| **total** | **963** | |
+| **total** | **978** | |
 
 458 non-open claims link Lean 4 files, out of 466 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
@@ -154,6 +154,21 @@ The canonical physical-clock diagonal is four. Reverse-coordinate returns vanish
 | `BGS-TRACE-897` | **proved** | Natural long-encounter union in the canonical signed sum | — | [physical_native_canonical_long_encounter.md](mathematics/fixed-map/physical_native_canonical_long_encounter.md) |
 | `BGS-TRACE-898` | **proved** | Natural position-only critical contact and its canonical marked union | — | [physical_native_native_q_critical_union.md](mathematics/fixed-map/physical_native_native_q_critical_union.md) |
 | `BGS-TRACE-899` | **proved** | Exact bare canonical complement contrast on the fixed 41 tower | — | [physical_native_bare_canonical_complement.md](mathematics/fixed-map/physical_native_bare_canonical_complement.md) |
+| `BGS-TRACE-900` | **proved** | Literal raw Gaussian position channel dissipation | — | [physical_native_raw_gaussian_channel.md](mathematics/fixed-map/physical_native_raw_gaussian_channel.md) |
+| `BGS-TRACE-901` | **proved** | Full literal raw Gaussian encounter union | — | [physical_native_raw_boolean_encounter_union.md](mathematics/fixed-map/physical_native_raw_boolean_encounter_union.md) |
+| `BGS-TRACE-902` | **proved** | Sparse carrying and dressed torsion in the true orbital complement | — | [physical_native_sparse_torsion_complement.md](mathematics/fixed-map/physical_native_sparse_torsion_complement.md) |
+| `BGS-TRACE-903` | **proved** | Large native relink compensations retained inside the orbital complement | — | [physical_native_relink_compensation_complement.md](mathematics/fixed-map/physical_native_relink_compensation_complement.md) |
+| `BGS-TRACE-904` | **proved** | Literal raw Boolean complement localized at almost-Planck periodic tubes | — | [physical_native_masked_complement_low_cover.md](mathematics/fixed-map/physical_native_masked_complement_low_cover.md) |
+| `BGS-TRACE-905` | **proved** | Wider literal raw encounter union removes a complementary slice | — | [physical_native_wider_raw_complement.md](mathematics/fixed-map/physical_native_wider_raw_complement.md) |
+| `BGS-TRACE-906` | **proved** | Full literal raw encounter union on a sublinear interval | — | [physical_native_short_raw_boolean.md](mathematics/fixed-map/physical_native_short_raw_boolean.md) |
+| `BGS-TRACE-907` | **proved** | Determinant barrier to rare-kick zero-atom extraction | — | [physical_native_rare_noise_norm_barrier.md](mathematics/fixed-map/physical_native_rare_noise_norm_barrier.md) |
+| `BGS-TRACE-908` | **proved** | Large opposite relinks in the surviving dense nonradical region | — | [physical_native_dense_survivor_relink.md](mathematics/fixed-map/physical_native_dense_survivor_relink.md) |
+| `BGS-TRACE-909` | **proved** | Sublinear raw Boolean complement localized in true cover tubes | — | [physical_native_short_raw_masked_cover.md](mathematics/fixed-map/physical_native_short_raw_masked_cover.md) |
+| `BGS-TRACE-910` | **proved** | Four winding colours of the natural long-encounter complement | — | [physical_native_colour_resolved_complement.md](mathematics/fixed-map/physical_native_colour_resolved_complement.md) |
+| `BGS-TRACE-911` | **proved** | Exact four-fibre contrasts in the physical canonical clock window | — | [physical_native_compact_contrast.md](mathematics/fixed-map/physical_native_compact_contrast.md) |
+| `BGS-TRACE-912` | **proved** | Stable-section cancellations across separated encounter charts | — | [physical_native_stable_packing.md](mathematics/fixed-map/physical_native_stable_packing.md) |
+| `BGS-TRACE-913` | **proved** | Negligible absolute coefficient mass near the exposed coupling edge | — | [physical_native_exposed_strip.md](mathematics/fixed-map/physical_native_exposed_strip.md) |
+| `BGS-TRACE-914` | **proved** | Typical complete short-clock covers and exact matching quotient | — | [physical_native_short_clock_hall.md](mathematics/fixed-map/physical_native_short_clock_hall.md) |
 
 ### Post-Phase VIII (24 November): fixed-map BGS-F continuation
 
