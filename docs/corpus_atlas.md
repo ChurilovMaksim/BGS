@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1170 maintained proof notes; 10 topic views; 914 core claim IDs.**
+**1171 maintained proof notes; 10 topic views; 915 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 822 |
+| proved | 823 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 968 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 969 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -842,6 +842,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Cycle thresholds for Gaussian-windowed permutation phases](../mathematics/fixed-map/physical_native_transverse_permutation_cycle_phases.md) | Consult proof and full ledger |
 | [Incomplete action turns at actual stable walls of the directed triangle](../mathematics/fixed-map/physical_native_triangle_movable_wall.md) | `BGS-TRACE-607` (proved) |
 | [Uniform classical Fourier dispersion from the true contracting leaves](../mathematics/fixed-map/physical_native_true_contracting_leaf_weyl_dispersion.md) | `BGS-TRACE-844` (proved) |
+| [Large off-chord feedback for two near-full physical cavities](../mathematics/fixed-map/physical_native_two_cavity_off_chord_feedback.md) | `BGS-TRACE-851` (proved) |
 | [Two short-lag encounters under true physical volume: a uniform fourth-power bound](../mathematics/fixed-map/physical_native_two_encounter_gibbs_bound.md) | `BGS-TRACE-593` (proved) |
 | [The two genuine Dirichlet angles decorrelate on long clock windows](../mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md) | `BGS-TRACE-531` (proved) |
 | [A physical two-generator adjoint gap with sharp logarithmic crossover](../mathematics/fixed-map/physical_native_two_generator_gap.md) | `BGS-TRACE-682` (proved) |

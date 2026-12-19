@@ -291,6 +291,8 @@ The [exact three-strip return](mathematics/fixed-map/physical_native_port_clock_
 
 The [physical-clock occupation theorem](mathematics/fixed-map/physical_native_port_occupation_compensation.md) shows that exponential equal-edge terms cancel to a bounded remainder inside the same-occupation sector, after coherent summation of the hidden histories. Auxiliary port-phase averaging is an exact algebraic tool for that sector, not dephasing of the original total. The distinct-occupation signed contribution and the constant-order limit are open.
 
+The [two-cavity feedback estimate](mathematics/fixed-map/physical_native_two_cavity_off_chord_feedback.md) shows that returns through other position offsets cannot be dropped even after subtracting the native stationary eigenbasis diagonal and excluding a growing window of offsets. Its positive radial norm does not determine the alternating signed strip interaction. The exterior quadratic strip coefficient retains exactly the full canonical comparison, up to a vanishing error.
+
 The [true physical phase response](mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) isolates the signed linear term and proves opposite exponentially large corrections on two shrinking raw-action windows. The unmasked derivative and signed canonical limit are not evaluated.
 
 The [uncorrected physical orbit sum](mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) now has a unitary comparison from finite classical past. It transfers weak local laws and normalized single traces; the full-band removal error is quantitatively smaller than the available absolute envelope, but has not been shown to vanish for the original spectrum.
