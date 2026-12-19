@@ -57,8 +57,36 @@ Haar-CUE moment is only a reference statement. The exact CUE covariance
  =\delta_{mn}\min(m,N)^2+2(N-\max(m,n))_+
  -(N-m-n)_+-(N-|m-n|)_+.
 \]
-Gaussian trace moment identities are used only in their weighted-degree
-stable range.
+For the covariance formula let $m\ge n$ and $F_k=(N-k)_+$.
+The CUE projection is onto the Fourier labels $0,\ldots,N-1$; a
+chain of partial sums contributes the number of labels in the overlap
+of its shifted copies. Group the ordered cumulant partitions of the
+four labelled frequencies $m,-m,n,-n$ by block count. The four totals are
+\[
+ \begin{aligned}
+ F_0,\qquad &-F_0-2F_m-2F_n-F_{m+n}-F_{m-n},\\
+ &6F_m+2F_n+4F_{m+n},\qquad -2F_m-4F_{m+n}.
+ \end{aligned}
+\]
+Their sum is the fourth cumulant. The cross pairing adds
+$\delta_{mn}\min(m,N)^2$. Keeping the four labels distinct also covers
+$m=n$; Gaussian trace moments are otherwise used only in their stable
+weighted-degree range.
+
+For the deterministic parameter, differentiating the $m$ factors of
+$U_N$ and cycling them under the trace gives
+\[
+ \begin{aligned}
+ p_m'(t)&=imN\operatorname{Tr}(A_N U_N(t)^m),\\
+ J_{N,w}'(t)&=-\frac2N\sum_{m\ge1}m w(m/N)\,
+    \operatorname{Im}\bigl(\operatorname{Tr}(A_N U_N(t)^m)
+                          \overline{p_m(t)}\bigr).
+ \end{aligned}
+\]
+Each of the two trace factors is $O(N)$ and the weighted sum of clocks
+is $O_w(N^2)$, giving the crude Lipschitz bound $O_w(N^3|t-t'|)$ for
+$J_{N,w}(t)-J_{N,w}(t')$. Neither this derivative nor the Haar covariance
+gives the missing sixth moment of the deterministic family (BGS-CUE-002).
 
 \subsection{Equal-edge multiplicities and their limited cancellation}
 For a rooted closed word let $\nu_{ab}$ be its directed edge counts,
@@ -149,8 +177,28 @@ where $P=d^{-1}\sum_{j=0}^{d-1}\operatorname{Ad}(M_p)^j$.
 For $\Sigma_p=d\|PA_p\|_p^2$, the principal harmonic contributes
 $81/200$ at odd $d$ and $81/100$ at even $d$, with an explicit bounded
 nonnegative remainder. This is initial spectral response, not a
-nonperturbative physical trace estimate. FM-033's stronger all-label Weyl
-overlap is separately conditional on its named quantitative analytic inputs.
+nonperturbative physical trace estimate (BGS-FM-032).
+
+The stronger one-kick estimate (BGS-FM-033) uses the centered
+$\ell^\infty$ label radius $\rho_N(v)$ and the raw finite Weyl operators
+$T_N(v)$. Put $Q_N=e^{i\tau NA_N}$ and write $\operatorname{tr}_N$
+for the normalized trace. Conditional on the quantitative coincidence
+sublevel, Egorov intertwining and tested-symbol trace estimates of
+the source, for all sufficiently large odd $N$ and $v\ne0$ it gives
+\[
+ |\operatorname{tr}_N(T_N(w)^*Q_N T_N(v)Q_N^*)|
+      \le\min\{1,C_\tau\rho_N(v)^{-1/65}\}.
+\]
+For sufficiently large primes $p$, put $d_p=\operatorname{ord}_p(S)$
+and $F_p(v)=\operatorname{tr}_p(Q_p^*T_p(v)Q_pT_p(v)^*)$. Under the
+same hypotheses,
+\[
+ \sup_{v\ne0}\frac1{d_p}\sum_{j=0}^{d_p-1}|F_p(S^jv)|
+       \le C_\tau d_p^{-1/65}\le C'_\tau(\log p)^{-1/65}.
+\]
+The bound does not require split primes. The orbit transports the
+probes by the bare cat; it is not a time average of the kicked
+propagator or a trace estimate at Heisenberg time.
 
 TRACE-084 is a sufficient mesoscopic number-variance route for deleting a
 chosen resonant sector. TRACE-085 proves it is not necessary: the root lift

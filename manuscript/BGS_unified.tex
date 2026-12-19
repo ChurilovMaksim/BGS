@@ -23,7 +23,9 @@
 \newcommand{\Fp}{\mathbf F_p}\newcommand{\Q}{\mathbf Q}\newcommand{\Z}{\mathbf Z}\newcommand{\Res}{\operatorname{Res}}\newcommand{\Norm}{\operatorname{N}}\newcommand{\Var}{\operatorname{Var}}\newcommand{\Disc}{\operatorname{Disc}}\newcommand{\ord}{\operatorname{ord}}
 \numberwithin{equation}{section}
 \title{\textbf{Quantum Chaos and Arithmetic Maps:}\\Exact Results and the Open BGS Frontier\\[1ex]\large A continuing research monograph on return laws,\\resonance, spectral reductions, and related mathematics}
-\author{Maksim Churilov\thanks{GPT 6 and Muse Spark 1.3 were used for repository work, verification, and code implementation.}\\\small BGS research programme}\date{Research manuscript --- revised 5 November 2026}
+\author{Maksim Churilov\thanks{GPT 6 and Muse Spark 1.3 were used for repository work, verification, and code implementation.}\\\small BGS research programme}\date{Research manuscript --- 19 December 2026}
+\providecommand{\BgsSource}[2]{\href{https://github.com/ChurilovMaksim/BGS/blob/main/#1}{#2}}
+\input{registry_snapshot.tex}
 \begin{document}
 \input{front_matter.tex}
 \input{notation.tex}
@@ -183,11 +185,20 @@
 \part*{Lines I--N and the conditional gas theorem}
 \addcontentsline{toc}{part}{Lines I--N and the conditional gas theorem}
 \input{unified_sections/lines_I_N_gas_theorem.tex}
+\part*{December synthesis --- Exact sectors and the missing signed term}
+\addcontentsline{toc}{part}{December synthesis --- Exact sectors and the missing signed term}
+\input{unified_sections/december_synthesis.tex}
 \part*{Chapter 15 --- Conclusion and outlook}
 \addcontentsline{toc}{part}{Chapter 15 --- Conclusion and outlook}
 % Pass 3 (DRAFT wiring): conclusion/outlook chapter; prose only, no new results.
 \input{unified_sections/ch15_conclusion.tex}
+\part*{Technical supplements --- Reconciled results and proofs}
+\addcontentsline{toc}{part}{Technical supplements --- Reconciled results and proofs}
+\input{unified_sections/editorial_earlier_parallel.tex}
+\input{unified_sections/editorial_fixed_map_early.tex}
+\input{unified_sections/editorial_fixed_map_late.tex}
 \input{appendix_a_claim_index.tex}
+\input{appendix_c_scope_concordance.tex}
 \input{supplement_verbatim.tex}
 \input{unified_bibliography.tex}
 \end{document}

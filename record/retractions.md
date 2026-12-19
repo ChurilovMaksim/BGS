@@ -244,3 +244,20 @@ most 72 exceptional occupied sites. The first-order error is below
 replay. The finite void margins and the separate post-Heisenberg tests
 are unchanged. The claim that the true first signed trace is exactly
 zero is withdrawn.
+
+## ERR-069 — Line B finite Bohr mean, 19 December 2026
+
+An old summary of BGS-TRACE-163 asserted the exact finite identity $B_m=2m$
+through $m=8$. In [the original trace calculation, §6](../mathematics/fixed-map/derandomized_fixed_kick/phase1_trace_formula.md),
+the Bohr integral instead groups all points of equal action. The case $m=1$
+already has a single supported point of unit weight and gives $B_1=1$.
+Under the non-degeneracy condition the equal-action classes are dihedral
+orbits; weighting their actual sizes gives $B_m^{\rm sym}$, not an
+unweighted orbit size of $2m$. Nontrivial stabilizers account for the deficit.
+At $m=6$ the original source records two exact non-dihedral torsion clusters.
+At $m=4$, the phase-1 table reports numerical separation for single actions
+on the support. The phase-2 table (§C5) lists collisions of pair sums
+$\mathrm{ND}^{(2)}$, not collisions of individual actions; §C6 abbreviates
+this distinction. The separate single-mode Line D collision is also not a
+certificate for the Line B kick. These corrections preserve the trace
+formula, the conditional stabilizer estimate and the open general question.

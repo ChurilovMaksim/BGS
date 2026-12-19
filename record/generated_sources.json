@@ -1,6 +1,6 @@
 {
   "schema": "bgs-generated-sources-v1",
-  "updated": "2026-10-28",
+  "updated": "2026-12-19",
   "rules": [
     {
       "generated": [
@@ -45,6 +45,33 @@
         "record/claims.json",
         "record/mathematics_topics.json",
         "mathematics/"
+      ]
+    },
+    {
+      "generated": [
+        "manuscript/appendix_a_claim_index.tex"
+      ],
+      "producer": "computations/maintenance/render_appendix_a.py",
+      "mode": "deterministic prose-locator appendix with inclusive TRACE ranges; --check is fail-closed",
+      "authoritative_sources": [
+        "record/claims.json",
+        "manuscript/BGS_unified.tex",
+        "record/manuscript_semantic_locators.json"
+      ]
+    },
+    {
+      "generated": [
+        "manuscript/registry_snapshot.tex",
+        "manuscript/appendix_c_scope_concordance.tex",
+        "record/manuscript_coverage.json"
+      ],
+      "producer": "computations/maintenance/render_manuscript_scope.py",
+      "mode": "deterministic snapshot counts, claim scope and primary proof source concordance, and machine-readable coverage; --check is fail-closed",
+      "authoritative_sources": [
+        "record/claims.json",
+        "record/mathematics_topics.json",
+        "manuscript/BGS_unified.tex",
+        "record/manuscript_semantic_locators.json"
       ]
     }
   ],

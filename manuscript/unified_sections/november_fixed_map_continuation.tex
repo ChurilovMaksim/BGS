@@ -31,6 +31,47 @@ the remaining task on this route is
 The right-hand side is strictly negative. Neither pointwise unsigned
 estimates nor exact short-history orthogonality evaluate this sum.
 
+\paragraph{Sparse observation histories and the common trace.}
+In the supplementary history result (BGS-TRACE-357,
+verification pending), take odd \(L\ge3\), \(L^2\mid N\),
+and the \(D=L^2\) equal-rank character projections of the exact
+Weyl torsion group. Observe their \(U_N\)-translates on a grid
+of spacing \(d_L=16+\lceil\log L/\log5\rceil\), in \(s\)
+blocks of \(q\) observations with
+\((sq-1)d_L\le\lfloor c\log\log\log N\rfloor\) for \(c>0\)
+sufficiently small. For a history \(\gamma\), let
+\(C^{[b]}_\gamma\) be the ordered product in block \(b\),
+let \(H=D^q\), and let
+\(\epsilon_N=\exp[-(\log N)^{3/4}]\). The same-block Hilbert--Schmidt
+Gram matrix has entries
+\(H^{-1}{\bf1}_{\gamma=\delta}+O(\epsilon_N)\), and a
+cross-block entry is \(H^{-2}+O(\epsilon_N)\), in normalized trace.
+Character expansion reduces this to cancellation of palindromic
+Weyl words or to a nonidentity estimate from the last surviving
+translated label. Centering the histories and averaging the
+copies by Bessel's inequality gives, for \(Z\) commuting with \(U_N\),
+\[
+ H\sum_\gamma
+ \left|\operatorname{tr}_N(C_\gamma^* Z)
+                 -H^{-1}\operatorname{tr}_N Z\right|^2
+ \le \frac{1+O(sH^2\epsilon_N)}{s}\,\|Z\|_{2,N}^2,
+ \qquad
+ \|Z\|_{2,N}^2=\operatorname{tr}_N(Z^*Z).
+\]
+For fixed \(L\), slowly growing \(q,s\) also give convergence in
+average total variation to the uniform history law in any
+eigenbasis. The all-odd-\(N\) variant uses separated Weyl labels
+rather than the equal-rank projections. Taking \(Z=U_N^{-m}\) is
+legitimate at every integer \(m\), but leaves
+\(\operatorname{tr}_N(U_N^m)\) as the common scalar. Its centered
+error summed in the original Heisenberg band is \(O(N/s)\), not
+\(o(1)\). A cyclic shift of independent tensor factors satisfies
+the short-history Gram identities exactly while returning to the
+identity at predictable times. It is an auxiliary unitary, not
+a counterexample for the literal fixed map. See the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/archive_continuation/histories/README.md}
+{maintained proof and finite checks}.
+
 \paragraph{Finite and arithmetic controls.}
 The finite band-two comparison at \(h_{207}\) has a strengthened lower
 bound \(0.024484\) (BGS-TRACE-362). A different finite certificate at

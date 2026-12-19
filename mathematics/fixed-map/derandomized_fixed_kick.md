@@ -38,20 +38,20 @@ Each section below names the statement and its status and points to the proof. W
 
 ## Claims
 
-### <a id="claim-163"></a>BGS-TRACE-163: trace formula, orbit form, kernel structure; 2m law at m ≤ 8 (proved; finite m)
+### <a id="claim-163"></a>BGS-TRACE-163: trace formula, orbit form, kernel structure and exact Bohr grouping (proved; fixed m)
 - **Theorem 1.** For odd N with gcd(N, D_m) = 1:
   Tr(K_ηM)^m = Tr M^m · Σ_{n∈Z^m} Φ̂(n) e(Q(n)/N) e(−ν_N y′_m Nm(α_n)/g′_m),
   where ν_N = N⁻¹ mod g′_m and α_n = Σ n_jλ^j. Hence Tr U^m/Tr M^m = Z_m(ν_N; η) + O(1/N).
 - **Theorem 2.** The N-average equals the ν-average F_m(η).
 - **Theorem 3 / Prop R.** Orbit form over G, with |k_ν|² ∈ {0, |V[4]|/D}.
-- B_m = 2m holds for m ≤ 8. At m = 6 the two torsion coincidences are treated exactly. The distinctness of the S-classes is certified by an exact cyclotomic class computation.
+- The Bohr average groups exactly by equal action (phase 1, §6, first display). Already m=1 has a single supported point of unit weight and B_1=1, not 2. Under ND_m the value is B_m^sym; short orbits and reflection stabilizers can make it strictly smaller than 2m (ERR-069).
 - Pointwise self-averaging in a single N is **false**.
 - Proof: `phase1_trace_formula.md` §2–§7 (symmetry class §7). Lean: H_mX_m = D_mI and tables only (`Bgs.LineB.Derand`).
 
 ### <a id="claim-164"></a>BGS-TRACE-164: 2m law for general m (conditional on ND_m)
 - **Theorem 4.** Under ND_m, 0 ≤ 2m − B_m ≤ 224m²D_m^{−1/2}.
 - **Theorem 5.** At η = τN, the N-average over an explicit window performs the η-average. With τ = 10⁻⁸⁰ and crude constants, the window is non-empty only for m ≤ 6.
-- ND_m is checked exactly for m ≤ 8 and by float clustering at m = 9.
+- Phase 1, §6 reports numerical action clustering through m=9 (except m=6, where two non-dihedral torsion clusters are exact). The absolute numerical values in that table are finite comparisons, not a proof of ND_m for other times.
 - Proof: `phase1_trace_formula.md` §6, §8.
 
 ### <a id="claim-165"></a>BGS-TRACE-165: Prop K, Lemma S + Addendum, Lemma F, Theorem D (proved)
@@ -159,6 +159,7 @@ C_η is not explicit, and uniformity in η is not claimed.
 ### <a id="claim-180"></a>BGS-TRACE-180: fixed-η CLT (open)
 - *Line E annotation (2026-10-30; state unchanged, open):* at η ≈ 2 the ν-law has atoms of mass 1/φ(2h) carrying |Z|² ≈ Λ^{2m} (BGS-TRACE-190, 192), so the moment form (M4 → 2, normalisation by √F) fails numerically there; convergence in law of Z/√(bulk variance) is not contradicted.
 ### <a id="claim-181"></a>BGS-TRACE-181: ND for composite h_m and even m (open)
+- Phase 1, §6 documents exact torsion collisions at m=6 and a numerical supported-class check at m=4. The m=4 collisions tabulated in phase 2, §C5 concern pairs of actions, not individual actions; §C6 abbreviates that distinction. The distinct single-mode K={1} example of Line D also does not settle the actual Line B action classes. No unconditional m=4 verdict is used here.
 ### <a id="claim-182"></a>BGS-TRACE-182: the (11, 2) outlier (open; torsion attribution withdrawn)
 - *Line E annotation (2026-10-30; state unchanged, open):* numerically identified with the N ≡ ±196 (mod h_m) resonance (BGS-TRACE-192: 3.522 of F/2m = 5.562). Rigorously, F_11(2)/2m ≥ 3.5221 from the residues ±196 alone (≥ 3.5227 including ±4; BGS-TRACE-195, computer-assisted), and the ±196 contribution obeys the exact 49-state law (BGS-TRACE-194), so the outlier is not a numerical artefact. The claim stays open because the residual F/2m ≈ 2.04 at (11, 2), the part not carried by ±196, is not rigorously controlled.
 

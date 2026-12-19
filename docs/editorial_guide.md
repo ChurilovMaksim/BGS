@@ -14,6 +14,19 @@ This page is a **navigation and presentation guide**, not a theorem statement or
 
 [The full manuscript](../manuscript/README.md) is a living, comprehensive history of work and mathematical development. Its breadth is intentional. [Focused publication scopes](../papers/README.md) represent potential articles whose final contents, novelty and referee clearance are evaluated separately. Changes to expository text must never silently change a source theorem, a claim status, the recorded hypotheses or an immutable execution receipt.
 
+## Full-manuscript reconciliation
+
+The [generated coverage map](../record/manuscript_coverage.json) keeps separate
+the registered source, declared manuscript target, explicit prose locator,
+and supporting topical notes. A locator is not a proof review. Appendix A
+recognizes inclusive TRACE ranges; Appendix C gives a source and scope cue for
+every claim without promoting a finite test or supporting note. Rebuild both
+with `render_appendix_a.py` and `render_manuscript_scope.py` after registry or
+TeX changes. Preserve historical section input order and stable labels; add
+detailed companion exposition when a mere link would conceal a mathematical
+distinction. A clean PDF build, source inventory and independent review remain
+separate checks.
+
 ## Visual evidence policy
 
 An analytic reference curve is labelled **reference**, never simulation. A schematic is labelled **map**, never a demonstrated implication. An experiment must identify its finite dimensions, coupling, sample/ensemble, algorithm and limitation. Prefer SVG for vector diagrams and compact legible figures; do not introduce decorative art as evidence.
