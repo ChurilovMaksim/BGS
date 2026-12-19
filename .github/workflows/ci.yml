@@ -280,6 +280,94 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_bgs_native_coarea_return_gap_transport_exact.py | tee "$RUNNER_TEMP/checks/native-extra-873.log"
           python -B -OO computations/verification/replay_bgs_native_coarea_return_gap_transport_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-873.log" -
+      - name: Replay generic and nil-double chart controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_generic_functional_lags_exact.py | tee "$RUNNER_TEMP/checks/native-extra-874.log"
+          python -B -OO computations/verification/replay_bgs_native_generic_functional_lags_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-874.log" -
+          python -B computations/verification/replay_bgs_native_separated_nil_double_gas_exact.py | tee "$RUNNER_TEMP/checks/native-extra-875.log"
+          python -B -OO computations/verification/replay_bgs_native_separated_nil_double_gas_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-875.log" -
+      - name: Replay exclusive third-clock split-join controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_third_clock_split_join_ward_exact.py | tee "$RUNNER_TEMP/checks/native-extra-876.log"
+          python -B -OO computations/verification/replay_bgs_native_third_clock_split_join_ward_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-876.log" -
+      - name: Replay consecutive nil and corrected-alias controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_protected_consecutive_nil_runs_exact.py | tee "$RUNNER_TEMP/checks/native-extra-877.log"
+          python -B -OO computations/verification/replay_bgs_native_protected_consecutive_nil_runs_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-877.log" -
+          python -B computations/verification/replay_bgs_native_corrected_local_ward_exact.py | tee "$RUNNER_TEMP/checks/native-extra-878.log"
+          python -B -OO computations/verification/replay_bgs_native_corrected_local_ward_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-878.log" -
+      - name: Replay all-dates and periodic-cover controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_all_dates_corrected_ward_exact.py | tee "$RUNNER_TEMP/checks/native-extra-879.log"
+          python -B -OO computations/verification/replay_bgs_native_all_dates_corrected_ward_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-879.log" -
+          python -B computations/verification/replay_bgs_native_cover_periodic_localization_exact.py | tee "$RUNNER_TEMP/checks/native-extra-880.log"
+          python -B -OO computations/verification/replay_bgs_native_cover_periodic_localization_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-880.log" -
+      - name: Replay mixed packet and period-contact controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_guarded_mixed_nil_double_packets_exact.py | tee "$RUNNER_TEMP/checks/native-extra-881.log"
+          python -B -OO computations/verification/replay_bgs_native_guarded_mixed_nil_double_packets_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-881.log" -
+          python -B computations/verification/replay_bgs_native_cover_rotation_paucity_exact.py | tee "$RUNNER_TEMP/checks/native-extra-882.log"
+          python -B -OO computations/verification/replay_bgs_native_cover_rotation_paucity_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-882.log" -
+          python -B computations/verification/replay_bgs_native_cover_green_locality_exact.py | tee "$RUNNER_TEMP/checks/native-extra-883.log"
+          python -B -OO computations/verification/replay_bgs_native_cover_green_locality_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-883.log" -
+      - name: Replay exact twisted orbit, contact and seam controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_exact_action_four_corner_exact.py | tee "$RUNNER_TEMP/checks/native-extra-884.log"
+          python -B -OO computations/verification/replay_bgs_native_exact_action_four_corner_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-884.log" -
+          python -B computations/verification/replay_bgs_native_cover_green_pair_absolute_mass_exact.py | tee "$RUNNER_TEMP/checks/native-extra-885.log"
+          python -B -OO computations/verification/replay_bgs_native_cover_green_pair_absolute_mass_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-885.log" -
+          python -B computations/verification/replay_bgs_native_ranked_contact_green_exact.py | tee "$RUNNER_TEMP/checks/native-extra-886.log"
+          python -B -OO computations/verification/replay_bgs_native_ranked_contact_green_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-886.log" -
+          python -B computations/verification/replay_bgs_native_nearest_two_row_stack_exact.py | tee "$RUNNER_TEMP/checks/native-extra-887.log"
+          python -B -OO computations/verification/replay_bgs_native_nearest_two_row_stack_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-887.log" -
+          python -B computations/verification/replay_bgs_native_orbit_phase_regrouping_exact.py | tee "$RUNNER_TEMP/checks/native-extra-888.log"
+          python -B -OO computations/verification/replay_bgs_native_orbit_phase_regrouping_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-888.log" -
+          python -B computations/verification/replay_bgs_native_gibbs_contact_orbit_pairs_exact.py | tee "$RUNNER_TEMP/checks/native-extra-889.log"
+          python -B -OO computations/verification/replay_bgs_native_gibbs_contact_orbit_pairs_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-889.log" -
+          python -B computations/verification/replay_bgs_native_hard_seam_obstruction_exact.py | tee "$RUNNER_TEMP/checks/native-extra-890.log"
+          python -B -OO computations/verification/replay_bgs_native_hard_seam_obstruction_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-890.log" -
+          python -B computations/verification/replay_bgs_native_open_alias_contact_entropy_exact.py | tee "$RUNNER_TEMP/checks/native-extra-891.log"
+          python -B -OO computations/verification/replay_bgs_native_open_alias_contact_entropy_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-891.log" -
+      - name: Replay natural Planck threshold controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_all_date_contact_diagonal_exact.py | tee "$RUNNER_TEMP/checks/native-extra-892.log"
+          python -B -OO computations/verification/replay_bgs_native_all_date_contact_diagonal_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-892.log" -
+          python -B computations/verification/replay_bgs_native_planck_contact_threshold_exact.py | tee "$RUNNER_TEMP/checks/native-extra-893.log"
+          python -B -OO computations/verification/replay_bgs_native_planck_contact_threshold_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-893.log" -
+      - name: Replay exact natural critical impulse controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_critical_impulse_planck_exact.py | tee "$RUNNER_TEMP/checks/native-extra-894.log"
+          python -B -OO computations/verification/replay_bgs_native_critical_impulse_planck_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-894.log" -
+      - name: Replay connected hard-quota overlap controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_connected_overlap_patch_exact.py | tee "$RUNNER_TEMP/checks/native-extra-895.log"
+          python -B -OO computations/verification/replay_bgs_native_connected_overlap_patch_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-895.log" -
+      - name: Replay exact critical winding-packet controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_critical_planck_total_exact.py | tee "$RUNNER_TEMP/checks/native-extra-896.log"
+          python -B -OO computations/verification/replay_bgs_native_critical_planck_total_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-896.log" -
+      - name: Replay canonical natural encounter union controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_canonical_long_encounter_exact.py | tee "$RUNNER_TEMP/checks/native-extra-897.log"
+          python -B -OO computations/verification/replay_bgs_native_canonical_long_encounter_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-897.log" -
+      - name: Replay native position and bare contrast controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_native_q_critical_union_exact.py | tee "$RUNNER_TEMP/checks/native-extra-898.log"
+          python -B -OO computations/verification/replay_bgs_native_native_q_critical_union_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-898.log" -
+          python -B computations/verification/replay_bgs_native_bare_canonical_complement_exact.py | tee "$RUNNER_TEMP/checks/native-extra-899.log"
+          python -B -OO computations/verification/replay_bgs_native_bare_canonical_complement_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-899.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail

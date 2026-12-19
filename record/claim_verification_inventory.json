@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a798a116c01ee31e329b513ce95263bb4101a1a3",
+  "source_blob_sha": "8a14b8a07696b0b5075832e9e2c82e3254241f32",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -31535,6 +31535,734 @@
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_coarea_return_gap_transport_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-874",
+      "title": "Generic short-nonresonant functional two-lag cancellation",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the actual uncut original return the strict functional two-lag overlap is negligible at canonical weighting after summing all short-nonresonant relative lags. The estimate is O(polylog(d) d^-3/2) per lag and excludes O(log^2 d) differences at fixed macroscopic port count. Exact coordinate vetoes and source/target geometry are retained; nonfunctional pairs and the exceptional differences are outside the result.",
+      "evidence": [
+        "evidence/research/native_generic_functional_lags/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_generic_functional_lags_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-875",
+      "title": "Separated nonfunctional nil and double contact gas",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "At the exact half threshold, the actual two-lag overlap with arbitrarily many isolated, translated-separated null and double contacts in a protected nonconstant functional skeleton has vanishing signed physical subtotal after summing the qualified high-gcd lags. The hard half quotas impose at least as many doubles as nulls. This treats genuine both-shore nonfunctional charts but not interacting defects, consecutive null runs, or the full residual.",
+      "evidence": [
+        "evidence/research/native_separated_nil_double_gas/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_separated_nil_double_gas_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-876",
+      "title": "Third physical clock split-join marked cancellation",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For any compact positive physical macro rectangle, the early native Ward tag has exponentially small full third-clock coefficient. Once-counted marked physical split-join partners carry positive mass asymptotic to mn(m+n)/N and their marked complement exact opposite real leading mass. This is uniform in the fixed phase, including the original unitary; independent phases give an exact port-count refinement. Under the ordered third Fourier normalization the cancellation is order N. The unmarked third moment is not estimated.",
+      "evidence": [
+        "evidence/research/native_third_clock_split_join_ward/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_third_clock_split_join_ward_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-877",
+      "title": "Guarded consecutive null runs in exact-half overlap",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Consecutive physical null runs with full guarded intervals disjoint from their own tested translates admit exact two-sided Hilbert-Schmidt and one-sided operator caps under fixed veto labels. In the separated exact-half gas the nil length quotas are paired with isolated double equalities, giving a vanishing canonical subtotal for qualified lags. Internal translated collisions, unprotected interaction and the full residual are excluded.",
+      "evidence": [
+        "evidence/research/native_protected_consecutive_nil_runs/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_protected_consecutive_nil_runs_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-878",
+      "title": "A nonlinear phase-corrected local Ward threshold",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "An actual coordinate-only local tag tests all true fixed-strength branch derivatives away from integer aliases at N^-1/2+zeta. Arbitrary-order discrete WKB and Poisson integration by parts make its paired kernel superpolynomially small at fixed phase; positive rotation diagnostics survive. The low-gradient complement depends on absolute labels and does not imply a bare-residual or sparse-branching bound.",
+      "evidence": [
+        "evidence/research/native_corrected_local_ward/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_corrected_local_ward_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-879",
+      "title": "All-dates corrected localization of the literal squared trace",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "At the literal fixed phase, conditioned independent centers in adjacent marked runs and unitary composition remove the entire union of high corrected common gradients to superpolynomial accuracy at polynomial clocks. All low weights are literal and the surviving signed sum and compatibility of the branch choices on the base are not estimated.",
+      "evidence": [
+        "evidence/research/native_all_dates_corrected_ward/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_all_dates_corrected_ward_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-880",
+      "title": "Exact fourfold cover and true periodic-orbit tubes",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The exact fourfold lift and deck projector express the physical trace as four twisted unitary traces. One-branch all-dates localization including the momentum seam restricts literal weighted paths to uniform shrinking tubes about exact cover-relative periodic orbits, hence actual periodic orbits on the base. This does not evaluate tube amplitudes or control signed interference at Heisenberg time.",
+      "evidence": [
+        "evidence/research/native_cover_periodic_localization/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_cover_periodic_localization_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-881",
+      "title": "Guarded internally mixed null and double packets",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Fixed double pins split the literal two-shore tensor inside guarded physical intervals with interacting nulls and doubles. A positive fugacity exploiting the hard global half quota allows arbitrary local imbalance, giving a vanishing subtotal in the qualified large-gcd regime. Translated packet overlaps and the full signed residual are not covered.",
+      "evidence": [
+        "evidence/research/native_guarded_mixed_nil_double_packets/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_guarded_mixed_nil_double_packets_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-882",
+      "title": "Exact twisted-orbit count and rotation-mass paucity",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Global action contraction and the integer alias lattice count exactly the true rooted twists on the fourfold cover. The resulting tubes support a superexponentially small raw positive coordinate-rotation mass on base words admitting any lift. This existence-of-lift predicate is not a signed partition of the base trace.",
+      "evidence": [
+        "evidence/research/native_cover_rotation_paucity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_cover_rotation_paucity_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-883",
+      "title": "Exponential clustering of periodic contact Green values",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Far binary alias changes yield exponentially many distinct actual base orbits with exponentially clustered local inverse-action-Hessian blocks and chord phase points. This rules out a uniform polynomial two-orbit contact covariance lower bound, but proves no weighted small-ball estimate or signed cancellation.",
+      "evidence": [
+        "evidence/research/native_cover_green_locality/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_cover_green_locality_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-884",
+      "title": "Adaptive alias four-corner anti-alignment",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "A short-distance crossing of the positive tridiagonal Green column survives unit alias changes relatively. The exact geometric action on the four corners then has a mixed phase bounded away from integer turns. The elementary global unweighted relative gain is not a trace-scale estimate.",
+      "evidence": [
+        "evidence/research/native_exact_action_four_corner/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_exact_action_four_corner_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-885",
+      "title": "Unrestricted twist coefficients and Green-degenerate pair mass",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Exact per-twist Poisson grouping and deck winding identify the unrestricted coefficients with the known physical W6 coefficients. Exponentially many distinct close covariance pairs have exponentially large raw absolute weight, so they cannot be dismissed at the unweighted absolute level. Cut-off tube weights and signed contact contributions are not identified.",
+      "evidence": [
+        "evidence/research/native_cover_green_pair_absolute_mass/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_cover_green_pair_absolute_mass_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-886",
+      "title": "Low-rank exterior Green difference outside changed aliases",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Bounded changes within c cyclic intervals produce an exterior observed inverse-Hessian difference that is rank at most two c up to an exponentially small buffer error. This geometric rank does not bound quantum seam separation rank or yield a trace identity.",
+      "evidence": [
+        "evidence/research/native_ranked_contact_green/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_ranked_contact_green_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-887",
+      "title": "Protected nearest translated hard-quota return stacks",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Two genuinely interacting nearest translated rows with at least two doubles and one null admit a pinned occurrence cap and vanishing selected canonical subtotal in the guarded large-lag regime. The one-double translated stack, overlapping super-reserves, and full residual are excluded.",
+      "evidence": [
+        "evidence/research/native_nearest_two_row_stack/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_nearest_two_row_stack_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-888",
+      "title": "Reversible signed regrouping inside fixed-map orbit clusters",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Exact W6 phases exhibit a pointwise signed loss over geometrically close marked orbit clusters via well-separated square moves and small interactions. Reversible gating gives an exact regrouping but its global relative absolute-pressure bound is weaker than unitarity for the unweighted trace. No estimate for sharp masked tube amplitudes.",
+      "evidence": [
+        "evidence/research/native_orbit_phase_regrouping/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_orbit_phase_regrouping_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-889",
+      "title": "Native engineered Gibbs pair cancellation at a smooth contact",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "A reversible heat-bath marking of unrestricted exact fixed-map orbital pairs has normalized positive mass and vanishing signed score at a positive-mass smooth contact, with same physical orbits negligible. The explicit mark cannot be omitted to obtain the natural hard or canonical form factor.",
+      "evidence": [
+        "evidence/research/native_gibbs_contact_orbit_pairs/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_gibbs_contact_orbit_pairs_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-890",
+      "title": "Exact seam and cutoff obstructions to scalar compression",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Shared physical seams preserve a large nonconstant paired tensor defect despite scalar Ward cancellation. The exact chronological double-quota cutoff has an exponentially large identity submatrix. Neither obstruction is a lower bound for the complete signed quantum contraction or for every ordering of a transfer.",
+      "evidence": [
+        "evidence/research/native_hard_seam_obstruction/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_hard_seam_obstruction_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-891",
+      "title": "Natural long-block contact has open alias splice entropy",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Open tridiagonal alias representatives inject into the full cyclic quotient and give exponentially many natural smooth-contact neighbors with sharp free-length orbital modulus cost. The positive mass lower bound explains why spaced-square relative gain alone is not an absolute signed estimate. It is not a signed lower bound.",
+      "evidence": [
+        "evidence/research/native_open_alias_contact_entropy/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_open_alias_contact_entropy_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-892",
+      "title": "Exact all-dates positive Planck test saturates the diagonal",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Bounded physical deck-defect codes and uniform hyperbolic inversion suppress all distinct rooted pairs for the all-dates positive Planck test at every fixed Gaussian strength. Its signed total tends to one from the exact orbital diagonal; this is not the canonical unmarked statistic.",
+      "evidence": [
+        "evidence/research/native_all_date_contact_diagonal/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_all_date_contact_diagonal_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-893",
+      "title": "Natural Planck contact upper entropy and subthreshold diagonal",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Exact coherent good-run lifts and bounded open alias residues yield a natural absolute contact upper bound with logarithmic Planck saving. Below the free-gap threshold its signed total tends to the rooted physical diagonal. The critical signed window, sharp quotas and canonical form factor are not estimated.",
+      "evidence": [
+        "evidence/research/native_planck_contact_threshold/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_planck_contact_threshold_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-894",
+      "title": "Signed single winding impulse at the natural Planck free gap",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the literal fixed map a single exact centered unit winding impulse has vanishing signed physical W6 subtotal with the natural smooth Planck observation at critical logarithmic free gap. The moving test is controlled using exact homoclinic leaf derivatives and physical-area Fourier cancellation, without a Gibbs mark. Other displacements, their aggregate critical score and the canonical return remain open.",
+      "evidence": [
+        "evidence/research/native_critical_impulse_planck/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_critical_impulse_planck_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-895",
+      "title": "Guarded connected return patches with internal translated overlap",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Under quiet separated exterior guards, arbitrary connected bounded-area patches with at least two doubles and one null admit literal pin conditioning across any number of interacting translated rows. Directed double chains and cycles give the same normalized cap, including the dense whole-circle case. One-double and purely null patches, exported exterior labels and the full signed return are excluded.",
+      "evidence": [
+        "evidence/research/native_connected_overlap_patch/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_connected_overlap_patch_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-896",
+      "title": "Full natural critical Planck observation has the rooted diagonal limit",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the literal fixed map at odd dimensions and macroscopic periods, the entire off-diagonal signed sum for the natural smooth Gaussian observation vanishes at the critical logarithmic free gap. Exact fixed displacement packets, winding parity, homoclinic transport and quantitative nonstationarity give the diagonal limit one. This is a weighted smooth pair test, not the unmarked canonical 8/3 form factor.",
+      "evidence": [
+        "evidence/research/native_critical_planck_total/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_critical_planck_total_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-897",
+      "title": "Natural long-encounter union in the canonical signed sum",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "The natural smooth critical observation union over cyclic origins is an exact symmetric bounded multiplier of the original physical pair sum. Exponentially rare double-origin fibres control its Bonferroni error; true distinct-orbit contribution tends to zero and marked canonical total tends to four. The complementary multiplier is untouched and must supply minus four thirds for the canonical limit.",
+      "evidence": [
+        "evidence/research/native_canonical_long_encounter/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_canonical_long_encounter_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-898",
+      "title": "Natural position-only critical contact and its canonical marked union",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the literal original map, a nonzero quarter momentum mode during consecutive position contact forces avoidance of a fixed analytic hole; weighted finite-root menus suppress that mode. Remaining q-only Planck pairs obey the critical physical orbit count. Their natural signed observation tends to the rooted diagonal and its canonical marked union to four. No exact site equality or unmarked complement estimate is implied.",
+      "evidence": [
+        "evidence/research/native_native_q_critical_union/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_native_q_critical_union_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-899",
+      "title": "Exact bare canonical complement contrast on the fixed 41 tower",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "At the distinct bare coupling zero the identical phase-space encounter mark tends to four, but exact arithmetic gives a bare total of 157511996/7245215 and complement 128531136/7245215. The known termwise absolute radical suppression at literal nonzero strength applies even to the bounded complementary multiplier, and does not estimate its nonradical signed remainder.",
+      "evidence": [
+        "evidence/research/native_bare_canonical_complement/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_bare_canonical_complement_exact.py"
       ],
       "formalization": [],
       "receipt_counts": {

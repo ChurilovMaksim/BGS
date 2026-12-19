@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**937 registered claims: 845 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**963 registered claims: 871 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (827 claims)
+### TRACE family (853 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2063,5 +2063,31 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-871` | **PROVED** | An explicit translated-triangle negative contact test |
 | `BGS-TRACE-872` | **PROVED** | The native functional two-lag sector at large gcd |
 | `BGS-TRACE-873` | **PROVED** | Coarea transport of finite-neighbor spectral gaps |
+| `BGS-TRACE-874` | **PROVED** | Generic short-nonresonant functional two-lag cancellation |
+| `BGS-TRACE-875` | **PROVED** | Separated nonfunctional nil and double contact gas |
+| `BGS-TRACE-876` | **PROVED** | Third physical clock split-join marked cancellation |
+| `BGS-TRACE-877` | **PROVED** | Guarded consecutive null runs in exact-half overlap |
+| `BGS-TRACE-878` | **PROVED** | A nonlinear phase-corrected local Ward threshold |
+| `BGS-TRACE-879` | **PROVED** | All-dates corrected localization of the literal squared trace |
+| `BGS-TRACE-880` | **PROVED** | Exact fourfold cover and true periodic-orbit tubes |
+| `BGS-TRACE-881` | **PROVED** | Guarded internally mixed null and double packets |
+| `BGS-TRACE-882` | **PROVED** | Exact twisted-orbit count and rotation-mass paucity |
+| `BGS-TRACE-883` | **PROVED** | Exponential clustering of periodic contact Green values |
+| `BGS-TRACE-884` | **PROVED** | Adaptive alias four-corner anti-alignment |
+| `BGS-TRACE-885` | **PROVED** | Unrestricted twist coefficients and Green-degenerate pair mass |
+| `BGS-TRACE-886` | **PROVED** | Low-rank exterior Green difference outside changed aliases |
+| `BGS-TRACE-887` | **PROVED** | Protected nearest translated hard-quota return stacks |
+| `BGS-TRACE-888` | **PROVED** | Reversible signed regrouping inside fixed-map orbit clusters |
+| `BGS-TRACE-889` | **PROVED** | Native engineered Gibbs pair cancellation at a smooth contact |
+| `BGS-TRACE-890` | **PROVED** | Exact seam and cutoff obstructions to scalar compression |
+| `BGS-TRACE-891` | **PROVED** | Natural long-block contact has open alias splice entropy |
+| `BGS-TRACE-892` | **PROVED** | Exact all-dates positive Planck test saturates the diagonal |
+| `BGS-TRACE-893` | **PROVED** | Natural Planck contact upper entropy and subthreshold diagonal |
+| `BGS-TRACE-894` | **PROVED** | Signed single winding impulse at the natural Planck free gap |
+| `BGS-TRACE-895` | **PROVED** | Guarded connected return patches with internal translated overlap |
+| `BGS-TRACE-896` | **PROVED** | Full natural critical Planck observation has the rooted diagonal limit |
+| `BGS-TRACE-897` | **PROVED** | Natural long-encounter union in the canonical signed sum |
+| `BGS-TRACE-898` | **PROVED** | Natural position-only critical contact and its canonical marked union |
+| `BGS-TRACE-899` | **PROVED** | Exact bare canonical complement contrast on the fixed 41 tower |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
