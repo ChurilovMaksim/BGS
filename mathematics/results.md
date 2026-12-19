@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**915 registered claims: 823 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**917 registered claims: 825 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (805 claims)
+### TRACE family (807 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2041,5 +2041,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-849` | **PROVED** | The physical Schur-return diagonal and reverse-coordinate filtering |
 | `BGS-TRACE-850` | **PROVED** | Exponential compensation at fixed port occupation in physical time |
 | `BGS-TRACE-851` | **PROVED** | Large off-chord feedback for two near-full physical cavities |
+| `BGS-TRACE-852` | **PROVED** | Pointwise physical Schur rotations and resonant diagonal calibration |
+| `BGS-TRACE-853` | **PROVED** | Signed cancellation of growing near-match physical-return pairs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

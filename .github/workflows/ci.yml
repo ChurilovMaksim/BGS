@@ -202,6 +202,18 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_bgs_native_two_cavity_off_chord_exact.py | tee "$RUNNER_TEMP/checks/native-two-cavity-chords.log"
           python -B -OO computations/verification/replay_bgs_native_two_cavity_off_chord_exact.py | cmp "$RUNNER_TEMP/checks/native-two-cavity-chords.log" -
+      - name: Replay exact physical diagonal calibration
+        run: |
+          set -o pipefail
+          for p in pointwise_rotation resonant_stationary marked_rotation; do
+            python -B "computations/verification/replay_bgs_native_${p}_exact.py" | tee "$RUNNER_TEMP/checks/native-${p}.log"
+            python -B -OO "computations/verification/replay_bgs_native_${p}_exact.py" | cmp "$RUNNER_TEMP/checks/native-${p}.log" -
+          done
+      - name: Replay exact marked mismatch coefficients
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_growing_nearmatch_exact.py | tee "$RUNNER_TEMP/checks/native-growing-nearmatch.log"
+          python -B -OO computations/verification/replay_bgs_native_growing_nearmatch_exact.py | cmp "$RUNNER_TEMP/checks/native-growing-nearmatch.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
