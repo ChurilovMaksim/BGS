@@ -250,6 +250,14 @@ by Cauchy. Taking \(L=C'_r\log(e/s)\) and inducting from
 All of these count estimates are for the auxiliary phase average,
 not for the literal configuration \(D=I\).
 
+The earlier [full-coordinate occupation bounds](../spectral_research/proofs/research_round6_2026_10_21/r6_occupation_minami_band_tail.md)
+and [full-coordinate Abel bound](../trace-bridge/uniform_phase_pair_abel_bound.md)
+use rank-one interlacing and scalar phase averaging over **all** coordinates.
+For that law, summing all coordinate spectral weights is exactly the arc
+count. For partial-port randomization this fails: the weights sum to
+\(S_I\), and the Schur delay controls the inverse port masses needed to
+pass to unweighted counts.
+
 TRACE-088 already proves a BEST compensation mechanism on elementary
 single-date coordinate loops. Here the exact physical-clock coefficients
 include coherent hidden histories; the bound on the same-occupation sum
