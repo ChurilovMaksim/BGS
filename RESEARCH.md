@@ -293,6 +293,10 @@ The [physical-clock occupation theorem](mathematics/fixed-map/physical_native_po
 
 The [two-cavity feedback estimate](mathematics/fixed-map/physical_native_two_cavity_off_chord_feedback.md) shows that returns through other position offsets cannot be dropped even after subtracting the native stationary eigenbasis diagonal and excluding a growing window of offsets. Its positive radial norm does not determine the alternating signed strip interaction. The exterior quadratic strip coefficient retains exactly the full canonical comparison, up to a vanishing error.
 
+The [pointwise return diagonal](mathematics/fixed-map/physical_native_pointwise_rotation_diagonal.md) equals the physical date up to exponential error. On resonant clocks the [marked Schur rotation and spectral diagonals](mathematics/fixed-map/physical_native_marked_rotation_resonant_difference.md) differ by 2296/8615 after canonical weighting, calibrating two signed residuals without evaluating either one.
+
+The [growing near-match theorem](mathematics/fixed-map/physical_native_growing_nearmatch_cancellation.md) gives vanishing signed physical-band weight for actual nonrotation pairs of equal port length within N/log(2N)^20 coordinate mismatches after a cyclic alignment. Hidden histories are summed first; genuinely distant pairs and unequal port lengths remain.
+
 The [true physical phase response](mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) isolates the signed linear term and proves opposite exponentially large corrections on two shrinking raw-action windows. The unmasked derivative and signed canonical limit are not evaluated.
 
 The [uncorrected physical orbit sum](mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) now has a unitary comparison from finite classical past. It transfers weak local laws and normalized single traces; the full-band removal error is quantitatively smaller than the available absolute envelope, but has not been shown to vanish for the original spectrum.

@@ -2785,3 +2785,11 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 19 December 2026: Exterior two-cavity feedback at the physical radius
 
 **TRACE-851.** For the actual fixed-strength map, two coordinate cavities with h=o(N) total deletions and changed rows have squared radial off-chord feedback norm at least c_s N^2/h. The bound remains after subtracting the native rank-N stationary eigenbasis projection and excluding any position-offset window o(log N). A separate exact distant quadratic strip coefficient reproduces the full canonical energy minus 8/3 up to o(1), not the full alternating determinant. No sign or limiting value of the physical canonical band is established. [Proof](../mathematics/fixed-map/physical_native_two_cavity_off_chord_feedback.md) · [Evidence](../evidence/research/native_two_cavity_off_chord_feedback/README.md).
+
+## 19 December 2026: Pointwise rotation and resonant calibration
+
+**TRACE-852.** For the literal uncut fixed-strength zero-character 41-power quantization, the physical Schur-return rotation diagonal equals m up to exponential error at each Heisenberg clock. On resonant clocks its cross-residue counterpart has canonical value (4/5)(1722/1723), while the spectral same-index part is 4592/8615. Their difference 2296/8615 equals the spectral off-index remainder minus the Schur nonrotation remainder for the same observable. Neither signed remainder alone, the full CUE comparison, nor a weak Sine2 law is evaluated. [Proof](../mathematics/fixed-map/physical_native_marked_rotation_resonant_difference.md) · [Evidence](../evidence/research/native_resonant_diagonal_calibration/README.md).
+
+## 19 December 2026: Growing cyclic near-match cancellation
+
+**TRACE-853.** For the literal uncut fixed-strength map on N=41^n, the signed canonical subtotal of equal-port-length nonrotation pairs with at most floor(N/log(2N)^20) mismatches after some cyclic alignment is o(1), after coherent hidden-history summation. The result allows bounded trace marks, fixed clock congruences, and exact equal-occupation extraction. Larger mismatch distances, unequal port lengths, and the full signed band remain open. [Proof](../mathematics/fixed-map/physical_native_growing_nearmatch_cancellation.md) · [Evidence](../evidence/research/native_growing_nearmatch_cancellation/README.md).

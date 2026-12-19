@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1171 maintained proof notes; 10 topic views; 915 core claim IDs.**
+**1175 maintained proof notes; 10 topic views; 917 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 823 |
+| proved | 825 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 969 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 973 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -620,6 +620,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Odd-level shifts and smooth global action localization](../mathematics/fixed-map/physical_native_global_odd_level_shift_action_localization.md) | `BGS-TRACE-778` (proved) |
 | [Two compensating gates in a growing Cartesian AP aperture](../mathematics/fixed-map/physical_native_growing_ap_cartesian_degeneracies.md) | `BGS-TRACE-769` (proved) |
 | [Growing relative echoes and no-meeting compression: a fixed-strength norm obstruction](../mathematics/fixed-map/physical_native_growing_killed_echo_obstruction.md) | `BGS-TRACE-797` (proved) |
+| [Signed cancellation for a growing near-match neighborhood of port rotations](../mathematics/fixed-map/physical_native_growing_nearmatch_cancellation.md) | `BGS-TRACE-853` (proved) |
 | [Large opposite signed sectors of the original Weyl-word expansion](../mathematics/fixed-map/physical_native_growing_reversal_hierarchy.md) | `BGS-TRACE-837` (proved) |
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Physical half-translation separation after odd-level action filtering](../mathematics/fixed-map/physical_native_half_translation_majorant_separation.md) | `BGS-TRACE-783` (proved) |
@@ -663,6 +664,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |
 | [Actual Floquet gap and eigenstate law marked by the coherent boundary echo](../mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md) | `BGS-TRACE-532` (proved) |
 | [A logarithmic frame for the coherent marked Heisenberg band](../mathematics/fixed-map/physical_native_marked_log_frame.md) | `BGS-TRACE-749` (proved) |
+| [The marked rotation ramp and a difference of two resonant remainders](../mathematics/fixed-map/physical_native_marked_rotation_resonant_difference.md) | `BGS-TRACE-852` (proved) |
 | [Actual midpoint characters are single physical insertions](../mathematics/fixed-map/physical_native_midpoint_holonomy.md) | `BGS-TRACE-709` (proved) |
 | [Mixed physical midpoint modes on the actual complementary family](../mathematics/fixed-map/physical_native_midpoint_holonomy_complement.md) | `BGS-TRACE-710` (proved) |
 | [physical_native_midpoint_holonomy_symbol](../mathematics/fixed-map/physical_native_midpoint_holonomy_symbol.md) | Consult proof and full ledger |
@@ -730,6 +732,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed strict-plateau transport from ordered prefixes](../mathematics/fixed-map/physical_native_plateau_signed_transport.md) | `BGS-TRACE-712` (proved) |
 | [One fixed pair of separated windows, at every clock-band dimension](../mathematics/fixed-map/physical_native_plateau_two_windows.md) | `BGS-TRACE-715` (proved) |
 | [Sharp loss of sign-blind spectral comparison on the physical plateau](../mathematics/fixed-map/physical_native_plateau_unsigned_barrier.md) | `BGS-TRACE-683` (proved) |
+| [The physical Schur-return rotation diagonal at each long clock](../mathematics/fixed-map/physical_native_pointwise_rotation_diagonal.md) | Consult proof and full ledger |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [The physical Schur-return diagonal and reverse-coordinate filtering](../mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md) | `BGS-TRACE-849` (proved) |
 | [Exponential compensation at fixed port occupation in physical time](../mathematics/fixed-map/physical_native_port_occupation_compensation.md) | `BGS-TRACE-850` (proved) |
@@ -793,6 +796,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [At an actual fixed-map dimension the unnormalized forward renewal determinant has an interior zero](../mathematics/fixed-map/physical_native_resolvent_nonaccretivity.md) | `BGS-TRACE-480` (proved) |
 | [The genuine two-resolvent transport has a contraction gap across all angular resolutions](../mathematics/fixed-map/physical_native_resolvent_transport_gap.md) | `BGS-TRACE-479` (proved) |
 | [A growing resonant interior family with a positive signed complementary limit](../mathematics/fixed-map/physical_native_resonant_active_interior_dates.md) | Consult proof and full ledger |
+| [The spectral-diagonal constant in the resonant cross-residue sector](../mathematics/fixed-map/physical_native_resonant_stationary_constant.md) | Consult proof and full ledger |
 | [A negative two-date layer from genuinely interior resonances](../mathematics/fixed-map/physical_native_resonant_two_date_compensation.md) | `BGS-TRACE-704` (proved) |
 | [The literal kick destroys the complete phase-space near-time-reversal micropath sector](../mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) | `BGS-TRACE-573` (proved) |
 | [Poisson allocation of the physical rotation ramp and a signed nonrotation meeting deficit](../mathematics/fixed-map/physical_native_rotation_meeting_deficit.md) | `BGS-TRACE-798` (proved) |

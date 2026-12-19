@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "31a1bed066fe9dea647813e54e1b892e76838b7c",
+  "source_blob_sha": "b2e978bf5cf6a5c332ac903653b82248fd6ea25b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30917,6 +30917,64 @@
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_two_cavity_off_chord_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-852",
+      "title": "Pointwise physical Schur rotations and resonant diagonal calibration",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the literal uncut fixed-strength zero-character 41-power quantization, the physical Schur-return rotation diagonal equals m up to exponential error at each Heisenberg clock. On resonant clocks its cross-residue counterpart has canonical value (4/5)(1722/1723), while the spectral same-index part is 4592/8615. Their difference 2296/8615 equals the spectral off-index remainder minus the Schur nonrotation remainder for the same observable. Neither signed remainder alone, the full CUE comparison, nor a weak Sine2 law is evaluated.",
+      "evidence": [
+        "evidence/research/native_resonant_diagonal_calibration/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_marked_rotation_exact.py",
+        "computations/verification/replay_bgs_native_pointwise_rotation_exact.py",
+        "computations/verification/replay_bgs_native_resonant_stationary_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 3,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-853",
+      "title": "Signed cancellation of growing near-match physical-return pairs",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the literal uncut fixed-strength map on N=41^n, the signed canonical subtotal of equal-port-length nonrotation pairs with at most floor(N/log(2N)^20) mismatches after some cyclic alignment is o(1), after coherent hidden-history summation. The result allows bounded trace marks, fixed clock congruences, and exact equal-occupation extraction. Larger mismatch distances, unequal port lengths, and the full signed band remain open.",
+      "evidence": [
+        "evidence/research/native_growing_nearmatch_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_growing_nearmatch_exact.py"
       ],
       "formalization": [],
       "receipt_counts": {
