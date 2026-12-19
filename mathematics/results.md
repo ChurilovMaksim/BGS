@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**978 registered claims: 886 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1001 registered claims: 909 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (868 claims)
+### TRACE family (891 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2104,5 +2104,28 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-912` | **PROVED** | Stable-section cancellations across separated encounter charts |
 | `BGS-TRACE-913` | **PROVED** | Negligible absolute coefficient mass near the exposed coupling edge |
 | `BGS-TRACE-914` | **PROVED** | Typical complete short-clock covers and exact matching quotient |
+| `BGS-TRACE-915` | **PROVED** | Signed far-gap Hessian on the four literal fibres |
+| `BGS-TRACE-916` | **PROVED** | Actual distinct dense itineraries with equal Hall histograms |
+| `BGS-TRACE-917` | **PROVED** | Extensive dense exchange in selected diagonal winding blocks |
+| `BGS-TRACE-918` | **PROVED** | Complex trace frame and true interior coupling-frequency saving |
+| `BGS-TRACE-919` | **PROVED** | Extensive dense Hall exchanges across all ordered winding colours |
+| `BGS-TRACE-920` | **PROVED** | Positive-typical dense symbolic exchange geometry without tags |
+| `BGS-TRACE-921` | **PROVED** | Physical conditional phase law on repeated boundary types |
+| `BGS-TRACE-922` | **PROVED** | Common microscopic generator for the true low coupling pocket |
+| `BGS-TRACE-923` | **PROVED** | Exact common-generator deck insertion and native zero-charge loss |
+| `BGS-TRACE-924` | **PROVED** | Exponential relative multi-way exchange on typical Hall classes |
+| `BGS-TRACE-925` | **PROVED** | Exact deck winding and relative one-step clock spectra |
+| `BGS-TRACE-926` | **PROVED** | Rooted protected-word Euler routing and exact signed local selector |
+| `BGS-TRACE-927` | **PROVED** | Actual block-flat transitions in the relative clock bases |
+| `BGS-TRACE-928` | **PROVED** | Exact primitive forward mixed-basis chains cannot cycle |
+| `BGS-TRACE-929` | **PROVED** | Exact unstable-phase fibre selector for dense Euler routes |
+| `BGS-TRACE-930` | **PROVED** | Literal W6 weights on fine protected Euler classes |
+| `BGS-TRACE-931` | **PROVED** | Centred Markov gap in the literal relative clock bases |
+| `BGS-TRACE-932` | **PROVED** | Exponential cancellation at fixed rooted alignment for linear Hamming masks |
+| `BGS-TRACE-933` | **PROVED** | Literal finite-power mixing and large rooted signed-mask sectors |
+| `BGS-TRACE-934` | **PROVED** | Exact rooted contact-shell bounds and native compression defect ranks |
+| `BGS-TRACE-935` | **PROVED** | Exact ground-channel reduction of the two natural canonical complements |
+| `BGS-TRACE-936` | **PROVED** | Literal finite-time relative mixing controls every positive contact density |
+| `BGS-TRACE-937` | **PROVED** | Exact any-lag majority-match union supplies the rooted rotation term |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

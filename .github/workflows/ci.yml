@@ -413,6 +413,85 @@ jobs:
           python -B -OO computations/verification/replay_bgs_native_exposed_strip_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-913.log" -
           python -B computations/verification/replay_bgs_native_short_clock_hall_exact.py | tee "$RUNNER_TEMP/checks/native-extra-914.log"
           python -B -OO computations/verification/replay_bgs_native_short_clock_hall_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-914.log" -
+      - name: Replay signed dense exchanges and complex spectral frames
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_far_cotangent_exact.py | tee "$RUNNER_TEMP/checks/native-extra-915.log"
+          python -B -OO computations/verification/replay_bgs_native_far_cotangent_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-915.log" -
+          python -B computations/verification/replay_bgs_native_dense_exchange_exact.py | tee "$RUNNER_TEMP/checks/native-extra-916.log"
+          python -B -OO computations/verification/replay_bgs_native_dense_exchange_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-916.log" -
+          python -B computations/verification/replay_bgs_native_dense_polymer_exact.py | tee "$RUNNER_TEMP/checks/native-extra-917.log"
+          python -B -OO computations/verification/replay_bgs_native_dense_polymer_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-917.log" -
+          python -B computations/verification/replay_bgs_native_complex_frame_exact.py | tee "$RUNNER_TEMP/checks/native-extra-918.log"
+          python -B -OO computations/verification/replay_bgs_native_complex_frame_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-918.log" -
+      - name: Replay exact winding pilot and Hall spare capacity
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_cross_polymer_exact.py | tee "$RUNNER_TEMP/checks/native-extra-919.log"
+          python -B -OO computations/verification/replay_bgs_native_cross_polymer_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-919.log" -
+      - name: Replay typical symbolic exchanges and common microscopic generator
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_typical_symbolic_geometry_exact.py | tee "$RUNNER_TEMP/checks/native-extra-920.log"
+          python -B -OO computations/verification/replay_bgs_native_typical_symbolic_geometry_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-920.log" -
+          python -B computations/verification/replay_bgs_native_typical_symbolic_phase_exact.py | tee "$RUNNER_TEMP/checks/native-extra-921.log"
+          python -B -OO computations/verification/replay_bgs_native_typical_symbolic_phase_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-921.log" -
+          python -B computations/verification/replay_bgs_native_common_low_pocket_exact.py | tee "$RUNNER_TEMP/checks/native-extra-922.log"
+          python -B -OO computations/verification/replay_bgs_native_common_low_pocket_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-922.log" -
+      - name: Replay exact deck Dirichlet form and extremal Weyl witness
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_zero_charge_deck_exact.py | tee "$RUNNER_TEMP/checks/native-extra-923.log"
+          python -B -OO computations/verification/replay_bgs_native_zero_charge_deck_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-923.log" -
+      - name: Replay hereditary permanents and finite relative clock integers
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_typical_multiway_exact.py | tee "$RUNNER_TEMP/checks/native-extra-924.log"
+          python -B -OO computations/verification/replay_bgs_native_typical_multiway_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-924.log" -
+          python -B computations/verification/replay_bgs_native_relative_deck_clock_exact.py | tee "$RUNNER_TEMP/checks/native-extra-925.log"
+          python -B -OO computations/verification/replay_bgs_native_relative_deck_clock_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-925.log" -
+      - name: Replay rooted Euler cycle and relative transition flux
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_euler_selector_exact.py | tee "$RUNNER_TEMP/checks/native-extra-926.log"
+          python -B -OO computations/verification/replay_bgs_native_euler_selector_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-926.log" -
+          python -B computations/verification/replay_bgs_native_relative_flat_transition_exact.py | tee "$RUNNER_TEMP/checks/native-extra-927.log"
+          python -B -OO computations/verification/replay_bgs_native_relative_flat_transition_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-927.log" -
+      - name: Replay primitive integer transitions and modular counterchains
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_primitive_chain_exact.py | tee "$RUNNER_TEMP/checks/native-extra-928.log"
+          python -B -OO computations/verification/replay_bgs_native_primitive_chain_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-928.log" -
+      - name: Replay fibre selector, true transitions, and exact rooted Hamming kernels
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_phase_fibre_det2_exact.py | tee "$RUNNER_TEMP/checks/native-extra-929.log"
+          python -B -OO computations/verification/replay_bgs_native_phase_fibre_det2_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-929.log" -
+          python -B computations/verification/replay_bgs_native_fine_euler_full_weight_exact.py | tee "$RUNNER_TEMP/checks/native-extra-930.log"
+          python -B -OO computations/verification/replay_bgs_native_fine_euler_full_weight_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-930.log" -
+          python -B computations/verification/replay_bgs_native_relative_wkb_markov_exact.py | tee "$RUNNER_TEMP/checks/native-extra-931.log"
+          python -B -OO computations/verification/replay_bgs_native_relative_wkb_markov_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-931.log" -
+          python -B computations/verification/replay_bgs_native_hamming_density_exact.py | tee "$RUNNER_TEMP/checks/native-extra-932.log"
+          python -B -OO computations/verification/replay_bgs_native_hamming_density_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-932.log" -
+      - name: Replay finite-power Markov and rooted mask controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_fixed_power_markov_exact.py | tee "$RUNNER_TEMP/checks/native-extra-933.log"
+          python -B -OO computations/verification/replay_bgs_native_fixed_power_markov_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-933.log" -
+      - name: Replay sparse contacts, ground-channel subtraction, and finite-time composition
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_rooted_contact_shells_exact.py | tee "$RUNNER_TEMP/checks/native-extra-934.log"
+          python -B -OO computations/verification/replay_bgs_native_rooted_contact_shells_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-934.log" -
+          python -B computations/verification/replay_bgs_native_canonical_transverse_removal_exact.py | tee "$RUNNER_TEMP/checks/native-extra-935.log"
+          python -B -OO computations/verification/replay_bgs_native_canonical_transverse_removal_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-935.log" -
+          python -B computations/verification/replay_bgs_native_positive_contact_density_exact.py | tee "$RUNNER_TEMP/checks/native-extra-936.log"
+          python -B -OO computations/verification/replay_bgs_native_positive_contact_density_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-936.log" -
+      - name: Replay cyclic majority equality sieves and signed tensor fold
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_majority_match_union_exact.py | tee "$RUNNER_TEMP/checks/native-extra-937.log"
+          python -B -OO computations/verification/replay_bgs_native_majority_match_union_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-937.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
