@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**963 registered claims: 871 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**978 registered claims: 886 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (853 claims)
+### TRACE family (868 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2089,5 +2089,20 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-897` | **PROVED** | Natural long-encounter union in the canonical signed sum |
 | `BGS-TRACE-898` | **PROVED** | Natural position-only critical contact and its canonical marked union |
 | `BGS-TRACE-899` | **PROVED** | Exact bare canonical complement contrast on the fixed 41 tower |
+| `BGS-TRACE-900` | **PROVED** | Literal raw Gaussian position channel dissipation |
+| `BGS-TRACE-901` | **PROVED** | Full literal raw Gaussian encounter union |
+| `BGS-TRACE-902` | **PROVED** | Sparse carrying and dressed torsion in the true orbital complement |
+| `BGS-TRACE-903` | **PROVED** | Large native relink compensations retained inside the orbital complement |
+| `BGS-TRACE-904` | **PROVED** | Literal raw Boolean complement localized at almost-Planck periodic tubes |
+| `BGS-TRACE-905` | **PROVED** | Wider literal raw encounter union removes a complementary slice |
+| `BGS-TRACE-906` | **PROVED** | Full literal raw encounter union on a sublinear interval |
+| `BGS-TRACE-907` | **PROVED** | Determinant barrier to rare-kick zero-atom extraction |
+| `BGS-TRACE-908` | **PROVED** | Large opposite relinks in the surviving dense nonradical region |
+| `BGS-TRACE-909` | **PROVED** | Sublinear raw Boolean complement localized in true cover tubes |
+| `BGS-TRACE-910` | **PROVED** | Four winding colours of the natural long-encounter complement |
+| `BGS-TRACE-911` | **PROVED** | Exact four-fibre contrasts in the physical canonical clock window |
+| `BGS-TRACE-912` | **PROVED** | Stable-section cancellations across separated encounter charts |
+| `BGS-TRACE-913` | **PROVED** | Negligible absolute coefficient mass near the exposed coupling edge |
+| `BGS-TRACE-914` | **PROVED** | Typical complete short-clock covers and exact matching quotient |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

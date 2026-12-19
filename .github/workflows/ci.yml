@@ -368,6 +368,51 @@ jobs:
           python -B -OO computations/verification/replay_bgs_native_native_q_critical_union_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-898.log" -
           python -B computations/verification/replay_bgs_native_bare_canonical_complement_exact.py | tee "$RUNNER_TEMP/checks/native-extra-899.log"
           python -B -OO computations/verification/replay_bgs_native_bare_canonical_complement_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-899.log" -
+      - name: Replay literal raw encounter union controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_raw_gaussian_channel_exact.py | tee "$RUNNER_TEMP/checks/native-extra-900.log"
+          python -B -OO computations/verification/replay_bgs_native_raw_gaussian_channel_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-900.log" -
+          python -B computations/verification/replay_bgs_native_raw_boolean_encounter_union_exact.py | tee "$RUNNER_TEMP/checks/native-extra-901.log"
+          python -B -OO computations/verification/replay_bgs_native_raw_boolean_encounter_union_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-901.log" -
+      - name: Replay periodic masked complement controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_sparse_torsion_complement_exact.py | tee "$RUNNER_TEMP/checks/native-extra-902.log"
+          python -B -OO computations/verification/replay_bgs_native_sparse_torsion_complement_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-902.log" -
+          python -B computations/verification/replay_bgs_native_relink_compensation_complement_exact.py | tee "$RUNNER_TEMP/checks/native-extra-903.log"
+          python -B -OO computations/verification/replay_bgs_native_relink_compensation_complement_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-903.log" -
+          python -B computations/verification/replay_bgs_native_masked_complement_low_cover_exact.py | tee "$RUNNER_TEMP/checks/native-extra-904.log"
+          python -B -OO computations/verification/replay_bgs_native_masked_complement_low_cover_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-904.log" -
+      - name: Replay wider raw nested encounter controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_wider_raw_complement_exact.py | tee "$RUNNER_TEMP/checks/native-extra-905.log"
+          python -B -OO computations/verification/replay_bgs_native_wider_raw_complement_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-905.log" -
+      - name: Replay sublinear raw, dense survivor and four-colour controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_short_raw_boolean_exact.py | tee "$RUNNER_TEMP/checks/native-extra-906.log"
+          python -B -OO computations/verification/replay_bgs_native_short_raw_boolean_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-906.log" -
+          python -B computations/verification/replay_bgs_native_rare_noise_norm_barrier_exact.py | tee "$RUNNER_TEMP/checks/native-extra-907.log"
+          python -B -OO computations/verification/replay_bgs_native_rare_noise_norm_barrier_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-907.log" -
+          python -B computations/verification/replay_bgs_native_dense_survivor_relink_exact.py | tee "$RUNNER_TEMP/checks/native-extra-908.log"
+          python -B -OO computations/verification/replay_bgs_native_dense_survivor_relink_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-908.log" -
+          python -B computations/verification/replay_bgs_native_short_raw_masked_cover_exact.py | tee "$RUNNER_TEMP/checks/native-extra-909.log"
+          python -B -OO computations/verification/replay_bgs_native_short_raw_masked_cover_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-909.log" -
+          python -B computations/verification/replay_bgs_native_colour_resolved_complement_exact.py | tee "$RUNNER_TEMP/checks/native-extra-910.log"
+          python -B -OO computations/verification/replay_bgs_native_colour_resolved_complement_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-910.log" -
+      - name: Replay compact contrasts, exposed edge and Hall geometry
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_compact_contrast_exact.py | tee "$RUNNER_TEMP/checks/native-extra-911.log"
+          python -B -OO computations/verification/replay_bgs_native_compact_contrast_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-911.log" -
+          python -B computations/verification/replay_bgs_native_stable_packing_exact.py | tee "$RUNNER_TEMP/checks/native-extra-912.log"
+          python -B -OO computations/verification/replay_bgs_native_stable_packing_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-912.log" -
+          python -B computations/verification/replay_bgs_native_exposed_strip_exact.py | tee "$RUNNER_TEMP/checks/native-extra-913.log"
+          python -B -OO computations/verification/replay_bgs_native_exposed_strip_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-913.log" -
+          python -B computations/verification/replay_bgs_native_short_clock_hall_exact.py | tee "$RUNNER_TEMP/checks/native-extra-914.log"
+          python -B -OO computations/verification/replay_bgs_native_short_clock_hall_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-914.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
