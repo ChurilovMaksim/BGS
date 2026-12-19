@@ -289,6 +289,8 @@ At the literal dimension 41^33, the [local empty-window and unweighted Green com
 
 The [exact three-strip return](mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md) has a physical-clock cyclic diagonal equal to four in the canonical window, and its reverse-coordinate class gives an asymptotically vanishing contribution. The other signed terms are not evaluated.
 
+The [physical-clock occupation theorem](mathematics/fixed-map/physical_native_port_occupation_compensation.md) shows that exponential equal-edge terms cancel to a bounded remainder inside the same-occupation sector, after coherent summation of the hidden histories. Auxiliary port-phase averaging is an exact algebraic tool for that sector, not dephasing of the original total. The distinct-occupation signed contribution and the constant-order limit are open.
+
 The [true physical phase response](mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) isolates the signed linear term and proves opposite exponentially large corrections on two shrinking raw-action windows. The unmasked derivative and signed canonical limit are not evaluated.
 
 The [uncorrected physical orbit sum](mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) now has a unitary comparison from finite classical past. It transfers weak local laws and normalized single traces; the full-band removal error is quantitatively smaller than the available absolute envelope, but has not been shown to vanish for the original spectrum.

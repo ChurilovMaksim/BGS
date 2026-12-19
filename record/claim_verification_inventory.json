@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "0004a58ecfa04c5447c14b7547c30df1484961af",
+  "source_blob_sha": "827118cd6ff2e2363b29e4b53550a8d168d990ea",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30861,6 +30861,34 @@
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_port_clock_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-850",
+      "title": "Exponential compensation at fixed port occupation in physical time",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the literal original fixed-strength N=41^n quantization, after coherent hidden-history summation, the positive equal-directed-edge physical Schur sector is exponential, while the full same-port-occupation energy is O(1). The unequal-edge terms in that sector therefore cancel to bounded error. All fixed microscopic arc count moments are bounded in an auxiliary partial-port phase ensemble only. Neither the limit of the same-occupation sector nor the order-one distinct-occupation interference, the canonical value 8/3, or the physical Sine2 law is established.",
+      "evidence": [
+        "evidence/research/native_port_occupation_compensation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_port_occupation_exact.py"
       ],
       "formalization": [],
       "receipt_counts": {
