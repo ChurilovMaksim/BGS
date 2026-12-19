@@ -4,18 +4,18 @@
 
 ## In one paragraph
 
-This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 978 precisely scoped claims. 886 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
+This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 1001 precisely scoped claims. 909 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
 
 ## Status at a glance
 
 | Registered state | Claims | Meaning |
 |---|---:|---|
-| proved | 886 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
+| proved | 909 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
 | verification-pending | 24 | Argument or computation exists; an independent check is outstanding |
 | conditional | 25 | Proved implication from stated hypotheses that are themselves open |
 | open | 42 | Conjecture, hypothesis or programme obligation without a proof |
 | refuted | 1 | Shown false as stated |
-| **total** | **978** | |
+| **total** | **1001** | |
 
 458 non-open claims link Lean 4 files, out of 466 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
@@ -169,6 +169,29 @@ The canonical physical-clock diagonal is four. Reverse-coordinate returns vanish
 | `BGS-TRACE-912` | **proved** | Stable-section cancellations across separated encounter charts | — | [physical_native_stable_packing.md](mathematics/fixed-map/physical_native_stable_packing.md) |
 | `BGS-TRACE-913` | **proved** | Negligible absolute coefficient mass near the exposed coupling edge | — | [physical_native_exposed_strip.md](mathematics/fixed-map/physical_native_exposed_strip.md) |
 | `BGS-TRACE-914` | **proved** | Typical complete short-clock covers and exact matching quotient | — | [physical_native_short_clock_hall.md](mathematics/fixed-map/physical_native_short_clock_hall.md) |
+| `BGS-TRACE-915` | **proved** | Signed far-gap Hessian on the four literal fibres | — | [physical_native_far_cotangent.md](mathematics/fixed-map/physical_native_far_cotangent.md) |
+| `BGS-TRACE-916` | **proved** | Actual distinct dense itineraries with equal Hall histograms | — | [physical_native_dense_exchange.md](mathematics/fixed-map/physical_native_dense_exchange.md) |
+| `BGS-TRACE-917` | **proved** | Extensive dense exchange in selected diagonal winding blocks | — | [physical_native_dense_polymer.md](mathematics/fixed-map/physical_native_dense_polymer.md) |
+| `BGS-TRACE-918` | **proved** | Complex trace frame and true interior coupling-frequency saving | — | [physical_native_complex_frame.md](mathematics/fixed-map/physical_native_complex_frame.md) |
+| `BGS-TRACE-919` | **proved** | Extensive dense Hall exchanges across all ordered winding colours | — | [physical_native_cross_polymer.md](mathematics/fixed-map/physical_native_cross_polymer.md) |
+| `BGS-TRACE-920` | **proved** | Positive-typical dense symbolic exchange geometry without tags | — | [physical_native_typical_symbolic_geometry.md](mathematics/fixed-map/physical_native_typical_symbolic_geometry.md) |
+| `BGS-TRACE-921` | **proved** | Physical conditional phase law on repeated boundary types | — | [physical_native_typical_symbolic_phase.md](mathematics/fixed-map/physical_native_typical_symbolic_phase.md) |
+| `BGS-TRACE-922` | **proved** | Common microscopic generator for the true low coupling pocket | — | [physical_native_common_low_pocket.md](mathematics/fixed-map/physical_native_common_low_pocket.md) |
+| `BGS-TRACE-923` | **proved** | Exact common-generator deck insertion and native zero-charge loss | — | [physical_native_zero_charge_deck.md](mathematics/fixed-map/physical_native_zero_charge_deck.md) |
+| `BGS-TRACE-924` | **proved** | Exponential relative multi-way exchange on typical Hall classes | — | [physical_native_typical_multiway.md](mathematics/fixed-map/physical_native_typical_multiway.md) |
+| `BGS-TRACE-925` | **proved** | Exact deck winding and relative one-step clock spectra | — | [physical_native_relative_deck_clock.md](mathematics/fixed-map/physical_native_relative_deck_clock.md) |
+| `BGS-TRACE-926` | **proved** | Rooted protected-word Euler routing and exact signed local selector | — | [physical_native_euler_selector.md](mathematics/fixed-map/physical_native_euler_selector.md) |
+| `BGS-TRACE-927` | **proved** | Actual block-flat transitions in the relative clock bases | — | [physical_native_relative_flat_transition.md](mathematics/fixed-map/physical_native_relative_flat_transition.md) |
+| `BGS-TRACE-928` | **proved** | Exact primitive forward mixed-basis chains cannot cycle | — | [physical_native_primitive_chain.md](mathematics/fixed-map/physical_native_primitive_chain.md) |
+| `BGS-TRACE-929` | **proved** | Exact unstable-phase fibre selector for dense Euler routes | — | [physical_native_phase_fibre_det2.md](mathematics/fixed-map/physical_native_phase_fibre_det2.md) |
+| `BGS-TRACE-930` | **proved** | Literal W6 weights on fine protected Euler classes | — | [physical_native_fine_euler_full_weight.md](mathematics/fixed-map/physical_native_fine_euler_full_weight.md) |
+| `BGS-TRACE-931` | **proved** | Centred Markov gap in the literal relative clock bases | — | [physical_native_relative_wkb_markov.md](mathematics/fixed-map/physical_native_relative_wkb_markov.md) |
+| `BGS-TRACE-932` | **proved** | Exponential cancellation at fixed rooted alignment for linear Hamming masks | — | [physical_native_hamming_density.md](mathematics/fixed-map/physical_native_hamming_density.md) |
+| `BGS-TRACE-933` | **proved** | Literal finite-power mixing and large rooted signed-mask sectors | — | [physical_native_fixed_power_markov.md](mathematics/fixed-map/physical_native_fixed_power_markov.md) |
+| `BGS-TRACE-934` | **proved** | Exact rooted contact-shell bounds and native compression defect ranks | — | [physical_native_rooted_contact_shells.md](mathematics/fixed-map/physical_native_rooted_contact_shells.md) |
+| `BGS-TRACE-935` | **proved** | Exact ground-channel reduction of the two natural canonical complements | — | [physical_native_canonical_transverse_removal.md](mathematics/fixed-map/physical_native_canonical_transverse_removal.md) |
+| `BGS-TRACE-936` | **proved** | Literal finite-time relative mixing controls every positive contact density | — | [physical_native_positive_contact_density.md](mathematics/fixed-map/physical_native_positive_contact_density.md) |
+| `BGS-TRACE-937` | **proved** | Exact any-lag majority-match union supplies the rooted rotation term | — | [physical_native_majority_match_union.md](mathematics/fixed-map/physical_native_majority_match_union.md) |
 
 ### Post-Phase VIII (24 November): fixed-map BGS-F continuation
 

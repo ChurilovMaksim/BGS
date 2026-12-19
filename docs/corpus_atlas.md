@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1240 maintained proof notes; 10 topic views; 978 core claim IDs.**
+**1263 maintained proof notes; 10 topic views; 1001 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 886 |
+| proved | 909 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1038 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1061 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -497,6 +497,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A signed cutoff for many synchronous site contacts on the original canonical band](../mathematics/fixed-map/physical_native_canonical_high_site_contacts.md) | `BGS-TRACE-823` (proved) |
 | [The natural long-encounter union supplies exactly the canonical diagonal portion](../mathematics/fixed-map/physical_native_canonical_long_encounter.md) | `BGS-TRACE-897` (proved) |
 | [A canonical smooth umbrella for all quantum-close three-port unstable orderings](../mathematics/fixed-map/physical_native_canonical_three_port_all_quantum_close_ratios.md) | `BGS-TRACE-773` (proved) |
+| [Transverse remainder can be removed from the whole signed canonical complement](../mathematics/fixed-map/physical_native_canonical_transverse_removal.md) | `BGS-TRACE-935` (proved) |
 | [Geometric beam support and dual Hilbert--Schmidt unitarity do not determine the pinned trace](../mathematics/fixed-map/physical_native_centered_beam_information_boundary.md) | `BGS-TRACE-512` (proved) |
 | [Full centered Weyl data force the physical clock band](../mathematics/fixed-map/physical_native_centered_clock_consistency.md) | `BGS-TRACE-689` (proved) |
 | [The only surviving coherent defects at a fixed-map logarithmic clock have many unit discrepancies](../mathematics/fixed-map/physical_native_charge_histogram_collapse.md) | `BGS-TRACE-469` (proved) |
@@ -506,7 +507,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed escape from proper coarse sectors on the physical map](../mathematics/fixed-map/physical_native_coarse_sector_escape_and_visits.md) | `BGS-TRACE-803` (proved) |
 | [Winding-colour resolution of the original W6 long-alignment complement](../mathematics/fixed-map/physical_native_colour_resolved_complement.md) | `BGS-TRACE-910` (proved) |
 | [Exponentially small remote dipole bins of the genuine unit-charge coherent subtotal](../mathematics/fixed-map/physical_native_common_dipole_ward_tail.md) | `BGS-TRACE-470` (proved) |
+| [A common generator in the true low coupling-frequency pocket](../mathematics/fixed-map/physical_native_common_low_pocket.md) | `BGS-TRACE-922` (proved) |
 | [The actual canonical compact-window contrasts at \(41\)-power dimensions](../mathematics/fixed-map/physical_native_compact_contrast.md) | `BGS-TRACE-911` (proved) |
+| [Native interior coupling-frequency suppression and whole derivative bounds](../mathematics/fixed-map/physical_native_complex_frame.md) | `BGS-TRACE-918` (proved) |
 | [Prime-power and composite arithmetic obstruction for any exact signed native occupation pattern](../mathematics/fixed-map/physical_native_composite_unit_crt_residue.md) | `BGS-TRACE-463` (proved) |
 | [Microscopic statistics of compatible returns in exponentially shrinking twist rectangles](../mathematics/fixed-map/physical_native_conditional_microscopy_exponential_twists.md) | `BGS-TRACE-567` (proved) |
 | [Guarded connected translated overlap patches with at least two doubles](../mathematics/fixed-map/physical_native_connected_overlap_patch.md) | `BGS-TRACE-895` (proved) |
@@ -526,6 +529,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A true single-impulse signed class at the critical natural Planck free gap](../mathematics/fixed-map/physical_native_critical_impulse_planck.md) | `BGS-TRACE-894` (proved) |
 | [The full natural smooth Planck observation at critical logarithmic gap](../mathematics/fixed-map/physical_native_critical_planck_total.md) | `BGS-TRACE-896` (proved) |
 | [Short-gap matching and the pair mass of characteristic roots (BGS-TRACE-726)](../mathematics/fixed-map/physical_native_critical_short_gap_matching.md) | `BGS-TRACE-726` (proved) |
+| [Cross-colour extensive Hall exchange: a winding pilot with sub-capacity histogram perturbation](../mathematics/fixed-map/physical_native_cross_polymer.md) | `BGS-TRACE-919` (proved) |
 | [The sharp cyclic insertion frame of the physical map](../mathematics/fixed-map/physical_native_cyclic_insertion_frame.md) | `BGS-TRACE-690` (proved) |
 | [Ordered returns and cyclic low-rank pruning at physical Heisenberg times (BGS-TRACE-732 and BGS-TRACE-733)](../mathematics/fixed-map/physical_native_cyclic_short_return_removal.md) | `BGS-TRACE-732` (proved); `BGS-TRACE-733` (proved) |
 | [Complete finite kick packets and signed support at the two ends](../mathematics/fixed-map/physical_native_degree_zero_finite_kick_packets.md) | Consult proof and full ledger |
@@ -535,6 +539,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The full folded degree-zero contribution has vanishing signed band energy](../mathematics/fixed-map/physical_native_degree_zero_signed_cancellation.md) | `BGS-TRACE-699` (proved) |
 | [The actual complementary degree-zero band is signed negligible](../mathematics/fixed-map/physical_native_degree_zero_true_complement.md) | `BGS-TRACE-702` (proved) |
 | [Uniform kick crossover for the signed full-folded degree-zero term](../mathematics/fixed-map/physical_native_degree_zero_uniform_kick_crossover.md) | `BGS-TRACE-700` (proved) |
+| [Actual different-itinerary exchanges preserving dense Hall histograms](../mathematics/fixed-map/physical_native_dense_exchange.md) | `BGS-TRACE-916` (proved) |
 | [Adaptive exact Hall queries, sparse reports, and a relative signed cut-search theorem](../mathematics/fixed-map/physical_native_dense_phase_adaptive_hall.md) | `BGS-TRACE-646` (proved) |
 | [Arbitrary polynomial angular resolution at the sharp information exponent](../mathematics/fixed-map/physical_native_dense_phase_all_polynomial_harmonics.md) | Consult proof and full ledger |
 | [A natural all-break generating function: uniform analytic control and its physical limit](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | `BGS-TRACE-650` (proved) |
@@ -561,6 +566,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two signs at the same physical radius in near-linear incidence masks](../mathematics/fixed-map/physical_native_dense_phase_signed_palette.md) | `BGS-TRACE-641` (proved) |
 | [Stretched-exponential conditional angular resolution for the quantum encounter array](../mathematics/fixed-map/physical_native_dense_phase_stretched_angular_resolution.md) | Consult proof and full ledger |
 | [Two freely prescribed individual phases at the full support exponent](../mathematics/fixed-map/physical_native_dense_phase_two_angles_full.md) | `BGS-TRACE-639` (proved) |
+| [Optional extensive exchange version: exact interaction expansion and occupation-class pairing](../mathematics/fixed-map/physical_native_dense_polymer.md) | `BGS-TRACE-917` (proved) |
 | [Spatial testing of the actual signed distinct-primitive complement](../mathematics/fixed-map/physical_native_dense_position_primitive_complement.md) | `BGS-TRACE-751` (proved) |
 | [True exponential relink compensation survives the W6 dense nonradical exclusions](../mathematics/fixed-map/physical_native_dense_survivor_relink.md) | `BGS-TRACE-908` (proved) |
 | [Actual diagonal fields and independent opposite orientations at one clock](../mathematics/fixed-map/physical_native_diagonal_and_transposed_sheet_laws.md) | `BGS-TRACE-561` (proved) |
@@ -577,6 +583,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Position itinerary reductions at the classical entropy scale](../mathematics/fixed-map/physical_native_entropy_scale_position_codes.md) | `BGS-TRACE-553` (proved) |
 | [The complete once-counted equal-occupation sector has the unitary ramp at polynomial clocks](../mathematics/fixed-map/physical_native_equal_occupation_ramp.md) | `BGS-TRACE-447` (proved) |
 | [The exact shrinking-kick symmetry crossover in the native equal-occupation ramp](../mathematics/fixed-map/physical_native_equal_occupation_reversal_crossover.md) | `BGS-TRACE-448` (proved) |
+| [Exact protected-word Euler routing, empirical entropy ceiling, and rooted signed log-det selector](../mathematics/fixed-map/physical_native_euler_selector.md) | `BGS-TRACE-926` (proved) |
 | [Coherent cancellation of every nonzero even occupation charge, including unbounded transfer orders](../mathematics/fixed-map/physical_native_even_charge_cancellation.md) | `BGS-TRACE-458` (proved) |
 | [Adaptive four-corner anti-alignment of exact cover actions](../mathematics/fixed-map/physical_native_exact_action_four_corner.md) | `BGS-TRACE-884` (proved) |
 | [Exact finite-track action and short-run compression for the physical map](../mathematics/fixed-map/physical_native_exact_finite_relinking_phase.md) | `BGS-TRACE-780` (proved) |
@@ -588,16 +595,19 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exponentially large alternating boundary classes and their small actual completion](../mathematics/fixed-map/physical_native_exponential_cap_completion.md) | `BGS-TRACE-608` (proved) |
 | [The exposed coupling-frequency strip has negligible total variation](../mathematics/fixed-map/physical_native_exposed_strip.md) | `BGS-TRACE-913` (proved) |
 | [Entire resummation at all four break residues](../mathematics/fixed-map/physical_native_factorial_natural_break_law.md) | `BGS-TRACE-653` (proved) |
+| [Signed far-gap return kernel in the actual four-fibre canonical Hessian](../mathematics/fixed-map/physical_native_far_cotangent.md) | `BGS-TRACE-915` (proved) |
 | [Signed linearization and resonance compensation for the physical orbit phase](../mathematics/fixed-map/physical_native_feedback_linear_and_raw_resonance.md) | `BGS-TRACE-848` (proved) |
 | [A Heisenberg scale times a logarithm suffices for the compatible fourth moment in the inverse-dimension kick window](../mathematics/fixed-map/physical_native_fgr_hyperbolic_fourier_uncertainty.md) | `BGS-TRACE-542` (proved) |
 | [Independent small-dimension check of the compatible-boundary second-order damping](../mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md) | `BGS-TRACE-540` (proved) |
 | [The compatible fourth-return FGR form has sharp all-vector scale N⁻²](../mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md) | `BGS-TRACE-541` (proved) |
+| [Full actual W6 on fine protected Euler classes: dynamic path support and true local norm](../mathematics/fixed-map/physical_native_fine_euler_full_weight.md) | `BGS-TRACE-930` (proved) |
 | [Finite-clock dimension dephasing: every stage, and the complete seven-stage second-clock law](../mathematics/fixed-map/physical_native_finite_dimension_action_filtration.md) | `BGS-TRACE-507` (proved) |
 | [Exact Floquet slabs: loss of coherent return across a finite 93-period corridor](../mathematics/fixed-map/physical_native_finite_floquet_clock_transition.md) | `BGS-TRACE-633` (proved) |
 | [Overlapping return clusters: an actual transport bound through the period 207 case](../mathematics/fixed-map/physical_native_finite_floquet_overlap_transport.md) | `BGS-TRACE-634` (proved) |
 | [Finite phase masks with logarithmic randomness for the native Heisenberg readout](../mathematics/fixed-map/physical_native_finite_phase_masks.md) | `BGS-TRACE-442` (proved) |
 | [The complete one-particle unequal-occupation shell cancels in the original fixed-map form factor](../mathematics/fixed-map/physical_native_first_unequal_shell.md) | `BGS-TRACE-451` (proved) |
 | [Signed cancellation for fixed asynchronous return edits](../mathematics/fixed-map/physical_native_fixed_asynchronous_surgery.md) | `BGS-TRACE-854` (proved) |
+| [Finite powers of the literal relative Markov operators and rooted mismatch masks](../mathematics/fixed-map/physical_native_fixed_power_markov.md) | `BGS-TRACE-933` (proved) |
 | [Exponential-error exact analytic-mask bridge for a hard ternary geometric sector](../mathematics/fixed-map/physical_native_fixed_tau_analytic_mask_contour.md) | Consult proof and full ledger |
 | [Fixed-time middle-block replacement of h^{1/2} analytic masks](../mathematics/fixed-map/physical_native_fixed_tau_analytic_mask_middle_replacement.md) | Consult proof and full ledger |
 | [Local Euclidean realization of the exact smooth torus mask block, and the literal open-tail obstruction](../mathematics/fixed-map/physical_native_fixed_tau_exact_local_sampling.md) | Consult proof and full ledger |
@@ -651,6 +661,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed, quantitative half-filling certificates at the literal kick](../mathematics/fixed-map/physical_native_half_filling_intensity.md) | `BGS-TRACE-464` (proved) |
 | [Physical half-translation separation after odd-level action filtering](../mathematics/fixed-map/physical_native_half_translation_majorant_separation.md) | `BGS-TRACE-783` (proved) |
 | [A positive two-run half-turn overlap beyond the half-defect threshold](../mathematics/fixed-map/physical_native_half_turn_overlap_component.md) | `BGS-TRACE-856` (proved) |
+| [Fixed-alignment linear-density mismatch cancellation from the literal relative Markov gap](../mathematics/fixed-map/physical_native_hamming_density.md) | `BGS-TRACE-932` (proved) |
 | [The literal hard last wall at the integer power radius](../mathematics/fixed-map/physical_native_hard_last_wall_integer_negative.md) | `BGS-TRACE-776` (proved) |
 | [Two exact obstructions to scalar compression of overlapping tested seams](../mathematics/fixed-map/physical_native_hard_seam_obstruction.md) | `BGS-TRACE-890` (proved) |
 | [An order-one signed thin shell of the actual hard three-port class](../mathematics/fixed-map/physical_native_hard_thin_shell_order_one.md) | `BGS-TRACE-777` (proved) |
@@ -690,6 +701,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complex coupling stability of long physical traces](../mathematics/fixed-map/physical_native_long_clock_gaussian_trace.md) | `BGS-TRACE-789` (proved) |
 | [Pressure-typical orbit pairs. XI: bounded-scale endpoint renewals for arbitrarily long encounters and a lattice extreme law](../mathematics/fixed-map/physical_native_longest_encounter_lattice_extreme.md) | `BGS-TRACE-627` (proved) |
 | [Macroscopic 41-primary commutant and transverse return cancellation](../mathematics/fixed-map/physical_native_macroscopic_coarse_commutant.md) | `BGS-TRACE-790` (proved) |
+| [True once-counted any-lag majority-match union in the native relative clock basis](../mathematics/fixed-map/physical_native_majority_match_union.md) | `BGS-TRACE-937` (proved) |
 | [Fixed intrinsic action cells with many complete turns](../mathematics/fixed-map/physical_native_many_action_turns.md) | Consult proof and full ledger |
 | [Arbitrarily many separated transpositions in physical hard action cells](../mathematics/fixed-map/physical_native_many_separated_transpositions.md) | `BGS-TRACE-601` (proved) |
 | [Actual Floquet gap and eigenstate law marked by the coherent boundary echo](../mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md) | `BGS-TRACE-532` (proved) |
@@ -743,6 +755,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coarse Weyl mixing and consecutive ordered traces of the original map](../mathematics/fixed-map/physical_native_ordered_coarse_packets.md) | `BGS-TRACE-747` (proved) |
 | [An arithmetic action test for nonzero Weyl deck classes before cancelling individual kick terms](../mathematics/fixed-map/physical_native_pell_deck_action.md) | `BGS-TRACE-503` (proved) |
 | [A periodic comparison with both coordinate gaps (BGS-TRACE-729)](../mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) | `BGS-TRACE-729` (proved) |
+| [TRUE unstable-history phase: signed fibre log-det selector via derivative splitting](../mathematics/fixed-map/physical_native_phase_fibre_det2.md) | `BGS-TRACE-929` (proved) |
 | [Pinned two-particle Cayley probe: microscopic transversality and additive transfer](../mathematics/fixed-map/physical_native_pinned_cayley_pair_probe.md) | `BGS-TRACE-753` (proved) |
 | [Critical-scale position anti-sparsity at the pinned kick](../mathematics/fixed-map/physical_native_pinned_critical_sparsity.md) | `BGS-TRACE-758` (proved) |
 | [Two physical occupation profiles in the post-Heisenberg minor expansion](../mathematics/fixed-map/physical_native_pinned_fermionic_profile.md) | `BGS-TRACE-754` (proved) |
@@ -776,8 +789,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [The physical Schur-return diagonal and reverse-coordinate filtering](../mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md) | `BGS-TRACE-849` (proved) |
 | [Exponential compensation at fixed port occupation in physical time](../mathematics/fixed-map/physical_native_port_occupation_compensation.md) | `BGS-TRACE-850` (proved) |
+| [Fixed-time relative mixing controls all positive contact densities](../mathematics/fixed-map/physical_native_positive_contact_density.md) | `BGS-TRACE-936` (proved) |
 | [At odd primes no nonscalar finite-site-phase dephasing is isospectral](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) | `BGS-TRACE-456` (proved) |
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |
+| [A lattice obstruction to cycling primitive forward basis transitions](../mathematics/fixed-map/physical_native_primitive_chain.md) | `BGS-TRACE-928` (proved) |
 | [Finite physical seam arcs: a linear-order flatness theorem](../mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md) | `BGS-TRACE-499` (proved) |
 | [Consecutive null runs under the complete self-translate guard](../mathematics/fixed-map/physical_native_protected_consecutive_nil_runs.md) | `BGS-TRACE-877` (proved) |
 | [Mixed native traces: protected cycle-type coherence and a boson–fermion return gap](../mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md) | `BGS-TRACE-510` (proved) |
@@ -836,7 +851,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A uniform singular gap for the literal nonlinear Weyl transition](../mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md) | `BGS-TRACE-659` (proved) |
 | [A growing dimension changes the necessary mesh scale for moments](../mathematics/fixed-map/physical_native_recurrent_mesh_moment_obstructions.md) | `BGS-TRACE-571` (proved) |
 | [A nearly natural reflected relative-deck cutoff at half-Heisenberg clocks](../mathematics/fixed-map/physical_native_reflected_relative_decks.md) | `BGS-TRACE-764` (proved) |
+| [Exact deck winding and relative one-step clock spectra](../mathematics/fixed-map/physical_native_relative_deck_clock.md) | `BGS-TRACE-925` (proved) |
+| [Native flat and block-flat transitions in the actual relative clock bases](../mathematics/fixed-map/physical_native_relative_flat_transition.md) | `BGS-TRACE-927` (proved) |
 | [A displaced form-factor excess as a local-law obstruction](../mathematics/fixed-map/physical_native_relative_plateau_excess.md) | `BGS-TRACE-673` (proved) |
+| [Global relative-clock WKB and the actual dephased Markov high modes](../mathematics/fixed-map/physical_native_relative_wkb_markov.md) | `BGS-TRACE-931` (proved) |
 | [True relinking compensations inside the natural W6 complement](../mathematics/fixed-map/physical_native_relink_compensation_complement.md) | `BGS-TRACE-903` (proved) |
 | [Physical exponential suppression of relinked grid-translation partners](../mathematics/fixed-map/physical_native_relinked_grid_partner_damping.md) | `BGS-TRACE-680` (proved) |
 | [Physical positive mass and the sharp valence cost of changing winding parity](../mathematics/fixed-map/physical_native_relinking_positive_mass.md) | Consult proof and full ledger |
@@ -847,6 +865,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A negative two-date layer from genuinely interior resonances](../mathematics/fixed-map/physical_native_resonant_two_date_compensation.md) | `BGS-TRACE-704` (proved) |
 | [Stronger paired gap and signed small-order overlaps](../mathematics/fixed-map/physical_native_return_intensity_and_replica_overlap.md) | Consult proof and full ledger |
 | [The literal kick destroys the complete phase-space near-time-reversal micropath sector](../mathematics/fixed-map/physical_native_reversal_coincidence_and_complete_gabor_pairs_20261211.md) | `BGS-TRACE-573` (proved) |
+| [Rooted common-run union, signed return shells, and the Q-only obstruction](../mathematics/fixed-map/physical_native_rooted_contact_shells.md) | `BGS-TRACE-934` (proved) |
 | [Poisson allocation of the physical rotation ramp and a signed nonrotation meeting deficit](../mathematics/fixed-map/physical_native_rotation_meeting_deficit.md) | `BGS-TRACE-798` (proved) |
 | [An unrestricted rough-mask optimum has a two-sided cusp at the bare map](../mathematics/fixed-map/physical_native_rough_mask_cusp.md) | `BGS-TRACE-555` (proved) |
 | [Haar Bott current, a commutator obstruction and spectral thinning for the pinned map (BGS-TRACE-742)](../mathematics/fixed-map/physical_native_rough_positive_packet.md) | `BGS-TRACE-742` (proved) |
@@ -920,6 +939,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Boolean window certificate for a native negative sector](../mathematics/fixed-map/physical_native_two_window_boolean_certificate.md) | Consult proof and full ledger |
 | [Compensated-fold intersections with the negative two-window sector](../mathematics/fixed-map/physical_native_two_window_compensated_intersection_certificate.md) | Consult proof and full ledger |
 | [A negative Boolean sector outside the known Weyl contributions](../mathematics/fixed-map/physical_native_two_window_negative_boolean_sector.md) | `BGS-TRACE-836` (proved) |
+| [Typical multi-way Hall exchange: core/context matrix, hereditary permanents and supported interactions](../mathematics/fixed-map/physical_native_typical_multiway.md) | `BGS-TRACE-924` (proved) |
+| [Positive-typical different-ordered-itinerary cubes by exact protected-word swaps](../mathematics/fixed-map/physical_native_typical_symbolic_geometry.md) | `BGS-TRACE-920` (proved) |
+| [Conditional physical phase law on a repeated four-word type, and typical Hall-cube signed cancellation](../mathematics/fixed-map/physical_native_typical_symbolic_phase.md) | `BGS-TRACE-921` (proved) |
 | [Uncorrected physical orbit sum: a unitary realization and its spectral response](../mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) | `BGS-TRACE-847` (proved) |
 | [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (proved) |
 | [A lower bound for the unmarked no-meeting subtotal with a positive clock](../mathematics/fixed-map/physical_native_uncut_positive_no_meet_lower.md) | `BGS-TRACE-870` (proved) |
@@ -941,6 +963,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The null deck class of the true Weyl–Lie return has exponentially small absolute nonidentity mass in every finite dimension](../mathematics/fixed-map/physical_native_weyl_null_deck_class.md) | `BGS-TRACE-496` (proved) |
 | [Exponentially many nonzero Weyl deck classes are negligible in the physical Heisenberg return](../mathematics/fixed-map/physical_native_weyl_small_deck_classes.md) | `BGS-TRACE-500` (proved) |
 | [A wider literal raw encounter union removes a further complementary region](../mathematics/fixed-map/physical_native_wider_raw_complement.md) | `BGS-TRACE-905` (proved) |
+| [Common-generator four-fibre colour insertion and its zero-charge Dirichlet part](../mathematics/fixed-map/physical_native_zero_charge_deck.md) | `BGS-TRACE-923` (proved) |
 | [Contact order for common zero-position lifts (BGS-TRACE-737)](../mathematics/fixed-map/physical_native_zero_lift_contact_order.md) | `BGS-TRACE-737` (proved) |
 | [Exponential suppression of almost-affine shadow partners with sparse arbitrary defects](../mathematics/fixed-map/physical_near_affine_shadow_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [Signed frequency localization for the actual cubic neutral star](../mathematics/fixed-map/physical_neutral_cubic_time_localization_20261208.md) | Consult proof and full ledger |
