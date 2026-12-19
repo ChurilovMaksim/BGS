@@ -25700,6 +25700,382 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For any fixed shared-date threshold strictly above one half, the true once-counted union over cyclic relative lags in each literal relative clock basis has canonical score 4+o(1) for each compared step, with nonrotation subtotal o(1). The proof combines absolute overlaps at high-order lag differences with signed folded low-order intersections. This exact relative path mark is not asserted equal to the classical W6 orbit mark, nor does it bound its remaining fewer-match sector or the 8/3 limit."
+    },
+    {
+      "id": "BGS-TRACE-938",
+      "title": "Exact native winding Poisson representation and bulk stationary phase-space aliases",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_bulk_stationary_alias.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-780",
+        "BGS-TRACE-896",
+        "BGS-TRACE-897",
+        "BGS-TRACE-935"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_bulk_stationary_alias/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_bulk_stationary_alias_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On a positive density of actual high-order displacement labels, the exact real-winding Poisson integrals have order (N tau)^2 nondegenerate stationary aliases in a controlled saddle chart at the literal fixed coupling. A specified continuous extension of the natural phase-space complement retains almost all such aliases with weight 1 minus an exponentially small term. This falsifies blanket nonstationarity, not the collective sign; no q-only or arbitrary hard-mask extension is asserted."
+    },
+    {
+      "id": "BGS-TRACE-939",
+      "title": "Exact negative bare coupling curvature of the entire canonical 41-power band",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_bare_canonical_curvature.md",
+      "dependencies": [
+        "BGS-TRACE-672",
+        "BGS-TRACE-786",
+        "BGS-TRACE-806"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_bare_canonical_curvature/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_bare_canonical_curvature_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the complete actual canonical band the normalized second derivative in s=N tau at s=0 has a convergent real arithmetic limit in (-326.218,-319.014). The result rules out extrapolation of its quadratic Taylor polynomial to the fixed literal nonzero tau, while the rigorous even response window shrinks. It proves no value, sign, or limit for the full band at literal tau."
+    },
+    {
+      "id": "BGS-TRACE-940",
+      "title": "Exact cross-displacement pairing of native phase-space echo saddles",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_echo_pulse_pairing.md",
+      "dependencies": [
+        "BGS-TRACE-780",
+        "BGS-TRACE-896",
+        "BGS-TRACE-935",
+        "BGS-TRACE-938"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_echo_pulse_pairing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_echo_pulse_pairing_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A bounded interior winding pulse pairs true stationary points on distinct displacement labels at the same quantum chord, or at nearby chords with an exact additional Legendre integral. The natural phase-space complement guard and Hessian inertia persist. True and bare cyclic reroot fail as termwise local stationary pairings on explicit literal pads. There is no estimate on the collective signed saddle sum or arbitrary hard masks."
+    },
+    {
+      "id": "BGS-TRACE-941",
+      "title": "Uniform growing quadratic response window for the complete bare band",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_growing_quadratic_window.md",
+      "dependencies": [
+        "BGS-TRACE-786",
+        "BGS-TRACE-939"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_growing_quadratic_window/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_growing_quadratic_window_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact last-slot signed Cartan estimates and two-slot conic counts control the higher Taylor coefficients of the complete canonical form factor. For s=x/N with a small logarithmically growing x, the symmetric quadratic response holds uniformly, and the uncentered fixed-x limit is exact. This is the changing coupling tau_N=x/N^2, not the fixed literal coupling or the formal curvature scale tau about N^(-3/2)."
+    },
+    {
+      "id": "BGS-TRACE-942",
+      "title": "Macroscopic torsion kick Gram and exact chronological prefix collinearity",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_macroscopic_kick_gram.md",
+      "dependencies": [
+        "BGS-TRACE-747",
+        "BGS-TRACE-786",
+        "BGS-TRACE-787",
+        "BGS-TRACE-804"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_macroscopic_kick_gram/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_macroscopic_kick_gram_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original fixed-strength 41-power tower the centered Gram of bare-propagated literal kicks at torsion arithmetic lags has an explicit non-diagonal limit in operator norm for small polynomially growing d. For fixed d the true chronological prefix readouts are collinear with the initial probe uniformly in all integer clocks. This rules out uniform iid scalar decorrelation for these propagated kicks; it is not an actual prefix bound beyond |z_m|<=1 or a form-factor value."
+    },
+    {
+      "id": "BGS-TRACE-943",
+      "title": "Exact nonlinear relative cancellation in periodic ground pulse chains",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_pure_pulse_chain.md",
+      "dependencies": [
+        "BGS-TRACE-896",
+        "BGS-TRACE-935",
+        "BGS-TRACE-938",
+        "BGS-TRACE-940"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_pure_pulse_chain/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_pure_pulse_chain_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original fixed-strength map a long exact pure-momentum pulse box of periodic scalar ground weights has relative signed gain at least exp(-0.025m). The true cyclic Jacobi Green phase produces a contractive separated-sampling nearest transfer; exact interval telescopes bound longer interactions. This is a relative result for the integer-root periodic box, not absolute pressure, general mask coverage, or the full signed band."
+    },
+    {
+      "id": "BGS-TRACE-944",
+      "title": "Pulse averaging and all-character Bloch control of signed displacement pressure",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_averaged_displacement_pressure.md",
+      "dependencies": [
+        "BGS-TRACE-610",
+        "BGS-TRACE-896",
+        "BGS-TRACE-897",
+        "BGS-TRACE-898",
+        "BGS-TRACE-935",
+        "BGS-TRACE-943"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_averaged_displacement_pressure/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_averaged_displacement_pressure_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A fixed mass-one pulse averaging preserves the exact physical canonical signed sum, and after exact root summation its displacement l1 pressure in the specified natural complements decreases from H/2 to H/2-0.024, including each ordered winding-colour block and verified absolute-mass deletions. This is pressure of an averaged representation, not an improved scalar bound over unitary O(N^2), not genuine zero-fibre pulse-operator contraction, and not a form-factor limit."
+    },
+    {
+      "id": "BGS-TRACE-945",
+      "title": "Fixed-strength natural phase-space guard for leading echo pulse boxes",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_constant_echo_guard.md",
+      "dependencies": [
+        "BGS-TRACE-897",
+        "BGS-TRACE-938",
+        "BGS-TRACE-940",
+        "BGS-TRACE-943"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_constant_echo_guard/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_constant_echo_guard_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For positive-density base displacement pads and the specified single-chord leading echo pulse boxes, a fixed-radius geometric guard allows a sufficiently strong fixed natural phase-space Gaussian to preserve their relative contraction. It is not a result for q-only or arbitrary masks, full coverage, actual uncut stationary remainders, or the signed canonical scalar."
+    },
+    {
+      "id": "BGS-TRACE-946",
+      "title": "Uniform-mode extraction ceiling for native bare long-blank support",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_long_blank_torsion_ceiling.md",
+      "dependencies": [
+        "BGS-TRACE-786",
+        "BGS-TRACE-896",
+        "BGS-TRACE-897",
+        "BGS-TRACE-938",
+        "BGS-TRACE-944"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_long_blank_torsion_ceiling/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_long_blank_torsion_ceiling_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the four upper arithmetic clocks the exact N-torsion subgroup excludes nonzero labels with sufficiently long centered bare blanks. Positive extraction from this support costs at least the N^-2 coefficient ceiling; signed negative-budget, regular ambient extension and longer independent-reroot bare-support variants are stated separately. No bound on a soft physical mark or actual signed trace is inferred."
+    },
+    {
+      "id": "BGS-TRACE-947",
+      "title": "Nonnative balanced-cycle obstruction to common-visit-twist inference",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_balanced_visit_twist_countermodel.md",
+      "dependencies": [
+        "BGS-TRACE-803",
+        "BGS-TRACE-804",
+        "BGS-TRACE-942"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_balanced_visit_twist_countermodel/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_balanced_visit_twist_countermodel_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An explicitly nonnative permutation comparator in the genuine native coarse dimensions matches all fixed coarse word diagnostics and the critical profile while its identical-angle visit-twist energy is exactly one at all four upper clocks. This rules out an inference from those diagnostics alone, not the physical O(1/m) estimate; a separate matrix-inner Bessel calculation identifies the scalar rank loss."
+    },
+    {
+      "id": "BGS-TRACE-948",
+      "title": "Signed minimal-blank selector bound from a cyclic cluster cutoff",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_signed_blank_cluster.md",
+      "dependencies": [
+        "BGS-TRACE-938",
+        "BGS-TRACE-945",
+        "BGS-TRACE-946"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_signed_blank_cluster/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_signed_blank_cluster_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For any Hermitian displacement selector supported on the simultaneous-origin minimal bare blank union, an extraction coefficient of order 1/N requires unweighted negative Fourier mass at least of order N/log N. The saturating cutoff works for sign-changing selectors. This does not lower-bound physical spectral energy at the negative coefficients or apply to independent pair rerooting."
+    },
+    {
+      "id": "BGS-TRACE-949",
+      "title": "Flat cyclic chirp ambiguity of complete blank and colour observations",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_coprime_torsion_data_ambiguity.md",
+      "dependencies": [
+        "BGS-TRACE-786",
+        "BGS-TRACE-946",
+        "BGS-TRACE-947"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_coprime_torsion_data_ambiguity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_coprime_torsion_data_ambiguity_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the j=12 upper clock for every sufficiently large tower dimension, two explicit nonnative flat cyclic-invariant vectors give exactly identical minimal bare blank and N-torsion data in all sixteen ordered colours, with the same cap and exact subgroup means, but trivial Fourier intensities 1 and order N squared. These are comparison vectors, not native W6 phases or a shared physical unitary, and give no native canonical sign."
+    },
+    {
+      "id": "BGS-TRACE-950",
+      "title": "Native Heisenberg coherent joining and one-coordinate diagonal criterion",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_native_coherent_joining.md",
+      "dependencies": [
+        "BGS-TRACE-747",
+        "BGS-TRACE-786",
+        "BGS-TRACE-804",
+        "BGS-TRACE-931",
+        "BGS-TRACE-936",
+        "BGS-TRACE-938",
+        "BGS-TRACE-942"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_native_coherent_joining/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_native_coherent_joining_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The exact coherent probability of the physical propagator has bistochastic invariant weak joinings. An order-one normalized scalar trace forces positive diagonal mass, with a quantitative Planck-scale bound. Actual position rigidity makes a one-coordinate Fejer test equivalent to excluding that atom. OTOC decay on a density-one set does not include the four isolated upper clocks; neither their diagonal atom nor the fixed-coupling plateau is determined."
+    },
+    {
+      "id": "BGS-TRACE-951",
+      "title": "Pointwise suppression of low-defect native Weyl echo histories",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_low_defect_weyl_echo.md",
+      "dependencies": [
+        "BGS-TRACE-747",
+        "BGS-TRACE-786",
+        "BGS-TRACE-942",
+        "BGS-TRACE-950"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_low_defect_weyl_echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_low_defect_weyl_echo_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the literal fixed coupling, the absolute contribution of exact nonzero Weyl histories with at most a small multiple of m/log N deviations from the bare label map is exponentially small at the named Heisenberg clocks. The proof uses native kick packet decay and a centered no-wrap count. Dense-deviation paths and the full echo coefficient are untouched."
+    },
+    {
+      "id": "BGS-TRACE-952",
+      "title": "Top-clock native Weyl echo bulk suppression and endpoint identity",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_upper_echo_endpoint.md",
+      "dependencies": [
+        "BGS-TRACE-786",
+        "BGS-TRACE-942",
+        "BGS-TRACE-950",
+        "BGS-TRACE-951"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_upper_echo_endpoint/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_upper_echo_endpoint_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For every fixed nonzero Weyl probe at each of the four actual upper clocks, the exact right-interaction scalar recursion suppresses the aggregate of all earlier coherent sources before its last logarithmic window superpolynomially. The endpoint variables are true fixed-short marks of the actual Heisenberg joining, whose diagonal part remains allowed. No pointwise o(1) top-clock echo, scalar return bound, or canonical plateau follows."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

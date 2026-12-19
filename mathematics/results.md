@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1001 registered claims: 909 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1016 registered claims: 924 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (891 claims)
+### TRACE family (906 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2127,5 +2127,20 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-935` | **PROVED** | Exact ground-channel reduction of the two natural canonical complements |
 | `BGS-TRACE-936` | **PROVED** | Literal finite-time relative mixing controls every positive contact density |
 | `BGS-TRACE-937` | **PROVED** | Exact any-lag majority-match union supplies the rooted rotation term |
+| `BGS-TRACE-938` | **PROVED** | Exact native winding Poisson representation and bulk stationary phase-space aliases |
+| `BGS-TRACE-939` | **PROVED** | Exact negative bare coupling curvature of the entire canonical 41-power band |
+| `BGS-TRACE-940` | **PROVED** | Exact cross-displacement pairing of native phase-space echo saddles |
+| `BGS-TRACE-941` | **PROVED** | Uniform growing quadratic response window for the complete bare band |
+| `BGS-TRACE-942` | **PROVED** | Macroscopic torsion kick Gram and exact chronological prefix collinearity |
+| `BGS-TRACE-943` | **PROVED** | Exact nonlinear relative cancellation in periodic ground pulse chains |
+| `BGS-TRACE-944` | **PROVED** | Pulse averaging and all-character Bloch control of signed displacement pressure |
+| `BGS-TRACE-945` | **PROVED** | Fixed-strength natural phase-space guard for leading echo pulse boxes |
+| `BGS-TRACE-946` | **PROVED** | Uniform-mode extraction ceiling for native bare long-blank support |
+| `BGS-TRACE-947` | **PROVED** | Nonnative balanced-cycle obstruction to common-visit-twist inference |
+| `BGS-TRACE-948` | **PROVED** | Signed minimal-blank selector bound from a cyclic cluster cutoff |
+| `BGS-TRACE-949` | **PROVED** | Flat cyclic chirp ambiguity of complete blank and colour observations |
+| `BGS-TRACE-950` | **PROVED** | Native Heisenberg coherent joining and one-coordinate diagonal criterion |
+| `BGS-TRACE-951` | **PROVED** | Pointwise suppression of low-defect native Weyl echo histories |
+| `BGS-TRACE-952` | **PROVED** | Top-clock native Weyl echo bulk suppression and endpoint identity |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
