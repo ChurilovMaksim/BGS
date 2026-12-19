@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1169 maintained proof notes; 10 topic views; 913 core claim IDs.**
+**1170 maintained proof notes; 10 topic views; 914 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 821 |
+| proved | 822 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 967 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 968 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -732,6 +732,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp loss of sign-blind spectral comparison on the physical plateau](../mathematics/fixed-map/physical_native_plateau_unsigned_barrier.md) | `BGS-TRACE-683` (proved) |
 | [The actual Heisenberg propagator admits an exponentially accurate low-encounter path restriction on polynomial subblocks](../mathematics/fixed-map/physical_native_polynomial_contact_suppression.md) | `BGS-TRACE-444` (proved) |
 | [The physical Schur-return diagonal and reverse-coordinate filtering](../mathematics/fixed-map/physical_native_port_clock_diagonal_and_reversal.md) | `BGS-TRACE-849` (proved) |
+| [Exponential compensation at fixed port occupation in physical time](../mathematics/fixed-map/physical_native_port_occupation_compensation.md) | `BGS-TRACE-850` (proved) |
 | [At odd primes no nonscalar finite-site-phase dephasing is isospectral](../mathematics/fixed-map/physical_native_prime_finite_phase_isospectral_rigidity.md) | `BGS-TRACE-456` (proved) |
 | [Prime-dimensional arithmetic obstruction to exact cancellation of the native unit-charge sum](../mathematics/fixed-map/physical_native_prime_unit_charge_nonvanishing.md) | `BGS-TRACE-461` (proved) |
 | [Finite physical seam arcs: a linear-order flatness theorem](../mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md) | `BGS-TRACE-499` (proved) |

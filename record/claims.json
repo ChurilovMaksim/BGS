@@ -23477,6 +23477,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the exact three-strip Schur return of the original fixed-strength map, the angle-uniform position intensity contracts mean-zero vectors by a factor less than one half for large N. The coherent-hidden-path physical-clock cyclic diagonal equals 4+O(N^-1/2) for the canonical window, and the complete reverse-coordinate class in this return expansion gives o(1). The other signed classes, the canonical value 8/3, and the microscopic spacing law are not determined."
+    },
+    {
+      "id": "BGS-TRACE-850",
+      "title": "Exponential compensation at fixed port occupation in physical time",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_port_occupation_compensation.md",
+      "dependencies": [
+        "BGS-FM-007",
+        "BGS-TRACE-088",
+        "BGS-TRACE-683",
+        "BGS-TRACE-849"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_port_occupation_compensation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_port_occupation_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal original fixed-strength N=41^n quantization, after coherent hidden-history summation, the positive equal-directed-edge physical Schur sector is exponential, while the full same-port-occupation energy is O(1). The unequal-edge terms in that sector therefore cancel to bounded error. All fixed microscopic arc count moments are bounded in an auxiliary partial-port phase ensemble only. Neither the limit of the same-occupation sector nor the order-one distinct-occupation interference, the canonical value 8/3, or the physical Sine2 law is established."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
