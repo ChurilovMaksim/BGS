@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**917 registered claims: 825 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**937 registered claims: 845 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (807 claims)
+### TRACE family (827 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2043,5 +2043,25 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-851` | **PROVED** | Large off-chord feedback for two near-full physical cavities |
 | `BGS-TRACE-852` | **PROVED** | Pointwise physical Schur rotations and resonant diagonal calibration |
 | `BGS-TRACE-853` | **PROVED** | Signed cancellation of growing near-match physical-return pairs |
+| `BGS-TRACE-854` | **PROVED** | Signed fixed asynchronous edits of native return words |
+| `BGS-TRACE-855` | **PROVED** | Native linear defect cancellation via a Schur logarithm |
+| `BGS-TRACE-856` | **PROVED** | Signed strict half-turn loops and collision dressing |
+| `BGS-TRACE-857` | **PROVED** | Half-weight at a native sharp port seam |
+| `BGS-TRACE-858` | **PROVED** | Exact signed cancellation for general fixed maximal edits |
+| `BGS-TRACE-859` | **PROVED** | Full fixed-order native two-lag overlap at half defects |
+| `BGS-TRACE-860` | **PROVED** | Native long spectator and rooted lone-pair template cancellation |
+| `BGS-TRACE-861` | **PROVED** | Native large-order pure-row overlap suppression at all clocks |
+| `BGS-TRACE-862` | **PROVED** | Nearest two-lag full exact-half cancellation at growing order |
+| `BGS-TRACE-863` | **PROVED** | Static mixed-domain cancellation for all generators |
+| `BGS-TRACE-864` | **PROVED** | Negative duration-resolved nonrotation in a tagged spectator |
+| `BGS-TRACE-865` | **PROVED** | Native three-row nearest stationary domains |
+| `BGS-TRACE-866` | **PROVED** | A native macro-offset packet barrier to sparse successor approximation |
+| `BGS-TRACE-867` | **PROVED** | Signed microscopic contact Gram control and positive joint clock tests |
+| `BGS-TRACE-868` | **PROVED** | Native separated dynamic width-one functional cancellation |
+| `BGS-TRACE-869` | **PROVED** | Strict negative duration-resolved nonrotation contact on a macroscopic physical test |
+| `BGS-TRACE-870` | **PROVED** | A native lower bound for the unmarked no-meeting Abel subtotal |
+| `BGS-TRACE-871` | **PROVED** | An explicit translated-triangle negative contact test |
+| `BGS-TRACE-872` | **PROVED** | The native functional two-lag sector at large gcd |
+| `BGS-TRACE-873` | **PROVED** | Coarea transport of finite-neighbor spectral gaps |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
