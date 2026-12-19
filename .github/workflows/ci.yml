@@ -214,6 +214,72 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_bgs_native_growing_nearmatch_exact.py | tee "$RUNNER_TEMP/checks/native-growing-nearmatch.log"
           python -B -OO computations/verification/replay_bgs_native_growing_nearmatch_exact.py | cmp "$RUNNER_TEMP/checks/native-growing-nearmatch.log" -
+      - name: Replay exact asynchronous and linear-defect controls
+        run: |
+          set -o pipefail
+          for p in asynchronous_edits linear_defect; do
+            python -B "computations/verification/replay_bgs_native_${p}_exact.py" | tee "$RUNNER_TEMP/checks/native-${p}.log"
+            python -B -OO "computations/verification/replay_bgs_native_${p}_exact.py" | cmp "$RUNNER_TEMP/checks/native-${p}.log" -
+          done
+      - name: Replay exact half-turn and seam controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_half_turn_and_seam_exact.py | tee "$RUNNER_TEMP/checks/native-half-turn-seam.log"
+          python -B -OO computations/verification/replay_bgs_native_half_turn_and_seam_exact.py | cmp "$RUNNER_TEMP/checks/native-half-turn-seam.log" -
+      - name: Replay exact-half overlap and lone spectator controls
+        run: |
+          set -o pipefail
+          for p in exact_half_overlap lone_template; do
+            python -B "computations/verification/replay_bgs_native_${p}_exact.py" | tee "$RUNNER_TEMP/checks/native-${p}.log"
+            python -B -OO "computations/verification/replay_bgs_native_${p}_exact.py" | cmp "$RUNNER_TEMP/checks/native-${p}.log" -
+          done
+      - name: Replay exact large-order pure-row controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_large_order_pure_rows_exact.py | tee "$RUNNER_TEMP/checks/native-large-order-pure-rows.log"
+          python -B -OO computations/verification/replay_bgs_native_large_order_pure_rows_exact.py | cmp "$RUNNER_TEMP/checks/native-large-order-pure-rows.log" -
+      - name: Replay nearest, static-domain and Ward-tagged controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_nearest_full_two_lag_half_exact.py | tee "$RUNNER_TEMP/checks/native-extra-862.log"
+          python -B -OO computations/verification/replay_bgs_native_nearest_full_two_lag_half_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-862.log" -
+          python -B computations/verification/replay_bgs_native_static_mixed_all_generators_exact.py | tee "$RUNNER_TEMP/checks/native-extra-863.log"
+          python -B -OO computations/verification/replay_bgs_native_static_mixed_all_generators_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-863.log" -
+          python -B computations/verification/replay_bgs_native_ward_tagged_spectator_exact.py | tee "$RUNNER_TEMP/checks/native-extra-864.log"
+          python -B -OO computations/verification/replay_bgs_native_ward_tagged_spectator_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-864.log" -
+      - name: Replay native static, packet, joint-clock and dynamic controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_three_row_nearest_static_exact.py | tee "$RUNNER_TEMP/checks/native-extra-865.log"
+          python -B -OO computations/verification/replay_bgs_native_three_row_nearest_static_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-865.log" -
+          python -B computations/verification/replay_bgs_native_native_sparsification_barrier_exact.py | tee "$RUNNER_TEMP/checks/native-extra-866.log"
+          python -B -OO computations/verification/replay_bgs_native_native_sparsification_barrier_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-866.log" -
+          python -B computations/verification/replay_bgs_native_signed_gram_joint_abel_exact.py | tee "$RUNNER_TEMP/checks/native-extra-867.log"
+          python -B -OO computations/verification/replay_bgs_native_signed_gram_joint_abel_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-867.log" -
+          python -B computations/verification/replay_bgs_native_separated_dynamic_strings_exact.py | tee "$RUNNER_TEMP/checks/native-extra-868.log"
+          python -B -OO computations/verification/replay_bgs_native_separated_dynamic_strings_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-868.log" -
+      - name: Replay exact negative contact normalization
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_negative_nonrotation_contact_exact.py | tee "$RUNNER_TEMP/checks/native-extra-869.log"
+          python -B -OO computations/verification/replay_bgs_native_negative_nonrotation_contact_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-869.log" -
+      - name: Replay exact circle and triangle controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_uncut_positive_no_meet_lower_exact.py | tee "$RUNNER_TEMP/checks/native-extra-870.log"
+          python -B -OO computations/verification/replay_bgs_native_uncut_positive_no_meet_lower_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-870.log" -
+          python -B computations/verification/replay_bgs_native_translated_triangle_contact_exact.py | tee "$RUNNER_TEMP/checks/native-extra-871.log"
+          python -B -OO computations/verification/replay_bgs_native_translated_triangle_contact_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-871.log" -
+      - name: Replay exact functional chart and switch controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_functional_contour_large_h_exact.py | tee "$RUNNER_TEMP/checks/native-extra-872.log"
+          python -B -OO computations/verification/replay_bgs_native_functional_contour_large_h_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-872.log" -
+      - name: Replay ordered lift and crossing coarea controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_coarea_return_gap_transport_exact.py | tee "$RUNNER_TEMP/checks/native-extra-873.log"
+          python -B -OO computations/verification/replay_bgs_native_coarea_return_gap_transport_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-873.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
