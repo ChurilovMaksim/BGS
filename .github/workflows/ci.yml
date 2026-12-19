@@ -197,6 +197,11 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_bgs_native_port_occupation_exact.py | tee "$RUNNER_TEMP/checks/native-port-occupation.log"
           python -B -OO computations/verification/replay_bgs_native_port_occupation_exact.py | cmp "$RUNNER_TEMP/checks/native-port-occupation.log" -
+      - name: Replay exact two-cavity chord algebra
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_two_cavity_off_chord_exact.py | tee "$RUNNER_TEMP/checks/native-two-cavity-chords.log"
+          python -B -OO computations/verification/replay_bgs_native_two_cavity_off_chord_exact.py | cmp "$RUNNER_TEMP/checks/native-two-cavity-chords.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail

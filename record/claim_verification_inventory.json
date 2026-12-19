@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "827118cd6ff2e2363b29e4b53550a8d168d990ea",
+  "source_blob_sha": "31a1bed066fe9dea647813e54e1b892e76838b7c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30889,6 +30889,34 @@
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_port_occupation_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-851",
+      "title": "Large off-chord feedback for two near-full physical cavities",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the actual fixed-strength map, two coordinate cavities with h=o(N) total deletions and changed rows have squared radial off-chord feedback norm at least c_s N^2/h. The bound remains after subtracting the native rank-N stationary eigenbasis projection and excluding any position-offset window o(log N). A separate exact distant quadratic strip coefficient reproduces the full canonical energy minus 8/3 up to o(1), not the full alternating determinant. No sign or limiting value of the physical canonical band is established.",
+      "evidence": [
+        "evidence/research/native_two_cavity_off_chord_feedback/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_two_cavity_off_chord_exact.py"
       ],
       "formalization": [],
       "receipt_counts": {

@@ -23502,6 +23502,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the literal original fixed-strength N=41^n quantization, after coherent hidden-history summation, the positive equal-directed-edge physical Schur sector is exponential, while the full same-port-occupation energy is O(1). The unequal-edge terms in that sector therefore cancel to bounded error. All fixed microscopic arc count moments are bounded in an auxiliary partial-port phase ensemble only. Neither the limit of the same-occupation sector nor the order-one distinct-occupation interference, the canonical value 8/3, or the physical Sine2 law is established."
+    },
+    {
+      "id": "BGS-TRACE-851",
+      "title": "Large off-chord feedback for two near-full physical cavities",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_two_cavity_off_chord_feedback.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-478",
+        "BGS-TRACE-849",
+        "BGS-TRACE-850"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_two_cavity_off_chord_feedback/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_two_cavity_off_chord_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the actual fixed-strength map, two coordinate cavities with h=o(N) total deletions and changed rows have squared radial off-chord feedback norm at least c_s N^2/h. The bound remains after subtracting the native rank-N stationary eigenbasis projection and excluding any position-offset window o(log N). A separate exact distant quadratic strip coefficient reproduces the full canonical energy minus 8/3 up to o(1), not the full alternating determinant. No sign or limiting value of the physical canonical band is established."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
