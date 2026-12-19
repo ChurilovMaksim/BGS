@@ -492,6 +492,57 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_bgs_native_majority_match_union_exact.py | tee "$RUNNER_TEMP/checks/native-extra-937.log"
           python -B -OO computations/verification/replay_bgs_native_majority_match_union_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-937.log" -
+      - name: Replay winding lattice and certified bare curvature enclosure
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_bulk_stationary_alias_exact.py | tee "$RUNNER_TEMP/checks/native-extra-938.log"
+          python -B -OO computations/verification/replay_bgs_native_bulk_stationary_alias_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-938.log" -
+          python -B computations/verification/replay_bgs_native_bare_canonical_curvature_exact.py | tee "$RUNNER_TEMP/checks/native-extra-939.log"
+          python -B -OO computations/verification/replay_bgs_native_bare_canonical_curvature_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-939.log" -
+      - name: Replay exact pulse lattice and last-two Cartan controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_echo_pulse_pairing_exact.py | tee "$RUNNER_TEMP/checks/native-extra-940.log"
+          python -B -OO computations/verification/replay_bgs_native_echo_pulse_pairing_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-940.log" -
+          python -B computations/verification/replay_bgs_native_growing_quadratic_window_exact.py | tee "$RUNNER_TEMP/checks/native-extra-941.log"
+          python -B -OO computations/verification/replay_bgs_native_growing_quadratic_window_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-941.log" -
+      - name: Replay arithmetic Gram and Weyl support controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_macroscopic_kick_gram_exact.py | tee "$RUNNER_TEMP/checks/native-extra-942.log"
+          python -B -OO computations/verification/replay_bgs_native_macroscopic_kick_gram_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-942.log" -
+      - name: Replay pure pulse-chain Green and ordered-colour convolution controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_pure_pulse_chain_exact.py | tee "$RUNNER_TEMP/checks/native-extra-943.log"
+          python -B -OO computations/verification/replay_bgs_native_pure_pulse_chain_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-943.log" -
+          python -B computations/verification/replay_bgs_native_averaged_displacement_pressure_exact.py | tee "$RUNNER_TEMP/checks/native-extra-944.log"
+          python -B -OO computations/verification/replay_bgs_native_averaged_displacement_pressure_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-944.log" -
+      - name: Replay balanced lattice and extraction countermodel controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_constant_echo_guard_exact.py | tee "$RUNNER_TEMP/checks/native-extra-945.log"
+          python -B -OO computations/verification/replay_bgs_native_constant_echo_guard_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-945.log" -
+          python -B computations/verification/replay_bgs_native_long_blank_torsion_ceiling_exact.py | tee "$RUNNER_TEMP/checks/native-extra-946.log"
+          python -B -OO computations/verification/replay_bgs_native_long_blank_torsion_ceiling_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-946.log" -
+          python -B computations/verification/replay_bgs_native_balanced_visit_twist_countermodel_exact.py | tee "$RUNNER_TEMP/checks/native-extra-947.log"
+          python -B -OO computations/verification/replay_bgs_native_balanced_visit_twist_countermodel_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-947.log" -
+      - name: Replay cyclic blank clusters and exact norm chirps
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_signed_blank_cluster_exact.py | tee "$RUNNER_TEMP/checks/native-extra-948.log"
+          python -B -OO computations/verification/replay_bgs_native_signed_blank_cluster_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-948.log" -
+          python -B computations/verification/replay_bgs_native_coprime_torsion_data_ambiguity_exact.py | tee "$RUNNER_TEMP/checks/native-extra-949.log"
+          python -B -OO computations/verification/replay_bgs_native_coprime_torsion_data_ambiguity_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-949.log" -
+      - name: Replay packet joining, low-defect paths, and endpoint source recursion
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_bgs_native_native_coherent_joining_exact.py | tee "$RUNNER_TEMP/checks/native-extra-950.log"
+          python -B -OO computations/verification/replay_bgs_native_native_coherent_joining_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-950.log" -
+          python -B computations/verification/replay_bgs_native_low_defect_weyl_echo_exact.py | tee "$RUNNER_TEMP/checks/native-extra-951.log"
+          python -B -OO computations/verification/replay_bgs_native_low_defect_weyl_echo_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-951.log" -
+          python -B computations/verification/replay_bgs_native_upper_echo_endpoint_exact.py | tee "$RUNNER_TEMP/checks/native-extra-952.log"
+          python -B -OO computations/verification/replay_bgs_native_upper_echo_endpoint_exact.py | cmp "$RUNNER_TEMP/checks/native-extra-952.log" -
       - name: Replay the literal 41-power late-clock certificates
         run: |
           set -o pipefail
