@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1308 maintained proof notes; 10 topic views; 1046 core claim IDs.**
+**1309 maintained proof notes; 10 topic views; 1047 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 954 |
+| proved | 955 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1106 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1107 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -289,6 +289,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
+| [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |
 | [Reading the fixed-map Ward frontier](../mathematics/fixed-map/native_ward_frontier_reading_order.md) | Consult proof and full ledger |
 | [Sharp native arrival Gram and compressed first-return energy](../mathematics/fixed-map/native_weyl_arrival_schatten_return.md) | `BGS-TRACE-977` (proved) |
 | [Wide close marks do not see the native different-eigenvalue words](../mathematics/fixed-map/native_wide_eigenword_entropy.md) | `BGS-TRACE-976` (proved) |

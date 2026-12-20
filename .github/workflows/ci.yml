@@ -752,6 +752,12 @@ jobs:
           set -o pipefail
           python computations/verification/replay_native_finite_angular_transport.py | tee "$RUNNER_TEMP/checks/native-angular-transport.txt"
           python -OO computations/verification/replay_native_finite_angular_transport.py | cmp - "$RUNNER_TEMP/checks/native-angular-transport.txt"
+      - name: Replay the exact direct position majority union
+        run: |
+          set -o pipefail
+          node --check computations/verification/replay_native_position_direct_majority_union.cjs
+          node computations/verification/replay_native_position_direct_majority_union.cjs | tee "$RUNNER_TEMP/checks/native-position-direct-majority.json"
+          node --no-opt computations/verification/replay_native_position_direct_majority_union.cjs | cmp - "$RUNNER_TEMP/checks/native-position-direct-majority.json"
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

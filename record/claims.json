@@ -26883,6 +26883,29 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At the literal zero-character native map for N=41^30 and 41^31, the respective scaled circular Wasserstein distances T W_1 to the bare spectrum are strictly below 8.1e-9 and 2.2e-6. More than 87.8048% and 87.7976%, respectively, of cyclic adjacent gaps are at most half the mean gap. No erasure sign or asymptotic fixed-strength spectral assertion follows."
+    },
+    {
+      "id": "BGS-TRACE-983",
+      "title": "Exact direct majority-alignment union in the canonical position basis",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT AND EXACT FINITE REPLAY",
+      "source": "mathematics/fixed-map/native_position_direct_majority_union.md",
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-TRACE-545"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_position_direct_majority_union/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_position_direct_majority_union.cjs"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the original un-erased zero-boundary fixed-strength map at N=41^n, uniformly for aN<=m<=bN on each fixed positive compact band, the once-counted direct cyclic union with at least ceil(201m/400) canonical position matches differs from the exact cyclic contribution by O(exp(-cN)). Its canonical weighted limit is 4. This verifies a direct Heisenberg-band slice of TRACE-356; reverse alignments, the half-width boundary and the strict far signed contribution required for CUE remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

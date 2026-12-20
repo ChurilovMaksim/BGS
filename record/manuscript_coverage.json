@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "89a651a342f8fd54de12cbf2dd6735ffba125c68a94950c27c33bf403481280c",
+  "registry_sha256": "5be72eaac2f5491c31149c2f2ce11b549ee839bb4363f64b5f5047afccdf6982",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1046,
-    "claim_sources": 813,
-    "claims_with_prose_locator": 900,
-    "claims_with_primary_source_breadcrumb": 140,
+    "claims": 1047,
+    "claim_sources": 814,
+    "claims_with_prose_locator": 901,
+    "claims_with_primary_source_breadcrumb": 141,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1046,
+    "claims_with_either_locator": 1047,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1308,
+    "maintained_topic_paths": 1309,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -15986,6 +15986,10 @@
         "manuscript/unified_sections/november_fixed_map_continuation.tex"
       ],
       "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7327
+        },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
           "line": 13
@@ -35606,6 +35610,10 @@
           "line": 6795
         },
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7328
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 710
         }
@@ -37309,6 +37317,42 @@
       ],
       "formalization": [],
       "registered_boundary": "At the literal zero-character native map for N=41^30 and 41^31, the respective scaled circular Wasserstein distances T W_1 to the bare spectrum are strictly below 8.1e-9 and 2.2e-6. More than 87.8048% and 87.7976%, respectively, of cyclic adjacent gaps are at most half the mean gap. No erasure sign or asymptotic fixed-strength spectral assertion follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-983",
+      "state": "proved",
+      "title": "Exact direct majority-alignment union in the canonical position basis",
+      "source": "mathematics/fixed-map/native_position_direct_majority_union.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7302
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7332
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-TRACE-545"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_position_direct_majority_union/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_position_direct_majority_union.cjs"
+      ],
+      "formalization": [],
+      "registered_boundary": "On the original un-erased zero-boundary fixed-strength map at N=41^n, uniformly for aN<=m<=bN on each fixed positive compact band, the once-counted direct cyclic union with at least ceil(201m/400) canonical position matches differs from the exact cyclic contribution by O(exp(-cN)). Its canonical weighted limit is 4. This verifies a direct Heisenberg-band slice of TRACE-356; reverse alignments, the half-width boundary and the strict far signed contribution required for CUE remain open.",
       "closure_condition": null
     }
   ],
@@ -39718,6 +39762,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-974"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_position_direct_majority_union.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-983"
       ]
     },
     {

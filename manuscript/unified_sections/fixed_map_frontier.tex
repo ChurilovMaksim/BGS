@@ -7297,3 +7297,36 @@ The phases inside the arcs therefore give a fraction at least
 The resulting strict finite bounds are \(87.8048\%\) and \(87.7976\%\).
 This is neither an erasure-sign estimate nor a fixed-strength tower limit.
 \BgsSource{mathematics/fixed-map/native_finite_angular_transport.md}{Proof and precise scope}.
+
+\Needspace{8\baselineskip}
+\paragraph{Exact direct majority-alignment union (BGS-TRACE-983).}
+In the canonical position basis of the original un-erased map, let
+\(S_{m,N}(H)\) be the once-counted signed weight of ordered word pairs
+with at most \(H\) disagreements under at least one direct cyclic
+alignment, and \(C_{m,N}\) the exact-rotation weight. For
+\(N=41^n\), \(\tau=10^{-80}\), and any fixed \(0<a<b<\infty\),
+uniformly over \(aN\leq m\leq bN\), the choice
+\(H=\lfloor199m/400\rfloor\) gives
+\[
+  S_{m,N}(H)=C_{m,N}+O(e^{-cN}).
+\]
+The restricted canonical subtotal therefore tends to \(4=\int t w(t)\,dt\).
+
+For one alignment, the open transfers across mismatch runs have
+zero constant marginals. The one-step position mixing bound applies
+on the common stretches between them. To compute the true union,
+large-order shifts admit an absolute count using their two matching
+graphs; bounded-order overlaps require signed estimates. Fold each
+bounded-order rotation coset into a finite number of strands. Between
+nearby heavily matched columns, an untouched repeated coordinate
+forces input orthogonality at the first new nontrivial equality.
+A short native matrix element then gives an \(O(N^{-1/2})\)
+contraction. Inclusion--exclusion on each coset uses this estimate
+at every order, not just for pairs of shifts.
+
+This verifies a direct Heisenberg-band slice of TRACE-356 in the
+position basis, adapting the folded mechanism of TRACE-937 for
+relative bases. It does not evaluate reverse alignments or the
+half-width boundary. The strict far sector, containing the entire
+possible correction from \(4\) to \(8/3\), remains open.
+\BgsSource{mathematics/fixed-map/native_position_direct_majority_union.md}{Proof and precise scope}.
