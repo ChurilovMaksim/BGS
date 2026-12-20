@@ -7033,3 +7033,52 @@ This is a different decomposition from the replica projection;
 its \(-4\) and the replica \(-4/3\) are not additive.
 \BgsSource{mathematics/fixed-map/physical_native_gaussian_rotation_saturation.md}
 {Proof and precise scope}.
+
+
+\paragraph{Frozen sectors on a native power window (BGS-TRACE-968).}
+Continue the original W6 labels by winding class and keep the Gaussian
+and cube masks at their pin values. For \(s=N^2(t-\tau)\) and
+\(|s|\le N^{0.9}\), the Gaussian band changes by
+\(O(N^{-0.1+\kappa}\log N)+o(1)\), where \(\kappa<0.01\).
+The protected same-cube energy stays \(o(1)\), and the
+rotation-saturated complement stays \(-4+o(1)\). The latter uses
+its own refined cube family. For its unrotated exterior the
+band is the full form factor minus \(4+o(1)\). The statement concerns the exact
+frozen masks, not masks reselected at \(t\) or the full form factor.
+\BgsSource{mathematics/fixed-map/native_frozen_mask_power_window.md}{Proof and precise scope}.
+
+\paragraph{Exact finite kick derivative (BGS-TRACE-969).}
+At each nonzero real algebraic coupling, the canonical clock sum
+of the native map has nonzero derivatives of every positive order
+for the covered finite odd levels \(7\nmid N\) with active clocks.
+The largest active clock owns the unique extreme difference
+frequency of its trace square. Differentiation preserves that term;
+Lindemann--Weierstrass then excludes algebraic derivative values.
+This is the differential corollary of the order-zero rigidity,
+not a quantitative lower bound in dimension.
+\BgsSource{mathematics/fixed-map/native_canonical_kick_tangent.md}{Proof and precise scope}.
+
+\paragraph{The exterior kick tangent (BGS-TRACE-970).}
+With \(z_m=\operatorname{tr}_N U(\tau)^m\) and
+\(r_m=\operatorname{tr}_N(A_NU(\tau)^m)\), the exact scaled derivative
+is \(J_N=-2\sum_m w(m/N)(m/N)\Im(\overline z_m r_m)\).
+For the frozen Gaussian \(W\) and same-cube mask \(B\), it equals
+the derivative of \((1-W)(1-B)\) up to \(O(N^{\kappa-1}\log N)\).
+This treats the exceptional and distinct-cube pairs together; the
+overlap \(WB\) is accounted for. The full trace is bandlimited in
+the scaled coupling, so an order-one \(J_N\) would force order-one
+exterior or exceptional oscillation on every sufficiently small
+power window. Finite nonvanishing does not supply that lower bound.
+\BgsSource{mathematics/fixed-map/native_outer_kick_response.md}{Proof and precise scope}.
+
+\paragraph{Crowding and kick response (BGS-TRACE-971).}
+Native pressure and Fej\'er majorization bound the
+marked Fourier energy in terms of the squared occupancies of
+unfolded unit bins. If their average square stays bounded, then
+a persistent order-one kick tangent requires positive squared
+mass in bins containing a fixed power of \(N\) eigenphases.
+Square-uniform integrability would make that tangent vanish.
+A two-cluster diagonal example shows why bounded second moments
+alone do not suffice. The example is not a counterexample for
+the native map; the needed asymptotic crowding information is open.
+\BgsSource{mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md}{Proof and precise scope}.

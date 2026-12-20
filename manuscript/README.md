@@ -1,5 +1,14 @@
 # BGS consolidated research manuscript
 
+## 20 December 2026: native fixed-pin response
+
+TRACE-968–971 record stability of the frozen sectors, a finite
+algebraic differential corollary, the outer tangent, and the spectral
+crowding diagnostic. The literal canonical limit is still open.
+The [response edition](BGS_unified.pdf) has **682 A4 pages** and SHA-256
+`492a4e96469f4bcc0669be6c27f670753e08c38d3607447cc70c51560265f7fe`.
+See the [build and finite controls receipt](../evidence/research/native_frozen_kick_response/README.md).
+
 ## 20 December 2026: further original-map sector results
 
 TRACE-964–967 add the invariant replica projection, the surviving
@@ -8,7 +17,7 @@ rotation-saturated W6 component. The two exact sector evaluations, −4/3
 and −4, belong to different algebraic decompositions. Neither closes
 TRACE-005 or BGS-001.
 
-The [20 December PDF](BGS_unified.pdf) has **681 A4 pages** and SHA-256
+The [earlier 20 December PDF](https://github.com/ChurilovMaksim/BGS/blob/aa7cf479a9aab7d8bd961c0a50e337d1b82e2512/manuscript/BGS_unified.pdf) has **681 A4 pages** and SHA-256
 `ecd0bfdcbed11280821d7713874566020ba79d6325360c96bbdf00e054af4ae0`.
 See the [build and scope receipt](../evidence/research/native_heisenberg_sector_packet/README.md).
 

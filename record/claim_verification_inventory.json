@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "0cb665b49ea02a22245f58ecdcd7ab557d61699c",
+  "source_blob_sha": "f59ab48dd3db763eb842c5086a075549ab5c396d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34171,6 +34171,113 @@
       "methods": [
         "analytic_proof",
         "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-968",
+      "title": "Native frozen-sector stability on a power window",
+      "state": "proved",
+      "ledger_status": "ANALYTIC ORBIT-SECTOR STABILITY; INDEPENDENT INTERNAL AUDIT",
+      "boundary": "On the literal native map and with masks frozen at the pin, the smooth Gaussian canonical subtotal and both relevant same-cube estimates persist uniformly for |N²(t−τ)|≤N^.9. The rotation-saturated smooth complement stays −4+o(1); this is not a bound for the full band or new masks selected at displaced coupling. For the exterior of the same unrotated sparse family, the exact band is V_N−4+o(1), so its target −4/3 remains open.",
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-969",
+      "title": "Finite algebraic nonstationarity of the native canonical clock sum",
+      "state": "proved",
+      "ledger_status": "EXACT FINITE DIFFERENTIAL COROLLARY; INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the covered finite odd levels not divisible by seven and a nonempty active clock band, all positive-order derivatives of the canonical sum at any nonzero algebraic coupling are transcendental. The method is the order-zero extreme-frequency argument of TRACE-383; it supplies no uniform derivative magnitude or asymptotic sign.",
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_tangent.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "float_numerics",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-970",
+      "title": "Exact fixed-pin tangent of the outer frozen W6 sector",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC TANGENT IDENTITY; INDEPENDENT INTERNAL AUDIT",
+      "boundary": "In the exact trace expansion the original scaled coupling derivative is carried up to o(1) by the complement of the frozen Gaussian and same-cube masks, including exceptional pairs. A persistent order-one tangent would force outer oscillation on every sufficiently small power window by bounded frequency support. Neither an order-one lower bound nor the exterior fixed-coupling value is proved.",
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_tangent.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-971",
+      "title": "A spectral crowding criterion for the native kick tangent",
+      "state": "proved",
+      "ledger_status": "CONDITIONAL NATIVE ESTIMATE WITH SEPARATE NONNATIVE SHARPNESS EXAMPLE; INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Bounded square bin occupancy plus an order-one tangent requires positive normalized square mass in polynomially crowded bins; square-uniform integrability would force flatness. A separate diagonal family shows bounded second moment and pressure alone do not suffice. The relevant asymptotic premises and the full form factor for the native map remain open.",
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
         "independent_review"
       ],
       "unevidenced": false,
