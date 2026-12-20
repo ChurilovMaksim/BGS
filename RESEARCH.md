@@ -1234,3 +1234,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **Finite bare-angle transport.** [BGS-TRACE-982](mathematics/fixed-map/native_finite_angular_transport.md) gives circular Wasserstein and half-mean cyclic gap bounds for the original literal map at N=41^30 and 41^31, not an erasure sign or a tower result.
 
 **Direct majority alignment in the canonical position basis.** [BGS-TRACE-983](mathematics/fixed-map/native_position_direct_majority_union.md) proves that ordered path pairs with at least `ceil(201m/400)` position matches at some direct cyclic alignment have the exact cyclic subtotal up to exponential error, uniformly on fixed Heisenberg bands of the original un-erased map. Their weighted limit is 4; the strictly farther signed sector remains open. This verifies only a direct slice of the earlier TRACE-356 claim.
+
+**Fixed-five paired returns without an installed grid.** [BGS-TRACE-986](mathematics/fixed-map/native_five_first_paired_return.md) separates the fixed-grid signed estimate from an unmeasured first-mark union of thin near returns in the actual kick eigenbasis. The unrestricted fourth moment remains open.

@@ -3071,3 +3071,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: exact native disjoint-position noncancellation
 
 - [BGS-TRACE-985](../mathematics/fixed-map/native_disjoint_position_nonzero.md): At N=41^n, n>=2, on the literal zero-boundary map with fixed tau=10^-80, the complete signed sum of rooted pairs with disjoint position supports is nonzero at m=kN/41 for every integer 52<=k<=71 except k=66. The proof transfers a bare cyclotomic nonidentity to every nonzero real algebraic matrix parameter by Lindemann-Weierstrass. At k=60 a quantitative modulus bound via the quadratic norm is bare-only. Neither the sign or asymptotic size at the pin nor the complete strict far sector is evaluated.
+
+## 20 December 2026: native fixed-five paired returns
+
+- [BGS-TRACE-986](../mathematics/fixed-map/native_five_first_paired_return.md): At N=41^n, tau=10^-80, T=N/41*5, in the exact kick eigenbasis and a fixed regular low-energy band, the five-step matrix entries are O(N^-1/2). On any fixed paired checkpoint grid the signed near-mark union is o(N^-2) for K=o(N). Without installed checkpoints the actual first-mark signed union is o(N^-2) for K=o(log N); the first two signed tagged moments are small for K=o(N) without implying that union. A nonnative rectangular near-submask example obstructs extending the norm-only argument. The unmarked complement, full fourth moment and fixed-map limit remain open.
