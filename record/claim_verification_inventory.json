@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "14710066a36b0f40a593146e5450ae161f6f5780",
+  "source_blob_sha": "a155442edb7dd509db0da367038faed25e586f35",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34549,6 +34549,34 @@
         "independent_review",
         "finite_control",
         "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-982",
+      "title": "Finite angular transport and half-mean gaps for the literal native map",
+      "state": "proved",
+      "ledger_status": "SCOPED FINITE ANALYTIC PROOF; EXACT RATIONAL GUARDS AND INDEPENDENT INTERNAL REVIEW",
+      "boundary": "At the literal zero-character native map for N=41^30 and 41^31, the respective scaled circular Wasserstein distances T W_1 to the bare spectrum are strictly below 8.1e-9 and 2.2e-6. More than 87.8048% and 87.7976%, respectively, of cyclic adjacent gaps are at most half the mean gap. No erasure sign or asymptotic fixed-strength spectral assertion follows.",
+      "evidence": [
+        "evidence/research/native_finite_angular_transport/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_angular_transport.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
