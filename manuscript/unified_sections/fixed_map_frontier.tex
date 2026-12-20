@@ -7082,3 +7082,113 @@ A two-cluster diagonal example shows why bounded second moments
 alone do not suffice. The example is not a counterexample for
 the native map; the needed asymptotic crowding information is open.
 \BgsSource{mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md}{Proof and precise scope}.
+
+
+\paragraph{Exponential tracking in a wider frame (BGS-TRACE-972).}
+The exact plane kernel and shifted Gaussian contour bound an individual
+packet overlap by \(C\exp[-cN\min(d^2,d)]\), with \(d\) the mismatch
+from its true classical image. A new tracking radius
+\(\rho=(\log N)^{-a}\), \(a>1\), gives common-character Fourier and
+Parseval error \(\exp[-cN/(\log N)^{2a}]\).
+This is a new grouped frame, not an exponential estimate for the old
+log-Planck cutoff. Its unprojected full-clock hard mark groups into
+true root rotations.
+\BgsSource{mathematics/fixed-map/native_wide_packet_bridge.md}{Proof and precise scope}.
+
+\paragraph{A growing invariant aperture (BGS-TRACE-973).}
+The wider hard close compression has an aperture of order
+\(N^2\rho^2\). A uniform inverse-Gram estimate and a count by components
+of the fixed pairings give a usable Haar moment of growing order.
+The projected \emph{linear} complementary contribution remains
+\(N-m\) up to arbitrary inverse powers, or \(-4/3\) in the band.
+There is no assertion about the projected Boolean union.
+\BgsSource{mathematics/fixed-map/native_growing_haar_aperture.md}{Proof and precise scope}.
+
+\paragraph{Larger protected cubes and the native exterior (BGS-TRACE-974).}
+A fixed near-opposite phase tolerance under squared Gibbs selects
+a new family of cubes with \(\lfloor N/(\log N)^B\rfloor\) active
+bits, \(B>\max(2a,2)\).
+The wider Fourier comparison absorbs the cube norm.
+The jointly different-orbit and different-cube band has the same
+unknown signed value as the natural Gaussian rooted exterior,
+\(V_N-4+o(1)\). The invariant insertion is compared only through the
+complete scalars, without identifying projected histories.
+\BgsSource{mathematics/fixed-map/native_polylog_cube_exterior_transfer.md}{Proof and precise scope}.
+
+\paragraph{Late-clock covariances of pinned Fourier energies (BGS-TRACE-975).}
+For the same literal spectrum, the exact late-start covariance
+of the scaled intensity with the shifted band, multiplied by \(N\),
+equals \(V_N-W_N/N+O(N^{-1})\), where \(W_N\) sums the band weights.
+Higher disjoint-index statistics read \(\sum_m w_m|z_m|^{2r}\) for
+fixed \(r\ge2\) up to a vanishing error. They detect persistent
+individual peaks but do not evaluate the diffuse energy. The
+Ces\'{a}ro limit is taken before increasing the dimension.
+\BgsSource{mathematics/fixed-map/native_late_time_covariance_energy.md}{Proof and precise scope}.
+
+
+\paragraph{The wide physical Boolean eigenword split (BGS-TRACE-976).}
+Positive eigenmeasure entropy \cite{Nonnenmacher2010} gives a uniform mass gap for shrinking
+Gaussian balls in exact native eigenstates. Consequently the
+off-diagonal constant tensor words have exponentially small close
+probability even at the widened aperture. Their signed subtrace
+in the physical Boolean complement is
+\(\lvert\operatorname{Tr}U^m\rvert^2-N+O_D(N^{-D})\).
+The remaining raw orthogonal sector contributes \(N-m+O(1)\),
+or \(-4/3\) in the band. It is not the Haar-invariant sector.
+\BgsSource{mathematics/fixed-map/native_wide_eigenword_entropy.md}{Proof and precise scope}.
+
+\Needspace{5\baselineskip}
+\paragraph{Sharp one-step Schatten energy and compressed returns (BGS-TRACE-977).}
+Let \(A_j\) resolve the last Weyl column on arrival at position \(j\),
+and put \(C_j=A_j^*A_j\). The exact one-step reshaping and the
+mixed-symbol grid estimates give
+\[
+ \operatorname{Tr}(C_j^2)\asymp_\tau \frac{\log^2(2N)}{N}
+\]
+uniformly in position. For the upper bound sum squared column Gram
+entries with the local difference bound, separating comparable
+annular radii from separated radii. For the lower bound tile a
+physical saddle neighborhood by mesh-aligned rectangles on which
+the genuinely mixed phase is bounded after row and column rephasing.
+Two successive orthogonal pinchings sum positive fourth Schatten
+contributions; the \(\log^2 N\) dyadic pairs therefore force both
+logarithms, without a positivity assumption on the full kernel.
+
+Set \(F_j=(I-P_j)U\) and \(b_{j,t}=A_jF_j^{t-1}e_j\). The finite
+identity
+\[
+ \sum_{t=0}^{R-1} F_j^t P_j(F_j^*)^t
+ =I-F_j^R(F_j^*)^R
+\]
+bounds the cumulative squared return amplitudes by one. For the
+temporal Gram \(G_{ts}=\langle b_{j,t},b_{j,s}\rangle\), its squared
+Hilbert--Schmidt norm is at most \(\operatorname{Tr}C_j^2\). Cauchy
+along Fourier diagonals then gives, for the squared radial return
+density \(D_{j,r}(e^{i\varphi})=\|\sum_{t\ge1}b_{j,t}r^t e^{it\varphi}\|^2\),
+\[
+ \|D_{j,r}\|_{L^2}^2
+ \le \frac{r^4}{1-r^4}\operatorname{Tr}(C_j^2)
+ =O_{a,\tau}(\log^2 N),\qquad r=e^{-a/N},\quad a>0.
+\]
+The lower bound is for the one-step Gram, not for the compressed
+density. A coefficient Bessel estimate improves two-arrival marks
+whose couplings do not depend on the arc length or high count;
+it is not a bound for the unweighted canonical trace.
+\BgsSource{mathematics/fixed-map/native_weyl_arrival_schatten_return.md}{Proof and precise scope}.
+
+\paragraph{Two genuine finite eigenpair masks (BGS-TRACE-978).}
+At the literal \(N=41^{33}\), keep precisely the eigenpairs at unfolded
+distance less than \(4/25\). At this cutoff the canonical clock kernel
+has positive real part; the retained adjacency count supplied by the
+Cartan deficit and the kernel lower bound give signed subtotal
+greater than \(0.0137376\). The finite CUE expectation of this
+same subtotal is less than \(0.0099\). A separate Cartan-alignment
+mask \((1+\cos(2\pi T\Delta))/2\), \(T=5N/41\), has native
+subtotal greater than \(0.1438698\), with zero finite CUE expectation.
+Multiplication by this mask shifts the clock weights by \(\pm T\);
+all shifted support stays above \(N\), and the previous four
+demodulated full traces supply the finite lower bound. These
+overlapping masks are not additive, do not recalculate those
+traces, and do not give an unbounded subsequence or the unmarked
+asymptotic.
+\BgsSource{mathematics/fixed-map/native_41_marked_spectral_kernel.md}{Proof and precise scope}.

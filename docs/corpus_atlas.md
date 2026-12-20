@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1297 maintained proof notes; 10 topic views; 1035 core claim IDs.**
+**1304 maintained proof notes; 10 topic views; 1042 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 943 |
+| proved | 950 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1095 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1102 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -276,12 +276,19 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Ordered-diagonal interfaces for several and mismatched cycles](../mathematics/fixed-map/mixed_ordered_diagonal.md) | Consult proof and full ledger |
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (verification-pending) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
+| [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
 | [The native canonical kick tangent is nonzero at nonzero algebraic coupling](../mathematics/fixed-map/native_canonical_kick_tangent.md) | `BGS-TRACE-969` (proved) |
 | [Stability of the native frozen sectors on a power window](../mathematics/fixed-map/native_frozen_mask_power_window.md) | `BGS-TRACE-968` (proved) |
+| [Growing-order Haar moments for a widened Weyl aperture](../mathematics/fixed-map/native_growing_haar_aperture.md) | `BGS-TRACE-973` (proved) |
 | [Spectral crowding required for a persistent native kick tangent](../mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md) | `BGS-TRACE-971` (proved) |
+| [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
+| [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [Reading the fixed-map Ward frontier](../mathematics/fixed-map/native_ward_frontier_reading_order.md) | Consult proof and full ledger |
+| [Sharp native arrival Gram and compressed first-return energy](../mathematics/fixed-map/native_weyl_arrival_schatten_return.md) | `BGS-TRACE-977` (proved) |
+| [Wide close marks do not see the native different-eigenvalue words](../mathematics/fixed-map/native_wide_eigenword_entropy.md) | `BGS-TRACE-976` (proved) |
+| [Exponential Gaussian packet bounds and an all-compatible wide tracking bridge](../mathematics/fixed-map/native_wide_packet_bridge.md) | `BGS-TRACE-972` (proved) |
 | [Pressure growth of nonlinear brackets in the fixed frozen model](../mathematics/fixed-map/nonlinear_bracket_pressure.md) | `BGS-FM-006` (proved) |
 | [Exact invariant-character criterion for odd-base even Weyl covers](../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md) | Consult proof and full ledger |
 | [Every odd modulus lies above \(3/4\) or below \(5/7\)](../mathematics/fixed-map/odd_modulus_abel.md) | `BGS-TRACE-124` (proved) |

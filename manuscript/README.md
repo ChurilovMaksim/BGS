@@ -1,11 +1,32 @@
 # BGS consolidated research manuscript
 
+## 20 December 2026: native return statistics and finite spectral masks
+
+TRACE-977–978 record the sharp ordered arrival Gram, an Abel bound for
+its compressed return energy, and signed tests of two finite eigenpair
+masks at the previously certified dimension. They do not determine the
+canonical signed limit. The [current edition](BGS_unified.pdf) has
+**685 A4 pages** and SHA-256
+`0c8165e00f989a337756b259ebba66ea97a6b0632905e4ec443691a9fbc2ef0a`.
+See [the exact finite replay and build receipt](../evidence/research/native_return_stats/README.md).
+
+## 20 December 2026: widened tracking and native late-clock response
+
+TRACE-972–976 add exponential compatible-fibre tracking, a growing
+Haar aperture bound, exterior transfer for larger protected cubes, and
+native late-clock covariance tests, and an entropy bound that separates
+the physical Gaussian-Boolean eigenword sector. The canonical signed value
+is still open. The intermediate widened-tracking build had
+**684 A4 pages** and SHA-256
+`8b07f397aa69368e5fa03f5e910b98fc6832a042926e315af07a94f3a961c04f`.
+See the [build and finite controls receipt](../evidence/research/native_wide_packet_bridge/README.md).
+
 ## 20 December 2026: native fixed-pin response
 
 TRACE-968–971 record stability of the frozen sectors, a finite
 algebraic differential corollary, the outer tangent, and the spectral
 crowding diagnostic. The literal canonical limit is still open.
-The [response edition](BGS_unified.pdf) has **682 A4 pages** and SHA-256
+The [response edition](https://github.com/ChurilovMaksim/BGS/blob/8cd96cfd11689665411510d1c452fb7ae338471a/manuscript/BGS_unified.pdf) has **682 A4 pages** and SHA-256
 `492a4e96469f4bcc0669be6c27f670753e08c38d3607447cc70c51560265f7fe`.
 See the [build and finite controls receipt](../evidence/research/native_frozen_kick_response/README.md).
 

@@ -727,6 +727,16 @@ jobs:
           node --check computations/verification/replay_native_kick_tangent.js
           node computations/verification/replay_native_kick_tangent.js --quick | tee "$RUNNER_TEMP/checks/native-kick-tangent-quick.json"
           node computations/verification/replay_native_kick_tangent.js --native | tee "$RUNNER_TEMP/checks/native-kick-tangent-41.json"
+      - name: Replay growing-aperture genus controls
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_haar_aperture_genus.py | tee "$RUNNER_TEMP/checks/native-growing-haar-aperture.json"
+          python -OO computations/verification/replay_native_haar_aperture_genus.py | cmp - "$RUNNER_TEMP/checks/native-growing-haar-aperture.json"
+      - name: Replay finite native marked spectral-kernel guards
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_41_marked_kernel_certificates.py | tee "$RUNNER_TEMP/checks/native-marked-kernel.json"
+          python -OO computations/verification/replay_native_41_marked_kernel_certificates.py | cmp - "$RUNNER_TEMP/checks/native-marked-kernel.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

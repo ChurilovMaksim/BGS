@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1035 registered claims: 943 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1042 registered claims: 950 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (925 claims)
+### TRACE family (932 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2161,5 +2161,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-969` | **PROVED** | Finite algebraic nonstationarity of the native canonical clock sum |
 | `BGS-TRACE-970` | **PROVED** | Exact fixed-pin tangent of the outer frozen W6 sector |
 | `BGS-TRACE-971` | **PROVED** | A spectral crowding criterion for the native kick tangent |
+| `BGS-TRACE-972` | **PROVED** | Exponential wide-packet comparison on the literal native map |
+| `BGS-TRACE-973` | **PROVED** | A growing Haar aperture for the widened native linear projection |
+| `BGS-TRACE-974` | **PROVED** | Native exterior transfer through enlarged sparse protected cubes |
+| `BGS-TRACE-975` | **PROVED** | Native late-clock covariances and pinned Fourier energies |
+| `BGS-TRACE-976` | **PROVED** | Native wide eigenword isolation and a physical Boolean sector |
+| `BGS-TRACE-977` | **PROVED** | Sharp native arrival Gram and logarithmic compressed-return energy |
+| `BGS-TRACE-978` | **PROVED** | Finite microscopic and Cartan-aligned signed eigenpair kernel tests |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

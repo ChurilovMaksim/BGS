@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "e7d116a7fbcb05c6196231413046e7f1f10fbb20d449e61640bef66eca4dbd3e",
+  "registry_sha256": "f8c38f07acad45309395d67357a03a6a226b01caca7449435994bcd782c1c675",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1035,
-    "claim_sources": 802,
-    "claims_with_prose_locator": 889,
-    "claims_with_primary_source_breadcrumb": 129,
+    "claims": 1042,
+    "claim_sources": 809,
+    "claims_with_prose_locator": 896,
+    "claims_with_primary_source_breadcrumb": 136,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1035,
+    "claims_with_either_locator": 1042,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1297,
+    "maintained_topic_paths": 1304,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -36891,6 +36891,273 @@
       "formalization": [],
       "registered_boundary": "Bounded square bin occupancy plus an order-one tangent requires positive normalized square mass in polynomially crowded bins; square-uniform integrability would force flatness. A separate diagonal family shows bounded second moment and pressure alone do not suffice. The relevant asymptotic premises and the full form factor for the native map remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-972",
+      "state": "proved",
+      "title": "Exponential wide-packet comparison on the literal native map",
+      "source": "mathematics/fixed-map/native_wide_packet_bridge.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7087
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7096
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-959",
+        "BGS-TRACE-960",
+        "BGS-TRACE-625"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The exact plane kernel gives globally controlled coherent overlaps, allowing a new inverse-polylog tracked frame with compatible Fourier and Parseval error exp(−cN/log^{2a}N). Its own full-clock hard marker groups to true rotations before projection; exponential accuracy does not extend to the old narrow tracker by telescope. The projected hard Boolean and full signed limit remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-973",
+      "state": "proved",
+      "title": "A growing Haar aperture for the widened native linear projection",
+      "source": "mathematics/fixed-map/native_growing_haar_aperture.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7098
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7105
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-958",
+        "BGS-TRACE-959",
+        "BGS-TRACE-964",
+        "BGS-TRACE-972"
+      ],
+      "external_dependencies": [
+        "EXT-CS-2006"
+      ],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_haar_aperture_genus.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Pair-adapted permutation counting and the uniform inverse Gram expansion extend the Haar-adjoint aperture to radii with both N rho²/log N→∞ and rho log N→0, keeping superpolynomial truncation in the linear projected trace. The canonical invariant sector is −4/3 for the widened linear marker, not for its Boolean mask or the full native complement.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-974",
+      "state": "proved",
+      "title": "Native exterior transfer through enlarged sparse protected cubes",
+      "source": "mathematics/fixed-map/native_polylog_cube_exterior_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7107
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7116
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-897",
+        "BGS-TRACE-917",
+        "BGS-TRACE-920",
+        "BGS-TRACE-921",
+        "BGS-TRACE-966",
+        "BGS-TRACE-967",
+        "BGS-TRACE-972",
+        "BGS-TRACE-973"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "A fresh constant-tolerance squared-Gibbs selection yields refined size N/log^B N cubes. Exact protected products and self-carry deletion transfer the dense same-cube marker and actual exterior with exponential slack. The Gaussian and distinct-orbit/different-cube exterior scalars both equal V_N−4+o(1); neither is evaluated, and scalar comparison does not interchange projection masks.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-975",
+      "state": "proved",
+      "title": "Native late-clock covariances and pinned Fourier energies",
+      "source": "mathematics/fixed-map/native_late_time_covariance_energy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7118
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7126
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-632",
+        "BGS-TRACE-826"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Exact late Cesàro intensity covariance on the same literal 41-power tower reconstructs the canonical defect to O(N^-1). Fixed higher disjoint grades identify normalized revival powers, not the diffuse background. No finite Cesàro onset, required decay, or full signed limit is proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-976",
+      "state": "proved",
+      "title": "Native wide eigenword isolation and a physical Boolean sector",
+      "source": "mathematics/fixed-map/native_wide_eigenword_entropy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7129
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7138
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-614",
+        "BGS-TRACE-958",
+        "BGS-TRACE-965",
+        "BGS-TRACE-972",
+        "BGS-TRACE-973"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "An exact checkerboard entropy application gives a uniform q<1 for shrinking Husimi balls of true eigenstates. In the wider physical Gaussian-frame hard Boolean, off-diagonal constant eigenwords still contribute |Tr U^m|²−N up to arbitrary inverse powers, and their raw orthogonal complement gives N−m+O(1), hence −4/3 canonically. This is not the Haar-invariant projection; it does not bound the signed eigenpair phase sum. The linear residual comparison remains valid.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-977",
+      "state": "proved",
+      "title": "Sharp native arrival Gram and logarithmic compressed-return energy",
+      "source": "mathematics/fixed-map/native_weyl_arrival_schatten_return.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7141
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7177
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-728",
+        "BGS-TRACE-730",
+        "BGS-TRACE-731"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_return_stats/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal ordered Weyl arrival matrix A_j, its fourth Schatten energy Tr((A_j* A_j)^2) is sharply of order (log N)^2/N, uniformly in position. The exact first-return Gramian gives Abel quadratic density O((log N)^2) at radius exp(-a/N). Fixed couplings independent of arc length and high count have improved marked estimates; no lower bound for compressed energy or unmarked canonical estimate is claimed.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-978",
+      "state": "proved",
+      "title": "Finite microscopic and Cartan-aligned signed eigenpair kernel tests",
+      "source": "mathematics/fixed-map/native_41_marked_spectral_kernel.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7179
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7194
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-829",
+        "BGS-TRACE-830",
+        "BGS-TRACE-832",
+        "BGS-TRACE-834"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_return_stats/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_marked_kernel_certificates.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At literal N=41^33, the canonical eigenpair subtotal within 0.16 unfolded spacing exceeds 0.0137376, while the finite CUE expectation is below 0.0099. A distinct Cartan-aligned mask has subtotal above 0.1438698 and zero CUE expectation. The masks overlap; these are finite corollaries of prior trace floors, not new trace evaluations or a tower limit.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -39185,6 +39452,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_41_marked_spectral_kernel.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-978"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_band_flat_character_sharpness.md",
       "topics": [
         "fixed-map"
@@ -39212,12 +39488,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_growing_haar_aperture.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-973"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-971"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_late_time_covariance_energy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-975"
       ]
     },
     {
@@ -39230,11 +39524,47 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_polylog_cube_exterior_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-974"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_ward_frontier_reading_order.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_weyl_arrival_schatten_return.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-977"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_wide_eigenword_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-976"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_wide_packet_bridge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-972"
+      ]
     },
     {
       "source": "mathematics/fixed-map/nonlinear_bracket_pressure.md",

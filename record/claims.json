@@ -26607,6 +26607,182 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Bounded square bin occupancy plus an order-one tangent requires positive normalized square mass in polynomially crowded bins; square-uniform integrability would force flatness. A separate diagonal family shows bounded second moment and pressure alone do not suffice. The relevant asymptotic premises and the full form factor for the native map remain open."
+    },
+    {
+      "id": "BGS-TRACE-972",
+      "title": "Exponential wide-packet comparison on the literal native map",
+      "state": "proved",
+      "ledger_status": "ORIGINAL-MAP ANALYTIC TRANSFER AND INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_wide_packet_bridge.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-959",
+        "BGS-TRACE-960",
+        "BGS-TRACE-625"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The exact plane kernel gives globally controlled coherent overlaps, allowing a new inverse-polylog tracked frame with compatible Fourier and Parseval error exp(−cN/log^{2a}N). Its own full-clock hard marker groups to true rotations before projection; exponential accuracy does not extend to the old narrow tracker by telescope. The projected hard Boolean and full signed limit remain open."
+    },
+    {
+      "id": "BGS-TRACE-973",
+      "title": "A growing Haar aperture for the widened native linear projection",
+      "state": "proved",
+      "ledger_status": "EXACT PROJECTION AND UNIFORM GROWING-MOMENT ESTIMATE; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_growing_haar_aperture.md",
+      "dependencies": [
+        "BGS-TRACE-958",
+        "BGS-TRACE-959",
+        "BGS-TRACE-964",
+        "BGS-TRACE-972"
+      ],
+      "external_dependencies": [
+        "EXT-CS-2006"
+      ],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_haar_aperture_genus.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Pair-adapted permutation counting and the uniform inverse Gram expansion extend the Haar-adjoint aperture to radii with both N rho²/log N→∞ and rho log N→0, keeping superpolynomial truncation in the linear projected trace. The canonical invariant sector is −4/3 for the widened linear marker, not for its Boolean mask or the full native complement."
+    },
+    {
+      "id": "BGS-TRACE-974",
+      "title": "Native exterior transfer through enlarged sparse protected cubes",
+      "state": "proved",
+      "ledger_status": "ORIGINAL-MAP ANALYTIC EXTERIOR TRANSFER; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_polylog_cube_exterior_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-897",
+        "BGS-TRACE-917",
+        "BGS-TRACE-920",
+        "BGS-TRACE-921",
+        "BGS-TRACE-966",
+        "BGS-TRACE-967",
+        "BGS-TRACE-972",
+        "BGS-TRACE-973"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "A fresh constant-tolerance squared-Gibbs selection yields refined size N/log^B N cubes. Exact protected products and self-carry deletion transfer the dense same-cube marker and actual exterior with exponential slack. The Gaussian and distinct-orbit/different-cube exterior scalars both equal V_N−4+o(1); neither is evaluated, and scalar comparison does not interchange projection masks."
+    },
+    {
+      "id": "BGS-TRACE-975",
+      "title": "Native late-clock covariances and pinned Fourier energies",
+      "state": "proved",
+      "ledger_status": "NATIVE CONDITIONAL LIMIT EQUIVALENCE AND EXACT COVARIANCE IDENTITIES",
+      "source": "mathematics/fixed-map/native_late_time_covariance_energy.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-632",
+        "BGS-TRACE-826"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Exact late Cesàro intensity covariance on the same literal 41-power tower reconstructs the canonical defect to O(N^-1). Fixed higher disjoint grades identify normalized revival powers, not the diffuse background. No finite Cesàro onset, required decay, or full signed limit is proved."
+    },
+    {
+      "id": "BGS-TRACE-976",
+      "title": "Native wide eigenword isolation and a physical Boolean sector",
+      "state": "proved",
+      "ledger_status": "NATIVE ENTROPY APPLICATION AND EXACT BOOLEAN SECTOR TRACE; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_wide_eigenword_entropy.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-614",
+        "BGS-TRACE-958",
+        "BGS-TRACE-965",
+        "BGS-TRACE-972",
+        "BGS-TRACE-973"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "evidence": [
+        "evidence/research/native_wide_packet_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "An exact checkerboard entropy application gives a uniform q<1 for shrinking Husimi balls of true eigenstates. In the wider physical Gaussian-frame hard Boolean, off-diagonal constant eigenwords still contribute |Tr U^m|²−N up to arbitrary inverse powers, and their raw orthogonal complement gives N−m+O(1), hence −4/3 canonically. This is not the Haar-invariant projection; it does not bound the signed eigenpair phase sum. The linear residual comparison remains valid."
+    },
+    {
+      "id": "BGS-TRACE-977",
+      "title": "Sharp native arrival Gram and logarithmic compressed-return energy",
+      "state": "proved",
+      "ledger_status": "NATIVE SHARP SCHATTEN ESTIMATE AND ABEL RETURN CONTROL; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_weyl_arrival_schatten_return.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-728",
+        "BGS-TRACE-730",
+        "BGS-TRACE-731"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_return_stats/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal ordered Weyl arrival matrix A_j, its fourth Schatten energy Tr((A_j* A_j)^2) is sharply of order (log N)^2/N, uniformly in position. The exact first-return Gramian gives Abel quadratic density O((log N)^2) at radius exp(-a/N). Fixed couplings independent of arc length and high count have improved marked estimates; no lower bound for compressed energy or unmarked canonical estimate is claimed."
+    },
+    {
+      "id": "BGS-TRACE-978",
+      "title": "Finite microscopic and Cartan-aligned signed eigenpair kernel tests",
+      "state": "proved",
+      "ledger_status": "FINITE SIGNED MASKS ON LITERAL 41^33; EXACT RATIONAL GUARDS AND INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_41_marked_spectral_kernel.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-829",
+        "BGS-TRACE-830",
+        "BGS-TRACE-832",
+        "BGS-TRACE-834"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_return_stats/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_41_marked_kernel_certificates.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At literal N=41^33, the canonical eigenpair subtotal within 0.16 unfolded spacing exceeds 0.0137376, while the finite CUE expectation is below 0.0099. A distinct Cartan-aligned mask has subtotal above 0.1438698 and zero CUE expectation. The masks overlap; these are finite corollaries of prior trace floors, not new trace evaluations or a tower limit."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
