@@ -1230,3 +1230,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **Finite response to deleting coordinates.** [TRACE-980](mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) proves a negative real response after removing the bare return phase through level 29. This is a finite derivative at zero erasure depth, not the unmarked canonical comparison.
 
 **Coordinate-erasure depth doubling.** [BGS-TRACE-981](mathematics/fixed-map/native_coordinate_erasure_doubling.md) gives the exact Haar expectation relation and its fixed-depth profile, and describes the native defect by unequal visited supports. The literal finite nonidentities do not evaluate the native large-dimension limit.
+
+**Finite bare-angle transport.** [BGS-TRACE-982](mathematics/fixed-map/native_finite_angular_transport.md) gives circular Wasserstein and half-mean cyclic gap bounds for the original literal map at N=41^30 and 41^31, not an erasure sign or a tower result.

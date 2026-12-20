@@ -747,6 +747,11 @@ jobs:
           set -o pipefail
           python computations/verification/replay_native_coordinate_erasure_doubling.py | tee "$RUNNER_TEMP/checks/native-erasure-doubling.txt"
           python -OO computations/verification/replay_native_coordinate_erasure_doubling.py | cmp - "$RUNNER_TEMP/checks/native-erasure-doubling.txt"
+      - name: Replay the native finite angular transport guards
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_finite_angular_transport.py | tee "$RUNNER_TEMP/checks/native-angular-transport.txt"
+          python -OO computations/verification/replay_native_finite_angular_transport.py | cmp - "$RUNNER_TEMP/checks/native-angular-transport.txt"
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

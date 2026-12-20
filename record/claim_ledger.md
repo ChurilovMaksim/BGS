@@ -3055,3 +3055,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: coordinate-erasure depth doubling
 
 - [BGS-TRACE-981](../mathematics/fixed-map/native_coordinate_erasure_doubling.md): For Haar unitary matrices the expected squared mean at depth x equals the expected mean square at depth 2x exactly; the fixed-depth canonical Haar profiles are Phi_w(2x) and Phi_w(x). For the deterministic map the signed doubling defect only involves unequal visited supports. Its derivative at zero is nonzero at literal N=41, and the canonical defect is nonzero at positive algebraic depths for N=41^n, n>=2. These are nonidentities, not a native sign, quantitative size, limiting profile, or BGS theorem.
+
+## 20 December 2026: native finite angular transport
+
+- [BGS-TRACE-982](../mathematics/fixed-map/native_finite_angular_transport.md): At the literal zero-character native map for N=41^30 and 41^31, the respective scaled circular Wasserstein distances T W_1 to the bare spectrum are strictly below 8.1e-9 and 2.2e-6. More than 87.8048% and 87.7976%, respectively, of cyclic adjacent gaps are at most half the mean gap. No erasure sign or asymptotic fixed-strength spectral assertion follows.
