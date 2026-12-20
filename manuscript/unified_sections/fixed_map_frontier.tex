@@ -7192,3 +7192,27 @@ overlapping masks are not additive, do not recalculate those
 traces, and do not give an unbounded subsequence or the unmarked
 asymptotic.
 \BgsSource{mathematics/fixed-map/native_41_marked_spectral_kernel.md}{Proof and precise scope}.
+
+\paragraph{Exact symmetry restrictions at the bare return (BGS-TRACE-979).}
+Fix \(N=41^n\), \(n\ge2\), and \(T=5N/41\), with
+\(M_N^T=\omega_N I\). For a nonzero real algebraic \(s\), write
+\(A_j=M_N^j A_NM_N^{-j}\) and \(K_j=e^{isA_j}\).
+The two-point trace of the generators identifies the cycle of dates:
+its only nonzero off-diagonal lags are \(1\) and \(-1\).
+An oriented cubic trace and an independent quartic trace difference
+exclude reversal in the unitary and antiunitary cases. Thus the
+only all-date permutations of the kicks (even allowing adjoints
+and scalar phases) are direct unitary cyclic shifts.
+
+For the full phase-adjusted return
+\(z_k(s)=\omega_N^{-k}\operatorname{tr}_N U(s)^{kT}\), \(k\ge1\),
+the imaginary cubic coefficient is
+\(-k^3\operatorname{tr}_N(\sum_j A_j)^3/6\).
+The exact unit Cartan branches isolate a nonzero coefficient in a
+cyclotomic fiber, while the singular branches vanish in complete
+character sums. Collecting equal algebraic frequencies and using
+Lindemann--Weierstrass show that the return is nonzero and belongs
+to no line of algebraic slope; its squared modulus is also
+transcendental. These nonidentities give no lower bound on the
+angle or modulus as \(N\) grows and no signed band estimate.
+\BgsSource{mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md}{Proof and precise scope}.

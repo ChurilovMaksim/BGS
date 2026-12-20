@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6693332e51fd1d0745dc340dac3821603cf14753",
+  "source_blob_sha": "4138476b3d07e1e16610085f8cf7b2ec6b693645",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34462,6 +34462,35 @@
         "analytic_proof",
         "independent_review",
         "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-979",
+      "title": "Exact date symmetry and phase rigidity of the full actual rare return",
+      "state": "proved",
+      "ledger_status": "EXACT FULL-RETURN NONIDENTITY; INDEPENDENT ARITHMETIC AND SCOPE AUDIT",
+      "boundary": "For the actual zero-boundary 41-power tower with n≥2, direct unitary cyclic shifts are the only projective unitary or antiunitary all-date permutations of the kicks, including adjoint targets. At every rare multiple kT the full phase-adjusted trace has transcendental squared modulus and no algebraic slope. The finite certificates fix the literal imaginary signs only from n=2 through n=12. No lower bound uniform in N, signed band estimate, or fixed-strength limit is proved.",
+      "evidence": [
+        "evidence/research/native_return_phase_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_full_T_symmetry.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control",
+        "external_theorem"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
