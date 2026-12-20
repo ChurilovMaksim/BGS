@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<NNN>",
@@ -26393,6 +26393,110 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Two long native Gaussian-frame encounters with a shared endpoint or logarithmic overlap on only one shore have an explicit signed contraction. A fixed adjacent non-close entrance or exit annihilates its leading term after exact buffer and three-shore gluing; the other shore has positive gaps. Long or two-shore overlaps and the complete canonical complement are not covered."
+    },
+    {
+      "id": "BGS-TRACE-964",
+      "title": "Invariant projection of the native linear replica complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_replica_invariant_linear_complement.md",
+      "dependencies": [
+        "BGS-TRACE-958",
+        "BGS-TRACE-959"
+      ],
+      "external_dependencies": [
+        "EXT-CS-2006"
+      ],
+      "evidence": [
+        "evidence/research/physical_replica_invariant_linear_complement/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_replica_partition_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed-strength zero-fibre map on the canonical band, the invariant orthogonal compression of the tracked linear-marker complement is N−m+O_D(N^-D) per clock and contributes −4/3 canonically. The Boolean marker is linearized before projection. Haar integration only evaluates this orthogonal projection. The projected Boolean mask and the physical noninvariant trace are not estimated."
+    },
+    {
+      "id": "BGS-TRACE-965",
+      "title": "Native Gaussian eigenpair localization of the surviving linear complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_gaussian_eigenpair_complement.md",
+      "dependencies": [
+        "BGS-TRACE-660",
+        "BGS-TRACE-788",
+        "BGS-TRACE-958",
+        "BGS-TRACE-959",
+        "BGS-TRACE-964"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/physical_gaussian_eigenpair_complement/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Every eigenvector of original U_N has adapted Gaussian Planck-ball mass O(log log N/log N). For m comparable to N the exact off-diagonal constant eigenword tensors account for the surviving physical noninvariant trace, with arbitrary inverse-power error after tracking, and the other noninvariant trace is negligible by subtraction. This does not estimate the signed sum of the actual eigenpair phases or a projected Boolean mask."
+    },
+    {
+      "id": "BGS-TRACE-966",
+      "title": "Native local Hall-cube compensation and unmarked trace-energy suppression",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_same_cube_local_compensation.md",
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-897",
+        "BGS-TRACE-917",
+        "BGS-TRACE-920",
+        "BGS-TRACE-921",
+        "BGS-TRACE-594",
+        "BGS-TRACE-892"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/physical_native_same_cube_local_compensation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "In a protected phase-good Hall cube of actual W6 roots, selected small-action positive mass is compensated negatively within that same cube and exact smooth Gaussian complement. The direct squared Gibbs rerun gives aggregate selected and required local negative mass at least exp(c N^.99/log N). Separately, the sum of same-cube squared trace moduli over the disjoint chosen cubes is o(1) per clock. Neither result evaluates terms between different cubes or the complete signed remainder."
+    },
+    {
+      "id": "BGS-TRACE-967",
+      "title": "Signed rotation-saturated sector in the actual Gaussian complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/physical_native_gaussian_rotation_saturation.md",
+      "dependencies": [
+        "BGS-TRACE-614",
+        "BGS-TRACE-892",
+        "BGS-TRACE-897",
+        "BGS-TRACE-917",
+        "BGS-TRACE-920",
+        "BGS-TRACE-921",
+        "BGS-TRACE-966",
+        "BGS-TRACE-827"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/physical_native_gaussian_rotation_saturation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_rotation_saturation_exact.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Saturating appropriately refined protected W6 cubes by true cyclic rerooting defines an exact symmetric mask M. For the original fixed-strength canonical band the signed M(1−W) subtotal is −m+o(m) per clock and tends to −4 after normalization. The canonical (1−M)(1−W) contribution is V_N+o(1), so its target +8/3 is equivalent to the original question. This sector must not be added to the −4/3 from the different replica projection."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

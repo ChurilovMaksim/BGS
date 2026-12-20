@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2e353af6f29b0a1a28d991f20704c03d107b187e",
+  "source_blob_sha": "0cb665b49ea02a22245f58ecdcd7ab557d61699c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34071,6 +34071,112 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-964",
+      "title": "Invariant projection of the native linear replica complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "For the original fixed-strength zero-fibre map on the canonical band, the invariant orthogonal compression of the tracked linear-marker complement is N−m+O_D(N^-D) per clock and contributes −4/3 canonically. The Boolean marker is linearized before projection. Haar integration only evaluates this orthogonal projection. The projected Boolean mask and the physical noninvariant trace are not estimated.",
+      "evidence": [
+        "evidence/research/physical_replica_invariant_linear_complement/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_replica_partition_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-965",
+      "title": "Native Gaussian eigenpair localization of the surviving linear complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Every eigenvector of original U_N has adapted Gaussian Planck-ball mass O(log log N/log N). For m comparable to N the exact off-diagonal constant eigenword tensors account for the surviving physical noninvariant trace, with arbitrary inverse-power error after tracking, and the other noninvariant trace is negligible by subtraction. This does not estimate the signed sum of the actual eigenpair phases or a projected Boolean mask.",
+      "evidence": [
+        "evidence/research/physical_gaussian_eigenpair_complement/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "no_claim_specific_finite_control",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-966",
+      "title": "Native local Hall-cube compensation and unmarked trace-energy suppression",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "In a protected phase-good Hall cube of actual W6 roots, selected small-action positive mass is compensated negatively within that same cube and exact smooth Gaussian complement. The direct squared Gibbs rerun gives aggregate selected and required local negative mass at least exp(c N^.99/log N). Separately, the sum of same-cube squared trace moduli over the disjoint chosen cubes is o(1) per clock. Neither result evaluates terms between different cubes or the complete signed remainder.",
+      "evidence": [
+        "evidence/research/physical_native_same_cube_local_compensation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "no_claim_specific_finite_control",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-967",
+      "title": "Signed rotation-saturated sector in the actual Gaussian complement",
+      "state": "proved",
+      "ledger_status": "SCOPED ORIGINAL-MAP ANALYTIC THEOREM WITH INDEPENDENT INTERNAL AUDIT",
+      "boundary": "Saturating appropriately refined protected W6 cubes by true cyclic rerooting defines an exact symmetric mask M. For the original fixed-strength canonical band the signed M(1−W) subtotal is −m+o(m) per clock and tends to −4 after normalization. The canonical (1−M)(1−W) contribution is V_N+o(1), so its target +8/3 is equivalent to the original question. This sector must not be added to the −4/3 from the different replica projection.",
+      "evidence": [
+        "evidence/research/physical_native_gaussian_rotation_saturation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_bgs_native_rotation_saturation_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
   ],
   "recovery_upgrade": {
@@ -34416,5 +34522,5 @@
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
   },
-  "last_reconciled": "2026-12-19"
+  "last_reconciled": "2026-12-20"
 }
