@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f36b84b6d20935e438ace8ee1de74a17bad84816cded5efa634d6480b5ec15e2",
+  "registry_sha256": "16e9fee8daf01f5f6a5d01e3cdd17b4ee973113865b525c2c636e669bbc917c2",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1050,
-    "claim_sources": 817,
-    "claims_with_prose_locator": 904,
-    "claims_with_primary_source_breadcrumb": 144,
+    "claims": 1051,
+    "claim_sources": 818,
+    "claims_with_prose_locator": 905,
+    "claims_with_primary_source_breadcrumb": 145,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1050,
+    "claims_with_either_locator": 1051,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1312,
+    "maintained_topic_paths": 1313,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37441,6 +37441,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 7390
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7424
         }
       ],
       "primary_source_locators": [
@@ -37463,6 +37467,42 @@
       ],
       "formalization": [],
       "registered_boundary": "At N=41^n, tau=10^-80, T=N/41*5, in the exact kick eigenbasis and a fixed regular low-energy band, the five-step matrix entries are O(N^-1/2). On any fixed paired checkpoint grid the signed near-mark union is o(N^-2) for K=o(N). Without installed checkpoints the actual first-mark signed union is o(N^-2) for K=o(log N); the first two signed tagged moments are small for K=o(N) without implying that union. A nonnative rectangular near-submask example obstructs extending the norm-only argument. The unmarked complement, full fourth moment and fixed-map limit remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-987",
+      "state": "proved",
+      "title": "Complete near-pair mark at critical sparse return counts",
+      "source": "mathematics/fixed-map/native_critical_sparse_full_switch.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7423
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7449
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-986"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_critical_sparse_full_switch/README.md",
+        "evidence/research/native_critical_sparse_full_switch/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_critical_sparse_full_switch.cjs"
+      ],
+      "formalization": [],
+      "registered_boundary": "At N=41^n and tau=10^-80, for the near mark on one positive copy of a short paired block, including changes of pairing, the unmeasured signed sector with 1<=r<=R actual paired visits is o(N^-2) at each prescribed m comparable to N whenever K tends to infinity, K=o(N), and R(K+1)=O(N). Power widths admit a small logarithmic extension. The complement and any O(N)-clock fourth-moment sum remain open.",
       "closure_condition": null
     }
   ],
@@ -39800,6 +39840,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-981"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_sparse_full_switch.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-987"
       ]
     },
     {
