@@ -7385,3 +7385,36 @@ a superexponentially small quantitative lower bound in modulus,
 \emph{only at zero coupling}. Neither argument supplies a sign, a
 quantitative lower bound at the fixed pin, or a full form-factor limit.
 \BgsSource{mathematics/fixed-map/native_disjoint_position_nonzero.md}{Proof and precise scope}.
+
+\Needspace{10\baselineskip}
+\paragraph{Native fixed-five paired returns (BGS-TRACE-986).}
+Set \(B=U_N^5\), \(L=N/41\), \(T=5L\), and
+\(\mathcal V=B\otimes B\otimes\bar B\otimes\bar B\).
+All fourfold traces are normalized by \(N^4\).
+In the exact kick eigenbasis choose a fixed regular band just above the
+minimum \(-11/10\). The two classical level components are near-vertical
+graphs. Local scalar division on each graph and one-dimensional stationary
+phase for five exact steps give \(O(N^{-1/2})\) matrix entries. In the torus
+interpolation the cutoff is interior to the Fourier seam; a local
+first-order equation gives a supremum remainder before sampling.
+The native five-step row and column masses within the band are below
+a fixed \(\rho<1/3\).
+\par
+Let \(Q\) select the two pairings in this energy band, counting duplicated
+labels only once. Let \(S\) be the one-step corner of \(Q\mathcal VQ\)
+marked by an index change of at most \(K\) on one positive leg.
+On a fixed paired grid the signed union of these marks is bounded by
+\(C N^{-2}\sqrt{(K+1)/N}\), even with unchecked long gaps.
+Without installed checkpoints the exact union is instead
+\[
+  N^{-4}\operatorname{Tr}\{\mathcal V^L-(\mathcal V-S)^L\}
+  =O\!\left(N^{-2}\sqrt{(K+1)/N}\,e^{C(K+1)}\right).
+\]
+The first marked edge counts each history once. A Schur complement on
+\(Q\oplus Q^\perp\) identifies the change as removal of the length-one
+term of the signed first-return series. Thus the unmeasured union is
+\(o(N^{-2})\) for \(K=o(\log N)\), not for arbitrary grid unions at
+polynomial widths by this argument. A comparison shows a limitation
+of the norm argument for some wider near submasks only.
+The unmarked complement and the full fourth moment remain open.
+\BgsSource{mathematics/fixed-map/native_five_first_paired_return.md}{Proof and precise scope}.

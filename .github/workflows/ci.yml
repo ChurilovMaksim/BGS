@@ -770,6 +770,13 @@ jobs:
           node --check computations/verification/replay_native_disjoint_position_nonzero.cjs
           node computations/verification/replay_native_disjoint_position_nonzero.cjs | tee "$RUNNER_TEMP/checks/native-disjoint-position-nonzero.json"
           node --no-opt computations/verification/replay_native_disjoint_position_nonzero.cjs | cmp - "$RUNNER_TEMP/checks/native-disjoint-position-nonzero.json"
+      - name: Replay signed native fixed-five first-mark identities
+        run: |
+          set -o pipefail
+          node --check computations/verification/replay_native_five_first_paired_return.cjs
+          node computations/verification/replay_native_five_first_paired_return.cjs | tee "$RUNNER_TEMP/checks/native-five-first-paired-return.json"
+          node --no-opt computations/verification/replay_native_five_first_paired_return.cjs | cmp - "$RUNNER_TEMP/checks/native-five-first-paired-return.json"
+          cmp "$RUNNER_TEMP/checks/native-five-first-paired-return.json" evidence/research/native_five_first_paired_return/expected.json
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

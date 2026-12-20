@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c0caac201507c504ada0b4ae60c87b4ae1c5a33c",
+  "source_blob_sha": "01d67f1115177069c2002605e534278da9e6f218",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34662,6 +34662,35 @@
         "independent_review",
         "finite_control",
         "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-986",
+      "title": "Native fixed-five paired returns and the unmeasured first-mark union",
+      "state": "proved",
+      "ledger_status": "SCOPED NATIVE FIXED-TIME RATE AND SIGNED FIRST-MARK UNION WITH FINITE EXACT REPLAY",
+      "boundary": "At N=41^n, tau=10^-80, T=N/41*5, in the exact kick eigenbasis and a fixed regular low-energy band, the five-step matrix entries are O(N^-1/2). On any fixed paired checkpoint grid the signed near-mark union is o(N^-2) for K=o(N). Without installed checkpoints the actual first-mark signed union is o(N^-2) for K=o(log N); the first two signed tagged moments are small for K=o(N) without implying that union. A nonnative rectangular near-submask example obstructs extending the norm-only argument. The unmarked complement, full fourth moment and fixed-map limit remain open.",
+      "evidence": [
+        "evidence/research/native_five_first_paired_return/README.md",
+        "evidence/research/native_five_first_paired_return/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_five_first_paired_return.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
