@@ -7330,3 +7330,33 @@ relative bases. It does not evaluate reverse alignments or the
 half-width boundary. The strict far sector, containing the entire
 possible correction from \(4\) to \(8/3\), remains open.
 \BgsSource{mathematics/fixed-map/native_position_direct_majority_union.md}{Proof and precise scope}.
+
+\Needspace{10\baselineskip}
+\paragraph{The sign is not identified by single-alignment contacts (BGS-TRACE-984).}
+On \(N=41^n\), let \(F_{qa}=N^{-1/2}e^{2\pi iqa/N}\), let
+\(D_{qq}=e^{2\pi iq^2/N}\), and let \(S_s\) translate coordinates by \(s\).
+The comparison maps \(U_s=F^*S_sDF\) for \(s=1,1681\) have identical
+position-transition probabilities at every power:
+\[
+  |(U_s^j)_{ab}|^2=\frac{d}{N}\,\mathbf 1_{a\equiv b\bmod d},
+  \qquad d=\gcd(j,N).
+\]
+The formula follows by squaring the corresponding quadratic sum.
+Every nonempty prescribed contact pattern at a single cyclic alignment
+is a trace of products of these compressed returns, with extra contacts
+removed by inclusion--exclusion. The normalized contact determinant is
+therefore the same for both maps; this does not identify its unmarked
+denominator or the joint masks of distinct shifts. The latter already
+differ for the joint exact-one-contact test at \(N=41,m=2\).
+
+The estimates in TRACE-983 apply separately to the comparison maps:
+the one-step position kernel is flat and the required short-power
+entry bounds follow from the displayed formula. Thus the same
+once-counted near sector tends to \(4\) for both. In shift coordinates
+the trace vanishes unless \(N\mid js\); otherwise its squared modulus
+is \(N\gcd(j,N)\). The full canonical values for the two comparisons
+are respectively \(0\) and \(24996053120/4750104241\) for \(n\geq2\).
+The strict far limits are consequently \(-4\) and
+\(5995636156/4750104241>0\). This is an obstruction for those contact
+data, not a sign estimate for the original fixed-strength map.
+\BgsSource{mathematics/fixed-map/fixed_alignment_contact_sign_obstruction.md}{Proof and precise scope}.

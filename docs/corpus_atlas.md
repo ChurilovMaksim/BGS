@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1309 maintained proof notes; 10 topic views; 1047 core claim IDs.**
+**1310 maintained proof notes; 10 topic views; 1048 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 955 |
+| proved | 956 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1107 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1108 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -164,6 +164,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS finite spectral-pivot certificates](../mathematics/fixed-map/finite_seven_spectral_pivots.md) | Consult proof and full ledger |
 | [Signed logarithmic common arcs across a window of alignments](../mathematics/fixed-map/finite_shift_log_arc_cancellation.md) | Consult proof and full ledger |
 | [Exact classification of even first-old-layer two-mode blocks](../mathematics/fixed-map/first_old_layer_classification.md) | Consult proof and full ledger |
+| [Fixed-alignment contacts do not determine the strict rotationally far sign](../mathematics/fixed-map/fixed_alignment_contact_sign_obstruction.md) | `BGS-TRACE-984` (proved) |
 | [A fixed signed annular test of the Heisenberg cusp](../mathematics/fixed-map/fixed_cusp_annulus_20261127.md) | Consult proof and full ledger |
 | [Every fixed neutral trace degree contributes a vanishing heat defect](../mathematics/fixed-map/fixed_degree_heat_projection.md) | `BGS-FLOW-019` (proved) |
 | [Uniform original-family traces from continuity of the Gaussian scalar](../mathematics/fixed-map/fixed_kick_uniform_trace_bound.md) | `BGS-TRACE-113` (proved) |
