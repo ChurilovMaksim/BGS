@@ -2,6 +2,10 @@
 
 See the [coupling-scope guide](fixed-map/coupling_scope_audit.md) for parameter conventions and separate proposed extensions. The [weak-law and pair-criterion map](fixed-map/weak_law_pair_acceptance.md) separates the hypotheses used to transfer second moments. The original fixed-map problem is unchanged.
 
+## 20 December: the strict far position sector
+
+[BGS-TRACE-983](fixed-map/native_position_direct_majority_union.md) verifies a direct-only slice of TRACE-356 without its unreviewed full contact inputs. On fixed Heisenberg bands the exact once-counted union with at least `ceil(201m/400)` canonical position matches in some direct cyclic alignment contributes the cyclic ramp up to exponentially small error, hence has weighted limit 4. The strictly farther direct sector has the entire remaining signed correction; it must tend to -4/3 if the full band tends to the CUE value 8/3. Its sign and limit, reverse alignments and the exact half-width boundary remain open.
+
 ## 24 November: the remaining signed low-overlap sum
 
 See the [November integration](fixed-map/archive_continuation/README.md). For each

@@ -3059,3 +3059,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: native finite angular transport
 
 - [BGS-TRACE-982](../mathematics/fixed-map/native_finite_angular_transport.md): At the literal zero-character native map for N=41^30 and 41^31, the respective scaled circular Wasserstein distances T W_1 to the bare spectrum are strictly below 8.1e-9 and 2.2e-6. More than 87.8048% and 87.7976%, respectively, of cyclic adjacent gaps are at most half the mean gap. No erasure sign or asymptotic fixed-strength spectral assertion follows.
+
+## 20 December 2026: direct canonical position majority-alignment union
+
+- [BGS-TRACE-983](../mathematics/fixed-map/native_position_direct_majority_union.md): On the original un-erased zero-boundary fixed-strength map at N=41^n, uniformly for aN<=m<=bN on each fixed positive compact band, the once-counted direct cyclic union with at least ceil(201m/400) canonical position matches differs from the exact cyclic contribution by O(exp(-cN)). Its canonical weighted limit is 4. This verifies a direct Heisenberg-band slice of TRACE-356; reverse alignments, the half-width boundary and the strict far signed contribution required for CUE remain open.
