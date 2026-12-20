@@ -737,6 +737,11 @@ jobs:
           set -o pipefail
           python computations/verification/replay_native_full_T_symmetry.py | tee "$RUNNER_TEMP/checks/native-full-T-symmetry.txt"
           python -OO computations/verification/replay_native_full_T_symmetry.py | cmp - "$RUNNER_TEMP/checks/native-full-T-symmetry.txt"
+      - name: Replay the native finite scalar erasure sign
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_finite_erasure_flux_through29.py | tee "$RUNNER_TEMP/checks/native-finite-erasure29.txt"
+          python -OO computations/verification/replay_native_finite_erasure_flux_through29.py | cmp - "$RUNNER_TEMP/checks/native-finite-erasure29.txt"
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

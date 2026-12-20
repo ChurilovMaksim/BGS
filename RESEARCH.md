@@ -1226,3 +1226,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 - [BGS-TRACE-978](./mathematics/fixed-map/native_41_marked_spectral_kernel.md): At literal N=41^33, the canonical eigenpair subtotal within 0.16 unfolded spacing exceeds 0.0137376, while the finite CUE expectation is below 0.0099. A distinct Cartan-aligned mask has subtotal above 0.1438698 and zero CUE expectation. The masks overlap; these are finite corollaries of prior trace floors, not new trace evaluations or a tower limit.
 
 **Exact full-return phase restriction.** [TRACE-979](mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md) excludes all-date reversal and algebraic phase directions at rare return clocks. This is an exact restriction on the original map, not cancellation in the canonical Heisenberg band.
+
+**Finite response to deleting coordinates.** [TRACE-980](mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) proves a negative real response after removing the bare return phase through level 29. This is a finite derivative at zero erasure depth, not the unmarked canonical comparison.
