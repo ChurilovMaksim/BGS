@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "16e9fee8daf01f5f6a5d01e3cdd17b4ee973113865b525c2c636e669bbc917c2",
+  "registry_sha256": "94892abded4a6b033daf130caac8594174cea750f4d8b08766843854009477bf",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1051,
-    "claim_sources": 818,
-    "claims_with_prose_locator": 905,
-    "claims_with_primary_source_breadcrumb": 145,
+    "claims": 1052,
+    "claim_sources": 819,
+    "claims_with_prose_locator": 906,
+    "claims_with_primary_source_breadcrumb": 146,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1051,
+    "claims_with_either_locator": 1052,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1313,
+    "maintained_topic_paths": 1314,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37504,6 +37504,43 @@
       "formalization": [],
       "registered_boundary": "At N=41^n and tau=10^-80, for the near mark on one positive copy of a short paired block, including changes of pairing, the unmeasured signed sector with 1<=r<=R actual paired visits is o(N^-2) at each prescribed m comparable to N whenever K tends to infinity, K=o(N), and R(K+1)=O(N). Power widths admit a small logarithmic extension. The complement and any O(N)-clock fourth-moment sum remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-988",
+      "state": "proved",
+      "title": "Terminally twisted paired returns and complete common-prefix removal",
+      "source": "mathematics/fixed-map/native_twisted_paired_returns.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7454
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7489
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-986",
+        "BGS-TRACE-987"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_twisted_paired_returns/README.md",
+        "evidence/research/native_twisted_paired_returns/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_twisted_paired_returns.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At N=41^n and the literal zero-boundary fixed coupling tau=10^-80, the signed near-mark sector at a prescribed common five-step clock of order N obeys the terminal Hardy estimate, uniformly in bounded terminal matrices. For the translated-edge mean-square with a fixed Schwartz clock weight, compressing every paired contact from the ordinary common prefix costs O(q L/N^3), where q is the rank of the orthogonal deletion and 1<=L<=N. This allows different original clocks, either sign, and arbitrary fixed time residues. It does not bound the remaining compressed covariance, impose constraints inside long terminal tails, or settle the full canonical form factor.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -39957,6 +39994,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-983"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_twisted_paired_returns.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-988"
       ]
     },
     {

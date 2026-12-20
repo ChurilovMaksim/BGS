@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "78e084f297f88466cd75a028e38c27d3c883011d",
+  "source_blob_sha": "728826c4252fb562e6b3c2d78bb8eed58d77b458",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34725,6 +34725,35 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-988",
+      "title": "Terminally twisted paired returns and complete common-prefix removal",
+      "state": "proved",
+      "ledger_status": "SCOPED NATIVE TWISTED SIGNED RETURN AND ALL-VISITS RANK REMOVAL WITH INDEPENDENT EXACT FINITE REPLAY",
+      "boundary": "At N=41^n and the literal zero-boundary fixed coupling tau=10^-80, the signed near-mark sector at a prescribed common five-step clock of order N obeys the terminal Hardy estimate, uniformly in bounded terminal matrices. For the translated-edge mean-square with a fixed Schwartz clock weight, compressing every paired contact from the ordinary common prefix costs O(q L/N^3), where q is the rank of the orthogonal deletion and 1<=L<=N. This allows different original clocks, either sign, and arbitrary fixed time residues. It does not bound the remaining compressed covariance, impose constraints inside long terminal tails, or settle the full canonical form factor.",
+      "evidence": [
+        "evidence/research/native_twisted_paired_returns/README.md",
+        "evidence/research/native_twisted_paired_returns/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_twisted_paired_returns.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
   ],
   "recovery_upgrade": {
@@ -35070,5 +35099,5 @@
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
   },
-  "last_reconciled": "2026-12-20"
+  "last_reconciled": "2026-12-21"
 }

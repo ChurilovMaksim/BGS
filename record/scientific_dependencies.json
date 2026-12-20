@@ -1,6 +1,6 @@
 {
   "schema": "bgs-scientific-dependencies-v1",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "nodes": [
     "BGS-BGS-001",
     "BGS-CAYLEY-001",
@@ -1052,7 +1052,8 @@
     "BGS-TRACE-984",
     "BGS-TRACE-985",
     "BGS-TRACE-986",
-    "BGS-TRACE-987"
+    "BGS-TRACE-987",
+    "BGS-TRACE-988"
   ],
   "edges": [
     {
@@ -15113,6 +15114,16 @@
     {
       "from": "BGS-TRACE-986",
       "to": "BGS-TRACE-987",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-986",
+      "to": "BGS-TRACE-988",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-987",
+      "to": "BGS-TRACE-988",
       "type": "scientific-prerequisite"
     }
   ],
