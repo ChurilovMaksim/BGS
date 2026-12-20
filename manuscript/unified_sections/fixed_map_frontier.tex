@@ -7245,3 +7245,36 @@ bounded by dimension-adapted dynamic and static gauges. The exact
 rational bounds do not close at level 30; no limit as \(N\to\infty\)
 at fixed coupling is asserted.
 \BgsSource{mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md}{Proof and precise scope}.
+
+\Needspace{6\baselineskip}
+\paragraph{Depth doubling and unequal visited supports (BGS-TRACE-981).}
+Let \(E_N(x)\) be the canonical squared mean of the retained trace
+and \(\mathcal E_N(x)\) its mean square at retention \(p=e^{-x/N}\).
+Averaging input-column phases over an erased set projects a trace
+onto the paths avoiding that set. In Haar \(L^2\) these projections
+are orthogonal and compose by taking the union of erasures. Hence
+\[
+  \mathbb E_{\rm H} E_N(x)=\mathbb E_{\rm H}\mathcal E_N(2x).
+\]
+The truncated Haar disk projection \cite{ZyczkowskiSommers2000} and the fixed-depth Poisson
+limit of the erased count give the respective limits
+\(\Phi_w(2x)\) and \(\Phi_w(x)\), where
+\[
+ \Phi_w(x)=\int w(t)\int_0^1
+             \exp\bigl(-xt/(y+t)\bigr)\,dy\,dt .
+\]
+This is a statement about Haar expectations, not concentration
+or replacement of the actual map.
+
+For deterministic \(U\), the difference \(E_N(x)-\mathcal E_N(2x)\)
+weights two paths with visited sets \(A,B\) by
+\(p^{|A|+|B|}(1-p^{|A\triangle B|})\). Thus equal visited
+sets cancel even when their occupation multiplicities differ.
+At the literal native \(N=41\) the derivative of this difference at
+zero is nonzero: its bare Jacobi-recurrence certificate has residue
+\(66\) modulo \(83\), and Lindemann--Weierstrass transfers
+nonvanishing to the fixed algebraic coupling. A separate singleton
+Gauss coefficient excludes exact equality at positive algebraic
+depth when \(N=41^n\) and \(n\ge2\). Neither witness determines a
+native sign, a magnitude uniform in \(N\), or an asymptotic defect.
+\BgsSource{mathematics/fixed-map/native_coordinate_erasure_doubling.md}{Proof and precise scope}.

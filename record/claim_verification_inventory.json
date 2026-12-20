@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "49104e49554ec40ba4698ad76af79634df0bd875",
+  "source_blob_sha": "14710066a36b0f40a593146e5450ae161f6f5780",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34519,6 +34519,36 @@
         "analytic_proof",
         "independent_review",
         "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-981",
+      "title": "Haar erasure depth doubling and the exact native unequal-support defect",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; EXACT N=41 FINITE REPLAY AND INDEPENDENT INTERNAL REVIEW",
+      "boundary": "For Haar unitary matrices the expected squared mean at depth x equals the expected mean square at depth 2x exactly; the fixed-depth canonical Haar profiles are Phi_w(2x) and Phi_w(x). For the deterministic map the signed doubling defect only involves unequal visited supports. Its derivative at zero is nonzero at literal N=41, and the canonical defect is nonzero at positive algebraic depths for N=41^n, n>=2. These are nonidentities, not a native sign, quantitative size, limiting profile, or BGS theorem.",
+      "evidence": [
+        "evidence/research/native_coordinate_erasure_doubling/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_coordinate_erasure_doubling.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control",
+        "external_theorem"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",

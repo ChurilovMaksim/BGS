@@ -742,6 +742,11 @@ jobs:
           set -o pipefail
           python computations/verification/replay_native_finite_erasure_flux_through29.py | tee "$RUNNER_TEMP/checks/native-finite-erasure29.txt"
           python -OO computations/verification/replay_native_finite_erasure_flux_through29.py | cmp - "$RUNNER_TEMP/checks/native-finite-erasure29.txt"
+      - name: Replay the native coordinate-erasure doubling residue
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_coordinate_erasure_doubling.py | tee "$RUNNER_TEMP/checks/native-erasure-doubling.txt"
+          python -OO computations/verification/replay_native_coordinate_erasure_doubling.py | cmp - "$RUNNER_TEMP/checks/native-erasure-doubling.txt"
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

@@ -455,3 +455,5 @@ The expanded offline guard now also pins dependency roles, mappings,
 project-source lists and supplemental uses. It passes **308 mutation tests**
 for the 34-entry cache. This validates metadata/role consistency, not the
 truth of every mathematical dependency.
+
+- Karol Życzkowski and Hans-Jürgen Sommers, *Truncations of random unitary matrices*, [arXiv:chao-dyn/9910032v3](https://arxiv.org/abs/chao-dyn/9910032v3), [journal DOI](https://doi.org/10.1088/0305-4470/33/10/307). Section V, equations (16)–(17), for the Haar comparison only.
