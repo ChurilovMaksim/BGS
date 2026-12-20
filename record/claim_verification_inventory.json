@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "728826c4252fb562e6b3c2d78bb8eed58d77b458",
+  "source_blob_sha": "6aafc1eb4bd5a8f87bee55011045e612d91f168c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34738,6 +34738,35 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_twisted_paired_returns.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-989",
+      "title": "Complex hard-opening response and the transverse clock-band tests",
+      "state": "proved",
+      "ledger_status": "PROVED FIXED-SENSOR COMPLEX RESPONSE; TRANSVERSE SIGNED ESTIMATES REMAIN OPEN",
+      "boundary": "For a fixed positional sensor on the original zero-character fixed-strength four-leg unitary, the full complex response of h hard openings has an exact analytic Fejer formula and an absolute summed bound O(rank D) per total-phase arc of width 1/(2h). For cubic forward envelopes with L=N/R, transverse cancellation follows from a specified short clock-band mean-square estimate; for admissible profiles with a low-phase gap it also follows from a signed averaged unitary curvature estimate, with raw band-stop error O(N^2 R/L). The sufficient estimates are not proved on the native map. The longitudinal component, full hard-opening trace and unmarked canonical form factor remain open.",
+      "evidence": [
+        "evidence/research/native_hard_transverse_response/README.md",
+        "evidence/research/native_hard_transverse_response/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_transverse_response.py"
       ],
       "formalization": [],
       "receipt_counts": {

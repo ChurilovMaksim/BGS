@@ -1240,3 +1240,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **Critical sparse near-pair returns without an installed grid.** [BGS-TRACE-987](mathematics/fixed-map/native_critical_sparse_full_switch.md) controls the complete near-pair mark, including pairing switches, at critical sparse return counts and each designated clock. The unrestricted fourth moment remains open.
 
 **Terminal matrix and common-prefix removal.** [BGS-TRACE-988](mathematics/fixed-map/native_twisted_paired_returns.md) treats mixed clocks at the literal coupling. For a fixed Schwartz edge weight, the rank bound removes every paired visit from the ordinary common prefix at cost O(q L/N^3). The compressed signed covariance remains open.
+
+**Fixed-sensor hard response.** [BGS-TRACE-989](mathematics/fixed-map/native_hard_transverse_response.md) bounds the complex Fejer response per total-phase arc, and isolates two sufficient signed transverse clock estimates. Neither long-clock estimate is settled.

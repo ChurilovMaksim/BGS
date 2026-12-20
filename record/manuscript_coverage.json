@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "94892abded4a6b033daf130caac8594174cea750f4d8b08766843854009477bf",
+  "registry_sha256": "6545f6ae0080210e4e9c2e4f75afd33cabd5b684169d92ca1b3e43f9ffcc49bb",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1052,
-    "claim_sources": 819,
-    "claims_with_prose_locator": 906,
-    "claims_with_primary_source_breadcrumb": 146,
+    "claims": 1053,
+    "claim_sources": 820,
+    "claims_with_prose_locator": 907,
+    "claims_with_primary_source_breadcrumb": 147,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1052,
+    "claims_with_either_locator": 1053,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1314,
+    "maintained_topic_paths": 1315,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37541,6 +37541,42 @@
       "formalization": [],
       "registered_boundary": "At N=41^n and the literal zero-boundary fixed coupling tau=10^-80, the signed near-mark sector at a prescribed common five-step clock of order N obeys the terminal Hardy estimate, uniformly in bounded terminal matrices. For the translated-edge mean-square with a fixed Schwartz clock weight, compressing every paired contact from the ordinary common prefix costs O(q L/N^3), where q is the rank of the orthogonal deletion and 1<=L<=N. This allows different original clocks, either sign, and arbitrary fixed time residues. It does not bound the remaining compressed covariance, impose constraints inside long terminal tails, or settle the full canonical form factor.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-989",
+      "state": "proved",
+      "title": "Complex hard-opening response and the transverse clock-band tests",
+      "source": "mathematics/fixed-map/native_hard_transverse_response.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7493
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7520
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-988"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_hard_transverse_response/README.md",
+        "evidence/research/native_hard_transverse_response/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_transverse_response.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For a fixed positional sensor on the original zero-character fixed-strength four-leg unitary, the full complex response of h hard openings has an exact analytic Fejer formula and an absolute summed bound O(rank D) per total-phase arc of width 1/(2h). For cubic forward envelopes with L=N/R, transverse cancellation follows from a specified short clock-band mean-square estimate; for admissible profiles with a low-phase gap it also follows from a signed averaged unitary curvature estimate, with raw band-stop error O(N^2 R/L). The sufficient estimates are not proved on the native map. The longitudinal component, full hard-opening trace and unmarked canonical form factor remain open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -39949,6 +39985,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-973"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_hard_transverse_response.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-989"
       ]
     },
     {
