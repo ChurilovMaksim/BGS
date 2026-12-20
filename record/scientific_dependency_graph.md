@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1047 registered nodes; 2809 direct prerequisite edges.**
+**1048 registered nodes; 2810 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -1060,4 +1060,5 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-980](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) | proved | `BGS-FM-001`, `BGS-TRACE-786`, `BGS-TRACE-813` | None registered | 1 |
 | [BGS-TRACE-981](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | proved | `BGS-FM-001`, `BGS-TRACE-786` | `EXT-POPESCU-2023`, `EXT-ZS-2000` | 0 |
 | [BGS-TRACE-982](../mathematics/fixed-map/native_finite_angular_transport.md) | proved | `BGS-TRACE-807`, `BGS-TRACE-813`, `BGS-TRACE-980` | None registered | 0 |
-| [BGS-TRACE-983](../mathematics/fixed-map/native_position_direct_majority_union.md) | proved | `BGS-FM-021`, `BGS-TRACE-545` | None registered | 0 |
+| [BGS-TRACE-983](../mathematics/fixed-map/native_position_direct_majority_union.md) | proved | `BGS-FM-021`, `BGS-TRACE-545` | None registered | 1 |
+| [BGS-TRACE-984](../mathematics/fixed-map/fixed_alignment_contact_sign_obstruction.md) | proved | `BGS-TRACE-983` | None registered | 0 |

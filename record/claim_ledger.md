@@ -3063,3 +3063,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: direct canonical position majority-alignment union
 
 - [BGS-TRACE-983](../mathematics/fixed-map/native_position_direct_majority_union.md): On the original un-erased zero-boundary fixed-strength map at N=41^n, uniformly for aN<=m<=bN on each fixed positive compact band, the once-counted direct cyclic union with at least ceil(201m/400) canonical position matches differs from the exact cyclic contribution by O(exp(-cN)). Its canonical weighted limit is 4. This verifies a direct Heisenberg-band slice of TRACE-356; reverse alignments, the half-width boundary and the strict far signed contribution required for CUE remain open.
+
+## 20 December 2026: a fixed-alignment contact obstruction
+
+- [BGS-TRACE-984](../mathematics/fixed-map/fixed_alignment_contact_sign_obstruction.md): On N=41^n two explicit, nonnative comparison families share all entrywise position-transition squares at every power and every exact signed nonempty contact pattern at any single alignment. Their full canonical scores are bounded, but their strict far limits beyond the TRACE-983 cutoff are -4 and 5995636156/4750104241. Their joint exact-one-contact mask already differs at N=41, m=2. Neither the unmarked determinant nor a joint-shift profile is fixed by the normalized one-alignment ratio. The native strict far sign remains open.

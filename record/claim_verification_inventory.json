@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f2bac039b7a0eba8975df610dbf55bfd84391469",
+  "source_blob_sha": "93bfc248b1c0b28ffc31a46fc83a2a8b7a23454a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34594,6 +34594,34 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_position_direct_majority_union.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-984",
+      "title": "Fixed-alignment contacts do not determine the strict rotationally far sign",
+      "state": "proved",
+      "ledger_status": "SCOPED COMPARISON THEOREM WITH INDEPENDENT INTERNAL ARITHMETIC CHECK AND EXACT FINITE REPLAY",
+      "boundary": "On N=41^n two explicit, nonnative comparison families share all entrywise position-transition squares at every power and every exact signed nonempty contact pattern at any single alignment. Their full canonical scores are bounded, but their strict far limits beyond the TRACE-983 cutoff are -4 and 5995636156/4750104241. Their joint exact-one-contact mask already differs at N=41, m=2. Neither the unmarked determinant nor a joint-shift profile is fixed by the normalized one-alignment ratio. The native strict far sign remains open.",
+      "evidence": [
+        "evidence/research/fixed_alignment_contact_sign_obstruction/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_fixed_alignment_contact_sign_obstruction.cjs"
       ],
       "formalization": [],
       "receipt_counts": {
