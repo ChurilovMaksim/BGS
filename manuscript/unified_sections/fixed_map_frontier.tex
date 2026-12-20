@@ -7216,3 +7216,32 @@ to no line of algebraic slope; its squared modulus is also
 transcendental. These nonidentities give no lower bound on the
 angle or modulus as \(N\) grows and no signed band estimate.
 \BgsSource{mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md}{Proof and precise scope}.
+
+\Needspace{6\baselineskip}
+\paragraph{Finite sign of the actual coordinate-erasure response (BGS-TRACE-980).}
+Keep positions independently with probability \(e^{-x/N}\), and let
+\(a_m(x)\) be the expectation of the normalized trace of the
+\(m\)th power of the resulting principal compression. For the original
+zero-character map with \(N=41^n\) and \(s=N10^{-80}\), put
+\(T=5N/41\) and \(M^T=\omega I\).
+Then for all \(1\le n\le29\) and \(1\le k\le14\),
+\[
+    \operatorname{Re}\bigl(\omega^{-k} a'_{kT}(0)\bigr)<0.
+\]
+The bounds at levels 28 and 29 are respectively
+\(-4.5\cdot10^{-12}\) and \(-2.6\cdot10^{-15}\).
+These are upper bounds for the derivative at zero, not the
+energy of a scalar erasure mean or the signed canonical sum.
+
+The first-return relation \(b=(G-1)/G\), with \(1/G\) bounded
+by two, bounds the squared return coefficients through \(L\)
+by four times the corresponding squared diagonal clock coefficients.
+The bare Gauss bound and unitary summation by parts then give a
+site-averaged survival estimate without taking absolute values
+of the individual paths. Its norm deficit for the deleted
+contractions is compared with the real phase-adjusted trace loss
+of the undeleted return. For levels 27 through 29 the latter is
+bounded by dimension-adapted dynamic and static gauges. The exact
+rational bounds do not close at level 30; no limit as \(N\to\infty\)
+at fixed coupling is asserted.
+\BgsSource{mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md}{Proof and precise scope}.

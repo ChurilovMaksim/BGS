@@ -3047,3 +3047,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: full rare-return phase rigidity
 
 - [BGS-TRACE-979](../mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md): For the actual zero-boundary 41-power tower with n≥2, direct unitary cyclic shifts are the only projective unitary or antiunitary all-date permutations of the kicks, including adjoint targets. At every rare multiple kT the full phase-adjusted trace has transcendental squared modulus and no algebraic slope. The finite certificates fix the literal imaginary signs only from n=2 through n=12. No lower bound uniform in N, signed band estimate, or fixed-strength limit is proved.
+
+## 20 December 2026: finite sign of the physical erasure response
+
+- [BGS-TRACE-980](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md): For the original zero-character fixed-strength map with N=41^n, 1<=n<=29, and m=kT, T=5N/41, 1<=k<=14, the phase-adjusted real derivative of the Bernoulli coordinate-erasure mean at zero depth is strictly negative. At n=28 it is below -4.5e-12 and at n=29 below -2.6e-15. The estimate does not determine the sign at n=30, any fixed positive microscopic depth in the limit, or the unmarked canonical form factor.

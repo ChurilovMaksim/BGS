@@ -26809,6 +26809,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the actual zero-boundary 41-power tower with n≥2, direct unitary cyclic shifts are the only projective unitary or antiunitary all-date permutations of the kicks, including adjoint targets. At every rare multiple kT the full phase-adjusted trace has transcendental squared modulus and no algebraic slope. The finite certificates fix the literal imaginary signs only from n=2 through n=12. No lower bound uniform in N, signed band estimate, or fixed-strength limit is proved."
+    },
+    {
+      "id": "BGS-TRACE-980",
+      "title": "Finite sign of the physical coordinate-erasure response through level 29",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; INDEPENDENT REVIEW AND EXACT FINITE REPLAY",
+      "source": "mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-786",
+        "BGS-TRACE-813"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_finite_erasure_through29/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_erasure_flux_through29.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original zero-character fixed-strength map with N=41^n, 1<=n<=29, and m=kT, T=5N/41, 1<=k<=14, the phase-adjusted real derivative of the Bernoulli coordinate-erasure mean at zero depth is strictly negative. At n=28 it is below -4.5e-12 and at n=29 below -2.6e-15. The estimate does not determine the sign at n=30, any fixed positive microscopic depth in the limit, or the unmarked canonical form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

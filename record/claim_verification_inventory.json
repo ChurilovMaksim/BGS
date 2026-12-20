@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "4138476b3d07e1e16610085f8cf7b2ec6b693645",
+  "source_blob_sha": "49104e49554ec40ba4698ad76af79634df0bd875",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34491,6 +34491,34 @@
         "independent_review",
         "finite_control",
         "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-980",
+      "title": "Finite sign of the physical coordinate-erasure response through level 29",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; INDEPENDENT REVIEW AND EXACT FINITE REPLAY",
+      "boundary": "For the original zero-character fixed-strength map with N=41^n, 1<=n<=29, and m=kT, T=5N/41, 1<=k<=14, the phase-adjusted real derivative of the Bernoulli coordinate-erasure mean at zero depth is strictly negative. At n=28 it is below -4.5e-12 and at n=29 below -2.6e-15. The estimate does not determine the sign at n=30, any fixed positive microscopic depth in the limit, or the unmarked canonical form factor.",
+      "evidence": [
+        "evidence/research/native_finite_erasure_through29/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_erasure_flux_through29.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
