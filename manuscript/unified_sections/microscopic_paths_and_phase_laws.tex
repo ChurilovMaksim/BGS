@@ -86,14 +86,16 @@ $K=\min(\lambda_1,-\lambda_N)\ge1$, the constant-coefficient ratio obeys
  \left(1+\frac{\alpha E_\lambda}{2K}\right)^{-1}
  \le\frac1{N+\alpha K}\le\frac1{N+\alpha}.
 \]
-The highest-root signature is the unique final equality mode. Spherical
+The highest-root signature is the unique final equality mode. This is the sharp Jack bound (BGS-TRACE-067). Spherical
 identification \cite{OO1997,Matsumoto2007} gives, for spectral
 $f\in L^2$ and $\beta=1,2,4$, $\alpha=2/\beta$,
 \[
  \operatorname{Var}_Q\mathbb E_D f(DQ)
  \le \operatorname{Var}_{\mathrm{circ},\beta}(f)/(N+\alpha).
 \]
-CSE uses $N$ paired phases and half traces. Circular local convergence
+The contraction constant is attained by the highest-root mode
+(BGS-TRACE-068). CSE uses $N$ paired phases and half traces.
+Circular local convergence
 \cite{VV2017} then yields the full conditional weak Sine-$\beta$ law
 in probability over the once-sampled background $Q$. This is not a theorem
 for a prescribed deterministic scattering matrix. The all-degree one-sided
@@ -107,6 +109,36 @@ $\log[N/(d+1)]\to\infty$, with compatible frozen-phase convergence.
 The complete CUE/CSE form-factor curves converge in mean $L^2(0,T)$ using
 $n=\lceil N\tau\rceil$. This does not assert a temporal supremum estimate;
 the logarithmic CSE critical peak is integrable in $L^2$.
+
+\paragraph{Rates and norms in the circular comparison.}
+In the CSE convention of \(N\) Kramers pairs, let \(p_n=\tfrac12\operatorname{Tr}Q^n\) and \(M_N=\mathbb E|p_{n_N}|^2\). The \BgsSource{mathematics/trace-bridge/exact_cumulants.md}{finite cumulant formulas} and the \BgsSource{mathematics/trace-bridge/critical_cse_gaussian.md}{all-order extension} (BGS-TRACE-069) give
+\[
+ M_N\sim \frac{N}{4}\log\frac{N}{|n_N-N|+1}\qquad(n_N/N\longrightarrow1).
+\]
+Unbalanced mixed cumulants vanish by common circle rotation, and
+\(\lvert\kappa_{r,r}(p_n)\rvert\le C_r(N+n^r)\) for each fixed \(r\ge2\) and every \(n\ge1\). After division by \(M_N^r\) this tends to zero at the critical ratio. In fact, for \(W_N=p_{n_N}/\sqrt{M_N}\) and \(L_N=\log[N/(|n_N-N|+1)]\), the conditional balanced moments obey
+\(\mathbb E_Q|\mathbb E_D|W_N(DQ)|^{2r}-r!|^2=O_r(N^{-1}+L_N^{-4})\);
+the conditional unbalanced moments vanish exactly. The variance and the fourth cumulant before conditioning are prior finite circular formulas.
+
+For \(K_{N,Q}(n)=N^{-1}\mathbb E_D|p_n(DQ)|^2\) and its annealed mean \(\overline K_{\beta,N}(n)\), the CSE estimate used in the \BgsSource{mathematics/trace-bridge/form_factor_curve.md}{integrated curve theorem} (BGS-TRACE-070) is
+\[
+ \sup_{n\ge1}\mathbb E_Q
+ |K_{N,Q}(n)-\overline K_{4,N}(n)|^2
+ \le
+ \frac{[2+\tfrac12\log(2N-1)]^2+[2+\log(2N-1)]/(8N)}
+ {N+\tfrac12}.
+\]
+The expectation is \emph{inside} the supremum. In mean square over \(Q\), the interpolated curves at \(n=\lceil Nt\rceil\) converge in \(L^2(0,T)\), for every fixed \(T<\infty\), to the familiar \(K_2(t)=\min(t,1)\) and
+\[
+ K_4(t)=
+ \begin{cases}
+ t/2-(t/4)\log|1-t|,&0<t<2,\ t\ne1,\\
+ 1,&t\ge2.
+ \end{cases}
+\]
+The value at \(t=1\) is immaterial in \(L^2\); the finite mean there grows like \(\frac14\log N\). The positive-time ceiling convention is material: the zero order on an interval of length \(1/N\) would artificially insert \(K_{N,Q}(0)=N\).
+
+The \BgsSource{mathematics/trace-bridge/laplace_path_transport.md}{path estimate} (BGS-TRACE-071) for the independent-phase ensemble above uses \(e^{-ix/m} W_x\) at a deterministic unfolded origin; without this centering its comparison path is translated by \(x/(2\pi)\). If the clock and background are random, apply the estimate conditional on the past that determines \(S_m,H_m\) and is independent of the phases still to be drawn. For the normal source \(m^{-1}\operatorname{Tr}[(I-e^{-s/m}W_x)^{-1}-I]\) with \(\Re s>0\), the bounded source moments upgrade the difference at specified \(x\) to each fixed \(L^p\), uniformly in \(x\) over the allowed interval. Cauchy estimates and product telescoping give the fixed derivatives and mixed products, including conjugates. This is not an \(L^p\) bound on a continuous supremum and does not extend the anisotropic physical-source theorem from \(L^2\) to higher products.
 
 \subsection{Finite-field coherence and exact boundaries (TRACE-061--066)}
 The signed finite-field Fourier calculus gives a leading growing ramp for

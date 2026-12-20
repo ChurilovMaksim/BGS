@@ -23,6 +23,21 @@ The reduction rests on the relative phase split \(Z_m(\nu_0+\delta)=Z_m(\nu_0)\h
 \subsection{Lines J and J3: the level-7 coefficient}
 \label{sec:lines-I-N-lineJ}
 The leading \(d=7\) coefficient is exact: class \(1{:}3\) cancels between \(\rho=(2,8)\) and \((-2,8)\), while classes \(2{:}1\) and \(0{:}1\) survive (BGS-TRACE-221, proved). An antiunitary sector map relates the \((\pm2,8)\) twisted sector operators for every twist (BGS-TRACE-222), and the top orbit is certified: \(\lvert\mu_{2:1}\rvert\in[1.28359503,1.28359523]\) and \(\lvert\xi\rvert\ge2.4586893>\sqrt\lambda\) (BGS-TRACE-223, proved).
+\paragraph{The sign window.}
+If \(0<\theta_{\rm lo}\le\theta\le\theta_{\rm up}\le\pi\), then among
+any \(\lceil 2\pi/\theta_{\rm lo}\rceil\) consecutive integers \(k\)
+the quantity \(\cos(\alpha+k\theta)\) reaches both
+\(\cos(\theta_{\rm up}/2)\) or above and
+\(-\cos(\theta_{\rm up}/2)\) or below (BGS-TRACE-224).
+A step of length \(\theta\) cannot jump either closed target arc,
+centered at \(0\) and at \(\pi\), of length \(\theta_{\rm up}\).
+It enters each within
+\(\lceil(2\pi-\theta_{\rm up})/\theta\rceil\) steps from any start.
+For the certified increment \(168\arg \xi_{2:1}\) modulo \(2\pi\),
+this gives six successive samples and a cosine margin at least
+\(0.8443062872\). The rest certificate is what transfers this margin
+to the level-seven coefficient.
+
 \begin{theorem}[Theorem J, BGS-TRACE-225, proved (computer-assisted)]
 The frozen \(d=7\), \((\pm2,8)\) contribution to \(W'_m/m\) oscillates with growth at least \(1.0184224^m\): for \(m\equiv3\pmod6\) it takes both signs, with modulus at least \(K_j\,1.0184224^m/m\), within every six consecutive members of each class \(j\bmod168\) beyond an explicit start \(M_0(j)\in[297,495]\). This is a subsequence statement.
 \end{theorem}
@@ -39,15 +54,207 @@ The proof uses the gap lemma K3 (BGS-TRACE-234, proved; its finite inputs are ke
 \label{sec:lines-I-N-lineL}
 A cancellation-free second-moment bound (BGS-TRACE-250) and an arb certificate give \(I_k^{1/2k}\le1.26278,\ 1.13642,\ 1.39243,\ 1.30276\) for the four families, below the targets \(1.28359\) and \(1.4742\) (BGS-TRACE-251, proved). With the collision structure (BGS-TRACE-248) and the word Hilbert--Schmidt bound (BGS-TRACE-249), Theorem W (BGS-TRACE-245) and K2\('\) (BGS-TRACE-246) hold under the standing proved inputs for \(m\ge m_1\) (effective, not computed), with \(c_W=10^{-25.62}\); the Weil range is non-vacuous only from \(p\approx8.3\cdot10^{25}\) (BGS-TRACE-252). Level-\(h\) unitarity holds exactly (BGS-TRACE-254). Line L2 shows that the remaining open range needs the mean statement \(H_{\mathrm{mean}}\) (BGS-TRACE-256, open), which would refute frozen \(R'\) along \(m=3p\) (BGS-TRACE-257, a proved implication). Per-\(\beta\), phase-blind and height arguments cannot close it (BGS-TRACE-258, 260, 262), and Line L3 finds the structural route blocked as well (BGS-TRACE-263 to 268); all of these results are proved.
 
+\paragraph{The conductor band and its signed statistic.}
+Put \(b_{16}=1.6677^2/\xi_{\mathrm{lo}}\), with \(\xi_{\mathrm{lo}}=2.4586893\). Under the standing inputs of Theorem~W (BGS-TRACE-253), positivity in the two \((\pm2,16)\) families absorbs levels \(q\ge b_{16}^{m(1+\eta_m^{(16)})}\), where
+\[
+ \eta_m^{(16)}\le
+ \frac{0.4043/\log b_{16}+1}{\log(2p+1)}
+ +O\!\left(\frac{\log\log(2p+1)}{m}\right)
+ \le\frac{4.282+o(1)}{\log(2p+1)} .
+\]
+Thus the unresolved prime band for these families is between \(c_Wp^2\) and that upper endpoint, subject to the inherited exclusions of K2\('\). The \((\pm2,8)\) endpoint remains \(1.4923^{m(1+\eta_m)}\) in the source convention, with \(\eta_m\to0\). These endpoints are exclusions by particular estimates, not an assertion that the intervening band is uniformly occupied.
+
+For an odd split prime \(q\parallel h_m\) write \(q\mathcal O=\mathfrak q\bar{\mathfrak q}\) in \(\mathcal O=\mathbb Z[\sqrt2]\). Use \(A\) for the phase-weighted mass of the word labels \(\alpha_n=\sum_{j<m}n_j\lambda^j\), with total \(Z=\widehat Z_0\), and \(\ell(\mathfrak a)\) for the annihilator of an ideal \(\mathfrak a\supseteq q\mathcal O\) in the pairing \(e(\operatorname{Tr}(\beta x)/q)\), \(e(t)=e^{2\pi it}\). If \(A(\mathfrak a)\) denotes the total mass on the ideal, orthogonality gives \(A(\mathfrak a)=[\mathcal O:\mathfrak a]^{-1}\sum_{\beta\in\ell(\mathfrak a)}\widehat Z_\beta\). Inclusion--exclusion on the two ideals then yields the exact signed statistic (BGS-TRACE-255)
+\[
+ D_{\mathfrak q}=\frac1q\sum_{\beta\in\ell(\mathfrak q)\setminus\{0\}}\widehat Z_\beta,\qquad
+ D_{\mathrm{iso}}=D_{\mathfrak q}+D_{\bar{\mathfrak q}}
+                   -\frac1{q^2}\sum_{\beta\ne0}\widehat Z_\beta .
+\]
+The cross term from K1 is \(2\operatorname{Re}(\overline{Z_\rho}(D_{\mathrm{iso}}-E_b/q))\), where \(E_b=\sum_x A(x)e(-\operatorname{Nm}(x)t_b/q)-Z/q\) is the family-specific norm-chirp correction in K1. In particular a bound on an unweighted count of slow twists does not bound this mean, and omitting \(E_b\) changes the statistic.
+
+Parseval on the degree-one quotient (BGS-TRACE-259) gives
+\[
+ \sum_{\beta\in\ell(\mathfrak q)}|\widehat Z_\beta|^2
+  =q\sum_{u\bmod\mathfrak q}|A(u+\mathfrak q)|^2,\qquad
+ |D_{\mathfrak q}|^2\le (1-q^{-1})C_{\mathfrak q},\qquad
+ C_{\mathfrak q}=1+\!\sum_{\alpha_v\in\mathfrak q\setminus\{0\}}\!R(v)
+                                  -\frac{|Z|^2}{q}.
+\]
+Here \(R(v)=\sum_n w(n)\overline{w(n-v)}\) is the actual signed autocorrelation: the unit term is \(v=0\) and all nonzero exact collisions drop out by Theorem~U. Erasing phases before summing the pairs that collide modulo \(\mathfrak q\) replaces these amplitudes by a collision majorant (BGS-TRACE-260) at least \(G^{2m}/q\), where \(G=\sum_n|J_n(1.8)|\simeq2.3693986\). Indeed the absolute masses in \(q\) bins sum to \(G^m\), and their squares have that lower bound. Testing the resulting full second-moment majorant against \(T^{2m}\) would require \(q\ge(G/T)^{2m}\), of bases approximately \(3.4074\) and \(2.5832\) at the respective nominal targets. Both exceed the exponential base \(\sqrt\lambda=1+\sqrt2\) of \(h_m\). This is a restriction on the phase-blind certificate, not a lower bound on \(|D_{\mathfrak q}|\).
+
+The norm/height test fails for a different reason (BGS-TRACE-261 and BGS-TRACE-262). If \(r=\operatorname{ord}_q(\lambda)\) and \(F\) is a folded word difference of degree \(<r\) with \(F(\lambda)\in\mathfrak q\setminus\{0\}\), centering the powers of \(\lambda\) in its two embeddings gives
+\[
+ q\le|\operatorname{Nm}(F(\lambda))|
+ \le\left(\frac{\lambda}{\lambda-1}\right)^2
+                  \lambda^{r-1}\|F\|_\infty^2 .
+\]
+The corresponding evaluation lattice has index \(q\) at a split prime, so Minkowski supplies a nonzero polynomial of height \(\le q^{1/r}\). At the larger open endpoint this is bounded by \((1.4923^3)^{1+\eta_m}<5\) for large \(p\). Such a polynomial cannot vanish at \(\lambda>5\), by the root bound. More generally the sum of \(\log\mathrm{Nm}(\mathfrak q)\) over distinct prime ideals dividing a given nonzero \(\alpha_v\) is at most \(\log|\mathrm{Nm}(\alpha_v)|\). Summing this bound with the absolute word weights gives the registered \((1+o(1))m\log\lambda\,G^{2m}\) bound on the log-weighted sum of sporadic collision majorants. These norm arguments do not give cancellation: even the best height exclusion threshold, \(r=p\), has base \(\lambda^{1/3}\), larger than both conductor endpoints for all sufficiently large \(p\).
+
+\paragraph{Complementary phases, rank-\(p\) transfers and line quadrature.}
+Write \(A(x)=\chi(x)B_m(x)\) with the norm chirp \(\chi(x)=e(-\nu_0y'\operatorname{Nm}(x)/(2h_m))\) and \(|\widehat B_m|=1\). At \(q\parallel h_m\), split \(2h_m=qM'\). On \(\mathfrak q\) the level-\(q\) chirp is trivial, but the complementary level-\(M'\) factor \(\psi'\) remains. Its normalized Fourier transform has modulus \(2/M'\) on exactly \(M'^2/4\) points and zero elsewhere, with characters taken in the trace dual at the even modulus. The line-indicator transform has \(\ell^1\)-norm one. Consequently
+\[
+ |A(\mathfrak q)|\le h_m/q,\qquad
+ |D_{\mathfrak q}|\le h_m/q+|Z|/q\le 2h_m/q\quad (|Z|\le h_m).
+\]
+In this CRT estimate (BGS-TRACE-264), the last guard follows from the registered primary bound for \(m\ge495\), not from unitarity on the full level. The nominal \((\pm2,8)\) growth threshold \((\sqrt\lambda/1.28359)^m\simeq 1.8808^m\) lies above the open range for large \(p\).
+
+The walk alone does fold: \(B_{3p}\equiv B_p^{*3}\pmod{2h_p\mathcal O}\) by \(\lambda^p\equiv1\). But the complementary chirp contains the \(K_p=4h_p^2+3\) factor. At prime divisors of \(K_p\) other than the rank-three prime \(7\), \(\lambda\) has order \(3p\) (for the odd prime \(p\ge5\) in this construction). Folding the walk modulo \(2h_p\) therefore does not fold the full Gauss-side sum (BGS-TRACE-265). There is a different, transfer-side identity (BGS-TRACE-266): for any odd conductor \(c\) with \(\operatorname{ord}_c(\lambda)=p\), the twists are \(p\)-periodic and, using the Line G/I transfer law,
+\[
+ \widehat Z^{(3p)}_\beta=c_{3p}\operatorname{Tr}_{\mathcal K}
+ \big[(I_{\mathcal K}\otimes\langle1|)\Pi_\beta^3
+                    (I_{\mathcal K}\otimes|0\rangle)\big].
+\]
+Here \(\Pi_\beta\) is the \(p\)-step twisted operator with the \(m=3p\) automaton constants, not the automaton for the true period-\(p\) trace.
+
+There is exact geometric sampling on each degree-one line (BGS-TRACE-267). For an absolutely convergent trace-character series \(F(y)=\sum_\gamma c_\gamma e(\operatorname{Tr}(\gamma y))\),
+\[
+ \frac1q\sum_{\beta\in\ell(\mathfrak q)}F(\beta/q)
+     =\sum_{\gamma\in\mathfrak q}c_\gamma .
+\]
+Thus the mean of the block energy \(f_k\) is within \(T_k(q)\) of \(I_k\), with no Weil restriction. Here \(T_k(q)\) is the \(\ell^1\) tail over \(|\operatorname{Nm}\gamma|\ge q\); nonzero frequencies in \(\mathfrak q\) must lie in that tail. This exact quadrature does not control long products of different sampled blocks. A separate local limitation concerns consecutive cusp visits (BGS-TRACE-268): for \(0<\epsilon_0\le1/16\) and nonzero \(\beta\bmod q\), a run of \(k\ge3\) twists within \(\epsilon_0\) of integers satisfies
+\[
+ \lambda^{k-1}\le
+ \begin{cases}
+  264\epsilon_0^2 q,&\beta\text{ isotropic},\\
+  264\epsilon_0^2 q^2,&\text{in general}.
+ \end{cases}
+\]
+Indeed the nearest integers obey the exact Pell recurrence since their recurrence error is at most \(8\epsilon_0<1\). Writing the endpoint errors as the two embeddings of the remaining algebraic coefficient gives a product bounded by \(4.12\epsilon_0^2\lambda^{-(k-1)}\); the residual coefficient multiplied by \(8q\) has nonzero integral norm, divisible by \(q\) in the isotropic case. This gives a bound for one run near the integer cusp, not time spent across all possible near-resonances. None of these identities settles \(H_{\mathrm{mean}}\).
+
+% Sources for the preceding two paragraphs: mathematics/fixed-map/lineL_op_open_range.md sections 5--8 (TRACE-253,255,259--262,264--268).
+
 \subsection{Lines M and N0--N4: conductor structure and the inherited level}
 \label{sec:lines-I-N-lineM}
 Open conductors at distinct \(m=3p\) are pairwise disjoint apart from \(7\) (BGS-TRACE-269), averaged hypotheses are never weaker (BGS-TRACE-270), and at the inherited level \(d=h_p\) the per-level floor exceeds the \(D_7\) demand by more than \(1.11238^m\), so no positivity method can close that level (BGS-TRACE-271, proved; it also gives the scale \(S_\rho\ge c\,1.13287^m\) used below). M4c and the pairing law M6 are open (BGS-TRACE-274, 276).
+\paragraph{Inclusion at the inherited level and the strength of the positivity bound.}
+For odd \(p\) (BGS-TRACE-277), \(\lambda^p-1=2h_p\varepsilon^p\) in \(\mathbb Z[\sqrt2]\), so the period divides \(p\) modulo \(2h_p\). More generally it divides \(3p\) at a conductor dividing \(h_{3p}\). The corresponding arithmetic scale is
+\[
+ p=2\log_\lambda h_p+2\log_\lambda 2+o(1) ,
+\]
+not a power of the conductor. At every odd \(m\) in the standing nontrivial range (\(h_m>1\)), the four frozen primary families have disjoint members at the tested levels \(d\le\sqrt{h_m}\), including the primaries (BGS-TRACE-272). Two different memberships would force \(\gcd(h_m/d,h_m/d')\mid3\) from the congruences \(4\nu\equiv\pm1\), \(8\nu\equiv\pm1\). Since \(3\nmid h_m\), coprimality forces \(dd'\ge h_m\); equality forces \(d=d'=\sqrt{h_m}\); coprimality then gives \(h_m=1\), excluded here. Each primary is the unique odd lift of its solution modulo \(h_m\). The certified \((\pm2,8)\) lower bound gives \(|Z_\rho|^2\ge4mh_m\) for odd \(m\ge15\), so every eligible divisor \(1<d\le\sqrt{h_m}\) is included in those two families (BGS-TRACE-273). The corresponding \((\pm2,16)\) inclusion statement remains open.
+
+For any included level with \(n_d>0\) members, put \(X_\nu=Z(\nu)-Z_\rho/d\), \(S_d=\sum_\nu X_\nu\). The sharp relaxation at fixed \(S_d\) is
+\[
+ \mathrm{Dev}_d=\frac{2}{d}\operatorname{Re}(\overline{Z_\rho}S_d)
+            +\sum_\nu|X_\nu|^2
+ \ \ge\ \frac{2}{d}\operatorname{Re}(\overline{Z_\rho}S_d)+\frac{|S_d|^2}{n_d}
+ \ \ge\ -\frac{n_d|Z_\rho|^2}{d^2}.
+\]
+In this relaxation (BGS-TRACE-275), the first inequality is attained by equal member increments and the second by completing the square. A cross deficit of size \(X>0\) thus forces a square contribution of at least \(d^2X^2/(4n_d|Z_\rho|^2)\). The resulting guarantee of compensation is at the scale \(d\gtrsim4|Z_\rho|^2/X\) when \(n_d\sim d\); it does not assert that the actual square term cannot compensate sooner. This explains the floor obstruction precisely at the level where the signed member sum is needed.
+
+For the \((\pm2,8)\) paired sectors, if the all-level sign correspondence holds, the signed sum of cross terms becomes
+\[
+ 2\operatorname{Re}\sum_{a,b}\overline{c_a z_a}\,c_by_b(1+s_as_b),
+ \qquad s_a=-1\ (a=0,4),\quad s_a=+1\ (a=2,6),
+\]
+with \(z_a\) the primary sector contributions and \(y_b\) the weighted corrections. Mixed signs cancel and same signs double, leaving the dominant same-sign sector. The antiunitary comparison on nonautonomous products and the conjugation of the weights have been established, but the level-independent coefficient-sign correspondence (C2) is still open (BGS-TRACE-276); the formula is not a new unconditional cancellation.
+
+\paragraph{How subgroup estimates enter the block mean.}
+At a split prime \(q\ne7\), with \(\mathcal O/q\mathcal O\simeq\mathbb F_q\times\mathbb F_q\), let \(H=\langle\sigma(\lambda)\rangle\) have order \(r\in\{p,3p\}\). The exact orbit average (BGS-TRACE-278) for the family block \(f_k^F(y)\) is
+\[
+ \frac1r\sum_{i<r} f_k^F(\beta\lambda^i/q)
+  =I_k+\sum_{\gamma\ne0}c_\gamma\,S(\gamma\beta),\qquad
+ S(x)=\frac1r\sum_{u\in H}
+   e\!\left(\frac{\sigma(x)u+\bar\sigma(x)/u}{q}\right).
+\]
+The quadratic chirp is in the coefficients \(c_\gamma\), not in the subgroup test. The uniform target is \(\sup_{x\ne0}|S(x)|\le\varepsilon_F=\eta_F/(3A_k^F)\), an \(m\)-independent block budget (approximately \(10^{-12.51}\) for \((\pm2,8)\mathrm{V}\)), with the alias tail separately controlled; at \(7q\) the required estimates apply to three cosets of an order-\(p\) subgroup.
+
+For clarity let \(\mathcal S_{s}(a,b)=\sum_{u\in H'}e((au+b/u)/q)\) be unnormalized, where \(H'\) is one of the subgroups or cosets just considered and \(s=|H'|\). Let \(J_j\) count equal \(j\)-term sums of \((u,u^{-1})\) in \(\mathbb F_q^2\). If \(ab\ne0\), H\"older and finite Fourier Parseval (BGS-TRACE-279) give
+\[
+ |\mathcal S_s(a,b)|^{2kl}
+       \le q^2s^{\,2kl-2k-2l}J_kJ_l .
+\]
+Indeed multiplication by the subgroup on the first coordinate and its inverse on the second preserves each counting measure, and \((u,v)\mapsto(au,bv)\) is invertible. Odd order forces each two-term equality to be a permutation, hence \(J_2\le2s^2-s\). The cited count for the absolutely irreducible curves in the three-term calculation gives \(J_3\le17.31s^{11/3}\) for \(q\ge c_Wp^2\), \(p\le s\le3p\), \(s\ge10^{45}\). Thus the normalized \((2,2),(2,3),(3,3)\) bounds are respectively
+\[
+ (2q/s^2)^{1/4},\qquad
+ 34.62^{1/12}q^{1/6}s^{-13/36},\qquad
+ 17.31^{1/9}(q/s^{7/3})^{1/9},
+\]
+with the stated \(J_3\) conditions for the latter two. For a nonzero isotropic frequency one uses a Gauss period instead: the normalized bound \(q^{1/2}/s\) holds throughout; the Cochrane--Pinner bounds with \(C_{\mathrm{CP}}=2/3^{1/4}\) are \(C_{\mathrm{CP}}q^{1/4}s^{-5/8}\) on \(q^{1/2}<s\le q^{2/3}/3\), and \(C_{\mathrm{CP}}q^{1/8}s^{-3/8}\) on \(3q^{1/3}<s\le q^{1/2}\). The intermediate branch cannot simply be dropped when \(c_Wp^2<q<s^2\). These are inputs to the following prime/three-coset range, not a new result at general composite conductors or a resolution of the signed open range.
+
+% Sources for the preceding two paragraphs: mathematics/fixed-map/lineMN_conductor_structure.md sections 1--3 (TRACE-272,273,275--279).
+
 \begin{theorem}[Theorem W\(^+\), BGS-TRACE-280, proved]
 Theorem W extends to prime conductors \(q\) and \(7q\) with \(q\le\max(c_Wp^2,c_Np^{7/3})\), \(c_N=10^{-113.80}\). The range beyond Weil is non-empty only for \(p\ge10^{264.5}\).
 \end{theorem}
 For every fixed \(C\) the prime range extends to \(q\le p^C\) for \(p\ge p_0(C)\), effective but not computed (BGS-TRACE-281, proved, via Bourgain 2005); composite conductors are open (BGS-TRACE-282). Theorem N3 (BGS-TRACE-283, proved) shows that the conductor \(h_p\) carries the slow orbit \(\beta=1\) for every \(p\ge p_0\), so the conclusion of K2\('\) holds without assuming \(R'\) (BGS-TRACE-284): an unweighted ``exclude slow orbits'' target is false, and the open-range target must be \(\beta\)-weighted.
 
 At \(c=h_p\) the class sums are periodic-orbit sums over the index-4 subgroup \(G_p\) of \(\mathrm{Fix}(A^p)\) (BGS-TRACE-285, 288, proved). A pressure reduction (BGS-TRACE-289), arb bounds \(r_2(4000)\le1.0534557\) for the carry automaton of all four families (BGS-TRACE-290), the intertwining Lemma I (BGS-TRACE-294) and certified free-family joint spectral radii (BGS-TRACE-295) give Theorem C\('\) (BGS-TRACE-296, proved): \emph{for \(p\) with \(h_p\) squarefree}, with \(p\) above the theorem threshold, the unit-\(\beta\) cross part at \(h_p\) is \(O(((1-\delta)T_F)^m)\) for all four families. Theorem A (BGS-TRACE-286) is a proved implication from the open \(\Omega\)-hypothesis (BGS-TRACE-287); the isotropic lines at \(q\mid h_p\) are open (BGS-TRACE-298).
+
+\paragraph{Periodic-orbit and isotropic representations.}
+At the inherited level \(c=h_p\), write \(A=S\) and take
+\(G_p=h_p^{-1}\mathbb Z^2/\mathbb Z^2\). The integral matrix
+\(B=(A^p-I)/h_p\) has determinant \(-4\), so
+\(G_p\subset\operatorname{Fix}(A^p)\) has index four. There is no
+primitive-orbit requirement. The rank-\(p\) twist winds three times at
+\(m=3p\); if \(M_F(y)\) is the \(p\)-step cocycle and \(J_F\) the
+family insertion, the exact formula is
+\[
+ \sum_\beta W_{h_p,\beta}\widehat Z_\beta
+  =\sum_{y\in G_p}W(y)\sum_F a_F\operatorname{Tr}\bigl(J_F M_F(y)^3\bigr)
+ \qquad\text{(BGS-TRACE-288).}
+\]
+It does not require \(h_p\) to be prime. The uniform \(G_p\)-average
+of \(\prod_{i<p}g(A^iy)\), for a function with absolutely summable
+Fourier coefficients, retains precisely the tuples of modes \(k_i\)
+with \(\sum_i(A^{\mathsf T})^ik_i\in h_p\mathbb Z^2\).
+Disjoint small forward Bowen balls around the fixed points have area
+comparable to \(\lambda^{-p}\) for each fixed sufficiently small
+radius. Hence, for a continuous potential \(\phi\), the normalized
+orbit average of \(e^{\sum_{i<p}\phi(A^i y)}\) is at most the
+Lebesgue integral of that function times
+\(C_\epsilon e^{p\omega_\phi(\epsilon)}\), where
+\(\omega_\phi\) is its modulus of continuity and \(C_\epsilon\)
+is independent of \(p\). This is an upper comparison, not equidistribution
+of the signed weighted sum.
+
+For a split prime \(q\Vert h_{3p}\) with \(q\mid h_p\), put
+\(\ell=\lambda\bmod\overline{\mathfrak q}\), of order \(p\).
+On one isotropic line the twist is \(s\ell^i/q\pmod1\), and on the
+other the ratio is \(\ell^{-1}\); a unit label instead gives
+\((s_1\ell^i+s_2\ell^{-i})/q\) with both \(s_1,s_2\ne0\)
+(BGS-TRACE-291). Indeed the additive trace character restricted
+to either line factors through one of the two residual embeddings.
+If \(D_{\mathfrak q}\) and \(D_{\overline{\mathfrak q}}\) are
+\(q^{-1}\) times the nonzero line sums of \(\widehat Z_\beta\),
+the isotropic cross term is
+\[
+  2\operatorname{Re}\!\left(\overline{Z_\rho}
+       \frac{q-2}{q}
+       (D_{\mathfrak q}+D_{\overline{\mathfrak q}})\right)
+       \qquad\text{(BGS-TRACE-292).}
+\]
+The two-line sum is independent of which line takes which name.
+For \(\rho=(\pm2,8)\), switching its sign switches the sign of
+the missing prime-level label, so that
+\(W_{q,\beta}(-\rho)=\overline{W_{q,\beta}(\rho)}\);
+the composite inheritance factor is real and sign independent.
+This proves C3 (BGS-TRACE-293), not the conductor-independent
+sector coefficients in the open pairing law M6.
+
+The geometric twist admits a separate exact gauge identity.
+For the operator
+\[
+ {\cal L}_t f(s)=\sum_n w(n)e(nt+\kappa ns)
+                   f((s+n)/\lambda),
+\]
+let \(T_\sigma f(s)=f(s+\sigma)\) and \(G_\nu f(s)=e(\nu s)f(s)\).
+Then
+\[
+ {\cal L}_tT_\sigma=T_{\lambda\sigma}{\cal L}_{t-\kappa\lambda\sigma},
+ \qquad
+ {\cal L}_tG_\nu=G_{\nu/\lambda}{\cal L}_{t+\nu/\lambda}.
+\]
+Thus for \(t_i=t_{\mathrm c}+a\lambda^i+b\lambda^{-i}\) and
+\(\kappa\ne0\), put
+\(H_i=G_{b\lambda^{1-i}}T_{-a\lambda^{i-1}/\kappa}\).
+For the product with the latest step on the left,
+\({\cal L}_{t_{n-1}}\cdots{\cal L}_{t_0}\) equals
+\(H_n^{-1}{\cal L}_{t_{\mathrm c}}^{\,n}H_0\) up to a scalar of modulus one
+(BGS-TRACE-297). This follows by cancellation of the intermediate
+gauges. In a localized holomorphic disc space the gauges must fit
+the disc margin. The two endpoint gauges need not match; the
+formula does not bound the full isotropic cross term.
 
 \subsection{Lines N5--N21: the polymer gas}
 \label{sec:lines-I-N-gas}
@@ -121,6 +328,13 @@ H8 & wrap-around points at composite \(h_p\) & open (BGS-TRACE-306)\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+The weaker finite-range number \(2.470\cdot10^{-6}\)
+(BGS-TRACE-322) follows from the N21 Lemma C bound
+\(2.2102\cdot10^{-6}\) for \(G\le15\); the historical N16
+vector-chain calculation is not its proof. The older H1
+(BGS-TRACE-300) is tracked here by its bad-cluster re-scoping
+(BGS-TRACE-336), not by the certified finite core shell law.
 
 \paragraph{Thresholds and the crossover.} \(p_{\mathrm{thr}}\) is the maximum of: \(p_0\) of Theorem C\('\) (H6, not computed); \(p\ge1289\) for Prop.~X\('\); \(p\ge339\) for \(\varepsilon_{16}\); \(p\ge81\) (BGS-TRACE-227); \(p\ge165\) (BGS-TRACE-271); and the gas-versus-Robin crossover \(p_1\).
 \begin{proposition}[Gas versus Robin with all rate budgets, BGS-TRACE-333, conditional]

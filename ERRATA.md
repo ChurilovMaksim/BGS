@@ -74,6 +74,7 @@ mechanisms and historical context remain authoritative in
 | `ERR-066` | Quantifier on the squarefree Pell hypothesis | The individual value h_5 = 41 is squarefree. H6 concerns sufficiently large prime indices in the required sequence. | The proved implication TRACE-296 uses squarefreeness at eligible p. H6 remains open. |
 | `ERR-067` | Weak local convergence versus factorial moment comparison | A nonvanishing moment defect disproves the corresponding comparison. Failure of the weak local law requires a bounded observable or additional moment-tail control. | The all-order comparison still suffices for weak Sine2 convergence. |
 | `ERR-068` | Ternary one-spacing void used a 3-periodic hole gradient | Replaced the false periodicity and exact signed zero by a truncated 3-adic gradient, a rank-72 bound and an explicit first-order error. | All stated finite void margins survive; no fixed-coupling asymptotic follows. |
+| `ERR-069` | Line B finite Bohr mean is not identically 2m | Use exact action grouping; under ND the mean is the stabilizer-weighted diagonal value, not 2m. Distinguish the m=4 single-action and pair-sum tests. | The exact trace formula, conditional estimate and open general non-degeneracy question retain their statuses. |
 
 New scientific corrections are recorded in `record/retractions.md` first,
 then normalized into `record/errata.json` and regenerated here.

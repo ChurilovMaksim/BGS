@@ -1,0 +1,716 @@
+% Monograph insert: source snapshot d40316b8. No preamble or document wrapper.
+% Intended in Chapter 12 after fixed_map_frontier.tex (or split at section boundaries).
+\section{Physical orbit pairs: information, encounters, and signed observations}
+\label{sec:bgs-late-information}
+
+\subsection{Which measure is being studied?}
+Let \(F\) be the fixed chronological classical map of the original odd-dimensional, zero-character quantization \(U_N\), with \(\tau=10^{-80}\). Write \(FH=HL\) for the conjugacy from the bare cat map \(L\), and \(\lambda=3+2\sqrt2\) for the expanding eigenvalue of \(L\). The exact periodic-root formula assigns a complex amplitude \(\beta_x\) to each \(x\in\operatorname{Fix}F^m\), including points of smaller least period. The single-clock sum is \(\operatorname{Tr}U_N^m=\sum_x\beta_x\), in the common phase convention. We use
+\[
+ b_x=|\beta_x|,\qquad
+ Z_{N,m}=\sum_x b_x,\qquad
+ \nu_{N,m}(x)=b_x/Z_{N,m},\qquad \zeta(x)=\beta_x/b_x .
+\]
+The three measures that occur below differ substantially. The measure \(\nu_{N,m}\) is the absolute coefficient law; its classical thermodynamic limit is the equilibrium at the half unstable potential. The diagonal weight \(|\beta_x|^2\) is governed by the full unstable potential and normalized area. The remaining paired trace is complex before its final summation. A probability tending to zero under \(\nu_{N,m}\otimes\nu_{N,m}\), even an exponentially accurate relative estimate for a suitably chosen event, need not bound a raw signed subtotal at size \(m\).
+
+Write \(\phi=\log \|DF|_{E^u}\|_*\) for the physical expanding potential, with the adapted norm specified in the proof sources. We use the notation
+\[
+ p(t)=P_F(-t\phi),\qquad P=p(1/2),\qquad
+ \chi_t=-p'(t),\qquad
+ D_t=1+2P/\chi_t,\qquad
+ h_t=p(t)+t\chi_t .
+\]
+In this chapter all statements about physical absolute roots use \(m\asymp N\) unless a different clock is specified. The strict curvature needed below is a property of the literal perturbed map. In particular \(D_{1/2}<2<D_1\); the difference is very small at the chosen coupling. This does not justify replacing the positive perturbation by zero or estimating an accessible onset from the asymptotic statements.
+
+A matching defect on one shore is $m$ minus the maximum available matching cardinality.
+
+\subsection{Information radius and extreme encounters}
+\begin{theorem}[Stopped-information transition, BGS-TRACE-620]
+Put \(D=D_{1/2}\), \(\chi=\chi_{1/2}\), and
+\[
+ \sigma^2=\frac{2P^2p''(1/2)}{D\chi^3}>0 .
+\]
+Compare the two lists \((F^i x)_{0\le i<m}\) and \((F^j y)_{0\le j<m}\) for independent absolute roots. Let \(U_\delta(x;y)\) count dates in the first list with no partner in the second within \(\delta\), and let \(J_\delta\) be the number of dates left unmatched on either side by an optimal injective partial matching. If
+\[
+ \delta_m=m^{-1/D}\exp\!\bigl(c\sqrt{\log m}+o(\sqrt{\log m})\bigr),
+\]
+then \(m^{-1}U_{\delta_m}(x;y)\), \(m^{-1}U_{\delta_m}(y;x)\), and \(m^{-1}J_{\delta_m}\) all converge in probability to \(\Phi(-Dc/\sigma)\). The comparison of fractions is uniform over fixed polynomial radii with the quantitative error stated in the proof; interior radius quantiles agree up to fixed factors.
+\end{theorem}
+\begin{proof}[Proof mechanism]
+The balanced two-sided stopping cell is defined by the forward and backward unstable sums reaching \(R=\log(C/\delta_m)\). If its stationary mass is \(p_A\) and its stopped lengths are \(n_+\) and \(n_-\), then
+\[
+ \log p_A=-R-P(n_++n_-)+O(1).
+\]
+The centered forward and backward Birkhoff sums at the common comparison length \(\lfloor R/\chi\rfloor\) form a single two-sided sum. The Ruelle gap and the second pressure derivative therefore give its Gaussian limit without an independence assumption on past and future. Replacing the nominal lengths by the stopped lengths introduces the hitting-time sign and the factor \(1/\chi\). In the resulting law, \(mp_A\) is either very small or very large away from a Gaussian window of arbitrarily small probability. Thin labels almost never find a target. Dense labels can be matched injectively inside each label, using joint concentration of the two circular visit counts; the stopping partition has physical diameter at most \(\delta_m\). Comparison of metric balls to stopping masses gives the reverse inequality. With a fixed tolerance the final deviation probability is exponentially small in \(m/\log m\). This is a fraction law, not the law for a completely matchable graph.
+\end{proof}
+
+There is a second, smaller radius from comparing all \(m^2\) asynchronous pairs. Let \(t_\sharp\) solve \(p(t_\sharp)=2P\), set \(d=1-t_\sharp\), \(d_2=2d\), and \(Q=\exp(-2P)\). In the exact determinant-one stable--unstable frame \(B_x\), the theorem on transverse pair density (BGS-TRACE-623) gives the vague limit
+\[
+ \delta^{-d_2}\Bigl(x,\frac{B_x^{-1}(y-x)}{\delta}\Bigr)_*
+       (\mu_{1/2}\otimes\mu_{1/2})
+ \ \longrightarrow\
+ C_*\mu_{t_\sharp}(dx)\,|v_s v_u|^{-t_\sharp}\,dv_s\,dv_u .
+\]
+Here \(y-x\) is the small lift in the fixed eigenbasis, and the density is locally integrable, including at the coordinate axes. The normalization of \(B_x\) gives
+\(DF(x)B_x=B_{Fx}\operatorname{diag}(e^{-\phi(x)},e^{\phi(x)})\).
+The positive constant \(C_j\) for a run of length \(j\) is the integral of this density over the intersection of the unit displacement boxes pulled back by \(DF^0(x),\ldots,DF^{j-1}(x)\). Thus \(\Gamma_j(\delta)\sim C_j\delta^{d_2}\) at fixed \(j\), with \(C_j\asymp Q^{j-1}\). The renewal proof uses genuine longitudinal interval branches in the local Markov product charts; the physical nonlattice input matters.
+
+On the scale \(\delta=s m^{-2/d_2}\), the numbers of maximal run starts of each fixed length converge jointly to independent Poisson variables of means
+\[
+ s^{d_2}(C_j-2C_{j+1}+C_{j+2}).
+\]
+The minimum distance has survival probability tending to
+\(\exp[-(C_1-C_2)s^{d_2}]\) after scaling by \(m^{2/d_2}\).
+No quantum eigenvalue process is involved. Nor does fixed-length renewal alone prove the longest-run law. BGS-TRACE-627 disintegrates along the common interior word and renews separately at both exposed ends. It gives the uniform tail \(\Gamma_{n+1}(\delta)/(\delta^{d_2}Q^n)\) and its first two fixed differences as \(\delta\downarrow0\), uniformly in \(n\). In the window
+\(m^{-1.005}\le\delta_m\le m^{-0.995}\), \(m^2\delta_m^{d_2}\to\infty\), the resulting longest-run law is
+\[
+ \Pr(L_m\le n)=
+ \exp\!\bigl[-C_\infty(1-Q)m^2\delta_m^{d_2}Q^n\bigr]+o(1)
+\]
+uniformly in integer \(n\ge0\). At \(\delta_m=C/m\) this gives
+\(L_m=(t_\sharp/P)\log m+O_{\Pr}(1)\), with a lattice-Gumbel law only along subsequences with fixed fractional centering. The positive coefficient can be tiny; no effective finite onset follows.
+
+\subsection{The geometric phase is not an eigenangle}
+For a threshold radius \(\delta\), write \(E_{ij}=\mathbf1_{d(F^i x,F^j y)\le\delta}\) for the \emph{labelled} binary matrix. Three distinctions are useful: sparseness of \(E\), information visible to an observer, and whether a bound is normalized by an absolute mass. BGS-TRACE-624 proves for the critical sparse radius \(\delta\asymp m^{-2/d_2}\) that every fixed nonzero harmonic \(\zeta(x)^k\) decouples in conditional \(L^1\) from \((E,y)\). The proof first treats controlled intersections of encounter starts, then passes to the full array by the fixed factorial bounds; it does not replace the number of actual encounters by its mean. BGS-TRACE-626 proves the conclusion at the much denser scale \(\delta=m^{-\alpha+o(1)}\) with \(\alpha>1/D_1\), in particular at \(R/\sqrt N\) for fixed \(R>0\). In the latter proof an area-tilted short interval is invisible to the observed graph after its seams and external rows are certified, while its homogeneous rooted phase remains variable. These results average over the observed data. They are not lower bounds on the conditional density of the phase separately on each rare fibre.
+
+For signed estimates with smooth data, there is an exact refinement. In the bare variables \(z=H^{-1}x\), let \(\mathcal A\) be the Fourier Wiener algebra and \(b_{K,m}^{\rm pl}(z)\) the exact real-Planck plane coefficient at integer \(K\). BGS-TRACE-625 constructs a multiplier \(M_{N,m,k}\in\mathcal A\) such that, for \(k\ge1\),
+\[
+ b_x\zeta(x)^k=M_{N,m,k}(z)b_{kN,m}^{\rm pl}(z),\qquad
+ \|M_{N,m,k}\|_{\mathcal A}\le
+ \exp\!\bigl[Ck(m/N+0.22^m)\bigr].
+\]
+The amplitude corrections and the transverse trace enter this exact multiplier, rather than an additive error to be multiplied by the number of roots. In particular, for Wiener tests \(D_0\),
+\[
+ \left|\sum_x b_x\zeta(x)^k D_0(H^{-1}x)\right|
+ \le |k|N e^{C'|k|}\|D_0\|_{\mathcal A},\qquad m\asymp N .
+\]
+This follows from the all-character comb bound on the auxiliary integer level. The latter is not a substitution of \(kN\) for \(N\) in the physical spectrum. The finite-width strip in the argument is in the physical base point, not the coupling; no analytic structural conjugacy is claimed. The resulting order \(N^{-1}\) angular discrepancy refers to \(\zeta(x)\) under its absolute law, not to the eigenvalues of \(U_N\).
+
+\paragraph{Rarity and decoding at the quantum radius
+(BGS-TRACE-628, BGS-TRACE-629, BGS-TRACE-637, BGS-TRACE-638, BGS-TRACE-639).}
+Take \(\delta=m^{-\alpha+o(1)}\) with \(1/D_1\le\alpha<1/D_{1/2}\).
+The unique \(t_\alpha\in(1/2,1]\) satisfies \(\alpha D_{t_\alpha}=1\).
+Set
+\[
+ G_*=\alpha\frac{2h_{t_\alpha}}{\chi_{t_\alpha}},\qquad
+ d_*=1-G_*,\qquad g_*=2G_*-1 .
+\]
+Here the symbol \(d_*\) in this paragraph denotes the \emph{decoding} deficit; the assignment exponent used in the soft deficit theorem below is a different number. Requiring no empty row, no empty column, either combined support condition, or an exact perfect matching has probability \(\exp[-m^{G_*+o(1)}]\). The notation refers to the limiting exponent of a double logarithm. Conditional on the entire partner root, the supported list itself is determined by the observed neighbours at sufficiently small radius, by expansivity; a test that uses this information can select its phase exactly. BGS-TRACE-629 identifies the sharper \(\exp[-m^{g_*+o(1)}]\) information scale without full support; the loss and the angular estimates extend to polynomially growing harmonics. The lower bound employs pairs of genuine local words with a nontrivial homoclinic phase difference, not arbitrary independently reassigned phases.
+
+Even \emph{without} either root as side information, there are rare graphs that identify the ordered pair of rooted points uniquely. On the full-support or perfect-matching class the sharp exponent of this probability is \(G_*\) (BGS-TRACE-637). A finite comparison catalogue determines the admissible labels; correcting approximate commutation and then excluding the remaining nonidentity affine maps turns approximate decoding into exact decoding of the pair. Without these restrictions, a bootstrap starting with calibrated word types recovers both roots with sharp exponent \(g_*\) (BGS-TRACE-638). The matching-restricted exponent is retained while selecting both exact individual angles in prescribed sufficiently small rectangles, at the resolution specified in BGS-TRACE-639. The phase menu must retain a possible common baseline phase, and the two independent relative shifts are implemented before selecting the prescribed pair. These constructions give obstructions to \emph{all} bounded, observation-dependent signed tests having trace-scale cancellation. They do not prove that the unselected signed sum is large.
+
+\paragraph{Natural events and controlled queries
+(BGS-TRACE-640, BGS-TRACE-645, BGS-TRACE-646, BGS-TRACE-649).}
+The sign of a mask selected from an entire decoded matrix and the sign of a single natural matching event are different questions. A reserve of fixed exterior dates certifies high degree in BGS-TRACE-640. For \(K\le m\delta^{D_{1/2}}\exp[-C\sqrt{\log m\log\log m}]\), the data of all low-degree vertices and their exact neighbourhoods carries each fixed-polynomial nonzero harmonic at most \(C_A e^{-c_A m/(\log m)^2}\) in conditional \(L^1\). This treats full support and the indicated small or complementary Hall tests, with the same type of saving \emph{relative to their own absolute event mass}. It does not imply the complete Hall event by inclusion.
+
+A stronger data test uses a translated grid with square side \(m^{-1/2+o(1)}\). If \(n(x)\) is its exact visit histogram, BGS-TRACE-645 proves
+\[
+ \sum_{\mathbf n}\left|
+       \sum_{x:n(x)=\mathbf n}\nu_{N,m}(x)\zeta(x)^k
+                  \right|\le \exp[-m^{1-o(1)}],
+ \qquad 1\le |k|\le N^A\quad(A\ \text{fixed}) .
+\]
+The key signed difference uses two separated genuine pulses: each row test misses at least one pulse, whereas the mixed action is nonzero. Twisting the full histogram therefore does not remove the phase contraction. The proof continues to apply to the stated adaptive protocol with the full partner root, \(c_A m/\log m\) direct row reveals, \(m^{1-\kappa}\) distinct successful local reveals, and \(m^{o(1)}\) exact Hall-cardinality queries (BGS-TRACE-646). The charge falls on changed incidences, not on the number of possible transcripts. This allowance is not a bound after querying every Hall inequality.
+
+BGS-TRACE-649 treats the complete \emph{exact metric} matching event \(\mathcal M\) at \(\delta=m^{-1/2+o(1)}\), without rounding or selection by phases. A relative decoupling argument at the midpoint tilt, a public marker, and an exact partition into Cartesian local alternatives give
+\[
+ \frac{\sum_y\nu_{N,m}(y)
+       \left|\sum_{x:\mathcal M(x,y)}\nu_{N,m}(x)\zeta(x)^k\right|}
+      {\Pr(\mathcal M)}
+ \le \exp[-m^{G_*-o(1)}] .
+\]
+The statement is uniform over \(1\le |k|\le N^A\) and has a restricted adaptive matching-cardinality extension. It is not in conflict with the adversarial reconstruction result. The latter chooses its test separately on the rare, information-rich graph fibres; the fixed natural event does not. Even the strong relative saving above need not overcome the absolute factor \(Z_{N,m}^2\).
+
+\subsection{Deterministic soft records and the exact sum over bins}
+BGS-TRACE-621--622 show how to form smooth records without replacing the incidence problem by an uncontrolled sum over matching schedules. For a probability score \(p\) on rooted pairs, take fixed \(a\ge0\) and \(n=\lceil m^a\rceil\), and set
+\[
+ B_r(p)=\binom nr p^r(1-p)^{n-r},\qquad
+ Z_r=\sum_{x,y}\overline{\beta_x}\beta_y B_r(p(x,y)).
+\]
+The binomial here is a partition of deterministic weights. It is not an assumption of random observation or of independence of amplitudes. By construction \(\sum_r Z_r=|\operatorname{Tr}U_N^m|^2\) on the full rooted set. If \(D_\delta=U_\delta(x;y)+U_\delta(y;x)\), one score brackets \(D_{2\delta}/(2m)\) and \(D_\delta/(2m)\), up to \(m^{-A}\). A distinct score brackets \(J_{2\delta}/m\) and \(J_\delta/m\), up to \(Cm^{-b}\) for fixed \(0<b<1/2\). At true quantum radius \(R/\sqrt N\) their signed total variations are bounded respectively by
+\[
+ N^2 e^{C_A m^{1/2+a}(\log m)^2},
+ \qquad
+ N^2 e^{C m^{1/2+3b+a}\log m}.
+\]
+The first bound is subexponential in \(m\) if \(a<1/2\), and the second if \(3b+a<1/2\). The products of Wiener factors carrying the binomial weights are tested against the exact two-shore character cap. Local transport determines the injective score; enumeration of every schedule would lose this estimate. A joint core/deficit certificate uses consecutive predetermined cores of length
+\(\lfloor\log m/(H_{\rm comm}+\eta/2)\rfloor\), a shorter reserve, and two soft scores. It certifies the existence of an assignment with the corresponding switch and deletion bounds for every pair. The concentration of its typical bins uses the separate positive-law deficit and communication results; the signed Fourier inequality itself needs neither. Its joint signed-bin bound has the second stated cost. Nothing here transfers by replacing the bin weights by the sharp event they approximate, even when the bin containing the typical deficit carries almost all absolute mass.
+
+\subsection{Chronology-sensitive natural events and the fugacity boundary}
+A cyclic date bijection \(\rho\) has a break at \(i\) if \(\rho(i+1)\ne\rho(i)+1\). Let \(b(E)\) minimize the break count over all matchings in \(E\), with \(b(E)=+\infty\) if there is none. Unlike the matching question in the preceding subsection, \(b(E)\) is sensitive to chronology. At unit quantum radius, set
+\[
+ S_{\le k}=\sum_{b(E)\le k}\overline{\beta_x}\beta_y .
+\]
+For \(k=4j\) or \(4j-1\) in the uniform range \(3\le k\le c_0\log m\), BGS-TRACE-644 evaluates this actual once-counted sum. Write \(k=2p_0+3h\) with \(p_0\) even and \(h=0,1\) respectively. With
+\[
+ M_{p_0,h}=\frac{k!}{2^{p_0}p_0!\,3^h h!}
+   \int_0^1(1-2t)^{p_0}(1-3t+3t^2)^h\,dt,
+\]
+the leading term is
+\[
+ S_{\le k}=(1+o(1))\, m\binom mk M_{p_0,h}
+                (F_2/N)^{p_0}(F_3/N^2)^h ,
+\]
+where the certified intervals are
+\[
+\begin{aligned}
+ F_2&\in(0.02121217325193251235,\,0.02121217325193251236),\\
+ F_3&\in(-0.07813846336531137733,\,-0.07813846336531137732).
+\end{aligned}
+\]
+The proof encodes a broken bijection by cyclic arcs and a permitted target permutation. Parity and the maximum number of its cycles select the dominant transpositions and, at the neighbouring odd level, a single three-cycle. Short arcs must first be bounded in absolute weight. A uniqueness correction removes multiple descriptions of the same pair on the leading scale; simply summing schedules would not prove the Boolean assertion. At all thresholds from \(3\) to \(c_0\log m\) the threshold sign is negative exactly at \(k\equiv3\pmod4\); the exact-level signs use subtraction of consecutive thresholds and include the exception \(k=9\).
+
+BGS-TRACE-650 addresses the missing large \(k\) bound needed to justify an analytic generating function. For every finite \(k\ge1\), the exact positive level mass is at most \(m(C\sqrt N)^k\). The proof counts targets through coarse distinguishable stopped words, not permutations of arbitrarily short runs. This permits dominated summation of the fixed-level calculations:
+\[
+ \frac1m\sum_{b(E)<\infty}\overline{\beta_x}\beta_y
+    \left(\frac{t\sqrt N}{m}\right)^{b(E)}
+ \ \longrightarrow\
+ \frac{\sinh(F_2t^2/2)}{F_2t^2/2}
+\]
+locally uniformly on a fixed disk. On distinct primitive pairs the limit loses the constant \(1\). The four residue projections expose finer leading coefficients. Weight one per matching would require \(t=m/\sqrt N\), which leaves the disk; unmatched pairs also lie outside this observable.
+
+There are other, deliberately selected, genuine signed events. BGS-TRACE-630 gives a Boolean mask of maximal padded runs, built from \(E\) alone, whose positive real subtotal has logarithm bounded below by \(c_R m^\eta\), with \(\eta>3/4-10^{-68}\) using the sharp cones. BGS-TRACE-641 gives two disjoint masks of opposite sign with logarithmic magnitude at least \(c m\log\log m/\log m\) at the specified radius. The sign of the latter comes from exact local boxes with real phase calibrated by reversal and a distinct negative local factor, not from inspecting the final sign and selecting a posteriori. Neither result assigns the sign of any arbitrary enlargement.
+
+\subsection{Transverse analytic models and controlled changes of scale}
+For \(A\in GL_d(\mathbb R)\), \(0<t<1\), set \(s=1-t\) and \(f_t(u)=|u|^{-t}e^{-u^2/2}\). Consider
+\[
+ I_{A,t}(K)=\int e^{iKx^TAy}\prod_{i=1}^d f_t(x_i)f_t(y_i)\,dx\,dy .
+\]
+In the Gaussian-windowed model, BGS-TRACE-635 proves positivity and
+\(I_{A,t}(K)\asymp K^{-ds}(\log K)^{r(A)}\).
+Here \(r(A)\) is the longest strict flag of nonzero common flats spanned both by coordinate covectors and by row covectors of \(A\), ending at the full space. After selecting a nonzero diagonal matching it is also the number of strongly connected components of the support graph. The rectangular and singular versions use weighted minimizing flags rather than the square invertible formula. The Fourier transform of \(f_t\) is a positive Gaussian mixture, and the resulting dyadic flat test separates powers from repeated logarithms. For \(r(A)=1\) its leading constant is the explicit finite sphere integral of \(\prod_i|\omega_i|^{-t}|(A\omega)_i|^{-s}\) times the one-dimensional Fourier constants. At \(t=0\) there is the exact determinant expression
+\[
+ I_{A,0}(K)=(2\pi)^d\det(I+K^2A^TA)^{-1/2},
+\]
+with no log factor. The uniform weak-power crossover (BGS-TRACE-636) at \(t\log K\to\ell\) is a separate calculation: in logarithmic coordinates it is a finite integral against
+\(\delta_0(dw)+\mathbf1_{0<w<\ell}e^w\,dw\), with integrand determined by the maxima of \(w_i\) on each row support of \(A^{-1}\). Its continuous small-entry refinement does not require the inverse support to be frozen at all exponential scales. The geometric zoom proves a fixed-frequency model limit for an inserted observable. No uniformity at the simultaneous physical Planck frequency follows from that limiting density.
+
+\subsection{Pinned finite Pell data and a distinct weak-quantum-kick limit}
+Let \((1+\sqrt2)^R=h_R+v_R\sqrt2\). The canonical bump used in the Pell pair comparison is \(b_*=\lvert\mathcal F^{-1}\varphi\rvert^2/(2I^2)\), where
+\(\varphi(s)=e^{-1/(1-s^2)}\mathbf1_{|s|<1}\), \(I=\int\varphi\).
+This is \emph{not} the canonical post-Heisenberg squared tent used later. The complete finite discrepancy is
+\[
+ \Delta_{2,N}(b_*)=N^{-2}\sum_{j=1}^{2N-1}
+       |\widehat b_*(j/N)|^2
+       \bigl(|\operatorname{Tr}U_N^j|^2-\min(j,N)\bigr).
+\]
+The finite certificates, all at the original zero-character fixed strength, have the following separate meanings.
+
+\begin{itemize}[leftmargin=*]
+ \item BGS-TRACE-631: the intervals for \(R\Delta_{2,N}/N\) are
+ \((0.0609177824,0.0609177898)\) at \(R=105\), and
+ \((0.0603550517,0.0603650978)\) at \(R=108\), in the exact specified odd Pell dimensions. Every positive clock and the complete finite CUE subtraction are represented.
+ \item BGS-TRACE-633: 93 literal odd dimensions for \(R=107\) and \(109\le R\le200\) satisfy \(\Delta_{2,N}>60\). The complete normalized raw band \(R N^{-3}\sum_{N<m\le2N}|\operatorname{Tr}U_N^m|^2\) is \(<0.58\) in 89 of these finite cases. The calculation uses an exact Floquet slow generator and orthogonal return slabs.
+ \item BGS-TRACE-634 and BGS-TRACE-642: an orthogonal-overlap transport continues through the eight periods \(201\) to \(208\) even when isolated bare spectral discs are unavailable. The sharpened lower is \(>0.038\) at \(R=207\), and \(>0.621\) at the other seven levels. Angular couplings by squared eigenbasis overlaps give an rms transport cost with constant one along a unitary Hilbert--Schmidt path; minimization of the resulting parabolic moment functional improves the lower bound. Sharpness of the density inequality does not assert saturation by the spectrum.
+ \item BGS-TRACE-643: ordinary signed half-lattice algebra and a finite Wiener remainder locate the actual complex return in a disc, not just its modulus. At \(R=207\) the first two demodulated normalized return centres are \(0.73005258+0.00021429i\) and \(0.28367516+0.00066765i\), with radii less than \(0.000036\) and \(0.0089\). At \(R=209\) the first centre is \(0.0000180014+0.0000010849i\), radius less than \(0.00000044\). This comes with complete finite raw-band estimates and the stated canonical lower at \(R=207\), not at \(209\).
+\end{itemize}
+
+A proof using only the early scalar clock data cannot generally upgrade such estimates. In BGS-TRACE-632 the literal all-start Gram bound, with \(q=\lfloor(\log N)/P\rfloor\), is
+\[
+ \frac{1}{HN^2}\sum_{m=M}^{M+H-1}|\operatorname{Tr}U_N^m|^2
+   \le q^{-1}+O(q^{-3}+q/H).
+\]
+The almost-identity Gram is formed from the physical complex short traces; the pressure estimate puts its nontrivial excess near the corners. The sharpness construction uses \emph{nonnative} commuting unitary comparisons with the exact same dimension, determinant, and complete prefix through \(q-1\), and can additionally preserve the stated qualitative irrationality exclusions. One comparison attains the upper order, another has \(O(N^2)\) macroscopic energy. They diagnose missing dynamical information, not a physical counterexample.
+
+For BGS-TRACE-647--648 change the hypothesis: the quantum kick \(t=N\tau_N\) tends to zero as odd \(R\to\infty\), \(N=h_R\), and \(M_N^R=\rho I\). Write \(F_{q,R}(z)=\bar\rho^q\operatorname{tr}_N U(z/q)^{qR}\), where \(\operatorname{tr}_N=N^{-1}\operatorname{Tr}\). A chronological half-lattice induction gives the zero-free disk \(|z|\le10^{-6}\) uniformly in the integer number \(q\ge1\) of turns. For \(|z|\le5\cdot10^{-7}\) the logarithm has the expansion
+\[
+ R^{-1}\log F_{q,R}(z)=
+  -\frac{\sigma_0^2z^2}{2}-\frac{i\kappa_3z^3}{6}
+  +\frac{z^4}{24}\{\kappa_4-(1-q^{-2})\mathcal D\}
+  +O(|z|^3/N+|z|^5).
+\]
+Here \(\sigma_0^2=1650797/4000000\), \(\kappa_3=-141993/10^7\),
+\(\kappa_4=-13640224739177/64000000000000\), and
+\(0.76282651181261497131<\mathcal D<0.76282651181261497132\).
+The uniform even-order defect is generated by chronological antipodal pairings and rules out simply rescaling the one-turn logarithm. The folded empirical law at the \(R\)-th power is close to a wrapped Gaussian of variance \(\sigma_0^2Rt^2\); as \(t\to0\) it reaches Haar exactly when \(\sqrt R|t|\to\infty\). The complete weak-kick raw and weighted bands have their own estimates, rather than following from isolated returns. These assertions are not statements about fixed \(\tau=10^{-80}\) as \(N\to\infty\), and the folded law is not a microscopic spacing law.
+
+\section{Native position codes and exact folded clocks}
+\label{sec:bgs-late-native-code}
+
+\subsection{The geometric rotation term and its genuine exterior}
+From here on the post-Heisenberg weight is the squared tent
+\[
+ w(t)=16(1-4|t-3/2|)_+^2,\qquad
+ V_N=N^{-2}\sum_m w(m/N)|\operatorname{Tr}U_N^m|^2 .
+\]
+It is supported on \([5/4,7/4]\), with
+\(\int w(t)\,dt=8/3\) and \(\int tw(t)\,dt=4\).
+The finite Haar \(U(N)\) comparison for this weight is \(N^{-1}\sum_m w(m/N)\), since the clocks in its support exceed \(N\).
+The root-pair formula for \(V_N\) uses \(\overline{\beta_x}\beta_y\). A sharp cell word on an actual orbit is \emph{not} a succession of sharp projections on its quantum Hilbert space.
+
+The original seven cells are half-open vertical strips with centers \(j/7\). The kick preserves each strip, but repeated letters are read after the full nonlinear map. BGS-TRACE-799 proves that two coincident two-sided names either have bare displacements \(j(0,1/4)\) or both bare roots have period dividing twelve. In fact the bilateral coding is injective on a full-area set; a strict literal cut mismatch detects each nonzero quarter translate. The proof uses the bounded centered position difference, the integer second-order recurrence, and the explicit nonlinear mismatch; the recurrence alone only gives a finite list of candidates. For periodic words, requiring equality up to \emph{some} cyclic shift counts a pair only once. The total absolute weight of distinct-orbit coincidences is exponentially small in the band, whereas a primitive root has exactly \(m\) rotations with the same coefficient. The unit diagonal root mass yields the exact canonical limit \(4\) for this marked rotation sector.
+
+The other pairs have genuinely different cyclic codes. If \(d_t\) is the centered bare position of an aligned displacement, define its carries by
+\[
+ j_t=6d_t-d_{t-1}-d_{t+1},\qquad
+ d_t=(4\sqrt2)^{-1}\sum_{a\in\mathbb Z}\lambda^{-|a|}j_{t+a}.
+\]
+BGS-TRACE-800 examines all alignments with at most
+\(K=\lfloor\kappa m/\log(2N)\rfloor\) letter disagreements. Their nonzero displacements lie in an explicit symmetric family: outside radius-six neighbourhoods of at most \(K\) places, the carries are zero, alternate, or repeat a permutation of \((0,1,-1)\). One deletes the \emph{whole} displacement class at every eligible relative origin. The exact signed, re-rooted Boolean union is exponentially small, including its intersection with the different-code residual. This saturation is essential. The classwise Fourier cancellation does not apply to a hard Hamming filter imposed separately inside each displacement class.
+
+For one fixed winding impulse \(v=(I-L^m)^{-1}(0,1)\) and its transported copies, BGS-TRACE-801 can retain a sharp mismatch instead. The synchronized exact-one discrepancy has positive limiting canonical absolute mass and vanishing signed mass. The independently rerooted family has linear absolute mass and only \(o(N)\) signed control at exact-one resolution. For a fixed logarithm-squared discrepancy budget it has opposite halfcircle subtotals of order \(N\) and a superpolynomially small net. Thus local word similarity admits strong cancellation, but is not a monotone test of signed size.
+
+The ambient exterior has exponentially large \emph{absolute} weight even after these deletions. BGS-TRACE-802 writes the phase as a classical winding-corrected action angle \(\theta_x=2\pi N\mathscr A_m(x)\) plus an exact quantum residual \(\delta_x\) and a common phase. The older discrepancy statement for \(\zeta(x)\) and this statement for \(\theta_x\) are different. With \(\rho=N/Z_{N,m}\), the interval discrepancy of the classical angle is \(O(\rho^{1/2})\); that of the exterior difference angle is \(O(\rho^{2/3})\). The two classical halfcircle selectors have actual signed masses
+\[
+ Z_{N,m}^2\left(
+       \pm\frac1\pi\left|\mathbb E_{\nu_{N,m}}e^{i\delta_x}\right|^2
+       +O(\rho^{2/3})\right),
+ \qquad
+ \left|\mathbb E_{\nu_{N,m}}e^{i\delta_x}\right|\longrightarrow1 .
+\]
+The exact harmonic-independent Wiener correction is what allows this estimate on intervals. At the endpoint of the clock band the tent vanishes quadratically; summing the discrete boundary layers gives the positive exterior canonical mass
+\[
+ (256+o(1))N^{-4}e^{(7/2)PN}
+       \sum_{j\ge0}(u_N+j)^2e^{-2P(u_N+j)},\qquad
+ u_N=\{7N/4\}\in\{1/4,3/4\}.
+\]
+This explicit \(N\)-dependent constant is not an estimate of the signed difference of the two halfcircles.
+
+\subsection{Classical time orientation and the literal chronological sector test}
+Under normalized physical area, one- and two-letter distributions are uniform. The first possible signed orientation test has length three. BGS-TRACE-805 computes
+\[
+ 0.00014047\,\tau^4<
+      \Pr(215)-\Pr(512)<0.00014048\,\tau^4 .
+\]
+The antisymplectic reversal reflects the kick phase. In the native coordinate the intermediate linear step has four momentum sheets. Their sum cancels every momentum frequency not divisible by four; the zero-frequency term is independent of the reflected phase. The fourth term is computed by finite Laurent arithmetic and has a strictly positive coefficient, with controlled remainder. The estimate therefore concerns the actual fixed, extremely small signal, not a numerically observed difference of rounded probabilities. Combined with large deviations of the three-letter frequencies, it removes almost aligned pairs with a fixed positive fraction of reversed interior clocks when the number of forward/reverse pieces is at most the stated small multiple of \(m/\log m\). It does not bound arbitrary reversible permutations. The quantum sequential test on the seven-power tower is likewise an inserted observable rather than the unmarked value.
+
+On the quantum shore, BGS-TRACE-803 tests coarse torsion sectors of the actual chronological trace. Put \(V=U_N^a\) for fixed \(a\ne0\) and resolve the identity by fixed-order Weyl character projections \(P_i\). The normalized trace subtotal of paths visiting a fixed sector fewer than any fixed number \(K\) of times is \(o(1)\) at every growing blocked clock, including the rare clocks; there is no restriction on the number of switches. Attenuating each switch by \(z\in[0,1)\) gives a vanishing trace when \(m(1-z)\to\infty\), but this estimate loses its smallness at \(z=1\). The exact two-switch identity compares two \emph{late} survival energies; a short-time gap does not supply their required late difference.
+
+At the critical scale the directional marks behave coherently. Let \(r_i=\operatorname{tr}_N P_i\). With
+\[
+ W_m(\alpha)=\sum_{i,j}e^{\alpha_{ij}/m}P_i V P_j,\qquad
+ c(\alpha)=\sum_{i,j}r_i r_j\alpha_{ij},
+\]
+the literal Hilbert--Schmidt estimate in BGS-TRACE-804 is
+\[
+ \bigl\|W_m(\alpha)^m-e^{c(\alpha)}V^m\bigr\|_{2,N}=o(1)
+\]
+locally uniformly in complex \(\alpha\). For a rank-two torsion group the depth \(d\) requires \(d^2\mid N\); a single direction needs only \(d\mid N\).
+The proof uses the absence of a persistent nonidentity area-preserving translation echo. Indeed a map isotopic to the identity that commutes with a power of \(F\) is, in bare coordinates, a translation, by boundedness under the two-sided hyperbolic relation. The literal Fourier witnesses of the pulled-back area measure exclude any nontrivial translation preserving it. The resulting mixing controls the centered drift along the chronological product. In particular this is a \emph{relative} profile of marked traces, not a value or lower bound for \(\operatorname{tr}_N V^m\).
+
+\section{Rare returns on the split 41-power tower}
+\label{sec:bgs-late-rare}
+
+\subsection{An exact four-clock finite separation}
+Take \(p=41\), \(N=p^n\), \(T=5p^{n-1}\), \(s=N\tau\), and \(M_N^T=\omega I\). In split Cartan coordinates, the expanding unit has order \(5p^{j-1}\) modulo \(p^j\): it has order five modulo \(p\), and its fifth-power defect has valuation one. The multiplicity of the bare angle \(e^{2\pi i r/T}\) after removing the common scalar is
+\[
+ d_r=8\sum_{a=0}^{n-1}\mathbf1_{p^a\mid r}+\mathbf1_{r=0}.
+\]
+The eight dilation cycles in each valuation annulus and the exceptional zero coordinate account for the entire Hilbert space. A plane approximation assuming equally populated angles would lose this input.
+
+The following claims refer to the unchanged literal spectrum. At finite levels \(26\le n\le29\), \(V_N>21.2\), and at \(n=30\), \(V_N>21.19\) (BGS-TRACE-806). A double Abel argument at the last level uses exact quadratic collision counts to compare the actual ordered kicks. The Cayley barrier and nonuniform bare degeneracy yield \(V_N>21.06\) at \(n=31\), and \(V_N>9.21\) at \(n=32\) (BGS-TRACE-807). These bounds use just the four physical revival clocks; no claim of monotonicity in \(n\) is made.
+
+At the next level, BGS-TRACE-825 uses two exact static gauges and gives
+\[
+ 1-\Re(\bar\omega\,\operatorname{tr}_N U_N^T)<0.0751
+ \qquad (N=41^{33}).
+\]
+The reduced Cartan grouping of BGS-TRACE-832 sharpens the actual full first-return lower to \(0.96415\). Gap packing at this dimension is a different test, recorded below. A conditional two-return criterion at this same dimension used a sufficient real \(13T\) floor \(0.5277\) (BGS-TRACE-831); a later criterion used a \(12T\) modulus floor \(0.396\) (BGS-TRACE-833). Neither floor is asserted as an established value by those implications. The unconditional comparison uses a different, four-clock certificate.
+
+\begin{theorem}[Four-clock certificate, BGS-TRACE-834]
+For the original \(N=41^{33}\) matrix, let
+\(q_k=\bar\omega^{\,k}\operatorname{tr}_N(U_N^{kT})\). Then
+\[
+\begin{array}{c|c|c}
+ k&\text{strict lower bound for }\Re q_k&w(kT/N)\\ \hline
+ 11&58531379/156000000&3600/1681\\
+ 12&4755863/13000000&19600/1681\\
+ 13&4416841/12000000&11664/1681\\
+ 14&5933297/15600000&784/1681
+\end{array}
+\]
+and hence
+\[
+ V_N>\frac{3668326628445241703}{1278400500000000000}>2.86946>\frac83.
+\]
+At this dimension the exact finite Haar expectation is
+\(8/3-32/(3N^2)+8/N^3\), strictly below \(8/3\).
+\end{theorem}
+\begin{proof}[Proof mechanism and scope]
+The static normal forms and the fine Cartan recurrence first compare the complete physical return to a common onsite matrix, keeping all bare multiplicity spaces. The remaining errors are the open-seam defects, the outgoing low-frequency corrections and the high-output cubic terms. Their bounds are directed finite inequalities, with the regular three-hop classes sorted by the exact fifth-character grades and the singular classes bounded by conditional \(p\)-adic support envelopes. At the quartic or cubic stage it matters whether a fold has a primitive or an old stationary port. The calculation does not drop an old secondary fold or replace a fluctuating amplitude by its single typical value. The certified error bounds are subtracted from the common-diagonal floors before computing their weighted squares. All other terms of \(V_N\) are nonnegative, so omitting them is legitimate for a lower bound. This neither computes the four trace values nor says that they exhaust the canonical band. It is not a numerical experiment with the full matrix, an asymptotic comparison, or a full formalization.
+\end{proof}
+
+\subsection{Chronology, perturbative coefficients, and exact energy support}
+The arguments giving finite upper-clock floors are distinct from an expansion of the ordered trace. BGS-TRACE-808 compares the exact fourth \emph{coefficient} of the real demodulated return to the coefficient obtained by commuting the entire period kick into one resonant exponential. At \(N=41^{33}\), the literal-scaled differences, ordered minus surrogate, are below \(-0.16,-0.19,-0.23,-0.27\) for \(k=11,12,13,14\), respectively. The count includes mixed rails and repeated bare slots. This is not a finite remainder estimate at the actual coupling. BGS-TRACE-812 independently identifies an exact formal quadratic central drift for the true macro-step, with \(13P_0\|\mathcal E_Z(Y_2)\|_{1,\mathrm{norm}}>0.0691\) at \(P_0=41^{11}\). The central expectation in the coarse chirp bands kills commutators with resonant internal gauges, and fine/coarse homological consistency transfers the coefficient to the original step. Neither higher Taylor orders nor the trace at the literal evaluation point is controlled by this formal assertion.
+
+BGS-TRACE-809 instead makes a finite aggregate comparison with the chronological pure-linear \(T_{22}=5p^{21}\) block model. At the four upper clocks, the full rare trace is within \(0.00033\) of an explicit pairable free-unitary Brownian moment plus the \emph{whole} nonpairable closed-word scalar of that model. The approximation by a unitary product and the once-counted pairable sum are separate errors. This is not a termwise identification of original trajectories. In the effective model one can exhibit both very large positive and very large negative families (BGS-TRACE-810); at \(k=13\), selected six-date sectors have real total below \(-4.79\cdot10^8\), while one eight-date sector exceeds \(5.975\cdot10^{16}\). Unitarity then forces an opposite compensating remainder inside the effective model. A separate exact resummation within a single depth-ten parent Weyl ball controls its signed mixed-child total by \(24\) at \(13T\), even though a selected nonpairable subclass inside it exceeds \(2.12\cdot10^{17}\) (BGS-TRACE-811). This computation uses the common parent ball, an exact block-Jacobi covariance, and a controlled chronological regrouping. Distinct parents and other rails are not covered by that resummation.
+
+For a closer actual operator comparison, BGS-TRACE-813 cuts the bare spectral-difference modes at \(\Lambda=3\cdot10^{30}\) and retains the projected output of a second-order gauge. On every integer \(0\le m\le14T\), the corrected static comparator has normalized trace error \(<0.00087\). Angular transport of its cyclically ordered unfolded gaps and common-origin count laws has the separate bounds \(<0.000255\). The proof controls each quadratic output mode rather than only the total Hilbert--Schmidt norm; a fixed-seam iterated gauge yields the stated smaller bandwidths with their larger finite errors. This theorem leaves the comparison spectrum unevaluated, and it does not license a small uncorrected model.
+
+A useful division into disjoint exact families uses bare-energy support rather than an ordered block approximation. Insert the spectral resolution of \(M_N\) after \emph{each} individual generator insertion inside \(\exp(is A_N)\), and close the path before assigning its set of visited bare levels. Since the exponential expansion at each finite dimension is absolutely convergent at this stage, support Möbius inversion is a literal selector. It does not discard the insertions within a single bare level. BGS-TRACE-814 concerns the more restricted change-only part supported on exactly two distinct levels. For a separation \(j\) and one singular value \(\sigma\) of their connecting kick block, set \(a=s\sigma\), \(\phi=\pi j/T\), and \(\Omega=\arccos(\cos a\cos\phi)\). Removing the two zero-generator loops leaves exactly
+\[
+ 2\{(-1)^{kj}\cos(kT\Omega)-1\}\le0
+\]
+before the \(N^{-1}\) trace normalization. The simple native Cartan port census identifies a genuine singular block for a positive density of level pairs. A lacunary recurrence, not an equidistribution assertion, gives the linear negative contribution along an infinite even-exponent subsequence:
+\[
+ {\cal S}_{2,\mathrm{switch}}\le
+   -\frac{75}{8\cdot41^4}N+O_k(\sqrt N)
+ \qquad(k>0\ \hbox{fixed and odd}).
+\]
+The sign is not preserved merely by adding all onsite terms: an exact finite two-level fixture in the same source already gives the opposite sign for its onsite-inclusive Möbius contribution. For the complete two-level Möbius selector at \(N=41^{33},m=13T\), the signed tail beyond level distance \(40000\) has modulus \(<0.010\), and beyond \(50000\) has modulus \(<0.0089\) (BGS-TRACE-815). Those bounds include the native old phases and all onsite terms; they leave the near shell unevaluated. In particular neither theorem evaluates the whole rare trace.
+
+BGS-TRACE-816 finds positive order-\(N\) families of the exact change-only three-level sum. One of the stated triangle families contributes at least \(5(41-1)N/(4\cdot41^5)-o(N)\) in real part; the six are disjoint by their native port labels. A positive three-level total plus a negative two-level total does not give a closed estimate for the terms left over. In particular one may not use the triangle positivity as a lower bound on the onsite-inclusive three-level term.
+
+\subsection{Complete selected prefixes, two-port echoes, and dark cycles}
+For the same six isolated port families, BGS-TRACE-817 includes every support cardinality and all onsite insertions inside each specified fine prefix. At \(N=p^{2h}\), put \(P_f=p^{h-1}\), \(Q_f=5p^h\), so \(T=P_fQ_f\). In the Fourier basis of a good prefix the bare motion is a shift of \(P_f\) sites. Its actual compressed generator is supported at two Fourier sites, \(0,d\), with angle \(\alpha=\tau N|c|/5\). Eliminating the two disjoint free arcs gives exactly
+\[
+ \det(I-zV)=1-i\sin\alpha
+          \bigl(e^{-i\vartheta}z^d+e^{i\vartheta}z^{P_f-d}\bigr)-z^{P_f}.
+\]
+Both powers count the arrival step. The eigenangle equation includes the finite-mesh shift and both endpoints of the sine parameter. At regular sine values a second-derivative sum gives \(O(P_f^{-1/3})\); the whole even tower has the stated two-amplitude Bessel profile, not a single asymptotic obtained by assuming that the angle stays regular. Averaging over the good prefixes gives \(J_0(2kQ_f\sin\alpha)+o(1)\) for each row in the comparable coarsened result (BGS-TRACE-818). At every fixed coarsening depth the profile is unchanged. Subtraction of the exact nested supports then removes paths that cross fine prefix boundaries but remain in the specified larger prefix and port. Growing coarsening depth requires its shrinking-angle hypotheses. Exact support subtraction does not bound paths that leave the larger region.
+
+Two spatial ports can behave differently from two sites on one port. In BGS-TRACE-819 eight selected primitive two-port components have one Fourier defect per port and \emph{equal} travel times to return. The secular polynomial is of the form \(\det(I_2-z^{P_f}R)\) with a genuine two-port rotation, not the preceding variable-arc polynomial. After adding prefix phases their trace is supported on multiples of \(T/p\). The exact two-clock estimate gives modulus at least \(10/p^2\) for the combined selection at one of \(kT,2kT\); two additional dispersive double-rail components separately cancel on their stated regular-sine subsequence. Extending the eight flat components to whole nonzero phase residues (BGS-TRACE-820) permits crossing the earlier prefix interfaces inside the selected spatial ports. The resulting Zak spin echo has explicit signed quadratic and quartic coefficients. For literal even \(2\le n\le32\) and \(1\le k\le16\) both return classes have positive real part strictly below their bare value. In particular the normalized union deficit at \(n=32,k=13\) is in a disc of radius \(<3.2040\cdot10^{-13}\) about \(4.2635419376106586\cdot10^{-8}\). This is a selected finite coefficient of the true map, not the full return or an assertion of infinite recurrence.
+
+Dark-cycle arithmetic gives a third concrete compensation. On the torsion-cell partition of BGS-TRACE-821, write \(D_j\) for a bare reducing cycle with \(D_jA_ND_j=0\). Restrict each step boundary to the same cycle, but keep its full exponential kick. The signed difference from suppressing exits inside the kick tends at rare clocks to the negative dark mass, \(-1431/1681\), in the stated initial partition. A separately refined phase-dark selection gives the different limiting mass \(-31/861\). For \(N=41^{33},m=13T\), the internally dark exit disk is centered at \(-0.119656672664263258738176\) with radius \(<2\cdot10^{-18}\).
+To count step-boundary changes \emph{between} dark cycles one needs a different polynomial:
+\[
+ \sum_j Z_j(k)z^j=\omega^{-k}\operatorname{tr}_N
+       \left(\sum_i D_iU_ND_i+
+                   z\sum_{i\ne l}D_iU_ND_l\right)^{kT}.
+\]
+This keeps all intra-kick dressings exactly. The two-switch term at \(13T\) is within \(2\cdot10^{-22}\) of
+\(-1.184764307688974874727259\), with explicitly opposed phase-preserving and phase-changing sums. At \(16T\) the three-switch term has modulus \(<10^{-16}\), and the real sum with at least four switches exceeds \(0.2014\) (BGS-TRACE-822). These are different clocks and different path restrictions; none of them gives a sign for the physical complement of the full trace.
+
+
+% Monograph insert continuation, snapshot d40316b8. Append after bgs-editorial-late.tex.
+\subsection{Late-start statistics in the required order of limits}
+\begin{theorem}[Late traces, BGS-TRACE-826]
+Keep \(U_N\) fixed at each \(N=41^n\), and first let the upper limit of the integer Cesàro average in \(M\) tend to infinity. Put
+\[
+ X_N(M;a)=N^{-1/2}\operatorname{Tr}U_N^{M+a},\qquad
+ z_N(a)=\operatorname{tr}_N U_N^a .
+\]
+For fixed nonnegative \(h,k\) and integer offsets \(a_i,b_j\), allowed to vary with \(N\),
+\[
+ \mathbb E_N\!\left[\prod_{i=1}^{h}X_N(M;a_i)
+             \prod_{j=1}^{k}\overline{X_N(M;b_j)}\right]
+ =
+ \mathbf1_{h=k}\sum_{\pi\in\mathfrak S_h}
+       \prod_{i=1}^{h}z_N(a_i-b_{\pi(i)})
+ +O_{h+k}(N^{-1/2}) .
+\]
+At distinct fixed offsets this tends to the moments of independent standard circular complex Gaussians. The actual translated squared-tent energy at this order of limits has mean
+\(8/3-32/(3N^2)+8/N^3\) and variance \(O(1/\log N+C_4^4/N^2)\).
+\end{theorem}
+\begin{proof}[Proof mechanism and scope]
+The needed arithmetic assertion is a bounded-support exception theorem. For each fixed support bound \(r\), all nontrivial multiplicative eigenphase relations of support \(\le r\), even with algebraic right-hand side, are supported on one \(O_r(1)\)-size exceptional set. This uses the \(41\)-adic separation of the native Jacobi kick spectrum, the \(5\)-adic discriminant and the secular monodromy; simplicity alone would only prove the late second moment. Time averaging at fixed \(N\) first identifies exactly the surviving resonant tuples. The nonexceptional pairings give the displayed covariance, and the tuples from the entire bounded exceptional set cost \(O_{h+k}(N^{-1/2})\) or smaller after normalization. The variance combines the fixed-order count with the all-start clock upper estimate. There is no bound uniform in moment order, no onset for the infinite Cesàro average, and no implication for a prescribed start \(M=0\). No coupling, boundary phase, or spectral origin is randomized in this statement.
+\end{proof}
+
+\subsection{Two different marks: equal sites and raw winding action}
+For synchronous \emph{coordinate} loops, equality of the two sites at a date is an exact rank-\(N\) projection \(P_{\rm site}\) on matrix Hilbert--Schmidt space, not a phase-space coincidence of two periodic roots. Put \(V=\operatorname{Ad}_{U_N}\), \(P=P_{\rm site}\), \(Q=I-P\), and \(D=QVQ|_{\operatorname{ran}Q}\). For a formal physical clock \(z\) and a site-contact marker \(u\), Schur complementation gives
+\[
+ \Phi(z)=zPVP+z^2PVQ(I-zD)^{-1}QVP,\quad
+ \det(I-z(Q+uP)V)=\det(I-zD)\det(I-u\Phi(z)).
+\]
+Thus the ordinary signed subtotal at clock \(m\) with exactly \(j\ge1\) contacts equals
+\((m/j)[z^m]\operatorname{Tr}_P\Phi(z)^j\), with the ordinary trace on this subspace. This coefficient formula does not suppose that a cyclic word has exactly \(m\) distinct rotations. It yields the uniform signed clock-summed upper
+\[
+ \left|N^{-2}\sum_m w(m/N)\sum_{j>K}T_{m,j}\right|
+       \ll \frac{N}{(K+1)\log N}
+\]
+in BGS-TRACE-823. The weighted contact count, tested after summing exact roots, is not a sum of absolute path weights. The improvement BGS-TRACE-824 removes a low-rank bright space in a \emph{complex}-marked contraction, using the bounded imaginary part of the complementary logarithmic determinant. Retaining the exact short return matrices then gives, for \(K\ge C_\varepsilon N/\log N\),
+\[
+ \left|\sum_{j>K}a_{N,j}\right|=O_\varepsilon(N^{-1+\varepsilon}),
+ \qquad
+ \sum_{j>K}|a_{N,j}|=O_\varepsilon(N^{-1/2+\varepsilon}),
+ \quad a_{N,j}=N^{-2}\sum_m w(m/N)T_{m,j}.
+\]
+In the second formula the absolute value is taken \emph{after} summing the clock in each shell. The small-contact and zero-contact terms still have physical phases to control.
+
+The exact geometric action mark of BGS-TRACE-827 is a different observable. If \(A_x\) is the winding-corrected level-one action, the charge
+\(e^{2\pi i(1-N)(A_y-A_x)}\) cancels the principal level-\(N\) action, leaving the level-one frequency in the original \emph{level-\(N\)} contour kernel. The signed marked canonical sum at \(N=41^n\) then has strictly positive exponential rate \(\rho=\log R>0\), \(R>1+38\tau\), with explicit discrete endpoint constant after multiplication by \(N^4e^{-(7/2)\rho N}\). This holds on the named exterior and on distinct primitive cycles. It is not the quantization at \(N=1\) and does not approximate the unweighted sum.
+
+BGS-TRACE-828 explains why simply discarding all large raw action terms is impossible. In the actual exterior, a single hard interval \(I=\alpha+[a/N,b/N]\) of the raw action difference contributes to leading order
+\[
+  \frac{\mathcal A_N}{N}\,
+      e^{2\pi i N\alpha}\int_a^b e^{2\pi i u}\,du ,
+\]
+where \(\mathcal A_N\) is the exterior absolute mass of BGS-TRACE-802. At odd \(N\) the two half-cell tests centered at \(0\) and \(1/2\) have opposite leading signs. Combining every half-open alias exactly yields the original \emph{unmarked} coefficient: if
+\(\mu=\sum_x\beta_x e^{-2\pi iN A_x}\delta_{A_x}\) and
+\(\nu=\mu*\widetilde\mu\), then the mean zero-residue projection on the paired aliases recovers \(\widehat\nu(N)=|\operatorname{Tr}U_N^m|^2\).
+A different alias residue retains the level-one amplifier even with positive Fej\'er smoothing and the full signed band sum. Therefore taking absolute values \emph{after} pairing adjacent aliases is still exponentially too expensive. The zero residue is correctly isolated, not asymptotically evaluated.
+
+\subsection{Finite tests on the spectrum and their limits}
+The quoted gap and void tests are all at \(N=41^{33}\), with uniformly recentered eigenangles and spacings unfolded to mean one. They do not extrapolate just because \(N\) is large. BGS-TRACE-829 derives a fraction \(>0.24219\) of consecutive gaps below half the mean from the first return. Sharp Cartan packing raises the fraction to \(0.42129\) and compares it to a finite CUE expectation \(<0.11317\) in the same normalization (BGS-TRACE-830). The grouped return floor \(0.96415\) further gives the fraction \(>0.54879\) and a separation \(>0.21781\) for the corresponding bounded local test (BGS-TRACE-833). The CUE expectation is not a deterministic upper bound for every random sample.
+
+BGS-TRACE-846 does not run a new native computation: it uses the same certified first return to deduce two other finite observables. Put \(D=N/T=41/5\) and let \(H_N\) be the fraction of length-two unfolded circular intervals with no eigenangle. If \(\delta=1-\Re(\bar\omega\,\operatorname{tr}_N U_N^T)\), trimming distance \(3/4\) about each Cartan grid point gives
+\(H_N\ge 47/82-(4/3)\delta\). The excess portion of the blocked starting interval for each outlying angle is charged to that angle's contribution to \(1-\cos(2\pi d/D)\); variances or independence of the outliers are unnecessary. For \(r=e^{-x/N}\) a second observable is
+\[
+ G_N(x)=N^{-2}\sum_{i\ne j}
+          \frac{1-r^2}{|1-r e^{2\pi i(\theta_i-\theta_j)}|^2}.
+\]
+Simplicity is used only to identify the deleted \(i=j\) part with the whole zero-angle part of the adjoint operator. The same finite dimension has \(H_N>0.5253\) and \(G_N(5)>0.89\), versus finite Haar means \(<0.022\) and \(<0.68\), respectively. The individual CUE upper tails on exceeding those thresholds are \(<20(0.3)^{(N-1)/2}\) and \(<110/N\). The reference void probability is a determinantal compression, whereas the radial test uses an explicit ordered spectral pair sum. A stated persistent return floor would test a tower limit by these observables; its persistence has not been proved.
+
+\section{Sign-balanced native sectors and short physical dispersal}
+\label{sec:bgs-late-signed-native}
+
+\subsection{Interference inside exact Boolean registers}
+There is also a Weyl expansion of \(K_N\) by its \emph{exact kick coefficients}, at each native date. Its grades are not the individual Taylor insertions used in the level-support decomposition, and neither representation is the geometric root code. BGS-TRACE-835 selects once-counted two-, three-, and growing-fold families in this expansion, excluding the previous near-dihedral ramp and the specified earlier folds. In the growing construction the interlayer permutation must stay away from the listed congruence-preserving patterns; defect positions and the no-five-idle condition are included in the labels. Deterministic permutation clocks give positive and negative signed parts that cancel to \(o(1)\) on that exact union. The proof retains the transfer and the root multiplicities across both parts, not a numerical balancing by fitted signs. BGS-TRACE-836 gives a different optimized two-window selection, disjoint from the specified ramp and fold classes, with canonical limsup at most \(-4963/2640\). It does not evaluate the untouched remainder. BGS-TRACE-837 constructs a growing positive reversal family with log weight asymptotic to \(0.00025\sqrt N\log N\) and an exact local opposite piece in its own non-dihedral dictionary. This last envelope need not be disjoint from other published sectors. A sum of their separate limits would not in general be a valid decomposition.
+
+A geometric register can carry almost the full \emph{exponential rate} of positive mass and still cancel after signing. In BGS-TRACE-838, for every fixed \(\eta>0\) a proper finite-type register has absolute pressure within \(\eta\) of the true full rate on multiples of a fixed block, while its signed rooted trace is exponentially small throughout the canonical band. An explicit Green-window subclass gives an absolute lower at every sufficiently large clock. This is a pressure comparison, not a statement that the register contains \(1-o(1)\) of the absolute mass, or a decomposition covering all pairs.
+
+The shrinking-seam tests BGS-TRACE-839--842 illustrate three further distinctions.
+\begin{itemize}[leftmargin=*]
+ \item A genuine cyclic occurrence in a fixed folded background can be removed by inclusion--exclusion, with long zero or alternating two-cycle guards. The signed geometric subtotal is exponentially small; the absolute exponent exceeds \(0.87872\) (BGS-TRACE-839). An alternating visit near \(q=0\) and \(q=1/2\) is not a contiguous dwell.
+ \item An isolated nonlinear crossing of \(q=0\) outside the protected subsystem produces a different logarithmic dictionary. The scheduled-uniform deletion in its background has absolute exponent \(>0.7078\) and an exponentially small signed subtotal (BGS-TRACE-840). Its overlap bookkeeping cannot be applied without that background.
+ \item A smooth physical visit mark of width \(N^{-2}\) can be carried exactly by the localized geometric Fourier norm with at most polynomial tensor cost, including optional momentum, nearby-date, and date-summed tests (BGS-TRACE-841). A one-clock hard interval needs boundary control instead. For the stated proper register the hard event has its \emph{full background absolute exponent}, while its signed upper exponent is strictly smaller (BGS-TRACE-842). The latter does not assert absolute exponential decay of the hard signed sum and is not an unmarked union over all possible seam hits.
+\end{itemize}
+
+\subsection{Two Planck returns and a uniform short comparison}
+At literal coupling the proof of BGS-TRACE-843 can keep two smooth Planck-scale marks on the same rooted trace. Write \(\psi_{j,N}(z)=\sum_{n\in\mathbb Z^2}\psi_j(\sqrt N(z+n))\) for fixed Schwartz probes with compact Fourier support, and let
+\(D_p=N^{-1/2}+\Lambda^{p/2}/N\), \(\Lambda=\lambda(1+9000|\tau|)\).
+For linked lags \(p_i\in[0.50,0.60]\log N\), the normalized rooted trace marked at \(F^{p_1}x-x\) and \(F^{p_1+p_2}x-F^{p_1}x\) has pointwise modulus at most \(C D_{p_1}D_{p_2}\). Its squared band is \(O(N^{-0.884})\).
+For interlacing two length-\(p\) marks at relative start \(d\), where
+\(p\in[0.55,0.58]\log N\), \(0.075\log N\le d<p\), the squared pointwise bound is \(O(N^{-1.020})\) and the squared band is \(O(N^{-0.020})\).
+The estimate is obtained by signed pulse compensation before an absolute bound, and by clipping both endpoints in the genuine interlacing range. Its remaining short middle leg is handled by an exact exchange instead of identifying it with the linked endpoint \(d=p\). These are two \emph{prescribed} smooth marks, not the unweighted Boolean union at unknown dates.
+
+BGS-TRACE-844 supplies uniform classical Fourier dispersion at every signed nonzero clock from compact analytic stable and unstable plaques and finite longitudinal type. On the quantum side the comparison is logarithmic: the explicit \(0.163\log N\) window permits centered endpoint labels up to \(N^{0.51}\); the refinement \(0.560\log N\) requires both raw centered endpoints \(\le C\sqrt N\) with fixed \(C\) and the joined-path clipping described above. No uniform coherent all-label bound at the Planck aperture, nor any estimate at \(m\asymp N\), follows from these individual Fourier coefficients.
+
+\subsection{Unitary high scattering and what remains after removal of the zero atom}
+BGS-TRACE-845 makes the low/high replacement on the \emph{literal} tracer. Let \(Q=\operatorname{Ad}_{U_N}|_{\operatorname{traceless}}\). Take a projection \(P\) onto any chosen set of nonzero centered Weyl labels with the adapted radius \(\le N^{1-a}\), \(0<a<1\) fixed, and write \(H=I-P\).
+For the blocks of \(Q\) on \(P\oplus H\), put
+\[
+ Q=\begin{pmatrix}A&C\\ B&D\end{pmatrix},\qquad
+ X_N=D+B(I-A)^{-1}C .
+\]
+The indicated inverse exists at large \(N=41^n\); \(X_N\) is exactly unitary. The Schur correction is not a diagonal compression assumption. The proof uses short-time escape of the actual low block, weighted spectral arcs, and a Cayley interlacing comparison for the nonzero angles. With \(h=\operatorname{rank}P\) and \(J=\lfloor a\log N/(4\log 6)\rfloor\), the error is bounded on each compact even \(C^2\) microscopic angle test by
+\[
+ {\cal E}_N=O\left(\frac{(h+1)(1+\log\log N)}{NJ}+\frac1N\right).
+\]
+There is also a hard half-arc bracket with explicit endpoint slack. Thus compact Planck rank \(h=O(N)\) is allowed, but arbitrary macroscopic-rank excision is not. Testing the half-arc estimate against the same tent kernel, including its cusp, gives
+\[
+ V_N-N^{-2}\sum_m w(m/N)\Re\operatorname{Tr}_H X_N^m=O({\cal E}_N).
+\]
+Simplicity of \(U_N\) and the exact complementary zero-angle correspondence give \(N-1\) zero angles in \(X_N\). They alone contribute \(8/3+O(N^{-1})\). The unresolved nonzero signed moment, not the existence or the size of this zero atom, is now the same canonical problem at this error. The implication gives neither the sign of that moment nor a sine-kernel point-process limit.
+
+
+% Monograph insert continuation, snapshot d40316b8. Append after bgs-editorial-late-02.tex.
+\section{What the shorter clocks and positive reductions determine}
+\label{sec:bgs-late-geometric-bridge}
+
+\subsection{Absolute pressure does not give the true short-clock threshold}
+The prefix bound of BGS-TRACE-632 is a calibrated reference, not the last effective short window. BGS-TRACE-651 uses the strict inequality \(2P<\chi_{1/2}\), obtained from strict pressure convexity and \(p(1)=0\), to combine actual half-potential Fourier decay with many short homoclinic differences. It proves for some fixed \(a,b>0\),
+\[
+ \left|\operatorname{Tr}U_N^m\right|\le C N^{1-b},
+ \qquad 1\le m\le (1/P+a)\log N.
+\]
+There is no useful numerical claim for \(a\) at the tiny physical coupling. For a clock interval with length \(D_0\) the translated Gram estimate at
+\(q=\lfloor(1/P+a)\log N\rfloor\) bounds the normalized mean-square by
+\[
+ q^{-1}(1+O(qN^{-b}))+D_0^{-1}.
+\]
+It improves the leading coefficient of the logarithmic all-start bound from \(P\) to \(P/(1+aP)\), but not the order \(N^3/\log N\) of the physical unnormalized macroscopic energy upper bound. The distinction matters in using this estimate in a later signed trace problem.
+
+Several positive proximity tests illuminate why similar-looking marked formulas do not settle the same unmarked quantity. BGS-TRACE-652 proves a synchronized analytic raw diagonal law with the fixed bare Wiener test evaluated on the physical diagonal. It survives the weak, sparse and algebraic choices of BGS-TRACE-655, including the specified \(O((\log N)^2)\) schedules. The critical inverse-square proximity test of BGS-TRACE-656 retains an explicit \emph{undamped} scalar residue; its smallness in a clock average or density does not prove its pointwise absence. BGS-TRACE-657 identifies the product-area spatial profile of any surviving macroscopic scalar peak, beside the separate area-diagonal component. None of these tests is the weight-one trace. The broad positive recovery of BGS-TRACE-664 has additive sub-form-factor error, but an identity recovering an unknown scalar is not a bound for it.
+
+For the natural break series, the coarse majorant of BGS-TRACE-650 is sharpened in BGS-TRACE-653 to
+\[
+ U_k\le m(C\sqrt m)^k/(k!)^{10^{-8}}\qquad(1\le k\le m)
+\]
+for each fixed positive radius \(R/\sqrt N\). All four appropriately rescaled root-of-unity sectors then converge to entire functions locally uniformly, with a uniform disk of size \(c\sqrt{\log m}\) also available. More precisely, if \(F_z(R)\) denotes the oriented \(z\)-port cell amplitude and \(P_z(s)=(1-s)^z-(-s)^z\), the limit at residue \(-h\bmod4\) is
+\[
+ [v^h]\int_0^1
+   \exp\left(\sum_{z=2}^{5}\frac{F_z(R)}z P_z(s)\,t^zv^{z-2}\right)ds .
+\]
+This follows by dominance of small cycle excess and the factorial bound at large ranks. The same calculation with cell volumes describes the absolute ensemble. BGS-TRACE-658 studies the first Poisson onset of triple cycles in a larger \emph{positive} fugacity regime, not the signed series at unit weight. The different all-turn response of BGS-TRACE-654 belongs to the central \emph{changing} weak-kick limit; its two complete-band sign thresholds cannot be substituted into the literal fixed-coupling series.
+
+\paragraph{Exact identifiability versus useful estimates.}
+Full algebraic rank of the unweighted intensities at \(N-1\) successive clocks (BGS-TRACE-661) does not give numerical stability or the sizes of those traces. BGS-TRACE-666 adds one algebraic packet and recovers a generic projective spectrum under its independence hypotheses, with a separate native ordered-ratio version. The dimension-five ambiguity in the strict band alone is an actual inverse-data limitation, rather than a conclusion about universality. On the other hand, the flat-channel determinant argument with independent full uniform Weyl marks (BGS-TRACE-659) is an actual marked contraction but has introduced an ensemble; it cannot be folded into the exact unmarked rank theorem. The translated chord-sector contraction (BGS-TRACE-662), fixed-alignment matching with all within-date multisets (BGS-TRACE-665), and the prescribed colored block tests (BGS-TRACE-667) use native phases, but each bounds a specified class. The exponentially large compensating pieces inside a single equal-site-occupation class in BGS-TRACE-668 illustrate the loss from estimating either piece alone.
+
+\subsection{Different exact readings of the same plateau}
+The seven-power finite evidence is not an asymptotic prediction. The literal canonical band is below \(5/3\) for the stated last level in BGS-TRACE-672, with the wider finite estimate \(V_N<2\) for \(3\le n\le61\) in BGS-TRACE-712. Positive tent and squared-tent observables, and selected disjoint windows, can have opposite signs of their finite CUE discrepancies (BGS-TRACE-673). The bare-period average of the kick has protected directions (BGS-TRACE-674--676), but ordered chronology lifts these protections; BGS-TRACE-677 gives a fixed norm separation from the physical commutant. The normalized overlap transport gives a different asymptotic when \(|\tau_N|N^{3/2}\sqrt{\log N}\to0\) (BGS-TRACE-712). It is not obtained by interchanging two limits at \(\tau=10^{-80}\).
+
+At fixed coupling one can recover the single trace from adjacent Weyl fields (BGS-TRACE-671), or use the split-line Fej\'er representation of the signed canonical band (BGS-TRACE-684). The same-orbit baseline \(4\) and CUE plateau \(8/3\) leave a negative signed target. The lower of two per-clock real quadrature eigenvalues contributes \(-2+o(1)\); the larger is \(V_N-2+o(1)\) (BGS-TRACE-687). The smaller eigenvector can depend on the clock, so this is not evaluation of one fixed common quadrature. Moreover the adjacent insertion changes which exact terms carry the ramp: same-orbit rotation correlations are summable and the leading lower-order canonical contribution is \((8/3)c/N\), \(c=1.600577642299\ldots\) (BGS-TRACE-690, BGS-TRACE-692, BGS-TRACE-693). A once-counted translated family of distinct primitive labels contributes \(8\gamma\) for fixed \(\gamma<1/2\) in the admissible range (BGS-TRACE-695). The full Dirichlet operator and its complementary rank-one correction in BGS-TRACE-696 explain the operator geometry of this transfer. These are reorganization identities, not additional disjoint copies of a positive \(4\).
+
+Exact endpoint support indicators and midpoint phases can be tested without linearizing the complete kick. The signed degree-zero contributions of BGS-TRACE-699--702 use the uniform physical kick crossover at fixed odd-prime support, not an absolute deck estimate. Balanced deck terms before signing can have order-\(N\) canonical absolute mass (BGS-TRACE-698). Exact Möbius endpoint extraction gives selected opposite terms, for example the negative extensive two-date star and its true higher-support counterpart at the specified seven-power interior scalar return (BGS-TRACE-703--706). The growing signed activation marginal has a two-circle inactivity coefficient oscillating at the physical kick phase; this does not assert independence of all physical supports (BGS-TRACE-707--708).
+For fixed smooth physical endpoint observables there is a complementary marked Gram minus an explicit rank-one mean correction:
+\[
+ {\cal C}_N(f,g)
+   = {\cal G}_N(f,g)-8\gamma
+       \Bigl(\int f\,dx\Bigr)\overline{\Bigl(\int g\,dx\Bigr)}
+       +O(1/\log N)
+\]
+in the tested fixed finite matrix of observables, with the shared normalization of the endpoint theorem (BGS-TRACE-709--711). The Gram is a genuine marked physical trace Gram, not a phase-averaged one. The special constant component is not bounded by the positive nonconstant Gram directions. The separated windows and adaptive Planck tubes of BGS-TRACE-713--718 use this distinction: the mask can isolate the same unknown \(V_N-8\gamma\), or imply a necessary negative component \emph{under} a putative CUE limit; direct signed tube cancellation by itself does not prove that limit.
+
+The comparison counterexamples have a precisely limited role. Order \(1/N\) error of individual signed Weyl echoes can still move a leading plateau in a nonnative comparison (BGS-TRACE-679). Root phases modified independently at different clocks can match centered packet data and retune their scalar (BGS-TRACE-685), but the exact complete centered-clock Gram for one shared unitary imposes consistency (BGS-TRACE-689--690). Likewise short closed and rank-one-compressed trace data plus the determinant can be preserved by commuting comparison spectra one mean spacing away (BGS-TRACE-721--722). None is the original operator, and none shows that the original unmarked limit differs from CUE. Instead these computations identify a genuine missing cross-clock signed input.
+
+\subsection{Critical-root tests and the monitored position channel}
+The rank-one open compression test (BGS-TRACE-719) gives a sufficient trace-power estimate on a microscopic Abel radius. The equivalence in BGS-TRACE-720 is between a small open budget, small stationary unit-count defect, and a random-origin unit lattice with the requisite square uniform integrability. This is a clock characterization, not itself the Sine\(_2\) process. The dimension-uniform finite shell inequality of BGS-TRACE-723 is also only sufficient. At all 59 physically certified seven-power deficits that particular test fails quantitatively (BGS-TRACE-724). The logarithmic-ceiling inverse tests locate crowding and a thin critical-root shell when \(V_N\) is of order \(N/\log N\) (BGS-TRACE-725--727), not when the unmarked moment is already of order one.
+
+Actual short inserts do retain useful, stronger geometric constraints. Exact first/last return factorizations and rank-sensitive affine kernel norms support cyclic deletion of the higher-rank logarithmic path windows (BGS-TRACE-732--734). Rank three has a separate explicit cyclic insertion with at most six active dates; short return overlaps and hard Weyl charge screens do not bound that insertion at the whole Heisenberg band (BGS-TRACE-735--739). Likewise the monitored first-return stability estimates for weak Jacobi layers (BGS-TRACE-755, BGS-TRACE-761), and deletion of a superlinear-rank cone at the \emph{rooted} no-meeting channel (BGS-TRACE-762), do not control arbitrary visits to that cone in the entire chronology.
+
+On the exact coordinate histories, the hole determinant makes an anchored exact match of length at least three equivalent in the signed band to a fully aligned match (BGS-TRACE-759). The uncounted match lengths \(0,1,2\) still carry \(V_N-4+o(1)\) at that anchoring. Separately, the Poisson law for the number of aligned contacts of a true coordinate rotation (BGS-TRACE-798) gives a no-meeting rotation contribution \(0.89158400329798\ldots\) to the canonical statistic and strictly negative meeting nonrotations for its two specified tests. Neither result identifies coordinate cycles with geometric primitive orbits; the distinct no-meeting signed term is open. The complete one-step relative-channel norm limit (BGS-TRACE-763), physical position anti-sparsity for every quasimode (BGS-TRACE-760), and operator-norm frame orthogonality to shrinking adjoint spectral arcs (BGS-TRACE-750) are meaningful finite- or short-time controls. They do not prove an estimate for the arbitrary \(m\)-step non-scalar high channel.
+
+\paragraph{Why raw absolute bounds do not close the gap.}
+The corrected analytic lift preserves the physical periodic trace to the stated error, and fixed Weyl insertions can be transported within it (BGS-TRACE-765--766). Fixed smooth Ward localization for crossed chords (BGS-TRACE-767) is not uniform for hard shrinking cells. The three-port reconnection calculations illustrate this distinction on the actual geometric pairs: BGS-TRACE-768 gives a negative arithmetic-progression family, BGS-TRACE-769 splits a growing box into opposite gates, and BGS-TRACE-770--773 construct intrinsic smooth invariant weights with vanishing signed band but large absolute mass. Hard aperture oscillations, rounded wall phases, and an exact order-one thin-shell difference require separate arguments (BGS-TRACE-774--777). For example the last shell uses a relative radius increment \(\alpha/(N\log K)\) at its stated \(K\) and has a strictly sign-sensitive cosine factor; it does not determine either hard exterior separately. The smooth odd-level action filter (BGS-TRACE-778, BGS-TRACE-784) introduces dimension averaging rather than resolving the fixed odd level. The exact negative short-imbalance family and its compensating gates (BGS-TRACE-791) and the controlled virtual or permuted tracks (BGS-TRACE-792--794) are different once-counted masks. Their signed evaluations are not independent terms to be added across overlapping masks.
+
+The sign problem would be settled by appropriate \emph{new physical estimates} of some already identified scalars. For example BGS-TRACE-795 gives \(V_N\le1152D_N/N\) for the nonnegative clock discriminant deficit \(D_N\); BGS-TRACE-796 supplies a distinct angular gap-variance identity and an anchored upper bound valid even with multiplicities. Neither physical quantity reaches its sufficient threshold from the available bound. In particular removing a rank-\(o(N^2)\) correction does not make the short native no-meeting block close in operator norm to the bare comparison (BGS-TRACE-797). This separates failure of a replacement technique from failure of the fixed-map conjecture.
+
+\section{Coherent return clocks, overlap geometry, and the signed remainder}
+\label{sec:bgs-late-return-overlap}
+
+\subsection{The physical time variable is not the number of ports}
+Split the position basis into the hidden stripes \(Q=Q_0+Q_3+Q_5\) (or the reflected choice \(Q_1+Q_3+Q_6\)) and \(P=I-Q\). Its port dimension is \(d=\operatorname{rank}P\sim(4/7)N\). For the uncut literal operator write \(K_Q=QU_NQ|_Q\) and
+\[
+ \Phi(w)=wPU_NP+w^2PU_NQ(I-w K_Q)^{-1}QU_NP
+        =\sum_{j\ge1}w^j A_j .
+\]
+Here \(j\) is the original \emph{physical duration} of a flight. A product with \(k\) returns sums the hidden histories coherently within each \(A_j\), and the coefficient \([w^m]\) fixes its original clock. This is distinct from the rank-\(N\) synchronous site-contact response in the adjoint operator. The foundational Schur calculation (BGS-TRACE-849) uses port centers \((j-3)/7\), the same partition as TRACE-799 after relabeling its centers \(j/7\). It proves the angular intensity gap, the \(4+O(N^{-1/2})\) diagonal in canonical time and \(o(1)\) for the complete reverse-coordinate class. Its aperture transfer for the total is not an identification of all path masks for the cut and uncut maps. The pointwise rotation theorem in BGS-TRACE-852 is directly for the uncut return: the true rotation sum equals \(m\), up to exponential error, at every Heisenberg clock.
+
+For a marked trace, analytic differentiation replaces the coefficient of a rooted port word \(C\) by
+\[
+ b_{C,m}(A)=\left.
+   \partial_s [w^m]\prod_{i\bmod k}
+          \Phi_{e^{isA}U_N}(w)_{C_i,C_{i+1}}\right|_{s=0}.
+\]
+When \(A=I\) this is \(im\) times the unmarked coefficient. Exact trace-log rooting supplies \(1/k\) for each trace factor. The diagonal multiplies the squared coefficient by the number of distinct rotations of \(C\), not automatically \(k\). Congruence extraction preserves the distinction between the physical clock and the number of ports. For the resonant cross-residue observable, the Schur same-rotation term has canonical limit \((4/5)(1722/1723)\), while the exact spectral same-index term is \(4592/8615=(8/15)(1722/1723)\). Their difference \(2296/8615\) determines the \emph{difference} of the complementary signed sums in those two decompositions, not either signed remainder.
+
+Retuning terminal abstract properties cannot replace the physical clock. The angular ensemble of BGS-TRACE-850 bounds a full fixed-port-occupation energy even though its positive equal-edge sector is exponential. Its fixed microscopic count moments are for a partial-port phase ensemble; they must not be presented as moments of the literal zero-character spectrum. BGS-TRACE-851 gives a lower of order \(N^2/h\) for a radial off-chord feedback energy after deleting or altering \(h=o(N)\) rows, even after the stated stationary subtraction. A distant quadratic coefficient reproduces the full canonical energy minus the reference, not the higher alternating feedback. The unitary realization after removing the subprincipal scalar (BGS-TRACE-847) is also only an order-one comparison \emph{conditional} on its uniform-integrability criterion. BGS-TRACE-848 finds related large opposite marked linear responses; it does not uniformly remove that scalar from the unmarked energy.
+
+\subsection{Equal-length, asynchronous and multiple-lag edits}
+For two rooted words, minimize their Hamming distance over cyclic lags before counting the pair. The sign of a union is not obtained by summing the separately aligned signs; the required overlap correction is itself signed. BGS-TRACE-853 is a growing \(N/(\log(2N))^{20}\)-scale coherent near-match theorem. BGS-TRACE-855 introduces a defect variable \(u\) on the off-diagonal paired subspace and uses the Schur logarithm of \((P_\Delta+uQ_\Delta)Y\), with \(Y=\Phi_{\theta+\sigma}\otimes\bar\Phi_{\theta}\) and \(P_\Delta\) the diagonal projector. Separating the scalar identity direction leaves a strictly contractive complementary compression. For the remaining scalar logarithm the resolvent has real part at least \(1/2\); a second scalar Schur step and quantitative delay averaging then control the low-fugacity coefficients. The angular Fourier kernel enforces the \emph{common} physical duration, rather than a formal equal-degree assumption. An interior clock radius \(e^{-c/N}\) permits marks on disks of radius \(c'/N\) with both factors contractive; the two Cauchy costs are cancelled by the \(N^{-2}\) in the marked statistic.
+
+The base proof's simple double-alignment bound applies below \(B/k<1/3\). The registered \(B/k<1/2\) range on fixed macroscopic bands uses the separate maintained return-intensity and replica-overlap proof: a sharper two-step contraction and finite-order grouped signed intersections are essential. This extension retains arbitrary complex norm-bounded marks only on the exact equal-occupation sector; the unmarked results are on each occupation sector separately. The all-\(k\) theorem is up to \(cN/\log N\), not a fixed fractional threshold down to the shortest port counts. BGS-TRACE-854 and BGS-TRACE-858 deal separately with any \emph{fixed} total number of asynchronous deletions and use exact local corrections to count the maximal cyclic common subsequence once. Their mark scope is identity or fixed literal torsion echoes, not all bounded mark matrices.
+
+At exact half mismatch, two lag tests can share many constraints. BGS-TRACE-856 gives the contrasting strict and dressed balanced sectors: the strict two-pairing loop has a nonzero limiting occupation law above half, while admitting collision states cancels that signed balanced component. A no-collision reduction is therefore not a change of negligible absolute mass. BGS-TRACE-859 treats all equality partitions for each fixed order of the lag difference at exact half (or the stated logarithmic slack), including the exact rooted normalization. Its growing-order extension is not general; BGS-TRACE-861 covers pure S/C row schedules by coherent all-flight pivot fibres, BGS-TRACE-862 covers the full nearest two-lag chart, and BGS-TRACE-863, BGS-TRACE-865 cover the stated static domains. Whether order, gcd, and exterior geometry meet their hypotheses must be checked before combining these bounds.
+
+\paragraph{A separated width-one estimate, BGS-TRACE-868.}
+There is a genuinely dynamic case not included in the static domains. Fix a lag \(\ell\) and \(h=\gcd(k,\ell)\). In an ordinary monochrome region of the functional chart \(y_t=x_{t+\ell\omega_t}\) retain the exact test \(x_t\ne x_{t+\ell}\). At a protected isolated flip, the removed coordinate is summed with both actual veto labels \(u,v\) in place:
+\[
+ \Big[(A^2)_{xy}-A_{xu}A_{uy}-A_{xv}A_{vy}
+                   +\mathbf1_{u=v}A_{xu}A_{uy}\Big]
+           \bar B_{xu}\bar B_{uy},\qquad A=\Phi_+,\ B=\Phi_- .
+\]
+The last term prevents double deletion at order two. At equal angles the primary sum vanishes by actual unitarity, after summing the free ordinary cap; the opposite veto costs a Bessel bound rather than a second scalar cancellation. If \(s=|\sigma|\) is the physical angle difference, \(R=C\log d\), the resulting relative multiplier is
+\(O(s/d+R/d^{3/2})\) in the matched realization. For disjoint width-one strings, clean ordinary collars give small off-diagonal cap entries on each side. A dirty cap must have a witness among its \(O(R)\) incident tested edges. An inclusion-minimal witness cover is a forest because a whole tested cycle can lose one edge without changing which vertices are witnessed. This permits \(O(R/d)\) per witness while respecting dependent equalities. The exponential series over disjoint starts, weighted by the physical angular kernel \(O(N/(1+N^2s^2))\), gives a relative bound \(O(\operatorname{polylog}(d)/d)\) at a fixed qualified lag when joined to an already controlled exterior. The collars must be disjoint after the tested translations as well as physically, and no exterior mask may depend on the summed labels. The resulting qualified-lag sum is not an unrestricted sum over \(\Theta(k)\) lags.
+
+\paragraph{Why no single scalar state handles all contacts.}
+The large-gcd functional result (BGS-TRACE-872) and the generic short-nonresonant lag result (BGS-TRACE-874) use exact translated vetoes and provide different allowed lag sets. Separated null and double contacts as well as guarded null runs, mixed packets, nearest translated stacks and guarded connected patches treat further nonfunctional configurations (BGS-TRACE-875, BGS-TRACE-877, BGS-TRACE-881, BGS-TRACE-887, BGS-TRACE-895). The hard half quotas and the required minimum double counts are part of those theorems; no theorem closes an arbitrary connected one-double patch or exported exterior label. A particularly direct obstruction is BGS-TRACE-890. At equal angles write \(V=\operatorname{Ad}_{\Phi}\), \(M=P_\Delta V P_\Delta\), \(T=P_\Delta VQ_\Delta\). Then
+\[
+ TT^*=I_{P_\Delta}-MM^*,\qquad
+ T^*T=I_{Q_\Delta}-(Q_\Delta VQ_\Delta)^*(Q_\Delta VQ_\Delta).
+\]
+The uniform direction is killed, but if the ordinary centered rail has gap \(\kappa<1\), all \(d-1\) centered singular values at the seam are at least \(\sqrt{1-\kappa^2}\). Gluing two such seams directly cannot multiply their isolated scalar Ward gains. A genuine ordinary rail of length \(L\) gives the separate \(\kappa^L\) estimate. In addition, the chronological two-quota Boolean indicator has an identity submatrix of rank \((d-3)^{k/6}\) in the specified construction. This is a representation-rank obstruction across one cut, not a lower bound for the complete signed contraction or for every ordering of an algorithm.
+
+The explicit negative duration-resolved contact comparisons (BGS-TRACE-864, BGS-TRACE-869, BGS-TRACE-871) use particular bivariate or broad positive clock tests and once-counted rotation subtraction. The no-meeting Abel lower (BGS-TRACE-870) and the signed microscopic contact Gram with positive joint clock tests (BGS-TRACE-867) do not provide the sign at the canonical tent. Coarea transports finite-neighbour gap averages between the phase-averaged physical and return-angle families (BGS-TRACE-873), rather than at one fixed phase. The third-clock split--join identity (BGS-TRACE-876) concerns the early marked third moment, not the unmarked third joint trace. It is the growing residual signed class, not an unverified passage between these weights or clock variables, that remains.
+
+
+
+% Monograph insert continuation, snapshot d40316b8. Append after bgs-editorial-late-03.tex.
+\section{True periodic shadows and exact winding-colour components}
+\label{sec:bgs-late-colour}
+
+\subsection{Which localized coefficients have been identified?}
+The all-dates corrected Ward localization, BGS-TRACE-878--879, tests the actual derivatives of the finite-strength actions, including their integer aliases. Arbitrary-order discrete integration by parts removes the high-gradient union to superpolynomial accuracy. It does not say that the surviving local branches are a compatible orbit on the base. In the exact fourfold cover of BGS-TRACE-880, one-branch localization includes the momentum seam and gives shrinking tubes about genuine relative periodic points; projection gives true base periodic orbits. The exact twisted-root count in BGS-TRACE-882 uses the alias lattice and global action contraction. Its paucity of raw coordinate rotations in any lift is a counting statement, not a division of the physical signed trace by existence of a lift.
+
+The unrestricted exact deck grouping in BGS-TRACE-885 identifies its winding coefficients with the known physical periodic-root coefficients. This identification is for the unrestricted grouping; it does not identify their individual tube-cut weights. Nearby branch data admit exponential clustering of inverse-action Hessians (BGS-TRACE-883): distinct physical orbits can have nearly identical local covariance blocks. For changes supported in \(c\) disjoint intervals, a buffer and the Schur formula give an exterior inverse-Hessian difference of rank at most \(2c\) up to exponentially small buffer error (BGS-TRACE-886). This is a geometric Green-rank statement, not a quantum transfer rank or an independent phase claim. Exact four-corner action tests can retain a genuine mixed phase (BGS-TRACE-884); the reversible square-move regrouping of BGS-TRACE-888 and the engineered Gibbs cancellation of BGS-TRACE-889 produce useful chartwise relative gains. Their masks and pressure costs do not disappear when one returns to the complete canonical complement. In particular a matrix of nearby Green blocks is not a complete list of nearly identical phases.
+
+\subsection{The complete natural smooth marked contribution}
+Let \(I\) be a contiguous observed interval of a rooted period-\(m\) orbit, with free gap \(g=m-|I|\). Use the normalized positive Gaussian product \(D(x,y)\) on that interval with \(D(x,x)=1\) and \(0\le D\le1\), evaluated on true periodic orbits, not coordinate loops. The all-dates test has just the diagonal limit (BGS-TRACE-892); at subcritical gap, an open alias count gives the appropriate absolute upper estimate and signed diagonal law (BGS-TRACE-893). The open-splice entropy in BGS-TRACE-891 explains why an estimate of absolute mass alone is not uniform far beyond that gap.
+
+At the actual critical gap \(g=(\log N)/\log\lambda+O(1)\), BGS-TRACE-896 still proves that the \emph{whole} signed off-diagonal part of the one-origin mark is \(o(1)\). This strengthens the single homoclinic impulse theorem (BGS-TRACE-894) in a substantive way. Gaussian strength splitting removes profiles failing near-Planck closeness in absolute weight. Uniform hyperbolic propagation extends a good run in both directions, reducing the remaining unknown alias packet to length \(O(\varepsilon\log N)\) for a fixed sufficiently small \(\varepsilon>0\). Integer deformations of its short tridiagonal recurrence do not alter the winding class. After reducing the digits, there are only \(\exp(O(\varepsilon\log N))\) possible winding differences to consider, independent of the source root. On each nontrivial class a fixed displacement permutes all bare roots; there is no conditional selection of a favourable source subset. The exact winding-corrected action ratios telescope in chronologically changed frames. A bounded-span packet has nonzero integer degree and a longer packet has the expanding directional derivative supplied by its final active digit. Nonstationarity after transfer to weighted physical area bounds the signed class. The quantitative margin beats both the packet count and the moving Gaussian variation. The result is a signed sum at critical gap, not just an application of an absolute entropy bound.
+
+To count all relative origins once in a soft union, define
+\[
+\begin{aligned}
+ D_j(x,y)&=D(x,F^j y),\\
+ H_0(x,y)&=1-\prod_{j\bmod m}(1-D_j(x,y)),\\
+ W_s(x,y)&=\tfrac12\bigl(H_0(x,y)+H_0(y,x)\bigr).
+\end{aligned}
+\]
+Cyclic rerooting preserves the coefficient, including its winding phase, so the signed sum for one \(D_j\) is \(1+o(1)\). The replacement of the sum by the union uses
+\[
+ 0\le\sum_jD_j-H_0\le\sum_{j<k}D_jD_k
+\]
+on the original pair set, before applying the phases. For two central hits the two signed-displacement labels \(v_j,v_k\) require
+\((L^{k-j}-I)L^j H^{-1}y=v_k-v_j\). Its rooted fibre has at most
+\(|\operatorname{Fix}L^{\gcd(m,k-j)}|\ll\lambda^{m/2}\) elements. This count, the polynomial displacement census and the actual root modulus bound make the absolute double-hit error exponentially small; noncentral hits already have small Gaussian tails. Thus the exact \(W_s\) has canonical value \(4\) and its true distinct-orbit contribution tends to zero (BGS-TRACE-897). Same-orbit rotations have \(W_s=1\) \emph{exactly}. The position-only mark on true orbits has the same value by the additional quarter-momentum avoidance argument (BGS-TRACE-898). That argument is needed because small position separation alone does not imply small momentum separation globally.
+
+These are not merely approximate ramp identities: \(W_s+(1-W_s)=1\) pointwise in the periodic-root formula, and the second term is exact. If \(V_N\to8/3\), this complement must tend to \(-4/3\). Equality of two marked canonical limits does not identify their weights or their complements term-by-term. At the different coupling \(\tau=0\) the same marked value \(4\) coexists on the \(41\)-tower with a total \(157511996/7245215\) and complement \(128531136/7245215\) (BGS-TRACE-899). That exact bare contrast is a diagnostic of the missing native phases, not an extrapolation from zero to fixed nonzero coupling.
+
+\subsection{Exact four-colour and four-fibre defect}
+For the bare label \(z=H^{-1}x\), define its true colour by
+\[
+ c(x)=(L^m-I)\widetilde z\bmod2\in G=(\mathbb Z/2\mathbb Z)^2.
+\]
+It is independent of the lift and invariant under cyclic rerooting, since \(L\equiv I\bmod2\). The unnormalized Walsh matrix has entries \(\chi_\xi(a)=(-1)^{\xi\cdot a}\). With common comb phase aligned, the four actual compatible boundary traces satisfy
+\[
+ T_\xi(m)=\operatorname{Tr}U_\xi^m
+          =\sum_x\chi_\xi(c(x))\beta_x,\qquad
+ V_\xi=N^{-2}\sum_m w(m/N)|T_\xi(m)|^2 .
+\]
+Thus the full difference-colour-\(k\) contribution at one clock is exactly
+\(\frac14\sum_\xi \chi_\xi(k)|T_\xi(m)|^2\). This is Walsh inversion of the \emph{fixed four physical fibres}, not an ensemble of arbitrary twists.
+
+\begin{theorem}[Four colours of the complement, BGS-TRACE-910]
+For either natural phase-space or position-only mark, the canonical marked difference-colour subtotal is \(4\,\mathbf1_{k=0}+o(1)\). In particular the combined nonzero-colour complement is
+\[
+ V_0-\frac{V_0+V_1+V_2+V_3}{4}+o(1),
+\]
+where the subscripts label characters, not time offsets. With \(\mathsf H=(\chi_\xi(a)/2)_{\xi,a}\), and
+\(\mathsf G_{\xi\eta}=N^{-2}\sum_m w(m/N)\overline{T_\xi(m)}T_\eta(m)\), the full ordered source/target-colour matrix of the complement is
+\[
+ \tfrac14\mathsf H^\ast\mathsf G\mathsf H-I_4+o(1).
+\]
+\end{theorem}
+\begin{proof}[Proof mechanism]
+For the finite packet census of the critical theorem the colour difference is constant within each displacement class. All absolute far and double-hit errors survive multiplication by its indicator; the one-origin nonzero classes still cancel. The stronger source-colour statement fixes \(a\) as well as \(b-a\). Insert a nontrivial source character and use the exact fixed index-two cover associated to it. A base periodic root with even character has two periodic lifts and the other roots have none. The source-character periodic test is the cover sum minus the base sum. Both leading pressure-zero integrals are the same normalized area integral of the lifted test; the Hölder error retains a uniform exponential margin after the finite packet census. This proves cancellation for the nonzero displacement classes at each ordered colour, while the diagonal mass is equidistributed with quarter weights. After the clock sum, the marked colour Gram is \(I_4\), and the corresponding unnormalized fibre Gram is \(4I_4\). This normalization is necessary for the exact complementary identity.
+\end{proof}
+The difference-colour identity persists after the named saturated sparse-carry and low-template removals and the smaller dressed-torsion deletion, but the finer sixteen-block formula is not inferred after an extra signed source-colour restriction. The sparse/template bounds sum already signed full classes; the dressed-torsion bound is termwise absolute. In particular one may not multiply a signed saturated exclusion by an arbitrary inside-class selector. BGS-TRACE-902 and BGS-TRACE-908 show that both positive and negative large relink pieces remain in a dense nonradical region under the proved exclusions. The previously certified compensations likewise survive the two natural marking boundaries (BGS-TRACE-903). Bounds on the selected opposite families do not imply the sign or size of the new full residual, even after concentration of the positive carry counts. BGS-TRACE-911 proves literal finite nonzero and transcendental rational fibre contrasts, with three finite signs. It does not give a lower size or a limiting real sign. The exposed-frequency estimate of BGS-TRACE-913 removes the small edge mass from a different analytic comparison, not the central four-fibre scalar.
+
+\subsection{A separate raw-coordinate union}
+In the raw position path expansion, use a product of positional Gaussian
+factors,
+\[
+  \exp\bigl(-aN\,\mathrm{dist}(q_x,q_y)^2\bigr),
+\]
+now evaluated on exact coordinate words and their relative time offsets. BGS-TRACE-900 derives a sublinear relaxation of the native unweighted Gaussian position channel using actual branch cancellation and the soft aperture. BGS-TRACE-901 proves the signed union, \(m+o(1)\) per canonical clock, by suppressing the low-order products with several origins and bounding high Boolean terms using edge-disjoint forests and coherent unused arcs. The same canonical value \(4\) persists when the free gap is as large as the stated \(m\log\log N/(12\log N)\) (BGS-TRACE-905), and even on an observed interval of only \(\lfloor N^{0.99}\rfloor\) dates (BGS-TRACE-906). The latter is not obtained by extending the near-full-gap estimate: the many high products need a different dense-bin estimate.
+
+The total raw trace is identical to the total true orbital trace, and the two marked values agree in the band, so the \emph{aggregated} complementary values agree up to \(o(1)\) by subtraction. This does not transfer a bound on a partial family or resolve phase cancellation. The raw complement is rigorously localized near true periodic cover tubes at \(N^{-1/2}(\log N)^2\) aperture for the long mark (BGS-TRACE-904), and at \(N^{-0.45}\) for the short mark (BGS-TRACE-909). The amplitude identification in BGS-TRACE-885 was for unrestricted sectors; it does not convert these localized raw tube amplitudes into individual orbital amplitudes. Finally, the sparse random momentum-kick determinant of BGS-TRACE-907 is a barrier for positive zero-atom extraction through singular values, not an estimate of these deterministic signed complements.
+
+\subsection{Ground-channel removal without an absolute-pressure loss}
+For either natural true-orbit mark the \emph{specific} canonical complement admits an additional simplification (BGS-TRACE-935). Write the exact rooted coefficient as \(\beta_x=\alpha_x+\epsilon_x\), where \(\alpha_x\) keeps the true action, signed winding and actual complex Gaussian ground cocycle. The maintained Gaussian estimates yield on compact positive macroscopic clock bands
+\[
+ \sum_x|\epsilon_x|\le2(0.421)^m,\qquad
+ |\epsilon_x|\le C(0.174/0.9998)^m|\alpha_x|.
+\]
+For the unmarked part use exact factorization \(\sum_x\beta_x=\operatorname{Tr}U_N^m\) and its finite unitary bound \(N\); for each individual colour, use the four-fibre formula and the same bound. It would be invalid simply to bound the one-transverse-factor term by the full absolute pressure. For the marked part the absolute weight is polynomial by the natural critical observation estimate and the sum over origins. The relative bound on \(\epsilon_x\) therefore gives an exponentially small error there as well. Subtracting these two estimates in the specified order proves ground-channel reduction separately in all sixteen ordered colour blocks. The actual surviving ground phase has not been linearized, and the same argument does not give a termwise or aggregate replacement for an arbitrary extra hard survivor mask.
+
+\section{Dense true itineraries and a different quantum majority mark}
+\label{sec:bgs-late-dense}
+
+\subsection{From exact relinking geometry to a one-cycle signed selector}
+Typical geometric Hall covers in the natural exterior are not just permutations of an already matched pair. BGS-TRACE-914 gives true covers by two short lengths, with an exact quotient of matching descriptions and an entropy constraint. BGS-TRACE-916 constructs disjoint cubes of \emph{different rooted periodic itineraries} having the selected Hall histogram. Their signed masses are exponentially smaller than their own absolute reservoir, as are the extensive diagonal cubes of BGS-TRACE-917. An actual winding pilot extends the selected construction to all ordered colours (BGS-TRACE-919), while BGS-TRACE-920 obtains high positive-law geometric coverage without assuming a favourable phase. For repeated exact boundary types, there remains a free terminal coordinate; conditional phase variation and exact normalization after freezing bits give the relative gain in BGS-TRACE-921. Joint conditional laws must retain that terminal interval, not freeze both charts and continue to assume phase randomness. The hereditary permanent and core-conditioned squared-permanent arguments of BGS-TRACE-924 improve the signed multiset exchange but still measure relative gain at the protected entropy scale.
+
+There is an exact outer routing identity that organizes which entropy is available. Retain protected bilateral boundary words \(W_i\), complete donor records \(W_i C_i W_{i+1}\) and the root/exterior. Treat every donor as a labeled directed edge; adjoin a distinguished dummy edge from the terminal boundary word to the initial one. Then the labeled rooted itinerary count is
+\[
+ L=\tau_z\prod_v(d_v-1)! ,
+\]
+where \(\tau_z\) counts the oriented last-exit arborescences toward the terminal vertex \(z\) and \(d_v\) are the augmented outdegrees. Indeed the last exit from each nonroot must form such a tree, and conversely these exits plus the ordered outgoing queues give one circuit starting with the dummy edge. If \(n_{ab}\) counts edge types and \(n_{abc}\) counts complete repeated core types, the number of outer vertex itineraries is \(L/\prod n_{ab}!\), and the genuine inner multiplicity per outer itinerary is
+\(\prod n_{ab}!/\prod n_{abc}!\). Their product counts distinct symbolic \emph{words}. The finite-to-one physical coding requires its separate boundary correction; it does not turn a routing label into a new physical root automatically.
+
+The empirical entropy at each layer must be truncated at the sample-size ceiling. For \(p\asymp N/\log N\) protected slots, an individual word with information asymptotic to \(s\log N\) contributes empirical entropy asymptotic to \(\min(s,1)\log N\), not \(s\log N\) without restriction. This follows by controlling typical atom sizes above and collision probability below, and using separated relative Gibbs word comparisons for the actual orbit records. For the protected lengths \(2K\sim B\log_\lambda N\), \(\ell\sim T_0\log_\lambda N\), the three raw exponents are
+\[
+ B h_\mu/\log\lambda,\qquad
+ 2B h_\mu/\log\lambda,\qquad
+ (T_0+B)h_\mu/\log\lambda.
+\]
+Differences of their truncated values split the outer and inner gains exactly. At \(T_0=0.7,B=0.44\), using \(h_\mu\) close to \(\log\lambda\), the two gains are approximately \(0.44\) and \(0.12\), not \(0.44\) and \(0.26\). Rerouting within a common lifted vertex chart preserves the mod-two physical winding by zero short seam circulation and \(L\equiv I\bmod2\). It does not in general preserve the full integer winding, whose terms carry time-dependent powers of \(L\), or the finest position histogram.
+
+For a local transition matrix \(K_{ef}\) on incoming/outgoing donor labels and \(Z=\operatorname{diag}(z_e)\), the exact signed selector of BGS-TRACE-926 is the square-free coefficient
+\[
+ [\prod_e z_e]\bigl(-\log\det(I-ZK)\bigr).
+\]
+Expanding in traces shows why it selects precisely one cycle: all labels appear once, and the \(1/q\) cancels the \(q\) cyclic starts of that cycle, with no others surviving. Cauchy on the vertex-scaled polytorus bounds signed local products by powers of local matrix norms. When some transitions are fixed, forbidden premature cycles are removed and their remaining directed chains contract to one edge each; this retains the correct touched row/column charges. Thus this determinant is an exact selector for genuine ordered-word sums. It is not initially an identity for the full coupled physical phase.
+
+BGS-TRACE-929 repairs one part of that defect on validated padded charts. The coupled \emph{unstable phase} enters a derivative-split fibre transfer, with a triangular component, finite-rank terms and a Hilbert--Schmidt Volterra remainder, not necessarily trace class. Products containing at least two Hilbert--Schmidt factors are trace class. The finite-rank linear term and the \(\det_2\) selector can treat cycles containing the required number of Volterra factors; the omitted one-Volterra cycles are directly bounded, rather than cyclically permuted as if individually trace class. Stable past and the literal complex scalar still require separate control. BGS-TRACE-930 handles the full W6 weight in the finer protected degree regime. Short-memory interaction factors depend on actual successor and predecessor chains, not arbitrary independently chosen phases. Exposing a new edge conditional on the old assignments pays a single local degree charge; already-known edges and legitimate repeated returns through a fixed circuit are not paid again. Fine-degree control and the physical local phase matrix estimate yield relative exponential savings on the appropriate whole Euler classes; weighted typical vertices, not all atypical boundary types, supply the operator-norm gain. Geometric boundary saturation of a large class requires its own exponential margin. Neither the finest Hall histogram nor the sharp natural mask is automatically invariant under the entire rerouting class, and the saved exponent has not beaten the full exterior pressure.
+
+\subsection{One-step relative bases and fixed rooted alignment}
+Several genuine finite-torus identities run parallel to this orbit construction. The Bott winding parity and near-clock eigenvalues are for the three \emph{relative one-step} operators (BGS-TRACE-925), not for their individual compatible fibre spectra. Their literal block-flat transitions and the obstruction for primitive integer forward chains (BGS-TRACE-927--928) must not be extrapolated to arbitrary modular chains or to products of Heisenberg length. The centered relative-basis Markov gap is an actual fixed-basis result (BGS-TRACE-931); fixed-root Hamming masks there have signed exponential suppression for a growing fraction of differences, up to \(0.4975\) in BGS-TRACE-932, and up to \(0.88\) after finite-power mixing in BGS-TRACE-933. Summable classical kernels and actual operator-norm fixed-iterate comparison then give the signed suppression for \emph{every fixed positive density of contacts} at one rooted alignment, apart from the complete matching term (BGS-TRACE-936). Time is fixed before \(N\) in that mixing step; no long-time Egorov is needed. Sparse contacts are a separate issue. The exact rooted shell \(O(1)\) bound and unit singular values of the genuine no-contact compression (BGS-TRACE-934) do not prove its long scalar trace, and the delay comparison used there is nonnative.
+
+\begin{theorem}[All relative majority matches, BGS-TRACE-937]
+In each literal relative clock basis take either of the two compared physical steps. In the exact coordinate-path expansion, count a pair if some relative cyclic origin matches a fixed fraction \(\eta>1/2\) of its coordinates, counting every pair once. This marked canonical score is \(4+o(1)\), and its genuine nonrotation part is \(o(1)\).
+\end{theorem}
+\begin{proof}[Proof mechanism]
+At one relative origin, the fixed-root density estimate gives \(1+o(1)\) from full alignment and suppresses the rest. The two-lag equality graph has alternating cycles of length \(2q\), where \(q\) is the order of the lag difference. Degree-two graph counting and native flatness make the overlap absolutely negligible if \(\eta(2-1/q)>1\). This handles all differences for \(\eta>2/3\), but not the needed range near half. For any fixed \(\eta>1/2\) the remaining low-order lags are grouped into cosets of a fixed finite subgroup. Within a coset one expands each threshold exactly into equality-only binomial markers before folding into a fixed number of strands. There are a positive number of grouped dates where three strand labels must agree, since two prescribed matchings of density \(\eta\) cannot be disjoint at every date. A later prescribed equality touching one of the three within a bounded gap yields a local norm bound \(O(N^{-1/2})\) by finite-step physical flatness and orthogonality in the untouched strand. Disjoint blocks give exponential-in-\(m\log N\) signed suppression, which absorbs the exponential sieve costs. This proof retains actual rotation roots and all overlapping lag terms. It first fails at \(\eta=1/2\), where separate partners can avoid a three-fold class.
+\end{proof}
+This majority mark belongs to the exact paths in the relative clock bases. Its equality in canonical value to the natural W6 mark does not identify the two mask operators or imply that bounds on either unmatched support transfer to the other. The full few-match signed remainder, and hence the original value \(8/3\) and the all-order microscopic trace criterion, are left open.

@@ -1,7 +1,7 @@
 {
   "schema": "bgs-wave2-manuscript-mapping-v1",
   "section": "manuscript/unified_sections/reviewed_phase_signed_trace.tex",
-  "section_sha256": "1b368e8185b2018ead66f1da3f4d8b7cd2f7fbbb160bac5ac75e78bef911415c",
+  "section_sha256": "71e6fa540dccbff522f1790b9dafa9204146d1f4afce0d35e26ce00db9b5c9d0",
   "authoritative_wrappers": {
     "literature/wave2_phase_orbit_source_qualification_20261007.md": "d3405ef234bd147816e88771ccd89266014cee1900c47106b06c0585959380e6",
     "mathematics/fixed-map/actual_one_pinch_disappearance.md": "d47d19e0ec663c10c07191c3077ffc2ea26ed357449502556383c4cfedf50c7d",
@@ -13,5 +13,10 @@
   "scope": "Explicit current-section self-review against unchanged authoritative wrappers and scope exclusions. The earlier section digest remains recorded; the earlier TeX bytes were not located for a byte-level diff. Current section does not strengthen the named source claims. Full manuscript build is recorded separately; no formal certification.",
   "previous_section_sha256": "5a4d17a68cdcddfde644aee79b70cc905b76938bfbfc7f41110b688f26419ff4",
   "reviewed_on": "2026-10-22",
-  "review": "record/audits/repository_recheck_20261022/report.md"
+  "review": "record/audits/repository_recheck_20261022/report.md",
+  "editorial_rebinding": {
+    "from_sha256": "1b368e8185b2018ead66f1da3f4d8b7cd2f7fbbb160bac5ac75e78bef911415c",
+    "date": "2026-12-20",
+    "scope": "Byte-level comparison to the previously reviewed section: only the stale source path was replaced by a link to the maintained checkpoint. No theorem, proof, wrapper binding, or scope exclusion has changed."
+  }
 }

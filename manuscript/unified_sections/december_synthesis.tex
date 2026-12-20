@@ -1,0 +1,294 @@
+\section*{Synthesis of the fixed-strength continuation}
+\phantomsection\addcontentsline{toc}{section}{Synthesis of the fixed-strength continuation}
+\label{sec:december-current-synthesis}
+
+The continuation after the November consolidation added several different
+types of information: finite certificates for the literal model, analytic
+control of selected signed classes, and comparisons between exact
+organizations of the same trace. They answer different questions. This
+section records how these pieces fit together and locates the remaining
+obligation. It does not replace the earlier statements, which retain their
+own sharp ranges and hypotheses. Appendix~C provides a registered scope
+and an authoritative proof locator for each entry, including subsidiary
+results not repeated here.
+
+\subsection*{One propagator, two targets, and a useful exact normalization}
+
+Throughout this section, the unchanged propagator is the one in
+\eqref{eq:frozen-target-introduction}; in particular $\tau=10^{-80}$ is
+a fixed number as $N$ increases. A quantity proved at the single dimension
+$41^{33}$, or along a family with $\tau$ depending on $N$, is not a fixed-strength
+limit. Neither a phase-averaged ensemble nor a compatible-fibre average is
+the prescribed zero-character spectrum.
+
+For $\operatorname{tr}_N=N^{-1}\operatorname{Tr}$, the band used to test the
+pair form factor is
+\[
+  w(t)=(4-16|t-3/2|)_+^2,\qquad
+  V_N=\sum_{m\ge 1} w(m/N)\,|\operatorname{tr}_N U_N^m|^2 .
+\]
+Its support lies strictly above $1$. Thus the CUE comparison
+$\mathbb E|\operatorname{Tr}U^m|^2=\min(m,N)$ gives the band value
+$\int w=8/3$. A contribution of signed unnormalized mass $m+o(1)$ at
+each of these clocks instead gives $\int t w(t)\,dt=4$. These two
+integrals are different: the tent is symmetric about $3/2$, and the
+second integral is $3/2$ times the first. Consequently a proof of the
+$+4$ component does not get the sign of the saturation correction for
+free. The remaining sector must give $-4/3$ if the CUE pair value is
+correct. In turn, the pair value is only one test of the microscopic problem.
+The maintained sufficient route to the full local process requires
+higher signed joint traces and local tightness (BGS-TRACE-005 and BGS-BGS-001).
+
+At the literal dimension $N=41^{33}$, the full finite four-clock
+calculation (BGS-TRACE-834) gives $V_N>2.86946>8/3$. This is a
+finite inequality for the original zero-character matrix, not a
+large-$N$ counterexample to convergence. In that certificate the
+four clock times are $jT$, $j=11,12,13,14$, where $T=5N/41$.
+The first-return estimate in BGS-TRACE-832 concerns $T$ rather than
+these four late times. One should not infer from it a uniform
+lower bound on a late return, nor infer from the four-clock certificate
+an infinite subsequence with a fixed discrepancy.
+
+\subsection*{What the signed Gaussian frame keeps exactly}
+
+Write $T_N=\operatorname{Ad} U_N$ on the $N^2$-dimensional Hilbert
+space of matrices. If $B$ is an exact Parseval analysis map for the
+two-shore torus Gaussian frame, then $B^*B=I$, and
+\[
+   (BT_NB^*)^m=BT_N^mB^*,\qquad
+   \operatorname{Tr}[(BT_NB^*)^m]
+      =\operatorname{Tr}_{\mathrm{End}}T_N^m
+      =|\operatorname{Tr}U_N^m|^2.
+\]
+The first identity is the reason to do signed operator gluing rather
+than to bound the absolute weights of all good paths. For the actual
+kick and cat step, the Gaussian estimate permits deletion of nontracking
+frame links in operator norm, with arbitrary prescribed inverse-polynomial
+precision over a polynomial number of steps. For a chosen log-Planck
+tracking radius the constant is chosen for the required error power; it
+is not a claim that one fixed radius works for every inverse power.
+Periodic tracking records admit actual periodic shadows. This last
+classical statement does not replace a finite quantum path weight by a
+stationary-phase coefficient.
+
+The distinction between two sorts of cuts is essential
+(BGS-TRACE-958). A smooth Weyl chord tag decomposes into simultaneous
+Weyl translations, with a rapidly decaying Fourier tail at the working
+scale. A sharp cut can instead couple two separated physical center
+sets at its boundary. Thus the representation does not establish that
+an arbitrary sharply filtered lifted Weyl sum is equal to a similarly
+named frame mark. Averaged seam avoidance yields a growing collection
+of clean checkpoints chosen sufficiently slowly; it does not supply
+a norm estimate at every seam on every Heisenberg-time path.
+
+\subsection*{The relative-origin union and the actual winding comparison}
+
+A relative-origin close mark asks one tracked shore to remain close to
+a cyclic shift of the other for the observed arc. In BGS-TRACE-959 a
+single such mark has signed trace $1+O(N^{-D})$, for any fixed desired
+power with the stated choices. The low-chord compression leaves the
+scalar identity direction; the remaining directions are contracted
+over the long closely paired interval. Two different relative origins
+of a full-clock close record force its actual periodic shadow to have
+a proper period of length at most $m/2$. More generally a logarithmic
+unobserved gap costs only a polynomial number of displacement choices.
+These are counting statements on real periodic shadows, not assumptions
+that separate clock observables are independent.
+
+The absolute double-hit control also needs a weight estimate. In an
+adapted Gaussian metric the integrated one-shore overlap has bare row
+mass $\sqrt{12}$, and the cyclic change to residual coordinates supplies
+the factor from the hyperbolic derivative. Combining the two shore
+weights with the proper-period count leaves the exponential base
+$12/(7+5\sqrt{2})<1$ at the bare matrix, with a strict margin at the
+literal small fixed perturbation. Inclusion--exclusion can therefore
+be used for this union: the difference between the Boolean union and
+the sum of single marks is dominated by the absolute double-hit
+sum. This proves the frame-defined encounter value $+4$ in the band.
+There is no corresponding absolute estimate of the full
+off-orbit sum.
+
+The frame organization and the W6 winding organization can also be
+compared at the amplitude level without an unproved
+term-by-term identification (BGS-TRACE-960). In every compatible
+Bloch fibre the Gaussian-comb trace has the same physical phase
+convention. The one-link deck characters multiply to the character of
+the full winding, because the fibre character is transported by the
+linear map at each step. The approximation is uniform over compatible
+characters before any summation over characters takes place.
+Normalized character Parseval gives an $\ell^2$ error for amplitudes
+grouped by the physical periodic shadows. It does not give a
+small unweighted $\ell^1$ error over roots.
+
+A useful consequence is transfer for a mask with a polynomial
+operator-norm bound, not for an arbitrary dense mask. For the
+natural phase-space close weights, expansivity bounds the number
+of periodic partners once the exceptional dates and their cell
+labels have been specified. The Gaussian factor at every such
+exceptional date supplies exponential suppression. This gives
+polynomial row and column sums for that particular deterministic
+mask, allowing the uniform Fourier comparison to be used. The
+hard close frame mask and this Gaussian mask need not coincide
+record by record; their signed marked and complementary
+organizations must be compared only with these restrictions.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  dbox/.style={draw,rounded corners,text width=5.0cm,align=center,inner sep=6pt,font=\small},
+  darrow/.style={-{Latex[length=2.2mm]},thin}
+]
+\node[dbox] (root) at (0,0) {One prescribed physical propagator\\ $U_N$ at fixed $\tau$};
+\node[dbox] (frame) at (-3.65,-1.7)
+  {Tracking Gaussian frame\\ signed relative-origin encounter union};
+\node[dbox] (winding) at (3.65,-1.7)
+  {Compatible-fibre winding readout\\ signed natural phase-space mask};
+\node[dbox] (known) at (0,-3.45)
+  {Controlled marked component\\ canonical value $4$};
+\node[dbox] (open) at (0,-4.95)
+  {Unresolved signed complement\\ needs $-4/3$ for the CUE band value $8/3$};
+\draw[darrow] (root.south west) -- (frame.north);
+\draw[darrow] (root.south east) -- (winding.north);
+\draw[<->,thin] (frame.east) -- node[above,align=center,font=\scriptsize]{root-amplitude\\ comparison} (winding.west);
+\draw[darrow] (frame.south) -- (known.north west);
+\draw[darrow] (winding.south) -- (known.north east);
+\draw[dashed,darrow] (known) -- (open);
+\end{tikzpicture}
+\caption{The two organizations of the fixed-map trace and the unresolved
+band correction. This is a dependency schematic, not simulation data or
+a termwise equivalence of the two marks.}
+\label{fig:december-frame-winding-map}
+\end{figure}
+
+\subsection*{When several long paired intervals are prescribed}
+
+A long close paired block acts, with its raw-frame endpoints still
+present, as the rank-one projector onto the framed identity vector
+to the stated precision. When the marked arcs are disjoint on each
+shore, retaining both physical evolutions in the gaps gives a signed
+formula rather than a count of encounter pictures (BGS-TRACE-961).
+Let $q$ denote the number of paired arcs. Their two successor
+permutations are $\sigma_x,\sigma_y$, and the gap lengths after
+arc $i$ are $a_i,b_i$. For a cycle $C$ of
+$\pi=\sigma_x\sigma_y^{-1}$ put
+\[
+ d_C=\sum_{i:\,\sigma_y(i)\in C}(a_i-b_i).
+\]
+With $c(\pi)$ the number of cycles, the leading trace is
+\[
+ N^{c(\pi)-q}\prod_{C\in\mathrm{Cyc}(\pi)}
+       \operatorname{tr}_N U_N^{d_C}.
+\]
+The factors $N^{-1}$ are the two scalar ends of each normalized
+identity projector. Summing the shared outgoing indices first
+leaves one actual unitary power for each link of $\pi$. Closing
+those links into cycles supplies the displayed traces. Negative
+exponents are actual unitary inverse powers; replacing them by
+unsigned quantities changes the calculation. For two disjoint
+paired arcs the value is a squared normalized trace. For three
+arcs with opposite cyclic orders the single cycle has total clock
+zero, so the leading coefficient is $N^{-2}$.
+
+An isolated additional adjacent non-close requirement is a
+difference of two prescribed patterns. If an end is extended by a
+date, the two affected signed clock increments cancel on the same
+cycle. Hence this finite difference deletes the leading term when
+disjointness and positive gaps are preserved. The calculation does
+not extend by counting alone to arbitrary overlapping patterns.
+
+There is also a controlled collision calculation for two arcs sharing
+one endpoint or a short logarithmic overlap on only one shore
+(BGS-TRACE-963). The shared endpoint is one actual frame index, not
+an independent copy or a fourth moment. On a short overlap the
+unshared long portions leave two Gaussian vacua, and the middle
+piece is treated as one exact three-shore transfer. With the broad
+close radius and the finer tracking radius, the vacuum buffers force
+the extra close tests throughout that short middle piece. Requiring
+a non-close adjacent date instead removes the leading term. With $b_1$ the first positive gap on the opposite shore and $r$
+the number of shared links, the leading close-only value is
+$|\operatorname{tr}_N U_N^{b_1+r}|^2$. Both opposite-shore gaps are
+positive and the trimmed nonshared portions remain long. The
+particular adjacent non-close tests are the entrance of the second
+arc and the exit of the first. Overlaps on both shores and arbitrary
+long overlapping systems remain separate problems.
+
+\subsection*{Local phases explain why a thin trajectory filter fails}
+
+The exact mesh expression for one Weyl-transfer entry takes the
+difference of two actual mixed eikonals, with their midpoint and deck
+terms retained. On a regular local branch its derivatives in the
+input and output chord coordinates are the input physical midpoint
+and minus the output midpoint. For two successive local branches
+the intermediate derivative is therefore the actual center mismatch
+modulo the phase-space lattice (BGS-TRACE-955). Raw coherent lifts
+cancel the intermediate deck scalars, but they do not erase this
+derivative. A fixed chart with a mismatch bounded away from integers
+therefore has rapid signed cancellation by discrete summation by parts.
+This is a fixed-chart statement, not an operator bound on arbitrary
+entry masks.
+
+At an actual tracked chart the situation is different
+(BGS-TRACE-956). If $P_1,P_2$ are the two single-branch chord
+Jacobians and $P_{12}$ the composed one, the intermediate Hessian has
+determinant $\det P_{12}/(\det P_1\det P_2)$. There is an explicit
+native chart with two genuine large wraps and a positive,
+nondegenerate intermediate Hessian. Its local signed composition
+has a nonzero leading term of order $(N\tau)^{-1}$, in the range
+$N\tau\gg1$. A neighborhood at the scale $\sqrt{\tau/N}$ in the
+normalized intermediate chord already has a contribution of that
+same order. A filter only accepting deviations of order
+$N^{-1+\eta}$, $\eta<1/2$, misses this annulus, even for the full
+discrete existential two-step tracking test at suitable regular
+outer data. One cannot certify the leading coefficient of this composed branch by
+selecting only that thin intermediate Weyl chord window. Nor does local
+nondegeneracy provide a uniform Hessian estimate for all branches
+at Heisenberg time.
+
+The corresponding classical source for longer blocks is explicit
+(BGS-TRACE-957). For physical starting points $x,y$ put
+$M_x=DF^t(x)$ and $M_y=DF^t(y)$. In dimension two,
+\[
+  \det(M_y-M_x)=2-\operatorname{tr}(M_x^{-1}M_y).
+\]
+After extracting the actual unstable dilations, the leading
+normalized term is $-U_tS_0$, the negative product of the outgoing
+unstable and incoming stable angle determinants, with an exponentially
+small remainder. A native pair of fixed
+points is one-step singular yet regular for every integer $t\ge2$,
+with growth governed by the two actual dilations. Nonatomic
+direction distributions imply regularity for product-area-typical
+pairs. These are assertions about area sampling of classical
+endpoints, not uniform bounds on the Weyl grid, a prescribed
+low chord, or the quantum trace.
+
+\subsection*{What remains after the proved removals}
+
+There are two genuinely different forms of sparse removal.
+BGS-TRACE-953 removes a signed subtotal of clipped lifted
+histories: surviving prescribed blocks must contain sufficiently
+many distinct large wrapped jumps. BGS-TRACE-954 handles a
+different, discretely defined center-graph class, using exact
+reachable state sets rather than counting a compatible witness
+multiple times. These statements restrict specified classes, not
+individual absolute amplitudes of everything retained.
+
+By contrast, BGS-TRACE-962 first sums all inner Weyl labels of a
+short logarithmic block. High packet moments and classical angular
+regularity imply small normalized Frobenius mass on any prescribed
+outer endpoint mask retaining a fixed polynomially small fraction
+of matrix entries. A trace against any unmasked remaining unitary
+clock is small for this one block. The ordinary operator norm can
+remain near one if a low-chord column is kept, so the theorem
+does not control an individual Weyl echo. There is also no
+automatic summability over a whole clock band or over many
+interacting masked blocks.
+
+The outstanding comparison is still the signed sum of the
+remaining dense original histories. A proof must sum actual
+phase neighborhoods before assessing the cancellation, account
+for singular or overlapping configurations, and return a bound
+in the fixed-strength, fixed-fibre normalization. The local
+stationary calculation explains why overly narrow masks fail;
+the encounter contractions compute some of the configurations
+that survive wider masks. Neither supplies the missing $-4/3$
+or the full hierarchy by itself.

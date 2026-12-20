@@ -75,7 +75,12 @@ Both functions are continuous, nonnegative and even. For example,
 $\sum_{a,j}|\xi(v_a)|\lambda^j|\widehat g(A^jv_a)|
 \le\|\xi\|M_1(g)$; the stable estimate is analogous.
 
-\begin{theorem}[Two-variable tail symbol]\label{thm:two-variable-tail}
+The following tail-symbol and full-lattice Riesz conclusions (BGS-RES-014)
+are conditional on the four-atom gap argument below, which has not been
+independently verified. The norm bound for the synthesis operator above
+does not rely on that argument.
+
+\begin{theorem}[Two-variable tail symbol under gap splitting]\label{thm:two-variable-tail}
 With $T$ denoting the Toeplitz operator on positive lag indices,
 \[
  G_g(\omega)=T(F_g(\omega,\cdot))+K_g(\omega),\qquad
@@ -155,7 +160,7 @@ convergence of the symbols on the two-torus. Compact operators are
 norm-closed, proving the assertion and continuity of the remainder.
 \end{proof}
 
-\begin{theorem}[Full Riesz criterion]\label{thm:full-riesz}
+\begin{theorem}[Full Riesz criterion under gap splitting]\label{thm:full-riesz}
 There are $R$ and $c>0$ such that every finite array supported on $r>R$ obeys
 \begin{align*}
  c\sum_{r,l}|x_{r,l}|^2
@@ -176,6 +181,11 @@ edge. Finally apply Parseval to the simultaneous-translation variable.
 If the edge is zero, localization near the minimizing $\omega$ by a long
 trigonometric polynomial rules out a positive uniform lower bound.
 \end{proof}
+
+The following consequences for the full lattice remain conditional on
+the same argument. They do not follow from the separately proved
+open-dense positivity of $\Gamma_A$ (BGS-RES-020), which concerns a less
+restrictive spectral criterion.
 
 For every real inversion-even background, a sine quadrature gives
 \[

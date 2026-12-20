@@ -55,6 +55,31 @@ for \(m=3,\dots,7\), and \(B_m^{\mathrm{sym}}<2m\) for every odd \(m\) (even \(m
 Separation of multisets by \(\{1,\dots,m\}\) is Newton's identities (BGS-TRACE-156); multiset \(\Rightarrow\) dihedral class is a
 computer check for \(m\le7\).
 
+\paragraph{Orbit deficit and finite collisions.}
+Write \(\Gamma\) for the time-dihedral symmetry group and
+\(D_{\rm eff}\) for the size of the support of the Gauss weights. The exact
+formula \(B_m^{\rm sym}=D_{\rm eff}^{-1}
+\sum_{\xi\ {\rm supported}}|\Gamma\xi|\) makes the odd-time deficit
+(BGS-TRACE-154) a counting result. At odd \(m\), \(D_{\rm eff}\) is
+an odd square. Time reversal acts on this support as an involution and
+has a fixed point, whose orbit has size at most \(m\). Thus
+\(2m-B_m^{\rm sym}\ge m/D_{\rm eff}\). The same counting logic gives
+strictness when \(2m\nmid D_{\rm eff}\): otherwise, if every orbit
+had size \(2m\), the support size would be divisible by \(2m\).
+This does not settle the remaining even times.
+
+The finite separation checks (BGS-TRACE-153, verification pending)
+distinguish the class map from its single-mode projection. The modes
+\(\{1,2\}\) separate the supported dihedral classes for \(3\le m\le7\).
+For mode \(1\) alone, \(m=3,5,7\) separate on the support, while
+\(m=4,6\) have a single collision group each, containing two and
+twenty-six dihedral classes respectively. All are half-turn invariant,
+so the mode \(1\) sum vanishes. These collisions are necessary, not
+sufficient, for residue dependence in the strong-kick limit: the
+\(m=4\) limit for mode \(1\) is residue independent, while the
+\(m=6\) limit has two residue values. These are finite checks in the
+iterated regime where the dimension goes to infinity first.
+
 \paragraph{The \(1/N\) coefficient (BGS-TRACE-157 proved, 158 conditional, 159 open).} The dihedral-diagonal part of \(c_1\)
 vanishes and \(c_1\) is odd under \(N\mapsto-N\bmod g'_m\), so it is not \(-2m^2\) uniformly in \(N\). For the G ensemble with
 separating \(\mathcal K\), \(|c_1|\le C_m\eta^4e^{-a_{\min}^2\eta^2\delta^2/4}\to0\). For uniform phases \(c_1\) grows numerically.
@@ -63,3 +88,21 @@ separating \(\mathcal K\), \(|c_1|\le C_m\eta^4e^{-a_{\min}^2\eta^2\delta^2/4}\t
 \(|\mathbb E|\operatorname{Tr}U^m|^2-E_{\mathrm{LineC}}(p,m)|\le p^me^{-\eta^2a^2p/4}\) (G) and \(\le p^me^{-\beta\eta^2a^2p}\) (J0); with
 BGS-TRACE-146 (\(p>4^m\)) this gives \(2m-2m^2/p+O_m(p^{-3/2})\) for \(m\ge5\). The intermediate band and the crossover
 scaling in \(R=\pi\eta(\sum k^2a_k^2)^{1/2}/p\) are open (sketch and conjecture with Monte Carlo diagnostics).
+
+For the proportional band \(K=\kappa p\), \(0<\kappa<1/2\),
+the full-band argument would require a lower bound of order
+\(p^\gamma\) on
+\[
+  \min_{\substack{\Delta\ne0,\ \sum_x\Delta(x)=0\\
+                  \|\Delta\|_1\le 2m}}
+       \sum_{k\le K}|\widehat\Delta(k)|^2
+\]
+over admissible integer occupation differences. That bound is not
+established here (BGS-TRACE-161). The separate fixed-\(R\) conjecture
+(BGS-TRACE-162) asks for a limit \(2m+F_m(R)\), with \(F_m(R)\to0\)
+as \(R\to\infty\). The scale comes from the Gaussian pair weight,
+whereas the reported collapse compares uniform-phase simulations
+at \(p=211\) and \(401\); the \(p=101\) data do not collapse with them.
+The apparent threshold near \(R=1.6\) is the quoted Monte Carlo
+resolution, not a sharp transition or a rate sufficient to recover
+the \(1/p\) correction.

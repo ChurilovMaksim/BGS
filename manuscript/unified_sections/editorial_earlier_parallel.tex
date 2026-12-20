@@ -1,0 +1,315 @@
+% Reader-facing supplement; do not regenerate TeX-canonical chapters.
+\section{Complementary results from earlier and parallel branches}
+\label{sec:editorial-companion-earlier-branches}
+
+The statements below concern distinct mathematical objects: a rational
+additive energy, a finite-field certificate, a comparison for abstract
+spectra, and exact coordinate ranks of the original propagator. None
+supplies microscopic universality for the fixed map.
+
+\subsection{The complete rational Fibonacci--Lucas energy}
+\label{sec:editorial-fibonacci-ratio-energy}
+The Fibonacci resultant in the arithmetic chapter exhibits special
+characteristics. Its rational model has a separate law
+(\texttt{BGS-CAYLEY-011}). Write \(F_j,L_j\) for the Fibonacci and
+Lucas sequences, \(x_j=L_j/F_j\) for \(j\ge1\), and set
+\(S_n=\{\pm x_1,\ldots,\pm x_n\}\) and
+\(r_n(d)=\#\{(u,v)\in S_n^2:u-v=d\}\).
+\begin{theorem}[Fibonacci--Lucas ratio energy]
+For every \(n\ge3\),
+\[
+ \sum_{d\ne0}r_n(d)^2=2n(4n-3)+32 .
+\]
+The only positive differences at which distinct forced orbits merge are
+\(1,2,4\), with multiplicities \(4,3,3\) respectively.
+\end{theorem}
+\begin{proof}
+The addition and product formulas give
+\[
+ x_i+x_j=\frac{2F_{i+j}}{F_iF_j},\qquad
+ |x_i-x_j|=\frac{2F_{|i-j|}}{F_iF_j},\qquad
+ 5F_iF_j=L_{i+j}-(-1)^i L_{j-i}\quad(i\le j).
+\]
+Use the primitive-divisor theorem for \(F_m\), \(m>12\), in the form
+of \cite[Theorem~3]{Yabuta2001}. In an equality of absolute differences
+whose larger rightmost index exceeds \(12\), primitivity at that index
+forces the two rightmost indices to agree. For a common \(a>12\),
+\(F_{a-b}/F_b\) decreases strictly as \(b\) increases, so the pairs agree.
+For two sums the same argument forces the large index sums to agree.
+The product identity then determines the unordered pair: its sign
+fixes the parity of the smaller index, and the Lucas numbers are
+distinct on the nonnegative indices.
+
+Each \(x_j\) lies in \([1,3]\), with each endpoint attained once. A sum
+equals an absolute difference only at \(2=x_1+x_1=x_2-x_1\).
+Exact rational enumeration of the remaining indices \(1,\ldots,12\)
+gives \(x_3-x_1=x_2-x_3=1\) and \(x_1+x_2=2x_3=4\).
+For \(M=2n\), the difference-preserving involution
+\((u,v)\mapsto(-v,-u)\) has \(M\) fixed antipodal pairs and pairs the
+remaining \(M(M-2)\) nonzero-difference pairs. Its baseline is
+\(M(2M-3)\). At each of \(\pm1\), two size-two orbits merge, adding
+\(8\); at each of \(\pm2,\pm4\), a singleton merges with a size-two
+orbit, adding \(4\). The excess is therefore \(32\).
+\end{proof}
+The unbounded step uses the cited primitive-divisor theorem. The Lean file
+\path{formalization/Bgs/FibonacciRatioSmall.lean} checks only the bounded
+residue by native evaluation, including energy \(1112\) at \(n=12\).
+The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/cayley-arithmetic/fibonacci_ratio_energy_proof.md}{maintained proof and exact replay pointers}
+do not identify this rational set with a Cayley set in arbitrary characteristic.
+
+\subsection{A finite torus certificate}
+\label{sec:editorial-p199-torus}
+Over \(\mathbf F_{199}\), the matrix
+\(A^\top=\bigl(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\bigr)\)
+preserves \(Q(a,b)=a^2-ab-b^2\) and generates a cyclic action of order
+\(11\). Each nonzero level has \(198\) points in \(18\) free orbits,
+and the zero cone has \(396\) nonzero points. In the recorded
+multiplicative parametrization \(139\) has order \(11\), its inverse is
+\(63\), and the half-index trace \(139^5+139^6\) equals \(123\) modulo \(199\).
+The two branch scales satisfy
+\[
+     123^2=76^2=5,\qquad 123\cdot76=-5\quad\text{in }\mathbf F_{199}.
+\]
+These are the fixed finite propositions of \texttt{BGS-FM-037}, certified by
+\path{formalization/Bgs/TorusLevelSets.lean} and
+\path{formalization/Bgs/TorusScaleLaw.lean}. They establish neither a
+general branch-scale law nor the historically motivating analytic Weil
+intertwining. The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/foundations/earlier_foundations.md}{foundations audit}
+distinguishes separately retained finite regressions from non-promoted
+experiments.
+
+\subsection{Why divergent Abel energy does not bound a fixed time window}
+\label{sec:editorial-abel-window}
+For \(D\) eigenphases \(x_j\in\mathbb R/\mathbb Z\), let
+\[
+ {\cal A}_D(s)=D^{-2}\sum_{m\ge1}e^{-2sm/D}
+       \left|\sum_j e^{2\pi i m x_j}\right|^2,\qquad s>0.
+\]
+If at most \(K\) arcs of radius \(\eta<1/2\) cover the phases, put
+\(J=\max(1,\lceil2D\eta\rceil)\). The positive Poisson-kernel bound
+(\texttt{BGS-TRACE-006}) is
+\[
+ {\cal A}_D(s)\ge
+ \frac{1}{2KJ}\frac{\sinh(2s/D)}
+                   {\cosh(2s/D)-\cos(2\pi/D)}-\frac12 .
+\]
+Partition the assigned phases into at most \(KJ\) subarcs of length at
+most \(D^{-1}\). The number of ordered within-subarc pairs is at least
+\(D^2/(KJ)\) by Cauchy--Schwarz. Keeping those pairs in
+\(1+2{\cal A}_D(s)\) proves the estimate. Thus \(K/D\to0\) and
+\(K\eta\to0\) imply divergence for every fixed \(s\).
+
+There is no implication for a fixed positive time window. Set
+\(D=Kn\) and choose the distinct phases
+\[
+ x_{j,r}=\frac jK-\eta+\frac{2\eta r}{n-1},\qquad
+ 0\le j<K,\quad 0\le r<n,\quad 0<\eta<\frac1{2K}.
+\]
+If \(K,n\to\infty\), \(K\eta\to0\), and \(D\eta^2\to\infty\), the
+macroscopic phase law is Haar and the unfolded nearest-neighbour gaps
+converge weakly to a point mass at zero. Nevertheless, the trace is
+zero unless \(K\mid m\). At multiples of \(K\), geometric summation
+with \(b=2\eta/(n-1)\) gives modulus
+\(K|\sin(\pi m n b)/\sin(\pi m b)|\). Uniformly for \(AD\le m\le BD\)
+with fixed \(0<A<B\), one has \(0<mb\le1/2\) for all large \(D\).
+The normalized squared trace is at most \((16A^2D\eta^2)^{-1}\).
+One may take \(n=K^5,\ \eta=K^{-2}\).
+The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/trace-bridge/clustered_abel_window_boundary.md}{proof and boundary record}
+also explains the separate compensated Pell application. These comparison
+spectra are not realized by the original fixed-strength propagator.
+
+\subsection{Coordinate visibility on the seven-divisible branch}
+\label{sec:editorial-seven-linear-ranks}
+The seven-block decomposition of the kick does not imply a coordinate
+decomposition for its product with the metaplectic map. The original
+zero-character propagator \(U_N(t)=e^{it A_N}M_N\) satisfies the
+following exact result (\texttt{BGS-FM-038}).
+\begin{theorem}[Linear-rank exterior and coordinate visibility]
+There are \(\gamma>0\) and \(N_0\) such that, for odd \(N\ge N_0\)
+with \(7\mid N\) and \(5\nmid N\), the following hold at every nonzero
+algebraic \(t\in\mathbb C\), with \(r=\lfloor\gamma N\rfloor\).
+\begin{enumerate}
+\item All physical minors of \(U_N(t)^m\) of orders \(1,\ldots,r\)
+are nonzero for every integer \(|m|\ge2\).
+\item For every coordinate site \(x\), the \(r\) vectors
+\(U_N(t)^{m_j}e_x\) are independent at any \(r\) distinct integer
+clocks \(m_j\). For real \(t\), every nonzero power has at least \(r\)
+distinct eigenvalues.
+\item The site diagonals of \(U_N(t)^m\), \(0\le m<N\), span a space
+of dimension at least \(r\). Site-diagonal restriction on the commutant
+therefore has rank at least \(r\), and at least \(r-1\) on the traceless
+commutant.
+\end{enumerate}
+\end{theorem}
+A strict comparison of the native Jacobi row-sum symbols separates one
+outer path. Disjoint constant test vectors on fixed-length subintervals
+place linearly many simple edge eigenvalues there by min--max.
+The positive-bond Jacobi additive compounds supply nonvanishing
+coordinate wedges, and a depth gauge at a Gaussian prime over \(5\)
+makes the relevant endpoint Fourier minor a Vandermonde unit.
+Reversing the orientation exchanges the two primes. On imaginary time
+these flags make the first admissible exterior coefficient nonzero,
+separate the leading exponential scales, and control the generalized
+Vandermonde for the coordinate Krylov vectors. The leading
+site-diagonal flag projections give the independent rank-\(r\) family.
+In each case the final finite function is an exponential polynomial
+with algebraic frequencies and coefficients. Lindemann--Weierstrass
+applies after grouping equal frequencies.
+
+The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/physical_native_seven_path_exterior_visibility.md}{maintained proof}
+states separately a one-step minor assertion when the row set lies in one
+path; it does not assert nonvanishing for all one-step minors. The
+real-phase eigenvalue count uses unitarity, and is not asserted at complex
+time. These results apply to the fixed value \(t=N10^{-80}\), but do not
+supply quantitative minor bounds, ordered gap control or signed
+cancellation at Heisenberg times.
+
+\subsection{Later arithmetic constraints on the conditional gas route}
+\label{sec:editorial-line-n-span-and-arithmetic}
+The conditional gas theorem concerns the \(k_1\) cosine family in
+Section~\ref{sec:lines-I-N-setting}. Later advances in its inputs do
+not prove aggregate cross-class cancellation.
+
+Put \(\epsilon=1+\sqrt2\), \(\lambda=\epsilon^2\),
+and \({\cal O}=\mathbb Z[\sqrt2]\). For nonzero \(\alpha\in{\cal O}\),
+form the balanced digits by rounding the expanding embedding of
+\((\sqrt2/4)\alpha\epsilon^k\) to \(n_k\) and taking
+\(E_k=n_k-2n_{k-1}-n_{k-2}\). The width from the first to the last
+nonzero digit, with internal zeros retained, obeys
+\[
+ \log_\epsilon\!\bigl(|\operatorname{Nm}\alpha|/2\bigr)+1
+ <\operatorname{span}(\alpha)
+ <\log_\epsilon\!\bigl(|\operatorname{Nm}\alpha|/2\bigr)+3,
+ \qquad E_k\in\{-1,0,1\}.
+\]
+This is the span theorem (\texttt{BGS-TRACE-337}--\texttt{339}).
+The expanding embedding and the negative of its conjugate differ by an
+integer. Either annihilates the digit recurrence while the three
+arguments lie strictly inside the rounding window; their endpoint
+crossings give the two logarithmic bounds. In the exceptional
+\(\sqrt2\) class the word has span \(2\). The near-endpoint witnesses
+are finite and do not establish best possible constants.
+The consequent shorter activities change bounds only under the
+specified budgets; the background-interplay factorization and its
+adjusted rate (\texttt{BGS-TRACE-340}, \texttt{341}) stay conditional.
+
+If \(p\) is odd prime and \(q\mid h_p\) is prime, then
+\(q\equiv1\pmod{2p}\) and \(q\equiv\pm1\pmod8\).
+Writing \(\epsilon^p=h_p+b_p\sqrt2\), the norm equation gives
+\(2b_p^2\equiv1\pmod q\); hence \(2\) splits modulo \(q\) and
+the reduction of \(\epsilon^2\) has exact order \(p\).
+Distinct odd primes give coprime \(h_p\).
+If \(p\equiv3\pmod4\) and \(2p+1\) is prime, \(2p+1\) is the smallest
+prime factor of \(h_p\); this yields no density theorem.
+Pairing inverse roots of unity also gives, for odd \(n\),
+\[
+ h_n=\prod_{j=1}^{(n-1)/2}(6-2\cos(2\pi j/n)).
+\]
+These are \texttt{BGS-TRACE-348}--\texttt{351}; arithmetic of the
+indices alone does not close H5 or establish squarefreeness.
+
+For H6, \texttt{BGS-TRACE-343} gives explicit thresholds for the stated
+\(8V\) and \(8E\) families, conditional on squarefree \(h_p\), inherited
+inputs and the given torus normalization; it does not close H6.
+For H7\(^{*}\), \texttt{BGS-TRACE-344} and \texttt{345} identify
+included conductors of the required order. The crossings of
+\texttt{BGS-TRACE-346} concern a finite vertex section, so they rule
+out a proposed finite-section certification of a per-orbit criterion,
+not the aggregate hypothesis (\texttt{BGS-TRACE-347}). The two-sign
+norm separation, polymer-gap bound, and Binet generator are distinct
+proved results (\texttt{BGS-TRACE-352}--\texttt{354}). The cross-line
+sufficiency comparison \texttt{BGS-TRACE-355} pays the corrected
+exponent \(0.058\) in its idealized budget and remains conditional.
+None refutes \(R'\) or changes the original microscopic target.
+
+\noindent Maintained sources:
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/lineN_span_theorem.md}{balanced span and gas crossover};
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/computations/verification/h6_p0/REPORT_P4_v2.md}{H6 thresholds};
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/computations/verification/h7_scope/REPORT_H7_SCOPE.md}{H7 scope};
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/computations/verification/h5_ceiling/REPORT_H5_CEILING.md}{Pell factor structure};
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/computations/verification/lemma_s/REPORT_LEMMA_S.md}{cross lines and polymer gaps}.
+
+
+\section{Parity, return scales, and spectral tests at finite dimension}
+\label{sec:editorial-parity-and-voids}
+The following companion material has explicit proof notes and finite replay
+paths in the mathematical corpus. It is not a relabelling of a registered
+fixed-strength limit: the parity convention, choice of observable, and
+whether the coupling changes with dimension must all be specified.
+
+\subsection{The signed midpoint convention across parities}
+For the bare cat the real-half Weyl prescription
+\[
+  (W_N(u,v)f)_j=e^{2\pi i v(j+u/2)/N}\,f_{j+u\bmod N}
+\]
+has the signed deck relation
+\[
+ W_N(u+Na,v+Nb)=(-1)^{va+ub+Nab}W_N(u,v).
+\]
+The real half here is not a modular inverse. The periodic chirp
+factorization in the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/all_dimensions_midpoint_quantization_20261129.md}{both-parity quantization note}
+gives an exact covariant model for even \(N\) and agrees with the prescribed
+odd model up to a global scalar phase. An invariant for the bare adjoint
+returns therefore retains the signed aliases; dropping them would change
+the even calculation. The construction alone says nothing about a local
+statistical limit.
+
+\subsection{One-spacing voids are finite certificates}
+At the literal value \(\tau=10^{-80}\), the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/all_odd_one_spacing_void_20261130.md}{odd-dimensional proof}
+gives separation of more than \(0.0028\) in the one-spacing void
+probability from both reference laws at every odd
+\(10^{16}\le N\le4.4\cdot10^{51}\). The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/both_parities_one_spacing_void_20261130.md}{both-parity comparison}
+gives the same uniform gap for \(10^{16}\le N\le6.1\cdot10^{50}\)
+in the designated midpoint convention. Its even branch in that range
+has void probability greater than \(0.205\), and the dyadic statement
+is greater than \(0.221\) for \(N=2^a\), \(54\le a\le174\).
+The comparison reference enclosure is \((0.17018,0.17211)\).
+Exact replay checks the finite arithmetic, constants and inequality
+directions; it does not diagonalize matrices of those sizes.
+The local and global tests in the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/literal_fixed_coupling_trace_filters_20261130.md}{signed trace-filter continuation}
+extend some finite dimension ranges by changing the observable. Those
+extensions are not one-spacing void bounds. In particular none of
+these finite statements supplies an infinite subsequence at the literal
+coupling.
+
+\subsection{Different conclusions on shrinking-coupling scales}
+The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/critical_all_odd_transport_20261129.md}{critical transport proof}
+concerns \(|\tau_N|\le K N^{-5/3}\) for fixed finite \(K\), not the
+original fixed nonzero \(\tau\). It excludes weak Sine\(_2\) along odd
+dimension sequences in that regime. The proof separates short bare
+returns, bounded-mean matching to the arithmetic reference spectrum
+and the interaction between multiple local prime-power clocks. It does
+not assert a common limiting arithmetic law for all odd sequences.
+
+A positive identification is available on the even dyadic branch under
+a different sufficient scale:
+\[
+ |\tau_N|N^{3/2}(1+\log N)^{1/4}\longrightarrow0,\qquad N=2^a .
+\]
+The
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/capped_window_count_transfer_20261130.md}{capped transport argument}
+gives the limiting process by choosing independent \(Y\) uniform on
+\([0,1)\) and \(A\) Haar in \(\mathbb Z_2\). Put two points at \(k+Y\)
+when the odd part of \(A+k\) is \(3\) or \(5\bmod8\), and none otherwise.
+The void at a one-spacing window is \(1/2\).
+Separately, the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/dyadic_exact_multiplicities_20261130.md}{exact bare multiplicity law}
+has six simple sites and \(N/2-3\) double sites (\(a\ge3\));
+the bare void and the bare zero-gap mass both equal \(1/2-3/N\).
+The limiting positive consecutive gaps are not a renewal process:
+the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/dyadic_joint_gap_law_20261130.md}{finite residue table}
+gives covariance \(-1/4\) and assigns zero probability to consecutive
+positive gaps \((4,4)\), even though a single positive gap \(4\) has
+probability \(1/16\). The bare finite rates and the shrinking-coupling
+kicked limit are separate statements, and neither is a limit at fixed nonzero
+coupling.
