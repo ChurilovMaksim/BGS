@@ -777,6 +777,13 @@ jobs:
           node computations/verification/replay_native_five_first_paired_return.cjs | tee "$RUNNER_TEMP/checks/native-five-first-paired-return.json"
           node --no-opt computations/verification/replay_native_five_first_paired_return.cjs | cmp - "$RUNNER_TEMP/checks/native-five-first-paired-return.json"
           cmp "$RUNNER_TEMP/checks/native-five-first-paired-return.json" evidence/research/native_five_first_paired_return/expected.json
+      - name: Replay native critical sparse full-switch identities
+        run: |
+          set -o pipefail
+          node --check computations/verification/replay_native_critical_sparse_full_switch.cjs
+          node computations/verification/replay_native_critical_sparse_full_switch.cjs | tee "$RUNNER_TEMP/checks/native-critical-sparse-full-switch.json"
+          node --no-opt computations/verification/replay_native_critical_sparse_full_switch.cjs | cmp - "$RUNNER_TEMP/checks/native-critical-sparse-full-switch.json"
+          cmp "$RUNNER_TEMP/checks/native-critical-sparse-full-switch.json" evidence/research/native_critical_sparse_full_switch/expected.json
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

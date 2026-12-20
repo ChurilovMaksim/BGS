@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "01d67f1115177069c2002605e534278da9e6f218",
+  "source_blob_sha": "78e084f297f88466cd75a028e38c27d3c883011d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34680,6 +34680,35 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_five_first_paired_return.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-987",
+      "title": "Complete near-pair mark at critical sparse return counts",
+      "state": "proved",
+      "ledger_status": "SCOPED NATIVE FULL-SWITCH NUCLEAR AND SIGNED CRITICAL-COUNT ESTIMATE WITH EXACT FINITE REPLAY",
+      "boundary": "At N=41^n and tau=10^-80, for the near mark on one positive copy of a short paired block, including changes of pairing, the unmeasured signed sector with 1<=r<=R actual paired visits is o(N^-2) at each prescribed m comparable to N whenever K tends to infinity, K=o(N), and R(K+1)=O(N). Power widths admit a small logarithmic extension. The complement and any O(N)-clock fourth-moment sum remain open.",
+      "evidence": [
+        "evidence/research/native_critical_sparse_full_switch/README.md",
+        "evidence/research/native_critical_sparse_full_switch/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_critical_sparse_full_switch.cjs"
       ],
       "formalization": [],
       "receipt_counts": {

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1312 maintained proof notes; 10 topic views; 1050 core claim IDs.**
+**1313 maintained proof notes; 10 topic views; 1051 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 958 |
+| proved | 959 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1110 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1111 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -281,6 +281,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
 | [The native canonical kick tangent is nonzero at nonzero algebraic coupling](../mathematics/fixed-map/native_canonical_kick_tangent.md) | `BGS-TRACE-969` (proved) |
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
+| [Complete near-pair mark at critical sparse return counts](../mathematics/fixed-map/native_critical_sparse_full_switch.md) | `BGS-TRACE-987` (proved) |
 | [Exact noncancellation of the native disjoint-position sector](../mathematics/fixed-map/native_disjoint_position_nonzero.md) | `BGS-TRACE-985` (proved) |
 | [Finite angular transport at the literal coupling, levels 30 and 31](../mathematics/fixed-map/native_finite_angular_transport.md) | `BGS-TRACE-982` (proved) |
 | [Native finite scalar erasure sign through level 29: proof and exact replay](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) | `BGS-TRACE-980` (proved) |

@@ -7418,3 +7418,32 @@ polynomial widths by this argument. A comparison shows a limitation
 of the norm argument for some wider near submasks only.
 The unmarked complement and the full fourth moment remain open.
 \BgsSource{mathematics/fixed-map/native_five_first_paired_return.md}{Proof and precise scope}.
+
+\Needspace{10\baselineskip}
+\paragraph{Critical sparse near-pair returns (BGS-TRACE-987).}
+Use the kick basis and five-clock return series \(F\) of TRACE-986.
+The width-\(K\) near mark \(S\) uses one positive copy and includes changes
+of pairing. For \(K\to\infty\), \(K=o(N)\), its nuclear norm is
+\(o(\sqrt{NK})\). Partition the near energy indices into blocks of
+width \(H\) and the other indices into blocks of width \(D\), with
+\(H\le D\ll\sqrt N\). On each rectangle, separate the fixed-step
+oscillatory phase into its row and column restrictions. The leading
+nuclear bound comes from the interval Fourier kernel of the near mask
+and the rank-one rectangle on the other copy. The mixed Taylor
+remainder is bounded in Hilbert--Schmidt norm. This applies also to a
+single near edge across a change of pairing.
+\par
+For histories with at most \(R\) actual paired visits, the first-insertion
+terms are powers of the inner return function \(F\). For any unit
+vector \(v\), \(F^jv\) are Hardy-orthonormal because \(F(0)=0\).
+A singular value decomposition and two-insertion remainder estimate
+therefore give the exact marked union at a prescribed \(m\asymp N\)
+the bound
+\[
+  C N^{-3}\sqrt R\,\|S\|_1
+     +C N^{-4} R^2(K+1)e^{C R(K+1)/N}.
+\]
+It is \(o(N^{-2})\) when \(R(K+1)=O(N)\), without imposing a paired
+checkpoint grid. This is a per-clock estimate, not the unrestricted
+fourth moment or a sum over a Heisenberg band.
+\BgsSource{mathematics/fixed-map/native_critical_sparse_full_switch.md}{Proof and precise scope}.

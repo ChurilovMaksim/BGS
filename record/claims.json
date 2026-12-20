@@ -26975,6 +26975,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At N=41^n, tau=10^-80, T=N/41*5, in the exact kick eigenbasis and a fixed regular low-energy band, the five-step matrix entries are O(N^-1/2). On any fixed paired checkpoint grid the signed near-mark union is o(N^-2) for K=o(N). Without installed checkpoints the actual first-mark signed union is o(N^-2) for K=o(log N); the first two signed tagged moments are small for K=o(N) without implying that union. A nonnative rectangular near-submask example obstructs extending the norm-only argument. The unmarked complement, full fourth moment and fixed-map limit remain open."
+    },
+    {
+      "id": "BGS-TRACE-987",
+      "title": "Complete near-pair mark at critical sparse return counts",
+      "state": "proved",
+      "ledger_status": "SCOPED NATIVE FULL-SWITCH NUCLEAR AND SIGNED CRITICAL-COUNT ESTIMATE WITH EXACT FINITE REPLAY",
+      "source": "mathematics/fixed-map/native_critical_sparse_full_switch.md",
+      "dependencies": [
+        "BGS-TRACE-986"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "TRACE-986 provides the fixed-five native graph reduction, leakage, mark norms and first-return renewal. The anisotropic nuclear bound and return-count Hardy estimate are proved here.",
+      "evidence": [
+        "evidence/research/native_critical_sparse_full_switch/README.md",
+        "evidence/research/native_critical_sparse_full_switch/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_critical_sparse_full_switch.cjs"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At N=41^n and tau=10^-80, for the near mark on one positive copy of a short paired block, including changes of pairing, the unmeasured signed sector with 1<=r<=R actual paired visits is o(N^-2) at each prescribed m comparable to N whenever K tends to infinity, K=o(N), and R(K+1)=O(N). Power widths admit a small logarithmic extension. The complement and any O(N)-clock fourth-moment sum remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

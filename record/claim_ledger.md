@@ -3075,3 +3075,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: native fixed-five paired returns
 
 - [BGS-TRACE-986](../mathematics/fixed-map/native_five_first_paired_return.md): At N=41^n, tau=10^-80, T=N/41*5, in the exact kick eigenbasis and a fixed regular low-energy band, the five-step matrix entries are O(N^-1/2). On any fixed paired checkpoint grid the signed near-mark union is o(N^-2) for K=o(N). Without installed checkpoints the actual first-mark signed union is o(N^-2) for K=o(log N); the first two signed tagged moments are small for K=o(N) without implying that union. A nonnative rectangular near-submask example obstructs extending the norm-only argument. The unmarked complement, full fourth moment and fixed-map limit remain open.
+
+## 20 December 2026: native critical sparse full-switch near marks
+
+- [BGS-TRACE-987](../mathematics/fixed-map/native_critical_sparse_full_switch.md): At N=41^n and tau=10^-80, for the near mark on one positive copy of a short paired block, including changes of pairing, the unmeasured signed sector with 1<=r<=R actual paired visits is o(N^-2) at each prescribed m comparable to N whenever K tends to infinity, K=o(N), and R(K+1)=O(N). Power widths admit a small logarithmic extension. The complement and any O(N)-clock fourth-moment sum remain open.
