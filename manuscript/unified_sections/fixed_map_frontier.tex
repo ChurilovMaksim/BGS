@@ -7360,3 +7360,28 @@ The strict far limits are consequently \(-4\) and
 \(5995636156/4750104241>0\). This is an obstruction for those contact
 data, not a sign estimate for the original fixed-strength map.
 \BgsSource{mathematics/fixed-map/fixed_alignment_contact_sign_obstruction.md}{Proof and precise scope}.
+
+\Needspace{10\baselineskip}
+\paragraph{Exact noncancellation of the disjoint-position subtotal (BGS-TRACE-985).}
+Let \(D_{m,N}\) be the complete signed weight of word pairs whose
+sets of visited positions are disjoint. They have no contact under
+any cyclic alignment, but they do not exhaust the strict far sector.
+On the original map at \(\tau=10^{-80}\), for \(N=41^n\), \(n\ge2\),
+and \(m=kN/41\) with \(52\le k\le71\), \(k\ne66\), this subtotal is
+nonzero.
+
+At zero coupling, summing common translations of both words enforces
+equality of their coordinate sums modulo \(N\). On normalized pairs,
+independent cyclic rotations by \(k\), followed by position changes
+within the nonzero residue fibers modulo \(41\), reduce the resulting
+count modulo \(41\) to \(\chi'_{K_{k,k}}(0)\). Here the chromatic
+polynomial counts assignments of different labels across the two
+shores. Its residue is nonzero for the listed \(k\). The bare
+cyclotomic sum therefore cannot vanish. Lindemann--Weierstrass
+\cite[Theorem~3.2]{Popescu2023} transfers nonvanishing to every
+nonzero real algebraic matrix parameter after collecting frequencies.
+For \(k=60\) an integer norm in \(\mathbb Q(\sqrt{41})\) also gives
+a superexponentially small quantitative lower bound in modulus,
+\emph{only at zero coupling}. Neither argument supplies a sign, a
+quantitative lower bound at the fixed pin, or a full form-factor limit.
+\BgsSource{mathematics/fixed-map/native_disjoint_position_nonzero.md}{Proof and precise scope}.
