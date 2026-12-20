@@ -113,7 +113,7 @@ Epoch record schema `bgs-follow-on-claim-epoch-v1`, base epoch
 It records 939 follow-on claims adopted after
 wave 3 and 93 historical claim
 amendments admitted through the epoch amendment channel, and an
-external-dependency extension of 53 external IDs.
+external-dependency extension of 54 external IDs.
 
 ## Reading the status surfaces
 
