@@ -784,6 +784,12 @@ jobs:
           node computations/verification/replay_native_critical_sparse_full_switch.cjs | tee "$RUNNER_TEMP/checks/native-critical-sparse-full-switch.json"
           node --no-opt computations/verification/replay_native_critical_sparse_full_switch.cjs | cmp - "$RUNNER_TEMP/checks/native-critical-sparse-full-switch.json"
           cmp "$RUNNER_TEMP/checks/native-critical-sparse-full-switch.json" evidence/research/native_critical_sparse_full_switch/expected.json
+      - name: Replay terminal paired returns and reflected clocks
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_twisted_paired_returns.py | tee "$RUNNER_TEMP/checks/native-twisted-paired-returns.jsonl"
+          python -OO computations/verification/replay_native_twisted_paired_returns.py | cmp - "$RUNNER_TEMP/checks/native-twisted-paired-returns.jsonl"
+          cmp "$RUNNER_TEMP/checks/native-twisted-paired-returns.jsonl" evidence/research/native_twisted_paired_returns/expected.jsonl
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

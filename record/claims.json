@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<NNN>",
@@ -26999,6 +26999,31 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At N=41^n and tau=10^-80, for the near mark on one positive copy of a short paired block, including changes of pairing, the unmeasured signed sector with 1<=r<=R actual paired visits is o(N^-2) at each prescribed m comparable to N whenever K tends to infinity, K=o(N), and R(K+1)=O(N). Power widths admit a small logarithmic extension. The complement and any O(N)-clock fourth-moment sum remain open."
+    },
+    {
+      "id": "BGS-TRACE-988",
+      "title": "Terminally twisted paired returns and complete common-prefix removal",
+      "state": "proved",
+      "ledger_status": "SCOPED NATIVE TWISTED SIGNED RETURN AND ALL-VISITS RANK REMOVAL WITH INDEPENDENT EXACT FINITE REPLAY",
+      "source": "mathematics/fixed-map/native_twisted_paired_returns.md",
+      "dependencies": [
+        "BGS-TRACE-986",
+        "BGS-TRACE-987"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "TRACE-986 provides native fixed-five entry estimates and the paired first-return Schur series. TRACE-987 provides the full-switch nuclear bound. Terminal twisting, weighted rank comparison, and reflection/lag grouping are established here.",
+      "evidence": [
+        "evidence/research/native_twisted_paired_returns/README.md",
+        "evidence/research/native_twisted_paired_returns/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_twisted_paired_returns.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At N=41^n and the literal zero-boundary fixed coupling tau=10^-80, the signed near-mark sector at a prescribed common five-step clock of order N obeys the terminal Hardy estimate, uniformly in bounded terminal matrices. For the translated-edge mean-square with a fixed Schwartz clock weight, compressing every paired contact from the ordinary common prefix costs O(q L/N^3), where q is the rank of the orthogonal deletion and 1<=L<=N. This allows different original clocks, either sign, and arbitrary fixed time residues. It does not bound the remaining compressed covariance, impose constraints inside long terminal tails, or settle the full canonical form factor."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -3079,3 +3079,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: native critical sparse full-switch near marks
 
 - [BGS-TRACE-987](../mathematics/fixed-map/native_critical_sparse_full_switch.md): At N=41^n and tau=10^-80, for the near mark on one positive copy of a short paired block, including changes of pairing, the unmeasured signed sector with 1<=r<=R actual paired visits is o(N^-2) at each prescribed m comparable to N whenever K tends to infinity, K=o(N), and R(K+1)=O(N). Power widths admit a small logarithmic extension. The complement and any O(N)-clock fourth-moment sum remain open.
+
+## 21 December 2026: terminal paired returns and common-prefix removal
+
+- [BGS-TRACE-988](../mathematics/fixed-map/native_twisted_paired_returns.md): At N=41^n and the literal zero-boundary fixed coupling tau=10^-80, the signed near-mark sector at a prescribed common five-step clock of order N obeys the terminal Hardy estimate, uniformly in bounded terminal matrices. For the translated-edge mean-square with a fixed Schwartz clock weight, compressing every paired contact from the ordinary common prefix costs O(q L/N^3), where q is the rank of the orthogonal deletion and 1<=L<=N. This allows different original clocks, either sign, and arbitrary fixed time residues. It does not bound the remaining compressed covariance, impose constraints inside long terminal tails, or settle the full canonical form factor.

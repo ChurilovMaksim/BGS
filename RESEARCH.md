@@ -1238,3 +1238,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **Fixed-five paired returns without an installed grid.** [BGS-TRACE-986](mathematics/fixed-map/native_five_first_paired_return.md) separates the fixed-grid signed estimate from an unmeasured first-mark union of thin near returns in the actual kick eigenbasis. The unrestricted fourth moment remains open.
 
 **Critical sparse near-pair returns without an installed grid.** [BGS-TRACE-987](mathematics/fixed-map/native_critical_sparse_full_switch.md) controls the complete near-pair mark, including pairing switches, at critical sparse return counts and each designated clock. The unrestricted fourth moment remains open.
+
+**Terminal matrix and common-prefix removal.** [BGS-TRACE-988](mathematics/fixed-map/native_twisted_paired_returns.md) treats mixed clocks at the literal coupling. For a fixed Schwartz edge weight, the rank bound removes every paired visit from the ordinary common prefix at cost O(q L/N^3). The compressed signed covariance remains open.

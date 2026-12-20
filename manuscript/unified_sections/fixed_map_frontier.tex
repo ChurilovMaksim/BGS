@@ -7447,3 +7447,43 @@ It is \(o(N^{-2})\) when \(R(K+1)=O(N)\), without imposing a paired
 checkpoint grid. This is a per-clock estimate, not the unrestricted
 fourth moment or a sum over a Heisenberg band.
 \BgsSource{mathematics/fixed-map/native_critical_sparse_full_switch.md}{Proof and precise scope}.
+
+
+\Needspace{10\baselineskip}
+\paragraph{Terminal paired returns and common-prefix removal
+(BGS-TRACE-988).}
+Let \(V=(U_N^5)^{\otimes 2}\otimes\overline{(U_N^5)}^{\otimes 2}\)
+and \(P=I-Q\). A bounded terminal \(G\) breaks the cyclic root-counting
+argument for the marked return series. For a self-adjoint terminal
+first perturb \(V\) by \(e^{isG}V\), apply the untwisted Hardy estimate
+uniformly for real \(s\), and differentiate by Bernstein's inequality.
+An exposed marked factor at the root must be added back; Schur's exit
+operator has Hardy norm at most \(\|G\|\) on each incoming unit vector.
+For a width-\(K\) mark with
+\(\|S\|_1\le \sigma\sqrt{N(K+1)}\) and a cutoff of \(R\) actual visits,
+write \(\lambda=R(K+1)/N\). At a common clock of order \(N\) the
+normalized signed marked term is bounded by
+\[
+  C\|G\|N^{-2}\left[
+    \sigma\sqrt{\lambda}
+    +\frac{\bigl(\lambda\log(2R)+\sigma\sqrt{\lambda}\bigr)
+                  e^{C\lambda}}{N}\right].
+\]
+The bound does not require the terminal to respect the pairing basis.
+\par
+For the translated-edge mean square, put \(q=(N+1)/2\),
+\(e_m=|\operatorname{tr}_N U_N^m|^2\), and use
+\(a_m=e_m-e_{m+q}\) with a fixed Schwartz anchor of width \(L\).
+In the exact double sum, reflect each original clock to \(|m|\),
+retaining its translation sign, and group by the reflected lag
+and the residue modulo five. Within each group the possibly long
+terminal is fixed. The imaginary part of the logarithmic Schur
+determinant is bounded by the projection rank, and the dyadic clock
+kernel bounds sum over all reflected lags without an extra logarithm.
+Writing \(q_0=\operatorname{rank}Q\), replacing the ordinary common
+prefix by its compression changes the normalized mean square by
+\(O_\Psi(q_0L/N^3)\) for every \(1\le L\le N\).
+This does not compress the internal terminal path, and the
+compressed sum is not asserted to be positive.
+Its full signed value remains open.
+\BgsSource{mathematics/fixed-map/native_twisted_paired_returns.md}{Proof and precise scope}.
