@@ -3067,3 +3067,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: a fixed-alignment contact obstruction
 
 - [BGS-TRACE-984](../mathematics/fixed-map/fixed_alignment_contact_sign_obstruction.md): On N=41^n two explicit, nonnative comparison families share all entrywise position-transition squares at every power and every exact signed nonempty contact pattern at any single alignment. Their full canonical scores are bounded, but their strict far limits beyond the TRACE-983 cutoff are -4 and 5995636156/4750104241. Their joint exact-one-contact mask already differs at N=41, m=2. Neither the unmarked determinant nor a joint-shift profile is fixed by the normalized one-alignment ratio. The native strict far sign remains open.
+
+## 20 December 2026: exact native disjoint-position noncancellation
+
+- [BGS-TRACE-985](../mathematics/fixed-map/native_disjoint_position_nonzero.md): At N=41^n, n>=2, on the literal zero-boundary map with fixed tau=10^-80, the complete signed sum of rooted pairs with disjoint position supports is nonzero at m=kN/41 for every integer 52<=k<=71 except k=66. The proof transfers a bare cyclotomic nonidentity to every nonzero real algebraic matrix parameter by Lindemann-Weierstrass. At k=60 a quantitative modulus bound via the quadratic norm is bare-only. Neither the sign or asymptotic size at the pin nor the complete strict far sector is evaluated.

@@ -764,6 +764,12 @@ jobs:
           node --check computations/verification/replay_fixed_alignment_contact_sign_obstruction.cjs
           node computations/verification/replay_fixed_alignment_contact_sign_obstruction.cjs | tee "$RUNNER_TEMP/checks/fixed-alignment-contact-sign.txt"
           node --no-opt computations/verification/replay_fixed_alignment_contact_sign_obstruction.cjs | cmp - "$RUNNER_TEMP/checks/fixed-alignment-contact-sign.txt"
+      - name: Replay exact native disjoint-position noncancellation
+        run: |
+          set -o pipefail
+          node --check computations/verification/replay_native_disjoint_position_nonzero.cjs
+          node computations/verification/replay_native_disjoint_position_nonzero.cjs | tee "$RUNNER_TEMP/checks/native-disjoint-position-nonzero.json"
+          node --no-opt computations/verification/replay_native_disjoint_position_nonzero.cjs | cmp - "$RUNNER_TEMP/checks/native-disjoint-position-nonzero.json"
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail
