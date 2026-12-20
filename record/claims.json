@@ -26833,6 +26833,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the original zero-character fixed-strength map with N=41^n, 1<=n<=29, and m=kT, T=5N/41, 1<=k<=14, the phase-adjusted real derivative of the Bernoulli coordinate-erasure mean at zero depth is strictly negative. At n=28 it is below -4.5e-12 and at n=29 below -2.6e-15. The estimate does not determine the sign at n=30, any fixed positive microscopic depth in the limit, or the unmarked canonical form factor."
+    },
+    {
+      "id": "BGS-TRACE-981",
+      "title": "Haar erasure depth doubling and the exact native unequal-support defect",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF; EXACT N=41 FINITE REPLAY AND INDEPENDENT INTERNAL REVIEW",
+      "source": "mathematics/fixed-map/native_coordinate_erasure_doubling.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-786"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023",
+        "EXT-ZS-2000"
+      ],
+      "evidence": [
+        "evidence/research/native_coordinate_erasure_doubling/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_coordinate_erasure_doubling.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For Haar unitary matrices the expected squared mean at depth x equals the expected mean square at depth 2x exactly; the fixed-depth canonical Haar profiles are Phi_w(2x) and Phi_w(x). For the deterministic map the signed doubling defect only involves unequal visited supports. Its derivative at zero is nonzero at literal N=41, and the canonical defect is nonzero at positive algebraic depths for N=41^n, n>=2. These are nonidentities, not a native sign, quantitative size, limiting profile, or BGS theorem."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

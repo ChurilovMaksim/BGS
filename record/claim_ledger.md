@@ -3051,3 +3051,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 20 December 2026: finite sign of the physical erasure response
 
 - [BGS-TRACE-980](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md): For the original zero-character fixed-strength map with N=41^n, 1<=n<=29, and m=kT, T=5N/41, 1<=k<=14, the phase-adjusted real derivative of the Bernoulli coordinate-erasure mean at zero depth is strictly negative. At n=28 it is below -4.5e-12 and at n=29 below -2.6e-15. The estimate does not determine the sign at n=30, any fixed positive microscopic depth in the limit, or the unmarked canonical form factor.
+
+## 20 December 2026: coordinate-erasure depth doubling
+
+- [BGS-TRACE-981](../mathematics/fixed-map/native_coordinate_erasure_doubling.md): For Haar unitary matrices the expected squared mean at depth x equals the expected mean square at depth 2x exactly; the fixed-depth canonical Haar profiles are Phi_w(2x) and Phi_w(x). For the deterministic map the signed doubling defect only involves unequal visited supports. Its derivative at zero is nonzero at literal N=41, and the canonical defect is nonzero at positive algebraic depths for N=41^n, n>=2. These are nonidentities, not a native sign, quantitative size, limiting profile, or BGS theorem.

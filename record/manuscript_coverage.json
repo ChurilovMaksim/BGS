@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "d05282a282ee03f1df218c21eef798c3ea5a457370b4edcf00665e47d35efc9d",
+  "registry_sha256": "8cbecf67c4819b1f5a37455b654e0a60d4e0127431c20370de8cf1187cfda778",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1044,
-    "claim_sources": 811,
-    "claims_with_prose_locator": 898,
-    "claims_with_primary_source_breadcrumb": 138,
+    "claims": 1045,
+    "claim_sources": 812,
+    "claims_with_prose_locator": 899,
+    "claims_with_primary_source_breadcrumb": 139,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1044,
+    "claims_with_either_locator": 1045,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1306,
+    "maintained_topic_paths": 1307,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37234,6 +37234,45 @@
       "formalization": [],
       "registered_boundary": "For the original zero-character fixed-strength map with N=41^n, 1<=n<=29, and m=kT, T=5N/41, 1<=k<=14, the phase-adjusted real derivative of the Bernoulli coordinate-erasure mean at zero depth is strictly negative. At n=28 it is below -4.5e-12 and at n=29 below -2.6e-15. The estimate does not determine the sign at n=30, any fixed positive microscopic depth in the limit, or the unmarked canonical form factor.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-981",
+      "state": "proved",
+      "title": "Haar erasure depth doubling and the exact native unequal-support defect",
+      "source": "mathematics/fixed-map/native_coordinate_erasure_doubling.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7250
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7280
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-786"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023",
+        "EXT-ZS-2000"
+      ],
+      "evidence": [
+        "evidence/research/native_coordinate_erasure_doubling/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_coordinate_erasure_doubling.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For Haar unitary matrices the expected squared mean at depth x equals the expected mean square at depth 2x exactly; the fixed-depth canonical Haar profiles are Phi_w(2x) and Phi_w(x). For the deterministic map the signed doubling defect only involves unequal visited supports. Its derivative at zero is nonzero at literal N=41, and the canonical defect is nonzero at positive algebraic depths for N=41^n, n>=2. These are nonidentities, not a native sign, quantitative size, limiting profile, or BGS theorem.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -39552,6 +39591,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-969"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_coordinate_erasure_doubling.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-981"
       ]
     },
     {
