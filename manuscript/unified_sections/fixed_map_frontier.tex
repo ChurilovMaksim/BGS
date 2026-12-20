@@ -6983,3 +6983,53 @@ logarithmic interval reduce through a three-shore Gaussian frame
 transfer. Their close-only contribution is an explicit normalized
 trace product, and prescribed adjacent non-close tags cancel its
 leading value. Long or two-shore overlaps remain uncontrolled.
+
+
+\paragraph{Projection of the native linear-marker complement (BGS-TRACE-964).}
+Inserting the orthogonal replica projection before the cyclic trace
+reduces each term to its original one- or two-shore operator.
+Haar integration computes only that projection, using fixed-order
+Weyl aperture moments and a spanning-forest count valid at odd
+composite dimensions. This sector gives \(N-m+O_D(N^{-D})\) per
+canonical clock and \(-4/3\) in the band. The unprojected physical
+trace is not randomized, and no projected Boolean identity is assumed.
+\BgsSource{mathematics/fixed-map/physical_replica_invariant_linear_complement.md}
+{Proof and precise scope}.
+
+
+\paragraph{The native eigenpair trace left by that projection (BGS-TRACE-965).}
+All eigenvectors obey an adapted Planck-ball Husimi mass bound
+\(O(\log\log N/\log N)\), obtained from logarithmic-time packet
+dispersion and a block Gram estimate. The off-diagonal constant
+eigenword tensors account for the surviving signed noninvariant trace.
+This is subtraction of exact sector traces, not a phase-cancellation
+estimate on those eigenpairs.
+\BgsSource{mathematics/fixed-map/physical_gaussian_eigenpair_complement.md}
+{Proof and precise scope}.
+
+
+\paragraph{Local compensation inside phase-good cubes (BGS-TRACE-966).}
+Squared W6 weights select the protected cubes. In their exact
+Gaussian complement, pairs with action gaps at most
+\(e^{-N^{.97}}\) and full phase gaps at most \(2\pi/N\)
+have positive mass at least \(\exp(cN^{.99}/\log N)\).
+Negative compensation is necessary inside the same cube and
+histogram; the compensating pairs need not share the phase bins.
+The unmarked trace energies
+\(\sum_C|\sum_{x\in C}\beta_x|^2\) are \(o(1)\) per clock.
+Cross-cube terms are not estimated.
+\BgsSource{mathematics/fixed-map/physical_native_same_cube_local_compensation.md}
+{Proof and precise scope}.
+
+
+\paragraph{Rotation saturation in the smooth W6 complement (BGS-TRACE-967).}
+An exact symmetric mask \(M\), obtained by saturating selected
+protected cubes with true cyclic rerootings, gives
+\(-m+o(m)\) per canonical clock inside \(1-W\).
+The normalized subtotal tends to \(-4\).
+The canonical sum marked by \((1-M)(1-W)\) equals the
+undetermined full form factor up to \(o(1)\).
+This is a different decomposition from the replica projection;
+its \(-4\) and the replica \(-4/3\) are not additive.
+\BgsSource{mathematics/fixed-map/physical_native_gaussian_rotation_saturation.md}
+{Proof and precise scope}.

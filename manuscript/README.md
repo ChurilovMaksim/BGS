@@ -1,5 +1,17 @@
 # BGS consolidated research manuscript
 
+## 20 December 2026: further original-map sector results
+
+TRACE-964–967 add the invariant replica projection, the surviving
+eigenpair representation, compensation inside protected Hall cubes and the
+rotation-saturated W6 component. The two exact sector evaluations, −4/3
+and −4, belong to different algebraic decompositions. Neither closes
+TRACE-005 or BGS-001.
+
+The [20 December PDF](BGS_unified.pdf) has **681 A4 pages** and SHA-256
+`ecd0bfdcbed11280821d7713874566020ba79d6325360c96bbdf00e054af4ae0`.
+See the [build and scope receipt](../evidence/research/native_heisenberg_sector_packet/README.md).
+
 ## 19 December 2026: full source reconciliation
 
 The unified TeX now includes the [December synthesis](unified_sections/december_synthesis.tex)
@@ -22,7 +34,7 @@ python computations/maintenance/audit_manuscript_references.py --check --strict-
 python computations/maintenance/build_unified_manuscript.py --output-dir build/unified-paper
 ```
 
-The [checked PDF](BGS_unified.pdf) has **680 A4 pages** and SHA-256
+The [checked 19 December PDF](https://github.com/ChurilovMaksim/BGS/blob/482a975233af121b0720ca13f9c6096d9977444a/manuscript/BGS_unified.pdf) has **680 A4 pages** and SHA-256
 `7d868694cafcfd8aa4a702698d0c54d6e990d1aee31f01b41156c63202759420`.
 The [edition audit](../record/audits/manuscript_reconciliation_20261219/README.md)
 records the exact input scope, the structure and reference checks, and the
