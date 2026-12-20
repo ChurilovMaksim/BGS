@@ -4,18 +4,18 @@
 
 ## In one paragraph
 
-This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 1031 precisely scoped claims. 939 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
+This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 1035 precisely scoped claims. 943 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
 
 ## Status at a glance
 
 | Registered state | Claims | Meaning |
 |---|---:|---|
-| proved | 939 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
+| proved | 943 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
 | verification-pending | 24 | Argument or computation exists; an independent check is outstanding |
 | conditional | 25 | Proved implication from stated hypotheses that are themselves open |
 | open | 42 | Conjecture, hypothesis or programme obligation without a proof |
 | refuted | 1 | Shown false as stated |
-| **total** | **1031** | |
+| **total** | **1035** | |
 
 458 non-open claims link Lean 4 files, out of 466 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
@@ -382,6 +382,17 @@ The invariant replica sector (−4/3) and rotation-saturated smooth W6 sector (�
 | `BGS-TRACE-965` | **proved** | Native Gaussian eigenpair localization of the surviving linear complement | — | [physical_gaussian_eigenpair_complement.md](mathematics/fixed-map/physical_gaussian_eigenpair_complement.md) |
 | `BGS-TRACE-966` | **proved** | Native local Hall-cube compensation and unmarked trace-energy suppression | — | [physical_native_same_cube_local_compensation.md](mathematics/fixed-map/physical_native_same_cube_local_compensation.md) |
 | `BGS-TRACE-967` | **proved** | Signed rotation-saturated sector in the actual Gaussian complement | — | [physical_native_gaussian_rotation_saturation.md](mathematics/fixed-map/physical_native_gaussian_rotation_saturation.md) |
+
+### 20 December: fixed-pin tangent and frozen exterior
+
+Power-window stability and a finite exact tangent determine where a response must arise, not whether an order-one response persists or the canonical form factor converges.
+
+| Claim | State | Result (short label) | Lean | Source |
+|---|---|---|---|---|
+| `BGS-TRACE-968` | **proved** | Native frozen-sector stability on a power window | — | [native_frozen_mask_power_window.md](mathematics/fixed-map/native_frozen_mask_power_window.md) |
+| `BGS-TRACE-969` | **proved** | Finite algebraic nonstationarity of the native canonical clock sum | — | [native_canonical_kick_tangent.md](mathematics/fixed-map/native_canonical_kick_tangent.md) |
+| `BGS-TRACE-970` | **proved** | Exact fixed-pin tangent of the outer frozen W6 sector | — | [native_outer_kick_response.md](mathematics/fixed-map/native_outer_kick_response.md) |
+| `BGS-TRACE-971` | **proved** | A spectral crowding criterion for the native kick tangent | — | [native_kick_tangent_occupancy_criterion.md](mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md) |
 
 ## How to read this repository
 

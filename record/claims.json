@@ -26497,6 +26497,116 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "Saturating appropriately refined protected W6 cubes by true cyclic rerooting defines an exact symmetric mask M. For the original fixed-strength canonical band the signed M(1−W) subtotal is −m+o(m) per clock and tends to −4 after normalization. The canonical (1−M)(1−W) contribution is V_N+o(1), so its target +8/3 is equivalent to the original question. This sector must not be added to the −4/3 from the different replica projection."
+    },
+    {
+      "id": "BGS-TRACE-968",
+      "title": "Native frozen-sector stability on a power window",
+      "state": "proved",
+      "ledger_status": "ANALYTIC ORBIT-SECTOR STABILITY; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_frozen_mask_power_window.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-599",
+        "BGS-TRACE-614",
+        "BGS-TRACE-625",
+        "BGS-TRACE-893",
+        "BGS-TRACE-896",
+        "BGS-TRACE-897",
+        "BGS-TRACE-917",
+        "BGS-TRACE-921",
+        "BGS-TRACE-966",
+        "BGS-TRACE-967"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "On the literal native map and with masks frozen at the pin, the smooth Gaussian canonical subtotal and both relevant same-cube estimates persist uniformly for |N²(t−τ)|≤N^.9. The rotation-saturated smooth complement stays −4+o(1); this is not a bound for the full band or new masks selected at displaced coupling. For the exterior of the same unrotated sparse family, the exact band is V_N−4+o(1), so its target −4/3 remains open."
+    },
+    {
+      "id": "BGS-TRACE-969",
+      "title": "Finite algebraic nonstationarity of the native canonical clock sum",
+      "state": "proved",
+      "ledger_status": "EXACT FINITE DIFFERENTIAL COROLLARY; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_canonical_kick_tangent.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-383"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_tangent.js"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the covered finite odd levels not divisible by seven and a nonempty active clock band, all positive-order derivatives of the canonical sum at any nonzero algebraic coupling are transcendental. The method is the order-zero extreme-frequency argument of TRACE-383; it supplies no uniform derivative magnitude or asymptotic sign."
+    },
+    {
+      "id": "BGS-TRACE-970",
+      "title": "Exact fixed-pin tangent of the outer frozen W6 sector",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC TANGENT IDENTITY; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_outer_kick_response.md",
+      "dependencies": [
+        "BGS-TRACE-416",
+        "BGS-TRACE-614",
+        "BGS-TRACE-893",
+        "BGS-TRACE-896",
+        "BGS-TRACE-897",
+        "BGS-TRACE-917",
+        "BGS-TRACE-921",
+        "BGS-TRACE-960",
+        "BGS-TRACE-966",
+        "BGS-TRACE-968",
+        "BGS-TRACE-969"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_tangent.js"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "In the exact trace expansion the original scaled coupling derivative is carried up to o(1) by the complement of the frozen Gaussian and same-cube masks, including exceptional pairs. A persistent order-one tangent would force outer oscillation on every sufficiently small power window by bounded frequency support. Neither an order-one lower bound nor the exterior fixed-coupling value is proved."
+    },
+    {
+      "id": "BGS-TRACE-971",
+      "title": "A spectral crowding criterion for the native kick tangent",
+      "state": "proved",
+      "ledger_status": "CONDITIONAL NATIVE ESTIMATE WITH SEPARATE NONNATIVE SHARPNESS EXAMPLE; INDEPENDENT INTERNAL AUDIT",
+      "source": "mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md",
+      "dependencies": [
+        "BGS-TRACE-416",
+        "BGS-TRACE-847",
+        "BGS-TRACE-969",
+        "BGS-TRACE-970"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_frozen_kick_response/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Bounded square bin occupancy plus an order-one tangent requires positive normalized square mass in polynomially crowded bins; square-uniform integrability would force flatness. A separate diagonal family shows bounded second moment and pressure alone do not suffice. The relevant asymptotic premises and the full form factor for the native map remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

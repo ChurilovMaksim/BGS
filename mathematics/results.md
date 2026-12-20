@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1031 registered claims: 939 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1035 registered claims: 943 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (921 claims)
+### TRACE family (925 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2157,5 +2157,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-965` | **PROVED** | Native Gaussian eigenpair localization of the surviving linear complement |
 | `BGS-TRACE-966` | **PROVED** | Native local Hall-cube compensation and unmarked trace-energy suppression |
 | `BGS-TRACE-967` | **PROVED** | Signed rotation-saturated sector in the actual Gaussian complement |
+| `BGS-TRACE-968` | **PROVED** | Native frozen-sector stability on a power window |
+| `BGS-TRACE-969` | **PROVED** | Finite algebraic nonstationarity of the native canonical clock sum |
+| `BGS-TRACE-970` | **PROVED** | Exact fixed-pin tangent of the outer frozen W6 sector |
+| `BGS-TRACE-971` | **PROVED** | A spectral crowding criterion for the native kick tangent |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
