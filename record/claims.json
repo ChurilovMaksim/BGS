@@ -27204,6 +27204,33 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the original fixed-strength zero-character map with N=41^n, 2<=n<=24, the signed contrast on the stated projected four-leg central tube, divided by N^2, is strictly below -0.033 after directed-opposite subtraction. It gives no sign for the full Heisenberg residual, unmarked limit, or infinite subsequence."
+    },
+    {
+      "id": "BGS-TRACE-996",
+      "title": "Sublinear-order chronology after signed short-lag summation",
+      "state": "proved",
+      "ledger_status": "PROVED SIGNED HARD-TERMINAL LAG TAIL AND SUBLINEAR CHRONOLOGICAL REDUCTION",
+      "source": "mathematics/fixed-map/native_bounded_lag_resolvent_tail.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-481",
+        "BGS-TRACE-989",
+        "BGS-TRACE-995"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the physical model; TRACE-481 supplies the fixed-clock position limit, entry flatness, and bounds on the native classical kick. TRACE-989 supplies the causal hard-return identity, and TRACE-995 fixes the projected hard mixed terminal. The position-neutral anisotropic norm, common-complement gap, and exact marked resolvent argument are proved here.",
+      "evidence": [
+        "evidence/research/native_bounded_lag_resolvent_tail/README.md",
+        "evidence/research/native_bounded_lag_resolvent_tail/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_bounded_lag_resolvent_tail.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed-strength zero-character map with the specified projected hard terminal, a slowly growing short cutoff gives a signed o(N^2) tail in the number of short lags. The remaining chronological terms have o(N) word length; their sum, the full residual, and the unmarked limit are not estimated. The cutoff has no effective growth rate."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
