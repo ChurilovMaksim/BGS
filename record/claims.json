@@ -27150,6 +27150,34 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At fixed nonzero algebraic coupling, the literal map and bare map have joint free Haar normalized fixed-word moments, with a single smooth torus weight. The same holds for fixed lists of bare-conjugated kicks. This excludes small physical-basis phase-matched bare perturbation for fixed powers; it gives no quantitative growing-word estimate, no strong free convergence, no microscopic law and no Heisenberg-time cancellation."
+    },
+    {
+      "id": "BGS-TRACE-994",
+      "title": "A strict first-Pell-return upper bound and a macroscopic phase witness",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE FIRST-PELL-RETURN UPPER BOUND AND PHASE DEFECT AT THE LITERAL N=41^33",
+      "source": "mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-021",
+        "BGS-TRACE-825",
+        "BGS-TRACE-832",
+        "BGS-TRACE-834"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the physical model; FM-021 supplies gate context, while the finite gate is verified directly by a one-step norm comparison. TRACE-825 and TRACE-832 provide the actual one-period gauge and seam bounds. TRACE-834 identifies the regular Cartan ports and coarse covariance used in the signed dual. The new upper bound uses a traceless dual and a separate near-scalar position estimate, not the four-clock lower bounds.",
+      "evidence": [
+        "evidence/research/physical_native_41_n33_first_pell_upper/README.md",
+        "evidence/research/physical_native_41_n33_first_pell_upper/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_physical_native_41_n33_first_pell_upper.js"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the single literal dimension N=41^33 and first Pell clock T=5N/41, the normalized first return has modulus below 0.9996877 and the position fourth-moment defect exceeds 0.00003123. The optimized phase commutator has normalized Hilbert--Schmidt norm above 0.0079. No persistence on the tower, full two-point limit or microscopic law follows."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

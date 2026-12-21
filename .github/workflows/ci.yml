@@ -817,6 +817,11 @@ jobs:
           python computations/verification/replay_native_fixed_word_free_haar.py | tee "$RUNNER_TEMP/checks/bgs-trace-993-exact.jsonl"
           python -OO computations/verification/replay_native_fixed_word_free_haar.py | cmp - "$RUNNER_TEMP/checks/bgs-trace-993-exact.jsonl"
           cmp "$RUNNER_TEMP/checks/bgs-trace-993-exact.jsonl" evidence/research/native_fixed_word_free_haar/expected.jsonl
+      - name: Replay the finite first Pell phase witness
+        run: |
+          set -o pipefail
+          node computations/verification/replay_physical_native_41_n33_first_pell_upper.js | tee "$RUNNER_TEMP/checks/bgs-trace-994-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-994-exact.jsonl" evidence/research/physical_native_41_n33_first_pell_upper/expected.jsonl
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

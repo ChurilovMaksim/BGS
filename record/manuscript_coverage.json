@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "74aef1e9e66c2f3d0c975fb36cd2eb1f2ba4bb57ef5c54c8542ebf787f595ea5",
+  "registry_sha256": "bf8b2499c6e1a79faebbb08d02ff7aa693ead99fe163f2f425dd6d1caac5e2dd",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1057,
-    "claim_sources": 824,
-    "claims_with_prose_locator": 911,
-    "claims_with_primary_source_breadcrumb": 151,
+    "claims": 1058,
+    "claim_sources": 825,
+    "claims_with_prose_locator": 912,
+    "claims_with_primary_source_breadcrumb": 152,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1057,
+    "claims_with_either_locator": 1058,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1319,
+    "maintained_topic_paths": 1320,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37727,6 +37727,46 @@
       "formalization": [],
       "registered_boundary": "At fixed nonzero algebraic coupling, the literal map and bare map have joint free Haar normalized fixed-word moments, with a single smooth torus weight. The same holds for fixed lists of bare-conjugated kicks. This excludes small physical-basis phase-matched bare perturbation for fixed powers; it gives no quantitative growing-word estimate, no strong free convergence, no microscopic law and no Heisenberg-time cancellation.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-994",
+      "state": "proved",
+      "title": "A strict first-Pell-return upper bound and a macroscopic phase witness",
+      "source": "mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7606
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7619
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-021",
+        "BGS-TRACE-825",
+        "BGS-TRACE-832",
+        "BGS-TRACE-834"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/physical_native_41_n33_first_pell_upper/README.md",
+        "evidence/research/physical_native_41_n33_first_pell_upper/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_physical_native_41_n33_first_pell_upper.js"
+      ],
+      "formalization": [],
+      "registered_boundary": "At the single literal dimension N=41^33 and first Pell clock T=5N/41, the normalized first return has modulus below 0.9996877 and the position fourth-moment defect exceeds 0.00003123. The optimized phase commutator has normalized Hilbert--Schmidt norm above 0.0079. No persistence on the tower, full two-point limit or microscopic law follows.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -41316,6 +41356,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-822"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-994"
       ]
     },
     {
