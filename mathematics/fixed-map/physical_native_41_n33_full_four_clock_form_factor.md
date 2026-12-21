@@ -2,6 +2,8 @@
 
 **BGS-TRACE-834.** We prove a strict finite-dimensional comparison for the original zero-character, fixed-coupling quantum map. The proof only needs four actual traces and does not compute their values: it obtains certified lower bounds by comparing the full physical operator with an onsite operator, then controlling all discarded interactions. Its scalar replays do not build, diagonalize, or sample the \(41^{33}\)-dimensional matrix. No statement is made about the limit as \(N\to\infty\).
 
+An [independent geometric verification](native_n33_independent_geometric_sign.md) gives the weaker bound \(V_N>2.6715>8/3\) at the same dimension without the special-clock trace floors. It does not replace the stronger theorem below.
+
 ## 1. Fixed map and statement
 
 For odd \(N\), let \(e_N(u)=\exp(2\pi i u/N)\), with inverse integers in subscripts understood modulo \(N\). On \(\mathbb C^{\mathbb Z/N\mathbb Z}\) set

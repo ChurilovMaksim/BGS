@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "3a49c2ed370b8e1d61d4f9f0584dc78afdd74d83246b2db146025660ea84a793",
+  "registry_sha256": "969ccba6e7b495533808a39390b42ef206d8d65b938320224e9a6ca5d62febb6",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -137,8 +137,8 @@
     "claims_with_editorial_locator": 51,
     "claims_with_either_locator": 1069,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1334,
-    "topic_paths_without_direct_registered_claim": 509
+    "maintained_topic_paths": 1335,
+    "topic_paths_without_direct_registered_claim": 510
   },
   "claims": [
     {
@@ -31754,7 +31754,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 47
+          "line": 51
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -31823,6 +31823,10 @@
           "line": 43
         },
         {
+          "tex": "unified_sections/december_synthesis.tex",
+          "line": 47
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 309
         }
@@ -31838,7 +31842,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/20261218_native_41_n33_full_four_clock/README.md"
+        "evidence/research/20261218_native_41_n33_full_four_clock/README.md",
+        "evidence/research/20261222_native_n33_geometric_verification/README.md"
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_linear_two_gauge_Y_norm_mod_p2_bins_20261218.js",
@@ -31865,10 +31870,14 @@
         "computations/verification/replay_native_joint_common_diagonal_regular_derivative_20261218.js",
         "computations/verification/replay_native_n33_cue_plateau_tail.py",
         "computations/verification/replay_native_n33_full_four_clock_independent.cjs",
+        "computations/verification/replay_native_n33_geometric_dual.cjs",
+        "computations/verification/replay_native_n33_geometric_matched_ports.cjs",
+        "computations/verification/replay_native_n33_geometric_matcher.cjs",
+        "computations/verification/replay_native_n33_geometric_scalar.cjs",
         "computations/verification/replay_native_wide_to_same_short_padic_norm_bins_20261218.js"
       ],
       "formalization": [],
-      "registered_boundary": "For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established.",
+      "registered_boundary": "For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established. An independent geometric verification at the same dimension certifies the weaker bound V_N>2.6715 without the special-clock floors; its replays do not certify the stronger constant.",
       "closure_condition": null
     },
     {
@@ -36148,7 +36157,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 267
+          "line": 271
         }
       ],
       "primary_source_locators": [],
@@ -36185,7 +36194,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 269
+          "line": 273
         }
       ],
       "primary_source_locators": [],
@@ -36223,7 +36232,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 223
+          "line": 227
         }
       ],
       "primary_source_locators": [],
@@ -36262,7 +36271,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 231
+          "line": 235
         }
       ],
       "primary_source_locators": [],
@@ -36300,7 +36309,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 248
+          "line": 252
         }
       ],
       "primary_source_locators": [],
@@ -36340,7 +36349,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 75
+          "line": 79
         }
       ],
       "primary_source_locators": [],
@@ -36383,7 +36392,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 87
+          "line": 91
         }
       ],
       "primary_source_locators": [],
@@ -36426,7 +36435,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 113
+          "line": 117
         }
       ],
       "primary_source_locators": [],
@@ -36469,7 +36478,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 169
+          "line": 173
         }
       ],
       "primary_source_locators": [],
@@ -36512,7 +36521,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 275
+          "line": 279
         }
       ],
       "primary_source_locators": [],
@@ -36555,7 +36564,7 @@
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
-          "line": 201
+          "line": 205
         }
       ],
       "primary_source_locators": [],
@@ -40739,6 +40748,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-997"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_n33_independent_geometric_sign.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_outer_kick_response.md",
