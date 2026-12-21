@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "3534ae396d7ddc2b8fb4dc16b7322e83c2c52938fc92b5cb7e7e56431d6a0304",
+  "registry_sha256": "2d9273ab3f3cc33a9908508e4d5873c7971a50b3e8d8b7b3c75319443d406c8f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1059,
-    "claim_sources": 826,
-    "claims_with_prose_locator": 913,
-    "claims_with_primary_source_breadcrumb": 153,
+    "claims": 1060,
+    "claim_sources": 827,
+    "claims_with_prose_locator": 914,
+    "claims_with_primary_source_breadcrumb": 154,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1059,
+    "claims_with_either_locator": 1060,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1321,
+    "maintained_topic_paths": 1322,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37805,6 +37805,45 @@
       "formalization": [],
       "registered_boundary": "For the original fixed-strength zero-character map with N=41^n, 2<=n<=24, the signed contrast on the stated projected four-leg central tube, divided by N^2, is strictly below -0.033 after directed-opposite subtraction. It gives no sign for the full Heisenberg residual, unmarked limit, or infinite subsequence.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-996",
+      "state": "proved",
+      "title": "Sublinear-order chronology after signed short-lag summation",
+      "source": "mathematics/fixed-map/native_bounded_lag_resolvent_tail.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7636
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7653
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-481",
+        "BGS-TRACE-989",
+        "BGS-TRACE-995"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_bounded_lag_resolvent_tail/README.md",
+        "evidence/research/native_bounded_lag_resolvent_tail/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_bounded_lag_resolvent_tail.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the original fixed-strength zero-character map with the specified projected hard terminal, a slowly growing short cutoff gives a signed o(N^2) tail in the number of short lags. The remaining chronological terms have o(N) word length; their sum, the full residual, and the unmarked limit are not estimated. The cutoff has no effective growth rate.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40123,6 +40162,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-441"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_bounded_lag_resolvent_tail.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-996"
       ]
     },
     {

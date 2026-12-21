@@ -3108,3 +3108,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 21 December 2026: literal finite signed central projection
 
 - [BGS-TRACE-995](../mathematics/fixed-map/native_projected_central_signed_tower.md): For the original fixed-strength zero-character map with N=41^n, 2<=n<=24, the signed contrast on the stated projected four-leg central tube, divided by N^2, is strictly below -0.033 after directed-opposite subtraction. It gives no sign for the full Heisenberg residual, unmarked limit, or infinite subsequence.
+
+## 21 December 2026: signed chronology tails at short lags
+
+- [BGS-TRACE-996](../mathematics/fixed-map/native_bounded_lag_resolvent_tail.md): For the original fixed-strength zero-character map with the specified projected hard terminal, a slowly growing short cutoff gives a signed o(N^2) tail in the number of short lags. The remaining chronological terms have o(N) word length; their sum, the full residual, and the unmarked limit are not estimated. The cutoff has no effective growth rate.

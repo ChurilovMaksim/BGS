@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "1771081f28a0c9e71b40acd417e128112e02823d",
+  "source_blob_sha": "1a29b34a48ec7b3cee7b9930c8e28540ce4afddc",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34941,6 +34941,35 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_projected_central_signed_tower.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-996",
+      "title": "Sublinear-order chronology after signed short-lag summation",
+      "state": "proved",
+      "ledger_status": "PROVED SIGNED HARD-TERMINAL LAG TAIL AND SUBLINEAR CHRONOLOGICAL REDUCTION",
+      "boundary": "For the original fixed-strength zero-character map with the specified projected hard terminal, a slowly growing short cutoff gives a signed o(N^2) tail in the number of short lags. The remaining chronological terms have o(N) word length; their sum, the full residual, and the unmarked limit are not estimated. The cutoff has no effective growth rate.",
+      "evidence": [
+        "evidence/research/native_bounded_lag_resolvent_tail/README.md",
+        "evidence/research/native_bounded_lag_resolvent_tail/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_bounded_lag_resolvent_tail.py"
       ],
       "formalization": [],
       "receipt_counts": {

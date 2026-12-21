@@ -1252,3 +1252,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **A finite first Pell phase witness.** [BGS-TRACE-994](mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md) bounds the first return modulus strictly below 0.9996877 at the original fixed strength and N=41^33, and separately proves a quantitative position phase defect at this clock. No tower result follows.
 
 **A finite signed projected central contrast.** [BGS-TRACE-995](mathematics/fixed-map/native_projected_central_signed_tower.md) gives a negative bound after directed-opposite subtraction at the original fixed strength on levels two through twenty-four. The full Heisenberg residual remains open.
+
+**Signed tails in the projected hard chronology.** [BGS-TRACE-996](mathematics/fixed-map/native_bounded_lag_resolvent_tail.md) resums all sufficiently short-return-rich words and reduces the surviving chronology to sublinear order at the literal coupling. Their signed sum and the full form factor remain open.
