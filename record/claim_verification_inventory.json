@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "9dd4ad13b2a966d04c1e7d170d177b23bdf7852c",
+  "source_blob_sha": "0eef472c42df49b366b88676f311b5a85ae0bf5d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34854,6 +34854,35 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_finite_long_cut_certificates.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-993",
+      "title": "Free Haar fixed-word limits of the literal and bare maps",
+      "state": "proved",
+      "ledger_status": "PROVED JOINT FREE HAAR FIXED-WORD MOMENTS AT THE LITERAL COUPLING",
+      "boundary": "At fixed nonzero algebraic coupling, the literal map and bare map have joint free Haar normalized fixed-word moments, with a single smooth torus weight. The same holds for fixed lists of bare-conjugated kicks. This excludes small physical-basis phase-matched bare perturbation for fixed powers; it gives no quantitative growing-word estimate, no strong free convergence, no microscopic law and no Heisenberg-time cancellation.",
+      "evidence": [
+        "evidence/research/native_fixed_word_free_haar/README.md",
+        "evidence/research/native_fixed_word_free_haar/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fixed_word_free_haar.py"
       ],
       "formalization": [],
       "receipt_counts": {

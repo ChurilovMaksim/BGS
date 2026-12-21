@@ -811,6 +811,12 @@ jobs:
           python computations/verification/replay_native_finite_long_cut_certificates.py | tee "$RUNNER_TEMP/checks/bgs-trace-992-exact.jsonl"
           python -OO computations/verification/replay_native_finite_long_cut_certificates.py | cmp - "$RUNNER_TEMP/checks/bgs-trace-992-exact.jsonl"
           cmp "$RUNNER_TEMP/checks/bgs-trace-992-exact.jsonl" evidence/research/native_finite_long_cut_certificates/expected.jsonl
+      - name: Replay the native fixed-word joint moments
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_fixed_word_free_haar.py | tee "$RUNNER_TEMP/checks/bgs-trace-993-exact.jsonl"
+          python -OO computations/verification/replay_native_fixed_word_free_haar.py | cmp - "$RUNNER_TEMP/checks/bgs-trace-993-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-993-exact.jsonl" evidence/research/native_fixed_word_free_haar/expected.jsonl
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

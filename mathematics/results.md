@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1056 registered claims: 964 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1057 registered claims: 965 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (946 claims)
+### TRACE family (947 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2182,5 +2182,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-990` | **PROVED** | Bare center conductors and a finite literal hard-opening diagnostic |
 | `BGS-TRACE-991` | **PROVED** | Signed hard return on the maximal bare center orbit |
 | `BGS-TRACE-992` | **PROVED** | Finite signed long-cut certificates for the literal N=41 map |
+| `BGS-TRACE-993` | **PROVED** | Free Haar fixed-word limits of the literal and bare maps |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
