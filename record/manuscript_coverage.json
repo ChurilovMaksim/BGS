@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "bf8b2499c6e1a79faebbb08d02ff7aa693ead99fe163f2f425dd6d1caac5e2dd",
+  "registry_sha256": "3534ae396d7ddc2b8fb4dc16b7322e83c2c52938fc92b5cb7e7e56431d6a0304",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1058,
-    "claim_sources": 825,
-    "claims_with_prose_locator": 912,
-    "claims_with_primary_source_breadcrumb": 152,
+    "claims": 1059,
+    "claim_sources": 826,
+    "claims_with_prose_locator": 913,
+    "claims_with_primary_source_breadcrumb": 153,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1058,
+    "claims_with_either_locator": 1059,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1320,
+    "maintained_topic_paths": 1321,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37767,6 +37767,44 @@
       "formalization": [],
       "registered_boundary": "At the single literal dimension N=41^33 and first Pell clock T=5N/41, the normalized first return has modulus below 0.9996877 and the position fourth-moment defect exceeds 0.00003123. The optimized phase commutator has normalized Hilbert--Schmidt norm above 0.0079. No persistence on the tower, full two-point limit or microscopic law follows.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-995",
+      "state": "proved",
+      "title": "A finite negative central projected contrast on the fixed-strength tower",
+      "source": "mathematics/fixed-map/native_projected_central_signed_tower.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7621
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7635
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-989",
+        "BGS-TRACE-990"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_projected_central_signed_tower/README.md",
+        "evidence/research/native_projected_central_signed_tower/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_projected_central_signed_tower.js"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the original fixed-strength zero-character map with N=41^n, 2<=n<=24, the signed contrast on the stated projected four-leg central tube, divided by N^2, is strictly below -0.033 after directed-opposite subtraction. It gives no sign for the full Heisenberg residual, unmarked limit, or infinite subsequence.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40265,6 +40303,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-983"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_projected_central_signed_tower.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-995"
       ]
     },
     {

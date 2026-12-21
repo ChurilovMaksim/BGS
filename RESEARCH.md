@@ -1250,3 +1250,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **Native fixed-word joint moments.** [BGS-TRACE-993](mathematics/fixed-map/native_fixed_word_free_haar.md) proves joint free Haar moments for the literal and bare matrices at fixed nonzero algebraic coupling. The full Heisenberg-scale problem remains open.
 
 **A finite first Pell phase witness.** [BGS-TRACE-994](mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md) bounds the first return modulus strictly below 0.9996877 at the original fixed strength and N=41^33, and separately proves a quantitative position phase defect at this clock. No tower result follows.
+
+**A finite signed projected central contrast.** [BGS-TRACE-995](mathematics/fixed-map/native_projected_central_signed_tower.md) gives a negative bound after directed-opposite subtraction at the original fixed strength on levels two through twenty-four. The full Heisenberg residual remains open.

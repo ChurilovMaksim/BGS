@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1058 registered nodes; 2830 direct prerequisite edges.**
+**1059 registered nodes; 2833 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -53,7 +53,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-FLOW-023](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-024](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-025](../mathematics/pell/pell_floquet_normal_form.md) | proved | None registered | None registered | 0 |
-| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 82 |
+| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 83 |
 | [BGS-FM-002](../mathematics/fixed-map/fixed_model_pell_crossover.md) | proved | None registered | None registered | 4 |
 | [BGS-FM-003](../mathematics/fixed-map/fixed_map_moment_control_and_transfer.md) | proved | None registered | None registered | 2 |
 | [BGS-FM-004](../mathematics/fixed-map/three_orientation_resolvent_barrier.md) | conditional | `BGS-FM-003` | None registered | 1 |
@@ -1066,9 +1066,10 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-986](../mathematics/fixed-map/native_five_first_paired_return.md) | proved | `BGS-FM-001` | None registered | 2 |
 | [BGS-TRACE-987](../mathematics/fixed-map/native_critical_sparse_full_switch.md) | proved | `BGS-TRACE-986` | None registered | 1 |
 | [BGS-TRACE-988](../mathematics/fixed-map/native_twisted_paired_returns.md) | proved | `BGS-TRACE-986`, `BGS-TRACE-987` | None registered | 1 |
-| [BGS-TRACE-989](../mathematics/fixed-map/native_hard_transverse_response.md) | proved | `BGS-TRACE-988` | None registered | 2 |
-| [BGS-TRACE-990](../mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md) | proved | `BGS-FM-001`, `BGS-TRACE-989` | None registered | 2 |
+| [BGS-TRACE-989](../mathematics/fixed-map/native_hard_transverse_response.md) | proved | `BGS-TRACE-988` | None registered | 3 |
+| [BGS-TRACE-990](../mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md) | proved | `BGS-FM-001`, `BGS-TRACE-989` | None registered | 3 |
 | [BGS-TRACE-991](../mathematics/fixed-map/native_maximal_hard_trace_sign.md) | proved | `BGS-FM-001`, `BGS-TRACE-990` | None registered | 0 |
 | [BGS-TRACE-992](../mathematics/fixed-map/native_finite_long_cut_certificates.md) | proved | `BGS-FM-001`, `BGS-TRACE-989`, `BGS-TRACE-990` | None registered | 0 |
 | [BGS-TRACE-993](../mathematics/fixed-map/native_fixed_word_free_haar.md) | proved | `BGS-FM-001`, `BGS-FM-013`, `BGS-TRACE-106` | None registered | 0 |
 | [BGS-TRACE-994](../mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md) | proved | `BGS-FM-001`, `BGS-FM-021`, `BGS-TRACE-825`, `BGS-TRACE-832`, `BGS-TRACE-834` | None registered | 0 |
+| [BGS-TRACE-995](../mathematics/fixed-map/native_projected_central_signed_tower.md) | proved | `BGS-FM-001`, `BGS-TRACE-989`, `BGS-TRACE-990` | None registered | 0 |

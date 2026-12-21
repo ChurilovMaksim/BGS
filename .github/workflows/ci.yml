@@ -822,6 +822,11 @@ jobs:
           set -o pipefail
           node computations/verification/replay_physical_native_41_n33_first_pell_upper.js | tee "$RUNNER_TEMP/checks/bgs-trace-994-exact.jsonl"
           cmp "$RUNNER_TEMP/checks/bgs-trace-994-exact.jsonl" evidence/research/physical_native_41_n33_first_pell_upper/expected.jsonl
+      - name: Replay the finite signed central projection
+        run: |
+          set -o pipefail
+          node computations/verification/replay_native_projected_central_signed_tower.js | tee "$RUNNER_TEMP/checks/bgs-trace-995-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-995-exact.jsonl" evidence/research/native_projected_central_signed_tower/expected.jsonl
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

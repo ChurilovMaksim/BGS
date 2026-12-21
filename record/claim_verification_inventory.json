@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e7d781015fab1f12e87bbdbfd0e41c3453b5b255",
+  "source_blob_sha": "1771081f28a0c9e71b40acd417e128112e02823d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34912,6 +34912,35 @@
       ],
       "verifiers": [
         "computations/verification/replay_physical_native_41_n33_first_pell_upper.js"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-995",
+      "title": "A finite negative central projected contrast on the fixed-strength tower",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE SIGNED CENTRAL PROJECTION THROUGH LEVEL 24",
+      "boundary": "For the original fixed-strength zero-character map with N=41^n, 2<=n<=24, the signed contrast on the stated projected four-leg central tube, divided by N^2, is strictly below -0.033 after directed-opposite subtraction. It gives no sign for the full Heisenberg residual, unmarked limit, or infinite subsequence.",
+      "evidence": [
+        "evidence/research/native_projected_central_signed_tower/README.md",
+        "evidence/research/native_projected_central_signed_tower/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_projected_central_signed_tower.js"
       ],
       "formalization": [],
       "receipt_counts": {

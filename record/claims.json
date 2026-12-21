@@ -27178,6 +27178,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At the single literal dimension N=41^33 and first Pell clock T=5N/41, the normalized first return has modulus below 0.9996877 and the position fourth-moment defect exceeds 0.00003123. The optimized phase commutator has normalized Hilbert--Schmidt norm above 0.0079. No persistence on the tower, full two-point limit or microscopic law follows."
+    },
+    {
+      "id": "BGS-TRACE-995",
+      "title": "A finite negative central projected contrast on the fixed-strength tower",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE SIGNED CENTRAL PROJECTION THROUGH LEVEL 24",
+      "source": "mathematics/fixed-map/native_projected_central_signed_tower.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-989",
+        "BGS-TRACE-990"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the physical model; TRACE-989 supplies the chronological hard-return identity; TRACE-990 supplies the bare maximal-conductor sector and period-five clock arithmetic. The rank and Cartan character estimates, the endpoint transport, and the exact directed-opposite subtraction are proved here.",
+      "evidence": [
+        "evidence/research/native_projected_central_signed_tower/README.md",
+        "evidence/research/native_projected_central_signed_tower/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_projected_central_signed_tower.js"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the original fixed-strength zero-character map with N=41^n, 2<=n<=24, the signed contrast on the stated projected four-leg central tube, divided by N^2, is strictly below -0.033 after directed-opposite subtraction. It gives no sign for the full Heisenberg residual, unmarked limit, or infinite subsequence."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

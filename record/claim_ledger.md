@@ -3104,3 +3104,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 21 December 2026: literal first Pell phase witness
 
 - [BGS-TRACE-994](../mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md): At the single literal dimension N=41^33 and first Pell clock T=5N/41, the normalized first return has modulus below 0.9996877 and the position fourth-moment defect exceeds 0.00003123. The optimized phase commutator has normalized Hilbert--Schmidt norm above 0.0079. No persistence on the tower, full two-point limit or microscopic law follows.
+
+## 21 December 2026: literal finite signed central projection
+
+- [BGS-TRACE-995](../mathematics/fixed-map/native_projected_central_signed_tower.md): For the original fixed-strength zero-character map with N=41^n, 2<=n<=24, the signed contrast on the stated projected four-leg central tube, divided by N^2, is strictly below -0.033 after directed-opposite subtraction. It gives no sign for the full Heisenberg residual, unmarked limit, or infinite subsequence.
