@@ -3100,3 +3100,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 21 December 2026: native fixed-word joint moments
 
 - [BGS-TRACE-993](../mathematics/fixed-map/native_fixed_word_free_haar.md): At fixed nonzero algebraic coupling, the literal map and bare map have joint free Haar normalized fixed-word moments, with a single smooth torus weight. The same holds for fixed lists of bare-conjugated kicks. This excludes small physical-basis phase-matched bare perturbation for fixed powers; it gives no quantitative growing-word estimate, no strong free convergence, no microscopic law and no Heisenberg-time cancellation.
+
+## 21 December 2026: literal first Pell phase witness
+
+- [BGS-TRACE-994](../mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md): At the single literal dimension N=41^33 and first Pell clock T=5N/41, the normalized first return has modulus below 0.9996877 and the position fourth-moment defect exceeds 0.00003123. The optimized phase commutator has normalized Hilbert--Schmidt norm above 0.0079. No persistence on the tower, full two-point limit or microscopic law follows.

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "0eef472c42df49b366b88676f311b5a85ae0bf5d",
+  "source_blob_sha": "e7d781015fab1f12e87bbdbfd0e41c3453b5b255",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34883,6 +34883,35 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_fixed_word_free_haar.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-994",
+      "title": "A strict first-Pell-return upper bound and a macroscopic phase witness",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE FIRST-PELL-RETURN UPPER BOUND AND PHASE DEFECT AT THE LITERAL N=41^33",
+      "boundary": "At the single literal dimension N=41^33 and first Pell clock T=5N/41, the normalized first return has modulus below 0.9996877 and the position fourth-moment defect exceeds 0.00003123. The optimized phase commutator has normalized Hilbert--Schmidt norm above 0.0079. No persistence on the tower, full two-point limit or microscopic law follows.",
+      "evidence": [
+        "evidence/research/physical_native_41_n33_first_pell_upper/README.md",
+        "evidence/research/physical_native_41_n33_first_pell_upper/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_physical_native_41_n33_first_pell_upper.js"
       ],
       "formalization": [],
       "receipt_counts": {

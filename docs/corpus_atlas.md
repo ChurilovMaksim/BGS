@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1319 maintained proof notes; 10 topic views; 1057 core claim IDs.**
+**1320 maintained proof notes; 10 topic views; 1058 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 965 |
+| proved | 966 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1117 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1118 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -436,6 +436,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-812: Central formal second-order drift of the literal original map](../mathematics/fixed-map/physical_native_41_n33_central_second_drift.md) | `BGS-TRACE-812` (proved) |
 | [The common diagonal at \(N=41^{33}\): phase counting, signed Born corrections, and four cosine floors](../mathematics/fixed-map/physical_native_41_n33_common_diagonal_certificate.md) | Consult proof and full ledger |
 | [Literal rare-clock two- and three-switch sums inside the dark-cycle union](../mathematics/fixed-map/physical_native_41_n33_dark_boundary_switches.md) | `BGS-TRACE-822` (proved) |
+| [Strict upper for actual first Pell return at N=41^33 from a nuclear dual (BGS-TRACE-994)](../mathematics/fixed-map/physical_native_41_n33_first_pell_upper.md) | `BGS-TRACE-994` (proved) |
 | [Deterministic hard \(J=200\) antecedent for the first-period bound](../mathematics/fixed-map/physical_native_41_n33_first_period_hard_band_antecedent.md) | Consult proof and full ledger |
 | [BGS-TRACE-813: Actual static Stark comparison and ordered gap transfer at the literal coupling](../mathematics/fixed-map/physical_native_41_n33_full_M_orbit_local_trace.md) | `BGS-TRACE-813` (proved) |
 | [Full first rare-period return for the literal 41-adic map](../mathematics/fixed-map/physical_native_41_n33_full_first_period_two_energy_gauges.md) | `BGS-TRACE-825` (proved) |
