@@ -790,6 +790,12 @@ jobs:
           python computations/verification/replay_native_twisted_paired_returns.py | tee "$RUNNER_TEMP/checks/native-twisted-paired-returns.jsonl"
           python -OO computations/verification/replay_native_twisted_paired_returns.py | cmp - "$RUNNER_TEMP/checks/native-twisted-paired-returns.jsonl"
           cmp "$RUNNER_TEMP/checks/native-twisted-paired-returns.jsonl" evidence/research/native_twisted_paired_returns/expected.jsonl
+      - name: Replay the fixed-sensor hard response and transverse clocks
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_hard_transverse_response.py | tee "$RUNNER_TEMP/checks/native-hard-transverse-response.jsonl"
+          python -OO computations/verification/replay_native_hard_transverse_response.py | cmp - "$RUNNER_TEMP/checks/native-hard-transverse-response.jsonl"
+          cmp "$RUNNER_TEMP/checks/native-hard-transverse-response.jsonl" evidence/research/native_hard_transverse_response/expected.jsonl
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

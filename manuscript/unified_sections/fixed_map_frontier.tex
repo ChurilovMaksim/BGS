@@ -7487,3 +7487,34 @@ This does not compress the internal terminal path, and the
 compressed sum is not asserted to be positive.
 Its full signed value remains open.
 \BgsSource{mathematics/fixed-map/native_twisted_paired_returns.md}{Proof and precise scope}.
+
+\Needspace{10\baselineskip}
+\paragraph{Finite-horizon hard response and the transverse test
+(BGS-TRACE-989).}
+On the two physical pairs let \(W=W_1W_2\), and keep one fixed positional
+projection \(D\) at every opening. If \(H_h\) is the product of the
+\(h\) interaction-picture complements, put
+\(G(z)=[D(I-zW)^{-1}D]^{-1}\) on \(\operatorname{ran}D\).
+For \(W\psi=\lambda\psi\) the exact response of \(I-H_h\) on this mode
+is \(h\) times the analytic Fej\'er mean of
+\(\langle D\psi,G(z)D\psi\rangle\) at \(z=\bar\lambda\).
+The complex difference between the Fej\'er and radial
+kernels at radius \(1-h^{-1}\) is dominated by the Poisson kernel.
+Thus, for an arc \(I\) of width at most \(1/(2h)\), the sum of the
+absolute complex responses of modes in \(I\) is at most
+\(C\operatorname{rank}D\). This estimate does not discard the imaginary
+part or identify the complex response with its positive majorant.
+\par
+For forward edge factors with cubic envelopes at scale \(L^{-1}\),
+\(L=N/R\), this rank bound gives a first relative-gap moment
+\(O(N^2LR)\). A transverse Fourier peak of size \(N^2L^2\) must then
+persist on a clock interval of length proportional to \(N/R^2\).
+A small weighted Fej\'er mean square in this interval is sufficient
+to suppress the transverse term. For profiles with a low-frequency
+phase gap, an alternative exact test uses a triangular average of
+the unitary second difference. Its band-stop error is
+\(O(N^2R/L)\) before normalization.
+Neither test establishes cancellation of the physical signed
+long-clock sum, and the diagonal clocks and the full form factor
+are not estimated here.
+\BgsSource{mathematics/fixed-map/native_hard_transverse_response.md}{Proof and precise scope}.

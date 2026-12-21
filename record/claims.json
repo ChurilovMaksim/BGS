@@ -27024,6 +27024,30 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "At N=41^n and the literal zero-boundary fixed coupling tau=10^-80, the signed near-mark sector at a prescribed common five-step clock of order N obeys the terminal Hardy estimate, uniformly in bounded terminal matrices. For the translated-edge mean-square with a fixed Schwartz clock weight, compressing every paired contact from the ordinary common prefix costs O(q L/N^3), where q is the rank of the orthogonal deletion and 1<=L<=N. This allows different original clocks, either sign, and arbitrary fixed time residues. It does not bound the remaining compressed covariance, impose constraints inside long terminal tails, or settle the full canonical form factor."
+    },
+    {
+      "id": "BGS-TRACE-989",
+      "title": "Complex hard-opening response and the transverse clock-band tests",
+      "state": "proved",
+      "ledger_status": "PROVED FIXED-SENSOR COMPLEX RESPONSE; TRANSVERSE SIGNED ESTIMATES REMAIN OPEN",
+      "source": "mathematics/fixed-map/native_hard_transverse_response.md",
+      "dependencies": [
+        "BGS-TRACE-988"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "TRACE-988 specifies the native forward anchored edge setting and its separate common-prefix estimate. The response identity and rank estimate here hold for arbitrary finite unitary and fixed projection; the two clock tests assume the explicitly stated envelopes.",
+      "evidence": [
+        "evidence/research/native_hard_transverse_response/README.md",
+        "evidence/research/native_hard_transverse_response/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_transverse_response.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For a fixed positional sensor on the original zero-character fixed-strength four-leg unitary, the full complex response of h hard openings has an exact analytic Fejer formula and an absolute summed bound O(rank D) per total-phase arc of width 1/(2h). For cubic forward envelopes with L=N/R, transverse cancellation follows from a specified short clock-band mean-square estimate; for admissible profiles with a low-phase gap it also follows from a signed averaged unitary curvature estimate, with raw band-stop error O(N^2 R/L). The sufficient estimates are not proved on the native map. The longitudinal component, full hard-opening trace and unmarked canonical form factor remain open."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
