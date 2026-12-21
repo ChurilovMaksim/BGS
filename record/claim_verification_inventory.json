@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2ce1bfbda9933f760527988110dbcd38fe89e211",
+  "source_blob_sha": "c9f4ac06ae06a9927516de66873af42fe144c223",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -30399,9 +30399,10 @@
       "title": "Full physical four-clock form-factor separation at 41^33",
       "state": "proved",
       "ledger_status": "SCOPED FINITE PROOF WITH INDEPENDENT AUDIT AND DIRECTED PHASE-RESIDUE REPLAY",
-      "boundary": "For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established.",
+      "boundary": "For the original fixed-strength zero-character map at N=41^33, the complete canonical weighted form factor is strictly above 3668326628445241703/1278400500000000000 > 8/3. Four physical demodulated real-trace floors suffice by nonnegativity; a separate finite CUE tail bound is below 4e-51. No new dimension, fixed-strength asymptotic comparison, Sine2 law, or full Lean formalization is established. An independent geometric verification at the same dimension certifies the weaker bound V_N>2.6715 without the special-clock floors; its replays do not certify the stronger constant.",
       "evidence": [
-        "evidence/research/20261218_native_41_n33_full_four_clock/README.md"
+        "evidence/research/20261218_native_41_n33_full_four_clock/README.md",
+        "evidence/research/20261222_native_n33_geometric_verification/README.md"
       ],
       "verifiers": [
         "computations/verification/replay_bgs_native_linear_two_gauge_Y_norm_mod_p2_bins_20261218.js",
@@ -30428,12 +30429,16 @@
         "computations/verification/replay_native_joint_common_diagonal_regular_derivative_20261218.js",
         "computations/verification/replay_native_n33_cue_plateau_tail.py",
         "computations/verification/replay_native_n33_full_four_clock_independent.cjs",
+        "computations/verification/replay_native_n33_geometric_dual.cjs",
+        "computations/verification/replay_native_n33_geometric_matched_ports.cjs",
+        "computations/verification/replay_native_n33_geometric_matcher.cjs",
+        "computations/verification/replay_native_n33_geometric_scalar.cjs",
         "computations/verification/replay_native_wide_to_same_short_padic_norm_bins_20261218.js"
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 25,
+        "evidence": 2,
+        "verifiers": 29,
         "formalization": 0
       },
       "methods": [

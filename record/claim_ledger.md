@@ -3139,3 +3139,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 21 December: exact eigenphase relations without a support restriction
 
 - [BGS-TRACE-1005](../mathematics/fixed-map/native_projective_phase_independence.md): For every literal 41-power dimension algebraic eigenvalue products have constant exponents, so the exact stationary quartets are precisely paired (rank 2N²−N) and fixed-dimension infinite Cesàro powers fill the full projective phase torus. No finite-time approach, near-gap control, original-start sign or Sine₂ limit follows.
+
+## 21 December 2026: independent finite geometry for TRACE-834
+
+The [geometric verification](../mathematics/fixed-map/native_n33_independent_geometric_sign.md) derives the weaker strict bound V_N>2.6715>8/3 at N=41^33 without the special-clock floors. The stronger finite four-clock bound and all claim states are unchanged. No result on the infinite fixed-coupling tower is inferred.

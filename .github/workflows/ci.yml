@@ -135,6 +135,15 @@ jobs:
           python -B -OO "$r/replay_native_J100_full_four_clock_sign_from_audited_caps_20261218.py" | cmp - "$RUNNER_TEMP/checks/native-four-clock-form-factor.log"
           node "$r/replay_native_n33_full_four_clock_independent.cjs"
           python -B -OO "$r/replay_native_n33_cue_plateau_tail.py"
+      - name: Replay the independent finite n33 geometric verification
+        run: |
+          set -o pipefail
+          for stage in matcher matched_ports dual scalar; do
+            src="computations/verification/replay_native_n33_geometric_${stage}.cjs"
+            ref="evidence/research/20261222_native_n33_geometric_verification/${stage}.json"
+            node "$src" | cmp "$ref" -
+            node --no-opt "$src" | cmp "$ref" -
+          done
       - name: Replay original Weyl fold, Boolean window, and reversal certificates
         run: |
           set -o pipefail
