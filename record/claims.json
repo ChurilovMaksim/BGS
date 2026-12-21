@@ -27231,6 +27231,60 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For the original fixed-strength zero-character map with the specified projected hard terminal, a slowly growing short cutoff gives a signed o(N^2) tail in the number of short lags. The remaining chronological terms have o(N) word length; their sum, the full residual, and the unmarked limit are not estimated. The cutoff has no effective growth rate."
+    },
+    {
+      "id": "BGS-TRACE-997",
+      "title": "Three finite fixed-map angular transport certificates",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE LITERAL ANGULAR TRANSPORT",
+      "source": "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md",
+      "dependencies": [
+        "BGS-TRACE-807",
+        "BGS-TRACE-813",
+        "BGS-TRACE-980",
+        "BGS-TRACE-982"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "TRACE-813 supplies the two exact dynamical conjugations, retained defect and midpoint unitary bridge; TRACE-980 and TRACE-982 provide uniform arithmetic collision bounds. TRACE-807 fixes the bare Pell-angle lattice. The successive direct one-seam static cuts and their directed finite bounds are proved here.",
+      "evidence": [
+        "evidence/research/native_punctured_hard_positional_tube/README.md",
+        "evidence/research/native_punctured_hard_positional_tube/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_punctured_hard_positional_tube.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At the literal fixed strength, three selected levels n=30,31,32 have T times circular W1 from the bare spectrum below 1.345e-9, 3.53e-7, 9.65e-5 respectively. This supplies finite scalar harmonic lower bounds, not recurrence at an infinite set of levels."
+    },
+    {
+      "id": "BGS-TRACE-998",
+      "title": "Punctured positional hard-tube discrepancy at three native levels",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE LITERAL HARD-TUBE DISCREPANCY AFTER EXACT RESONANCE REMOVAL",
+      "source": "mathematics/fixed-map/native_punctured_hard_positional_tube.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-807",
+        "BGS-TRACE-826",
+        "BGS-TRACE-997"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the intrinsic map and Weyl convention; TRACE-807 provides the bare Pell arithmetic; TRACE-826 classifies nontrivial bounded-support algebraic spectral relations; TRACE-997 supplies the certified angular transport inputs. The positive hard-tube comparison, Poisson-square control of paired spectral mass, and finite-time separation from the same level's late mean are proved here.",
+      "evidence": [
+        "evidence/research/native_punctured_hard_positional_tube/README.md",
+        "evidence/research/native_punctured_hard_positional_tube/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_punctured_hard_positional_tube.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For n=30,31,32 at the literal fixed strength, mass divided by N of the positional hard tube punctured at the exact phase 1 exceeds 15.977, 15.976, 15.7825 respectively, while the same level's integer Cesaro mean is below 2.612. This is an unsigned D/Q positional spectral mass at three finite levels. No estimate for primitive F, the mixed terminal X, the full signed residual, the canonical comparison or an asymptotic subsequence is claimed."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

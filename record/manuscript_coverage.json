@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2d9273ab3f3cc33a9908508e4d5873c7971a50b3e8d8b7b3c75319443d406c8f",
+  "registry_sha256": "aa7db52d36cca97c07e6b35751b108bd46a1886790d5c441e24d3965714e7578",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1060,
-    "claim_sources": 827,
-    "claims_with_prose_locator": 914,
-    "claims_with_primary_source_breadcrumb": 154,
+    "claims": 1062,
+    "claim_sources": 829,
+    "claims_with_prose_locator": 916,
+    "claims_with_primary_source_breadcrumb": 156,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1060,
+    "claims_with_either_locator": 1062,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1322,
+    "maintained_topic_paths": 1324,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37844,6 +37844,84 @@
       "formalization": [],
       "registered_boundary": "For the original fixed-strength zero-character map with the specified projected hard terminal, a slowly growing short cutoff gives a signed o(N^2) tail in the number of short lags. The remaining chronological terms have o(N) word length; their sum, the full residual, and the unmarked limit are not estimated. The cutoff has no effective growth rate.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-997",
+      "state": "proved",
+      "title": "Three finite fixed-map angular transport certificates",
+      "source": "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7656
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7664
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-807",
+        "BGS-TRACE-813",
+        "BGS-TRACE-980",
+        "BGS-TRACE-982"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_punctured_hard_positional_tube/README.md",
+        "evidence/research/native_punctured_hard_positional_tube/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_punctured_hard_positional_tube.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At the literal fixed strength, three selected levels n=30,31,32 have T times circular W1 from the bare spectrum below 1.345e-9, 3.53e-7, 9.65e-5 respectively. This supplies finite scalar harmonic lower bounds, not recurrence at an infinite set of levels.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-998",
+      "state": "proved",
+      "title": "Punctured positional hard-tube discrepancy at three native levels",
+      "source": "mathematics/fixed-map/native_punctured_hard_positional_tube.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7656
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7678
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-807",
+        "BGS-TRACE-826",
+        "BGS-TRACE-997"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_punctured_hard_positional_tube/README.md",
+        "evidence/research/native_punctured_hard_positional_tube/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_punctured_hard_positional_tube.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For n=30,31,32 at the literal fixed strength, mass divided by N of the positional hard tube punctured at the exact phase 1 exceeds 15.977, 15.976, 15.7825 respectively, while the same level's integer Cesaro mean is below 2.612. This is an unsigned D/Q positional spectral mass at three finite levels. No estimate for primitive F, the mixed terminal X, the full signed residual, the canonical comparison or an asymptotic subsequence is claimed.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40327,6 +40405,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-997"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_outer_kick_response.md",
       "topics": [
         "fixed-map"
@@ -40360,6 +40447,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-995"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_punctured_hard_positional_tube.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-998"
       ]
     },
     {

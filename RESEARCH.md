@@ -1254,3 +1254,8 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **A finite signed projected central contrast.** [BGS-TRACE-995](mathematics/fixed-map/native_projected_central_signed_tower.md) gives a negative bound after directed-opposite subtraction at the original fixed strength on levels two through twenty-four. The full Heisenberg residual remains open.
 
 **Signed tails in the projected hard chronology.** [BGS-TRACE-996](mathematics/fixed-map/native_bounded_lag_resolvent_tail.md) resums all sufficiently short-return-rich words and reduces the surviving chronology to sublinear order at the literal coupling. Their signed sum and the full form factor remain open.
+
+## 21 December: finite punctured positional hard tube
+
+- [BGS-TRACE-997](mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md): At the literal fixed strength, three selected levels n=30,31,32 have T times circular W1 from the bare spectrum below 1.345e-9, 3.53e-7, 9.65e-5 respectively. This supplies finite scalar harmonic lower bounds, not recurrence at an infinite set of levels.
+- [BGS-TRACE-998](mathematics/fixed-map/native_punctured_hard_positional_tube.md): For n=30,31,32 at the literal fixed strength, mass divided by N of the positional hard tube punctured at the exact phase 1 exceeds 15.977, 15.976, 15.7825 respectively, while the same level's integer Cesaro mean is below 2.612. This is an unsigned D/Q positional spectral mass at three finite levels. No estimate for primitive F, the mixed terminal X, the full signed residual, the canonical comparison or an asymptotic subsequence is claimed.
