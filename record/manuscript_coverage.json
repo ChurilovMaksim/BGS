@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f89772f19bedbfd5e68baa9f6b3124b4f3b38c9c9c2d57aa321e128c50790d80",
+  "registry_sha256": "bd85d3a026f9d6824b1b3b63fc357dbc441fa9765284866e5149f75e6928b33f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1065,
-    "claim_sources": 832,
-    "claims_with_prose_locator": 919,
-    "claims_with_primary_source_breadcrumb": 159,
+    "claims": 1068,
+    "claim_sources": 835,
+    "claims_with_prose_locator": 922,
+    "claims_with_primary_source_breadcrumb": 162,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1065,
+    "claims_with_either_locator": 1068,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1327,
-    "topic_paths_without_direct_registered_claim": 506
+    "maintained_topic_paths": 1333,
+    "topic_paths_without_direct_registered_claim": 509
   },
   "claims": [
     {
@@ -38039,6 +38039,122 @@
       "formalization": [],
       "registered_boundary": "The literal primitive signed hard contrast divided by N^2 is below -0.13333, -0.1333, and -0.1169 at n=25,26,27, respectively, for frozen and phase-adapted chronology, with the full hard cut or with any subset of exact W=1 modes removed; the frozen upper bound at n=27 is -0.1313. No unprojected or unmarked sign, infinite subsequence or microscopic limit follows.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1002",
+      "state": "proved",
+      "title": "True negative primitive hard response at levels 28 and 29",
+      "source": "mathematics/fixed-map/native_hard_fejer_through29/level28_causal_closure.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7739
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7750
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-826",
+        "BGS-TRACE-995",
+        "BGS-TRACE-1001"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_hard_fejer_through29/README.md",
+        "evidence/research/native_hard_fejer_through29/n28_terminal.txt",
+        "evidence/research/native_hard_fejer_through29/n28_power.txt",
+        "evidence/research/native_hard_fejer_through29/n28_ward.txt",
+        "evidence/research/native_hard_fejer_through29/n29_complete.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_fejer_n28_terminal.py",
+        "computations/verification/replay_native_hard_fejer_n28_power.py",
+        "computations/verification/replay_native_hard_fejer_n28_ward.py",
+        "computations/verification/replay_native_hard_fejer_n29_complete.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For both frozen and actual phase-adapted chronology and either inverse convention, the original projected response divided by N² is below -0.07 at level 28 and below -0.122 at level 29, also after removal of any subset of exact phase-one modes. No level-30 true sign, unprojected sign, or infinite-sequence result follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1003",
+      "state": "proved",
+      "title": "Fixed-strength suppression of growing low position conductors at Heisenberg times",
+      "source": "mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7752
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7766
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-996"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_heisenberg_low_conductor_and_filter/README.md",
+        "evidence/research/native_heisenberg_low_conductor_and_filter/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_heisenberg_low_conductor_and_filter.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "On Heisenberg-scale ordinary or triangular time windows, the fourth-entry Fourier terms with either leg among o(H) specified centered modes have total average O(|A_N|/H). The native low 41-adic conductors are therefore negligible although the corresponding bare diagonal contributes eight per conductor. No high-conductor estimate or unmarked signed limit follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1004",
+      "state": "proved",
+      "title": "Fixed-grid energy defect under weak Sine₂ convergence",
+      "source": "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7768
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7783
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_heisenberg_low_conductor_and_filter/README.md",
+        "evidence/research/native_heisenberg_low_conductor_and_filter/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_heisenberg_low_conductor_and_filter.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Under weak random-origin Sine₂ convergence, the complete canonical energy minus 8/3 equals the energy of labels in overfull bins minus its stationary baseline, with vanishing error at each fixed selection threshold uniformly in grid phase. Weak convergence forbids a negative limiting deficit without quadratic uniform integrability. This neither establishes the native weak limit nor the native canonical sign.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40495,6 +40611,36 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_hard_fejer_through29/level28_causal_closure.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1002"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_hard_fejer_through29/level28_physical_power_comparison.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_hard_fejer_through29/level28_short_bins_and_terminal.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_hard_fejer_through29/level29_chronological_proof.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md",
       "topics": [
         "fixed-map"
@@ -40510,6 +40656,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-989"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1003"
       ]
     },
     {
@@ -47819,6 +47974,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1004"
+      ]
     },
     {
       "source": "mathematics/fixed-map/weak_sine2_linear_trace_necessary_20261129.md",

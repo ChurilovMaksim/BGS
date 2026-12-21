@@ -840,6 +840,16 @@ jobs:
           cmp "$RUNNER_TEMP/checks/bgs-trace-1000-exact.jsonl" evidence/research/native_full_hard_chronology_fejer_near_model/expected.jsonl
           python -OO computations/verification/replay_native_primitive_signed_hard_through27.py | tee "$RUNNER_TEMP/checks/bgs-trace-1001-exact.jsonl"
           cmp "$RUNNER_TEMP/checks/bgs-trace-1001-exact.jsonl" evidence/research/native_primitive_signed_hard_through27/expected.txt
+          python -OO computations/verification/replay_native_hard_fejer_n28_terminal.py | tee "$RUNNER_TEMP/checks/bgs-trace-1002-n28_terminal.txt"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1002-n28_terminal.txt" evidence/research/native_hard_fejer_through29/n28_terminal.txt
+          python -OO computations/verification/replay_native_hard_fejer_n28_power.py | tee "$RUNNER_TEMP/checks/bgs-trace-1002-n28_power.txt"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1002-n28_power.txt" evidence/research/native_hard_fejer_through29/n28_power.txt
+          python -OO computations/verification/replay_native_hard_fejer_n28_ward.py | tee "$RUNNER_TEMP/checks/bgs-trace-1002-n28_ward.txt"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1002-n28_ward.txt" evidence/research/native_hard_fejer_through29/n28_ward.txt
+          python -OO computations/verification/replay_native_hard_fejer_n29_complete.py | tee "$RUNNER_TEMP/checks/bgs-trace-1002-n29_complete.txt"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1002-n29_complete.txt" evidence/research/native_hard_fejer_through29/n29_complete.txt
+          python -OO computations/verification/replay_heisenberg_low_conductor_and_filter.py | tee "$RUNNER_TEMP/checks/bgs-trace-1003-1004.txt"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1003-1004.txt" evidence/research/native_heisenberg_low_conductor_and_filter/expected.txt
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

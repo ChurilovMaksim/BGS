@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "d5755a74f843dd5d8cdc63d3afaea707620554dd",
+  "source_blob_sha": "753a595e6c152eb60d7ed4649670e1d059ac3094",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35126,6 +35126,99 @@
         "analytic_proof",
         "independent_review",
         "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1002",
+      "title": "True negative primitive hard response at levels 28 and 29",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE ORIGINAL-MAP PROJECTED RESPONSE WITH TRUE INVERSE",
+      "boundary": "For both frozen and actual phase-adapted chronology and either inverse convention, the original projected response divided by N² is below -0.07 at level 28 and below -0.122 at level 29, also after removal of any subset of exact phase-one modes. No level-30 true sign, unprojected sign, or infinite-sequence result follows.",
+      "evidence": [
+        "evidence/research/native_hard_fejer_through29/README.md",
+        "evidence/research/native_hard_fejer_through29/n28_terminal.txt",
+        "evidence/research/native_hard_fejer_through29/n28_power.txt",
+        "evidence/research/native_hard_fejer_through29/n28_ward.txt",
+        "evidence/research/native_hard_fejer_through29/n29_complete.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_fejer_n28_terminal.py",
+        "computations/verification/replay_native_hard_fejer_n28_power.py",
+        "computations/verification/replay_native_hard_fejer_n28_ward.py",
+        "computations/verification/replay_native_hard_fejer_n29_complete.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 4,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1003",
+      "title": "Fixed-strength suppression of growing low position conductors at Heisenberg times",
+      "state": "proved",
+      "ledger_status": "PROVED ASYMPTOTIC NATIVE LOW-CONDUCTOR FOURTH-ENTRY SUPPRESSION",
+      "boundary": "On Heisenberg-scale ordinary or triangular time windows, the fourth-entry Fourier terms with either leg among o(H) specified centered modes have total average O(|A_N|/H). The native low 41-adic conductors are therefore negligible although the corresponding bare diagonal contributes eight per conductor. No high-conductor estimate or unmarked signed limit follows.",
+      "evidence": [
+        "evidence/research/native_heisenberg_low_conductor_and_filter/README.md",
+        "evidence/research/native_heisenberg_low_conductor_and_filter/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_heisenberg_low_conductor_and_filter.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1004",
+      "title": "Fixed-grid energy defect under weak Sine₂ convergence",
+      "state": "proved",
+      "ledger_status": "PROVED DETERMINISTIC CONDITIONAL FIXED-GRID ENERGY IDENTITY",
+      "boundary": "Under weak random-origin Sine₂ convergence, the complete canonical energy minus 8/3 equals the energy of labels in overfull bins minus its stationary baseline, with vanishing error at each fixed selection threshold uniformly in grid phase. Weak convergence forbids a negative limiting deficit without quadratic uniform integrability. This neither establishes the native weak limit nor the native canonical sign.",
+      "evidence": [
+        "evidence/research/native_heisenberg_low_conductor_and_filter/README.md",
+        "evidence/research/native_heisenberg_low_conductor_and_filter/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_heisenberg_low_conductor_and_filter.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",

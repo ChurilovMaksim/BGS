@@ -7735,3 +7735,49 @@ and treats the mixed arms and the causal inverse separately.
 The result is finite and projected; it does not determine the sign
 of the full residual or its limiting unmarked value.
 \BgsSource{mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md}{Proof and precise scope}.
+
+\paragraph{True inverse at the next two finite levels (\mbox{BGS-TRACE-1002}).}
+At \(N=41^{28}\) and \(N=41^{29}\), restore the full analytic inverse
+\(G(z)=[Q(I-zW)^{-1}Q]^{-1}\), defined on the range of \(Q\), in the
+primitive signed Fej\'er contrast. The normalized values are
+strictly below \(-0.07\) and \(-0.122\), respectively. The bounds
+apply both at the frozen phase and at the phase of each physical
+terminal eigenquartet, with or without taking the Hermitian part,
+and survive deletion of any subset of the exact phase-one modes.
+The comparison uses weighted fourth moments of physical Weyl sums
+and their row estimates. This resolves neither the same inverse
+at level~30 nor the full limiting form factor.
+\BgsSource{mathematics/fixed-map/native_hard_fejer_through29/level28_causal_closure.md}{Proof and precise scope}.
+
+\paragraph{A growing set of position conductors (\mbox{BGS-TRACE-1003}).}
+With normalized Hilbert--Schmidt inner product let \(Z_a\) be
+the position Fourier modes and
+\(c_{ba}(m)=\langle Z_b,\operatorname{Ad}_{U_N}^m Z_a\rangle\).
+For a slowly growing short-frame length \(H\), the Heisenberg
+time average of \(\sum_{a,b\ne0}|c_{ba}(m)|^2\) restricted to
+terms with either leg among \(o(H)\) specified modes is
+\(O(|A_N|/H)\), where \(A_N\) is the selected set. In particular
+one can remove all conductors up to
+\(\lfloor\tfrac12\log_{41}H\rfloor\) at cost \(O(H^{-1/2})\).
+Each such nonzero conductor would contribute exactly eight on
+the bare diagonal. The statement concerns the indicated positive
+part of the fourth-entry transport, not its high-conductor bulk
+or the signed form factor.
+\BgsSource{mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md}{Proof and precise scope}.
+
+\paragraph{Where weak convergence can lose energy (\mbox{BGS-TRACE-1004}).}
+For any deterministic spectrum with weak random-origin Sine$_2$
+limit, retain the labels \(B(K,u)\) in the unit bins of a grid
+of phase \(u\) containing more than \(K\) labels. Then, for fixed
+\(K\), uniformly in \(u\),
+\[
+ V_N-\frac83=V_N(B(K,u))-\beta_K+o_K(1).
+\]
+The nonnegative \(\beta_K\) is the sine-process weighted energy for
+the same selection; it tends to zero as \(K\) grows. At any fixed
+threshold the full form-factor limit is therefore equivalent to
+matching this selected energy. In particular, weak Sine$_2$ rules
+out a strict negative subsequential deficit, with no quadratic
+uniform-integrability assumption. The hypothesis of weak Sine$_2$
+is not asserted for the original map.
+\BgsSource{mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md}{Proof and precise scope}.
