@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e00468d6d13b20e9cebf210cbd789da83251285a",
+  "source_blob_sha": "d5755a74f843dd5d8cdc63d3afaea707620554dd",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35028,6 +35028,93 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_punctured_hard_positional_tube.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-999",
+      "title": "All placements of the final two-factor clock layer at three native levels",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE FULL PLACEMENT OF THE SELECTED TWO-FACTOR ORDER",
+      "boundary": "At n=30,31,32 and fixed total lag m=8T-1, the normalized signed sum over every ordered positive two-factor placement, with every relative phase and every label, has absolute value below 7.34e-6, 0.003203, 0.506 respectively. Applies to the physical and separately defined frozen mixed terminal, with hard E or its puncture. Does not sum other total lags, higher insertion orders, or determine the full signed residual or a tower limit.",
+      "evidence": [
+        "evidence/research/native_full_twofactor_cosine_through32/README.md",
+        "evidence/research/native_full_twofactor_cosine_through32/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_full_twofactor_cosine_through32.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1000",
+      "title": "Effective near-phase model for the full projected hard chronology",
+      "state": "proved",
+      "ledger_status": "PROVED COMPLEX HARD ALL-ORDER CHRONOLOGY REDUCTION",
+      "boundary": "For the literal fixed-strength family with the exact projected hard terminal, the complete complex chronological quantity over all time lags and all orders has an error o(N^2) on replacement by a near-weighted actual spectral inverse with an explicit scalar clock correction. The effective response is not evaluated, and neither its sign nor the complete unmarked comparison or a microscopic law is claimed.",
+      "evidence": [
+        "evidence/research/native_full_hard_chronology_fejer_near_model/README.md",
+        "evidence/research/native_full_hard_chronology_fejer_near_model/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_full_hard_chronology_fejer_near.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1001",
+      "title": "Negative primitive mixed hard contrast at levels 25 through 27",
+      "state": "proved",
+      "ledger_status": "PROVED LITERAL FINITE NEGATIVE PRIMITIVE HARD CONTRAST",
+      "boundary": "The literal primitive signed hard contrast divided by N^2 is below -0.13333, -0.1333, and -0.1169 at n=25,26,27, respectively, for frozen and phase-adapted chronology, with the full hard cut or with any subset of exact W=1 modes removed; the frozen upper bound at n=27 is -0.1313. No unprojected or unmarked sign, infinite subsequence or microscopic limit follows.",
+      "evidence": [
+        "evidence/research/native_primitive_signed_hard_through27/README.md",
+        "evidence/research/native_primitive_signed_hard_through27/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_primitive_signed_hard_through27.py"
       ],
       "formalization": [],
       "receipt_counts": {

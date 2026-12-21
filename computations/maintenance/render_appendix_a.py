@@ -26,9 +26,9 @@ TARGET = MANUSCRIPT / 'appendix_a_claim_index.tex'
 SEMANTIC = ROOT / 'record/manuscript_semantic_locators.json'
 LOCATOR_EXCLUDE = {p.resolve() for p in (TARGET, MANUSCRIPT / 'appendix_c_scope_concordance.tex', MANUSCRIPT / 'registry_snapshot.tex')}
 STATES = ('proved', 'verification-pending', 'conditional', 'open', 'refuted')
-FULL = re.compile(r'(?<![A-Za-z0-9])BGS-[A-Z]+-\d{3,4}(?![0-9])')
-SHORT = re.compile(r'(?<![A-Za-z0-9-])([A-Z]+-\d{3,4})(?![0-9])')
-TRACE_RANGE = re.compile(r'(?<![A-Za-z0-9])(?:BGS-)?TRACE-(\d{3})(?![0-9])\s*(?:--|–|\.\.)\s*(?:(?:BGS-)?TRACE-)?(\d{3})(?![0-9])')
+FULL = re.compile(r'(?<![A-Za-z0-9])BGS-[A-Z]+-(?:[0-9]{3}|[1-9][0-9]{3})(?![0-9])')
+SHORT = re.compile(r'(?<![A-Za-z0-9-])([A-Z]+-(?:[0-9]{3}|[1-9][0-9]{3}))(?![0-9])')
+TRACE_RANGE = re.compile(r'(?<![A-Za-z0-9])(?:BGS-)?TRACE-((?:[0-9]{3}|[1-9][0-9]{3}))(?![0-9])\s*(?:--|–|\.\.)\s*(?:(?:BGS-)?TRACE-)?((?:[0-9]{3}|[1-9][0-9]{3}))(?![0-9])')
 
 
 def reachable() -> list[Path]:
@@ -136,7 +136,7 @@ def figure(counts: Counter) -> list[str]:
 
 def render() -> str:
     data = json.loads((ROOT / 'record/claims.json').read_text(encoding='utf-8'))
-    claims = sorted(data['claims'], key=lambda c: c['id'])
+    claims = sorted(data['claims'], key=lambda c: (c["id"].rsplit("-",1)[0], int(c["id"].rsplit("-",1)[1])))
     known = {c['id'] for c in claims}
     counts = Counter(c['state'] for c in claims)
     unknown = set(counts) - set(STATES)

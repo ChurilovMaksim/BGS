@@ -10,7 +10,7 @@
 
 ## Claim IDs
 
-List every `BGS-<AREA>-<NNN>` ID, or state “none”.
+List every `BGS-<AREA>-<serial>` ID, or state “none”. Use the existing three-digit serials and unpadded four-digit serials from 1000 onward.
 
 ## Authority and scope
 

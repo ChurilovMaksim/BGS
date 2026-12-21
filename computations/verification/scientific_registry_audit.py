@@ -24,8 +24,8 @@ PAPERS = ROOT / "papers"
 TOPICS = ROOT / "record" / "mathematics_topics.json"
 
 ERRATA_RE = re.compile(r"^ERR-[0-9]{3}$")
-CLAIM_RE = re.compile(r"^BGS-[A-Z]+-[0-9]{3}$")
-LEDGER_ID_RE = re.compile(r"(?<![A-Z0-9-])BGS-[A-Z]+-[0-9]{3}(?![0-9])")
+CLAIM_RE = re.compile(r"^BGS-[A-Z]+-(?:[0-9]{3}|[1-9][0-9]{3})$")
+LEDGER_ID_RE = re.compile(r"(?<![A-Z0-9-])BGS-[A-Z]+-(?:[0-9]{3}|[1-9][0-9]{3})(?![0-9])")
 EXTERNAL_RE = re.compile(r"^EXT-[A-Z0-9]+-[A-Z0-9-]+$")
 ALLOWED_STATES = {"proved", "conditional", "open", "verification-pending", "refuted"}
 
@@ -102,8 +102,8 @@ def audit_claims() -> tuple[dict[str, dict], set[str]]:
 FRONTIER_START = 938
 FRONTIER_TEX = "manuscript/unified_sections/fixed_map_frontier.tex"
 FRONTIER_TRACE_RE = re.compile(
-    r"(?<![A-Z0-9])(?:BGS-)?TRACE-(\d{3})(?![0-9])"
-    r"(?:\s*--\s*(?:BGS-TRACE-)?(\d{3})(?![0-9]))?"
+    r"(?<![A-Z0-9])(?:BGS-)?TRACE-((?:[0-9]{3}|[1-9][0-9]{3}))(?![0-9])"
+    r"(?:\s*--\s*(?:BGS-TRACE-)?((?:[0-9]{3}|[1-9][0-9]{3}))(?![0-9]))?"
 )
 
 

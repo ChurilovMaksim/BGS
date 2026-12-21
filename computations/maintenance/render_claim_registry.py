@@ -15,7 +15,7 @@ def esc(value: object) -> str:
 
 def render() -> str:
     data = json.loads(SOURCE.read_text(encoding="utf-8"))
-    rows = sorted(data["claims"], key=lambda row: row["id"])
+    rows = sorted(data["claims"], key=lambda row: (row["id"].rsplit("-",1)[0], int(row["id"].rsplit("-",1)[1])))
     out = [
         "# Stable claim registry",
         "",

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1062 registered claims: 970 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1065 registered claims: 973 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (952 claims)
+### TRACE family (955 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2188,5 +2188,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-996` | **PROVED** | Sublinear-order chronology after signed short-lag summation |
 | `BGS-TRACE-997` | **PROVED** | Three finite fixed-map angular transport certificates |
 | `BGS-TRACE-998` | **PROVED** | Punctured positional hard-tube discrepancy at three native levels |
+| `BGS-TRACE-999` | **PROVED** | All placements of the final two-factor clock layer at three native levels |
+| `BGS-TRACE-1000` | **PROVED** | Effective near-phase model for the full projected hard chronology |
+| `BGS-TRACE-1001` | **PROVED** | Negative primitive mixed hard contrast at levels 25 through 27 |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

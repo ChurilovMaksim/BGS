@@ -4,18 +4,18 @@
 
 ## In one paragraph
 
-This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 1062 precisely scoped claims. 970 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
+This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one explicitly specified quantized, kicked cat map on the torus. **The BGS limit for this map is not proved.** Fixed-strength microscopic universality (BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. Around that target, the programme registers 1065 precisely scoped claims. 973 are proved at their stated scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors (Phase V); the fixed diagonal kick and a computer-assisted refutation of Conjecture R at η = 2 (BGS-TRACE-179, Phase VI, Lines B–H); the corrected mean law R′ (BGS-TRACE-206, Phase VII, Lines I–N), which remains **open and is not refuted**; and five integrations on 4–5 November 2026 (Phase VIII, BGS-TRACE-337..355: the span theorem, Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.
 
 ## Status at a glance
 
 | Registered state | Claims | Meaning |
 |---|---:|---|
-| proved | 970 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
+| proved | 973 | Project proof at the stated scope, including computer-assisted proofs; not external refereeing |
 | verification-pending | 24 | Argument or computation exists; an independent check is outstanding |
 | conditional | 25 | Proved implication from stated hypotheses that are themselves open |
 | open | 42 | Conjecture, hypothesis or programme obligation without a proof |
 | refuted | 1 | Shown false as stated |
-| **total** | **1062** | |
+| **total** | **1065** | |
 
 458 non-open claims link Lean 4 files, out of 466 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
@@ -560,6 +560,30 @@ Three finite same-map comparisons against each dimension's own late mean; no ful
 |---|---|---|---|---|
 | `BGS-TRACE-997` | **proved** | Three finite fixed-map angular transport certificates | — | [native_multicut_fixed_angular_transport_through32.md](mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md) |
 | `BGS-TRACE-998` | **proved** | Punctured positional hard-tube discrepancy at three native levels | — | [native_punctured_hard_positional_tube.md](mathematics/fixed-map/native_punctured_hard_positional_tube.md) |
+
+### 21 December: final two-factor clock layer
+
+Finite signed estimate for all placements in one layer, not the full time or insertion-order sum.
+
+| Claim | State | Result (short label) | Lean | Source |
+|---|---|---|---|---|
+| `BGS-TRACE-999` | **proved** | All placements of the final two-factor clock layer at three native levels | — | [native_full_twofactor_cosine_through32.md](mathematics/fixed-map/native_full_twofactor_cosine_through32.md) |
+
+### 21 December: exact-weight effective hard chronology
+
+Asymptotic reduction at the original fixed strength; the effective signed response is still unknown.
+
+| Claim | State | Result (short label) | Lean | Source |
+|---|---|---|---|---|
+| `BGS-TRACE-1000` | **proved** | Effective near-phase model for the full projected hard chronology | — | [native_full_hard_chronology_fejer_near_model.md](mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) |
+
+### 21 December: negative projected hard contrast at levels 25 through 27
+
+Three deep finite original-map sign certificates, not the asymptotic signed remainder.
+
+| Claim | State | Result (short label) | Lean | Source |
+|---|---|---|---|---|
+| `BGS-TRACE-1001` | **proved** | Negative primitive mixed hard contrast at levels 25 through 27 | — | [native_primitive_signed_hard_fejer_n25_n27.md](mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md) |
 
 ## How to read this repository
 
