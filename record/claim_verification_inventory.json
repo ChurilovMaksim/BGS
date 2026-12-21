@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5979caf0de320e3ee1bb411361f73b2b86326bc7",
+  "source_blob_sha": "9dd4ad13b2a966d04c1e7d170d177b23bdf7852c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34825,6 +34825,35 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_maximal_hard_trace_sign.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-992",
+      "title": "Finite signed long-cut certificates for the literal N=41 map",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE SIGNED LONG-CUT ENCLOSURES AT LITERAL COUPLING",
+      "boundary": "For N=41, h=40, block length 8, and cut at lag 4, the selected rational transverse diagnostic is positive at literal tau. Clipped cubic transverse and full q-product have opposite signs, and the forward base aperture m>=41 with no upper clip has negative full q-product. These concern the specified finite long cut, not the full unmarked observable, a sign theorem for all long returns, or an asymptotic conclusion.",
+      "evidence": [
+        "evidence/research/native_finite_long_cut_certificates/README.md",
+        "evidence/research/native_finite_long_cut_certificates/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_long_cut_certificates.py"
       ],
       "formalization": [],
       "receipt_counts": {

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "abcd2e938cc66903789b93b8ae906c4c74fd4251e03e771940ef8a7d606cf757",
+  "registry_sha256": "21e4e536541ad138dc3eab9e7a8834eb838be50e57f2949a3ffd3a0d98ae22a8",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1055,
-    "claim_sources": 822,
-    "claims_with_prose_locator": 909,
-    "claims_with_primary_source_breadcrumb": 149,
+    "claims": 1056,
+    "claim_sources": 823,
+    "claims_with_prose_locator": 910,
+    "claims_with_primary_source_breadcrumb": 150,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1055,
+    "claims_with_either_locator": 1056,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1317,
+    "maintained_topic_paths": 1318,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37651,6 +37651,44 @@
       "formalization": [],
       "registered_boundary": "At h=T=5N/41 on the fixed summed maximal bare sector, the raw opened propagator has positive trace Hessian of order N^4 T, the true interaction product has positive trace Hessian of order N^4 T^2, and the response variation relative to zero coupling is negative at tau=10^-80 for every 1<=n<=25 by an explicit remainder bound. No physical q-terminal, other sector, other h, or fixed-strength infinite-tower asymptotic conclusion is asserted.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-992",
+      "state": "proved",
+      "title": "Finite signed long-cut certificates for the literal N=41 map",
+      "source": "mathematics/fixed-map/native_finite_long_cut_certificates.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7571
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7587
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-989",
+        "BGS-TRACE-990"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_finite_long_cut_certificates/README.md",
+        "evidence/research/native_finite_long_cut_certificates/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_long_cut_certificates.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For N=41, h=40, block length 8, and cut at lag 4, the selected rational transverse diagnostic is positive at literal tau. Clipped cubic transverse and full q-product have opposite signs, and the forward base aperture m>=41 with no upper clip has negative full q-product. These concern the specified finite long cut, not the full unmarked observable, a sign theorem for all long returns, or an asymptotic conclusion.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40014,6 +40052,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-982"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_finite_long_cut_certificates.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-992"
       ]
     },
     {
