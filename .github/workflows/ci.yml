@@ -796,6 +796,15 @@ jobs:
           python computations/verification/replay_native_hard_transverse_response.py | tee "$RUNNER_TEMP/checks/native-hard-transverse-response.jsonl"
           python -OO computations/verification/replay_native_hard_transverse_response.py | cmp - "$RUNNER_TEMP/checks/native-hard-transverse-response.jsonl"
           cmp "$RUNNER_TEMP/checks/native-hard-transverse-response.jsonl" evidence/research/native_hard_transverse_response/expected.jsonl
+      - name: Replay the finite hard pilot and the maximal-center sign checks
+        run: |
+          set -o pipefail
+          python computations/verification/replay_native_hard_pilot_and_bare_center_blocks.py | tee "$RUNNER_TEMP/checks/bgs-trace-990-exact.jsonl"
+          python -OO computations/verification/replay_native_hard_pilot_and_bare_center_blocks.py | cmp - "$RUNNER_TEMP/checks/bgs-trace-990-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-990-exact.jsonl" evidence/research/native_hard_pilot_and_bare_center_blocks/expected.jsonl
+          python computations/verification/replay_native_maximal_hard_trace_sign.py | tee "$RUNNER_TEMP/checks/bgs-trace-991-exact.jsonl"
+          python -OO computations/verification/replay_native_maximal_hard_trace_sign.py | cmp - "$RUNNER_TEMP/checks/bgs-trace-991-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-991-exact.jsonl" evidence/research/native_maximal_hard_trace_sign/expected.jsonl
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

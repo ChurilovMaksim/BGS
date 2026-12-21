@@ -1242,3 +1242,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **Terminal matrix and common-prefix removal.** [BGS-TRACE-988](mathematics/fixed-map/native_twisted_paired_returns.md) treats mixed clocks at the literal coupling. For a fixed Schwartz edge weight, the rank bound removes every paired visit from the ordinary common prefix at cost O(q L/N^3). The compressed signed covariance remains open.
 
 **Fixed-sensor hard response.** [BGS-TRACE-989](mathematics/fixed-map/native_hard_transverse_response.md) bounds the complex Fejer response per total-phase arc, and isolates two sufficient signed transverse clock estimates. Neither long-clock estimate is settled.
+
+**Bare center conductors and a finite hard-return sign.** [BGS-TRACE-990](mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md) gives the bare reduction and a certified N=41 diagnostic. [BGS-TRACE-991](mathematics/fixed-map/native_maximal_hard_trace_sign.md) separates the two hard propagators and certifies the literal unweighted restricted sign through level 25. The fixed-strength weighted residual remains open.

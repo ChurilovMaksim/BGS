@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6545f6ae0080210e4e9c2e4f75afd33cabd5b684169d92ca1b3e43f9ffcc49bb",
+  "registry_sha256": "abcd2e938cc66903789b93b8ae906c4c74fd4251e03e771940ef8a7d606cf757",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1053,
-    "claim_sources": 820,
-    "claims_with_prose_locator": 907,
-    "claims_with_primary_source_breadcrumb": 147,
+    "claims": 1055,
+    "claim_sources": 822,
+    "claims_with_prose_locator": 909,
+    "claims_with_primary_source_breadcrumb": 149,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1053,
+    "claims_with_either_locator": 1055,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1315,
+    "maintained_topic_paths": 1317,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37577,6 +37577,80 @@
       "formalization": [],
       "registered_boundary": "For a fixed positional sensor on the original zero-character fixed-strength four-leg unitary, the full complex response of h hard openings has an exact analytic Fejer formula and an absolute summed bound O(rank D) per total-phase arc of width 1/(2h). For cubic forward envelopes with L=N/R, transverse cancellation follows from a specified short clock-band mean-square estimate; for admissible profiles with a low-phase gap it also follows from a signed averaged unitary curvature estimate, with raw band-stop error O(N^2 R/L). The sufficient estimates are not proved on the native map. The longitudinal component, full hard-opening trace and unmarked canonical form factor remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-990",
+      "state": "proved",
+      "title": "Bare center conductors and a finite literal hard-opening diagnostic",
+      "source": "mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7524
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7545
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-989"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_hard_pilot_and_bare_center_blocks/README.md",
+        "evidence/research/native_hard_pilot_and_bare_center_blocks/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_pilot_and_bare_center_blocks.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the bare N=41^n map, the thin sensor separates into center-conductor and relative blocks with exact clock divisibility, and the maximal-center bare contribution selects only exact Pell-return arms. At the original tau=10^-80 and N=41 the specified unnormalized diagnostic transverse T(q) is within [6.7486097515,6.7486097708] at h=41; the transverse part of the contrasted product is its negative. This is not a symmetry of the kicked tower or a statement about the canonical statistic.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-991",
+      "state": "proved",
+      "title": "Signed hard return on the maximal bare center orbit",
+      "source": "mathematics/fixed-map/native_maximal_hard_trace_sign.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7549
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7569
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-990"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_maximal_hard_trace_sign/README.md",
+        "evidence/research/native_maximal_hard_trace_sign/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_maximal_hard_trace_sign.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At h=T=5N/41 on the fixed summed maximal bare sector, the raw opened propagator has positive trace Hessian of order N^4 T, the true interaction product has positive trace Hessian of order N^4 T^2, and the response variation relative to zero coupling is negative at tau=10^-80 for every 1<=n<=25 by an explicit remainder bound. No physical q-terminal, other sector, other h, or fixed-strength infinite-tower asymptotic conclusion is asserted.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -39988,6 +40062,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-990"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_hard_transverse_response.md",
       "topics": [
         "fixed-map"
@@ -40012,6 +40095,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-975"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_maximal_hard_trace_sign.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-991"
       ]
     },
     {

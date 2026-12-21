@@ -27048,6 +27048,56 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For a fixed positional sensor on the original zero-character fixed-strength four-leg unitary, the full complex response of h hard openings has an exact analytic Fejer formula and an absolute summed bound O(rank D) per total-phase arc of width 1/(2h). For cubic forward envelopes with L=N/R, transverse cancellation follows from a specified short clock-band mean-square estimate; for admissible profiles with a low-phase gap it also follows from a signed averaged unitary curvature estimate, with raw band-stop error O(N^2 R/L). The sufficient estimates are not proved on the native map. The longitudinal component, full hard-opening trace and unmarked canonical form factor remain open."
+    },
+    {
+      "id": "BGS-TRACE-990",
+      "title": "Bare center conductors and a finite literal hard-opening diagnostic",
+      "state": "proved",
+      "ledger_status": "PROVED BARE CENTER DECOMPOSITION AND CERTIFIED FINITE LITERAL DIAGNOSTIC",
+      "source": "mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-989"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the raw map and Weyl conventions; TRACE-989 supplies the hard opening and finite-horizon response organization. The centered bare decomposition and the finite literal transfer are proved here.",
+      "evidence": [
+        "evidence/research/native_hard_pilot_and_bare_center_blocks/README.md",
+        "evidence/research/native_hard_pilot_and_bare_center_blocks/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_pilot_and_bare_center_blocks.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the bare N=41^n map, the thin sensor separates into center-conductor and relative blocks with exact clock divisibility, and the maximal-center bare contribution selects only exact Pell-return arms. At the original tau=10^-80 and N=41 the specified unnormalized diagnostic transverse T(q) is within [6.7486097515,6.7486097708] at h=41; the transverse part of the contrasted product is its negative. This is not a symmetry of the kicked tower or a statement about the canonical statistic."
+    },
+    {
+      "id": "BGS-TRACE-991",
+      "title": "Signed hard return on the maximal bare center orbit",
+      "state": "proved",
+      "ledger_status": "PROVED UNWEIGHTED PELL-CLOCK HARD HESSIAN AND FINITE LITERAL SIGN",
+      "source": "mathematics/fixed-map/native_maximal_hard_trace_sign.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-990"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the actual seed coefficients and TRACE-990 supplies the fixed bare maximal-conductor orbit and exact primitive return. The signed second derivative and its charge-aware Taylor bound are proved here.",
+      "evidence": [
+        "evidence/research/native_maximal_hard_trace_sign/README.md",
+        "evidence/research/native_maximal_hard_trace_sign/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_maximal_hard_trace_sign.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At h=T=5N/41 on the fixed summed maximal bare sector, the raw opened propagator has positive trace Hessian of order N^4 T, the true interaction product has positive trace Hessian of order N^4 T^2, and the response variation relative to zero coupling is negative at tau=10^-80 for every 1<=n<=25 by an explicit remainder bound. No physical q-terminal, other sector, other h, or fixed-strength infinite-tower asymptotic conclusion is asserted."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
