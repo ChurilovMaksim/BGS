@@ -27447,6 +27447,31 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1005",
+      "title": "Exact native projective phase independence without support restriction",
+      "ledger_status": "PROVED ORIGINAL-MAP PROJECTIVE PHASE INDEPENDENCE AND FIXED-DIMENSION CESÀRO LAW",
+      "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-826"
+      ],
+      "dependency_scope": "FM-001 fixes the map. TRACE-826 supplies the kick collinearity exclusion, secular-torus transfer and discriminant formulas, chamber-scale monodromy, close-doublet residue and reversal. The full residue injectivity and the wall character argument remove the support restriction.",
+      "evidence": [
+        "evidence/research/native_projective_phase_independence/README.md",
+        "evidence/research/native_projective_phase_independence/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_projective_phase_independence.py"
+      ],
+      "boundary": "For every literal 41-power dimension algebraic eigenvalue products have constant exponents, so the exact stationary quartets are precisely paired (rank 2N²−N) and fixed-dimension infinite Cesàro powers fill the full projective phase torus. No finite-time approach, near-gap control, original-start sign or Sine₂ limit follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

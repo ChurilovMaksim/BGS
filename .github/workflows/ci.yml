@@ -850,6 +850,8 @@ jobs:
           cmp "$RUNNER_TEMP/checks/bgs-trace-1002-n29_complete.txt" evidence/research/native_hard_fejer_through29/n29_complete.txt
           python -OO computations/verification/replay_heisenberg_low_conductor_and_filter.py | tee "$RUNNER_TEMP/checks/bgs-trace-1003-1004.txt"
           cmp "$RUNNER_TEMP/checks/bgs-trace-1003-1004.txt" evidence/research/native_heisenberg_low_conductor_and_filter/expected.txt
+          python -OO computations/verification/replay_native_projective_phase_independence.py | tee "$RUNNER_TEMP/checks/bgs-trace-1005.txt"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1005.txt" evidence/research/native_projective_phase_independence/expected.txt
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

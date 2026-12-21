@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "bd85d3a026f9d6824b1b3b63fc357dbc441fa9765284866e5149f75e6928b33f",
+  "registry_sha256": "3a49c2ed370b8e1d61d4f9f0584dc78afdd74d83246b2db146025660ea84a793",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1068,
-    "claim_sources": 835,
-    "claims_with_prose_locator": 922,
-    "claims_with_primary_source_breadcrumb": 162,
+    "claims": 1069,
+    "claim_sources": 836,
+    "claims_with_prose_locator": 923,
+    "claims_with_primary_source_breadcrumb": 163,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1068,
+    "claims_with_either_locator": 1069,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1333,
+    "maintained_topic_paths": 1334,
     "topic_paths_without_direct_registered_claim": 509
   },
   "claims": [
@@ -38155,6 +38155,43 @@
       "formalization": [],
       "registered_boundary": "Under weak random-origin Sine₂ convergence, the complete canonical energy minus 8/3 equals the energy of labels in overfull bins minus its stationary baseline, with vanishing error at each fixed selection threshold uniformly in grid phase. Weak convergence forbids a negative limiting deficit without quadratic uniform integrability. This neither establishes the native weak limit nor the native canonical sign.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1005",
+      "state": "proved",
+      "title": "Exact native projective phase independence without support restriction",
+      "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7786
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7801
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-826"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_projective_phase_independence/README.md",
+        "evidence/research/native_projective_phase_independence/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_projective_phase_independence.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For every literal 41-power dimension algebraic eigenvalue products have constant exponents, so the exact stationary quartets are precisely paired (rank 2N²−N) and fixed-dimension infinite Cesàro powers fill the full projective phase torus. No finite-time approach, near-gap control, original-start sign or Sine₂ limit follows.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40746,6 +40783,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-995"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1005"
       ]
     },
     {
