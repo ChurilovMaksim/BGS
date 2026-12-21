@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1327 maintained proof notes; 10 topic views; 1065 core claim IDs.**
+**1333 maintained proof notes; 10 topic views; 1068 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 973 |
+| proved | 976 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1125 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1131 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -294,8 +294,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact interaction-clock symmetry rigidity and nonreal full rare returns](../mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md) | `BGS-TRACE-979` (proved) |
 | [An all-label conductor bound for the final two-factor clock slice](../mathematics/fixed-map/native_full_twofactor_cosine_through32.md) | `BGS-TRACE-999` (proved) |
 | [Growing-order Haar moments for a widened Weyl aperture](../mathematics/fixed-map/native_growing_haar_aperture.md) | `BGS-TRACE-973` (proved) |
+| [True chronology at levels 28 and 29](../mathematics/fixed-map/native_hard_fejer_through29/level28_causal_closure.md) | `BGS-TRACE-1002` (proved) |
+| [Level 28: Schur–Weyl rescue of the double-direct radial Ward bound](../mathematics/fixed-map/native_hard_fejer_through29/level28_physical_power_comparison.md) | Consult proof and full ledger |
+| [Level 28: actual negative primitive mixed terminal shadow and short spectral-bin mass](../mathematics/fixed-map/native_hard_fejer_through29/level28_short_bins_and_terminal.md) | Consult proof and full ledger |
+| [Level 29: literal negative primitive hard Fejér response with the true inverse](../mathematics/fixed-map/native_hard_fejer_through29/level29_chronological_proof.md) | Consult proof and full ledger |
 | [A finite signed hard-opening check and the bare center-conductor blocks](../mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md) | `BGS-TRACE-990` (proved) |
 | [A finite-horizon response and transverse spectral tests for paired hard openings](../mathematics/fixed-map/native_hard_transverse_response.md) | `BGS-TRACE-989` (proved) |
+| [Suppression of growing arithmetic layers at fixed coupling](../mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md) | `BGS-TRACE-1003` (proved) |
 | [Spectral crowding required for a persistent native kick tangent](../mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md) | `BGS-TRACE-971` (proved) |
 | [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
 | [A finite sign theorem for hard opening at the bare return clock](../mathematics/fixed-map/native_maximal_hard_trace_sign.md) | `BGS-TRACE-991` (proved) |
@@ -1162,6 +1167,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform Pell-orbit overlap of the fixed symbol](../mathematics/fixed-map/uniform_orbit_overlap.md) | `BGS-TRACE-125` (proved) |
 | [One-step squared-trace transcendence in every odd dimension except seven](../mathematics/fixed-map/uniform_trace_square_transcendence.md) | Consult proof and full ledger |
 | [Weak Sine₂ and the second moment: acceptance map](../mathematics/fixed-map/weak_law_pair_acceptance.md) | Consult proof and full ledger |
+| [Fixed-grid energy defect and the filtered-field form-factor bound](../mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md) | `BGS-TRACE-1004` (proved) |
 | [Weak Sine₂ implies uniform vanishing of individual linear-time traces](../mathematics/fixed-map/weak_sine2_linear_trace_necessary_20261129.md) | Consult proof and full ledger |
 | [Stability-weighted periodic equidistribution for the actual frozen map](../mathematics/fixed-map/weighted_periodic_equidistribution.md) | Consult proof and full ledger |
 | [BGS-TRACE-027: weighted phase coherence and slow-window Ward covariance](../mathematics/fixed-map/weighted_phase_coherence_covariance.md) | `BGS-TRACE-027` (proved) |
