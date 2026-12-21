@@ -7651,3 +7651,28 @@ evaluated. For the unprojected positional response, a rank bound
 removes the aperture factor in the short-count tail; it does not apply
 to the additional primitive endpoint projection.
 \BgsSource{mathematics/fixed-map/native_bounded_lag_resolvent_tail.md}{Proof and precise scope}.
+
+\paragraph{Finite angular transport and the punctured positional tube
+(BGS-TRACE-997 and BGS-TRACE-998).}
+At \(n=30,31,32\) the fixed-strength matrix remains close in angular
+\(W_1\) to the bare spectrum, after multiplication of the metric by
+the Pell clock \(T=5N/41\). The three upper bounds are
+\(1.345\cdot10^{-9}\), \(3.53\cdot10^{-7}\), and
+\(9.65\cdot10^{-5}\). The static calculation uses one spectral seam
+for all cuts and charges the complete conjugation remainder at
+every step.
+\BgsSource{mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md}{Angular transport proof}.
+For \(W=\operatorname{Ad}_{U_N\otimes U_N}\) and the position-matching
+projection \(D\), remove all exact stationary atoms from the arc
+\(|\lambda-1|\le 1/(2T)\). After division by \(N\), the resulting mass
+at the original clock exceeds \(15.977\), \(15.976\), and \(15.7825\),
+respectively. For the same operator and cutoff at each fixed
+dimension, its mean when replacing \(W\) by \(W^M\) is less than
+\(2.612\), with integer Ces\`aro averaging in \(M\).
+A Poisson-resolvent estimate bounds the exact paired mass using
+the position participation of the eigenbasis. Bounded-support
+arithmetic bounds the remaining exact stationary terms.
+The comparison is finite and unsigned. Neither the primitive
+endpoint projection nor the signed terminal or the complete
+canonical sum is evaluated by this argument.
+\BgsSource{mathematics/fixed-map/native_punctured_hard_positional_tube.md}{Hard-tube proof and scope}.
