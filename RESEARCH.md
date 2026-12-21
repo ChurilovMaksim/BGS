@@ -1259,3 +1259,15 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 
 - [BGS-TRACE-997](mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md): At the literal fixed strength, three selected levels n=30,31,32 have T times circular W1 from the bare spectrum below 1.345e-9, 3.53e-7, 9.65e-5 respectively. This supplies finite scalar harmonic lower bounds, not recurrence at an infinite set of levels.
 - [BGS-TRACE-998](mathematics/fixed-map/native_punctured_hard_positional_tube.md): For n=30,31,32 at the literal fixed strength, mass divided by N of the positional hard tube punctured at the exact phase 1 exceeds 15.977, 15.976, 15.7825 respectively, while the same level's integer Cesaro mean is below 2.612. This is an unsigned D/Q positional spectral mass at three finite levels. No estimate for primitive F, the mixed terminal X, the full signed residual, the canonical comparison or an asymptotic subsequence is claimed.
+
+## 21 December: final two-factor clock layer
+
+- [BGS-TRACE-999](mathematics/fixed-map/native_full_twofactor_cosine_through32.md): At n=30,31,32 and fixed total lag m=8T-1, the normalized signed sum over every ordered positive two-factor placement, with every relative phase and every label, has absolute value below 7.34e-6, 0.003203, 0.506 respectively. Applies to the physical and separately defined frozen mixed terminal, with hard E or its puncture. Does not sum other total lags, higher insertion orders, or determine the full signed residual or a tower limit.
+
+## 21 December: hard chronological effective model
+
+- [BGS-TRACE-1000](mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md): For the literal fixed-strength family with the exact projected hard terminal, the complete complex chronological quantity over all time lags and all orders has an error o(N^2) on replacement by a near-weighted actual spectral inverse with an explicit scalar clock correction. The effective response is not evaluated, and neither its sign nor the complete unmarked comparison or a microscopic law is claimed.
+
+## 21 December: finite primitive hard signs
+
+- [BGS-TRACE-1001](mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md): The literal primitive signed hard contrast divided by N^2 is below -0.13333, -0.1333, and -0.1169 at n=25,26,27, respectively, for frozen and phase-adapted chronology, with the full hard cut or with any subset of exact W=1 modes removed; the frozen upper bound at n=27 is -0.1313. No unprojected or unmarked sign, infinite subsequence or microscopic limit follows.

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1324 maintained proof notes; 10 topic views; 1062 core claim IDs.**
+**1327 maintained proof notes; 10 topic views; 1065 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 970 |
+| proved | 973 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1122 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1125 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -290,7 +290,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-five native paired returns and the first-mark renewal](../mathematics/fixed-map/native_five_first_paired_return.md) | `BGS-TRACE-986` (proved) |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |
 | [Stability of the native frozen sectors on a power window](../mathematics/fixed-map/native_frozen_mask_power_window.md) | `BGS-TRACE-968` (proved) |
+| [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |
 | [Exact interaction-clock symmetry rigidity and nonreal full rare returns](../mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md) | `BGS-TRACE-979` (proved) |
+| [An all-label conductor bound for the final two-factor clock slice](../mathematics/fixed-map/native_full_twofactor_cosine_through32.md) | `BGS-TRACE-999` (proved) |
 | [Growing-order Haar moments for a widened Weyl aperture](../mathematics/fixed-map/native_growing_haar_aperture.md) | `BGS-TRACE-973` (proved) |
 | [A finite signed hard-opening check and the bare center-conductor blocks](../mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md) | `BGS-TRACE-990` (proved) |
 | [A finite-horizon response and transverse spectral tests for paired hard openings](../mathematics/fixed-map/native_hard_transverse_response.md) | `BGS-TRACE-989` (proved) |
@@ -301,6 +303,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |
+| [Literal primitive signed mixed hard Fejér contrast: levels 25 through 27](../mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md) | `BGS-TRACE-1001` (proved) |
 | [A finite signed certificate for the projected central sector of the fixed-strength tower (BGS-TRACE-995)](../mathematics/fixed-map/native_projected_central_signed_tower.md) | `BGS-TRACE-995` (proved) |
 | [Punctured positional hard tubes at three original fixed-map levels](../mathematics/fixed-map/native_punctured_hard_positional_tube.md) | `BGS-TRACE-998` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |

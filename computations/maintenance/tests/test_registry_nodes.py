@@ -46,6 +46,17 @@ class RegistryNodesTests(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, 'unknown external dependency'):
             MODULE.audit_external(claims)
 
+    def test_claim_serial_rollover_and_ledger_range(self):
+        for cid in ("BGS-TRACE-001", "BGS-TRACE-999", "BGS-TRACE-1000", "BGS-FM-1234"):
+            self.assertIsNotNone(MODULE.CLAIM_RE.fullmatch(cid))
+        for cid in ("BGS-TRACE-99", "BGS-TRACE-0001", "BGS-TRACE-10000"):
+            self.assertIsNone(MODULE.CLAIM_RE.fullmatch(cid))
+        self.assertEqual(MODULE.LEDGER_ID_RE.findall("BGS-TRACE-1000"), ["BGS-TRACE-1000"])
+        self.assertEqual(MODULE.LEDGER_ID_RE.findall("BGS-TRACE-10000"), [])
+        pattern = next(v for v in vars(MODULE).values()
+                       if getattr(v, "pattern", "").startswith(r"(?<![A-Z0-9])(?:BGS-)?TRACE-"))
+        self.assertEqual(pattern.findall("BGS-TRACE-999--1001"), [("999", "1001")])
+
     def test_exact_node_set(self):
         cid = 'BGS-TRACE-014'
         claims = {cid: {'dependencies': []}}

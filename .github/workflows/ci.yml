@@ -834,6 +834,12 @@ jobs:
           cmp "$RUNNER_TEMP/checks/bgs-trace-996-exact.jsonl" evidence/research/native_bounded_lag_resolvent_tail/expected.jsonl
           python -OO computations/verification/replay_native_punctured_hard_positional_tube.py | tee "$RUNNER_TEMP/checks/bgs-trace-998-exact.jsonl"
           cmp "$RUNNER_TEMP/checks/bgs-trace-998-exact.jsonl" evidence/research/native_punctured_hard_positional_tube/expected.jsonl
+          python -OO computations/verification/replay_native_full_twofactor_cosine_through32.py | tee "$RUNNER_TEMP/checks/bgs-trace-999-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-999-exact.jsonl" evidence/research/native_full_twofactor_cosine_through32/expected.jsonl
+          python -OO computations/verification/replay_native_full_hard_chronology_fejer_near.py | tee "$RUNNER_TEMP/checks/bgs-trace-1000-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1000-exact.jsonl" evidence/research/native_full_hard_chronology_fejer_near_model/expected.jsonl
+          python -OO computations/verification/replay_native_primitive_signed_hard_through27.py | tee "$RUNNER_TEMP/checks/bgs-trace-1001-exact.jsonl"
+          cmp "$RUNNER_TEMP/checks/bgs-trace-1001-exact.jsonl" evidence/research/native_primitive_signed_hard_through27/expected.txt
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail

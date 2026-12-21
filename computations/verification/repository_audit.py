@@ -395,7 +395,7 @@ def check_bilingual_readmes() -> None:
     if "README.md" not in texts[russian]:
         fail("README.ru.md does not link back to README.md")
 
-    claim_pattern = re.compile(r"BGS-[A-Z]+-\d{3}")
+    claim_pattern = re.compile(r"BGS-[A-Z]+-(?:[0-9]{3}|[1-9][0-9]{3})(?![0-9])")
     english_claims = set(claim_pattern.findall(texts[english]))
     russian_claims = set(claim_pattern.findall(texts[russian]))
     if english_claims != russian_claims:

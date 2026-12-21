@@ -3,7 +3,8 @@
   "updated": "2026-12-21",
   "status_authority": "record/claims.json",
   "id_policy": {
-    "format": "BGS-<AREA>-<NNN>",
+    "format": "BGS-<AREA>-<serial>",
+    "serial": "Three digits through 999; unpadded four digits from 1000 through 9999",
     "immutable_after_publication": true,
     "areas": [
       "BGS",
@@ -27285,6 +27286,87 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For n=30,31,32 at the literal fixed strength, mass divided by N of the positional hard tube punctured at the exact phase 1 exceeds 15.977, 15.976, 15.7825 respectively, while the same level's integer Cesaro mean is below 2.612. This is an unsigned D/Q positional spectral mass at three finite levels. No estimate for primitive F, the mixed terminal X, the full signed residual, the canonical comparison or an asymptotic subsequence is claimed."
+    },
+    {
+      "id": "BGS-TRACE-999",
+      "title": "All placements of the final two-factor clock layer at three native levels",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE FULL PLACEMENT OF THE SELECTED TWO-FACTOR ORDER",
+      "source": "mathematics/fixed-map/native_full_twofactor_cosine_through32.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-990",
+        "BGS-TRACE-995"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the original map; TRACE-990 is used for the exact bare center-conductor block support; TRACE-995 fixes the positional projections and canonical mixed terminal. The actual hard spectral arc transfer, compact cosine-frame domination and complete placement sum for the specified layer are proved here.",
+      "evidence": [
+        "evidence/research/native_full_twofactor_cosine_through32/README.md",
+        "evidence/research/native_full_twofactor_cosine_through32/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_full_twofactor_cosine_through32.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At n=30,31,32 and fixed total lag m=8T-1, the normalized signed sum over every ordered positive two-factor placement, with every relative phase and every label, has absolute value below 7.34e-6, 0.003203, 0.506 respectively. Applies to the physical and separately defined frozen mixed terminal, with hard E or its puncture. Does not sum other total lags, higher insertion orders, or determine the full signed residual or a tower limit."
+    },
+    {
+      "id": "BGS-TRACE-1000",
+      "title": "Effective near-phase model for the full projected hard chronology",
+      "state": "proved",
+      "ledger_status": "PROVED COMPLEX HARD ALL-ORDER CHRONOLOGY REDUCTION",
+      "source": "mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-481",
+        "BGS-TRACE-989",
+        "BGS-TRACE-995",
+        "BGS-TRACE-996"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the literal map. TRACE-481 supplies all-time plane-comb entry bounds; TRACE-989 supplies the causal inverse representation; TRACE-995 supplies the physical hard terminal; TRACE-996 supplies small short compressed moments and the actual hard positional mass cap. The internal Fejer split, scalar linear correction, exact hard temporal transfer and trace-ideal error are proved here.",
+      "evidence": [
+        "evidence/research/native_full_hard_chronology_fejer_near_model/README.md",
+        "evidence/research/native_full_hard_chronology_fejer_near_model/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_full_hard_chronology_fejer_near.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "For the literal fixed-strength family with the exact projected hard terminal, the complete complex chronological quantity over all time lags and all orders has an error o(N^2) on replacement by a near-weighted actual spectral inverse with an explicit scalar clock correction. The effective response is not evaluated, and neither its sign nor the complete unmarked comparison or a microscopic law is claimed."
+    },
+    {
+      "id": "BGS-TRACE-1001",
+      "title": "Negative primitive mixed hard contrast at levels 25 through 27",
+      "state": "proved",
+      "ledger_status": "PROVED LITERAL FINITE NEGATIVE PRIMITIVE HARD CONTRAST",
+      "source": "mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-826",
+        "BGS-TRACE-995",
+        "BGS-TRACE-997"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the literal map, TRACE-826 supplies the bounded exceptional label set, TRACE-995 fixes the primitive sensor, physical stencil and exact bare contrast, and TRACE-997 supplies the one-seam multicut comparison. The physical-basis HS, hard gate, mixed arm and exact phase-drive transfer are verified here.",
+      "evidence": [
+        "evidence/research/native_primitive_signed_hard_through27/README.md",
+        "evidence/research/native_primitive_signed_hard_through27/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_primitive_signed_hard_through27.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "The literal primitive signed hard contrast divided by N^2 is below -0.13333, -0.1333, and -0.1169 at n=25,26,27, respectively, for frozen and phase-adapted chronology, with the full hard cut or with any subset of exact W=1 modes removed; the frozen upper bound at n=27 is -0.1313. No unprojected or unmarked sign, infinite subsequence or microscopic limit follows."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

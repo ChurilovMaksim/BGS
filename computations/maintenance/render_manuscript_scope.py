@@ -145,7 +145,7 @@ def concordance(rows: list[dict]) -> str:
         r"\begingroup\small\raggedright\sloppy",
     ]
     last = None
-    for claim in sorted(rows, key=lambda x: (sort_group(x["id"]), x["id"])):
+    for claim in sorted(rows, key=lambda x: (sort_group(x["id"]), (x["id"].rsplit("-",1)[0], int(x["id"].rsplit("-",1)[1])))):
         cid = claim["id"]
         group = sort_group(cid)
         if group != last:
@@ -185,7 +185,7 @@ def coverage(rows: list[dict]) -> str:
                 raise ValueError(f"missing topical proof source: {path}")
             topics_by_path.setdefault(path, []).append(topic)
     sources: dict[str, list[str]] = {}
-    for c in sorted(rows, key=lambda x: x["id"]):
+    for c in sorted(rows, key=lambda x: (x["id"].rsplit("-",1)[0], int(x["id"].rsplit("-",1)[1]))):
         sources.setdefault(c["source"], []).append(c["id"])
     audited = {
         "schema": "bgs-manuscript-coverage-v1",
@@ -228,7 +228,7 @@ def coverage(rows: list[dict]) -> str:
                 "registered_boundary": c["boundary"],
                 "closure_condition": c.get("closure_condition"),
             }
-            for c in sorted(rows, key=lambda x: x["id"])
+            for c in sorted(rows, key=lambda x: (x["id"].rsplit("-",1)[0], int(x["id"].rsplit("-",1)[1])))
         ],
         "maintained_topic_paths": [
             {"source": path, "topics": groups, "claims_with_this_primary_source": sources.get(path, [])}

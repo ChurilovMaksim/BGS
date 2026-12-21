@@ -40,11 +40,11 @@ def area_of(claim_id: str) -> str:
     return claim_id.split("-")[1]
 
 def registry_rows() -> list[dict]:
-    return sorted(load(CLAIMS)["claims"], key=lambda row: row["id"])
+    return sorted(load(CLAIMS)["claims"], key=lambda row: (row["id"].rsplit("-",1)[0], int(row["id"].rsplit("-",1)[1])))
 
 def render_status() -> str:
     claims_data = load(CLAIMS)
-    rows = sorted(claims_data["claims"], key=lambda row: row["id"])
+    rows = sorted(claims_data["claims"], key=lambda row: (row["id"].rsplit("-",1)[0], int(row["id"].rsplit("-",1)[1])))
     by_state = Counter(row["state"] for row in rows)
     areas = sorted({area_of(row["id"]) for row in rows})
     by_area_state = {area: Counter() for area in areas}
