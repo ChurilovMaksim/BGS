@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1320 maintained proof notes; 10 topic views; 1058 core claim IDs.**
+**1321 maintained proof notes; 10 topic views; 1059 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 966 |
+| proved | 967 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1118 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1119 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -299,6 +299,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |
+| [A finite signed certificate for the projected central sector of the fixed-strength tower (BGS-TRACE-995)](../mathematics/fixed-map/native_projected_central_signed_tower.md) | `BGS-TRACE-995` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |
 | [Reading the fixed-map Ward frontier](../mathematics/fixed-map/native_ward_frontier_reading_order.md) | Consult proof and full ledger |
 | [Sharp native arrival Gram and compressed first-return energy](../mathematics/fixed-map/native_weyl_arrival_schatten_return.md) | `BGS-TRACE-977` (proved) |
