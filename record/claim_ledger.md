@@ -3143,3 +3143,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 21 December 2026: independent finite geometry for TRACE-834
 
 The [geometric verification](../mathematics/fixed-map/native_n33_independent_geometric_sign.md) derives the weaker strict bound V_N>2.6715>8/3 at N=41^33 without the special-clock floors. The stronger finite four-clock bound and all claim states are unchanged. No result on the infinite fixed-coupling tower is inferred.
+
+## 22 December 2026: native projected chronology at level 30
+
+- [BGS-TRACE-1006](../mathematics/fixed-map/native_hard_fejer_n30.md): With the original fixed coupling and zero boundary character at the single dimension N=41^30, h=8T, the unpunctured primitive projected hard contrast with the original full causal inverse and its actual terminal phase satisfies Y/N² < -0.025. This is not a result about the deleted-atom variant, full V_N, an infinite subsequence, or the Sine₂ limit.

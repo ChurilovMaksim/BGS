@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c9f4ac06ae06a9927516de66873af42fe144c223",
+  "source_blob_sha": "6bb347ff23e20ccb955ab340ac0a558ca5b6a296",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35257,6 +35257,38 @@
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1006",
+      "title": "Negative native projected hard response at level 30 with the full inverse",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE ORIGINAL-MAP UNPUNCTURED PROJECTED RESPONSE WITH TRUE INVERSE",
+      "boundary": "With the original fixed coupling and zero boundary character at the single dimension N=41^30, h=8T, the unpunctured primitive projected hard contrast with the original full causal inverse and its actual terminal phase satisfies Y/N² < -0.025. This is not a result about the deleted-atom variant, full V_N, an infinite subsequence, or the Sine₂ limit.",
+      "evidence": [
+        "evidence/research/native_hard_fejer_n30/README.md",
+        "evidence/research/native_hard_fejer_n30/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_fejer_n30.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
   ],
