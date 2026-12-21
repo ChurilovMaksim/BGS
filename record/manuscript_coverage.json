@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "21e4e536541ad138dc3eab9e7a8834eb838be50e57f2949a3ffd3a0d98ae22a8",
+  "registry_sha256": "74aef1e9e66c2f3d0c975fb36cd2eb1f2ba4bb57ef5c54c8542ebf787f595ea5",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1056,
-    "claim_sources": 823,
-    "claims_with_prose_locator": 910,
-    "claims_with_primary_source_breadcrumb": 150,
+    "claims": 1057,
+    "claim_sources": 824,
+    "claims_with_prose_locator": 911,
+    "claims_with_primary_source_breadcrumb": 151,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1056,
+    "claims_with_either_locator": 1057,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1318,
+    "maintained_topic_paths": 1319,
     "topic_paths_without_direct_registered_claim": 506
   },
   "claims": [
@@ -37689,6 +37689,44 @@
       "formalization": [],
       "registered_boundary": "For N=41, h=40, block length 8, and cut at lag 4, the selected rational transverse diagnostic is positive at literal tau. Clipped cubic transverse and full q-product have opposite signs, and the forward base aperture m>=41 with no upper clip has negative full q-product. These concern the specified finite long cut, not the full unmarked observable, a sign theorem for all long returns, or an asymptotic conclusion.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-993",
+      "state": "proved",
+      "title": "Free Haar fixed-word limits of the literal and bare maps",
+      "source": "mathematics/fixed-map/native_fixed_word_free_haar.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7589
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7604
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-TRACE-106"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_fixed_word_free_haar/README.md",
+        "evidence/research/native_fixed_word_free_haar/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fixed_word_free_haar.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At fixed nonzero algebraic coupling, the literal map and bare map have joint free Haar normalized fixed-word moments, with a single smooth torus weight. The same holds for fixed lists of bare-conjugated kicks. This excludes small physical-basis phase-matched bare perturbation for fixed powers; it gives no quantitative growing-word estimate, no strong free convergence, no microscopic law and no Heisenberg-time cancellation.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40079,6 +40117,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-986"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fixed_word_free_haar.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-993"
       ]
     },
     {

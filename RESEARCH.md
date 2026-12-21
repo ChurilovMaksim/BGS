@@ -1246,3 +1246,5 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 **Bare center conductors and a finite hard-return sign.** [BGS-TRACE-990](mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md) gives the bare reduction and a certified N=41 diagnostic. [BGS-TRACE-991](mathematics/fixed-map/native_maximal_hard_trace_sign.md) separates the two hard propagators and certifies the literal unweighted restricted sign through level 25. The fixed-strength weighted residual remains open.
 
 **Finite signed long-cut certificates.** [BGS-TRACE-992](mathematics/fixed-map/native_finite_long_cut_certificates.md) certifies opposite transverse and full contrast signs for one finite clipped cubic window and a negative full contrast for the forward-only window at the same finite cut. No asymptotic claim follows.
+
+**Native fixed-word joint moments.** [BGS-TRACE-993](mathematics/fixed-map/native_fixed_word_free_haar.md) proves joint free Haar moments for the literal and bare matrices at fixed nonzero algebraic coupling. The full Heisenberg-scale problem remains open.

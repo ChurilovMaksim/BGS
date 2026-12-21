@@ -3096,3 +3096,7 @@ bound the full nonzero even sector, not any charge with an odd component.
 ## 21 December 2026: finite signed long-cut certificates
 
 - [BGS-TRACE-992](../mathematics/fixed-map/native_finite_long_cut_certificates.md): For N=41, h=40, block length 8, and cut at lag 4, the selected rational transverse diagnostic is positive at literal tau. Clipped cubic transverse and full q-product have opposite signs, and the forward base aperture m>=41 with no upper clip has negative full q-product. These concern the specified finite long cut, not the full unmarked observable, a sign theorem for all long returns, or an asymptotic conclusion.
+
+## 21 December 2026: native fixed-word joint moments
+
+- [BGS-TRACE-993](../mathematics/fixed-map/native_fixed_word_free_haar.md): At fixed nonzero algebraic coupling, the literal map and bare map have joint free Haar normalized fixed-word moments, with a single smooth torus weight. The same holds for fixed lists of bare-conjugated kicks. This excludes small physical-basis phase-matched bare perturbation for fixed powers; it gives no quantitative growing-word estimate, no strong free convergence, no microscopic law and no Heisenberg-time cancellation.

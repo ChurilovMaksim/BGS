@@ -27124,6 +27124,32 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "boundary": "For N=41, h=40, block length 8, and cut at lag 4, the selected rational transverse diagnostic is positive at literal tau. Clipped cubic transverse and full q-product have opposite signs, and the forward base aperture m>=41 with no upper clip has negative full q-product. These concern the specified finite long cut, not the full unmarked observable, a sign theorem for all long returns, or an asymptotic conclusion."
+    },
+    {
+      "id": "BGS-TRACE-993",
+      "title": "Free Haar fixed-word limits of the literal and bare maps",
+      "state": "proved",
+      "ledger_status": "PROVED JOINT FREE HAAR FIXED-WORD MOMENTS AT THE LITERAL COUPLING",
+      "source": "mathematics/fixed-map/native_fixed_word_free_haar.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-013",
+        "BGS-TRACE-106"
+      ],
+      "external_dependencies": [],
+      "dependency_scope": "FM-001 fixes the original map. FM-013 and TRACE-106 supply the ordinary fixed-time semiclassical estimates, and TRACE-106 already gives single-kick Haar decay. The exact native derivative representation and mixed-word argument are new here.",
+      "evidence": [
+        "evidence/research/native_fixed_word_free_haar/README.md",
+        "evidence/research/native_fixed_word_free_haar/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_fixed_word_free_haar.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "At fixed nonzero algebraic coupling, the literal map and bare map have joint free Haar normalized fixed-word moments, with a single smooth torus weight. The same holds for fixed lists of bare-conjugated kicks. This excludes small physical-basis phase-matched bare perturbation for fixed powers; it gives no quantitative growing-word estimate, no strong free convergence, no microscopic law and no Heisenberg-time cancellation."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
