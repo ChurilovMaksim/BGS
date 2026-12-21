@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6aafc1eb4bd5a8f87bee55011045e612d91f168c",
+  "source_blob_sha": "5979caf0de320e3ee1bb411361f73b2b86326bc7",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -34767,6 +34767,64 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_hard_transverse_response.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-990",
+      "title": "Bare center conductors and a finite literal hard-opening diagnostic",
+      "state": "proved",
+      "ledger_status": "PROVED BARE CENTER DECOMPOSITION AND CERTIFIED FINITE LITERAL DIAGNOSTIC",
+      "boundary": "For the bare N=41^n map, the thin sensor separates into center-conductor and relative blocks with exact clock divisibility, and the maximal-center bare contribution selects only exact Pell-return arms. At the original tau=10^-80 and N=41 the specified unnormalized diagnostic transverse T(q) is within [6.7486097515,6.7486097708] at h=41; the transverse part of the contrasted product is its negative. This is not a symmetry of the kicked tower or a statement about the canonical statistic.",
+      "evidence": [
+        "evidence/research/native_hard_pilot_and_bare_center_blocks/README.md",
+        "evidence/research/native_hard_pilot_and_bare_center_blocks/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_pilot_and_bare_center_blocks.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-991",
+      "title": "Signed hard return on the maximal bare center orbit",
+      "state": "proved",
+      "ledger_status": "PROVED UNWEIGHTED PELL-CLOCK HARD HESSIAN AND FINITE LITERAL SIGN",
+      "boundary": "At h=T=5N/41 on the fixed summed maximal bare sector, the raw opened propagator has positive trace Hessian of order N^4 T, the true interaction product has positive trace Hessian of order N^4 T^2, and the response variation relative to zero coupling is negative at tau=10^-80 for every 1<=n<=25 by an explicit remainder bound. No physical q-terminal, other sector, other h, or fixed-strength infinite-tower asymptotic conclusion is asserted.",
+      "evidence": [
+        "evidence/research/native_maximal_hard_trace_sign/README.md",
+        "evidence/research/native_maximal_hard_trace_sign/expected.jsonl"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_maximal_hard_trace_sign.py"
       ],
       "formalization": [],
       "receipt_counts": {
