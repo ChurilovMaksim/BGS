@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1349 maintained proof notes; 10 topic views; 1079 core claim IDs.**
+**1350 maintained proof notes; 10 topic views; 1080 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 987 |
+| proved | 988 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1147 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1148 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -80,6 +80,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exponentially negligible balanced coordinate-Hamming hierarchy](../mathematics/fixed-map/balanced_hamming_hierarchy.md) | Consult proof and full ledger |
 | [Balanced-phase regularization: a classical and quantum theorem](../mathematics/fixed-map/balanced_phase_controllability.md) | `BGS-RES-017` (proved) |
 | [Balanced spectral rounding and short-trace information](../mathematics/fixed-map/balanced_rounding_research_20261027.md) | `BGS-TRACE-114` (proved) |
+| [Balanced scalar renewal and the first negative spectral lobe](../mathematics/fixed-map/balanced_scalar_dynamic_negative_lobe.md) | `BGS-TRACE-1016` (proved) |
 | [Line D — band-limited random kicks on the quantized cat map (v2, after independent referee audit)](../mathematics/fixed-map/band_limited_kick_bridge.md) | `BGS-TRACE-149` (proved); `BGS-TRACE-150` (proved); `BGS-TRACE-151` (proved); `BGS-TRACE-152` (proved); `BGS-TRACE-153` (verification-pending); `BGS-TRACE-154` (proved); `BGS-TRACE-155` (open); `BGS-TRACE-156` (proved); `BGS-TRACE-157` (proved); `BGS-TRACE-158` (conditional); `BGS-TRACE-159` (open); `BGS-TRACE-160` (proved); `BGS-TRACE-161` (open); `BGS-TRACE-162` (open) |
 | [A common one-spacing void separation in both parities](../mathematics/fixed-map/both_parities_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [Conditional boundary-prefix estimates at fixed nonzero coupling](../mathematics/fixed-map/boundary_prefix_audit_20261127.md) | Consult proof and full ledger |
