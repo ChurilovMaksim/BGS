@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "b2e9d7cb7982954e40ecb03a0ae8bcd3df6bea39f851edb5644affbf817731dd",
+  "registry_sha256": "d50300f36227affd280b2b5eaed6fb09cf7d6008ebccd2ff49e4c5dfd97cebae",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1074,
-    "claim_sources": 841,
-    "claims_with_prose_locator": 928,
-    "claims_with_primary_source_breadcrumb": 168,
+    "claims": 1075,
+    "claim_sources": 842,
+    "claims_with_prose_locator": 929,
+    "claims_with_primary_source_breadcrumb": 169,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1074,
+    "claims_with_either_locator": 1075,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1341,
-    "topic_paths_without_direct_registered_claim": 511
+    "maintained_topic_paths": 1343,
+    "topic_paths_without_direct_registered_claim": 512
   },
   "claims": [
     {
@@ -38105,13 +38105,13 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7808
+          "line": 7817
         }
       ],
       "primary_source_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7822
+          "line": 7831
         }
       ],
       "editorial_locator": null,
@@ -38142,13 +38142,13 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7824
+          "line": 7833
         }
       ],
       "primary_source_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7839
+          "line": 7848
         }
       ],
       "editorial_locator": null,
@@ -38176,13 +38176,13 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7842
+          "line": 7851
         }
       ],
       "primary_source_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7857
+          "line": 7866
         }
       ],
       "editorial_locator": null,
@@ -38396,6 +38396,46 @@
       ],
       "formalization": [],
       "registered_boundary": "At N=41^34 in the original zero-character unweighted six-distinct-date stationary Cartan chart, a nonparallel first Hessian of rank zero forces the affine next-Hessian variation in three actual clock digits and two true Fourier spectator lifts to have rank at most four. The bound is attained by a literal chronological closed sextuple with zero next Hessian, exact stationarity, and nonzero cyclic word coefficient. No signed subtotal, whole sixth coefficient, projected result, Taylor truncation, or BGS limit is estimated.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1011",
+      "state": "proved",
+      "title": "Negative pure ±7 contribution for all cyclic words at exact slope depths 10–13",
+      "source": "mathematics/fixed-map/native_n34_sixth_parallel_pure7_all_words.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7808
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7815
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-939",
+        "BGS-TRACE-1008"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_n34_taylor_sectors/README.md",
+        "evidence/research/native_n34_taylor_sectors/parallel_alternating_equal7_expected.txt",
+        "evidence/research/native_n34_taylor_sectors/parallel_pure7_all_words_expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_sixth_parallel_alternating_equal7.cjs",
+        "computations/verification/replay_native_n34_sixth_parallel_pure7_all_words.cjs"
+      ],
+      "formalization": [],
+      "registered_boundary": "At N=41^34 and the literal chronological window of TRACE-1008, retain all cyclic words on six distinct dates with the pure raw inverse pair ±(0,7) and exact parallel split-slope depths 10, 11, 12, 13 in the original unweighted sixth Taylor coefficient at scale beta^6. This signed subtotal lies strictly between −8.013e−11 and −7.968e−11. Other rails and depths, the full sixth coefficient, all-order loss, projected variants, and the BGS limit are not estimated.",
       "closure_condition": null
     }
   ],
@@ -40986,6 +41026,22 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1009"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_n34_sixth_parallel_alternating_equal7.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_n34_sixth_parallel_pure7_all_words.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1011"
       ]
     },
     {

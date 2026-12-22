@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1341 maintained proof notes; 10 topic views; 1074 core claim IDs.**
+**1343 maintained proof notes; 10 topic views; 1075 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 982 |
+| proved | 983 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1139 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1141 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -310,6 +310,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp affine Hessian rank at a native first-rank-zero six-date point](../mathematics/fixed-map/native_n34_sixth_J0_affine_rank.md) | `BGS-TRACE-1010` (proved) |
 | [Opposite signs of the native three- and four-date sixth coefficients](../mathematics/fixed-map/native_n34_sixth_date_sectors.md) | `BGS-TRACE-1008` (proved) |
 | [Exactly five dates in the unweighted native sixth coefficient at level 34](../mathematics/fixed-map/native_n34_sixth_five_date_annex.md) | `BGS-TRACE-1009` (proved) |
+| [Negative alternating pure \(\pm7\) contribution at exact slope depths 10–13](../mathematics/fixed-map/native_n34_sixth_parallel_alternating_equal7.md) | Consult proof and full ledger |
+| [All cyclic words on the native pure inverse pair at exact depths 10–13](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_all_words.md) | `BGS-TRACE-1011` (proved) |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |

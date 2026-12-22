@@ -3160,3 +3160,7 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 ## 22 December: sharp native first-rank-zero geometry
 
 - [BGS-TRACE-1010](../mathematics/fixed-map/native_n34_sixth_J0_affine_rank.md): At N=41^34 in the original zero-character unweighted six-distinct-date stationary Cartan chart, a nonparallel first Hessian of rank zero forces the affine next-Hessian variation in three actual clock digits and two true Fourier spectator lifts to have rank at most four. The bound is attained by a literal chronological closed sextuple with zero next Hessian, exact stationarity, and nonzero cyclic word coefficient. No signed subtotal, whole sixth coefficient, projected result, Taylor truncation, or BGS limit is estimated.
+
+## 22 December: negative native pure-pair contribution
+
+- [BGS-TRACE-1011](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_all_words.md): At N=41^34 and the literal chronological window of TRACE-1008, retain all cyclic words on six distinct dates with the pure raw inverse pair ±(0,7) and exact parallel split-slope depths 10, 11, 12, 13 in the original unweighted sixth Taylor coefficient at scale beta^6. This signed subtotal lies strictly between −8.013e−11 and −7.968e−11. Other rails and depths, the full sixth coefficient, all-order loss, projected variants, and the BGS limit are not estimated.
