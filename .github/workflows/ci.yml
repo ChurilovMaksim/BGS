@@ -144,6 +144,12 @@ jobs:
             node "$src" | cmp "$ref" -
             node --no-opt "$src" | cmp "$ref" -
           done
+      - name: Replay the native projected chronology at level 30
+        run: |
+          node computations/verification/replay_native_hard_fejer_n30.cjs > /tmp/native-hard-fejer-n30.txt
+          cmp evidence/research/native_hard_fejer_n30/expected.txt /tmp/native-hard-fejer-n30.txt
+          node --no-opt computations/verification/replay_native_hard_fejer_n30.cjs > /tmp/native-hard-fejer-n30-noopt.txt
+          cmp /tmp/native-hard-fejer-n30.txt /tmp/native-hard-fejer-n30-noopt.txt
       - name: Replay original Weyl fold, Boolean window, and reversal certificates
         run: |
           set -o pipefail

@@ -27477,6 +27477,34 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1006",
+      "title": "Negative native projected hard response at level 30 with the full inverse",
+      "ledger_status": "PROVED FINITE ORIGINAL-MAP UNPUNCTURED PROJECTED RESPONSE WITH TRUE INVERSE",
+      "source": "mathematics/fixed-map/native_hard_fejer_n30.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-813",
+        "BGS-TRACE-980",
+        "BGS-TRACE-995",
+        "BGS-TRACE-1002"
+      ],
+      "dependency_scope": "FM-001 fixes the map. TRACE-813 and TRACE-980 give the dynamic conjugations and mode bounds. TRACE-995 defines the primitive hard terminal and bare scalar-arm trace. TRACE-1002 supplies the level-uniform physical power comparison argument; its numerical data are replaced at level 30. The color comparison, signed terminal transfer and radial-to-Fejer estimate are proved for the stated level.",
+      "evidence": [
+        "evidence/research/native_hard_fejer_n30/README.md",
+        "evidence/research/native_hard_fejer_n30/expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hard_fejer_n30.cjs"
+      ],
+      "boundary": "With the original fixed coupling and zero boundary character at the single dimension N=41^30, h=8T, the unpunctured primitive projected hard contrast with the original full causal inverse and its actual terminal phase satisfies Y/N² < -0.025. This is not a result about the deleted-atom variant, full V_N, an infinite subsequence, or the Sine₂ limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

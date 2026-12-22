@@ -1281,3 +1281,7 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 ## 21 December: exact eigenphase relations without a support restriction
 
 - [BGS-TRACE-1005](mathematics/fixed-map/native_projective_phase_independence.md): For every literal 41-power dimension algebraic eigenvalue products have constant exponents, so the exact stationary quartets are precisely paired (rank 2N²−N) and fixed-dimension infinite Cesàro powers fill the full projective phase torus. No finite-time approach, near-gap control, original-start sign or Sine₂ limit follows.
+
+## 22 December: native projected chronology at level 30
+
+- [BGS-TRACE-1006](mathematics/fixed-map/native_hard_fejer_n30.md): With the original fixed coupling and zero boundary character at the single dimension N=41^30, h=8T, the unpunctured primitive projected hard contrast with the original full causal inverse and its actual terminal phase satisfies Y/N² < -0.025. This is not a result about the deleted-atom variant, full V_N, an infinite subsequence, or the Sine₂ limit.
