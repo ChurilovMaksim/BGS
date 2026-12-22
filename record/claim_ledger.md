@@ -3152,3 +3152,7 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 
 - [BGS-TRACE-1007](../mathematics/fixed-map/physical_native_41_n34_all_raw_cubic.md): At N=41^34 and m=5 floor((42000 (N·10^-80)^2)^−1), the full 32-component physical ordered distinct-date cubic RMS is less than 1.26e25 and the chronological-minus-unordered cubic Taylor RMS (normalized HS divided by N) is less than 1.27e25. The latter bound times beta^3 in normalized HS is not small. No truncation, full sixth-order sign, asymptotic form factor, or Sine₂ statement follows.
 - [BGS-TRACE-1008](../mathematics/fixed-map/native_n34_sixth_date_sectors.md): At N=41^34 and the prescribed integer window m, the full unweighted exactly-three-date sixth Taylor contribution times beta^6 is below −9.88e−15, and the exactly-four-date contribution is strictly between 4.998e−19 and 5.060e−19. Their sum retains the negative threshold. Five and six dates and the full physical coefficient remain open; no projected variant or tower inference is claimed.
+
+## 22 December: finite five-date sixth coefficient
+
+- [BGS-TRACE-1009](../mathematics/fixed-map/native_n34_sixth_five_date_annex.md): At N=41^34 and the same literal window as TRACE-1008, the unweighted exactly-five-date sixth contribution F5 at the physical scale obeys |F5|<2.662108e−16; F3+F4+F5<−9.6139e−15. No sign for F5 alone, six-date estimate, projected result, physical truncation, or BGS limit follows.
