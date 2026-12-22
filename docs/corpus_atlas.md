@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1336 maintained proof notes; 10 topic views; 1070 core claim IDs.**
+**1339 maintained proof notes; 10 topic views; 1072 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 978 |
+| proved | 980 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1134 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1137 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -307,6 +307,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite sign theorem for hard opening at the bare return clock](../mathematics/fixed-map/native_maximal_hard_trace_sign.md) | `BGS-TRACE-991` (proved) |
 | [Three finite angular transport certificates on the original 41-power tower](../mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md) | `BGS-TRACE-997` (proved) |
 | [An independent geometric proof of a finite fixed-map separation at \(N=41^{33}\)](../mathematics/fixed-map/native_n33_independent_geometric_sign.md) | Consult proof and full ledger |
+| [Opposite signs of the native three- and four-date sixth coefficients](../mathematics/fixed-map/native_n34_sixth_date_sectors.md) | `BGS-TRACE-1008` (proved) |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |
@@ -466,6 +467,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed cutoff for the full original two-level Möbius subtotal at \(N=41^{33}\)](../mathematics/fixed-map/physical_native_41_n33_two_energy_signed_cutoff.md) | `BGS-TRACE-815` (proved) |
 | [Two physical Cartan returns certify the sign of the whole unshifted canonical band](../mathematics/fixed-map/physical_native_41_n33_two_return_canonical_sign_certificate.md) | `BGS-TRACE-831` (proved) |
 | [Same-seam physical comparison from the wide Born model to the appended width-\(100\) model](../mathematics/fixed-map/physical_native_41_n33_wide_to_short_padic_certificate.md) | Consult proof and full ledger |
+| [All native rails: third ordered Taylor coefficient at \(N=41^{34}\)](../mathematics/fixed-map/physical_native_41_n34_all_raw_cubic.md) | `BGS-TRACE-1007` (proved) |
+| [Companion: literal Cartan interval norm at \(N=41^{34}\)](../mathematics/fixed-map/physical_native_41_n34_all_raw_cubic_cartan_schur.md) | Consult proof and full ledger |
 | [Positive order-\(N\) selected three-energy contribution for the original 41-adic map](../mathematics/fixed-map/physical_native_41_three_energy_switching_SU3.md) | `BGS-TRACE-816` (proved) |
 | [Literal 41^30 full canonical excess through quadratic Cartan collision control](../mathematics/fixed-map/physical_native_41power_double_abel.md) | `BGS-TRACE-806` (proved) |
 | [Opposite finite physical comparisons on the 41-power tower](../mathematics/fixed-map/physical_native_41power_two_clock_weights.md) | `BGS-TRACE-786` (proved) |

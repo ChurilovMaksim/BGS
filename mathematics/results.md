@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1070 registered claims: 978 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1072 registered claims: 980 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (960 claims)
+### TRACE family (962 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2196,5 +2196,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1004` | **PROVED** | Fixed-grid energy defect under weak Sine₂ convergence |
 | `BGS-TRACE-1005` | **PROVED** | Exact native projective phase independence without support restriction |
 | `BGS-TRACE-1006` | **PROVED** | Negative native projected hard response at level 30 with the full inverse |
+| `BGS-TRACE-1007` | **PROVED** | Finite native full-raw cubic Taylor bound at level 34 |
+| `BGS-TRACE-1008` | **PROVED** | Opposite signs of native three- and four-date sixth coefficients |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
