@@ -879,6 +879,11 @@ jobs:
           cmp "$RUNNER_TEMP/checks/bgs-trace-1003-1004.txt" evidence/research/native_heisenberg_low_conductor_and_filter/expected.txt
           python -OO computations/verification/replay_native_projective_phase_independence.py | tee "$RUNNER_TEMP/checks/bgs-trace-1005.txt"
           cmp "$RUNNER_TEMP/checks/bgs-trace-1005.txt" evidence/research/native_projective_phase_independence/expected.txt
+      - name: Replay the native far-contact directed constant
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_far_contact_multireturn.py | cmp - evidence/research/native_far_contact_multireturn/expected.json
+          python -B -OO computations/verification/replay_native_far_contact_multireturn.py | cmp - evidence/research/native_far_contact_multireturn/expected.json
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail
