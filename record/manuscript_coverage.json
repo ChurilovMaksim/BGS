@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "4308644a1184cc08cc6043436e13b0ee9eeca6bde385c914524dcf741bda628f",
+  "registry_sha256": "6ceb06972a7ad3f667b37321e9d5886608fb0bd42212ac9d1f4b6c3ec0c1bddb",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1076,
-    "claim_sources": 843,
-    "claims_with_prose_locator": 930,
-    "claims_with_primary_source_breadcrumb": 170,
+    "claims": 1077,
+    "claim_sources": 844,
+    "claims_with_prose_locator": 931,
+    "claims_with_primary_source_breadcrumb": 171,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1076,
+    "claims_with_either_locator": 1077,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1344,
-    "topic_paths_without_direct_registered_claim": 512
+    "maintained_topic_paths": 1346,
+    "topic_paths_without_direct_registered_claim": 513
   },
   "claims": [
     {
@@ -38475,6 +38475,47 @@
       "formalization": [],
       "registered_boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, the one-arm crossed stationary-plus-far selected multireturn remainder, with the original canonical tent and with the contact selector applied before inversion, has liminf > 0.8886. The cutoff obeys K_N -> infinity, K_N=o(L_N), Delta_N=o(1/L_N), and N L_N Delta_N^2 -> infinity. This permits any number of far contacts. Near-containing words or the separate first-return term may offset the selected bound; neither the full multireturn sign, canonical V_N limit, nor BGS/Sine2 is determined.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1013",
+      "state": "proved",
+      "title": "Finite actual microscopic gap counts and positive selected nonlinear returns at n=30–32",
+      "source": "mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7882
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7892
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-807",
+        "BGS-TRACE-997",
+        "BGS-TRACE-1005"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_finite_microscopic_through32/README.md",
+        "evidence/research/native_finite_microscopic_through32/expected.json",
+        "evidence/research/native_finite_microscopic_through32/A2000_expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_microscopic_through32.py",
+        "computations/verification/replay_native_finite_microscopic_A2000_appendix.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -40866,6 +40907,22 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-992"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1013"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_finite_microscopic_positive_A2000_appendix.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md",

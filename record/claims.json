@@ -27667,6 +27667,35 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1013",
+      "title": "Finite actual microscopic gap counts and positive selected nonlinear returns at n=30–32",
+      "ledger_status": "PROVED FINITE TRUE TINY-GAP COUNT AND POSITIVE SELECTED NONLINEAR BOUND AT DISTINCT FIXED RADII",
+      "source": "mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-807",
+        "BGS-TRACE-997",
+        "BGS-TRACE-1005"
+      ],
+      "dependency_scope": "FM-001 fixes the literal map; TRACE-807 supplies the bare multiplicity profile and clock support; TRACE-997 supplies the actual finite circular W1 transport (in turns); TRACE-1005 supplies simple eigenphases only. The finite Schur/defect/trace transfer is rederived for the uncut original kernel; no asymptotic, surrogate, or TRACE-1012 implication is used.",
+      "evidence": [
+        "evidence/research/native_finite_microscopic_through32/README.md",
+        "evidence/research/native_finite_microscopic_through32/expected.json",
+        "evidence/research/native_finite_microscopic_through32/A2000_expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_microscopic_through32.py",
+        "computations/verification/replay_native_finite_microscopic_A2000_appendix.py"
+      ],
+      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
