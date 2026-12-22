@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "1f0c040e75682d1e493d3a02dda5034340d6ca9b",
+  "source_blob_sha": "29d61c50c08d05b9f3ae978091dccf20d024de13",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35450,6 +35450,38 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "one_implementation_per_finite_check"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1012",
+      "title": "A positive selected native far-contact multireturn remainder at Heisenberg scale",
+      "state": "proved",
+      "ledger_status": "PROVED SELECTED NATIVE STATIONARY-PLUS-FAR MULTIRETURN LIMINF ON THE LITERAL TOWER",
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, the one-arm crossed stationary-plus-far selected multireturn remainder, with the original canonical tent and with the contact selector applied before inversion, has liminf > 0.8886. The cutoff obeys K_N -> infinity, K_N=o(L_N), Delta_N=o(1/L_N), and N L_N Delta_N^2 -> infinity. This permits any number of far contacts. Near-containing words or the separate first-return term may offset the selected bound; neither the full multireturn sign, canonical V_N limit, nor BGS/Sine2 is determined.",
+      "evidence": [
+        "evidence/research/native_far_contact_multireturn/README.md",
+        "evidence/research/native_far_contact_multireturn/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_far_contact_multireturn.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "finite_constant_replay_not_asymptotic_verifier"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }

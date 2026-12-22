@@ -27641,6 +27641,32 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1012",
+      "title": "A positive selected native far-contact multireturn remainder at Heisenberg scale",
+      "ledger_status": "PROVED SELECTED NATIVE STATIONARY-PLUS-FAR MULTIRETURN LIMINF ON THE LITERAL TOWER",
+      "source": "mathematics/fixed-map/native_far_contact_multireturn.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-433",
+        "BGS-TRACE-1005"
+      ],
+      "dependency_scope": "FM-001 fixes the literal map and zero-character convention. TRACE-433 supplies the native simultaneous short-power entry bound used for the compressed Fejer arcs and the deleted prefix. TRACE-1005 is used only for exact simple eigenphases and the stationary trace, not for a time rate or a near-gap estimate. The renewal, resolvent-transfer, and noncommuting ordered-defect arguments are proved in the linked source. No Haar or surrogate input is used.",
+      "evidence": [
+        "evidence/research/native_far_contact_multireturn/README.md",
+        "evidence/research/native_far_contact_multireturn/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_far_contact_multireturn.py"
+      ],
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, the one-arm crossed stationary-plus-far selected multireturn remainder, with the original canonical tent and with the contact selector applied before inversion, has liminf > 0.8886. The cutoff obeys K_N -> infinity, K_N=o(L_N), Delta_N=o(1/L_N), and N L_N Delta_N^2 -> infinity. This permits any number of far contacts. Near-containing words or the separate first-return term may offset the selected bound; neither the full multireturn sign, canonical V_N limit, nor BGS/Sine2 is determined.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

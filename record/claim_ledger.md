@@ -3164,3 +3164,7 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 ## 22 December: negative native pure-pair contribution
 
 - [BGS-TRACE-1011](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_all_words.md): At N=41^34 and the literal chronological window of TRACE-1008, retain all cyclic words on six distinct dates with the pure raw inverse pair ±(0,7) and exact parallel split-slope depths 10, 11, 12, 13 in the original unweighted sixth Taylor coefficient at scale beta^6. This signed subtotal lies strictly between −8.013e−11 and −7.968e−11. Other rails and depths, the full sixth coefficient, all-order loss, projected variants, and the BGS limit are not estimated.
+
+## 2026-12-22: selected native far-contact lower bound
+
+- [BGS-TRACE-1012](../mathematics/fixed-map/native_far_contact_multireturn.md): For the original fixed zero-character map at tau=10^-80 and N=41^n, the one-arm crossed stationary-plus-far selected multireturn remainder, with the original canonical tent and with the contact selector applied before inversion, has liminf > 0.8886. The cutoff obeys K_N -> infinity, K_N=o(L_N), Delta_N=o(1/L_N), and N L_N Delta_N^2 -> infinity. This permits any number of far contacts. Near-containing words or the separate first-return term may offset the selected bound; neither the full multireturn sign, canonical V_N limit, nor BGS/Sine2 is determined.
