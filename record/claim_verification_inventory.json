@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "4ab16f9ce4d145080c40e1b5e41db23c6f117d8d",
+  "source_blob_sha": "1f0c040e75682d1e493d3a02dda5034340d6ca9b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35416,6 +35416,40 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1011",
+      "title": "Negative pure ±7 contribution for all cyclic words at exact slope depths 10–13",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE NATIVE SIGNED ALL-WORD PURE ±7 SUBTOTAL AT EXACT PARALLEL DEPTHS 10–13",
+      "boundary": "At N=41^34 and the literal chronological window of TRACE-1008, retain all cyclic words on six distinct dates with the pure raw inverse pair ±(0,7) and exact parallel split-slope depths 10, 11, 12, 13 in the original unweighted sixth Taylor coefficient at scale beta^6. This signed subtotal lies strictly between −8.013e−11 and −7.968e−11. Other rails and depths, the full sixth coefficient, all-order loss, projected variants, and the BGS limit are not estimated.",
+      "evidence": [
+        "evidence/research/native_n34_taylor_sectors/README.md",
+        "evidence/research/native_n34_taylor_sectors/parallel_alternating_equal7_expected.txt",
+        "evidence/research/native_n34_taylor_sectors/parallel_pure7_all_words_expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_sixth_parallel_alternating_equal7.cjs",
+        "computations/verification/replay_native_n34_sixth_parallel_pure7_all_words.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "one_implementation_per_finite_check"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
