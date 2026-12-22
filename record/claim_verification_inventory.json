@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "35e52219933a3461dccc09aeaf77b6138d71b937",
+  "source_blob_sha": "ec66319c9ecc8d7851458704577c4a2104b9687d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35565,6 +35565,38 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_scalar_tiny_far_remainder.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "finite_constant_replay_not_asymptotic_verifier"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1016",
+      "title": "The balanced scalar renewal through the first negative spectral lobe",
+      "state": "proved",
+      "ledger_status": "PROVED EXACT BALANCED FAR LIMIT AND POSITIVE SELECTED DYNAMIC MICROSCOPIC LIMINF",
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, use the balanced rank-one compression of its actual ordered phase-gap law; the raw statistic remains exactly V_N. Apply the contact selector before inversion and use the original squared tent and TRACE-1012 cutoff hypotheses. Stationary plus far alone has the exact selected limit 8/3 - 256 exp(-3)(2 sinh(1/2)-1). If all actual nonzero core gaps up to A/N radians are also retained, the true core stays dynamic. For A=2pi/7, the selected liminf after subtracting .59 times the true normalized A-core count is at least that exact stationary-plus-far limit. For A=1.1, the selected liminf after subtracting .87 times the true normalized .7-core count exceeds .16, even though the retained gap band enters the first negative lobe. These selections differ from the physical crossed-position/primitive selections; no monotonicity, omitted-middle sign, full first-return value, complete V_N limit, or BGS universality follows.",
+      "evidence": [
+        "evidence/research/balanced_scalar_dynamic_negative_lobe/README.md",
+        "evidence/research/balanced_scalar_dynamic_negative_lobe/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_balanced_scalar_dynamic_negative_lobe.py"
       ],
       "formalization": [],
       "receipt_counts": {

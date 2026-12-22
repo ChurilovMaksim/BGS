@@ -889,6 +889,11 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_native_scalar_tiny_far_remainder.py | cmp - evidence/research/native_scalar_tiny_far_remainder/expected.json
           python -B -OO computations/verification/replay_native_scalar_tiny_far_remainder.py | cmp - evidence/research/native_scalar_tiny_far_remainder/expected.json
+      - name: Replay balanced dynamic-core and first-negative-lobe constants
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_balanced_scalar_dynamic_negative_lobe.py | cmp - evidence/research/balanced_scalar_dynamic_negative_lobe/expected.json
+          python -B -OO computations/verification/replay_balanced_scalar_dynamic_negative_lobe.py | cmp - evidence/research/balanced_scalar_dynamic_negative_lobe/expected.json
       - name: Replay finite actual microscopic two-radius constants
         run: |
           set -o pipefail

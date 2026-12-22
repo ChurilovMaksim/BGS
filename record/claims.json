@@ -27752,6 +27752,33 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1016",
+      "title": "The balanced scalar renewal through the first negative spectral lobe",
+      "ledger_status": "PROVED EXACT BALANCED FAR LIMIT AND POSITIVE SELECTED DYNAMIC MICROSCOPIC LIMINF",
+      "source": "mathematics/fixed-map/balanced_scalar_dynamic_negative_lobe.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-433",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1012"
+      ],
+      "dependency_scope": "FM-001 fixes the literal map; TRACE-433 supplies the actual short-power entry estimate and TRACE-1005 the simple actual phases. TRACE-1012 provides the Fejer arc and far-only static transfer method, whose hypotheses are verified for the balanced compression. TRACE-1015 is only the integration predecessor and its distinct physical-position selected bound is not applied. The Volterra comparison, dissipative energy and signed raw strip guard concern the actual retained core.",
+      "evidence": [
+        "evidence/research/balanced_scalar_dynamic_negative_lobe/README.md",
+        "evidence/research/balanced_scalar_dynamic_negative_lobe/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_balanced_scalar_dynamic_negative_lobe.py"
+      ],
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, use the balanced rank-one compression of its actual ordered phase-gap law; the raw statistic remains exactly V_N. Apply the contact selector before inversion and use the original squared tent and TRACE-1012 cutoff hypotheses. Stationary plus far alone has the exact selected limit 8/3 - 256 exp(-3)(2 sinh(1/2)-1). If all actual nonzero core gaps up to A/N radians are also retained, the true core stays dynamic. For A=2pi/7, the selected liminf after subtracting .59 times the true normalized A-core count is at least that exact stationary-plus-far limit. For A=1.1, the selected liminf after subtracting .87 times the true normalized .7-core count exceeds .16, even though the retained gap band enters the first negative lobe. These selections differ from the physical crossed-position/primitive selections; no monotonicity, omitted-middle sign, full first-return value, complete V_N limit, or BGS universality follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
