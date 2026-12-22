@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "b8e68db6aae7d104f8652e2b5912dc9e4e50d071",
+  "source_blob_sha": "d684298786146b0d5cf06dcf346035b1e8fc6767",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35516,6 +35516,40 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "finite_constant_replay_not_asymptotic_verifier"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1014",
+      "title": "Native six-date pure inverse-rail subtotal at exact depth 9 and finite depths 9–13",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE NATIVE ALL-WORD DEPTH-9 INTERVAL (NO SIGN) AND NEGATIVE PURE INVERSE-RAIL SUBTOTAL AT DEPTHS 9–13",
+      "boundary": "At literal N=41^34 and the unchanged original TRACE-1008 window, select six distinct physical dates, three occurrences each of the raw rails (0,7) and (0,-7), both chronological sign orientations and all cyclic words of the unweighted sixth chronological-minus-unordered Taylor coefficient at scale beta^6. Exact split-slope depth 9 contributes strictly inside (-4.07765,3.38899)*10^-12; it is not signed. Combining exactly once with the already proved TRACE-1011 depths 10–13 gives the finite pure-rail subtotal at exact depths 9–13 strictly inside (-8.420,-7.629)*10^-11. No other rails, depths, full sixth term, all-order physical loss, or canonical BGS limit is controlled.",
+      "evidence": [
+        "evidence/research/native_n34_pure7_depth9_companion/README.md",
+        "evidence/research/native_n34_pure7_depth9_companion/alternating_expected.json",
+        "evidence/research/native_n34_pure7_depth9_companion/nonalternating_expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_sixth_parallel_pure7_depth9_alternating.cjs",
+        "computations/verification/replay_native_n34_sixth_parallel_pure7_depth9_nonalternating.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "finite_selected_arithmetic_replay_not_asymptotic_verifier"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }

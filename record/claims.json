@@ -27696,6 +27696,35 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1014",
+      "title": "Native six-date pure inverse-rail subtotal at exact depth 9 and finite depths 9–13",
+      "ledger_status": "PROVED FINITE NATIVE ALL-WORD DEPTH-9 INTERVAL (NO SIGN) AND NEGATIVE PURE INVERSE-RAIL SUBTOTAL AT DEPTHS 9–13",
+      "source": "mathematics/fixed-map/native_n34_sixth_parallel_pure7_depth9.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-939",
+        "BGS-TRACE-1008",
+        "BGS-TRACE-1011"
+      ],
+      "dependency_scope": "FM-001 fixes the original Weyl normalization; TRACE-939 supplies the exact raw 9/20 rail weight; TRACE-1008 fixes m=5k, true chronology, the unweighted window and K0* K order. TRACE-1011 is used only for the disjoint depths 10–13 corollary; its proof and evidence are unchanged. TRACE-1013 is a sequencing gate only and no TRACE-1012 theorem or d8 estimate is used.",
+      "evidence": [
+        "evidence/research/native_n34_pure7_depth9_companion/README.md",
+        "evidence/research/native_n34_pure7_depth9_companion/alternating_expected.json",
+        "evidence/research/native_n34_pure7_depth9_companion/nonalternating_expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_sixth_parallel_pure7_depth9_alternating.cjs",
+        "computations/verification/replay_native_n34_sixth_parallel_pure7_depth9_nonalternating.cjs"
+      ],
+      "boundary": "At literal N=41^34 and the unchanged original TRACE-1008 window, select six distinct physical dates, three occurrences each of the raw rails (0,7) and (0,-7), both chronological sign orientations and all cyclic words of the unweighted sixth chronological-minus-unordered Taylor coefficient at scale beta^6. Exact split-slope depth 9 contributes strictly inside (-4.07765,3.38899)*10^-12; it is not signed. Combining exactly once with the already proved TRACE-1011 depths 10–13 gives the finite pure-rail subtotal at exact depths 9–13 strictly inside (-8.420,-7.629)*10^-11. No other rails, depths, full sixth term, all-order physical loss, or canonical BGS limit is controlled.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -891,6 +891,11 @@ jobs:
           python -B -OO computations/verification/replay_native_finite_microscopic_through32.py | cmp - evidence/research/native_finite_microscopic_through32/expected.json
           python -B computations/verification/replay_native_finite_microscopic_A2000_appendix.py | cmp - evidence/research/native_finite_microscopic_through32/A2000_expected.json
           python -B -OO computations/verification/replay_native_finite_microscopic_A2000_appendix.py | cmp - evidence/research/native_finite_microscopic_through32/A2000_expected.json
+      - name: Replay native exact-depth-nine pure inverse-rail arithmetic
+        run: |
+          set -o pipefail
+          node computations/verification/replay_native_n34_sixth_parallel_pure7_depth9_alternating.cjs | cmp - evidence/research/native_n34_pure7_depth9_companion/alternating_expected.json
+          node computations/verification/replay_native_n34_sixth_parallel_pure7_depth9_nonalternating.cjs | cmp - evidence/research/native_n34_pure7_depth9_companion/nonalternating_expected.json
       - name: Replay finite native marked spectral-kernel guards
         run: |
           set -o pipefail
