@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1344 maintained proof notes; 10 topic views; 1076 core claim IDs.**
+**1346 maintained proof notes; 10 topic views; 1077 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 984 |
+| proved | 985 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1142 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1144 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -287,6 +287,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A lower bound for the far-contact renewal remainder of the canonical form factor](../mathematics/fixed-map/native_far_contact_multireturn.md) | `BGS-TRACE-1012` (proved) |
 | [Finite angular transport at the literal coupling, levels 30 and 31](../mathematics/fixed-map/native_finite_angular_transport.md) | `BGS-TRACE-982` (proved) |
 | [A finite signed long-return diagnostic for the 41-dimensional map (BGS-TRACE-992)](../mathematics/fixed-map/native_finite_long_cut_certificates.md) | `BGS-TRACE-992` (proved) |
+| [Finite microscopic phase counts and a positive nonlinear band for the fixed map](../mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md) | `BGS-TRACE-1013` (proved) |
+| [Actual finite nonlinear positive word subtotal at the fixed micro radius 2000/N](../mathematics/fixed-map/native_finite_microscopic_positive_A2000_appendix.md) | Consult proof and full ledger |
 | [Native finite scalar erasure sign through level 29: proof and exact replay](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) | `BGS-TRACE-980` (proved) |
 | [Fixed-five native paired returns and the first-mark renewal](../mathematics/fixed-map/native_five_first_paired_return.md) | `BGS-TRACE-986` (proved) |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |

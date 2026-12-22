@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "29d61c50c08d05b9f3ae978091dccf20d024de13",
+  "source_blob_sha": "b8e68db6aae7d104f8652e2b5912dc9e4e50d071",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35470,6 +35470,40 @@
       "receipt_counts": {
         "evidence": 2,
         "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "finite_constant_replay_not_asymptotic_verifier"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1013",
+      "title": "Finite actual microscopic gap counts and positive selected nonlinear returns at n=30–32",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE TRUE TINY-GAP COUNT AND POSITIVE SELECTED NONLINEAR BOUND AT DISTINCT FIXED RADII",
+      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement.",
+      "evidence": [
+        "evidence/research/native_finite_microscopic_through32/README.md",
+        "evidence/research/native_finite_microscopic_through32/expected.json",
+        "evidence/research/native_finite_microscopic_through32/A2000_expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_finite_microscopic_through32.py",
+        "computations/verification/replay_native_finite_microscopic_A2000_appendix.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 0
       },
       "methods": [
