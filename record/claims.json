@@ -27587,6 +27587,32 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1010",
+      "title": "Sharp affine Hessian rank at a native first-rank-zero six-date point",
+      "ledger_status": "PROVED FINITE NATIVE SHARP INITIAL-RANK-ZERO AFFINE HESSIAN RANK BOUND",
+      "source": "mathematics/fixed-map/native_n34_sixth_J0_affine_rank.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-939",
+        "BGS-TRACE-1008"
+      ],
+      "dependency_scope": "FM-001 fixes the original map and Weyl convention; TRACE-939 supplies the raw kick coefficients of the witness; TRACE-1008 supplies the level-34 unweighted date normalization and native Cartan split. The constrained affine-rank argument and sharp witness are proved here.",
+      "evidence": [
+        "evidence/research/native_n34_taylor_sectors/README.md",
+        "evidence/research/native_n34_taylor_sectors/J0_affine_rank_expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_sixth_J0_affine_rank.cjs"
+      ],
+      "boundary": "At N=41^34 in the original zero-character unweighted six-distinct-date stationary Cartan chart, a nonparallel first Hessian of rank zero forces the affine next-Hessian variation in three actual clock digits and two true Fourier spectator lifts to have rank at most four. The bound is attained by a literal chronological closed sextuple with zero next Hessian, exact stationarity, and nonzero cyclic word coefficient. No signed subtotal, whole sixth coefficient, projected result, Taylor truncation, or BGS limit is estimated.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

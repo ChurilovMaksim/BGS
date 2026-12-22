@@ -158,6 +158,7 @@ jobs:
             node $opt computations/verification/replay_native_n34_all_raw_cubic.mjs | cmp "$d/cubic_expected.txt" -
             node $opt computations/verification/replay_native_n34_sixth_date_sectors.cjs | cmp "$d/sixth_expected.txt" -
             node $opt computations/verification/replay_native_n34_sixth_five_date_annex.cjs | cmp "$d/five_expected.txt" -
+            node $opt computations/verification/replay_native_n34_sixth_J0_affine_rank.cjs | cmp "$d/J0_affine_rank_expected.txt" -
           done
       - name: Replay original Weyl fold, Boolean window, and reversal certificates
         run: |

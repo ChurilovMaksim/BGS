@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "129e4c0fe105052ecd522efd0f1975402186248e",
+  "source_blob_sha": "4ab16f9ce4d145080c40e1b5e41db23c6f117d8d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35367,6 +35367,38 @@
       ],
       "verifiers": [
         "computations/verification/replay_native_n34_sixth_five_date_annex.cjs"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "single_verifier_implementation_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1010",
+      "title": "Sharp affine Hessian rank at a native first-rank-zero six-date point",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE NATIVE SHARP INITIAL-RANK-ZERO AFFINE HESSIAN RANK BOUND",
+      "boundary": "At N=41^34 in the original zero-character unweighted six-distinct-date stationary Cartan chart, a nonparallel first Hessian of rank zero forces the affine next-Hessian variation in three actual clock digits and two true Fourier spectator lifts to have rank at most four. The bound is attained by a literal chronological closed sextuple with zero next Hessian, exact stationarity, and nonzero cyclic word coefficient. No signed subtotal, whole sixth coefficient, projected result, Taylor truncation, or BGS limit is estimated.",
+      "evidence": [
+        "evidence/research/native_n34_taylor_sectors/README.md",
+        "evidence/research/native_n34_taylor_sectors/J0_affine_rank_expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_sixth_J0_affine_rank.cjs"
       ],
       "formalization": [],
       "receipt_counts": {
