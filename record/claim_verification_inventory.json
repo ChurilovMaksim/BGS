@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ec66319c9ecc8d7851458704577c4a2104b9687d",
+  "source_blob_sha": "87c4732fe0ef313411776f242f72109cffbc2e43",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35597,6 +35597,38 @@
       ],
       "verifiers": [
         "computations/verification/replay_balanced_scalar_dynamic_negative_lobe.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "finite_constant_replay_not_asymptotic_verifier"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1017",
+      "title": "Complete balanced first returns at three finite levels of the fixed map",
+      "state": "proved",
+      "ledger_status": "PROVED FINITE FULL BALANCED FIRST-RETURN AND TOTAL MULTIRETURN BOUNDS",
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and exactly N=41^30,41^31,41^32, retain every angular contact and every positive contact length in the balanced scalar renewal of the actual paired eigenphase measure. On the original squared tent, the signed upper bounds for the complete first-return band are .00874,2.459,13.728, respectively; the first two are absolute bounds, and the separate absolute upper at n=32 is 14.57. The lower bounds for the complete multiple-return band are 21.718,19.265,7.4149. After subtracting the stationary-only nonlinear series, the true contacts-containing increment exceeds 19.638,17.185,5.3349. These are whole-contact, balanced scalar, finite statements, not bounds on any selected central angular mark, a primitive/physical position inverse, a later n or the canonical limit.",
+      "evidence": [
+        "evidence/research/balanced_scalar_finite_complete_first_return/README.md",
+        "evidence/research/balanced_scalar_finite_complete_first_return/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_balanced_scalar_finite_complete_first_return.cjs"
       ],
       "formalization": [],
       "receipt_counts": {

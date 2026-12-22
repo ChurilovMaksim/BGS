@@ -894,6 +894,10 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_balanced_scalar_dynamic_negative_lobe.py | cmp - evidence/research/balanced_scalar_dynamic_negative_lobe/expected.json
           python -B -OO computations/verification/replay_balanced_scalar_dynamic_negative_lobe.py | cmp - evidence/research/balanced_scalar_dynamic_negative_lobe/expected.json
+      - name: Replay complete finite balanced first-return constants
+        run: |
+          set -o pipefail
+          node computations/verification/replay_balanced_scalar_finite_complete_first_return.cjs | cmp - evidence/research/balanced_scalar_finite_complete_first_return/expected.json
       - name: Replay finite actual microscopic two-radius constants
         run: |
           set -o pipefail

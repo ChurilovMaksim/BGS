@@ -27779,6 +27779,34 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1017",
+      "title": "Complete balanced first returns at three finite levels of the fixed map",
+      "ledger_status": "PROVED FINITE FULL BALANCED FIRST-RETURN AND TOTAL MULTIRETURN BOUNDS",
+      "source": "mathematics/fixed-map/balanced_scalar_finite_complete_first_return.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-807",
+        "BGS-TRACE-997",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1013"
+      ],
+      "dependency_scope": "FM-001 fixes the literal map; TRACE-807 supplies the bare multiplicity profile and return-period arithmetic, TRACE-997 actual finite W1 transport and raw lower bounds, TRACE-1005 simple actual eigenphases and TRACE-1013 certified true near counts, true finite distant-angle control and the original tent norm. The trace compression, complex resolvent comparison and signed boundary plus disjoint radial bounds are checked in the source. TRACE-1016 is a sequencing anchor only; neither its asymptotic selected bound nor a proximity assertion outside n=30–32 is used.",
+      "evidence": [
+        "evidence/research/balanced_scalar_finite_complete_first_return/README.md",
+        "evidence/research/balanced_scalar_finite_complete_first_return/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_balanced_scalar_finite_complete_first_return.cjs"
+      ],
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and exactly N=41^30,41^31,41^32, retain every angular contact and every positive contact length in the balanced scalar renewal of the actual paired eigenphase measure. On the original squared tent, the signed upper bounds for the complete first-return band are .00874,2.459,13.728, respectively; the first two are absolute bounds, and the separate absolute upper at n=32 is 14.57. The lower bounds for the complete multiple-return band are 21.718,19.265,7.4149. After subtracting the stationary-only nonlinear series, the true contacts-containing increment exceeds 19.638,17.185,5.3349. These are whole-contact, balanced scalar, finite statements, not bounds on any selected central angular mark, a primitive/physical position inverse, a later n or the canonical limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
