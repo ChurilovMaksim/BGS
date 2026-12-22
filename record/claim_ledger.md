@@ -3156,3 +3156,7 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 ## 22 December: finite five-date sixth coefficient
 
 - [BGS-TRACE-1009](../mathematics/fixed-map/native_n34_sixth_five_date_annex.md): At N=41^34 and the same literal window as TRACE-1008, the unweighted exactly-five-date sixth contribution F5 at the physical scale obeys |F5|<2.662108e−16; F3+F4+F5<−9.6139e−15. No sign for F5 alone, six-date estimate, projected result, physical truncation, or BGS limit follows.
+
+## 22 December: sharp native first-rank-zero geometry
+
+- [BGS-TRACE-1010](../mathematics/fixed-map/native_n34_sixth_J0_affine_rank.md): At N=41^34 in the original zero-character unweighted six-distinct-date stationary Cartan chart, a nonparallel first Hessian of rank zero forces the affine next-Hessian variation in three actual clock digits and two true Fourier spectator lifts to have rank at most four. The bound is attained by a literal chronological closed sextuple with zero next Hessian, exact stationarity, and nonzero cyclic word coefficient. No signed subtotal, whole sixth coefficient, projected result, Taylor truncation, or BGS limit is estimated.

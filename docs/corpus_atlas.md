@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1340 maintained proof notes; 10 topic views; 1073 core claim IDs.**
+**1341 maintained proof notes; 10 topic views; 1074 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 981 |
+| proved | 982 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1138 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1139 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -307,6 +307,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite sign theorem for hard opening at the bare return clock](../mathematics/fixed-map/native_maximal_hard_trace_sign.md) | `BGS-TRACE-991` (proved) |
 | [Three finite angular transport certificates on the original 41-power tower](../mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md) | `BGS-TRACE-997` (proved) |
 | [An independent geometric proof of a finite fixed-map separation at \(N=41^{33}\)](../mathematics/fixed-map/native_n33_independent_geometric_sign.md) | Consult proof and full ledger |
+| [Sharp affine Hessian rank at a native first-rank-zero six-date point](../mathematics/fixed-map/native_n34_sixth_J0_affine_rank.md) | `BGS-TRACE-1010` (proved) |
 | [Opposite signs of the native three- and four-date sixth coefficients](../mathematics/fixed-map/native_n34_sixth_date_sectors.md) | `BGS-TRACE-1008` (proved) |
 | [Exactly five dates in the unweighted native sixth coefficient at level 34](../mathematics/fixed-map/native_n34_sixth_five_date_annex.md) | `BGS-TRACE-1009` (proved) |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |

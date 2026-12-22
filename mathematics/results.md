@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1073 registered claims: 981 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1074 registered claims: 982 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (963 claims)
+### TRACE family (964 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2199,5 +2199,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1007` | **PROVED** | Finite native full-raw cubic Taylor bound at level 34 |
 | `BGS-TRACE-1008` | **PROVED** | Opposite signs of native three- and four-date sixth coefficients |
 | `BGS-TRACE-1009` | **PROVED** | Finite unweighted five-date sixth coefficient bound at level 34 |
+| `BGS-TRACE-1010` | **PROVED** | Sharp affine Hessian rank at a native first-rank-zero six-date point |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
