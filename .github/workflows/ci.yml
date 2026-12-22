@@ -150,6 +150,14 @@ jobs:
           cmp evidence/research/native_hard_fejer_n30/expected.txt /tmp/native-hard-fejer-n30.txt
           node --no-opt computations/verification/replay_native_hard_fejer_n30.cjs > /tmp/native-hard-fejer-n30-noopt.txt
           cmp /tmp/native-hard-fejer-n30.txt /tmp/native-hard-fejer-n30-noopt.txt
+      - name: Replay native level-34 chronological Taylor coefficients
+        run: |
+          set -o pipefail
+          d=evidence/research/native_n34_taylor_sectors
+          for opt in "" "--no-opt"; do
+            node $opt computations/verification/replay_native_n34_all_raw_cubic.mjs | cmp "$d/cubic_expected.txt" -
+            node $opt computations/verification/replay_native_n34_sixth_date_sectors.cjs | cmp "$d/sixth_expected.txt" -
+          done
       - name: Replay original Weyl fold, Boolean window, and reversal certificates
         run: |
           set -o pipefail

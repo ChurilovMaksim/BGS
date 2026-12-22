@@ -27505,6 +27505,60 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1007",
+      "title": "Finite native full-raw cubic Taylor bound at level 34",
+      "ledger_status": "PROVED FINITE ORIGINAL-MAP TAYLOR COEFFICIENT BOUND",
+      "source": "mathematics/fixed-map/physical_native_41_n34_all_raw_cubic.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-786",
+        "BGS-TRACE-809",
+        "BGS-TRACE-939"
+      ],
+      "dependency_scope": "FM-001 fixes the raw map and ordering convention. TRACE-786 supplies the Cartan orbit lifting. TRACE-809 and TRACE-939 supply the literal raw labels, time aliases, and lag-one scalar. New weighted interval Schur, nonscalar opposite-pair collision and ordered simplex estimates are proved at level 34.",
+      "evidence": [
+        "evidence/research/native_n34_taylor_sectors/README.md",
+        "evidence/research/native_n34_taylor_sectors/cubic_expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_all_raw_cubic.mjs"
+      ],
+      "boundary": "At N=41^34 and m=5 floor((42000 (N·10^-80)^2)^−1), the full 32-component physical ordered distinct-date cubic RMS is less than 1.26e25 and the chronological-minus-unordered cubic Taylor RMS (normalized HS divided by N) is less than 1.27e25. The latter bound times beta^3 in normalized HS is not small. No truncation, full sixth-order sign, asymptotic form factor, or Sine₂ statement follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1008",
+      "title": "Opposite signs of native three- and four-date sixth coefficients",
+      "ledger_status": "PROVED FINITE UNWEIGHTED DATE-COUNT SECTOR SIGNS",
+      "source": "mathematics/fixed-map/native_n34_sixth_date_sectors.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-786",
+        "BGS-TRACE-809",
+        "BGS-TRACE-939"
+      ],
+      "dependency_scope": "The map, raw rails and Cartan clock follow FM-001 and TRACE-786. TRACE-809 and TRACE-939 give the exact adjacent equal-norm aliases. The word factorization, completed local clock bounds and finite date-count estimates are derived here.",
+      "evidence": [
+        "evidence/research/native_n34_taylor_sectors/README.md",
+        "evidence/research/native_n34_taylor_sectors/sixth_expected.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_n34_sixth_date_sectors.cjs"
+      ],
+      "boundary": "At N=41^34 and the prescribed integer window m, the full unweighted exactly-three-date sixth Taylor contribution times beta^6 is below −9.88e−15, and the exactly-four-date contribution is strictly between 4.998e−19 and 5.060e−19. Their sum retains the negative threshold. Five and six dates and the full physical coefficient remain open; no projected variant or tower inference is claimed.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
