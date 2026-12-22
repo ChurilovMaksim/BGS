@@ -884,6 +884,11 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_native_far_contact_multireturn.py | cmp - evidence/research/native_far_contact_multireturn/expected.json
           python -B -OO computations/verification/replay_native_far_contact_multireturn.py | cmp - evidence/research/native_far_contact_multireturn/expected.json
+      - name: Replay the scalar microscopic-core directed constants
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_scalar_tiny_far_remainder.py | cmp - evidence/research/native_scalar_tiny_far_remainder/expected.json
+          python -B -OO computations/verification/replay_native_scalar_tiny_far_remainder.py | cmp - evidence/research/native_scalar_tiny_far_remainder/expected.json
       - name: Replay finite actual microscopic two-radius constants
         run: |
           set -o pipefail

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "d684298786146b0d5cf06dcf346035b1e8fc6767",
+  "source_blob_sha": "35e52219933a3461dccc09aeaf77b6138d71b937",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35550,6 +35550,38 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "finite_selected_arithmetic_replay_not_asymptotic_verifier"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1015",
+      "title": "A scalar renewal bound including the true microscopic gap core",
+      "state": "proved",
+      "ledger_status": "PROVED SELECTED NATIVE SCALAR STATIONARY-TINY-FAR MULTIRETURN LIMINF",
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, use the unprojected crossed scalar detector, so its normalized raw statistic is exactly the original V_N. Retain the stationary, all nonzero contacts of radian gap at most 1/(200N), and all far contacts of angular gap at least Delta_N before taking the inverse. Delete contact lengths at most K_N. For the original squared tent, the selected multireturn remainder is at least 8/3 - 1.310322675 + 1.18 times the ordered tiny distinct-gap count divided by N, minus o(1) uniform in this count. Thus its liminf exceeds 1.3563. The same cutoff hypotheses as TRACE-1012 hold. No sign for the difference between selections, the omitted middle contacts, or the separate full first return is asserted. The canonical V_N limit and BGS/Sine2 remain open.",
+      "evidence": [
+        "evidence/research/native_scalar_tiny_far_remainder/README.md",
+        "evidence/research/native_scalar_tiny_far_remainder/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_scalar_tiny_far_remainder.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 2,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "finite_constant_replay_not_asymptotic_verifier"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "ae396ac9fd3501e7aa3bcf98b156e54fb81fe74e0c26cec2a58561c922075aa0",
+  "registry_sha256": "85fda64505275fdbd51a9777b55d148113d934fe305013fbd400becca431f35f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1078,
-    "claim_sources": 845,
-    "claims_with_prose_locator": 932,
-    "claims_with_primary_source_breadcrumb": 172,
+    "claims": 1079,
+    "claim_sources": 846,
+    "claims_with_prose_locator": 933,
+    "claims_with_primary_source_breadcrumb": 173,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1078,
+    "claims_with_either_locator": 1079,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1348,
+    "maintained_topic_paths": 1349,
     "topic_paths_without_direct_registered_claim": 514
   },
   "claims": [
@@ -38491,13 +38491,13 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7895
+          "line": 7913
         }
       ],
       "primary_source_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 7905
+          "line": 7923
         }
       ],
       "editorial_locator": null,
@@ -38560,6 +38560,45 @@
       ],
       "formalization": [],
       "registered_boundary": "At literal N=41^34 and the unchanged original TRACE-1008 window, select six distinct physical dates, three occurrences each of the raw rails (0,7) and (0,-7), both chronological sign orientations and all cyclic words of the unweighted sixth chronological-minus-unordered Taylor coefficient at scale beta^6. Exact split-slope depth 9 contributes strictly inside (-4.07765,3.38899)*10^-12; it is not signed. Combining exactly once with the already proved TRACE-1011 depths 10–13 gives the finite pure-rail subtotal at exact depths 9–13 strictly inside (-8.420,-7.629)*10^-11. No other rails, depths, full sixth term, all-order physical loss, or canonical BGS limit is controlled.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1015",
+      "state": "proved",
+      "title": "A scalar renewal bound including the true microscopic gap core",
+      "source": "mathematics/fixed-map/native_scalar_tiny_far_remainder.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7895
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7910
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-433",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1012"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_scalar_tiny_far_remainder/README.md",
+        "evidence/research/native_scalar_tiny_far_remainder/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_scalar_tiny_far_remainder.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, use the unprojected crossed scalar detector, so its normalized raw statistic is exactly the original V_N. Retain the stationary, all nonzero contacts of radian gap at most 1/(200N), and all far contacts of angular gap at least Delta_N before taking the inverse. Delete contact lengths at most K_N. For the original squared tent, the selected multireturn remainder is at least 8/3 - 1.310322675 + 1.18 times the ordered tiny distinct-gap count divided by N, minus o(1) uniform in this count. Thus its liminf exceeds 1.3563. The same cutoff hypotheses as TRACE-1012 hold. No sign for the difference between selections, the omitted middle contacts, or the separate full first return is asserted. The canonical V_N limit and BGS/Sine2 remain open.",
       "closure_condition": null
     }
   ],
@@ -41270,6 +41309,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-998"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_scalar_tiny_far_remainder.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1015"
       ]
     },
     {

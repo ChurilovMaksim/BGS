@@ -27725,6 +27725,33 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1015",
+      "title": "A scalar renewal bound including the true microscopic gap core",
+      "ledger_status": "PROVED SELECTED NATIVE SCALAR STATIONARY-TINY-FAR MULTIRETURN LIMINF",
+      "source": "mathematics/fixed-map/native_scalar_tiny_far_remainder.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-433",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1012"
+      ],
+      "dependency_scope": "FM-001 fixes the literal map. TRACE-433 supplies the native short-power compression bound, and TRACE-1005 gives simple actual eigenphases only. TRACE-1012 provides the analytic far transfer and cutoff argument, whose needed hypotheses are checked for the new unprojected detector. Neither a surrogate spectrum nor the bound for TRACE-1012's primitive remainder is used as a statement about this different selection.",
+      "evidence": [
+        "evidence/research/native_scalar_tiny_far_remainder/README.md",
+        "evidence/research/native_scalar_tiny_far_remainder/expected.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_scalar_tiny_far_remainder.py"
+      ],
+      "boundary": "For the original fixed zero-character map at tau=10^-80 and N=41^n, use the unprojected crossed scalar detector, so its normalized raw statistic is exactly the original V_N. Retain the stationary, all nonzero contacts of radian gap at most 1/(200N), and all far contacts of angular gap at least Delta_N before taking the inverse. Delete contact lengths at most K_N. For the original squared tent, the selected multireturn remainder is at least 8/3 - 1.310322675 + 1.18 times the ordered tiny distinct-gap count divided by N, minus o(1) uniform in this count. Thus its liminf exceeds 1.3563. The same cutoff hypotheses as TRACE-1012 hold. No sign for the difference between selections, the omitted middle contacts, or the separate full first return is asserted. The canonical V_N limit and BGS/Sine2 remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
