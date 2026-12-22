@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1078 registered claims: 986 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1079 registered claims: 987 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (968 claims)
+### TRACE family (969 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2204,5 +2204,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1012` | **PROVED** | A positive selected native far-contact multireturn remainder at Heisenberg scale |
 | `BGS-TRACE-1013` | **PROVED** | Finite actual microscopic gap counts and positive selected nonlinear returns at n=30–32 |
 | `BGS-TRACE-1014` | **PROVED** | Native six-date pure inverse-rail subtotal at exact depth 9 and finite depths 9–13 |
+| `BGS-TRACE-1015` | **PROVED** | A scalar renewal bound including the true microscopic gap core |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

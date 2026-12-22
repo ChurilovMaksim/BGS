@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1348 maintained proof notes; 10 topic views; 1078 core claim IDs.**
+**1349 maintained proof notes; 10 topic views; 1079 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 986 |
+| proved | 987 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1146 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1147 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -324,6 +324,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite signed certificate for the projected central sector of the fixed-strength tower (BGS-TRACE-995)](../mathematics/fixed-map/native_projected_central_signed_tower.md) | `BGS-TRACE-995` (proved) |
 | [Exact projective phase independence on the native 41-power tower](../mathematics/fixed-map/native_projective_phase_independence.md) | `BGS-TRACE-1005` (proved) |
 | [Punctured positional hard tubes at three original fixed-map levels](../mathematics/fixed-map/native_punctured_hard_positional_tube.md) | `BGS-TRACE-998` (proved) |
+| [A fixed microscopic core in the scalar far-contact renewal remainder](../mathematics/fixed-map/native_scalar_tiny_far_remainder.md) | `BGS-TRACE-1015` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |
 | [Reading the fixed-map Ward frontier](../mathematics/fixed-map/native_ward_frontier_reading_order.md) | Consult proof and full ledger |
 | [Sharp native arrival Gram and compressed first-return energy](../mathematics/fixed-map/native_weyl_arrival_schatten_return.md) | `BGS-TRACE-977` (proved) |
