@@ -8079,3 +8079,190 @@ This all-rank identity preserves the signed coefficients after
 sewing but does not estimate their canonical temporal band or
 the full no-long-word remainder.
 \BgsSource{mathematics/fixed-map/native_all_rank_tail_transfer.md}{Proof and precise scope}.
+
+\paragraph{Removal of insertion perturbations in time
+(\mbox{BGS-TRACE-1025}).}
+Separating the finite-rank physical endpoint from the Hilbert--Schmidt
+tail covariance gives the regularized determinant product identity, with
+its singleton anomaly included explicitly. On tilted resolvent circles
+the native logarithmic arc discrepancy controls the angular second
+moment. Exact Fourier inversion of the bounded cutoff mixture then
+shows that the full and the no-foreign sewn coefficients differ from
+the uncharged reference by \(O((\log N)^{-1/2})+o(1)\), for all positive-gap
+ranks and cycle counts at most three. This estimate concerns the
+actual temporal band, not an Abel average. At four cycles, the separate
+cyclic fusion of two physical resolvents removes nonlinear feedback;
+the linear signed insertion still requires a native spectral estimate.
+\BgsSource{mathematics/fixed-map/native_all_rank_timed_cycle_removal.md}{Proof and precise scope}.
+
+\paragraph{Spectral harmonics of the uncharged reference
+(\mbox{BGS-TRACE-1026}).}
+The eigenvalue-wise determinant expansion separates harmonics by
+the number of distinct spectral labels, including repeated labels
+within sewn cycles. The single-cycle limit in the signed
+avoidance convention is \(-709.7512883429\ldots\), and the quadratic
+two-cycle filter is nonnegative. Its zero-frequency component
+alone exceeds \(1092.9135\); the combined literal sewn one- and
+two-cycle subtotal has limit inferior greater than \(383.1622\)
+after cutoff averaging. Higher cycles and the complementary event
+are not signed by these bounds. The two-distinct-label harmonic
+component of the entire uncharged reference is an explicit centered
+quadratic spectral filter, while the full CUE reference is computed
+by a rank-one Toeplitz determinant and exact coefficient extraction:
+\(3.4059041145478\ldots\). This is the CUE comparison of the uncharged
+reference only, not the native value or the CUE variance of the full
+observable. The substantial compensations among cycle counts are
+explicit in the reference calculation.
+\BgsSource{mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md}{Proof and precise scope}.
+
+\paragraph{Localized caustic moments of the actual Weyl coefficients
+(\mbox{BGS-TRACE-1027}).}
+At each vertical double-zero line of the momentum-dependent kick,
+physical nearest-neighbor hops are of order \(N^{-1}\) on an
+\(O(\sqrt N)\)-point window. Scalar Duhamel comparison and an integer
+carrier in a translated Fej\'er kernel give a lower bound of order
+\(N^{1/2-r}\) for the \(r\)-th moment of the squared Weyl coefficients
+on a corresponding horizontal Fourier interval. A separate exact
+characteristic-line and Fourier duality argument gives the same
+exponent. Quantitative transversality of the actual Hessian determinant off the
+rails gives a joint averaged sublevel estimate on the discrete slope
+mesh; the full rail Airy estimates give the matching global exponent
+for every fixed real order \(r\ge2\). Thus
+\(\gamma\asymp N^{-3/2}\), \(\sum_v p_v^3\asymp N^{-5/2}\) and
+\(\|B\|_{2,N}\asymp N^{-5/4}\). In particular
+\(\|B\|_{1,N}\ge c_\tau N^{-3/2}\), excluding a uniform
+\(N^{-2}\) trace-norm estimate with fixed logarithmic losses.
+At the single-kick level the coherent pair of zero-slope rails gives an
+explicit nonconstant oscillation
+\(N^{3/2}\gamma=C_*-2d_*\cos(4\tau 41^n+\pi/4)+o(1)\), with
+\(d_*>0\). The irrational initial phase and integer multiplication
+orbit exclude convergence. This is not a form-factor result: the signed
+linear insertion is not evaluated by the norm or purity asymptotic.
+\BgsSource{mathematics/fixed-map/native_vertical_caustic_weyl_moments.md}{Proof and precise scope}.
+
+\paragraph{Dependence of the true Weyl-word complement on the cutoff
+(\mbox{BGS-TRACE-1028}).}
+For cutoff fractions strictly between one third and one half, the
+true no-common-word contribution differs from \(V_N-4\) by a
+nonnegative effective-clock trace-energy shell, up to \(o(1)\).
+Above one half, including the controlled logarithmic neighborhood,
+this shell vanishes to \(o(1)\). The proof retains the overlap of
+rotated words with alternative-shift marks and the exact
+inclusion--exclusion sign of the two-mark term. A nonnative flat
+metaplectic comparator shows that the cutoff difference need not
+vanish under paired mixing and bounded trace energy alone.
+Neither the original \(.07m\) complement nor the full limit is evaluated.
+\BgsSource{mathematics/fixed-map/native_two_mark_true_complement_cutoff_comparison.md}{Proof and precise scope}.
+
+\paragraph{A principal Fresnel packet in the native linear insertion
+(\mbox{BGS-TRACE-1029}).}
+For the separated \(q_0=1/14\) vertical rail, the original mixed
+position/input-momentum generating function has an exact constant
+slope along the rail. Uniform transverse stationary phase at that
+carrier gives an explicit Fresnel average of the positive sinusoidal
+curvature; the other critical points in its fixed \(O(\sqrt N)\)
+Fourier window on the multiplication line \(\ell=0\) are Morse. Cubic weighting of the Weyl coefficient
+isolates a leading spatial packet. The secondary packets and the
+exact WKB remainder have trace norm \(O(N^{-2}\log N)\), in the
+normalized convention, and contribute \(o(1)\) to the stated linear
+four-cycle term. Short-time cat propagation gives an additional
+logarithmic gain for its commutant projection, and any \(O(\sqrt N)\)
+selected marked exponents are negligible. The main packet's correlation
+against the remaining three traces at Heisenberg scale is still open,
+as are other rail windows and the complete insertion.
+\BgsSource{mathematics/fixed-map/native_principal_caustic_packet_c4_reduction.md}{Proof and precise scope}.
+
+\paragraph{Arithmetic exclusions from the actual principal echo
+(\mbox{BGS-TRACE-1030}).}
+For the separated principal packet, the marked trace factors through
+the actual coherent echo and a metaplectic power. The exact
+\(41\)-adic Gauss support removes its bare marked leg and an arbitrary
+\(o((\log N)^3)\) collection of actual echo Weyl atoms per clock,
+with the other three trace sequences kept native. High time-divisor
+clocks and \(o(\log N)\) selected entries per position row also have
+negligible timed contribution. A different, horizontal Fourier-period
+projection onto periods \(Q=41^e\le\sqrt N\) samples the actual
+position grid of denominator \(Q\), which stays at least
+\(1/(14Q)\) away from the rail. Its entire contribution is negligible.
+These removals admit an ordered decomposition without simultaneous
+support claims for noncommuting masks. The high-denominator output
+of the remaining dense coherent echo at low time conductor is still
+uncontrolled at Heisenberg scale.
+\BgsSource{mathematics/fixed-map/native_caustic_echo_arithmetic_exclusions.md}{Proof and precise scope}.
+
+\paragraph{All transverse shifts in the vertical-carrier windows
+(\mbox{BGS-TRACE-1031}).}
+The principal packet reduction extends to the seven separated
+horizontal frequency windows generated by the eight actual vertical
+rails, with arbitrary centered transverse frequency. The exact
+ordinary midpoint phase cancels upon weighting the mixed Fourier
+coefficient cubically. Transverse stationary phase followed by the
+uniform simple moving-fold estimate yields the sixth-moment Airy
+bound for off-rail branches within the selected windows. The two
+zero-slope rails are added coherently before cubing; treating their
+relative phase as an average would not be justified. The complete
+secondary normalized nuclear remainder in those windows is
+\(O(N^{-2}\log N)\), hence negligible in the selected four-cycle
+linear coefficient. Only the surviving principal packets and the
+Weyl coefficients outside the fixed horizontal windows remain;
+no complete four-cycle estimate follows.
+\BgsSource{mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md}{Proof and precise scope}.
+
+\paragraph{Certified nonrail caustic geometry of the actual mixed phase
+(\mbox{BGS-TRACE-1032}).}
+For the literal kick, division of the mixed-action correction by the
+exact double-zero vertical factor makes the determinant and kernel
+singularity tests regular through the rail locations. Exact rational
+interval exclusion and a Newton box contraction at each remaining
+candidate show that all nonrail singularities are ordinary folds or
+cusps. There are exactly 28 actual nonrail cusps; their normalized
+gradient images have pairwise separation greater than \(1/20\).
+The certification concerns the mixed position--input-momentum phase,
+not an assumed midpoint phase identity or a uniform amplitude
+estimate across a degenerate vertical rail.
+\BgsSource{mathematics/fixed-map/native_mixed_fold_cusp_geometry.md}{Proof and precise scope}.
+
+\paragraph{Full vertical reduction and sharp nuclear scale of the
+actual linear insertion (\mbox{BGS-TRACE-1033}).}
+A mixed Fourier tile with anisotropic localization scales gains the
+geometric mean of these scales when passing from normalized
+Hilbert--Schmidt to trace norm. Joint regular, fold and one-cusp
+stationary charts and the separated native cusp images permit a
+fixed smooth frequency partition away from vertical carriers.
+Near each carrier, mixed vertical--Morse terms are estimated on the
+full growing-slope dyadic range. The result is
+\[
+ \|BU^*-A_{\rm vert}\|_{1,N}\ll_\tau N^{-2}(\log N)^2,
+ \qquad \|B\|_{1,N}\asymp_\tau N^{-3/2}.
+\]
+Here \(A_{\rm vert}\) is the coherent pure vertical cubic of the
+actual reduced stationary phase, including the two rails at the
+common zero carrier and all transverse frequencies. The first
+bound removes the entire nonvertical and mixed remainder of the
+selected timed linear insertion, with error \(O((\log N)^{-1/2})\)
+and all three unmarked traces native. The surviving vertical model
+also admits bare marked-leg, sparse-echo, low-period grid, high-time
+conductor and shrinking radial-tail exclusions. The growing-slope
+vertical phase is not replaced by its fixed-window Fresnel limit.
+The dense coherent echo at long times is still open, as is the full
+four-cycle coefficient and the complete unmarked form factor.
+\BgsSource{mathematics/fixed-map/native_full_vertical_reduction.md}{Proof and precise scope};
+\BgsSource{mathematics/fixed-map/native_mixed_nuclear_chart_theorem.md}{Mixed nuclear estimates}.
+
+\paragraph{Unique dictionaries and the complementary Gram
+(\mbox{BGS-TRACE-1034}).}
+For same-shore identical Weyl strings, the doubled tensor contraction
+has operator norm at most \(\sqrt{N\gamma}=O(N^{-1/4})\), unlike the
+conjugate cross-string transfer. The joint position-M\"obius sieve
+therefore removes internally repeated word dictionaries to arbitrary
+inverse-power accuracy, with proper periods and half-turn guard
+constraints treated separately. On the regular rooted population,
+good-overlap common-word marks admit an exact alternating Gram expansion with
+predecessor equality extensions and per-shore geometrical eligibility.
+The true no-common-word mass is the full ordinary trace-square minus
+the separate weighted-cat cyclic-rotation mass and that signed Gram,
+with superpolynomial error. The feature norms themselves are
+nonnegative, but their alternating coefficients and the geometry of
+adjacent incidences prevent a conclusion on the sign of the sum.
+No magnitude or limit for the full complementary term is asserted.
+\BgsSource{mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md}{Proof and precise scope}.

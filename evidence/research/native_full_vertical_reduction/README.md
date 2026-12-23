@@ -1,0 +1,12 @@
+# Full native weighted Weyl insertion reduced to coherent vertical branches with sharp nuclear norm
+
+23 December 2026. **Scope:** For the entire actual weighted Weyl insertion of TRACE-1022, smooth frequency and physical stationary partitions, joint fold/cusp nuclear estimates and anisotropic vertical/Morse cubic estimates give BU*=A_vert+O(N^-2 log^2 N) in normalized trace norm. A_vert consists of explicit full reduced vertical branch Fourier coefficients, with coincident carriers summed coherently before cubic; its growing slope tails are not replaced by a fixed Fresnel window. Thus the original timed linear four-cycle term differs by O((log N)^(-1/2)) with three actual traces unchanged. The actual B has sharp normalized nuclear norm of order N^(-3/2). On the full vertical model the bare marked leg, o(log N) selected actual echo Weyl atoms, high-time-divisor clocks, low horizontal Fourier-period Q<=sqrt N, and radial deviations d>=(log N)^(-a) for fixed a<2 contribute o(1) separately or with qualified ordering. The dense coherent echo at long times and the full four-cycle/spectral limit remain open.
+
+**Independent review:** Independent audits of finite and anisotropic mixed nuclear localization, uniform demodulated differences, common repeated cusp partition, pure offrail cubic and mixed vertical/Morse dyadic sums, exact q-leading replacement, pure three-rail sharp nuclear sum and large transverse tails, full-model bare and sparse echo arithmetic, vector Bernstein low-period grid and actual normalization. Supporting exact finite rational geometry, midpoint and arithmetic checks are not asymptotic verification.
+
+**Reproduction:**
+- `python computations/verification/native_mixed_fold_cusp_interval_exact.py` and `python -OO computations/verification/native_mixed_fold_cusp_interval_exact.py` (limited exact or dependency replay).
+- `python computations/verification/native_all_vertical_midpoint_exact.py` and `python -OO computations/verification/native_all_vertical_midpoint_exact.py` (limited exact or dependency replay).
+- `python computations/verification/native_caustic_echo_arithmetic_exact.py` and `python -OO computations/verification/native_caustic_echo_arithmetic_exact.py` (limited exact or dependency replay).
+
+The canonical proof is [`mathematics/fixed-map/native_full_vertical_reduction.md`](../../../mathematics/fixed-map/native_full_vertical_reduction.md). No new Lean certification or external peer review is asserted.

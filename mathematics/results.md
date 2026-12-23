@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1088 registered claims: 996 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1098 registered claims: 1006 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (978 claims)
+### TRACE family (988 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2214,5 +2214,15 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1022` | **PROVED** | Four-cycle genuine-foreign reduction to a single native spectral insertion |
 | `BGS-TRACE-1023` | **PROVED** | Determinant resummation of the maximal-positive-gap contribution |
 | `BGS-TRACE-1024` | **PROVED** | All-rank tail transfer and regularized determinant for signed dictionary avoidance |
+| `BGS-TRACE-1025` | **PROVED** | Fixed-band removal of charged tails through three cycles |
+| `BGS-TRACE-1026` | **PROVED** | Physical Fourier harmonics and exact CUE reference of the uncharged sewn determinant |
+| `BGS-TRACE-1027` | **PROVED** | Sharp native Weyl moments and nonconvergent normalized purity |
+| `BGS-TRACE-1028` | **PROVED** | True Weyl-word complement cutoff comparison above one third |
+| `BGS-TRACE-1029` | **PROVED** | Principal native vertical caustic packet in the four-cycle spectral insertion |
+| `BGS-TRACE-1030` | **PROVED** | Arithmetic and sparse exclusions in the principal caustic coherent echo |
+| `BGS-TRACE-1031` | **PROVED** | All transverse shifts in the seven native vertical-carrier windows |
+| `BGS-TRACE-1032` | **PROVED** | Exact classification and separated cusp images of the literal mixed kick phase |
+| `BGS-TRACE-1033` | **PROVED** | Full native weighted Weyl insertion reduced to coherent vertical branches with sharp nuclear norm |
+| `BGS-TRACE-1034` | **PROVED** | Internally unique Weyl dictionaries and exact signed Gram structure of the original complement |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
