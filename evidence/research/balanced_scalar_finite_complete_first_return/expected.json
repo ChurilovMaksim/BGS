@@ -1,0 +1,59 @@
+{
+  "semantics": "all contacts, full actual balanced scalar only; finite n=30,31,32",
+  "w1Clock": {
+    "J_floor_1e12": "124416443794702",
+    "rows": [
+      {
+        "n": "30",
+        "H_upper_floor_1e12": "8731603677"
+      },
+      {
+        "n": "31",
+        "H_upper_floor_1e12": "2458128826219"
+      }
+    ]
+  },
+  "n32LobeCount": {
+    "upper_floor_1e12": "174281145321",
+    "safe_bound": "0.174282"
+  },
+  "n32Radial": {
+    "H_floor_1e12": "605726294936",
+    "J_floor_1e12": "123883527017",
+    "gain_floor_1e12": "1432226295713",
+    "full_floor_1e12": "6572925250000"
+  },
+  "n32Boole": {
+    "inside_gain_lower_floor_1e12": "2070780566636",
+    "integral_lower_1e8": "275211563"
+  },
+  "n32Disjoint": {
+    "on_floor_1e12": "414614522593",
+    "out_floor_1e12": "81386130994",
+    "gap_floor_1e12": "181085477406",
+    "gain_floor_1e12": "201459079863"
+  },
+  "output": [
+    {
+      "n": "30",
+      "raw_lower_1e8": "2172712406",
+      "signed_H_upper_1e8": "874000",
+      "full_R_lower_1e8": "2171800000",
+      "all_nonzero_R_lower_1e8": "1963800000"
+    },
+    {
+      "n": "31",
+      "raw_lower_1e8": "2172481347",
+      "signed_H_upper_1e8": "245900000",
+      "full_R_lower_1e8": "1926500000",
+      "all_nonzero_R_lower_1e8": "1718500000"
+    },
+    {
+      "n": "32",
+      "raw_lower_1e8": "2114292525",
+      "signed_H_upper_1e8": "1372800000",
+      "full_R_lower_1e8": "741490000",
+      "all_nonzero_R_lower_1e8": "533490000"
+    }
+  ]
+}
