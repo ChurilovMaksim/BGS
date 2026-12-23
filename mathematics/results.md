@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1104 registered claims: 1012 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1113 registered claims: 1021 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (994 claims)
+### TRACE family (1003 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2230,5 +2230,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1038` | **PROVED** | Portable rail moment and coherent interference theorem |
 | `BGS-TRACE-1039` | **PROVED** | Actual vertical insertion trace-norm profile and strict skew part |
 | `BGS-TRACE-1040` | **PROVED** | Order-preserving spectral transport barrier at Heisenberg time |
+| `BGS-TRACE-1041` | **PROVED** | Linear near-rotation sector of the true paired and fine-block complement |
+| `BGS-TRACE-1042` | **PROVED** | Canonical energy stability under smooth microscopic paths and quadratic occupancy UI |
+| `BGS-TRACE-1043` | **PROVED** | Fixed-block relative deck uniformity and rare-noise determinant stability |
+| `BGS-TRACE-1044` | **PROVED** | Native Hamiltonian row transport and exact microscopic kinetic criterion |
+| `BGS-TRACE-1045` | **PROVED** | Three-clock Hamiltonian ellipticity and positive two-hop occupancy frame |
+| `BGS-TRACE-1046` | **PROVED** | Complete uncharged cycle spectral functional and conditional fixed-block limit |
+| `BGS-TRACE-1047` | **PROVED** | Exact relative-area cancellation in a genuinely far physical Weyl family |
+| `BGS-TRACE-1048` | **PROVED** | Hall-Littlewood diagonal resummation and original-Haar grouped CUE reference |
+| `BGS-TRACE-1049` | **PROVED** | Modular Green phase and generic far permutation rank |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

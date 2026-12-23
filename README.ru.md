@@ -43,8 +43,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1104 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1040.**
-Доказано в заявленном объёме: 1012; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1113 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1049.**
+Доказано в заявленном объёме: 1021; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1049](mathematics/fixed-map/native_far_generic_permutation_arithmetic_rank.md) | Modular Green phase and generic far permutation rank | proved |
+| [BGS-TRACE-1048](mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | Hall-Littlewood diagonal resummation and original-Haar grouped CUE reference | proved |
+| [BGS-TRACE-1047](mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md) | Exact relative-area cancellation in a genuinely far physical Weyl family | proved |
+| [BGS-TRACE-1046](mathematics/fixed-map/native_fine_block_all_uncharged_spectral_functional.md) | Complete uncharged cycle spectral functional and conditional fixed-block limit | proved |
+| [BGS-TRACE-1045](mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md) | Three-clock Hamiltonian ellipticity and positive two-hop occupancy frame | proved |
+| [BGS-TRACE-1044](mathematics/fixed-map/native_hamiltonian_heisenberg_transport.md) | Native Hamiltonian row transport and exact microscopic kinetic criterion | proved |
+| [BGS-TRACE-1043](mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md) | Fixed-block relative deck uniformity and rare-noise determinant stability | proved |
+| [BGS-TRACE-1042](mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md) | Canonical energy stability under smooth microscopic paths and quadratic occupancy UI | proved |
+| [BGS-TRACE-1041](mathematics/fixed-map/native_true_no_common_near_rotation.md) | Linear near-rotation sector of the true paired and fine-block complement | proved |
 | [BGS-TRACE-1040](mathematics/fixed-map/order_preserving_heisenberg_transport_barrier.md) | Order-preserving spectral transport barrier at Heisenberg time | proved |
 | [BGS-TRACE-1039](mathematics/fixed-map/native_vertical_szego_profile.md) | Actual vertical insertion trace-norm profile and strict skew part | proved |
 | [BGS-TRACE-1038](mathematics/fixed-map/portable_rail_moment_interference.md) | Portable rail moment and coherent interference theorem | proved |
@@ -61,15 +70,6 @@ $$
 | [BGS-TRACE-1036](mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | Paired foreign-charge removal and exact odd-time residue derivatives | proved |
 | [BGS-TRACE-1035](mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md) | Two-kick mixed phase: 784 separated cusps and improved nuclear charge | proved |
 | [BGS-TRACE-1034](mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | Internally unique Weyl dictionaries and exact signed Gram structure of the original complement | proved |
-| [BGS-TRACE-1033](mathematics/fixed-map/native_full_vertical_reduction.md) | Full native weighted Weyl insertion reduced to coherent vertical branches with sharp nuclear norm | proved |
-| [BGS-TRACE-1032](mathematics/fixed-map/native_mixed_fold_cusp_geometry.md) | Exact classification and separated cusp images of the literal mixed kick phase | proved |
-| [BGS-TRACE-1031](mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | All transverse shifts in the seven native vertical-carrier windows | proved |
-| [BGS-TRACE-1030](mathematics/fixed-map/native_caustic_echo_arithmetic_exclusions.md) | Arithmetic and sparse exclusions in the principal caustic coherent echo | proved |
-| [BGS-TRACE-1029](mathematics/fixed-map/native_principal_caustic_packet_c4_reduction.md) | Principal native vertical caustic packet in the four-cycle spectral insertion | proved |
-| [BGS-TRACE-1028](mathematics/fixed-map/native_two_mark_true_complement_cutoff_comparison.md) | True Weyl-word complement cutoff comparison above one third | proved |
-| [BGS-TRACE-1027](mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | Sharp native Weyl moments and nonconvergent normalized purity | proved |
-| [BGS-TRACE-1026](mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | Physical Fourier harmonics and exact CUE reference of the uncharged sewn determinant | proved |
-| [BGS-TRACE-1025](mathematics/fixed-map/native_all_rank_timed_cycle_removal.md) | Fixed-band removal of charged tails through three cycles | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "0121dac5f514477645d8aa86e4a2e01bdabe6dc09f606afff7fc637839712f03",
+  "registry_sha256": "5f1bcd7aa3db00deec1331b00ff92fd57131706a2a5b24207ded07a92015816a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1104,
-    "claim_sources": 871,
-    "claims_with_prose_locator": 958,
-    "claims_with_primary_source_breadcrumb": 198,
+    "claims": 1113,
+    "claim_sources": 880,
+    "claims_with_prose_locator": 967,
+    "claims_with_primary_source_breadcrumb": 207,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1104,
+    "claims_with_either_locator": 1113,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1375,
+    "maintained_topic_paths": 1384,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -39550,6 +39550,357 @@
       "formalization": [],
       "registered_boundary": "A nonnative dimension-dependent increasing real analytic reparametrization of actual eigenphases retains eigenspaces and multiplicities, determinant, microscopic bin-moment UI equivalence, fixed short unnormalized traces up to o(1), the leading mixed WKB model at O(N^(-1)) normalized HS error and paired nuclear moment bound; nevertheless its complete canonical liminf is >3.0186>8/3. Its commuting relative phase generator cannot be approximated by a fixed smooth symbol. Not an actual-map counterexample, nor retention of the full symbol expansion.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1041",
+      "state": "proved",
+      "title": "Linear near-rotation sector of the true paired and fine-block complement",
+      "source": "mathematics/fixed-map/native_true_no_common_near_rotation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8382
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8394
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1034",
+        "BGS-TRACE-1035",
+        "BGS-TRACE-1036",
+        "BGS-TRACE-1037",
+        "BGS-TRACE-837"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_true_no_common_near_rotation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_near_block_noise_kinetic_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For coherent paired Weyl and ordered fine b-tuple dictionaries of the original fixed map, within a fixed positive linear fine-Hamming distance of any original cyclic alignment, the once-counted true no-common subtotal is r+O(N^(-D)) at paired times m=2r, and (b-1)r+O(N^(-D)) at fine times m=br. Canonical selected masses are 1 and 4(b-1)/b^2, respectively. All nonrotation pairs in these selected neighborhoods cancel; any opposing contribution is linearly far. No lower bound for the whole signed complement or other residue derivatives follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1042",
+      "state": "proved",
+      "title": "Canonical energy stability under smooth microscopic paths and quadratic occupancy UI",
+      "source": "mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8396
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8412
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-416",
+        "BGS-TRACE-374",
+        "BGS-TRACE-1040"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_smooth_subprincipal_canonical_energy/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_near_block_noise_kinetic_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Using actual smooth-generator quantum variance Q_N=o(1), exact canonical kernel derivative and bin convolution give |V_N prime|<=C sqrt(Q_N A3); the sharper truncation bound CR sqrt(Q_N)+C sqrt(A2 T2(R)) establishes o(1) complete canonical energy stability for bounded smooth subprincipal perturbations under initial quadratic occupancy uniform integrability alone. Neither actual UI nor canonical BGS is proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1043",
+      "state": "proved",
+      "title": "Fixed-block relative deck uniformity and rare-noise determinant stability",
+      "source": "mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8414
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8427
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-837",
+        "BGS-TRACE-1021",
+        "BGS-TRACE-1037"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_fixed_block_relative_deck_uniformity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_near_block_noise_kinetic_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For fine probability deck powers b>=43, the ordinary traceless matched-channel nuclear norm is <=C_tau q_tau^(b-43), and the incoherent affine net-grade law has the same relative uniformity over all grades. The averaged ordinary noisy-block squared trace is 1+O(q^b) conditional on at least one such block; the residual canonical sum is explicitly damped actual noiseless statistics. Scalar-removed determinant ratio tends to one uniformly at radii e^(-c/N) for z=e^(-s/N). Physical adjoint contraction or unmarked limit is not inferred.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1044",
+      "state": "proved",
+      "title": "Native Hamiltonian row transport and exact microscopic kinetic criterion",
+      "source": "mathematics/fixed-map/native_hamiltonian_heisenberg_transport.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8429
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8449
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-374",
+        "BGS-TRACE-416",
+        "BGS-TRACE-418",
+        "BGS-TRACE-786",
+        "BGS-TRACE-790",
+        "BGS-TRACE-993",
+        "BGS-TRACE-1040"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_hamiltonian_heisenberg_transport/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_near_block_noise_kinetic_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For most original eigenstates at density-one actual Heisenberg clocks, normalized folded row transition measures for A converge to Haar weighted by int g^2; M,K versions qualitative. Physical two-sided coupling derivatives of actual long powers have normalized Hilbert-Schmidt O(log^(-1/2)) and exact positive A-weighted Fejer gap formula, including sparse Pell-shell transport. A candidate microscopic kinetic bound extends the window; it remains open. Actual Hamiltonian commutant cannot reproduce the earlier nonnative phase warp at its claimed scale. No full form factor.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1045",
+      "state": "proved",
+      "title": "Three-clock Hamiltonian ellipticity and positive two-hop occupancy frame",
+      "source": "mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8451
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8463
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-374",
+        "BGS-TRACE-416",
+        "BGS-TRACE-1035",
+        "BGS-TRACE-1040",
+        "BGS-TRACE-1044"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_hamiltonian_ellipticity_two_hop_frame/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_hamiltonian_ellipticity_integer.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Literal bare symbol has no common zero of its first three cat translates; exact interval residual replay covers all 784 joint zero boxes. Actual classical margin transfers at fixed tau, fixed-time Egorov yields P_I A^2 P_I>=c_A P_I on any sufficiently narrow actual spectral window. Positive two-hop Jensen controls unweighted microscopic occupancy by A-row moments; finite basis-free rank-one lower frame is impossible with a finite fixed set of generators. Required two-hop microscopic upper estimate and full energy remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1046",
+      "state": "proved",
+      "title": "Complete uncharged cycle spectral functional and conditional fixed-block limit",
+      "source": "mathematics/fixed-map/native_fine_block_all_uncharged_spectral_functional.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8465
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8484
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1024",
+        "BGS-TRACE-1025",
+        "BGS-TRACE-1026",
+        "BGS-TRACE-1037",
+        "BGS-TRACE-1040"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_fine_block_all_uncharged_spectral_functional/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_fine_block_residue_exact.py",
+        "computations/verification/native_uncharged_full_cue_limit.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "The all-cycle uncharged Borel coefficient admits an exact support-indexed labeled Hardy-square and residue-weight formula, including deterministic one-cycle and nonnegative k=2 terms. Uniform actual A14 microscopic moments would force the marked union to vanish in the iterated fixed-b large-block limit, but such moments are open. A nonnative coarse-grid comparator shows the prior short-prefix and coarse arc controls alone cannot force this limit. No whole complement or native sign inferred.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1047",
+      "state": "proved",
+      "title": "Exact relative-area cancellation in a genuinely far physical Weyl family",
+      "source": "mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8486
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8502
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-837",
+        "BGS-TRACE-1037",
+        "BGS-TRACE-1041",
+        "BGS-TRACE-1043"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_far_equal_displacement_area_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_far_relative_area_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For original physical clocks divisible by 40 and prime to 41, fixed dispersed cuts and equal symplectic-displacement block pairs give an exact conditional relative-area character. On the nonzero-carrier sector its uniform net-grade average is zero; the actual fine-40 true no-common family far from every rotation has signed O(N^(-D)) after once-counted deletion, although two explicit opposite phase subfamilies have huge signed magnitudes. The carrier-zero sector and rest of far residual are open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1048",
+      "state": "proved",
+      "title": "Hall-Littlewood diagonal resummation and original-Haar grouped CUE reference",
+      "source": "mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8504
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8524
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1024",
+        "BGS-TRACE-1026",
+        "BGS-TRACE-1037",
+        "BGS-TRACE-1040",
+        "BGS-TRACE-1046"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_uncharged_hall_littlewood_self_inversive/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_uncharged_hall_littlewood_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "The exact uncharged diagonal determinant kernel is a series of single-row Hall-Littlewood products. CUE hook orthogonality supplies the plateau, not unitary self-inversive symmetry alone; for original Haar U and grouped U^b the multiplicative Toeplitz determinant factors into Haar ranks N_a by residues, with exact finite derivative reference. Reconstructed uncharged support has positive phase mass <=1.505N+O_b(1); nonnative simple sparse spectra have identical additive shell means and different full canonical mean. No actual fixed-map spectral conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1049",
+      "state": "proved",
+      "title": "Modular Green phase and generic far permutation rank",
+      "source": "mathematics/fixed-map/native_far_generic_permutation_arithmetic_rank.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8526
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8546
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-837",
+        "BGS-TRACE-1037",
+        "BGS-TRACE-1041",
+        "BGS-TRACE-1043",
+        "BGS-TRACE-1047"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_far_generic_permutation_arithmetic_rank/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_far_generic_green_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At original clocks m divisible by 5 but prime to 41, the full split-Weyl physical relative phase, including terminal metaplectic traces, is a bilinear form of twisted predecessor Green operators. Their difference has unit invariant factors and rank j=k-c(alpha^(-1)beta), giving exact net-preserving Fourier directions and support-preserving cancellation except modular resonance. For fixed comparable long cuts k~N^.49 and relative permutation alpha^(-1)beta fixed-point-free, all such dispersed forward pure permuted tracks in the true fine no-common far population have total signed O(N^(-D)). Arbitrary far histories and varying cuts are not covered.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -41988,12 +42339,39 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1047"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_far_generic_permutation_arithmetic_rank.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1049"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1037"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fine_block_all_uncharged_spectral_functional.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1046"
       ]
     },
     {
@@ -42046,6 +42424,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-986"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1043"
       ]
     },
     {
@@ -42136,6 +42523,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-973"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1045"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_hamiltonian_heisenberg_transport.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1044"
       ]
     },
     {
@@ -42440,6 +42845,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1042"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_true_no_common_near_rotation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1041"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_twisted_paired_returns.md",
       "topics": [
         "fixed-map"
@@ -42464,6 +42887,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1028"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1048"
       ]
     },
     {
