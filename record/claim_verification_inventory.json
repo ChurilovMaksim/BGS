@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "87c4732fe0ef313411776f242f72109cffbc2e43",
+  "source_blob_sha": "972b1f713063af91ac2ff6ea1f788504ea36b343",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35648,6 +35648,34 @@
         "finite_constant_replay_not_asymptotic_verifier"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1018",
+      "title": "Bounded-order signed sieve for circular word coincidences",
+      "state": "proved",
+      "ledger_status": "PROVED SIGNED ALL-START TRUNCATION",
+      "boundary": "For contractive word expansions with normalized squared weights, polynomial alphabet size and a power bound on the largest squared weight, the signed Boolean union of all circular forward matches of length ceil(alpha*m) with unequal predecessors reduces to inclusion-exclusion of order at most floor(1/alpha). The remaining overlap cutoff is a constant chosen for any prescribed inverse-power error. For the original fixed zero-character map with alpha=.07 this gives at most 14 marks. The theorem does not assign the mass of exact rotations, evaluate the remaining coefficients or establish a limit of V_N.",
+      "evidence": [
+        "evidence/research/native_all_start_position_mobius_sieve/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "signed_truncation_not_full_limit"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
   ],
   "recovery_upgrade": {
@@ -35993,5 +36021,5 @@
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
   },
-  "last_reconciled": "2026-12-21"
+  "last_reconciled": "2026-12-23"
 }

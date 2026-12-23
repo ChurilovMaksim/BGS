@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "bc95a45e5a010f94b5afcfbfa87c7231f016c0da5b1f8fec85c9ade0c2e9906a",
+  "registry_sha256": "bd53cb5d2f57904395f65493b0188b60d9ebfaa9d268142f3fe646b1a78e6043",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1081,
-    "claim_sources": 848,
-    "claims_with_prose_locator": 935,
-    "claims_with_primary_source_breadcrumb": 175,
+    "claims": 1082,
+    "claim_sources": 849,
+    "claims_with_prose_locator": 936,
+    "claims_with_primary_source_breadcrumb": 176,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1081,
+    "claims_with_either_locator": 1082,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1351,
+    "maintained_topic_paths": 1352,
     "topic_paths_without_direct_registered_claim": 514
   },
   "claims": [
@@ -38679,6 +38679,40 @@
       "formalization": [],
       "registered_boundary": "For the original fixed zero-character map at tau=10^-80 and exactly N=41^30,41^31,41^32, retain every angular contact and every positive contact length in the balanced scalar renewal of the actual paired eigenphase measure. On the original squared tent, the signed upper bounds for the complete first-return band are .00874,2.459,13.728, respectively; the first two are absolute bounds, and the separate absolute upper at n=32 is 14.57. The lower bounds for the complete multiple-return band are 21.718,19.265,7.4149. After subtracting the stationary-only nonlinear series, the true contacts-containing increment exceeds 19.638,17.185,5.3349. These are whole-contact, balanced scalar, finite statements, not bounds on any selected central angular mark, a primitive/physical position inverse, a later n or the canonical limit.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1018",
+      "state": "proved",
+      "title": "Bounded-order signed sieve for circular word coincidences",
+      "source": "mathematics/fixed-map/native_all_start_position_mobius_sieve.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7959
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7971
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-728"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_all_start_position_mobius_sieve/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For contractive word expansions with normalized squared weights, polynomial alphabet size and a power bound on the largest squared weight, the signed Boolean union of all circular forward matches of length ceil(alpha*m) with unequal predecessors reduces to inclusion-exclusion of order at most floor(1/alpha). The remaining overlap cutoff is a constant chosen for any prescribed inverse-power error. For the original fixed zero-character map with alpha=.07 this gives at most 14 marks. The theorem does not assign the mass of exact rotations, evaluate the remaining coefficients or establish a limit of V_N.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -41006,6 +41040,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-978"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_start_position_mobius_sieve.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1018"
       ]
     },
     {
