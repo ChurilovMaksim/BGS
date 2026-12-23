@@ -6588,6 +6588,27 @@
       "source": "mathematics/fixed-map/native_foreign_three_cycle_cancellation.md",
       "disposition": "2026-12-23: For the original fixed zero-character N=41^n map at tau=10^-80, the genuine-foreign signed coefficient at each elementary insertion order 2 through 14 vanishes for one or two sewing cycles, with any uniformly bounded cutoff shift. For three sewing cycles it vanishes after the finite common bounded cutoff average of TRACE-1019; the part with fewer than k positive gaps vanishes already before averaging. The result uses exact dictionary flags, signed upper-repeat removal, trimmed core sewing, and finite differences of cutoff weights. It is not a classification by resolvent restart count, a claim for three cycles at the unaveraged maximal rank, or a full form-factor estimate; unflagged and higher-cycle sectors remain.",
       "review": "evidence/research/native_foreign_three_cycle_cancellation/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1022",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_foreign_four_cycle_public_reduction.md",
+      "disposition": "2026-12-23: For each fixed elementary order 2 through 14 of the original fixed zero-character N=41^n map, common bounded spline cutoff averaging reduces the jointly grouped four-cycle genuine-foreign coefficient (including its matched lower-rank endpoints) to one complex signed spectral insertion. Other foreign four-cycle terms are o(1). The upper unflagged mirror is a separate real joint correction, not the entire unflagged sum. Exact finite differences, localization to four distinct nearby spectral labels, and log-free sufficient occupancy criteria are proved. The required native occupancy estimate is open; this is not a claim that the surviving single insertion or the full four-cycle form factor vanishes.",
+      "review": "evidence/research/native_foreign_four_cycle_public_reduction/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1023",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_maximal_rank_determinant_resummation.md",
+      "disposition": "2026-12-23: For the original fixed-strength map after controlled paired-core sewing, maximal positive-gap rank p=k has an exact class/Borel determinant-ratio generating formula for every cycle count and each fixed elementary order at most 14. The full actual collar insertion transfer has an N-dimensional Schur complement; no-foreign is obtained by excluding active lower strings. On conjugate contours the shared-grade covariance is positive and the relative log determinant has a trace-norm perturbation bound. The infinite Laurent extension is made only after the finite order/cutoff control. The real-ray and radial Abel statements do not estimate individual coefficients, lower positive rank, or the complete signed Heisenberg band.",
+      "review": "evidence/research/native_maximal_rank_determinant_resummation/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1024",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_all_rank_tail_transfer.md",
+      "disposition": "2026-12-23: For the original fixed zero-character N=41^n map, after controlled signed eligibility and core replacement, an all-rank transfer on iid ending tails encodes every active or inactive arrival at each fixed elementary order at most 14. The no-foreign part reduces to a physical N-dimensional determinant with the correct natural singleton subtraction; the complete sewn part uses a Hilbert-Schmidt regularized determinant and a separate actual singleton trace including unequal-width loops. The completed tail transfer is positive on conjugate contours and obeys the stated radial log comparison. Finite-width cutoffs precede the controlled Laurent/HS extension. This is not a bound for signed fixed-window coefficients, the complementary no-long-word remainder, or the full form factor.",
+      "review": "evidence/research/native_all_rank_tail_transfer/README.md"
     }
   ],
   "invariants": [

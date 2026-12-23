@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "98bda878fcfa0b3313d2f017e3e3ffc7274453c5",
+  "source_blob_sha": "b4ca5d112d950bc3c8bcd76e22be98ab408ffb46",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35767,6 +35767,99 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_flagged_sectors_not_full_native_limit"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1022",
+      "title": "Four-cycle genuine-foreign reduction to a single native spectral insertion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED FOUR-CYCLE REDUCTION",
+      "boundary": "For each fixed elementary order 2 through 14 of the original fixed zero-character N=41^n map, common bounded spline cutoff averaging reduces the jointly grouped four-cycle genuine-foreign coefficient (including its matched lower-rank endpoints) to one complex signed spectral insertion. Other foreign four-cycle terms are o(1). The upper unflagged mirror is a separate real joint correction, not the entire unflagged sum. Exact finite differences, localization to four distinct nearby spectral labels, and log-free sufficient occupancy criteria are proved. The required native occupancy estimate is open; this is not a claim that the surviving single insertion or the full four-cycle form factor vanishes.",
+      "evidence": [
+        "evidence/research/native_foreign_four_cycle_public_reduction/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_four_cycle_spline_cutoff_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_reduction_not_native_occupancy_or_full_limit"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1023",
+      "title": "Determinant resummation of the maximal-positive-gap contribution",
+      "state": "proved",
+      "ledger_status": "PROVED POST-SEWING MAXIMAL-RANK DETERMINANT IDENTITY",
+      "boundary": "For the original fixed-strength map after controlled paired-core sewing, maximal positive-gap rank p=k has an exact class/Borel determinant-ratio generating formula for every cycle count and each fixed elementary order at most 14. The full actual collar insertion transfer has an N-dimensional Schur complement; no-foreign is obtained by excluding active lower strings. On conjugate contours the shared-grade covariance is positive and the relative log determinant has a trace-norm perturbation bound. The infinite Laurent extension is made only after the finite order/cutoff control. The real-ray and radial Abel statements do not estimate individual coefficients, lower positive rank, or the complete signed Heisenberg band.",
+      "evidence": [
+        "evidence/research/native_maximal_rank_determinant_resummation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_maximal_rank_determinant_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_reduction_not_native_occupancy_or_full_limit"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1024",
+      "title": "All-rank tail transfer and regularized determinant for signed dictionary avoidance",
+      "state": "proved",
+      "ledger_status": "PROVED ALL-RANK POST-SEWING TRANSFER IDENTITY",
+      "boundary": "For the original fixed zero-character N=41^n map, after controlled signed eligibility and core replacement, an all-rank transfer on iid ending tails encodes every active or inactive arrival at each fixed elementary order at most 14. The no-foreign part reduces to a physical N-dimensional determinant with the correct natural singleton subtraction; the complete sewn part uses a Hilbert-Schmidt regularized determinant and a separate actual singleton trace including unequal-width loops. The completed tail transfer is positive on conjugate contours and obeys the stated radial log comparison. Finite-width cutoffs precede the controlled Laurent/HS extension. This is not a bound for signed fixed-window coefficients, the complementary no-long-word remainder, or the full form factor.",
+      "evidence": [
+        "evidence/research/native_all_rank_tail_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_all_rank_tail_transfer_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "signed_radial_transform_not_canonical_coefficients"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
