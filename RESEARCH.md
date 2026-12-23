@@ -1331,3 +1331,7 @@ The [all-flight pure-row theorem](mathematics/fixed-map/physical_native_pure_row
 ## 2026-12-23: bounded-order all-start word sieve
 
 - [BGS-TRACE-1018](mathematics/fixed-map/native_all_start_position_mobius_sieve.md): For contractive word expansions with normalized squared weights, polynomial alphabet size and a power bound on the largest squared weight, the signed Boolean union of all circular forward matches of length ceil(alpha*m) with unequal predecessors reduces to inclusion-exclusion of order at most floor(1/alpha). The remaining overlap cutoff is a constant chosen for any prescribed inverse-power error. For the original fixed zero-character map with alpha=.07 this gives at most 14 marks. The theorem does not assign the mass of exact rotations, evaluate the remaining coefficients or establish a limit of V_N.
+
+## 2026-12-23: natural continuation and clock projection
+
+- [BGS-TRACE-1019](mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md): For an upper circular word and kL<m, the natural restart trace-log coefficient cancels over all internal cuts of each aligned touching run. The surviving k bare copies have the stated exact sign and positive-gap guard. A single finite average of bounded cutoff shifts smooths the induced free-clock weight for orders 2 through 14, without changing the map or any complete observable decomposed at each cutoff. Neither result assigns the value of the full signed remainder or of V_N.

@@ -27829,6 +27829,27 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1019",
+      "title": "Exact natural restart fusion and bounded cutoff smoothing",
+      "ledger_status": "PROVED EXACT FUSION AND CLOCK PROJECTION",
+      "source": "mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md",
+      "dependencies": [],
+      "dependency_scope": "Formal trace-log and finite congruence arguments are self-contained; the circular-word sieve is context, not an input to these algebraic statements.",
+      "evidence": [
+        "evidence/research/native_restart_fusion_and_clock_smoothing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_restart_fusion_exact.py"
+      ],
+      "boundary": "For an upper circular word and kL<m, the natural restart trace-log coefficient cancels over all internal cuts of each aligned touching run. The surviving k bare copies have the stated exact sign and positive-gap guard. A single finite average of bounded cutoff shifts smooths the induced free-clock weight for orders 2 through 14, without changing the map or any complete observable decomposed at each cutoff. Neither result assigns the value of the full signed remainder or of V_N.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
