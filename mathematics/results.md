@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1174 registered claims: 1082 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1175 registered claims: 1083 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1064 claims)
+### TRACE family (1065 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2300,5 +2300,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1108` | **PROVED** | Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity |
 | `BGS-TRACE-1109` | **PROVED** | Finite native logarithmic Husimi word entropy and future conditioning |
 | `BGS-TRACE-1110` | **PROVED** | Quantitative native kinetic-row exclusion for logarithmically many arcs |
+| `BGS-TRACE-1111` | **PROVED** | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

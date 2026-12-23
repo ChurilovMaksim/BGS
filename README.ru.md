@@ -43,8 +43,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1174 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1110.**
-Доказано в заявленном объёме: 1082; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1175 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1111.**
+Доказано в заявленном объёме: 1083; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1111](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems | proved |
 | [BGS-TRACE-1110](mathematics/fixed-map/native_growing_arc_row_exclusion.md) | Quantitative native kinetic-row exclusion for logarithmically many arcs | proved |
 | [BGS-TRACE-1109](mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md) | Finite native logarithmic Husimi word entropy and future conditioning | proved |
 | [BGS-TRACE-1108](mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity | proved |
@@ -69,7 +70,6 @@ $$
 | [BGS-TRACE-1098](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | Uniform negative commutant gap and exact native two-hop deficit comparison | proved |
 | [BGS-TRACE-1097](mathematics/fixed-map/algebraic_power_characteristic_rigidity.md) | Algebraic powered characteristic rigidity of native spectra | proved |
 | [BGS-TRACE-1096](mathematics/fixed-map/native_polynomial_commutant_gap.md) | Polynomial stationary commutant coercivity for the original Hamiltonian | proved |
-| [BGS-TRACE-1095](mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | Finite critical and equal-record exceptions for the literal Hamiltonian | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
@@ -88,6 +88,7 @@ $$
 | Геометрия Вейля и уход массы | [Точные порядки моментов (BGS-TRACE-1027)](mathematics/fixed-map/native_vertical_caustic_weyl_moments.md), [двусторонний уход за степенные радиусы (BGS-TRACE-1106)](mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | Не контролируется весь остаток на субстепенных масштабах и полный знаковый возврат. |
 | Двухходовой спектральный транспорт | [Точное сравнение знакового и двухходового дефицитов (BGS-TRACE-1098)](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | Сравнение с собственным конечным максимумом, а не с CUE; раннее знаковое эхо остаётся открытым. |
 | Восстановление корней Пелля | [Точная алгебраическая жёсткость генератора (BGS-TRACE-1092)](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md), [барьер восстановления из свёрнутых фаз (BGS-TRACE-1089)](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Точная жёсткость не означает устойчивости при произвольной близости степенных данных; сравнительная модель ненативна. |
+| Обобщение за пределы исходного символа | [Открытый класс аналитических отображений (BGS-TRACE-1111)](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Теоремы наблюдений, жёсткости и взвешенных строк распространяются на открытое семейство и все большие нечётные размерности; ни BGS, ни арифметика Пелля не переносятся. |
 
 Полная программа охватывает арифметику конечных полей и Пелля, когомологии резонансов, полуклассический анализ, операторы Вейля и Шура, спектральный транспорт, факториальные совместные следы и формально проверенную конечную арифметику. Канонические доказательства доступны через [тематический атлас корпуса](docs/corpus_atlas.md).
 

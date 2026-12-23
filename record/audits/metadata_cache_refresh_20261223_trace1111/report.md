@@ -1,0 +1,3 @@
+# Open analytic family: reviewed metadata and exact dependency refresh
+
+23 December 2026. Preserve prior reviewed cache evidence/source_metadata/registry_metadata_20261223_trace1110.json and its original digest. The new open-family theorem reestablishes the hypotheses of analytic stratification, mixing Anosov volume correlations, native perturbed torus entropy and finite EUP, and torus Weyl/Gårding calculus for each fixed generator in the open coefficient neighborhood. No arithmetic or dimension-tower-specific claim is transferred. Source locator and exact current impact graph reviewed; this is metadata validation, not a proof of spectral universality.

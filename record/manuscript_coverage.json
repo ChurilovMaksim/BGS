@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "148b79dd45f27713a7a59036a5243693b79bb4b813a1c05c0d2bf25702d95fe7",
+  "registry_sha256": "ce86a5860a066288d0c4dbcc532625d0437bde61093e2274782fde7cfae06fbd",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1174,
-    "claim_sources": 941,
-    "claims_with_prose_locator": 1028,
-    "claims_with_primary_source_breadcrumb": 268,
+    "claims": 1175,
+    "claim_sources": 942,
+    "claims_with_prose_locator": 1029,
+    "claims_with_primary_source_breadcrumb": 269,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1174,
+    "claims_with_either_locator": 1175,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1445,
+    "maintained_topic_paths": 1446,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -42139,6 +42139,51 @@
       "formalization": [],
       "registered_boundary": "There exist c1,c2,c3>0 such that uniformly every actual eigenstate, sufficiently large N, and arbitrary union of k<=c1 log N moving arcs of angular radius <=c2/k, its positive Hamiltonian gap row has outside mass >=c3. In particular weighted moving-clock row deficit integral |z^h−1|² dν>=c4 for 1<=|h|<=c1 log N, constant commutator gap for appropriate log-rank or log-cluster support. Uses fixed finite entropy and bounded analytic/Jackson annihilator with disjoint future local windows. Full O(N) moving Pell comb, early jT, scalar q or unmarked BGS not controlled.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1111",
+      "state": "proved",
+      "title": "Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems",
+      "source": "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9477
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9495
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1098",
+        "BGS-TRACE-1104",
+        "BGS-TRACE-1105",
+        "BGS-TRACE-1106",
+        "BGS-TRACE-1108",
+        "BGS-TRACE-1109",
+        "BGS-TRACE-1110"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010",
+        "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION",
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING",
+        "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS"
+      ],
+      "evidence": [
+        "evidence/research/open_analytic_cat_observation_entropy_weyl_class/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For an open real fixed finite-Fourier coefficient neighborhood of actual g, fixed literal-strength kick and same checkerboard cat, every fixed member (including nonzero small sin p variation) and all sufficiently large odd N has finite equal/opposite delay exceptions, unrestricted inverse-log commutator gap and uniform anticommutator gap, uniform limiting weighted row AC/overlap and finite-log moving arc exclusion. Nonnormal rank/arc operators via block SVD; r0 and exact raw Loewner bounds even at multiplicities. Reversible native row chain reaches any fixed polynomial relative accuracy in polylog iterations. Member-dependent constants/onsets; no generalization of Pell arithmetic, generator algebraic rigidity, physical long-clock trace or BGS.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -45765,6 +45810,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1111"
+      ]
     },
     {
       "source": "mathematics/fixed-map/optimal_bounded_trace_revival_witness.md",

@@ -43,8 +43,8 @@ The selected linear contribution has limit $4$; the remaining signed subtotal wo
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1174 registered claims; latest TRACE: BGS-TRACE-1110.**
-Proved at stated scope: 1082; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1175 registered claims; latest TRACE: BGS-TRACE-1111.**
+Proved at stated scope: 1083; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1111](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems | proved |
 | [BGS-TRACE-1110](mathematics/fixed-map/native_growing_arc_row_exclusion.md) | Quantitative native kinetic-row exclusion for logarithmically many arcs | proved |
 | [BGS-TRACE-1109](mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md) | Finite native logarithmic Husimi word entropy and future conditioning | proved |
 | [BGS-TRACE-1108](mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity | proved |
@@ -69,7 +70,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1098](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | Uniform negative commutant gap and exact native two-hop deficit comparison | proved |
 | [BGS-TRACE-1097](mathematics/fixed-map/algebraic_power_characteristic_rigidity.md) | Algebraic powered characteristic rigidity of native spectra | proved |
 | [BGS-TRACE-1096](mathematics/fixed-map/native_polynomial_commutant_gap.md) | Polynomial stationary commutant coercivity for the original Hamiltonian | proved |
-| [BGS-TRACE-1095](mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | Finite critical and equal-record exceptions for the literal Hamiltonian | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
@@ -88,6 +88,7 @@ The table gives representative mechanisms, not a chain of implications to BGS. T
 | Weyl geometry and escape | [Sharp Weyl moments (BGS-TRACE-1027)](mathematics/fixed-map/native_vertical_caustic_weyl_moments.md), [two-sided polynomial chord escape (BGS-TRACE-1106)](mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | Coherent mass across subpolynomial scales and the full signed return are not controlled. |
 | Two-hop spectral transport | [Exact signed-to-two-hop deficit comparison (BGS-TRACE-1098)](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | The bound compares to the actual finite maximum, not the CUE statistic; early signed echo remains open. |
 | Pell root reconstruction | [Exact algebraic generator rigidity (BGS-TRACE-1092)](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md), [folded-data comparison barrier (BGS-TRACE-1089)](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Exact rigidity does not imply stability for arbitrary near-matched powered data; the comparison is nonnative. |
+| Generalization beyond the initial symbol | [Open analytic kicked-cat class (BGS-TRACE-1111)](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Observation, coercivity and weighted row theorems extend to an open family and all large odd dimensions; neither BGS nor Pell arithmetic transfers. |
 
 The full programme includes finite-field and Pell arithmetic, resonance cohomology, semiclassical analysis, Weyl and Schur operators, spectral transport, factorial joint traces, and formally checked finite arithmetic. All canonical proofs are located through the [thematic corpus atlas](docs/corpus_atlas.md).
 
