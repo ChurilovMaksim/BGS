@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "0aa603852aae26371715ec267fd01cf127b0d746",
+  "source_blob_sha": "ec6f88f8174be3a57e8364fdb290bef581937042",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35705,6 +35705,37 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "finite_replay_not_full_native_limit"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1020",
+      "title": "Heisenberg-window loss of fixed-depth Weyl color return",
+      "state": "proved",
+      "ledger_status": "PROVED NATIVE FIXED-DEPTH QUADRATIC COLOR LIMIT",
+      "boundary": "For the original fixed zero-character N=41^n family at tau=10^-80, the normalized block return of the commuting fixed-depth Weyl color algebra converges to 41^(-2d) in clock-averaged squared error on any O(N) consecutive window, uniformly in its starting clock. At depth one the specified weighted native-minus-bare quadratic return tends to -602217/420250. Each entry of the full fixed-depth color transition matrix likewise approaches the uniform value in clock-averaged square; the bare map is a permutation at every clock. Fixed-depth eigenstate color weights approach uniformity in mean square and in expected local total variation at a uniform origin. There is no effective rate, cubic covariance estimate, or unmarked V_N limit.",
+      "evidence": [
+        "evidence/research/native_fixed_torsion_weyl_echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_torsion_echo_constants.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "quadratic_color_test_not_full_limit"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
