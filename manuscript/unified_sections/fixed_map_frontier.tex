@@ -9665,3 +9665,922 @@ short average of exact zero-energy transfer. Neither simple
 spectrum nor Pell arithmetic is required, and no phase-plate volume
 statement is transferred without simple-level hypotheses.
 \BgsSource{mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md}{Proof and scope}.
+
+\paragraph{Logarithmic-clock colour mixing via finite leaf contact
+(\mbox{BGS-TRACE-1114}).}
+For the literal symbol and macroscopic Weyl shifts, analytic
+stable and unstable leaf contact upgrades the former iterated
+logarithmic clock corridor to a true logarithmic one. If $a$ stays
+a fixed distance from zero, then for all integer $r,s$ with
+$0<|r|+|s|\le c\log N$,
+\[
+ |\operatorname{tr}_N(W_a^*U^rW_bU^{-s})|\le C N^{-\gamma}.
+\]
+The bound at equal clocks also holds when $b$ rather than $a$
+is macroscopic. In particular for fixed depth $d$ and $H\asymp\log N$,
+the sum of squared deviations of eigenstate Weyl-colour weights
+from their uniform value, normalized by $N$ and restricted to any
+spectral arc $I$, is $O_d((|I|+H^{-1})/H)$, uniformly even
+when the arc moves or shrinks.
+
+Here is the geometric reason for the stronger time corridor.
+Use the expanding and contracting coordinates of $S$, with
+eigenvalues $\lambda=3+2\sqrt2$ and $\lambda^{-1}$.
+The recentered complex map on a fixed disc is the diagonal
+linear map plus a term whose first derivative is $O(\tau)$.
+A centered graph of slope at most $1/100$ maps to a graph
+on the same longitudinal disc: the inverse longitudinal coordinate
+lies in the half-disc by contraction. Sup-norm differences between
+graphs at the same center contract by $\lambda^{-1}+O(\tau)<1/3$;
+Cauchy estimates give continuous uniform finite jets on smaller
+discs and exponential convergence of a translated unstable curve
+to the leaf through its evolved center. The inverse map gives
+the stable construction. The slope graph transform also contracts
+the Lipschitz seminorm since its slope derivative is
+$\lambda^{-2}+O(\tau)$ and the spatial inverse has Lipschitz
+constant $<7$, so local leaf-box coordinates are bi-Lipschitz.
+
+In the unstable linearization the slope is
+$\kappa\sum_{j\ge1}\lambda^{-2j}b_u(S^{-j}x)+O(\kappa^2)$
+with $\kappa=\tau/(2\pi)$ and
+$b_u=p_s DX_g e_u$ in adapted coordinates. The stable series
+has $-\sum_{j\ge0}\lambda^{-2j}b_s(S^j x)$.
+The original Fourier support and nonzero coefficients at the two
+standard coordinate frequencies give respectively nonzero slope
+coefficients at $(S^{-\mathsf T})e_i$ and $e_i$.
+The literal quadratic error is smaller than these linear terms.
+Both pairs form an integer unimodular basis. Neither slope field
+therefore has a nonzero torus translation period.
+A translated analytic leaf arc coinciding with a genuine leaf
+would extend by analytic continuation to the global lifted graph;
+density of the projected leaf (structural conjugacy with the cat)
+would then force a period of its slope field, a contradiction.
+
+For a fixed lower bound on translation length, compactness of the
+families of native and translated analytic graphs gives uniform
+finite contact: for the difference $D(u)$ of their heights,
+$\max_{0\le j\le K}|D^{(j)}(u)|\ge c_*>0$ on central subdiscs.
+Otherwise a convergent sequence with vanishing jets of increasing
+order gives coincident analytic arcs. Fixed-order sublevel estimates
+and uniform higher derivative bounds give
+$\operatorname{length}\{|D|\le\delta\}\le C\delta^{1/K}$,
+stable under a sufficiently small $C^K$ perturbation.
+For the two-clock displacement compare the long evolved
+translated-input curve to the translated true output leaf.
+Subdivision into at most $Ce^{C(|r|+|s|)}$ local pieces and
+longitudinal Jacobians bounded below by
+$c e^{-C(|r|+|s|)}$ allow Fubini in these boxes. Thus
+\[
+ \operatorname{area}\{y:d(G^r(y+b),G^s(y)+a)\le\delta\}
+ \le Ce^{C(|r|+|s|)}\delta^\alpha .
+\]
+For the finitely many short unequal clocks the maps have different
+homology actions, and the equal-clock case uses the prior exact
+mixed nonconjugacy. Negative large clocks use stable rather than
+unstable leaves. The fixed-derivative trace localization of
+TRACE-1076 at mesh $N^{-1/40}$ now has a power-small error
+through the stated logarithmic corridor.
+
+To see the local conclusion, take
+$C_b=H^{-1}\sum_{h<H}\operatorname{Ad}(U)^hW_b$.
+Cyclicity and the two-clock trace estimate give
+\[
+ \operatorname{tr}_N(U^k C_b^*C_b)
+ =H^{-1}\mathbf1_{k=0}+O(N^{-\gamma}),\quad |k|\le H .
+\]
+A positive degree-$H$ trigonometric majorant $p_I$ of an arc,
+obtained by convolving the arc enlarged by $1/H$ with the
+Fej\'er kernel, has mean $O(|I|+H^{-1})$ and each Fourier
+coefficient bounded by its mean. Since the diagonal of $C_b$
+equals that of $W_b$ in the actual eigenbasis, positivity and
+Cauchy give
+\[
+ N^{-1}\!\!\sum_{\theta_j\in I}
+ |\langle\psi_j,W_b\psi_j\rangle|^2
+ \le C(|I|+H^{-1})/H .
+\]
+The color statement follows by finite Parseval. This is a local
+normalized sum, not a bound for one eigenstate or an unweighted
+microscopic count. The isolated Pell return remains open.
+\BgsSource{mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md}{Proof and scope}.
+
+\paragraph{Exact physical coordinate cyclicity
+(\mbox{BGS-TRACE-1115}).}
+In every odd $N\ge3$ coprime to $35$, at any nonzero real
+algebraic time $t$, each of the first two adjacent positions after
+the genuine Jacobi zero bond is cyclic for arbitrary $N$ distinct
+signed integer clocks of $U_N(t)=e^{itA_N}M_N$.
+In particular no eigenstate of the literal tower is exactly
+supported in one position residue (hence none in one of the
+commuting fixed-depth colours where defined). An opening containing
+either site has no resonance on the unit circle.
+
+The key extra observation beyond FM-008 is the imaginary-time
+eigenline's coordinate visibility. Order the distinct energies
+$a_1>\cdots>a_N$. As $s\to+\infty$ the $j$th eigenvalue of
+$U_N(-is)$ has a nonzero leading coefficient times $e^{sa_j}$.
+Its limiting right eigenline lies in the first $j$ energy
+eigenvectors and is annihilated by their first $j-1$ left
+eigenfunctionals composed with $M_N$. To test coordinate $i<j$,
+contract the wedge of those constraints followed by $e_i^*$
+with the first $j$ right exterior. In the 5-adic diagonal gauge
+of FM-008 the normalized left exterior has unit trailing
+coefficient and the right exterior unit leading coefficient.
+Among Fourier minors whose column set avoids $i$, strict
+increase of the gauge valuations gives a unique least valuation
+at the last $j-1$ rows and the first $j$ columns minus $i$.
+The consecutive-row Vandermonde and both wedge coefficients are
+units (since $5\nmid N$). Thus the contracted determinant cannot
+cancel. The limiting lines for every $j\ge2$ meet both tested
+sites; the first line does so by the positive irreducible
+Jacobi Perron vector. At large imaginary time the full
+observation determinant factors into these nonzero coordinates
+and a generalized eigenvalue Vandermonde. Distinct signed
+clocks give a unique maximal real exponential rate by strict
+rearrangement of the distinct energies. The determinant is
+therefore a nonzero finite exponential polynomial with algebraic
+coefficients and frequencies. Lindemann--Weierstrass at the
+literal nonzero algebraic time gives exact nonvanishing.
+Adjoints and negated clocks give the column statement.
+Equality of norm under a complementary opening at a unit-modulus
+eigenvalue would force an actual eigenstate vanishing at a tested
+site, which is impossible. No quantitative lower on site mass,
+inverse determinant or open resonance depth follows.
+\BgsSource{mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md}{Proof and scope}.
+
+\paragraph{Relative analytic leaf contact at polynomial resolution
+(\mbox{BGS-TRACE-1116}).}
+The absolute leaf-contact estimate can be made relative to the
+translation itself. This is necessary for genuine growing
+conductors. Write $D=\max(|a|,|b|)$ for centered physical
+translation lengths. For every $0<\epsilon<1$, the literal
+map, and in fact each member of a sufficiently small open
+finite-Fourier coefficient neighborhood of it, satisfy
+\[
+ |\operatorname{tr}_N(W_a^* U^r W_b U^{-s})|
+ \le CN^{-\gamma},\qquad
+ D\ge N^{-\epsilon},\quad
+ 0<|r|+|s|\le c\log N .
+\]
+This theorem holds in all sufficiently large odd dimensions,
+without algebraic simplicity. Constants can be chosen uniformly
+on a smaller closed coefficient ball.
+
+We give the additional mechanism beyond the preceding absolute
+estimate. Anchored analytic graphs are bounded holomorphic
+functions on a fixed longitudinal disc of radius $R$, with
+$\varphi(0)=0$. Under graph transform the inverse longitudinal
+argument belongs to a strict subdisc $|u|<R/2$.
+The Schwarz lemma for the difference of two anchored graphs
+bounds its value there by half its supremum on $R$.
+Comparing the inverse arguments by the implicit contraction
+equation therefore improves the graph contraction to
+$q\le\lambda^{-1}/2+O(\tau)<1/10$.
+The transform is $C^2$ in the real center and in the anchored
+holomorphic Banach space on an open supremum-norm neighborhood
+of the invariant cone: all function evaluation and derivative
+operations take place on a strictly interior disc, so Cauchy
+estimates and the uniformly invertible implicit equation bound
+both Fr\'echet derivatives without boundary loss.
+In the center recursion
+$f_{j+1}(x)=\Gamma_{G^{-1}x}(f_j(G^{-1}x))$ the derivative
+recursion is contractive in the differentiated graph variable
+because $q\operatorname{Lip}(G^{-1})<7/10$.
+Successive derivative differences obey that same contraction
+with an inhomogeneous term bounded by the geometrically
+decaying successive graph differences.
+Consequently the true graph field is $C^1$ in the real
+center with values in the holomorphic Banach space, and in all
+finite jets on smaller discs. The inverse argument gives the
+stable field. In particular starting with a translated
+true leaf graph changes the approximating graph by
+$O_K(q^{|r|}|b|)$ in $C^K$ after $r$ expanding iterates.
+
+Align the longitudinal centers of a translated native leaf
+and a genuine leaf. With transverse center offset $t$, their
+height difference is
+\[
+ D_{x,a,t}(u)=\varphi_x(u)-t-\varphi_{x+a+t e_s}(u).
+\]
+Its normalized family divided by $|a|+|t|$ remains compact
+in every fixed smaller-disc jet norm. At nonzero parameter
+an identically zero member contradicts the no-period leaf
+argument or the difference of anchor values. At parameter
+zero every limiting normalized first variation has shape
+$-t_0-D_x\varphi_x[a_0+t_0 e_s]$ with $|a_0|+|t_0|=1$.
+If identically zero, its anchor forces $t_0=0$.
+The recentering identity, for
+$y=x+u_0e_u+\varphi_x(u_0)e_s$, gives
+\[
+ \begin{split}
+ D_y\varphi_y(v)[a_0+D_x\varphi_x(u_0)[a_0]e_s]
+ &=D_x\varphi_x(u_0+v)[a_0]\\
+ &\quad-D_x\varphi_x(u_0)[a_0].
+ \end{split}
+\]
+Thus an identically vanishing first variation propagates along
+the complete analytic leaf. Differentiating its slope equation
+shows that the directional derivative of the slope field
+in direction $a_0$ vanishes there. The leaf is dense, so
+continuity makes that derivative vanish on the whole torus.
+The two unimodular Fourier witnesses of TRACE-1114 exclude
+any nonzero such direction. The normalized family therefore
+has a uniform finite-jet lower bound
+$\max_{j\le K}|D_{x,a,t}^{(j)}|\ge c_*(|a|+|t|)$
+and matching upper derivative bound $O(|a|+|t|)$.
+The associated one-dimensional sublevel estimate is stable
+under $C^{K+1}$ errors smaller than a fixed multiple of this
+scale.
+
+For the two-clock displacement
+$G^r(y+b)$ near $G^s(y)+a$, if $|a|<|b|$ set $x=G^s y$
+and apply $G^{-r}$ to the near pair; this interchanges shifts
+and negates clocks, at cost at most an exponential enlargement
+in the displacement radius. If only the right clock is large,
+interchange sides with $y'=y+b$. Thus one can use the large
+left clock with $|a|\ge|b|$, through the expanding foliation for
+its sign. The propagated graph error is
+$O(q^{|r|}|b|)$, smaller than the relative jet margin for one
+fixed sufficiently large clock even as $a,b$ shrink.
+The right curve is still a translated native leaf regardless
+of the sign of its clock. Subdividing into fixed chart pieces
+and comparing the same longitudinal coordinate, including
+the bounded lattice lift choice on each piece, costs at most
+$Ce^{C(|r|+|s|)}$ by global derivative bounds, including the
+inverse longitudinal Jacobian. The resulting area bound is
+$Ce^{C(|r|+|s|)}(\delta/D)^\alpha$.
+For the remaining finite unequal clocks homology distinguishes
+the two maps even at zero shifts. For equal nonzero clocks
+normalize the squared-sine displacement by $D^2$; as $D\to0$
+its limit is
+$\pi^2\|DG^r(y)b_0-a_0\|^2$. If identically zero,
+integration along lines would give
+$G^rT_{\sigma b_0}G^{-r}=T_{\sigma a_0}$
+for small nonzero $\sigma$, contrary to the all-shift mixed
+nonconjugacy. Compactness proves the same relative finite-type
+bound for all the finite clocks.
+
+These arguments persist on a compact small coefficient ball:
+the graph transform and its first center derivative converge
+uniformly and continuously in the coefficient, the four slope
+Fourier witnesses stay nonzero, and density of leaves persists
+by structural stability. Choose the relative jet margin and
+large-clock threshold uniformly first; only then shrink the
+ball to preserve the finitely many short equal-clock normalized
+nonidentity margins. This avoids any circular choice of a
+parameter neighborhood. The standard fixed-derivative trace
+partition at mesh $N^{-1/40}$ now has displacement term
+$Ce^{C(|r|+|s|)}(N^{-1/40}/D)^\alpha$ and operator error
+$CN^{-1}N^{20/40}e^{C(|r|+|s|)}$. This partition argument gives power-small bounds for $\epsilon<1/40$.
+An exact coherent-state localization first yields every fixed exponent below one half.
+Use the periodized Gaussian of width $\sqrt N$ in position indices,
+normalized in the finite Hilbert space, and its orbit under the
+$N^2$ grid Weyl translations. The ordinary midpoint harmonic obeys
+$\|(W_v-I)\psi_0\|\le C|v|/\sqrt N$ by its unit-shift derivative
+and position variance. Thus
+$\|(\operatorname{Op}_N f-f(z))\psi_z\|\le C N^{-1/2}\|f\|_{C^4}$.
+The exact Weyl twirl resolves the identity, so normalized trace is
+exactly the average of these $N^2$ diagonal matrix elements.
+For $V$ quantizing the mixed transformation $C$, Egorov gives
+$\|(\operatorname{Op}_N f-f(Cz))V\psi_z\|\le
+C N^{-1/2}e^{C(|r|+|s|)}$ for each of the four fixed smooth
+coordinate sines and cosines. By selfadjointness, comparison of
+the same matrix element on input and output bounds
+$|\langle\psi_z,V\psi_z\rangle|$ by
+$C N^{-1/2}e^{C(|r|+|s|)}/\delta$ off the displacement
+$\delta$-neighborhood. Count the near grid points by the area of
+the enlarged near set, using the disjoint full grid cells; the
+radius enlargement is at most $Ce^{C(|r|+|s|)}/N$.
+Use the relative area bound and choose $\delta=N^{-\beta}$ with
+$\epsilon<\beta<1/2$. For a sufficiently short logarithmic
+corridor both errors decay by a power. No differentiation of a
+spatial partition at scale $\delta$ is needed.
+
+For unequal clocks with both shifts very small, the mixed map is
+$C^1$-close to $F^{r-s}$ by $O(D e^{C(|r|+|s|)})$.
+In adapted coordinates swap the axes for a negative exponent.
+If $A=DF^{r-s}$, the forward and inverse cone bounds give
+$A_{11}=a_0\ge 4^{|r-s|}$ and $|A_{12}|,|A_{21}|\le\vartheta a_0$.
+The determinant is one, so $\operatorname{tr}A\ge
+(1-\vartheta^2)a_0+a_0^{-1}$ and $\|A-I\|\le Ca_0$.
+The ratio $|\det(A-I)|/\|A-I\|$ is uniformly positive.
+Small convex boxes with derivative variation below half this
+margin give a bi-Lipschitz lower bound on the lifted displacement;
+there are exponentially many boxes and only boundedly many lattice
+targets per box. Hence the near-set area is
+$O(e^{C(|r|+|s|)}\delta^2)$ even at zero shifts. Isotropic
+coherent localization gives the power bound for these unequal clocks.
+
+For equal nonzero clocks with $D<N^{-\epsilon_0}$ (fixed small
+$\epsilon_0>0$), the mixed map has a periodic lift
+$C(z)=z+w(z)$ with $\|w\|_{C^K}\le C_K D e^{C_K|r|}$.
+Select $\max(1/2,\epsilon)<\alpha<1$ and put $\mu=1-\alpha$.
+A squeezed periodized Gaussian of index width $N^{1-\alpha}$
+has position fluctuation $N^{-\alpha}$ and conjugate fluctuation
+$N^{-\mu}$; exchange these roles for a second tight frame.
+On a smooth piece with $|w_q|\ge cD\eta$ use a position
+coordinate sine or cosine in the position-squeezed frame.
+The initial fluctuation is $O(N^{-\alpha})$; the pullback symbol
+is $f\circ C=f+h$ with $\|h\|_{C^4}\le CD e^{C|r|}$.
+Comparison of input and output coordinate matrix elements now gives
+\[
+ |\langle\psi_z^q,V\psi_z^q\rangle|
+ \le \frac{C(N^{-\alpha}+D e^{C|r|}N^{-\mu}
+                    +N^{-2} e^{C|r|})}{D\eta}.
+\]
+The momentum piece obeys the corresponding bound in the other frame.
+To combine the frames rigorously, take a smooth nonnegative partition
+$\chi_0+\chi_q+\chi_p=1$ based on $w/(D\eta)$, with the first
+piece supported on $|w|\le 2D\eta$ and the other pieces on their
+respective directional supports. Each $C^4$ norm is bounded by
+$Ce^{C|r|}\eta^{-4}$. The quantized positive grid averages
+$Q_i(\chi)=N\operatorname{Avg}_z\chi(z)|\psi_z^i\rangle\langle\psi_z^i|$
+satisfy $\|Q_i(\chi)-\operatorname{Op}_N\chi\|
+\le C N^{-\mu}\|\chi\|_{C^4}$ by Weyl Fourier inversion: the
+multiplier for a harmonic is its fiducial characteristic, and the
+phase of an aliased ordinary Weyl cancels between characteristic and
+matrix. Hence the three operators sum to I with controlled norm
+error; their normalized trace against V is exactly the sum of the
+weighted directional frame averages up to that error. The near
+piece costs $Ce^{C|r|}\eta^{\alpha_*}$ by the relative area bound,
+including grid enlargement of size $D e^{C|r|}/N$.
+Choose $\eta=N^{-\nu}$ with $\nu$ sufficiently small compared with
+$\alpha-\epsilon,\mu,1-\epsilon$, then choose the log clock
+coefficient small. Every term is power-small for any fixed
+$\epsilon<1$, proving the sharper threshold without a semiclassical
+approximation at a long physical time. It does not cover the
+smallest one-cell shifts of size $N^{-1}$ at equal clocks.
+
+In the tower, the two-clock estimate covers every nonzero torsion
+label at maximal isotropic depth $d\le\lfloor n/2\rfloor$,
+so the normalized local color estimate follows directly by Parseval
+without discarding labels. For each moving spectral arc I the
+variance is $O((|I|+H^{-1})/H)$, uniformly even at shrinking arc
+lengths. The adaptive affine fits are covered at every isotropic
+depth by the same dimension-free Bessel argument.
+At reduced polynomial depth, choose $k\le N^{\gamma/2}$.
+For adaptive unit target vectors with Weyl coefficient $\ell^1$
+norms $L_m$, the mixed Gram Bessel bound is
+$1+CN^{-\gamma}\sum_m L_m^2$ in any block of length at most $H$.
+Affine targets have $L_m=1$; arbitrary centered color permutation
+columns have $L_m^2\le k-1$. Thus the affine collision and all
+permutation block-fit estimates have the former strength on
+logarithmic windows, uniformly at polynomially growing depth.
+None controls the unweighted microscopic square tail or a
+single rare clock.
+\BgsSource{mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md}{Proof and scope}.
+
+\paragraph{Joint matrix-element laws and marked frames
+(\mbox{BGS-TRACE-1117}).}
+Absolute macroscopic-shift leaf contact persists between two
+nearby fixed hopping phases $\phi,\psi$ near the literal value.
+The centered leaf graphs vary continuously in the parameter
+on a common smaller disc, and the previous compact finite-jet
+margin at fixed nonzero shift persists between the two systems.
+In a two-clock comparison use the leaf of the right-hand map
+as input to both curves; graph transform of the left-hand map
+converges to its own native leaf. Finite-clocks use homology or
+the persistent equal-clock nonidentity. Thus the mixed trace
+$\operatorname{tr}_N(W_a^*U_\phi^rW_bU_\psi^{-s})$
+has the same logarithmic power-small bound for macroscopic
+output shift. This does not assert a mixed-parameter bound
+for polynomially shrinking shifts.
+
+For a normalized Hilbert--Schmidt $X$ in a span of $k$ such
+Weyls, the probability measure
+\[
+ \mu_X^{\phi,\psi}=
+ N^{-1}\sum_{i,j}|\langle\psi_i^\phi,X\psi_j^\psi\rangle|^2
+     \delta_{(\theta_i^\phi,\theta_j^\psi)}
+\]
+has nonconstant mixed moments of size $O(kN^{-\gamma})$
+through the logarithmic corridor. A positive Fej\'er arc
+majorant gives the rectangle upper bound
+$C(|I|+H^{-1})(|J|+H^{-1})$ (normalized angular lengths).
+Smoothing each arc with the probability kernel proportional to
+$|\sum_{\ell<h}e^{i\ell x}|^4$, $h\asymp H$ small enough for
+the two-clock corridor, bounds indicator error away from its
+endpoints by $C\min(1,(h\,\operatorname{dist})^{-3})$.
+Partition endpoint neighborhoods into strips of width $1/h$;
+the rectangle upper bound and the summable cubic tail give error
+$O((|I|+|J|)/H+H^{-2})$, including the two simultaneous boundary
+strips. The remaining Fourier error is $O(H^2 kN^{-\gamma})$.
+Consequently
+\[
+ |\mu_X(I\times J)-|I||J||
+ \le C\big((|I|+|J|)/H+H^{-2}+H^2kN^{-\gamma}\big).
+\]
+At width $H^{-1}$ this is a bound, not relative convergence
+to the Haar product.
+
+For one fixed map and $0\le r,s<h\le H/2$, the operators
+$U^rW_bU^{-s}$ form a normalized frame with Gram norm
+$1+O(h^2kN^{-\gamma})$. The same-map polynomial-shift theorem
+allows the entire nonzero growing torsion span at reduced depth
+$k\le N^{\gamma/2}$. Pair against $Y=U^{m_0}$.
+Each lag $s-r$ in the central half of the difference window
+has multiplicity at least $h/2$, so Bessel gives
+$\sum_{m,b}|\operatorname{tr}_N(W_b^*U^m)|^2=O(1/H)$
+over each shifted consecutive block of length comparable to
+$H$, uniformly in its start. The corresponding summed
+marked energy on a fixed Heisenberg band is $O(N/H^2)$.
+The identity Weyl label is excluded. Thus the improvement
+does not estimate the unmarked long trace.
+\BgsSource{mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md}{Proof and scope}.
+
+\paragraph{Individual entropy at maximal isotropic depth
+(\mbox{BGS-TRACE-1118}).}
+For the literal $N=41^n$, write $L=41^{\lfloor n/2\rfloor}$,
+$P=N/L^2\in\{1,41\}$. Every maximal isotropic color has rank
+$P$, with a position comb basis
+\[
+ \phi_{r,s,\ell}(x)=L^{-1/2}
+ \mathbf1_{x=r+L\ell+PLj}\,e_L(sj),\quad 0\le j<L ,
+\]
+where $0\le r,s<L$ and $0\le\ell<P$.
+Its Fourier transform is supported on $y\equiv s\pmod L$
+and has modulus $(PL)^{-1/2}$ there. The bare cat permutes these
+colors. For the actual single kick, insert the established
+mixed column symbol $b_N(q,v)=e^{iN\Phi(q,v)}a(q,v)+E_N(q,v)$,
+where the physical column RMS of $E_N$ is $O(1/N)$ uniformly
+in $v$. The cross term between comb positions $PLj$ and Fourier
+positions $Lh$ contributes exactly the integer $jh$ to the
+turn phase. Thus the remaining sum has normalization $1/(PL^2)$
+and two separated linear detunings, on the rectangular grid
+$(q_0+j/L,v_0+h/(PL))$. Restricting the column RMS to the comb
+costs at most $\sqrt{N/L}$, so its contribution is $O(L^{-3/2})$.
+The analytic mixed action has $\partial_q^3\Phi\not\equiv0$
+from its nonzero fundamental Fourier coefficient. Its small
+sublevel has power-small area, and grid-cell enlargement gives
+the same bound on the fraction of bad comb points.
+On good one-dimensional intervals, the phase's third derivative
+in the comb index is bounded between $c\delta/L$ and $C/L$.
+One differencing step with length $L^{1/3}$ and the second
+derivative estimate bound the weighted partial sums by
+$C\delta^{-1/4}L^{5/6}$; there are $O(\delta^{-1})$ such
+intervals per Fourier row. Set $\delta=L^{-1/100}$.
+Uniformly in every source and target color the block has norm
+$O(N^{-\gamma})$, since its internal rank $P$ is bounded.
+
+The same cancellation holds for every fixed signed nonzero clock.
+For fixed $r>0$, the exact open-chain plane kernel has a unique
+analytic internal critical point, with uniformly negative
+internal Hessian. Its established contour deformation gives
+a stationary expansion
+$h^{-1/2}e^{iS_r(Q,q)/h}(A_{r,h}+O_r(h^{1/5}))$,
+$h=(2\pi N)^{-1}$, with bounded $C^1$ leading amplitude.
+Indeed restricting the saturated contour to internal coordinates
+of size $h^{2/5}$ produces an exponentially small tail and
+a cubic phase remainder $O(h^{1/5})$ after division by $h$;
+the negative Hessian yields a real Gaussian along $(1-i)t$.
+The reduced action generates the actual iterated plane map.
+It cannot be quadratic, since this would give an affine
+iterated torus map contrary to the proved mixed translation
+nonconjugacy. A third derivative along at least one of the
+integer axes or diagonals is therefore a nonzero analytic
+function. Exact finite image periodization of the plane kernel
+leads to a finite sum of normalized double position-comb
+sums. Slice the rectangle along that primitive direction
+and repeat the analytic sublevel and third-derivative sum
+argument; its phase scale is again $P/L$. Thus for every fixed
+$r\ne0$, $\sup_{\chi,\psi}\|P_\chi U^rP_\psi\|
+=O_r(N^{-\gamma_r})$. Negative clocks follow by adjoints.
+This is not yet a growing-clock assertion.
+
+Consequently any fixed collection of $H$ translates of a unit
+vector supported in one maximal color, or in a subpolynomial
+number of colors, has Gram norm $1+o_N(1)$.
+For an eigenstate its overlaps with these translates have
+common modulus. Bessel gives $Hp\le1+o_N(1)$ for the mass
+$p$ of such a set, and taking $N$ to infinity before $H$
+gives a uniform $o(1)$ bound on that mass.
+Also the one-step block estimate gives
+$\|U\|_{\ell^1(\mathcal H_\chi)\to\ell^\infty(\mathcal H_\chi)}
+\le c_N=O(N^{-\gamma})$ and its $\ell^2$ norm equals one.
+Interpolation with conjugate exponents
+$2/(1+t),2/(1-t)$, then differentiation at $t=0$, yields the
+two-distribution entropy bound
+$(H(p)+H(q))/2\ge-\log c_N$ for input and output color laws.
+For an eigenstate these laws coincide, hence
+$H(p)\ge\gamma\log N-O(1)$.
+For any unit vector in a spectral arc of length
+$\delta_N\to0$, $\|U^ju-\lambda^ju\|\le j\delta_N$.
+In the same Bessel proof the overlaps are bounded below by
+$(\sqrt p-H\delta_N)_+$, so uniformly
+$\|P_{\mathcal S}P_I(U)\|\to0$ for any allowed subpolynomial
+number of colors. The input and output color laws differ in
+total variation by at most $\delta_N$; maximal coupling bounds
+their entropy difference by
+$h_2(\delta_N)+\delta_N\log(k-1)=o(\log N)$.
+The Shannon lower bound therefore holds uniformly on these
+entire shrinking spectral subspaces, not just individual
+eigenvectors. It does not bound their dimension, fixed-depth
+colors or the canonical long return.
+\BgsSource{mathematics/fixed-map/native_maximal_comb_flatness_individual_entropy.md}{Proof and scope}.
+
+\paragraph{Absolute same-colour square suppression
+(\mbox{BGS-TRACE-1119}).}
+For any isotropic depth $d$ with $d/n$ bounded below, let
+$k=41^{2d}$ and let $\Pi$ be the Hilbert--Schmidt projection
+onto the block-diagonal endomorphism algebra of the colors.
+Its Weyl basis is the annihilator $41^dG_N$, of dimension
+$D_{\rm alg}=N^2/k$. Matrix units within each color give
+the exact identity
+\[
+ D_m:=\sum_\chi|\operatorname{Tr}(P_\chi U^m)|^2
+  =\operatorname{Tr}_{\rm HS}(\Pi\operatorname{Ad}(U)^m)
+  =\sum_{b\in41^dG_N}\operatorname{tr}_N(W_b^*U^mW_bU^{-m}).
+\]
+Thus $D_m\ge0$, and also it is positive definite: its Fourier
+measure is $\operatorname{Tr}_{\rm HS}(\Pi E_{\operatorname{Ad} U})$,
+a positive measure of mass $D_{\rm alg}$. The near-cell theorem
+covers every nonzero annihilator label since its physical
+length is at least $41^d/N$. Hence $D_0=D_{\rm alg}$ and
+$D_j=1+O(D_{\rm alg}N^{-\gamma})$ for $0<|j|<H\asymp\log N$.
+The centered triangular average with the normalized Fej\'er
+weights is $O(D_{\rm alg}/H)$; positivity of the measure
+bounds every shifted triangular average by the centered one.
+Pointwise nonnegativity in turn lets us dominate an ordinary
+$H$-clock sum by the corresponding midpoint triangular average
+times $2H$. Thus each such block has total $O(D_{\rm alg})$.
+
+Let $\mathcal P_\rho$ be the positive circle Poisson kernel
+of Haar mean one and define
+$f_\chi=N^{-1}\sum_j\langle\psi_j,P_\chi\psi_j\rangle
+\mathcal P_{e^{-a/N}}(\cdot-\theta_j)$ for fixed $a>0$.
+Parseval and a geometric sum of the $H$-block majorants yield
+\[
+ \sum_\chi\int f_\chi^2
+ =\frac1k+\frac{2}{N^2}\sum_{m\ge1}e^{-2am/N}D_m
+ \le\frac1k+C_a\frac{N}{kH}.
+\]
+The same bound for the nonzero-clock contribution holds with
+any fixed bounded nonnegative finite-band weight in $m/N$.
+This proves absolute same-color square suppression if
+$N/k=o(\log N)$, in particular at maximal isotropic depth.
+With $f=\sum_\chi f_\chi$ and
+$X_d=\sum_{\chi\ne\psi}f_\chi f_\psi$, the two sequences
+$f^2$ and $X_d$ then differ by an $L^1$ term tending to zero.
+The individual maximal-color escape further gives
+$X_d\ge(1-o(1))f^2$ pointwise there.
+Neither argument proves uniform integrability of the
+cross-color square. The high-depth $X_d$ is different from the
+primitive depth-one $X_1$; the full signed canonical limit
+remains open.
+\BgsSource{mathematics/fixed-map/native_same_color_poisson_square_suppression.md}{Proof and scope}.
+
+\paragraph{Growing-rank colors below maximal depth
+(\mbox{BGS-TRACE-1120}).}
+At the literal one-step map the maximal-comb argument can be
+extended much lower in depth. Let $N=PL^2$, $L=41^d$.
+The mixed symbol inner $L$-point oscillatory sum is denoted by
+$B_{\ell',h}$. Grouping the exact outer Fourier sum modulo $P$
+and performing $P$-point Parseval in the input rank index gives
+\[
+ \sum_\ell |K_{\ell'\ell}|^2
+ \le (PL)^{-1}\sum_{h<PL}|B_{\ell',h}|^2.
+\]
+Thus the full block costs a factor $\sqrt P$ in Frobenius norm
+rather than the rank $P$ times its largest entry. Moreover the
+literal phase has simple third-derivative zeros uniformly in
+every real momentum row: in radians, write
+$g=\cos(7u)C+D$, $C\ge .76$, with derivative bounds
+$(.13,.14,.16,.20)$ in orders one through four for $C,D$.
+The third derivative differs from $343 C\sin 7u$ by at most
+$22.37$; outside $|\sin 7u|\le .1$ this gives a fixed nonzero
+lower bound. Inside that set the fourth derivative has the sign
+of $\cos 7u$ and absolute value above $1700$ by the explicit
+restricted remainder bound. The analytic one-kick action
+$\Phi/\tau$ differs from $g$ by less than $10^{-59}$ on a
+fixed strip, preserving the strict derivative margins.
+Thus small third-derivative sublevels have length $O(\delta)$
+on boundedly many monotone intervals, uniformly in momentum.
+
+With $\mu=N/L^3$, on each dyadic good interval the discrete
+third derivative has size comparable to $\mu t$, where $t$
+is its normalized amplitude. The finite third-derivative
+sum estimate, via differencing
+$H\asymp(\mu t)^{-1/3}$ and the second derivative bound, gives
+normalized size $O((\mu t)^{1/6}+L^{-1/2}(\mu t)^{-1/6})$.
+Choose the lowest amplitude dyad $t\asymp\mu^{1/6}$.
+The bad fraction is $O(\mu^{1/6})$; summing the good dyads
+geometrically gives $O(\mu^{1/6})$ throughout
+$N^{4/9}\le L\le\sqrt N$. The restricted WKB RMS contributes
+$O((NL)^{-1/2})$. Consequently
+\[
+ \sup_{\chi,\psi}\|P_\chi U P_\psi\|
+ \le C\bigl(N^{2/3}/L^{3/2}+L^{-3/2}\bigr).
+\]
+For $L\ge N^{4/9+\eta}$ this gives an all-state coarse
+entropy lower bound $(3\eta/2)\log N-O(1)$ and escape of
+small polynomial color sets even when the internal rank is
+polynomial. This threshold concerns one step. At the separate
+subpolynomial rank regime $P=N^{o(1)}$, the fixed-power
+analytic comb bounds also hold, so the spectral measure of
+any unit vector in a color tends uniformly to Haar on arcs:
+$\|P_\chi E_I P_\chi\|\le |I|/(2\pi)+o(1)$.
+This is operator-norm control on color subspaces, not a local
+trace-count estimate.
+\BgsSource{mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md}{Proof and scope}.
+
+\paragraph{Uniform maximal-comb flatness through logarithmic clocks
+(\mbox{BGS-TRACE-1121}).}
+At maximal isotropic depth the fixed-power block norm estimate
+can be made logarithmic-time uniform. The exact open-chain
+stationary contour retains its fixed negative tridiagonal
+Hessian gap for every $r$. On the central contour the
+Taylor error of the sum of the $r$ local edge actions, divided
+by $h$, is $O(rh^{1/5})$ with cutoff $h^{2/5}$; outside this
+region one of the $r-1$ factors gains $e^{-c h^{-1/5}}$ and
+the others have the same Gaussian integral bounds. The bounded
+analytic edge amplitude products telescope with error
+$O(C^r r h^{2/5})$. The stationary point's endpoint derivative
+has bounded Euclidean norm by the inverse Hessian gap and
+boundary-only forcing; the determinant derivative of the
+tridiagonal internal Hessian is at most $O(r)$ times its
+determinant. Hence uniformly in real endpoints
+\[
+ K_r(Q,q)=h^{-1/2}e^{iS_r(Q,q)/h}
+              (A_{r,h}(Q,q)+O(C^r h^{1/5})),\qquad
+ \|A_{r,h}\|_{C^1}\le C^r
+\]
+for $r\le c\log N$, including all integer input images.
+
+At fixed input position $q$, the reduced action generates the
+image of the vertical line of all momenta, with output graph
+momentum $\partial_Q S_r$. In adapted coordinates the vertical
+line has slope of modulus one and enters the narrow analytic
+expanding cone after two iterates. Its centered graphs converge
+exponentially in every fixed derivative order to true expanding
+leaf graphs. Horizontal projection in physical $Q$ is uniformly
+invertible on this cone. No true analytic leaf is a straight arc:
+analytic continuation on its dense lifted leaf would force the
+whole slope field to be constant, contradicting its Fourier
+witnesses. Thus compactness gives fixed $K,\epsilon_0>0$ such
+that for all sufficiently large $r$,
+$\max_{3\le j\le K}|\partial_Q^j S_r|\ge\epsilon_0$ uniformly
+at all endpoints, with bounded next derivatives.
+Use the finite fixed-clock bounds for smaller $r$.
+On a fixed number of $Q$ subintervals a derivative witness
+of order $3\le j\le K$ remains of constant sign and fixed
+positive magnitude. In each comb sum its discrete derivative
+has scale $L^{2-j}$. Repeated finite differencing $j-2$ times
+at shift cutoff $L^{1-\varepsilon}$, discarding the fraction
+$O(L^{-\varepsilon})$ with shifts shorter than
+$L^{1-2\varepsilon}$, reduces to second derivative scales between
+$L^{-2\varepsilon(j-2)}$ and $L^{-\varepsilon(j-2)}$.
+The second derivative sum estimate and the successive square
+roots give a uniform power saving for fixed $K$.
+Amplitude variation and the exact at most exponential number
+of periodized images cost only $C^r$.
+Taking the logarithmic corridor small gives
+\[
+ \sup_{\chi,\psi}\|P_\chi U^rP_\psi\|\le CN^{-\gamma},
+                       \quad 1\le |r|\le H\asymp\log N .
+\]
+For any shifted interval of $h\le H$ dates and any unit vector,
+choose a maximizing color at each date. The normalized
+back-propagated components in these possibly changing colors
+have off-diagonal Gram entries bounded by $CN^{-\gamma}$ at
+all time differences. Bessel bounds the sum of their squared
+overlaps by $1+O(hN^{-\gamma})$. Consequently the average
+maximum color mass is $O(1/\min(h,H))$, also for longer
+windows by partition. In particular every native eigenstate
+has maximal-color mass $O(1/\log N)$. Replacing single-color
+projections by sets of at most $N^\sigma$ colors costs
+$N^\sigma$ in the block norm, so any fixed $\sigma<\gamma$
+permits the same estimate. For any such union and any spectral
+arc, the scalar spectral measure of a vector in its span has
+short moments bounded by $N^\sigma C N^{-\gamma}$;
+positive Fej\'er arc majorants give
+$\|P_{\mathcal S}E_I\|^2\le C(|I|+1/H)$.
+This is a color-subspace norm, not a bound for microscopic
+spectral multiplicity or an unweighted Heisenberg-time trace.
+\BgsSource{mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md}{Proof and scope}.
+
+\paragraph{Signed and monitored color-collision diagrams
+(\mbox{BGS-TRACE-1122}).}
+Put $Q=U\otimes\bar U$ on the $N^2$-dimensional replica
+space, $C=\sum_\chi P_\chi\otimes\bar P_\chi$ of rank $NP$,
+and $F(d)=(NP)^{-1/2}\|C Q^d C\|_{\rm F}$.
+Orthogonal blocks give
+$\|C Q^d C\|_{\rm F}^2=\sum_{\chi,\psi}\|P_\chi U^dP_\psi\|_{\rm F}^4$.
+For each source color, its normalized squared block transition
+matrix is stochastic; its row collision is bounded by the
+maximum output-color mass averaged over an orthonormal source
+basis. The moving-window Bessel estimate therefore gives
+$\operatorname{Avg}_{\mathcal I}F(d)^2\le
+C/\min(|\mathcal I|,H)$.
+For $k\ge2$ successive positive cyclic gaps, two Hilbert--Schmidt
+factors and the remaining unit contractions give the exact signed
+diagram upper bound
+\[
+ |\operatorname{tr}_{N^2}(C Q^{d_1}\cdots C Q^{d_k})|
+ \le (P/N)F(d_1)F(d_2).
+\]
+For uniform positive ordered compositions $\sum d_i=m$,
+the marginal atom is at most $(k-1)/(m-1)$.
+Cauchy and the window bound control the mean product by $Ck^2/H$
+(the $k=2$ case by its complementary pair).
+Expand $Q_s^m$ for $Q_s=e^{-sC/N}Q$ using the exact coefficient
+$1-e^{-s/N}$ per insertion. Every $k$-subset of clock positions
+has $k$ possible roots; positive ordered compositions have
+$m$ starting positions, so the circular insertion average is
+the uniform composition average. The single-insertion trace
+is the positive same-color sum of TRACE-1119.
+For bounded $w$ supported in a fixed band $a\le m/N\le b$,
+summing the exact binomial coefficient bound gives
+\[
+ \left|\sum_m w(m/N)
+       \bigl(\operatorname{tr}_{N^2}(Q_s^m)-|q_m|^2\bigr)\right|
+ \le C_w\,s(1+s)e^{bs}/H .
+\]
+This is an all-orders signed comparison for a weak absorber,
+not hard color deletion.
+
+A distinct monitored channel is
+$Q_\alpha=((1-\alpha)I+\alpha C)Q$, $0\le\alpha\le1$,
+unitary evolution with independent probability $\alpha$ of
+a nonselective color measurement. Each inserted word has
+nonnegative superoperator trace, the sum of squared traces
+of its exact Kraus operators.
+For $k\ge2$ the composition marginal
+$p_j=\binom{m-j-1}{k-2}/\binom{m-1}{k-1}$ decreases and
+$p_{H+1}\le C/H$ uniformly over $k$.
+The short gaps have $F(d)^2\le C N^{-2\gamma}$;
+on the tail, summation by parts using the shifted prefix
+bound from the moving-window estimate shows
+$\mathbb E F(d)^2\le C/H$ uniformly.
+Thus all sectors with at least two measurements have total
+normalized trace $O(P/(NH))$ at each $m$ in the band,
+since their binomial probabilities sum to at most one.
+The one-measurement probability is at most one, and summing
+its positive trace gives $O(P/H)$; the zero-measurement
+sector is exact. Consequently uniformly in $\alpha$,
+\[
+ \sum_m w(m/N)\operatorname{tr}_{N^2}(Q_\alpha^m)=
+ \sum_m w(m/N)(1-\alpha)^m|q_m|^2+O_w(1/H).
+\]
+At the physical Pell clock, choosing mean readout count
+$\alpha T\ge(1+\varepsilon)\log N$ gives monitored trace
+$O(1/(N\log N))$. The unmonitored contribution is precisely the
+uncontrolled no-readout term.
+
+The signed comparison also applies to moving paired-color
+projections $C_\pi=\sum_\chi P_\chi\otimes\bar P_{\pi(\chi)}$:
+the squared Frobenius norm of $C_\pi Q^d C_\sigma$ is
+$\sum_{\chi,\psi} b_{\chi\psi}b_{\pi(\chi),\sigma(\psi)}$,
+$b_{\chi\psi}=\|P_\chi U^d P_\psi\|_{\rm F}^2$,
+bounded by $\sum b^2$ by Cauchy. The one-mark trace is
+bounded by the equal-color trace in the same way.
+The absolute insertion error bounds survive arbitrary
+changing pairings; the Kraus positivity need not.
+Summing all pairings to recover the unmarked identity would
+lose the error bound. None of these comparisons determines
+the original BGS statistic.
+\BgsSource{mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md}{Proof and scope}.
+
+\paragraph{Complete signed hit sector and Schur attenuation
+(\mbox{BGS-TRACE-1123}).}
+For $\mathcal V=\operatorname{Ad}(U)$ let $\Pi$ be an
+orthogonal projection of rank $r$ onto a designated color
+match, and $Q_0=I-\Pi$. The signed difference
+$d_m=\operatorname{Tr}\mathcal V^m-
+\operatorname{Tr}_{Q_0}(Q_0\mathcal V Q_0)^m$ is the exact
+sum of all cyclic trajectories with at least one match, seam
+included. For $|z|<1$ put
+$G(z)=\Pi(I-z\mathcal V)^{-1}\Pi$ on its range.
+The Schur complement gives
+\[
+ \operatorname{Tr}_\Pi\log G(z)=
+          \sum_{m\ge1}\frac{z^m}{m}d_m .
+\]
+The branch is the trace of the principal matrix logarithm:
+unitarity implies
+$2\operatorname{Re}(I-z\mathcal V)^{-1}-I
+=(1-|z|^2)(I-z\mathcal V)^{-*}(I-z\mathcal V)^{-1}$,
+so $\operatorname{Re}G>I/2$ and the imaginary trace log
+has magnitude at most $\pi r/2$, without any wrapping
+of a scalar determinant argument.
+
+Take the original window $w(s)=16(1-4|s-3/2|)_+^2$.
+The timed Fourier multiplier is
+$A_N(\theta)=\sum_m m w(m/N)e^{-im\theta}$.
+For $f(s)=s w(s)$ the bound
+$\|A_N\|_{L^1(d\theta/2\pi)}\le
+ N(24+8/(3\pi))$ follows by exact periodization:
+the Fourier transform of the centered squared tent is
+$64(a\xi^2)^{-1}(1-\sin(a\xi)/(a\xi))$, $a=1/4$,
+nonnegative and nonincreasing for positive $\xi$.
+Its integral is $32\pi$ and total variation is $16/3$;
+multiplication by $s$ adds its derivative and $3/2$ times itself.
+Extracting the positive Fourier coefficients from the imaginary
+trace-log gives the factor $2i$ and hence
+\[
+ |N^{-2}\sum_m w(m/N)d_m|
+       \le (24\pi+8/3)r/N .
+\]
+For maximal colors $r=PN$ this is uniformly bounded,
+including the full nonlinear signed resummation.
+The linear mark in the logarithm carries the indispensable
+factor $m$: for equal colors its timed contribution
+$N^{-2}\sum_m m w(m/N)D_m$ is at least $(5/4)P V_N$ by
+Cauchy. Thus the vanishing unweighted same-color square
+cannot be used to replace the nonlinear logarithm by its
+linear term.
+
+Sharper soft control follows without summing absolute
+insertion expansions. For
+$\mathcal V_\varepsilon=(I-\varepsilon\Pi)\mathcal V$,
+$0\le\varepsilon\le1$, the determinant ratio uses exactly
+$I+\varepsilon(G-I)$. Its segment from I has real part at
+least $I/2$. Integrating the log derivative gives imaginary
+trace bound $\min(\pi r/2,2\varepsilon\|G-I\|_1)$.
+The positive compressed trace spectral measure has mass r
+and every arc $I$ has mass at most $Cr(|I|+H^{-1})$
+by the short $D_j$ bound and Fej\'er positivity, $H\asymp\log N$.
+At radial distance $c/N$ the trace-norm integral of the
+resolvent is consequently at most
+$C_c r(N/H+\log(2H))$: the central arc of radius $1/H$
+costs $O(rN/H)$, and each outer dyadic shell costs $O(r)$.
+Compensating the timed multiplier for the radial powers
+preserves its $O_c(N)$ norm. Thus
+\[
+ |N^{-2}\sum_m w(m/N)d_m(\varepsilon)|
+ \le C_c (r/N)
+       \min\{1,\varepsilon(N/H+\log(2H))\}.
+\]
+In maximal colors this is $o(1)$ for
+$\varepsilon=o(\log N/N)$, an all-orders signed bound.
+At $\varepsilon=1$ it is still only $O(1)$.
+The order of the hard bound cannot be improved from the short
+color-compression data alone: on even-n dimensions, identify
+rank-one maximal colors with computational field coordinates
+of $\mathbb F_N$. A nonnative field Weil unitary implementing
+multiplication by a generator of the odd-order index-two subgroup
+of the norm-one torus has order $\ell=(N+1)/2$ on the field Weyl
+labels. No nonidentity element of this subgroup preserves a line
+(the only norm-one scalars of $\mathbb F_N$ are $\pm1$).
+Consequently all nonzero powers below $\ell$ are exactly flat and
+short equal-color compression of the adjoint is precisely the
+identity projection. Each of the $N-1$ nonzero modulation-line
+points hits a distinct length-$\ell$ Weyl cycle exactly once.
+Hard deletion thus removes their cyclic traces; the soft
+multiplier is $1-\varepsilon$ once per revolution. The only
+multiple of $\ell$ in the canonical window for large $N$ is
+$3\ell$, yielding hard correction tending to 8 and soft
+profile $8[1-(1-\varepsilon)^3]$ in this comparison.
+It is not the literal finite-mode generator. This demonstrates
+why the hard $o(1)$ conclusion requires additional native phase
+information beyond even perfect short equal-color compression.
+No microscopic determinant-phase estimate or complete
+unmarked canonical limit has been deduced.
+\BgsSource{mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md}{Proof and scope}.
+
+\paragraph{Different hard corrections for identical spectra (\mbox{BGS-TRACE-1124}).}
+Keep a CUE eigenvalue multiset but assign it to the same deterministic Fourier eigenvectors in two ways. For random labeling, the diagonal color resolvent has Fourier eigenvalues
+\[
+  g_{N,k}(z)=N^{-1}\sum_a(1-ze^{i(\theta_a-\theta_{a+k})})^{-1}.
+\]
+At $z=e^{-s/N}$, $\Re s>0$, assigned microscopic gaps converge to a Poisson process with intensity $(1-\operatorname{sinc}^2(t/2))/(2\pi)$; factorial moment estimates for disjoint edges and a uniform permutation-tail estimate give the averaged principal logarithm phase. Its limit is the imaginary part of
+\[
+ F(s)=\int_0^\infty \frac{e^{-v}(1-\exp A_s(v))}{v}\,dv,
+\quad A_s(v)=\int_{\mathbb R}
+ \frac{\operatorname{sinc}^2(t/2)}{2\pi}(1-e^{-v/(s-it)})\,dt .
+\]
+The complete canonical hard correction converges in $L^2$
+to a value in $(-0.048,-0.009)$; Laplace convolution and an exact finite rational sign certificate give this sign. In contrast, monotone labeling of the identical eigenvalue multiset has zero limiting hard correction: uniform empirical quantile convergence controls all Fourier modes bounded away from zero and one in normalized label, and paired arguments cancel. The discarded modes have bounded arguments and vanishing density. These references share spectra and all absolute color weights, but not the phase assignment. Neither has Haar-distributed eigenvectors, nor is either the literal native map.
+\BgsSource{mathematics/fixed-map/cue_fourier_hard_schur_reference.md}{Proof and scope}.
+
+\paragraph{Native stationary mass (\mbox{BGS-TRACE-1125}).}
+For isotropic colors of rank $P=N/k$, write $\Pi$ for the color compression and let $E_0$ project onto the fixed space of $\operatorname{Ad} U_N$. Simplicity implies
+\[
+ \operatorname{Tr}_{HS}(\Pi E_0\Pi)=
+ \sum_{j,\chi}\langle\psi_j,P_\chi\psi_j\rangle^2\ge P .
+\]
+The identity direction contributes exactly one, so on its orthogonal complement the lower bound is $P-1$. The positive operator-valued measure for the compressed resolvent $G(z)$ gives
+\[
+ \Re G(z)\succeq \tfrac12 I+
+ \frac{1-|z|^2}{2|1-z|^2}\Pi E_0\Pi .
+\]
+At $z=e^{-(c-ix)/N}$ with $c>0$, the normalized centered real trace therefore has lower limit at least
+$\tfrac12+\frac{c}{c^2+x^2}\frac{P-1}{P}$ along any fixed-rank subsequence. In particular depth $\lfloor n/2\rfloor-1$ yields a nontrivial floor on both parities. This does not control the rank distribution of stationary mass or the imaginary matrix-log phase; the nonstationary spectrum can still affect the hard correction.
+\BgsSource{mathematics/fixed-map/native_schur_positive_stationary_mass.md}{Proof and scope}.
+
+\paragraph{Kinetic stability of the color correction (\mbox{BGS-TRACE-1126}).}
+On the actual family $U_s=e^{isA_N/N}U_N$ let $H\asymp\log N$ be the common logarithmic transport length, and $r=PN$ the aperture rank. The short color flatness and time-averaged smooth generator $\bar A_s=H^{-1}\sum_{j<H}U_s^jA_NU_s^{-j}$ give $\|\bar A_s\|_{2,N}=O(H^{-1/2})$. The exact marked Gram trace for multiplication by a Hermitian $C$ is
+\[
+ \langle L_CQ_s^i\Pi,L_CQ_s^j\Pi\rangle_F
+ =\sum_\chi\mathrm{Tr}(P_\chi U_s^{-i}C^2U_s^jP_\chi)
+ \overline{\mathrm{Tr}(P_\chi U_s^{j-i}P_\chi)}.
+\]
+Only the short difference $i-j$ is needed for the off-diagonal bound. Resolvent summation in logarithmic blocks, the temporal coboundary for $\operatorname{ad}A_N-\operatorname{ad}\bar A_s$, and the accretive logarithm metric yield
+\[
+\begin{split}
+ r^{-1}|\partial_s L_\varepsilon(z;s)|\le C_c\big[
+ &\min(\varepsilon N/H^{3/2},\sqrt{\varepsilon N}/H,1)\\
+ &+\min(\varepsilon\sqrt H,H\sqrt{\varepsilon/N})\big]
+\end{split}
+\]
+on $|z|=e^{-c/N}$, uniformly in angle and in a sufficiently small polynomial kinetic interval. Thus the complete timed soft correction is stable at bounded $s$ for $\varepsilon=o(H^2/N)$, and for $s=o(\sqrt H)$ at $\varepsilon=O(H/N)$. At hard strength the remaining derivative depends on the physical partial traces of the normalized resonant resolvent density. Its stationary simple-spectrum component is harmless for this derivative. Positive Fej\'er localization of the marked Gram also bounds the hard derivative in angular $L^2$: on an arc $I$ its normalized integral is at most $C_c(|I|+H^{-1})/H$. Hard stability follows on arcs of length at least $H^{-1}$ and $s=o(\sqrt H)$, but not on the microscopic arcs of length $N^{-1}$ required by the canonical statistic. A different fixed coupling corresponds to kinetic shifts of order $N^2$, outside the estimate. The unmarked complete statistic remains open.
+\BgsSource{mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md}{Proof and scope}.

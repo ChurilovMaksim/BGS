@@ -43,8 +43,8 @@ The selected linear contribution has limit $4$; the remaining signed subtotal wo
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1177 registered claims; latest TRACE: BGS-TRACE-1113.**
-Proved at stated scope: 1085; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1190 registered claims; latest TRACE: BGS-TRACE-1126.**
+Proved at stated scope: 1098; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,22 +54,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1126](mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md) | Native Schur kinetic stability through the logarithmic soft regime and hard angular averages | proved |
+| [BGS-TRACE-1125](mathematics/fixed-map/native_schur_positive_stationary_mass.md) | Native microscopic compressed resolvent has a positive stationary real-part floor | proved |
+| [BGS-TRACE-1124](mathematics/fixed-map/cue_fourier_hard_schur_reference.md) | Hard Schur correction distinguishes assignments of identical CUE eigenvalues and Fourier color weights | proved |
+| [BGS-TRACE-1123](mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | Hard signed color-hit resummation and stronger full soft attenuation by Schur logarithm | proved |
+| [BGS-TRACE-1122](mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md) | Suppression of coherent color-marked diagrams and monitored canonical sums | proved |
+| [BGS-TRACE-1121](mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md) | Uniform maximal-isotropic block flatness through logarithmic clocks | proved |
+| [BGS-TRACE-1120](mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md) | Native one-step color block flatness at the four-ninths depth threshold | proved |
+| [BGS-TRACE-1119](mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | Absolute same-color microscopic Poisson square suppression by positive logarithmic clock averages | proved |
+| [BGS-TRACE-1118](mathematics/fixed-map/native_maximal_comb_flatness_individual_entropy.md) | Maximal-isotropic native color block flatness and all-state entropy | proved |
+| [BGS-TRACE-1117](mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md) | Cross-hopping logarithmic joint spectral matrix-element laws and two-clock marked frames | proved |
+| [BGS-TRACE-1116](mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md) | Relative analytic leaf-contact mixing at polynomial resolution for an open kicked-cat class | proved |
+| [BGS-TRACE-1115](mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | Exact full coordinate cyclicity at two adjacent native sites for arbitrary integer clocks | proved |
+| [BGS-TRACE-1114](mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md) | Logarithmic-clock native Weyl-color mixing from analytic leaf contact | proved |
 | [BGS-TRACE-1113](mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md) | Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class | proved |
 | [BGS-TRACE-1112](mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | Native energy transfer in arbitrary long windows and local phase-plate volume contraction | proved |
 | [BGS-TRACE-1111](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems | proved |
-| [BGS-TRACE-1110](mathematics/fixed-map/native_growing_arc_row_exclusion.md) | Quantitative native kinetic-row exclusion for logarithmically many arcs | proved |
-| [BGS-TRACE-1109](mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md) | Finite native logarithmic Husimi word entropy and future conditioning | proved |
-| [BGS-TRACE-1108](mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity | proved |
-| [BGS-TRACE-1107](mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | Explicit finite early signed and undressed deficits at literal level 33 | proved |
-| [BGS-TRACE-1106](mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | Two-sided escape from every polynomial-margin native Weyl ball | proved |
-| [BGS-TRACE-1105](mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md) | Deterministic native subcoherent symbol-Koopman annular bridge | proved |
-| [BGS-TRACE-1104](mathematics/fixed-map/native_kinetic_gap_uniform_ac_entropy.md) | Uniform absolutely continuous mass of limiting native Hamiltonian gap laws | proved |
-| [BGS-TRACE-1103](mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md) | Constant native Hamiltonian gap at bounded effective spectral rank | proved |
-| [BGS-TRACE-1102](mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md) | Schatten-sensitive native coercivity and exact Pell root locking | proved |
-| [BGS-TRACE-1101](mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md) | Bare arithmetic chord escape and same-classical-map diagonal joining obstruction | proved |
-| [BGS-TRACE-1100](mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md) | Actual mesoscopic Weyl chord annular escape | proved |
-| [BGS-TRACE-1099](mathematics/fixed-map/native_centered_weyl_low_band_escape.md) | Uniform native commutant escape from centered low Weyl bands | proved |
-| [BGS-TRACE-1098](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | Uniform negative commutant gap and exact native two-hop deficit comparison | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
