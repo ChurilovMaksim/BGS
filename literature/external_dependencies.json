@@ -1788,15 +1788,19 @@
       "title": "Entropy of chaotic eigenstates",
       "identifier": "arXiv:1004.4964v1; DOI:10.48550/arXiv.1004.4964",
       "pinned_version": "arXiv v1, 28 April 2010",
-      "locator": "Theorem 7(ii), equation (1.9), printed p. 5; Section 5.2(3), equation (5.5), printed p. 39; Section 5.5, pp. 42–43",
+      "locator": "Theorem 7(ii), equation (1.9), printed p. 5; Section 5.2(3), equation (5.5), printed p. 39; Section 5.5, pp. 42–43; finite-EUP proof, author CRM notes Propositions 5.3–5.4 and §§3.8–3.9, corresponding arXiv Propositions 40–41",
       "checked_on": "2026-12-20",
-      "mapping": "A KS-entropy lower bound for eigenstate semiclassical measures of quantized Anosov diffeomorphisms on the torus. The exact native zero-character metaplectic matrix satisfies the stated checkerboard condition; a time-one Hamiltonian p=−tau g/(2π) produces precisely the fixed native kick. In dimension two the uniform adapted bounds log Ju≥log5 and λmax≤log6 give a positive entropy floor. Entropy affinity and the topological entropy bound rule out total concentration in shrinking Gaussian phase-space balls. These applications do not control eigenphase spacings, the invariant Boolean sector or the full canonical limit.",
+      "mapping": "A KS-entropy lower bound for eigenstate semiclassical measures of quantized Anosov diffeomorphisms on the torus. The exact native zero-character metaplectic matrix satisfies the stated checkerboard condition; a time-one Hamiltonian p=−tau g/(2π) produces precisely the fixed native kick. In dimension two the uniform adapted bounds log Ju≥log5 and λmax≤log6 give a positive entropy floor. Entropy affinity and the topological entropy bound rule out total concentration in shrinking Gaussian phase-space balls. These applications do not control eigenphase spacings, the invariant Boolean sector or the full canonical limit. The finite logarithmic Husimi word argument uses the actual finite Ehrenfest dispersive bound and entropic uncertainty construction in the proof, not limiting entropy as a finite-N rate. Quantum marginal UCP telescope, short word comparison and growing arc predictor are derived in TRACE-1109–1110.",
       "project_sources": [
         "mathematics/fixed-map/native_wide_eigenword_entropy.md",
         "record/claim_ledger.md",
         "mathematics/fixed-map/native_polynomial_commutant_gap.md",
         "mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md",
-        "mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md"
+        "mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md",
+        "mathematics/fixed-map/native_kinetic_gap_uniform_ac_entropy.md",
+        "mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md",
+        "mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md",
+        "mathematics/fixed-map/native_growing_arc_row_exclusion.md"
       ],
       "source_url": "https://arxiv.org/abs/1004.4964v1"
     },
@@ -1890,13 +1894,16 @@
       "title": "Semiclassical measures for higher dimensional quantum cat maps",
       "identifier": "arXiv:2108.10463v2; https://arxiv.org/abs/2108.10463",
       "pinned_version": "v2, 30 March 2023",
-      "locator": "Section 2.2, equations (2.43)–(2.48) and (2.51), PDF pp. 26–27",
+      "locator": "Sections 2.1 (L2 boundedness and sharp Gårding following (2.7), printed p.15) and 2.2 (2.43)–(2.48), (2.51), printed pp.26–27",
       "checked_on": "2026-12-23",
       "dependency_role": "exotic torus semiclassical Weyl calculus and sharp Gårding, not cat-map eigenfunction theorem",
-      "mapping": "For torus Weyl symbols with isotropic S_delta derivative scale delta<1/2 the operator norm is uniformly bounded and nonnegative symbols have quadratic form lower error O(N^{2delta−1}). Applied in the doubled Hilbert–Schmidt Weyl space after momentum reflection. The native scaled Egorov, exact diagonal chord score and shell occupation proof are derived in TRACE-1100; no use of the paper’s linear-cat eigenmeasure theorem.",
+      "mapping": "For torus Weyl symbols with isotropic S_delta derivative scale delta<1/2 the operator norm is uniformly bounded and nonnegative symbols have quadratic form lower error O(N^{2delta−1}). Applied in the doubled Hilbert–Schmidt Weyl space after momentum reflection. The native scaled Egorov, exact diagonal chord score and shell occupation proof are derived in TRACE-1100; no use of the paper’s linear-cat eigenmeasure theorem. The standard Euclidean Weyl norm/Gårding estimates from Section 2.1 are also transferred to periodic symbol kernels for the subcoherent symbol--Koopman bridge and the two-sided variable-radius cutoff. Logarithmic native coercivity uses the fixed observation cutoff and entropy, not the linear-cat eigenmeasure theorem.",
       "project_sources": [
         "mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md",
-        "record/claim_ledger.md"
+        "record/claim_ledger.md",
+        "mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md",
+        "mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md",
+        "mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md"
       ],
       "source_url": "https://arxiv.org/pdf/2108.10463v2",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS"

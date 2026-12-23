@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a4c81f435395196a0101420b8d55535d518af383",
+  "source_blob_sha": "5f444ea38f52f7c45e17c91e888f4d9e681f0d9d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -38194,6 +38194,205 @@
       "boundary": "For every fixed δ>0, normalized HS unit exact actual commuter X with ||X||op>=δ sqrt(N) has ||[A,X]||₂>=c_δ>0, without centering and even if ordinary rank grows. Fixed rank k and bounded sqrt(N)||X||_1 imply this. Uniform individual eigenstate Hamiltonian variance, local physical eigenvector/projector derivative at least cN in ordinary norm, exact bounded-count nonscalar Pell root discrepancy at least c_k N^-3/2 in normalized HS. No rate in growing effective rank, spectral gap or q estimate.",
       "evidence": [
         "evidence/research/fixed_effective_rank_native_commutator_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1104",
+      "title": "Uniform absolutely continuous mass of limiting native Hamiltonian gap laws",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every actual native eigenstate sequence, any subsequential weak limit of the weighted gap law summing |A_ba|² at λ_a/λ_b has a uniform positive Haar-absolutely-continuous component, and uniformly positive mass outside every Borel set of sufficiently small Haar measure. Finite-fiber observation map plus entropy and remote-tail martingale shifts. Consequences: fixed k short angular arc unions retain uniformly positive outside row mass (r_k/onset depend k), constant commutator gap for fixed rank or bounded angular-cluster support even if rank grows, effective spectral spike lower linear in δ. No uniform density/UI, quantitative k-growth or moving Pell frequency claim.",
+      "evidence": [
+        "evidence/research/native_kinetic_gap_uniform_ac_entropy/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1105",
+      "title": "Deterministic native subcoherent symbol-Koopman annular bridge",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every fixed δ,η>0 with nonempty corridor, actual invariant HS unit Weyl shell mass is O(1/log N) uniformly over N^δ<=R<=N^(2/3−η) for fixed comparable-radius shells. Exact finite-harmonic Moyal H^3 multiplier remainder, residue aliases and shell-supported operator comparison with classical unwrapped cotangent shell dynamics. Overlaps supercoherent annuli, gives no atom at zero and locally absolutely continuous weak log-radius laws on (0,1) for centered states. No total mesoscopic suppression or q bound.",
+      "evidence": [
+        "evidence/research/native_subcoherent_symbol_koopman_annular_bridge/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1106",
+      "title": "Two-sided escape from every polynomial-margin native Weyl ball",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every fixed η>0 (0<η<1), every unit HS centered actual stationary commuter puts at least c_η>0 Weyl mass beyond N^(1−η) for all sufficiently large N. Exact two-sided expanding cutoff inequality iterated over fixed exponents, no wrap supercoherent pair and unwrapped cotangent overlap. Primitive Weyl commutator squared is bounded below by c_η N^(-2η) times centered residual. Polynomial-rate convergence of primitive commutators forces scalar concentration. Does not exclude all subpolynomial-margin o(N) radii or establish actual Heisenberg q.",
+      "evidence": [
+        "evidence/research/native_two_sided_polynomial_chord_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1107",
+      "title": "Explicit finite early signed and undressed deficits at literal level 33",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "At the literal single dimension N=41^33 and first Pell clock T=5N/41, exact signed echo deficit c0−C_T>6e−61 and actual raw positive two-hop deficit P0−P_T>1e−131. Explicit bare Cartan commutant estimates transfer to native finite positive and negative row gaps using true fixed coupling, odd cubic moment and actual finite ellipticity. No folded minimum-gap assumption, nonnumerical eventual onset, late clock, substantial suppression or tower-wide asymptotic conclusion.",
+      "evidence": [
+        "evidence/research/n33_early_signed_and_undressed_deficit/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_n33_signed_undressed_deficit_exact_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "computer_certificate"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1108",
+      "title": "Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every sufficiently large literal N, every trace-zero normalized stationary commuter obeys ||[A,Y]||_2>=c(log N)^-A for fixed A,c>0, no op cap. Variable-radius two-sided escape gives primitive Weyl gap at a fixed physical cutoff with inverse-log bound and extends to approximate invariance. Exact compact chord support, finite exceptions and native eigenstate entropy retain positive approximate stationary mass, contradiction. Exact all-clock signed and raw two-hop deficits with inverse-log scale; exact nonscalar shared-power lift discrepancy >=c N^-3/2(log N)^-A, operator norm >=c N^-1(log N)^-A, and sqrt energy stability at stated label-count rate. No constant gap, early signed upper, scalar q or unmarked limit.",
+      "evidence": [
+        "evidence/research/native_logarithmic_hamiltonian_commutant_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1109",
+      "title": "Finite native logarithmic Husimi word entropy and future conditioning",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every actual exact eigenstate and fixed sufficiently fine smooth geometric partition (or a fixed finite translated family), positive Husimi soft-word entropy H(p_{N,q})>=b q uniformly 1<=q<=c log N. Finite Ehrenfest EUP/dispersive estimate plus quantitative short marginal approximate subadditivity and small-log product Egorov; reverse-chain future-conditioning bounds and hard-prefix comparison at restricted short corridor. Not inferred from limiting KS entropy or arbitrary distant future.",
+      "evidence": [
+        "evidence/research/finite_log_husimi_entropy_actual_map/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1110",
+      "title": "Quantitative native kinetic-row exclusion for logarithmically many arcs",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "There exist c1,c2,c3>0 such that uniformly every actual eigenstate, sufficiently large N, and arbitrary union of k<=c1 log N moving arcs of angular radius <=c2/k, its positive Hamiltonian gap row has outside mass >=c3. In particular weighted moving-clock row deficit integral |z^h−1|² dν>=c4 for 1<=|h|<=c1 log N, constant commutator gap for appropriate log-rank or log-cluster support. Uses fixed finite entropy and bounded analytic/Jackson annihilator with disjoint future local windows. Full O(N) moving Pell comb, early jT, scalar q or unmarked BGS not controlled.",
+      "evidence": [
+        "evidence/research/native_growing_arc_row_exclusion/README.md"
       ],
       "verifiers": [],
       "formalization": [],

@@ -43,8 +43,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1167 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1103.**
-Доказано в заявленном объёме: 1075; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1174 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1110.**
+Доказано в заявленном объёме: 1082; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1110](mathematics/fixed-map/native_growing_arc_row_exclusion.md) | Quantitative native kinetic-row exclusion for logarithmically many arcs | proved |
+| [BGS-TRACE-1109](mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md) | Finite native logarithmic Husimi word entropy and future conditioning | proved |
+| [BGS-TRACE-1108](mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity | proved |
+| [BGS-TRACE-1107](mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | Explicit finite early signed and undressed deficits at literal level 33 | proved |
+| [BGS-TRACE-1106](mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | Two-sided escape from every polynomial-margin native Weyl ball | proved |
+| [BGS-TRACE-1105](mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md) | Deterministic native subcoherent symbol-Koopman annular bridge | proved |
+| [BGS-TRACE-1104](mathematics/fixed-map/native_kinetic_gap_uniform_ac_entropy.md) | Uniform absolutely continuous mass of limiting native Hamiltonian gap laws | proved |
 | [BGS-TRACE-1103](mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md) | Constant native Hamiltonian gap at bounded effective spectral rank | proved |
 | [BGS-TRACE-1102](mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md) | Schatten-sensitive native coercivity and exact Pell root locking | proved |
 | [BGS-TRACE-1101](mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md) | Bare arithmetic chord escape and same-classical-map diagonal joining obstruction | proved |
@@ -63,13 +70,6 @@ $$
 | [BGS-TRACE-1097](mathematics/fixed-map/algebraic_power_characteristic_rigidity.md) | Algebraic powered characteristic rigidity of native spectra | proved |
 | [BGS-TRACE-1096](mathematics/fixed-map/native_polynomial_commutant_gap.md) | Polynomial stationary commutant coercivity for the original Hamiltonian | proved |
 | [BGS-TRACE-1095](mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | Finite critical and equal-record exceptions for the literal Hamiltonian | proved |
-| [BGS-TRACE-1094](mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md) | Literal late-Pell obstruction to removing matched covariance | proved |
-| [BGS-TRACE-1093](mathematics/fixed-map/quantitative_finite_support_root_transversality.md) | Quantitative native generator transversality for Pell root lifting | proved |
-| [BGS-TRACE-1092](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md) | Exact Pell root-lift rigidity in the algebraic Hamiltonian class | proved |
-| [BGS-TRACE-1091](mathematics/fixed-map/quantum_radius_pinned_curvature_and_affine_gauge.md) | Literal quantum-radius defect curvature and continuous pair profile | proved |
-| [BGS-TRACE-1090](mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | Native undressed two-hop upper bound from the signed echo | proved |
-| [BGS-TRACE-1089](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Exact Pell-fold lifting obstruction and microscopic stability | proved |
-| [BGS-TRACE-1088](mathematics/fixed-map/native_two_defect_temporal_factorization.md) | Actual two-translation defects at typical long separations | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
@@ -81,11 +81,13 @@ $$
 
 | Направление | Что установлено в указанном объёме | Оставшаяся граница |
 |---|---|---|
-| Арифметика и спектр | [Четырёхтактовое разделение при $41^{33}$ (BGS-TRACE-834)](mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md) | Явная конечная размерность, не бесконечная последовательность. |
-| Знаковая интерференция | [Прямой вклад большинства совпадений (BGS-TRACE-983)](mathematics/fixed-map/native_position_direct_majority_union.md), [знаковое решето всех начал (BGS-TRACE-1018)](mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | Полный дальний знаковый остаток не вычислен. |
-| Геометрия Вейля | [Точные порядки моментов (BGS-TRACE-1027)](mathematics/fixed-map/native_vertical_caustic_weyl_moments.md), [вертикальная редукция вставки (BGS-TRACE-1033)](mathematics/fixed-map/native_full_vertical_reduction.md) | Длинная когерентная вертикальная корреляция открыта. |
-| Детерминированные циклы | [Снятие зарядов в мелкоблочной группировке (BGS-TRACE-1037)](mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | Незаряженный остаток и отсутствие общих слов требуют оценки. |
-| Границы вспомогательных методов | [Барьер порядкосохраняющего транспорта (BGS-TRACE-1040)](mathematics/fixed-map/order_preserving_heisenberg_transport_barrier.md) | Сравнительная ненативная модель, не контрпример для исходного отображения. |
+| Конечная арифметика исходной карты | [Четырёхтактовое разделение при $41^{33}$ (BGS-TRACE-834)](mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md), [строгие ранние знаковые дефициты (BGS-TRACE-1107)](mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | Явные конечные размерности, не бесконечная последовательность. |
+| Знаковая интерференция | [Прямой вклад большинства совпадений (BGS-TRACE-983)](mathematics/fixed-map/native_position_direct_majority_union.md), [знаковое решето (BGS-TRACE-1018)](mathematics/fixed-map/native_all_start_position_mobius_sieve.md), [снятие зарядов (BGS-TRACE-1037)](mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | Полный незаряженный знаковый остаток не вычислен. |
+| Жёсткость исходной карты | [Конечные исключения гамильтоновых наблюдений (BGS-TRACE-1095)](mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md), [обратнологарифмический зазор коммутанта (BGS-TRACE-1108)](mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | Количественные ограничения на эхо и точные корни; сам скалярный след раннего возврата не оценён. |
+| Взвешенные фазовые разности | [Равномерно положительная абсолютно непрерывная компонента из энтропии (BGS-TRACE-1104)](mathematics/fixed-map/native_kinetic_gap_uniform_ac_entropy.md) | Слабые пределы гамильтоновых мер в собственных состояниях, не невзвешенные микроскопические промежутки. |
+| Геометрия Вейля и уход массы | [Точные порядки моментов (BGS-TRACE-1027)](mathematics/fixed-map/native_vertical_caustic_weyl_moments.md), [двусторонний уход за степенные радиусы (BGS-TRACE-1106)](mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | Не контролируется весь остаток на субстепенных масштабах и полный знаковый возврат. |
+| Двухходовой спектральный транспорт | [Точное сравнение знакового и двухходового дефицитов (BGS-TRACE-1098)](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | Сравнение с собственным конечным максимумом, а не с CUE; раннее знаковое эхо остаётся открытым. |
+| Восстановление корней Пелля | [Точная алгебраическая жёсткость генератора (BGS-TRACE-1092)](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md), [барьер восстановления из свёрнутых фаз (BGS-TRACE-1089)](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Точная жёсткость не означает устойчивости при произвольной близости степенных данных; сравнительная модель ненативна. |
 
 Полная программа охватывает арифметику конечных полей и Пелля, когомологии резонансов, полуклассический анализ, операторы Вейля и Шура, спектральный транспорт, факториальные совместные следы и формально проверенную конечную арифметику. Канонические доказательства доступны через [тематический атлас корпуса](docs/corpus_atlas.md).
 

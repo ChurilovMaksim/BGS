@@ -43,8 +43,8 @@ The selected linear contribution has limit $4$; the remaining signed subtotal wo
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1167 registered claims; latest TRACE: BGS-TRACE-1103.**
-Proved at stated scope: 1075; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1174 registered claims; latest TRACE: BGS-TRACE-1110.**
+Proved at stated scope: 1082; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1110](mathematics/fixed-map/native_growing_arc_row_exclusion.md) | Quantitative native kinetic-row exclusion for logarithmically many arcs | proved |
+| [BGS-TRACE-1109](mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md) | Finite native logarithmic Husimi word entropy and future conditioning | proved |
+| [BGS-TRACE-1108](mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity | proved |
+| [BGS-TRACE-1107](mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | Explicit finite early signed and undressed deficits at literal level 33 | proved |
+| [BGS-TRACE-1106](mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | Two-sided escape from every polynomial-margin native Weyl ball | proved |
+| [BGS-TRACE-1105](mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md) | Deterministic native subcoherent symbol-Koopman annular bridge | proved |
+| [BGS-TRACE-1104](mathematics/fixed-map/native_kinetic_gap_uniform_ac_entropy.md) | Uniform absolutely continuous mass of limiting native Hamiltonian gap laws | proved |
 | [BGS-TRACE-1103](mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md) | Constant native Hamiltonian gap at bounded effective spectral rank | proved |
 | [BGS-TRACE-1102](mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md) | Schatten-sensitive native coercivity and exact Pell root locking | proved |
 | [BGS-TRACE-1101](mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md) | Bare arithmetic chord escape and same-classical-map diagonal joining obstruction | proved |
@@ -63,13 +70,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1097](mathematics/fixed-map/algebraic_power_characteristic_rigidity.md) | Algebraic powered characteristic rigidity of native spectra | proved |
 | [BGS-TRACE-1096](mathematics/fixed-map/native_polynomial_commutant_gap.md) | Polynomial stationary commutant coercivity for the original Hamiltonian | proved |
 | [BGS-TRACE-1095](mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | Finite critical and equal-record exceptions for the literal Hamiltonian | proved |
-| [BGS-TRACE-1094](mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md) | Literal late-Pell obstruction to removing matched covariance | proved |
-| [BGS-TRACE-1093](mathematics/fixed-map/quantitative_finite_support_root_transversality.md) | Quantitative native generator transversality for Pell root lifting | proved |
-| [BGS-TRACE-1092](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md) | Exact Pell root-lift rigidity in the algebraic Hamiltonian class | proved |
-| [BGS-TRACE-1091](mathematics/fixed-map/quantum_radius_pinned_curvature_and_affine_gauge.md) | Literal quantum-radius defect curvature and continuous pair profile | proved |
-| [BGS-TRACE-1090](mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | Native undressed two-hop upper bound from the signed echo | proved |
-| [BGS-TRACE-1089](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Exact Pell-fold lifting obstruction and microscopic stability | proved |
-| [BGS-TRACE-1088](mathematics/fixed-map/native_two_defect_temporal_factorization.md) | Actual two-translation defects at typical long separations | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
@@ -81,11 +81,13 @@ The table gives representative mechanisms, not a chain of implications to BGS. T
 
 | Direction | Established at the stated scope | Remaining boundary |
 |---|---|---|
-| Arithmetic and spectrum | [Native four-clock separation at $41^{33}$ (BGS-TRACE-834)](mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md) | Explicit finite dimension, not an infinite sequence. |
-| Signed orbit interference | [Direct-majority ramp (BGS-TRACE-983)](mathematics/fixed-map/native_position_direct_majority_union.md), [all-start signed sieve (BGS-TRACE-1018)](mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | The full signed far remainder is not evaluated. |
-| Native Weyl geometry | [Sharp Weyl moments (BGS-TRACE-1027)](mathematics/fixed-map/native_vertical_caustic_weyl_moments.md), [vertical insertion reduction (BGS-TRACE-1033)](mathematics/fixed-map/native_full_vertical_reduction.md) | Long coherent vertical correlation remains open. |
-| Deterministic cycle comparison | [Fine-block charge removal (BGS-TRACE-1037)](mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | True uncharged and no-common complement remains open. |
-| Limits of auxiliary data | [Order-preserving transport barrier (BGS-TRACE-1040)](mathematics/fixed-map/order_preserving_heisenberg_transport_barrier.md) | Nonnative comparison, not a counterexample for the literal map. |
+| Native finite arithmetic | [Four-clock separation at $41^{33}$ (BGS-TRACE-834)](mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md), [strict early signed deficits (BGS-TRACE-1107)](mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | Explicit finite dimensions, not an infinite sequence. |
+| Signed orbit interference | [Direct-majority ramp (BGS-TRACE-983)](mathematics/fixed-map/native_position_direct_majority_union.md), [all-start signed sieve (BGS-TRACE-1018)](mathematics/fixed-map/native_all_start_position_mobius_sieve.md), [fine-block charge removal (BGS-TRACE-1037)](mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | The complete uncharged signed remainder is not evaluated. |
+| Native rigidity | [Finite Hamiltonian observation exceptions (BGS-TRACE-1095)](mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md), [inverse-logarithmic stationary commutant gap (BGS-TRACE-1108)](mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | Quantitative echo and exact root-lift constraints; no estimate of the literal scalar return. |
+| Weighted phase differences | [Entropy forces uniform absolutely continuous gap mass (BGS-TRACE-1104)](mathematics/fixed-map/native_kinetic_gap_uniform_ac_entropy.md) | Weak limits of Hamiltonian-weighted eigenstate row laws, not unweighted microscopic spacing. |
+| Weyl geometry and escape | [Sharp Weyl moments (BGS-TRACE-1027)](mathematics/fixed-map/native_vertical_caustic_weyl_moments.md), [two-sided polynomial chord escape (BGS-TRACE-1106)](mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | Coherent mass across subpolynomial scales and the full signed return are not controlled. |
+| Two-hop spectral transport | [Exact signed-to-two-hop deficit comparison (BGS-TRACE-1098)](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | The bound compares to the actual finite maximum, not the CUE statistic; early signed echo remains open. |
+| Pell root reconstruction | [Exact algebraic generator rigidity (BGS-TRACE-1092)](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md), [folded-data comparison barrier (BGS-TRACE-1089)](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Exact rigidity does not imply stability for arbitrary near-matched powered data; the comparison is nonnative. |
 
 The full programme includes finite-field and Pell arithmetic, resonance cohomology, semiclassical analysis, Weyl and Schur operators, spectral transport, factorial joint traces, and formally checked finite arithmetic. All canonical proofs are located through the [thematic corpus atlas](docs/corpus_atlas.md).
 
