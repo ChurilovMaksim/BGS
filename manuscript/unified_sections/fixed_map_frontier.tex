@@ -10584,3 +10584,936 @@ Only the short difference $i-j$ is needed for the off-diagonal bound. Resolvent 
 \]
 on $|z|=e^{-c/N}$, uniformly in angle and in a sufficiently small polynomial kinetic interval. Thus the complete timed soft correction is stable at bounded $s$ for $\varepsilon=o(H^2/N)$, and for $s=o(\sqrt H)$ at $\varepsilon=O(H/N)$. At hard strength the remaining derivative depends on the physical partial traces of the normalized resonant resolvent density. Its stationary simple-spectrum component is harmless for this derivative. Positive Fej\'er localization of the marked Gram also bounds the hard derivative in angular $L^2$: on an arc $I$ its normalized integral is at most $C_c(|I|+H^{-1})/H$. Hard stability follows on arcs of length at least $H^{-1}$ and $s=o(\sqrt H)$, but not on the microscopic arcs of length $N^{-1}$ required by the canonical statistic. A different fixed coupling corresponds to kinetic shifts of order $N^2$, outside the estimate. The unmarked complete statistic remains open.
 \BgsSource{mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md}{Proof and scope}.
+
+\paragraph{Permutation-invariant alternating grades (\mbox{BGS-TRACE-1127}).}
+Average over one fixed uniform relative color permutation,
+rather than independently at each clock. If $a_{\mathbf x}$
+is the coherent color-word trace amplitude, the full doubled
+mask is $(J-\varepsilon I)^{\otimes m}P_{\mathrm{inv}}$, where
+$P_{\mathrm{inv}}$ averages simultaneous color relabeling.
+Decompose each slot into constant and centered projections $E_S$.
+The averaged modified trace is exactly
+\[
+ \sum_{S\subset[m]}(k-\varepsilon)^{m-|S|}(-\varepsilon)^{|S|}
+          \|P_{\mathrm{inv}}E_Sa\|^2 .
+\]
+Grade zero is $(1-\varepsilon/k)^m|\mathrm{Tr}U^m|^2$ and
+grade one vanishes. Grade two is
+\[
+ \frac{\varepsilon^2m}{2(k-1)}(1-\varepsilon/k)^{m-2}
+ \sum_{j=1}^{m-1}|C(j,m-j)|^2,
+\]
+with $C(r,s)=\sum_\chi\mathrm{Tr}(P_\chi U^rP_\chi U^s)
+-k^{-1}\mathrm{Tr}U^{r+s}$. Higher grades alternate.
+The determinant log gives a bounded timed correction throughout
+the complex disk $|1-\varepsilon|\le1$, but $\varepsilon=0$
+lies on its boundary and Bernstein differentiation loses a
+factor of order $N$. A nonnative finite-field Weil comparison
+with odd norm-torus order $\ell\asymp\log N$ has perfect
+short color flatness, $V_N\sim(8/3)N/\ell$, bounded complete
+hard correction, and a separately divergent positive second
+grade of order $(N/\ell)^2$. Random monomial conjugation in
+the actual color basis also gives simultaneous polynomial
+smallness of nontrivial short physical-grid two-clock Weyl
+tests, with the exact identity equal-clock exception and
+$0<|r|+|s|<\ell$. The comparison does not preserve the literal
+Hamiltonian. Thus these short inputs alone cannot justify
+discarding the higher alternating grades.
+\BgsSource{mathematics/fixed-map/native_random_relative_color_matching_anova.md}{Proof and scope}.
+
+\paragraph{Microscopic zeros of the corrected orbit determinant
+(\mbox{BGS-TRACE-1128}).}
+For the actual conditioned outer-band matrix $B_N$, the earlier
+corrected analytic orbit lift gives $\|B_N-U_N\|=O(N^{-2})$ and
+$|\mathrm{Tr}B_N^m-P_N(m)|\le CN\beta^m$ for all clocks, $\beta<1$.
+The corrected periodic-orbit determinant, initially defined by its
+convergent germ, extends exactly as
+\[
+ Z_N(z)=\det(I-zB_N)\exp L_N(z),\quad
+ L_N(z)=\sum_{m\ge1}z^m(\mathrm{Tr}B_N^m-P_N(m))/m .
+\]
+On a fixed disk of radius $R>1$ with $R\beta<1$,
+$N^{-1}(|L_N|+|zL_N'|)=O(N^{-\delta})$: split at $c\log N$,
+using absolute short growth and the signed long remainder.
+Its zeros in the disk are therefore precisely the outer-band
+reciprocal eigenvalues. The unitary resolvent Ward identity
+gives relative pointwise Poisson transfer
+$|f_B-f_U|\le 4r\epsilon f_U/(1-r^2)$
+for $\epsilon=\|B_N-U_N\|$, and the corrected orbit intensity
+differs additively by $O(N^{-\delta})$. Short scalar Fej\'er
+control gives the actual arc cap $C(|I|+1/\log N)$ on normalized
+counts. Split consecutive native eigenangles at gaps larger
+than $10\epsilon$. Spectral inclusion along the matrix segment
+from $U_N$ to $B_N$ and wedge multiplicity conservation match
+each cluster, using the arc cap to improve its diameter to
+$O(1/(N\log N))$. After unfolding, each phase and matched
+reflected determinant-zero angle differ by $O(1/\log N)$.
+Coupling the same uniform origin transfers compactly supported
+Laplace tests, and finite interval count vectors in total
+variation, without any second moment assumption. This proves
+equivalence of the two weak microscopic point-process laws.
+A direct convergent orbit-count formula uses the positive
+kernel $2P_r-P_{r^2}$ with $r=e^{-a_N/N}$. Its unfolded first
+absolute moment is $O(a_N)$; the two relative Poisson estimates
+give mean sharp-count error
+$O(a_N+(Na_N)^{-1}+N^{-\delta})$ for bounded windows.
+The choice $a_N=N^{-1/2}$ transfers each count distribution by
+rounding the corrected orbit-series observable, without
+evaluating that observable. Weak Sine$_2$ and full signed
+unmarked two-point asymptotics both remain open.
+\BgsSource{mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md}{Proof and scope}.
+
+\paragraph{Complete signed cancellation at vanishing endpoints
+and super-Heisenberg clocks (\mbox{BGS-TRACE-1129}).}
+Let $R_N\to\infty$ with $R_N^2=o(\log N)$,
+$a=R_N/N$, $d=(\log N)/(NR_N)$, and
+$v_a(t)=2e^{-at}-e^{-2at}$. The actual sharp window count
+of unfolded length $d$ has mean $d$ and deterministic
+upper bound $O(N/\log N)$. Its squared $L^2$ norm
+is therefore $O(1/R_N)$. Positive Poisson smoothing
+and the pointwise corrected relative comparison give
+the same bound for the exact physical and corrected
+two-radius window counts separately. In either orbit
+decomposition the same-geometric-orbit diagonal
+has leading per-clock value $m$; the exact physical
+diagonal correction is $O(m^2N^{-2}e^{Cm/N^2}
++N^{-1}m^3b^m)$, $b<1$, while the corrected phase
+is unimodular. The damped total error is $o(1)$.
+Explicit integration of the positive diagonal gives
+\[
+ D(d,a)=\frac{4\log(1+(\pi d/a)^2)
+ -4\log(1+(2\pi d/(3a))^2)+\log(1+(\pi d/(2a))^2)}
+ {2\pi^2}.
+\]
+It equals $\pi^{-2}\log(d/a)+C_J+o(1)$,
+where $C_J=\{\log(\pi/2)+4\log(3/2)\}/\pi^2$.
+Since the complete variance is $o(1)$, the entire
+distinct-orbit subtotal is its negative up to $o(1)$.
+For the increment of a fixed unfolded window under a
+shift by $d$, the coefficient doubles: separated endpoint
+cosine terms are $O(d^2)$. Each dyad $[M,2M]$ with
+$Md/N\to\infty$ and $Ma/N\to0$ already has distinct
+subtotal $-\log(2)/\pi^2+o(1)$, doubled for the increment.
+More generally, on any ordinary clock band
+$[\alpha M,\beta M]$ with $N^2/\log N\ll M\ll N^2$,
+the positive Poisson bound and Parseval give full
+normalized energy $O(M/\log N)=o(M^2/N^2)$. Summing
+the same-orbit diagonal gives a complete distinct
+normalized subtotal $E^\ne_{M,N}$ with
+\[
+ \frac{N^2}{M^2}E^\ne_{M,N}\to-\frac{\beta^2-\alpha^2}{2}.
+\]
+This holds separately for exact physical and corrected
+coefficients; no termwise equality is used. It evaluates
+the full signed remainder on these super-Heisenberg
+scales, not the unresolved canonical $m\asymp N$ band.
+\BgsSource{mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md}{Proof and scope}.
+
+\paragraph{Sharper zero matching and finite count polynomial
+(\mbox{BGS-TRACE-1130}).}
+For the conditioned matrix $B_N$ within $\epsilon=O(N^{-2})$
+of the unitary $U_N$, its Schur triangular matrix $T$ satisfies
+$\|T-(T^{-1})^*\|=O(\epsilon)$. Its strict upper triangle
+is the triangular truncation of this difference, of norm
+$O(\epsilon\log N)$ by the one-sided Fourier kernel.
+Replacing its diagonal by unit phases and its strict upper
+part by zero produces a unitary within that distance.
+The analogous Frobenius error is $O(\sqrt N\epsilon)$.
+Unitary spectral matching thus gives maximum unfolded
+displacement $O(\log N/N)$ and mean displacement $O(1/N)$.
+The common-origin $L^1$ count discrepancy for a fixed BV test
+is $O(1/N)$; the exact arc cap $O(N/\log N)$ gives additive
+squared and mixed count errors $O(1/\log N)$ without assuming
+bounded moments. Compact Lipschitz ordered distinct-index
+pair tests likewise transfer additively by telescoping the
+matched coordinates and summing their locally bounded
+neighbor counts. For a finite polynomial choose the positive
+Jackson kernel $J_K=F_K^2/\int F_K^2$ with $K=N^2$, Fourier
+coefficients $c_m$, and set
+\[
+ {\cal J}_{N,f}(x)=\int f+
+ 2\Re\sum_{m=1}^{2K}c_m\frac{P_N(m)}{N}
+              \widehat f_+(m/N)e^{2\pi imx/N}.
+\]
+It approximates the actual sharp rooted count against compact
+BV $f$ in $L^2(dx/N)$ with error $O_f((\log N)^{-1/2})$.
+The positive angular smoothing has first unfolded moment
+$O(N/K)$. The radial shifts are $O(N\epsilon)$; using second
+differences of $|m|c_m e^{-a|m|/N}$ bounds the derivative
+kernel tail by $C/d^2$, while Parseval bounds the one-point
+squared derivative norm by $C_f K/N$. Local overlap and
+summable shells, using the actual arc cap, give total
+radial squared error $O_f(1/\log N)$. The remaining orbit
+replacement uses the short absolute and long exponential
+signed estimates. This proves equivalence of squared uniform
+integrability for the finite polynomial and actual counts,
+not uniform integrability itself or a rank-one spectral law.
+No canonical limit is inferred.
+\BgsSource{mathematics/fixed-map/corrected_orbit_sharp_pair_and_jackson_L2.md}{Proof and scope}.
+
+\paragraph{Finite long-window spectral witness
+(\mbox{BGS-TRACE-1131}).}
+At literal $N=41^{33}$, the previously certified
+full demodulated first return exceeds $0.96415$.
+Fold centers are separated by $D=41/5$ in unfolded
+units. The exact geometric guard
+$1-\cos(2\pi d/D)\ge0.39(d-0.35)_+$ bounds the
+overhang beyond each core of radius $0.35$.
+For any bounded forward window of length $b$,
+the fraction of empty starts is at least
+\[
+ 1-(b+0.7)/D-0.03585/0.39.
+\]
+At lengths $2$ and $6.5$ its strict lower bounds
+are $61701/106600$ and $3201/106600$ respectively.
+A length-$6.5$ void entails three disjoint length-two
+voids, hence the CUE and Sine$_2$ mean is less than
+$0.022^3=0.000010648$ by the determinantal
+Hadamard--Fischer inequality. The disjoint-window
+Chernoff estimate bounds the Haar empirical
+fraction exceeding $0.03$ by
+$66e^{-0.092\lfloor2N/13\rfloor}$.
+For the original positive off-zero radial statistic,
+the optimized triangle guard and the integer count
+inequality $X(X-1)\ge4X-6\mathbf1_{\{X>0\}}$
+give $G_N(9/5)>1.566$ against Haar mean $<0.405$,
+with Haar upper tail $<5/N$; also $G_N(5)>1.135$.
+Exact rational replay checks all constants, conditional
+on the existing full finite first-return certificate.
+These bounds concern only the stated finite dimension,
+not an infinite subsequence of fixed-pin maps.
+\BgsSource{mathematics/fixed-map/actual_n33_long_void_and_strong_green.md}{Proof and scope}.
+
+\paragraph{Pressure-zero signed repeats and the primitive determinant
+(\mbox{BGS-TRACE-1132}).}
+Keep the calibrated corrected orbit phases of the actual
+map. The older scoped exact-coefficient repeat estimate
+is retained. For the explicit corrected series a damped
+auxiliary prequantum transfer at every integral level
+$\ell$ has no bare $\sqrt\lambda$ or scalar $a$ rate and
+has only the bounded scalar $c b/\ell$, $|c|\le4$.
+Its bare guiding factor is unitary (for both parities),
+the real packet factor is scaled by $\lambda^{-1/2}$,
+and the same explicit perturbation and trace-class
+estimates give trace norm $O(\ell)$ and powers
+$O(.6^m)$. The exact graph trace has full inverse
+stability weight, so
+\[
+ \left|\sum_{F^m x=x}
+ \frac{a_{m,x}^{\rm pq}(\ell)e^{cB_{m,x}/\ell}}
+      {|\det(I-DF^m(x))|}\right|\le C\ell\, .6^m .
+\]
+At $\ell=2N$ the prequantum line is exactly the tensor
+square of the original line; taking $c=4$ retains the
+original repeated scalar phase $2B_{m,x}/N$.
+The double-repeat stability denominator differs from
+the pressure-zero denominator by a relative
+$O(5^{-m})$, with bounded weighted mass. Thus all
+half-period repeats in the corrected clock $2m$ sum
+to $O(N .6^m)$; all other proper periods are
+exponentially small in absolute total. If $p_N^{\rm prim}$
+keeps only least-period roots in the corrected series,
+\[
+ |p_N(s)-p_N^{\rm prim}(s)|
+       \le CN(.6)^{s/2}+Cs5^{-s/6}.
+\]
+The repeat logarithm is holomorphic on
+$|z|<1/\sqrt{.6}$, with normalized log and radial
+derivative power-small on any smaller fixed disk of
+radius $>1$. Removing every repeat multiplies the
+corrected determinant by a zero-free factor, hence
+preserves the near-unit outer zeros exactly with
+multiplicity. The separate primitive Euler product
+and omission of primitive stability denominators
+also use zero-free analytic factors. Uniform
+absolute repeat removal gives rooted count-series
+$L^2$ error $O_f(N^{-1/2})$. At the first Pell clock
+$T_n=5\cdot41^{n-1}$, the old periods contribute only
+$O(5^{-3T_n/10})$ absolutely before normalization;
+in particular the $T_{n-1}$ repetitions have a different
+phase scaling and exponentially suppressed amplitude.
+The genuine long primitive signed correlation remains
+uncontrolled. No even-dimensional physical quantization
+nor fixed-map BGS value is asserted.
+\BgsSource{mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md}{Proof and scope}.
+
+\paragraph{Marked action equidistribution at pressure zero
+(\mbox{BGS-TRACE-1133}).}
+Normalize the positive inverse-stability mass
+$a_{m,x}^2=|\det(I-DF^m(x))|^{-1}$.
+For its principal modular action the $j$th nonzero
+Fourier moment is bounded by $C|j|N(.6)^m$ from
+the auxiliary level $|j|N$. For the corrected action
+the same estimate holds for $1\le |j|\le N$:
+the feedback scalar rate $j b/N$ is uniformly bounded.
+Fej\'er arc majorants with cutoff $K$ yield discrepancy
+$O(K^{-1/2}+KN(.6)^m)$, hence exponential principal
+discrepancy on $m\asymp N$ and $O(N^{-1/2})$ corrected
+discrepancy there. Exact bounded multiplication by
+analytic base marks can be inserted at arbitrary dates
+in the real damped packet trace. For a finite
+nonnegative analytic partition of unity $(f_b)$ and
+$k$ distinct dates, denote the associated positive
+phase--word submeasures by $\mu_{\mathbf b}$.
+The marked Fourier bound multiplies by
+$\prod_i C_{b_i}$, with fixed $C_b$, and
+$\sum_{\mathbf b}\mu_{\mathbf b}(\mathbb T)=1$.
+Thus summing the interval discrepancies gives
+\[
+ \sup_I\sum_{\mathbf b}
+ |\mu_{\mathbf b}(I)-|I|\mu_{\mathbf b}(\mathbb T)|
+ \le C\big[K^{-1/2}+KN(.6)^m(\sum_b C_b)^k\big].
+\]
+For a sufficiently small fixed positive linear density
+$k/m$ this is again exponential for the principal action
+and $O(N^{-1/2})$ for the corrected action on Heisenberg
+clocks. This is actual weighted action decorrelation
+against finite analytic observations; the discrete action
+law is not close to continuous Haar in total variation,
+and the physical half-density primitive trace is not
+evaluated.
+\BgsSource{mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md}{Proof and scope}.
+
+\paragraph{Primitive-orbit factorial product (\mbox{BGS-TRACE-1134}).}
+For a primitive geometric orbit $O$ of length $d$,
+with multiplier $\Lambda_O$ and calibrated phase $\zeta_O$,
+the corrected contribution at $m=kd$ is exactly
+$b_m(O)=d\Lambda_O^{-k/2}\zeta_O^k/(1-\Lambda_O^{-k})$.
+For labelled signed factors $i$, let $K_J$ sum their
+products over one common primitive orbit for each block $J$.
+The pressure-zero weight bounds imply exponential absolute
+decay of $K_J$ if $|J|\ge3$ or two clocks differ,
+at the canonical clocks. Equal opposite signs give
+$m+O(m\theta^m)$; equal same signs give signed bound
+$Cm\min(1,N\rho^m)$ via the level-$2N$ damped transfer.
+Therefore exact set-partition M\"obius inversion gives
+for the injective orbit assignment sum
+\[
+ {\cal D}_I=\sum_{\pi}\prod_{J\in\pi}
+ (-1)^{|J|-1}(|J|-1)!\,K_J .
+\]
+On a compact canonical band, only the partial matching
+terms with equal-clock opposite-sign pairs remain up to
+exponentially small absolute error at every fixed order.
+The other factors are signed singleton traces, not
+exponential absolute half-density masses. This is a
+geometric orbit statement for corrected coefficients,
+not the older factorial eigenvalue partition or exact W6
+exponential balanced-diagonal error.
+
+For the whole two-radius orbit count
+$X_j=W_{I_j}-|I_j|$, write its real contribution from
+one geometric orbit as $z_{j,O}(x)$ and take
+$L(t)=\sum_j|t_j||I_j|$. The period-ordered product
+$\mathfrak F_N(t,x)=\prod_O(1+\sum_jt_jz_{j,O}(x))$
+exists and is entire; the signed linear sum is grouped
+by primitive period, the higher local powers absolutely
+summable. Its exact relative estimate is
+\[
+ {\mathfrak F}_N(t,x)=
+ \exp\left(t\cdot X-\tfrac12t^{\mathsf T}\Sigma_N t+R_N\right),
+ \quad
+ |R_N|\le C\big(L(t)^2(\log(2N))^2/N^2+L(t)^3/N^3\big)
+\]
+for $L(t)\le cN$. Here the deterministic diagonal
+is $\Sigma_{ij,N}=2\Re\sum_{m\ge1}m A_{i,m}\overline{A_{j,m}}$,
+with $A_{j,m}=N^{-1}(2e^{-am/N}-e^{-2am/N})
+\int_{I_j}e^{2\pi imu/N}\,du$.
+For fixed endpoints, $a\downarrow0$, $Na\to\infty$,
+and $S=\log(1/a)$, exact Fourier-log summation gives
+$\Sigma_N/S\to\Gamma$, where
+$\Gamma_{ij}=(2\pi^2)^{-1}\sum_v s_i(v)s_j(v)$
+is the endpoint-incidence Gram matrix. Positive
+smoothed counts give bounded $L^1$ norm of $X$;
+hence for fixed real $u$,
+$\mathfrak F_N(iu/\sqrt S,x)\to
+\exp(u^{\mathsf T}\Gamma u/2)$ in uniform-origin $L^1$.
+A common inward shift $O(N^{-2})$ also gives positivity
+of the outer-band two-radius smoothing and the
+corresponding fixed negative-Laplace logarithmic
+asymptotic $-t^{\mathsf T}\Gamma t/2$ after division by $S$.
+These are evaluated renormalized all-distinct generating
+products, not limits of the actual microscopic count
+moments. The unweighted canonical trace and weak
+Sine$_2$ remain unresolved.
+\BgsSource{mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md}{Proof and scope}.
+
+\paragraph{The near-critical unstable tilt
+(\mbox{BGS-TRACE-1135}).}
+At the original odd level, multiply each corrected
+orbit term by $\Lambda_m^{-\delta}$, where
+$\Re\delta\ge0$, $|\delta|\le1/8$. The actual transfer
+uses bare scalar $\lambda^{1/2-\delta}$ and continuous
+scalar rate $(1-2\delta)a+b/N$. After the common
+normalization by $\lambda^\delta$, weighted real
+Duhamel estimates and the same fixed annular Riesz
+contours give a conditioned outer matrix within
+$CN^{-2}+.05|\delta|$ of $U_N$ at the literal coupling.
+The exact graph trace and inner band bound therefore
+give
+\[
+ |p_{N,\delta}(m)|\le CN
+ \exp[-m(\Re\delta)\log\lambda+.05m|\delta|+Cm/N^2]
+ +CN(.54)^m.
+\]
+In the cone $|\delta|\le4\Re\delta$ this gives
+quantitative signed damping up to the actual
+half-density threshold, even for real
+$\delta=\delta_N\downarrow0$ with $N\delta_N\to\infty$.
+Undoing the tilt removes its very damping factor
+$\Lambda_m^{-\delta}$; at zero tilt the exact
+outer band is unitary. This identifies the unresolved
+boundary rather than estimating the literal
+unweighted trace. No even-dimensional physical
+conditioned band is used.
+\BgsSource{mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md}{Proof and scope}.
+
+\paragraph{Same-sign sharp one-impulse sector (\mbox{BGS-TRACE-1136}).}
+For the actual one-impulse homoclinic partner of
+TRACE-801, consider the Boolean primitive-pair set
+whose aligned sharp strip words have exactly one
+discrepancy, with independently re-rooted words.
+The corrected product without conjugating either
+shore has the surviving doubled action factor
+\[
+ a_m(X)^2 e(2NA_m(X))e^{2B_m(X)/N}
+ \sqrt{J_\Psi(X)}\,e(NB_0(X))e^{ib_{\rm dif}(X)/N}
+\]
+up to a common unit scalar and exponentially small
+relative error. The actual invariant graph equations
+give the needed $C^{1,.9}$ homoclinic action and
+partner regularity by the bunching margin
+$\lambda^{-2}6^{1.9}<.9$. Time-conjugated partners
+have uniformly bounded Lipschitz constants by the
+leafwise homoclinic distortion sum. Positive
+Jackson smoothing at degree $K=N^{7/5}$ approximates
+the central phase and half-density mark to
+$o(N^{-1})$ in supremum, retaining the relative
+feedback. Uniform cut-strip weighted equidistribution
+gives $O(K^{-1})$ per sharp date in weighted $L^1$;
+only $O(\log N)$ pulse-near dates need be kept.
+Expanding the Boolean selector in its bounded
+multilinear positive extension costs subexponential
+operator norm on the doubled-level damped lift.
+The exact pressure-zero harmonic therefore decays
+exponentially, and the total rooted approximation
+error is $O(N^{-1-\eta})$. The exact Boolean coset
+counts control duplicate witnesses and imprimitive
+exceptions. The $m^2$ independent cyclic rerootings,
+$O(N)$ band clocks and normalization $N^{-2}$
+then give complete selected same-sign contribution
+$O(N^{-\eta})$. This is a genuine distinct-primitive
+corrected sector of the same-sign square; for the
+opposite-sign pair the doubled action cancels, so
+the argument cannot provide the corresponding
+original signed difference. The full square remains
+open.
+\BgsSource{mathematics/fixed-map/same_sign_sharp_homoclinic_primitive_phase.md}{Proof and scope}.
+
+\paragraph{A primitive near-repeat insertion sector
+(\mbox{BGS-TRACE-1137}).}
+At an actual fixed point $p$ with expanding multiplier
+$\lambda_p$, use the normalized exact stable--unstable
+product chart and aperture
+\[
+ B_N=\{N^{-1/4}/\lambda_p<|u|\le N^{-1/4},
+                    \ |s|\le N^{-1/4}\}.
+\]
+Its area is $\kappa_p N^{-1/2}(1+o(1))$,
+$\kappa_p=4(1-\lambda_p^{-1})$. At odd clock $m=2d+1$
+shadow the reference consisting of two tours of a good
+primitive period-$d$ source in the aperture and one
+inserted $p$ date. The exact cyclic inverse produces a
+unique target, primitive since a proper odd divisor
+would force a forbidden long source self-track.
+Comparing two insertion descriptions forces a short
+root shift and then the same shifted primitive source
+by expansivity; the last-exit aperture and exact chart
+expansion exclude every nonzero shift. Thus each source
+yields exactly one distinct geometric target.
+The calibrated insertion action is twice the source
+action plus the fixed-point action and the exact local
+oriented ribbon rectangle
+\[
+ \Delta_p=\pm\int_{u/\lambda_p}^u\int_0^s
+                      q_p(v,r)\,dr\,dv
+\]
+up to exponential error. Its amplitude is
+$\lambda_p^{-1/2}\rho_d$ times $1+o(1)$,
+where $\rho_d=\Lambda_d^{-1}$. The doubled unmatched
+long action is therefore dephased by the actual
+pressure-zero transfer at level $2N$ after polynomial
+Jackson approximation of the localized mark.
+For the corrected coefficient retain exactly the
+doubled source feedback; for the older exact W6
+coefficient the separate positive Hölder Gibbs
+large-deviation estimate makes its scalar angle
+clock-common to $o(1)$. No termwise identification of
+these two feedbacks is made.
+
+Let $S_m$ sum one root per selected target. The signed
+estimate is $|S_m|\le C N^{-1/2-\eta}$.
+All independent $m^2$ root choices of ordered different
+geometric targets give signed sum
+$m^2(|S_m|^2-\sum|\beta_m|^2)$, with exponentially small
+diagonal subtraction. After canonical normalization
+it tends to zero. On exactly the same recorded pairs
+the unsigned canonical limit is strictly positive,
+$\kappa_p^2(2\lambda_p)^{-1}\int s^2w(s)\,ds
+=361\kappa_p^2/(120\lambda_p)$, since the odd-clock
+density is $1/2$. This identifies a complete genuine
+primitive near-repeat sector where unmatched action
+dephases, separately for both expansions. The balanced
+long relinking and full unmarked statistic are not
+evaluated.
+\BgsSource{mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md}{Proof and scope}.
+
+\paragraph{Blaschke deficit and microscopic clock rigidity
+(\mbox{BGS-TRACE-1138}).}
+For any deterministic $N$-point unitary spectrum write
+$A_N(a)=\sum_{m\ge1}e^{-2am/N}|q_m|^2$, $r=e^{-a/N}$,
+$R=e^{-a}$, and
+$f(z)=N^{-1}\sum_j(1-r\lambda_j z)^{-1}$.
+The degree-$N$ Blaschke product $B$ with zeros
+$r\overline{\lambda_j}$ has $|B(0)|=R$.
+Each summand kernel belongs to the model space
+$K_B=H^2\ominus BH^2$. Projection onto its evaluation
+kernel at zero gives the exact deficit
+\[
+ \Delta_N(a)=A_N(a)-\frac{R^2}{1-R^2}
+ =\left\|f-\frac{1-\overline{B(0)}B}{1-R^2}\right\|_{H^2}^2
+ \ge0.
+\]
+Equality holds exactly for the equally spaced spectrum.
+For the actual geometric-orbit expansion the full
+signed distinct Abel contribution at fixed width is
+$(e^{2a}-1)^{-1}-(4a^2)^{-1}+\Delta_N(a)+o(1)$.
+Define the Blaschke phase $\psi$ on the unfolded circle
+by $\overline{B(0)}B/R=e^{i\psi}$, and use the inverse
+unitary phase derivative after the Möbius map
+$z\mapsto(z-R)/(1-Rz)$, denoted $\phi$.
+If $\epsilon$ is the real part of the unnormalized
+Hardy defect, then
+$\psi'=2\pi p_N$ and
+$\phi'=2\pi+4\pi\epsilon/(1+R^2-2R\cos\psi)$.
+The exact norm of the defect controls the average
+phase drift and gives a coupled translated-clock
+Poisson profile. The increasing degree-$N$ phase
+map further controls the offset distribution in
+total variation. Compact Fourier deconvolution
+and only the stationary first moment show that
+$\Delta_N(a)\to0$ at one fixed $a>0$ forces the actual
+unfolded weak process to a uniform translate of the
+unit lattice. No unbounded count moment assumption
+is needed.
+
+The positive two-radius convolution and integration
+of phase increments before bounding the Cauchy tail
+yield an explicit finite void inequality with
+$O_{a,L}(\sqrt\Delta\log(2/\sqrt\Delta))$
+residual, plus its exact smoothing cost.
+The audited finite native void at $N=41^{33}$ implies
+$\Delta_N(.01)>3.24\cdot10^{-12}$, verified by exact
+rational constants, strictly above the lattice floor
+but not the CUE benchmark.
+The shift by one unfolded unit and exact Parseval
+give, with $p_*=(1+R)/(1-R)$ and
+$L_a=2R/(1-R)^2$,
+\[
+ V_N\le4e^{7a/2}(4+4\pi p_* L_a)^2\,\Delta_N(a).
+\]
+Thus near-minimum Abel energy implies $V_N\to0$.
+Finally the first Hardy defect coefficient and the
+maintained actual protected first-trace bound give
+\[
+ \liminf_n N^2\Delta_{41^n}(a)\ge
+ \left(\frac{1-(1+2a)e^{-2a}}{1-e^{-2a}}\right)^2>0 .
+\]
+This is a native lower-order excess, not an
+order-one separation along the tower. Neither
+the actual defect limit nor the canonical value
+$8/3$ is established.
+\BgsSource{mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md}{Proof and scope}.
+
+\paragraph{Deleting an actual primitive shore
+(\mbox{BGS-TRACE-1139}).}
+In the insertion construction use a sufficiently
+small fixed aperture, instead of a shrinking one.
+The isolated stability defect telescopes in the
+normalized product charts: along the backward
+unstable tail, inserted fixed-point step and forward
+stable tail the ratio is
+$q_p(u,s)/q_p(u/\lambda_p,s)$, with no small fixed
+relative amplitude error. The exact local
+half-density factor is therefore
+\[
+ G_p=\lambda_p^{-1/2}
+ \sqrt{q_p(u/\lambda_p,s)/q_p(u,s)}.
+\]
+The selected absolute geometric-target sum tends
+to $G_B=\int_B G_p>0$, so the within-shore unsigned
+canonical subtotal is asymptotic to
+$361G_B^2 N/120$. A stronger signed estimate uses
+the actual $C^{1,3/4}$ normalized product charts
+(the graph bunching margin $6^{7/4}<25$).
+The hard aperture has weighted Jackson $L^1$
+error $O(N^{-5/4})$; the $3/4$-H\"older amplitude
+is approximated at degree $N^{29/20}$, and the
+$C^{1,3/4}$ action is smoothed at degree $N^{13/10}$
+before exponentiating and truncating its bounded
+analytic continuation at degree $N^{27/20}$.
+The product mark approximates to $o(N^{-1})$
+in the actual positive inverse-stability weighted
+norm and costs $\exp(O(N^{19/20}))$ in the
+damped packet transfer, beaten by its geometric
+decay. For the exact W6 coefficient the first
+centered scalar angle is retained as a second
+marked insertion; its quadratic remainder is
+$O(1/N)$ by the actual periodic Gibbs variance
+$O(d)$. For the corrected coefficient the exact
+doubled source phase is retained separately.
+Consequently the selected normalized trace
+$q_m^{\rm sel}$ is $O(1/N)$ at all canonical odd
+clocks (zero at even clocks), with weighted energy
+$O(N^{-1})$. The actual positive canonical cap
+$V_N=O(N/\log N)$ and Cauchy give
+\[
+ \left|V_N-\sum_m w(m/N)|q_m-q_m^{\rm sel}|^2\right|
+       =O((\log N)^{-1/2}).
+\]
+Thus one actual primitive shore, including every
+cross pair with the complement, is removed at
+vanishing cost. This conclusion is separate
+in the exact physical and corrected expansions.
+It does not evaluate the complementary primitive
+trace energy.
+\BgsSource{mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md}{Proof and scope}.
+
+\paragraph{Growing sparse same-sign winding families
+(\mbox{BGS-TRACE-1140}).}
+Write the exact map as $F=L+\mathcal G$.
+A modular winding direction determines a bounded
+cyclic integer digit word $n_j$ with $r$ nonzero
+dates. For independent base variables $Z_j$ solve
+\[
+ D_{j+1}-LD_j=n_j+\mathcal G(Z_j+D_j)-\mathcal G(Z_j).
+\]
+The hyperbolic periodic Green contraction gives
+a holomorphic solution on a fixed strip and a
+uniform exponentially localized seam envelope.
+On the actual source orbit, expansivity identifies
+the resulting partner exactly with the corresponding
+structural winding direction. Comparison of
+the straight-chord connection holonomies gives
+integer seam characters and a periodic analytic
+residual phase. The exact corrected fibre solve
+similarly localizes the paired stability and
+feedback ratios. The same-sign product retains
+the original doubled source action, while the
+inverse-stability source mass is positive.
+
+Freeze only the residual mark's inactive dates,
+not its source action or its physical orbit.
+At distance $A\log N$ from the seams, retain its
+exact inactive exponential factor in the
+submultiplicative Fourier algebra whose weight
+includes the constant per nonzero marked date.
+Its norm is $1+o(1)$ by the weighted Green and fibre
+first-difference bounds. The active thin-strip
+Fourier and linear seam cost is
+$\exp(O(r\sqrt N+r\log^2N))$, while the library
+of offsets has size $\exp(O(r\log N))$. For a
+sufficiently small fixed multiple $r\le c_*\sqrt N$,
+the actual level-$2N$ pressure-zero power bound
+therefore gives complete exponential cancellation
+over these directions. Primitive and repeated
+root exclusions and Boolean duplicate witnesses
+cost only exponentially small absolute mass by
+the modular coset estimates. The same theorem
+allows the actual physical difference mask
+\[
+ \exp\left[-\sum_j\gamma_j\big\{
+ \sin^2\pi(D_{j,q}-c_{j,q})+
+ \sin^2\pi(D_{j,p}-c_{j,p})\big\}\right],
+ \qquad 0\le\gamma_j\le CN,
+\]
+at arbitrary specified dates and real centers,
+with the selection transported with any reroot
+witness. This mask can attain one and has
+microscopic width down to $N^{-1/2}$; the thin-strip
+cost is $e^{O(r)}$ and the inactive change is
+localized. No uniform bound below one is assumed.
+The conclusion concerns exact corrected same-sign
+sparse winding sectors only. The opposite-sign
+charge cancels, and the dense unmarked canonical
+statistic remains open.
+\BgsSource{mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md}{Proof and scope}.
+
+\paragraph{A growing primitive insertion library
+(\mbox{BGS-TRACE-1141}).}
+Replace the one-step auxiliary fixed-point loop by
+every eligible rooted short primitive loop $\eta$ of
+odd length $r_0\le r\le R_N=\lfloor\log\log N/10\rfloor$,
+and use odd target clock $m=2d+r$.
+Choose the same small fixed last-exit cone aperture
+at its root $z$. The exact cyclic inverse shadows
+two copies of the good primitive source and then
+the entire true loop. A forbidden long source
+self-track excludes any proper divisor of the
+target clock. Comparison of two descriptions first
+bounds their root shift by the source no-self-track
+length plus $O(r)$, then the initial unstable cone
+forces it to be bounded independently of $r$.
+Expansivity on both copied source and overlapping
+short-loop segments recovers the shifted source
+and shifted loop; the last-exit aperture excludes
+nonzero shift. Different $r$ give disjoint target
+families, by comparing the other self-track with
+nonzero source offsets $d'$ or $d'-r$.
+All multiplicities are thus exact.
+
+Writing $\Lambda_\eta$ for the genuine loop multiplier,
+the isolated splice starts at normalized coordinates
+$(u/\Lambda_\eta,s)$ and ends at $(u,s/\Lambda_\eta)$.
+Chart locality is uniform along the loop because
+each partial unstable and stable scaling stays
+bounded. The exact action is twice the long source
+action plus the loop action and the local rectangle
+with $u$-limits $u/\Lambda_\eta,u$. The exact local
+stability quotient is $q_z(u,s)/q_z(u/\Lambda_\eta,s)$.
+Uniform regularity makes the same doubled-action
+marker estimate applicable with scalar bound
+$O(A_\eta^{\rm wt}/N)$, where
+$A_\eta^{\rm wt}=\Lambda_\eta^{-1/2}$.
+The corrected feedback and the exact physical
+first-jet argument are retained separately.
+Sum over the full rooted library with total weight $W_R$.
+The primitive root count and $5^r\le\Lambda_\eta\le6^r$
+give
+\[
+ c(\lambda/\sqrt6)^{R_N-2}\le W_R
+ \le C(\lambda/\sqrt5)^{R_N}\le C3^{R_N},
+ \qquad W_R/\sqrt{\log N}\longrightarrow0.
+\]
+At each canonical clock, the selected normalized
+trace is $O(W_R/N)$, so deleting this growing
+shore including every interaction with the
+unselected trace changes the full $V_N$ by
+$O(W_R/\sqrt{\log N}+W_R^2/N)=o(1)$.
+On the same within-shore pair set the unsigned
+subtotal is of order $N W_R^2$.
+Both representations satisfy this conclusion
+separately. The complementary primitive pairs
+remain open.
+
+For the corrected expansion the library can in fact
+extend to $R_N=\lfloor\log N/16\rfloor$.
+The N-independent contracting fibre section has
+uniform $C^{3/4}$ regularity since $.2\,6^{3/4}<1$,
+and evaluates the exact cyclic scalar $B$.
+The isolated insertion defect is an exact sum of
+two exponentially decaying source tails and the
+loop differences, of uniform $C^{1/4}$ norm by
+interpolation and the two-ended chart scalings.
+Retain its exponential divided by $N$ as a
+localized analytic mark, instead of paying a
+discarded $O(N^{-1})$ error. Its Jackson
+approximation error is $O(N^{-5/4})$, leaving the
+amplitude error $O(N^{-87/80})$ as the bottleneck.
+The corrected signed scalar per rooted auxiliary
+loop is now $O(A_\eta^{\rm wt}N^{-87/80})$.
+Here $W_R\le C N^{(\log3)/16}$ grows polynomially
+and $(\log3)/16<7/80$.
+The full corrected cross error is
+$O(W_R N^{-7/80}/\sqrt{\log N}+W_R^2N^{-1-7/40})=o(1)$.
+The original physical $V_N$ therefore equals
+the corrected energy with the entire logarithmic
+library removed up to $o(1)$ by the complete
+corrected-trace comparison. This last assertion
+does not identify the individual literal W6
+coefficients of the larger library.
+
+\BgsSource{mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md}{Proof and scope}.
+
+\paragraph{Opposite-sign masked one-impulse cancellation
+(\mbox{BGS-TRACE-1142}).}
+For the actual corrected one-impulse primitive pairs,
+allow a fixed smooth source-dependent geometric mark
+of finitely many aligned dates. Unlike same-sign
+products, the nonzero global doubled action no longer
+survives. Instead use the local product-leaf chart
+of the W6 forward convention $G=F^{-1}$, with positive
+and negative slope graph families $U(Q,v)$ and $S(Q,u)$.
+The exact intersection family
+$U(Q_t,v)-S(Q_t,u)=t$, $0\le t\le1$,
+defines source and partner $X_t$ and leading seam phase
+$\mathfrak B(u,v)=\int_0^1 Q_t(u,v)\,dt$ up to a constant.
+Both phase first derivatives stay away from zero
+with opposite signs. The variational leaf equation
+and the actual $C^{1,.9}$ slope construction give
+$\partial_u\partial_v Q_t\in C^{.9}$ without requiring
+pure second transverse derivatives. The half-density
+area becomes $\sqrt{J_0J_1}\,du\,dv$, where
+$J_t=|U_vS_u/(U_Q-S_Q)|$. Its factors and both
+phase derivatives obey the mixed difference bound
+$|\Delta_u^h\Delta_v^k f|\le C|h|^{.9}|k|^{.9}$;
+the compactly supported chart partition and fixed
+smooth mark preserve this class. With $h=k=c/N$,
+both finite phase-difference divisors stay bounded
+away from zero and their reciprocals retain the
+same mixed bounds. Transferring one exact difference
+in each direction therefore gives $O(N^{-1.8})$
+for the leading oscillatory integral. The localized
+feedback term is kept to first order in $1/N$ and
+has an additional Hölder Fourier gain. Weighted
+periodic equidistribution transfers the integral
+to actual roots with exponential error. After
+primitive and duplicate coset removal, the $m^2$
+reroot factors, $O(N)$ band clocks and normalization
+$N^{-2}$ thus give the stated selected opposite-sign
+contribution $O(N^{-\eta})$. The hard sharp-code
+selector does not belong to this mixed class;
+critical cut-intersection cells and the dense
+winding complement remain open. No termwise
+transfer to the older exact W6 coefficients or
+the full canonical limit is asserted.
+\BgsSource{mathematics/fixed-map/opposite_sign_actual_smooth_homoclinic_mixed_differences.md}{Proof and scope}.
+
+\paragraph{Geometric recentering obstruction
+(\mbox{BGS-TRACE-1143}).}
+For the structural conjugacy $FH=HL$ and every nonzero
+$a\in\operatorname{Fix}L^m$, put $\Phi_a=HT_aH^{-1}$.
+The pulled-back physical area $\nu$ has nonzero
+first basis Fourier coefficients at the literal pin.
+Translation by $a$ changes at least one, so
+$(\Phi_a)_*\mu$ and $\mu$ are distinct ergodic
+invariant measures for $F^m$. They are mutually
+singular, ruling out a bi-Lipschitz exact partner
+identification on a positive-area patch.
+More quantitatively, nonzero centered winding
+digits select at least $cr(a)$ separated macroscopic
+dates, where $r(a)$ is their number. A fixed
+basis Fourier observable with a date-dependent
+coefficient separates the two stationary laws
+by order $r(a)$. The actual Gibbs exponential
+concentration makes its two wrong typical sets
+exponentially small. Uniform tracking at a fixed
+physical resolution forces any tracker into one
+of these sets. Thus a finite or countable family
+of measurable branch trackers with respective
+pushforward density ceilings $M_i$ can cover
+tracked source area at most
+$Ce^{-cr(a)}(1+\sum_iM_i)$.
+For dense no-long-blank directions
+$r(a)\gtrsim N/\log N$, polynomially many uniformly
+nonsingular canonical charts cannot track a fixed
+positive source fraction. This does not obstruct
+formal Fourier norms or independent-date analytic
+chord extensions and gives no dense signed estimate.
+\BgsSource{mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md}{Proof and scope}.
+
+\paragraph{Secular stability in a logarithmic collar
+(\mbox{BGS-TRACE-1144}).}
+For the literal unitary determinant $D_U(z)$ let
+$H=c\log N$ and write $A_N$ for its degree-$(N-1)/2$
+truncation. Positive Jackson smoothing and the
+short trace prefix recover the earlier bound
+$\sup_{|z|\le1}\log|D_U(z)|=O(N/H)$; the log
+singularity has a one-sided pointwise smoothing
+error $O((1+H d(\theta,0))^{-2})$.
+At $r_A=e^{-A/H}$ with fixed large $A$,
+the actual arc cap bounds the second angular
+derivative of $\log|D_U|$ by $CNH/A$, so two-sided
+smoothing yields $|\log|D_U||\le CN/(AH)+o(N/H)$.
+The half-polynomial omitted coefficient tail is
+then exponentially small relative to $D_U$
+on that radius for sufficiently large $A$.
+Rouch\'e gives a zero-free disk for $A_N$ and
+uniform exponentially small relative difference
+in the logarithmic collar, not the microscopic
+radius $e^{-a/N}$.
+
+Separately, at fixed $a>0$, the actual arc cap
+and normal unitary resolvent give nuclear norm
+$\|(I-zU_N)^{-1}\|_1\le CN(N/(aH)+\log(2H))$
+for $|z|\le e^{-a/N}$. Since the corrected outer
+matrix satisfies $\|B_N-U_N\|=O(N^{-2})$, the trace
+log of the relative determinant then gives
+$D_B(z)/D_U(z)=1+O_a(1/H)$ uniformly on this disk.
+Parseval on that radius transfers the complete
+secular coefficient vector at relative
+$\ell^2$ error $O_a(1/H)$, and exact unitary
+self-inversive symmetry gives the corresponding
+approximate symmetry of the corrected polynomial.
+The zero-free normalized outer polynomial is
+meant, not an arbitrary analytic factor.
+Neither relative coefficient stability nor the
+logarithmic collar controls the microscopic
+inverse-half-polynomial Gram. The balanced
+Heisenberg residual remains open.
+\BgsSource{mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md}{Proof and scope}.
+
+\paragraph{A dense opposite-sign macro-deck subcut
+(\mbox{BGS-TRACE-1145}).}
+Retain the exact full rooted Bloch opposite-sign
+winding representation, including its endpoint phase.
+For centered winding orbit points $a_j$ take integer
+$d_j=\operatorname{round}(NJa_j)$ and set
+$c_j=NJ(a_j-L^j a_0)-d_j$.
+Then $c_m-c_0=-N\kappa$, the affine labels
+$\ell_j=w_j+c_j$ close, and
+\[
+ \ell_{j+1}=A\ell_j+u_j+b_j,\qquad
+ b_j=E_{j+1}-AE_j,\quad E_j=NJa_j-d_j,\quad |b_j|_*<4 .
+\]
+This construction does not require a long zero run;
+it also does not remove the kick deck. At macro dates
+$\|a_{j+1}\|_\infty\ge1/8$, both physical Weyl labels
+associated to recentered endpoints in the low
+projection $P$ of radius $N^\alpha$ are macroscopic.
+Thus the actual full-deck Weyl matrix estimate,
+which depends on both labels and not just their
+difference, bounds the compressed step
+$L_j=PT_jP$ by $C_\tau N^{-\gamma}$,
+$\gamma=1/21-2\alpha>0$.
+Split only those macro steps into $L_j$ and
+$R_j=T_j-L_j$. Each term with at least a fixed
+positive fraction of $L_j$ visits has a finite-rank
+factor and an actual endpoint trace. Its norm
+suppression from the small factors beats the count
+of all dense direction words, since their number
+at digit count $r$ is at most $\binom mr80^r$,
+$q\ge r/2$, and the dense condition gives
+$r\gtrsim m/\log N$. The total selected signed
+contribution is $O(e^{-cN})$. The cutoff comparison
+for these trace-class selected monomials uses an
+untouched low factor; the full dense cutoff error
+is controlled separately by the Fourier Wiener
+norm of its exact no-long-blank mask. This gives
+a new actual reduction of the full rooted
+opposite-sign dense complement. It does not cover
+arbitrary primitive/source selection or the
+remaining trajectories with mostly escaping
+macro-deck endpoints. The full form factor
+remains open.
+
+The same bound improves the visit threshold to a
+vanishing fraction. The bare periodic stable/unstable
+Green recurrence for the centered winding lift gives
+$\sum_j\|a_j\|_\infty<8r(a)$, hence $q(a)<64r(a)$
+for macro dates. Keeping every term with at least
+$K r(a)\log\log(2N)/\log(2N)$ low--low visits,
+with sufficiently large fixed $K$, now gives
+aggregate signed bound
+\[
+ O(\exp[-cN\log\log(2N)/\log(2N)]).
+\]
+Indeed,
+the factor $2^q$ is only exponential in $r$,
+and the small visit matrix norms overcome the
+full direction entropy. The same finite-rank
+cutoff comparison applies. The unresolved dense
+paths consequently have $o(q(a))$ such visits,
+not merely less than a fixed positive fraction.
+
+\BgsSource{mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md}{Proof and scope}.

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1190 registered claims: 1098 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1209 registered claims: 1117 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1080 claims)
+### TRACE family (1099 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2316,5 +2316,24 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1124` | **PROVED** | Hard Schur correction distinguishes assignments of identical CUE eigenvalues and Fourier color weights |
 | `BGS-TRACE-1125` | **PROVED** | Native microscopic compressed resolvent has a positive stationary real-part floor |
 | `BGS-TRACE-1126` | **PROVED** | Native Schur kinetic stability through the logarithmic soft regime and hard angular averages |
+| `BGS-TRACE-1127` | **PROVED** | Fixed relative color matching has a complete alternating invariant expansion with a sharp logarithmic obstruction |
+| `BGS-TRACE-1128` | **PROVED** | Corrected native analytic orbit determinant transfers the complete microscopic zero and count laws |
+| `BGS-TRACE-1129` | **PROVED** | Complete native distinct-orbit cancellation for vanishing endpoints and super-Heisenberg clock bands |
+| `BGS-TRACE-1130` | **PROVED** | Sharp nonnormal zero matching transfers native pair statistics and finite corrected orbit count polynomials in L2 |
+| `BGS-TRACE-1131` | **PROVED** | Literal level-33 long empty windows and strengthened positive radial spectral separation |
+| `BGS-TRACE-1132` | **PROVED** | Damped native pressure-zero action harmonics suppress all corrected repetitions and preserve primitive determinant zeros |
+| `BGS-TRACE-1133` | **PROVED** | Actual inverse-stability weighted orbit action equidistribution with a linear-density analytic observation word |
+| `BGS-TRACE-1134` | **PROVED** | Corrected native geometric orbit collision hierarchy and evaluated renormalized all-distinct factorial product |
+| `BGS-TRACE-1135` | **PROVED** | Quantitative actual odd-level corrected trace damping up to the half-density unitary threshold |
+| `BGS-TRACE-1136` | **PROVED** | Native same-sign sharp one-impulse primitive pair sector dephases in the canonical band |
+| `BGS-TRACE-1137` | **PROVED** | Actual distinct primitive double-tour insertion sector has positive unsigned canonical mass and vanishing signed mass |
+| `BGS-TRACE-1138` | **PROVED** | Sharp universal Abel floor, exact Blaschke deficit, quantitative clock rigidity and canonical transfer |
+| `BGS-TRACE-1139` | **PROVED** | Fixed-aperture primitive insertion shore with linearly large unsigned mass can be removed from full native canonical statistic |
+| `BGS-TRACE-1140` | **PROVED** | Actual corrected same-sign sparse winding families dephase exponentially with growing digits and physical Gaussian masks |
+| `BGS-TRACE-1141` | **PROVED** | Growing loglog native and logarithmic corrected primitive insertion libraries can be removed with all full-band interactions |
+| `BGS-TRACE-1142` | **PROVED** | Actual opposite-sign one-impulse primitive pairs with fixed smooth geometry dephase by mixed leaf differences |
+| `BGS-TRACE-1143` | **PROVED** | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering |
+| `BGS-TRACE-1144` | **PROVED** | Relative native corrected secular stability and zero-free logarithmic collar for the half determinant |
+| `BGS-TRACE-1145` | **PROVED** | Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

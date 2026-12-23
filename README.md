@@ -43,8 +43,8 @@ The selected linear contribution has limit $4$; the remaining signed subtotal wo
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1190 registered claims; latest TRACE: BGS-TRACE-1126.**
-Proved at stated scope: 1098; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1209 registered claims; latest TRACE: BGS-TRACE-1145.**
+Proved at stated scope: 1117; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,22 +54,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-1126](mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md) | Native Schur kinetic stability through the logarithmic soft regime and hard angular averages | proved |
-| [BGS-TRACE-1125](mathematics/fixed-map/native_schur_positive_stationary_mass.md) | Native microscopic compressed resolvent has a positive stationary real-part floor | proved |
-| [BGS-TRACE-1124](mathematics/fixed-map/cue_fourier_hard_schur_reference.md) | Hard Schur correction distinguishes assignments of identical CUE eigenvalues and Fourier color weights | proved |
-| [BGS-TRACE-1123](mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | Hard signed color-hit resummation and stronger full soft attenuation by Schur logarithm | proved |
-| [BGS-TRACE-1122](mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md) | Suppression of coherent color-marked diagrams and monitored canonical sums | proved |
-| [BGS-TRACE-1121](mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md) | Uniform maximal-isotropic block flatness through logarithmic clocks | proved |
-| [BGS-TRACE-1120](mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md) | Native one-step color block flatness at the four-ninths depth threshold | proved |
-| [BGS-TRACE-1119](mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | Absolute same-color microscopic Poisson square suppression by positive logarithmic clock averages | proved |
-| [BGS-TRACE-1118](mathematics/fixed-map/native_maximal_comb_flatness_individual_entropy.md) | Maximal-isotropic native color block flatness and all-state entropy | proved |
-| [BGS-TRACE-1117](mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md) | Cross-hopping logarithmic joint spectral matrix-element laws and two-clock marked frames | proved |
-| [BGS-TRACE-1116](mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md) | Relative analytic leaf-contact mixing at polynomial resolution for an open kicked-cat class | proved |
-| [BGS-TRACE-1115](mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | Exact full coordinate cyclicity at two adjacent native sites for arbitrary integer clocks | proved |
-| [BGS-TRACE-1114](mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md) | Logarithmic-clock native Weyl-color mixing from analytic leaf contact | proved |
-| [BGS-TRACE-1113](mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md) | Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class | proved |
-| [BGS-TRACE-1112](mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | Native energy transfer in arbitrary long windows and local phase-plate volume contraction | proved |
-| [BGS-TRACE-1111](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems | proved |
+| [BGS-TRACE-1145](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) | Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits | proved |
+| [BGS-TRACE-1144](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | Relative native corrected secular stability and zero-free logarithmic collar for the half determinant | proved |
+| [BGS-TRACE-1143](mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md) | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering | proved |
+| [BGS-TRACE-1142](mathematics/fixed-map/opposite_sign_actual_smooth_homoclinic_mixed_differences.md) | Actual opposite-sign one-impulse primitive pairs with fixed smooth geometry dephase by mixed leaf differences | proved |
+| [BGS-TRACE-1141](mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) | Growing loglog native and logarithmic corrected primitive insertion libraries can be removed with all full-band interactions | proved |
+| [BGS-TRACE-1140](mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | Actual corrected same-sign sparse winding families dephase exponentially with growing digits and physical Gaussian masks | proved |
+| [BGS-TRACE-1139](mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md) | Fixed-aperture primitive insertion shore with linearly large unsigned mass can be removed from full native canonical statistic | proved |
+| [BGS-TRACE-1138](mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) | Sharp universal Abel floor, exact Blaschke deficit, quantitative clock rigidity and canonical transfer | proved |
+| [BGS-TRACE-1137](mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | Actual distinct primitive double-tour insertion sector has positive unsigned canonical mass and vanishing signed mass | proved |
+| [BGS-TRACE-1136](mathematics/fixed-map/same_sign_sharp_homoclinic_primitive_phase.md) | Native same-sign sharp one-impulse primitive pair sector dephases in the canonical band | proved |
+| [BGS-TRACE-1135](mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | Quantitative actual odd-level corrected trace damping up to the half-density unitary threshold | proved |
+| [BGS-TRACE-1134](mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md) | Corrected native geometric orbit collision hierarchy and evaluated renormalized all-distinct factorial product | proved |
+| [BGS-TRACE-1133](mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | Actual inverse-stability weighted orbit action equidistribution with a linear-density analytic observation word | proved |
+| [BGS-TRACE-1132](mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md) | Damped native pressure-zero action harmonics suppress all corrected repetitions and preserve primitive determinant zeros | proved |
+| [BGS-TRACE-1131](mathematics/fixed-map/actual_n33_long_void_and_strong_green.md) | Literal level-33 long empty windows and strengthened positive radial spectral separation | proved |
+| [BGS-TRACE-1130](mathematics/fixed-map/corrected_orbit_sharp_pair_and_jackson_L2.md) | Sharp nonnormal zero matching transfers native pair statistics and finite corrected orbit count polynomials in L2 | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
