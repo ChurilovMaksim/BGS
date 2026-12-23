@@ -8995,3 +8995,115 @@ two adjacent good barriers. The inequalities include
 coherent aperture averages. These are finite actual
 open-map certificates, not a closed asymptotic theorem.
 \BgsSource{mathematics/fixed-map/actual_aperture_average_frobenius_finite_survival.md}{Proof and scope}.
+
+\paragraph{Arithmetic orbit separation (\mbox{BGS-TRACE-1079}).}
+The actual translated-kick overlaps admit an arithmetic orbit
+estimate uniform over the conductor of the displacement. The split
+Cartan character sum and a grid-distance floor give mean overlap
+\(O_\tau(N^{-1/21})\); a fixed-test Bessel argument then controls the
+signed trace with one translated kick averaged over its orbit.
+The trace without the marked factor is not estimated.
+\BgsSource{mathematics/fixed-map/native_literal_pell_translated_kick_mismatch.md}{Proof and scope}.
+
+\paragraph{Complete soft-defect dephasing (\mbox{BGS-TRACE-1080}).}
+Independent random translation defects admit a complete-product
+estimate, without an orbit-pair expansion. Relative kicks have
+uniform small-arc spectral anti-concentration, at the appropriate
+quantum displacement scale. In the doubled space the soft factors
+obey Schatten moment bounds; H\"older's inequality with exponents
+proportional to the inverse individual budgets yields
+\(\mathbb E|\operatorname{tr}_N U_{\rm mask}|^2=o(1)\)
+when the cumulative quadratic budget diverges.
+This includes arbitrarily sparse marks and small continuous shifts,
+but its diverging-budget regime does not include the literal word.
+\BgsSource{mathematics/fixed-map/sparse_soft_pell_defect_mean_square.md}{Proof and scope}.
+
+\paragraph{Fixed-count dephasing (\mbox{BGS-TRACE-1081}).}
+The independence assumption may be traded for an exact count of
+translated dates. Condition on the numbers of marks in disjoint
+adjacent pairs. The singly occupied pairs have independent fair
+orientations, and their number diverges in probability whenever
+\(\min(L,m-L)\to\infty\), by the hypergeometric second moment.
+The complete modified trace is therefore suppressed on the
+uniform Hamming sphere, with neither endpoint included.
+\BgsSource{mathematics/fixed-map/uniform_hamming_sphere_native_defect_dephasing.md}{Proof and scope}.
+
+\paragraph{The literal endpoint (\mbox{BGS-TRACE-1082}).}
+The soft suppression has a precise inverse limitation. A
+nonvanishing literal atom survives in the bounded expected-count
+regime, where the Schatten mechanism cannot force decay.
+In the divergent regime terminal-blind recovery with bounded
+\(L^2\) weights is impossible. A nonnative conjugacy construction
+retains a scalar Pell return while satisfying the soft mechanism.
+The original return still needs a direct coherent estimate.
+\BgsSource{mathematics/fixed-map/sparse_soft_literal_endpoint_limits.md}{Proof and scope}.
+
+\paragraph{The one-defect commutant profile (\mbox{BGS-TRACE-1083}).}
+For the literal one-defect profile write \(B_z=K_zK^*\).
+The relative classical map cannot commute with any nonzero
+power of the hyperbolic map: in the linear conjugacy the
+isotopic-to-identity centralizer would be a translation,
+contradicting its fixed point and nonidentity.
+Finite-time localization and the centered quantum-radius symbol
+then give, uniformly in signed clocks,
+\[
+ \operatorname{tr}_N(B_zU^m)
+ =\operatorname{tr}_N(B_z)\operatorname{tr}_NU^m+o(1).
+\]
+The centered relative operator vanishes after projection onto
+the entire Floquet commutant. The one-cell scalar multiplier is
+nonzero, so its recovery formula does not itself settle the
+unmodified coherent endpoint.
+\BgsSource{mathematics/fixed-map/literal_one_defect_profile_and_commutant_dephasing.md}{Proof and scope}.
+
+\paragraph{Gauge Ward identity and pulse response (\mbox{BGS-TRACE-1084}).}
+The raw mixed pulse Hessian at every signed clock satisfies
+\[
+ {\cal H}_m(B-UBU^*,E)
+  =\frac m2\operatorname{tr}_N([B+UBU^*,E]U^m).
+\]
+The literal smooth Weyl bracket is centered, so the raw gauge
+response is small on the Heisenberg band. For the physical
+pulse \(U_s=e^{isA/N}U\), centered classical cumulants and a
+quantum logarithmic block decomposition bound every fixed-order
+normalized Schatten derivative of \(U_s^m\) by
+\(O((\log N)^{-r/2})\). These estimates also control the
+differentiated one-defect orbit mean, but provide no reverse
+inequality for the literal return.
+\BgsSource{mathematics/fixed-map/native_ward_and_high_order_pell_response.md}{Proof and scope}.
+
+\paragraph{Adaptive angular mask escape (\mbox{BGS-TRACE-1085}).}
+At every angle the actual bulk resolvent escapes even adaptive
+output masks of size \(D\sqrt N\) per column. The uniform native
+quasimode anti-sparsity estimate transfers through the exact
+Schur and logarithmic block-Krylov opening after a masked
+square-root comparison. For power-subcritical sets the all-start
+short Gram and Abel orthogonality give integrated masked mass
+\(O(1/\log N)\). This excludes sparse spatial concentration,
+not a large unmasked angular bulk or its square tail.
+\BgsSource{mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md}{Proof and scope}.
+
+\paragraph{A nonnative zero-mode obstruction (\mbox{BGS-TRACE-1086}).}
+The scalar coherent mode is not determined by the short Weyl
+gap and the sharp kick-purity exponents, even when both sets
+of estimates are imposed together. Two nonnative unitary
+families on the same dimension tower use a small monomial plant
+and Haar-conjugated polygon spectra. They obey the stated
+native-type orders, yet their good-clock canonical energies
+converge to \(0\) and \(9\). The example isolates the need for
+information about actual long coherent phases; it is not a
+counterexample to the physical map.
+\BgsSource{mathematics/fixed-map/far_restoring_zero_mode_planted_weyl_obstruction.md}{Proof and scope}.
+
+\paragraph{Matched defect recovery (\mbox{BGS-TRACE-1087}).}
+A full-grid average with the same translated defect in both
+factors gives an operator-norm compression of the entire
+Floquet commutant, with a logarithmic error. In particular
+\(\operatorname{Av}_z\operatorname{tr}_N(B_zU^hB_z^*U^{-h})
+=|q_h|^2+o(1)\) uniformly over all signed clocks.
+Writing \(L_z=A_zB_z-B_zA\), the actual differentiated mark,
+its squared commutator average is \(4c_0(1-|q_h|^2)+o(1)\).
+The dressed two-hop observable has a scalar reduction.
+The remaining undressed term is an exact same-displacement
+connected covariance, rather than a product of two means.
+\BgsSource{mathematics/fixed-map/native_matched_defect_deck_commutant.md}{Proof and scope}.

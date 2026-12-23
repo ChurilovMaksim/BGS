@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1142 registered claims: 1050 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1151 registered claims: 1059 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1032 claims)
+### TRACE family (1041 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2268,5 +2268,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1076` | **PROVED** | Quantitative mixed Weyl decorrelation and adaptive growing-conductor row budget |
 | `BGS-TRACE-1077` | **PROVED** | Exact same-loop affine Weyl twirl and adaptive free-split decay |
 | `BGS-TRACE-1078` | **PROVED** | Finite actual arbitrary-aperture early survival and shallow tooth localization |
+| `BGS-TRACE-1079` | **PROVED** | Arithmetic separation of literal translated kicks on every nonzero Pell orbit |
+| `BGS-TRACE-1080` | **PROVED** | Sparse translated defects suppress the complete modified physical trace |
+| `BGS-TRACE-1081` | **PROVED** | Native dephasing at an exactly prescribed number of marked dates |
+| `BGS-TRACE-1082` | **PROVED** | Literal endpoint and stability limits of sparse-defect averaging |
+| `BGS-TRACE-1083` | **PROVED** | Deterministic one-defect profile and the full Floquet commutant |
+| `BGS-TRACE-1084` | **PROVED** | Exact gauge Ward identity and all fixed-order native Hamiltonian response |
+| `BGS-TRACE-1085` | **PROVED** | Angular bulk escape from adaptive critical and subcritical position masks |
+| `BGS-TRACE-1086` | **PROVED** | Nonnative zero-mode obstruction with sharp Weyl purity orders |
+| `BGS-TRACE-1087` | **PROVED** | Matched translated-defect deck and quantitative marked commutant compression |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
