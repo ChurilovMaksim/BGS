@@ -2,6 +2,20 @@
 
 See the [coupling-scope guide](fixed-map/coupling_scope_audit.md) for parameter conventions and separate proposed extensions. The [weak-law and pair-criterion map](fixed-map/weak_law_pair_acceptance.md) separates the hypotheses used to transfer second moments. The original fixed-map problem is unchanged.
 
+<a id="canonical-two-point-test"></a>
+
+## The canonical two-point test
+
+For the literal zero-boundary map at fixed coupling on the tower $N=41^n$,
+the immediate target is the complete squared-tent statistic $V_N$.
+The CUE benchmark is $8/3$. The selected subtotal $4$ is not the whole
+statistic: a CUE limit requires the remaining signed subtotal to tend to
+$-4/3$. This is not the historical smooth $b_*$ test. A persistent deficit
+can refute weak Sine₂ under the hypotheses of the
+[weak-law and pair-criterion map](fixed-map/weak_law_pair_acceptance.md);
+a positive excess alone does not establish the opposite implication.
+The two-point test is not the full factorial hierarchy.
+
 ## 20 December: the strict far position sector
 
 [BGS-TRACE-983](fixed-map/native_position_direct_majority_union.md) verifies a direct-only slice of TRACE-356 without its unreviewed full contact inputs. On fixed Heisenberg bands the exact once-counted union with at least `ceil(201m/400)` canonical position matches in some direct cyclic alignment contributes the cyclic ramp up to exponentially small error, hence has weighted limit 4. The strictly farther direct sector has the entire remaining signed correction; it must tend to -4/3 if the full band tends to the CUE value 8/3. Its sign and limit, reverse alignments and the exact half-width boundary remain open.

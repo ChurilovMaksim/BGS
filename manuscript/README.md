@@ -1,11 +1,14 @@
 # BGS consolidated research manuscript
 
+- [Standalone monograph (PDF)](monograph/BGS_standalone_edition.pdf) and [source archive](monograph/BGS_standalone_edition_source.tar.xz).
+- [Consolidated PDF snapshot](BGS_unified.pdf) and [living TeX source](BGS_unified.tex). The snapshot below is dated; it need not contain the latest entries in [STATUS](../STATUS.md).
+
 ## 20 December 2026: native return statistics and finite spectral masks
 
 TRACE-977–978 record the sharp ordered arrival Gram, an Abel bound for
 its compressed return energy, and signed tests of two finite eigenpair
 masks at the previously certified dimension. They do not determine the
-canonical signed limit. The [current edition](BGS_unified.pdf) has
+canonical signed limit. The [PDF snapshot](BGS_unified.pdf) has
 **685 A4 pages** and SHA-256
 `0c8165e00f989a337756b259ebba66ea97a6b0632905e4ec443691a9fbc2ef0a`.
 See [the exact finite replay and build receipt](../evidence/research/native_return_stats/README.md).
