@@ -7955,3 +7955,17 @@ selected subtotal exceeds \(0.61,0.61,0.03\), respectively.
 This is a separate pointwise estimate, not monotonicity in the cutoff;
 the tiny radius \(0.1/N\) is a count statement only.
 \BgsSource{mathematics/fixed-map/native_finite_microscopic_positive_A2000_appendix.md}{Shorter-cutoff technical appendix}.
+
+\paragraph{Signed truncation for all circular starts (\mbox{BGS-TRACE-1018}).}
+For any fixed \(0<\alpha<1\), a contractive word expansion with
+polynomial alphabet and a power bound on the largest squared coefficient
+admits a signed sieve for length-\(\lceil\alpha m\rceil\) matches with
+unequal predecessors, simultaneously over both circular starts. For a
+prescribed inverse-power error it suffices to retain at most
+\(\lfloor1/\alpha\rfloor\) marks with bounded pairwise overlap. Outside
+the selected position support, free factors are first summed into the
+original propagator; a separate localized equality graph controls the
+discarded signed term. For the literal map at \(\alpha=0.07\) this gives
+order at most \(14\). The statement assigns no value to the exact
+rotation sector, the surviving coefficients, or the full limit.
+\BgsSource{mathematics/fixed-map/native_all_start_position_mobius_sieve.md}{Proof and precise scope}.
