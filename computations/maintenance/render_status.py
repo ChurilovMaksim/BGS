@@ -8,7 +8,8 @@ closing family tables between the GENERATED markers are rendered here,
 from record/claims.json, and the hand-written prose is carried through
 byte-for-byte.
 
-Both surfaces are navigation, not status authorities: registered status
+The two root README front-page snapshots are also rendered from the registry.
+These surfaces are navigation, not status authorities: registered status
 is controlled by record/claims.json (see SOURCE_OF_TRUTH.md), and the
 dated narrative of status changes lives in record/claim_ledger.md.
 """
@@ -16,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import html
 from collections import Counter
 from pathlib import Path
 
@@ -200,11 +202,71 @@ def render_results() -> str:
         prose = current
     return prose.rstrip("\n") + "\n\n" + render_results_block(registry_rows())
 
+README_BEGIN = "<!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->"
+README_END = "<!-- END GENERATED: front page registry snapshot (render_status.py) -->"
+
+def render_readme(path: Path, russian: bool) -> str:
+    """Replace only the explicitly marked registry snapshot; never edit exposition."""
+    current = path.read_text(encoding="utf-8")
+    if current.count(README_BEGIN) != 1 or current.count(README_END) != 1:
+        raise SystemExit(f"{path.name}: missing or duplicated front page markers")
+    left = current.index(README_BEGIN)
+    right = current.index(README_END)
+    if right <= left:
+        raise SystemExit(f"{path.name}: malformed front page markers")
+    rows = registry_rows()
+    state = Counter(row["state"] for row in rows)
+    by_id = {row["id"]: row for row in rows}
+    trace = [row for row in rows if area_of(row["id"]) == "TRACE"]
+    recent = trace[-16:][::-1]
+    if russian:
+        lines = [
+            README_BEGIN, "",
+            f"**{len(rows)} зарегистрированных утверждений; последний TRACE: {trace[-1]['id']}.**",
+            f"Доказано в заявленном объёме: {state['proved']}; на проверке: {state['verification-pending']}; условных: {state['conditional']}; открытых: {state['open']}; опровергнутых: {state['refuted']}.",
+            "",
+            f"Центральные задачи: BGS-BGS-001 — **{by_id['BGS-BGS-001']['state']}**; BGS-TRACE-005 — **{by_id['BGS-TRACE-005']['state']}**.",
+            "",
+            "### Последние зарегистрированные TRACE",
+            "",
+            "Ниже — точные названия из англоязычного реестра, а не утверждение о доказанности всей программы. Ссылка ведёт на канонический источник; ограничения приведены в реестре.",
+            "",
+            "| ID | Результат | Статус |", "|---|---|---|",
+        ]
+    else:
+        lines = [
+            README_BEGIN, "",
+            f"**{len(rows)} registered claims; latest TRACE: {trace[-1]['id']}.**",
+            f"Proved at stated scope: {state['proved']}; verification pending: {state['verification-pending']}; conditional: {state['conditional']}; open: {state['open']}; refuted: {state['refuted']}.",
+            "",
+            f"Central obligations: BGS-BGS-001 — **{by_id['BGS-BGS-001']['state']}**; BGS-TRACE-005 — **{by_id['BGS-TRACE-005']['state']}**.",
+            "",
+            "### Latest registered TRACE results",
+            "",
+            "Titles and states are generated from the current checked-in registry. Each link leads to the canonical source; its exact boundary is recorded in the registry.",
+            "",
+            "| ID | Result | State |", "|---|---|---|",
+        ]
+    def safe_title(value: str) -> str:
+        # Keep names readable; do not activate Markdown math or table delimiters.
+        return html.escape(value).replace("|", "&#124;").replace("$", "&#36;").replace(chr(92), "&#92;").replace("\n", " ")
+    for row in recent:
+        if not (ROOT / row["source"]).is_file():
+            raise SystemExit(f"missing source for {row['id']}")
+        lines.append(f"| [{row['id']}]({row['source']}) | {safe_title(row['title'])} | {row['state']} |")
+    lines += ["",
+        "[Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md)." if russian else
+        "[All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).",
+        "", README_END]
+    return current[:left] + "\n".join(lines) + current[right + len(README_END):]
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    targets = [(STATUS, render_status()), (RESULTS, render_results())]
+    targets = [(STATUS, render_status()), (RESULTS, render_results()),
+               (ROOT / "README.md", render_readme(ROOT / "README.md", False)),
+               (ROOT / "README.ru.md", render_readme(ROOT / "README.ru.md", True))]
     if args.check:
         stale = [
             str(path.relative_to(ROOT))
