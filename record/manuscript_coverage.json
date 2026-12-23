@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "dd7bc098609da6b1c2f799d69b3ba6eab80dba1f1eb96aa9c91bea5347c4be85",
+  "registry_sha256": "23aa52089e055fffe90e07e56eb054bccc21e1b2770fffc792b8b0cc4a6a416e",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1158,
-    "claim_sources": 925,
-    "claims_with_prose_locator": 1012,
-    "claims_with_primary_source_breadcrumb": 252,
+    "claims": 1167,
+    "claim_sources": 934,
+    "claims_with_prose_locator": 1021,
+    "claims_with_primary_source_breadcrumb": 261,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1158,
+    "claims_with_either_locator": 1167,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1429,
+    "maintained_topic_paths": 1438,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -41232,7 +41232,9 @@
         "BGS-TRACE-1076",
         "BGS-TRACE-1072"
       ],
-      "external_dependencies": [],
+      "external_dependencies": [
+        "EXT-MECKES-2019-HAAR-CONCENTRATION"
+      ],
       "evidence": [
         "evidence/research/far_restoring_zero_mode_planted_weyl_obstruction/README.md"
       ],
@@ -41338,7 +41340,9 @@
         "BGS-TRACE-1072",
         "BGS-FM-008"
       ],
-      "external_dependencies": [],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
       "evidence": [
         "evidence/research/exact_native_pell_lift_barrier_and_intertwiner/README.md"
       ],
@@ -41443,7 +41447,9 @@
         "BGS-TRACE-1089",
         "BGS-FM-008"
       ],
-      "external_dependencies": [],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
       "evidence": [
         "evidence/research/exact_algebraic_native_pell_root_lift_rigidity/README.md"
       ],
@@ -41521,6 +41527,349 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "For the actual literal map there exist arbitrarily late h_N=k_N T with h_N/N→infinity such that q_h→0 and undressed P_h→c1²>0 while signed C_h→c1<0 and dressed two-hop tends to zero. Bare c1=-7/2000000 with tiny controlled perturbation. No onset bound or claim for fixed early multipliers or the Heisenberg band.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1095",
+      "state": "proved",
+      "title": "Finite critical and equal-record exceptions for the literal Hamiltonian",
+      "source": "mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9212
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9224
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1070",
+        "BGS-TRACE-1071",
+        "BGS-TRACE-1045"
+      ],
+      "external_dependencies": [
+        "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
+      ],
+      "evidence": [
+        "evidence/research/actual_hamiltonian_delay_finite_exceptions/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_delay_unique_max_fraction_guard.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the actual fixed classical map a finite family of signed observations g composed with F^j has only finitely many critical points and equality relation exactly the diagonal plus finitely many off-diagonal periodic pairs. Explicit rail fixed pairs preclude global immersion/separation; exact unique maximum regular for two later dates kills regular off-diagonal sheets. No global chord lower metric and no microscopic spectral result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1096",
+      "state": "proved",
+      "title": "Polynomial stationary commutant coercivity for the original Hamiltonian",
+      "source": "mathematics/fixed-map/native_polynomial_commutant_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9226
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9245
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1070",
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1083",
+        "BGS-TRACE-1087"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010",
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+      ],
+      "evidence": [
+        "evidence/research/native_polynomial_commutant_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "There exist c,α>0 such that every normalized HS unit trace-zero exact U-commuting X has ||[A,X]||²>=c N^-2+2α for sufficiently large literal N. Entropy excludes concentration on finite exceptional periodic projections; exact cutoff double-Weyl sine coercivity and uniform normalized band-limited logarithmic Egorov/mixing force a power gap. Bounded-op version needs only area-a.e. delay separation and no entropy. All-clock C_h upper echo deficit and polynomial Pell-root locking at stated precision; no q or microscopic UI bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1097",
+      "state": "proved",
+      "title": "Algebraic powered characteristic rigidity of native spectra",
+      "source": "mathematics/fixed-map/algebraic_power_characteristic_rigidity.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9247
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9262
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1092",
+        "BGS-TRACE-1089",
+        "BGS-TRACE-826",
+        "BGS-TRACE-457",
+        "BGS-TRACE-1005",
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/algebraic_power_characteristic_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Within the actual toric wall-certificate range, same bare M and arbitrary algebraic Hermitian A', exact equality of powered characteristic polynomials at the literal pin forces equality of the one-step spectra throughout the continuous auxiliary parameter. Actual toric branch monodromy is transitive, so algebraic root multipliers are common, then Tr M nonzero fixes the multiplier. Generator eigenvalue multiset and algebraic site masks rigid. For algebraic torus translations at n>=2, only identity and hopping-phase transpose preserve powered characteristic, so on the actual Weyl grid only identity does; bare-coupling slope Parseval at n>=3 is stable, not approximate pinned inversion. No matrix equality from spectra or quantitative near-power bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1098",
+      "state": "proved",
+      "title": "Uniform negative commutant gap and exact native two-hop deficit comparison",
+      "source": "mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9264
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9281
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1096",
+        "BGS-TRACE-1090",
+        "BGS-TRACE-1045"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010",
+        "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
+      ],
+      "evidence": [
+        "evidence/research/native_opposite_record_negative_gap_and_twohop_deficit/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the actual F the all-delay sign-reversed observation relation is finite. Entropy excludes concentration there, yielding dimension-uniform anticommutator gap on the full U commutant. The exact ray-weighted reversible native W chain has polynomial positive gap and constant negative gap. Loewner comparison r0 δ_-(D_r−W) <= diag(Wr)−W² <=2R(D_r−W) for all vectors. Hence raw actual P0−P_h comparable to c0−C_h and >=(r0 δ_-/2) γ_N(1−|q_h|²) at all signed clocks, with no additive error. No early-clock decay or bound on full V_N.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1099",
+      "state": "proved",
+      "title": "Uniform native commutant escape from centered low Weyl bands",
+      "source": "mathematics/fixed-map/native_centered_weyl_low_band_escape.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9283
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9295
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1096",
+        "BGS-TRACE-1083"
+      ],
+      "external_dependencies": [
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+      ],
+      "evidence": [
+        "evidence/research/native_centered_weyl_low_band_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For centered Weyl indices of radius R<=N^c*, exact full Floquet commutant projection obeys squared operator norm ||P_R Pi_U||²<=C(1+log(1+R))/log N+O(N^-1). Thus all nonscalar commutant mass escapes subpower R, and a fixed positive proportion escapes a sufficiently small polynomial ball. Derivation controls arbitrary band vectors through operator mixing, not sums of individual entries. No full mesoscopic corridor or q bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1100",
+      "state": "proved",
+      "title": "Actual mesoscopic Weyl chord annular escape",
+      "source": "mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9297
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9309
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1099",
+        "BGS-TRACE-1070",
+        "BGS-TRACE-1071",
+        "BGS-TRACE-1095"
+      ],
+      "external_dependencies": [
+        "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS"
+      ],
+      "evidence": [
+        "evidence/research/native_mesoscopic_chord_annular_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Uniform over native commuting HS unit Y and N^-1/2+η<=d<=d0 for any fixed η>0, Weyl mass of aNd<=|v|<=bNd <=C(1/log N + 1/(1+log(1/d)) + N^-κ). Actual short-scale pair orbit shell visits are separated through hyperbolic stretching, including reentries. The elementary positive pair Egorov and Gaussian-convolution proof covers d>=N^-1/10; the exotic torus calculus with exact diagonal pair Weyl score extends to every fixed distance above the coherent scale. No claim for whole o(N) corridor, cancellation or unmarked q.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1101",
+      "state": "proved",
+      "title": "Bare arithmetic chord escape and same-classical-map diagonal joining obstruction",
+      "source": "mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9311
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9322
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1099",
+        "BGS-TRACE-1100",
+        "BGS-TRACE-1070",
+        "BGS-TRACE-1071"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For bare cat exact commutant, low nonzero Weyl mass is O(ε) times residual HS mass on all conductors by exact upper-digit orbit uniformity. A nonnative sequence of op-o(1) perturbations sharing the native classical map at fixed leading Egorov admits designated h_N~N with diagonal joining and scalar trace tending to zero, via smooth Rokhlin half-return tower and spectral rounding. Does not preserve exact literal kick or quantitative polynomial Egorov errors; no actual pinned counterexample.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1102",
+      "state": "proved",
+      "title": "Schatten-sensitive native coercivity and exact Pell root locking",
+      "source": "mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9324
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9339
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1096",
+        "BGS-TRACE-1089",
+        "BGS-TRACE-1092",
+        "BGS-TRACE-1093"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_schatten_sensitive_commutant_and_pell_lift_lock/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every centered commuting unit normalized HS X, e=||[A,X]||₂>=c max(N^-1+α,1/(N||X||_1)). This sharpens exact Pell-lift locking: any nonscalar exact U^T-preserving unitary lift has literal Hamiltonian discrepancy >=c/N²; operator-norm alternative >=c N^-2+α. A commuting approximate lift with d+ε/N=o(N^-2) gives canonical square-root energy stability, not approximate commutation from folded residual. Actual physical derivative response conditional on q deficit, no BGS estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1103",
+      "state": "proved",
+      "title": "Constant native Hamiltonian gap at bounded effective spectral rank",
+      "source": "mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9341
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9357
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1096",
+        "BGS-TRACE-1098",
+        "BGS-TRACE-1102"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "evidence": [
+        "evidence/research/fixed_effective_rank_native_commutator_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every fixed δ>0, normalized HS unit exact actual commuter X with ||X||op>=δ sqrt(N) has ||[A,X]||₂>=c_δ>0, without centering and even if ordinary rank grows. Fixed rank k and bounded sqrt(N)||X||_1 imply this. Uniform individual eigenstate Hamiltonian variance, local physical eigenvector/projector derivative at least cN in ordinary norm, exact bounded-count nonscalar Pell root discrepancy at least c_k N^-3/2 in normalized HS. No rate in growing effective rank, spectral gap or q estimate.",
       "closure_condition": null
     }
   ],
@@ -41831,6 +42180,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1095"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/actual_one_pinch_disappearance.md",
       "topics": [
         "fixed-map"
@@ -41854,6 +42212,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/algebraic_power_characteristic_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1097"
+      ]
     },
     {
       "source": "mathematics/fixed-map/algebraic_time_rank_transfer.md",
@@ -42473,6 +42840,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1101"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/diagonal_phase_form_factor.md",
       "topics": [
         "fixed-map"
@@ -42906,6 +43282,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-FLOW-019"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1103"
       ]
     },
     {
@@ -44077,6 +44462,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_centered_weyl_low_band_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1099"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_coordinate_erasure_doubling.md",
       "topics": [
         "fixed-map"
@@ -44555,6 +44949,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1100"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_mixed_fold_cusp_geometry.md",
       "topics": [
         "fixed-map"
@@ -44655,6 +45058,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1098"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_outer_kick_response.md",
       "topics": [
         "fixed-map"
@@ -44679,6 +45091,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-974"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_polynomial_commutant_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1096"
       ]
     },
     {
@@ -44751,6 +45172,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1015"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1102"
       ]
     },
     {

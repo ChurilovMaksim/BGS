@@ -9208,3 +9208,150 @@ that nonzero echo; the dressed quantity vanishes.
 The multiplier is unbounded on the Heisenberg scale, so
 this is not a counterexample at the early Pell clocks.
 \BgsSource{mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md}{Proof and scope}.
+
+\paragraph{Finite observation exceptions (\mbox{BGS-TRACE-1095}).}
+A finite signed delay family of the literal Hamiltonian
+determines each point except for finitely many periodic
+off-diagonal pairs in the equality relation. Its critical set
+is finite. The explicit same-rail fixed points exclude a
+global embedding; the exact unique maximum is nevertheless
+regular for two later observations. Analytic continuation of
+regular equality sheets over the punctured torus and
+hyperbolic expansion of finite-length invariant sets exclude
+every positive-dimensional off-diagonal exception. This is
+a property of the original classical map, not a generic
+delay-embedding assumption.
+\BgsSource{mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md}{Proof and scope}.
+
+\paragraph{Polynomial commutant coercivity (\mbox{BGS-TRACE-1096}).}
+The finite observation exceptions can be removed by a fixed
+smooth cutoff. Positive entropy of every native eigenstate
+semiclassical measure forbids full concentration there.
+Exact doubled Weyl division controls the weighted Fourier
+tail, while an arbitrary normalized band-limited test
+has centered logarithmic ergodic-average norm controlled by
+its bandwidth. Together these estimates give constants
+\(c,\alpha>0\) such that
+\[
+ \inf_{\substack{[X,U]=0,\ \operatorname{tr}_NX=0\\
+                  \|X\|_{2,N}=1}}
+       \|[A,X]\|_{2,N}^2\ge c N^{-2+2\alpha}.
+\]
+It follows that the signed echo has an exact polynomial
+deficit proportional to \(1-|q_h|^2\).
+A bounded-operator-norm version is entropy-free.
+The gap is not yet a bound on the scalar trace or the
+unmasked microscopic angular energy.
+\BgsSource{mathematics/fixed-map/native_polynomial_commutant_gap.md}{Proof and scope}.
+
+\paragraph{Powered characteristic rigidity (\mbox{BGS-TRACE-1097}).}
+In the algebraic Hamiltonian class with the same bare
+metaplectic matrix, even exact equality of the powered
+characteristic polynomial fixes the one-step spectrum in
+the actual toric wall-certificate range. The Laurent
+transfer and the transitive monodromy of the literal
+secular branches force every relative root multiplier
+to be the same root of unity. The nonzero bare Gauss
+trace fixes it to one. This is spectral, not matrix,
+rigidity and provides no quantitative separation of
+nearby powered characteristic polynomials.
+For algebraic torus translations on the native Weyl grid,
+only the identity preserves the full powered spectrum;
+the bare translation-slope diagnostic is stable but does not
+invert approximate data at the literal coupling.
+\BgsSource{mathematics/fixed-map/algebraic_power_characteristic_rigidity.md}{Proof and scope}.
+
+\paragraph{A negative graph gap and exact two-hop deficit (\mbox{BGS-TRACE-1098}).}
+The literal sign-reversed Hamiltonian record relation is finite
+by the same analytic sheet argument and the strict asymmetry
+of its range. Eigenstate entropy excludes concentration there;
+hence \(X\mapsto AX+XA\) has a dimension-uniform lower bound
+on the entire stationary commutant. Combining this negative
+gap with the polynomial positive commutator gap yields
+exact reversible transition-matrix coercivity and the
+native Loewner comparison of one- and two-hop Dirichlet
+forms. For every signed clock,
+\[
+ r_0\delta_-(c_0-C_h)\le P_0-P_h\le 2R(c_0-C_h).
+\]
+In particular the raw two-hop deficit is at least a constant
+times \(\gamma_N(1-|q_h|^2)\), with no asymptotic error at
+this scale. The reference is the exact finite \(P_0\);
+a decay estimate for an early Pell clock remains open.
+\BgsSource{mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md}{Proof and scope}.
+
+\paragraph{Native low Weyl band escape (\mbox{BGS-TRACE-1099}).}
+An operator-norm estimate controls the whole centered low
+Weyl band, not just individual matrix coefficients:
+\[
+ \|P_R\Pi_U\|^2
+ \le C\frac{1+\log(1+R)}{\log N}+O(N^{-1})
+ \qquad(R\le N^{c_*}).
+\]
+Here the exact sine Moyal formula, Fourier alias estimate
+and volume mixing yield a short-lag block contraction.
+The estimate excludes subpower-radius concentration of the
+actual commutant but leaves intermediate scales open.
+\BgsSource{mathematics/fixed-map/native_centered_weyl_low_band_escape.md}{Proof and scope}.
+
+\paragraph{Mesoscopic chord annuli (\mbox{BGS-TRACE-1100}).}
+For the actual commutant, fixed-width logarithmic Weyl
+annuli at chord scale \(d\) between \(N^{-1/2+\eta}\), for fixed \(\eta>0\), and a small
+constant carry mass at most
+\(C(1/\log N+1/(1+\log(1/d))+N^{-\kappa})\).
+The classical hyperbolic chord estimate counts shell visits
+even with reentries; a positive doubled pair quantization
+and the exact Gaussian-convolution identity give an elementary
+subrange. Exotic torus Weyl calculus and the unsmoothed diagonal
+chord score extend the estimate up to the stated scale.
+Mass distributed over a growing number of intermediate
+logarithmic scales is not excluded.
+\BgsSource{mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md}{Proof and scope}.
+
+\paragraph{Arithmetic escape and a same-map barrier (\mbox{BGS-TRACE-1101}).}
+Exact bare arithmetic gives an \(O(\epsilon)\) low-chord
+mass bound for every conductor in the bare commutant.
+The exact upper-digit orbit distribution is the key input.
+For the nonlinear map, leading fixed-time Egorov and a
+diagonal joining alone do not provide this conclusion:
+a nonnative nearby unitary sequence with the same leading
+classical map has a designated long power with diagonal
+joining and scalar trace tending to zero.
+The example does not retain the literal kick or its
+quantitative Egorov bounds.
+\BgsSource{mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md}{Proof and scope}.
+
+\paragraph{Schatten-sensitive root locking (\mbox{BGS-TRACE-1102}).}
+The observation-cutoff argument gains an additional inverse
+trace-norm factor for a sparse centered stationary operator:
+\[
+ \|[A,X]\|_{2,N}\ge
+ c\max\{N^{-1+\alpha},(N\|X\|_{1,N})^{-1}\},
+ \qquad\|X\|_{2,N}=1.
+\]
+Exact root discreteness then improves the normalized
+Hamiltonian discrepancy needed to exclude every nonscalar
+Pell lift to \(cN^{-2}\). For an already commuting
+approximate lift the explicit rounding error also gives
+a stable comparison of the square roots of the canonical
+energies. No approximate commutation or literal return
+bound follows from the folded data alone.
+\BgsSource{mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md}{Proof and scope}.
+
+\paragraph{A constant gap at bounded effective rank (\mbox{BGS-TRACE-1103}).}
+Exact stationary operators with a normalized spectral spike
+of size at least \(\delta\sqrt N\) have a constant native
+Hamiltonian commutator gap, even if ordinary rank grows.
+A hypothetical small commutator would give a bounded-rank
+spectral cluster invariant under every fixed delay.
+Its limiting compressed observation tuple is commuting, so
+an actual eigenstate would have a semiclassical measure on
+finitely many observation fibers. Positive entropy excludes
+this. In particular every native eigenstate has strictly
+positive Hamiltonian variance, and its physical
+eigenprojector has ordinary Hilbert--Schmidt derivative of
+size at least \(cN\). An exact Pell lift differing from a
+scalar on only boundedly many labels has normalized
+Hamiltonian discrepancy at least \(c_kN^{-3/2}\).
+No rate in growing effective rank is asserted.
+\BgsSource{mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md}{Proof and scope}.

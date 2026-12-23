@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1158 registered claims: 1066 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1167 registered claims: 1075 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1048 claims)
+### TRACE family (1057 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2284,5 +2284,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1092` | **PROVED** | Exact Pell root-lift rigidity in the algebraic Hamiltonian class |
 | `BGS-TRACE-1093` | **PROVED** | Quantitative native generator transversality for Pell root lifting |
 | `BGS-TRACE-1094` | **PROVED** | Literal late-Pell obstruction to removing matched covariance |
+| `BGS-TRACE-1095` | **PROVED** | Finite critical and equal-record exceptions for the literal Hamiltonian |
+| `BGS-TRACE-1096` | **PROVED** | Polynomial stationary commutant coercivity for the original Hamiltonian |
+| `BGS-TRACE-1097` | **PROVED** | Algebraic powered characteristic rigidity of native spectra |
+| `BGS-TRACE-1098` | **PROVED** | Uniform negative commutant gap and exact native two-hop deficit comparison |
+| `BGS-TRACE-1099` | **PROVED** | Uniform native commutant escape from centered low Weyl bands |
+| `BGS-TRACE-1100` | **PROVED** | Actual mesoscopic Weyl chord annular escape |
+| `BGS-TRACE-1101` | **PROVED** | Bare arithmetic chord escape and same-classical-map diagonal joining obstruction |
+| `BGS-TRACE-1102` | **PROVED** | Schatten-sensitive native coercivity and exact Pell root locking |
+| `BGS-TRACE-1103` | **PROVED** | Constant native Hamiltonian gap at bounded effective spectral rank |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

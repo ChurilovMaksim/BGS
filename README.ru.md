@@ -43,8 +43,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1158 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1094.**
-Доказано в заявленном объёме: 1066; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1167 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1103.**
+Доказано в заявленном объёме: 1075; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1103](mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md) | Constant native Hamiltonian gap at bounded effective spectral rank | proved |
+| [BGS-TRACE-1102](mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md) | Schatten-sensitive native coercivity and exact Pell root locking | proved |
+| [BGS-TRACE-1101](mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md) | Bare arithmetic chord escape and same-classical-map diagonal joining obstruction | proved |
+| [BGS-TRACE-1100](mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md) | Actual mesoscopic Weyl chord annular escape | proved |
+| [BGS-TRACE-1099](mathematics/fixed-map/native_centered_weyl_low_band_escape.md) | Uniform native commutant escape from centered low Weyl bands | proved |
+| [BGS-TRACE-1098](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | Uniform negative commutant gap and exact native two-hop deficit comparison | proved |
+| [BGS-TRACE-1097](mathematics/fixed-map/algebraic_power_characteristic_rigidity.md) | Algebraic powered characteristic rigidity of native spectra | proved |
+| [BGS-TRACE-1096](mathematics/fixed-map/native_polynomial_commutant_gap.md) | Polynomial stationary commutant coercivity for the original Hamiltonian | proved |
+| [BGS-TRACE-1095](mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | Finite critical and equal-record exceptions for the literal Hamiltonian | proved |
 | [BGS-TRACE-1094](mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md) | Literal late-Pell obstruction to removing matched covariance | proved |
 | [BGS-TRACE-1093](mathematics/fixed-map/quantitative_finite_support_root_transversality.md) | Quantitative native generator transversality for Pell root lifting | proved |
 | [BGS-TRACE-1092](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md) | Exact Pell root-lift rigidity in the algebraic Hamiltonian class | proved |
@@ -61,15 +70,6 @@ $$
 | [BGS-TRACE-1090](mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | Native undressed two-hop upper bound from the signed echo | proved |
 | [BGS-TRACE-1089](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Exact Pell-fold lifting obstruction and microscopic stability | proved |
 | [BGS-TRACE-1088](mathematics/fixed-map/native_two_defect_temporal_factorization.md) | Actual two-translation defects at typical long separations | proved |
-| [BGS-TRACE-1087](mathematics/fixed-map/native_matched_defect_deck_commutant.md) | Matched translated-defect deck and quantitative marked commutant compression | proved |
-| [BGS-TRACE-1086](mathematics/fixed-map/far_restoring_zero_mode_planted_weyl_obstruction.md) | Nonnative zero-mode obstruction with sharp Weyl purity orders | proved |
-| [BGS-TRACE-1085](mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md) | Angular bulk escape from adaptive critical and subcritical position masks | proved |
-| [BGS-TRACE-1084](mathematics/fixed-map/native_ward_and_high_order_pell_response.md) | Exact gauge Ward identity and all fixed-order native Hamiltonian response | proved |
-| [BGS-TRACE-1083](mathematics/fixed-map/literal_one_defect_profile_and_commutant_dephasing.md) | Deterministic one-defect profile and the full Floquet commutant | proved |
-| [BGS-TRACE-1082](mathematics/fixed-map/sparse_soft_literal_endpoint_limits.md) | Literal endpoint and stability limits of sparse-defect averaging | proved |
-| [BGS-TRACE-1081](mathematics/fixed-map/uniform_hamming_sphere_native_defect_dephasing.md) | Native dephasing at an exactly prescribed number of marked dates | proved |
-| [BGS-TRACE-1080](mathematics/fixed-map/sparse_soft_pell_defect_mean_square.md) | Sparse translated defects suppress the complete modified physical trace | proved |
-| [BGS-TRACE-1079](mathematics/fixed-map/native_literal_pell_translated_kick_mismatch.md) | Arithmetic separation of literal translated kicks on every nonzero Pell orbit | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
