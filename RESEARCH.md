@@ -6,7 +6,8 @@ The target is the unmodified zero-boundary \(U_N=e^{iN\tau A_N}M_N\),
 \(\tau=10^{-80}\), at \(m\asymp N\). BGS-TRACE-005 and BGS-BGS-001
 remain open. The primary two-point test is the canonical adjacent
 Heisenberg-band window; convergence of the full factorial hierarchy
-and weak Sine₂ are separately scoped tasks.
+and weak Sine₂ are separately scoped tasks. See the
+[canonical test and its scope](mathematics/open_questions.md#canonical-two-point-test).
 
 **What is now a theorem.** In this window the explicit once-counted
 translated family of distinct primitive bare orbit pairs contributes
