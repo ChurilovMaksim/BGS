@@ -1,0 +1,9 @@
+# Principal native vertical caustic packet in the four-cycle spectral insertion
+
+23 December 2026. **Scope:** For the literal fixed map and any fixed O(sqrt N) horizontal Fourier window on the multiplication line with transverse frequency zero about the separated q0=1/14 carrier, the selected four-cycle linear insertion reduces to a single explicit Fresnel packet. Secondary stationary branches and the exact WKB error have normalized trace norm O(N^(-2) log N) and timed contribution O((log N)^(-1/2)); any O(sqrt N) selected marked exponents of the principal packet also give o(1). Short-time propagation yields a logarithmic commutant-diagonal bound. Its long-time paired spectral contribution, other rails and the full four-cycle remainder are not evaluated.
+
+**Independent review:** Independent review of actual mixed plane-wave graph, exact invariant line and transport, uniform phase geometry and Morse separation, Taylor stationary phase in the fixed sqrt-N window, cubic Lipschitz and hard-band Abel bounds, finite duration counting, short-time cat entry estimates and Cesàro commutant gain. Exact rational slope replay controls the isolated carrier; it is not a numerical verification of the signed Heisenberg limit.
+
+**Reproduction:** `python computations/verification/native_principal_caustic_slopes_exact.py` and `python -OO computations/verification/native_principal_caustic_slopes_exact.py` (exact rational slope separation). Existing Fejer verifier checks the native line geometry in discrete normalization; not a spectral or asymptotic computation.
+
+The full analytic proof is [`mathematics/fixed-map/native_principal_caustic_packet_c4_reduction.md`](../../../mathematics/fixed-map/native_principal_caustic_packet_c4_reduction.md). No new Lean certification or external peer review is asserted.
