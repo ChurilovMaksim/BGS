@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "75d8eb58efcb8afed55443596900041babe87fa56628918f1ee5161b3bf57b51",
+  "registry_sha256": "b27760d2b9e06d95471dc6a8c7efdb8c81d3d667bac1cd9ad9698ad85064dc0f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1177,
-    "claim_sources": 944,
-    "claims_with_prose_locator": 1031,
-    "claims_with_primary_source_breadcrumb": 271,
+    "claims": 1190,
+    "claim_sources": 957,
+    "claims_with_prose_locator": 1044,
+    "claims_with_primary_source_breadcrumb": 284,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1177,
+    "claims_with_either_locator": 1190,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1448,
+    "maintained_topic_paths": 1461,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -1959,6 +1959,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 7
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9778
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9787
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -40870,6 +40878,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 8952
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9741
         }
       ],
       "primary_source_locators": [
@@ -42264,6 +42276,472 @@
       "formalization": [],
       "registered_boundary": "For every fixed member of the open finite-Fourier kicked-cat class TRACE-1111 and all large odd N, not just 41^n, actual moving energy-offset window mass is bounded by C_h(delta^(1/58)+1/min(L,c_h log N)). Exact differences by decreasing delta, density-one macroscopic joint transfer, and average eigenbasis inverse participation O_h(1/log N) hold with arbitrary orthonormal spectral bases at multiplicities; the basis-free grouped sum of squared HS energy/Floquet projection sandwiches divided by N is also O_h(1/log N). Uniform exponent via distinct integer line frequencies and polynomial root sublevel bounds; constants per member. No phase-plate volume extension, isolated Pell clock, sparse progression, microscopic unweighted spacing or BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1114",
+      "state": "proved",
+      "title": "Logarithmic-clock native Weyl-color mixing from analytic leaf contact",
+      "source": "mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9670
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9886
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9765
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-1020",
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1106",
+        "BGS-TRACE-1111"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_log_clock_torsion_color_analytic_leaf_contact/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For literal native U and any fixed macroscopic output Weyl shift, all signed two-clock traces tr_N(W_a^* U^r W_b U^-s) are O(N^-gamma) on |r|+|s|<=c log N except both zero. Equal-clock bound uniform when either shift is macroscopic. Analytic stable and unstable leaves have no nonzero translation period; uniform finite-order contact gives e^(C(|r|+|s|)) delta^alpha displacement sublevel. Fixed-depth actual eigenstate mean squared color variance O(1/log N), and normalized local sum in every moving phase arc I is O((|I|+1/log N)/log N). Shifted contiguous color transfers and all actual marked traces have corresponding log bounds. No both-shrinking shifts, individual color weight, microscopic unweighted peak control, isolated Pell or canonical limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1115",
+      "state": "proved",
+      "title": "Exact full coordinate cyclicity at two adjacent native sites for arbitrary integer clocks",
+      "source": "mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9768
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9809
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-FM-038",
+        "BGS-TRACE-1020"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_two_site_full_cyclicity_no_pure_color/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For odd N>=3 with gcd(N,35)=1 and any nonzero real algebraic t, either first two physical sites of the original Jacobi path after the true zero bond has full N-rank observability and reachability for every N distinct signed integer clocks of U_N(t). At the literal tower no actual eigenstate can be exactly a single position residue or fixed-depth commuting Weyl color (where defined), and complementary openings containing either site have all resonance eigenvalues strictly inside the unit disk. Exact finite statement only; no uniform lower mass, effective determinant, resonance width, Pell return or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1116",
+      "state": "proved",
+      "title": "Relative analytic leaf-contact mixing at polynomial resolution for an open kicked-cat class",
+      "source": "mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9812
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10031
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1111",
+        "BGS-TRACE-1114"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_relative_leaf_contact_growing_conductor/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every sufficiently small fixed epsilon<1, uniformly on an open finite-Fourier coefficient neighborhood of actual g and all sufficiently large odd N, actual two-clock mixed Weyl trace is O(N^-gamma) whenever 0<|r|+|s|<=c log N and max centered physical shift>=N^-epsilon; unequal clocks also permit both shifts zero. Relative finite-contact proof uses C1 basepoint dependence into anchored holomorphic graph space and normalized first variation on dense leaves, not a macroscopic cutoff. In the 41^n tower all isotropic depths through d<=floor(n/2) have uniform local normalized color variance O((|I|+1/log N)/log N); on resolvable arcs typical color Renyi-2 entropy grows as log log N. All affine fits at all isotropic depths and all adaptive block permutations at reduced polynomial color depth have shifted block average squared excess O(1/min(h,c log N)). No shrinking unequal-symbol comparison, unweighted microscopic tails, individual bound for all states, isolated Pell or canonical limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1117",
+      "state": "proved",
+      "title": "Cross-hopping logarithmic joint spectral matrix-element laws and two-clock marked frames",
+      "source": "mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10034
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10089
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1114",
+        "BGS-TRACE-1116"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_cross_hopping_log_joint_spectral_and_marked_frame/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For two sufficiently nearby fixed hopping phases about the literal pin, macroscopic output shifts have uniform power-small mixed two-clock trace through c log N. The normalized joint eigenphase matrix-element measure of a unit HS operator supported on a polynomially small set of macroscopic Weyls has rectangle discrepancy O((|I|+|J|)/H+H^-2+H^2 k N^-gamma), H~log N. For each same-map member of the polynomial-shift open class, this holds for the full nonzero growing torsion span at reduced polynomial depth; H-by-H left/right Weyl frames imply total squared marked trace energy O(1/H) over every shifted contiguous H-block and O(N/H^2) on fixed Heisenberg bands. At resolution H^-1 this is a bound rather than relative asymptotic; no identity label, isolated Pell return, microscopic unweighted spacing or canonical limit. Cross-angle theorem only macroscopic shifts.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1118",
+      "state": "proved",
+      "title": "Maximal-isotropic native color block flatness and all-state entropy",
+      "source": "mathematics/fixed-map/native_maximal_comb_flatness_individual_entropy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10092
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10179
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-481",
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1114",
+        "BGS-TRACE-1116"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_maximal_comb_flatness_individual_entropy/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "At maximal isotropic depth d=floor(n/2) for literal N=41^n, every color block of U^r has op norm O_r(N^-gamma_r) for each fixed nonzero signed r, via exact Zak and fixed-power plane comb stationary action/nonzero third derivative cancellation. Every eigenstate has Shannon coarse entropy >=gamma log N-O(1), uniform maximum color weight o(1), and any subpolynomial set of changing maximal colors captures o(1). Uniformly for growing M_N=N^o(1) and shrinking arcs delta_N->0, ||P_S P_I(U)||->0 for all |S|<=M_N and arc length<=delta_N; every unit vector in such spectral subspaces has entropy >=gamma logN-o(logN). No growing-clock flatness, fixed-depth colors, unweighted arc dimension, isolated Pell or canonical limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1119",
+      "state": "proved",
+      "title": "Absolute same-color microscopic Poisson square suppression by positive logarithmic clock averages",
+      "source": "mathematics/fixed-map/native_same_color_poisson_square_suppression.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10182
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10390
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10230
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1116",
+        "BGS-TRACE-1118"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_same_color_poisson_square_suppression/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For literal tower and any isotropic depths d/n>=delta0>0, k=p^(2d), P=N/k, the nonnegative same-color trace term D_m=sum_chi |Tr(P_chi U^m)|^2 is positive definite with mass N^2/k. Every shifted H~log N consecutive block has total <=C N^2/k. Canonical bounded positive finite band same-color term is O(N/(k log N)); normalized microscopic Poisson intensities at radius exp(-a/N) satisfy sum_chi int f_chi^2 <=1/k+C_a P/log N. Vanishes for P=o(log N), in particular maximal isotropic depth; full f^2 and high-depth cross-color square X_d differ by o(1) in L1 and have equivalent UI. Individual spreading adds pointwise X_d>=(1-o(1))f^2 at maximal depth. No depth-one, cross-color UI, isolated clock, or full signed BGS result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1120",
+      "state": "proved",
+      "title": "Native one-step color block flatness at the four-ninths depth threshold",
+      "source": "mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10233
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10284
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-1118"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_growing_rank_comb_flatness_four_ninths/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For literal N=41^n and L=41^d in N^(4/9)<=L<=sqrt N, rank P=N/L^2, sup color block op norm of U <=C(N^(2/3)/L^(3/2)+L^-3/2) by exact internal Fourier Parseval and literal uniform third-derivative sublevels. For d/n>=4/9+eta every eigenstate has maximum coarse color <=1/2+O(N^-3eta/2) and Shannon entropy >=(3eta/2)log N-O(1), small polynomial color sets escape. At subpolynomial P=N^o(1), fixed signed clock flatness and uniform color-resolved projector norm <=|I|/(2pi)+o(1) hold for moving arcs. No fixed-depth, same threshold for all fixed/log clocks, microscopic count or canonical limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1121",
+      "state": "proved",
+      "title": "Uniform maximal-isotropic block flatness through logarithmic clocks",
+      "source": "mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10287
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10359
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-481",
+        "BGS-TRACE-1114",
+        "BGS-TRACE-1116",
+        "BGS-TRACE-1118"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_log_clock_maximal_comb_flatness/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For literal N=41^n at maximal isotropic depth (rank P=1 or 41), sup color block op norm of U^r <=C N^-gamma for 1<=|r|<=H=floor(c log N). Exponential-in-r stationary contour expansion and uniform nonstraight analytic vertical-leaf derivative lower bound give fixed-order discrete cancellation with uniform power. Every unit state in arbitrary shifted h-window has mean maximal color mass <=C/min(h,H); every actual eigenstate max color <=C/log N, including polynomial-small color unions at sufficiently small exponent. For any such union P_S and any moving spectral arc I, ||P_S E_I||^2<=C(|I|+1/log N), including microscopic arcs. No all-depth logarithmic extension, isolated long return, micro arc dimension or full BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1122",
+      "state": "proved",
+      "title": "Suppression of coherent color-marked diagrams and monitored canonical sums",
+      "source": "mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10362
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10441
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1119",
+        "BGS-TRACE-1121"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_signed_and_monitored_color_collision_diagrams/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "At maximal isotropic depth literal N=41^n, on replica Q=U tensor conj(U) with C same-color projection, moving-window squared normalized Frobenius of C Q^d C averages O(1/min(h,log N)). Signed full cyclic k>=2 insertion normalized trace bounded by (P/N)G(d1)G(d2). Weak absorber Q_s=exp(-s C/N)Q changes bounded finite canonical band by at most C_w s(1+s)exp(bs)/log N. CP random nonselective color measurement Q_alpha=((1-alpha)I+alpha C)Q has complete measured diagrams O(1/log N) uniformly all alpha in [0,1]; no-readout term exactly (1-alpha)^m |q_m|^2. At physical T, alpha*T>=(1+epsilon)log N implies monitored trace O(1/(N log N)). Arbitrary changing color-pairing projections obey signed absolute error bounds without CP positivity. No hard deletion, unmonitored collision-free or full canonical BGS estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1123",
+      "state": "proved",
+      "title": "Hard signed color-hit resummation and stronger full soft attenuation by Schur logarithm",
+      "source": "mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10444
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10538
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1119",
+        "BGS-TRACE-1122"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_signed_color_hit_schur_log_bound/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For actual maximal isotropic colors or any orthogonal projection of rank r, the complete signed cyclic hit sector d_m=Tr_HS Ad(U)^m−Tr_Q(Q Ad(U) Q)^m has exact accretive Schur log generating coefficients d_m/m. For canonical squared-tent clock window absolute normalized hard contribution <=(24 pi+8/3)r/N, O(1) at r=P N. The linear first-mark term carries m and is >=(5/4)P V_N for equal color; same-color o(1) without m cannot imply hard o(1). Uniform soft attenuation epsilon∈[0,1] satisfies timed difference <=C(r/N)min(1,epsilon[N/H+log(2H)]), H~log N using positive trace spectral arc measure, o(1) at maximal depth for epsilon=o(log N/N). Fixed relative color permutations also supported for soft via scalar compressed arc bound; not time-varying Schur. Explicit nonnative odd-order norm-one finite-field Weil comparison at even n has exact hard canonical correction tending to 8, and soft profile 8[1-(1-epsilon)^3], despite perfect short equal-color compression; this shows hard order sharpness from those inputs alone. No native hard o(1), microscopic determinant phase, no-hit complement, rare Pell trace or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1124",
+      "state": "proved",
+      "title": "Hard Schur correction distinguishes assignments of identical CUE eigenvalues and Fourier color weights",
+      "source": "mathematics/fixed-map/cue_fourier_hard_schur_reference.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10540
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10553
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1123"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/cue_fourier_hard_schur_reference/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_cue_fourier_hard_reference.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Nonnative Fourier-eigenbasis CUE eigenphase marginal: random assignment has a strictly negative canonical hard correction in the limit, while sorted assignment has zero correction. Neither identifies a Haar eigenbasis or the native fixed map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1125",
+      "state": "proved",
+      "title": "Native microscopic compressed resolvent has a positive stationary real-part floor",
+      "source": "mathematics/fixed-map/native_schur_positive_stationary_mass.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10555
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10568
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1121",
+        "BGS-TRACE-1123"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_schur_positive_stationary_mass/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual literal fixed pin: stationary compressed commutant trace at least P (P-1 centered), giving positive normalized microscopic real-part floor for fixed rank P>1. No signed logarithm phase, unmarked limit or hard-correction bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1126",
+      "state": "proved",
+      "title": "Native Schur kinetic stability through the logarithmic soft regime and hard angular averages",
+      "source": "mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10570
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 10586
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1121",
+        "BGS-TRACE-1123",
+        "BGS-TRACE-1125"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_critical_soft_schur_kinetic_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual pin and kinetic shifts tau+s/N^2: uniform soft log derivative gives o(1) bounded-s timed change for epsilon=o(log^2 N/N); hard angular-average derivative vanishes on log-scale arcs, not microscopic arcs. No hard canonical timed, different fixed pin, or unmarked limit.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -43144,6 +43622,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/cue_fourier_hard_schur_reference.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1124"
+      ]
     },
     {
       "source": "mathematics/fixed-map/cue_plateau_fourth_cumulant_and_tail.md",
@@ -44891,12 +45378,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1126"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_critical_sparse_full_switch.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-987"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1117"
       ]
     },
     {
@@ -45186,6 +45691,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1120"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md",
       "topics": [
         "fixed-map"
@@ -45360,6 +45874,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1121"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1114"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md",
       "topics": [
         "fixed-map"
@@ -45375,6 +45907,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1087"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_maximal_comb_flatness_individual_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1118"
       ]
     },
     {
@@ -45604,12 +46145,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1116"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1019"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_same_color_poisson_square_suppression.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1119"
       ]
     },
     {
@@ -45637,6 +46196,33 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1073"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_schur_positive_stationary_mass.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1125"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1122"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1123"
       ]
     },
     {
@@ -45718,6 +46304,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1106"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1115"
       ]
     },
     {

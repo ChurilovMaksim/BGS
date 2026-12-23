@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1177 registered claims: 1085 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1190 registered claims: 1098 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1067 claims)
+### TRACE family (1080 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2303,5 +2303,18 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1111` | **PROVED** | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems |
 | `BGS-TRACE-1112` | **PROVED** | Native energy transfer in arbitrary long windows and local phase-plate volume contraction |
 | `BGS-TRACE-1113` | **PROVED** | Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class |
+| `BGS-TRACE-1114` | **PROVED** | Logarithmic-clock native Weyl-color mixing from analytic leaf contact |
+| `BGS-TRACE-1115` | **PROVED** | Exact full coordinate cyclicity at two adjacent native sites for arbitrary integer clocks |
+| `BGS-TRACE-1116` | **PROVED** | Relative analytic leaf-contact mixing at polynomial resolution for an open kicked-cat class |
+| `BGS-TRACE-1117` | **PROVED** | Cross-hopping logarithmic joint spectral matrix-element laws and two-clock marked frames |
+| `BGS-TRACE-1118` | **PROVED** | Maximal-isotropic native color block flatness and all-state entropy |
+| `BGS-TRACE-1119` | **PROVED** | Absolute same-color microscopic Poisson square suppression by positive logarithmic clock averages |
+| `BGS-TRACE-1120` | **PROVED** | Native one-step color block flatness at the four-ninths depth threshold |
+| `BGS-TRACE-1121` | **PROVED** | Uniform maximal-isotropic block flatness through logarithmic clocks |
+| `BGS-TRACE-1122` | **PROVED** | Suppression of coherent color-marked diagrams and monitored canonical sums |
+| `BGS-TRACE-1123` | **PROVED** | Hard signed color-hit resummation and stronger full soft attenuation by Schur logarithm |
+| `BGS-TRACE-1124` | **PROVED** | Hard Schur correction distinguishes assignments of identical CUE eigenvalues and Fourier color weights |
+| `BGS-TRACE-1125` | **PROVED** | Native microscopic compressed resolvent has a positive stationary real-part floor |
+| `BGS-TRACE-1126` | **PROVED** | Native Schur kinetic stability through the logarithmic soft regime and hard angular averages |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
