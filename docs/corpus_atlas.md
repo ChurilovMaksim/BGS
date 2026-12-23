@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1384 maintained proof notes; 10 topic views; 1113 core claim IDs.**
+**1393 maintained proof notes; 10 topic views; 1122 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1021 |
+| proved | 1030 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1182 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1191 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -280,6 +280,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (verification-pending) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
 | [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |
+| [Exact parametric transversality at the algebraic physical pin](../mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | `BGS-TRACE-1056` (proved) |
 | [An all-rank tail transfer for signed dictionary avoidance](../mathematics/fixed-map/native_all_rank_tail_transfer.md) | `BGS-TRACE-1024` (proved) |
 | [Fixed-band removal of charged tails through three sewn cycles](../mathematics/fixed-map/native_all_rank_timed_cycle_removal.md) | `BGS-TRACE-1025` (proved) |
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
@@ -291,9 +292,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
 | [Complete near-pair mark at critical sparse return counts](../mathematics/fixed-map/native_critical_sparse_full_switch.md) | `BGS-TRACE-987` (proved) |
 | [Exact noncancellation of the native disjoint-position sector](../mathematics/fixed-map/native_disjoint_position_nonzero.md) | `BGS-TRACE-985` (proved) |
+| [Additive grade-offset entropy cancellation in true far dictionaries](../mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | `BGS-TRACE-1052` (proved) |
 | [A lower bound for the far-contact renewal remainder of the canonical form factor](../mathematics/fixed-map/native_far_contact_multireturn.md) | `BGS-TRACE-1012` (proved) |
 | [Exact relative-area cancellation in a genuinely far physical Weyl family](../mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md) | `BGS-TRACE-1047` (proved) |
+| [Fixed-mask partial backbone cancellation with genuinely free arcs](../mathematics/fixed-map/native_far_fixed_partial_backbone_robust_true_sector.md) | `BGS-TRACE-1058` (proved) |
+| [Full arithmetic resonance and sharp absolute far-pair entropy](../mathematics/fixed-map/native_far_full_resonance_absolute_entropy.md) | `BGS-TRACE-1051` (proved) |
 | [Generic far phase cancellation from the Weyl-area permutation rank](../mathematics/fixed-map/native_far_generic_permutation_arithmetic_rank.md) | `BGS-TRACE-1049` (proved) |
+| [Short far tracks with coherent unmatched tuple arcs](../mathematics/fixed-map/native_far_partial_matching_coherent_free_arcs.md) | `BGS-TRACE-1057` (proved) |
+| [Actual short-track far cancellation by modular Fourier decoupling](../mathematics/fixed-map/native_far_short_track_fourier_cancellation.md) | `BGS-TRACE-1050` (proved) |
 | [Fixed-block fine alphabet: removal of all sewing charges](../mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | `BGS-TRACE-1037` (proved) |
 | [All-cycle spectral functional and a quantified fixed-block limit](../mathematics/fixed-map/native_fine_block_all_uncharged_spectral_functional.md) | `BGS-TRACE-1046` (proved) |
 | [Finite angular transport at the literal coupling, levels 30 and 31](../mathematics/fixed-map/native_finite_angular_transport.md) | `BGS-TRACE-982` (proved) |
@@ -323,8 +329,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite signed hard-opening check and the bare center-conductor blocks](../mathematics/fixed-map/native_hard_pilot_and_bare_center_blocks.md) | `BGS-TRACE-990` (proved) |
 | [A finite-horizon response and transverse spectral tests for paired hard openings](../mathematics/fixed-map/native_hard_transverse_response.md) | `BGS-TRACE-989` (proved) |
 | [Suppression of growing arithmetic layers at fixed coupling](../mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md) | `BGS-TRACE-1003` (proved) |
+| [Native high-hook energy and the microscopic Poisson-square tail](../mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | `BGS-TRACE-1053` (proved) |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [Spectral crowding required for a persistent native kick tangent](../mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md) | `BGS-TRACE-971` (proved) |
+| [Actual Hamiltonian resolvent curvature and two-hop residue identities](../mathematics/fixed-map/native_kinetic_curvature_two_hop_residue.md) | `BGS-TRACE-1055` (proved) |
 | [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
 | [A finite sign theorem for hard opening at the bare return clock](../mathematics/fixed-map/native_maximal_hard_trace_sign.md) | `BGS-TRACE-991` (proved) |
 | [Determinant resummation of the maximal-positive-gap contribution](../mathematics/fixed-map/native_maximal_rank_determinant_resummation.md) | `BGS-TRACE-1023` (proved) |
@@ -350,6 +358,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Punctured positional hard tubes at three original fixed-map levels](../mathematics/fixed-map/native_punctured_hard_positional_tube.md) | `BGS-TRACE-998` (proved) |
 | [Exact alignment cancellation and bounded cutoff smoothing](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | `BGS-TRACE-1019` (proved) |
 | [A fixed microscopic core in the scalar far-contact renewal remainder](../mathematics/fixed-map/native_scalar_tiny_far_remainder.md) | `BGS-TRACE-1015` (proved) |
+| [Short signed dephasing and the connected Hamiltonian rectangle](../mathematics/fixed-map/native_signed_short_dephasing_limit.md) | `BGS-TRACE-1054` (proved) |
 | [Smooth microscopic path: canonical energy stability with quadratic occupancy control](../mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md) | `BGS-TRACE-1042` (proved) |
 | [Linear near-rotation neighborhoods in the true no-common dictionaries](../mathematics/fixed-map/native_true_no_common_near_rotation.md) | `BGS-TRACE-1041` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |

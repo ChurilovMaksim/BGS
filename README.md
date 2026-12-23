@@ -43,8 +43,8 @@ The selected linear contribution has limit $4$; the remaining signed subtotal wo
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1113 registered claims; latest TRACE: BGS-TRACE-1049.**
-Proved at stated scope: 1021; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1122 registered claims; latest TRACE: BGS-TRACE-1058.**
+Proved at stated scope: 1030; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,15 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1058](mathematics/fixed-map/native_far_fixed_partial_backbone_robust_true_sector.md) | Fixed-mask matched backbone rank and robust forty-percent-free far sector | proved |
+| [BGS-TRACE-1057](mathematics/fixed-map/native_far_partial_matching_coherent_free_arcs.md) | Short far partial matching with coherent free tuple arcs | proved |
+| [BGS-TRACE-1056](mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | Exact eigenphase-velocity transversality at the algebraic physical pin | proved |
+| [BGS-TRACE-1055](mathematics/fixed-map/native_kinetic_curvature_two_hop_residue.md) | Actual Hamiltonian resolvent curvature and two-hop residue identities | proved |
+| [BGS-TRACE-1054](mathematics/fixed-map/native_signed_short_dephasing_limit.md) | Sharp signed short-dephasing floor and connected Hamiltonian rectangle | proved |
+| [BGS-TRACE-1053](mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | Native high-hook transfer and the microscopic Poisson-square tail | proved |
+| [BGS-TRACE-1052](mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | Low-entropy additive Weyl grade-offset cancellation in true far dictionaries | proved |
+| [BGS-TRACE-1051](mathematics/fixed-map/native_far_full_resonance_absolute_entropy.md) | Full positive arithmetic resonance and sharp absolute far-pair entropy obstruction | proved |
+| [BGS-TRACE-1050](mathematics/fixed-map/native_far_short_track_fourier_cancellation.md) | Short-track far cancellation and full partition-lattice permutation unions | proved |
 | [BGS-TRACE-1049](mathematics/fixed-map/native_far_generic_permutation_arithmetic_rank.md) | Modular Green phase and generic far permutation rank | proved |
 | [BGS-TRACE-1048](mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | Hall-Littlewood diagonal resummation and original-Haar grouped CUE reference | proved |
 | [BGS-TRACE-1047](mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md) | Exact relative-area cancellation in a genuinely far physical Weyl family | proved |
@@ -61,15 +70,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1045](mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md) | Three-clock Hamiltonian ellipticity and positive two-hop occupancy frame | proved |
 | [BGS-TRACE-1044](mathematics/fixed-map/native_hamiltonian_heisenberg_transport.md) | Native Hamiltonian row transport and exact microscopic kinetic criterion | proved |
 | [BGS-TRACE-1043](mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md) | Fixed-block relative deck uniformity and rare-noise determinant stability | proved |
-| [BGS-TRACE-1042](mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md) | Canonical energy stability under smooth microscopic paths and quadratic occupancy UI | proved |
-| [BGS-TRACE-1041](mathematics/fixed-map/native_true_no_common_near_rotation.md) | Linear near-rotation sector of the true paired and fine-block complement | proved |
-| [BGS-TRACE-1040](mathematics/fixed-map/order_preserving_heisenberg_transport_barrier.md) | Order-preserving spectral transport barrier at Heisenberg time | proved |
-| [BGS-TRACE-1039](mathematics/fixed-map/native_vertical_szego_profile.md) | Actual vertical insertion trace-norm profile and strict skew part | proved |
-| [BGS-TRACE-1038](mathematics/fixed-map/portable_rail_moment_interference.md) | Portable rail moment and coherent interference theorem | proved |
-| [BGS-TRACE-1037](mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | All-cycle charge removal by fine fixed-block grouping and residue reconstruction | proved |
-| [BGS-TRACE-1036](mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | Paired foreign-charge removal and exact odd-time residue derivatives | proved |
-| [BGS-TRACE-1035](mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md) | Two-kick mixed phase: 784 separated cusps and improved nuclear charge | proved |
-| [BGS-TRACE-1034](mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | Internally unique Weyl dictionaries and exact signed Gram structure of the original complement | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

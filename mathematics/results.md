@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1113 registered claims: 1021 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1122 registered claims: 1030 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1003 claims)
+### TRACE family (1012 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2239,5 +2239,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1047` | **PROVED** | Exact relative-area cancellation in a genuinely far physical Weyl family |
 | `BGS-TRACE-1048` | **PROVED** | Hall-Littlewood diagonal resummation and original-Haar grouped CUE reference |
 | `BGS-TRACE-1049` | **PROVED** | Modular Green phase and generic far permutation rank |
+| `BGS-TRACE-1050` | **PROVED** | Short-track far cancellation and full partition-lattice permutation unions |
+| `BGS-TRACE-1051` | **PROVED** | Full positive arithmetic resonance and sharp absolute far-pair entropy obstruction |
+| `BGS-TRACE-1052` | **PROVED** | Low-entropy additive Weyl grade-offset cancellation in true far dictionaries |
+| `BGS-TRACE-1053` | **PROVED** | Native high-hook transfer and the microscopic Poisson-square tail |
+| `BGS-TRACE-1054` | **PROVED** | Sharp signed short-dephasing floor and connected Hamiltonian rectangle |
+| `BGS-TRACE-1055` | **PROVED** | Actual Hamiltonian resolvent curvature and two-hop residue identities |
+| `BGS-TRACE-1056` | **PROVED** | Exact eigenphase-velocity transversality at the algebraic physical pin |
+| `BGS-TRACE-1057` | **PROVED** | Short far partial matching with coherent free tuple arcs |
+| `BGS-TRACE-1058` | **PROVED** | Fixed-mask matched backbone rank and robust forty-percent-free far sector |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

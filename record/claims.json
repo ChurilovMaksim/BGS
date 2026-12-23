@@ -28641,6 +28641,245 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1050",
+      "title": "Short-track far cancellation and full partition-lattice permutation unions",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_far_short_track_fourier_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-1037",
+        "BGS-TRACE-1041",
+        "BGS-TRACE-1047",
+        "BGS-TRACE-1049",
+        "BGS-TRACE-1027"
+      ],
+      "dependency_scope": "Independent audit by two routes of native net-grade l2, terminal residue rank-two correction, Pfaffian cuts, conditional Fourier matrix norm, repeated tuple coarsening rank/weight costs and interval Mobius representative sum, far/common-run deletion and entropy margins. Exact replay 60 generic, 48 terminal, 13824 mask, 972 partition cases.",
+      "evidence": [
+        "evidence/research/native_far_short_track_fourier_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_short_track_arithmetic_exact.py"
+      ],
+      "boundary": "For original physical clocks m=40r divisible by 80 and prime to 41, the genuine fixed-40 adjacent-swap family has signed exp(-cN log N) on true far fine no-common. More generally, for up to N^((1/4-epsilon)r) deterministic distinct rooted forward maps with relative alpha^(-1)beta fixed-point-free, modular inversion rank and Pfaffian cross cuts give Fourier decorrelation, and exact partition-lattice once-count works also for repeated literal tuples, without pairwise map separation. The entire selected fixed-cut short-track Boolean union is exponentially small. Not all r! orders or arbitrary unmatched fine histories.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1051",
+      "title": "Full positive arithmetic resonance and sharp absolute far-pair entropy obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_far_full_resonance_absolute_entropy.md",
+      "dependencies": [
+        "BGS-TRACE-1027",
+        "BGS-TRACE-1037",
+        "BGS-TRACE-1047",
+        "BGS-TRACE-1049",
+        "BGS-TRACE-1050"
+      ],
+      "dependency_scope": "Independent review of exact resonance probabilities and nonidentity with vector carrier slice, Fourier phase convention on localized Morse chart, norm lower and upper, mod41 support constant conditioning, independent rho pair/offset entropy and Hamming union. Existing modular phase and additive character replays check algebra only.",
+      "evidence": [
+        "evidence/research/native_far_full_resonance_absolute_entropy/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_far_relative_area_exact.py",
+        "computations/verification/native_far_generic_green_exact.py"
+      ],
+      "boundary": "The full modular resonant annihilator condition for raw forward permutations gives pathwise positive trace phase and exact uniform net score N^(c-k); its complement averages to zero. A fixed nondegenerate native mixed WKB chart proves Z_kappa=sum|kappa| comparable to N. At good clocks total absolute trace-pair mass is exp(2m log N+O_tau(m)); essentially all normalized absolute mass is far with no common fine run of length two, and any prescribed offset-profile library with fixed entropy deficit is negligible in absolute measure. Signed missing mass is not inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1052",
+      "title": "Low-entropy additive Weyl grade-offset cancellation in true far dictionaries",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-1018",
+        "BGS-TRACE-1021",
+        "BGS-TRACE-1041",
+        "BGS-TRACE-1051"
+      ],
+      "dependency_scope": "Independent audit of exact physical adjoint coefficient, scalar row/column and large-shift decay, translated affine equality graph constraints with unnormalized f_t, duplicate alignment counting and high entropy threshold; finite exact Weyl coefficient selection replay.",
+      "evidence": [
+        "evidence/research/native_far_additive_offset_entropy_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_offset_curvature_exact.py"
+      ],
+      "boundary": "For a prescribed fine additive offset profile at any physical relative root, the actual shifted adjoint transfer is monomial and contracts the traceless part; low-entropy profile libraries with true far/no-common selection vanish superpolynomially, and positive fraction of large deck offsets allows entropy exponential in m log N with explicit small threshold. The underlying monomial gap is prior; new scope is exact true far/no-common selection and entropy budget for possibly distinct original histograms. No arbitrary offset union estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1053",
+      "title": "Native high-hook transfer and the microscopic Poisson-square tail",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md",
+      "dependencies": [
+        "BGS-TRACE-1048",
+        "BGS-TRACE-1042",
+        "BGS-TRACE-1040",
+        "BGS-TRACE-113"
+      ],
+      "dependency_scope": "Independent audit of adjacent hook identities, exact common multiplier, one-sided real-part bound, pointwise nonlinear remainder and L4/L2 tail split; reflected angular measure convention, Laplace continuous-test scope and scalar truncated-square identity. Inherited exact diagonal replay tests underlying special polynomial formula.",
+      "evidence": [
+        "evidence/research/native_high_hook_poisson_tail_inequality/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_uncharged_hall_littlewood_exact.py"
+      ],
+      "boundary": "For the untouched native high-clock subband, weighted single-row hook coefficients and the actual unmarked trace energy differ in square-root norm by a quantitative positive microscopic Poisson-square tail plus small-deformation error. Native coarse caps imply tiny-step equivalence at eta=N^-2 without an energy upper bound. Uniform square-tail control would justify fixed-deformation transfer; determinant ratio tests measure a truncated square, not escaping tails. No actual energy or UI bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1054",
+      "title": "Sharp signed short-dephasing floor and connected Hamiltonian rectangle",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_signed_short_dephasing_limit.md",
+      "dependencies": [
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1045",
+        "BGS-TRACE-374",
+        "BGS-TRACE-1005"
+      ],
+      "dependency_scope": "Independent audit of exact cyclic Gram, signed angular kernels, uniform four-point classical covariance and short Egorov, positive spectral floor and filter operator error, two-axis connected summability and projectively independent late baseline. Inherited kinetic identity replay only.",
+      "evidence": [
+        "evidence/research/native_signed_short_dephasing_limit/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_near_block_noise_kinetic_exact.py"
+      ],
+      "boundary": "The current Hamiltonian two-hop dephasing estimator has a strict order 1/J lower floor for arbitrary complex coherent filter weights with sum one and J=O(log N); this follows from a positive classical convolution power spectrum, not a limitation of nonnegative weights. Subtracting both classical baselines yields summable short connected rectangle and exact late Cesaro relation; an order-one sparse return requires a real A echo or positive late connected signature. No actual two-hop occupancy bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1055",
+      "title": "Actual Hamiltonian resolvent curvature and two-hop residue identities",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_kinetic_curvature_two_hop_residue.md",
+      "dependencies": [
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1045",
+        "BGS-TRACE-1037",
+        "BGS-TRACE-1054"
+      ],
+      "dependency_scope": "Independent audit of matrix derivative, scalar Schur determinant and inner budget, diagonal phase cancellation, ordered m-product finite differences and positive kinetic real part, exact residue shift weight. Rational finite Gaussian matrix curvature replay normal/-OO.",
+      "evidence": [
+        "evidence/research/native_kinetic_curvature_two_hop_residue/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_offset_curvature_exact.py"
+      ],
+      "boundary": "The full positive two-hop Abel energy is an exact demodulated second resolvent curvature in the native physical path; scalar Schur first-return inner functions and finite-clock second differences give exact complementary identities. The H2 budget controls coefficients at the wrong perturbation order for the desired O(1) bound. Exact two-hop residue averaging reconstructs the physical band but does not reduce microscopic near-phase mass.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1056",
+      "title": "Exact eigenphase-velocity transversality at the algebraic physical pin",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-416",
+        "BGS-TRACE-1005"
+      ],
+      "dependency_scope": "Independent audit of resultant, algebraic exponent polynomial, bounded imaginary strips and derivative convergence, fixed algebraic pin LW, speed-weighted finite-N coarea and nonuniform scope. Inherited exact modular phase replay checks conventions, not the eliminant or transversality.",
+      "evidence": [
+        "evidence/research/native_algebraic_pin_parametric_transversality/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_far_generic_green_exact.py"
+      ],
+      "boundary": "For the native odd N with 7 not dividing N, all instantaneous eigenphase velocities at every nonzero real algebraic coupling parameter t are pairwise distinct. An algebraic resultant/discriminant eliminant is nonidentically zero by existing FM-008 principal-minor imaginary-time eigenvalue asymptotics and derivative convergence; Lindemann-Weierstrass gives the exact pin. Fixed-N local transversality and speed-weighted coarea follow, with no uniform minimum velocity or microscopic gap separation; the earlier simplicity theorem is not a new claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1057",
+      "title": "Short far partial matching with coherent free tuple arcs",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_far_partial_matching_coherent_free_arcs.md",
+      "dependencies": [
+        "BGS-TRACE-1050",
+        "BGS-TRACE-1041",
+        "BGS-TRACE-1049",
+        "BGS-TRACE-1051",
+        "BGS-TRACE-1037"
+      ],
+      "dependency_scope": "Independent audit of partial completion principal area, conditioned free coherent net expansion, mixed multiplicity and pure-free ordered Bell enumeration, exact union and tuple-grid dictionary filter, FAR deletion exponents and different-histogram predicate. Exact finite partial matching selectors 3248 and pure-free interval Mobius replay.",
+      "evidence": [
+        "evidence/research/native_far_partial_matching_coherent_free_arcs/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_short_track_arithmetic_exact.py"
+      ],
+      "boundary": "For fixed-root short b=40 partial forward bijection libraries, u tuples per shore need not match; the completed matched principal rank and exact full 2r equality-partition Mobius sum allow coherent unconstrained free tuple completion. True grid no-common is imposed in the exact partition selector, while physical FAR is deleted absolutely. At u<=r/20 and library exp(.09 r log N), or u<=r/16 and library exp(.05 r log N) using sharp p* bound, the selected far no-common signed mass is exp(-cN log N). An actual different-histogram condition can be included in the partition selector. No arbitrary far histories or unrestricted large unmatched fraction.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1058",
+      "title": "Fixed-mask matched backbone rank and robust forty-percent-free far sector",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_far_fixed_partial_backbone_robust_true_sector.md",
+      "dependencies": [
+        "BGS-TRACE-1041",
+        "BGS-TRACE-1049",
+        "BGS-TRACE-1050",
+        "BGS-TRACE-1051",
+        "BGS-TRACE-1057"
+      ],
+      "dependency_scope": "Independent audit of exact strict-suffix rank identity on compressed order, balanced Fourier cut and equality-partition representative, coherent U^(40 ell) run completion, concrete two nine-order displacements and seam gaps, periodic mask both-matched nonloop bounds for all tuple windows and physical rotations including off-grid shifts. Exact strict-suffix and integer representative mask replays.",
+      "evidence": [
+        "evidence/research/native_far_fixed_partial_backbone_robust_true_sector/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_fixed_mask_robust_backbone_exact.py",
+        "computations/verification/native_short_track_arithmetic_exact.py"
+      ],
+      "boundary": "For fixed matched masks, compressed chronological predecessor rank gives a short-track Fourier bound paying only one native Weyl l1 factor per maximal coherently free arc, and exact matched-only partition once-count. Concrete periodic mask with asymptotically 40 percent free tuples per shore in a fixed number of runs, and exponentially many reversal variants of the matched nine-tuple groups, yields selected robust true far/no-common Boolean cancellation exp(-c N log N). The matched-only conditions guarantee true far and no-common for EVERY free completion; free arcs remain literally unconstrained in the signed sum. No arbitrary actual restricted remainder, arbitrary histograms on these free slots, or full form-factor limit inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
