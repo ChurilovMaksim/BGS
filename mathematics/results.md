@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1122 registered claims: 1030 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1130 registered claims: 1038 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1012 claims)
+### TRACE family (1020 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2248,5 +2248,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1056` | **PROVED** | Exact eigenphase-velocity transversality at the algebraic physical pin |
 | `BGS-TRACE-1057` | **PROVED** | Short far partial matching with coherent free tuple arcs |
 | `BGS-TRACE-1058` | **PROVED** | Fixed-mask matched backbone rank and robust forty-percent-free far sector |
+| `BGS-TRACE-1059` | **PROVED** | Translated short-track far cancellation with unequal literal histograms |
+| `BGS-TRACE-1060` | **PROVED** | Microscopic Poisson-square stability under weak-rail cuts |
+| `BGS-TRACE-1061` | **PROVED** | Synchronized late Pell dephasing and connected sign |
+| `BGS-TRACE-1062` | **PROVED** | Complete microscopic band and harmonic-mass equivalence of block Krylov openings |
+| `BGS-TRACE-1063` | **PROVED** | All-profile arithmetic holonomy and two-seam near echo |
+| `BGS-TRACE-1064` | **PROVED** | Growing-depth tower scattering and obstruction to oldform reduction |
+| `BGS-TRACE-1065` | **PROVED** | Exact-prefix obstruction to shallow resonance angular control |
+| `BGS-TRACE-1066` | **PROVED** | Actual early Pell two-hop and signed Hamiltonian echo certificates |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

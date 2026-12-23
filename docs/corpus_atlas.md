@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1393 maintained proof notes; 10 topic views; 1122 core claim IDs.**
+**1401 maintained proof notes; 10 topic views; 1130 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1030 |
+| proved | 1038 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1191 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1199 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -134,6 +134,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An explicit dyadic nearest-neighbor law](../mathematics/fixed-map/dyadic_gap_law_20261130.md) | Consult proof and full ledger |
 | [Consecutive gaps in the shrinking dyadic spectrum retain arithmetic dependence](../mathematics/fixed-map/dyadic_joint_gap_law_20261130.md) | Consult proof and full ledger |
 | [A low-trace obstruction to prescribed-time Dyson relaxation](../mathematics/fixed-map/dyson_relaxation_obstruction.md) | `BGS-FLOW-013` (proved) |
+| [Actual early Pell two-hop and signed Hamiltonian echo certificates](../mathematics/fixed-map/early_pell_native_twohop_and_echo_bounds.md) | `BGS-TRACE-1066` (proved) |
 | [Egorov overlap rigidity and separation from affine quantizations](../mathematics/fixed-map/egorov_overlap_rigidity.md) | `BGS-FM-016` (proved) |
 | [Exact spectral hierarchy and a quantitative stability window at dimensions \(11^k\)](../mathematics/fixed-map/eleven_power_clock_20261129.md) | Consult proof and full ledger |
 | [Joint endpoint-only overlaps: an exact one-clock shift](../mathematics/fixed-map/endpoint_only_joint_clock_shift.md) | Consult proof and full ledger |
@@ -157,6 +158,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-order factorial removal of the ordered-diagonal sector](../mathematics/fixed-map/factorial_ordered_diagonal.md) | `BGS-TRACE-020` (proved) |
 | [A sharp short-time echo criterion for transfer of the microscopic factorial pair law](../mathematics/fixed-map/factorial_pair_echo_transfer.md) | `BGS-TRACE-415` (proved) |
 | [Fixed-factorial-order reduction to a high-order one-step WKB kernel](../mathematics/fixed-map/factorial_wkb_reduction.md) | `BGS-TRACE-017` (proved) |
+| [Exact high-entropy Weyl offset holonomy and two-seam near echoes](../mathematics/fixed-map/far_holonomy_aggregate_and_two_seam_near_echo.md) | `BGS-TRACE-1063` (proved) |
+| [Actual different-histogram far cancellation through translated short tracks](../mathematics/fixed-map/far_translated_short_track_different_histograms.md) | `BGS-TRACE-1059` (proved) |
 | [Fejér averaging gives a one-spacing witness at all large odd sizes](../mathematics/fixed-map/fejer_all_odd_void_20261129.md) | Consult proof and full ledger |
 | [First-order splitting in actual cat eigenspaces](../mathematics/fixed-map/finite_cat_first_jet.md) | Consult proof and full ledger |
 | [A two-sided finite Haar CUE unit-window benchmark](../mathematics/fixed-map/finite_cue_unit_window_enclosure_20261129.md) | Consult proof and full ledger |
@@ -280,6 +283,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (verification-pending) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
 | [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |
+| [Literal 41-tower character scattering and failure of near oldform intertwining](../mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | `BGS-TRACE-1064` (proved) |
 | [Exact parametric transversality at the algebraic physical pin](../mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | `BGS-TRACE-1056` (proved) |
 | [An all-rank tail transfer for signed dictionary avoidance](../mathematics/fixed-map/native_all_rank_tail_transfer.md) | `BGS-TRACE-1024` (proved) |
 | [Fixed-band removal of charged tails through three sewn cycles](../mathematics/fixed-map/native_all_rank_timed_cycle_removal.md) | `BGS-TRACE-1025` (proved) |
@@ -333,6 +337,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [Spectral crowding required for a persistent native kick tangent](../mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md) | `BGS-TRACE-971` (proved) |
 | [Actual Hamiltonian resolvent curvature and two-hop residue identities](../mathematics/fixed-map/native_kinetic_curvature_two_hop_residue.md) | `BGS-TRACE-1055` (proved) |
+| [Microscopic equivalence of a one-site opening and a logarithmic Krylov opening](../mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md) | `BGS-TRACE-1062` (proved) |
 | [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
 | [A finite sign theorem for hard opening at the bare return clock](../mathematics/fixed-map/native_maximal_hard_trace_sign.md) | `BGS-TRACE-991` (proved) |
 | [Determinant resummation of the maximal-positive-gap contribution](../mathematics/fixed-map/native_maximal_rank_determinant_resummation.md) | `BGS-TRACE-1023` (proved) |
@@ -369,6 +374,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |
 | [Leading trace-norm profile of the actual vertical mark, and its non-Hermitian component](../mathematics/fixed-map/native_vertical_szego_profile.md) | `BGS-TRACE-1039` (proved) |
 | [Reading the fixed-map Ward frontier](../mathematics/fixed-map/native_ward_frontier_reading_order.md) | Consult proof and full ledger |
+| [Native weak-rail cut stability in microscopic Poisson-square norm](../mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md) | `BGS-TRACE-1060` (proved) |
 | [Sharp native arrival Gram and compressed first-return energy](../mathematics/fixed-map/native_weyl_arrival_schatten_return.md) | `BGS-TRACE-977` (proved) |
 | [Wide close marks do not see the native different-eigenvalue words](../mathematics/fixed-map/native_wide_eigenword_entropy.md) | `BGS-TRACE-976` (proved) |
 | [Exponential Gaussian packet bounds and an all-compatible wide tracking bridge](../mathematics/fixed-map/native_wide_packet_bridge.md) | `BGS-TRACE-972` (proved) |
@@ -398,6 +404,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Smooth insertions in the physical second Pell return](../mathematics/fixed-map/pell_cyclic_marked_trace_20261130.md) | Consult proof and full ledger |
 | [A finite signed cubic response at the five-step Pell return](../mathematics/fixed-map/pell_five_signed_cubic_20261127.md) | Consult proof and full ledger |
 | [Carry excision for the second Pell return](../mathematics/fixed-map/pell_half_displacement_excision_20261129.md) | Consult proof and full ledger |
+| [Exact Pell dephaser for fixed rare clocks and a positive connected sign on a synchronized late ray](../mathematics/fixed-map/pell_late_dephaser_connected_sign.md) | `BGS-TRACE-1061` (proved) |
 | [Eigenphase matching, microscopic Palm clouds and escape across the full bounded Pell return regime](../mathematics/fixed-map/pell_matched_palm_crossover.md) | `BGS-TRACE-377` (proved) |
 | [Explicit microscopic witnesses for the fixed kick at Pell dimensions](../mathematics/fixed-map/pell_microscopic_window.md) | Consult proof and full ledger |
 | [Odd Pell dimensions delay uniform one-spacing convergence](../mathematics/fixed-map/pell_onset_lower_scale_20261129.md) | Consult proof and full ledger |
@@ -1196,6 +1203,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Scale-normalized positive-quantization bound for the unchanged BGS kick](../mathematics/fixed-map/scaled_weyl_overlap.md) | `BGS-FM-033` (conditional) |
 | [One fully weighted homoclinic coefficient and its cyclic TRACE-005 subsum](../mathematics/fixed-map/selected_weighted_coefficient.md) | `BGS-TRACE-019` (proved) |
 | [The singular spectrum of the sevenfold arithmetic oldspace](../mathematics/fixed-map/seven_oldspace_singular_spectrum.md) | Consult proof and full ledger |
+| [Shallow resonance angles are not controlled by exact native short scalar prefixes](../mathematics/fixed-map/shallow_resonance_exact_short_prefix_obstruction.md) | `BGS-TRACE-1065` (proved) |
 | [Shared return orders and time ordering at the literal kick](../mathematics/fixed-map/shared_return_orders_20261130.md) | Consult proof and full ledger |
 | [A sharp universal finite-fiber threshold for consecutive equal-weight spectral intensities](../mathematics/fixed-map/sharp_finite_form_factor_recovery.md) | `BGS-TRACE-381` (proved) |
 | [A period-sensitive Fejér obstruction to the one-spacing void law](../mathematics/fixed-map/short_return_fejer_envelope_20261129.md) | Consult proof and full ledger |

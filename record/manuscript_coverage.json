@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "289284f3f5d2c37a4c20861471587d7783f96fde94d411c7325b3563acfd2b3c",
+  "registry_sha256": "7436108d0c249c0c34ed9b0f35a96f0dcab12bf1d7b922505dd6c2950278189d",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1122,
-    "claim_sources": 889,
-    "claims_with_prose_locator": 976,
-    "claims_with_primary_source_breadcrumb": 216,
+    "claims": 1130,
+    "claim_sources": 897,
+    "claims_with_prose_locator": 984,
+    "claims_with_primary_source_breadcrumb": 224,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1122,
+    "claims_with_either_locator": 1130,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1393,
+    "maintained_topic_paths": 1401,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -40248,6 +40248,291 @@
       "formalization": [],
       "registered_boundary": "For fixed matched masks, compressed chronological predecessor rank gives a short-track Fourier bound paying only one native Weyl l1 factor per maximal coherently free arc, and exact matched-only partition once-count. Concrete periodic mask with asymptotically 40 percent free tuples per shore in a fixed number of runs, and exponentially many reversal variants of the matched nine-tuple groups, yields selected robust true far/no-common Boolean cancellation exp(-c N log N). The matched-only conditions guarantee true far and no-common for EVERY free completion; free arcs remain literally unconstrained in the signed sum. No arbitrary actual restricted remainder, arbitrary histograms on these free slots, or full form-factor limit inferred.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1059",
+      "state": "proved",
+      "title": "Translated short-track far cancellation with unequal literal histograms",
+      "source": "mathematics/fixed-map/far_translated_short_track_different_histograms.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8682
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8694
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1050",
+        "BGS-TRACE-1051",
+        "BGS-TRACE-1057"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/far_translated_short_track_different_histograms/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_short_track_arithmetic_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the literal original physical map, b=40 and good clocks, a fixed deterministic tuple-offset profile permits exact signed once-counted true far/no-common cancellation for forward deranged-adjacency libraries of entropy below (1/4)r log N. The coherent complex paired net weights satisfy the same l2 bounds; if every offset is nonzero, the identical-histogram event can be discarded absolutely. Thus genuinely different literal histograms occur. Unrestricted offset profiles and the full far remainder are not controlled.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1060",
+      "state": "proved",
+      "title": "Microscopic Poisson-square stability under weak-rail cuts",
+      "source": "mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8696
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8709
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-545",
+        "BGS-TRACE-1053"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_weak_rail_cut_poisson_square_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The actual fixed-tau map and the map with incident weak bonds removed near its quadratic rails have microscopic Poisson-density L2 distance O_a(tau R^3/sqrt(N log N)+tau^2 R^5/N^1.5). For R up to N^(1/6) this tends to zero, transferring square-tail UI equivalence without proving UI; for fixed R the full weighted nonnegative band energy difference is O(tau/log N). Exact finite-rank Schur return moment and fixed-return-order high-band bounds do not control the whole exterior. Regional cut phase conjugation is spectrally trivial.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1061",
+      "state": "proved",
+      "title": "Synchronized late Pell dephasing and connected sign",
+      "source": "mathematics/fixed-map/pell_late_dephaser_connected_sign.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8711
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8722
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1054",
+        "BGS-TRACE-1055"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/pell_late_dephaser_connected_sign/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Exact projective phase independence gives a fixed-N late Cesaro Pell rectangle for actual two-hop moments, with quantified variance and a positive connected sign after removing the exact Floquet diagonal. Distinct odd dilates of one late Pell start have zero centered covariance and give concentration for an auxiliary bundle. Fixed rare-lag estimators and comb leakage are controlled only in late Cesaro; no effective finite onset, early kT value or native asymptotic Heisenberg bound follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1062",
+      "state": "proved",
+      "title": "Complete microscopic band and harmonic-mass equivalence of block Krylov openings",
+      "source": "mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8724
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8748
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-545",
+        "BGS-TRACE-1060"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_krylov_rank_one_opening_energy_equivalence/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_block_krylov_opening_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the actual native map, a rank-r coordinate opening and its rank-rk Krylov exterior (k proportional to log N) have microscopic positive resonance densities at fixed a differing uniformly by O_a(r k^2 epsilon+rk/N)=o(1), under native short moment bounds. Exact noncommuting accretive resolvent block factoring and deep companion block prove absolute o(1) complete smooth weighted-band and Poisson-square energy differences without assuming bounded energies; unnormalized harmonic microscopic arc difference is also o(1). On actual U, r<=N^(1/4-delta) is allowed with k adjusted; for weak-rail cut r<=C N^(1/6). Fixed-r closed/open full Schur correction is only O(r), not o(1), and actual exterior angular concentration is open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1063",
+      "state": "proved",
+      "title": "All-profile arithmetic holonomy and two-seam near echo",
+      "source": "mathematics/fixed-map/far_holonomy_aggregate_and_two_seam_near_echo.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8750
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8763
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1041",
+        "BGS-TRACE-1050",
+        "BGS-TRACE-1052",
+        "BGS-TRACE-1058"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/far_holonomy_aggregate_and_two_seam_near_echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_far_holonomy_two_seam_exact.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At original good physical clocks, summing every relative offset profile in a fixed transported-grade holonomy chamber gives an exact Fourier coefficient of the actual long-power Weyl intensity, with exact positive zero chamber and Parseval. The complete near selection has an exact two-seam Fourier twist; long dirty segments decay and short-edge holonomy is a positive actual short-power pushforward when all short masks are eligible. Interior perfect rotations distribute (39r)/|41G|+o(1/N) per chamber in the fine true no-common near sector at stated clocks. Transition mask retained; no evaluation of all-alignment true far signed remainder or full canonical limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1064",
+      "state": "proved",
+      "title": "Growing-depth tower scattering and obstruction to oldform reduction",
+      "source": "mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8765
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8777
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1052"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_41_tower_character_scattering_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For literal N=41^n, exact periodic Weyl characters give the d^2 tower blocks at d=41^j. Fixed d has individual asymptotic uniform scattering and normalized squared HS oldform intertwining distance >=2-2/d+o(1); growing d<=N^(1/42-eta) has retention <=40000 tau^2+o(1). The original complete-deck theorem gives true-diagonal aggregate retention d^-2+O_tau(N^-1/21) uniformly to d<=sqrt N, and individual absolute error O_tau(d^2 N^-1/21), hence relative uniformity for d<=N^(1/84-eta). Deepest tower strongly sector-localized eigenvectors number O_tau(N^20/21). No phase nonconcentration nor Markov iteration follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1065",
+      "state": "proved",
+      "title": "Exact-prefix obstruction to shallow resonance angular control",
+      "source": "mathematics/fixed-map/shallow_resonance_exact_short_prefix_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8779
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8791
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1060",
+        "BGS-TRACE-1062"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/shallow_resonance_exact_short_prefix_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "A simple nonnative unitary and cyclic seed can match both exact native short unmarked and exact short seed spectral moments, including the exact rank-one opening log-depth sum, while its rank-one compressed resonance density has divergent microscopic square energy >=cN/L, L comparable to sqrt N. Analytic finite Fourier deformation, positive exact weight solution and Rouche certify clustered strictly interior shallow poles. This falsifies inference from those scalar inputs and all-order rank-one spectral shift alone, not actual-map BGS. Physical high-band comparator claim only in special zero unmarked prefix case.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1066",
+      "state": "proved",
+      "title": "Actual early Pell two-hop and signed Hamiltonian echo certificates",
+      "source": "mathematics/fixed-map/early_pell_native_twohop_and_echo_bounds.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8793
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8803
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-807",
+        "BGS-TRACE-825",
+        "BGS-TRACE-834",
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1045"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/early_pell_native_twohop_and_echo_bounds/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "At the actual finite N=41^31,41^32,41^33 and literal tau, a finite Weyl bare-shadow frame bounds the Floquet-diagonal A^2 fluctuation rms <3e-8, uniformly across all clocks. At the early n33 T the positive two-hop moment >.14573, signed Hamiltonian echo >.29353 and >.71124 of folded weighted mass is in the stated comb teeth. Selected four-clock canonical marked energy lower bounds >3.5879,1.5695,.48874 for n31,32,33. These are native finite selected marked results using audited early trace/cage inputs, not an infinite fixed-strength sequence or an unmarked full energy.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -41259,6 +41544,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/early_pell_native_twohop_and_echo_bounds.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1066"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/egorov_overlap_rigidity.md",
       "topics": [
         "fixed-map"
@@ -41435,6 +41729,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-017"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/far_holonomy_aggregate_and_two_seam_near_echo.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1063"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/far_translated_short_track_different_histograms.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1059"
       ]
     },
     {
@@ -42578,6 +42890,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1064"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md",
       "topics": [
         "fixed-map"
@@ -43047,6 +43368,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1062"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_late_time_covariance_energy.md",
       "topics": [
         "fixed-map"
@@ -43361,6 +43691,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1060"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_weyl_arrival_schatten_return.md",
       "topics": [
         "fixed-map"
@@ -43592,6 +43931,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/pell_late_dephaser_connected_sign.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1061"
+      ]
     },
     {
       "source": "mathematics/fixed-map/pell_matched_palm_crossover.md",
@@ -50350,6 +50698,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/shallow_resonance_exact_short_prefix_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1065"
+      ]
     },
     {
       "source": "mathematics/fixed-map/shared_return_orders_20261130.md",

@@ -43,8 +43,8 @@ The selected linear contribution has limit $4$; the remaining signed subtotal wo
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1122 registered claims; latest TRACE: BGS-TRACE-1058.**
-Proved at stated scope: 1030; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1130 registered claims; latest TRACE: BGS-TRACE-1066.**
+Proved at stated scope: 1038; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,14 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1066](mathematics/fixed-map/early_pell_native_twohop_and_echo_bounds.md) | Actual early Pell two-hop and signed Hamiltonian echo certificates | proved |
+| [BGS-TRACE-1065](mathematics/fixed-map/shallow_resonance_exact_short_prefix_obstruction.md) | Exact-prefix obstruction to shallow resonance angular control | proved |
+| [BGS-TRACE-1064](mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | Growing-depth tower scattering and obstruction to oldform reduction | proved |
+| [BGS-TRACE-1063](mathematics/fixed-map/far_holonomy_aggregate_and_two_seam_near_echo.md) | All-profile arithmetic holonomy and two-seam near echo | proved |
+| [BGS-TRACE-1062](mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md) | Complete microscopic band and harmonic-mass equivalence of block Krylov openings | proved |
+| [BGS-TRACE-1061](mathematics/fixed-map/pell_late_dephaser_connected_sign.md) | Synchronized late Pell dephasing and connected sign | proved |
+| [BGS-TRACE-1060](mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md) | Microscopic Poisson-square stability under weak-rail cuts | proved |
+| [BGS-TRACE-1059](mathematics/fixed-map/far_translated_short_track_different_histograms.md) | Translated short-track far cancellation with unequal literal histograms | proved |
 | [BGS-TRACE-1058](mathematics/fixed-map/native_far_fixed_partial_backbone_robust_true_sector.md) | Fixed-mask matched backbone rank and robust forty-percent-free far sector | proved |
 | [BGS-TRACE-1057](mathematics/fixed-map/native_far_partial_matching_coherent_free_arcs.md) | Short far partial matching with coherent free tuple arcs | proved |
 | [BGS-TRACE-1056](mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | Exact eigenphase-velocity transversality at the algebraic physical pin | proved |
@@ -62,14 +70,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1053](mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | Native high-hook transfer and the microscopic Poisson-square tail | proved |
 | [BGS-TRACE-1052](mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | Low-entropy additive Weyl grade-offset cancellation in true far dictionaries | proved |
 | [BGS-TRACE-1051](mathematics/fixed-map/native_far_full_resonance_absolute_entropy.md) | Full positive arithmetic resonance and sharp absolute far-pair entropy obstruction | proved |
-| [BGS-TRACE-1050](mathematics/fixed-map/native_far_short_track_fourier_cancellation.md) | Short-track far cancellation and full partition-lattice permutation unions | proved |
-| [BGS-TRACE-1049](mathematics/fixed-map/native_far_generic_permutation_arithmetic_rank.md) | Modular Green phase and generic far permutation rank | proved |
-| [BGS-TRACE-1048](mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | Hall-Littlewood diagonal resummation and original-Haar grouped CUE reference | proved |
-| [BGS-TRACE-1047](mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md) | Exact relative-area cancellation in a genuinely far physical Weyl family | proved |
-| [BGS-TRACE-1046](mathematics/fixed-map/native_fine_block_all_uncharged_spectral_functional.md) | Complete uncharged cycle spectral functional and conditional fixed-block limit | proved |
-| [BGS-TRACE-1045](mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md) | Three-clock Hamiltonian ellipticity and positive two-hop occupancy frame | proved |
-| [BGS-TRACE-1044](mathematics/fixed-map/native_hamiltonian_heisenberg_transport.md) | Native Hamiltonian row transport and exact microscopic kinetic criterion | proved |
-| [BGS-TRACE-1043](mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md) | Fixed-block relative deck uniformity and rare-noise determinant stability | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
