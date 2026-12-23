@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "92b9eacba711dd92546f732dfceeb973bc4ded55e27de5448e35a4f1b9adb7be",
+  "registry_sha256": "ff172e716d25ec5d386911a5fab5488401e87e898a115468877641d81e0af0df",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1083,
-    "claim_sources": 850,
-    "claims_with_prose_locator": 937,
-    "claims_with_primary_source_breadcrumb": 177,
+    "claims": 1084,
+    "claim_sources": 851,
+    "claims_with_prose_locator": 938,
+    "claims_with_primary_source_breadcrumb": 178,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1083,
+    "claims_with_either_locator": 1084,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1353,
+    "maintained_topic_paths": 1354,
     "topic_paths_without_direct_registered_claim": 514
   },
   "claims": [
@@ -38746,6 +38746,41 @@
       "formalization": [],
       "registered_boundary": "For an upper circular word and kL<m, the natural restart trace-log coefficient cancels over all internal cuts of each aligned touching run. The surviving k bare copies have the stated exact sign and positive-gap guard. A single finite average of bounded cutoff shifts smooths the induced free-clock weight for orders 2 through 14, without changing the map or any complete observable decomposed at each cutoff. Neither result assigns the value of the full signed remainder or of V_N.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1020",
+      "state": "proved",
+      "title": "Heisenberg-window loss of fixed-depth Weyl color return",
+      "source": "mathematics/fixed-map/native_fixed_torsion_weyl_echo.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 7987
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 8005
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_fixed_torsion_weyl_echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_torsion_echo_constants.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For the original fixed zero-character N=41^n family at tau=10^-80, the normalized block return of the commuting fixed-depth Weyl color algebra converges to 41^(-2d) in clock-averaged squared error on any O(N) consecutive window, uniformly in its starting clock. At depth one the specified weighted native-minus-bare quadratic return tends to -602217/420250. Each entry of the full fixed-depth color transition matrix likewise approaches the uniform value in clock-averaged square; the bare map is a permutation at every clock. Fixed-depth eigenstate color weights approach uniformity in mean square and in expected local total variation at a uniform origin. There is no effective rate, cubic covariance estimate, or unmarked V_N limit.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -41197,6 +41232,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-986"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fixed_torsion_weyl_echo.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1020"
       ]
     },
     {

@@ -27850,6 +27850,29 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1020",
+      "title": "Heisenberg-window loss of fixed-depth Weyl color return",
+      "ledger_status": "PROVED NATIVE FIXED-DEPTH QUADRATIC COLOR LIMIT",
+      "source": "mathematics/fixed-map/native_fixed_torsion_weyl_echo.md",
+      "dependencies": [
+        "BGS-FM-001"
+      ],
+      "dependency_scope": "FM-001 fixes the literal symbol, classical map, conjugacy and Weyl conventions. The determinant-free calculation uses fixed-time Egorov, the two Fourier witnesses and an elementary shifted Gram bound, not a limit for the full form factor.",
+      "evidence": [
+        "evidence/research/native_fixed_torsion_weyl_echo/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_torsion_echo_constants.py"
+      ],
+      "boundary": "For the original fixed zero-character N=41^n family at tau=10^-80, the normalized block return of the commuting fixed-depth Weyl color algebra converges to 41^(-2d) in clock-averaged squared error on any O(N) consecutive window, uniformly in its starting clock. At depth one the specified weighted native-minus-bare quadratic return tends to -602217/420250. Each entry of the full fixed-depth color transition matrix likewise approaches the uniform value in clock-averaged square; the bare map is a permutation at every clock. Fixed-depth eigenstate color weights approach uniformity in mean square and in expected local total variation at a uniform origin. There is no effective rate, cubic covariance estimate, or unmarked V_N limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
