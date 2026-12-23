@@ -8266,3 +8266,115 @@ nonnegative, but their alternating coefficients and the geometry of
 adjacent incidences prevent a conclusion on the sign of the sum.
 No magnitude or limit for the full complementary term is asserted.
 \BgsSource{mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md}{Proof and precise scope}.
+
+\paragraph{Two-kick mixed phase (\mbox{BGS-TRACE-1035}).}
+For the actual consecutive echo \(E_2=U^2M^{-2}\), the mixed action
+has exactly 784 ordinary cusps, with separated critical values,
+and only ordinary folds at the remaining critical points.
+There is no rank-degenerate vertical rail. Joint mixed nuclear
+localization therefore gives the coherently recompressed charge
+\[
+ \|B_2\|_{1,N}=O_\tau(N^{-2}\log^2(2N)),
+ \qquad \sum_v (p_v^{(2)})^2=O_\tau(N^{-2}\log(2N)).
+\]
+This contrasts with the one-kick vertical anomaly, but concerns
+the elementary echo, not the unmarked long-time traces.
+\BgsSource{mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md}{Proof and interval certificate}.
+
+\paragraph{Paired times and residue derivatives (\mbox{BGS-TRACE-1036}).}
+The true paired Weyl probabilities have a uniform complementary
+character gap at fixed coupling. Sewing and the common cutoff
+average remove the genuine foreign coefficients through four
+cycles. For the new cutoff fraction \(.21\), these are all
+eligible genuine foreign orders. The odd physical contribution is
+reconstructed by differentiating observables of
+\(e^{isH/N}U^2\), for \(H=\operatorname{Re}U\) and
+\(\operatorname{Im}U\); the symmetric neighboring-clock identity
+has an \(o(1)\) weight error after summation.
+The odd decomposition is not the literal one-boundary word expansion.
+\BgsSource{mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md}{Proof and normalization}.
+
+\paragraph{Fine-block charge removal (\mbox{BGS-TRACE-1037}).}
+A different exact alphabet uses ordered tuples of \(b=40\) elementary
+letters for \(U^b\), retaining them even when the affine products
+coincide. Its probabilities are products, both matched tensors
+are powers of the native tensors, and its charge is exactly
+\(B_b=B^b\). The native Hilbert--Schmidt estimate gives
+\[
+ \|B_b\|_{1,N}\le
+ \|B\|_{\mathrm{op}}^{b-2}\|B\|_{2,N}^2
+ =O_\tau(N^{-21}).
+\]
+The all-rank logarithms of the full and no-foreign transfers
+thus differ from the uncharged reference by \(O(N^{-20})\)
+on two independent resolvent circles. Extracting any of the at
+most fourteen cycle orders and summing the fixed band costs
+at most \(O(N^{14})\); the analytic timed charge error is
+\(O(N^{-6})\), with \(o(1)\) sewing error. This requires no
+cutoff average or microscopic arc estimate for the analytic
+charge bound. The cutoff is still \(.07\) of the grouped time.
+
+Let \(V_{0,N}=\sum_r w(br/N)|q_{br}|^2\), where
+\(q_m=\operatorname{tr}_N U^m\). For \(1\le j<b\), twice
+differentiating in the two commuting directions
+\(\operatorname{Re}U^j,\operatorname{Im}U^j\) gives
+\[
+ D_{j,N}=\sum_r w(br/N)
+ \left(\frac{|q_{br+j}|^2+|q_{br-j}|^2}{2}-|q_{br}|^2\right).
+\]
+The native Fej\'er energy bound and reindexing imply
+\[
+ V_N=bV_{0,N}+\sum_{j=1}^{b-1}D_{j,N}+o(1).
+\]
+Uniform twisted sewing and a bounded-band Fourier reproducer
+transfer charge removal to all these derivative sectors.
+The reconstructed rotation term is \(4/b\), demonstrating that
+the new alphabet changes the dictionary decomposition, not the
+underlying unmarked statistic. Its uncharged determinant and
+true no-common-word complement remain to be controlled.
+\BgsSource{mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md}{Proof and residue identity}.
+
+\paragraph{Portable rail estimates (\mbox{BGS-TRACE-1038}).}
+For analytic mixed phases with the stated nondegenerate rails
+and offrail finite-type hypotheses, the Weyl moments of every
+fixed real order \(r\ge2\) have the sharp rail-scale exponent.
+Interference of equal-slope carriers is retained in the leading
+profile. A second explicit analytic kick with potential
+\(\cos\theta+\tfrac1{16}\cos2\theta\) and transverse amplitude
+\(\tfrac1{100}\sin^2\theta\) satisfies these hypotheses
+throughout an open neighborhood in its two-parameter family;
+its normalized purity also fails to converge on the tower.
+This is portability of the elementary-kick mechanism, not of
+a spectral law.
+\BgsSource{mathematics/fixed-map/portable_rail_moment_interference.md}{Theorem and example}.
+
+\paragraph{Vertical trace-norm profile (\mbox{BGS-TRACE-1039}).}
+A fixed-window effective semiclassical shift calculus gives
+the leading normalized trace-norm profile of the native vertical
+mark, including the coherent carrier. In particular
+\[
+ \liminf N^{3/2}\|\operatorname{Im}(BU^*)\|_{1,N}>0,
+ \qquad
+ \liminf N^{3/2}(\|B\|_{1,N}-\gamma_N)>0 .
+\]
+The actual marked spectral measure is uniform at coarse scales
+after normalization, and the total squared diagonal charge is
+\(o(N^{-3/2})\); neither statement estimates the surviving
+Heisenberg-time correlation.
+\BgsSource{mathematics/fixed-map/native_vertical_szego_profile.md}{Proof and scope}.
+
+\paragraph{Spectral transport barrier (\mbox{BGS-TRACE-1040}).}
+A nonnative increasing analytic phase reparametrization of the
+actual eigenbasis preserves the paired and original eigenspaces,
+determinants, microscopic bin-moment controls up to fixed constants,
+the leading mixed WKB approximation at normalized error \(O(N^{-1})\),
+the paired cubic nuclear bound, and fixed short unnormalized
+traces up to \(o(1)\). Yet its complete canonical statistic
+has liminf at least
+\(16(99/200-99^3/(16\cdot10^6))^2>3.0186>8/3\).
+Its exact relative phase generator cannot be approximated by a fixed
+smooth symbol. Thus even these combined elementary and spectral
+inputs without the actual subprincipal dynamics cannot determine
+the Heisenberg comparison. The comparator does not falsify the
+literal fixed-map conjecture.
+\BgsSource{mathematics/fixed-map/order_preserving_heisenberg_transport_barrier.md}{Construction and separation}.

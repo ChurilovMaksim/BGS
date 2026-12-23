@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1098 registered claims: 1006 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1104 registered claims: 1012 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (988 claims)
+### TRACE family (994 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2224,5 +2224,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1032` | **PROVED** | Exact classification and separated cusp images of the literal mixed kick phase |
 | `BGS-TRACE-1033` | **PROVED** | Full native weighted Weyl insertion reduced to coherent vertical branches with sharp nuclear norm |
 | `BGS-TRACE-1034` | **PROVED** | Internally unique Weyl dictionaries and exact signed Gram structure of the original complement |
+| `BGS-TRACE-1035` | **PROVED** | Two-kick mixed phase: 784 separated cusps and improved nuclear charge |
+| `BGS-TRACE-1036` | **PROVED** | Paired foreign-charge removal and exact odd-time residue derivatives |
+| `BGS-TRACE-1037` | **PROVED** | All-cycle charge removal by fine fixed-block grouping and residue reconstruction |
+| `BGS-TRACE-1038` | **PROVED** | Portable rail moment and coherent interference theorem |
+| `BGS-TRACE-1039` | **PROVED** | Actual vertical insertion trace-norm profile and strict skew part |
+| `BGS-TRACE-1040` | **PROVED** | Order-preserving spectral transport barrier at Heisenberg time |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
