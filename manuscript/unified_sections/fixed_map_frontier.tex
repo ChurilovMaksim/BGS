@@ -9107,3 +9107,104 @@ The dressed two-hop observable has a scalar reduction.
 The remaining undressed term is an exact same-displacement
 connected covariance, rather than a product of two means.
 \BgsSource{mathematics/fixed-map/native_matched_defect_deck_commutant.md}{Proof and scope}.
+
+\paragraph{Two-defect temporal factorization (\mbox{BGS-TRACE-1088}).}
+Two bounded quantum-radius marks at varying temporal separation
+factorize about the product of their scalar profiles and the
+literal trace, with a mean-square error
+\(O(1/\min(h,\log N))\) on every shifted interval of length \(h\).
+This follows from the centered autocorrelation Gram on short
+blocks, without a long-time Egorov estimate. A high-displacement
+mark gives typical suppression but a vanishing scalar multiplier.
+Neither result estimates a specified rare separation.
+\BgsSource{mathematics/fixed-map/native_two_defect_temporal_factorization.md}{Proof and scope}.
+
+\paragraph{Pell-fold lifting barrier (\mbox{BGS-TRACE-1089}).}
+Exact knowledge of the full actual Pell propagator is not
+stable information about its microscopic phase lifts. A
+nonnative reassignment of the actual eigenphases retains that
+matrix, its eigenvectors and determinant, yet produces
+canonical energy at least \(cL\) with \(L\to\infty\).
+A deterministic rounding of the first-order weighted moments
+even keeps a finite short trace prefix accurate to
+\(O(H^2L^2/N^2)\). Exact first trace, in contrast, fixes the
+root lifts by algebraic linear independence of the actual
+eigenvalues. This distinguishes exact rigidity from its
+missing quantitative stability.
+\BgsSource{mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md}{Proof and scope}.
+
+\paragraph{An undressed signed two-hop bound (\mbox{BGS-TRACE-1090}).}
+Let \(W_{ab}=|A_{ab}|^2\) in a Floquet eigenbasis. The stationary
+transport constraint applies to every vector obtained by a
+fixed polynomial in \(W\) acting on the clock phase vector.
+Consequently its limiting spectral measure is supported on
+\([\kappa_*-c_0,c_0]\), with
+\(\kappa_*=D_{\rm dyn}^2/2>0\). The chord inequality gives
+\[
+ P_h\le \kappa_* C_h+c_0(c_0-\kappa_*)+o(1)
+\]
+uniformly in every signed clock, including Pell clocks.
+A fixed smaller transport constant permits a quantified
+logarithmic error. This bounds the undressed positive
+observable in terms of its actual signed echo, not a
+randomized surrogate; a useful upper bound for the signed
+echo at the rare clock remains open.
+\BgsSource{mathematics/fixed-map/native_undressed_twohop_signed_bound.md}{Proof and scope}.
+
+\paragraph{Quantum-radius curvature (\mbox{BGS-TRACE-1091}).}
+At a coordinate one-cell scale the first translation derivative
+loses the scalar coherent trace, while the second derivative is
+\(-\sigma_i^2q_m+o(1)\), with a strictly positive native
+variance. The exact lattice central difference has the same
+nonvanishing scalar readout. A simultaneous translation gauge
+introduces a primitive Weyl factor, not a negligible change of
+the isolated return. The continuous two-translate relative
+profile also centers in the full Floquet commutant.
+The independent curvature estimate needed at the literal
+endpoint remains open.
+\BgsSource{mathematics/fixed-map/quantum_radius_pinned_curvature_and_affine_gauge.md}{Proof and scope}.
+
+\paragraph{Algebraic Pell root rigidity (\mbox{BGS-TRACE-1092}).}
+Within the algebraic Hermitian generator class the full native
+Pell propagator determines the generator exactly. Simplicity
+of that power forces commutation of any competing root with
+the literal root. Both the commutation identity and equality
+of powers are algebraic exponential-polynomial identities
+at the fixed algebraic coupling. Lindemann--Weierstrass
+extends them to the whole auxiliary parameter. Their
+derivatives at zero imply that the generator difference
+commutes with \(M\) and its full orbit sum is zero.
+Thus the difference vanishes. This is exact matrix rigidity,
+not a quantitative spacing bound.
+\BgsSource{mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md}{Proof and scope}.
+
+\paragraph{Quantitative generator transversality (\mbox{BGS-TRACE-1093}).}
+Exact rigidity admits a scale-sensitive form for real centered
+variations in the fixed physical frequency rectangle. If
+\(V=e^{iN\tau\operatorname{Op}(g+\epsilon f)}M\) with
+\(\|f\|_{L^2}=1\), then uniformly in sufficiently small
+\(\epsilon>0\),
+\[
+ \|[V,U]\|_{2,N}\ge c\min(1,N\epsilon).
+\]
+The six-stage relative action has a nonconstant centered
+infinitesimal phase, by classical transitivity; the small,
+bounded and divergent \(N\epsilon\) regimes require distinct
+estimates. In particular any near-\(U\) commuting comparator
+stays a positive relative distance from the bounded centered
+physical generator class. The corresponding approximate
+Pell-power inequality still contains the unknown folded
+spectral gap.
+\BgsSource{mathematics/fixed-map/quantitative_finite_support_root_transversality.md}{Proof and scope}.
+
+\paragraph{A literal late-Pell obstruction (\mbox{BGS-TRACE-1094}).}
+The exact short classical echo is negative at the literal
+pin: its bare value is \(-7/2000000\) and its perturbation
+is tiny. Projective phase independence permits arbitrarily
+late Pell powers to approximate \(U\) projectively.
+Along those powers the scalar return tends to zero, while
+the undressed positive two-hop approaches the square of
+that nonzero echo; the dressed quantity vanishes.
+The multiplier is unbounded on the Heisenberg scale, so
+this is not a counterexample at the early Pell clocks.
+\BgsSource{mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md}{Proof and scope}.

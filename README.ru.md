@@ -43,8 +43,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1151 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1087.**
-Доказано в заявленном объёме: 1059; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1158 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1094.**
+Доказано в заявленном объёме: 1066; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1094](mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md) | Literal late-Pell obstruction to removing matched covariance | proved |
+| [BGS-TRACE-1093](mathematics/fixed-map/quantitative_finite_support_root_transversality.md) | Quantitative native generator transversality for Pell root lifting | proved |
+| [BGS-TRACE-1092](mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md) | Exact Pell root-lift rigidity in the algebraic Hamiltonian class | proved |
+| [BGS-TRACE-1091](mathematics/fixed-map/quantum_radius_pinned_curvature_and_affine_gauge.md) | Literal quantum-radius defect curvature and continuous pair profile | proved |
+| [BGS-TRACE-1090](mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | Native undressed two-hop upper bound from the signed echo | proved |
+| [BGS-TRACE-1089](mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | Exact Pell-fold lifting obstruction and microscopic stability | proved |
+| [BGS-TRACE-1088](mathematics/fixed-map/native_two_defect_temporal_factorization.md) | Actual two-translation defects at typical long separations | proved |
 | [BGS-TRACE-1087](mathematics/fixed-map/native_matched_defect_deck_commutant.md) | Matched translated-defect deck and quantitative marked commutant compression | proved |
 | [BGS-TRACE-1086](mathematics/fixed-map/far_restoring_zero_mode_planted_weyl_obstruction.md) | Nonnative zero-mode obstruction with sharp Weyl purity orders | proved |
 | [BGS-TRACE-1085](mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md) | Angular bulk escape from adaptive critical and subcritical position masks | proved |
@@ -63,13 +70,6 @@ $$
 | [BGS-TRACE-1081](mathematics/fixed-map/uniform_hamming_sphere_native_defect_dephasing.md) | Native dephasing at an exactly prescribed number of marked dates | proved |
 | [BGS-TRACE-1080](mathematics/fixed-map/sparse_soft_pell_defect_mean_square.md) | Sparse translated defects suppress the complete modified physical trace | proved |
 | [BGS-TRACE-1079](mathematics/fixed-map/native_literal_pell_translated_kick_mismatch.md) | Arithmetic separation of literal translated kicks on every nonzero Pell orbit | proved |
-| [BGS-TRACE-1078](mathematics/fixed-map/actual_aperture_average_frobenius_finite_survival.md) | Finite actual arbitrary-aperture early survival and shallow tooth localization | proved |
-| [BGS-TRACE-1077](mathematics/fixed-map/far_same_loop_affine_twirl_and_adaptive_budget.md) | Exact same-loop affine Weyl twirl and adaptive free-split decay | proved |
-| [BGS-TRACE-1076](mathematics/fixed-map/native_mixed_growing_conductor_adaptive_budget.md) | Quantitative mixed Weyl decorrelation and adaptive growing-conductor row budget | proved |
-| [BGS-TRACE-1075](mathematics/fixed-map/native_drifting_clock_joinings_and_twohop_constraints.md) | Drifting clock product masses and exact arbitrary-shift two-hop constraints | proved |
-| [BGS-TRACE-1074](mathematics/fixed-map/native_joining_echo_spectral_disk.md) | Spectral disk and finite echo witness for native trace clusters | proved |
-| [BGS-TRACE-1073](mathematics/fixed-map/native_schur_bulk_survival_ward.md) | Full boundary Ward flux and positive bulk survival density | proved |
-| [BGS-TRACE-1072](mathematics/fixed-map/deck_tower_coherent_recurrence_obstruction.md) | Complete-deck coherent recurrence obstruction for a nonnative coboundary | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

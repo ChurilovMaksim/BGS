@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1422 maintained proof notes; 10 topic views; 1151 core claim IDs.**
+**1429 maintained proof notes; 10 topic views; 1158 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1059 |
+| proved | 1066 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1220 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1227 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -151,8 +151,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed even returns and a finite Pell void certificate](../mathematics/fixed-map/even_pell_return_void_certificate_20261129.md) | Consult proof and full ledger |
 | [The 2-adic part of the even Pell return selects the Fourier modes](../mathematics/fixed-map/even_pell_signed_first_order_projection_20261129.md) | Consult proof and full ledger |
 | [The Pell return obstruction at even dimensions](../mathematics/fixed-map/even_pell_signed_weyl_20261130.md) | Consult proof and full ledger |
+| [Exact pinned Pell root-lift rigidity inside the algebraic Hamiltonian class](../mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md) | `BGS-TRACE-1092` (proved) |
 | [Exact Gaussian reciprocity for the complete WKB path sum](../mathematics/fixed-map/exact_gaussian_reciprocity.md) | Consult proof and full ledger |
 | [Exact stationary potential and homoclinic cocycle at the literal coupling](../mathematics/fixed-map/exact_homoclinic_potential.md) | Consult proof and full ledger |
+| [Exact native Pell-fold data do not determine microscopic angular energy](../mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md) | `BGS-TRACE-1089` (proved) |
 | [The dimension-limit log field is a circular Gaussian field modulo an analytic function](../mathematics/fixed-map/explicit_probe_log_field_analytic_coupling_20261211.md) | `BGS-TRACE-494` (proved) |
 | [Independent circular Gaussian traces in a dimension-first limit on an explicit comparison arc](../mathematics/fixed-map/explicit_probe_odd_trace_gaussian_20261211.md) | `BGS-TRACE-492` (proved) |
 | [An explicit analytic kick with simultaneous independence of primitive actions](../mathematics/fixed-map/explicit_probe_primitive_actions_20261211.md) | `BGS-TRACE-491` (proved) |
@@ -351,6 +353,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Spectral crowding required for a persistent native kick tangent](../mathematics/fixed-map/native_kick_tangent_occupancy_criterion.md) | `BGS-TRACE-971` (proved) |
 | [Actual Hamiltonian resolvent curvature and two-hop residue identities](../mathematics/fixed-map/native_kinetic_curvature_two_hop_residue.md) | `BGS-TRACE-1055` (proved) |
 | [Microscopic equivalence of a one-site opening and a logarithmic Krylov opening](../mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md) | `BGS-TRACE-1062` (proved) |
+| [Literal late-Pell obstruction to removing the matched covariance](../mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md) | `BGS-TRACE-1094` (proved) |
 | [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
 | [Literal translated-kick mismatch on every nonzero Pell orbit](../mathematics/fixed-map/native_literal_pell_translated_kick_mismatch.md) | `BGS-TRACE-1079` (proved) |
 | [Matched literal defect deck: quantitative commutant compression and marked rare-trace recovery](../mathematics/fixed-map/native_matched_defect_deck_commutant.md) | `BGS-TRACE-1087` (proved) |
@@ -384,10 +387,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Smooth microscopic path: canonical energy stability with quadratic occupancy control](../mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md) | `BGS-TRACE-1042` (proved) |
 | [Linear near-rotation neighborhoods in the true no-common dictionaries](../mathematics/fixed-map/native_true_no_common_near_rotation.md) | `BGS-TRACE-1041` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |
+| [Actual two-translation defect at typical long separations](../mathematics/fixed-map/native_two_defect_temporal_factorization.md) | `BGS-TRACE-1088` (proved) |
 | [Actual two-kick word: all 784 fold/cusp charts and nuclear charge gain](../mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md) | `BGS-TRACE-1035` (proved) |
 | [Exact cutoff comparison for the signed Weyl-word complement](../mathematics/fixed-map/native_two_mark_true_complement_cutoff_comparison.md) | `BGS-TRACE-1028` (proved) |
 | [Hall–Littlewood projection of the uncharged shell and the grouped CUE reference](../mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | `BGS-TRACE-1048` (proved) |
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
+| [Undressed native two-hop bound from the signed echo](../mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | `BGS-TRACE-1090` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |
 | [Leading trace-norm profile of the actual vertical mark, and its non-Hermitian component](../mathematics/fixed-map/native_vertical_szego_profile.md) | `BGS-TRACE-1039` (proved) |
 | [Exact native gauge Ward identity and high-order Hamiltonian response at Pell clocks](../mathematics/fixed-map/native_ward_and_high_order_pell_response.md) | `BGS-TRACE-1084` (proved) |
@@ -1197,8 +1202,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Whole quadratic occupation sector: true projection and signed trace](../mathematics/fixed-map/quadratic_occupation_sector.md) | Consult proof and full ledger |
 | [First nonlinear slow mode: actual source and two compressed frames](../mathematics/fixed-map/quadratic_slow_source.md) | Consult proof and full ledger |
 | [Signed cyclic coefficient of the first nonlinear slow mode](../mathematics/fixed-map/quadratic_slow_source_signed.md) | Consult proof and full ledger |
+| [Quantitative rigidity of nearby finite-Weyl kick generators against Pell root lifts](../mathematics/fixed-map/quantitative_finite_support_root_transversality.md) | `BGS-TRACE-1093` (proved) |
 | [Quantum cyclic cohomology and a parity-resolved spectral susceptibility for the frozen BGS kick](../mathematics/fixed-map/quantum_cyclic_cohomology.md) | `BGS-FM-032` (proved) |
 | [The exact box factor under one homoclinic insertion](../mathematics/fixed-map/quantum_homoclinic_first_loop.md) | Consult proof and full ledger |
+| [Literal quantum-radius pinned curvature and the affine gauge term](../mathematics/fixed-map/quantum_radius_pinned_curvature_and_affine_gauge.md) | `BGS-TRACE-1091` (proved) |
 | [R1 dictionary: external §16 phase model ↔ repo fixed-map model](../mathematics/fixed-map/r1_dictionary.md) | Consult proof and full ledger |
 | [Chain-trace closure at the first seven-primary level, including ramification at 5](../mathematics/fixed-map/ramified_first_seven_commutant.md) | Consult proof and full ledger |
 | [A q-divided-power lattice reduction for the remaining ramified higher-seven family](../mathematics/fixed-map/ramified_higher_seven_commutant.md) | Consult proof and full ledger |

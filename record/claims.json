@@ -29560,6 +29560,168 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1088",
+      "title": "Actual two-translation defects at typical long separations",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_two_defect_temporal_factorization.md",
+      "dependencies": [
+        "BGS-TRACE-1083",
+        "BGS-TRACE-1087"
+      ],
+      "dependency_scope": "Independent review of exact cyclic centering, fixed-symbol covariance Gram, Fejer triangle weighted positive doubled trace, direct single-copy Bessel alternative, uniform block covering and high-displacement fixed-block limit; exact rare commutator identity audited.",
+      "evidence": [
+        "evidence/research/native_two_defect_temporal_factorization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Uniform all signed m and all shifted separation intervals of length h, two fixed bounded quantum-radius marks factorize in mean square around mu_v mu_w q_m with error O(1/min(h,log N)). High-displacement mark fixed across d gives o(1) averaged trace. Distinct physical dates require 1<=d<m; individual rare separation not controlled. Fixed one-cell multipliers are nonzero, so absolute typical two-defect suppression is equivalent to literal q_m smallness.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1089",
+      "title": "Exact Pell-fold lifting obstruction and microscopic stability",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1072",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent exact determinant repair, uniform compact characteristic-law nonvanishing and Riemann sum, near-identity root-lift norm, extreme-point finite-dimensional moment balancing and Taylor, algebraic symmetric-polynomial toric transfer and FM-008 principal-minor growth scales; exact root signs and effective gap scope.",
+      "evidence": [
+        "evidence/research/exact_native_pell_lift_barrier_and_intertwiner/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "A nonnative near-identity eigenphase relabeling on the actual eigenbasis preserves the complete native U^T, all integer rare powers, determinant and projective phase independence, but has canonical Heisenberg energy at least cL for L=41^d diverging slowly. Deterministic rounding preserves q_1..q_H to O(H^2 L^2/N^2), while exact q_1 plus exact U^T locks the phase lifts by algebraic linear independence. Exact native intertwiner also locks them. No bound on the actual unmarked spectrum.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1090",
+      "title": "Native undressed two-hop upper bound from the signed echo",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_undressed_twohop_signed_bound.md",
+      "dependencies": [
+        "BGS-TRACE-1070",
+        "BGS-TRACE-1071",
+        "BGS-TRACE-1087"
+      ],
+      "dependency_scope": "Independent normalized quadratic-form, stationary-joining marginals and invariance for bounded commuting tests, fixed polynomial localization, smooth symmetric transport dual, quantitative high-degree power filter using row sums and centered QE, fixed-offset Bessel domination.",
+      "evidence": [
+        "evidence/research/native_undressed_twohop_signed_bound/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For W_ab=|A_ab|^2, actual undressed P_h=<e_h,W^2e_h> and signed C_h=<e_h,We_h>, every signed clock satisfies P_h<=κ_* C_h+c0(c0−κ_*)+o(1), κ_*=D_dyn^2/2>0. For every fixed 0<κ<κ_* the error is O(logloglog N/loglog N). The spectral law in the actual phase vector concentrates in [κ_*-c0,c0]; fixed-offset graph masses give a refined chord deficit. No full spectrum bound, actual rare signed C_h upper, or unmarked limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1091",
+      "title": "Literal quantum-radius defect curvature and continuous pair profile",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/quantum_radius_pinned_curvature_and_affine_gauge.md",
+      "dependencies": [
+        "BGS-TRACE-1083",
+        "BGS-TRACE-1084",
+        "BGS-TRACE-1087"
+      ],
+      "dependency_scope": "Independent exact Duhamel and Egorov velocity differentiation, variance and central difference sign, cat Weyl affine phase and primitive normalized distance, continuous pair map relative profile and compact centered symbols checked. No inhomogeneous pulse approximation of the literal endpoint.",
+      "evidence": [
+        "evidence/research/quantum_radius_pinned_curvature_and_affine_gauge/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every signed m, continuous literal one-cell translation has f'_i(0,m)=o(1), f''_i(0,m)=−σ_i² q_m+o(1), with σ_i²≥cτ²; exact central grid difference has a nonzero negative scalar coefficient. Exact affine gauge adds a primitive Weyl far from scalar and cannot bound that curvature independently. Centered commutant projection vanishes uniformly for full continuous pairs K_z K_w*; no actual q or undressed bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1092",
+      "title": "Exact Pell root-lift rigidity in the algebraic Hamiltonian class",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1089",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent full audit of exact simple power commutant, algebraic spectral projectors including degeneracy, grouped distinct algebraic frequencies and Lindemann-Weierstrass, two differentiated matrix identities. Bare scalar power is not needed for this proof.",
+      "evidence": [
+        "evidence/research/exact_algebraic_native_pell_root_lift_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "At the actual fixed algebraic t0=Nτ, any Hermitian algebraic-entry generator A' with the same bare M and full matrix equality (exp(it0 A')M)^T=U^T must equal A. Simplicity of the actual power and grouped algebraic exponential-polynomial identities extend commutation and power equality to the continuous parameter; differentiating at zero forces equality. No closeness, centering or finite support required; no uniform quantitative separation.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1093",
+      "title": "Quantitative native generator transversality for Pell root lifting",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/quantitative_finite_support_root_transversality.md",
+      "dependencies": [
+        "BGS-TRACE-1089",
+        "BGS-TRACE-1092",
+        "BGS-TRACE-1080",
+        "BGS-TRACE-1083"
+      ],
+      "dependency_scope": "Independent six-stage mixed Hamilton-Jacobi WKB order, compact nonconstant infinitesimal phase/finite type, small h derivative Duhamel error O(h²+h/N), bounded and large h regimes, actual fixed classical coefficient ball separation, normalized HS distance and conditional power gap. No uniform folded gap or unconstrained generator result.",
+      "evidence": [
+        "evidence/research/quantitative_finite_support_root_transversality/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For centered unit L2 variations f in the fixed real physical finite-Weyl frequency rectangle, 0<ε<=ε0 independent of N, actual V=exp(iNτ Op(g+εf))M obeys normalized HS commutator ||[V,U]||>=c min(1,Nε) uniformly eventually. Arbitrary real coefficients allowed. Any commuting near-U comparator stays a relative positive distance from bounded centered generated class; approximate equality of Pell powers has only a conditional min folded gap factor. No unmodified q estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1094",
+      "title": "Literal late-Pell obstruction to removing matched covariance",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1087",
+        "BGS-TRACE-1090"
+      ],
+      "dependency_scope": "Independent exact Fourier coefficient and cat orientation calculation, literal small C0 kick perturbation, projective Kronecker density tail in each N, fixed-offset native row and normalized-unitary substitutions, precise late-clock scope.",
+      "evidence": [
+        "evidence/research/native_late_pell_connected_covariance_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the actual literal map there exist arbitrarily late h_N=k_N T with h_N/N→infinity such that q_h→0 and undressed P_h→c1²>0 while signed C_h→c1<0 and dressed two-hop tends to zero. Bare c1=-7/2000000 with tiny controlled perturbation. No onset bound or claim for fixed early multipliers or the Heisenberg band.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

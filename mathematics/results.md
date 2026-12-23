@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1151 registered claims: 1059 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1158 registered claims: 1066 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1041 claims)
+### TRACE family (1048 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2277,5 +2277,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1085` | **PROVED** | Angular bulk escape from adaptive critical and subcritical position masks |
 | `BGS-TRACE-1086` | **PROVED** | Nonnative zero-mode obstruction with sharp Weyl purity orders |
 | `BGS-TRACE-1087` | **PROVED** | Matched translated-defect deck and quantitative marked commutant compression |
+| `BGS-TRACE-1088` | **PROVED** | Actual two-translation defects at typical long separations |
+| `BGS-TRACE-1089` | **PROVED** | Exact Pell-fold lifting obstruction and microscopic stability |
+| `BGS-TRACE-1090` | **PROVED** | Native undressed two-hop upper bound from the signed echo |
+| `BGS-TRACE-1091` | **PROVED** | Literal quantum-radius defect curvature and continuous pair profile |
+| `BGS-TRACE-1092` | **PROVED** | Exact Pell root-lift rigidity in the algebraic Hamiltonian class |
+| `BGS-TRACE-1093` | **PROVED** | Quantitative native generator transversality for Pell root lifting |
+| `BGS-TRACE-1094` | **PROVED** | Literal late-Pell obstruction to removing matched covariance |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
