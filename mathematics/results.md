@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1130 registered claims: 1038 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1142 registered claims: 1050 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1020 claims)
+### TRACE family (1032 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2256,5 +2256,17 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1064` | **PROVED** | Growing-depth tower scattering and obstruction to oldform reduction |
 | `BGS-TRACE-1065` | **PROVED** | Exact-prefix obstruction to shallow resonance angular control |
 | `BGS-TRACE-1066` | **PROVED** | Actual early Pell two-hop and signed Hamiltonian echo certificates |
+| `BGS-TRACE-1067` | **PROVED** | Whole one-alignment aggregate and hard-cut positivity obstruction |
+| `BGS-TRACE-1068` | **PROVED** | Collective Ward cancellation in a macroscopic confined shift arc |
+| `BGS-TRACE-1069` | **PROVED** | Arithmetic holonomy spread of bare crossed two-mark interactions |
+| `BGS-TRACE-1070` | **PROVED** | Native all-clock dynamical stationary-transport gap |
+| `BGS-TRACE-1071` | **PROVED** | Coherent finite-shift graph masses in an attainable native joining |
+| `BGS-TRACE-1072` | **PROVED** | Complete-deck coherent recurrence obstruction for a nonnative coboundary |
+| `BGS-TRACE-1073` | **PROVED** | Full boundary Ward flux and positive bulk survival density |
+| `BGS-TRACE-1074` | **PROVED** | Spectral disk and finite echo witness for native trace clusters |
+| `BGS-TRACE-1075` | **PROVED** | Drifting clock product masses and exact arbitrary-shift two-hop constraints |
+| `BGS-TRACE-1076` | **PROVED** | Quantitative mixed Weyl decorrelation and adaptive growing-conductor row budget |
+| `BGS-TRACE-1077` | **PROVED** | Exact same-loop affine Weyl twirl and adaptive free-split decay |
+| `BGS-TRACE-1078` | **PROVED** | Finite actual arbitrary-aperture early survival and shallow tooth localization |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

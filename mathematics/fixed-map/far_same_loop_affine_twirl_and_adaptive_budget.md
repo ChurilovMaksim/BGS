@@ -1,0 +1,30 @@
+# Same-loop cross-arc Weyl twirl: exact affine reduction and native averaged decay
+**BGS-TRACE-1077.**
+Keep N=41^n, literal U at tau=10^-80, zero characteristic, and the good physical clock stratum with 41|S^m-I and exactly one 41-adic depth. Let G=(Z/N)^2, E=41G and K=E^⊥=(N/41)G. In a holonomy Fourier inversion the tag e ranges uniformly in E, and the chamber character is some χ_η on E. Consider a sewn singleton (or higher) loop with two physical root insertions after straightening their signs and cat transports; write its normalized trace
+              tr_N(D_e X D_{−A e}Y),
+where A is any signed cat power (more generally any exact compatible symplectic automorphism preserving E), represented by a unitary affine/metaplectic implementer C with C D_e C*=D_{A e}. An extra fixed Weyl covariance character in C may be absorbed into η. X and Y are the actual two intervening operator pieces; no independent random phase assumption is made.
+## 1. Exact identity, including rare high-valuation shifts
+For all X,Y, A and η,
+ |E|^-1 Σ_{e∈E} χ_η(e) tr_N(D_e X D_{−A e}Y)
+   = tr_N(P_{η+K}(X C) C* Y).                                (1)
+Here P_{η+K} is normalized Hilbert--Schmidt orthogonal projection onto the Weyl grades in the affine coset η+K. Proof: move the implementer without commuting physical propagators,
+ D_e X D_{−A e}Y = D_e (X C) D_{−e} C*Y.
+The Weyl expansion of the middle conjugation supplies χ_e(w) at grade w. Because χ_η(e)χ_e(w)=χ_e(w−η), averaging is exactly the grade-coset projector. With inverse Fourier character the coset sign is reversed. If the two original tags have arbitrary signs and different transports, replacing e by ±S^g e is a bijection of E and yields exactly the displayed form for appropriate signed A. Relation (1) holds without an inverse of A−I, so includes all generic and high 41-adic valuation cases in the same normalization.
+By normalized Hilbert--Schmidt Cauchy,
+ |left side of (1)| ≤ ||P_{η+K}(XC)||_2 ||P_{−η+K}(C*Y)||_2.
+In particular with only ||Y||_2≤1 one can drop the second factor. A naive absolute treatment of the Fourier phase before this step loses this projection. In the generic case A−I invertible an explicit pair of Weyl-coordinate phases may look bilinear after eliminating e by its constraints; in fact it is separable, just the two Cayley chirps of C and C*. Indeed if L=A−I, C_geom=(I+A)L^-1, z=x+y=Le, the Weyl area is 1/2 σ(C_geom z,x)−1/4 σ(C_geom z,z)=1/4[σ(C_geom x,x)−σ(C_geom y,y)], since C_geom is skew symplectic-adjoint and the displayed bilinear form is symmetric. Thus there is no generic extra Fourier rank gain merely from invertibility; the physically useful result is the exact affine-marked reduction (1), including rare excluded valuations.
+## 2. Genuine native averaged decay from the adaptive mixed echo budget
+Use the [quantitative mixed/adaptive Weyl row bound](native_mixed_growing_conductor_adaptive_budget.md): for each distinct clock set I of diameter <H_N with H_N→∞ (the proved slowly growing window), for actual U and every independently chosen affine metaplectic V_t, the distribution π_{t,V_t} of squared Weyl amplitudes of U^t V_t* on residues modulo 41^a satisfies
+ Σ_{t∈I} ||π_{t,V_t}−uniform||_2² ≤ C_tau
+uniformly for 41^a≤N^.01 in the audited range. The same holds for any choice of t-dependent V_t; it is not a fixed comparison restriction. All elements of any K coset have the same residue modulo 41^a, since K coordinates are multiples of N/41. Thus for any such coset choice at each clock, and affine C_t,
+ ||P_{η_t+K}(U^t C_t)||_2² ≤ 41^(−2a)+||π_{t,C_t*}−uniform||_2.
+Averaging a fixed-step b arithmetic clock progression of length T with T≫H_N/b, by blocks of physical diameter <H_N and Cauchy gives
+ mean_t ||P_{η_t+K}(U^t C_t)||_2²
+      ≪ 41^(−2a)+ sqrt(b/H_N) + sqrt(H_N)/T.
+For detail, each full row window has about H_N/b clocks and summed deviations at most C sqrt(H_N/b). The incomplete final window is handled by the same budget, at cost O(sqrt(H_N)/T), or the coarse bound shown. All constants are independent of adaptive A_t and η_t. Unitary left/right affine factors can be shifted around by adjoint covariance of Weyl grades; left multiplication C* U^s has the same Weyl mass structure as right multiplication U^s C* after conjugating its Weyl labels by C, which preserves K cosets.
+Consequently any separated loop piece of form (1) with X_t=U^t times an affine factor (or its affine conjugate), and arbitrary Y_t of normalized HS norm ≤1, has mean absolute estimate
+  mean_t |coefficient| ≪ 41^(−a)+(b/H_N)^(1/4)+(sqrt(H_N)/T)^(1/2).
+If the second piece is also a native scalar power with affine marks and its signed time length s_t traverses its own fixed-step interval of O(T) slots with bounded multiplicity, the product Cauchy estimate improves to
+  mean_t |coefficient| ≪ 41^(−2a)+sqrt(b/H_N)+sqrt(H_N)/T.
+These are little-o for static b, macroscopic free splits T≍N and growing conductor depth in the audited regime. No positivity assumption, no control of individual long powers and no ordinary q_t bound is required for this particular same-loop estimate. For application to a sewn diagram, once the two root insertions are in one free propagated loop, move them cyclically to the displayed order; independent intervening temporal splits then vary one or both U exponents with the other collars and signed predicate fixed. In contrast an interleaved residue-dependent sampling with no full/bounded-multiplicity progression, or many additional non-affine insertions in both pieces, is not covered.
+The true full FAR statistic is the sum over holonomy chambers, which retains only the original e=0 summand; (1) is for an inverse-holonomy average and does not by itself control that zero mode. The per-geometry decay here has no power of N beyond the separate two-cycle Weyl-Parseval bound, so it also cannot pay arbitrary high-order schedule entropy. It narrows the genuine local arithmetic bottleneck to the remaining unmarked zero mode and any geometry not admitting a free split. It is not a BGS solution.

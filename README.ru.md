@@ -43,8 +43,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1130 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1066.**
-Доказано в заявленном объёме: 1038; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1142 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1078.**
+Доказано в заявленном объёме: 1050; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,22 +54,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1078](mathematics/fixed-map/actual_aperture_average_frobenius_finite_survival.md) | Finite actual arbitrary-aperture early survival and shallow tooth localization | proved |
+| [BGS-TRACE-1077](mathematics/fixed-map/far_same_loop_affine_twirl_and_adaptive_budget.md) | Exact same-loop affine Weyl twirl and adaptive free-split decay | proved |
+| [BGS-TRACE-1076](mathematics/fixed-map/native_mixed_growing_conductor_adaptive_budget.md) | Quantitative mixed Weyl decorrelation and adaptive growing-conductor row budget | proved |
+| [BGS-TRACE-1075](mathematics/fixed-map/native_drifting_clock_joinings_and_twohop_constraints.md) | Drifting clock product masses and exact arbitrary-shift two-hop constraints | proved |
+| [BGS-TRACE-1074](mathematics/fixed-map/native_joining_echo_spectral_disk.md) | Spectral disk and finite echo witness for native trace clusters | proved |
+| [BGS-TRACE-1073](mathematics/fixed-map/native_schur_bulk_survival_ward.md) | Full boundary Ward flux and positive bulk survival density | proved |
+| [BGS-TRACE-1072](mathematics/fixed-map/deck_tower_coherent_recurrence_obstruction.md) | Complete-deck coherent recurrence obstruction for a nonnative coboundary | proved |
+| [BGS-TRACE-1071](mathematics/fixed-map/native_attainable_joining_graph_masses.md) | Coherent finite-shift graph masses in an attainable native joining | proved |
+| [BGS-TRACE-1070](mathematics/fixed-map/native_dynamical_joining_transport_gap.md) | Native all-clock dynamical stationary-transport gap | proved |
+| [BGS-TRACE-1069](mathematics/fixed-map/far_cross_arc_two_mark_holonomy_spread.md) | Arithmetic holonomy spread of bare crossed two-mark interactions | proved |
+| [BGS-TRACE-1068](mathematics/fixed-map/far_confined_shift_all_root_interactions.md) | Collective Ward cancellation in a macroscopic confined shift arc | proved |
+| [BGS-TRACE-1067](mathematics/fixed-map/far_single_alignment_high_entropy_barrier.md) | Whole one-alignment aggregate and hard-cut positivity obstruction | proved |
 | [BGS-TRACE-1066](mathematics/fixed-map/early_pell_native_twohop_and_echo_bounds.md) | Actual early Pell two-hop and signed Hamiltonian echo certificates | proved |
 | [BGS-TRACE-1065](mathematics/fixed-map/shallow_resonance_exact_short_prefix_obstruction.md) | Exact-prefix obstruction to shallow resonance angular control | proved |
 | [BGS-TRACE-1064](mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | Growing-depth tower scattering and obstruction to oldform reduction | proved |
 | [BGS-TRACE-1063](mathematics/fixed-map/far_holonomy_aggregate_and_two_seam_near_echo.md) | All-profile arithmetic holonomy and two-seam near echo | proved |
-| [BGS-TRACE-1062](mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md) | Complete microscopic band and harmonic-mass equivalence of block Krylov openings | proved |
-| [BGS-TRACE-1061](mathematics/fixed-map/pell_late_dephaser_connected_sign.md) | Synchronized late Pell dephasing and connected sign | proved |
-| [BGS-TRACE-1060](mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md) | Microscopic Poisson-square stability under weak-rail cuts | proved |
-| [BGS-TRACE-1059](mathematics/fixed-map/far_translated_short_track_different_histograms.md) | Translated short-track far cancellation with unequal literal histograms | proved |
-| [BGS-TRACE-1058](mathematics/fixed-map/native_far_fixed_partial_backbone_robust_true_sector.md) | Fixed-mask matched backbone rank and robust forty-percent-free far sector | proved |
-| [BGS-TRACE-1057](mathematics/fixed-map/native_far_partial_matching_coherent_free_arcs.md) | Short far partial matching with coherent free tuple arcs | proved |
-| [BGS-TRACE-1056](mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | Exact eigenphase-velocity transversality at the algebraic physical pin | proved |
-| [BGS-TRACE-1055](mathematics/fixed-map/native_kinetic_curvature_two_hop_residue.md) | Actual Hamiltonian resolvent curvature and two-hop residue identities | proved |
-| [BGS-TRACE-1054](mathematics/fixed-map/native_signed_short_dephasing_limit.md) | Sharp signed short-dephasing floor and connected Hamiltonian rectangle | proved |
-| [BGS-TRACE-1053](mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | Native high-hook transfer and the microscopic Poisson-square tail | proved |
-| [BGS-TRACE-1052](mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | Low-entropy additive Weyl grade-offset cancellation in true far dictionaries | proved |
-| [BGS-TRACE-1051](mathematics/fixed-map/native_far_full_resonance_absolute_entropy.md) | Full positive arithmetic resonance and sharp absolute far-pair entropy obstruction | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
