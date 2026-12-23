@@ -135,7 +135,7 @@ def interior_pair_coefficients(k):
                         out[A,B] += prefactor*Q(
                             comb(a+h-1,h)*comb(b+d-1,d),
                             factorial(a-1-h)*factorial(b-1-d)*factorial(B))
-    assert all((-1)**k*x >= 0 for x in out.values())
+    if not (all((-1)**k*x >= 0 for x in out.values())): raise AssertionError("exact pair check at original line 138")
     return dict(out)
 
 
@@ -197,7 +197,7 @@ BRACKETS = [(Q(x),Q(y)) for x,y in (
 
 def pair_certificate():
     breaks = sorted({ZERO, Q(1), *(a*s for a in ALPHA.values() for s in ENDS)})
-    assert breaks[-1] == Q("1.505")
+    if not (breaks[-1] == Q("1.505")): raise AssertionError("exact pair check at original line 200")
     lower = upper = total = high = haar = abs_by_k = ZERO
     found = []
     previous_end = None
@@ -206,27 +206,27 @@ def pair_certificate():
         for k in ALPHA:
             pk = piece(k,(A+B)/2)
             v = integrate(pk,A,B)
-            assert (-1)**k*v >= 0
+            if not ((-1)**k*v >= 0): raise AssertionError("exact pair check at original line 209")
             abs_by_k += abs(v)
             scaled_add(p,pk)
         left,right = evaluate(p,A),evaluate(p,B)
         if previous_end is not None:
-            assert left == previous_end
-            assert left != 0
+            if not (left == previous_end): raise AssertionError("exact pair check at original line 214")
+            if not (left != 0): raise AssertionError("exact pair check at original line 215")
         else:
-            assert left < 0
+            if not (left < 0): raise AssertionError("exact pair check at original line 217")
         previous_end = right
         b = bernstein(p,A,B)
         vv = variations(b)
         known = [(a,c) for a,c in BRACKETS if A < a < c < B]
-        assert vv == len(known) <= 1
+        if not (vv == len(known) <= 1): raise AssertionError("exact pair check at original line 222")
         if not known:
             local = abs(integrate(p,A,B))
             lower += local
             upper += local
         else:
             a,c = known[0]
-            assert sign(evaluate(p,a))*sign(evaluate(p,c)) == -1
+            if not (sign(evaluate(p,a))*sign(evaluate(p,c)) == -1): raise AssertionError("exact pair check at original line 229")
             found.append((a,c))
             local = abs(integrate(p,A,a)) + abs(integrate(p,c,B))
             lower += local
@@ -235,18 +235,18 @@ def pair_certificate():
         if A >= 1:
             high += integrate(p,A,B)
         else:
-            assert B <= 1
+            if not (B <= 1): raise AssertionError("exact pair check at original line 238")
             pv1 = defaultdict(Q)
             for j,x in p.items():
                 addterm(pv1,j+1,x)
                 addterm(pv1,j,-x)
             haar += integrate(pv1,A,B)
-    assert previous_end == 0
-    assert found == BRACKETS and Q(2224)<lower<=upper<Q(2225)
-    assert total == Q("-48845550144231853008217907879026391/236165529600000000000000000000000")
-    assert high == Q("3361493935038670694782960307251986877/1430575131178404443616471884160000000")
-    assert haar == Q("4328233280624674217737170185818718214776120922507965377242324529/17805968096740870156450012930011955200000000000000000000000000")
-    assert abs_by_k == Q("50522474918642124643788148459855293863/236165529600000000000000000000000")
+    if not (previous_end == 0): raise AssertionError("exact pair check at original line 244")
+    if not (found == BRACKETS and Q(2224)<lower<=upper<Q(2225)): raise AssertionError("exact pair check at original line 245")
+    if not (total == Q("-48845550144231853008217907879026391/236165529600000000000000000000000")): raise AssertionError("exact pair check at original line 246")
+    if not (high == Q("3361493935038670694782960307251986877/1430575131178404443616471884160000000")): raise AssertionError("exact pair check at original line 247")
+    if not (haar == Q("4328233280624674217737170185818718214776120922507965377242324529/17805968096740870156450012930011955200000000000000000000000000")): raise AssertionError("exact pair check at original line 248")
+    if not (abs_by_k == Q("50522474918642124643788148459855293863/236165529600000000000000000000000")): raise AssertionError("exact pair check at original line 249")
     return total,high,haar,abs_by_k,lower,upper
 
 
@@ -365,21 +365,21 @@ def finite_replay():
     zero = pair = 0
     for N in (2,3,4):
         for k in range(1,7):
-            assert direct(k,N) == constant_borel(k,N)
+            if not (direct(k,N) == constant_borel(k,N)): raise AssertionError("exact pair check at original line 368")
             zero += MAX_M+1
             for r in range(1,MAX_M+1):
                 stop = MAX_M-r+1
-                assert direct(k,N,r)[:stop] == pair_borel(k,N,r)[:stop]
+                if not (direct(k,N,r)[:stop] == pair_borel(k,N,r)[:stop]): raise AssertionError("exact pair check at original line 372")
                 pair += stop
-    assert (zero,pair) == (126,378)
+    if not ((zero,pair) == (126,378)): raise AssertionError("exact pair check at original line 374")
     return zero,pair
 
 
 def main():
     physical = clock_integral(physical_zero_profile())
     cycles = clock_integral(cycle_zero_profile())
-    assert physical == Q("-2828362355715157829954577647813323/118082764800000000000000000000000")
-    assert cycles == Q("-3611070839405221355120246931092383/39360921600000000000000000000000")
+    if not (physical == Q("-2828362355715157829954577647813323/118082764800000000000000000000000")): raise AssertionError("exact pair check at original line 381")
+    if not (cycles == Q("-3611070839405221355120246931092383/39360921600000000000000000000000")): raise AssertionError("exact pair check at original line 382")
     print("Physical zero harmonic:", physical)
     print("Zero on every sewn cycle:", cycles)
     print("Bernstein sign brackets:", [(str(x),str(y)) for x,y in BRACKETS])

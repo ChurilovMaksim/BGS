@@ -1,6 +1,8 @@
 """Exact formal Laurent extraction of the CUE rank-one Toeplitz scaling benchmark."""
 from fractions import Fraction as F
 from math import comb,factorial
+def require(ok):
+ if not ok: raise ArithmeticError("exact Laurent coefficient check")
 NMAX=14
 one={(0,0):F(1)}
 def add(*ps):
@@ -21,11 +23,11 @@ def sscale(p,c):return [scale(a,c) for a in p]
 def smul(p,q):return [add(*(mul(p[j],q[i-j]) for j in range(i+1))) for i in range(NMAX+1)]
 def sw(p,w):return [padd(a,w) for a in p]
 def exp(p):
- assert not p[0];o=[one]
+ require(not p[0]);o=[one]
  for n in range(1,NMAX+1):o.append(scale(add(*(scale(mul(p[j],o[n-j]),j) for j in range(1,n+1))),F(1,n)))
  return o
 def inv1(p):
- assert not p[0];o=[one]
+ require(not p[0]);o=[one]
  for n in range(1,NMAX+1):o.append(scale(add(*(mul(p[j],o[n-j]) for j in range(1,n+1))),-1))
  return o
 uplus=[{}];uminus=[{}]
@@ -51,7 +53,7 @@ def fpart(sign):return {i+2:16*c for i,c in enumerate((25,-40,16) if sign==1 els
 def density(p,alpha,shift):
  out={}
  for b,c in p.items():
-  if b==0:assert not c;continue
+  if b==0:require(not c);continue
   for l in range(b):out[l]=out.get(l,F(0))+c*F(comb(b-1,l),factorial(b-1))*alpha**l*(-shift)**(b-1-l)
  return out
 total=F(0)
