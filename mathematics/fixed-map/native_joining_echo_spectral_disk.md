@@ -1,0 +1,25 @@
+# Phase-profile spectral disk and a finite echo witness
+
+**BGS-TRACE-1074.**
+
+Literal native map only; 23 December. Use the fixed-clock subsequence result in native_attainable_joining_graph_masses, with q_{m_N+h}→a_h, S_H=∑_{h∈H}|a_h|² for any finite fixed H⊂Z. Put w_h=|a_h|², W_H(e^{iω})=∑_{h∈H}w_h e^{−ihω}, c_j=∫g(F^j x)g(x)dλ. The actual centered smooth Hamiltonian g has a positive nonzero auto spectral measure dμ_g=s(ω)dω/(2π), with continuous real-analytic nonnegative density s by stationary exponential correlation decay (the existing native short-dephasing proof). Positivity a.e. follows from analyticity and ∫s=c0>0. No positive lower bound at ω=0 is assumed.
+
+For every invariant area self-joining π, define cross sequence b_j=∫g(F^j x)g(y)dπ(x,y). On L²(area), the conditional-expectation Markov operator T from the second coordinate to the first is a contraction and commutes with the Koopman unitary L:f↦f∘F, by the F×F invariance and both marginals. With the convention <u,v>=∫bar u v, take b_j=<Tg,L^j g> (g real, orientation fixed). The cross spectral measure σ(E)=<Tg,P_L(E)g> obeys |σ(E)|≤μ_g(E) for every Borel E: T commutes with the spectral projections and is a contraction, so |<P_E Tg,P_E g>|≤||P_E g||². Thus |σ|≤μ_g (apply the set bound on partitions), and σ=f_π μ_g with |f_π|≤1 almost everywhere. In particular b_j=∫ e^{ijω} f_π(ω) s(ω)dω/(2π). If π is the graph Δ_h=(F^(−h),id)_*λ, b_j=c_{j−h}, with f=e^(−ihω), consistent with the fixed Egorov convention. By Plancherel, any such cross sequence is ℓ² with ||b||_2≤||s||_2, without assuming independent mixing of the joining.
+
+The actual phase-coherent graph result gives for any finite H a common invariant remainder π_H of mass 1−S_H (unless zero). Hence the full actual subsequential local Hamiltonian echo sequence b_j=lim C_{m_N+j} has spectral density s(ω) f(ω) where
+
+|f(ω)−W_H(e^{iω})|≤1−S_H     μ_g-a.e.               (1)
+
+This disk constraint is simultaneous at all Fourier frequencies, not separate pointwise bounds on individual echoes. It yields the nonnegative aggregate lower bound
+
+∑_{j∈Z}|b_j|² ≥ ∫ s(ω)² (|W_H(e^{iω})|−(1−S_H))_+² dω/(2π).   (2)
+
+The same holds for the full countable H=Z (W absolutely uniformly convergent). In particular if one w_h>1/2, the RHS ≥(2w_h−1)²∫s² since |W_H|≥2w_h−S_H. More generally S_H>1/2 yields strict positive RHS, as W_H(1)=S_H and s>0 a.e. This detects a nontrivial local trace cluster even when every individual weight is ≤1/2. A generic vector ℓ² bound on q does not give (1), which uses actual native invariant joining.
+
+Uniform finite signed echo test: fix H and δ>0, assume S_H≥1/2+δ. Put M=max(1,max_{h∈H}|h|). For |ω|≤δ/(2M), Re W_H≥S_H−M|ω|≥S_H−δ/2; hence Re f≥2S_H−1−δ/2≥3δ/2 in this interval; elsewhere Re f≥−1 because f itself is a Markov cross density. Choose nonnegative continuous bump B supported in that interval with ∫ s B>0 (analytic s positive a.e.). Approximate sqrt(B) uniformly by a real trigonometric polynomial P, so p=P²≥0 approximates B uniformly as closely as desired. Choose the approximation so (3δ/2)∫s B−∫s |p−B|≥δ∫s B>0. Thus Re∫p s f≥δ∫s B uniformly for every profile having S_H≥1/2+δ. With p(ω)=∑_{|j|≤J}p_j e^{ijω}, this is a fixed finite signed linear combination of the limiting echoes, independent of the particular m_N and N (depends on H,δ, native g). The same strict bound, with factor 1/2 slack, holds for all sufficiently large actual N whenever ∑_{h∈H}|q_{m+h}|²≥1/2+δ, uniformly in all integer m: otherwise extract a violating sequence of clock/dimension pairs and apply the graph and disk result. For H not centered at zero one can first recenter clocks to reduce M. If all finitely many native C_{m+j} are small, high local trace-profile mass above 1/2+δ is impossible. No bound on those actual early long echoes is supplied.
+
+A second fixed-clock criterion for arbitrary positive scalar trace weight uses a partition of phase space. For any fixed nonnegative smooth functions φ_i summing to one, with ∑φ_i² near one (disjoint cells except thin transition strips), graph domination yields at the actual shifted clock:
+liminf ∑_i tr_N(Op_N(φ_i) U^{m_N+h} Op_N(φ_i) U^{−m_N−h}) ≥ |a_h|² ∫∑_i φ_i².
+Taking positive anti-Wick quantizations (or smoothing indicator cells and then limits) makes every residual contribution nonnegative. Thus for an actual clock sequence whose phase-space transport converges to the product joining on a suitable finite partition, |a_h|² is bounded by the independent-cell collision probability / diagonal factor. Refining equal-area partitions forces q→0 if full coarse mixing at those actual clocks holds, not merely density-one clocks. This is a deterministic sensitive criterion, not a proof of native long-time mixing.
+
+Scope: (1)–(2) and the finite signed echo witness are genuine native fixed-strength/all-clock necessary constraints combining propagation graph phase masses with the actual classical temporal spectral measure. They do not prove the Heisenberg trace limit or Q decay at rare Pell clocks; the missing input remains actual long-time echo/transport magnitude. No numerical priority claim.

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1104 registered claims: 1012 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1177 registered claims: 1085 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (994 claims)
+### TRACE family (1067 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2230,5 +2230,78 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1038` | **PROVED** | Portable rail moment and coherent interference theorem |
 | `BGS-TRACE-1039` | **PROVED** | Actual vertical insertion trace-norm profile and strict skew part |
 | `BGS-TRACE-1040` | **PROVED** | Order-preserving spectral transport barrier at Heisenberg time |
+| `BGS-TRACE-1041` | **PROVED** | Linear near-rotation sector of the true paired and fine-block complement |
+| `BGS-TRACE-1042` | **PROVED** | Canonical energy stability under smooth microscopic paths and quadratic occupancy UI |
+| `BGS-TRACE-1043` | **PROVED** | Fixed-block relative deck uniformity and rare-noise determinant stability |
+| `BGS-TRACE-1044` | **PROVED** | Native Hamiltonian row transport and exact microscopic kinetic criterion |
+| `BGS-TRACE-1045` | **PROVED** | Three-clock Hamiltonian ellipticity and positive two-hop occupancy frame |
+| `BGS-TRACE-1046` | **PROVED** | Complete uncharged cycle spectral functional and conditional fixed-block limit |
+| `BGS-TRACE-1047` | **PROVED** | Exact relative-area cancellation in a genuinely far physical Weyl family |
+| `BGS-TRACE-1048` | **PROVED** | Hall-Littlewood diagonal resummation and original-Haar grouped CUE reference |
+| `BGS-TRACE-1049` | **PROVED** | Modular Green phase and generic far permutation rank |
+| `BGS-TRACE-1050` | **PROVED** | Short-track far cancellation and full partition-lattice permutation unions |
+| `BGS-TRACE-1051` | **PROVED** | Full positive arithmetic resonance and sharp absolute far-pair entropy obstruction |
+| `BGS-TRACE-1052` | **PROVED** | Low-entropy additive Weyl grade-offset cancellation in true far dictionaries |
+| `BGS-TRACE-1053` | **PROVED** | Native high-hook transfer and the microscopic Poisson-square tail |
+| `BGS-TRACE-1054` | **PROVED** | Sharp signed short-dephasing floor and connected Hamiltonian rectangle |
+| `BGS-TRACE-1055` | **PROVED** | Actual Hamiltonian resolvent curvature and two-hop residue identities |
+| `BGS-TRACE-1056` | **PROVED** | Exact eigenphase-velocity transversality at the algebraic physical pin |
+| `BGS-TRACE-1057` | **PROVED** | Short far partial matching with coherent free tuple arcs |
+| `BGS-TRACE-1058` | **PROVED** | Fixed-mask matched backbone rank and robust forty-percent-free far sector |
+| `BGS-TRACE-1059` | **PROVED** | Translated short-track far cancellation with unequal literal histograms |
+| `BGS-TRACE-1060` | **PROVED** | Microscopic Poisson-square stability under weak-rail cuts |
+| `BGS-TRACE-1061` | **PROVED** | Synchronized late Pell dephasing and connected sign |
+| `BGS-TRACE-1062` | **PROVED** | Complete microscopic band and harmonic-mass equivalence of block Krylov openings |
+| `BGS-TRACE-1063` | **PROVED** | All-profile arithmetic holonomy and two-seam near echo |
+| `BGS-TRACE-1064` | **PROVED** | Growing-depth tower scattering and obstruction to oldform reduction |
+| `BGS-TRACE-1065` | **PROVED** | Exact-prefix obstruction to shallow resonance angular control |
+| `BGS-TRACE-1066` | **PROVED** | Actual early Pell two-hop and signed Hamiltonian echo certificates |
+| `BGS-TRACE-1067` | **PROVED** | Whole one-alignment aggregate and hard-cut positivity obstruction |
+| `BGS-TRACE-1068` | **PROVED** | Collective Ward cancellation in a macroscopic confined shift arc |
+| `BGS-TRACE-1069` | **PROVED** | Arithmetic holonomy spread of bare crossed two-mark interactions |
+| `BGS-TRACE-1070` | **PROVED** | Native all-clock dynamical stationary-transport gap |
+| `BGS-TRACE-1071` | **PROVED** | Coherent finite-shift graph masses in an attainable native joining |
+| `BGS-TRACE-1072` | **PROVED** | Complete-deck coherent recurrence obstruction for a nonnative coboundary |
+| `BGS-TRACE-1073` | **PROVED** | Full boundary Ward flux and positive bulk survival density |
+| `BGS-TRACE-1074` | **PROVED** | Spectral disk and finite echo witness for native trace clusters |
+| `BGS-TRACE-1075` | **PROVED** | Drifting clock product masses and exact arbitrary-shift two-hop constraints |
+| `BGS-TRACE-1076` | **PROVED** | Quantitative mixed Weyl decorrelation and adaptive growing-conductor row budget |
+| `BGS-TRACE-1077` | **PROVED** | Exact same-loop affine Weyl twirl and adaptive free-split decay |
+| `BGS-TRACE-1078` | **PROVED** | Finite actual arbitrary-aperture early survival and shallow tooth localization |
+| `BGS-TRACE-1079` | **PROVED** | Arithmetic separation of literal translated kicks on every nonzero Pell orbit |
+| `BGS-TRACE-1080` | **PROVED** | Sparse translated defects suppress the complete modified physical trace |
+| `BGS-TRACE-1081` | **PROVED** | Native dephasing at an exactly prescribed number of marked dates |
+| `BGS-TRACE-1082` | **PROVED** | Literal endpoint and stability limits of sparse-defect averaging |
+| `BGS-TRACE-1083` | **PROVED** | Deterministic one-defect profile and the full Floquet commutant |
+| `BGS-TRACE-1084` | **PROVED** | Exact gauge Ward identity and all fixed-order native Hamiltonian response |
+| `BGS-TRACE-1085` | **PROVED** | Angular bulk escape from adaptive critical and subcritical position masks |
+| `BGS-TRACE-1086` | **PROVED** | Nonnative zero-mode obstruction with sharp Weyl purity orders |
+| `BGS-TRACE-1087` | **PROVED** | Matched translated-defect deck and quantitative marked commutant compression |
+| `BGS-TRACE-1088` | **PROVED** | Actual two-translation defects at typical long separations |
+| `BGS-TRACE-1089` | **PROVED** | Exact Pell-fold lifting obstruction and microscopic stability |
+| `BGS-TRACE-1090` | **PROVED** | Native undressed two-hop upper bound from the signed echo |
+| `BGS-TRACE-1091` | **PROVED** | Literal quantum-radius defect curvature and continuous pair profile |
+| `BGS-TRACE-1092` | **PROVED** | Exact Pell root-lift rigidity in the algebraic Hamiltonian class |
+| `BGS-TRACE-1093` | **PROVED** | Quantitative native generator transversality for Pell root lifting |
+| `BGS-TRACE-1094` | **PROVED** | Literal late-Pell obstruction to removing matched covariance |
+| `BGS-TRACE-1095` | **PROVED** | Finite critical and equal-record exceptions for the literal Hamiltonian |
+| `BGS-TRACE-1096` | **PROVED** | Polynomial stationary commutant coercivity for the original Hamiltonian |
+| `BGS-TRACE-1097` | **PROVED** | Algebraic powered characteristic rigidity of native spectra |
+| `BGS-TRACE-1098` | **PROVED** | Uniform negative commutant gap and exact native two-hop deficit comparison |
+| `BGS-TRACE-1099` | **PROVED** | Uniform native commutant escape from centered low Weyl bands |
+| `BGS-TRACE-1100` | **PROVED** | Actual mesoscopic Weyl chord annular escape |
+| `BGS-TRACE-1101` | **PROVED** | Bare arithmetic chord escape and same-classical-map diagonal joining obstruction |
+| `BGS-TRACE-1102` | **PROVED** | Schatten-sensitive native coercivity and exact Pell root locking |
+| `BGS-TRACE-1103` | **PROVED** | Constant native Hamiltonian gap at bounded effective spectral rank |
+| `BGS-TRACE-1104` | **PROVED** | Uniform absolutely continuous mass of limiting native Hamiltonian gap laws |
+| `BGS-TRACE-1105` | **PROVED** | Deterministic native subcoherent symbol-Koopman annular bridge |
+| `BGS-TRACE-1106` | **PROVED** | Two-sided escape from every polynomial-margin native Weyl ball |
+| `BGS-TRACE-1107` | **PROVED** | Explicit finite early signed and undressed deficits at literal level 33 |
+| `BGS-TRACE-1108` | **PROVED** | Inverse-logarithmic chord escape and unrestricted native Hamiltonian coercivity |
+| `BGS-TRACE-1109` | **PROVED** | Finite native logarithmic Husimi word entropy and future conditioning |
+| `BGS-TRACE-1110` | **PROVED** | Quantitative native kinetic-row exclusion for logarithmically many arcs |
+| `BGS-TRACE-1111` | **PROVED** | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems |
+| `BGS-TRACE-1112` | **PROVED** | Native energy transfer in arbitrary long windows and local phase-plate volume contraction |
+| `BGS-TRACE-1113` | **PROVED** | Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

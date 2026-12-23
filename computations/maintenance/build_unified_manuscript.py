@@ -2,7 +2,7 @@
 """Build the authoritative consolidated TeX and record a fail-closed manifest.
 
 The build checks typesetting and immutable inputs, not mathematical truth.
-It never edits old manuscript sources. --publish copies only the verified PDF.
+It never edits old manuscript sources. --publish copies the verified PDF and its compact current snapshot receipt.
 
 Engines: pdflatex (three passes; authoritative, used by CI) is preferred.
 When pdflatex is not installed, ``--engine auto`` (the default) falls back to
@@ -162,6 +162,11 @@ def main()->None:
     if args.publish:
         target=MANUSCRIPT/pdf.name;shutil.copy2(pdf,target)
         record['published_pdf']=str(target.relative_to(ROOT))
+        receipt_fields = ('status', 'started_utc', 'engine', 'engine_kind',
+                          'source_sha256', 'page_count', 'pdf_sha256', 'pdf_bytes',
+                          'sources_unchanged', 'forbidden_warnings', 'latex_log_sha256')
+        (MANUSCRIPT/'current_snapshot.json').write_text(
+            json.dumps({key: record[key] for key in receipt_fields}, indent=2)+'\n')
     (out/'build_manifest.json').write_text(json.dumps(record,indent=2)+'\n')
     print(json.dumps({k:record[k] for k in ('status','page_count','pdf_sha256','runtime_seconds')},indent=2))
 

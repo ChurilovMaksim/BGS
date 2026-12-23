@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -266,7 +266,10 @@
         "record/cat_jet_rank_review.md",
         "record/fm008_fresh_independent_review.md",
         "record/intermediate_old_layers_promotion.md",
-        "mathematics/fixed-map/odd_sector_count_combination.md"
+        "mathematics/fixed-map/odd_sector_count_combination.md",
+        "mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md",
+        "mathematics/fixed-map/exact_algebraic_native_pell_root_lift_rigidity.md",
+        "mathematics/fixed-map/algebraic_power_characteristic_rigidity.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-POPESCU-2023"
     },
@@ -1785,12 +1788,20 @@
       "title": "Entropy of chaotic eigenstates",
       "identifier": "arXiv:1004.4964v1; DOI:10.48550/arXiv.1004.4964",
       "pinned_version": "arXiv v1, 28 April 2010",
-      "locator": "Theorem 7(ii), equation (1.9), printed p. 5; Section 5.2(3), equation (5.5), printed p. 39; Section 5.5, pp. 42–43",
+      "locator": "Theorem 7(ii), equation (1.9), printed p. 5; Section 5.2(3), equation (5.5), printed p. 39; Section 5.5, pp. 42–43; finite-EUP proof, author CRM notes Propositions 5.3–5.4 and §§3.8–3.9, corresponding arXiv Propositions 40–41",
       "checked_on": "2026-12-20",
-      "mapping": "A KS-entropy lower bound for eigenstate semiclassical measures of quantized Anosov diffeomorphisms on the torus. The exact native zero-character metaplectic matrix satisfies the stated checkerboard condition; a time-one Hamiltonian p=−tau g/(2π) produces precisely the fixed native kick. In dimension two the uniform adapted bounds log Ju≥log5 and λmax≤log6 give a positive entropy floor. Entropy affinity and the topological entropy bound rule out total concentration in shrinking Gaussian phase-space balls. These applications do not control eigenphase spacings, the invariant Boolean sector or the full canonical limit.",
+      "mapping": "A KS-entropy lower bound for eigenstate semiclassical measures of quantized Anosov diffeomorphisms on the torus. The exact native zero-character metaplectic matrix satisfies the stated checkerboard condition; a time-one Hamiltonian p=−tau g/(2π) produces precisely the fixed native kick. In dimension two the uniform adapted bounds log Ju≥log5 and λmax≤log6 give a positive entropy floor. Entropy affinity and the topological entropy bound rule out total concentration in shrinking Gaussian phase-space balls. These applications do not control eigenphase spacings, the invariant Boolean sector or the full canonical limit. The finite logarithmic Husimi word argument uses the actual finite Ehrenfest dispersive bound and entropic uncertainty construction in the proof, not limiting entropy as a finite-N rate. Quantum marginal UCP telescope, short word comparison and growing arc predictor are derived in TRACE-1109–1110.",
       "project_sources": [
         "mathematics/fixed-map/native_wide_eigenword_entropy.md",
-        "record/claim_ledger.md"
+        "record/claim_ledger.md",
+        "mathematics/fixed-map/native_polynomial_commutant_gap.md",
+        "mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md",
+        "mathematics/fixed-map/fixed_effective_rank_native_commutator_gap.md",
+        "mathematics/fixed-map/native_kinetic_gap_uniform_ac_entropy.md",
+        "mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md",
+        "mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md",
+        "mathematics/fixed-map/native_growing_arc_row_exclusion.md",
+        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md"
       ],
       "source_url": "https://arxiv.org/abs/1004.4964v1"
     },
@@ -1813,6 +1824,93 @@
       ],
       "source_url": "https://arxiv.org/abs/chao-dyn/9910032v3",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261220_native_depth_doubling.json#EXT-ZS-2000"
+    },
+    {
+      "id": "EXT-MECKES-2019-HAAR-CONCENTRATION",
+      "authors": [
+        "Elizabeth Meckes"
+      ],
+      "title": "The Random Matrix Theory of the Classical Compact Groups",
+      "identifier": "DOI:10.1017/9781108303453; ISBN 9781108419529",
+      "pinned_version": "Cambridge University Press, 2019; author-hosted book PDF",
+      "locator": "Theorems 5.16 and 5.17, printed pp. 158–159 (PDF pp. 158–159)",
+      "checked_on": "2026-12-23",
+      "dependency_role": "Haar concentration in a nonnative comparison only",
+      "mapping": "Haar SU(d) with ordinary Hilbert–Schmidt metric has a dimension-normalized logarithmic Sobolev constant and Lipschitz concentration; with Lipschitz O(N^{-1/2}) and d comparable to N the tail exponent is order N^2. The finite mixed-Weyl union bound and planted purity comparison are proved in TRACE-1086. No native-map applicability is asserted.",
+      "project_sources": [
+        "mathematics/fixed-map/far_restoring_zero_mode_planted_weyl_obstruction.md",
+        "record/claim_ledger.md"
+      ],
+      "source_url": "https://case.edu/artsci/math/esmeckes/Haar_book.pdf",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-MECKES-2019-HAAR-CONCENTRATION"
+    },
+    {
+      "id": "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION",
+      "authors": [
+        "Edward Bierstone",
+        "Pierre D. Milman"
+      ],
+      "title": "Semianalytic and subanalytic sets",
+      "identifier": "DOI:10.1007/BF02699126; Numdam PMIHES_1988__67__5_0",
+      "pinned_version": "Publications Mathématiques de l’IHÉS 67 (1988), 5–42; published PDF",
+      "locator": "Corollary 2.11, printed p. 14 (PDF p. 11); Theorem 0.1 and uniformization Theorem 5.1",
+      "checked_on": "2026-12-23",
+      "dependency_role": "finite analytic stratification and finite-length subanalytic uniformization",
+      "mapping": "Finite analytic systems on compact real analytic tori admit finite connected analytic stratifications. One-dimensional relatively compact subanalytic sets have finite length by proper analytic uniformization of the compact closure. The finite extraction of the all-delay equations and connected-sheet/Anosov arguments are derived locally in TRACE-1095 and TRACE-1098.",
+      "project_sources": [
+        "mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md",
+        "mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md",
+        "record/claim_ledger.md",
+        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md"
+      ],
+      "source_url": "https://www.numdam.org/item/PMIHES_1988__67__5_0.pdf",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
+    },
+    {
+      "id": "EXT-BRESSAUD-LIVERANI-2002-MIXING",
+      "authors": [
+        "Xavier Bressaud",
+        "Carlangelo Liverani"
+      ],
+      "title": "Anosov diffeomorphisms and coupling",
+      "identifier": "DOI:10.1017/S0143385702000056",
+      "pinned_version": "Ergodic Theory and Dynamical Systems 22(1), February 2002, 129–152; published Cambridge abstract",
+      "locator": "Publisher abstract, first result: exponential decay of correlations for smooth observables of mixing Anosov C^{1+alpha} diffeomorphisms; theorem numbering not visible in accessible abstract",
+      "checked_on": "2026-12-23",
+      "dependency_role": "classical exponential mixing input for fixed smooth-observable correlation bounds",
+      "mapping": "The actual smooth area-preserving map is topologically conjugate to a mixing cat map and its smooth volume is the SRB measure. Classical centered C^k correlations decay exponentially. Native polynomial bandwidth/logarithmic Egorov and arbitrary-vector Fourier projection estimates are derived separately in TRACE-1096 and TRACE-1099.",
+      "project_sources": [
+        "mathematics/fixed-map/native_polynomial_commutant_gap.md",
+        "mathematics/fixed-map/native_centered_weyl_low_band_escape.md",
+        "record/claim_ledger.md",
+        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md"
+      ],
+      "source_url": "https://www.cambridge.org/core/journals/ergodic-theory-and-dynamical-systems/article/abs/anosov-diffeomorphisms-and-coupling/52FF208DF1CEF20C566872BE0C466C88",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-BRESSAUD-LIVERANI-2002-MIXING"
+    },
+    {
+      "id": "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS",
+      "authors": [
+        "Semyon Dyatlov",
+        "Malo Jézéquel"
+      ],
+      "title": "Semiclassical measures for higher dimensional quantum cat maps",
+      "identifier": "arXiv:2108.10463v2; https://arxiv.org/abs/2108.10463",
+      "pinned_version": "v2, 30 March 2023",
+      "locator": "Sections 2.1 (L2 boundedness and sharp Gårding following (2.7), printed p.15) and 2.2 (2.43)–(2.48), (2.51), printed pp.26–27",
+      "checked_on": "2026-12-23",
+      "dependency_role": "exotic torus semiclassical Weyl calculus and sharp Gårding, not cat-map eigenfunction theorem",
+      "mapping": "For torus Weyl symbols with isotropic S_delta derivative scale delta<1/2 the operator norm is uniformly bounded and nonnegative symbols have quadratic form lower error O(N^{2delta−1}). Applied in the doubled Hilbert–Schmidt Weyl space after momentum reflection. The native scaled Egorov, exact diagonal chord score and shell occupation proof are derived in TRACE-1100; no use of the paper’s linear-cat eigenmeasure theorem. The standard Euclidean Weyl norm/Gårding estimates from Section 2.1 are also transferred to periodic symbol kernels for the subcoherent symbol--Koopman bridge and the two-sided variable-radius cutoff. Logarithmic native coercivity uses the fixed observation cutoff and entropy, not the linear-cat eigenmeasure theorem.",
+      "project_sources": [
+        "mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md",
+        "record/claim_ledger.md",
+        "mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md",
+        "mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md",
+        "mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md",
+        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md"
+      ],
+      "source_url": "https://arxiv.org/pdf/2108.10463v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS"
     }
   ]
 }

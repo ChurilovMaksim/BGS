@@ -1,14 +1,36 @@
 # BGS consolidated research manuscript
 
-- [Standalone monograph (PDF)](monograph/BGS_standalone_edition.pdf) and [source archive](monograph/BGS_standalone_edition_source.tar.xz).
-- [Consolidated PDF snapshot](BGS_unified.pdf) and [living TeX source](BGS_unified.tex). The snapshot below is dated; it need not contain the latest entries in [STATUS](../STATUS.md).
+Two editions serve different purposes:
+
+- [Living research manuscript (PDF)](BGS_unified.pdf) and [TeX source](BGS_unified.tex): the continually reconciled technical record, including the claim concordance and source links.
+- [Standalone monograph (PDF)](monograph/BGS_standalone_edition.pdf) and [source archive](monograph/BGS_standalone_edition_source.tar.xz): a separate reader edition, not the continually updated PDF.
+
+<!-- BEGIN GENERATED: manuscript snapshot (render_status.py). Do not edit by hand. -->
+
+## Checked-in PDF
+
+**740 pages**; verified typesetting build on 2026-12-23 with Tectonic 0.17.0.
+
+SHA-256: `0c24cc8071cbd637959d446cb0e91ca19cd648b354b105d345b266c9b43041d5`.
+
+The recorded TeX input hashes match the checked-in source.
+
+[Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.
+
+To publish a new verified snapshot, run the manuscript builder with `--publish`, then rerun `render_status.py`.
+
+<!-- END GENERATED: manuscript snapshot (render_status.py) -->
+
+## Historical editions
+
+The dated receipts below refer to their original artifacts, not to the current PDF link above. The authoritative mathematical status is [STATUS](../STATUS.md).
 
 ## 20 December 2026: native return statistics and finite spectral masks
 
 TRACE-977–978 record the sharp ordered arrival Gram, an Abel bound for
 its compressed return energy, and signed tests of two finite eigenpair
 masks at the previously certified dimension. They do not determine the
-canonical signed limit. The [PDF snapshot](BGS_unified.pdf) has
+canonical signed limit. The historical snapshot had
 **685 A4 pages** and SHA-256
 `0c8165e00f989a337756b259ebba66ea97a6b0632905e4ec443691a9fbc2ef0a`.
 See [the exact finite replay and build receipt](../evidence/research/native_return_stats/README.md).
@@ -116,7 +138,7 @@ The abstract (`front_matter.tex`), the introduction and guide (`ch01_introductio
 (`unified_sections/ch15_conclusion.tex`) now describe the whole programme in seven phases, from the September arithmetic
 chapters to Lines I–N, with the registry counts of that date (419 claims). A `\part*` divider "Lines B--H" now precedes the Line C–H
 sections; section and theorem numbers are unchanged. That build had **381 pages**, 0 overfull boxes and no unresolved
-references; see "Current integration and verification" below. Dated sections below describe earlier revisions.
+references; see "Historical integration and verification" below. Dated sections below describe earlier revisions.
 
 ## Phase-4 Pass 2: chapter assembly, 25 October 2026
 
@@ -338,13 +360,13 @@ rather than repeatedly reworking the manuscript or silently changing old
 proofs. The [editorial reading map](../docs/editorial_guide.md) states the
 protocol. A successful LaTeX build is typesetting evidence, not proof evidence.
 
-## Current integration and verification
+## Historical integration and verification
 
 The 28 October Aristotle integration updates the canonical TeX sources (the
 claim index, provenance appendix, tomography chapter and conclusion) and carries
 the ERR-060 pure-loss correction without replacing earlier manuscript sections.
 The previous `BGS_unified.pdf` snapshot was regenerated on 5 November 2026 (final polish
-pass) from the current TeX sources, including the chapter "Lines I--N and the conditional
+pass) from the then-current TeX sources, including the chapter "Lines I--N and the conditional
 gas theorem" (`unified_sections/lines_I_N_gas_theorem.tex`), the part divider for
 Lines B--H, and the abstract, introduction and conclusion revised for Phase VIII. It is a 380-page
 local build (`build_unified_manuscript.py --engine auto --publish`, pdfTeX, TeX Live 2026,
