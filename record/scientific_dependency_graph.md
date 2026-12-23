@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1084 registered nodes; 2916 direct prerequisite edges.**
+**1085 registered nodes; 2922 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -53,7 +53,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-FLOW-023](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-024](../mathematics/pell/pell_coboundary_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-FLOW-025](../mathematics/pell/pell_floquet_normal_form.md) | proved | None registered | None registered | 0 |
-| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 105 |
+| [BGS-FM-001](../mathematics/fixed-map/fixed_model_symmetry_theorem.md) | proved | None registered | None registered | 106 |
 | [BGS-FM-002](../mathematics/fixed-map/fixed_model_pell_crossover.md) | proved | None registered | None registered | 4 |
 | [BGS-FM-003](../mathematics/fixed-map/fixed_map_moment_control_and_transfer.md) | proved | None registered | None registered | 2 |
 | [BGS-FM-004](../mathematics/fixed-map/three_orientation_resolvent_barrier.md) | conditional | `BGS-FM-003` | None registered | 1 |
@@ -213,7 +213,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-110](../mathematics/fixed-map/spectral_orbit_distance.md) | proved | `BGS-TRACE-112`, `BGS-TRACE-113` | None registered | 0 |
 | [BGS-TRACE-111](../mathematics/fixed-map/pell_weighted_curvature.md) | proved | None registered | None registered | 1 |
 | [BGS-TRACE-112](../mathematics/fixed-map/displacement_density_trace_bound.md) | proved | `BGS-TRACE-106` | None registered | 6 |
-| [BGS-TRACE-113](../mathematics/fixed-map/fixed_kick_uniform_trace_bound.md) | proved | None registered | `EXT-BR-1975` | 35 |
+| [BGS-TRACE-113](../mathematics/fixed-map/fixed_kick_uniform_trace_bound.md) | proved | None registered | `EXT-BR-1975` | 36 |
 | [BGS-TRACE-114](../mathematics/fixed-map/balanced_rounding_research_20261027.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-115](../mathematics/trace-bridge/microscopic_unitary_stability_20261027.md) | proved | `BGS-RES-006` | None registered | 13 |
 | [BGS-TRACE-116](../mathematics/trace-bridge/microscopic_unitary_stability_20261027.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-115` | None registered | 2 |
@@ -805,7 +805,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-725](../mathematics/fixed-map/physical_native_plateau_log_inverse.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-454`, `BGS-TRACE-460`, `BGS-TRACE-718` | None registered | 3 |
 | [BGS-TRACE-726](../mathematics/fixed-map/physical_native_critical_short_gap_matching.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-719`, `BGS-TRACE-723`, `BGS-TRACE-725` | None registered | 0 |
 | [BGS-TRACE-727](../mathematics/fixed-map/physical_native_plateau_mixed_alternations.md) | proved | `BGS-TRACE-469`, `BGS-TRACE-475`, `BGS-TRACE-725` | None registered | 3 |
-| [BGS-TRACE-728](../mathematics/fixed-map/physical_native_weyl_column_morse.md) | proved | None registered | None registered | 10 |
+| [BGS-TRACE-728](../mathematics/fixed-map/physical_native_weyl_column_morse.md) | proved | None registered | None registered | 11 |
 | [BGS-TRACE-729](../mathematics/fixed-map/physical_native_periodic_coordinate_gap_comparison.md) | proved | `BGS-TRACE-376`, `BGS-TRACE-380`, `BGS-TRACE-469`, `BGS-TRACE-475`, `BGS-TRACE-727`, `BGS-TRACE-728` | None registered | 0 |
 | [BGS-TRACE-730](../mathematics/fixed-map/physical_native_ordered_arrival_gram.md) | proved | `BGS-TRACE-728` | None registered | 3 |
 | [BGS-TRACE-731](../mathematics/fixed-map/physical_native_ordered_arrival_marks.md) | proved | `BGS-TRACE-469`, `BGS-TRACE-475`, `BGS-TRACE-727`, `BGS-TRACE-728`, `BGS-TRACE-730` | None registered | 1 |
@@ -914,7 +914,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-834](../mathematics/fixed-map/physical_native_41_n33_full_four_clock_form_factor.md) | proved | `BGS-TRACE-672`, `BGS-TRACE-786`, `BGS-TRACE-813`, `BGS-TRACE-815`, `BGS-TRACE-825` | None registered | 2 |
 | [BGS-TRACE-835](../mathematics/fixed-map/physical_native_signed_weyl_fold_compensation.md) | proved | `BGS-TRACE-728` | None registered | 2 |
 | [BGS-TRACE-836](../mathematics/fixed-map/physical_native_two_window_negative_boolean_sector.md) | proved | `BGS-TRACE-728`, `BGS-TRACE-835` | None registered | 1 |
-| [BGS-TRACE-837](../mathematics/fixed-map/physical_native_growing_reversal_hierarchy.md) | proved | `BGS-TRACE-089`, `BGS-TRACE-113`, `BGS-TRACE-728`, `BGS-TRACE-835`, `BGS-TRACE-836` | `EXT-PITTEL-2016` | 0 |
+| [BGS-TRACE-837](../mathematics/fixed-map/physical_native_growing_reversal_hierarchy.md) | proved | `BGS-TRACE-089`, `BGS-TRACE-113`, `BGS-TRACE-728`, `BGS-TRACE-835`, `BGS-TRACE-836` | `EXT-PITTEL-2016` | 1 |
 | [BGS-TRACE-838](../mathematics/fixed-map/physical_native_fixed_tau_near_full_weighted_pressure_register.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-625` | `EXT-DJN-2022`, `EXT-VACOSSIN-2024` | 4 |
 | [BGS-TRACE-839](../mathematics/fixed-map/physical_native_fixed_tau_shrinking_seam_guard_union.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-838` | None registered | 0 |
 | [BGS-TRACE-840](../mathematics/fixed-map/physical_native_fixed_tau_schedule_uniform_register.md) | proved | `BGS-TRACE-625`, `BGS-TRACE-756`, `BGS-TRACE-838` | `EXT-NEWHOUSE-1979` | 1 |
@@ -1095,6 +1095,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-1015](../mathematics/fixed-map/native_scalar_tiny_far_remainder.md) | proved | `BGS-FM-001`, `BGS-TRACE-1005`, `BGS-TRACE-1012`, `BGS-TRACE-433` | None registered | 0 |
 | [BGS-TRACE-1016](../mathematics/fixed-map/balanced_scalar_dynamic_negative_lobe.md) | proved | `BGS-FM-001`, `BGS-TRACE-1005`, `BGS-TRACE-1012`, `BGS-TRACE-433` | None registered | 0 |
 | [BGS-TRACE-1017](../mathematics/fixed-map/balanced_scalar_finite_complete_first_return.md) | proved | `BGS-FM-001`, `BGS-TRACE-1005`, `BGS-TRACE-1013`, `BGS-TRACE-807`, `BGS-TRACE-997` | None registered | 0 |
-| [BGS-TRACE-1018](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | proved | `BGS-FM-001`, `BGS-TRACE-728` | None registered | 0 |
-| [BGS-TRACE-1019](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | proved | None registered | None registered | 0 |
+| [BGS-TRACE-1018](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | proved | `BGS-FM-001`, `BGS-TRACE-728` | None registered | 1 |
+| [BGS-TRACE-1019](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | proved | None registered | None registered | 1 |
 | [BGS-TRACE-1020](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | proved | `BGS-FM-001` | None registered | 0 |
+| [BGS-TRACE-1021](../mathematics/fixed-map/native_foreign_three_cycle_cancellation.md) | proved | `BGS-FM-001`, `BGS-TRACE-1018`, `BGS-TRACE-1019`, `BGS-TRACE-113`, `BGS-TRACE-728`, `BGS-TRACE-837` | None registered | 0 |

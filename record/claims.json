@@ -27873,6 +27873,34 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1021",
+      "title": "Cancellation of genuine foreign transitions through three sewing cycles",
+      "ledger_status": "PROVED SCOPED FOREIGN-CYCLE CANCELLATION",
+      "source": "mathematics/fixed-map/native_foreign_three_cycle_cancellation.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-113",
+        "BGS-TRACE-728",
+        "BGS-TRACE-837",
+        "BGS-TRACE-1018",
+        "BGS-TRACE-1019"
+      ],
+      "dependency_scope": "Original conventions, trace cap, grade moment and paired transfer bounds, signed position-Mobius support proof, and exact cutoff smoothing. The proof derives the flagged determinant and general collar sewing explicitly; it does not invoke an unproved full signed cancellation.",
+      "evidence": [
+        "evidence/research/native_foreign_three_cycle_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_foreign_cycle_reindex_exact.py"
+      ],
+      "boundary": "For the original fixed zero-character N=41^n map at tau=10^-80, the genuine-foreign signed coefficient at each elementary insertion order 2 through 14 vanishes for one or two sewing cycles, with any uniformly bounded cutoff shift. For three sewing cycles it vanishes after the finite common bounded cutoff average of TRACE-1019; the part with fewer than k positive gaps vanishes already before averaging. The result uses exact dictionary flags, signed upper-repeat removal, trimmed core sewing, and finite differences of cutoff weights. It is not a classification by resolvent restart count, a claim for three cycles at the unaveraged maximal rank, or a full form-factor estimate; unflagged and higher-cycle sectors remain.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ec6f88f8174be3a57e8364fdb290bef581937042",
+  "source_blob_sha": "98bda878fcfa0b3313d2f017e3e3ffc7274453c5",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35736,6 +35736,37 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "quadratic_color_test_not_full_limit"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1021",
+      "title": "Cancellation of genuine foreign transitions through three sewing cycles",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED FOREIGN-CYCLE CANCELLATION",
+      "boundary": "For the original fixed zero-character N=41^n map at tau=10^-80, the genuine-foreign signed coefficient at each elementary insertion order 2 through 14 vanishes for one or two sewing cycles, with any uniformly bounded cutoff shift. For three sewing cycles it vanishes after the finite common bounded cutoff average of TRACE-1019; the part with fewer than k positive gaps vanishes already before averaging. The result uses exact dictionary flags, signed upper-repeat removal, trimmed core sewing, and finite differences of cutoff weights. It is not a classification by resolvent restart count, a claim for three cycles at the unaveraged maximal rank, or a full form-factor estimate; unflagged and higher-cycle sectors remain.",
+      "evidence": [
+        "evidence/research/native_foreign_three_cycle_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_foreign_cycle_reindex_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_flagged_sectors_not_full_native_limit"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
