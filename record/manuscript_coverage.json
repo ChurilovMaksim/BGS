@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "b3dfd21e794d8ec6bb987b55dd2dd5fdca2396c084bc386c7f6d648c2ade924c",
+  "registry_sha256": "23ae5ac4dbb54d20655c033daf9b08d56befa5106830116fd0ede4189b404732",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1209,
-    "claim_sources": 976,
-    "claims_with_prose_locator": 1063,
-    "claims_with_primary_source_breadcrumb": 303,
+    "claims": 1212,
+    "claim_sources": 979,
+    "claims_with_prose_locator": 1066,
+    "claims_with_primary_source_breadcrumb": 306,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1209,
+    "claims_with_either_locator": 1212,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1480,
+    "maintained_topic_paths": 1483,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -43420,7 +43420,7 @@
       "primary_source_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 11516
+          "line": 11519
         }
       ],
       "editorial_locator": null,
@@ -43435,6 +43435,111 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "Full rooted actual opposite-sign dense winding translation coefficients on the canonical band, including repeats. Exact affine recentering without blanks, both original labels macro, N^alpha low-low compression small for alpha<1/42. Complete signed aggregate with fixed positive visit fraction exp-small; strengthened k0=O(r loglog N/log N) threshold gives exp(-c N loglog N/log N), hence escaping remainder has o(q) such visits uniformly. Primitive-only and full V_N open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1146",
+      "state": "proved",
+      "title": "Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes",
+      "source": "mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 11522
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 11539
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1145"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dense_opposite_winding_centered_blank_envelope/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal full rooted opposite-sign signed winding aggregate in the exact aperture-cut representation at m comparable to N, excessive high-persistent short blank cores or excessive relative-force exceptional edges contribute exponentially small signed totals. After the latter removal, clean shorter blanks force the recentered label below N^(1-epsilon) at prescribed middle vertices, with an explicit bound on contamination count. The full dense-cut comparison is separate; no primitive-only, arbitrary uncut mask, remaining amplitude, or complete form-factor estimate is asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1147",
+      "state": "proved",
+      "title": "Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction",
+      "source": "mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 11542
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 11555
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1145",
+        "BGS-TRACE-1146",
+        "BGS-TRACE-740"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/actual_mesoscopic_low_gate_coherent_chord_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every physical Weyl center, original native kick compression between bounded-eccentricity apertures of radius H with sqrt(N) much smaller than H and H=o(N) has norm at least 1-C_tau N/H^2, including winding macro dates and the traceless restriction. On the specified additionally trimmed short-blank cores and 0<epsilon<=1/20, the fully low chain has norm 1-o(1). This is an actual localized operator-norm obstruction, not a closed trace lower bound or an estimate of the complementary signed winding sum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1148",
+      "state": "proved",
+      "title": "Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization",
+      "source": "mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 11558
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 11581
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1141",
+        "BGS-TRACE-1130",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1128",
+        "BGS-TRACE-765"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_radial_primitive_shore_pair_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal original-map positive Poisson intensity and compact BV sharp counts, signed corrected primitive short-loop library deletion on odd clocks N^(3/5) through 2N^2 gives additive o(1) stability of full smoothed pair products and, with reciprocal radial symmetrization, full sharp pair products without any bounded-variance assumption. The reflected shore is extracted from unchanged corrected outer zeros. This does not identify literal W6 orbitwise amplitudes at super-Heisenberg clocks or evaluate the remaining pair law, canonical form factor, or Sine2.",
       "closure_condition": null
     }
   ],
@@ -43751,6 +43856,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1095"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1147"
       ]
     },
     {
@@ -44366,6 +44480,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1146"
+      ]
     },
     {
       "source": "mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md",
@@ -46409,6 +46532,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1000"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1148"
       ]
     },
     {

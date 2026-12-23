@@ -39,12 +39,22 @@ $$
 
 *Аналитический эталон, а не измерения исходного отображения. См. [канонический парный тест](mathematics/open_questions.md#canonical-two-point-test) и [мост от следов к локальной статистике](mathematics/trace-bridge/trace_to_local_statistics_bridge.md).*
 
+## В чём состоит ключевая математическая трудность
+
+Прямой орбитальный вклад уже вычислен. Требуется контролировать интерференцию остальных длинных возвратов, не заменяя их фазы независимыми случайными величинами. Три взаимодополняющих результата описывают конкретные подходы:
+
+- **Точные сокращения.** [Знаковое решето совпадений](mathematics/fixed-map/native_all_start_position_mobius_sieve.md) переорганизует перекрывающиеся условия возврата; [сокращение примитивных вставок](mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) устраняет растущее семейство коротких отклонений вместе с его взаимодействиями во всём каноническом окне. [Перенос парных статистик](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) расширяет это сокращение на сглаженные и резкие парные произведения с аддитивной ошибкой, стремящейся к нулю.
+- **Спектральные ограничения.** [Тождество Абеля — Бляшке](mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) измеряет отклонение от эквидистантного спектрального минимума, а [относительная устойчивость секулярного определителя](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) контролирует скорректированный определитель на конкретном радиальном масштабе. Сами по себе они ещё не дают оценки следов на времени Гейзенберга.
+- **Гиперболический уход.** [Точная оценка плотных ветвей наматывания](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) устраняет по знаку большой класс многократных микроскопических возвратов перецентрированных индексов Вейля. [Оценки коротких участков без ненулевых цифр](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) ограничивают оставшиеся траектории, а [когерентные хорды исходной карты](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) показывают, почему отдельные мезоскопические переходы нельзя считать сжимающими. Оставшаяся знаковая интерференция составляет непосредственное препятствие к вычислению полного детерминированного форм-фактора.
+
+Эти результаты ограничивают исходное отображение, но не устанавливают общий закон универсальности. Они доказаны в разных объёмах и не могут складываться как независимые границы полной статистики.
+
 ## Состояние вкратце
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1209 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1145.**
-Доказано в заявленном объёме: 1117; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1212 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1148.**
+Доказано в заявленном объёме: 1120; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +64,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1148](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization | proved |
+| [BGS-TRACE-1147](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction | proved |
+| [BGS-TRACE-1146](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) | Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes | proved |
 | [BGS-TRACE-1145](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) | Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits | proved |
 | [BGS-TRACE-1144](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | Relative native corrected secular stability and zero-free logarithmic collar for the half determinant | proved |
 | [BGS-TRACE-1143](mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md) | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering | proved |
@@ -67,9 +80,6 @@ $$
 | [BGS-TRACE-1135](mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | Quantitative actual odd-level corrected trace damping up to the half-density unitary threshold | proved |
 | [BGS-TRACE-1134](mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md) | Corrected native geometric orbit collision hierarchy and evaluated renormalized all-distinct factorial product | proved |
 | [BGS-TRACE-1133](mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | Actual inverse-stability weighted orbit action equidistribution with a linear-density analytic observation word | proved |
-| [BGS-TRACE-1132](mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md) | Damped native pressure-zero action harmonics suppress all corrected repetitions and preserve primitive determinant zeros | proved |
-| [BGS-TRACE-1131](mathematics/fixed-map/actual_n33_long_void_and_strong_green.md) | Literal level-33 long empty windows and strengthened positive radial spectral separation | proved |
-| [BGS-TRACE-1130](mathematics/fixed-map/corrected_orbit_sharp_pair_and_jackson_L2.md) | Sharp nonnormal zero matching transfers native pair statistics and finite corrected orbit count polynomials in L2 | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

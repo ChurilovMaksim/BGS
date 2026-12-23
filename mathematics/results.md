@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1209 registered claims: 1117 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1212 registered claims: 1120 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1099 claims)
+### TRACE family (1102 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2335,5 +2335,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1143` | **PROVED** | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering |
 | `BGS-TRACE-1144` | **PROVED** | Relative native corrected secular stability and zero-free logarithmic collar for the half determinant |
 | `BGS-TRACE-1145` | **PROVED** | Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits |
+| `BGS-TRACE-1146` | **PROVED** | Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes |
+| `BGS-TRACE-1147` | **PROVED** | Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction |
+| `BGS-TRACE-1148` | **PROVED** | Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

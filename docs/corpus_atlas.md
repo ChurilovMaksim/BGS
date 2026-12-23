@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1480 maintained proof notes; 10 topic views; 1209 core claim IDs.**
+**1483 maintained proof notes; 10 topic views; 1212 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1117 |
+| proved | 1120 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1278 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1281 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -52,6 +52,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All actual complete-shift terms reduce to Markov word collisions](../mathematics/fixed-map/actual_complete_shift_markov_collision.md) | Consult proof and full ledger |
 | [Actual scalar commutant at the first unramified seven-primary level](../mathematics/fixed-map/actual_first_seven_commutant.md) | Consult proof and full ledger |
 | [Actual Hamiltonian observations have finite exceptions; polynomial stationary graph coercivity](../mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | `BGS-TRACE-1095` (proved) |
+| [Actual coherent chords forbid a contracting mesoscopic low–low gate](../mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | `BGS-TRACE-1147` (proved) |
 | [Actual native length-6.5 voids and stronger radial separation at \(N=41^{33}\)](../mathematics/fixed-map/actual_n33_long_void_and_strong_green.md) | `BGS-TRACE-1131` (proved) |
 | [Actual unmasked q1 occupation-subtracted one-pinch disappearance](../mathematics/fixed-map/actual_one_pinch_disappearance.md) | `BGS-TRACE-024` (proved) |
 | [Actual scalar joint commutant in every odd dimension except seven](../mathematics/fixed-map/actual_seven_primary_commutant.md) | `BGS-FM-024` (proved) |
@@ -125,6 +126,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Finite CUE plateau covariance and comparison at \(41^{33}\)](../mathematics/fixed-map/cue_plateau_fourth_cumulant_and_tail.md) | Consult proof and full ledger |
 | [Coherent tower-transport obstruction with the complete deck bounds retained](../mathematics/fixed-map/deck_tower_coherent_recurrence_obstruction.md) | `BGS-TRACE-1072` (proved) |
 | [A common jump cutoff for dense signed boundary sums](../mathematics/fixed-map/dense_boundary_jump_folding_20261127.md) | Consult proof and full ledger |
+| [Actual dense opposite-sign winding: quantitative centered blank envelopes](../mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) | `BGS-TRACE-1146` (proved) |
 | [Actual opposite-sign dense winding: exponential removal of many macro-deck low–low visits](../mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) | `BGS-TRACE-1145` (proved) |
 | [Actual periodic-offset graphs: singularity and quantified obstruction to canonical recentering](../mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md) | `BGS-TRACE-1143` (proved) |
 | [Empty local spectrum in density under shrinking coupling](../mathematics/fixed-map/density_one_empty_spectrum_20261130.md) | Consult proof and full ledger |
@@ -352,6 +354,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Cancellation of foreign transitions with at most three sewing cycles](../mathematics/fixed-map/native_foreign_three_cycle_cancellation.md) | `BGS-TRACE-1021` (proved) |
 | [Stability of the native frozen sectors on a power window](../mathematics/fixed-map/native_frozen_mask_power_window.md) | `BGS-TRACE-968` (proved) |
 | [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |
+| [Full radial and sharp pair stability under primitive loop deletion](../mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | `BGS-TRACE-1148` (proved) |
 | [Exact interaction-clock symmetry rigidity and nonreal full rare returns](../mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md) | `BGS-TRACE-979` (proved) |
 | [An all-label conductor bound for the final two-factor clock slice](../mathematics/fixed-map/native_full_twofactor_cosine_through32.md) | `BGS-TRACE-999` (proved) |
 | [Full native linear charge reduced to pure vertical branches](../mathematics/fixed-map/native_full_vertical_reduction.md) | `BGS-TRACE-1033` (proved) |

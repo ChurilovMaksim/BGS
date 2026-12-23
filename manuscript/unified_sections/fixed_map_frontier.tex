@@ -11517,3 +11517,65 @@ paths consequently have $o(q(a))$ such visits,
 not merely less than a fixed positive fraction.
 
 \BgsSource{mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md}{Proof and scope}.
+
+\subsection{Deterministic centered envelopes on short blank cores}
+\mbox{BGS-TRACE-1146} concerns the exact full rooted opposite-sign signed winding with the original fixed coupling and aperture cutoff. In the adapted eigen-coordinates, \(\lvert\ell\rvert_*=\lvert\ell_u\rvert+\lvert\ell_s\rvert\). The shifted-deck absolute kick estimate controls both columns and rows uniformly. In particular, with \(r_j=\max(\lvert\ell_{j,u}\rvert,\lvert\ell_{j,s}\rvert)\), a cut jump is exceptional if
+\[
+ |u_j|_*>\eta\max(r_j,r_{j+1})+10^6\tau D_j+H,
+ \qquad \eta=10^{-4},
+\]
+where \(D_j\) is the shortest representative of the shifted kick deck. For \(H\) bounded below by a positive power of \(N\), this entrywise restriction has Schur norm at most \(\exp(-H/20)\). Removing terms with at least
+\[
+ \left\lceil400r(a)\log\log(2N)/H\right\rceil
+\]
+exceptional edges costs at most
+\(O(\exp[-cN\log\log(2N)/\log(2N)])\)
+in signed aggregate. On a clean bare blank of length \(L\), the exact affine recurrence and a finite maximum principle yield
+\[
+ r_j\le C_1(R+\tau N)(\theta^j+\theta^{L-j})+C_2H,
+ \qquad \theta=\lambda^{-1}+4\eta .
+\]
+Thus with \(H=N^{1-\varepsilon}/(4C_2)\), blanks of length at least \(2\varepsilon\log N/|\log\theta|+O(1)\) force both prescribed central radii below \(N^{1-\varepsilon}\). The number of contaminated disjoint blank windows is bounded by the exceptional edge count. A separate high-persistence estimate uses near-step hyperbolic growth and contraction on trimmed cores; its all-near product is exactly zero and the remaining Schur norm is exponentially small. Both selections preserve coherent phases and combine with the preceding macro low--low removal by exact mask expansion, rather than a sign assumption about intersections. These conclusions constrain only the cut trajectory sectors, not the escaping amplitude or the full canonical statistic.
+\BgsSource{mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md}{Proof and scope}.
+
+\subsection{Coherent chords obstruct a mesoscopic contraction}
+\mbox{BGS-TRACE-1147} gives a complementary obstruction on the actual native map, not an alternative spectrum. For any physical chord \(a\), the near-identity Hamiltonian commutator \(C^{-1}T_{-a}CT_a\) admits a periodic mixed generating function; at a critical point the chord is preserved exactly by the classical kick. A normalized rank-one pair of torus coherent states about these two points has squared Weyl radius \(O(N)\), before and after the actual kick, by primitive-character localization and fixed-time midpoint Egorov. For apertures of bounded eccentricity and radius \(\sqrt N\ll H=o(N)\) about the corresponding physical Weyl centers,
+\[
+ \bigl\|P_{\mathrm{out}}\,\operatorname{Ad}(K_N)
+              P_{\mathrm{in}}\bigr\|
+      \ge 1-C_\tau N/H^2 .
+\]
+This holds uniformly even on macro winding dates. Exact lifted cutoff entries agree, up to the retained basis phases, with the finite cutoff entries on these narrow apertures. The finite full kick differs by an exponentially small norm. The scalar component can be removed with the same projection-loss bound.
+
+For \(0<\varepsilon\le1/20\) and \(H=N^{1-\varepsilon}\), consider the additionally trimmed short blank core of the previous result. A two-ended hyperbolic Green solve produces actual classical chord tracks within a fixed fraction of this aperture at every date. Propagated native coherent packets have localization loss at most \(C_\tau20^{b_N}\sqrt N/H\) per vertex; the telescoping total tends to zero because
+\[
+ -\tfrac12+(1+2\log20/\log4)\varepsilon<0.
+\]
+Thus the fully low core product has norm at least \(1-o(1)\), even though the all-high core is exponentially small. Single-gate norm damping on the forced mesoscopic dip scale therefore cannot close the signed escape estimate. A joint phase mechanism across multiple cores or global spectral input remains necessary; no lower bound for the complete signed trace is implied.
+\BgsSource{mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md}{Proof and scope}.
+
+\subsection{Absolute pair stability after primitive-loop deletion}
+\mbox{BGS-TRACE-1148} extends the corrected signed library deletion to odd clocks \(N^{3/5}\le m\le 2N^2\). The actual marker bandwidth \(K\asymp m\sqrt N\) gives the uniform bound
+\[
+ |S_{N,m}|\le C W_R\frac{m}{N}
+ \left(K^{-1}+K^{-3/4}+NK^{-63/40}
+                      +N^{-1}K^{-1/4}+N^{-20}\right).
+\]
+Here \(W_R\le CN^{(\log3)/16}\) is the growing primitive library weight; \(S_{N,m}\) is the normalized corrected removed signed scalar. Geometric dyadic summation yields the squared multiplier norm \(O(W_R^2 N^{-5/4})\) for the fixed-width Poisson and compact bounded-variation test envelopes. The original-map arc cap and exact determinant comparison then give additive \(o(1)\) stability of the complete Poisson-square measure, including cross terms, without bounded variance.
+
+There is an absolute sharp-pair transfer as well. If the corrected zeros have projected angles \(\vartheta_j\) and radial shifts \(\alpha_j=O(N^{-1})\), then \(B_N^{-*}\) has the same angles and the opposite radial shifts with algebraic multiplicity. Averaging the traces of \(B_N^m\) and \(B_N^{-*m}\) in the finite Jackson polynomial cancels the first-order radial error. Indeed the unfolded finite kernel obeys
+\[
+ \partial_\alpha^2 k_{K,\alpha}
+    =-(2\pi)^{-2}\partial_u^2 k_{K,\alpha},
+ \qquad
+ \|k'_{K,\alpha}\|_1\le CK/N,
+ \quad K=\lfloor N^2\rfloor .
+\]
+Integration against a compact bounded-variation test therefore controls the even radial error by \(C_f\alpha_j^2 K/N\) per zero. The actual angular matching and known occupancy cap give total count error \(O_f(N^{-1})\) in \(L^1\), and hence sharp product error \(O_{f,g}(1/\log N)\) before deletion. The selected corrected forward-shore change is much smaller in \(L^2\), so the remaining symmetrized observable \(\widetilde Z_f\) satisfies
+\[
+ \|X_fX_g-\widetilde Z_f\widetilde Z_g\|_1
+ \le C_{f,g}\left((\log N)^{-1}+N^{-\delta}
+             +W_RN^{-1/8}/\sqrt{\log N}\right)=o(1).
+\]
+The reflected term is recovered from the same corrected outer zeros, unchanged by the entire nonvanishing factor of the selected deletion and the earlier zero-free repeat factor. This is not a literal reciprocal-adjoint orbit expansion. It transfers actual full sharp factorial second products to the reduced observable, but does not evaluate that observable, infer bounded variance, or identify literal W6 orbitwise amplitudes at these super-Heisenberg clocks.
+\BgsSource{mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md}{Proof and scope}.

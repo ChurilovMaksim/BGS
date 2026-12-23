@@ -39,12 +39,22 @@ The selected linear contribution has limit $4$; the remaining signed subtotal wo
 
 *Analytic reference, not measured data. See the [canonical two-point test](mathematics/open_questions.md#canonical-two-point-test) and [trace-to-local-statistics bridge](mathematics/trace-bridge/trace_to_local_statistics_bridge.md).*
 
+## Where the mathematical difficulty now lies
+
+The direct orbit contribution is known. The central mathematical problem is to control the interference of the other long returns, without replacing their phases by independent random variables. Three complementary results give concrete ways to approach it:
+
+- **Exact cancellation.** The [signed coincidence sieve](mathematics/fixed-map/native_all_start_position_mobius_sieve.md) reorganizes overlapping return constraints; [primitive insertion cancellation](mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) removes a growing family of short excursions together with its interactions in the full canonical window. The [full pair transfer](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) extends this deletion to smoothed and sharp second products, with additive error tending to zero.
+- **Spectral constraints.** The [Abel–Blaschke identity](mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) measures the departure from the equidistant spectral minimum, while [relative secular stability](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) controls a corrected determinant on a precise radial scale. Neither is by itself a Heisenberg-time trace estimate.
+- **Hyperbolic escape.** The [exact dense winding estimate](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) rules out a large class of repeatedly microscopic recentered Weyl returns by signed cancellation. [Short blank envelopes](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) constrain the remaining paths, while [actual coherent chords](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) show why individual mesoscopic gates cannot simply be treated as contracting. The remaining signed interference is the direct obstacle to the full deterministic form factor.
+
+These results constrain the original map, rather than establish a general universality theorem. They are derived at different scopes and cannot be added as independent bounds on the full statistic.
+
 ## Status at a glance
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1209 registered claims; latest TRACE: BGS-TRACE-1145.**
-Proved at stated scope: 1117; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1212 registered claims; latest TRACE: BGS-TRACE-1148.**
+Proved at stated scope: 1120; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +64,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1148](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization | proved |
+| [BGS-TRACE-1147](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction | proved |
+| [BGS-TRACE-1146](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) | Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes | proved |
 | [BGS-TRACE-1145](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) | Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits | proved |
 | [BGS-TRACE-1144](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | Relative native corrected secular stability and zero-free logarithmic collar for the half determinant | proved |
 | [BGS-TRACE-1143](mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md) | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering | proved |
@@ -67,9 +80,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1135](mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | Quantitative actual odd-level corrected trace damping up to the half-density unitary threshold | proved |
 | [BGS-TRACE-1134](mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md) | Corrected native geometric orbit collision hierarchy and evaluated renormalized all-distinct factorial product | proved |
 | [BGS-TRACE-1133](mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | Actual inverse-stability weighted orbit action equidistribution with a linear-density analytic observation word | proved |
-| [BGS-TRACE-1132](mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md) | Damped native pressure-zero action harmonics suppress all corrected repetitions and preserve primitive determinant zeros | proved |
-| [BGS-TRACE-1131](mathematics/fixed-map/actual_n33_long_void_and_strong_green.md) | Literal level-33 long empty windows and strengthened positive radial spectral separation | proved |
-| [BGS-TRACE-1130](mathematics/fixed-map/corrected_orbit_sharp_pair_and_jackson_L2.md) | Sharp nonnormal zero matching transfers native pair statistics and finite corrected orbit count polynomials in L2 | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
