@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "972b1f713063af91ac2ff6ea1f788504ea36b343",
+  "source_blob_sha": "0aa603852aae26371715ec267fd01cf127b0d746",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -35674,6 +35674,37 @@
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "signed_truncation_not_full_limit"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1019",
+      "title": "Exact natural restart fusion and bounded cutoff smoothing",
+      "state": "proved",
+      "ledger_status": "PROVED EXACT FUSION AND CLOCK PROJECTION",
+      "boundary": "For an upper circular word and kL<m, the natural restart trace-log coefficient cancels over all internal cuts of each aligned touching run. The surviving k bare copies have the stated exact sign and positive-gap guard. A single finite average of bounded cutoff shifts smooths the induced free-clock weight for orders 2 through 14, without changing the map or any complete observable decomposed at each cutoff. Neither result assigns the value of the full signed remainder or of V_N.",
+      "evidence": [
+        "evidence/research/native_restart_fusion_and_clock_smoothing/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_restart_fusion_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "finite_replay_not_full_native_limit"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }

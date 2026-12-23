@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1082 registered claims: 990 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1083 registered claims: 991 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (972 claims)
+### TRACE family (973 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2208,5 +2208,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1016` | **PROVED** | The balanced scalar renewal through the first negative spectral lobe |
 | `BGS-TRACE-1017` | **PROVED** | Complete balanced first returns at three finite levels of the fixed map |
 | `BGS-TRACE-1018` | **PROVED** | Bounded-order signed sieve for circular word coincidences |
+| `BGS-TRACE-1019` | **PROVED** | Exact natural restart fusion and bounded cutoff smoothing |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
