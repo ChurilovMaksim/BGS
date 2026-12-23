@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import json
 import html
+import hashlib
 from collections import Counter
 from pathlib import Path
 
@@ -260,13 +261,61 @@ def render_readme(path: Path, russian: bool) -> str:
         "", README_END]
     return current[:left] + "\n".join(lines) + current[right + len(README_END):]
 
+MANUSCRIPT_BEGIN = "<!-- BEGIN GENERATED: manuscript snapshot (render_status.py). Do not edit by hand. -->"
+MANUSCRIPT_END = "<!-- END GENERATED: manuscript snapshot (render_status.py) -->"
+
+
+def render_manuscript_readme(path: Path) -> str:
+    """Never identify a dated build with a different PDF or changed TeX inputs."""
+    current = path.read_text(encoding="utf-8")
+    if current.count(MANUSCRIPT_BEGIN) != 1 or current.count(MANUSCRIPT_END) != 1:
+        raise SystemExit("manuscript/README.md: invalid snapshot markers")
+    left, right = current.index(MANUSCRIPT_BEGIN), current.index(MANUSCRIPT_END)
+    if right <= left:
+        raise SystemExit("manuscript/README.md: malformed snapshot markers")
+    pdf = path.parent / "BGS_unified.pdf"
+    receipt_path = path.parent / "current_snapshot.json"
+    receipt = load(receipt_path)
+    def digest(p: Path) -> str:
+        return hashlib.sha256(p.read_bytes()).hexdigest()
+    pdf_hash = digest(pdf)
+    matched = (receipt.get("status") == "PASS" and receipt.get("sources_unchanged") is True
+               and receipt.get("forbidden_warnings") == []
+               and receipt.get("pdf_sha256") == pdf_hash
+               and receipt.get("pdf_bytes") == pdf.stat().st_size
+               and type(receipt.get("page_count")) is int and receipt["page_count"] > 0)
+    lines = [MANUSCRIPT_BEGIN, "", "## Checked-in PDF", ""]
+    if matched:
+        lines += [f"**{receipt['page_count']} pages**; verified typesetting build on "
+                  f"{receipt['started_utc'][:10]} with {receipt['engine']}.", "",
+                  f"SHA-256: `{pdf_hash}`.", ""]
+        sources = receipt.get("source_sha256", {})
+        # The builder records the exact reachable TeX graph. A changed master,
+        # newly wired file, section, or generated appendix invalidates freshness.
+        source_match = bool(sources) and "manuscript/BGS_unified.tex" in sources
+        for rel, expected in sources.items():
+            target = ROOT / rel
+            if not target.resolve().is_relative_to((ROOT / "manuscript").resolve()) or not target.is_file() or digest(target) != expected:
+                source_match = False
+                break
+        lines.append("The recorded TeX input hashes match the checked-in source." if source_match else
+                     "**The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.")
+    else:
+        lines += ["**The checked-in PDF does not match the stored build receipt.** "
+                  "Its page count and source correspondence are not certified here.", "", f"SHA-256: `{pdf_hash}`."]
+    lines += ["", "[Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.",
+              "", "To publish a new verified snapshot, run the manuscript builder with `--publish`, then rerun `render_status.py`.",
+              "", MANUSCRIPT_END]
+    return current[:left] + "\n".join(lines) + current[right + len(MANUSCRIPT_END):]
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     targets = [(STATUS, render_status()), (RESULTS, render_results()),
                (ROOT / "README.md", render_readme(ROOT / "README.md", False)),
-               (ROOT / "README.ru.md", render_readme(ROOT / "README.ru.md", True))]
+               (ROOT / "README.ru.md", render_readme(ROOT / "README.ru.md", True)),
+               (ROOT / "manuscript/README.md", render_manuscript_readme(ROOT / "manuscript/README.md"))]
     if args.check:
         stale = [
             str(path.relative_to(ROOT))

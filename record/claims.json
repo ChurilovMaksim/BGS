@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -30176,6 +30176,54 @@
         "EXT-BRESSAUD-LIVERANI-2002-MIXING",
         "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS"
       ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1112",
+      "title": "Native energy transfer in arbitrary long windows and local phase-plate volume contraction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-425",
+        "BGS-TRACE-544",
+        "BGS-TRACE-986",
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1111"
+      ],
+      "dependency_scope": "Independent proof audit of literal midpoint symbol sublevels, functional calculus with shrinking resolution, exponential mixing and logarithmic Egorov, positive spectral bin overlap and exact Gram/Bessel/Fejer shifted averages, two positive families with offset, tensor squared centered correlations and weak convergence, real Jacobian and prior exact regularity, uniform perturbative overlap, common phase cut and Lipschitz area formula including degeneracies. Exact inverse regularity is credited to TRACE-544; local inverse guarantee is not an upper bound on the actual image.",
+      "evidence": [
+        "evidence/research/native_energy_transfer_shifted_windows_and_phase_plate_volume/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal native map at fixed tau, all shifted consecutive h-clock windows have average transition mass into any moving energy-offset band of width 2 delta bounded by C(delta^(1/4)+1/min(h,c log N)); exact differences follow by delta tending to zero. Centered smooth product correlations have mean square O(1/min(h,c log N)), giving density-one joint energy mixing. The A-to-U eigenbasis squared Frobenius overlap is O(N/log N), and the centered phase-plate image volume contracts by (C/log N)^((N-1)/2) on the radius c0/N cube. No isolated Pell clock, sparse progression, unweighted microscopic spacing, full signed remainder or BGS limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1113",
+      "title": "Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-1111",
+        "BGS-TRACE-1112"
+      ],
+      "dependency_scope": "Independent review verified injective integer frequency projection k+20l, nonzero fixed leading coefficient on every translated line, root-disk arc sublevel and Haar averaging, exact reuse of finite-energy positive bins and shifted Gram, tensor square and grouped Fejer even at degeneracies; no assumption of simple levels or uniform family constants.",
+      "evidence": [
+        "evidence/research/open_kicked_cat_shifted_energy_transfer/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every fixed member of the open finite-Fourier kicked-cat class TRACE-1111 and all large odd N, not just 41^n, actual moving energy-offset window mass is bounded by C_h(delta^(1/58)+1/min(L,c_h log N)). Exact differences by decreasing delta, density-one macroscopic joint transfer, and average eigenbasis inverse participation O_h(1/log N) hold with arbitrary orthonormal spectral bases at multiplicities; the basis-free grouped sum of squared HS energy/Floquet projection sandwiches divided by N is also O_h(1/log N). Uniform exponent via distinct integer line frequencies and polynomial root sublevel bounds; constants per member. No phase-plate volume extension, isolated Pell clock, sparse progression, microscopic unweighted spacing or BGS.",
+      "state": "proved",
+      "external_dependencies": [],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"

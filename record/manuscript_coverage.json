@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "ce86a5860a066288d0c4dbcc532625d0437bde61093e2274782fde7cfae06fbd",
+  "registry_sha256": "75d8eb58efcb8afed55443596900041babe87fa56628918f1ee5161b3bf57b51",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1175,
-    "claim_sources": 942,
-    "claims_with_prose_locator": 1029,
-    "claims_with_primary_source_breadcrumb": 269,
+    "claims": 1177,
+    "claim_sources": 944,
+    "claims_with_prose_locator": 1031,
+    "claims_with_primary_source_breadcrumb": 271,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1175,
+    "claims_with_either_locator": 1177,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1446,
+    "maintained_topic_paths": 1448,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -22245,6 +22245,10 @@
       ],
       "prose_locators": [
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9632
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_early.tex",
           "line": 473
         }
@@ -42152,6 +42156,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 9477
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9640
         }
       ],
       "primary_source_locators": [
@@ -42183,6 +42191,78 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "For an open real fixed finite-Fourier coefficient neighborhood of actual g, fixed literal-strength kick and same checkerboard cat, every fixed member (including nonzero small sin p variation) and all sufficiently large odd N has finite equal/opposite delay exceptions, unrestricted inverse-log commutator gap and uniform anticommutator gap, uniform limiting weighted row AC/overlap and finite-log moving arc exclusion. Nonnormal rank/arc operators via block SVD; r0 and exact raw Loewner bounds even at multiplicities. Reversible native row chain reaches any fixed polynomial relative accuracy in polylog iterations. Member-dependent constants/onsets; no generalization of Pell arithmetic, generator algebraic rigidity, physical long-clock trace or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1112",
+      "state": "proved",
+      "title": "Native energy transfer in arbitrary long windows and local phase-plate volume contraction",
+      "source": "mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9497
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9636
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-425",
+        "BGS-TRACE-544",
+        "BGS-TRACE-986",
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1111"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_energy_transfer_shifted_windows_and_phase_plate_volume/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal native map at fixed tau, all shifted consecutive h-clock windows have average transition mass into any moving energy-offset band of width 2 delta bounded by C(delta^(1/4)+1/min(h,c log N)); exact differences follow by delta tending to zero. Centered smooth product correlations have mean square O(1/min(h,c log N)), giving density-one joint energy mixing. The A-to-U eigenbasis squared Frobenius overlap is O(N/log N), and the centered phase-plate image volume contracts by (C/log N)^((N-1)/2) on the radius c0/N cube. No isolated Pell clock, sparse progression, unweighted microscopic spacing, full signed remainder or BGS limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1113",
+      "state": "proved",
+      "title": "Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class",
+      "source": "mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9638
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 9667
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1111",
+        "BGS-TRACE-1112"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/open_kicked_cat_shifted_energy_transfer/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every fixed member of the open finite-Fourier kicked-cat class TRACE-1111 and all large odd N, not just 41^n, actual moving energy-offset window mass is bounded by C_h(delta^(1/58)+1/min(L,c_h log N)). Exact differences by decreasing delta, density-one macroscopic joint transfer, and average eigenbasis inverse participation O_h(1/log N) hold with arbitrary orthonormal spectral bases at multiplicities; the basis-free grouped sum of squared HS energy/Floquet projection sandwiches divided by N is also O_h(1/log N). Uniform exponent via distinct integer line frequencies and polynomial root sublevel bounds; constants per member. No phase-plate volume extension, isolated Pell clock, sparse progression, microscopic unweighted spacing or BGS.",
       "closure_condition": null
     }
   ],
@@ -44847,6 +44927,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1112"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md",
       "topics": [
         "fixed-map"
@@ -45818,6 +45907,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1111"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1113"
       ]
     },
     {

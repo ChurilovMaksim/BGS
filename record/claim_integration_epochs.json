@@ -1,7 +1,7 @@
 {
   "schema": "bgs-follow-on-claim-epoch-v1",
   "base_epoch": "2026-10-07-wave3",
-  "reviewed_on": "2026-12-21",
+  "reviewed_on": "2026-12-23",
   "purpose": "Explicit state/source lineage through the already adopted 19 October research; earlier reviews do not certify later claims.",
   "after_wave3": [
     {
@@ -7218,6 +7218,20 @@
       "source": "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md",
       "disposition": "2026-12-23: For an open real fixed finite-Fourier coefficient neighborhood of actual g, fixed literal-strength kick and same checkerboard cat, every fixed member (including nonzero small sin p variation) and all sufficiently large odd N has finite equal/opposite delay exceptions, unrestricted inverse-log commutator gap and uniform anticommutator gap, uniform limiting weighted row AC/overlap and finite-log moving arc exclusion. Nonnormal rank/arc operators via block SVD; r0 and exact raw Loewner bounds even at multiplicities. Reversible native row chain reaches any fixed polynomial relative accuracy in polylog iterations. Member-dependent constants/onsets; no generalization of Pell arithmetic, generator algebraic rigidity, physical long-clock trace or BGS.",
       "review": "evidence/research/open_analytic_cat_observation_entropy_weyl_class/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1112",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md",
+      "disposition": "2026-12-23: For the literal native map at fixed tau, all shifted consecutive h-clock windows have average transition mass into any moving energy-offset band of width 2 delta bounded by C(delta^(1/4)+1/min(h,c log N)); exact differences follow by delta tending to zero. Centered smooth product correlations have mean square O(1/min(h,c log N)), giving density-one joint energy mixing. The A-to-U eigenbasis squared Frobenius overlap is O(N/log N), and the centered phase-plate image volume contracts by (C/log N)^((N-1)/2) on the radius c0/N cube. No isolated Pell clock, sparse progression, unweighted microscopic spacing, full signed remainder or BGS limit.",
+      "review": "evidence/research/native_energy_transfer_shifted_windows_and_phase_plate_volume/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1113",
+      "state": "proved",
+      "source": "mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md",
+      "disposition": "2026-12-23: For every fixed member of the open finite-Fourier kicked-cat class TRACE-1111 and all large odd N, not just 41^n, actual moving energy-offset window mass is bounded by C_h(delta^(1/58)+1/min(L,c_h log N)). Exact differences by decreasing delta, density-one macroscopic joint transfer, and average eigenbasis inverse participation O_h(1/log N) hold with arbitrary orthonormal spectral bases at multiplicities; the basis-free grouped sum of squared HS energy/Floquet projection sandwiches divided by N is also O_h(1/log N). Uniform exponent via distinct integer line frequencies and polynomial root sublevel bounds; constants per member. No phase-plate volume extension, isolated Pell clock, sparse progression, microscopic unweighted spacing or BGS.",
+      "review": "evidence/research/open_kicked_cat_shifted_energy_transfer/README.md"
     }
   ],
   "invariants": [
@@ -7226,7 +7240,7 @@
     "New entries are not automatically classified as theorems and do not imply a BGS local law."
   ],
   "external_dependency_extension": {
-    "reviewed_on": "2026-12-20",
+    "reviewed_on": "2026-12-23",
     "historical_registry": "archive/evidence/executions/20261011/chat-research/baselines/external_dependencies_20261007.json",
     "added_ids": [
       "EXT-OO-1997",
@@ -7283,9 +7297,13 @@
       "EXT-DJN-2022",
       "EXT-NEWHOUSE-1979",
       "EXT-NONNENMACHER-2010",
-      "EXT-ZS-2000"
+      "EXT-ZS-2000",
+      "EXT-MECKES-2019-HAAR-CONCENTRATION",
+      "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION",
+      "EXT-BRESSAUD-LIVERANI-2002-MIXING",
+      "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS"
     ],
-    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code. The reviewed Walters and Nayak sources enter only the labeled endpoint information-capacity theorem. Gross enters only one-state band concentration. Brooks enters the native exclusive-edge conflict packing. The Bóna–Flynn leaf is expressly reviewed for TRACE-614's fixed-long-cycle Hultman count only; historical contracts are not changed. Leclerc v2 is admitted only for moving-phase Fourier decay in the physical half equilibrium; no historical contract changes. Caputo–Liggett–Richthammer Theorem 1.1 is admitted only for the weighted interchange gap used in the native multiset collision argument; no historical contract changes. Ford's reviewed explicit Vinogradov mean-value estimate is admitted only as a quantitative input to the primitive orbital character-sum bound; no historical contract is altered and no physical Heisenberg decay is assumed. Reviewed on 2026-12-18: Vacossin and Dyatlov–Jin–Nonnenmacher enter only through the pinned one-dimensional porous Fourier estimates and local proof inputs for TRACE-838; Newhouse Lemma 4 enters only for the linked physical momentum Cantor sets in TRACE-840. The historical 39 theorem contracts are unchanged. Reviewed on 2026-12-20: Nonnenmacher Theorem 7(ii) is admitted for the exact native eigenmeasure entropy application in TRACE-976 only; it gives no eigenphase spacing or canonical limit estimate. Reviewed on 2026-12-20: Życzkowski–Sommers v3, Section V, equations (16)–(17), is admitted only for the Haar truncation comparator in TRACE-981. The historical 39 theorem contracts are unchanged.",
+    "scope": "All 39 historical theorem contracts remain field-identical, apart from provenance-only metadata_audit pointers checked separately by the metadata guard. Twenty-nine explicitly reviewed later inputs are admitted (EXT-RS-1962, EXT-BHV-2001 and EXT-CARMICHAEL-1913 on 2026-10-31 in the owner audit of PR #60, Line I; EXT-VINOGRADOV-1937, EXT-WEYL-1916 and EXT-DAVENPORT-1980 on 2026-10-31 in the Line J integration; EXT-WEIL-1948 on 2026-10-31 in the Line K integration; the last four, EXT-OSV-2023, EXT-OSV-2024, EXT-CP-2011 and EXT-BOURGAIN-2005, on 2026-10-31 in the Lines M/N integration); source review dates and limits remain in the selected snapshot. Huang–Sert theorem locator reviewed on 24 November; its exact model application remains verification-pending. The new Milne leaf is explicitly admitted for the local finite Frobenius cycle calculation; historical contracts are not changed. The new Stacks and Eisenbud–Harris leaves are explicitly admitted for the sharp finite observation theorem only; historical contracts are not changed. The new Dyda leaf is expressly reviewed for TRACE-389; the historical 39 contracts are unchanged. The new DLMF Bessel leaf is admitted for the beta trial tail only. The reviewed Björklund–Byléhn leaf is admitted for the standard covariance representation only. The reviewed Coelho–Parry Berry–Esseen and Kachkovskiy–Safarov two-matrix inputs are admitted only for the original edge-observable thermodynamics. The reviewed Choi statement of Vaaler’s interval envelope is limited to the phase-window tests. The reviewed Melbourne–Nicol ASIP is admitted for the moving-increment classical input only. The reviewed Kalinin input is restricted to continuous circle transfers from periodic triviality. The reviewed Fernando–Pène source is restricted to the first scalar CDF correction on a finite Gibbs code. The reviewed Walters and Nayak sources enter only the labeled endpoint information-capacity theorem. Gross enters only one-state band concentration. Brooks enters the native exclusive-edge conflict packing. The Bóna–Flynn leaf is expressly reviewed for TRACE-614's fixed-long-cycle Hultman count only; historical contracts are not changed. Leclerc v2 is admitted only for moving-phase Fourier decay in the physical half equilibrium; no historical contract changes. Caputo–Liggett–Richthammer Theorem 1.1 is admitted only for the weighted interchange gap used in the native multiset collision argument; no historical contract changes. Ford's reviewed explicit Vinogradov mean-value estimate is admitted only as a quantitative input to the primitive orbital character-sum bound; no historical contract is altered and no physical Heisenberg decay is assumed. Reviewed on 2026-12-18: Vacossin and Dyatlov–Jin–Nonnenmacher enter only through the pinned one-dimensional porous Fourier estimates and local proof inputs for TRACE-838; Newhouse Lemma 4 enters only for the linked physical momentum Cantor sets in TRACE-840. The historical 39 theorem contracts are unchanged. Reviewed on 2026-12-20: Nonnenmacher Theorem 7(ii) is admitted for the exact native eigenmeasure entropy application in TRACE-976 only; it gives no eigenphase spacing or canonical limit estimate. Reviewed on 2026-12-20: Życzkowski–Sommers v3, Section V, equations (16)–(17), is admitted only for the Haar truncation comparator in TRACE-981. The historical 39 theorem contracts are unchanged. Reviewed on 2026-12-23: Meckes concentration is admitted solely for the Haar nonnative comparator; Bierstone–Milman for finite analytic stratification and subanalytic uniformization; Bressaud–Liverani for classical exponential mixing of smooth observables (publisher abstract inspected, theorem number unavailable); Dyatlov–Jézéquel for the exotic torus calculus and sharp Gårding, not their cat eigenmeasure theorem. Historical theorem contracts remain sealed except for reviewed amendments.",
     "source_reviews": [
       "literature/abel_gaussian_sources_20261016.md",
       "literature/chat_integration_sources_20261016.md",
@@ -7316,7 +7334,8 @@
       "record/audits/metadata_cache_refresh_20261214_sparse_ordered_readout/report.md",
       "record/audits/metadata_cache_refresh_20261218_native_near_full_register/report.md",
       "record/audits/metadata_cache_refresh_20261220_native_wide_packet_bridge/report.md",
-      "record/audits/metadata_cache_refresh_20261220_native_depth_doubling/report.md"
+      "record/audits/metadata_cache_refresh_20261220_native_depth_doubling/report.md",
+      "record/audits/metadata_cache_refresh_20261223_trace1103/report.md"
     ]
   },
   "historical_claim_amendments": [

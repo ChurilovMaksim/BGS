@@ -43,8 +43,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1175 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1111.**
-Доказано в заявленном объёме: 1083; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1177 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1113.**
+Доказано в заявленном объёме: 1085; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,6 +54,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1113](mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md) | Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class | proved |
+| [BGS-TRACE-1112](mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | Native energy transfer in arbitrary long windows and local phase-plate volume contraction | proved |
 | [BGS-TRACE-1111](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems | proved |
 | [BGS-TRACE-1110](mathematics/fixed-map/native_growing_arc_row_exclusion.md) | Quantitative native kinetic-row exclusion for logarithmically many arcs | proved |
 | [BGS-TRACE-1109](mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md) | Finite native logarithmic Husimi word entropy and future conditioning | proved |
@@ -68,8 +70,6 @@ $$
 | [BGS-TRACE-1100](mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md) | Actual mesoscopic Weyl chord annular escape | proved |
 | [BGS-TRACE-1099](mathematics/fixed-map/native_centered_weyl_low_band_escape.md) | Uniform native commutant escape from centered low Weyl bands | proved |
 | [BGS-TRACE-1098](mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | Uniform negative commutant gap and exact native two-hop deficit comparison | proved |
-| [BGS-TRACE-1097](mathematics/fixed-map/algebraic_power_characteristic_rigidity.md) | Algebraic powered characteristic rigidity of native spectra | proved |
-| [BGS-TRACE-1096](mathematics/fixed-map/native_polynomial_commutant_gap.md) | Polynomial stationary commutant coercivity for the original Hamiltonian | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

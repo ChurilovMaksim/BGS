@@ -1,14 +1,14 @@
 \section*{Appendix A: Claim index}
 This index is generated from \path{record/claims.json} by
 \path{computations/maintenance/render_appendix_a.py}.
-The registry contains 1175 claims: 1083 proved, 24 verification-pending,
+The registry contains 1177 claims: 1085 proved, 24 verification-pending,
 25 conditional, 42 open and 1 refuted. ``Proved'' denotes the registered project scope,
 not independent external refereeing. The table maps each ID to its current
 mentions in the manuscript's reachable TeX inputs, excluding the generated index, concordance and snapshot;
 Short claim IDs and explicit inclusive TRACE ranges count as prose locators.
-1029 entries have an explicit ID locator; a superscript $p$ marks a verified literal link to the primary source.
+1031 entries have an explicit ID locator; a superscript $p$ marks a verified literal link to the primary source.
 A superscript $e$ marks an editorially matched passage, whose scope can be a proof, summary, or open question.
-1175 entries have at least one locator; all 1175 have a scope entry in Appendix~C.
+1177 entries have at least one locator; all 1177 have a scope entry in Appendix~C.
 Rows list up to six selected locators to keep the printed table readable; the
 \href{https://github.com/ChurilovMaksim/BGS/blob/main/record/manuscript_coverage.json}{coverage map} retains every detected location.
 No explicit prose locator does not prove that the argument is absent. The authoritative source records
@@ -21,21 +21,21 @@ still located by topic rather than individual prose labels. File line numbers ar
 \begin{tikzpicture}[x=1cm,y=0.62cm]
 \node[anchor=east,font=\small] at (-0.15,0) {proved};
 \fill[black!60] (0,-0.30) rectangle (9.000,0.30);
-\node[anchor=west,font=\small] at (9.100,0) {1083};
+\node[anchor=west,font=\small] at (9.100,0) {1085};
 \node[anchor=east,font=\small] at (-0.15,-1) {verification-pending};
 \fill[black!50] (0,-1.30) rectangle (0.199,-0.70);
 \node[anchor=west,font=\small] at (0.299,-1) {24};
 \node[anchor=east,font=\small] at (-0.15,-2) {conditional};
-\fill[black!40] (0,-2.30) rectangle (0.208,-1.70);
-\node[anchor=west,font=\small] at (0.308,-2) {25};
+\fill[black!40] (0,-2.30) rectangle (0.207,-1.70);
+\node[anchor=west,font=\small] at (0.307,-2) {25};
 \node[anchor=east,font=\small] at (-0.15,-3) {open};
-\fill[black!30] (0,-3.30) rectangle (0.349,-2.70);
-\node[anchor=west,font=\small] at (0.449,-3) {42};
+\fill[black!30] (0,-3.30) rectangle (0.348,-2.70);
+\node[anchor=west,font=\small] at (0.448,-3) {42};
 \node[anchor=east,font=\small] at (-0.15,-4) {refuted};
 \fill[black!20] (0,-4.30) rectangle (0.008,-3.70);
 \node[anchor=west,font=\small] at (0.108,-4) {1};
 \end{tikzpicture}
-\caption{Registered claim states (1175 claims), drawn from \texttt{record/claims.json}. ``Proved'' is the registered project scope, not external refereeing.}
+\caption{Registered claim states (1177 claims), drawn from \texttt{record/claims.json}. ``Proved'' is the registered project scope, not external refereeing.}
 \label{fig:registry-status}
 \end{figure}
 \begin{center}
@@ -675,7 +675,7 @@ Claim ID & State & Manuscript locators (TeX stem and line) \\
 \hyperlink{bgs-scope-BGS-TRACE-541}{\texttt{BGS-TRACE-541}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L423}{\nolinkurl{editorial_fixed_map_early}:423} \\
 \hyperlink{bgs-scope-BGS-TRACE-542}{\texttt{BGS-TRACE-542}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L423}{\nolinkurl{editorial_fixed_map_early}:423} \\
 \hyperlink{bgs-scope-BGS-TRACE-543}{\texttt{BGS-TRACE-543}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L461}{\nolinkurl{editorial_fixed_map_early}:461} \\
-\hyperlink{bgs-scope-BGS-TRACE-544}{\texttt{BGS-TRACE-544}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L473}{\nolinkurl{editorial_fixed_map_early}:473} \\
+\hyperlink{bgs-scope-BGS-TRACE-544}{\texttt{BGS-TRACE-544}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9632}{\nolinkurl{fixed_map_frontier}:9632}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L473}{\nolinkurl{editorial_fixed_map_early}:473} \\
 \hyperlink{bgs-scope-BGS-TRACE-545}{\texttt{BGS-TRACE-545}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L467}{\nolinkurl{editorial_fixed_map_early}:467} \\
 \hyperlink{bgs-scope-BGS-TRACE-546}{\texttt{BGS-TRACE-546}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L434}{\nolinkurl{editorial_fixed_map_early}:434} \\
 \hyperlink{bgs-scope-BGS-TRACE-547}{\texttt{BGS-TRACE-547}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/editorial_fixed_map_early.tex\#L434}{\nolinkurl{editorial_fixed_map_early}:434} \\
@@ -1222,6 +1222,8 @@ Claim ID & State & Manuscript locators (TeX stem and line) \\
 \hyperlink{bgs-scope-BGS-TRACE-1108}{\texttt{BGS-TRACE-1108}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9422}{\nolinkurl{fixed_map_frontier}:9422}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9443}{\nolinkurl{fixed_map_frontier}:9443}\textsuperscript{p} \\
 \hyperlink{bgs-scope-BGS-TRACE-1109}{\texttt{BGS-TRACE-1109}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9445}{\nolinkurl{fixed_map_frontier}:9445}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9457}{\nolinkurl{fixed_map_frontier}:9457}\textsuperscript{p} \\
 \hyperlink{bgs-scope-BGS-TRACE-1110}{\texttt{BGS-TRACE-1110}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9459}{\nolinkurl{fixed_map_frontier}:9459}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9475}{\nolinkurl{fixed_map_frontier}:9475}\textsuperscript{p} \\
-\hyperlink{bgs-scope-BGS-TRACE-1111}{\texttt{BGS-TRACE-1111}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9477}{\nolinkurl{fixed_map_frontier}:9477}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9495}{\nolinkurl{fixed_map_frontier}:9495}\textsuperscript{p} \\
+\hyperlink{bgs-scope-BGS-TRACE-1111}{\texttt{BGS-TRACE-1111}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9477}{\nolinkurl{fixed_map_frontier}:9477}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9640}{\nolinkurl{fixed_map_frontier}:9640}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9495}{\nolinkurl{fixed_map_frontier}:9495}\textsuperscript{p} \\
+\hyperlink{bgs-scope-BGS-TRACE-1112}{\texttt{BGS-TRACE-1112}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9497}{\nolinkurl{fixed_map_frontier}:9497}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9636}{\nolinkurl{fixed_map_frontier}:9636}\textsuperscript{p} \\
+\hyperlink{bgs-scope-BGS-TRACE-1113}{\texttt{BGS-TRACE-1113}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9638}{\nolinkurl{fixed_map_frontier}:9638}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L9667}{\nolinkurl{fixed_map_frontier}:9667}\textsuperscript{p} \\
 \end{longtable}
 \end{center}

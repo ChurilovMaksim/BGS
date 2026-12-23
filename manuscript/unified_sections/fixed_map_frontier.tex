@@ -9493,3 +9493,175 @@ The constants can depend on the member, and neither
 Pell arithmetic nor the physical Heisenberg-time limit
 is transferred.
 \BgsSource{mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md}{Proof and scope}.
+
+\paragraph{Native energy transfer over shifted long windows (\mbox{BGS-TRACE-1112}).}
+Let $(a_i,\phi_i)$ be the energy eigensystem of $A_N$.
+For any contiguous integer window $\mathcal I$ of size $h$,
+real offset $u$ and $0<\delta\le1$, the complete transition
+mass satisfies
+\[
+ \frac1{Nh}\sum_{m\in\mathcal I}\!
+ \sum_{|a_i-a_j-u|\le\delta}
+ |\langle\phi_i,U_N^m\phi_j\rangle|^2
+ \le C\left(\delta^{1/4}+\frac1{\min(h,c\log N)}\right).
+\]
+The bound is uniform in the window start and energy offset.
+The same shifted positive Gram estimate on the tensor square
+gives density-one macroscopic joint energy mixing in every
+growing contiguous window. The full energy-to-Floquet overlap
+matrix has squared Frobenius norm $O(N/\log N)$.
+Consequently the centered phase-plate map contracts local
+image volume by a factor at most $(C/\log N)^{(N-1)/2}$,
+even without a minimum-gap bound. These are native
+energy-transfer and local steering results, not estimates
+for an isolated Pell return, sparse progression or
+unweighted microscopic spectrum.
+
+The underlying mechanism is a transfer from short-time mixing to all
+translated windows by positivity, without a long-time Egorov estimate.
+For completeness, write
+\[
+ B_{\delta,u}(m)=N^{-1}\sum_{|a_i-a_j-u|\le\delta}
+  |\langle\phi_i,U_N^m\phi_j\rangle|^2.
+\]
+In the midpoint convention the Hamiltonian symbol has the form
+$g(q,p)=V(q)+a(q)\cos(2\pi p-\alpha)$ with
+\(a(q)=r(q+1/2)/100\), where
+\(r(q)=(1-\cos(14\pi q))(1+\cos(2\pi q))\).
+All zeros of $a$ are quadratic: the two factors have disjoint zero
+sets. For $0<\rho\le1$, the set $|a(q)|<\sqrt\rho$ has length
+$O(\rho^{1/4})$; elsewhere the conditional cosine sublevel estimate
+is $O(\sqrt{\rho/|a(q)|})$. Thus uniformly for real $v$ and a fixed
+constant $C_0$,
+\[
+ \operatorname{vol}\{|g-v|\le C_0\rho\}=O(\rho^{1/4}).
+\]
+Cover the bounded energy range by bins of size $\rho$ and choose
+nonnegative smooth cutoffs $\chi_l$, supported on bounded enlargements
+of these bins with bounded overlap. Use plateaus wide enough to count
+all pairs with energy difference at most $\rho$ in at least one bin.
+The positive quantum sum
+\[
+ \sum_l\operatorname{tr}_N\bigl(\chi_l(A_N)U_N^d
+                    \chi_l(A_N)U_N^{-d}\bigr)
+\]
+majorizes $B_{\rho,0}(d)$. Functional calculus at fixed derivative
+cost, short-time Egorov and normalization of the trace replace this
+sum by the corresponding classical product integral, with error
+$O(N^{-1}\rho^{-K}e^{C|d|})$ for fixed $K,C$. The functional calculus
+follows by differentiating $\operatorname{Op}_N(e^{itg})$ and using
+unitary Duhamel; integration against the scaled cutoff Fourier transform
+costs only a fixed power of $\rho^{-1}$. The mixing error is
+$O(e^{-\kappa|d|}\rho^{-K})$. By bounded overlap and the sublevel
+estimate, the sum of products of the classical means is
+$O(\rho^{1/4})$. Taking $\rho=\max(\delta,e^{-\epsilon |d|})$ and
+then choosing $\epsilon,c>0$ sufficiently small gives, for
+$1\le |d|\le H=\lfloor c\log N\rfloor$,
+\[
+ B_{\delta,0}(d)\le C(\delta^{1/4}+e^{-\epsilon_0|d|}+N^{-\eta}).
+\]
+In particular the semiclassical calculus is never applied at an
+arbitrarily small bin size.
+
+For arbitrary $u$, now take true $\delta$ bins and set
+$X_l=\chi_l(A_N)$, $Y_l=\chi_l(A_N-u)$ with these new cutoffs.
+On normalized Hilbert--Schmidt space let
+$\mathcal L X=U_N XU_N^*$ and
+$G_h=h^{-1}\sum_{r=0}^{h-1}\mathcal L^r$. Positivity gives
+\[
+ B_{\delta,u}(m)\le D(m):=\sum_l\langle Y_l,\mathcal L^mX_l\rangle_{2,N}.
+\]
+For either family $Z=X,Y$, two nonzero cutoff factors for one bin imply
+an energy difference of size at most $C_0\delta$. Using bounded overlap
+and the short bound above in the exact Gram expansion yields
+\[
+ \sum_l\|G_hZ_l\|_{2,N}^2
+ \le C(\delta^{1/4}+h^{-1}),\qquad 1\le h\le H.
+\]
+For every integer $M$ the translated triangular average satisfies
+\[
+ \begin{split}
+ h^{-2}\sum_{r,s<h}D(M+r-s)
+ &=\sum_l\langle G_hY_l,\mathcal L^M G_hX_l\rangle_{2,N}\\
+ &\le C(\delta^{1/4}+h^{-1}).
+ \end{split}
+\]
+All terms of the triangular sum are nonnegative. Choosing $M$ at the
+integer midpoint of the desired window gives weight at least $1/(2h)$
+on it. Longer windows are partitioned into such blocks. This proves
+the uniform estimate, also for exact differences by letting $\delta$
+decrease at fixed $N$. It is a bound for unmeasured transition
+probabilities; no Markov model for successive quantum steps was used.
+
+For smooth real energy tests $f,k$, center the operators
+$F=f(A_N)-\operatorname{tr}_Nf(A_N)I$ and $K$ analogously. The tensor
+operators $F\otimes\bar F$ and $K\otimes\bar K$ under
+$\operatorname{Ad}_{U_N\otimes\bar U_N}$ have cross-correlation exactly
+$|\operatorname{tr}_N(FU_N^mKU_N^{-m})|^2$. The short self-correlations
+are squared one-copy centered correlations and have summable bounds
+by mixing and logarithmic Egorov. The same translated triangular
+argument, now with nonnegative squared correlations, gives a uniform
+average $O(1/\min(h,H))$. Product tests are dense on the bounded
+energy square, and each spectral marginal converges to $g_*(dq\,dp)$.
+This proves joint convergence to the product on a density-one set
+of dates in any growing contiguous window.
+
+Finally put $p_{bj}=|\langle\psi_b,\phi_j\rangle|^2$, with $\psi_b$
+a Floquet eigenbasis of eigenangles $\theta_b$. The normalized Fej\'er
+kernel $H^{-2}|\sum_{r<H}e^{irx}|^2$ is nonnegative and equals one at
+zero; therefore
+\[
+ \sum_b p_{bj}^2\le H^{-1}\sum_{|d|<H}(1-|d|/H)
+          |\langle\phi_j,U_N^d\phi_j\rangle|^2.
+\]
+Averaging over $j$ and applying the short bound at zero energy difference
+gives $\sum_{b,j}p_{bj}^2\le CN/H$. The estimate also holds for a
+phase-plate perturbation $\exp(i\sum_jx_jP_j^A)U_N$ with
+$\|x\|_\infty\le c_0/N$: the change in each short diagonal return
+is at most $2|d|c_0/N$. On the centered hyperplane $\sum_jx_j=0$,
+the determinant is fixed. Sorting the eigenangles at a common cut
+inside a largest unperturbed gap produces a Lipschitz map; degeneracies
+form a null analytic set because the original operator has simple
+spectrum. Its differential at every simple point is the bistochastic
+matrix $(p_{bj})$, restricted to the centered hyperplane. The squared
+singular values sum to at most $CN/H$; the arithmetic--geometric mean
+bounds its absolute centered determinant by $(C'/H)^{(N-1)/2}$.
+The area formula bounds image volume by this factor times input volume,
+without any injectivity or minimum-gap hypothesis. Exact local
+invertibility at the algebraic physical pin was already established
+in BGS-TRACE-544. Volume contraction does not exclude any prescribed
+zero-volume spectral target. In particular no one of the above
+window averages bounds an isolated Pell return.
+
+\BgsSource{mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md}{Proof and scope}.
+
+\paragraph{Open-class energy transfer (\mbox{BGS-TRACE-1113}).}
+The preceding theorem's transfer mechanism also works on the open
+class of TRACE-1111, for each fixed symbol $h$ and all large odd
+dimensions. To see the required energy sublevel bound, restrict $h$
+to each line of integer direction $(1,20)$. Its projected frequencies
+$k+20\ell$ are distinct on the Fourier rectangle. Multiplication by
+$z^d$, $z=e^{2\pi i s}$, turns $h(x+s(1,20))-u$ into a polynomial
+of degree $2d\le58$ with nonzero leading coefficient of fixed
+modulus. A value of modulus at most $\delta$ lies within
+$O_h(\delta^{1/(2d)})$ of a root by factorization. The arc lengths
+of these disks on the unit circle, averaged over translations of
+the line, give
+\[
+ \sup_u\operatorname{vol}\{|h-u|\le\delta\}\le C_h\delta^{1/58}.
+\]
+The shifted positive Gram and tensor-square arguments therefore hold
+with exponent $1/58$, and the energy-to-Floquet overlap estimate
+$O_h(N/\log N)$ remains valid for arbitrary orthonormal bases at
+multiplicities by the nonnegative Fej\'er kernel. More strongly, for spectral projections $P_E,Q_\lambda$ the
+basis-free sum satisfies
+\[
+ N^{-1}\sum_{E,\lambda}\|P_EQ_\lambda P_E\|_{\rm HS}^2=O_h(1/\log N).
+\]
+To prove this, expand $P_EU^dP_E$ into the positive matrices
+$P_EQ_\lambda P_E$; their mutual trace products are nonnegative,
+so the Fej\'er kernel bounds the grouped diagonal sum by the
+short average of exact zero-energy transfer. Neither simple
+spectrum nor Pell arithmetic is required, and no phase-plate volume
+statement is transferred without simple-level hypotheses.
+\BgsSource{mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md}{Proof and scope}.
