@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1287 registered claims: 1195 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1291 registered claims: 1199 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1177 claims)
+### TRACE family (1181 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2413,5 +2413,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1221` | **PROVED** | Exact scalar thermodynamic pressure factorization of the native matched ratio |
 | `BGS-TRACE-1222` | **PROVED** | Positive first half-clock seam links native earlier energy to signed high-band feedback |
 | `BGS-TRACE-1223` | **PROVED** | Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds |
+| `BGS-TRACE-1224` | **PROVED** | Exact high-clock Toeplitz pairing and seam-free matched prefix box |
+| `BGS-TRACE-1225` | **PROVED** | Forced negative prefix compensation and distinct-eigenlabel seam identity |
+| `BGS-TRACE-1226` | **PROVED** | Fixed classical half-seam susceptibility and uniform quantum-classical matched prefix convergence |
+| `BGS-TRACE-1227` | **PROVED** | Actual cross-tower integer-charge action resonances and growing Haar-power coupling |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

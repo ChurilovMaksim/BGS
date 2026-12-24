@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "fb9b756438ca4d629050aa0f7349861497e5f8fe",
+  "source_blob_sha": "2d41799fb940db33c752c1842111f50ee507f509",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -41602,6 +41602,118 @@
       "boundary": "Nonnative dimension-dependent rephasing of actual primitive monodromies preserves exact native pressure prefix, determinant, all phase-insensitive weights, every identical-primitive matched coefficient and W17 marked numerical repeat upper cap, yet realizes a finite unitary comparison with canonical energy tending to zero. It does not preserve native distinct-orbit or cross-dimension action identities and is not an actual counterexample.",
       "evidence": [
         "evidence/research/native_primitive_rephasing_exact_matched_zero_canonical_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1224",
+      "title": "Exact high-clock Toeplitz pairing and seam-free matched prefix box",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Toeplitz matched prefix bulk gives exact uniform high-clock plateau N minus fixed offset moment plus exponentially small tail. Alternate raw prefix box exactly equals actual physical power trace squared and matched box=N exp(m P_h)-C0+O(N^-delta) uniformly above dimension. Full box and triangular unmatched canonical tests differ O(1/N), neither evaluated.",
+      "evidence": [
+        "evidence/research/native_seam_free_matched_prefix_box_and_toeplitz_pairing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1225",
+      "title": "Forced negative prefix compensation and distinct-eigenlabel seam identity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Positive two-single earlier-energy excess forces quantitative negative spectral mass in the complementary raw prefix Gram beyond the extensive negative Toeplitz bulk. Exact simple-spectrum rank-one seam has no same-eigenlabel term, with antisymmetric coefficient divisible by eigenphase difference; full signed pairing not bounded.",
+      "evidence": [
+        "evidence/research/native_prefix_forced_compensation_and_spectral_seam/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1226",
+      "title": "Fixed classical half-seam susceptibility and uniform quantum-classical matched prefix convergence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "The pressure-normalized half-clock seam has a fixed positive classical susceptibility, with relative O(N^-delta) error for any early trace energy. The actual matched prefix matrices converge in ordinary op norm to their corresponding classical matrices uniformly through p<=BN. No full unmatched estimate.",
+      "evidence": [
+        "evidence/research/native_pressure_normalized_half_seam_and_prefix_operator_convergence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1227",
+      "title": "Actual cross-tower integer-charge action resonances and growing Haar-power coupling",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For common actual period d comparable to base N, native unit primitive phases across N_j=41^j N obey exact mixed integer-charge Wiener transport with principal charge K=sum k_j41^j; zero charge has deterministic subprincipal resonance and variance, triple charge (41,-1682,41) cancels both jets pointwise with O(1/N) error. Growing levels couple in weighted mean to one Haar power curve; no independent phases or full trace sign.",
+      "evidence": [
+        "evidence/research/native_cross_tower_action_charge_resonance_power_coupling/README.md"
       ],
       "verifiers": [],
       "formalization": [],
