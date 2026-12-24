@@ -26,6 +26,8 @@ The native higher-tensor return now has several exact closing mechanisms: [full 
 
 The exact hard pairing union now has exactly two near-unit algebraic eigenvalues through a small fixed multiple of sqrt(N log N), and its entire monitored Heisenberg trace is evaluated. At polynomially larger radii the actual synthesis Gram inverse is exponentially ill-conditioned, requiring a different approach. The radial slab and signed interior flux constrain arbitrary microscopic-total scale movement, but boundary feeding and broad total-aperture transitions remain.
 
+The [complete microscopic total-only compression](fixed-map/native_complete_micro_total_soft_pairing_residence.md) is now genuinely evaluated, including ordinary norm mixing for arbitrary consecutive exact masks in a common polynomial total band; high-occurrence signed microscopic histories are controlled. What is missing is a proof of access/return or phase cancellation in the broad physical Green and ultimately in the unobserved signed statistic. The microscopic theorem must not be used as if every true path stayed in that band.
+
 Three sharply distinct tasks remain.
 
 1. **Distinguished-twist readout.** Control the zero-twist return from positive local averages at a scale substantially finer than the currently proved polynomial enlargement of the balanced grid. An all-$N^2$-direction Loewner estimate cannot localize past the rank-one obstruction at Fourier radius of order $\sqrt{D_m}/N$; a scalar or signed mechanism is required.

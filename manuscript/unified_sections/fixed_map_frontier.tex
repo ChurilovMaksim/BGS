@@ -17115,3 +17115,365 @@ For a unit pseudoeigenvector of the microscopic total compression \(C_N=P_R\wide
 The same bound for normalized traces holds on any generalized invariant near-unit Schur subspace: one-step Hilbert--Schmidt leakage is at most \(\sqrt{2\epsilon M}\), and the trace norm distance of rotated and initial projections is at most \(C\sqrt\epsilon M\). This proves, in particular, that no sequence of approximate unit eigenstates with residual \(o(\log^{-2}N)\) can stay entirely in the full interior radial range, even if it migrates through the mesoscopic scales. Relative boundary feeding and broad total-aperture states still need separate control.
 \noindent\mbox{BGS-TRACE-1278}.
 \BgsSource{mathematics/fixed-map/native_microscopic_radial_mourre_flux.md}{Proof and scope}.
+
+\subsection{Subpower spectral count for the complete microscopic total compression}
+The radial flux can be combined with exact swap and a shrinking physical test to control the complete total-only microscopic transfer, without relative-radius or pair monitoring. Fix any \(0<b_0<1\) and any desired \(\eta_0>0\). For a sufficiently small fixed \(a>0\), uniformly for all exact centered total bandwidths \(R\le N^a\), the actual bare-conjugate compression
+\[
+ C_{N,R}=P_R\widetilde Q_NP_R
+\]
+has at most \(C_{\eta_0}N^{\eta_0}\) algebraic eigenvalues satisfying \(|z|\ge1-N^{-b_0}\). On every fixed Heisenberg band this gives
+\[
+ |\operatorname{Tr}C_{N,R}^m|\le C_{\eta_0}N^{\eta_0}
+                          +N^4e^{-cN^{1-b_0}} .
+\]
+The ordinary actual strobe has the unitary-conjugate version with its corresponding exact comparable total mask. The bound is for the full selected microscopic total compression, allowing unrestricted intermediate relative migration; it is not order one, and does not apply to the broad physical Green aperture.
+
+\paragraph{Shrinking physical separation test on arbitrary total-band inputs.}
+Set \(l=N^\sigma\), \(r_H=N^{1-\sigma}\), \(d_0=N^{-\sigma}\). On each physical parallelogram, normalize its true nonlinear signed total difference by the magnitudes of its two separations d,b:
+\[
+ -\frac{\tau}{|d|\,|b|}\Delta_d\Delta_b B(x+t).
+\]
+The normalized analytic translation family extends to both zero-scale endpoints by the integral divided differences. The three primitive native Fourier modes ensure a uniformly nonzero common Fourier witness for all centered directions: at least two of the three character deviations are bounded below by a uniform constant times each separation magnitude. Compactification over normalized directions and scales then gives a uniform nonflat finite analytic jet. By the local-density Fourier reproducer, outside a set of arbitrarily small local density the true output has total magnitude above a constant times \(d_0^2\mathfrak r^{-D}\), where \(\mathfrak r=\max(R,R_0)\), whenever both separations exceed \(d_0\). The slight actual incoming total difference is smaller than this threshold and changes the normalized mixed difference by a controlled amount under the fixed kick. Thus for arbitrary exact low-total states the positive physical coherent-frame test of being separated from both pairings has loss coefficient one half up to inverse-power error. Here the symbol derivative costs are polynomial in \(N^{2\sigma}(1+R)^D\); choose \(\sigma,a\) sufficiently small for true finite AW/Egorov comparison and \(2\sigma+a(D+1)<1\), ensuring the shrinking output retains the exact inverse-bare total band.
+
+Let \(q_{A,N}\) and its exact swapped counterpart be fixed-profile smooth physical pairing-distance cutoffs, equal to one near distance \(2d_0\) and vanishing beyond \(3d_0\). The joint separated test is \((1-q_{A,N})(1-q_{B,N})\ge1-q_{A,N}-q_{B,N}\). Positive coherent-state quantization and exact diagonal Weyl label comparison therefore imply, for every unit \(\psi\in P_R\) with genuine first-step total leakage \(\ell=\|(I-P_R)\widetilde Q_N\psi\|^2\),
+\[
+ \langle\psi,(P_A^H+P_B^H)\psi\rangle\ge1-C\ell-o(1),
+\]
+where the exact two relative-pair apertures have radius \(C r_H\) and the swap commutes with the exact total bandwidth. No synthesis projection or bound on its Gram is used.
+
+\paragraph{Closing the two radial boundaries.}
+Use the signed microscopic radial flux on \([l,r_H]\), with cutoffs enlarged by fixed factors if necessary. Its outer boundary, including the remaining upper part of \(P_A^H\), is covered by a smooth diagonal relative annulus multiplier \(q_H\) at scale \(r_H\); its lower boundary lies at \(O(l)\). The genuine joint positive high-product shell estimate applied to the upper boundary shows that, except for mass bounded by \(C\ell+o(1)\), the vector \(q_H\psi\) has center Fourier difference at most \(C B/r_H\), with \(B=N^e\) and small e. This is the actual single-radius sandwich estimate of the positive dyadic output argument; the input need not be restricted to the upper annulus.
+
+In every fixed total block the exact right-swap ordinary Weyl formula maps this low center Fourier band to a small relative-coordinate radius \(r_s=C(BN^\sigma+R+l)\), including its inner real-frequency modulation. The centered seam signs are one on \(q_H\), and rounding the inner modulation on that support costs \(O(r_H/N)=O(N^{-\sigma})\). Removing \(q_H\) after the swap is justified by an exact *global* commutator: if \(B_s\) is the swapped smooth relative cutoff at radius \(r_s\), the outside diagonal swap phases commute with \(q_H\), and the inner phases cancel against the diagonal cutoff. The remaining ordinary Fourier multiplier has first absolute shift moment \(O(N/r_s)\). Each shift changes the smooth upper cutoff by at most \(C|k|/r_H\); hence
+\[
+ \|[q_H,B_s]\|\le CN/(r_s r_H)\le C/B.
+\]
+This estimate is global on the exact finite block, including seam vectors, and is not an assumption of hard projector commutation. Consequently
+\[
+ \|q_H\psi\|^2
+ \le C\langle\psi,P_B^{\rm sm}\psi\rangle+C\ell+o(1),
+\]
+where the right swapped small aperture has radius a fixed enlargement of \(r_s\). Here all subsidiary errors are inverse-power small.
+
+\paragraph{Complete algebraic spectral count.}
+Let E be the orthogonal projection onto the generalized invariant subspace of the actual total compression for moduli at least \(1-\epsilon\), \(\epsilon=N^{-b_0}\), with algebraic rank M. Use normalized trace \(\langle X\rangle_E=M^{-1}\operatorname{Tr}(EX)\). Schur triangularization and contractivity imply mean one-step leakage \(\le2\epsilon\), and the normalized version of the radial flux bounds the interior mass by \(C\log N\) times the radial boundary mass and \(\sqrt\epsilon\). Apply the upper-boundary swap estimate and the lower-radius direct rank, obtaining
+\[
+ \langle P_A^H\rangle_E\le
+ C\log N(\langle P_A^{\rm sm}\rangle_E+
+                  \langle P_B^{\rm sm}\rangle_E+\sqrt\epsilon)+o(1).
+\]
+The same is true with the two pairings reversed by exact swap commutation. The preceding shrinking physical test gives a sum of the two large aperture masses at least \(1-o(1)\). Therefore the small pair ranks jointly satisfy
+\[
+ M\le C\log N (1+r_s)^2(1+R)^2 .
+\]
+These rank factors are exact finite counts for two relative and two total integer label coordinates, and the swapped rank is equal by unitarity, with no Gram penalty. Choosing \(\sigma,e,a>0\) so that \(2(\sigma+e+a)<\eta_0\) with strict margin, alongside the finite calculus guards, yields \(M=O(N^{\eta_0})\). The normalized trace argument handles all Jordan multiplicities; summing the remaining eigenvalue powers gives the exponentially small tail. This is a genuine bound on the entire microscopic total transfer rather than a selected-history estimate; whether the remaining near-unit space is exactly the two invariants is open.
+\paragraph{Polylogarithmic strengthening.}
+Throughout every fixed polylogarithmic total bandwidth \(R\le(\log(2+N))^p\), the complete algebraic near-unit count and Heisenberg trace admit a bound by a fixed power of \(\log(2+N)\), with power depending on p. Set \(L=\log(2+N)\), replace the two radial cutoffs by \(l=L^K\), \(r_H=N/l\), and keep the original invariant-frame smoothing at fixed negative powers of L. Its required finite derivative exponents and the normalized radial transition derivatives are independent of K, because each transition is described on its own normalized shell. First choose a fixed sufficiently large t so the good center and normalized total chord thresholds \(L^{-t}\) absorb all polynomial-log symbol derivative costs in the cotangent comparison; then take \(B=L^{D_0}\) with \(D_0>16\) large enough for every local-density input and output guard at the prescribed total bandwidth. Finally choose K sufficiently large relative to t, \(D_0\) and all fixed derivative powers. This ensures \(B/l\ll L^{-t}\), the Gaussian and one-scale errors tend to zero fast enough, and the sum of all high-product dyadic errors \(O(L B^{-1/4})\) is \(o(L^{-2})\). The shrinking physical macro separation \(d_0=1/l\) costs only fixed polynomial-log derivatives in the physical AW/Egorov estimates, still negligible against inverse powers of N; the total input and output aperture inequalities also have strict margins. Upper swap rounding costs \(O(l^{-1})\) and the global swapped commutator \(O(B^{-1})\). All auxiliary errors used before multiplication by L in the flux bound are thus \(o(L^{-1})\). In the exact near-unit count the small swapped radius is now \(r_s=O(B l+R+l)\), itself polylogarithmic. Applying the same normalized Schur trace rank count gives \(M\le C_p L^{C_p}\) and
+\[
+ |\operatorname{Tr}C_{N,R}^m|\le C_p L^{C_p}+N^4e^{-cN^{1-b_0}} .
+\]
+The exponent is not uniform in p. No exact count two follows from this result alone.
+
+\noindent\mbox{BGS-TRACE-1279}.
+\BgsSource{mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md}{Proof and scope}.
+
+\subsection{Gram-free positive pairing monitor at a polynomially supercritical radius}
+The true exponential Gram obstruction for the orthogonal union can be bypassed for a different exact positive union monitor at polynomially larger radius. Write \(A=P_{N,r}^{\otimes2}\), \(B=\mathcal S_RA\mathcal S_R^*\); these are the two genuine hard pairing projections. Define
+\[
+ H=A+(I-A)B(I-A)=I-(I-A)(I-B)(I-A),\qquad
+ \widetilde H=P_\pi+(I-P_\pi)H(I-P_\pi).
+\]
+Here \(P_\pi\) is the exact orthogonal projection onto the normalized scalar and swap invariants. Both monitors are exact positive contractions, and the latter fixes the two known invariants precisely. They are in general not the orthogonal projection onto the hard union. For some sufficiently small fixed \(\delta_0>0\), all \(r\le N^{1/2+\delta_0}\) and every fixed \(0<a<1\) satisfy the theorem: the entire actual soft-monitored map \(D=\widetilde H Q_N\) has exactly two algebraic eigenvalues in \(|z|\ge1-N^{-a}\), both equal to one; hence
+\[
+ \operatorname{Tr}D^m=2+O(N^4e^{-cN^{1-a}}),\quad m\asymp N.
+\]
+This is a distinct selected positive monitor, not an assertion about the hard orthogonal union at these larger radii or the full native unobserved statistic.
+
+The key is the polynomial free-cross bound *before* a Gram factor. In the hybrid argument of the preceding critical theorem allow \(W=\max(1,r/\lfloor\sqrt N\rfloor)\le N^{\delta_0}\). Its exact cutoff boundary error is \(O(W^{3/2}(d_N+s^{-1})^{1/2})\), hybrid derivatives and relative Poisson errors cost fixed powers of W, and the free endpoint strip width is \(O(W\rho^{-j})\). Choose \(\delta_0>0\) small enough after all the earlier strict inverse-power margins to absorb every such fixed power. The actual compact continuum support remains inside the central finite chart through the short logarithmic clock. Thus for all genuine static and one-step signed dynamic cross terms,
+\[
+ \|AQ_N^{\pm j_N}X\|+\|BQ_N^{\pm j_N}X\|=O(N^{-c}),
+ \qquad j_N\asymp\log N.
+\]
+No hard union projection or its inverse Gram enters this comparison. An independent physical bandlimited proof obtains the same cross escape by exact classical Fourier comparison and thin hyperbolic center-strip estimates, including the whole opposite free pair transition itself.
+
+The invariant correction is small in ordinary norm: H fixes the scalar pointwise; for normalized swap S in B, \(\|(I-H)S\|\le\|AS\|=O((1+r)/N)\) by its exact Weyl expansion \(N^{-1}\sum_u W_u\otimes W_u^*\). The two invariant normalized vectors have inner product \(1/N\), hence their Gram remains uniformly conditioned and \(\|\widetilde H-H\|=O((1+r)/N)\). On the external orthogonal direct sum of the pair ranges let
+\[
+ F(x,y)=x+(I-A)y,\qquad \mathcal E(x,y)=x+y .
+\]
+Then \(FF^*=H\), \(F^*\xi=(A\xi,B(I-A)\xi)\), and F contracts. Let \(Z=F^*Q_NF\), \(Z_0=\mathcal E^*Q_N\mathcal E\), \(D_0=\operatorname{diag}(AQ_NA,BQ_NB)\) on their respective ranges and \(C=Z_0-D_0\). The latter consists of the exact two dynamic off-diagonal cross terms. No inverse synthesis is required.
+
+Let E be the orthogonal generalized invariant spectral subspace of actual D for moduli at least \(1-\epsilon\), \(\epsilon=N^{-a}\), of rank M. Its Schur lower bound and genuine positivity of \(\widetilde H\) give
+\[
+ \|(Q_N-D)E\|_{\rm HS}^2
+ \le\operatorname{Tr}\big(EQ_N^*(I-\widetilde H^2)Q_NE\big)
+ \le2\epsilon M.
+\]
+Since D preserves E, both directions of free one-step leakage from this orthogonal range are bounded by \(\sqrt{2\epsilon M}\) (the compressed Hilbert--Schmidt norm agrees for the adjoint). The actual rotated projection differs in Hilbert--Schmidt norm by at most \(2|j|\sqrt{\epsilon M}\), and in trace norm by \(C|j|\sqrt\epsilon M\). Applying \(I-\widetilde H\le I-\widetilde H^2\) and the projection shift for j=1, with the invariant correction, yields the actual soft residence defect
+\[
+ \operatorname{Tr}(E(I-H))\le
+ C(\sqrt\epsilon+(1+r)/N)M=:\sigma_N^2M .
+\]
+Because H is a positive contraction this also controls \(\|(I-H)E\|_{\rm HS}\) and \(\|(I-H)^{1/2}E\|_{\rm HS}\) by \(\sigma_N\sqrt M\).
+
+Positivity is what bypasses the ill-conditioned hard synthesis. Expand H to infer \(\|H Q_N^{\pm j_N}X\|\le2\|AQ_N^{\pm j_N}X\|+\|BQ_N^{\pm j_N}X\|\) from the exact free-cross estimates. Their adjoints control \(XQ_N^{j_N}H\). Inserting \(H+(I-H)=I\) on the true approximate free-invariant Schur range, and using its soft residence defect, yields
+\[
+ \|XE\|_{\rm HS}\le
+ C(N^{-c}+\sigma_N+j_N\sqrt\epsilon)\sqrt M
+ =:\omega_N\sqrt M .
+\]
+The same estimate holds for \(XQ_NE\) using \(D E\subset E\) and the true free-versus-soft loss. The error \(\omega_N\) is inverse-power small up to a logarithm. All these estimates are on the physical invariant Schur range, not on all near-overlap difference vectors.
+
+The exact Gram-free intertwining is
+\[
+ \|(F^*D-D_0F^*)E\|_{\rm HS}\le C\omega_N\sqrt M.
+\]
+Indeed \((\mathcal E-F)F^*E=AB(I-A)E\) is a combination of the static cross restrictions on E, and \((\mathcal E^*-F^*)Q_NFF^*E\) equals the second component \(BAQ_NHE\), controlled by the cross and residence bounds. Their exact expansion bounds \((Z_0-Z)F^*E\). The dynamic cross factor \(CF^*E=(AQ_NB(I-A)E,BQ_NAE)\) is equally small. Finally
+\[
+ (F^*D-ZF^*)E=F^*(\widetilde H-I)Q_NE+F^*Q_N(I-H)E
+\]
+is bounded by the two actual loss budgets. Together these exact finite identities give the claimed intertwining, without an inverse of a nearly singular Gram.
+
+The individual hard monitored blocks still contract on their separate nontrivial spaces by any fixed \(\zeta>0\) at \(L=O(\log^2(2+r))\), since their classical comparison cost \(r^3/N^2=O(N^{-1/2+3\delta_0})\) vanishes at those lengths. Iterate the intertwining by contractions and exact invariance of E. With rank-two external reference \(P_0\) and \(\|F^*\|\le1\), this yields
+\[
+ \|F^*D^LE\|_{\rm HS}\le\sqrt2+\zeta\sqrt M+
+ CL\omega_N\sqrt M.
+\]
+On the other hand \(FF^*=H\), and \(D^LE\) is a contraction in E. The near-unit lower Schur bound and the genuine soft residence give
+\[
+ \|F^*D^LE\|_{\rm HS}^2
+ =\|D^LE\|_{\rm HS}^2-\|(I-H)^{1/2}D^LE\|_{\rm HS}^2
+ \ge((1-\epsilon)^{2L}-\sigma_N^2)M.
+\]
+Since all errors vanish after the logarithmic-square telescope and \(\zeta=1/20\) can be chosen, the two inequalities force \(M\le2\); the exact two invariants give equality. This proves the claimed soft monitored trace at a genuinely polynomial supercritical radius, without treating H as a hard orthogonal union or assuming arbitrary trajectories stay in it.
+\paragraph{A full Green near-unit obstruction from the same Gram-free intertwiner.}
+The exact positive monitor can be used as an observable even when the actual evolution has the much wider hard Green compression \(D_G=P_GQ_NP_G\). For any orthogonal projection E onto a generalized invariant algebraic near-unit subspace of rank \(M\ge3\) for \(|z|\ge1-N^{-a}\), define \(\sigma^2=M^{-1}\operatorname{Tr}(E(I-H))\). The Schur free-loss budget for \(D_G\), the true free cross escape, and the same Gram-free F yield
+\[
+ \|(F^*D_G-D_0F^*)E\|_{\rm HS}\le
+ C(N^{-c}+\sigma+j_N\sqrt\epsilon)\sqrt M ,
+ \qquad \epsilon=N^{-a}.
+\]
+In the exact intertwiner the final term is now \(F^*(D_G-Q_N)E+F^*Q_N(I-H)E\), controlled by the true hard Green loss and the given positive residence deficit. All other terms are unchanged. Telescope on the true invariant range for \(L=O(\log^2(2+r))\); the rank-two reference and lower Schur estimate imply
+\[
+ \sqrt{(1-\epsilon)^{2L}-\sigma^2}\sqrt M
+ \le\sqrt2+\tfrac1{20}\sqrt M+
+ CL(N^{-c}+\sigma+j_N\sqrt\epsilon)\sqrt M .
+\]
+For \(M\ge3\) this is impossible if \(\sigma<c'/(L+1)\) with sufficiently small fixed \(c'>0\). Therefore
+\[
+ \operatorname{Tr}(E(I-H))/M\ge c''/(1+\log(2+r))^4 .
+\]
+This gives a quantitative obstruction for every third and further near-unit full Green mode collectively: the positive OR cannot contain nearly all of such a Schur subspace. It does not exclude these modes or identify the wide Green trace.
+
+\paragraph{An explicit polynomial exponent from the independent classical proof.}
+The alternate free-cross argument does not require the unspecified derivative-order margins of the hybrid proof. It yields the concrete radius \(r\le C_0N^{0.53}\) for any fixed \(C_0\). For clarity choose \(\delta_0=.03\), center smoothing exponent \(\eta=.063\), and short free clock \(j=\lfloor .13\log N/\log\Lambda\rfloor\), \(\Lambda=\lambda+10^{-25}\). The literal signed derivative cone bounds give an expanding singular direction at rate at least \(c(5.7)^j\): the near-diagonal signed derivatives preserve a fixed narrow cone about each appropriate bare expanding axis and expand it by more than 5.7. Thus the local image of a narrow relative-center tube has stable width bounded by the linear contraction term plus the quadratic Taylor remainder. At the physical Fourier-cell size the first density exponent is
+\[
+ 2\delta_0+\eta-.13\log(5.7)/\log\Lambda<-.005 ,
+\]
+and the quadratic Taylor exponent is \(-.5+3\delta_0+2\eta+.26=-.024\). The true finite/free classical \(H^3\) comparison exponent is \(-.5+3\delta_0+.39=-.02\), and the hard cross boundary lowpass error exponent is \(\delta_0-\eta/2=-.0015\). The central frequency truncation may be taken of exponent .76, safely below one; the shrinking image diameter and evolved grid-cell inflation have strict negative margins. These are simultaneous strict exponent bounds on the exact alternate proof, whose thin-tube density is converted to arbitrary bandlimited vector mass by the finite/continuous reproducing kernel and area-preserving mapped cells. The separate scalar monitored comparison at radius \(N^{0.53}\) still has one-step error \(O(N^{-0.41})\), so the logarithmic-square intertwining telescope and exact count are unchanged. Hence the stated positive soft pairing union result holds through \(r\le C_0N^{0.53}\), not merely an unspecified tiny polynomial exponent. The hard orthogonal union at genuinely polynomial supercritical radii remains a distinct unresolved problem.
+
+\noindent\mbox{BGS-TRACE-1280}.
+\BgsSource{mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md}{Proof and scope}.
+
+\subsection{The intrinsic classical difference gap and the complete total-zero quantum trace}
+There is a direct one-step classical norm gap which does not follow merely from scalar base mixing. Let F be the literal nonlinear area-preserving map, define \(H_x(b)=F(x+b)-F(x)\), and put
+\[
+ Kf(b)=\int_{\mathbb T^2}f(H_x(b))\,dx,\qquad
+ Tg(a)=\int_{\mathbb T^2}g(DF(x)a)\,dx.
+\]
+These are the difference Markov operator on \(L^2(\mathbb T^2)\) and the continuum tangent average on \(L^2(\mathbb R^2)\), respectively. Both are contractions; each map in the average preserves the corresponding volume. In fact
+\[
+ \|T\|<1,\qquad\|K|_{L^2_0(\mathbb T^2)}\|<1.
+\]
+These strict one-step norms are for the complete radial and frequency spaces of the fixed actual map; no numerical useful lower bound on the gap is asserted.
+
+Let \(M(x)=D\Phi_\tau(x)\) be the actual nonlinear kick derivative. The explicit strip bounds of the all-chord regularity theorem for the literal Hamiltonian, with \(B=(\Phi_\tau-\mathrm{id})/\tau\), \(B_0=-J\nabla g/(2\pi)\), give \(\|B\|_{\rm strip}\le100\) and \(\|B-B_0\|_{\rm strip}\le10^6\tau\) on a fixed strip of width .001. Cauchy derivative estimates therefore bound the relevant first and second derivatives by coarse fixed powers of ten, and
+\[
+ (\partial_jM)M^{-1}=\tau\partial_j DB_0+O(10^{22}\tau^2).
+\]
+The actual fixed coupling \(10^{-80}\) makes these remainders genuinely smaller than the following linear coefficients. The exact native Fourier coefficients at \(e_1,e_2,e_1+e_2\) have magnitude at least \(1/400\); the corresponding three real matrices \(Jkk^T\) span \(\mathfrak{sl}_2(\mathbb R)\). A unit real dual linear form on this space has value of magnitude at least 1/4 on some such matrix (otherwise its off-diagonal entries and diagonal difference give dual norm less than one). For a coordinate j with \(k_j=1\), the Fourier coefficient of its evaluation on \(\partial_jDB_0\) has magnitude at least \(4\pi^2/(4\cdot400)>.02\). Hence no nonzero linear form annihilates all actual logarithmic derivative matrices. Three of these derivatives form a real basis; the product of the actual relative derivative curves \(M(x+t e_j)M(x)^{-1}\) has invertible derivative at the identity. By the inverse function theorem these relative matrices generate an open subgroup of the connected \(SL_2(\mathbb R)\), hence the whole group. The fixed bare action cancels in the relative matrices; inverse-map relatives generate the same group after conjugation.
+
+Suppose the tangent average had norm one. A maximizing sequence of unit vectors would satisfy
+\[
+ \iint\|g_n(DF(x)\,\cdot)-g_n(DF(y)\,\cdot)\|_2^2\,dx\,dy
+         =2(1-\|Tg_n\|_2^2)\longrightarrow0.
+\]
+Push \(|g_n|^2\) to the compact real projective line by the direction map and extract a weakly convergent probability subsequence. Changes of variables under the determinant-one matrices show that the pulled-back direction laws of every pair of actual derivatives have identical limiting expectations against continuous tests. The averaged L² difference controls these expectations by Cauchy's inequality; continuity in x and y upgrades almost-everywhere agreement to all pairs. The limiting law is therefore invariant under all relative derivative matrices, hence all of \(SL_2\). Rotations force uniform angular measure, but a diagonal map \(\operatorname{diag}(2,1/2)\) does not preserve it. This elementary projective contradiction proves \(\|T\|<1\) without any assumption of a finite radial support or auxiliary random-matrix theorem.
+
+The true classical difference operator is relatively compact away from the zero radial point. For every \(b\ne0\) the previously established actual chord regularity makes \(\det D_xH_x(b)\) nonidentically zero in x. On every fixed compact separated family, the near-degenerate set therefore has uniformly small x measure, by continuity, compactness and analyticity. Cut off the determinant at a small positive magnitude. The bad integral operator has norm at most the square root of that small uniform measure, by Cauchy--Schwarz in x and the exact b-volume change under each \(H_x\). On the good support, finitely many inverse patches of \((b,x)\mapsto(b,H_x(b))\) and change of variables from x to the output difference yield a bounded kernel, hence a compact operator. Sending the bad measure to zero gives compactness of every separated-output restriction. The same argument applies uniformly on each rescaled fixed annulus to
+\[
+ H_{x,r}(a)=\frac{F(x+ra)-F(x)}r,\qquad H_{x,0}(a)=DF(x)a .
+\]
+The exact directional chord regularity ensures a uniform determinant cutoff at the limit for all normalized directions, and the same cutoff applies to small r. The good inverse kernels converge in Hilbert--Schmidt norm by uniform smooth convergence and extended local inverse charts; bad parts are uniformly small by the same area change. This proves ordinary operator-norm convergence of rescaled annular restrictions, not merely convergence on smooth profiles.
+
+The uniform Lipschitz bounds for \(H_x\) and its inverse imply that dyadic input and output radial blocks can couple only within a fixed number of neighboring scales. Sum the preceding annular operator errors by the orthogonal block-band estimate. Thus on a sufficiently small full coincidence ball (including all smaller radial scales) the actual difference operator differs in norm from the tangent average by o(1), so its norm there is below one. The remainder is compact: the separated output part is compact by the preceding argument, and a small output receiving from outside the ball is necessarily separated from zero by a fixed comparable fraction of the ball radius. The inverse-map difference operator is K's adjoint by the volume-preserving substitution \((x,b)\mapsto(F(x),H_x(b))\).
+
+Finally a norm equality vector for K would satisfy \(f(H_x(b))=(Kf)(b)\) for almost every x,b, by the unitary variance identity. At each \(b\ne0\) choose a chord-regular x point. The local diffeomorphism \((b,x)\mapsto(b,H_x(b))\) has an image containing a product neighborhood, so Fubini forces Kf locally constant almost everywhere in b. The punctured torus is connected; hence Kf, and then f by an area-preserving difference map, are constant. If the mean-zero restriction had norm one, take a maximizing unit sequence. Compactness of the remainder to the strict-small-ball operator forces a nonzero weak limit, and the bounded positive square root of \(I-K^*K\) vanishes on that weak limit. It would be a nonconstant norm equality vector, a contradiction. This proves both asserted classical gaps.
+
+\paragraph{Exact full native total-zero quantum consequence.}
+Let \(P_0\) be the exact finite projection to total label w=0 and \(C=P_0Q_NP_0\). In ordinary Weyl coordinates its transition matrix at w=0 is exactly unistochastic, since the finite adjoint preserves adjoints and \(W_{-u}=W_u^*\); the transition entry is \(|\langle W_u,\operatorname{Ad} U_N W_v\rangle|^2\). This is a true bistochastic Markov compression, with isolated scalar mode and the uniform nonzero-label invariant corresponding to the swap. For all sufficiently large N its other algebraic eigenvalues lie in \(|z|<1-c/\log^2N\). Consequently its full Heisenberg trace satisfies
+\[
+ \operatorname{Tr}C^m=2+O(N^4e^{-cm/\log^2N}),
+\]
+without any relative or soft-pair observations.
+
+Choose fixed exponents \(\sigma,e\) from the complete microscopic rank proof, and a smooth logarithmic diagonal cutoff \(q_N(u)\) equal to one for \(|u|\le N^{\beta_1}\), zero for \(|u|\ge N^{\beta_2}\), with \(\sigma+e<\beta_1<\beta_2<2/3\). It has derivative \(O((1+|u|)^{-1}/\log N)\), vanishes near finite seams, and commutes with \(P_0\). The true finite kick generator shifts u by finitely many fixed Fourier labels, with exact coefficient bounded by \(C|u|\) from the sine phase; the other tensor leg commutes with the cutoff. The commutator with the generator is therefore \(O(1/\log N)\) in ordinary norm, even globally at a seam where both cutoff values are zero. Exact unitary Duhamel gives the kick commutator bound. The bare permutation changes centered norms by fixed comparable factors when either cutoff is nonzero, since its fixed inverse also keeps that small label central; hence its logarithmic cutoff difference is the same order. Thus \(\|[q_N,Q_N]\|=O(1/\log N)\).
+
+For any true total-zero vector supported on \(|u|\le N^{\beta_2}\) and orthogonal to the scalar, the ordinary centered finite/classical free comparison costs \(CN^{-2}(1+N^{\beta_2})^3=o(1)\). The classical function depends only on the relative difference and is mean-zero. The total-zero projection of the centered Fourier restriction is exactly the classical common-center average: two centered individual labels have sum in \([-N+1,N-1]\) in each component, so modular zero is ordinary zero. In either signed or bare-conjugate orientation the classical compressed map is K, its adjoint, or the exact volume-preserving linear conjugate. The preceding strict one-step norm theorem therefore gives \(\|P_0Q_N f\|\le(\theta+o(1))\|f\|\), \(\theta<1\), on the entire indicated support.
+
+Let E be any nonzero generalized invariant Schur subspace outside the reducing permutation plane, eigenvalue moduli at least \(1-\epsilon\), of algebraic rank M. Exact unitarity yields \(\|(I-P_0)Q_NE\|_{\rm HS}\le\sqrt{2\epsilon M}\). Commuting the logarithmic cutoff through the actual step and using its commutation with \(P_0\) bounds the same leakage for \(q_NE\) by \((\sqrt{2\epsilon}+C/\log N)\sqrt M\). All columns of \(q_NE\) belong to the preceding mean-zero low-label support. Pythagoras and the strict classical comparison imply
+\[
+ \|q_NE\|_{\rm HS}^2/M\le C(\epsilon+\log^{-2}N).
+\]
+Since q equals one on the small pairing aperture of the microscopic rank theorem, both its direct and exactly swapped small pairing masses obey the same bound after applying swap to E. In the actual total-zero case the full shrinking macro coverage and normalized radial boundary inequalities from the preceding subpower theorem therefore give
+\[
+ 1-o(1)\le C\log N\,[\epsilon+\log^{-2}N+\sqrt\epsilon]+o(1).
+\]
+Take \(\epsilon=c/\log^2N\) with sufficiently small fixed c; the right side is strictly below one, contradiction. Thus the exact two permutation invariants are the only eigenvalues in the specified near-unit band, proving the complete total-zero trace formula. This uses intrinsic nonlinear classical mixing of difference variables and not the positive soft-residence bridge. It gives the sharper logarithmic-square spectral threshold for exact total zero; it does not itself control nonzero retained total labels or the broad physical Green compression.
+\noindent\mbox{BGS-TRACE-1281}.
+\BgsSource{mathematics/fixed-map/native_classical_difference_markov_strict_gap.md}{Proof and scope}.
+
+\subsection{Complete microscopic-total trace two and ordinary norm mixing}
+The relative monitoring can now be removed entirely at small polynomial total bandwidth. Fix the literal native map and a sufficiently small fixed \(a>0\). For every total-label bandwidth \(R\le N^a\), let \(P_t\) be arbitrary exact centered total-label projections supported there, each containing the zero-total block. Denote the actual two-dimensional permutation projector by \(P_\pi\); all these projections and the true unitary Q reduce its range and fix every vector there. In the exact bare-conjugate strobe convention, and hence by unitary conjugation in the ordinary one, there is a uniform block length \(B_N=O(\log^2N)\) with squared complement norm at most \(1-c/\log^4N\). Consequently
+\[
+ \boxed{
+ \|P_m Q_N P_{m-1}\cdots Q_N P_0-P_\pi\|
+        \le C\exp[-c m/\log^6N].\ }
+\]
+This is the actual full microscopic-total chronological product, with variable total masks allowed and no additional relative-radius, hard-pair or soft-pair observations. In particular for a fixed total mask P the complete compression \(C=P Q_NP\) has only the two exact permutation eigenvalues at one, all others bounded by \(1-c'/\log^6N\) in modulus, and
+\[
+ \operatorname{Tr}C^m=2+O(N^4e^{-c m/\log^6N})
+ \quad(m\asymp N).
+\]
+The conclusion is an ordinary operator norm estimate, stronger than the previously established algebraic spectral count. The soft pairing reference below is an auxiliary analytic tool, not an inserted observation in the actual product.
+
+\paragraph{Global residence in a true smooth positive pairing combination.}
+Choose a reference radius \(r=N^{1/2+\delta}\) with fixed sufficiently small \(\delta>0\) (the independently established polynomial free-cross range permits \(\delta=.03\)). With a fixed smooth even bump p taking values in \([0,1]\), identically one in an inner ball and supported strictly inside the hard pairing radius, let \(\theta_A=\pi p(v_1/r)p(v_2/r)/2\), \(a_A=\sin\theta_A\), \(c_A=\cos\theta_A\), \(b_A=Sa_AS\), \(c_B=Sc_AS\), where S is the exact right swap. Put
+\[
+ H=a_A^2+c_A b_A^2c_A,qquad
+ I-H=c_A c_B^2c_A .
+\]
+These are positive contractions. The key whole-space residence statement is for every unit \(\psi\in P\), any exact microscopic total projector supported within R:
+\[
+ \|(I-H)^{1/2}\psi\|^2
+  =\|c_A S c_A\psi\|^2
+  \le C\|(I-P)\widetilde Q_N\psi\|^2+O(N^{-c_*}).
+\]
+In particular the loss in this auxiliary smooth positive composition is controlled by the *same actual total leakage*. The quantitative estimate is uniform over all relative configurations, including those outside the two hard pairing ranges.
+
+Here is the full coverage mechanism. For each fixed centered total w, \(v_1=u\), \(v_2=w-u\) modulo N. By the smooth periodic even cutoff and ordinary mean-value bound,
+\[
+ \|c_A-C\|_{\operatorname{ran}P}=O(R/r),\qquad
+ C(u)=\cos(\pi p(u/r)^2/2).
+\]
+This replacement is legitimate for the swapped factor as well, since S preserves total P and all factors contract. It reduces the auxiliary squared loss to the expectation of \(C\widetilde C^2 C\), with \(\widetilde C=SCS\). The exact ordinary centered swap is
+\[
+ S_w=J_w M_w^*\mathcal F_J M_w J_w,\quad
+ M_w(u)=e([w,u]/(2N)),\quad
+ \mathcal F_J(u',u)=N^{-1}e([u,u']/N).
+\]
+For any smooth periodic label profile f of scale t and swap-conjugated profile \(SgS\) of scale r, with g a compact rescaled profile or its constant complement, the exact global bound is
+\[
+ \|[f,SgS]\|\le CN/(rt).
+\]
+Indeed f commutes with the outside diagonal signs and ordinary modulations in the exact swapped multiplier, so the commutator is that with the middle ordinary finite Fourier multiplier. Its absolute first shift moment is \(O(N/r)\), from the scaled Schwartz Fourier sum, including all discrete aliases by absolute summation before reduction. Ordinary cyclic label shifts change f by \(O(|k|/t)\) using its smooth periodic derivative. Thus the commutator holds on the entire finite block, including seam vectors, and its swapped counterpart follows by exact conjugation. In particular every required inter-family commutator of two original and swapped smooth profiles at scales at least comparable to r costs \(O(N/r^2)\).
+
+First localize the original relative label to a fixed small central physical ball by a smooth multiplier \(\mu(u/N)\) supported inside the valid ordinary relative charts. Partition \(\mu C\) in squared radial cutoffs \(p_j^2\) on dyadic sizes \(cr\le r_j\le Cc_0N\); set \(d_j=p_j\mu C\). The fixed-scale profile derivatives are uniform in normalized variables. The squared partition identity and the just-proved global commutator give
+\[
+ \left|\langle \mu C\psi,\widetilde C^2\mu C\psi\rangle
+    -\sum_j\langle d_j\psi,\widetilde C^2d_j\psi\rangle\right|
+    \le C\sum_jN/(r r_j)=O(N/r^2).
+\]
+In each such sandwich both endpoint labels of the Fourier kernel are central. The actual signs \(J_w\) are exactly one there. The inner real half-chirp modifies every ordinary short-shift coefficient of the low-center part by \(e(\pm[w,k]/(2N))\); this costs \(O(R|k|/N)\). Its low-center Fourier coefficients have absolute first shift moment \(O(N/r)\), and long ordinary shifts past a fixed central fraction of N have arbitrary-power-small Schwartz tail. Thus the genuine swapped quadratic sandwich differs from the ordinary relative Fourier multiplier \(G_r(b)=C(NJb)^2\) by \(O(R/r)\) per shell. This is a true real-frequency sandwich comparison, not rounding a modulation on a macro-sized input (which could fail).
+
+Cover the high-center support of \(G_r\), \(|b|\ge cr/N\), by dyadic small-center annuli \(\beta_k\) and one fixed macro-center test. The minimum effective both-near scale over all radial and center tests is
+\[
+ L_{jk}=r_j\beta_k\ge c r^2/N\asymp N^{2\delta}.
+\]
+Choose a sufficiently small fixed polynomial bandwidth exponent a so the earlier polynomial local-density radius guards \(R\le L_{jk}^{\gamma_*}\) and \(L_{jk}\max(R,R_0)^{-D_*}\gg R\) hold uniformly, as well as the single-near and actual physical macro guards. Those earlier positive local-density tests apply to compact joint symbols on arbitrary P input. They supply a fixed loss coefficient for each actual joint radial-center input test, minus \(O(L_{jk}^{-1/4})\), or \(O(r_j^{-1/4})\) for the macro center. The genuine input squeezed coherent frame compares each of these joint tests to the exact sandwich \(d_j\Phi_{jk}(\widehat b)d_j\) with inverse-power-small error, from its relative Fourier moments and fixed normalized spatial derivatives.
+
+Crucially the output losses can be summed as positive operator inequalities. Under the literal tiny-time kick both normalized radii change only within fixed enlarged profiles; retain each output positive anti-Wick loss with radial profile \(\chi_j^2\), enlarged Fourier center \(\Phi_{jk}\), and outside-total label factor. The exact product coherent frame factors its total coordinate from the relative frame. The relative sandwich comparison bounds that output operator by
+\[
+ \chi_j\Phi_{jk}(\widehat b)\chi_j V+
+                      O(L_{jk}^{-1/4})I,qquad V=I-D_A^*P D_A ,
+\]
+as the exact inverse-bare retained labels are all inside its output value-one radius. At fixed j sum the bounded center overlap between the spatial sandwich factors; then the squared radial overlap is bounded. The one macro-center term per j obeys the analogous radial estimate. Thus the entire summed positive expectation costs at most C times the same total leakage \(\langle T_K\psi,V T_K\psi\rangle\) and the geometric inverse-power errors. There is neither a multiplication of the leakage by the number of shells nor an assumption that all squeezed frames commute. Together with the exact input sandwich and commutator, this proves \(\|\widetilde C\mu C\psi\|^2\le C\ell+O(N^{-c})\), where \(\ell=\|(I-P)\widetilde Q_N\psi\|^2\).
+
+For the remaining original macro relative support choose the smooth complementary \(\nu\) with \(\mu^2+\nu^2=1\); one may take cosine and sine of the same angular profile. Since \(r=o(N)\), \(\nu C=\nu\). Use the same exact swapped squared partition in the remaining term. The global commutator bound permits reordering every fixed product between original and swapped families at cost \(O(N/r^2)\). The macro-original, central-swapped contribution is bounded by the preceding central estimate applied to S\(\psi\), because S commutes with the actual step and P. The macro-macro contribution is the expectation of the product \(\nu^2\nu_B^2\) up to the same error. These are true fixed physical chord symbols in both endpoint pairings; the paired physical covariance and fixed-symbol Weyl product comparison turn their expectation into a positive joint macro anti-Wick test. Its physical support is separated from both pairings, and the known polynomial macro local-density estimate bounds it by \(C\ell+O(N^{-c})\). This covers the entire state. Restoring the original two-chord cosine profile costs \(O(R/r)\); all errors are inverse-power small by the stipulated common polynomial guard. Thus the residence inequality is genuinely global on the microscopic total input, without any restriction of the relative label or its center.
+
+\paragraph{Gram-free reference and pathwise ordinary mixing.}
+Let \(a=a_A,c=c_A,b=b_A,g=1-c\). On the external orthogonal sum of hard A and B pair ranges define
+\[
+ F(x,y)=a x+c b y,\qquad \mathcal E(x,y)=a x+b y,\qquad
+ D_0=\operatorname{diag}(aQ_Na,bQ_Nb).
+\]
+Then \(FF^*=H\), so F contracts. This construction needs no inverse synthesis Gram, even though the hard union is exponentially ill-conditioned at the reference radius. The separate genuine smooth paired blocks \(D_0\) contract on the complement of their external scalar and swap at a common length \(L=O(\log^2N)\) by any fixed small factor, say \(1/20\). To justify this soft analogue of the earlier individual hard result, use their actual classical/quantal one-step compression comparison, of norm error \(O(r^3/N^2)\), and scalar free classical mixing. At \(M=O(\log(2+r))\) the free endpoint on the hard Fourier support has norm at most 1/2 off scalar; the true soft attenuation telescope uses both discarded attenuations per step, with squared budget bounded by the total squared norm loss through the positive inequalities. It gives a strict loss of order \(1/M\); iteration yields the fixed soft contraction at L. The inverse-power finite/classical error remains negligible at this length.
+
+The smooth static and dynamic cross terms of the exact F intertwiner have the same polynomial free escape as the hard cross estimates. At the reference radius the left smooth factor remains inside its actual hard support, and its variation permits a direct center lowpass commutator of order \(1/(rs_b)\) with a smooth center cutoff of physical scale \(s_b\); the centered ordinary half-grid rounding is performed only on true central input. The exact alternate classical-bandlimited proof with simultaneous polynomial scale margins therefore gives
+\[
+ \|XQ_N^{\pm j} H\|\le C N^{-\kappa},\qquad j=O(\log N),
+\]
+for each of the finitely many smooth cross operators X and their adjoints. To see the H insertion, expand \(H=a^2+c b^2c\); each resulting term has a bounded left or right factor supported in one paired output, so the two separate genuine free-cross bounds suffice. There is no assumed mixing of unobserved bridges at intermediate hard projections.
+
+Fix any unit starting state \(\psi_0\) in the initial total-mask range orthogonal to the actual permutation plane W, and let
+\[
+ \psi_{t+1}=P_{t+1}Q_N\psi_t,\quad
+ e_t=(I-P_{t+1})Q_N\psi_t,\quad
+ \ell_t=\|e_t\|^2.
+\]
+Take a full block of length \(B=L+j+2\). The exact squared norm loss \(\Delta=1-\|\psi_B\|^2=\sum_{t<B}\ell_t\) holds by orthogonal projection and unitarity, also for changing total masks. Each trajectory state stays orthogonal to W. Since the common total bandwidth projector contains all the actual mask supports, its next-step loss is at most the actual \(\ell_t\). The uniform residence inequality by homogeneity yields
+\[
+ \|(I-H)^{1/2}\psi_t\|^2\le C\ell_t+CN^{-\beta}.
+\]
+For any t up to L, the true free future relation is
+\[
+ \psi_{t+j}=Q_N^j\psi_t-
+             \sum_{k=t}^{t+j-1}Q_N^{t+j-1-k}e_k .
+\]
+Using the free-cross estimate on \(H\psi_{t+j}\) and the just-proved residence loss for its complement shows
+\[
+ \|X\psi_t\|le C\left(N^{-\kappa'}+\sqrt{\ell_{t+j}}+
+                      \sum_{k=t}^{t+j-1}\sqrt{\ell_k}\right).
+\]
+For \(XQ_N\psi_t\), apply this at t+1 and add the current discarded norm. Each discarded vector appears in at most j of the overlapping future windows. Hence, summing over the first L dates and the finite set of cross terms,
+\[
+ \sum_{t<L}(\|X\psi_t\|+\|XQ_N\psi_t\|)
+ \le C\left(B N^{-\kappa'}+(j+1)\sqrt{B\Delta}\right).
+\]
+This is the true vectorwise future-loss estimate; it does not posit an invariant Schur subspace or a contraction obtained by adding monitors to an arbitrary product.
+
+For completeness the exact pathwise F intertwining follows from elementary algebra. Put \(Z=F^*Q_NF\), \(Z_0=\mathcal E^*Q_N\mathcal E\). Then \((\mathcal E-F)F^*\psi=g b^2c\psi=g b^2\psi-g b^2g\psi\), and \((\mathcal E^*-F^*)Q_NFF^*\psi\) has only component \(bgQ_NH\psi\); both are controlled by the static cross terms, dynamic cross terms and the residence defect. The off-diagonal part of \(Z_0-D_0\) on \(F^*\psi\) has components \(aQ_Nb^2c\psi,bQ_Na^2\psi\). They involve the same smooth static and one-step cross restrictions; expand \(c=1-g\) to isolate these terms. Finally for every actual trajectory date
+\[
+ F^*\psi_{t+1}-ZF^*\psi_t=-F^*e_t+F^*Q_N(I-H)\psi_t .
+\]
+All auxiliary maps have fixed bounded ordinary norms. Combining and summing by the genuine contraction \(D_0\) proves
+\[
+ \|F^*\psi_L-D_0^L F^*\psi_0\|
+ \le C\left(BN^{-\kappa''}+(j+1)\sqrt{B\Delta}\right).
+\]
+
+The initial \(F^*\) image has zero external scalar component, since a fixes the actual normalized identity and \(\psi_0\perp W\). Its external swap overlap equals \(\langle c\psi_0,\mathrm{Swap}\rangle=-\langle\psi_0,g\mathrm{Swap}\rangle\), which is at most \(O(r/N)\) because g is supported in the hard A range and the exact normalized swap has uniform relative Weyl coefficients. Hence the separate soft block contraction bounds \(\|D_0^L F^*\psi_0\|\le1/20+O(r/N)\). At t=L the actual observed future loss gives the exact lower bound
+\[
+ \|F^*\psi_L\|^2=\langle\psi_L,H\psi_L\rangle
+       \ge1-C\Delta-CN^{-\beta}.
+\]
+If \(\Delta\le c_*/[B(j+1)^2]\) with sufficiently small fixed \(c_*\), the upper estimate is below 1/2 for large N while this lower norm tends to one. Contradiction. Thus every full block has squared loss at least \(c/\log^4N\); iteration over blocks of length \(O(\log^2N)\) proves the announced ordinary norm mixing at rate \(e^{-c m/\log^6 N}\), including completely nonautonomous masks in the common microscopic band. The two actual invariants remain exactly unchanged. In a fixed-mask compression all complementary eigenvalue moduli are therefore at most \(1-c'/\log^6N\); the trace and the resolvent bound
+\[
+ \sup_{|z|=1}\|(z-C|_{W^\perp})^{-1}\|=O(\log^6N)
+\]
+follow from exact eigenvalue powers and summing the norm-convergent geometric series, respectively.
+
+\paragraph{Signed occurrence control at the full physical clock.}
+The uniform nonautonomous result also permits exact signed coefficient extraction. For arbitrary allowed time-dependent microscopic total masks mark them in the true polynomial
+\[
+ \mathscr P_m(z)=\big(zP_m+I-P_m\big)Q_N\cdots
+                 \big(zP_1+I-P_1\big)Q_N
+       =\sum_{k=0}^m z^k C_k .
+\]
+On the invariant plane this polynomial is exactly \(z^m I_W\). On its complement, divide each factor by \(\mathcal R\) on the circle \(|z|=\mathcal R\); each normalized factor is contractive. On a block of length \(B+1\) the all-active product has strict norm deficit of order \(\log^{-4}N\) by the true nonautonomous mixing theorem (the initial extra mask puts the state into its first retained range). All the other patterns together cost at most \((1+\mathcal R^{-1})^{B+1}-1\). With \(\mathcal R=C_0\log^6N\) and large fixed \(C_0\), they cost at most half the deficit. Iterating blocks and using Cauchy's coefficient identity therefore gives for any subset of counts \(k\ge m-c_3 m/(\log^6N\log\mathcal R)\)
+\[
+ \left\|\sum_{k\in K}C_k-P_\pi\mathbf1_{m\in K}\right\|
+ \le C e^{-c_2m/\log^6N}.
+\]
+This includes all signs and coherent chronological histories of sufficiently high microscopic-total mark density; their complete trace is exactly two up to superpolynomial error when the all-active coefficient is included. This is not a statement that arbitrary native unmarked histories have such incidence. All bounds hold only for a common sufficiently small polynomial total bandwidth; the physically wide Green aperture and original full BGS statistic still need a mechanism connecting to this completely controlled microscopic region.
+\noindent\mbox{BGS-TRACE-1282}.
+\BgsSource{mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md}{Proof and scope}.
