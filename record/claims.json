@@ -33624,7 +33624,7 @@
         "BGS-TRACE-1253",
         "BGS-TRACE-1254"
       ],
-      "dependency_scope": "Three independent audits of exact scalar mark relift, periodic Green recurrence, common aperture identity, no aliases, Fejer normalization, discrete packing, exact centered return conjugation, normalized HS unitary removal and polynomial tight frame passed.",
+      "dependency_scope": "Three independent audits of exact scalar mark relift, periodic Green recurrence, common aperture identity, no aliases, Fejer normalization, discrete packing, exact centered return conjugation, normalized HS unitary removal and polynomial tight frame passed. Independent logarithmic-clock frame extension passed.",
       "evidence": [
         "evidence/research/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame/README.md"
       ],
@@ -33694,12 +33694,12 @@
         "BGS-FM-001",
         "BGS-TRACE-017"
       ],
-      "dependency_scope": "Two independent audits of exact analytic amplitude, centered Abel clipping, Gaussian boundary marginal determinant and uniform per-clock factors passed. Pure AC spectral measures, bilateral-shift synthesis/infinite multiplicity and moving-aperture Schur extension independently checked. Plane only.",
+      "dependency_scope": "Two independent audits of exact analytic amplitude, centered Abel clipping, Gaussian boundary marginal determinant and uniform per-clock factors passed. Pure AC spectral measures, bilateral-shift synthesis/infinite multiplicity and moving-aperture Schur extension independently checked. Plane only. Independent exact Zak isometry, Sobolev-to-L1 bound and graph cost audit passed.",
       "evidence": [
         "evidence/research/native_all_time_open_plane_dispersive_kernel/README.md"
       ],
       "verifiers": [],
-      "boundary": "Literal same-map open plane V_h at sufficiently large odd N: kernel <=C sqrt(N)(.42)^m uniformly all positive times and real endpoints, all-time moving finite-position apertures and purely absolutely continuous spectrum of countably infinite multiplicity. Finite torus comb still requires coherent image summation; no zero-twist or Heisenberg finite-torus bound.",
+      "boundary": "Literal same-map open plane V_h at sufficiently large odd N: kernel <=C sqrt(N)(.42)^m uniformly all positive times and real endpoints, all-time moving finite-position apertures and purely absolutely continuous spectrum of countably infinite multiplicity. Exact fundamental Bloch section directional Sobolev-test correlation decays uniformly; absolute normalized local graph readout incurs an exponential Jacobian cost. Finite torus comb still requires coherent image summation; no zero-twist or Heisenberg finite-torus bound.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],
@@ -33709,6 +33709,98 @@
       "proof_dependencies": [
         "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
         "mathematics/fixed-map/fixed_power_plane_comb_flatness.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1259",
+      "title": "Exact logarithmic non-invariant low-total tensor survival and positive-pressure classical trap",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-659",
+        "BGS-TRACE-1257"
+      ],
+      "dependency_scope": "Independent audits of exact finite Weyl radial commutator, normalized swap residual and repeated projection telescope passed; explicit physical Green norm, fourfold trap radius and positive pressure independently checked. Leakage identity follows exactly from prior literal zero-total unistochastic singular gap TRACE659 and unitarity.",
+      "evidence": [
+        "evidence/research/native_low_total_tensor_logarithmic_singular_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Literal two-copy adjoint low-total aperture R~tau N retains a genuine nonpermutation vector to norm 1−o(1) until (1−epsilon)log_L N by exact finite radial moment; actual conjugated parallelogram T^6 trapped inside physical Green aperture at every date has positive half-unstable pressure. Exact zero-total relative gap implies uniformly large forward-backward leakage, not signed chronological return. No exclusion of longer blocks or quantum spectral contraction.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1260",
+      "title": "Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md",
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1251",
+        "BGS-TRACE-1259"
+      ],
+      "dependency_scope": "Independent audits of TRACE1177 exact conjugacy Fourier certificate, centered lift finite escape, common translation invariance and fixed-time Egorov, quantitative discrete Husimi line/grid Remez and two-dimensional factorial refinement, uniform strip directions/centers and exact monitored loss passed.",
+      "evidence": [
+        "evidence/research/native_relative_tensor_translation_rigidity_and_low_total_macro_escape/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual conjugacy has explicit nonzero three-mode Fourier certificate; only pair/swap common translation orbits stay in true conjugated trap. Quantum macro loss for exact total-zero, then logarithmic-width low-total or one-scalar-character strips at any center and uniform allowed directions, with quantitative finite-grid Remez and monitored wide/hard-aperture norm deficit. Fixed macro separation and shrinking input strip; no repeated recurrence, no arbitrary coherent strip superposition or microscopic pairing control, no full fourth moment.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1261",
+      "title": "Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md",
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1260"
+      ],
+      "dependency_scope": "Independent audit of actual rails and Taylor quadratic coefficient convention, distinct fixed multipliers, determinant bracket, fixed relation Haar visits, actual alternating Weyl total multipliers, Robertson and conditional normalized projection sandwich passed. Explicit unproved logarithmic commutator assumption retained.",
+      "evidence": [
+        "evidence/research/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual distinct four fixed corners give strictly nonzero signed Poisson bracket for smooth finite-L bare-coordinate approximants and fixed open gate visited by specified relation Haar measure. Exact finite Heisenberg observables and Robertson imply two-end microlocal sandwich contraction IF a logarithmic-scale localized commutator lower bound holds. That quantitative commutator and all-state coverage remain open; no actual uniform sandwich contraction or higher moment inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1262",
+      "title": "Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md",
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-1251",
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1260"
+      ],
+      "dependency_scope": "Independent audits of signed physical chord generator, exact rescaled midpoint seam and Fourier tails, uniform divided differences, fixed-time commutator, squeezed anti-Wick and discrete Remez, actual mixed chord Fourier escape/low-total quantum loss, logarithmic refinement and bare relabel passed.",
+      "evidence": [
+        "evidence/research/native_relative_tensor_rescaled_chord_shell_escape/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual two-copy adjoint one-step kick (also exact incoming bare relabel): relative r→∞, r≤cN even r much smaller than sqrt N, fixed macro center separation and logarithmic low-total input R≤a log r; output shrinking total radius c_tau,epsilon r has strictly controlled positive loss from squeezed chord Husimi and exact effective 1/r calculus. No output macroscopic Green contraction, recurrence, bounded r or both-near intersection, no higher moment.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
     }
   ],

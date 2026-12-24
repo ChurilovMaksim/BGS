@@ -16268,6 +16268,10 @@ Here the finite holonomy loop $W_{l,m}(0)$ differs from $W_l(0)$ by $O((\tau|l|+
 This yields quantitative conditioning of the whole matrix span at the distinguished twist, much stronger than the qualitative multiplicity $N^2$. It also supplies accurate averaged squared linear readouts of every actual matrix simultaneously. The weights on individual loops are small, and no claim that the identity-loop readout of $U_{0,m}$ is typical is justified; collective scalar cancellation remains necessary.
 
 
+
+The frame can in fact use a logarithmic reference period. Choose the even \(m_0=2\lceil M\log_\lambda N\rceil\) with \(M>2K+2P+D+5\), \(P=D+10\). The common central aperture lower bound only requires \(R_F=\lambda^{m_0/2}N^{-K}\ge1\); the true cutoff error is smaller than at \(2N\). The Fejér degree is now of order \(N^{M-K}\), with the same exact grid separation and normalized tail \(O(N^{-P})\). The retained winding labels remain \(O(N^{K+P})\), the chart displacement costs \(O(N^{K+P-M})\), and the actual finite holonomy seam costs \(O((N^{K+P}+N^{2K+2P-1})N^{-M})\). Multiplying these errors by the \(N^2\) Gram factor proves the same prescribed frame accuracy \(N^{-D}\) at this logarithmic reference clock. The frame remains built from actual finite returns and exact loop matrices; independence or tensor design of successive short blocks is not assumed.
+
+
 \BgsSource{mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md}{Proof and scope}.
 
 \subsection{Uniform anisotropic holonomy readouts and the exact joint spectral transform}
@@ -16352,4 +16356,126 @@ For compactly supported plane vectors all correlations are exponentially summabl
                \le\tfrac32\sum_j\|f_j\|^2
 \]
 by the off-diagonal convolution bound. Its closed range reduces the unitary, and the polar unitary intertwines the bilateral shift on the domain with the restriction of $V_h$. Thus the full plane unitary has purely Lebesgue spectral type of countably infinite multiplicity almost everywhere. The same row/column estimate for any distinct integer dates and moving position apertures of these lengths gives an all-time observation bound $\sum_j\|1_{A_j}V_h^{-t_j}f\|^2\le\frac32\|f\|^2$. This provides exact plane and moving-aperture dispersive control; it is not a finite-dimensional torus long-time correlation bound.
+
+A second direct consequence is uniform correlation decay for the \emph{fundamental} rank-\(N\) Bloch section transport, with a precise directional test norm. The exact odd-comb Zak transform
+\[
+ (\Theta f)_{(\alpha,\delta),j}=N^{-1/2}\sum_{a\in\mathbb Z}
+ e(-\alpha a)f((j+\delta)/N-a)
+\]
+is an onto unitary onto the measurable section Hilbert space: Parseval in \(\alpha\) and integration in \(\delta\) tile the entire real line without overlap. If \(F_a(\delta)\) are the matching \(\alpha\)-Fourier coefficients, the inverse formula and Cauchy--Schwarz give \(\|\Theta^{-1}F\|_1\le C_s\|F\|_{H^s_\alpha L^2_{\delta,j}}\) for \(s>1/2\), with no \(N\)-factor. The exact deck covariance intertwines the plane unitary with fundamental section transport \(\mathscr V\); therefore
+\[
+ |\langle\mathscr V^m F,G\rangle|
+ \le C_s\sqrt N\,(.42)^{|m|}
+       \|F\|_{H^s_\alpha L^2_{\delta,j}}\|G\|_{H^s_\alpha L^2_{\delta,j}}.
+\]
+There are no dimension-dependent transfer resolvent constants in this smooth-test bound. A concrete limitation explains why it cannot be applied directly to a distinguished periodic twist: for a smooth local bundle kernel whose restriction to a single unwrapped graph \(\eta=B^m\xi\) is a unitary identification times a nonnegative test of graph integral one, its inverse Zak plane kernel has \(L^1\) norm at least \(|(B^m)_{21}|\asymp\lambda^m\). Indeed summing the absolute Fourier coefficients in the two \(\alpha\) coordinates bounds every graph-selected matrix entry from above, the unitary identification has entrywise absolute sum at least \(N\), and the projected graph coordinates \((\delta,\delta')\) have exactly that Jacobian. Thus absolute pairing with the plane dispersive norm loses an exponentially growing normalization on this particular graph readout. A signed seam or different structured readout is still necessary; this does not exclude cancellation in the actual pairing.
+
+
 \BgsSource{mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md}{Proof and scope}.
+
+\subsection{Two-copy total-aperture obstructions: genuine logarithmic survival and positive-pressure trapping}
+\noindent\mbox{BGS-TRACE-1259}. The higher tensor problem does not reduce to the isolated zero-total block. Put $Q_N=\operatorname{Ad}(U_N)^{\otimes2}$, let $P_R$ project on centered total Weyl residues of adapted size at most $R_N\asymp\tau N$ and $\Pi$ project on $I\otimes I$ and the interchange operator, both contained in $P_R$. For every fixed $0<\varepsilon<1$ there is $L=\lambda e^{C_g\tau}$, independent of $N$, such that the actual definite finite compression has
+\[
+ \inf_{1\le h\le(1-\varepsilon)\log_LN}
+       \|(P_R Q_NP_R)^h(P_R-\Pi)\|
+       \ge1-O_\varepsilon(\tau^{-1}N^{-\varepsilon}).
+\]
+Thus a uniform singular contraction of this entire low-total aperture at any fixed number of steps is false, even off its two invariant vectors. This does not exclude contraction of longer blocks or a spectral-radius gap with nonuniform transient behavior.
+
+Indeed the adapted centered radial multiplier $r(w)=(1+|w|_*^2)^{1/2}$ satisfies $r(Aw\bmod N)\le\lambda r(w)$ for the exact metaplectic permutation. Along the actual finite-Weyl kick each elementary shift has the sine bound $C_vr(w)$, and the difference of radial weights across a shift is at most its adapted size by the torus metric. Thus the commutator with the radial multiplier satisfies $\|[r,G_N]f\|\le C_g\|rf\|$, and skew-adjoint evolution gives $\|r,\operatorname{Ad}(U_N)^h f\|\le L^h\|rf\|$ by Gronwall. Take a nonzero fixed small Weyl label paired with its opposite and subtract its exact orthogonal projection on the normalized swap and scalar channels. The swap coefficient has magnitude $1/\sqrt{N^2-1}$ in the nonscalar part. Each of the two single-copy propagated small modes has norm-tail cost $CL^h/R_N$ outside half the aperture, so their tensor total tail is at most that order. The subtracted invariant contribution stays inside exactly. Telescoping the repeated projections gives the displayed logarithmically long survival bound (sum the geometric tail), without invoking growing-time Egorov.
+
+There is also a genuine classical obstruction. In the actual physical conjugacy $F=\chi L\chi^{-1}$ the adapted physical velocity of the literal kick is bounded by $18\tau$ by its actual finite Fourier support and coefficient mass. Solving the bounded two-sided hyperbolic lift equation gives $\|\chi-\mathrm{id}\|_{\rm ph,*}<26\tau$. For any four bare labels with $z_1+z_2-z_3-z_4=0$ on the torus, the actual signed physical sum at every positive or negative clock stays within $104\tau$ in that norm. This is strictly inside the physical total aperture of the periodic Green construction. These triples of independent labels form an embedded topological six-torus, conjugate to the product of three bare cats; permutation pairings are only proper lower-dimensional subsets. Its entropy is $3\log\lambda$. The actual fourfold unstable Jacobian is the product of four factors, each bounded above in the adapted coordinate metric by $\lambda+10^{-40}$. The invariant Haar-induced relation measure therefore gives a strictly positive lower bound
+\[
+ P_{\rm trap}(-\tfrac12\log J^u_{\rm fourfold})
+    \ge3\log\lambda-2\log(\lambda+10^{-40})>0 .
+\]
+So ordinary negative-half-pressure escape cannot discard all nonpermutation histories. A transverse fractal uncertainty or signed phase mechanism is required.
+
+Finally the actual previously proved singular gap of the exact total-zero relative compression $B=P_0Q_NP_0$ is useful but cannot justify dropping excursions. On $\operatorname{Ran}(P_0-\Pi)$, at the literal zero boundary, $\|Bf\|\le(1-c)\|f\|$; hence unitarity gives
+\[
+ \|(I-P_0)Q_NP_0 f\|^2\ge [1-(1-c)^2]\|f\|^2.
+\]
+The positive forward-backward leakage operator consequently has a trace lower bound $[1-(1-c)^2](N^2-2)$ on this relative complement. This is not a signed forward return estimate. These three limitations pinpoint the needed nonclassical relative-tensor mechanism instead of suggesting a false one-step singular or classical escape proof.
+\BgsSource{mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md}{Proof and scope}.
+
+\subsection{Exact nonlinear translation-orbit rigidity and quantitative macro escape from low total input}
+\noindent\mbox{BGS-TRACE-1260}. The full low-total trapped continuum obstructs classical escape, but there is a stronger structural distinction for states with exact or very low total Weyl label, which possess common translation regularity.
+
+For the literal map $G=L\Phi_\tau$ the structural conjugacy $\chi_G=\mathrm{id}+d_G$ in the orientation $\chi_GG=L\chi_G$ satisfies, for the expanding left eigenvector $\ell_u$,
+\[
+ \ell_ud_G(x)=\tau\sum_{j\ge0}\lambda^{-j}\ell_u B(G^j x),
+ \qquad B=(\Phi_\tau-\mathrm{id})/\tau .
+\]
+This is the uniformly convergent exact Green identity for the bounded lift correction, not a differentiation of the H\"older conjugacy. The independently checked anisotropic finite-time chord estimate of the actual map gives nonzero coefficients of $\ell_ud_G$ at the three primitive labels $e_1,e_2,e_1+e_2$, each of magnitude at least $\tau/500$; the conjugated map $F=\Phi_\tau L$ uses their fixed unimodular transforms. Thus for a physical parallelogram of offsets $a,b$ the whole common translation orbit can remain in the conjugated parallelogram only if its mixed difference in this correction vanishes identically; the three Fourier coefficients and their character factors force $a=0$ or $b=0$ on the torus. These are precisely the two pairing choices. Quantitatively a fixed macro separation $\varepsilon$ from both pairings gives a positive fraction of common translates where the conjugacy sum is separated from zero. The exact centered lift recursion and hyperbolic expansion then imply that one of finitely many dates $j\le J(\varepsilon)$ leaves the fixed wide physical total aperture. The proof uses the actual Fourier certificate, even though no smooth derivative of $\chi$ is presumed.
+
+For every normalized exact total-zero tensor state, its semiclassical measures are invariant under common physical translations: the exact Weyl total character is trivial on every such translation, and positivity of the coherent-frame measures plus density of finite Weyl tests transfers the invariance to the limiting classical measure. Fixed-time four-factor Egorov and the preceding classical translation-average loss then show that, uniformly over such states,
+\[
+ \sum_{j=0}^{J(\varepsilon)}\langle Q_N^j\psi,(I-\mathcal Q_N)Q_N^j\psi\rangle
+    \ge c_\varepsilon\langle\psi,B_{\varepsilon,N}\psi\rangle-o(1).
+\]
+Here $\mathcal Q_N$ is a fixed smooth total aperture containing the literal trapped tube, and the positive anti-Wick multiplier $B_{\varepsilon,N}$ tests any fixed macro set away from both pairings. This is not the previous one-step singular gap of the exact $P_0$ compression: the output is a genuinely wide physical aperture. In particular persistent nonloss for exact total-zero inputs at every fixed date forces all their limiting physical measures onto the pairing union.
+
+The same argument extends quantitatively beyond exact $P_0$. An exact discrete product coherent frame gives, along each common translation orbit, a nonnegative Husimi function of a state in total-label aperture $|W|_\infty\le R$ that is a trigonometric polynomial of degree at most $2R$ in the two common translation coordinates. If a fixed positive fraction of an $N\times N$ grid has the actual macro-escape property, two successive one-dimensional discrete Lagrange interpolation inequalities imply the relative density lower bound
+\[
+       \kappa_{R,\varepsilon}\ge \exp[-C_\varepsilon R\log(C_\varepsilon(R+1))].
+\]
+For completeness, in the first coordinate restrict to the positive proportion of rows containing a positive fraction of good sites, and in each such row choose the necessary $4R+1$ well-separated sites among the low-value portion of the good set. Interpolation of the degree-$2R$ trigonometric polynomial bounds its maximum by the sampled values times the spacing-dependent Lagrange sum; repeating in the row coordinate proves the advertised bound. The exact finite frame covariance then permits averaging over all translated grid positions. Positive anti-Wick comparison of the fixed total and macro symbols has error $O_\varepsilon(N^{-1/2})$, and fixed actual finite-Weyl Egorov on the four factors has error $O_\varepsilon(N^{-2})$. Consequently the free expectation inequality holds with $\kappa_{R,\varepsilon}$ and error $O_\varepsilon(N^{-1/2})$ for all states in $P_R$ and
+\[
+ R\le a_\varepsilon\log N/\log\log N,qquad
+ \kappa_{R,\varepsilon}\ge N^{-1/8}
+\]
+after choosing the constant sufficiently small. A corresponding true soft-monitored block deficit follows by writing $v_j=\mathcal Q_N^{1/2} Q_N v_{j-1}$, expanding the norm loss at each date, and telescoping the difference from free evolution: with fixed $J$ the same lower bound is divided by at most $2(1+J^2)$. It cannot simply be iterated because the state after monitoring need not return to the small-total input aperture. Microscopic pairing modes and recurrent access from the full low-total Green sector $R\asymp\tau N$ are precisely the remaining gaps.
+
+The bandlimit need only hold in one total translation character. For fixed macro separation, perturbation of the exact three-frequency multiplier from an exact parallelogram retains a nonzero Fourier coefficient whenever the initial physical total chord is in a sufficiently small fixed neighborhood, of size comparable to a small multiple of the separation squared. Because the fixed coupling is minuscule this neighborhood includes the full Green aperture for moderate fixed macro separation. Approximate the continuous translation-orbit escape test uniformly by a fixed Fourier polynomial and choose an integer direction \(k=(1,M)\) with \(M_0\le |M|\le c_\varepsilon N\). The nonzero Fourier modes of the polynomial have no line resonance for all these directions; hence its line integral equals its full Haar integral, and the sampled line retains a definite escape proportion by a uniform grid-nearest-point margin. Only the single residue character \(w\cdot k\) needs to lie in a narrow centered interval, with arbitrary center \(c\) modulo \(N\); its carrier phase cancels exactly in the squared Husimi density. The other total coordinate can range across the full small physical aperture. One-dimensional grid interpolation and exactly covariant coherent-frame averaging therefore give the same macro-loss bound on every such strip, including the hard total-aperture monitoring inequality.
+
+A sharper elementary interpolation estimate removes the extraneous \(\log R\) loss in both the one- and two-dimensional discrete Remez bounds. Choose the well-separated interpolation nodes in one semicircle, ordered, with spacing \(r\ge c\eta/(n+1)\), \(n=4R\). The product of chord distances in the Lagrange denominator for the \(j\)th node is at least \((4r)^n j!(n-j)!\). Summing the numerators and using \(\sum_j[j!(n-j)!]^{-1}=2^n/n!\) gives growth only \((C/\eta)^n\), since \(n!\ge(n/e)^n\). The row/slice selection in two dimensions preserves a fixed positive fraction and applies this result twice, with the exact finite-grid separation requirements satisfied in the logarithmic range. Consequently for both the full low-total and single-character strip theorem one may take \(R\le a_\varepsilon\log N\) with \(\kappa_{R,\varepsilon}\ge c_\varepsilon e^{-C_\varepsilon R}\ge N^{-1/8}\) after decreasing \(a_\varepsilon\). This genuine quantum loss still requires the input narrow in a specified total character. A broad coherent superposition across many strips cannot be treated by summing their inequalities; near-pair modes and repeated access remain open.
+\BgsSource{mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md}{Proof and scope}.
+
+\subsection{Noncommuting smooth approximants of the trapped relation and an exact quantum test}
+\noindent\mbox{BGS-TRACE-1261}. The true conjugacy-defined trapped parallelogram is not described by commuting smooth constraints as in the bare cat. With the consistent forward stationary map $G=\chi S\chi^{-1}$ and normalized stable/unstable coordinate covectors, let $f_L^u(x)=\lambda^{-L}\ell_u\widetilde G^L(x)$ and $f_L^s(x)=\lambda^{-L}\ell_s\widetilde G^{-L}(x)$. Their corrections to the corresponding linear covectors are periodic, and their uniform difference from the bare conjugacy coordinates is $O(\tau\lambda^{-L})$. The alternating sums over four physical endpoints approximate the two real constraints defining the actual trapped relation. On the alternating tensor symplectic form their Poisson bracket is the signed sum of the local determinants $J_L(x)=\det(Df_L^u,Df_L^s)$.
+
+There is an explicit strict bracket test at a true nonpermutation trapped point: the four actual fixed corners with bare labels $(0,0),(0,1/2),(1/2,1/2),(1/2,0)$ and alternating signs. Their literal rail quadratic coefficients are distinct, and the exact fixed derivative traces, in the audited coefficient convention, imply distinct unstable multipliers $\mu_i$, with unique maximum $\mu_1>\lambda$ at $(0,0)$. At these points the physical derivative's stable and unstable row eigenprojections give exactly
+\[
+ J_L(x_i)=\lambda^{-2L}(c_i\mu_i^{2L}+d_i\mu_i^{-2L}),
+ \qquad c_i=1+O(\tau)>0
+\]
+in the normalized oriented covector convention; cross terms vanish because rows on the same one-dimensional eigenspace are dependent. The unique largest multiplier has positive sign in the alternating sum. Hence at every sufficiently large fixed $L$ the bracket is at least $c(\mu_1/\lambda)^{2L}>0$ there. More generally the signed sum could vanish identically on the whole trapped relation only if $J_L\circ\chi$ satisfied the additive parallelogram identity, which forces a continuous real function on a compact torus to be constant. The distinct multipliers contradict this. The strict gate is open in the trapped relation for fixed $L$; Haar-induced three-label trajectories visit any smaller such open gate by ergodicity, with exponential avoidance for that specified measure from a finite-word Markov cylinder. No analogous assertion for arbitrary quantum limits is made.
+
+The geometric result identifies an exact quantum problem. Let $M_u,M_s$ be real diagonal total-Weyl multipliers of smooth periodic functions equal to the respective linear coordinates near zero; on the actual total aperture $P_R$ of radius $O(\tau N)$ their norms are at most $C\tau$. Define the precise finite selfadjoint observables
+\[
+ \widehat A_{N,L}=\lambda^{-L}Q_N^{-L}M_uQ_N^L,quad
+ \widehat B_{N,L}=\lambda^{-L}Q_N^{L}M_sQ_N^{-L}.
+\]
+In the consistent Egorov orientation their principal symbols are the previous forward/backward approximants near the fixed corners. For any unit vector set $a_\pm=\|(I-P_R)Q_N^{\pm L}\psi\|$. Exact unitarity and the multiplier bound give, without any growing-time Egorov assumption,
+\[
+ |\langle i^{-1}[\widehat A_{N,L},\widehat B_{N,L}]\psi,\psi\rangle|
+ \le 2C^2\lambda^{-2L}(\tau+a_+)(\tau+a_-).
+\]
+A sufficient quantum input would be a microlocal physical projector $\mathcal P_{N,L}$ near such a gate with actual localized lower bound
+\[
+ \mathcal P_{N,L} i^{-1}[\widehat A_{N,L},\widehat B_{N,L}]
+ \mathcal P_{N,L}\succeq c_0 h(\mu_1/\lambda)^{2L}\mathcal P_{N,L}
+\]
+at some logarithmically growing $L$ with $h\mu_1^{2L}\ge c_1>0$. If the fixed constants make $\sqrt{c_0c_1/(2C^2)}>\tau$, the exact inequality forces at least one endpoint loss to be bounded below uniformly. Normalizing the intermediate projected vector and using the backward endpoint shows the two-end sandwich $\|P_R Q_N^L\mathcal P_{N,L} Q_N^L P_R\|$ is strictly less than one uniformly. This is an exact conditional contraction criterion, with no intermediate exact-total-zero assumption. Fixed-time Egorov supplies the bracket sign near the fixed corners for fixed $L$, but then $h\mu_1^{2L}\to0$. The needed logarithmic-scale **actual** commutator estimate and microlocal coverage remain open; the classical bracket alone does not prove a full tensor or canonical contraction.
+\BgsSource{mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md}{Proof and scope}.
+
+\subsection{Effective relative-chord semiclassics below the ordinary coherent scale}
+\noindent\mbox{BGS-TRACE-1262}. The exact native chord dynamics admits a second semiclassical parameter in a mesoscopic near-pair regime. For relative incoming Weyl labels \(r\le |v_1|\le2r\) with \(r=r_N\to\infty\), \(r\le cN\), total-label input \(|v_1+v_2|\le R\) and a positive fixed chord-center separation \(\varepsilon\), the actual kick loses a positive amount at the shrinking output total aperture of radius \(c_\varepsilon\tau r\). This estimate remains valid even when \(r\ll\sqrt N\), a regime invisible to a fixed ordinary position coherent window.
+
+Indeed the exact finite chord generator acts by shifts \(v\mapsto v+k\) with coefficient \(2iN g_k\sin(\pi[k,v]/N)\). At scale \(a=v/r\), \(\eta=r/N\), write its Hamiltonian as \(rH_\eta(a,\theta)\), where
+\[
+  H_\eta(a,\theta)=\eta^{-1}
+   [g(\theta+\eta Ja/2)-g(\theta-\eta Ja/2)] .
+\]
+This is a smooth divided difference uniformly down to \(\eta=0\) on compact \(a\)-sets, with uniform derivative bounds. The ordinary rescaled midpoint symbol calculus in the integer Weyl label basis, now with effective parameter \(h_r=1/r\), is exact on compact non-seam supports up to negligible long Fourier tails. Its commutator remainder for fixed smooth compact tests is \(O(r^{-2})\): the exact symmetric shift expansion has cubic odd remainder and the finite symbol support bounds all terms; large Fourier labels and wrap aliases are controlled by Fourier decay. For the two chord factors add their Hamiltonians. The resulting signed cotangent coordinates correspond exactly to the physical two adjoint endpoint flow. Fixed-time Duhamel therefore yields rescaled Egorov with uniform \(O(r^{-2})\) error for the genuine nonlinear kick. Use squeezed chord-space Gaussian windows of label width of order \(\sqrt r\) (and reciprocal conjugate width), with exact finite coherent resolution; the fixed rescaled anti-Wick error is \(O(r^{-1/2})\), independently of the relative size of \(r\) and \(\sqrt N\).
+
+At the incoming state, the two relative scaled labels are bounded away from zero and opposite up to the small total residue. The actual three-mode Fourier coefficient test of the mixed chord response, now divided by \(\eta\), has a nonzero lower bound proportional to the fixed center separation even as \(\eta\to0\). Thus a definite fraction of common translates at these scaled shell points exits the output aperture of radius \(c_\varepsilon\tau r\) in the actual one-step classical kick. The exact squeezed Husimi covariance in the common translation variable still has degree at most \(2R\) on the original finite \(N\)-grid; elementary discrete Remez and positivity transfer this to a uniform expectation loss
+\[
+ \langle T_K\psi,(I-P_{\rm out})T_K\psi\rangle
+ \ \ge\ \kappa_{R,\varepsilon}\langle\psi,B_{\varepsilon,r,N}\psi\rangle
+       -C_\varepsilon r^{-1/2},
+ \qquad
+ \kappa_{R,\varepsilon}\ge c_\varepsilon e^{-C_\varepsilon R}.
+\]
+It holds for normalized single states in the prescribed incoming shell and low total band \(R\le a_\varepsilon\log r\), giving \(\kappa\ge r^{-1/8}\) after decreasing \(a_\varepsilon\). The bare cat before the kick is an exact integer permutation, so comparable relative shells and logarithmic total bandwidth transfer this result to one actual physical full step without summing interfering shell components. The remaining intersection where both pairing separations vanish, bounded relative labels, and repeated access to these low-total input apertures are not controlled. In particular this is a shrinking-output shell theorem, not overall contraction of the full fixed physical Green aperture.
+\BgsSource{mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md}{Proof and scope}.
