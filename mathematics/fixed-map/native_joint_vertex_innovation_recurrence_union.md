@@ -1,0 +1,71 @@
+# Joint native vertex/edge recurrence deletion by compact spectral transfer and finite marked-return Schur
+
+**Stable claim:** BGS-TRACE-1186
+
+Use actual U_N at literal τ, split state basis, Q_N=Ad U_N on traceless Hilbert-Schmidt space H'_N, displacement projectors P'_s (P'_0 removes scalar). Use the independently audited affine high-input all-fixed-power FIO theorem, repeated-displacement theorem, and compact marked-edge innovation theorem. This note controls the actual **intersections** of their vertex and edge recurrence events, so their signed deletion can be made once-counted simultaneously. No unmarked far sign or BGS limit follows.
+
+Let E_N be the union of at most K fixed chosen displacement cosets (including zero if selected, traceless throughout), R_N=I_{H'_N}−E_N. Let at most K disjoint directed displacement edge graphs be selected from a prescribed partition into bounded-degree graphs (fixed indegree/outdegree≤d, including Latin-square permutation graphs). The marked Q_t=Q_N+Σ_j(t_j−1)A_{N,j} is as in the innovation theorem, where A_{N,j}=Σ_{(s,s') in G_j} P'_{s'}Q_N P'_s. Mark vertices as well by D_σ, identity off E_N and multiplying each selected coset by its mark σ_s. The exact full joint marked operator is
+                         M_{N,σ,t}=D_σ Q_t .                    (1)
+We prove that for one fixed radius R_*=1+10^-4>1 and every fixed b>1,
+ sup_{|σ_s|,|t_j|≤R_*} ||M_{N,σ,t}^m|| ≤ C_{b,K,d} b^m            (2)
+eventually uniformly over all such choices and m≥0. This radius satisfies R_*² q<1 for the forward anisotropic bound q=e^(-0.3·10^-3)+10^-66 from the all-power classical chord theorem. Both marks therefore coexist in the same weighted spectral argument.
+
+## 1. Embedded subsequence limits and simultaneous bounded/escaping decomposition
+
+Use the common Weyl embedding H_N'⊂H=ℓ²(Z²\{0}). Along any sequence, pass to subsequence of fixed numbers of selected vertices/edge graphs (order them arbitrarily), converging complex marks when needed. By the independently audited high-input affine theorem, a bounded-degree graph's mask A_N,j is compactly localized uniformly in physical Fourier modes: the degree-d extension of the innovation theorem follows by block Schur (max block norm times d for absolute block row/column sum, also after removing low input). Fixed-input high-output tails use actual Egorov, and finite entrywise masks can be selected subsequentially. Thus A_N,j→A_j in ordinary operator norm, A_j compact, disjoint coefficient masks of T^-1, T=f↦f∘F. The corresponding adjoints are disjoint coefficient masks of T. Q_N→T^-1 strongly, Q_N*→T strongly, by fixed-symbol Egorov and uniform norm-one. Extend Q_N by zero; the finite-space identity is projection onto H_N', converging strongly to I.
+
+For the independently selected finitely many vertex cosets, the bounded/escaping decomposition of the repeated-displacement theorem gives E_N→P_B strongly (orthogonal coordinate projection onto a fixed finite set B of nonzero integer modes), with P_B≤E_N eventually. All labels of E_N−P_B escape uniformly: each coset has at most one bounded label by c sqrt N separation; choose its shortest label and pass to subsequence bounded constant or escaping. The zero coset has scalar removed and all remaining labels escape. Write R_B=I−P_B. R_N→R_B strongly, also for adjoints. On the bounded subspace B each selected coset's mark is fixed to one of the finitely many σ components, and arbitrary marks on the escaping subspace have norm≤R_*.
+
+Consequently Q_t converges strongly and with its adjoint to
+               L_t=T^-1+Σ_j(t_j−1)A_j,
+and its difference from Q_N converges in norm to the displayed compact perturbation. These statements are uniform in marks on the selected compact polydisk after taking this subsequence (finite sums).
+
+## 2. Uniform resolvent and power estimates of the marked edge complement
+
+First analyze R_N Q_t R_N before vertex factors. Extend it by zero on H. Its unmarked compression R_N Q_N R_N is a contraction, converging strongly to R_B T^-1 R_B. Its compact perturbations R_N A_N,j R_N converge in norm to R_B A_j R_B because A_N,j→A_j compact and projections converge strongly with adjoints. The ordinary limiting adjoint on H is R_B[T+Σ_j(bar t_j−1)A_j*]R_B. On the forward anisotropic weighted ℓ¹ space of the audited classical theorem, this has norm ≤R_* q<1: each entry of T is either deleted by coordinate masks or multiplied by at most one edge mark. The unmarked base R_B T R_B is compact on that space with weighted zero-input-column tail (inherited from T), and ordinary norm≤1; coordinate masks norm1. The perturbation is compact on both spaces. The finite-column resolvent spectrum comparison of the moving-edge theorem applies verbatim with base R_B T R_B: at |ζ|>1 its Neumann resolvents converge in both spaces, their coefficients agree on finite-column inputs since all coordinate masks preserve analytic/smooth Fourier tails and T composition preserves smoothness. Approximate compact perturbations by finite-column right truncations, identical compressed finite matrices have identical nonzero spectra, and compact norm convergence transfers isolated nonzero spectral values. This identifies invertibility of the ordinary limiting resolvent outside the closed unit disk. (Alternatively restrict to R_B H and apply the identical argument there; the zero block on B causes no issue for |ζ|>1.)
+
+The same uniform outer-annulus argument as in the moving-edge theorem now proves, for each fixed b>1, eventually uniformly over marks and selected vertices/edges,
+            ||(R_N Q_t R_N)^m|| ≤ C_{b,K,d} b^m .              (3)
+To spell out the comparison: the unmarked contraction's resolvent beyond b converges strongly by Neumann series; multiply on the right by the converging compact perturbation to obtain norm convergence along any putative exceptional subsequence. Since limit spectrum lies inside |ζ|≤1, the compact inverse is uniformly invertible locally, contradiction to any unbounded or singular outer resolvent. Restrict the annulus to a fixed outer radius greater than the uniform operator norm (blocks of bounded graph degree have norm≤d and marks bounded), beyond that automatic invertibility. Finite-dimensional Cauchy power integral on |ζ|=b completes (3). This is a spectral statement of coherent products, not Markov propagation.
+
+## 3. Joint marked first return to E_N and compact classical Schur limit
+
+Fix a<1 and choose 1<b_0<1/a. Define the exact first-return series for the edge-marked underlying operator to the selected vertices:
+ S_N,t(z)=z E_N Q_t E_N
+          + z² E_N Q_t R_N (I−z R_N Q_t R_N)^−1 R_N Q_t E_N
+        =Σ_{ell≥1} z^ell E_N Q_t (R_N Q_t)^{ell−1} E_N,       (4)
+on E_N, |z|≤a. Equation (3) with b_0, including uniform end factor norms, controls its entire tail in op norm by a geometric (a b_0)^ell. This tail bound is necessary since the edge-amplified complement need not be a contraction.
+
+For each fixed k, E_N Q_t^k E_N converges in norm to the finite classical block P_B L_t^k P_B extended by zero. Indeed E_N Q_N^k E_N has precisely that convergence for the unmarked map by high/low affine all-power FIO and fixed-input Egorov. The difference Q_t^k−Q_N^k is a finite telescoping sum involving at least one compact A_N,j, so converges in norm to L_t^k−(T^-1)^k: strong convergence of both left and right fixed powers with their adjoints allows multiplication of norm-converging compact factors (use finite-rank approximation in the common H). This difference is compact. Compressing by the strongly convergent orthogonal E_N thus converges in norm to its P_B compression. These arguments remain uniform over compact edge mark vectors. Expanding every intermediate R_N=I−E_N in a fixed coefficient of (4) is a finite signed sum of products E_N Q_t^k E_N with positive k. Its norm limit is the analogous classical first-return coefficient on B. The geometric tail from (3), and the corresponding bounded classical powers of R_B L_t R_B (from its outer resolvent spectrum enclosure), now give uniform norm convergence on |z|≤a:
+     S_N,t(z) = S_B,t(z) extended by zero + o(1),               (5)
+where S_B,t is the actual finite-rank first-return matrix for L_t to P_B in H, with intermediate R_B. This does not approximate growing-time full quantum powers; only finite coefficients and convergent resolvent tails enter.
+
+Let D_B,σ denote the finite vertex marking on B. On E_N the diagonal mark operator has bounded norm≤R_* and restricts exactly to D_B,σ on B. Thus D_σ|_{E_N} S_N,t→ D_B,σ S_B,t in norm, uniformly for |z|≤a. To show the limit Schur matrix invertible, consider the full ordinary classical marked operator
+ W_{σ,t}=(I−P_B+D_B,σ) L_t .
+Its adjoint on H is [T+Σ_j(bar t_j−1)A_j*](I−P_B+D_B,σ*). On the forward anisotropic Fourier space its entrywise mark multiplier has modulus≤R_*², hence norm≤q R_*²<1. The difference from T is compact on both spaces by compact edge masks and the finite vertex column factor; all finite-column smoothness/Neumann consistency conditions of the moving-edge spectral comparison remain true (fixed finite coordinate mark preserves smoothness). Therefore its ordinary H-spectrum lies in the closed unit disk by that exact compact nonzero-spectrum comparison. In particular for |z|<1 the full I−z W_{σ,t} is invertible. Its complementary block I−z R_B L_t R_B is invertible by §2. The exact two-block Schur complement on B now gives
+                  I_B−D_B,σ S_B,t(z) invertible .             (6)
+Here D_B multipliers are on the return **destination** rows as in (1), so the order of factors in (6) is correct.
+
+## 4. Uniform outer resolvent of the full joint marked quantum operator
+
+For fixed outer b>1 use the inner disk a=1/b<1 in §§2–3, choosing b_0 between 1 and b for (4)'s tail. On any exceptional sequence of masks/marks and z with |z|≤a, take the compact subsequence and decomposition. Equations (5)–(6) imply I_{E_N}−D_σ S_N,t(z) uniformly invertible along that subsequence: extend it by identity off E_N and compare in norm to the finite invertible limiting Schur matrix plus identity. Uniformity over a chosen compact mark/disk parameter neighborhood follows from continuous inversion, or simply take a convergent exceptional sequence of parameters. The complementary block I_R−z R_N Q_t R_N is uniformly invertible by (3). The finite Schur formula for (1) gives the full uniform inverse:
+ - its lower block uses I_R−z R_N Q_t R_N,
+ - the upper Schur is I_E−D_σ S_N,t(z),
+ - off-diagonal block norms bounded via ||Q_t||, ||D_σ|| and these inverse norms.
+Hence no such exceptional subsequence exists, and the full native resolvent is uniformly bounded on |ζ|=b (ζ=1/z), all eigenvalues inside |ζ|<b. Cauchy's power formula proves (2). All estimates concern the literal finite marked operator with both kinds of phases, not solely its trace or entry moduli.
+
+## 5. Exact joint intersections and full simultaneous signed deletion
+
+For each vertex s marked by σ_s and edge graph j marked by t_j, the full uncentered state-unit entry of D_σ Q_t is exactly
+ U'_{x',x} overline(U'_{y',y}) · (σ_s if x'−y'=s selected, else1) · (t_j if edge (x−y,x'−y') in graph j, else1).
+Thus trace of its m-th power is the complete rooted signed path-pair count polynomial in both vertex and edge counts. Vertex factors are at destination dates, one for each date on the cyclic loop; edge factors include closing edge. Repeated roots and arbitrary equalities are included exactly. The sole scalar channel of the full operator is multiplied by σ_0 if 0 is a selected vertex, and by t_j if graph j contains (0,0), with missing factors equal1. Its m-th power is exactly that one scalar monomial, representing all-zero displacements and edges.
+
+On the traceless block, multivariable Cauchy with every |σ|=|t|=R_*, and (2), gives for each exact count vector (p_s,k_j)
+ |coefficient| ≤ (N²−1) C_{b,K,d} b^m R_*^{−Σ p_s−Σ k_j}.
+For the intersection event that every selected vertex and every selected edge graph occurs ≥ceil(εm) times (at least one selected event), choose b=R_*^(ε/2)>1. Then summing over at most (m+1)^(2K) vectors bounds its centered signed subtotal by O(exp(−c_{ε,K,d} N)) uniformly on any fixed compact positive Heisenberg band. This controls the actual intersections between vertex and edge recurrence events, not a restriction of a previous small signed sum.
+
+Partition the directed displacement edges into a prescribed collection of ≤N² disjoint bounded-degree graphs (e.g. the native arithmetic innovations G_b={(s, μ_N s+b)}, or any Latin-square partition), exactly one containing edge (0,0). Each path has at most floor(1/ε) vertex colors of density≥ε and at most floor(1/ε) edge colors of density≥ε because each family partitions dates. The once-counted union of **any** such high-density recurrence in either family has an exact inclusion-exclusion expansion with selected vertex sets and edge sets each of size at most K=floor(1/ε). There are polynomially many such set pairs (for fixed ε,d); all nonempty centered intersections are exponentially small by the bound just proved. For the scalar all-zero channel exactly two recurrence events hold: vertex 0 and the graph containing edge(0,0). Their singleton contributions are 1 each, their joint intersection is 1, all others zero. Inclusion-exclusion therefore gives scalar 1.
+
+Consequently the actual **complete once-counted signed subtotal** of path pairs with any positive-density repeated displacement OR any positive-density repeated bounded-degree edge innovation is
+                  1+O(exp(−c_{ε,d}N))
+at each prescribed alignment, uniformly on positive Heisenberg band clocks. Its whole canonical weighted contribution is o(1) (there are O(N) clocks and normalization N^-2); the remaining signed statistic lies in the genuine simultaneous diffuse-vertex AND diffuse-innovation sector. Slow diagonalization can make the density threshold tend to zero, not a claimed rate. In the arithmetic graph case both displacements and innovations must be diffuse. This closes the previous overlap gap between the two separate deletion theorems, rather than adding their signed errors illicitly. A union over temporal alignments at arbitrary low densities and the complete canonical V_N remain unresolved.

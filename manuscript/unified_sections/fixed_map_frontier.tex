@@ -14106,3 +14106,766 @@ exponents. These are spectral-array comparators, not quantizations.
 In particular no conclusion about the original literal map
 follows without additional actual long-clock phase information.
 \BgsSource{mathematics/fixed-map/weak_moment_high_band_nonimplication_comparators.md}{Proof and scope}.
+
+\subsection{Deletion of the whole recurrent-relative-displacement union}
+\noindent\mbox{BGS-TRACE-1181}. At a fixed relative temporal
+alignment write $d_j=x_j-y_j\bmod N$ for the split-coordinate
+displacement of the two rooted paths. Let $P_s$ project to
+state-pair displacement $s$. In the physical Weyl space these
+are affine cosets of the arithmetic split line, partitioning
+the identity. Their common separation and lattice shape give
+the all-fixed-power FIO estimate uniformly on every sequence
+of input cosets whose selected labels have minimum length tending
+to infinity, into every output coset. The macro Gram argument
+requires only within-coset spacing. In the small-input regime
+the good stationary bound $C/|u|$ and lattice count
+$O(1+|u|^2/N)$ give Schur bound $C(1/R_N+c_0)$. For the
+nonstationary tails, dyadic sparse-lattice packing applied to
+$(|u|+|w|)^{-A}$ gives
+$O(R_N^{-A}+N^{-1}R_N^{2-A})$ even if $R_N\to\infty$
+arbitrarily slowly. Thus no power-law escape rate is needed.
+
+For a fixed finite set $S$ of offsets the only possible
+nonvanishing blocks in the compact-disk return series arise
+from at most one bounded integer Weyl label in each affine coset.
+Along any subsequence extract those fixed labels, with all others
+escaping. The bounded block has the exact fixed-time classical
+inverse Koopman limit by Egorov; the escaping block and cross
+blocks vanish by the preceding estimate and Fourier-tail
+control. On any finite classical mode set, the anisotropic
+weighted forward Koopman first-return map has strict spectral
+radius bounded away from one, uniformly in the chosen set.
+Indeed the bare masked operator is a single weighted
+permutation path per column, with weight ratio bounded by
+$\exp(-0.3\alpha)$ at its first step; insertion of coordinate
+masks cannot increase any weighted bare block norm.
+The same small perturbation and sixteen-block supercontraction
+used in the every-shift theorem bound the entire masked
+perturbation of the return series by $10^{-35}$.
+The inverse first-return operator is the ordinary adjoint of
+the forward coefficients. Arbitrary unit-modulus markings do
+not increase the forward weighted bound. Consequently every
+fixed-dimensional marked classical limit has spectral radius
+at most $\rho<1$. A finite-dimensional triangular power bound
+and the subsequence argument give, for each fixed maximum number
+of colors and $|z|=a<1$, a uniform quantum estimate
+\[
+  \|(D(t)B_{N,S}(z))^p\|\le C_{a,|S|}\rho_3^p
+  \quad(\rho<\rho_3<1,\ |t_s|\le1).
+\]
+Here $B_{N,S}$ is the exact first-return series to the union
+of the colors. Intermediate dates may be required to avoid
+equality, giving the separate zero-equality statement, or simply
+to avoid the marked colors, giving the full arbitrary-equality
+statement.
+
+For prescribed counts $n_s$ with total $p$, the exact signed
+cyclic grouping is
+\[
+ \frac{m}{p}[z^m\prod_s t_s^{n_s}]
+ \operatorname{Tr}[(D(t)B_{N,S}(z))^p].
+\]
+If every marked color
+must occur at least $\epsilon m$ times, multivariate Cauchy with
+$a=\rho_3^{\epsilon/2}$ bounds the whole intersection by an
+exponentially small quantity, uniformly for all sets with at most
+$\lfloor1/\epsilon\rfloor$ elements. Their polynomial number
+permits exact finite inclusion--exclusion, counting the union
+once and retaining all signed phases. To include offset zero,
+work in the invariant traceless space: its zero coset contains
+only escaping labels, so the same proof controls every intersection.
+The scalar channel contributes one exactly to the all-zero mask,
+and to no intersection requiring a nonzero color. Thus the full
+signed once-counted union of pairs in which any relative offset
+occurs at least $\epsilon m$ times equals $1+O(e^{-c_\epsilon N})$
+at the prescribed alignment for $m$ in a compact Heisenberg band.
+This is the single-alignment equal-root contribution, not the
+once-counted all-rotation ramp. The complementary pairs have
+diffuse empirical displacement; their full sign remains open.
+
+\BgsSource{mathematics/fixed-map/native_full_repeated_relative_displacement_deletion.md}{Proof and scope}.
+
+\subsection{Critical-resolution count covariance as a native profile diagnostic}
+\noindent\mbox{BGS-TRACE-1182}. Let $H$ and $L=N^2/H$
+be the actual pressure-scale quantities from the critical
+profile theorem, and take Jackson cutoff $K=\lfloor cL\rfloor$.
+The taper has limit $C(x)=1-\tfrac32x^2+\tfrac34x^3$ on
+$[0,1]$, $(2-x)^3/4$ on $[1,2]$, and zero beyond.
+Set $A_c(t)=(1-C(t/c)^2)/t^2$ with continuous value $3/c^2$
+at zero. Direct integration yields
+\[
+ \int_0^\infty A_c(t)\,dt=(12\log2-43/8)/c .
+\]
+The complete sharp-to-Jackson covariance deficit has exact Fourier
+factor $(1-c_{K,m}^2)|\operatorname{Tr}U^m|^2$ multiplied by
+the two interval indicator Fourier transforms. The critical
+profile convergence and the uniform envelope of the discrete
+taper transfer this identity to an integral against $A_c$;
+for the self interval the factor is $1-\cos(2\pi m\ell/N)$.
+Averaging fixed interval lengths removes this latter oscillatory
+term. Restricting the clock residues to a Pell arc before the
+limit recovers the corresponding joint critical profile integrated
+against the same kernel. The signed difference between two finite
+critical cutoffs has diagonal baseline
+$\int t(A_c-A_C)\,dt=\log(C/c)$, so the complete signed remainder
+rather than a selected positive proxy is identifiable.
+
+As $c$ decreases to zero after the prime tower limit, the
+rescaled $c A_c$ concentrates at zero and recovers the respective
+critical gap or joint Pell-shift masses. A strict violation of
+the earlier explicit cluster-mixture threshold by the recovered
+mass of an extracted profile forces positive normalized canonical
+divergence along that subsequence. No violation has been
+established for the literal map. Supercritical cutoff increments,
+which converge to zero for every admissible profile, cannot
+supply this premise. The scalar covariance can also be transferred
+to the corrected reduced primitive determinant by the prior
+radial-symmetrized pair stability; no such transfer of the
+residue-restricted quantity is asserted.
+\BgsSource{mathematics/fixed-map/native_critical_jackson_defect_recovery_bridge.md}{Proof and scope}.
+
+\subsection{Critical gap profiles as actual zero-contact resonances}
+\noindent\mbox{BGS-TRACE-1183}. Remove the scalar channel from
+$Q=\operatorname{Ad} U_N$ and compress to the complement of the
+centered equality space. Denote the resulting zero-contact
+contraction by $C_N$; it is the doubled-system compression, not the
+physical weak-cut matrix. The Schur determinant gives the exact
+identity
+\[
+ \log\det P(I-zQ)^{-1}P
+   =\log\det(I-zC_N)-\log\det(I-zQ),
+\]
+with continuous branch and imaginary part bounded by the equality
+rank times $\pi/2$. Differentiation of this spectral shift gives an
+$O(N)$ discrepancy on every circular arc between the eigenangle
+measure of the doubled unitary and the sum of harmonic Poisson
+measures of the compression roots. It is consequently negligible
+after critical normalization $H/N^2$. The known native arc cap
+transfers to the harmonic resonance measure on fixed unfolded arcs.
+
+Write $L=N^2/H$, and for each root denote its signed angular center
+(in turns) by $a_\lambda$ and radial depth by $h_\lambda=1-|\lambda|$.
+The finite joint measures
+\[
+ \xi_N=L^{-1}\sum_\lambda\delta_{(La_\lambda,Lh_\lambda)}
+\]
+have vague subsequential limits of mass at most one. For clarity,
+the arc cap excludes leakage from escaping joint centers:
+roots with $|a_\lambda|+h_\lambda\le1/N$ place a fixed positive
+harmonic mass in an enlarged unfolded arc, so their number is
+$O(N^2/H)$; amongst them, roots outside the joint radius $A/L$
+contribute at most $C/A$ to a fixed critical test. For roots
+farther than $1/N$, local Poisson-density comparability and
+the transferred cap make the contribution $o(1)$.
+A compactly scaled root gives the Cauchy probability density
+$2h/(h^2+4\pi^2(u-a)^2)$, with the point mass at $a$ if $h=0$.
+Thus every extracted native critical gap profile $\eta$ equals
+the mixture of these probabilities over the corresponding
+$\xi$ and has $\eta(\mathbb R)=\xi(\mathbb R\times[0,\infty))$.
+Its cosine Fourier profile is
+\[
+ F(t)=\int e^{-h|t|}\cos(2\pi ta)\,d\xi(a,h).
+\]
+In particular the entire critical gap mass vanishes iff every
+fixed joint window $L(|a_\lambda|+h_\lambda)\le A$ contains
+$o(N^2/H)$ actual compression roots. The latter is a sharp
+resonance-count criterion, not a proved count estimate. No
+unconditional full canonical spectral conclusion follows.
+\BgsSource{mathematics/fixed-map/native_zero_contact_joint_critical_resonance_profile.md}{Proof and scope}.
+
+\subsection{The complete affine neighborhood of all cyclic rotations}
+\noindent\mbox{BGS-TRACE-1184}. In the exact split basis consider
+all pairs with $x_j-y_{j+h}=s$ on at least $m-\lfloor\epsilon
+m\rfloor$ dates, with arbitrary temporal shift $h$ and relative
+spatial offset $s$. For fixed $h$ the repeated-offset theorem
+gives complete signed subtotal $1+O(e^{-cN})$; the offsets
+are disjoint at this density. To count the full union exactly,
+two distinct time shifts imply approximate affine periodicity
+of both words, with displacement fixed by the difference
+of the offsets. Along the additive permutation of dates there
+are at most $m/2$ cycles; deleting at most $2\epsilon m$ edges
+gives at most $m/2+2\epsilon m$ components. Affine equations
+are either inconsistent or determine the labels of each
+component from one free root. Chronological stochastic
+reveal of squared path amplitudes then costs
+$q_N=\max |U'_N(x,y)|^2$ per repeated component, with initial
+factor $N$. The mask and neighbor bounds and Cauchy--Schwarz give
+absolute intersection mass at most
+\[
+     N4^m N^{\epsilon m}q_N^{m/2-2\epsilon m}.
+\]
+Since $q_N\le C_\tau N^{-2\gamma}$, choose
+$\epsilon<\gamma/(1+4\gamma)$. Even after summing the polynomial
+number of temporal and spatial shift pairs this error is
+superexponentially small. Signed overcount is at most the
+absolute sum of intersections, by $k-1\le\binom{k}{2}$ for
+multiplicity $k$. The true once-counted affine union therefore
+equals $m+O(e^{-cN})$ uniformly in the positive canonical band.
+The exact-rotation subset has the same ramp by the earlier
+split-mixing result; all other affine near-rotation histories
+have exponentially small net signed contribution. The
+canonical subtotal is $4$. This does not control union over
+arbitrary low-density affine matches, nor the complement.
+\BgsSource{mathematics/fixed-map/native_full_affine_near_rotational_union.md}{Proof and scope}.
+
+\subsection{Native moving relative displacements and recurrent innovations}
+\noindent\mbox{BGS-TRACE-1185}. The repeated-vertex result admits
+a distinct edge version that acts on paths with diffuse
+displacement occupations. Let $\mu_N$ be the bare induced
+forward map on the split quotient and set
+$b_j=d_{j+1}-\mu_Nd_j\bmod N$. For any disjoint finite family
+of permutation-graph masks on directed displacement edges,
+let $A_{N,j}$ be the corresponding marked blocks of the exact
+doubled unitary on the traceless space.
+
+Uniform high-input affine mixing makes every such masked operator
+compact in the limiting physical Fourier space: high-input block
+norms vanish, and low fixed Fourier columns have vanishing
+high-output tails by Egorov. Along subsequences the finite
+mask bits stabilize, giving norm convergence to compact
+entrywise masks $A_j$ of the classical inverse Koopman operator.
+The forward anisotropic weighted Fourier space has actual
+Koopman norm $q<1$, and its column sums tend exponentially
+to zero; thus every disjoint marked forward mask is compact
+there as well. If the mark moduli are at most
+$R_*=1+10^{-4}$, disjointness means every coefficient is
+multiplied at most once and the marked classical forward norm
+is bounded by $R_*q<1$.
+
+To transfer this spectral enclosure to the ordinary Fourier
+space take $|\zeta|>1$ and the compact perturbation
+$K=(\zeta-T)^{-1}\sum_j(t_j-1)A_j^*$. Its finite-column
+approximations converge in both the ordinary and anisotropic
+norms, and their nonzero spectra coincide exactly because the
+finite factorization matrix has the same Fourier coefficients
+from the two convergent Neumann series. Norm stability of
+isolated nonzero compact spectra proves coincidence in the
+limit. Weighted invertibility of $I-K$ therefore gives
+ordinary invertibility. Taking adjoints controls the inverse
+marked operator. Strong convergence of the unmarked quantum
+resolvent combined with norm convergence of the compact masks
+then gives uniform resolvent bounds on every fixed outer
+circle $|\zeta|=b>1$, and hence
+$\|[Q+\sum_j(t_j-1)A_{N,j}]^m\|\le C_b b^m$.
+This step uses fixed-time Egorov and compact perturbations,
+not a growing-time FIO approximation.
+
+The trace polynomial marks every actual matched edge, including
+the closing edge, with no approximated path selection. For
+each counted intersection requiring at least $\epsilon m$
+occurrences of a marked graph, multivariate Cauchy at
+$|t_j|=R_*$ and $b=R_*^{\epsilon/2}$ bounds the traceless
+coefficient by $N^2 C_b b^m R_*^{-\sum p_j}$.
+Only one graph of the partition contains the scalar loop
+$(0,0)$ and gives scalar contribution exactly one. At most
+$\lfloor1/\epsilon\rfloor$ graphs can recur at this rate in a
+single word of edges. Exact finite inclusion--exclusion over
+the polynomially many intersections therefore gives full
+signed once-counted subtotal $1+O(e^{-cN})$ for any frequent
+innovation, uniformly for the partition into permutation graphs.
+The actual equal-root subtotal is the same up to exponential
+error. The result includes diffuse vertex patterns tracing
+bare or affine modular motion; the remaining diffuse-vertex and
+diffuse-innovation interference is not evaluated.
+\BgsSource{mathematics/fixed-map/native_diffuse_arithmetic_edge_innovation_deletion.md}{Proof and scope}.
+
+\subsection{Mixed vertex and edge recurrence: a single once-counted union}
+\noindent\mbox{BGS-TRACE-1186}. Because signed deletion estimates
+cannot simply be combined, it is essential to control their
+intersections. Select at most $K$ displacement colors and
+$K$ disjoint bounded-degree edge graphs. Put $E$ equal to the
+selected vertex projection, $R=I-E$, and let $Q_t$ denote
+the edge-marked doubled unitary. On the common physical Fourier
+embedding, $R$ converges strongly along the bounded/escaping
+subsequence decomposition to the complement of the finitely
+many bounded selected modes. The operator $R Q R$ is a
+contraction, and $R(Q_t-Q)R$ is a norm-convergent compact
+perturbation. The same ordinary/anisotropic compact spectral
+comparison as for edges, now on the restricted classical
+space, gives uniform outer resolvent bounds for $R Q_t R$.
+Indeed coordinate masks are norm-one in the anisotropic
+space and every selected coefficient is multiplied at most
+once by an edge mark. Consequently the compressed return
+series on $E$ converges in norm on fixed compact disks to its
+finite bounded-mode classical limit plus zero on escaping
+modes; the tails are geometric by the outer-circle bounds.
+Its fixed-return terms converge by the exact all-power FIO
+and compact perturbation expansion.
+
+Mark the selected vertex rows by $D_\sigma$. The full joint
+marked operator is $D_\sigma Q_t$. Take all mark moduli
+at most $R_*=1+10^{-4}$. The classical forward analogue has
+weighted norm at most $R_*^2 q<1$: an entry may receive one
+edge and one vertex mark. The finite bounded-mode Schur
+complement is therefore invertible at every fixed exterior
+circle, by compact spectral comparison and the uniform
+return-series limit. Together with the already controlled
+marked complement this gives
+\[
+ \|(D_\sigma Q_t)^m\|\le C_{b,K}b^m,\qquad b>1
+\]
+uniformly on the mark polydisk in the traceless space.
+The complete trace polynomial records both vertex and edge
+counts exactly, each cyclic date and closing edge included.
+For a required mixed intersection with counts at least
+$\epsilon m$, Cauchy's estimate at radius $R_*$ and
+$b=R_*^{\epsilon/2}$ bounds the sum of its traceless
+coefficients exponentially. The same applies to pure
+intersections. Since there can be at most
+$\lfloor1/\epsilon\rfloor$ recurrent vertex labels and that
+many recurrent edge labels in a single pair, finite
+inclusion--exclusion has polynomially many terms and counts
+the joint union once. Scalar contributes one to vertex
+zero, one to its unique edge class and one to their
+intersection; all other scalar intersections vanish.
+Thus the full signed union of frequent vertices OR frequent
+innovations is $1+O(e^{-c_\epsilon N})$.
+The whole contribution is $o(1)$ in the normalized
+canonical window at one prescribed alignment. Its remaining
+sector is genuinely diffuse in both the relative
+displacement and innovation distributions. Neither this
+diffuse sector nor the large-radius union over all alignments
+has been evaluated.
+\BgsSource{mathematics/fixed-map/native_joint_vertex_innovation_recurrence_union.md}{Proof and scope}.
+
+\subsection{Polynomially diffuse cyclic rotations and collision moments}
+\noindent\mbox{BGS-TRACE-1187}. The preceding diffuse complement
+necessarily includes most of the positive rotation ramp.
+Let $B=|U'_N|^{\circ2}$, $q_N=\max B_{xy}\le C N^{-2\gamma}$,
+$\rho_N=\|B-J_N\|\to0$. For any $0<\delta<\gamma$ and every
+nonidentity temporal rotation $r$, the positive cyclic mass of
+words for which some displacement $x_j-x_{j+r}$ occurs at
+least $k=\lceil mN^{-\delta}\rceil$ times is
+$O(\exp[-c mN^{-\delta}\log N])$, simultaneously in $r$.
+Indeed $k$ selected affine comparison edges along additive
+cycles impose at least $k/2$ independent label constraints.
+The chronological stochastic reveal gives cost $q_N$ for
+each prescribed label. Summing at most $\binom{m}{k}$ masks
+and $mN$ shifts and offsets leaves exponent
+$(\delta-\gamma)k\log N$ up to lower-order terms.
+Thus the nonidentity rotations contribute $m-1+o(1)$ in
+the polynomially diffuse fixed-alignment sector.
+
+For $l\ge2$ fixed, mark an ordered pair by the proportion of
+$l$ distinct sampled dates at which its relative displacements
+are all the same. This collision function is positive definite
+on the additive displacement group: the equality indicator has
+Fourier support given by corresponding zero-sum characters.
+In particular for $l=2$ the complete signed collision subtotal is
+\[
+ S_{2,m}=\frac1{N(m-1)}
+     \sum_{h=1}^{m-1}\sum_{a\bmod N}
+       |\operatorname{Tr}(Z^a U'^h Z^{-a}U'^{m-h})|^2
+       \ge |\operatorname{Tr}U^m|^2/N .
+\]
+This is an exact positive sparse-twisted trace identity.
+On exact rotations its weighted subtotal has a complementary
+explicit baseline for every fixed $l$:
+\[
+    S^{\rm rot}_{l,m}=1+(m-1)N^{1-l}+o(1).
+\]
+To prove it, take a cutoff $L_N=o(\log N)$ with
+$N\rho_N^{L_N}\to0$. For generic sampled dates, all $2l$
+marked times around the rotated word are distinct and their
+cyclic gaps at least $L_N$; exact Markov summation gives
+entries $N^{-1}(1+o(1))$. Under those uniform labels the
+$l-1$ independent difference constraints have probability
+$N^{1-l}$. The exceptional time configurations have fraction
+$O_l(L_N/m)$. The first two displacements still impose a
+nontrivial linear constraint with unit coefficient
+$\pm1$ or $\pm2$ (odd $N$); close the largest time gap using
+the uniform $N^{-1}(1+o(1))$ entry and force the last label.
+The open-chain factor $N$ cancels, giving collision mass
+$O(q_N)$ even with coincident marked times. Summing the
+exceptional shifts gives $O(L_N q_N)=o(1)$. Proper-period
+rotational overlaps are exponentially negligible by the
+prior exact rotation count. Hence the collision baseline
+on nonidentity diffuse rotations is $(m-1)N^{1-l}+o(1)$,
+in particular $m/N+o(1)$ for $l=2$. An order-one bound for
+the complete $S_{2,m}$ averaged on the high window
+would give a full-statistic order-one upper bound.
+The nonrotational signed collision contribution is not
+evaluated, and high collision-order deletion cannot be
+extrapolated to $l=2$.
+\BgsSource{mathematics/fixed-map/native_polynomial_diffuse_cyclic_ramp_collision_baseline.md}{Proof and scope}.
+
+\subsection{Polynomial quantitative affine mixing and vanishing innovation threshold}
+\noindent\mbox{BGS-TRACE-1188}. For each fixed $0<\beta<1/2$
+there exists a positive (not explicit) exponent $\kappa_\beta$
+such that every one-step affine transition restricted to input
+labels of size at least $N^\beta$ has norm $O(N^{-\kappa_\beta})$,
+uniformly in both affine cosets. This is a quantitative refinement
+of the previous compactness argument. The key issue is uniform
+finite type as the regular stationary charts approach caustics.
+Clear inverse-jet denominators in every third and higher derivative
+of the stationary phase difference; the numerators are analytic
+functions on fixed compact product boxes. Frisch's Noetherian
+theorem for holomorphic germs (as stated by Siu, Proc.\ AMS
+21 (1969), 483--489, p.\ 483 (1), and p.\ 489) gives a finite
+set of numerator generators. On the compact stationary variety
+their common zero requires a vanishing Hessian determinant or
+identical input parameters, by the already proved cohomological
+nonquadraticity. The compact subanalytic inequality of Bierstone
+and Milman, Publ.\ Math.\ IH\'ES 67 (1988), Theorem 6.4,
+then gives a power lower bound in the determinant cutoff and
+parameter separation. Directional jets give the corresponding
+normalized bound close to the parameter diagonal, with Taylor
+remainder controlled on quantitative inverse charts.
+
+Choose a determinant cutoff and small-input boundary at separately
+chosen inverse powers of $N$. The analytic determinant sublevel
+area, rectangular input truncation, stationary chart radii,
+derivative and partition costs all admit power bounds. Inner
+quadratic stationary approximation with outer dyadic integration
+by parts gives a uniform polynomial error after taking the
+cutoff exponents sufficiently small. In the macro sparse-grid Gram
+argument the finite derivative order and polynomial lower witness
+permit repeated differencing and a second derivative test with a
+fixed polynomial saving. Small-input stationary Schur bounds and
+arbitrary-power tails complete the norm estimate. A high-output
+version follows by separating the input at $N^{\beta/2}$:
+its low part has at most one label and every high output lift is
+nonstationary, with arbitrary inverse-power suppression.
+
+For a fixed degree graph of innovation edges with at least one
+high endpoint, its marked operator thus has norm $O(N^{-\kappa})$.
+Choose $\eta,\gamma'>0$ satisfying $2\eta+\gamma'<\kappa$,
+$\eta<1/2$, and mark at most $N^\eta$ such graphs at radius
+$N^{\gamma'}$. The total centered marked power norm is bounded
+by $\exp[O(N^{1+\eta+\gamma'-\kappa})]$ over $m\asymp N$.
+Cauchy gives gain $\exp[-cN^{1-\eta}\log N]$ for any count at
+least $m N^{-\eta}$. The exact count and inclusion--exclusion
+over all intersections cost only $\exp[O(N^\eta\log N)]$.
+This proves polynomial-density signed deletion at a prescribed
+alignment, not merely a rate-free vanishing threshold.
+For an innovation whose full quotient coset has shortest lift
+at least $N^\beta$, every edge of its entire permutation graph
+has a high endpoint at the smaller $N^{\beta/2}$ cutoff:
+otherwise two short lifts $u,v$ would give the short
+representative $v-Cu$ of that innovation. Hence the same bound
+applies to its complete recurrence count, with scalar zero
+since the raw zero innovation is excluded. No low-source
+metric or arbitrary temporal union is inferred.
+\BgsSource{mathematics/fixed-map/native_quantitative_affine_high_blocks_polynomial_innovation.md}{Proof and scope}.
+
+\subsection{Actual eigenbasis mixing and uniform all-clock color escape}
+\noindent\mbox{BGS-TRACE-1189}. Let $E_I$ be a spectral projector
+of the doubled adjoint operator on an arbitrary shrinking circle
+arc, after the scalar is removed. Compression to any affine
+split coset has norm tending uniformly to zero. A fixed Fej\'er
+filter of degree $H$ centered on the arc is positive and
+majorizes its indicator up to $1+o(1)$. For any sequence of
+cosets, extract the bounded and escaping physical Weyl labels.
+The fixed-power affine estimates give a vanishing centered
+high block of every nonzero clock, hence the finite Fej\'er
+limit has high block $I/H$. On bounded modes the classical
+Koopman limit has no atoms on the zero-mean space, by the
+weighted hyperbolic mixing estimate. Its finite matrix Fej\'er
+compression tends to zero as $H\to\infty$ uniformly in the
+arc center; the cross blocks vanish by fixed-mode Egorov.
+Taking $N\to\infty$ first and then $H\to\infty$ proves the
+uniform assertion, also for any fixed finite union of cosets.
+
+At eigenvalue one the exact commutant projector contains the
+rank-one Floquet eigenprojectors. If $C_{xj}=|\psi_j(x)|^2$ is
+the intensity matrix in the split basis, their diagonal Gram
+is $CC^T$, and its centered compression is
+$(C-J)(C-J)^T$. Consequently
+\[
+             \|C-J\|\longrightarrow0 .
+\]
+This is global operator-norm mixing of the actual eigenbasis,
+not merely individual entropy or one-step transition bounds.
+For every integer $m$, the traceless component of $U^m$ is
+itself in the commutant. Hence its normalized Hilbert--Schmidt
+mass in each affine color is uniformly $o(1)$, independently
+of how large $m$ is. The exact character twirl of the two-time
+collision expression then gives the normalized factorization
+into scalar traces $|q_h q_{m-h}|^2+o(1)$, uniformly in both
+clocks, by Cauchy--Schwarz and the uniform residual color
+mass bound. This is not an unnormalized order-one collision
+bound; the fourth eigenvector frame and fine spectral phase
+information still needed for the full high-clock statistic
+are not supplied by this estimate.
+\BgsSource{mathematics/fixed-map/native_affine_spectral_projector_and_eigenbasis_mixing.md}{Proof and scope}.
+
+\subsection{A larger affine near-rotation neighborhood}
+\noindent\mbox{BGS-TRACE-1190}. The full affine union on all cyclic
+alignments admits the sharper density threshold
+$\theta>1/(1+\gamma)$ if $q_N\le C N^{-2\gamma}$.
+Take two distinct alignments with fixed comparison masks of
+size $l=\lceil\theta m\rceil$. Their overlap on the second
+word has size $L_y\le l$. It imposes at least $L_y/2$
+independent affine constraints on the first word, whereas
+the second word has at most $m-2l+L_y$ free labels.
+The chronological stochastic estimate and free-neighbor count
+therefore give
+\[
+  \sum_{\mathrm{intersection}} |A(x)|^2
+  \le N\,N^{m-2l+L_y}q_N^{L_y/2}.
+\]
+The exponent is at most $m-(1+\gamma)l+O(1)$
+since $\gamma\le1/2$ by stochasticity. The symmetric bound
+for $|A(y)|^2$, Cauchy and all $4^m$ mask pairs still yield
+superexponential overlap suppression. Same-alignment distinct
+offsets are disjoint at this density. The complete true
+once-counted union thus retains the exact rotation ramp
+$m+O(e^{-cN})$, hence canonical subtotal $4$, for mismatch
+fraction $\epsilon<\gamma/(1+\gamma)$. No low-density all-shift
+union follows.
+\BgsSource{mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md}{Proof and scope}.
+
+\subsection{The exact boundary of the native zero-contact resonance spectrum}
+\noindent\mbox{BGS-TRACE-1191}. The previously proved relative
+Floquet phase obstruction states that a product of integer powers
+of distinct Floquet eigenvalues lies in the kick-phase field $F$
+precisely when all exponents are equal. A proper factor of the
+characteristic polynomial over $F$ would have nonzero constant
+term equal, up to sign, to a proper subset product; this is
+impossible. The arithmetic split basis can be chosen algebraic
+by the Weyl intertwining equations and a scalar normalization.
+Thus every split coordinate row is cyclic over $F$:
+a polynomial annihilating the row with degree less than $N$
+would be coprime to the irreducible characteristic polynomial,
+so by B\'ezout it would act invertibly. The cyclic row condition
+implies every Floquet eigenvector has nonzero component at each
+split coordinate. This gives no metric lower bound.
+
+A unit-circle root of the zero-contact compression of the doubled
+unitary has an eigenvector on which the compression loses no
+norm, hence it must also be an eigenvector of the full unitary.
+The nonstationary eigenratios are simple by the same
+relative-field theorem, and their rank-one mixed eigenoperators
+have nonzero split diagonal by full support. They cannot lie
+in the zero-contact space. Only the stationary eigenvalue
+one may survive, with multiplicity $N-\operatorname{rank} C$,
+where $C_{xj}=|\psi_j(x)|^2$; a contraction cannot have a
+nontrivial Jordan block at a unit root. The determinant of the
+zero-contact compression is an algebraic exponential polynomial
+in the kick time (the adjoint is represented using the inverse).
+At bare time zero the split monomial cat preserves offdiagonal
+pairs and this determinant is nonzero. Collecting distinct
+algebraic exponents and applying Lindemann--Weierstrass at the
+literal nonzero algebraic pin proves the determinant cannot
+vanish there. Thus zero roots are excluded and all other
+roots are interior except possible stationary roots.
+This is an exact finite boundary statement, not an estimate
+for the radial count on the shrinking critical scale.
+\BgsSource{mathematics/fixed-map/native_zero_contact_resonance_exact_boundary.md}{Proof and scope}.
+
+\subsection{Lag-two innovations: an exact memory lift}
+\noindent\mbox{BGS-TRACE-1192}. To remove some structured pairs
+whose displacement vertices and single innovations are both
+diffuse, define the lag-two innovation
+$b_j^{(2)}=d_{j+1}-\mu_N^2d_{j-1}$. The exact transfer now needs
+one previous-color register. On the direct sum of physical
+traceless Fourier spaces indexed by that register, define
+$Jf=(QP'_d f)_d$ and $W(f_a)=\sum_a f_a$.
+Then $J$ is isometric, $WJ=Q$, and the unmarked lift is $JW$.
+For an indicated lag-two graph the marked block sends memory
+$a$ and current vertex $d$ to the next physical color prescribed
+by that graph and new memory $d$. Its block norm is controlled
+by the affine input/output estimates. The product obtained by
+summing memory and reinserting it after one step is a masked
+two-step affine transition, hence compact in the physical
+Fourier limit. The exact resolvent identity for $JW$ is
+\[
+ (\zeta-JW)^{-1}
+ =\zeta^{-1}\big[I+J(\zeta-Q)^{-1}W\big].
+\]
+Although the unmarked memory norm may grow like $\sqrt N$,
+the marked resolvent perturbation is uniformly bounded and
+its square is compact and norm-convergent along the extracted
+finite-coordinate subsequences. This follows by explicit
+multiplication: the cross terms contain either a compact marked
+block or the compact two-step physical mask. The bounded-degree
+graph assumption controls memory sums.
+
+For the comparison forward operator use the anisotropic Fourier
+weighted space with the supremum over memory labels in each
+physical row, allowing constant memory replication. The
+absolute weighted column sum is multiplied by at most the
+mark radius $R_*$, giving norm strictly below one. Finite
+physical coordinate truncations of the compact factors have
+the same matrix coefficients in ordinary and weighted spaces.
+Ordinary convergence of the squares and weighted norm
+convergence, together with the common finite factor matrices,
+transfer the nonzero spectral exclusion: an ordinary eigenvalue
+one would force approximating eigenvalues tending to one
+in both spaces, contrary to weighted invertibility.
+This yields uniform outer resolvent and power bounds up to
+a harmless factor $\sqrt N$, absorbed by exponential Cauchy
+estimates. Each closed cyclic path has exactly one compatible
+previous-color register at every step, so the trace polynomial
+counts the native lag-two edges exactly without an extra
+multiplicity. Multivariate Cauchy for any fixed selection of
+lag-two graphs and exact finite inclusion--exclusion prove
+that the full signed subtotal of recurrent lag-two innovation
+at fixed positive density equals $1+O(e^{-cN})$.
+The scalar belongs precisely to the graph containing zero-to-zero.
+Mixed intersections with earlier vertex and single-edge events
+are not asserted by this theorem, and the diffuse far remainder
+is not evaluated.
+\BgsSource{mathematics/fixed-map/native_lag_two_innovation_memory_power_compact.md}{Proof and scope}.
+
+\subsection{High innovations at arbitrary fixed lags by translated twirls}
+\noindent\mbox{BGS-TRACE-1193}. For any fixed lag $r$ define
+$b_j^{(r)}=d_{j+r}-\mu_N^r d_j\bmod N$. A high innovation
+color is one whose full split quotient coset has no integer
+lift shorter than $N^\beta$, with fixed $0<\beta<1/2$.
+The signed union of recurrent high colors at any finite
+collection of fixed lags can be removed jointly, including
+its mixed intersections with the earlier arithmetic
+vertex and affine innovation recurrence events.
+
+First extend the fixed-power geometric argument to arbitrary
+center translations between a fixed number of original kicks.
+The nonautonomous classical pre-kick maps have the form
+$\tau_{La}G$. Their bare weighted Fourier operators differ
+from the bare permutations only by unit column phases;
+the sixteen-block supercontraction and perturbation
+telescoping remain uniform. In the normalized stable and
+unstable displacement sums, later bare terms still have
+no contribution to the three fixed witness modes; the initial
+vector coefficients retain their non-collinearity up to unit
+phases. Thus the analytic cylinder argument gives every-shift
+and directional chord regularity uniformly over the compact
+fixed-number translation family. The doubled translations are
+exact canonical maps, so the local fixed-power FIO and
+cohomological Gram proof apply uniformly. In the actual finite
+quantization the character translations are exactly native
+grid translations and preserve the ordinary Weyl alias
+conventions.
+
+A required arithmetic equality
+$d_{j+r}-\mu_N^r d_j=b$ is exactly its finite character average,
+inserting center translations at its two endpoints. From any
+$k$ selected such dates choose at least $k/(2r+1)$ disjoint
+cyclic lag intervals. Condition on all other character choices:
+the translations inside each selected interval are now fixed.
+The sum over its own character imposes an exact affine graph
+mask of the corresponding translated fixed-power operator.
+Because $b$ has no short lift, every permitted graph edge has
+at least one high endpoint at the smaller threshold
+$N^{\beta/2}$; otherwise the difference of the two short lifts
+would give a short representative of $b$. Uniform affine
+input/output mixing makes this block norm $\sigma_N=o(1)$.
+The disjoint masks consequently bound the absolute complete
+signed trace subtotal by $N^2\sigma_N^{k/(2r+1)}$.
+No restriction of a previously small signed sum is taken.
+
+For a recurrence threshold $h$, the exact indicator is
+the alternating sum over required subsets of size $k\ge h$,
+with coefficient $(-1)^{k-h}\binom{k-1}{h-1}$. A fixed
+collection of events has at most exponential total expansion
+weights in $m$. Whenever one high-lag event is required at
+positive density, the $\sigma_N$ power above beats this cost,
+even if the other arithmetic constraints overlap the selected
+intervals. Each lag admits only a fixed number of frequently
+occurring colors, so exact finite inclusion--exclusion over
+the polynomially many color choices gives exponentially small
+signed subtotal, with scalar zero because $b=0$ is not high.
+This transfers to mixed older \emph{arithmetic} character
+constraints, not arbitrary graph indicator marks without a
+separate character bound. No claim is made for low higher-lag
+innovations or growing lags.
+\BgsSource{mathematics/fixed-map/native_high_fixed_lag_innovation_twirl_deletion.md}{Proof and scope}.
+
+\subsection{The complete joint recurrence union with lag-two memory}
+\noindent\mbox{BGS-TRACE-1194}. A single exact deletion now
+controls all mixed intersections among displacement vertices,
+one-step graph innovations, and lag-two graph innovations.
+Use the joint physical vertex/edge marked operator $V_N$
+as the base in the one-register memory lift. For every fixed
+power its high-input affine blocks still tend to zero:
+expand the product by its earliest perturbation, and apply
+the fixed-power affine FIO before the first vertex projection
+or compact edge mask. For the latter, strong adjoint convergence
+and compact-norm approximation give the same conclusion.
+Thus the squared marked physical base admits compact lag-two
+graph masks, as required in the memory resolvent argument.
+
+The ordinary physical base is not a contraction, but the
+already proved uniform outer spectral resolvent and power
+bound apply. In the forward weighted representation, marking
+a vertex and a one-step edge multiplies each coefficient at
+most twice. The additional lag-two mark contributes at most
+one further factor; choose fixed $R>1$ with $R^3q<1$.
+This yields the same weighted contraction and power-compact
+finite-factor spectrum comparison for the joint memory lift,
+including the exact marked physical base rather than the
+unmarked operator. The exact cyclic trace records all three
+count families by the unique previous-register labels; its
+only scalar monomial is the all-zero path channel.
+Cauchy with all three mark radii $R$ gives uniformly
+exponentially small centered count-intersection coefficients
+whenever each required recurrence occupies at least
+$\epsilon m$ dates. Exact inclusion--exclusion has polynomial
+overhead because at most $\lfloor1/\epsilon\rfloor$ recurrent
+colors occur within each of the three partitions. The scalar
+channel belongs to exactly three recurrence events, whose
+singleton, pair and triple intersections contribute
+$3-3+1=1$. The combined actual once-counted signed union is
+therefore $1+O(e^{-c_\epsilon N})$.
+This is not a union inferred by adding independent signs.
+The complementary paths are simultaneously diffuse in
+relative vertices, single-step innovations and lag-two
+innovations at this alignment; the full far-interference
+value remains open.
+\BgsSource{mathematics/fixed-map/native_joint_vertex_edge_lag_two_recurrence_union.md}{Proof and scope}.
+
+\subsection{Polynomial threshold for all sliding fixed high lags}
+\noindent\mbox{BGS-TRACE-1195}. The all-fixed-lag twirl is
+quantitative. For any fixed number $r$ of original steps,
+interspersed native grid center translations (depending on $N$
+without restriction) have uniform high-affine input/output
+block bounds $O(N^{-\kappa_{r,\beta}})$ above $N^\beta$.
+Here $r$ stays fixed. To justify the quantitative stationary
+analysis, the full mixed phase in $4r-2$ variables has
+inverse Hessian polynomially bounded by the inverse endpoint
+chord Jacobian. This follows by solving the inhomogeneous
+linearized canonical chain with fixed incoming and outgoing
+covectors. Its stationary contribution has prefactor
+$N^{2r-2}$ and leading order $N^{-1}$; small polynomial
+cutoff exponents preserve a power-saving remainder in
+the inner Gaussian expansion and outer nonstationary tails.
+Near zero input, the outgoing center diffeomorphism gives
+a uniform partial stationary graph and the normalized chord
+Hessian. The translated phase jets are analytic in fixed
+compact translation parameters. Finite numerator jets and
+the compact subanalytic power inequality used for the
+one-step theorem thus remain valid uniformly. The cohomological
+obstruction for distinct parameter phases and directional
+limits is unchanged because exact grid translations preserve
+the canonical one-form up to an exact differential.
+Quantitative local chart and derivative losses can be absorbed
+by first choosing the small-input exponent and then the
+smaller determinant-cutoff exponent. This supplies a uniform
+nonexplicit positive power of $N$ in the affine block bound.
+
+For a finite set of fixed lags, expand each recurrent high-color
+event at threshold $h=\lceil mN^{-\eta}\rceil$ by the exact
+threshold indicator expansion. A nonzero intersection term
+with $k_e$ selected equalities per event has a total $S=\sum_e k_e$
+of distinct lag/date constraints (conflicting same-date
+colors give zero). Greedy disjoint lag interval selection
+retains at least $S/C_0$ intervals for a constant depending
+only on the finite lag family. Their high character twirls
+give trace bound $N^2 N^{-\kappa S/C_0}$ after conditioning
+all remaining marks. The number of choices and absolute
+binomial coefficients at size $k_e$ are bounded by
+$(2em/h)^{k_e}\le(2eN^\eta)^{k_e}$.
+Choose $\eta<\min(1/2,\kappa/(2C_0))$. Summing the resulting
+geometric series bounds each high-event intersection by
+$N^2\exp[-c h J\log N]$, where $J$ is the number of events.
+At most $O(N^\eta)$ events can recur in a single path pair;
+the exact inclusion--exclusion overhead is
+$\exp[O(N^\eta\log N)]$ and is dominated. Thus the complete
+once-counted signed union of high arithmetic innovations across
+all sliding dates, colors and the finite lag family has
+weight $O(\exp[-c' N^{1-\eta}\log N])$, with scalar zero.
+This argument includes their overlapping intervals; no coarse
+subsampling is needed. It does not control mixed intersections
+with earlier low-innovation events at a shrinking threshold,
+nor growing lags or the full native canonical statistic.
+\BgsSource{mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md}{Proof and scope}.
