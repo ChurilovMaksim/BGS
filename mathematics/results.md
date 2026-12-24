@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1220 registered claims: 1128 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1230 registered claims: 1138 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1110 claims)
+### TRACE family (1120 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2346,5 +2346,15 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1154` | **PROVED** | All-clock exceptional template removal and exact signed tail on an exponential-density complement |
 | `BGS-TRACE-1155` | **PROVED** | Lower translated-pair cutoff and positive secular-annulus equivalence for the native common zero-gap defect |
 | `BGS-TRACE-1156` | **PROVED** | Pell-residue-resolved complete signed high-clock pair increments and folded endpoint Gram |
+| `BGS-TRACE-1157` | **PROVED** | General prime-power Smith-comb law, inverse spectral recovery and complete arithmetic form-factor limit |
+| `BGS-TRACE-1158` | **PROVED** | Complete critical super-Heisenberg signed trace profile and sharp whole-band negativity |
+| `BGS-TRACE-1159` | **PROVED** | Sharp Fourier-positive threshold, general cluster autocorrelation closure and native canonical obstruction |
+| `BGS-TRACE-1160` | **PROVED** | Fixed nonlinear Anosov arithmetic coboundaries and exact complete isospectral form-factor divergence |
+| `BGS-TRACE-1161` | **PROVED** | Literal mixed-kick polarization exclusion and exact projective freeness of arithmetic kick words |
+| `BGS-TRACE-1162` | **PROVED** | Exact dense free consecutive native kicks and order-sensitive fixed-multiplicity spectral laws |
+| `BGS-TRACE-1163` | **PROVED** | Native relative-field Floquet phase obstruction and exact joint late-time Haar law |
+| `BGS-TRACE-1164` | **PROVED** | Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction |
+| `BGS-TRACE-1165` | **PROVED** | Bandwidth-independent conditional spectral inversion from approximate bispectra |
+| `BGS-TRACE-1166` | **PROVED** | Explicit fixed nonlinear Anosov even-potential family with complete Poisson factorial pair law and parity sector separation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

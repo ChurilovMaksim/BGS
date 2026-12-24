@@ -1,0 +1,3 @@
+# Reviewed external dependency impact refresh
+
+23 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261223_trace1156/report.md) and accepted primary-source observations. The general prime-power Smith-comb and inverse theorem, complete critical clock and joint fine Pell-residue profiles, and optimal Fourier-positive canonical cross-scale threshold were independently checked. Prior literature on arithmetic nonuniversality is credited; the exact self-contained derivations do not add load-bearing external inputs. No external source or sealed-contract amendment is added. Direct and transitive coverage for the current registry has been recomputed. The unmeasured complete canonical statistic remains open.

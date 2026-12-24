@@ -1,0 +1,11 @@
+# Fixed nonlinear Anosov arithmetic coboundaries and exact complete isospectral form-factor divergence
+
+24 December 2026. **Scope:** For any hyperbolic A in GL(d,Z), d≥2, and smooth real V, the fixed symplectic skew map F_V(x,xi)=(Ax,A^{-T}xi+grad V(Ax)) is Anosov and Haar mixing; its physical zero-boundary D_V P_A quantization has fixed-symbol Egorov O(q^{-2}). If V is odd and -I lies in the cyclic base subgroup mod q, all finite cycle phase products are exactly one, so the complete spectrum equals the bare one for arbitrary fixed V amplitude. The entire odd prime tower has inversion when the residue order is even with midpoint -I. For A=[[1,4],[4,17]], p=7, an open dense set within the odd smooth potential fibration class has a fixed-point Jordan obstruction to C¹ diffeomorphic conjugacy to any affine map. V=epsilon sin(2pi x1) is a real grid coboundary on every 7-power lattice but not a classical real coboundary; every Lipschitz grid transfer extension has norm at least c|epsilon|q. For N=q² the complete pair comb has w(0)=400/399, standard unfolded rooted process tends weakly to empty with divergent factorial mass, and canonical V_N/sqrt(N)→400/171. This is a genuine nonlinear arithmetic invariant-fibration class, not the original mixed kick, generic BGS, a symmetry-reduced statistic, or a priority assertion.
+
+**Independent review:** Independent audit PASS: exact ordinary midpoint Egorov and zero boundary, stable/unstable graph recurrences, continuous Haar-preserving conjugacy and mixing, finite cyclic inversion/gauge, fixed-point Jordan and homology obstruction, exact full trace law, pair/factorial and full weighted limit. Exact finite modular cycle enumeration and rational canonical weights independently replayed q=7,49,343, normal and optimized; related primary literature credited. No external peer review or Lean theorem asserted.
+
+**Reproduction:**
+
+- `python computations/verification/replay_fixed_nonlinear_odd_skew.py` and `python -OO computations/verification/replay_fixed_nonlinear_odd_skew.py` (limited exact or dependency replays; never an asymptotic proof).
+
+The canonical proof is [here](../../../mathematics/fixed-map/fixed_nonlinear_odd_skew_exact_isospectral.md). No new Lean certification or external peer review is asserted.

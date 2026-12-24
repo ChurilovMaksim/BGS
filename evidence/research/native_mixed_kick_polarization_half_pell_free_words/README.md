@@ -1,0 +1,13 @@
+# Literal mixed-kick polarization exclusion and exact projective freeness of arithmetic kick words
+
+24 December 2026. **Scope:** For the original fixed nonlinear BGS map, no constant classical line field or nonzero-homology circle factor is preserved; no nontrivial isotropic modular Weyl algebra is normalized at a nonzero algebraic kick, for odd N≥11, and no nonzero native tower power fixes an algebraic-entry commutative polarization except scalars. Fixed primitive integer-frequency leakage has a strictly positive normalized-HS distance limit to the corresponding Weyl algebra. No nontrivial spectral permutation cycle is possible. At N=41^n, exact half-Pell label root C^((T+1)/2)=s_n^{-1}[[2,1],[2,2]], s_n²=2, s_n≡17 mod41; finite Weyl supports give exact generator commutator norm and positive limsup lower bound 4(1/200)^4 sin²(pi/42). Actual exponential half-kicks do not commute projectively for all sufficiently large n. For every fixed tower level and every nonzero algebraic t, any nonzero block word in M^j exp(itA) M^{-j} with adjacent indices distinct mod5 is nonscalar, via cross-eigenline 5-adic pivot and positive imaginary-time extremal growth. With cyclic seam also distinct mod5 its trace is transcendental; any set of up to five distinct residue indices generates a projectively free subgroup. Applies to actual full Pell interaction word; no approximate kick commutator lower, canonical V_N estimate, or proof of BGS.
+
+**Independent review:** Independent cross-audits PASS both constituent proofs: FM-001 lift, fixed-point Hessian shear and induced homology; Lindemann–Weierstrass identity transfer, actual axis coefficients and Weyl normalizer, previous all-power algebraic commuter and root-ratio exclusion; fixed-frequency Egorov leakage via finite truncation; modular half-root orientation, compatible Hensel digits, fixed-support injectivity, norm exact formula, primitive Weil kernel flat 5-adic valuation, extremal cross-eigenline r=1 pivot, block reduction and trace growth. Root exact 16-level Hensel replay ordinary/optimized. Prior spectral nonresonance is credited; no quantitative time extrapolation.
+
+**Reproduction:**
+
+- `python computations/verification/replay_native_half_pell_root.py` and `python -OO computations/verification/replay_native_half_pell_root.py` (limited exact or dependency replays; never an asymptotic proof).
+
+The canonical proof is [here](../../../mathematics/fixed-map/native_mixed_kick_polarization_half_pell_free_words.md). No new Lean certification or external peer review is asserted.
+
+Independent detailed forward/reverse trace-square audit PASS; all-clock and complete weighted comparison follows from the same nonroot ratio and unique maximum clock. No asymptotic size.
