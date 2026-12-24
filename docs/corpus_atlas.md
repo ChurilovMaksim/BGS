@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1568 maintained proof notes; 10 topic views; 1297 core claim IDs.**
+**1571 maintained proof notes; 10 topic views; 1300 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1205 |
+| proved | 1208 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1366 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1369 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -187,6 +187,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual different-histogram far cancellation through translated short tracks](../mathematics/fixed-map/far_translated_short_track_different_histograms.md) | `BGS-TRACE-1059` (proved) |
 | [Fejér averaging gives a one-spacing witness at all large odd sizes](../mathematics/fixed-map/fejer_all_odd_void_20261129.md) | Consult proof and full ledger |
 | [Finite-block dimension-compatible primitive rephasing with exact unitary polynomials, all individual pressure prefixes, and zero canonical energy](../mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md) | `BGS-TRACE-1233` (proved) |
+| [Numerical marked repeat and mixed-charge caps in coherent finite-block comparison](../mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | `BGS-TRACE-1235` (proved) |
 | [First-order splitting in actual cat eigenspaces](../mathematics/fixed-map/finite_cat_first_jet.md) | Consult proof and full ledger |
 | [A two-sided finite Haar CUE unit-window benchmark](../mathematics/fixed-map/finite_cue_unit_window_enclosure_20261129.md) | Consult proof and full ledger |
 | [A finite-grid proof of the original one-step and inserted traces](../mathematics/fixed-map/finite_grid_one_step_trace.md) | Consult proof and full ledger |
@@ -424,6 +425,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal translated-kick mismatch on every nonzero Pell orbit](../mathematics/fixed-map/native_literal_pell_translated_kick_mismatch.md) | `BGS-TRACE-1079` (proved) |
 | [Logarithmic-clock maximal-comb block flatness](../mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md) | `BGS-TRACE-1121` (proved) |
 | [Logarithmic-clock quantum Weyl-color mixing via analytic leaf contact](../mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md) | `BGS-TRACE-1114` (proved) |
+| [Logarithmic hard-core deletion of the inverse determinant while preserving native self-inverse numerator](../mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | `BGS-TRACE-1236` (proved) |
 | [Inverse-logarithmic native Weyl escape and Hamiltonian commutant coercivity](../mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | `BGS-TRACE-1108` (proved) |
 | [Native macro compression: bilinear finite type four and protected-rail cubic contact](../mathematics/fixed-map/native_macro_bilinear_type_four_and_rail_cubic_contact.md) | `BGS-TRACE-1149` (proved) |
 | [Marked pressure-zero action equidistribution for the actual corrected and principal phases](../mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | `BGS-TRACE-1133` (proved) |
@@ -437,6 +439,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative mixed growing-conductor Weyl decorrelation and adaptive row transport](../mathematics/fixed-map/native_mixed_growing_conductor_adaptive_budget.md) | `BGS-TRACE-1076` (proved) |
 | [Native mixed kicks exclude commuting arithmetic cocycles and admit exact projectively free words](../mathematics/fixed-map/native_mixed_kick_polarization_half_pell_free_words.md) | `BGS-TRACE-1161` (proved) |
 | [Finite mixed nuclear gain and removal of finite simple-fold charts](../mathematics/fixed-map/native_mixed_nuclear_chart_theorem.md) | Consult proof and full ledger |
+| [Actual two-tower per-primitive principal-charge-neutral canonical sector factorizes at leading order](../mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | `BGS-TRACE-1234` (proved) |
 | [Three finite angular transport certificates on the original 41-power tower](../mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md) | `BGS-TRACE-997` (proved) |
 | [An independent geometric proof of a finite fixed-map separation at \(N=41^{33}\)](../mathematics/fixed-map/native_n33_independent_geometric_sign.md) | Consult proof and full ledger |
 | [Sharp affine Hessian rank at a native first-rank-zero six-date point](../mathematics/fixed-map/native_n34_sixth_J0_affine_rank.md) | `BGS-TRACE-1010` (proved) |

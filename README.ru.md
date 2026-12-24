@@ -65,8 +65,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1297 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1233.**
-Доказано в заявленном объёме: 1205; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1300 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1236.**
+Доказано в заявленном объёме: 1208; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1236](mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | Actual logarithmic hard-core deletion of long denominator multiplicities | proved |
+| [BGS-TRACE-1235](mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | Finite coherent comparison preserves numerical marked repeat and cross-charge upper bounds | proved |
+| [BGS-TRACE-1234](mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | Actual charge-neutral joint represented canonical sectors factorize at all fixed tower levels | proved |
 | [BGS-TRACE-1233](mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md) | Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes | proved |
 | [BGS-TRACE-1232](mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | Dimension-independent rational rephase rigidity and exact zero-free closure obstruction | proved |
 | [BGS-TRACE-1231](mathematics/fixed-map/macroscopic_hook_high_count_tensor_compression.md) | Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression | proved |
@@ -89,9 +92,6 @@ $$
 | [BGS-TRACE-1223](mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md) | Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds | proved |
 | [BGS-TRACE-1222](mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md) | Positive first half-clock seam links native earlier energy to signed high-band feedback | proved |
 | [BGS-TRACE-1221](mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md) | Exact scalar thermodynamic pressure factorization of the native matched ratio | proved |
-| [BGS-TRACE-1220](mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | Native unmatched prefix Gram and nonconstant Toeplitz bulk law | proved |
-| [BGS-TRACE-1219](mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md) | Exact native pressure-prefix comparison spectra with vanishing canonical energy | proved |
-| [BGS-TRACE-1218](mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md) | Signed native two-primitive feedback with exact half-clock seams and mesoscopic deletion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
