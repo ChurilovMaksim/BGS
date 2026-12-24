@@ -65,8 +65,8 @@ The distinction is essential: Haar-like statistics of the actual twist ensemble 
 ## The native higher-tensor boundary: diagonal pressure, critical pairings and complete Green count
 
 - [Negative diagonal pressure and signed deletion](mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md): the actual positive smooth full-diagonal monitor contracts in logarithmic time; exact high-density coherent marked histories have norm $O(e^{-cm})$ at $m\asymp N$. This is not arbitrary projector monotonicity.
-- [Coherent critical pairing union](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md): for individual chord radius $r\le N^{1/2-\delta}$, the exact hard union has complete monitored trace $2+o(1)$ and norm convergence to the permutation span, including all switching within the union.
-- [Uniform mesoscopic annular escape](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) and [polynomial local-density uncertainty](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): constant block gap on one entire relative annulus, including every center difference, with polynomially growing microscopic total bandwidth; high-density marked histories are exponentially removable. Radial migration and the wide aperture are not included.
+- **[Complete critical and logarithmically supercritical coherent pairing union](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md):** at all $r\le c_a\sqrt{N\log N}$ with sufficiently small fixed $c_a$, the literal hard union has precisely two algebraic eigenvalues in $|z|\ge1-N^{-a}$; its entire monitored Heisenberg trace is $2+O(N^4e^{-cN^{1-a}})$ including every coherent switch inside the union. [True subcritical norm contraction](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) remains a distinct norm result. [Exponential Gram conditioning](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md#7-actual-exponential-ill-conditioning-beyond-the-logarithmic-critical-scale) limits the present method at polynomially larger radii, not the truth of trace two.
+- [Uniform mesoscopic annular escape](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) and [polynomial local-density uncertainty](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): constant block gap on one entire relative annulus, including every center difference, with polynomially growing microscopic total bandwidth; high-density marked histories are exponentially removable. Radial migration and the wide aperture are not included. [Polynomial radial slab and free block escape](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) and [signed radial flux](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) now control broader radial migration with endpoints and boundary feeding explicit.
 - [Collective free nonstationary gates](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) and [complete Green spectral count](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md): positive trapped Gibbs measure of free endpoint escape, true common-time coherent selected rank almost $N^3$, and an unconditional near-unit eigenvalue count for the complete hard Green compression. Its signed Heisenberg trace is $O(N^{3.001})$, not order one.
 
 The remaining issue is to control coherent access, switching and radial migration across these exact selected regimes, or obtain phase cancellation in their complement. None of these monitored theorems alone implies the distinguished unmarked fixed-twist limit.
@@ -87,8 +87,8 @@ The remaining issue is to control coherent access, switching and radial migratio
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1338 registered claims; latest TRACE: BGS-TRACE-1274.**
-Proved at stated scope: 1246; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1342 registered claims; latest TRACE: BGS-TRACE-1278.**
+Proved at stated scope: 1250; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -98,6 +98,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1278](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) | Actual signed microscopic-total radial flux across all interior mesoscopic scales | proved |
+| [BGS-TRACE-1277](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | Exact monitored critical and logarithmically supercritical coherent pairing union trace two, with genuine conditioning barrier | proved |
+| [BGS-TRACE-1276](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) | Actual polynomial-width radial slab free collective escape and fully monitored gap at polynomial total bandwidth | proved |
+| [BGS-TRACE-1275](mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | Actual full-diagonal localization of critical pairing cross terms and whole hard critical-union near-unit count | proved |
 | [BGS-TRACE-1274](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound | proved |
 | [BGS-TRACE-1273](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth | proved |
 | [BGS-TRACE-1272](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty | proved |
@@ -110,10 +114,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1265](mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank | proved |
 | [BGS-TRACE-1264](mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model | proved |
 | [BGS-TRACE-1263](mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md) | Actual double-near product-scale tensor escape with exact swap role exchange | proved |
-| [BGS-TRACE-1262](mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md) | Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape | proved |
-| [BGS-TRACE-1261](mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md) | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test | proved |
-| [BGS-TRACE-1260](mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape | proved |
-| [BGS-TRACE-1259](mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | Exact logarithmic non-invariant low-total tensor survival and positive-pressure classical trap | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
