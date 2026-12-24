@@ -65,8 +65,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1280 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1216.**
-Доказано в заявленном объёме: 1188; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1287 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1223.**
+Доказано в заявленном объёме: 1195; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1223](mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md) | Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds | proved |
+| [BGS-TRACE-1222](mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md) | Positive first half-clock seam links native earlier energy to signed high-band feedback | proved |
+| [BGS-TRACE-1221](mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md) | Exact scalar thermodynamic pressure factorization of the native matched ratio | proved |
+| [BGS-TRACE-1220](mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | Native unmatched prefix Gram and nonconstant Toeplitz bulk law | proved |
+| [BGS-TRACE-1219](mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md) | Exact native pressure-prefix comparison spectra with vanishing canonical energy | proved |
+| [BGS-TRACE-1218](mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md) | Signed native two-primitive feedback with exact half-clock seams and mesoscopic deletion | proved |
+| [BGS-TRACE-1217](mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md) | Unrestricted double and higher primitive imbalance deletion with a short singleton budget | proved |
 | [BGS-TRACE-1216](mathematics/fixed-map/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion.md) | Smooth rank aperture and all-color fixed-lag signed recurrence deletion | proved |
 | [BGS-TRACE-1215](mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md) | Signed hard-core replacement of mesoscopic and macroscopic native primitive multiplicities | proved |
 | [BGS-TRACE-1214](mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md) | Deletion of unrestricted high multiplicity differences and short single/double imbalance | proved |
@@ -85,13 +92,6 @@ $$
 | [BGS-TRACE-1210](mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md) | Uniform finite-clock native primitive-matched triangular form factor equals min(m,N) up to O(1) | proved |
 | [BGS-TRACE-1209](mathematics/fixed-map/native_w6_triangular_projected_matched_abel_derivative.md) | Exact physical primitive-matched triangular projected Abel derivative with finite plateau cutoff | proved |
 | [BGS-TRACE-1208](mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | Exact physical primitive Fredholm product and all-degree native matched determinant-ratio kernel | proved |
-| [BGS-TRACE-1207](mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md) | Microscopic spectral rounding obstruction to full moments from fixed-block structural hypotheses | proved |
-| [BGS-TRACE-1206](mathematics/fixed-map/native_zero_contact_observability_singular_profile_depth_count.md) | Exact native zero-contact singular-value step and growing global deep-resonance count | proved |
-| [BGS-TRACE-1205](mathematics/fixed-map/native_tensor_higher_moment_all_fixed_lag_signed_deletion.md) | Tensorized native joint affine fixed-lag signed deletion for every fixed even trace moment | proved |
-| [BGS-TRACE-1204](mathematics/fixed-map/native_all_fixed_lag_joint_arithmetic_subset_marginal_growth.md) | Unified exact native signed deletion for all fixed arithmetic lags by subset-marginal augmentation | proved |
-| [BGS-TRACE-1203](mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md) | Explicit slowly growing native clock corridor for relative L² displacement flatness | proved |
-| [BGS-TRACE-1202](mathematics/fixed-map/native_polynomial_high_bin_sliding_recurrence_deletion.md) | Polynomial-size moving high-innovation bin deletion for every fixed lag family | proved |
-| [BGS-TRACE-1201](mathematics/fixed-map/native_polynomial_temporal_template_recurrence_deletion.md) | Complete native signed deletion of fixed-degree modular temporal templates | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

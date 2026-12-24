@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1280 registered claims: 1188 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1287 registered claims: 1195 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1170 claims)
+### TRACE family (1177 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2406,5 +2406,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1214` | **PROVED** | Deletion of unrestricted high multiplicity differences and short single/double imbalance |
 | `BGS-TRACE-1215` | **PROVED** | Signed hard-core replacement of mesoscopic and macroscopic native primitive multiplicities |
 | `BGS-TRACE-1216` | **PROVED** | Smooth rank aperture and all-color fixed-lag signed recurrence deletion |
+| `BGS-TRACE-1217` | **PROVED** | Unrestricted double and higher primitive imbalance deletion with a short singleton budget |
+| `BGS-TRACE-1218` | **PROVED** | Signed native two-primitive feedback with exact half-clock seams and mesoscopic deletion |
+| `BGS-TRACE-1219` | **PROVED** | Exact native pressure-prefix comparison spectra with vanishing canonical energy |
+| `BGS-TRACE-1220` | **PROVED** | Native unmatched prefix Gram and nonconstant Toeplitz bulk law |
+| `BGS-TRACE-1221` | **PROVED** | Exact scalar thermodynamic pressure factorization of the native matched ratio |
+| `BGS-TRACE-1222` | **PROVED** | Positive first half-clock seam links native earlier energy to signed high-band feedback |
+| `BGS-TRACE-1223` | **PROVED** | Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

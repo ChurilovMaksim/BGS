@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "fc2b4bc5faa5243f4482f89689aced61eb87d967e74ea64356e280170e1ee343",
+  "registry_sha256": "aa98ec03854728be3d3f66a13fb0e1b4e572891f50fc4166d2d8b97832490580",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1280,
-    "claim_sources": 1047,
-    "claims_with_prose_locator": 1134,
-    "claims_with_primary_source_breadcrumb": 374,
+    "claims": 1287,
+    "claim_sources": 1054,
+    "claims_with_prose_locator": 1141,
+    "claims_with_primary_source_breadcrumb": 381,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1280,
+    "claims_with_either_locator": 1287,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1551,
+    "maintained_topic_paths": 1558,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -45932,6 +45932,273 @@
       "formalization": [],
       "registered_boundary": "Globally equivalent operator C=RQR, smooth low aperture of Weyl rank O(N^{2beta}), beta<1/2, changes unrestricted canonical value by O(N^{2beta−1}). Every fixed translated lag uniformly contracts all affine cosets by a polynomial saving, including zero and low colors; recurrence union signed deletion in compressed expansion, not actual marked original terms. Full diffuse remainder unresolved.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1217",
+      "state": "proved",
+      "title": "Unrestricted double and higher primitive imbalance deletion with a short singleton budget",
+      "source": "mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15703
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15704
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-684",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1213",
+        "BGS-TRACE-1214",
+        "BGS-TRACE-1215"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_triangular_unrestricted_double_imbalance_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Every balanced unequal multiplicity vector with total single-difference length sum_{|delta|=1}d<=c log N contributes collectively o(1) to the normalized actual canonical statistic, with unrestricted double and higher differences and common repetitions. Large singleton imbalance remains open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1218",
+      "state": "proved",
+      "title": "Signed native two-primitive feedback with exact half-clock seams and mesoscopic deletion",
+      "source": "mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15707
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15714
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-684",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1213",
+        "BGS-TRACE-1215",
+        "BGS-TRACE-1217"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_triangular_two_primitive_early_clock_feedback/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual selected two-single (opposite sign, same period, distinct primitives) sector with arbitrary common repetitions has an explicit leading signed kernel from earlier physical power-trace energies; exact light/heavy seam terms retained. All mesoscopic periods D_N<=d<=N/4 with D_N much larger than N/log N give o(1) weighted contribution. This is not the full unmatched sign.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1219",
+      "state": "proved",
+      "title": "Exact native pressure-prefix comparison spectra with vanishing canonical energy",
+      "source": "mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15717
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15718
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1207"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_exact_pressure_prefix_zero_canonical_comparator/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Nonnative comparison unitaries match the full literal logarithmic pressure-prefix complex traces and determinant exactly, admit uniform microscopic separation and occupancy, yet complete canonical high-band energy tends to zero. This does not preserve the actual primitive action relations and is not an actual-map counterexample.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1220",
+      "state": "proved",
+      "title": "Native unmatched prefix Gram and nonconstant Toeplitz bulk law",
+      "source": "mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15721
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15731
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1209",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212",
+        "BGS-TRACE-1218"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_unmatched_prefix_gram_completion_excess_observable/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual raw unmatched prefix coefficient M_p is a rank-one aggregate minus matched PSD covariance; explicit direct and three completion-excess slices and seam kernel. Matched covariance is within O_B(1) trace norm of a uniformly positive Toeplitz matrix, limiting nonconstant symbol with negative log curvature. Thus p-O(1) uniformly negative eigenvalues of M_p and nuclear smallness impossible; signed indefinite test remains unevaluated.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1221",
+      "state": "proved",
+      "title": "Exact scalar thermodynamic pressure factorization of the native matched ratio",
+      "source": "mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15734
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15745
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-827",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1148",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1218",
+        "BGS-TRACE-1220"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_w6_exact_scalar_pressure_matched_factorization/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The actual full physical marker-matched determinant germ equals R(exp(P_h)x,T,T') times a fixed-radius uniformly analytic light factor, with one real pressure P_h=O(h^2); light converges at polynomial rate to a phase-free Gaussian factor. Heavy zero-numerator cumulative equals exp(M P_h). Neither pressure sign nor unmatched term evaluated.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1222",
+      "state": "proved",
+      "title": "Positive first half-clock seam links native earlier energy to signed high-band feedback",
+      "source": "mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15748
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15759
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1218",
+        "BGS-TRACE-1220",
+        "BGS-TRACE-1221"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_positive_first_half_clock_seam_prefix_gram/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_first_half_clock_seam.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For d*=(N-1)/2 the actual light shell A_1,N is uniformly positive, logarithmic slope >0.069 by Gaussian rational certificate and physical Fredholm stability. Selected two-single canonical contribution equals (4/3)A_1,N (|p_d*|^2/d*-1)+O((1+|p_d*|^2/d*)/N); raw selected Gram is approximately PSD times the same signed early-energy difference. Other sectors and u_N unresolved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1223",
+      "state": "proved",
+      "title": "Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds",
+      "source": "mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15762
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15763
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-684",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1215",
+        "BGS-TRACE-1219"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_primitive_rephasing_exact_matched_zero_canonical_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Nonnative dimension-dependent rephasing of actual primitive monodromies preserves exact native pressure prefix, determinant, all phase-insensitive weights, every identical-primitive matched coefficient and W17 marked numerical repeat upper cap, yet realizes a finite unitary comparison with canonical energy tending to zero. It does not preserve native distinct-orbit or cross-dimension action identities and is not an actual counterexample.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -48910,6 +49177,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1219"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md",
       "topics": [
         "fixed-map"
@@ -49776,6 +50052,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1222"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md",
       "topics": [
         "fixed-map"
@@ -49791,6 +50076,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1134"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1223"
       ]
     },
     {
@@ -50109,6 +50403,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1218"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1217"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_true_no_common_near_rotation.md",
       "topics": [
         "fixed-map"
@@ -50199,6 +50511,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1220"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_vertical_caustic_weyl_moments.md",
       "topics": [
         "fixed-map"
@@ -50214,6 +50535,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1039"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1221"
       ]
     },
     {

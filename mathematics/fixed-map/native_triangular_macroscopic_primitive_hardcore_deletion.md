@@ -10,7 +10,7 @@ Do the conjugate version on the negative side. This removes ALL same-orientation
 
 ## 1. Exact signed quadratic primitive sum at macroscopic period
 
-Use physical W6 repetition identity from the audited exact W6 Fredholm note, and the explicit signed repeat estimate W17 of mathematics/fixed-map/physical_native_split_line_fejer_bridge.md §W6. For every d≥δN, d≤BN and e|d, take m_0=2d, p=2d/e (e<m_0). With J=1, W17 yields
+Use physical W6 repetition identity from the audited exact W6 Fredholm note, and the explicit signed repeat estimate W17 of mathematics/fixed-map/physical_native_split_line_fejer_bridge.md §W6. Its proof is the odd-dimensional deck-phase and auxiliary integer-dimension Wiener identity, independent of the split-line arithmetic in the surrounding 7-adic discussion; consequently it applies without modification on the actual 41-adic tower. For every d≥δN, d≤BN and e|d, take m_0=2d, p=2d/e (e<m_0). With J=1, W17 yields
   |Σ_{X∈G_e} β_{2d}(H_conj X)|≤C (2d/e)N exp(−c(2d−e)),
   c=0.5 log(3+2√2)−.001>0,
 on this fixed upper clock band; its actual Wiener error bound uses m_0/N≤2B, so constants may depend on B. Here β_{2d}(root) is the exact W6 rooted monodromy trace, including winding and Maslov phases, and on an exact-period-d orbit equals Tr T_γ² by the exact repetition theorem. Möbius inversion over e|d isolates least period d, then divide by d cyclic root copies. Since e≤d, the bound is a polynomial in N,d times exp(−c d); uniformly on the macroscopic band the polynomial is absorbed into a smaller exponential in d. Thus

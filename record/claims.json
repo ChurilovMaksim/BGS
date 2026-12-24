@@ -32632,6 +32632,189 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1217",
+      "title": "Unrestricted double and higher primitive imbalance deletion with a short singleton budget",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md",
+      "dependencies": [
+        "BGS-TRACE-684",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1213",
+        "BGS-TRACE-1214",
+        "BGS-TRACE-1215"
+      ],
+      "dependency_scope": "Two independent analytic audits of W17 signed quadratic estimates above logarithmic cutoff, near-unit Cauchy norms and exact Laurent balancing and triangular projection.",
+      "evidence": [
+        "evidence/research/native_triangular_unrestricted_double_imbalance_deletion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Every balanced unequal multiplicity vector with total single-difference length sum_{|delta|=1}d<=c log N contributes collectively o(1) to the normalized actual canonical statistic, with unrestricted double and higher differences and common repetitions. Large singleton imbalance remains open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1218",
+      "title": "Signed native two-primitive feedback with exact half-clock seams and mesoscopic deletion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-684",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1213",
+        "BGS-TRACE-1215",
+        "BGS-TRACE-1217"
+      ],
+      "dependency_scope": "Two independent audits of sections 1–6, exact distinct subtraction, trace-energy cap, light/heavy shift and seam coefficients, dyadic estimate and normalization.",
+      "evidence": [
+        "evidence/research/native_triangular_two_primitive_early_clock_feedback/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual selected two-single (opposite sign, same period, distinct primitives) sector with arbitrary common repetitions has an explicit leading signed kernel from earlier physical power-trace energies; exact light/heavy seam terms retained. All mesoscopic periods D_N<=d<=N/4 with D_N much larger than N/log N give o(1) weighted contribution. This is not the full unmatched sign.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1219",
+      "title": "Exact native pressure-prefix comparison spectra with vanishing canonical energy",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md",
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1207"
+      ],
+      "dependency_scope": "Two independent audits of exact positive moment density, discrete count rounding, sum-zero trig correction, geometric summation by parts and void spatial-origin normalization.",
+      "evidence": [
+        "evidence/research/native_exact_pressure_prefix_zero_canonical_comparator/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Nonnative comparison unitaries match the full literal logarithmic pressure-prefix complex traces and determinant exactly, admit uniform microscopic separation and occupancy, yet complete canonical high-band energy tends to zero. This does not preserve the actual primitive action relations and is not an actual-map counterexample.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1220",
+      "title": "Native unmatched prefix Gram and nonconstant Toeplitz bulk law",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md",
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1209",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212",
+        "BGS-TRACE-1218"
+      ],
+      "dependency_scope": "Three independent audits of prefix support, finite projection and seams, operator and trace norm, Toeplitz spectral moments, Gaussian symbol limit, flat-trace nuclear bound and curvature.",
+      "evidence": [
+        "evidence/research/native_unmatched_prefix_gram_completion_excess_observable/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual raw unmatched prefix coefficient M_p is a rank-one aggregate minus matched PSD covariance; explicit direct and three completion-excess slices and seam kernel. Matched covariance is within O_B(1) trace norm of a uniformly positive Toeplitz matrix, limiting nonconstant symbol with negative log curvature. Thus p-O(1) uniformly negative eigenvalues of M_p and nuclear smallness impossible; signed indefinite test remains unevaluated.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1221",
+      "title": "Exact scalar thermodynamic pressure factorization of the native matched ratio",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-827",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1148",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1218",
+        "BGS-TRACE-1220"
+      ],
+      "dependency_scope": "Two independent analytic audits of uniform normalized periodic partition interpolation, exact physical boundary and primitive weight transfer, suppression of transverse terms, scalar heavy factor, classical light convergence.",
+      "evidence": [
+        "evidence/research/native_w6_exact_scalar_pressure_matched_factorization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The actual full physical marker-matched determinant germ equals R(exp(P_h)x,T,T') times a fixed-radius uniformly analytic light factor, with one real pressure P_h=O(h^2); light converges at polynomial rate to a phase-free Gaussian factor. Heavy zero-numerator cumulative equals exp(M P_h). Neither pressure sign nor unmatched term evaluated.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1222",
+      "title": "Positive first half-clock seam links native earlier energy to signed high-band feedback",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md",
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1218",
+        "BGS-TRACE-1220",
+        "BGS-TRACE-1221"
+      ],
+      "dependency_scope": "Two independent analytic reviews of exact fixed-point input and Fredholm slope, exact rational recurrence and tails, finite seam normalization, and raw Gram PSD embedding; own rational verifier replay normal and -OO.",
+      "evidence": [
+        "evidence/research/native_positive_first_half_clock_seam_prefix_gram/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_first_half_clock_seam.py"
+      ],
+      "boundary": "For d*=(N-1)/2 the actual light shell A_1,N is uniformly positive, logarithmic slope >0.069 by Gaussian rational certificate and physical Fredholm stability. Selected two-single canonical contribution equals (4/3)A_1,N (|p_d*|^2/d*-1)+O((1+|p_d*|^2/d*)/N); raw selected Gram is approximately PSD times the same signed early-energy difference. Other sectors and u_N unresolved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1223",
+      "title": "Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-684",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1215",
+        "BGS-TRACE-1219"
+      ],
+      "dependency_scope": "Two independent full audits of primitive pressure disk, exact zero prefix extension, recursive analytic germ and phase cancellation, biased phase reserve and simultaneous Hoeffding control of all marks, short repeat Möbius scope.",
+      "evidence": [
+        "evidence/research/native_primitive_rephasing_exact_matched_zero_canonical_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Nonnative dimension-dependent rephasing of actual primitive monodromies preserves exact native pressure prefix, determinant, all phase-insensitive weights, every identical-primitive matched coefficient and W17 marked numerical repeat upper cap, yet realizes a finite unitary comparison with canonical energy tending to zero. It does not preserve native distinct-orbit or cross-dimension action identities and is not an actual counterexample.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
