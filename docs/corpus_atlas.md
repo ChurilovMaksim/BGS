@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1589 maintained proof notes; 10 topic views; 1318 core claim IDs.**
+**1593 maintained proof notes; 10 topic views; 1322 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1226 |
+| proved | 1230 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1387 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1391 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -335,6 +335,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An all-rank tail transfer for signed dictionary avoidance](../mathematics/fixed-map/native_all_rank_tail_transfer.md) | `BGS-TRACE-1024` (proved) |
 | [Fixed-band removal of charged tails through three sewn cycles](../mathematics/fixed-map/native_all_rank_timed_cycle_removal.md) | `BGS-TRACE-1025` (proved) |
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
+| [Uniform exponentially decaying native open-plane propagator: all times, exact amplitude](../mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | `BGS-TRACE-1258` (proved) |
 | [Exact quadratic determinant phase and Fourier self-inverse closure on every literal return-twist group](../mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | `BGS-TRACE-1239` (proved) |
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
 | [Global C¹ cohomology from analytic homoclinic transition rigidity at the native map](../mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | `BGS-TRACE-1245` (proved) |
@@ -396,6 +397,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Four sewing cycles: reduction to a single spectral insertion](../mathematics/fixed-map/native_foreign_four_cycle_public_reduction.md) | `BGS-TRACE-1022` (proved) |
 | [Cancellation of foreign transitions with at most three sewing cycles](../mathematics/fixed-map/native_foreign_three_cycle_cancellation.md) | `BGS-TRACE-1021` (proved) |
 | [Stability of the native frozen sectors on a power window](../mathematics/fixed-map/native_frozen_mask_power_window.md) | `BGS-TRACE-968` (proved) |
+| [Full special-unitary dual homoclinic holonomy and fixed-dimensional all-Bloch trace moments](../mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | `BGS-TRACE-1257` (proved) |
 | [Exact once-counted affine near-rotational neighborhood in the actual split basis](../mathematics/fixed-map/native_full_affine_near_rotational_union.md) | `BGS-TRACE-1184` (proved) |
 | [Full canonical rank-aperture stability and native all-innovation pure-high reduction](../mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) | `BGS-TRACE-1211` (proved) |
 | [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |
@@ -462,6 +464,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All cyclic words on the native pure inverse pair at exact depths 10–13](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_all_words.md) | `BGS-TRACE-1011` (proved) |
 | [Alternating pure inverse-rail words at exact depth nine](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_depth9.md) | `BGS-TRACE-1014` (proved) |
 | [The nonalternating pure inverse pair at exact depth nine](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_depth9_nonalternating.md) | Consult proof and full ledger |
+| [Near-balanced local Weyl covariance and a polynomial tight holonomy frame](../mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md) | `BGS-TRACE-1255` (proved) |
 | [Actual near-critical unstable tilt: signed trace bound and the remaining unitary threshold](../mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | `BGS-TRACE-1135` (proved) |
 | [An actual distinct-primitive insertion sector with order-one unsigned mass and vanishing signed band](../mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | `BGS-TRACE-1137` (proved) |
 | [Actual one-step relative L² flatness of the complete split displacement marginal](../mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md) | `BGS-TRACE-1196` (proved) |
@@ -532,6 +535,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
 | [Actual uncorrected real and full unit-winding homoclinic phase dephasing](../mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | `BGS-TRACE-1252` (proved) |
 | [Undressed native two-hop bound from the signed echo](../mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | `BGS-TRACE-1090` (proved) |
+| [Uniform Wiener holonomy readouts and exact spectral transport to the Bloch section bundle](../mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | `BGS-TRACE-1256` (proved) |
 | [Uniform complete Weyl-coordinate cross Gram of the actual all-Bloch returns](../mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | `BGS-TRACE-1254` (proved) |
 | [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |

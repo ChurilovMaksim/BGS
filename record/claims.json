@@ -33612,6 +33612,104 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1255",
+      "title": "Near-balanced positive local Weyl covariance and explicit polynomial tight holonomy frame at zero",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1254"
+      ],
+      "dependency_scope": "Three independent audits of exact scalar mark relift, periodic Green recurrence, common aperture identity, no aliases, Fejer normalization, discrete packing, exact centered return conjugation, normalized HS unitary removal and polynomial tight frame passed.",
+      "evidence": [
+        "evidence/research/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For actual odd N, N<=m<=2N, common aperture retains all Fourier coefficients up to lambda^(m/2) N^-K; positive Fejer local covariance I+O(N^-D) without exponential coefficient sum. Actual zero-twist dual loop library polynomial size gives tight all-matrix frame. Does not bound the distinguished zero-twist scalar trace or establish a polynomial cost in log N.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1256",
+      "title": "Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1254",
+        "BGS-TRACE-1255"
+      ],
+      "dependency_scope": "Independent audits of fractional scalar cancellation, uniform finite symbol derivatives, one-direction anisotropic Fourier entropy, product mixed derivatives and tails, common-aperture local variable-mark convolution, exact full spectral intertwining, and physical quadratic seam geometry passed. All scope constraints explicit. Cross mean Fourier tail and contour-stable partial unitary readout independently audited.",
+      "evidence": [
+        "evidence/research/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Uniform actual dual holonomy coefficient-vector Wiener norm and polynomial index tail, local marked holonomy cross readouts from common near-balanced aperture, exact corrected homoclinic representation to whole adjoint Bloch section space and Koopman intertwining; separate quadratic principal seam comparison. Quantitative finite fixed-twist adjoint and trace reconstruction from polynomial-index cross means, using the tight frame; no asymptotic evaluation or unrestricted finite sampling.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1257",
+      "title": "Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1253"
+      ],
+      "dependency_scope": "Independent audits of TRACE1005 tower restriction, compact Lie root graph and scalar-component-safe block permutation, actual homoclinic leaf-loop monodromy factoring determinant -4, continuous block cover, Jensen/Lusin stable/unstable physical descent, permutation commutant and fixed-dimensional periodic trace expansion passed. No uniform tensor metric asserted.",
+      "evidence": [
+        "evidence/research/native_full_SU_dual_holonomy_all_fixed_dimension_moments/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "On literal sufficiently large 41-power N, the dual actual closed holonomy group contains SU(N); proof uses full actual projective torus normalization and odd arithmetic block-cover monodromy. At FIXED N,k, all-twist trace 2k moments tend exponentially to the exact permutation-commutant dimension (k! for k<=N), and projective class statistics tend to Haar. Higher-tensor total-label absolute contraction fails on relative channels. No uniform Heisenberg moment rate, local fourth moment bound or zero-twist conclusion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1258",
+      "title": "Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-017"
+      ],
+      "dependency_scope": "Two independent audits of exact analytic amplitude, centered Abel clipping, Gaussian boundary marginal determinant and uniform per-clock factors passed. Pure AC spectral measures, bilateral-shift synthesis/infinite multiplicity and moving-aperture Schur extension independently checked. Plane only.",
+      "evidence": [
+        "evidence/research/native_all_time_open_plane_dispersive_kernel/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Literal same-map open plane V_h at sufficiently large odd N: kernel <=C sqrt(N)(.42)^m uniformly all positive times and real endpoints, all-time moving finite-position apertures and purely absolutely continuous spectrum of countably infinite multiplicity. Finite torus comb still requires coherent image summation; no zero-twist or Heisenberg finite-torus bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md",
+        "mathematics/fixed-map/fixed_power_plane_comb_flatness.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
