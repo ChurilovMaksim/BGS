@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "576b7f392f6930db78ccf0a8505e8fc25c7ad8a14c566cc28806d49935e1daa7",
+  "registry_sha256": "2bf7cf92ff1201d198f9ab87f2b8835837007e6018d2d80f155c7a0e9321a856",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1309,
-    "claim_sources": 1076,
-    "claims_with_prose_locator": 1163,
-    "claims_with_primary_source_breadcrumb": 403,
+    "claims": 1312,
+    "claim_sources": 1079,
+    "claims_with_prose_locator": 1166,
+    "claims_with_primary_source_breadcrumb": 406,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1309,
+    "claims_with_either_locator": 1312,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1580,
+    "maintained_topic_paths": 1583,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -47032,6 +47032,112 @@
       "formalization": [],
       "registered_boundary": "For one real analytic local action observable f on the same literal area-preserving F satisfying the nested rational-grid hypotheses and prior normal-form transition identities, global periodic H in C1 with log-Lipschitz differential satisfies f=f(z)+H composed with F-H. Every real periodic sum equals d f(z) exactly; all such realized rephases are common scalar per step. No global analytic H, arbitrary C2 cocycle result or native BGS value asserted.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1246",
+      "state": "proved",
+      "title": "Native p-adic porous Fourier transport with signed deletions and many-time uncertainty",
+      "source": "mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15897
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15934
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-376",
+        "BGS-TRACE-1240"
+      ],
+      "external_dependencies": [
+        "EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP"
+      ],
+      "evidence": [
+        "evidence/research/native_padic_porous_cross_polarization_signed_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Literal 41-power map: uniform crossed porous and one-sided adaptive aperture contraction, exact all-bare-interface and arbitrary-lag signed marked deletion, and all-state many-time uncertainty in interaction-picture transported frames via Pell valuation and block-Schur. This does not cover the unrestricted diffuse remainder or evaluate unmarked V_N.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1247",
+      "state": "proved",
+      "title": "Native homoclinic measurable-gauge rigidity, weak spectral returns and weighted phase nonalignment",
+      "source": "mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15937
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15979
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-018",
+        "BGS-TRACE-019",
+        "BGS-TRACE-1133",
+        "BGS-TRACE-1151"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_homoclinic_multiplicative_gauge_and_spectral_type/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Exact actual homoclinic cocycle has no measurable multiplicative gauge on Haar or native Gibbs, including localized invariant sets. Pell weak operator limit yields absence of point spectrum and conditional singular continuity; explicit Gibbs affinity gap, Haar low-frequency compression, and joint weighted cocycle spectral law with N-uniform positive correlation dimension and entropy. This is the homoclinic translation representation, not the finite quantum U_N or the full Heisenberg-band V_N.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1248",
+      "state": "proved",
+      "title": "All-prime finite triangle character rigidity from exact repeat compatibility",
+      "source": "mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15982
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15993
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1241"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/general_prime_triangle_repeat_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any prime p>=5 and repeat k>=2 in finite abelian groups with the complete three-unit-character triangle sector, exact modulus equality and normalized repeat compatibility force the lower multiplier to be a character. A single finite residue field detects a reflected quotient pole. The literal isolated p=7 sector is an application; general existence of such sectors and BGS remain open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -48985,6 +49091,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1248"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/global_rotated_box_trace.md",
       "topics": [
         "fixed-map",
@@ -50596,6 +50711,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1247"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md",
       "topics": [
         "fixed-map"
@@ -50981,6 +51105,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-970"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1246"
       ]
     },
     {

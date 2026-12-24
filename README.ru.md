@@ -65,8 +65,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1309 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1245.**
-Доказано в заявленном объёме: 1217; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1312 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1248.**
+Доказано в заявленном объёме: 1220; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1248](mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | All-prime finite triangle character rigidity from exact repeat compatibility | proved |
+| [BGS-TRACE-1247](mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | Native homoclinic measurable-gauge rigidity, weak spectral returns and weighted phase nonalignment | proved |
+| [BGS-TRACE-1246](mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | Native p-adic porous Fourier transport with signed deletions and many-time uncertainty | proved |
 | [BGS-TRACE-1245](mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | Global C1 cohomology and exact rigidity of analytic realizable rational action shifts | proved |
 | [BGS-TRACE-1244](mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input | proved |
 | [BGS-TRACE-1243](mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity | proved |
@@ -89,9 +92,6 @@ $$
 | [BGS-TRACE-1235](mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | Finite coherent comparison preserves numerical marked repeat and cross-charge upper bounds | proved |
 | [BGS-TRACE-1234](mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | Actual charge-neutral joint represented canonical sectors factorize at all fixed tower levels | proved |
 | [BGS-TRACE-1233](mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md) | Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes | proved |
-| [BGS-TRACE-1232](mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | Dimension-independent rational rephase rigidity and exact zero-free closure obstruction | proved |
-| [BGS-TRACE-1231](mathematics/fixed-map/macroscopic_hook_high_count_tensor_compression.md) | Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression | proved |
-| [BGS-TRACE-1230](mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md) | Actual cross-tower matched prefix covariance vanishes at macroscopic degree | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

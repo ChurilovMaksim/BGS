@@ -1,0 +1,3 @@
+# Explicit reviewed finite porous Fourier source admission
+
+24 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261224_trace1245/report.md) and all sealed historical theorem contracts. Admit the single new primary arXiv v3 source by Badalucco and Franchi, published as a preprint and marked to appear in IMRN, Definition 1.3 and Theorem 1.4, with reviewed finite Fourier factorization in Lemma 3.1. Independent audits confirm use in the exact native pair polarization and coset quotient; all dynamical and signed estimates are local proofs. This does not imply porosity of the unrestricted complement. The explicit later-source whitelist and tested count are extended from 60 to 61; historical counts unchanged. Direct and transitive closure recomputed.

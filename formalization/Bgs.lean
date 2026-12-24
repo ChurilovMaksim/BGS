@@ -514,3 +514,5 @@ import Bgs.NativeTowerChargeCarry
 import Bgs.NativePellAuxiliaryLifting
 
 import Bgs.NativeTrianglePrimaryRigidity
+
+import Bgs.NativeSevenReflectionReduction
