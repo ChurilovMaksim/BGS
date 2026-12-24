@@ -457,3 +457,5 @@ for the 34-entry cache. This validates metadata/role consistency, not the
 truth of every mathematical dependency.
 
 - Karol Życzkowski and Hans-Jürgen Sommers, *Truncations of random unitary matrices*, [arXiv:chao-dyn/9910032v3](https://arxiv.org/abs/chao-dyn/9910032v3), [journal DOI](https://doi.org/10.1088/0305-4470/33/10/307). Section V, equations (16)–(17), for the Haar comparison only.
+
+- Valentino Badalucco and Leonardo Franchi, *Fractal uncertainty principle over Q_p*, [arXiv:2607.11534v3](https://arxiv.org/abs/2607.11534v3), Definition 1.3, Theorem 1.4 and Lemma 3.1. Finite porous Fourier theorem, used only within the exact native projected and transported blocks.

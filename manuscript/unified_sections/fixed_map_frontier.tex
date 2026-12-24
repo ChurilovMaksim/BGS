@@ -15892,3 +15892,102 @@ There is also a general arithmetic isolation mechanism. For a finite Fourier obs
 \]
 Thus every real periodic action sum equals exactly its length times \(f(z)\). This excludes nontrivial rational changes realized by a single analytic local observable on the same map, even without the auxiliary scalar-cap hypothesis. It relies on the explicit convergent normal-form input of the preceding local theorem; no global analyticity of \(H\), arbitrary nonanalytic phase comparison, or native BGS metric sign is claimed.
 \BgsSource{mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md}{Proof and scope}.
+
+\subsection{Porous Fourier transport, signed deletions, and long-time uncertainty}
+\noindent\mbox{BGS-TRACE-1246}. Let $G_n=\mathbb Z/41^n\mathbb Z$ and call a subset $L$-porous if each residue class modulo $41^j$ contains a descendant class modulo $41^{j+L}$ disjoint from it, whenever $j+L\le n$. Badalucco and Franchi's finite $p$-adic uncertainty principle (\cite{BadaluccoFranchi2026}, Theorem 1.4) gives
+\[
+ \|1_Y\mathcal F_n1_X\|\le C41^{-\beta n}.
+\]
+Unit dilations and translations preserve this porosity. In the actual doubled quantum space the bare propagator has diagonal chirps around a conjugate pair of Fourier transforms. In the modular coordinates $s=(x+y)/2,d=x-y$ the bilinear phase is $c(s'd+d's)$, with $c$ a unit. Thus porous restrictions on input difference and output center have operator norm bounded by the same one-dimensional uncertainty estimate, even with both complementary coordinates unrestricted. Interchanging the roles also works; two displacement restrictions need not contract. Independent choice of each input mask in the fibres of the other input coordinate preserves the bound when the output aperture is fixed (or vice versa), by partial Fourier transformation and orthogonal summation. More generally the primitive input and output covectors $a,b$ have effective depth $\max(0,n-v_{41}(aJ_0b^\mathsf T))$ for the crossed pairing $J_0$.
+
+Write $Q=\operatorname{Ad} U_N$, $J=\operatorname{Ad}K_N$. The physical nonlinear kick is retained exactly: $\|JP_Y^sJ^* QP_X^d\|\le CN^{-\beta}$. In the cyclic $2m$-substep product of actual bare and kick transfers, insert the marked block $E_j=P_{Y_j}^s\operatorname{Ad}M_NP_{X_j}^d$ for each chosen bare substep. The polynomial
+\[
+ P(t)=\operatorname{Tr}\prod_j\{A_j+(t-1)E_j\}
+     =\sum_k p_k t^k
+\]
+(with unmarked factors unchanged) counts the signed cyclic histories by their number of exact marked transitions; $P(1)=|\operatorname{Tr}U_N^m|^2$. If $\|E_j\|\le\epsilon_j$, then $|P(t)|\le N^2\exp((R+1)\sum_j\epsilon_j)$ on $|t|=R>1$. Cauchy's coefficient bound gives
+\[
+ \left|\sum_{k\ge h}p_k\right|
+ \le \frac{N^2e^{(R+1)\sum_j\epsilon_j}R^{-h}}{1-R^{-1}} .
+\]
+At $R=2$, $h\log 2\ge6\sum_j\epsilon_j+8\log N$ makes the selected signed subtotal at most $2e^{-h\log 2/2}$. These are exact complete marked histories, with all other steps unrestricted. The selected removal therefore costs $o(1)$ in the normalized canonical window for $m\asymp N$. Prescribed marked gates alternatively give the product of their individual norm bounds.
+
+The transport is valid also at arbitrary positive lags. Write $U_N^r=K_{N,r}M_N^r$ exactly, with $K_{N,r}=U_N^rM_N^{-r}$. The bare off-diagonal valuation
+\[
+ v_r=\min(n,v_{41}((L^r)_{12}))=
+ \begin{cases}0,&5\nmid r,\\ \min(n,1+v_{41}(r)),&5\mid r\end{cases}
+\]
+follows from the two eigenvalues of exact order five modulo 41 and the identity $L^5-I=41\left(\begin{smallmatrix}82&-116\\-58&82\end{smallmatrix}\right)$. When $0<v_r<n$, factor $L^r$ into a diagonal chirp, a unit dilation, and an upper shear with parameter $41^{v_r}u$, $u$ a unit. Its quadratic Gauss kernel vanishes unless $x\equiv y\pmod {41^{v_r}}$; on each coset, completing the square gives an exact chirped unit Fourier kernel at modulus $41^{n-v_r}$. Taking the supremum of orthogonal blocks, rather than summing them, proves scalar and crossed doubled porous restriction bounds
+\[
+ \epsilon_r=\min(1,C41^{-\beta(n-v_r)}).
+\]
+The trivial bound handles $v_r=n$. The exact nonlinear interaction-picture transport changes no norm. Counting lags divisible by $5\cdot41^{k-1}$ gives, for $0<\beta<1/2$ and $j=1,2$,
+\[
+ N^{-1}\sum_{aN\le r\le bN}\epsilon_r^j=O(N^{-j\beta}).
+\]
+This estimate yields a many-time uncertainty inequality. For an interval $I$ of $H$ integers and arbitrary porous masks $X_r$, put $S_r=M_N^{-r}P_{X_r}M_N^r$. The diagonal blocks of the Gram operator of the map $f\mapsto (S_rf)_{r\in I}$ are identities on the appropriate ranges and the off-diagonal blocks have norm at most $\epsilon_{|r-s|}$. Block Schur and the same divisibility count bound $\|\sum S_r\|\le1+CHN^{-\beta}$. Hence for every state $f$,
+\[
+ H^{-1}\sum_{r\in I}\|P_{X_r}K_{N,r}^*U_N^r f\|^2
+ \le (H^{-1}+CN^{-\beta})\|f\|^2 .
+\]
+For actual eigenvectors the eigenphases cancel. On intervals $H\asymp N$ it gives uniform reciprocal-power average concentration in these transported frames. The doubled version holds for a single branch coordinate, or for primitive oblique covectors with unit crossed pairing at every pair of observation times. This arithmetic many-time mechanism is neither a probability bound for unmarked signed paths nor a claim that the diffusive residual meets the porous gates; the latter coverage or a different cancellation argument remains necessary.
+\BgsSource{mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md}{Proof and scope}.
+
+\subsection{Measurable homoclinic phase rigidity and weak spectral returns}
+\noindent\mbox{BGS-TRACE-1247}. In the forward bare coordinate $S=\left(\begin{smallmatrix}3&4\\2&3\end{smallmatrix}\right)$, let $d=(1/\sqrt2,-1/2)$ modulo $\mathbb Z^2$, $\lambda=3+2\sqrt2$, and use the exact stationary potential $V_\tau$ at the literal coupling. Its homoclinic difference
+\[
+ C(z,a)=\sum_{k\in\mathbb Z}\big(V_\tau(S^k(z+a))-V_\tau(S^kz)\big),\qquad D(z)=C(z,d)
+\]
+is a real, uniformly convergent cocycle: $C(z,a+b)=C(z,a)+C(z+a,b)$ and $C(Sz,Sa)=C(z,a)$. It is H\"older with an exponent $\alpha>0$ as established for the true phase map. For $t_j=\operatorname{Tr}S^j=\lambda^j+\lambda^{-j}$, the Cayley--Hamilton identity $S^j+S^{-j}=t_j I$ gives $t_jd\to0$ and exactly
+\[
+ \sum_{\ell<t_j}D(z+\ell d)=D(S^{-j}z)+D(S^jz+S^{2j}d).
+\]
+For $F_N=e(ND)$, or $F_N=e(N(q+D))$ with nonzero integral $N$, the multiplicative product consequently differs from $\zeta_{N,j}F_N(S^{-j}z)F_N(S^jz)$ by $O(|N|\lambda^{-2\alpha j})$ uniformly, for an explicit common unit phase $\zeta_{N,j}$ (one in the first case). Fourier approximation with a positive Jackson polynomial of degree $R\asymp\lambda^j$ proves that the Haar mean of this product differs from $\zeta_{N,j}(\int F_N)^2$ by $O((1+|N|)\lambda^{-\alpha j})$. Indeed the irrational eigenline bound $|\pi_+k|\ge c/|k|$ rules out the nonzero frequency equation $k+(S^\mathsf T)^{2j}l=0$ at that truncation. Since the literal $D$ is nonconstant and the full phase has nonzero degree, $|\int F_N|<1$. A measurable unit-modulus gauge over translation by $d$ would telescope along the near-returns, with modulus of the integral tending to one by strong continuity. Thus no such gauge exists, not merely no continuous gauge.
+
+The actual inverse-stability Gibbs equilibrium $\nu$ has positive continuous translation density $R_a=d(T_a)_*\nu/d\nu$ for every fixed homoclinic $a$. The cocycle law for the densities yields
+\[
+ R_{-t_jd}(z)=R_{-d}(S^{-j}z)R_{-d}(S^jz+S^{2j}d).
+\]
+On Haar and on Gibbs $L^2$ respectively define $T_N^0 f(z)=F_N(z)f(z+d)$ and $T_N^\nu f(z)=F_N(z)\sqrt{R_{-d}(z)}f(z+d)$. Both are unitary. Let $B_N=F_N$ or $F_N\sqrt{R_{-d}}$, respectively. Exact cocycle splitting gives the weak operator return
+\[
+ \overline{\zeta_{N,j}}T_N^{t_j}\rightharpoonup\left(\int B_N\,d\mu\right)^2 I\qquad (j\to\infty,\ N\ \text{fixed}).
+\]
+For continuous test functions, the residual translation goes to the identity uniformly and the remaining multiplier is $B_N(S^{-j}z)B_N(S^jz)$. Three-time Haar mixing follows by frequency exclusion; the Gibbs proof uses the normalized future Ruelle transfer of the fixed finite-cylinder test, followed by ordinary mixing of the remaining pair, and uniform cylinder approximation. Density then establishes weak operator convergence. In the Gibbs case the affinity obeys a strictly subunit estimate independent of $N$:
+\[
+ \left|\int B_N\,d\nu\right|\le a=\int\sqrt{R_{-d}}d\nu<1-100\tau^2 .
+\]
+In fact the verified actual Fourier response $|\widehat\nu(7,0)|>97\tau$ and $|e(7/\sqrt2)-1|>.3$ give a test of $R_{-d}-1$ of magnitude $>29.1\tau$, while Cauchy--Schwarz bounds it by $2\sqrt{1-a^2}\le\sqrt{8(1-a)}$. The weak limit rules out all eigenvectors, also localized measurable gauges on positive invariant sets. If the limiting scalar is nonzero, no absolutely continuous spectral subspace exists by Riemann--Lebesgue, so the operator has purely singular continuous spectrum. For the real $D$ phase the means are entire in $N$ and nonzero at zero, making the exceptional real zeros discrete; no assertion that the physical tower avoids them is made.
+
+A quantitative Haar version holds for the Fourier projection $P_R$ onto modes of size at most $R$:
+\[
+ \big\|P_R(\overline{\zeta_{N,j}}T_N^{t_j}-(\mu F_N)^2I)P_R\big\|
+ \le C\big[R\lambda^{-j}+(1+|N|)(1+R)^\alpha\lambda^{-\alpha j}\big].
+\]
+Use Jackson degree $c\lambda^j/(1+R)$; the frequency equation with a third mode of size $2R$ has only the joint zero solution, and the residual translation costs $O(R\lambda^{-j})$. This removes any spurious Fourier dimension factor.
+
+Finally the actual degree-one monotone phase $H=q+D$ has a positive singular derivative mass at least $\sqrt2\pi^2\tau/1000$, by its nonvanishing high-frequency derivative Fourier coefficients. Writing $d_qH=h\,dq\,dp+\mu_s$ shows $\partial_qD=h-1<0$ on a set of Haar mass at least that singular mass. Partition this set fibrewise by a uniform local lower difference quotient to obtain countably many pieces on which the inverse of $D$ is Lipschitz. Its pushforward therefore supplies an absolutely continuous component of at least the same mass, forcing an asymptotic gap from perfect alignment. The earlier Frostman bound for $H$ gives a pointwise polynomial gap, and cylinder comparison gives the corresponding Gibbs losses described in the proof. These are native phase-only statements, not bounds on the full finite-dimensional quantum trace. In particular the homoclinic unitary in this theorem must not be identified with $U_N$.
+
+The joint real correction cocycle gives a further linked-phase invariant. For the homoclinic lattice \(a(k)=k_1d+k_2Sd\), \(k\in\mathbb Z^2\), the exact positive density and additive cocycle yield the commuting unitaries
+\[
+ (\mathcal T_k f)(z)=e(NC(z,a(k)))\sqrt{R_{-a(k)}(z)}f(z+a(k)).
+\]
+The cyclic vector \(1\) defines a spectral probability \(\xi_N\) on the dual torus, with \(\widehat\xi_N(k)=\langle \mathcal T_k1,1\rangle\). Since \(Sa(k)=a(Bk)\) for \(B=\left(\begin{smallmatrix}0&-1\\1&6\end{smallmatrix}\right)\), covariance under \(f\mapsto f\circ S\) and actual Gibbs mixing make \(\xi_N\) invariant and mixing under \(B^\mathsf T\). There is an \(N\)-independent positive \(\delta\) such that
+\[
+ \sum_{|k|_\infty\le R}|\widehat\xi_N(k)|^2\le C R^{2-\delta}.
+\]
+To prove this, use the actual finite inverse-stability Hellinger support estimate and then the positive periodic approximation of each fixed homoclinic translate. If \(\sigma(a)\) denotes the number of nonzero centered wrap digits of \(a\), at least \(\sigma(a)/2\) adjacent dates have a coordinate separated from integers by \(1/8\). The deterministic spaced-list Gibbs test applies at threshold \(1/10\) to their periodic approximations; the positive Hellinger limit yields \(|\widehat\xi_N(k)|\le C e^{-c\sigma(a(k))}\), independently of \(N\). This avoids any wrap-boundary continuity assumption. For \(|k|\le R\) all nonzero digits lie within \(O(\log R)\) dates. Their finite alphabet and the bounded two-sided hyperbolic recurrence make the full word an injective code of \(k\); a binomial entropy bound shows that at most \(O(R)\) such words have fewer than \(\varepsilon\log R\) nonzero digits. Every other coefficient is \(O(R^{-c\varepsilon})\), proving the estimate. The positive two-dimensional Fej\'er kernel gives \((\xi_N\otimes\xi_N)\{\|u-v\|\le r\}\le C r^\delta\); hence positive lower correlation dimension and finite \(s\)-energy for \(s<\delta\). For any sufficiently small square partition the two-sided \(2L+1\)-date itinerary atoms have diameter \(O(\lambda^{-L})\) by the exact linear recurrence. The preceding collision bound implies their Shannon entropy is at least \(\delta L\log\lambda-O(1)\). Therefore \(h_{\xi_N}(B^\mathsf T)\ge\delta\log\lambda/2>0\), uniformly in \(N\). If the first marginal's weak-return scalar is nonzero, its singular continuity also makes this joint measure singular with respect to Lebesgue. This is a true joint weighted phase law, not independent modes or a uniform finite-tower periodic-fibre limit; the omitted bare and subprincipal phases and the unresolved full quantum trace require further argument.
+\BgsSource{mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md}{Proof and scope}.
+
+\subsection{A repeated-character rigidity theorem for all prime triangles}
+\noindent\mbox{BGS-TRACE-1248}. Let $G\subset G'$ be finite abelian groups. On each, compare a translate of the three-character sum $1+a+b$ (respectively $1+a'+b'$) with another sum of exactly three distinct unit coefficients, where the characters $a,b$ and $a',b'$ are independent of exact prime order $p\ge5$. Suppose pointwise absolute values agree, and the normalized quotient on $G'$ restricts to the $k$th power of that on $G$ for $k\ge2$, while $a'|_G=a^k$ and $b'|_G=b^k$. The quotient on $G$ must be a character.
+
+Indeed $1+a+b$ never vanishes since $p\ne3$. Its squared modulus has six distinct nonzero Fourier differences. Three competitor labels have exactly six ordered distinct pairs; the prescribed six differences exhaust them, and each coefficient product equals one. Hence all competitor coefficients agree. After translating one label to zero, its two other labels lie in $\{\pm a,\pm b,\pm(a-b)\}$. This six-cycle has exactly twelve allowable ordered neighboring pairs: all coordinate discrepancies from their proposed differences are at most three in the integer lattice, and hence modular equality is integer equality for $p\ge5$. The support is a translate of the original triangle or of its inversion.
+
+Reflection is ruled out without enumerating cyclotomic powers. At a character value $a=1,b=z$ primitive, its noncharacter quotient is $R(z)=(2+z^{-1})/(2+z)$. Choose a prime $\ell$ dividing $\Phi_p(-2)=(2^p+1)/3>1$, necessarily different from 2 and 3. Evaluation $z\mapsto-2$ maps $\mathbb Z[z]$ into $\mathbb F_\ell$ and sends $z$ to an element of exact order $p$. It annihilates $2+z$ but not $2+z^{-1}$, so no positive powers of those two factors can agree. In addition
+\[
+ \frac{R(z)^k}{R(z^k)}=
+ \frac{(2+z^{-1})^k(2+z^k)}
+ {(2+z)^k(2+z^{-k})}
+\]
+cannot be a root of unity: if $k\not\equiv1\pmod p$, the numerator survives this field reduction and the denominator vanishes; otherwise it is $R(z)^{k-1}$. The repeat compatibility would force one of these impossible root-of-unity relations. Thus reflection cannot occur. This proves an all-prime and all-repeat rigidity theorem under the stated complete three-label Fourier-sector hypotheses. The actual isolated period-three class uses $p=7,k=2$; in that case $\ell=43$. No assumption that generic quantum maps contain the required complete class is made. The special cyclotomic prime reduction is prepared for independent formal checking; the general Fourier theorem is an ordinary proof.
+\BgsSource{mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md}{Proof and scope}.

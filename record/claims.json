@@ -33376,6 +33376,82 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1246",
+      "title": "Native p-adic porous Fourier transport with signed deletions and many-time uncertainty",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-376",
+        "BGS-TRACE-1240"
+      ],
+      "dependency_scope": "Independent audits of primary finite FUP hypotheses, crossed chirps, marked trace polynomial, incomplete blocks, adaptive primitive covectors, quotient Pell Gauss kernels, and many-time frame Schur argument passed. Physical nonlinear kick is retained exactly; no untransported coverage is asserted.",
+      "evidence": [
+        "evidence/research/native_padic_porous_cross_polarization_signed_deletion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Literal 41-power map: uniform crossed porous and one-sided adaptive aperture contraction, exact all-bare-interface and arbitrary-lag signed marked deletion, and all-state many-time uncertainty in interaction-picture transported frames via Pell valuation and block-Schur. This does not cover the unrestricted diffuse remainder or evaluate unmarked V_N.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1247",
+      "title": "Native homoclinic measurable-gauge rigidity, weak spectral returns and weighted phase nonalignment",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md",
+      "dependencies": [
+        "BGS-TRACE-018",
+        "BGS-TRACE-019",
+        "BGS-TRACE-1133",
+        "BGS-TRACE-1151"
+      ],
+      "dependency_scope": "Independent audit of native cocycle, positive derivative and pushforward argument, RN orientation and near-return continuity, exact Fourier exclusions, triple Gibbs mixing, quantitative Hellinger affinity, conditional spectral type, periodic positive affinity support limit, injective digit code and Fejer dimension/entropy bound passed.",
+      "evidence": [
+        "evidence/research/native_homoclinic_multiplicative_gauge_and_spectral_type/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Exact actual homoclinic cocycle has no measurable multiplicative gauge on Haar or native Gibbs, including localized invariant sets. Pell weak operator limit yields absence of point spectrum and conditional singular continuity; explicit Gibbs affinity gap, Haar low-frequency compression, and joint weighted cocycle spectral law with N-uniform positive correlation dimension and entropy. This is the homoclinic translation representation, not the finite quantum U_N or the full Heisenberg-band V_N.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/exact_homoclinic_potential.md",
+        "mathematics/fixed-map/physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208.md",
+        "mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md",
+        "mathematics/fixed-map/phase_map_frostman.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1248",
+      "title": "All-prime finite triangle character rigidity from exact repeat compatibility",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-1241"
+      ],
+      "dependency_scope": "Independent arithmetic audit checked the cyclotomic residue map, numerator and denominator, all repeat classes and explicit finite support geometry. Ordinary proof; candidate Lean reduction is not claimed kernel-verified.",
+      "evidence": [
+        "evidence/research/general_prime_triangle_repeat_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For any prime p>=5 and repeat k>=2 in finite abelian groups with the complete three-unit-character triangle sector, exact modulus equality and normalized repeat compatibility force the lower multiplier to be a character. A single finite residue field detects a reflected quotient pole. The literal isolated p=7 sector is an application; general existence of such sectors and BGS remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
