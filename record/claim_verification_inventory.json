@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "bf961c99fb30a03fdbadf2cc3be605e3b63a8f6f",
+  "source_blob_sha": "66fd097c8be9b4c1076d0b35371f646b97a4ef8b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -40815,6 +40815,342 @@
       "boundary": "For every fixed number of original quantum steps with arbitrary native grid center translations, uniform high-affine input/output blocks above N^beta are O(N^-kappa) with positive nonexplicit exponent. For every fixed finite lag family the full actual union of recurrent high arithmetic innovations on all sliding dates at polynomially vanishing threshold N^-eta is exp(-c N^(1-eta) log N). Includes all high-event overlaps, not low mixed events at shrinking threshold, growing lag or full canonical limit.",
       "evidence": [
         "evidence/research/native_quantitative_translated_all_fixed_lag_polynomial_twirl/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1196",
+      "title": "Polynomial relative L² flatness of the complete native split displacement marginal",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the actual one-step native split transition, the full displacement marginal D_s obeys N sum_s(D_s−1/N)^2=O(N^-c) with c>0 nonexplicit. An exact two-time h=1 collision edge bound follows with the reflected displacement profile and separated scalar; no all-clock relative L² rate or O(1) full S2.",
+      "evidence": [
+        "evidence/research/native_one_step_displacement_marginal_l2_flatness/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1197",
+      "title": "Uniform joint product growth for arbitrary time-dependent bounded-degree native edge markings",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For arbitrary preassigned time-varying bounded-degree edge graph partitions and bounded number of selected marks per date, the native marked operator products have C_b b^m outer growth for every fixed b>1. Exact signed recurrence deletion follows for any polynomial-size preassigned graph-color partition over dates, with scalar membership determined exactly. Fixed translated block lengths allowed; arbitrary sliding overlaps or vertex memory not inferred, no full canonical value.",
+      "evidence": [
+        "evidence/research/native_time_dependent_marked_edge_joint_growth/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1198",
+      "title": "Polynomial relative L² flatness of native split displacement marginals at every fixed nonzero clock",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every fixed integer h not zero, the complete actual marginal D_s(U'^h) satisfies N sum_s(D_s−1/N)^2=O(N^-c_h) for nonexplicit c_h>0. Uses fixed-clock ordinary position generating FIO, not growing h. No bulk Heisenberg collision bound.",
+      "evidence": [
+        "evidence/research/native_every_fixed_clock_displacement_l2_flatness/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1199",
+      "title": "Uniform time-dependent joint native vertex and edge marked growth",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At one alignment, arbitrary preassigned time-varying bounded-size vertex coset and bounded-degree edge graph marks have joint outer product bound C_b b^m for every b>1. Exact signed recurrence deletion for polynomial-sized prescribed moving event families with disjointness/count multiplicity. No adaptive arbitrary graph union or full canonical bound.",
+      "evidence": [
+        "evidence/research/native_time_dependent_joint_vertex_edge_growth/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1200",
+      "title": "Uniform joint time-dependent vertex, edge and lag-two recurrence deletion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any prescribed date-varying three recurrence partitions of displacement vertices, one-step and two-step bounded-degree edge graphs, the signed once-counted union of recurrent colors at fixed positive density is scalar membership (0 or 1) plus exponentially small error. All mixed intersections controlled. Not adaptive union over every graph, not arbitrary higher low lags or full canonical limit.",
+      "evidence": [
+        "evidence/research/native_time_dependent_joint_lag_two_vertex_edge_recurrence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1201",
+      "title": "Complete native signed deletion of fixed-degree modular temporal templates",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any fixed polynomial degree and fixed positive density, the actual once-counted signed union of recurrence to any modular polynomial in time, or polynomial in the bare quotient multiplier to the time power, across displacement, one-step and lag-two innovations is scalar membership plus exp-small. All modular coefficients allowed; bounded overlap multiplicity by p-adic Vandermonde clustering. No arbitrary increasing degree or all temporal alignment union/full value.",
+      "evidence": [
+        "evidence/research/native_polynomial_temporal_template_recurrence_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1202",
+      "title": "Polynomial-size moving high-innovation bin deletion for every fixed lag family",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For finite fixed native lag family, arbitrary predetermined per-date disjoint bins of high innovation colors of size at most N^delta satisfy exact signed recurrent-bin union deletion at polynomially vanishing density N^-eta with positive small delta,eta. All-high intersections controlled; not mixed low-bin events at shrinking threshold or full canonical limit.",
+      "evidence": [
+        "evidence/research/native_polynomial_high_bin_sliding_recurrence_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1203",
+      "title": "Explicit slowly growing native clock corridor for relative L² displacement flatness",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Uniform relative L² flatness of actual split displacement marginals in positive clocks through floor(c log log log N), with stretched-log decay exp(-c sqrt(log N)). The growing short-end strips of positive S2 can be controlled by subpolynomial logarithmic upper bound, not its Heisenberg bulk. No growing semiclassical statement beyond this corridor.",
+      "evidence": [
+        "evidence/research/native_growing_clock_displacement_l2_flatness/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1204",
+      "title": "Unified exact native signed deletion for all fixed arithmetic lags by subset-marginal augmentation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At one prescribed temporal alignment, for any finite fixed family of arithmetic lag partitions into affine permutation relations (including low and high innovations) and prescribed moving vertex conditions, the complete literal once-counted recurrence union at fixed positive density is exact scalar membership plus exponentially small error. Controls all mixed recurrence intersections and arbitrary fixed lags, not arbitrary non-affine longer-lag graph masks, growing lags at explicit rate, or full canonical limit. Also valid for time-dependent disjoint connected affine-conjunction pattern labels with each used past color determined from the outgoing color.",
+      "evidence": [
+        "evidence/research/native_all_fixed_lag_joint_arithmetic_subset_marginal_growth/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1205",
+      "title": "Tensorized native joint affine fixed-lag signed deletion for every fixed even trace moment",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every fixed integer k>=1, the full actual ordered k-pair expansion of |Tr U^m|^(2k) admits the same joint fixed-lag arithmetic recurrence deletion in vector displacement with affine GL_k relations. Remove only the all-scalar tensor line; genuine cross-copy patterns are covered. No independence or magnitude/limit for unmarked higher moments is asserted.",
+      "evidence": [
+        "evidence/research/native_tensor_higher_moment_all_fixed_lag_signed_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1206",
+      "title": "Exact native zero-contact singular-value step and growing global deep-resonance count",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For a slowly growing fixed-power observability window m_N, the actual zero-contact compression power has exactly d−m_N r singular values 1, all remaining m_N r at most eta_N tending to zero. A choice eta_N<=exp(-sqrt(log N)) forces at least half m_N(N−1) resonance roots with logarithmic radial depth exceeding sqrt(log N)/(2N). This is a global radial count, not the critical near-angle count or full canonical bound.",
+      "evidence": [
+        "evidence/research/native_zero_contact_observability_singular_profile_depth_count/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1207",
+      "title": "Microscopic spectral rounding obstruction to full moments from fixed-block structural hypotheses",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Nonnative unitary comparison sequences arbitrarily O(g(N)/N)-close to the literal U with matched determinant and identical eigenvectors, simple projectively independent phases, retain qualitative fixed-block mixing and all-fixed-lag/tensor signed recurrence deletion yet have canonical high-band energy at least c g(N) tending to infinity. Not a counterexample to the literal fixed-coupling model; no native divergence or sign.",
+      "evidence": [
+        "evidence/research/microscopic_rounding_fixed_block_deletion_obstruction/README.md"
       ],
       "verifiers": [],
       "formalization": [],

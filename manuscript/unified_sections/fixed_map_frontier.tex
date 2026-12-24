@@ -14869,3 +14869,537 @@ subsampling is needed. It does not control mixed intersections
 with earlier low-innovation events at a shrinking threshold,
 nor growing lags or the full native canonical statistic.
 \BgsSource{mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md}{Proof and scope}.
+
+\subsection{Polynomial flatness of the full one-step displacement marginal}
+\noindent\mbox{BGS-TRACE-1196}. The one-step actual split
+displacement marginal
+$D_s=N^{-1}\sum_x|U'_{x,x-s}|^2$ satisfies the relative estimate
+\[
+           N\sum_s|D_s-N^{-1}|^2=O(N^{-c})
+\]
+with a nonexplicit $c>0$. By exact finite character Parseval
+this is the sum of squares of all nontrivial diagonal Weyl
+conjugation coefficients, not merely a maximum-entry bound.
+In the one-step ordinary mixed graph the phase of a diagonal
+coefficient, including each lifted output alias, has gradient
+given by the deviation from the same incoming covector.
+The bare derivative $C-I$ is invertible and the actual
+short action has a uniformly much smaller mixed derivative.
+Therefore phase differences for distinct split labels on a
+fixed alias have gradient bounded below by the physical label
+separation. The analytic compact normalized phase family has
+a uniform sublevel area estimate for the region of small
+individual gradient; the derivative cutoffs cost only powers
+of its threshold. Nonstationary integration by parts removes
+the rest, with summable lifted-alias tails. A Bessel estimate
+for the near-stationary family follows from its Gram matrix:
+the diagonal norm is bounded by the small sublevel area,
+whereas the off-diagonal entries decay by arbitrary powers of
+the split-label separation, of order $\sqrt N$.
+Choosing a small inverse-power threshold proves a positive
+power saving in the complete squared coefficient sum.
+
+For the exact collision identity at $h=1$, Cauchy in each
+displacement and character Parseval yield
+\[
+ L_{m,1}/N^2\le\sum_s D_s(U')D_{-s}((U')^{m-1}).
+\]
+The right side is at most
+$N^{-1}+O(N^{-(1+c)/2})\|D((U')^{m-1})-J_{\rm vec}\|_2$,
+where $J_{\rm vec}$ denotes the uniform displacement
+distribution. The scalar term of the long power must not be
+discarded: $D(B)=|q_{m-1}|^2\delta_0+e_B$, with
+$\|e_B\|_2=o(1)$ from the centered commutant compression
+and total residual mass at most one. A uniform bound is
+available on the deviation, not uniform vanishing without
+control of the scalar. This improves the normalized single
+edge estimate, but does not estimate the bulk of two-time
+collisions at Heisenberg separation.
+\BgsSource{mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md}{Proof and scope}.
+
+\subsection{Time-dependent prescribed edge masks and joint growth}
+\noindent\mbox{BGS-TRACE-1197}. The preceding edge marking
+argument also admits arbitrary preassigned variation of the
+graph masks with time, with fixed degree and fixed number
+of marked colors per date. A common outer spectral bound for
+each operator alone would not justify bounds for products of
+different operators. Instead use the ordinary compact limit
+of the entire edge-defect family. On the forward anisotropic
+space every marked classical operator $L_j$ has norm at most
+$q'<1$, uniformly, while its ordinary unmarked part $T_j$
+is unitary. Let $B_j$ be a common finite-coordinate
+approximation to its compact defect, uniformly in the chosen
+graphs and translated fixed blocks, and write
+$L_j=T'_j+B_j$ where $\|T'_j\|\le1+\delta$.
+The finite bridges $B_j$ map the ordinary and weighted spaces
+in either direction with fixed bounds. Expand an ordered product
+by the first and last occurrence of a finite defect. The terms
+without defects use only the ordinary growth $(1+\delta)^k$;
+single defects have the same growth times a fixed constant;
+between two endpoint defects the entire marked product has
+weighted norm at most $(q')^s$. Summing gives
+$\|L_k\cdots L_1\|\le C(k+1)(1+\delta)^k$ uniformly, without
+assuming an embedding of the whole weighted space into the
+ordinary one.
+
+Choose $\delta$ and then a fixed block length $k$ so the
+bound is below $b^k$ for any prescribed $b>1$. The quantum
+unmarked block product converges strongly with its adjoint
+to the corresponding classical unitary, while its finite
+marked-product difference converges in compact norm after
+subsequence extraction. The weak-escape norm lemma
+$\limsup\|U_N+K_N\|\le\max(1,\|U+K\|)$ holds in this situation:
+a weakly convergent unit vector sequence splits into its
+strong weak limit and escaping remainder, the compact part
+kills the latter, and unitarity bounds the remaining norm.
+Therefore every native fixed block has norm at most $b^k$
+eventually, uniformly over the time-dependent choices;
+grouping arbitrary products into such blocks gives
+$C_b b^m$. Exact time-indexed trace marking and multivariate
+Cauchy yield exponential signed recurrence deletion for
+each polynomial-size preassigned edge-color family.
+The scalar term is determined by the actual sequence of
+graph memberships of edge $(0,0)$, not assumed constant.
+This establishes a nonautonomous transfer theorem for bounded
+degree edge masks. It does not authorize a union over graph
+partitions chosen retrospectively from path amplitudes or
+arbitrary overlapping lag masks.
+\BgsSource{mathematics/fixed-map/native_time_dependent_marked_edge_joint_growth.md}{Proof and scope}.
+
+\subsection{Relative displacement flatness at every fixed clock}
+\noindent\mbox{BGS-TRACE-1198}. The preceding one-step marginal
+flatness extends to every fixed nonzero integer power $h$.
+For the literal hyperbolic derivative in its bare eigencoordinates,
+forward and transposed cone bounds give an expanding
+diagonal entry $a\ge5^h$, small off-diagonal entries relative to
+$a$, and the remaining entry controlled by the determinant-one
+identity. In physical coordinates the position-momentum
+derivative $B_h=\partial q'_h/\partial p$ has fixed nonzero
+sign; the ratio $(\operatorname{tr}DF^h-2)/B_h$ is uniformly
+negative. Global real lifted position generating functions
+therefore exist for every fixed clock, with diagonal-direction
+Hessian $(1,1)^T D^2 S_h(1,1)$ of fixed nonzero sign.
+The exact one-step ordinary position parametrix composes
+at fixed $h$ by finite branch lift and Poisson summation;
+the internal Hessian nullspace would give a linearized
+trajectory with zero position at both endpoints, impossible
+by nonzero $B_h$. This leaves the standard $N^{-1/2}$ position
+kernel size and arbitrarily high fixed-order residual.
+
+For Weyl conjugation the exact shifted-coordinate trace
+is a normalized double grid sum of the product of two
+kernels, modulated by a linear split-character phase.
+Poisson-sum the grid before the stationary estimate; the
+fixed lifted generating branches account for all aliases.
+For two distinct split labels the phase-gradient difference
+in the $(1,1)$ direction controls the difference of position
+parameters by the sign just proved; the linear character
+then controls the momentum parameter. Individual vanishing
+gradient identically would imply a constant nonzero endpoint
+chord, ruled out by the every-shift theorem. In the radial
+zero-parameter limit the divided derivative has the same
+nonvanishing witness. The same near-stationary sublevel cut,
+sparse-label Gram and Bessel sum as in the one-step case
+now yield a polynomial saving in the complete squared
+trace coefficients. Consequently
+\[
+ N\sum_s|D_s((U')^h)-N^{-1}|^2=O_h(N^{-c_h}),\qquad h\ne0
+\]
+for some positive $c_h$. This is a fixed-clock relative
+norm limit, not a rate uniform in growing $h$.
+\BgsSource{mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md}{Proof and scope}.
+
+\subsection{Joint time-dependent vertex and edge marking}
+\noindent\mbox{BGS-TRACE-1199}. Vertex masks differ from
+bounded-degree edge masks in that their high Fourier component
+is not collectively compact. Separate a bounded number of
+selected vertex cosets at each date into their low
+physical Fourier labels and the complementary high labels.
+The product with only high vertex marks is bounded uniformly
+at arbitrary time-dependent dates by a gap renewal expansion.
+A word of marked high factors has norm bounded by a constant
+per factor times a product of transition norms across
+successive gaps. For any prescribed finite short gap cutoff,
+uniform fixed-power affine mixing makes all those high
+transition norms arbitrarily small after choosing a sufficiently
+large physical cutoff; longer gaps are controlled by
+unitarity. Thus for any $b_0>1$ one may first choose the
+gap cutoff and then the physical cutoff so the weighted
+gap series has sum strictly below one, giving
+$C_0 b_0^m$ uniformly in arbitrary date choices.
+
+The remaining low vertex and full bounded-degree edge
+perturbations are collectively compact, including their
+products with diagonal vertex marks. Approximate them by
+common finite physical-coordinate bridges with small norm
+tails, and use the exact first/last-defect product expansion
+of the preceding moving-edge theorem. The weighted forward
+marked coefficients carry at most two independent marks,
+so a fixed radius $R>1$ with $R^2q<1$ gives the weighted
+middle contraction. The ordinary high-only base has
+subexponential joint growth as just proved; a sufficiently
+small tail perturbation preserves the chosen exterior
+growth rate. For fixed long blocks weak escape and the
+compact difference compare the native norm to the maximum
+of the high-only base bound and the ordinary marked
+classical block. Choosing parameters in this order yields
+the arbitrary time-dependent uniform product estimate
+$C_b b^m$ for each $b>1$. Exact Cauchy extraction on
+the time-dependent trace polynomial then controls the
+signed recurring-choice union, with scalar membership
+determined by the actual sequence of marks.
+Only prescribed polynomially many event templates with
+bounded overlap multiplicity are covered, not choices based
+on the observed path or arbitrary adaptive partitions.
+\BgsSource{mathematics/fixed-map/native_time_dependent_joint_vertex_edge_growth.md}{Proof and scope}.
+
+\subsection{Time-dependent three-kind memory marking}
+\noindent\mbox{BGS-TRACE-1200}. The nonautonomous mechanism
+extends jointly to vertex, one-step and lag-two edge marks.
+The physical marked base $V_j$ now varies with date, and
+the one-register memory uses $J_j$ and summation $W$.
+It is necessary to avoid paying the growing norm of $W$
+at every block. Introduce the augmented state consisting
+of the two most recent summed physical coordinates and the
+previous full memory coordinate. Its one-step update has
+bounded unmarked companion form; the additional blocks are
+the compact marked memory mask and its physical composites,
+including the exact two-step marked physical graph.
+Choose a fixed coarse time block before selecting the Fourier
+cutoff. In that block the pulled-back high vertex projections
+are almost orthogonal by the translated fixed-power affine
+estimate. This gives a uniform high-only coarse norm,
+while the low physical and memory-register defects are
+collectively finite approximable with uniform bridge constants.
+
+The forward weighted augmented adjoints satisfy the exact
+two-step consistency factorization into the actual marked
+memory product, with uniformly bounded entry and exit maps.
+A mark at each of the three types costs at most $R$ in
+a weighted column, so choose $R^3q<1$.
+Thus the weighted middle product has geometric decay after
+the first two consistency steps. The first/last compact-defect
+expansion applied to coarse blocks and the weak escape
+comparison give uniform native joint product bound
+$C_b\sqrt N b^m$ for each $b>1$; the factor $\sqrt N$
+is paid only at the physical memory boundary. Exact cyclic
+trace counting gives one compatible register sequence per
+path pair. Multivariate Cauchy therefore controls every
+mixed intersection of arbitrary preassigned date-varying
+vertex, single-edge and lag-two edge occurrence counts.
+The polynomial-size union is handled by finite
+inclusion--exclusion; scalar membership is zero or one
+according to the actual time-varying templates and is not
+assumed for every graph. No adaptive choice of partitions,
+higher low-lag memory or full Heisenberg sign is claimed.
+\BgsSource{mathematics/fixed-map/native_time_dependent_joint_lag_two_vertex_edge_recurrence.md}{Proof and scope}.
+
+\subsection{Arithmetic temporal templates: polynomial and exponential drift}
+\noindent\mbox{BGS-TRACE-1201}. The moving recurrence theorem
+can be used over all modular polynomials of prescribed fixed
+degree $D$, rather than just a prescribed handful of graphs.
+For each of displacement vertices, one-step innovations and
+lag-two innovations, test coincidence with $P(j)\bmod N$
+at at least $\epsilon m$ dates, with every coefficient of
+$P$ allowed in $\mathbb Z/N$. Cluster coefficients by their
+reductions modulo $41^{n-s}$ for a fixed sufficiently large
+$s$. Each cluster contains only $41^{s(D+1)}$ templates.
+For distinct clusters, a difference polynomial cannot have
+more than $D$ distinct root residues modulo $41^t$ once
+$\binom{D+1}{2}(t-1)<s$: the Vandermonde adjugate would
+force every coefficient divisible by $41^{n-s}$.
+Each possible residue of the time argument occurs at most
+$m/41^t+1$ dates. Take $t$ large then $s$ fixed to make
+cross-cluster coincidences as small a fraction of $m$ as
+needed. Bonferroni counting of the matching date sets then
+bounds the number of mutually distinct matching clusters by a
+constant depending only on $\epsilon,D$. Hence a path can
+belong to only a bounded number of these recurrence events,
+despite polynomially many candidate coefficient vectors.
+
+Each finite selected intersection can be marked at every date
+with moving singleton vertex or innovation graphs.
+Overlapping prescribed templates at a date simply multiply
+their marks; shrink the common radius by the bounded
+overlap factor in the joint product theorem. Thus exact
+Cauchy and inclusion--exclusion prove complete once-counted
+exponential suppression of the centered signed union.
+The scalar belongs to the constant-zero template and contributes
+exactly one to the full union. The same Vandermonde argument
+works for $P(\mu_N^j)$: the bare quotient multiplier has exact
+order $5\cdot41^{t-1}$ modulo $41^t$ (the two split roots
+have order five modulo 41 and the first lift has valuation
+one), so each scalar argument residue occurs with the
+corresponding periodic frequency. Both fixed-degree families
+can be combined by their separate bounded-multiplicity estimates
+and joint time-dependent marking. This includes recurrent
+polynomial drift and polynomial in modular exponential drift,
+even when static displacement and innovation counts are
+diffuse. It does not cover mixed polynomials of both arguments
+or arbitrary adaptive temporal templates, and no full
+interference value is inferred.
+\BgsSource{mathematics/fixed-map/native_polynomial_temporal_template_recurrence_deletion.md}{Proof and scope}.
+
+\subsection{High-innovation bins rather than individual colors}
+\noindent\mbox{BGS-TRACE-1202}. The quantitative sliding-lag
+twirl also removes recurrence into polynomial-size bins of
+high innovation colors. At each date and each of finitely
+many fixed lags, choose any prescribed disjoint bins of
+cardinality at most $N^\delta$ drawn entirely from raw
+high quotient colors. Expanding one required bin visit
+into its individual exact affine equalities costs at most
+$N^\delta$. In the preceding threshold expansion every
+chosen equality remains a high-lag constraint, and the same
+greedy disjoint selection gives the translated affine
+norm saving $N^{-\kappa S/C_0}$ over $S$ selected dates.
+Choose $\delta,\eta>0$ with $\delta+\eta<\kappa/(2C_0)$
+and $\eta<1/2$. The new entropy factor $N^{(\delta+\eta)S}$
+is still dominated by the high-block gain. The per-date
+disjointness prevents conflicting bin assignments and bounds
+the multiplicity of recurrent bin events by a polynomial.
+Exact inclusion--exclusion therefore gives the same
+$O(\exp[-cN^{1-\eta}\log N])$ signed bound for the full
+once-counted union, with scalar zero. Arbitrary bin shapes
+may vary by date but low-color mixed events are not covered
+by this shrinking-threshold argument.
+\BgsSource{mathematics/fixed-map/native_polynomial_high_bin_sliding_recurrence_deletion.md}{Proof and scope}.
+
+\subsection{An explicit growing corridor for native displacement flatness}
+\noindent\mbox{BGS-TRACE-1203}. The fixed-clock ordinary position
+parametrix can be made uniform through
+$H_N=\lfloor c_0\log\log\log N\rfloor$ with small $c_0>0$.
+In this corridor the full relative displacement marginal
+satisfies
+\[
+  \max_{1\le h\le H_N}N\sum_s|D_s((U')^h)-N^{-1}|^2
+       \le \exp(-c\sqrt{\log N}).
+\]
+The internal position stationary Hessian is strictly diagonally
+dominant tridiagonal, with a negative diagonal gap uniform in
+the number of compositions. Its inverse is uniformly bounded
+in the maximum row norm; the analytic row-local derivative
+bounds yield a uniform complex tube for the endpoint generating
+branches. Fixed branch lifts are controlled by integer
+equivariance and the quantitative chord discrepancy
+$e^{-Ch}|v|$ from the native every-shift estimate at growing
+conductor. A symmetric inner stationary cutoff at
+$N^{-1/2+\epsilon_h}$, with $\epsilon_h$ proportional to
+$(h+1)^{-1}$, cancels the odd cubic and linear amplitude
+terms. Higher Taylor and outer dyadic integration estimates
+give a uniform polynomial error after allowing
+$\exp(\operatorname{poly}(h))$ constants and the growing
+finite branch count. At coincident displacement parameters,
+the integer-lift dichotomy either gives a gradient separated
+from zero by $e^{-Ch}$ or permits the normalized radial
+division exactly. A quantitative three-circle chaining
+argument on the uniform tube gives finite type at most
+$\exp(\exp(Ch))$ for the normalized phase. In the stated
+triple-logarithmic corridor this is safely below a small
+power of $\log N$; a fixed inverse-power sublevel cutoff
+then gives stretched-logarithmic area saving, and the
+sparse Gram/Bessel estimate absorbs the remaining
+$\exp(\operatorname{poly}(h))$ factors.
+The exact short-edge collision bounds consequently extend
+to these growing endpoint strips with subpolynomial
+logarithmic cost. This does not control the central region
+where both clock differences have order $N$.
+\BgsSource{mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md}{Proof and scope}.
+
+\subsection{Unified recurrence deletion for all fixed affine time lags}
+\noindent\mbox{BGS-TRACE-1204}. The separate fixed-density
+vertex, edge and lag-two recurrence theorems admit a common
+arithmetic generalization. Fix any finite set of time lags.
+At each date, prescribe affine permutation relations between
+the outgoing displacement and an earlier displacement at
+one of those lags, with unit slope and arbitrary modular
+offset, and also prescribed moving vertex conditions.
+No restriction to high innovation colors is now needed.
+The complete signed union of recurrence at fixed positive
+density in any of these families, including all mixed
+intersections, equals the scalar membership plus exponentially
+small error.
+
+Let $R_0$ be the maximum memory length. The obstacle to a
+direct $R_0$-register transfer is repeated unconstrained
+ordinary memory sums of norm near $\sqrt N$. Augment by
+\emph{all subset marginals} of the memory registers. In each
+exact update term the old marked values are fixed by the
+outgoing color through their affine inverse maps. Repeated
+old-value restrictions are enforced by an exact consistency
+indicator; every free memory sum is already one of the
+stored subset marginals. Orthogonality of physical outgoing
+coset projections and injectivity of the affine inverse
+tuple give bounded update norms, with constants dependent
+only on the fixed memory length and number of marks.
+In the forward anisotropic dual space, take the supremum
+in the discrete memory indices inside the absolute weighted
+Fourier sum. The stored-marginal adjoint uses exact
+replication for missing indices; the subset evolution
+flushes all initial ambiguity after $R_0$ steps. After
+this finite consistency prefix, its product factors through
+the true marked forward transfer and a bounded replication
+map. Each selected affine relation merely multiplies an
+actual transition coefficient by its mark; with a fixed
+small radius $R>1$ the weighted product therefore contracts
+uniformly.
+
+To compare to ordinary native products, fix a coarse block
+much longer than the memory length. Keep all vertex marks
+and the finitely many boundary lag constraints in its base;
+the exact previous moving-vertex theorem and the bounded
+boundary updates control the ordinary base growth.
+Expand interior lag marks into their exact character
+equalities. Every defect word contains at least one selected
+interior lag interval; condition every other character,
+leaving fixed native grid center translations. The remaining
+interval is precisely the translated affine graph block
+already controlled by fixed-lag FIO. Its escaping high
+parts vanish uniformly and the bounded part has a finite
+physical limit. Fixed prefix and suffix updates and their
+adjoints preserve finite-coordinate approximability with
+uniformly bounded memory identifier sets: any constrained
+old value is determined by the corresponding affine image
+of a retained physical label. Thus interior defect terms
+are collectively compact, including their conditional
+character averages. A fixed coarse-block ordinary/weighted
+bridge argument, with the block length chosen before the
+finite physical cutoff, then gives actual marked product
+growth $C_b N^{R_0/2}b^m$ for each fixed $b>1$; the memory
+factor is paid only once at the trace boundary.
+
+Every physical cyclic path has its unique consistent memory
+sequence, so multivariate trace coefficients count the
+actual marked recurrence intersections exactly. Fixed marks
+of radius $R>1$ and exterior base $b=R^{\epsilon/2}$
+give exponential suppression whenever the selected counts
+are at least $\epsilon m$. Each partition allows only
+a bounded number of such colors, hence exact polynomial-size
+inclusion--exclusion proves the full recurrence union,
+restoring the scalar membership exactly. The conclusion
+applies jointly to low and high arithmetic innovations
+at any prescribed fixed lag, with arbitrary preassigned
+date variation. By a diagonal choice of sufficiently slow
+cutovers, the number of tested lags may grow to infinity and
+the positive-density threshold tend to zero without an
+explicit rate. The remaining actual signed paths are
+therefore diffuse in every fixed affine lag statistic
+simultaneously. This conclusion still does not determine
+their signed contribution to the full canonical window.
+The same finite-memory proof allows a marked label to be a conjunction of finitely many unit-affine relations, each determining a used past color from the outgoing color, with an optional prescribed outgoing singleton. The chosen label receives one mark, and its coefficient expansion imposes consistency of all the relations. Isolate one internal positive-lag relation for the compact twirl, and expand the remaining constituent arithmetic conditions by normalized characters. Thus the exact mixed recurrence deletion also holds for these connected affine-pattern labels, without inferring any signed subset estimate. Arbitrary disconnected constraints are not covered.
+
+\BgsSource{mathematics/fixed-map/native_all_fixed_lag_joint_arithmetic_subset_marginal_growth.md}{Proof and scope}.
+
+\subsection{Tensor extension to fixed even trace moments}
+\noindent\mbox{BGS-TRACE-1205}. The joint finite affine memory
+theorem also applies to the actual tensor power
+$Q^{\otimes k}$ for every fixed $k$. Its exact trace at clock
+$m$ is $|\operatorname{Tr}U^m|^{2k}$, and its cyclic path
+expansion consists of $k$ ordered native pairs. Take their
+vector of relative displacements in $(\mathbb Z/N)^k$.
+Each vector color is a product of the original affine Weyl
+cosets. Uniform high-tuple compactness follows by partitioning
+according to the first factor whose physical lift escapes;
+each tensor block then has one norm tending to zero and the
+others are contractions. The small bounded-tuple part has
+the same finite coefficient limits. Product anisotropic
+weights give contraction at most $q<1$ on every non-allzero
+Fourier tuple, because at least one factor has the centered
+contraction and zero factors have ratio one. Exactly the
+\emph{all-scalar} line is removed; tensor sectors having
+some scalar factors and some nonscalar factors are retained.
+
+Unit-affine vector relations with linear part in
+$GL_k(\mathbb Z/N)$ have unique inverse tuples; their exact
+vector character average factors into independent common-center
+grid translations in every physical pair. Thus subset memory
+updates, interior compact localization, mixed marked product
+growth and scalar inclusion-exclusion carry over to the
+vector color group. The trace dimension and endpoint memory
+norm cost are fixed powers of $N$, so are negligible against
+the Heisenberg exponential Cauchy gain. At one prescribed
+alignment the complete signed union of recurrence
+in any fixed affine lag or connected vector-affine
+pattern has exact all-scalar membership plus exponentially
+small centered weight, including cross-copy conditions.
+No independence between trace copies is assumed. The
+unmarked higher moments still depend on their diffuse
+signed complements and no limit for them is asserted.
+\BgsSource{mathematics/fixed-map/native_tensor_higher_moment_all_fixed_lag_signed_deletion.md}{Proof and scope}.
+
+\subsection{A native observability singular-value step and radial count}
+\noindent\mbox{BGS-TRACE-1206}. Let $Q$ be the scalar-free
+doubled unitary, $P$ centered equality of rank $r=N-1$,
+$R=I-P$, and $C=RQR|_{\operatorname{ran}R}$ of
+dimension $d=N^2-N$. At integer $m$ put
+$P_j=Q^{-j}PQ^j$, $j=0,\ldots,m$ and
+$\epsilon_m=\max_{1\le h\le m}\|PQ^hP\|$. If
+$m^{3/2}\epsilon_m=o(1)$, the block frame of the
+observation spaces has Gram $I+O(m\epsilon_m)$,
+so their union span $S$ has dimension $(m+1)r$.
+The extended exact power is $Q^m R_m\cdots R_0$ with
+$R_j=I-P_j$. It is isometric on $S^\perp\subset R$.
+On $S\cap R$ the sequential projection product has norm at
+most $\eta=Cm^{3/2}\epsilon_m$: on each $P_j$ component the
+preceding telescoping costs at most $j\epsilon_m$ before
+$R_j$ annihilates it, and the frame estimate and
+Cauchy--Schwarz give the bound. Dimension counting and
+minimax therefore show exactly $d-mr$ unit singular values
+of $C^m$, with the remaining $mr$ at most $\eta$.
+
+For $K(t)=\#\{\lambda(C):|\lambda|\ge e^{-t}\}$,
+multiplicative Weyl inequalities on exterior powers give
+\[
+ K(t)\le d-mr+\frac{mt\,d}{\log(1/\eta)} .
+\]
+This is stronger than an average determinant depth bound:
+it gives a lower count of genuinely deep actual resonances.
+The audited polynomial fixed-power centered affine mixing
+allows a diagonal choice of $m_N\to\infty$ arbitrarily
+slowly with $m_N\le\sqrt N$ and
+$\eta_N\le e^{-\sqrt{\log N}}$. Since $r/d=1/N$,
+at least $m_N(N-1)/2$ roots have logarithmic radial depth
+greater than $\sqrt{\log N}/(2N)$. A large observed
+subspace has disappeared from the near-isometry of the
+actual zero-contact compression. The count is global,
+not localized to angles of size $H/N^2$ about one, and
+its size is still small compared with the matrix-space
+dimension. No vanishing critical angular-radial profile
+or full canonical conclusion follows.
+\BgsSource{mathematics/fixed-map/native_zero_contact_observability_singular_profile_depth_count.md}{Proof and scope}.
+
+\subsection{Microscopic phase resolution is indispensable}
+\noindent\mbox{BGS-TRACE-1207}. The preceding structural
+recurrence results cannot imply a full unmarked order-one upper
+bound by themselves. This can be seen with nonnative unitaries
+arbitrarily close to the literal sequence. Let $L_N\to\infty$,
+$L_N=o(N)$; round each eigenphase of $U_N$ to the nearest
+$L_N$-th root angle, retain the exact eigenvectors, correct a
+common angle by at most $\pi/N$ to match the determinant,
+and choose arbitrarily small zero-sum corrections of size
+$N^{-3}$ to avoid all nonconstant integer phase relations.
+The latter exclusion is a countable union of proper
+hyperplanes in the zero-sum correction space.
+The resulting $\widetilde U_N$ has simple projectively
+independent phases and
+$\|\widetilde U_N-U_N\|=O(1/L_N)$. At every multiple
+$m$ of $L_N$ in the central canonical band,
+its trace modulus is at least $N(1-O(N^{-4}))$.
+There are order $N/L_N$ such clocks of fixed positive
+weight, so its full canonical value diverges at least as
+$cN/L_N$, similarly for normalized higher even moments.
+
+For each fixed number of steps with arbitrary exact grid
+translations the adjoint products of the two sequences
+differ in norm by $O(r/L_N)=o(1)$ by telescoping.
+They therefore retain the identical qualitative high-affine
+blocks, limiting weighted classical realization, and the
+structural signed recurrence-deletion proofs above.
+The exact eigenbasis and determinant also agree. Choosing
+$L_N\asymp N/g(N)$ for arbitrarily slowly diverging $g$
+shows that norm closeness of order $g(N)/N$ is insufficient.
+This is explicitly a comparison obstruction, not a
+counterexample to the actual fixed-coupling map. The actual
+remaining issue is microscopic phase control at long
+clocks; adding further fixed-time structural tests alone
+cannot give the desired bound.
+\BgsSource{mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md}{Proof and scope}.
