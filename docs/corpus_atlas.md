@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1551 maintained proof notes; 10 topic views; 1280 core claim IDs.**
+**1558 maintained proof notes; 10 topic views; 1287 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1188 |
+| proved | 1195 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1349 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1356 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -352,6 +352,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual negative distinct-orbit cancellation for vanishing endpoint shifts](../mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md) | `BGS-TRACE-1129` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
 | [Relative L² flatness of the actual complete split displacement marginal at every fixed nonzero clock](../mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | `BGS-TRACE-1198` (proved) |
+| [Exact native pressure-prefix conditioned comparison with vanishing canonical high-band energy](../mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md) | `BGS-TRACE-1219` (proved) |
 | [Exact native W6 primitive determinant product and evaluated all-degree matched ratio kernel](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | `BGS-TRACE-1208` (proved) |
 | [Additive grade-offset entropy cancellation in true far dictionaries](../mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | `BGS-TRACE-1052` (proved) |
 | [A lower bound for the far-contact renewal remainder of the canonical form factor](../mathematics/fixed-map/native_far_contact_multireturn.md) | `BGS-TRACE-1012` (proved) |
@@ -450,8 +451,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Polynomial-size moving high-innovation bin deletion (all fixed lags)](../mathematics/fixed-map/native_polynomial_high_bin_sliding_recurrence_deletion.md) | `BGS-TRACE-1202` (proved) |
 | [Native signed deletion of time-varying polynomial temporal templates at positive density](../mathematics/fixed-map/native_polynomial_temporal_template_recurrence_deletion.md) | `BGS-TRACE-1201` (proved) |
 | [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |
+| [Positive first half-clock seam coefficient in the literal two-single feedback and raw prefix Gram](../mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md) | `BGS-TRACE-1222` (proved) |
 | [Native pressure-zero action dephasing and exponentially small signed half-period repeats](../mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md) | `BGS-TRACE-1132` (proved) |
 | [Corrected native primitive-orbit contractions and full-band factorial product](../mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md) | `BGS-TRACE-1134` (proved) |
+| [Primitive-action rephasing obstruction preserving the actual matched W6 sector, finite determinant and exact native pressure prefix](../mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md) | `BGS-TRACE-1223` (proved) |
 | [Literal primitive signed mixed hard Fejér contrast: levels 25 through 27](../mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md) | `BGS-TRACE-1001` (proved) |
 | [Principal caustic insertion and rigorous removal of secondary packets](../mathematics/fixed-map/native_principal_caustic_packet_c4_reduction.md) | `BGS-TRACE-1029` (proved) |
 | [A finite signed certificate for the projected central sector of the fixed-strength tower (BGS-TRACE-995)](../mathematics/fixed-map/native_projected_central_signed_tower.md) | `BGS-TRACE-995` (proved) |
@@ -487,6 +490,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native triangular ratio: unrestricted triple-or-higher primitive imbalance deletion, with short single/double budget](../mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md) | `BGS-TRACE-1214` (proved) |
 | [Signed hard-core replacement of all macroscopic primitive multiplicities in the actual triangular ratio](../mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md) | `BGS-TRACE-1215` (proved) |
 | [Native triangular determinant ratio: signed deletion of all short total primitive multiplicity imbalances, with unrestricted common repetitions](../mathematics/fixed-map/native_triangular_short_total_primitive_imbalance_deletion.md) | `BGS-TRACE-1213` (proved) |
+| [Actual signed two-primitive imbalance feedback from pre-Heisenberg traces to the high canonical band](../mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md) | `BGS-TRACE-1218` (proved) |
+| [Native triangular W6 ratio: unrestricted double and higher unequal multiplicities; only short single-imbalance budget](../mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md) | `BGS-TRACE-1217` (proved) |
 | [Linear near-rotation neighborhoods in the true no-common dictionaries](../mathematics/fixed-map/native_true_no_common_near_rotation.md) | `BGS-TRACE-1041` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |
 | [Actual two-translation defect at typical long separations](../mathematics/fixed-map/native_two_defect_temporal_factorization.md) | `BGS-TRACE-1088` (proved) |
@@ -497,8 +502,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Hall–Littlewood projection of the uncharged shell and the grouped CUE reference](../mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | `BGS-TRACE-1048` (proved) |
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
 | [Undressed native two-hop bound from the signed echo](../mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | `BGS-TRACE-1090` (proved) |
+| [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |
 | [Leading trace-norm profile of the actual vertical mark, and its non-Hermitian component](../mathematics/fixed-map/native_vertical_szego_profile.md) | `BGS-TRACE-1039` (proved) |
+| [Exact single-real-pressure factorization of the physical W6 matched determinant ratio](../mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md) | `BGS-TRACE-1221` (proved) |
 | [Actual W6 triangularly reflected matched contribution to the full canonical high window](../mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md) | `BGS-TRACE-1210` (proved) |
 | [Triangular Riemann–Siegel projection: exact native primitive-matched Abel derivative including the finite plateau cutoff](../mathematics/fixed-map/native_w6_triangular_projected_matched_abel_derivative.md) | `BGS-TRACE-1209` (proved) |
 | [Exact localization of the actual unmatched ratio error to macroscopic coefficient wedges](../mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md) | `BGS-TRACE-1212` (proved) |
