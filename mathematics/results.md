@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1244 registered claims: 1152 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1271 registered claims: 1179 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1134 claims)
+### TRACE family (1161 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2370,5 +2370,32 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1178` | **PROVED** | Literal all-fixed-power arithmetic split mixing and vanishing-density signed contact renewal |
 | `BGS-TRACE-1179` | **PROVED** | Sharp broad-clock trace-energy divergence in split prime towers |
 | `BGS-TRACE-1180` | **PROVED** | Same weak Poisson and divergent moment exponents do not determine canonical high-band energy |
+| `BGS-TRACE-1181` | **PROVED** | Complete once-counted native signed deletion of every recurrent relative displacement at one alignment |
+| `BGS-TRACE-1182` | **PROVED** | Critical-scale native Jackson covariance deficit determines gap profiles and a conditional canonical divergence threshold |
+| `BGS-TRACE-1183` | **PROVED** | Sharp joint angular-radial resonance representation of the native zero-contact critical profile |
+| `BGS-TRACE-1184` | **PROVED** | Exact once-counted native affine near-rotation union across all temporal and spatial shifts |
+| `BGS-TRACE-1185` | **PROVED** | Complete once-counted native deletion of recurrent arithmetic displacement innovations |
+| `BGS-TRACE-1186` | **PROVED** | Joint exact native signed deletion of recurrent displacement vertices or directed innovations |
+| `BGS-TRACE-1187` | **PROVED** | Polynomially diffuse native rotations and exact fixed collision-moment baseline |
+| `BGS-TRACE-1188` | **PROVED** | Polynomial native high-affine mixing and polynomial-density innovation deletion |
+| `BGS-TRACE-1189` | **PROVED** | Uniform native affine spectral projector escape and all-clock split eigenbasis mixing |
+| `BGS-TRACE-1190` | **PROVED** | Sharpened affine rotation union density threshold from simultaneous overlap counting |
+| `BGS-TRACE-1191` | **PROVED** | Exact finite native zero-contact resonance boundary and full split support of Floquet eigenvectors |
+| `BGS-TRACE-1192` | **PROVED** | Exact native signed lag-two innovation deletion by one-register power-compact spectral transfer |
+| `BGS-TRACE-1193` | **PROVED** | Joint exact native signed deletion of high arithmetic innovations at every fixed lag |
+| `BGS-TRACE-1194` | **PROVED** | Joint exact native signed deletion of displacement, single-edge and lag-two recurrence |
+| `BGS-TRACE-1195` | **PROVED** | Polynomial native mixing for translated fixed quantum powers and shrinking all-sliding high-lag innovation union |
+| `BGS-TRACE-1196` | **PROVED** | Polynomial relative L² flatness of the complete native split displacement marginal |
+| `BGS-TRACE-1197` | **PROVED** | Uniform joint product growth for arbitrary time-dependent bounded-degree native edge markings |
+| `BGS-TRACE-1198` | **PROVED** | Polynomial relative L² flatness of native split displacement marginals at every fixed nonzero clock |
+| `BGS-TRACE-1199` | **PROVED** | Uniform time-dependent joint native vertex and edge marked growth |
+| `BGS-TRACE-1200` | **PROVED** | Uniform joint time-dependent vertex, edge and lag-two recurrence deletion |
+| `BGS-TRACE-1201` | **PROVED** | Complete native signed deletion of fixed-degree modular temporal templates |
+| `BGS-TRACE-1202` | **PROVED** | Polynomial-size moving high-innovation bin deletion for every fixed lag family |
+| `BGS-TRACE-1203` | **PROVED** | Explicit slowly growing native clock corridor for relative L² displacement flatness |
+| `BGS-TRACE-1204` | **PROVED** | Unified exact native signed deletion for all fixed arithmetic lags by subset-marginal augmentation |
+| `BGS-TRACE-1205` | **PROVED** | Tensorized native joint affine fixed-lag signed deletion for every fixed even trace moment |
+| `BGS-TRACE-1206` | **PROVED** | Exact native zero-contact singular-value step and growing global deep-resonance count |
+| `BGS-TRACE-1207` | **PROVED** | Microscopic spectral rounding obstruction to full moments from fixed-block structural hypotheses |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

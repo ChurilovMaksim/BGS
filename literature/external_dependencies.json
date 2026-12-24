@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -1853,18 +1853,19 @@
       "title": "Semianalytic and subanalytic sets",
       "identifier": "DOI:10.1007/BF02699126; Numdam PMIHES_1988__67__5_0",
       "pinned_version": "Publications Mathématiques de l’IHÉS 67 (1988), 5–42; published PDF",
-      "locator": "Corollary 2.11, printed p. 14 (PDF p. 11); Theorem 0.1 and uniformization Theorem 5.1",
-      "checked_on": "2026-12-23",
-      "dependency_role": "finite analytic stratification and finite-length subanalytic uniformization",
-      "mapping": "Finite analytic systems on compact real analytic tori admit finite connected analytic stratifications. One-dimensional relatively compact subanalytic sets have finite length by proper analytic uniformization of the compact closure. The finite extraction of the all-delay equations and connected-sheet/Anosov arguments are derived locally in TRACE-1095 and TRACE-1098.",
+      "locator": "Corollary 2.11, printed p. 14 (PDF p. 11); Theorem 0.1 and uniformization Theorem 5.1; Theorem 6.4, printed p. 34",
+      "checked_on": "2026-12-24",
+      "dependency_role": "finite analytic stratification and finite-length subanalytic uniformization; compact subanalytic Lojasiewicz inequality",
+      "mapping": "Finite analytic systems on compact real analytic tori admit finite connected analytic stratifications. One-dimensional relatively compact subanalytic sets have finite length by proper analytic uniformization of the compact closure. The finite extraction of the all-delay equations and connected-sheet/Anosov arguments are derived locally in TRACE-1095 and TRACE-1098. Continuous subanalytic functions with compact graphs on compact semianalytic stationary variety: maximum finite numerator and determinant product times parameter separation (directional case determinant). Zero inclusion proved using exact cohomological nonquadraticity, yielding power lower bound; no imported semiclassical theorem.",
       "project_sources": [
         "mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md",
         "mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md",
         "record/claim_ledger.md",
-        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md"
+        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md",
+        "mathematics/fixed-map/native_quantitative_affine_high_blocks_polynomial_innovation.md"
       ],
       "source_url": "https://www.numdam.org/item/PMIHES_1988__67__5_0.pdf",
-      "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261224_trace1207.json#EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
     },
     {
       "id": "EXT-BRESSAUD-LIVERANI-2002-MIXING",
@@ -1911,6 +1912,24 @@
       ],
       "source_url": "https://arxiv.org/pdf/2108.10463v2",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS"
+    },
+    {
+      "id": "EXT-SIU-1969-FRISCH-NOETHERIAN",
+      "authors": [
+        "Yum-Tong Siu"
+      ],
+      "title": "Noetherianness of Rings of Holomorphic Functions on Stein Compact Subsets",
+      "identifier": "doi:10.2307/2037030; https://people.math.harvard.edu/~siu/siu_reprints/siu_noetherian_stein_ring_proc_ams1969.pdf",
+      "pinned_version": "Proc. Amer. Math. Soc. 21 (2), May 1969, pp. 483–489",
+      "locator": "Printed p. 483, displayed statement (1) (Frisch), and p. 489 final remark",
+      "dependency_role": "Noetherianity on compact semianalytic Stein subsets; finite generating family of analytic germs",
+      "mapping": "Finite set of analytic inverse-jet numerators on a fixed convex compact real box with convex Stein neighborhood basis. The common-zero exclusion and directional limits are proved in TRACE1188, not supplied by Frisch theorem.",
+      "project_sources": [
+        "mathematics/fixed-map/native_quantitative_affine_high_blocks_polynomial_innovation.md"
+      ],
+      "source_url": "https://people.math.harvard.edu/~siu/siu_reprints/siu_noetherian_stein_ring_proc_ams1969.pdf",
+      "checked_on": "2026-12-24",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261224_trace1190.json#EXT-SIU-1969-FRISCH-NOETHERIAN"
     }
   ]
 }
