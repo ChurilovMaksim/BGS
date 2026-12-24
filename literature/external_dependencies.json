@@ -1682,7 +1682,14 @@
         "mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md",
         "record/audits/metadata_cache_refresh_20261212_raw_leclerc_pressure_prefix/report.md"
       ],
-      "metadata_audit": "evidence/source_metadata/registry_metadata_20261212_raw_leclerc_pressure_prefix.json#EXT-LECLERC-2026-FOURIER"
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261212_raw_leclerc_pressure_prefix.json#EXT-LECLERC-2026-FOURIER",
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-1252",
+          "source": "mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md",
+          "scope": "Theorem 3.1 and Propositions 4.1–4.2 / Theorem 4.3 applied to fixed physical degree-one phase B, finitely many local lifts, actual MME and verified transversality. Independent primary-source review passed; only unweighted phase coefficient, not full BGS."
+        }
+      ]
     },
     {
       "id": "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010",
@@ -1949,6 +1956,24 @@
       "source_url": "https://arxiv.org/abs/2607.11534v3",
       "checked_on": "2026-12-24",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261224_trace1248.json#EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP"
+    },
+    {
+      "id": "EXT-DYATLOV-2019-REAL-FUP",
+      "authors": [
+        "Semyon Dyatlov"
+      ],
+      "title": "An introduction to fractal uncertainty principle",
+      "identifier": "arXiv:1903.02599v2; doi:10.1063/1.5094903",
+      "pinned_version": "v2, 4 August 2019; Journal of Mathematical Physics (2019)",
+      "locator": "Definition 2.7 (printed p. 4); Section 2.5, Theorem 2.19 (printed p. 10), equations (2.13), (2.14), (2.17)",
+      "dependency_role": "General nondegenerate-phase real porous Fourier integral operator uncertainty",
+      "mapping": "Apply general-phase FUP to finitely many actual nonlinear local WKB charts with nonzero mixed derivative and real porous coordinate masks. Exact mesh-bump sampling, mod-eight chirp, finite Weyl propagation and signed gate estimates are local proofs. No unmarked trace estimate is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1903.02599v2",
+      "checked_on": "2026-12-24",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261224_trace1252.json#EXT-DYATLOV-2019-REAL-FUP"
     }
   ]
 }

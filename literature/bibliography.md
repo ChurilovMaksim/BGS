@@ -459,3 +459,5 @@ truth of every mathematical dependency.
 - Karol Życzkowski and Hans-Jürgen Sommers, *Truncations of random unitary matrices*, [arXiv:chao-dyn/9910032v3](https://arxiv.org/abs/chao-dyn/9910032v3), [journal DOI](https://doi.org/10.1088/0305-4470/33/10/307). Section V, equations (16)–(17), for the Haar comparison only.
 
 - Valentino Badalucco and Leonardo Franchi, *Fractal uncertainty principle over Q_p*, [arXiv:2607.11534v3](https://arxiv.org/abs/2607.11534v3), Definition 1.3, Theorem 1.4 and Lemma 3.1. Finite porous Fourier theorem, used only within the exact native projected and transported blocks.
+
+- Semyon Dyatlov, *An introduction to fractal uncertainty principle*, [arXiv:1903.02599v2](https://arxiv.org/abs/1903.02599v2), [DOI](https://doi.org/10.1063/1.5094903), Definition 2.7 and Theorem 2.19. General-phase real porous uncertainty used for exact local nonlinear WKB charts.

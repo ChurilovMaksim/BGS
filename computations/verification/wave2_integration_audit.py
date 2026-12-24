@@ -102,7 +102,8 @@ def check_external_epoch(root, epoch):
              'EXT-BRESSAUD-LIVERANI-2002-MIXING',
              'EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS',
              'EXT-SIU-1969-FRISCH-NOETHERIAN',
-             'EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP'}
+             'EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP',
+             'EXT-DYATLOV-2019-REAL-FUP'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

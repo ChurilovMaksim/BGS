@@ -65,8 +65,8 @@ These results constrain the original map, rather than establish a general univer
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1314 registered claims; latest TRACE: BGS-TRACE-1250.**
-Proved at stated scope: 1222; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1318 registered claims; latest TRACE: BGS-TRACE-1254.**
+Proved at stated scope: 1226; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1254](mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | Uniform complete Weyl-coordinate cross Gram of actual all-Bloch Heisenberg returns | proved |
+| [BGS-TRACE-1253](mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | Exact full corrected homoclinic spectral multiplicity N² via actual dual Bloch unitary holonomies | proved |
+| [BGS-TRACE-1252](mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | Native uncorrected real homoclinic phase decay and full unit-winding Fourier leaf closure | proved |
+| [BGS-TRACE-1251](mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md) | Ordinary physical nonlinear porous-coordinate and coherent-frame gate contractions | proved |
 | [BGS-TRACE-1250](mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | Exact full quantum-corrected homoclinic Haar phase law and exponential physical displacement cancellation | proved |
 | [BGS-TRACE-1249](mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap | proved |
 | [BGS-TRACE-1248](mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | All-prime finite triangle character rigidity from exact repeat compatibility | proved |
@@ -88,10 +92,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1241](mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | Global exact algebraic-unit auxiliary phase rigidity and dyadic twist classification | proved |
 | [BGS-TRACE-1240](mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | Exact algebraic auxiliary twist rigidity for 41-primary rational primitive shifts | proved |
 | [BGS-TRACE-1239](mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | Exact all-twist quadratic determinant phase and Fourier secular closure | proved |
-| [BGS-TRACE-1238](mathematics/fixed-map/native_complete_translated_all_scale_exponential_concentration.md) | Complete translated native trace windows concentrate at every diverging scale | proved |
-| [BGS-TRACE-1237](mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md) | Exact native scalar primitive divisor and uniform sharp microscopic count reconstruction | proved |
-| [BGS-TRACE-1236](mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | Actual logarithmic hard-core deletion of long denominator multiplicities | proved |
-| [BGS-TRACE-1235](mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | Finite coherent comparison preserves numerical marked repeat and cross-charge upper bounds | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

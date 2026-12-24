@@ -16129,3 +16129,109 @@ Substitution of the exact Haar means into the uniform physical comparison, and a
 \]
 The shortest-vector bound makes the entire exponential winding window injective on the finite displacement group. The result is not a deletion of all finite displacements: the full fine grid, including its complementary winding directions, is exponentially larger than this bridge. It does not yet evaluate the original zero-twist trace, or its normalized canonical two-point limit.
 \BgsSource{mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md}{Proof and scope}.
+
+\subsection{Physical porous apertures for the nonlinear propagator without transported output}
+\noindent\mbox{BGS-TRACE-1251}. Let $X_N,Y_N$ be subsets of the ordinary position grid whose real normalized coordinates are uniformly porous on scales $N^{-1}$ to one. For the actual one-step nonlinear propagator at the literal coupling, not just its bare or transported form, there are $C,\beta>0$ with
+\[
+                     \|1_{Y_N}U_N1_{X_N}\|\le CN^{-\beta}.
+\]
+This holds on all sufficiently large odd dimensions. The external general-phase real porous uncertainty principle is Dyatlov's \cite{Dyatlov2019FUP}, Theorem 2.19, for a fixed smooth phase with nonvanishing mixed derivative and fixed compact smooth amplitude.
+
+\paragraph{Exact sampling, not a dimension-dependent approximation.}
+For a grid kernel $D_{ij}=h^{1/2}a_h(x_i,y_j)e^{i\Phi(x_i,y_j)/h}$, $h=N^{-1}$, with compact amplitude of uniformly bounded fixed-order derivatives, compress the continuous Fourier integral operator by disjoint normalized bumps $h^{-1/2}\sigma((x-x_i)/h)$. Its entries on a compact enlarged chart equal $(2\pi)^{-1/2}h^{1/2}e^{i\Phi/h}w_h$ where
+\[
+ w_h=\iint\sigma(u)\sigma(v)
+    e^{i(\Phi(x+hu,y+hv)-\Phi(x,y))/h}\,du\,dv .
+\]
+For small fixed bump support, $\Re w_h\ge c>0$ and all fixed derivatives are bounded by smooth difference quotients. The quotient $a_h/w_h$ has a uniformly absolutely summable double Fourier series, expressing the normalized desired matrix exactly as a bounded sum of diagonal-unitary sandwiches. Thickened grid masks stay uniformly porous on scales $C_0h$ to one. Thus the continuous power-saving estimate passes exactly to the discrete grid operator with no grid-dimension loss.
+
+\paragraph{Actual local phase.}
+The raw odd metaplectic kernel has inverse-eight quadratic chirp. Writing $8^{-1}\pmod N=(1+k_NN)/8$ separates an exact periodic modulo-eight factor; its finite Fourier expansion in one position coordinate and finite residue projections in the other give finitely many local semiclassical phases
+\[
+ \Phi_\ell(q,r)=2\pi[-(3q^2-2qr+3r^2)/8+\ell q/8].
+\]
+Smooth partitions in compact lift charts do not change the torus midpoint convention. The literal finite-Weyl kick acts on sampled WKB columns by exact finite shifts and real midpoint phases. Solve the Hamilton--Jacobi equation for the finite-symbol Hamiltonian at the actual fixed, very small time; the graph is a small smooth deformation of the initial graph $p_0=-3q/4+r/4+\ell/8$. The symplectic Jacobian and its determinant one give the evolved mixed derivative as $2\pi/[4(A-3B/4)]$, where $A,B$ are the first row of the graph flow differential, hence uniformly away from zero in these charts. The ordinary finite-shift transport equations construct amplitudes of arbitrary order with compact support away from the seam. The uniform per-column Duhamel residual and the Frobenius estimate make the remainder smaller than any prescribed fixed power by taking enough terms. Thus the exact discrete sampling lemma applies to each of finitely many terms and proves the norm bound. In the doubled pair space a restriction on one physical branch is tensored with a full unitary on the other, so arbitrary time-dependent such rectangular gates give the exact signed marked-deletion estimate. No crossing assumption on the remaining histories follows.
+
+\paragraph{Physical phase-space readouts and coherent-state frames.}
+A distinct native aperture class uses the complementary low/high base-41 blocks of length $k=\lfloor n/16\rfloor$, $R=41^k$, with arbitrary other digits. The exact bare crossed Fourier factorization contracts input difference and output position-sum masks by $CR^{-\beta}$. Smooth the real output sum with a bump $b_R$ supported inside the permitted high-digit intervals; it is one on their middle thirds and its derivatives cost $R^j$. The true doubled finite-Weyl kick conjugates this symbol along the corresponding classical flow: its exact commutator differs from the Poisson transport by $O(N^{-2}\|b\|_{H^6})$, by the cubic sine remainder and Fourier summability in four dimensions. Integration by unitary Duhamel gives $O(N^{-2}R^6)$ for the shrinking aperture. The fixed positive discrete Gaussian coherent-state POVM on the two physical branches approximates its Weyl quantization with norm error $O(N^{-1/2}R^4)$ (alias-correct Fourier covariance and Gaussian translation estimate; the explicit normalization is given in the proof). Restrict the physical coherent labels to the classical kicked plateau where the transported smooth symbol equals one. Their positive frame operator $C$ satisfies $0\le C\le B\le I$ for the smooth aperture $B$ and $C^2\le C$. Consequently the exact physical hard-frame transition obeys $\|CQ P_X\|\le C'N^{-\beta'}$ for a fixed $\beta'>0$, with $Q=\operatorname{Ad} U_N$. It marks real physical position-momentum labels, not an arbitrary transported quantum basis. The coherent and position resolutions of identity may be inserted exactly at every date of the cyclic trace; the marker polynomial then selects the hard frame events once and Cauchy's estimate makes the repeated-gate tail negligible. This is a genuine physical aperture contraction; coverage of the full signed diffuse complement is unproved.
+
+\paragraph{A hybrid arithmetic gate and an obstruction.}
+There is also a fixed-block ordinary physical gate mixing porous low digits of the input difference with a high-digit real output bin of the center. The precise finite-range kick has bandwidth one before exponentiation, so truncating its exponential at radius $\delta N$ gives error exponentially small in $N$ whenever $\delta$ is fixed much larger than $\tau$. Propagation translates the output center into finitely many neighboring high bins and their half-period shifts. For a fixed digit block (e.g. forty digits at this literal coupling) the enlarged high-bin frequencies are distinct modulo 41. Their inverse low-block Fourier vector has exactly uniform mass on each shallower residue ball; porosity of the input prefixes excludes a fixed positive fraction of that mass, giving a uniform strict norm below one even for arbitrary fixed-depth porous fibres with porosity scale smaller than that block. This is a fixed contraction rather than a power in $N$. Conversely, the digitwise unequal two-coordinate mask contains whole constant-difference lines and the actual conjugate tensor Fourier kernel maps suitable line-supported characters to other such lines; its norm can be one. Neither a generic two-coordinate modular inequality nor the proposed aperture coverage can be inferred from real porosity alone.
+\BgsSource{mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md}{Proof and scope}.
+
+\subsection{Actual uncorrected real and full unit-winding phase dephasing}
+\noindent\mbox{BGS-TRACE-1252}. This concerns the original classical stationary correction and not the exact quantum-corrected Gibbs spectral law proved above. Let $\chi$ be the structural conjugacy $F\chi=\chi S$, with actual inverse-stability equilibrium $\nu=\chi^{-1}_*\mu_A$ and maximal entropy measure $\mu_M=\chi_*m_0$, where $m_0$ is bare Haar and $\mu_A$ physical area. The exact physical identity for the phase $H=q+D$ is $H=B\circ\chi$, with $B$ of class $C^{1,1/2}$ and $\partial_qB\ge1/2$. Distinct actual fixed point multipliers make the unstable log-Jacobian $\phi$ not cohomologous to a constant. Strict pressure convexity between entropy and area equilibrium gives
+\[
+                  \chi_A<\log\lambda<\chi_M,
+ \qquad \chi_\bullet=\int\phi\,d\mu_\bullet .
+\]
+This strict separation is the reason the conjugacy can be much flatter than Lipschitz at typical points, despite its global H\"older regularity.
+
+For a small bare increment $\delta$, follow its stable and unstable local-product legs through $n\asymp c\log(1/\delta)$ steps, with $1/\chi_M<c<1/\log\lambda$. Their entire bare images stay within a shrinking Bowen ball; uniform continuity, bounded physical leaf slopes and large deviations of the two tangent products imply on a good Haar set
+\[
+                    |\chi(z')-\chi(z)|\le C\delta^{1+\gamma_M}
+                    \quad (|z'-z|\le\delta)
+\]
+for some $\gamma_M>0$, with exceptional set of measure $O(\delta^\eta)$. Backward stable tangent exponents equal the forward unstable ones up to bounded angle coboundaries by symplectic area. The analogous physical good set using $1/\log\lambda<c<1/\chi_A$ and the upper large-deviation control of all partial products gives $|\chi^{-1}(x')-\chi^{-1}(x)|\le C\delta^{1+\gamma_A}$. The first-exit proof uses the entire physical local product legs, including the stable leg based at the intermediate unstable point. This is a nonuniform good-set estimate; no false global super-Lipschitz bound is imposed.
+
+Set $\delta=(2|\omega|)^{-1}$. On the good bare points, $H(z+\delta e_q)-H(z)$ is $O(\delta^{1+\gamma_M})$ whereas the degree-zero correction $D=H-q$ changes by $-\delta$ plus that error. The half-period translation therefore flips the factor $e(\omega D)$ up to a power-small error. Haar invariance and the bad-set bound prove reciprocal-power Fourier decay. For the physical area and native Gibbs RN-weighted means, the change of coordinate $t=B(q,p)$ is a $C^{1,1/2}$ local degree-one diffeomorphism in $q$, with positive bounded Jacobian. Shift this coordinate by $\delta$; the exact physical $B$ adds $\delta$ while the inverse bare label changes by $o(\delta)$ on the good set. The native half-density RN weight in physical coordinates is the square root of the positive homoclinic holonomy Jacobian, of class $C^{0,1/2}$, so shifting the transformed density costs a power as well. This gives
+\[
+ \left|\int e(\omega D)\,dm_0\right|
+ +\left|\int e(\omega D)\,d\nu\right|
+ +\left|\int e(\omega D)\sqrt{R_{-d}}\,d\nu\right|
+ \le C|\omega|^{-\beta},\qquad |\omega|\ge2 .
+\]
+All three real correction pushforwards are absolutely continuous: the above good-set bounds along dyadically shrinking increments imply the respective conjugacy derivative vanishes almost everywhere there, and the real phase derivative is nonzero almost everywhere in the relevant physical coordinate. Partition the differentiability set into countably many local inverse-Lipschitz pieces to prove absolute continuity without relying on Fourier power alone. In particular $\partial_qH=0$ Haar-almost everywhere and its degree-one Stieltjes derivative is purely singular, while the real correction pushforward is fully AC. These claims are compatible.
+
+A separate full $H$ phase-only leaf also closes. The previously checked nonlinearity condition for Leclerc's Fourier-decay theorem applies to the actual physical Anosov map: a smooth invariant line would, via the torsion-free adapted connection and the nontrivial fixed-multiplier discrepancy, contradict the hyperbolic cohomological obstruction. Leclerc's theorem for every equilibrium of the area-preserving basic set can then be applied to the fixed physical $C^{1,1/2}$ phase $B$ on finitely many charts, whose derivative is bounded away from zero along the relevant line directions by the actual slope and derivative bounds. With a fixed smooth partition of unity and physical MME this gives
+\[
+                       \left|\int e(NH)\,dm_0\right|\le CN^{-\rho}
+                       \qquad (N\in\mathbb Z_{>0})
+\]
+for a fixed $\rho>0$. By the exact named finite unit-winding phase coefficient comparison this supplies the corresponding power plus exponentially small finite-cylinder error. This settles the original unweighted phase-only Fourier question, not all weighted displaced autocorrelations or the full canonical fixed-coupling statistic.
+\BgsSource{mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md}{Proof and scope}.
+
+\subsection{Dual Bloch holonomies and exact quantum-corrected spectral multiplicity}
+\noindent\mbox{BGS-TRACE-1253}. The exact full homoclinic Haar representation can be identified further: its joint Lebesgue spectral multiplicity is exactly $N^2$ for every sufficiently large fixed odd physical dimension. The identification is through dual Bloch holonomies, not a random-matrix model.
+
+Let $B$ be the dual twist automorphism and use the exact fractional Weyl shift $T_b$ between the Bloch fibre at $\xi$ and that at $\xi+b$; its physical translation parameter is a fixed symplectic rotation of $b/N$. Weyl covariance and the finite Fourier symbol imply that after exact chart transport the difference of the one-step translated kicks is $O(\tau|b-c|)$ in norm, uniformly in $N$, by differentiating the finite Fourier symbol and applying unitary Duhamel. Thus the stable and unstable holonomies along dual homoclinic translations are genuine unitary intertwiners $S_l(\xi),U_l(\xi)$, continuous in their base, and their short-displacement errors in fractional charts are $O(\tau|b|)$. Put $W_l(\xi)=S_l(\xi)^*U_l(\xi)$, a unitary endomorphism of the original fibre.
+
+For the periodic displacement $u_m=-(B^m-I)^{-1}l$, cut the path at two complementary half periods. The exact seam identity $B^{-r'}(u_m-l)=B^r u_m$ for $r+r'=m$ makes the stable and unstable midpoint Weyl identifications coincide. Comparing to their limiting holonomies telescopes the actual unitary kicks, with geometric tails rather than a semiclassical approximation of the whole long unitary. The target restoring fractional Weyl scalar discrepancy costs $O(|l|^2\lambda^{-m}/N)$. Consequently the exact trace-shift comparison satisfies
+\[
+ |\operatorname{Tr}U_{\xi+u_m,m}
+       -\operatorname{Tr}(W_l(\xi)U_{\xi,m})|
+ \le C N(\tau|l|+|l|^2/N)\lambda^{-m/2}
+\]
+in the consistent Fourier convention, uniformly in actual invariant twists.
+
+For the character vector $v_l(z)=e(l\cdot z)$ in the homoclinic representation, modulation of the actual rooted amplitude $\beta(z)$ by $v_l$ shifts the finite Bloch Fourier readout by precisely the corresponding $u_m$. The joint cross spectral measures of $v_l,v_k$ are limits of the corresponding normalized finite cross measures, by the marked version of the previously proved centered-period bridge for each fixed $l,k$. Their total variation is bounded by one via finite Cauchy--Schwarz. Substitute the trace-shift comparison; the resulting product is a marked trace in the adjoint cocycle with insertion $D_{lk}(X)=W_l X W_k^*$. At fixed $N$, the normalized geometric periodic trace of any such continuous insertion tends to its scalar projection average. To see the precise marked transfer step, approximate the insertion in the two-sided coding by a fixed centered cylinder, shift and conjugate it into a future cylinder, then use the exact finite overlapping-word trace with this multiplication insertion. The spectral projection onto the simple identity vector carries the invariant scalar functional, and the remaining finite-block trace vanishes by a fixed-$N$ Riesz contour inside the unit disk, with block dimension absorbed by taking the cylinder truncation length a small fixed fraction of the period. Uniform twist averaging of continuous functions and the usual geometric boundary correction justify the corresponding invariant Haar integral. This yields the exact cross spectral density (up to the consistent common orientation)
+\[
+               G_{lk}(\xi)=N^{-1}\operatorname{Tr}(W_l(\xi)W_k(\xi)^*).
+\]
+Thus the multiplicity is the dimension of the span of these matrices almost everywhere, at most $N^2$. The character vectors have dense span; multiplication by other characters intertwines the spectral resolution with dense dual translations, so the multiplicity is constant almost everywhere.
+
+It remains to show that this span is the entire matrix algebra, not merely a large subspace. At the fixed twist zero, covariance sends $W_l(0)$ to its conjugate under powers of the actual return and the dual integer action. Stable near-returns, compact recurrence of the finite unitary, and the exact holonomy product identity
+\[
+ W_{l+k}(\xi)=S_l(\xi)^*W_k(\xi+b_l)U_l(\xi)
+\]
+show that $E_0=\operatorname{span}\{W_l(0)\}$ is closed under right multiplication by each of its generating unitaries. This finite-dimensional space is therefore a unital $*$-algebra (the inverse of each unitary is a polynomial in that unitary). If it were proper, its commutant would contain a nonzero traceless matrix. The commutant is invariant under the adjoint fixed-point return by covariance, so choose a traceless nonzero unit-modulus eigenoperator $X$. Since $X$ commutes with every $W_l$, stable and unstable holonomies transport it consistently from zero to the entire dense dual homoclinic group. Local stable--unstable product rectangles of nearby homoclinic points remain inside that group; the short holonomy estimates make the transported section Lipschitz in local fractional charts, extending it continuously everywhere. Covariance gives an eigensection with the same unit eigenvalue; by stable holonomy invariance its future-gauged representative depends only on the future coding, hence is a nonzero traceless peripheral eigenfunction of the normalized adjoint transfer. This contradicts the exact simple scalar peripheral eigenspace. The commutant is therefore scalar, and finite-dimensional Burnside gives $E_0=M_N(\mathbb C)$. Full rank is open by continuity and invariant under dense dual translation by the holonomy product, so it holds everywhere in local trivializations. We conclude that the complete corrected homoclinic spectral multiplicity is exactly $N^2$. There is not yet a uniform lower frame bound for these holonomy matrices, nor a uniform marked transfer norm from this fixed-$N$ multiplicity argument. It does not evaluate the distinguished zero-twist trace.
+\BgsSource{mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md}{Proof and scope}.
+
+\subsection{Uniform all-Weyl Heisenberg-clock covariance of the actual Bloch return ensemble}
+\noindent\mbox{BGS-TRACE-1254}. In the canonical varying Weyl Hilbert--Schmidt basis of each physical Bloch fibre, let $V_l^\xi$ be the Weyl basis element indexed by a centered representative $l\pmod N$ (normalized to unit Hilbert--Schmidt norm using the normalized trace). For the full set of invariant twists at period $m$, the actual Weyl readout Gram matrix satisfies, uniformly for large odd $N$ and $m\ge N$,
+\[
+ \begin{split}
+ \mathcal G_m(l,k)
+  &=D_m^{-1}\sum_{\xi\in\operatorname{Fix} B^m}
+      \operatorname{Tr}(V_l^\xi U_{\xi,m})
+      \overline{\operatorname{Tr}(V_k^\xi U_{\xi,m})},\\
+ \big|\mathcal G_m(l,k)-\delta_{lk}\big|
+  &\le C \exp(.1|l-k|_*-.14(m-1)).
+ \end{split}
+\]
+In particular $\|\mathcal G_m-I_{N^2}\|\le CN^2e^{-.04N+O(1)}$ on Heisenberg clocks. This is a uniform isotropic covariance of all $N^2$ actual matrix readout coordinates; since the Weyl coordinates vary with twist, it is not asserted to be a common-algebra unitary design or a bound on one fixed twist.
+
+To prove it, insert the exact operator $D_{lk}:X\mapsto V_lX V_k^*$ at the terminal end of the adjoint return. Its trace is the indicated product. Under the fractional Weyl Bloch translation, this insertion supplies the exact extra character $e((l-k)\cdot z)$, and acts as a single shift of the integer Weyl label by $l-k$, with unit scalar phase. Full character orthogonality therefore relifts the finite path uniquely to an integer-closed path including that final insertion. The Weyl sign is exactly the one of the no-deck closure. Fixed-period absolute Dyson regrouping as in the direct pressure proof makes this exact without any jump cutoff. Thus the marked mean is the trace of the lifted insertion times the zero-deck transfer $T_N^m$. The weighted insertion norm is at most $e^{.1|l-k|_*}$; its scalar-to-scalar entry equals one exactly for $l=k$ and zero otherwise.
+
+The diagonal weight of the earlier nuclear contraction may now be sharpened. Its exact cat loss on a nonzero lattice vector is $.1((\lambda-1)|w_u|+(1-\lambda^{-1})|w_s|)$. The integer expression in parentheses has minimum $\sqrt2$: write $w_u=(q+p/\sqrt2)/2,w_s=(q-p/\sqrt2)/2$ and check the two opposite-sign regions, which give $\sqrt2(2q-|p|)$ or $2(|p|-q)$, together with the same-sign regions. The tiny fixed kick column loss $7200\tau|w|_*$ is dominated by the remaining strict margin (the cat loss also grows at least $.8|w|_*$). Consequently the weighted nonscalar majorant contracts by $e^{-.14}$ and has summable column mass bounded independently of $N$. The absolute marked closed-trace estimate is then $Ce^{.1|l-k|_*-.14(m-1)}$. Centered difference representatives have $|l-k|_*<N$, and the matrix operator norm is bounded by $N^2$ times the maximum entrywise error; this proves the displayed uniform bound with no dimension-dependent Markov resolvent constant. This is genuine control of every matrix direction of the averaged actual return, yet the one literal zero-boundary trace could still differ from the average: its twist-localization or collective nonzero-deck cancellation must be addressed separately.
+\BgsSource{mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md}{Proof and scope}.
