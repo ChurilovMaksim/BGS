@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1542 maintained proof notes; 10 topic views; 1271 core claim IDs.**
+**1551 maintained proof notes; 10 topic views; 1280 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1179 |
+| proved | 1188 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1340 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1349 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -352,6 +352,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual negative distinct-orbit cancellation for vanishing endpoint shifts](../mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md) | `BGS-TRACE-1129` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
 | [Relative L² flatness of the actual complete split displacement marginal at every fixed nonzero clock](../mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | `BGS-TRACE-1198` (proved) |
+| [Exact native W6 primitive determinant product and evaluated all-degree matched ratio kernel](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | `BGS-TRACE-1208` (proved) |
 | [Additive grade-offset entropy cancellation in true far dictionaries](../mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | `BGS-TRACE-1052` (proved) |
 | [A lower bound for the far-contact renewal remainder of the canonical form factor](../mathematics/fixed-map/native_far_contact_multireturn.md) | `BGS-TRACE-1012` (proved) |
 | [Exact relative-area cancellation in a genuinely far physical Weyl family](../mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md) | `BGS-TRACE-1047` (proved) |
@@ -377,6 +378,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Cancellation of foreign transitions with at most three sewing cycles](../mathematics/fixed-map/native_foreign_three_cycle_cancellation.md) | `BGS-TRACE-1021` (proved) |
 | [Stability of the native frozen sectors on a power window](../mathematics/fixed-map/native_frozen_mask_power_window.md) | `BGS-TRACE-968` (proved) |
 | [Exact once-counted affine near-rotational neighborhood in the actual split basis](../mathematics/fixed-map/native_full_affine_near_rotational_union.md) | `BGS-TRACE-1184` (proved) |
+| [Full canonical rank-aperture stability and native all-innovation pure-high reduction](../mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) | `BGS-TRACE-1211` (proved) |
 | [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |
 | [Full radial and sharp pair stability under primitive loop deletion](../mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | `BGS-TRACE-1148` (proved) |
 | [Exact interaction-clock symmetry rigidity and nonreal full rare returns](../mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md) | `BGS-TRACE-979` (proved) |
@@ -471,6 +473,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed color-collision diagrams and completely positive monitored form factors](../mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md) | `BGS-TRACE-1122` (proved) |
 | [Entire signed color hit sector through the Schur logarithm](../mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | `BGS-TRACE-1123` (proved) |
 | [Short signed dephasing and the connected Hamiltonian rectangle](../mathematics/fixed-map/native_signed_short_dephasing_limit.md) | `BGS-TRACE-1054` (proved) |
+| [Smooth rank aperture: globally equivalent full canonical statistic and all fixed-lag polynomial-density innovation deletion, including low colors](../mathematics/fixed-map/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion.md) | `BGS-TRACE-1216` (proved) |
 | [Smooth microscopic path: canonical energy stability with quadratic occupancy control](../mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md) | `BGS-TRACE-1042` (proved) |
 | [Strengthened literal split Markov theorem: asymptotic rank-one transition via cohomological phase rigidity and sparse-grid Gram cancellation](../mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md) | `BGS-TRACE-1173` (proved) |
 | [Native split Weyl orbit averages, temporal Fourier bounds and functional calculus](../mathematics/fixed-map/native_split_cartans_operator_partial_cancellation.md) | `BGS-TRACE-1167` (proved) |
@@ -481,6 +484,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Time-dependent joint vertex/edge/lag-two recurrence deletion via coarse-block growth](../mathematics/fixed-map/native_time_dependent_joint_lag_two_vertex_edge_recurrence.md) | `BGS-TRACE-1200` (proved) |
 | [Arbitrary time-dependent joint vertex/edge marked growth via high-contact renewal and compact finite bridges](../mathematics/fixed-map/native_time_dependent_joint_vertex_edge_growth.md) | `BGS-TRACE-1199` (proved) |
 | [Time-dependent bounded-degree edge markings: joint operator growth and signed recurrence deletion](../mathematics/fixed-map/native_time_dependent_marked_edge_joint_growth.md) | `BGS-TRACE-1197` (proved) |
+| [Native triangular ratio: unrestricted triple-or-higher primitive imbalance deletion, with short single/double budget](../mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md) | `BGS-TRACE-1214` (proved) |
+| [Signed hard-core replacement of all macroscopic primitive multiplicities in the actual triangular ratio](../mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md) | `BGS-TRACE-1215` (proved) |
+| [Native triangular determinant ratio: signed deletion of all short total primitive multiplicity imbalances, with unrestricted common repetitions](../mathematics/fixed-map/native_triangular_short_total_primitive_imbalance_deletion.md) | `BGS-TRACE-1213` (proved) |
 | [Linear near-rotation neighborhoods in the true no-common dictionaries](../mathematics/fixed-map/native_true_no_common_near_rotation.md) | `BGS-TRACE-1041` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |
 | [Actual two-translation defect at typical long separations](../mathematics/fixed-map/native_two_defect_temporal_factorization.md) | `BGS-TRACE-1088` (proved) |
@@ -493,6 +499,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Undressed native two-hop bound from the signed echo](../mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | `BGS-TRACE-1090` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |
 | [Leading trace-norm profile of the actual vertical mark, and its non-Hermitian component](../mathematics/fixed-map/native_vertical_szego_profile.md) | `BGS-TRACE-1039` (proved) |
+| [Actual W6 triangularly reflected matched contribution to the full canonical high window](../mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md) | `BGS-TRACE-1210` (proved) |
+| [Triangular Riemann–Siegel projection: exact native primitive-matched Abel derivative including the finite plateau cutoff](../mathematics/fixed-map/native_w6_triangular_projected_matched_abel_derivative.md) | `BGS-TRACE-1209` (proved) |
+| [Exact localization of the actual unmatched ratio error to macroscopic coefficient wedges](../mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md) | `BGS-TRACE-1212` (proved) |
 | [Exact native gauge Ward identity and high-order Hamiltonian response at Pell clocks](../mathematics/fixed-map/native_ward_and_high_order_pell_response.md) | `BGS-TRACE-1084` (proved) |
 | [Reading the fixed-map Ward frontier](../mathematics/fixed-map/native_ward_frontier_reading_order.md) | Consult proof and full ledger |
 | [Native weak-rail cut stability in microscopic Poisson-square norm](../mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md) | `BGS-TRACE-1060` (proved) |

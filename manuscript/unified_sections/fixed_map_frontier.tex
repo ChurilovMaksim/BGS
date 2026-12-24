@@ -15403,3 +15403,298 @@ remaining issue is microscopic phase control at long
 clocks; adding further fixed-time structural tests alone
 cannot give the desired bound.
 \BgsSource{mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md}{Proof and scope}.
+
+\subsection{An exact primitive determinant product and its matched ratio}
+\noindent\mbox{BGS-TRACE-1208}. Let $T_{\gamma,N}$ be the
+actual trace-class W6 monodromy of a geometric primitive orbit
+$\gamma$ of length $d$, with its exact Fresnel scalar,
+winding sign, lifted critical action, unstable prefactor and
+centered quantum edge operators retained. Repetition follows
+exactly from deck invariance. Indeed if the primitive winding
+is $n$ and $N_j=\sum_{l<j}L^{ld}n$, the exact deck action
+law telescopes to
+\[
+ 2(S_{kd}-kS_d)=\sum_{j=1}^k
+ [n_q(N_j)_p-n_p(N_j)_q].
+\]
+Since $L\equiv I$ modulo two, this integer is even; the
+winding sign likewise multiplies under repetition. The exact
+W6 trace expansion consequently gives the actual physical
+characteristic polynomial as the analytic germ
+$\prod_\gamma\det(I-z^{|\gamma|}T_{\gamma,N})$.
+This asserts an identity in the common convergence domain,
+not a replacement by a corrected determinant or an
+independent random orbit-phase model.
+
+Take the formal determinant ratio with two numerator variables
+$C,D$ and denominator variables $A,B$ and retain equal
+multiplicity of every identical primitive orbit between the
+two shores, with each primitive's entire transverse monodromy
+assigned the same marker. This matched projection includes
+all multiplicities, not a finite-order Wick approximation.
+The uniform transverse spectral gap of the exact Gaussian
+cocycle controls all repetition powers with a constant used
+only once in the trace norm, not raised to the repetition
+number. The first matched coefficient is the product of
+$(A^d-C^d)\operatorname{Tr}T_{\gamma,N}$ and its opposite
+shore counterpart. Higher multiplicities are bounded by
+a trace-class Cauchy estimate and an additional unstable
+decay. The exact same-geometric W6 weight yields
+$\sum_{|\gamma|=d}|\operatorname{Tr}T_{\gamma,N}|^2$
+equal to $1/d$ plus exponentially damped and controlled
+native finite-size errors, including the imprimitive
+divisor contribution. Summing the logarithms over all
+primitive periods at $|A|,|B|,|C|,|D|\le e^{-a/N}$,
+$|A-C|+|B-D|\le M/N$, gives
+\[
+ R_{\rm matched}
+ =\frac{(1-AD)(1-BC)}{(1-AB)(1-CD)}
+             \bigl(1+O_{a,M}(N^{-1})\bigr).
+\]
+The rank-one corrected variant has $O(N^{-2})$ error.
+The small difference factors in the microscopic numerator
+offsets and exponential transverse gap make all-degree
+higher matched terms summable.
+
+The rational kernel's numerator coefficient structure
+permits exact odd-dimensional self-inversive seam bookkeeping:
+adjacent central degrees must not be dropped by a disjoint
+low/high split at $(N-1)/2$. The full reflected reference
+kernel is
+\[
+ 1+\frac{(A-C)(B-D)\bigl(1-(CD)^N\bigr)}
+          {(1-AB)(1-CD)}.
+\]
+This reference identity is not yet a projected error theorem
+for the physical matched product. In fact a small microscopic
+error with factors $(1-T)^2(1-T')^2$ can be amplified by
+separate numerator-degree cutoffs: the mixed derivative of
+$(1-T)^2(1-T')^2\sum_{j=0}^{m-1}(TT')^j$ vanishes at one
+before projection, but after cutting both degrees at $n<m-1$
+it is $n^2+(n+1)^2$. Uniform close-offset convergence therefore
+does not justify coefficient reflection or a finite-window
+plateau calculation. The native unmatched primitive action
+correlations also remain unevaluated. Prior determinant
+techniques of Braun and Haake, J.\ Phys.\ A 45 (2012) 425101,
+and phase-averaged graph techniques of Gnutzmann and Altland,
+Phys.\ Rev.\ Lett.\ 93 (2004) 194101, clarify the distinction:
+the exact matched projection here does not arise from an
+assumed graph bond-phase average of the fixed deterministic map.
+\BgsSource{mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md}{Proof and scope}.
+
+\subsection{The finite plateau cutoff in the exact matched Abel derivative}
+\noindent\mbox{BGS-TRACE-1209}. A triangular numerator projection
+does permit a controlled finite-size matched calculation.
+Self-inversive coefficients $c_j=c_N\overline{c_{N-j}}$
+give an exact physical representation: retain numerator
+degrees $j+k\le N$ directly; reflect both coefficients
+when $j+k>N$, with inverse-swapped numerator sources and
+exterior factor $(CD)^N$. Their determinant phases cancel,
+and the reflected indices satisfy $j'+k'<N$.
+This partitions every actual degree even when $N$ is odd.
+
+Set $A=B=e^{-a/N}$, $t=AB$, $T=C/A$, $T'=D/B$.
+For the represented matched expansion $F=\sum f_{jk}T^jT'^k$,
+the normalized mixed derivative has coefficient functional
+\[
+ {\cal D}_N F=\sum f_{jk}H_N(j,k),\quad
+ H_N=N^{-2}\big[jk\,1_{j+k\le N}
+ +t^{N-j-k}(N-j)(N-k)\,1_{j+k<N}\big].
+\]
+The rational reference kernel is
+$R=1+\frac{t}{1-t}(1-T)(1-T')\sum_{n\ge0}t^n(TT')^n$.
+Its shift functional $\Phi_N(r,s)={\cal D}_N[RT^rT'^s]$
+is uniformly bounded for $r+s<N$, has exceptional size
+$O(N)$ only at $r+s=N$, and vanishes beyond that shell.
+Indeed the bulk mixed difference of $H_N$ is $O_a(N^{-2})$.
+At an even seam $j+k=N-2$ the missing reflected endpoint
+cancels the next $j+k=N$ term with weighted residual
+$O(1-t)$; at the odd seam the sole mixed difference is
+$[(t-1)(jk+j+k)+t]/N^2=O(N^{-1})$.
+For $r+s\le N/2$ direct Riemann summation of the smooth
+bulk and the two exact seam formulas gives
+$|\Phi_N(r,s)-\Phi_N(0,0)|\le C_a(1+r+s)/N$.
+The common seam limit is the same in both parity cases.
+
+The exact W6 product admits coefficientwise factorization
+$F=R L_N\exp(E_H)$. The light factor is uniformly analytic
+in a fixed larger bidisk and $L_N(1,1)=1$; it comprises
+exponentially damped classical stability errors, higher
+matched repetitions and finitely many exact small-period
+factors, which need not be logged. The heavy part comes
+from the actual modulus error of order $N^{-2}\exp(Cd/N^2)$
+in the primitive weight. Its coefficient absolute total
+is $O(1/N)$ and every positive-degree shell is $O(N^{-2})$.
+Exponentiation preserves these bounds by convolution;
+multiplication by the light factor preserves the small
+exceptional shell at degree $N$ as well. Hence the light
+coefficient sum-zero cancellation against $\Phi_N(0,0)$
+gives projected error $O(1/N)$ by the shift bound, and
+the heavy error is $O(1/N)$ including the exceptional
+$O(N)$ seam. Finally the reference triangular projection
+is exactly the finite CUE kernel, so
+\[
+ {\cal D}_N F
+ =\frac{t(1-t^N)}{N^2(1-t)^2}+O_a(N^{-1})
+ =\frac{1-e^{-2a}}{4a^2}+O_a(N^{-1}).
+\]
+This is a coefficient-level result for the chosen exact
+primitive-matched representation, rather than a projection
+of an unquantified close-offset limit. It includes the
+finite plateau cutoff in that selected contribution.
+The unmatched primitive correlations in the same physical
+representation still need to be controlled.
+\BgsSource{mathematics/fixed-map/native_w6_triangular_projected_matched_abel_derivative.md}{Proof and scope}.
+
+\subsection{The complete represented matched ramp and plateau at every scaled clock}
+\noindent\mbox{BGS-TRACE-1210}. The same actual primitive-matched
+triangular representation yields the stronger pointwise
+statement
+\[
+ K_N^{\rm match}(m)=\min(m,N)+O_B(1),\qquad 1\le m\le BN
+\]
+for each fixed $B$. Here $K_N^{\rm match}(m)$ is the
+selected signed coefficient in the physical determinant
+representation, not the entire $|\operatorname{Tr}U^m|^2$.
+The key is an exact finite coefficient response, not an
+Abel inversion or generic interchange of a microscopic
+error with a projection.
+
+Before fixing the common microscopic variable, write the
+matched ratio in variables $x$ for the common denominator
+clock and $T,T'$ for numerator shifts, with reference
+$R=1+\sum_{m\ge1}x^m(1-T)(1-T')\sum_{j<m}(TT')^j$.
+A monomial shift $x^pT^rT'^s$ of $R$ has a particularly
+simple unnormalized triangular projected mixed-derivative
+coefficient at clock $m$. Put $D_0=N-r-s$. If $D_0\ge1$ it is
+\[
+ rs\,1_{m=p}+\min((m-p)_+,D_0).
+\]
+If $D_0=0$ it is $rs\,1_{m\ge p}$; if $D_0<0$ it is zero.
+Indeed the reflected row is reindexed by
+$n'=D_0-n-a-b$, where $a,b\in\{0,1\}$ are the two
+first-difference indices in $(1-T)(1-T')$.
+Together the direct and reflected rows cover the complementary
+triangular ranges. Each full interior row sums to one.
+The partial terminal row has deficit
+$(N-r)(N-s)$, precisely canceled by the reflected constant
+at $m=p+D_0$; after that clock the final reflected row
+restores the same amount. This handles both parity seams
+without suppressing adjacent central numerator degrees.
+
+Use the actual W6 coefficient factorization
+$F=R L\exp(E_H)$ with light factor analytic in a fixed
+tridisk larger than one. Its clock/numerator coefficients
+have support $p\ge\max(r,s)$, and for each positive $p$
+their total sum vanishes, by marginal ratio cancellation.
+Thus the light part multiplied by the exact response differs
+from $\min(m,N)$ by a uniformly summable error:
+the shifted minimum differs by at most $p+r+s$, and
+the isolated constant term by at most $p^2$.
+The heavy part, truncated at clock degree $p\le BN$,
+has absolute total coefficient mass $O_B(N^{-1})$;
+each positive numerator total-degree shell and each
+positive clock-degree shell has mass $O_B(N^{-2})$.
+These shell bounds persist after exponentiation (subtracting
+one) and convolution with the analytic light factor, because
+at least one factor has positive shell. Hence the ordinary
+minimum term $O(N)$ gives an $O_B(1)$ error; the exceptional
+numerator seam shell $r+s=N$ and the isolated clock shell
+$p=m$, each with multiplier at most $N^2$ on the retained
+degrees, likewise give $O_B(1)$. This establishes the
+pointwise stated bound with no phase averaging assumption.
+In particular, at the actual canonical weight supported
+above one, the matched contribution is
+\[
+ N^{-2}\sum_m w(m/N)K_N^{\rm match}(m)
+       =8/3+O(N^{-1}).
+\]
+The complete physical value is this matched term plus the
+exact remaining unmatched primitive products in the same
+self-inversive representation. That signed remainder has
+not been bounded to be $o(1)$ and is the outstanding
+Heisenberg-scale problem.
+\BgsSource{mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md}{Proof and scope}.
+
+\subsection{An exactly equivalent pure-high canonical problem}
+\noindent\mbox{BGS-TRACE-1211}. For the \emph{full} actual
+canonical statistic, not just a selected path sector, the
+low physical Weyl modes may be removed at once. Let $P$ be
+any orthogonal aperture of rank $r$ in the doubled unitary
+space and $C=(I-P)Q(I-P)$ restricted to its complement.
+The exact Schur log determinant
+$\mathcal L(z)=\log\det P(I-zQ)^{-1}P$ satisfies
+$|\operatorname{Im}\mathcal L|\le\pi r/2$ because the
+compressed resolvent has real part greater than one half.
+Its $m$-th analytic coefficient times $m$ is
+$\operatorname{Tr}Q^m-\operatorname{Tr}C^m$.
+Fourier extraction against the clock kernel
+$K_N(\theta)=\sum_m m w(m/N)e^{-im\theta}$ bounds the
+difference by $C r\|K_N\|_1$. For the canonical
+compact continuous piecewise quadratic weight,
+the coefficients $m w(m/N)$ have absolute sum $O(N^2)$
+and second discrete difference sum $O(1)$.
+Two summations by parts and integration of the smaller
+of the pointwise bounds $CN^2$ and $C|1-e^{i\theta}|^{-2}$
+give $\|K_N\|_1=O(N)$. Thus the normalized \emph{unrestricted}
+canonical difference is $O(r/N)$ without any bounded
+variance assumption.
+
+Choose $P$ to contain all centered physical Weyl labels
+$|u|<N^\beta$ and scalar, with fixed $\beta<1/2$, so
+$r=O(N^{2\beta})=o(N)$. The complete canonical statistic
+of the original unitary is therefore exactly equal to
+that of this pure-high compression up to $o(1)$.
+This aperture commutes with every affine displacement
+projection; write $R_s=(I-P)P_s$. For \emph{every} innovation
+color $b$, high or low, the compressed one-step graph
+$\sum_s R_{\mu_Ns+b} Q R_s$ is a block permutation with
+polynomial norm small by the quantitative high-input
+theorem. The unmarked compressed operator is a contraction.
+The exact threshold binomial expansion and finite
+inclusion--exclusion of recurrent innovation bins (including
+zero and low colors) hence gives exponentially small
+signed weight for the whole union at a positive inverse-power
+density threshold, with scalar already removed. No individual
+compressed path subset is claimed equal to an original path
+subset.
+
+For $r_0$ fixed greater than one, the difference
+$(I-P)Q^{r_0}(I-P)-C^{r_0}$ has rank at most
+$(r_0-1)r$ by exact telescoping and norm at most two.
+The Frobenius contraction of an affine graph mask implies
+that at most $4(r_0-1)rN^{2\zeta}=o(N)$ input cosets
+per innovation have correction block norm exceeding
+$N^{-\zeta}$, if $2\beta+2\zeta<1$.
+All the other blocks have polynomial norm small, but
+this does not establish a uniform high-power estimate
+for the compressed graph. The key conclusion is a full
+canonical-equivalent high-space problem in which no low
+lag-one innovation obstructs quantitative marking.
+Its diffuse signed remainder is still open.
+\BgsSource{mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md}{Proof and scope}.
+
+\subsection{Localization of the unmatched interference}
+\noindent\mbox{BGS-TRACE-1212}. Divide the difference of the full actual and matched ratio by the rational reference \(R\), and write its renormalized coefficients as \(e_{prs}\) in \(x^pT^r(T')^s\). The exact formal support is \(p\ge\max(r,s)\), and every fixed-\(p\) row and column sums to zero. Consequently the affine part of the reflected derivative cancels, leaving the coefficient kernel
+\[
+(r+s-N)_+-(N+p-r-s-m)_+
+ +rs\{\mathbf1_{r+s=N}+\mathbf1_{p=m,\ r+s<N}\}.
+\]
+For \(m>N\) all shells \(p\le\min(m-N,\lfloor(N-1)/2\rfloor)\) vanish exactly. In particular every \(p\le\lfloor N/4\rfloor\) cancels throughout the canonical high window. This is a cancellation after renormalization and signed projection, not an absolute bound on individual pairs or on the remaining wedges.
+\BgsSource{mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md}{Proof and scope}.
+
+\subsection{Signed deletion of short primitive imbalances}
+\noindent\mbox{BGS-TRACE-1213}. In the exact primitive ratio let \(\delta_\gamma=k_\gamma-\ell_\gamma\) be the multiplicity difference and \(d_\gamma\) the primitive period. The center average requires \(\sum_\gamma d_\gamma\delta_\gamma=0\). For all nonzero balanced differences with \(\sum_\gamma d_\gamma|\delta_\gamma|\le L\), retaining every common repetition, the total reflected mixed derivative obeys \(|K^{\rm imb}_{N,L}(m)|\le C_B e^{CL}\) for \(1\le m\le BN\). The local imbalance factors have exact one-source margins; their common matched complement is controlled by the light analytic factors and the heavy finite-size coefficient shells. Counting the changed primitives costs at most an exponential in \(L\). The resulting signed contribution to any fixed bounded compactly supported weight, normalized by \(N^{-2}\), is \(O(e^{CL}/N)\), hence vanishes for sufficiently small \(L=c\log N\). No estimate of the complementary large imbalance sector follows.
+\BgsSource{mathematics/fixed-map/native_triangular_short_total_primitive_imbalance_deletion.md}{Proof and scope}.
+
+\subsection{Elimination of high multiplicity differences}
+\noindent\mbox{BGS-TRACE-1214}. Put \(L_{12}(\delta)=\sum_{|\delta_\gamma|=1,2}d_\gamma|\delta_\gamma|\). The preceding estimate remains valid with the budget imposed only on \(L_{12}\). All differences of multiplicity at least three, with no total length bound and with arbitrary common repetitions, can be summed in the light analytic factor. Indeed one can choose \(q>1/\sqrt5\) and a radius \(R_*>1\) close to one with \(\lambda(q\sqrt{R_*})^3<1\). Uniform trace-norm Cauchy estimates then give a summable product over these changed primitives; the number of single and double changes costs \(e^{CL}\). Thus the signed sector \(L_{12}(\delta)\le L\) is \(O(e^{CL}/N)\) after normalization. In particular the pure high-multiplicity difference sector is removed at \(O(N^{-1})\); this does not remove long single-occurrence interference.
+\BgsSource{mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md}{Proof and scope}.
+
+\subsection{Hard-core reduction at the mesoscopic period scale}
+\noindent\mbox{BGS-TRACE-1215}. At each selected primitive period \(M_B N/\log N\le d\le BN\) replace the exact local ratio by \(1+(A^d-C^d)\operatorname{Tr}T_{\gamma,N}\), and likewise on the conjugate side. The first coefficient is unchanged. The aggregate quadratic difference is exponentially small by signed repeat cancellation and M\"obius inversion to least period, with transverse terms controlled by the ground-state gap. Cubic and higher terms are absolutely summable on a fixed enlarged source polydisk. The short trace estimate and a Fej\'er cap on arcs of width \(1/\log N\) yield a uniform logarithmic determinant bound \(O(N/\log N)\) on the radius \(e^{-1/K}\), \(K\asymp\log N\): separate low Fourier modes from a smooth tail with summable second differences. Both physical ratio coefficients and their inverses through degree \(BN\) therefore cost at most \(\exp(C_B N/\log N)\). Taking \(M_B\) large makes the signed replacement exponentially stable under the exact triangular projection. Its clock error is \(O(\exp(-c_B N/\log N))\) for the full, matched, and hence unmatched derivatives, retaining all interactions with shorter factors. Distinct long primitive phases are not averaged or evaluated.
+\BgsSource{mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md}{Proof and scope}.
+
+\subsection{A smooth aperture with uniform all-color recurrence control}
+\noindent\mbox{BGS-TRACE-1216}. Take \(\Lambda=N^\beta\), \(0<\beta<1/2\), and \(RW_u=\chi(u/\Lambda)W_u\) with smooth radial \(0\le\chi\le1\), vanishing on the unit disk and one outside radius two. Put \(C=RQR\). The rank-small determinant identity and positive-real-part logarithmic bound give \(|V_N(Q)-V_N(C)|=O(N^{2\beta-1})\) for the unrestricted statistic. For each fixed translated lag \(r\), the smoothed product obeys a uniform polynomial saving between every affine split input and output coset. The defect \(I-R^2\) is localized using exact lattice alias control and low-frequency Egorov, while the smooth classical multiplier has a uniform directional finite-type oscillatory estimate; the adapted high norm differs by fixed constants. Thus the exact character twirl and disjoint-interval entropy bound apply to arbitrary time-dependent bins including zero and low innovations. For any fixed finite lag family the union of repeated polynomial-size bins above a shrinking polynomial density has exponentially small signed contribution in the compressed expansion. The full literal statistic equals its compressed diffuse complement up to \(o(1)\). Compressed masked words are not the original marked physical words, and no bound of the diffuse complement is asserted.
+\BgsSource{mathematics/fixed-map/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion.md}{Proof and scope}.

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1271 registered claims: 1179 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1280 registered claims: 1188 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1161 claims)
+### TRACE family (1170 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2397,5 +2397,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1205` | **PROVED** | Tensorized native joint affine fixed-lag signed deletion for every fixed even trace moment |
 | `BGS-TRACE-1206` | **PROVED** | Exact native zero-contact singular-value step and growing global deep-resonance count |
 | `BGS-TRACE-1207` | **PROVED** | Microscopic spectral rounding obstruction to full moments from fixed-block structural hypotheses |
+| `BGS-TRACE-1208` | **PROVED** | Exact physical primitive Fredholm product and all-degree native matched determinant-ratio kernel |
+| `BGS-TRACE-1209` | **PROVED** | Exact physical primitive-matched triangular projected Abel derivative with finite plateau cutoff |
+| `BGS-TRACE-1210` | **PROVED** | Uniform finite-clock native primitive-matched triangular form factor equals min(m,N) up to O(1) |
+| `BGS-TRACE-1211` | **PROVED** | Global native canonical rank-small stability and all-innovation pure-high reduction |
+| `BGS-TRACE-1212` | **PROVED** | Exact macroscopic wedge localization of the native unmatched determinant ratio |
+| `BGS-TRACE-1213` | **PROVED** | Signed deletion of short total primitive imbalance with arbitrary common repetitions |
+| `BGS-TRACE-1214` | **PROVED** | Deletion of unrestricted high multiplicity differences and short single/double imbalance |
+| `BGS-TRACE-1215` | **PROVED** | Signed hard-core replacement of mesoscopic and macroscopic native primitive multiplicities |
+| `BGS-TRACE-1216` | **PROVED** | Smooth rank aperture and all-color fixed-lag signed recurrence deletion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
