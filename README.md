@@ -65,8 +65,8 @@ These results constrain the original map, rather than establish a general univer
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1304 registered claims; latest TRACE: BGS-TRACE-1240.**
-Proved at stated scope: 1212; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1308 registered claims; latest TRACE: BGS-TRACE-1244.**
+Proved at stated scope: 1216; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1244](mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input | proved |
+| [BGS-TRACE-1243](mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity | proved |
+| [BGS-TRACE-1242](mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | Exact auxiliary algebraic-frequency closure and uniform cyclotomic conductor bound | proved |
+| [BGS-TRACE-1241](mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | Global exact algebraic-unit auxiliary phase rigidity and dyadic twist classification | proved |
 | [BGS-TRACE-1240](mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | Exact algebraic auxiliary twist rigidity for 41-primary rational primitive shifts | proved |
 | [BGS-TRACE-1239](mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | Exact all-twist quadratic determinant phase and Fourier secular closure | proved |
 | [BGS-TRACE-1238](mathematics/fixed-map/native_complete_translated_all_scale_exponential_concentration.md) | Complete translated native trace windows concentrate at every diverging scale | proved |
@@ -88,10 +92,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1231](mathematics/fixed-map/macroscopic_hook_high_count_tensor_compression.md) | Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression | proved |
 | [BGS-TRACE-1230](mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md) | Actual cross-tower matched prefix covariance vanishes at macroscopic degree | proved |
 | [BGS-TRACE-1229](mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md) | Signed mixed primitive amplitude cancellation across the actual arithmetic tower | proved |
-| [BGS-TRACE-1228](mathematics/fixed-map/native_matched_schur_cauchy_dominance_global_symbol_gap.md) | Finite-prefix Schur-Cauchy gap and global classical matched-symbol deficit | proved |
-| [BGS-TRACE-1227](mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md) | Actual cross-tower integer-charge action resonances and growing Haar-power coupling | proved |
-| [BGS-TRACE-1226](mathematics/fixed-map/native_pressure_normalized_half_seam_and_prefix_operator_convergence.md) | Fixed classical half-seam susceptibility and uniform quantum-classical matched prefix convergence | proved |
-| [BGS-TRACE-1225](mathematics/fixed-map/native_prefix_forced_compensation_and_spectral_seam.md) | Forced negative prefix compensation and distinct-eigenlabel seam identity | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

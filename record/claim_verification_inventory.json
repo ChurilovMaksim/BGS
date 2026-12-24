@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "72525931aabcd548e5392fae593cc3753b86375d",
+  "source_blob_sha": "9f5275d618c955b9df8c228af136a2734ee2cc8e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -42093,6 +42093,122 @@
         "analytic_proof",
         "exact_identity",
         "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1241",
+      "title": "Global exact algebraic-unit auxiliary phase rigidity and dyadic twist classification",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "Under exact K=1 unitary scalar cap on every invariant twist and positive period, algebraic unit-modulus primitive rephasing with genuine repeat law is completely classified: common scalar action plus one of four fixed order-two boundary characters indexed by dyadic valuation of primitive period. For 41-primary shifts only scalar possible, so exact all-dimension squared traces and full canonical statistic unchanged, without conductor/prefix exceptions. Arbitrary algebraic signs may change odd-dimension boundary twist; this is comparison rigidity not actual value.",
+      "evidence": [
+        "evidence/research/native_K1_global_algebraic_unit_rephase_classification/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_K1_global_triangle_rigidity.py",
+        "computations/verification/replay_native_K1_isolated_period4.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1242",
+      "title": "Exact auxiliary algebraic-frequency closure and uniform cyclotomic conductor bound",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For algebraic-unit primitive modifications with genuine repeat law, exact finite auxiliary Newton and self-inverse identities at nonzero algebraic coupling transfer to exponential-polynomial identities in the formal real coupling; determinant modulus forces one algebraic frequency and bounded low-clock number field support. Separately any fixed non-average cyclotomic periodic mean of a finite Fourier observable on hyperbolic integral L has explicit finite denominator bound uniform over periods. No other-time unitarity inequality or native trace magnitude follows.",
+      "evidence": [
+        "evidence/research/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1243",
+      "title": "Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Conditional one C^2 observable f on the literal Anosov map realizes dimension-independent primitive shifts in nested 41-primary grids with half-pressure exponent. Native fixed point expansion rate >2P; exponentially accurate mixed-endpoint homoclinic closing and rational grid force exact eventual single action stabilization and exact additivity for two separated excursions at all sufficiently long gaps. No arbitrary phase realizability or global cohomology assumed.",
+      "evidence": [
+        "evidence/research/native_smooth_rational_action_homoclinic_stabilization/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1244",
+      "title": "Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Conditional on the stated real analytic symplectic hyperbolic normal form, the arithmetic smooth-action stabilization forces the mixed C^2 resonance coefficient to vanish; for analytic f every resonant coefficient is constant, giving local cohomology to f(z), and the same analytic gauge makes every homoclinic transition function constant on its full local germ. Global patching and native BGS remain unproved by this result.",
+      "evidence": [
+        "evidence/research/native_analytic_rational_action_local_cohomology/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
         "independent_review"
       ],
       "unevidenced": false,

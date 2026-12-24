@@ -603,3 +603,12 @@ workflow before any claim of Lean verification. Exact Python replay of the
 finite Pell seeds and Gauss residue counts is independently checked. No
 semiclassical, Lindemann--Weierstrass, trace cancellation or full BGS result
 is certified by these finite arithmetic modules.
+
+The active candidate `Bgs/NativeTrianglePrimaryRigidity.lean` states the
+finite 41-primary coprime-order annihilator lemmas and the normalized
+triangle homometry classification in F_7^2 used in TRACE-1241. It uses
+kernel `decide` for the six-by-six finite normalization, not an external
+oracle. Exact integer replay has confirmed the finite cases. Kernel
+compilation of the candidate must still be confirmed in mandatory CI;
+no analytic phase-fibre, transcendence, or entire BGS formalization is
+asserted by this module.
