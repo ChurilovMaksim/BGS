@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1304 registered claims: 1212 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1308 registered claims: 1216 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1194 claims)
+### TRACE family (1198 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2430,5 +2430,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1238` | **PROVED** | Complete translated native trace windows concentrate at every diverging scale |
 | `BGS-TRACE-1239` | **PROVED** | Exact all-twist quadratic determinant phase and Fourier secular closure |
 | `BGS-TRACE-1240` | **PROVED** | Exact algebraic auxiliary twist rigidity for 41-primary rational primitive shifts |
+| `BGS-TRACE-1241` | **PROVED** | Global exact algebraic-unit auxiliary phase rigidity and dyadic twist classification |
+| `BGS-TRACE-1242` | **PROVED** | Exact auxiliary algebraic-frequency closure and uniform cyclotomic conductor bound |
+| `BGS-TRACE-1243` | **PROVED** | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity |
+| `BGS-TRACE-1244` | **PROVED** | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

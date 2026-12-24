@@ -512,3 +512,5 @@ import Bgs.NativeSevenCodeGrammar
 
 import Bgs.NativeTowerChargeCarry
 import Bgs.NativePellAuxiliaryLifting
+
+import Bgs.NativeTrianglePrimaryRigidity

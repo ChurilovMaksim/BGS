@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "97e83bcc4f5ea0e6810836860d2f0672c706a616ba5f8ab0eddd192832c3c309",
+  "registry_sha256": "c49bd378a705e71e05fdcb455bef31cc4d81a6a0d06822e9c3ab3001de621c3a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1304,
-    "claim_sources": 1071,
-    "claims_with_prose_locator": 1158,
-    "claims_with_primary_source_breadcrumb": 398,
+    "claims": 1308,
+    "claim_sources": 1075,
+    "claims_with_prose_locator": 1162,
+    "claims_with_primary_source_breadcrumb": 402,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1304,
+    "claims_with_either_locator": 1308,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1575,
+    "maintained_topic_paths": 1579,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -46844,6 +46844,160 @@
       "formalization": [],
       "registered_boundary": "At actual nonzero algebraic coupling, rational dimension-independent 41-primary rephase preserving every K=1 invariant-twist scalar modulus must respect disjoint exact action-sum classes by Lindemann-Weierstrass. For odd periods not divisible by 3 extremal two-element classes give index-two coset characters; 41-adic lifting kills their ratios at physical N when d is not divisible by N. With protected period-one phases this forces full primitive phase and trace unchanged at these canonical clocks (density 1/3); rational comparison constraint, not native trace sign. For all canonical periods except a vanishing fraction of high 41-adic conductors, at least one quarter of bare roots are additionally rigid under protected period-one and period-two phases, by cyclotomic Galois and sparse Fourier support; not weighted mass. The isolated period-three algebraic mean class and exact cyclotomic enumeration further give full physical root and trace rigidity for odd d or 3 divides d, density 2/3 of canonical clocks up to vanishing high-41-conductor exceptions. Not a trace energy bound.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1241",
+      "state": "proved",
+      "title": "Global exact algebraic-unit auxiliary phase rigidity and dyadic twist classification",
+      "source": "mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15871
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15872
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-684",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1223",
+        "BGS-TRACE-1233",
+        "BGS-TRACE-1235",
+        "BGS-TRACE-1239",
+        "BGS-TRACE-1240"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/native_K1_global_algebraic_unit_rephase_classification/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_K1_global_triangle_rigidity.py",
+        "computations/verification/replay_native_K1_isolated_period4.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Under exact K=1 unitary scalar cap on every invariant twist and positive period, algebraic unit-modulus primitive rephasing with genuine repeat law is completely classified: common scalar action plus one of four fixed order-two boundary characters indexed by dyadic valuation of primitive period. For 41-primary shifts only scalar possible, so exact all-dimension squared traces and full canonical statistic unchanged, without conductor/prefix exceptions. Arbitrary algebraic signs may change odd-dimension boundary twist; this is comparison rigidity not actual value.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1242",
+      "state": "proved",
+      "title": "Exact auxiliary algebraic-frequency closure and uniform cyclotomic conductor bound",
+      "source": "mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15875
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15878
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-632",
+        "BGS-TRACE-684",
+        "BGS-TRACE-1239",
+        "BGS-TRACE-1240",
+        "BGS-TRACE-1241"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For algebraic-unit primitive modifications with genuine repeat law, exact finite auxiliary Newton and self-inverse identities at nonzero algebraic coupling transfer to exponential-polynomial identities in the formal real coupling; determinant modulus forces one algebraic frequency and bounded low-clock number field support. Separately any fixed non-average cyclotomic periodic mean of a finite Fourier observable on hyperbolic integral L has explicit finite denominator bound uniform over periods. No other-time unitarity inequality or native trace magnitude follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1243",
+      "state": "proved",
+      "title": "Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity",
+      "source": "mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15881
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15882
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1223",
+        "BGS-TRACE-1232",
+        "BGS-TRACE-1241"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_smooth_rational_action_homoclinic_stabilization/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Conditional one C^2 observable f on the literal Anosov map realizes dimension-independent primitive shifts in nested 41-primary grids with half-pressure exponent. Native fixed point expansion rate >2P; exponentially accurate mixed-endpoint homoclinic closing and rational grid force exact eventual single action stabilization and exact additivity for two separated excursions at all sufficiently long gaps. No arbitrary phase realizability or global cohomology assumed.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1244",
+      "state": "proved",
+      "title": "Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input",
+      "source": "mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15885
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15886
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1243"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_analytic_rational_action_local_cohomology/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Conditional on the stated real analytic symplectic hyperbolic normal form, the arithmetic smooth-action stabilization forces the mixed C^2 resonance coefficient to vanish; for analytic f every resonant coefficient is constant, giving local cohomology to f(z), and the same analytic gauge makes every homoclinic transition function constant on its full local germ. Global patching and native BGS remain unproved by this result.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -49570,6 +49724,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1241"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md",
       "topics": [
         "fixed-map"
@@ -49669,6 +49832,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1244"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md",
       "topics": [
         "fixed-map"
@@ -49684,6 +49856,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1071"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1242"
       ]
     },
     {
@@ -51081,6 +51262,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1216"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1243"
       ]
     },
     {
