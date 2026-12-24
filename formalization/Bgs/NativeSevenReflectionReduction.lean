@@ -27,7 +27,7 @@ namespace Bgs.NativeSevenReflectionReduction
 domain maps one base to a nonzero element and the other to zero. -/
 theorem unequal_powers_of_reduction_zero {R S : Type*}
     [CommRing R] [CommRing S] [IsDomain S]
-    (f : R →+* S) (a b : R) (m : ℕ) (hm : 0<m)
+    (f : R →+* S) (a b : R) (m : ℕ) (hm : 0 < m)
     (ha : f a ≠ 0) (hb : f b = 0) : a^m ≠ b^m := by
   intro h
   have hh : (f a)^m = (f b)^m := by
@@ -60,7 +60,7 @@ cyclotomic reduction map f(z)=-2 modulo 43. For a seventh root z,
 z^6=z^{-1}. The conclusion holds at every positive exponent m. -/
 theorem reflected_one_clock_no_equal_powers {R : Type*} [CommRing R]
     (f : R →+* ZMod 43) (z : R) (hz : f z=41)
-    (m : ℕ) (hm : 0<m) :
+    (m : ℕ) (hm : 0 < m) :
     (2+z^6)^m ≠ (2+z)^m := by
   have ha : f (2+z^6) = 23 := by
     calc
@@ -80,7 +80,7 @@ R(z)=(2+z^{-1})/(2+z), after clearing denominators and using z^7=1.
 It also cannot satisfy any positive-power equality. -/
 theorem reflected_two_clock_no_equal_powers {R : Type*} [CommRing R]
     (f : R →+* ZMod 43) (z : R) (hz : f z=41)
-    (m : ℕ) (hm : 0<m) :
+    (m : ℕ) (hm : 0 < m) :
     (((2+z^6)^2)*(2+z^2))^m ≠ (((2+z)^2)*(2+z^5))^m := by
   have ha : f (((2+z^6)^2)*(2+z^2))=35 := by
     calc
@@ -125,11 +125,11 @@ theorem reduce43_z7 : reduce43 z7 = 41 := by
 
 /-- Unconditional in the universal quotient: the required ring map
 has been constructed. -/
-theorem quotient_one_clock_no_equal_powers (m : ℕ) (hm : 0<m) :
+theorem quotient_one_clock_no_equal_powers (m : ℕ) (hm : 0 < m) :
     (2+z7^6)^m ≠ (2+z7)^m :=
   reflected_one_clock_no_equal_powers reduce43 z7 reduce43_z7 m hm
 
-theorem quotient_two_clock_no_equal_powers (m : ℕ) (hm : 0<m) :
+theorem quotient_two_clock_no_equal_powers (m : ℕ) (hm : 0 < m) :
     (((2+z7^6)^2)*(2+z7^2))^m ≠ (((2+z7)^2)*(2+z7^5))^m :=
   reflected_two_clock_no_equal_powers reduce43 z7 reduce43_z7 m hm
 
@@ -143,14 +143,14 @@ theorem complex_vanishing_in_quotient {z : ℂ} (hz : IsPrimitiveRoot z 7)
     AdjoinRoot.mk phi7poly P=0 := by
   have hdvd : phi7poly ∣ P := by
     rw [phi7poly_eq_cyclotomic, cyclotomic_eq_minpoly hz (by decide)]
-    apply minpoly.isIntegrallyClosed_dvd (hz.isIntegral (by decide : 0<7))
+    apply minpoly.isIntegrallyClosed_dvd (hz.isIntegral (by decide : 0 < 7))
     exact hP
   exact AdjoinRoot.mk_eq_zero.mpr hdvd
 
 /-- The one-clock numerator and denominator at an actual primitive
 complex seventh root never have equal positive powers. -/
 theorem complex_one_clock_no_equal_powers {z : ℂ}
-    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0<m) :
+    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0 < m) :
     (2+z^6)^m ≠ (2+z)^m := by
   intro h
   let P : Polynomial ℤ := (2+X^6)^m-(2+X)^m
@@ -161,7 +161,7 @@ theorem complex_one_clock_no_equal_powers {z : ℂ}
   exact quotient_one_clock_no_equal_powers m hm (sub_eq_zero.mp hQ')
 
 theorem complex_two_clock_no_equal_powers {z : ℂ}
-    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0<m) :
+    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0 < m) :
     (((2+z^6)^2)*(2+z^2))^m ≠ (((2+z)^2)*(2+z^5))^m := by
   intro h
   let P : Polynomial ℤ := (((2+X^6)^2)*(2+X^2))^m-(((2+X)^2)*(2+X^5))^m
@@ -175,7 +175,7 @@ theorem complex_two_clock_no_equal_powers {z : ℂ}
 The statement excludes every positive root-of-unity power, not merely
 the fourteen roots in the cyclotomic field. -/
 theorem complex_one_clock_ratio_no_power_one {z : ℂ}
-    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0<m) :
+    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0 < m) :
     ((2+z^6)/(2+z))^m ≠ 1 := by
   intro h
   rw [div_pow] at h
@@ -187,7 +187,7 @@ theorem complex_one_clock_ratio_no_power_one {z : ℂ}
   exact complex_one_clock_no_equal_powers hz m hm (by simpa using he)
 
 theorem complex_two_clock_ratio_no_power_one {z : ℂ}
-    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0<m) :
+    (hz : IsPrimitiveRoot z 7) (m : ℕ) (hm : 0 < m) :
     ((((2+z^6)^2)*(2+z^2))/(((2+z)^2)*(2+z^5)))^m ≠ 1 := by
   intro h
   rw [div_pow] at h
