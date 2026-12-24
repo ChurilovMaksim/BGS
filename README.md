@@ -49,6 +49,19 @@ The direct orbit contribution is known. The central mathematical problem is to c
 
 These results constrain the original map, rather than establish a general universality theorem. They are derived at different scopes and cannot be added as independent bounds on the full statistic.
 
+## Exact quantum transfer and the remaining fixed-twist problem
+
+The recent results identify a complete spectral mechanism for the **all-invariant-Bloch-twist ensemble of the actual map**, without silently replacing the fixed zero-boundary operator.
+
+| Established result | Scope |
+|---|---|
+| [Zero quantum modulus pressure and weighted transfer](mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | Exact pressure identity and uniform all-period all-twist squared-trace mean $1+O(e^{-cm})$; a common adjoint-transfer spectral-radius bound, not a dimension-uniform twisted resolvent norm. |
+| [Complete corrected homoclinic Haar law](mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) and [exact spectral multiplicity](mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | Bare, nonlinear and subprincipal phases retained; full lattice joint Haar spectral type of multiplicity $N^2$. An exponential selected family of finite physical displacements is controlled, not the whole fine grid. |
+| [Uniform local Weyl covariance](mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md) and [holonomy spectral transform](mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | On $m\asymp N$, a positive near-balanced local average is uniformly isotropic; explicit polynomial-size, well-conditioned holonomy readouts exist at twist zero. Individual fixed-twist trace asymptotics are not supplied by that average. |
+| [Special-unitary holonomy and all fixed-dimensional moments](mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | At each sufficiently large fixed $N=41^n$, the actual dual holonomy contains $SU(N)$; all-projective-twist return moments approach Haar, in particular $k!$ for $k\leq N$. This is a fixed-dimension limit $m\to\infty$, not a uniform Heisenberg-time moment estimate. |
+
+The distinction is essential: Haar-like statistics of the actual twist ensemble do not by themselves decide BGS for the distinguished deterministic zero twist. A dimension-uniform higher-tensor estimate would bring the two settings closer, but the additional relative-label channels in the tensor return are not controlled by the zero-deck scalar contraction. See the [current open frontier](mathematics/open_questions.md#december-24-current-fixed-twist-frontier).
+
 ## General mathematical mechanisms
 
 - **[Exact finite-dimensional primitive-matched form factor](mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md).** The actual physical primitive Fredholm product and exact triangular self-inversive representation yield a matched contribution min(m,N)+O(1) uniformly m≤BN and canonical 8/3+O(1/N). The exact unmatched signed primitive products are still open; this is not the full physical limit. [Rank-small pure-high reduction](mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) preserves the entire canonical statistic to o(1) and removes the low-mode obstruction to one-step innovation marking.
@@ -65,8 +78,8 @@ These results constrain the original map, rather than establish a general univer
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1322 registered claims; latest TRACE: BGS-TRACE-1258.**
-Proved at stated scope: 1230; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1326 registered claims; latest TRACE: BGS-TRACE-1262.**
+Proved at stated scope: 1234; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +89,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1262](mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md) | Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape | proved |
+| [BGS-TRACE-1261](mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md) | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test | proved |
+| [BGS-TRACE-1260](mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape | proved |
+| [BGS-TRACE-1259](mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | Exact logarithmic non-invariant low-total tensor survival and positive-pressure classical trap | proved |
 | [BGS-TRACE-1258](mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape | proved |
 | [BGS-TRACE-1257](mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments | proved |
 | [BGS-TRACE-1256](mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform | proved |
@@ -88,10 +105,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1249](mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap | proved |
 | [BGS-TRACE-1248](mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | All-prime finite triangle character rigidity from exact repeat compatibility | proved |
 | [BGS-TRACE-1247](mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | Native homoclinic measurable-gauge rigidity, weak spectral returns and weighted phase nonalignment | proved |
-| [BGS-TRACE-1246](mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | Native p-adic porous Fourier transport with signed deletions and many-time uncertainty | proved |
-| [BGS-TRACE-1245](mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | Global C1 cohomology and exact rigidity of analytic realizable rational action shifts | proved |
-| [BGS-TRACE-1244](mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input | proved |
-| [BGS-TRACE-1243](mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

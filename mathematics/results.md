@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1322 registered claims: 1230 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1326 registered claims: 1234 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1212 claims)
+### TRACE family (1216 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2448,5 +2448,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1256` | **PROVED** | Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform |
 | `BGS-TRACE-1257` | **PROVED** | Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments |
 | `BGS-TRACE-1258` | **PROVED** | Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape |
+| `BGS-TRACE-1259` | **PROVED** | Exact logarithmic non-invariant low-total tensor survival and positive-pressure classical trap |
+| `BGS-TRACE-1260` | **PROVED** | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape |
+| `BGS-TRACE-1261` | **PROVED** | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test |
+| `BGS-TRACE-1262` | **PROVED** | Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

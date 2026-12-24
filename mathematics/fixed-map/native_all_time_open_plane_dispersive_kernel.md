@@ -130,3 +130,53 @@ for every plane state f (take the adjoint of the synthesis map and reverse time)
                                   \le\tfrac32\|f\|_2².
 \]
 Alternatively for arbitrary common bound |A_j|≤L, the right side is \((1+C'\sqrt N L)\|f\|²\), without the lower synthesis bound. These exact all-time moving aperture statements concern the lifted plane unitary. They cannot be asserted on the torus, where finite-dimensional recurrence is unavoidable; any transfer must control coherent deck summation.
+
+## 5. Uniform fundamental Bloch-section correlation by the exact unitary Zak transform
+
+
+The same estimate gives a dimension-controlled contraction for smooth test sections of the **fundamental** rank-N Bloch bundle, not just the rank-N² adjoint transport. This does not rely on any transfer spectral-gap or resolvent constant.
+
+In the exact odd-comb convention of physical_dense_winding_mass_and_sign_20261202.md (final section), the fibre map on Schwartz functions is
+\[
+ (\Theta f)_{(\alpha,\delta),j}
+  =N^{-1/2}\sum_{a\in\mathbf Z}e(-\alpha a)
+                      f((j+\delta)/N-a),\quad
+       \alpha,\delta\in[0,1),\quad 0\le j<N.
+\]
+These representatives give a measurable coordinate frame for the bundle on this unit square (boundary transitions preserve the fibre metric). Integrating squared norm in α and applying Fourier Parseval, then integrating δ and summing a,j shows
+\(\|\Theta f\|_{L²(\mathbb T²;\mathcal H)}²
+=N^{-1}\sum_{a,j}\int_0^1|f((j+\delta)/N-a)|²d\delta=\|f\|_2²\).
+Here \(q=(j+\delta)/N-a\) ranges over pairwise disjoint half-open intervals tiling the real line. Conversely for an arbitrary measurable L² section F take its α-Fourier coefficients \(F_a(\delta)\) with the matching sign, and define f on those intervals by \(f((j+\delta)/N-a)=\sqrt N(F_a(\delta))_j\). This yields an L² function with Θf=F, establishing exact unitarity of the direct integral, without imposing chart boundary conditions on measurable sections. The admitted deck covariance gives \(\Theta V_h=\mathscr V\Theta\), where \(\mathscr V F(\xi)=V_{B^{-1}\xi}F(B^{-1}\xi)\) is the actual fundamental fibre section transport. (Use the same one-step metaplectic scalar as in the exact plane map; a global phase cannot affect absolute estimates.)
+
+For s>1/2 define the norm \(\|F\|_{H^s_\alpha L²_{\delta,j}}²=\sum_a(1+a²)^s\|F_a\|_{L²_\delta(\ell²_j)}²\) in these exact representatives. No derivatives in δ or across its chart seam are needed. The inverse formula and Cauchy-Schwarz give
+\[
+ \begin{split}
+ \|f\|_1
+   &=N^{-1/2}\sum_{a,j}\int_0^1|(F_a(\delta))_j|\,d\delta\\
+   &\le\sum_a \|F_a\|_{L²_\delta(\ell²_j)}
+    \le \left(\sum_a(1+a²)^{-s}\right)^{1/2}
+                        \|F\|_{H^s_\alpha L²_{\delta,j}} .
+ \end{split}
+\]
+Every F of finite displayed norm thus corresponds to an L¹∩L² plane vector with no N-dependent loss. The exact kernel (1), extension from compact approximants in L¹∩L², and unitarity imply for all such test sections and m≠0,
+\[
+ \left|\int_{\mathbb T²}
+          \big\langle (\mathscr V^m F)(\xi),G(\xi)\big\rangle\,d\xi\right|
+  \le C_s\sqrt N\,\rho^{|m|}
+         \|F\|_{H^s_\alpha L²_{\delta,j}}
+         \|G\|_{H^s_\alpha L²_{\delta,j}} .
+\]
+This is a uniform exponential correlation estimate for the actual **single** fundamental Bloch unitary transport, in one explicit directional Sobolev test norm. It is independent of the corresponding adjoint Ruelle contraction. It allows polynomially growing test-section norms at Heisenberg times. It does not provide a point evaluation or a periodic grid trace bound, since these are distributional and the relevant test norm can grow exponentially (or be infinite). To control a mixed-period physical return via this estimate, its unmatched fundamental leg must first be expressed with admissible test sections of controlled norms; no such full finite-torus seam identification is asserted here.
+
+
+### A limitation on near-zero graph localization using only the absolute plane kernel
+
+For completeness one simple smooth-kernel readout of the fixed twist cannot be combined directly with (1). Consider a smooth bundle integral kernel R(\xi,\eta) in the above unit-square coordinates, supported in local charts where the near-zero unwrapped branch \(\eta=B^m\xi\in\mathbb R²\) lies in the chosen representatives (translate each chart if needed). Suppose on that local branch \(R(\xi,B^m\xi)=r(\xi)T_\xi\), with \(r\ge0,\ \int_{\rm branch}r(\xi)d\xi=1\), and \(T_\xi\) any unitary matrix identifying the fibres. This normalization represents a probability-weighted matrix trace readout of the local hyperbolic graph. Restrict to one unwrapped branch (no multiple graph points from different deck integers at the same projected pair below).
+
+The exact inverse Zak operator kernel on the plane is, in coordinates \(q=(j+\delta)/N-a,\ q'=(k+\delta')/N-b\), up to the consistent Fourier signs, \(N\,\widehat R_{ab;jk}(\delta,\delta')\) with two α-Fourier indices. Thus its L¹(\(\mathbb R²\)) norm is exactly
+\[
+ N^{-1}\sum_{a,b,j,k}\int |\widehat R_{ab;jk}(\delta,\delta')|\,d\delta d\delta'.
+\]
+Assume finite so the Fourier series absolutely converges for a.e. δ,δ' (smooth R ensures this under a smooth chart with compact support). For each such pair, the Fourier sum of absolute values is at least \(|R_{jk}(\xi,\eta)|\) at any specified α,α′. On the unwrapped graph, projection \((\alpha,\delta)\mapsto(\delta,\delta')\), with \(\delta'=(B^m)_{21}\alpha+(B^m)_{22}\delta\), is one-to-one and has constant absolute Jacobian \(|(B^m)_{21}|\). Choosing the graph-selected pair α,α′, and summing j,k, gives pointwise at least \(r(\xi)\sum_{j,k}|(T_\xi)_{jk}|\ge Nr(\xi)\), since each unit row has ℓ¹≥1. Integrate only the projected graph domain and change variables. The inverse Zak L¹ kernel norm is therefore at least \(|(B^m)_{21}|\), of size comparable to \(\lambda^m\) in the fixed dual integer coordinate axes.
+
+Consequently a bound obtained solely by pairing this inverse Zak kernel in absolute value with the plane dispersive sup norm loses at least this graph-normalization factor; the allowed majorant \(C\sqrt N\rho^m\|R_{\rm plane}\|_1\) cannot yield a vanishing estimate using this specific local graph reconstruction. This is not a lower bound for the actual oscillatory pairing, and it rules out neither a signed kernel estimate nor more general distributional/other graph readouts. It isolates the exact geometric cost that prevents transferring the plane theorem to the exceptional fixed twist in this straightforward manner.

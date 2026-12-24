@@ -16,6 +16,20 @@ can refute weak Sine₂ under the hypotheses of the
 a positive excess alone does not establish the opposite implication.
 The two-point test is not the full factorial hierarchy.
 
+<a id="december-24-current-fixed-twist-frontier"></a>
+
+## 24 December: from the true Bloch ensemble to the distinguished twist
+
+The [exact pressure closure](fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md), [full corrected homoclinic Haar law](fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md), [spectral multiplicity $N^2$](fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md), [uniform local matrix covariance and tight holonomy frame](fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md), and [fixed-dimensional SU(N) Haar moments](fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) now form a coherent exact mechanism for the actual **all-twist** return ensemble. They do not prove the deterministic canonical limit.
+
+Three sharply distinct tasks remain.
+
+1. **Distinguished-twist readout.** Control the zero-twist return from positive local averages at a scale substantially finer than the currently proved polynomial enlargement of the balanced grid. An all-$N^2$-direction Loewner estimate cannot localize past the rank-one obstruction at Fourier radius of order $\sqrt{D_m}/N$; a scalar or signed mechanism is required.
+2. **Uniform higher moments.** The true fixed-dimension Haar moments are known, but higher tensor returns preserve relative Weyl labels. The total zero-deck lift of the first adjoint transfer is insufficient. A sufficient (not necessary) possible refutation route would be a uniform local scalar estimate $D_m^{-1}\sum_\xi \mathcal K(\xi)|\operatorname{Tr}U_{\xi,m}|^{2k}\le C_k N^\gamma$ on the canonical band, with a positive kernel of normalized peak at least $cN^{-2K}$ at zero and $\gamma+2K<k$. Then positivity gives $|\operatorname{Tr}U_{0,m}|^2=o(N)$ uniformly, forcing the canonical weighted statistic to zero rather than $8/3$. This estimate is **not proved**, the fixed-$N$ limit cannot replace it, and other routes to the CUE limit remain possible.
+3. **Full signed finite displacement sum.** The exact quantum-corrected Haar cancellation controls an exponential but smaller-than-grid window; individual quadratic seam error, local matrix information, or polynomial-index reconstruction do not evaluate the complementary signed winding mass. The matched primitive sector and the remaining signed sector must still be reconciled in the original deterministic statistic.
+
+The [polynomial actual matrix readout and quantitative holonomies](fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) and [plane dispersion](fixed-map/native_all_time_open_plane_dispersive_kernel.md) provide additional exact tools. Plane coherent image summation and physical $m\asymp N$ control remain separate. Both central registered obligations stay open.
+
 ## 20 December: the strict far position sector
 
 [BGS-TRACE-983](fixed-map/native_position_direct_majority_union.md) verifies a direct-only slice of TRACE-356 without its unreviewed full contact inputs. On fixed Heisenberg bands the exact once-counted union with at least `ceil(201m/400)` canonical position matches in some direct cyclic alignment contributes the cyclic ramp up to exponentially small error, hence has weighted limit 4. The strictly farther direct sector has the entire remaining signed correction; it must tend to -4/3 if the full band tends to the CUE value 8/3. Its sign and limit, reverse alignments and the exact half-width boundary remain open.

@@ -49,6 +49,19 @@ $$
 
 Эти результаты ограничивают исходное отображение, но не устанавливают общий закон универсальности. Они доказаны в разных объёмах и не могут складываться как независимые границы полной статистики.
 
+## Точный квантовый перенос и оставшаяся задача нулевого твиста
+
+Последние результаты устанавливают целостный спектральный механизм для **ансамбля всех инвариантных блошевских твистов исходной карты**, не подменяя им фиксированный нулевой твист.
+
+| Установленный результат | Границы |
+|---|---|
+| [Нулевое квантовое давление и взвешенный перенос](mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | Точное равенство давления и равномерная по периодам нормировка среднего квадрата следа по всем твистам $1+O(e^{-cm})$; общий разрыв спектрального радиуса, не равномерная норма резольвенты. |
+| [Полный скорректированный гомоклинический закон Хаара](mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) и [точная спектральная кратность](mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | Учтены линейная, нелинейная и субглавная фазы; полный совместный спектральный тип Хаара кратности $N^2$. Контролируется экспоненциальное семейство физических смещений, но не вся тонкая решётка. |
+| [Равномерная локальная ковариация Вейля](mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md) и [гомоклиническое спектральное преобразование](mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | На временах $m\asymp N$ положительное локальное среднее изотропно; построено явное хорошо обусловленное полиномиальное семейство голономий при нулевом твисте. Это не оценка отдельного следа. |
+| [Голономия $SU(N)$ и все фиксированно-размерные моменты](mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | Для каждого достаточно большого фиксированного $N=41^n$ группа фактических голономий содержит $SU(N)$; моменты по всем твистам стремятся к моментам Хаара, в частности $k!$ при $k\leq N$. Это предел $m\to\infty$ при фиксированном $N$, не равномерная оценка на гейзенберговских часах. |
+
+Различие принципиально: статистика ансамбля твистов исходной карты ещё не отвечает на BGS для выделенного детерминированного нулевого твиста. Равномерная оценка высших тензорных моментов могла бы приблизить решение, но дополнительные относительные метки Вейля не контролируются скалярной нуледековой контракцией. См. [актуальную открытую задачу](mathematics/open_questions.md#december-24-current-fixed-twist-frontier).
+
 ## Общие математические механизмы
 
 - **[Точный конечномерный согласованный форм-фактор примитивных орбит](mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md).** Физическое примитивное произведение Фредгольма и точное треугольное отражение дают согласованный вклад min(m,N)+O(1) равномерно до m≤BN и каноническое значение 8/3+O(1/N). Несогласованные знаковые произведения остаются открытыми; это не полный предел. [Удаление малой размерности](mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) сохраняет весь канонический статистический функционал с ошибкой o(1) и устраняет проблему низких мод для одношаговой маркировки инноваций.
@@ -65,8 +78,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1322 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1258.**
-Доказано в заявленном объёме: 1230; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1326 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1262.**
+Доказано в заявленном объёме: 1234; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +89,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1262](mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md) | Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape | proved |
+| [BGS-TRACE-1261](mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md) | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test | proved |
+| [BGS-TRACE-1260](mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape | proved |
+| [BGS-TRACE-1259](mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | Exact logarithmic non-invariant low-total tensor survival and positive-pressure classical trap | proved |
 | [BGS-TRACE-1258](mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape | proved |
 | [BGS-TRACE-1257](mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments | proved |
 | [BGS-TRACE-1256](mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform | proved |
@@ -88,10 +105,6 @@ $$
 | [BGS-TRACE-1249](mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap | proved |
 | [BGS-TRACE-1248](mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | All-prime finite triangle character rigidity from exact repeat compatibility | proved |
 | [BGS-TRACE-1247](mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | Native homoclinic measurable-gauge rigidity, weak spectral returns and weighted phase nonalignment | proved |
-| [BGS-TRACE-1246](mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | Native p-adic porous Fourier transport with signed deletions and many-time uncertainty | proved |
-| [BGS-TRACE-1245](mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | Global C1 cohomology and exact rigidity of analytic realizable rational action shifts | proved |
-| [BGS-TRACE-1244](mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input | proved |
-| [BGS-TRACE-1243](mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
