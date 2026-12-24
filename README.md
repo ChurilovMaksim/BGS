@@ -69,10 +69,14 @@ The distinction is essential: Haar-like statistics of the actual twist ensemble 
 - [Uniform mesoscopic annular escape](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) and [polynomial local-density uncertainty](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): constant block gap on one entire relative annulus, including every center difference, with polynomially growing microscopic total bandwidth; high-density marked histories are exponentially removable. Radial migration and the wide aperture are not included. [Polynomial radial slab and free block escape](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) and [signed radial flux](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) now control broader radial migration with endpoints and boundary feeding explicit.
 - [Collective free nonstationary gates](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) and [complete Green spectral count](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md): positive trapped Gibbs measure of free endpoint escape, true common-time coherent selected rank almost $N^3$, and an unconditional near-unit eigenvalue count for the complete hard Green compression. Its signed Heisenberg trace is $O(N^{3.001})$, not order one.
 
-- **[Complete microscopic total-only norm mixing](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md):** for sufficiently small fixed $a>0$, any sequence of exact total-label projections containing total zero and supported within $R\le N^a$ has actual complement norm $O(e^{-cm/\log^6N})$, so the full microscopic monitored trace is $2+o(1)$. No relative or pairing observations occur in the word. [Intrinsic classical difference gap and total-zero quantum spectrum](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) give the sharper total-zero spectral threshold $1-c/\log^2N$ by an independent mechanism.
+- **[Complete microscopic total-only norm mixing](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md):** for sufficiently small fixed $a>0$, any sequence of exact total-label projections containing total zero and supported within $R\le N^a$ has actual complement norm $O(e^{-cm/\log^6N})$, so the full microscopic monitored trace is $2+o(1)$. No relative or pairing observations occur in the word. [Intrinsic classical difference gap and total-zero quantum spectrum](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) give intrinsic classical gaps and an independent alternative quantum total-zero spectral proof (the earlier uniform one-step total-zero gap is stronger).
 - [Polynomial soft pairing OR](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md): a distinct exact positive monitor avoiding the ill-conditioned hard synthesis has trace two through radius $C_0 N^{0.53}$. This is not a hard orthogonal union claim.
 
-The remaining issue is to control coherent access, switching and radial migration across these exact selected regimes, or obtain phase cancellation in their complement. None of these monitored theorems alone implies the distinguished unmarked fixed-twist limit.
+- [Fixed nonzero-band uniform block mixing](mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md): every fixed total bandwidth admits a dimension-independent exponential complement bound, even for arbitrarily time-varying masks containing zero. [Exact full fourth-moment renewal](mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) removes every excessively long completed microscopic excursion from the entire signed unmarked fourth trace by an analytic determinant estimate, not by dropping selected positive histories.
+- [Exact conservative scattering and quadratic far memory](mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md): all distinct-quartet phases are cyclically visible through native two-transitive Floquet monodromy and the exact boundary return operator cannot be uniformly approximated by a polynomial of Heisenberg degree. [Explicit native separated broad quasimodes and a nonnative revival comparison](mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) independently explain why microscopic mixing does not imply unmarked cancellation.
+- [Translated fixed-power macro-band escape](mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md): arbitrary sparse separated macro-band transfers are inverse-power small; true broad near-peripheral spectral mass vanishes on any fixed finite translated narrow list. This does not control unrestricted coherent sums or growing free powers.
+
+The remaining issue is the distinct signed far-phase contribution of the full unmarked statistic: the microscopic renewal is controlled, but true exterior return phases and residues on the Heisenberg radial scale are not. None of these monitored theorems alone implies the distinguished unmarked fixed-twist limit.
 
 ## General mathematical mechanisms
 
@@ -90,8 +94,8 @@ The remaining issue is to control coherent access, switching and radial migratio
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1346 registered claims; latest TRACE: BGS-TRACE-1282.**
-Proved at stated scope: 1254; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1351 registered claims; latest TRACE: BGS-TRACE-1287.**
+Proved at stated scope: 1259; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -101,6 +105,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1287](mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md) | Actual every fixed free power spreads translated narrow macro total bands; sparse broad near-unit spectrum delocalizes | proved |
+| [BGS-TRACE-1286](mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) | Explicit native nonpair period-four broad trapped pseudospectrum beyond microscopic total bands, and genuine unitary revival comparison | proved |
+| [BGS-TRACE-1285](mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md) | Exact conservative microscopic elimination, native two-transitive Floquet monodromy and quadratic far-memory obstruction | proved |
+| [BGS-TRACE-1284](mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) | Exact complete unmarked fourth-moment and broad signed trace renewal with finite microscopic excursion memory | proved |
+| [BGS-TRACE-1283](mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | Every fixed nonzero classical and actual quantum total bandwidth has uniform finite-block mixing including arbitrary masks | proved |
 | [BGS-TRACE-1282](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks | proved |
 | [BGS-TRACE-1281](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap | proved |
 | [BGS-TRACE-1280](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius | proved |
@@ -112,11 +121,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1274](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound | proved |
 | [BGS-TRACE-1273](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth | proved |
 | [BGS-TRACE-1272](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty | proved |
-| [BGS-TRACE-1271](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | Exact native hard critical-pair monitoring and coherent microscopic union trace two | proved |
-| [BGS-TRACE-1270](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) | Actual nonstationary free Gibbs gates, collective logarithmic contraction and complete Green singular-value count | proved |
-| [BGS-TRACE-1269](mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md) | Actual two-sided free logarithmic uncertainty at a nonpair fixed quadruple | proved |
-| [BGS-TRACE-1268](mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md) | Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence | proved |
-| [BGS-TRACE-1267](mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md) | Actual bounded-product cotangent spectrum and sharp logarithmic simultaneous monitor defect | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

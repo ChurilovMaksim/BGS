@@ -1,0 +1,3 @@
+# Reviewed external dependency impact refresh
+
+24 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261224_trace1282/report.md), all primary-source observations, and sealed theorem contracts. Fixed-band microscopic norm gaps, exact complete moment renewal, native algebraic return memory, true broad trapped pseudospectrum and arbitrary fixed-power translated escape use previously admitted finite calculus and hyperbolic inputs; no new outside source or altered observation is claimed. Existing total-zero priority is explicitly restored. Direct and transitive closure recomputed; metadata identity is not a proof of the new theorems.

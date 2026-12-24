@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1346 registered claims: 1254 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1351 registered claims: 1259 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1236 claims)
+### TRACE family (1241 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2472,5 +2472,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1280` | **PROVED** | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius |
 | `BGS-TRACE-1281` | **PROVED** | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap |
 | `BGS-TRACE-1282` | **PROVED** | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks |
+| `BGS-TRACE-1283` | **PROVED** | Every fixed nonzero classical and actual quantum total bandwidth has uniform finite-block mixing including arbitrary masks |
+| `BGS-TRACE-1284` | **PROVED** | Exact complete unmarked fourth-moment and broad signed trace renewal with finite microscopic excursion memory |
+| `BGS-TRACE-1285` | **PROVED** | Exact conservative microscopic elimination, native two-transitive Floquet monodromy and quadratic far-memory obstruction |
+| `BGS-TRACE-1286` | **PROVED** | Explicit native nonpair period-four broad trapped pseudospectrum beyond microscopic total bands, and genuine unitary revival comparison |
+| `BGS-TRACE-1287` | **PROVED** | Actual every fixed free power spreads translated narrow macro total bands; sparse broad near-unit spectrum delocalizes |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

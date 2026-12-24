@@ -17328,7 +17328,7 @@ Since q equals one on the small pairing aperture of the microscopic rank theorem
 \[
  1-o(1)\le C\log N\,[\epsilon+\log^{-2}N+\sqrt\epsilon]+o(1).
 \]
-Take \(\epsilon=c/\log^2N\) with sufficiently small fixed c; the right side is strictly below one, contradiction. Thus the exact two permutation invariants are the only eigenvalues in the specified near-unit band, proving the complete total-zero trace formula. This uses intrinsic nonlinear classical mixing of difference variables and not the positive soft-residence bridge. It gives the sharper logarithmic-square spectral threshold for exact total zero; it does not itself control nonzero retained total labels or the broad physical Green compression.
+Take \(\epsilon=c/\log^2N\) with sufficiently small fixed c; the right side is strictly below one, contradiction. Thus the exact two permutation invariants are the only eigenvalues in the specified near-unit band, proving the complete total-zero trace formula. This uses intrinsic nonlinear classical mixing of difference variables and not the positive soft-residence bridge. The previously established uniform one-step singular gap of the exact total-zero compression is stronger; the present quantum spectral conclusion is an independent alternative proof, while the intrinsic classical gaps are the new input. It gives the sharper logarithmic-square spectral threshold for exact total zero; it does not itself control nonzero retained total labels or the broad physical Green compression.
 \noindent\mbox{BGS-TRACE-1281}.
 \BgsSource{mathematics/fixed-map/native_classical_difference_markov_strict_gap.md}{Proof and scope}.
 
@@ -17477,3 +17477,267 @@ On the invariant plane this polynomial is exactly \(z^m I_W\). On its complement
 This includes all signs and coherent chronological histories of sufficiently high microscopic-total mark density; their complete trace is exactly two up to superpolynomial error when the all-active coefficient is included. This is not a statement that arbitrary native unmarked histories have such incidence. All bounds hold only for a common sufficiently small polynomial total bandwidth; the physically wide Green aperture and original full BGS statistic still need a mechanism connecting to this completely controlled microscopic region.
 \noindent\mbox{BGS-TRACE-1282}.
 \BgsSource{mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md}{Proof and scope}.
+
+\subsection{Uniform gaps on every fixed common-center bandwidth}
+The actual growing-band mixing proof gives a polylogarithmic rate. At every fixed finite common-center bandwidth R the rate can be made uniform in the quantum dimension, by an independent classical mechanism. In the actual two-center variables \((x,b)\) let
+\[
+ Uf(x,b)=f(F(x),F(x+b)-F(x)),\quad
+ U_{\rm tan}f(x,v)=f(F(x),DF(x)v),
+\]
+and \(\Pi_R\) be the Fourier projection in x to the fixed finite total-label set. There are fixed positive integers \(m_R,M_R\) with
+\[
+ \|(\Pi_R U_{\rm tan}\Pi_R)^{m_R}\|<1,\qquad
+ \|(\Pi_R U\Pi_R)^{M_R}|_{\perp1}\|<1 .
+\]
+These are complete fixed-band classical norm estimates including all relative radii.
+
+To prove the tangent statement, project base and direction to the compact space \(\mathbb T^2\times\mathbb P^1\). Any invariant probability of the true projective derivative map lies on the stable and unstable graphs: off both, the logarithm of the ratio of the two invariant frame coordinates increases by at least \(2\log\rho_0>0\), and recurrence excludes every bounded-ratio set. No invariant probability on those two graphs has fixed finite common-center Fourier support as a measure-valued family. Indeed the vanishing of the Fourier coefficients in x beyond \(2R\), for every continuous directional test, gives the finite directional-measure Fourier sum
+\[
+ \mu_x=\sum_{|k|\le2R} e(k\cdot x)\nu_k,qquad
+ \nu(dx,dd)=dx\,\mu_x(dd).
+\]
+This equality follows by uniqueness against products of trigonometric base and continuous directional tests. Its finite sum is continuous in total variation. Positivity holds everywhere by continuity of each nonnegative test. Invariance and actual Haar ergodicity make its total mass one, and restriction to the invariant graphs likewise gives constant coefficients p and \(1-p\) in
+\[
+ \mu_x=p\delta_{[e_u(x)]}+(1-p)\delta_{[e_s(x)]}.
+\]
+This formula extends from almost everywhere by weak continuity of the separated line fields. Total variation continuity forces every positively weighted graph line to be locally constant: whenever that line changes, testing the singleton of the old line gives a fixed positive TV difference, since the other line stays separated. The exact native derivative relative group is \(SL_2(\mathbb R)\), so no nonzero constant line can be invariant under all derivatives. Contradiction.
+
+If the tangent compression had no strict finite-block norm gap, choose arbitrarily long almost norm-preserving projected vectors with total squared discarded loss \(\le m^{-4}\). The genuine free-versus-projected unitary telescope has error at most \(\sqrt{m\Delta}\to0\) at every intermediate date. Each projected squared density has x-bandwidth at most 2R; the free squared densities are uniformly close in TV. Push the latter to the compact projective product and average over the dates. The empirical measures have a subsequential invariant probability limit because the endpoint shift error is at most \(2/m\), and the finite Fourier support persists in that limit. This contradicts the preceding measure-valued obstruction. Thus the whole noncompact tangent projected space has a fixed-block gap.
+
+For the actual nonlinear classical map, expansion in the finite x-band identifies each projected matrix entry as
+\[
+ (K_R)_{w,w'}f(b)=
+ \int e(w'\cdot F(x)-w\cdot x) f(F(x+b)-F(x))\,dx .
+\]
+On separated b the true every-chord Jacobian regularity and its compact directional version allow the same small-bad-set / bounded-good-kernel argument as in the difference Markov theorem, now with the smooth bounded Fourier weight. Near b=0 the rescaled chord map converges smoothly to the true tangent matrix; good inverse kernels converge in Hilbert--Schmidt norm and bad operators are bounded by the square root of the uniform small x-mass. Dyadic radial finite-neighbor overlap makes this a norm approximation on the whole small relative ball, across all scales and weights in the finite matrix. The separated remainder is compact. A fixed projected tangent power has strict norm; arbitrary near-preserving radial-monitor words would contradict this free tangent gap by the genuine discarded-vector telescope, so the small-ball part has an essential fixed-block gap as well. If the full nonscalar classical projected operator failed to contract after every finite power, a weak limit of norm-maximizing vectors would be nonzero by that compact remainder. Exact loss identities would yield an infinite free nonscalar orbit contained in the fixed total band; actual product Anosov mixing gives weak convergence of this orbit to zero, contradicting the essential-block norm bound and its norm equality. This proves the claimed finite classical gap without differentiating the invariant line fields.
+
+Now fix actual total masks supported in a common fixed bandwidth and containing total-zero. Let \(C_R=P_RQ_NP_R\) be the common full fixed-band actual compression. The true finite/classical centered Fourier comparison is \(O(N^{-2}\|f\|_{H^3})\). The discrepancy between the exact modular total projection after centered individual restriction \(J_N\) and the ordinary common-center projection \(\Pi_R\) requires at least one ordinary individual label of size \(cN\); hence the discrepancy is at most \(C_RN^{-3}\|f\|_{H^3}\). For R=0 there is no alias discrepancy at all. The ordinary classical pullback and the fixed projection preserve the required fixed-order Sobolev bound over the fixed number \(M_R\) of steps. Telescoping the actual finite/classical comparison and this high-label tail gives \(\|C_R^{M_R}J_N f-J_N K_R^{M_R}f\|\le C_R N^{-2}\|f\|_{H^3}\).
+
+Choose the polynomial soft reference pairing radius \(r=N^{.53}\) and a slow logarithmic radial cutoff q equal to one on the whole hard A support and zero above \(N^{\beta_2}\), with \(.53<\beta_1<\beta_2<2/3\). The exact sine and bare-relabelling commutator yields \(\|[q,Q_N]\|\le C/\log N\) globally as before. If v is a finite actual total-band vector orthogonal to the scalar, \(qv\) has ordinary central individual supports of size \(O(N^{\beta_2})\), is a true mean-zero classical Fourier profile after identification, and has \(H^3\) norm at most \(C N^{3\beta_2}\|qv\|\). Thus the actual fixed comparator has \(\|C_R^{M_R}qv\|\le(\theta_R+o(1))\|qv\|\), with \(\theta_R<1\).
+
+Let \(\psi_t\) be the true arbitrary-mask trajectory over these fixed M steps with discarded vectors \(e_t\) and squared loss \(\Delta=\sum_t\|e_t\|^2\). The auxiliary slow cutoff commutes with every actual total mask. The exact identities
+\[
+\begin{split}
+ q\psi_{t+1}-C_Rq\psi_t&=q(P_{t+1}-P_R)Q_N\psi_t
+                      +P_R[q,Q_N]\psi_t,\\
+ q\psi_{t+1}&=Q_N q\psi_t+[q,Q_N]\psi_t-qe_t
+\end{split}
+\]
+show by telescoping and unitarity that \(\|q\psi_0\|\le C_R(\sqrt\Delta+1/\log N)\), using the fixed classical comparator. Exact swap covariance gives the same bound on \(qS\psi_0\). For the actual smooth OR from the complete microscopic theorem, the masks a and \(g=1-c\) are supported where q equals one, and b is their swapped companion. Its residence lower bound is \(1-C\Delta-o(1)\), while the exact positive expansion gives
+\[
+ \langle\psi_0,H\psi_0\rangle
+ =\|a\psi_0\|^2+\|bc\psi_0\|^2
+ \le\|q\psi_0\|^2+(\|qS\psi_0\|+\|q\psi_0\|)^2
+ \le C_R(\Delta+\log^{-2}N).
+\]
+Thus any unit input outside the permutation plane incurs a uniform fixed positive squared loss in \(M_R\) actual projected steps, also when the masks vary arbitrarily within the common fixed band. Iteration gives \(\|P_mQ_N\cdots Q_N P_0-P_\pi\|\le C_R e^{-c_Rm}\) with constants independent of N, and fixed-radius high-density signed coefficient removal at exponential rate by a fixed Cauchy circle. For exact total zero take \(M_0=1\); this independently recovers the known uniform one-step unistochastic singular gap of TRACE-659 (not a new claim at R=0). The additional achievement is every fixed nonzero total bandwidth including arbitrary varying masks, and the classical full-band proof. No uniformity in growing R is asserted by this argument.
+\noindent\mbox{BGS-TRACE-1283}.
+\BgsSource{mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md}{Proof and scope}.
+
+\subsection{Exact signed renewal for the full unmarked Heisenberg trace}
+The complete microscopic norm theorem now yields an identity and an actual error bound for the full unmonitored distinguished-twist fourth moment itself. Let \(C_{\rm full}\) be either the true actual tensor unitary \(Q_N=(\operatorname{Ad} U_N)^{\otimes2}\), or the actual broad hard Green compression on its range. Both fix the two permutation invariants and reduce their orthogonal complement. Let P be a true microscopic total projection containing the invariants and contained in the chosen full range. On the permutation complement split orthogonally into the microscopic and outside parts, and write
+\[
+ C_{\rm full}|_{W^\perp}=\begin{pmatrix}A&B\\C&D\end{pmatrix}.
+\]
+Only A has been controlled by the complete microscopic estimate, \(\|A^k\|\le C_0e^{-c_0 k/\log^6N}\); all four blocks are contractions. For every fixed desired \(A_*>0\) choose \(K=O_{A_*}(\log^7N)\). Uniformly over any fixed physical Heisenberg band,
+\[
+ \boxed{\operatorname{Tr}C_{\rm full}^m
+ =2-m[z^m]\log\det\left(I-zD-
+    \sum_{k=0}^{K-1}z^{k+2}CA^kB\right)+O(N^{-A_*}).}
+\]
+With P in a fixed bounded total bandwidth the preceding uniform exponential norm proof even permits \(K=O_{A_*}(\log N)\). In the unmarked case the left side is exactly \(|\operatorname{Tr}U_N^m|^4\); in the broad case it is the entire monitored signed Green trace. This is a true signed reduction of the full unmarked fourth moment, not a transfer estimate requiring a high fraction of microscopic visits.
+
+For \(\rho=e^{-1/N}\), \(|z|\le\rho\), the exact orthogonal block determinant has Schur complement
+\[
+ S(z)=I-zD-z^2C(I-zA)^{-1}B,
+ \qquad \det(I-z C_{\rm full}|_{W^\perp})
+      =\det(I-zA)\det S(z).
+\]
+The inverse \(S(z)^{-1}\) is the outside-to-outside block of the full Neumann resolvent, hence has norm at most \((1-\rho)^{-1}=O(N)\) by true contractivity. The tail of the microscopic series beyond K costs \(O(\log^6N e^{-cK/\log^6N})\) uniformly on the whole disk; select K so the error is any prescribed inverse power. The truncated Schur polynomial \(S_K\) differs by this tail, and \(\|S^{-1}(S_K-S)\|\ll1\) uniformly on the disk. Its inverse exists by the Neumann identity. The normalized analytic logarithm of the relative determinant is the trace of the matrix logarithm of identity plus this small operator, bounded in absolute value by the outside dimension (at most \(N^4\)) times its norm. Cauchy's coefficient bound at \(\rho\), where \(\rho^{-m}=O(1)\), gives arbitrary inverse-power error after multiplication by m. The pure-microscopic nonscalar trace is negligible by microscopic norm mixing. Restoring the two true permutation invariants proves the formula with the normalized branch of log determinant vanishing at zero.
+
+There is an exact cyclic history interpretation. The log determinant expansion of the outside transfer polynomial is the cyclic sum of words made of direct outside steps D (cost one date) and excursions \(CA^kB\) (cost k+2 dates). For a trace word of length m containing j outside dates, marking an outside date gives j choices and m possible cyclic starting positions; the factor m/j in the log-derivative exactly counts the original rooted chronological traces, even for periodic words, because labels and roots are kept with multiplicity. An excursion \(CA^kB\) has k+1 consecutive microscopic dates. The exact coefficient formula therefore removes coherently every mixed history containing even one completed microscopic run longer than K, including those with low overall microscopic incidence, and the all-microscopic nonscalar histories. No taking absolute values of individual paths, no commutation assumption, and no estimate on the outside blocks was needed. It leaves the entire outside-heavy and rapidly switching complement to be estimated. The complete canonical two-point statistic has not been evaluated by this fourth-moment renewal identity.
+\noindent\mbox{BGS-TRACE-1284}.
+\BgsSource{mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md}{Proof and scope}.
+
+\subsection{Conservative microscopic elimination and a native quadratic obstruction to far-memory truncation}
+The microscopic norm gap does not make the entire unobserved far system dissipative. In the exact block decomposition on the permutation complement, now write
+\[
+ D_{\rm big}=\begin{pmatrix} C&B\\A&F\end{pmatrix},
+\]
+with C the stable microscopic block and F the outside block of the actual full unitary or broad compression. For \(|z|\ge1\) (and a small interior annulus) define
+\[
+ X(z)=(z-C)^{-1}B,\quad V_z=\binom{X(z)}I,
+ \quad S(z)=F+A(z-C)^{-1}B.
+\]
+The actual microscopic norm theorem bounds the boundary resolvent by \(O(\log^6N)\), uniformly for the small polynomial bandwidth; at fixed bandwidth this is an N-uniform constant. Exact block elimination gives
+\[
+ D_{\rm big}V_z=\binom{zX(z)}{S(z)},\qquad
+ I-S(z)^*S(w)=(\overline z w-1)X(z)^*X(w)
+                 +V_z^*(I-D_{\rm big}^*D_{\rm big})V_w .
+\]
+For the actual broad Green compression its operator deficit is exactly \(L^*L\), where L denotes genuine leakage to the complement of the broad physical aperture. In particular on \(|z|=1\) the entire effective far transfer S has defect given by the actual exterior leakage of its microscopic-feedback vector. If the full unmarked unitary is used, this term vanishes and S is unitary on the circle. Therefore microscopic absorption by monitoring cannot by itself prove dissipation of the true unobserved far transfer. The signed phase information is essential.
+
+For the full unmarked unitary differentiate the two-point identity at \(z=w=e^{it}\), in the exterior spectral parameter. It gives \(iS^*S'=X^*X\ge0\). Let d be the microscopic rank on the permutation complement. The positive row/column inequalities for the full block contraction, \(CC^*+BB^*\le I\) and \(C^*C+A^*A\le I\), telescope exactly to
+\[
+ \sum_{n\ge0}\|C^nB\|_{\rm HS}^2\le d,\qquad
+ \sum_{n\ge0}\|AC^n\|_{\rm HS}^2\le d;
+\]
+in the unmarked unitary both are equalities, by the true microscopic stability. Parseval for the exact boundary expansion
+\(X(e^{it})=\sum_{n\ge0}e^{-i(n+1)t} C^n B\)
+therefore gives integrated boundary delay \((2\pi)^{-1}\int\operatorname{Tr}X^*X\,dt=d\) in the unitary case and at most d in the broad case. In the unitary case the determinant winding of S is consequently \(-d\). This is an exact integrated budget, not an individual boundary phase statistic.
+
+In the opposite direction define the genuine detected first-return operators to the microscopic subspace:
+\[
+ R_1=C,\qquad R_{n+2}=BF^nA\quad(n\ge0).
+\]
+For the full unitary, remove the reducing exterior unitary subspace dark to P, which is exactly the orthogonal complement of the cyclic space of the actual microscopic range. On the cyclic space the remaining far F has spectral radius below one: any unit-modulus eigenvector of this finite contraction would have zero microscopic leakage by equality of the unitary norm, hence would be a Q-eigenvector orthogonal to the entire cyclic span. No uniform far rate is inferred. The positive detected return budget is
+\[
+ \sum_{j\ge1}\|R_j\|_{\rm HS}^2=d,\qquad
+ \sum_{j\ge1}j\|R_j\|_{\rm HS}^2=D_{\rm cyc}.
+\]
+For the broad contraction the corresponding sums are upper bounds by d and the full retained dimension. These identities follow by telescoping the genuine far row and column norm survival and restoring the cyclic dimension, or from the determinant below. The unmeasured free microscopic return series is the coherent matrix inverse \((I-\sum_{j\ge1}z^jR_j)^{-1}\) inside the unit disk, not a scalar probabilistic convolution.
+
+\paragraph{Two-transitive native monodromy and exact visibility.}
+The far return mean does not merely admit a dimension upper bound. In the literal actual model it has a quadratic lower bound, from the exact Floquet phase data. The generic-wall monodromy acts on disjoint tied pairs by nontrivial, pairwise distinct binary characters, as established for the algebraic secular family in TRACE-1005. Their pairwise distinction is enough for global two-transitivity even though they need not be jointly independent and individual transpositions need not exist globally. Transport every tied pair along a generic rank-reversal path to the common base labeling, and join its endpoints in a graph. The component names in rank order do not change across a wall, since its tied pairs lie within graph components. Every adjacent rank cut participates along rank reversal; hence all adjacent names must agree and the graph is connected.
+
+For an edge \(e=\{a,b\}\) at one wall, its transposition on any particular ordered pair of distinct labels can be realized by some element of the corresponding wall group. If both endpoints occur choose a character toggle; if exactly one endpoint and a third label c occur, either c is fixed by that wall group or it lies in another tied pair f. In the latter case the distinct nontrivial characters guarantee an element with \(\chi_e=-1,\chi_f=1\) (otherwise their index-two kernels would coincide). If neither endpoint occurs use identity. Connected graph edge transpositions generate all permutations of ordered pairs, and performing the requisite wall action at each stage produces the desired ordered-pair effect. Thus the actual secular monodromy is two-transitive, without assuming that each abstract edge transposition belongs to the group as a permutation on all N labels.
+
+The literal Floquet spectrum is simple by the previous exact signed-charge independence theorem. In the algebraic phase torus family the simple spectral projector branches are rational expressions in the unitary family and its eigenvalues:
+\[
+ E_i(X)=\prod_{k\ne i}\frac{U(X)-L_k(X)I}{L_i(X)-L_k(X)} .
+\]
+The actual pin variables are algebraically independent over the algebraic constants by the previously used Lindemann--Weierstrass argument. Consequently a matrix identity \(E_i T E_j=0\) for a fixed algebraic physical T and i distinct from j, if true at the actual pin, transfers back to the secular splitting field. Under algebraic monodromy the projectors permute while T, algebraic constant in an algebraic eigenbasis, remains fixed. By two-transitivity every offdiagonal block would vanish; that is equivalent to commutation of T with the simple-spectrum U. It follows that every algebraic T not commuting with the actual Floquet matrix has *all* its offdiagonal entries nonzero. This is an exact finite visibility theorem, not any quantitative entry lower bound.
+
+In particular some physical Weyl matrix \(W_u\) does not commute with the nonscalar native U, since the finite Weyls span the full algebra. Its offdiagonal entries and those of \(W_{-u}=W_u^*\) are all nonzero. The true total-zero subspace contains \(W_u\otimes W_{-u}\). For four distinct Floquet labels i,j,k,l the orthogonal eigenvector \(E_{ij}\otimes E_{kl}\) has eigenphase \(\lambda_i\lambda_k/(\lambda_j\lambda_l)\) and nonzero overlap with this vector. All signed charges for disjoint two-element positive and negative index sets are distinct by the earlier exact charge theorem. Their orthogonal spectral projections onto the Q-cyclic range therefore give
+\[
+ D_{\rm cyc}\ge \binom N2\binom{N-2}2
+                    =N(N-1)(N-2)(N-3)/4 .
+\]
+Removing the two stationary permutation modes does not remove any distinct-quartet eigenphase. For exact total-zero, d is \(N^2\) (or \(N^2-2\) after removal). The exact mean detected first-return time of the maximally mixed microscopic state is \(D_{\rm cyc}/d\), hence at least of order \(N^2/4\). This is an average; small long tails may carry that mean, so it is not a typical-return-time assertion.
+
+\paragraph{A quadratic uniform boundary memory obstruction.}
+On the actual Q-cyclic range of P the exterior block F is strictly stable at each finite N, and the genuine first-return transfer
+\[
+ R(z)=zC+z^2B(I-zF)^{-1}A
+\]
+is analytic on a neighborhood of the closed unit disk. For \(|z|=1\), put \(x=z(I-zF)^{-1}Ap\). The exact block identity gives \(Q(p,x)=(z^{-1}R(z)p,z^{-1}x)\), so R is unitary on the circle. If f denotes the exterior cyclic dimension, the Schur determinant of \(Q-z^{-1}P_{\rm out}\) computed in two ways gives
+\[
+ \det R(z)=(-1)^f\det Q\ z^d
+       \frac{\det(zI-F^*)}{\det(I-zF)} .
+\]
+The numerator's f zeros lie inside the circle and the denominator has none there. Hence the winding of \(\det R\) is exactly \(D_{\rm cyc}=d+f\). Equivalently Fourier integration of \(\operatorname{Tr}R^*R'\) on the unit circle recovers the first-moment detected dwell identity above.
+
+Suppose a d-by-d matrix polynomial \(R_K(z)\) of degree at most K approximates R uniformly on \(|z|=1\) with operator error strictly smaller than one. The straight-line homotopy from R to \(R_K\) is invertible there, by the exact unitarity of R and the Neumann bound. Thus their determinant windings coincide. But \(\det R_K\) is a scalar polynomial of degree at most dK with no circle zero, so \(D_{\rm cyc}\le dK\). The native distinct-quartet visibility then forces \(K\ge cN^2\) for the exact total-zero microscopic range, and \(K\gtrsim N^2/R^2\) for a larger microscopic bandwidth with rank \(O(N^2R^2)\). In particular uniform unit-circle truncation of the far transfer by a degree-O(N) polynomial is impossible at total zero. This contrasts sharply with the proved short microscopic excursion truncation in the full signed trace. It is an exact native obstruction in the boundary norm; without control of the exterior pole distances and residues it does not yield an inner-disk approximation obstruction at \(e^{-c/N}\), a typical-return claim or the sought Heisenberg signed statistic. The wide transfer remains a phase problem, not an implication of the microscopic singular gap.
+\noindent\mbox{BGS-TRACE-1285}.
+\BgsSource{mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md}{Proof and scope}.
+
+\subsection{An explicit separated trapped orbit and broad pseudospectrum beyond the microscopic aperture}
+
+The complete microscopic norm theorem does not extend to the broad aperture by a uniform fixed-time contraction. In fact fix any $a,\alpha<1$, put $P_{\rm out}=P_G-P_R$ for $R\le N^a$, and let $A,B$ be the individual exact pairing apertures of radii at most $N^\alpha$. For every $|z|=1$ there is a subspace $E_{N,z}\subset\operatorname{ran}P_{\rm out}$ of dimension $\lfloor N^{1/16}\rfloor$ with
+\[
+  \|(Q_N-z)|_{E_{N,z}}\|=O(1/\log N),\qquad
+  \|A|_{E_{N,z}}\|+\|B|_{E_{N,z}}\|=O(N^{-c}).
+\]
+This uses a genuine separated periodic configuration of the actual perturbed dynamics.
+
+Write $F=\Phi_\tau L$, $L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)$, and $\chi L=F\chi$, $\chi(y)=y+\delta_y$. From the fixed small-coupling conjugacy bounds and $B_0=-J\nabla g/(2\pi)$,
+\[
+  \delta_{Ly}=L\delta_y+\tau B_0(Ly)+O(10^9\tau^2).
+\]
+Take $d=(1/3,0)$ and $b=(0,1/3)$. The bare four-tuple $(d,0,b,d+b)$ is periodic with period four because $L$ modulo three is the quarter-turn. Its actual image under $\chi$ is not paired; the two pairing distances stay at least $1/4$. For $z_j=L^jd,t_j=L^jb$, write $\Delta B_j=B_0(z_j)+B_0(t_j)-B_0(z_j+t_j)-B_0(0)$. Differentiation of the literal $g$ gives
+\[
+\begin{array}{c|cc}
+j&(\Delta B_j)_1&(\Delta B_j)_2\\\hline
+0&-9/1000+9\sqrt3/4000&3/50+9\sqrt3/200\\
+1&-9/1000+9\sqrt3/4000&-3/50-9\sqrt3/200\\
+2&-9/1000-9\sqrt3/4000&3/50-9\sqrt3/200\\
+3&-9/1000-9\sqrt3/4000&-3/50+9\sqrt3/200
+\end{array}
+\]
+Solve $s_{j+1}=Ls_j+\Delta B_{j+1}$ periodically, using $(I-L^4)^{-1}=\left(\begin{smallmatrix}1/2&17/24\\17/48&1/2\end{smallmatrix}\right)$. The exact solution is
+\[
+\begin{array}{c|cc}
+0&51/2000+123\sqrt3/4000&51/2000+123\sqrt3/4000\\
+1&-69/2000-57\sqrt3/2000&-69/2000-57\sqrt3/4000\\
+2&51/2000-123\sqrt3/4000&51/2000-123\sqrt3/4000\\
+3&-69/2000+57\sqrt3/2000&-69/2000+57\sqrt3/4000
+\end{array}
+\]
+Consequently the true signed physical totals equal $\tau s_j+O(10^{16}\tau^2)$. Every one lies strictly inside the broad aperture and has distance at least $c_*\tau$ from zero. The error is controlled by the four-step lift recurrence and the displayed bounded inverse; the inequalities already follow from $1.732<\sqrt3<1.733$.
+
+Parameterize the local unstable arc of $\chi(d)$ by oriented adapted arclength. Set $t_i=N^{-1/8}+iN^{-1/4}$, $1\le i\le K=\lfloor N^{1/16}\rfloor$. With $x_i$ on that arc at $t_i$ and $y_i=\chi^{-1}(x_i)$, use the actual four-tuple obtained from $(y_i,0,b,y_i+b)$ by $\chi$. For $M=\lfloor c_0\log N\rfloor$ and $c_0$ small, the bi-Hölder conjugacy and the actual Lipschitz bound $\Lambda$ ensure that all dates $0\le j\le M$ stay in the fixed strict total and pairing margins of the periodic configuration. All first-coordinate centers are separated by $cN^{-1/4}$: distinct date residues modulo four lie in disjoint neighborhoods, and for the same residue the return map strictly expands the oriented unstable arc by more than two. The disjoint arclength intervals issued from $[N^{-1/8},1.1N^{-1/8}]$ remain ordered and separated; within each interval the original spacings are expanded.
+
+Take exact periodized coherent packets $\gamma_i$ at the nearest grid centers and put $\gamma_{i,j}=Q_N^j\gamma_i$. Positive anti-Wick probes of radius $N^{-3/10}$ pulled back through $j\le M$ have exotic order $\nu'<.34$ upon reducing $c_0$. The finite Weyl-to-anti-Wick and signed Egorov errors are respectively $O(N^{-(1-2\nu')})$ and $O((\log N)N^{-(2-3\nu')})$. The initial Gaussian tail outside the pulled-back probe is superpolynomial because its inner radius dominates $N^{-1/2}$. Its expectation on the selected packet is $1-O(N^{-(1-2\nu')})$ and on every other packet is $O(N^{-(1-2\nu')})$, by separation and the same pullback. Splitting the overlap by the positive probe and its complement bounds every off-diagonal Gram entry by $O(N^{-c_3})$, $c_3>.15$. The $K(M+1)$-row Gram therefore equals $I+O(N^{-c_4})$ in operator norm. Fixed smooth masks of the total annulus and of each excluded pairing have exact diagonal or swapped Weyl multipliers. With their strict margins the same calculation bounds the excluded component of every packet by $O(N^{-c_3})$.
+
+For $|z|=1$ form
+\[
+ V_z f=\sum_{i=1}^{K}f_i\sum_{j=0}^{M-1}
+    \sqrt{\frac2{M+1}}\sin\frac{\pi(j+1)}{M+1}\,z^{-j}\gamma_{i,j}.
+\]
+The external coefficient map is isometric, and the exact Gram gives $V_z^*V_z=I+O(N^{-c_4})$. With zero endpoints the sine difference energy is $2-2\cos(\pi/(M+1))$, so $\|(Q_N-z)V_z\|=O(M^{-1})$. The excluded component in operator norm is at most $C\sqrt{K(M+1)}N^{-c_3}=o(1/\log N)$, by the column bound. Polar normalization of $P_{\rm out}V_z$ gives the asserted subspace. The compressed maps $P_GQ_NP_G$, $P_{\rm out}Q_NP_{\rm out}$ inherit the same defect, and contraction telescoping gives survival norm at least $1/2$ for $m\le c_2\log N$. This is a pseudospectral, not algebraic-eigenvalue or Heisenberg-time statement.
+
+\paragraph{Why complete microscopic norm mixing alone cannot decide the unmarked moment.}
+There is also a genuine one-copy-unitary nonnative comparison, even at the exact Pell clock. For independent uniform phases let $D=\operatorname{diag}(e^{i\phi_x})$ and $f_a(x)=e^{i(\phi_x-\phi_{x+a})}$. The adjoint transition probabilities on each fixed Weyl shift $a$ are the circulant $p_a=|\widehat f_a|^2$. For nonzero $a,j$, their Fourier eigenvalues are
+\[
+ \widehat p_a(j)=N^{-1}\sum_x e^{i(\phi_x-\phi_{x+a}-\phi_{x+j}+\phi_{x+a+j})}.
+\]
+Their expectations vanish and changing any single phase changes the real or imaginary part by at most $8/N$. The elementary bounded-difference exponential estimate yields $\Pr(|\widehat p_a(j)|\ge t)\le4e^{-Nt^2/256}$. Union over the fewer than $N^2$ pairs gives a deterministic phase choice with maximum at most $40\sqrt{\log N/N}$. Thus the exact squared transition matrix $P_D$ is within this norm of the projection $B_0$ onto the unrestricted zero row and constant nonzero rows.
+
+Let $M_N$ be the actual bare metaplectic and $U^\circ=DM_ND^*$. Its modular label matrix $\mathcal T$ has off-diagonal coefficient $\beta$ a unit modulo the tower. Between fixed input and output labels there is exactly one intermediate label, because the two diagonal adjoints preserve the first coordinate and the intervening metaplectic map sends $(a,b')$ to $(\alpha a+\beta b',\gamma a+\delta b')$. Therefore the true total-zero compression is exactly $P_D\mathcal T P_D^*$, with no phase approximation. On the nonorigin range of $B_0$ use the zero-row basis and normalized constant-row basis. Its block output on coefficients $(x,y)$ is $(N^{-1/2}T_1y,N^{-1/2}T_2x+N^{-1}\mathbf1\sum y_a)$, where $T_1,T_2$ are permutations of the nonzero residues. On the complement of the uniform nonzero vector, $\sum x_a+\sqrt N\sum y_a=0$, so the norm is bounded by $2/\sqrt N$. The two exact identity/swap directions reduce the resulting compression, giving
+\[
+ \|P_0(\operatorname{Ad}U^\circ)^{\otimes2}P_0-P_\pi\|
+      =O(\sqrt{\log N/N}).
+\]
+Nevertheless $(U^\circ)^T=\omega_N I$ at the literal bare Pell clock $T=5N/41$, and the unmarked fourth trace there is $N^4$. The comparison changes the actual nonlinear map; it is an information obstruction, not a native counterexample.
+\noindent\mbox{BGS-TRACE-1286}.
+\BgsSource{mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md}{Proof and scope}.
+
+\subsection{Translated macro bands: direct fixed-power escape and broad spectral delocalization}
+
+Let $P_{w,R}$ be the true total-label projection on the translated cyclic band of width $R$ about $w$. For every fixed positive integer $j$ and fixed physical separation $\varepsilon>0$, there exist $a_j,\kappa_j>0$ such that
+\[
+ \|P_{w_1,R}Q_N^{\pm j}P_{w_0,R}\|^2\le C_jN^{-\kappa_j},\qquad R\le N^{a_j},
+\]
+whenever either center is at physical distance at least $\varepsilon$ from zero. These are true free powers, without inserted observations. Here are the analytic and quantum arguments.
+
+The literal displacement $B=(\Phi_\tau-I)/\tau$ has expansion $B=B_0+\tau B_1+E_B$, $B_1=DB_0B_0/2$. For one kick, the first four Fourier modes $(1,0),(2,0),(0,1),(1,1)$ are nonzero and the second-order coefficient at $(0,2)$ has modulus $\pi/40000$. These suffice to distinguish two signed unordered endpoint multisets: the first two identify the unordered first coordinates, the next two resolve the second coordinates when first coordinates differ, and the second vertical mode completes the two Newton power sums when first coordinates coincide.
+
+For every fixed free power a fifth frequency $(15,2)$ can instead be used uniformly in the normalized iterate. In the anisotropic weighted Fourier space of the earlier all-power chord theorem put $G=L\Phi_\tau$, $Tf=f\circ G$, $T_0f=f\circ L$. The finite Fourier and complex strip bounds give
+\[
+\begin{gathered}
+ \|B_0\|\le100,\quad \|B_1\|\le10^{12},\quad
+ \|E_B\|\le10^{18}\tau^2,\\
+ \|T-T_0\|\le10^{14}\tau,\quad
+ \|T_1\|\le10^{14},\quad
+ \|T-T_0-\tau T_1\|\le10^{24}\tau^2 .
+\end{gathered}
+\]
+Here $T_1 e_n=e_{L^Tn}\,2\pi i,n\cdot LB_0$. Indeed the strip-flow Taylor remainder is bounded using $\|B_0\|_\infty\le30$, $\|DB_0\|_\infty\le10^4$, $\|D^2B_0\|_\infty\le10^7$; the contour coefficient sum costs less than $10^6$. In the operator estimates the bare weighted column ratio has the factor $e^{-.0003|n|_1}$, absorbing the first and second moments of the displacement Taylor remainder with room. The zero-mean space is preserved by the area-preserving map and its differentiated operator.
+
+With $\lambda=3+2\sqrt2$ we have $L_0=\sum_{i\ge0}\lambda^i\|T_0^i\|<10^8$ by the explicit hyperbolic column estimate $x^2e^{-.0007x+.001}$, $x=\lambda^{i/2}$: the first seventeen terms are at most $2.4\cdot10^7$ and the remaining ratios are below one half. Exact difference telescoping gives $L_T<2L_0$, $\sum\lambda^i\|T^i-T_0^i\|<2\cdot10^{31}\tau$. Subtract the first variation from the telescope:
+\[
+ R_i=T^i-T_0^i-\tau\sum_{h<i}T_0^hT_1T_0^{i-1-h}.
+\]
+Writing the error as the sum of $T_0^h(T-T_0-\tau T_1)T^{i-1-h}$ and $\tau T_0^hT_1(T^{i-1-h}-T_0^{i-1-h})$ yields $\sum\lambda^i\|R_i\|<10^{55}\tau^2$. Substitution of the expansion for $B$ gives
+\[
+ \sum_{i\ge0}\lambda^i\left\| T^iB-T_0^iB_0-
+ \tau\left(T_0^iB_1+\sum_{h<i}T_0^hT_1T_0^{i-1-h}B_0\right)\right\|
+ <10^{58}\tau^2 .
+\]
+The normalized left stable and unstable projected displacement sums of each iterate consequently have error below $10^{60}\tau^2$ at the five frequencies, uniformly in its iterate index. The first four modes survive because all $i\ge1$ bare pulls have inverse frequency vertical coordinate at least three. For $k_*=(15,2)$ the unique original pair $(7,1),(8,1)$ produces the nonzero vertical coefficient of magnitude $\pi/320000$ in $B_1$. The inverse matrix $S^T=(L^{-1})^T$ is strictly positive. For $i\ge1$, the inverse frequency of $k_*$ already has vertical coordinate above two; a $T_1$ insertion would require $k_*=(L^T)^ik+(L^T)^hl$ with $0\le h<i$ and original $|k_q|,|l_q|\le9$, $|k_p|,|l_p|\le1$. Applying $(S^T)^h$ and subtracting $l$ leaves coordinates at least $(6,1)$, so applying $(S^T)^{i-h}$ forces $k_p>1$, impossible. The sole leading fifth coefficient has size at least $\tau\pi/320000$, far above the error at the literal pin. The multiset argument still holds, since at a common first coordinate the mixed fifth mode differs from the pure second vertical character by a common nonzero factor.
+
+For any fixed iterate the signed physical total under common translation is therefore a nonconstant analytic function on each compact set away from the paired union. Its finite positive-order derivative witnesses are uniformly bounded below in the finite-jet sense, independently of subtraction of an arbitrary translated target. The input coherent-frame amplitude has finite translation Fourier support in a band about $w_0$; modulation to the centered band does not alter its squared modulus. To quantify small target mass, choose a reproducing scale $\mathcal R=N^{a'}$ larger than $R$, with $a'>0$ sufficiently small. Taylor on each box of size $\mathcal R^{-1}$ gives a polynomial of bounded degree $D$ and norm at least $c\mathcal R^{-D}$ in one real component. A univariate degree-$D$ polynomial of unit norm has sublevel length $O_D(h^{1/D})$ by selecting $D+1$ separated interpolation points in the sublevel set. In two dimensions, choose a coefficient polynomial of norm bounded below, discard the $O(h^{1/(2D)})$ set where it is below $\sqrt h$, and apply the one-dimensional estimate on the other slices. Thus the local density at normalized threshold $h=N^{-a'/2}$ is $O(N^{-a'/(4D)})$. The Taylor remainder $O(\mathcal R^{-1})$ and grid padding $O(\mathcal R/N)$ are smaller than $h$. Finite Fourier reproduction converts this local density into an inverse-power bound on the translation mass. Target width $c\mathcal R^{-D}h$ contains the hard target band; exact finite Egorov and coherent-frame errors have fixed polynomial derivative costs, so the small exponents can be chosen to keep all errors inverse powers. A narrow macro source has coherent-frame mass $1-O(N^{-1/2})$ on the separated region. For a macro target, a fixed small neighborhood of the paired union has zero classical target-cutoff value by continuity of the fixed free iterate, and the separated complement is covered by the same argument. Adjoint gives both signs. The constants may depend on the fixed iterate; none are claimed uniform for growing clocks.
+
+A union of $J_s$ source and $J_t$ target bands has squared norm at most $C_jJ_sJ_tN^{-\kappa_j}$ when all source or all target bands are macro-separated, by decomposing overlaps into disjoint diagonal masks and Cauchy--Schwarz. In particular a disjoint narrow-bin partition has maximal measured output mass $O(N^{-\kappa_j})$ for a single macro-source bin. Its min-entropy is at least $\kappa_j\log N-O(1)$.
+
+For an actual near-peripheral generalized invariant orthogonal spectral projection $E$ of the broad contraction with moduli at least $1-\epsilon_N$, the exact Schur leakage estimate gives
+\[
+ \|Q_N^j E Q_N^{-j}-E\|_1\le C|j|\sqrt{\epsilon_N}\operatorname{rank}E.
+\]
+Let $P$ be the union of a bounded number of translated macro bands, with fixed width, or a sparse list within the common exponent guard. For any fixed $J$, the free projections $R_j=Q_N^{-j}PQ_N^j$, $0\le j\le J$, have off-diagonal Gram blocks $o(1)$ by the fixed-power estimate. Thus $\|\sum R_j\|\le1+Jo(1)$. Tracing against $E$ gives
+\[
+ \frac{\operatorname{Tr}(EP)}{\operatorname{rank}E}\le\frac1{J+1}+o(1).
+\]
+For fixed width and a bounded number of bands $J$ is arbitrary fixed, so the mass tends to zero uniformly in their macro positions. It is not a bound for unrestricted wide band lists, a growing-time escape proof or a signed unmarked asymptotic.
+\noindent\mbox{BGS-TRACE-1287}.
+\BgsSource{mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md}{Proof and scope}.
