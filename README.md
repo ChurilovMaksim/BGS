@@ -65,8 +65,8 @@ These results constrain the original map, rather than establish a general univer
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1308 registered claims; latest TRACE: BGS-TRACE-1244.**
-Proved at stated scope: 1216; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1309 registered claims; latest TRACE: BGS-TRACE-1245.**
+Proved at stated scope: 1217; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1245](mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | Global C1 cohomology and exact rigidity of analytic realizable rational action shifts | proved |
 | [BGS-TRACE-1244](mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input | proved |
 | [BGS-TRACE-1243](mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity | proved |
 | [BGS-TRACE-1242](mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | Exact auxiliary algebraic-frequency closure and uniform cyclotomic conductor bound | proved |
@@ -91,7 +92,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1232](mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | Dimension-independent rational rephase rigidity and exact zero-free closure obstruction | proved |
 | [BGS-TRACE-1231](mathematics/fixed-map/macroscopic_hook_high_count_tensor_compression.md) | Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression | proved |
 | [BGS-TRACE-1230](mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md) | Actual cross-tower matched prefix covariance vanishes at macroscopic degree | proved |
-| [BGS-TRACE-1229](mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md) | Signed mixed primitive amplitude cancellation across the actual arithmetic tower | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

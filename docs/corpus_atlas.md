@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1579 maintained proof notes; 10 topic views; 1308 core claim IDs.**
+**1580 maintained proof notes; 10 topic views; 1309 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1216 |
+| proved | 1217 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1377 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1378 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -336,6 +336,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
 | [Exact quadratic determinant phase and Fourier self-inverse closure on every literal return-twist group](../mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | `BGS-TRACE-1239` (proved) |
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
+| [Global C¹ cohomology from analytic homoclinic transition rigidity at the native map](../mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | `BGS-TRACE-1245` (proved) |
 | [Analytic local cohomology and full homoclinic transition-germ rigidity from the arithmetic action constraint](../mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | `BGS-TRACE-1244` (proved) |
 | [Actual microscopic bulk resolvent escapes critical-size output masks](../mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md) | `BGS-TRACE-1085` (proved) |
 | [Finite-shift phase coherence in attainable native semiclassical joinings](../mathematics/fixed-map/native_attainable_joining_graph_masses.md) | `BGS-TRACE-1071` (proved) |

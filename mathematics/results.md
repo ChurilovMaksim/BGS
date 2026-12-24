@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1308 registered claims: 1216 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1309 registered claims: 1217 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1198 claims)
+### TRACE family (1199 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2434,5 +2434,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1242` | **PROVED** | Exact auxiliary algebraic-frequency closure and uniform cyclotomic conductor bound |
 | `BGS-TRACE-1243` | **PROVED** | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity |
 | `BGS-TRACE-1244` | **PROVED** | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input |
+| `BGS-TRACE-1245` | **PROVED** | Global C1 cohomology and exact rigidity of analytic realizable rational action shifts |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

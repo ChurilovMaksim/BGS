@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c49bd378a705e71e05fdcb455bef31cc4d81a6a0d06822e9c3ab3001de621c3a",
+  "registry_sha256": "576b7f392f6930db78ccf0a8505e8fc25c7ad8a14c566cc28806d49935e1daa7",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1308,
-    "claim_sources": 1075,
-    "claims_with_prose_locator": 1162,
-    "claims_with_primary_source_breadcrumb": 402,
+    "claims": 1309,
+    "claim_sources": 1076,
+    "claims_with_prose_locator": 1163,
+    "claims_with_primary_source_breadcrumb": 403,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1308,
+    "claims_with_either_locator": 1309,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1579,
+    "maintained_topic_paths": 1580,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -46998,6 +46998,40 @@
       "formalization": [],
       "registered_boundary": "Conditional on the stated real analytic symplectic hyperbolic normal form, the arithmetic smooth-action stabilization forces the mixed C^2 resonance coefficient to vanish; for analytic f every resonant coefficient is constant, giving local cohomology to f(z), and the same analytic gauge makes every homoclinic transition function constant on its full local germ. Global patching and native BGS remain unproved by this result.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1245",
+      "state": "proved",
+      "title": "Global C1 cohomology and exact rigidity of analytic realizable rational action shifts",
+      "source": "mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15889
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15894
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1243",
+        "BGS-TRACE-1244"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_analytic_rational_action_global_C1_cohomology/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For one real analytic local action observable f on the same literal area-preserving F satisfying the nested rational-grid hypotheses and prior normal-form transition identities, global periodic H in C1 with log-Lipschitz differential satisfies f=f(z)+H composed with F-H. Every real periodic sum equals d f(z) exactly; all such realized rephases are common scalar per step. No global analytic H, arbitrary C2 cocycle result or native BGS value asserted.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -49829,6 +49863,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1031"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1245"
       ]
     },
     {

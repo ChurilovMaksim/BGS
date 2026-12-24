@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "9f5275d618c955b9df8c228af136a2734ee2cc8e",
+  "source_blob_sha": "95e8c2c2e79b6aa75a2197cd42b7d46a80195473",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -42198,6 +42198,34 @@
       "boundary": "Conditional on the stated real analytic symplectic hyperbolic normal form, the arithmetic smooth-action stabilization forces the mixed C^2 resonance coefficient to vanish; for analytic f every resonant coefficient is constant, giving local cohomology to f(z), and the same analytic gauge makes every homoclinic transition function constant on its full local germ. Global patching and native BGS remain unproved by this result.",
       "evidence": [
         "evidence/research/native_analytic_rational_action_local_cohomology/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1245",
+      "title": "Global C1 cohomology and exact rigidity of analytic realizable rational action shifts",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For one real analytic local action observable f on the same literal area-preserving F satisfying the nested rational-grid hypotheses and prior normal-form transition identities, global periodic H in C1 with log-Lipschitz differential satisfies f=f(z)+H composed with F-H. Every real periodic sum equals d f(z) exactly; all such realized rephases are common scalar per step. No global analytic H, arbitrary C2 cocycle result or native BGS value asserted.",
+      "evidence": [
+        "evidence/research/native_analytic_rational_action_global_C1_cohomology/README.md"
       ],
       "verifiers": [],
       "formalization": [],
