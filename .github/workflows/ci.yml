@@ -922,6 +922,41 @@ jobs:
           python -B -OO computations/verification/replay_native_macro_type_four_phase_certificate.py | cmp - "$RUNNER_TEMP/checks/native-macro-type-four.txt"
           python -B computations/verification/verify_actual_two_kick_forbidden_macro_chord.py | tee "$RUNNER_TEMP/checks/native-forbidden-two-kick.txt"
           python -B -OO computations/verification/verify_actual_two_kick_forbidden_macro_chord.py | cmp - "$RUNNER_TEMP/checks/native-forbidden-two-kick.txt"
+      - name: Replay general prime-power spectral pair comb
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_general_prime_tower_pair_comb.py | tee "$RUNNER_TEMP/checks/general-prime-power-comb.txt"
+          python -B -OO computations/verification/replay_general_prime_tower_pair_comb.py | cmp - "$RUNNER_TEMP/checks/general-prime-power-comb.txt"
+      - name: Replay fixed even-skew exact norm actions
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_fixed_even_skew_norm_actions.py | tee "$RUNNER_TEMP/checks/fixed-even-skew-norm-actions.txt"
+          python -B -OO computations/verification/replay_fixed_even_skew_norm_actions.py | cmp - "$RUNNER_TEMP/checks/fixed-even-skew-norm-actions.txt"
+      - name: Replay dense native kick arithmetic and Lie brackets
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_dense_free_kicks.py | tee "$RUNNER_TEMP/checks/native-dense-free-kicks.txt"
+          python -B -OO computations/verification/replay_native_dense_free_kicks.py | cmp - "$RUNNER_TEMP/checks/native-dense-free-kicks.txt"
+      - name: Replay two-dimensional noncommuting parity orbit
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_noncommuting_parity_orbits.py | tee "$RUNNER_TEMP/checks/noncommuting-parity-orbits.txt"
+          python -B -OO computations/verification/replay_noncommuting_parity_orbits.py | cmp - "$RUNNER_TEMP/checks/noncommuting-parity-orbits.txt"
+      - name: Replay native half-Pell arithmetic root
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_half_pell_root.py | tee "$RUNNER_TEMP/checks/native-half-pell-root.txt"
+          python -B -OO computations/verification/replay_native_half_pell_root.py | cmp - "$RUNNER_TEMP/checks/native-half-pell-root.txt"
+      - name: Replay fixed nonlinear odd-skew arithmetic spectra
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_fixed_nonlinear_odd_skew.py | tee "$RUNNER_TEMP/checks/fixed-nonlinear-odd-skew.txt"
+          python -B -OO computations/verification/replay_fixed_nonlinear_odd_skew.py | cmp - "$RUNNER_TEMP/checks/fixed-nonlinear-odd-skew.txt"
+      - name: Replay optimal canonical gap-mass threshold
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_optimal_canonical_mass_threshold.py | tee "$RUNNER_TEMP/checks/optimal-canonical-mass.txt"
+          python -B -OO computations/verification/replay_optimal_canonical_mass_threshold.py | cmp - "$RUNNER_TEMP/checks/optimal-canonical-mass.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

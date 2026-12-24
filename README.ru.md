@@ -49,12 +49,20 @@ $$
 
 Эти результаты ограничивают исходное отображение, но не устанавливают общий закон универсальности. Они доказаны в разных объёмах и не могут складываться как независимые границы полной статистики.
 
+## Общие математические механизмы
+
+- **[Полный пуассоновский парный закон для явного фиксированного нелинейного семейства](mathematics/fixed-map/fixed_even_skew_full_poisson_pair_limit.md).** Для почти каждого фиксированного набора коэффициентов конкретного чётного аналитического потенциала четырёхмерного симплектического отображения Аносова весь усреднённый форм-фактор сходится к плоскому закону, а микроскопическая факториальная парная мера — к мере Лебега, в том числе отдельно в обоих секторах симметрии обращения. Канонический предел равен 8/3, но ниже гейзенберговского времени закон отличен от CUE. Это другой класс с инвариантным расслоением, не исходное возмущение и не полный пуассоновский точечный процесс.
+- [Плотная свободная группа исходных импульсов и статистика порядка](mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md): два последовательных буквальных импульса порождают плотную свободную подгруппу SU(N) на всей башне 41ⁿ. При специально выбранных длинах равномерно перемешанный порядок фиксированных кратностей даёт каноническое значение CUE по вероятности, а блочный порядок с теми же кратностями даёт статистику порядка N. Скорость на гейзенберговском масштабе и предел предписанного порядка не доказаны.
+- [Нелинейные арифметические кограницы](mathematics/fixed-map/fixed_nonlinear_odd_skew_exact_isospectral.md): точная квантовая изоспектральность класса фиксированных симплектических перемешивающих отображений Аносова с инвариантным расслоением, в том числе открытого плотного подкласса нечётных потенциалов без C¹-сопряжения с аффинным автоморфизмом. Полный форм-фактор растёт как (400/171)√N вдоль N=7²ⁿ. Это отдельный класс, не исходное возмущение и не общая универсальность.
+- [Арифметический парный закон и обратное восстановление](mathematics/fixed-map/general_prime_tower_full_pair_comb.md): полная спектральная формула для точных симплектических квантований вдоль простых степеней, включая многомерное вырождение и отдельный класс нелинейных сопряжённых отображений. Само нарушение арифметической универсальности известно; формула через инварианты Смита отделяет этот класс от исходного нелинейного возмущения.
+- [Полный критический знаковый профиль](mathematics/fixed-map/complete_critical_clock_profile.md): связь сверхмалых зазоров со всеми сверхгейзенберговскими знаковыми окнами и строгая отрицательная оценка целых полос выше единичного критического времени. Масса остатка не вычислена.
+
 ## Состояние вкратце
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1220 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1156.**
-Доказано в заявленном объёме: 1128; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1230 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1166.**
+Доказано в заявленном объёме: 1138; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -64,22 +72,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1166](mathematics/fixed-map/fixed_even_skew_full_poisson_pair_limit.md) | Explicit fixed nonlinear Anosov even-potential family with complete Poisson factorial pair law and parity sector separation | proved |
+| [BGS-TRACE-1165](mathematics/fixed-map/quantitative_bispectrum_bandwidth_stability.md) | Bandwidth-independent conditional spectral inversion from approximate bispectra | proved |
+| [BGS-TRACE-1164](mathematics/fixed-map/noncommuting_parity_algebraic_revive_rigidity.md) | Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction | proved |
+| [BGS-TRACE-1163](mathematics/fixed-map/native_joint_floquet_kick_phase_independence.md) | Native relative-field Floquet phase obstruction and exact joint late-time Haar law | proved |
+| [BGS-TRACE-1162](mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md) | Exact dense free consecutive native kicks and order-sensitive fixed-multiplicity spectral laws | proved |
+| [BGS-TRACE-1161](mathematics/fixed-map/native_mixed_kick_polarization_half_pell_free_words.md) | Literal mixed-kick polarization exclusion and exact projective freeness of arithmetic kick words | proved |
+| [BGS-TRACE-1160](mathematics/fixed-map/fixed_nonlinear_odd_skew_exact_isospectral.md) | Fixed nonlinear Anosov arithmetic coboundaries and exact complete isospectral form-factor divergence | proved |
+| [BGS-TRACE-1159](mathematics/fixed-map/optimal_canonical_mass_cross_scale_obstruction.md) | Sharp Fourier-positive threshold, general cluster autocorrelation closure and native canonical obstruction | proved |
+| [BGS-TRACE-1158](mathematics/fixed-map/complete_critical_clock_profile.md) | Complete critical super-Heisenberg signed trace profile and sharp whole-band negativity | proved |
+| [BGS-TRACE-1157](mathematics/fixed-map/general_prime_tower_full_pair_comb.md) | General prime-power Smith-comb law, inverse spectral recovery and complete arithmetic form-factor limit | proved |
 | [BGS-TRACE-1156](mathematics/fixed-map/pell_residue_resolved_high_clock_pair_increment.md) | Pell-residue-resolved complete signed high-clock pair increments and folded endpoint Gram | proved |
 | [BGS-TRACE-1155](mathematics/fixed-map/translated_pair_covariance_lower_jackson_cutoff.md) | Lower translated-pair cutoff and positive secular-annulus equivalence for the native common zero-gap defect | proved |
 | [BGS-TRACE-1154](mathematics/fixed-map/exceptional_template_all_clock_signed_tail_localization.md) | All-clock exceptional template removal and exact signed tail on an exponential-density complement | proved |
 | [BGS-TRACE-1153](mathematics/fixed-map/fixed_window_distinct_primitive_high_clock_pair_tail.md) | Exact fixed-window signed distinct-orbit pair increment between super-Heisenberg Jackson cutoffs | proved |
 | [BGS-TRACE-1152](mathematics/fixed-map/native_force_delay_soft_gate_and_exceptional_template_entropy.md) | Actual finite force-delay rigidity, multiday soft macro gates and complete exceptional-template winding removal | proved |
 | [BGS-TRACE-1151](mathematics/fixed-map/dense_opposite_near_planck_blank_excess_full_removal.md) | Near-Planck blank-excess criterion removes a complete high-entropy family of actual dense winding directions | proved |
-| [BGS-TRACE-1150](mathematics/fixed-map/actual_two_kick_forbidden_macro_chord_smooth_gate.md) | Actual forbidden two-kick macro chord and joint smooth gate suppression | proved |
-| [BGS-TRACE-1149](mathematics/fixed-map/native_macro_bilinear_type_four_and_rail_cubic_contact.md) | Native macro-deck bilinear compression with certified fourth-order phase and protected-rail cubic obstruction | proved |
-| [BGS-TRACE-1148](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization | proved |
-| [BGS-TRACE-1147](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction | proved |
-| [BGS-TRACE-1146](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) | Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes | proved |
-| [BGS-TRACE-1145](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) | Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits | proved |
-| [BGS-TRACE-1144](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | Relative native corrected secular stability and zero-free logarithmic collar for the half determinant | proved |
-| [BGS-TRACE-1143](mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md) | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering | proved |
-| [BGS-TRACE-1142](mathematics/fixed-map/opposite_sign_actual_smooth_homoclinic_mixed_differences.md) | Actual opposite-sign one-impulse primitive pairs with fixed smooth geometry dephase by mixed leaf differences | proved |
-| [BGS-TRACE-1141](mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) | Growing loglog native and logarithmic corrected primitive insertion libraries can be removed with all full-band interactions | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

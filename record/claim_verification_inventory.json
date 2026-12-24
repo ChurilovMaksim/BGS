@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5a546cb48b61866620fd8ead697e5ec76beb6fa0",
+  "source_blob_sha": "c914fac835cb1bbac5f287e0b944347ce3a24528",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -39715,6 +39715,307 @@
         "scoped_not_full_bgs"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1157",
+      "title": "General prime-power Smith-comb law, inverse spectral recovery and complete arithmetic form-factor limit",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "For every odd prime p and hyperbolic integer symplectic S in any dimension, exact finite Weyl quantization on q=p^n has true projective clock T_n and uniform full clock-unit pair atom limit given by the relative Smith exponents of S^D-I, including nonsimple mod-p reductions and p-divisible D. The limiting atoms determine the relative exponents, rank and p. For g=1 the unfolded law is an explicit comb; for g>=2 weak random-origin process is empty despite all higher factorial zero-gap masses diverging. For the distinct S=[[1,2],[2,5]], p=7, the complete canonical weighted form factor tends exactly to 187432/114095, not 8/3, and persists for exactly unitarily conjugated nonlinear smooth shear maps. This is a general arithmetic class theorem, not the literal original nonzero kick. Arithmetic cat-map nonuniversality and quantum period mechanisms are known; no priority claim for the new formulation. Exact split/inert pair homometry gives identical full and distinct-label pairs and squared traces at every level but unequal all-order p-adic correlation laws: at p=7 the three distinct clock sites (0,7,14) have exact cubic atoms 3456/2401 and 3072/2401 for every n≥3. The known underlying torus character formulas are credited to Kelmer; comparative theorem is independently audited and not claimed priority. Conversely the complete third factorial measure determines any exact linear arithmetic spectrum up to rotation via the nonzero power traces and classical bispectrum inversion; the principal p-adic limiting third profile determines the density up to translation. Thus third order is necessary and sufficient in the stated phase-recovery class, not a reconstruction of the classical map.",
+      "evidence": [
+        "evidence/research/general_prime_tower_full_pair_comb/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_general_prime_tower_pair_comb.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1158",
+      "title": "Complete critical super-Heisenberg signed trace profile and sharp whole-band negativity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal original full W6 model and a sharp Fejer cutoff H=(log N−sqrt(log N))/log a with the verified fixed trace envelope a<sqrt(lambda), put L=N^2/H. Every subsequence has a further vague scaled actual gap limit η, a positive even subprobability, whose Fourier transform F is continuous, positive-definite and nonnegative with F<=F(0)<=1. All compact BV critical clock tests and exponentially decaying tests converge jointly to the full density F and complete signed density F−t for positive clocks; all hard bands with a+b>2 are strictly negative in limsup. Secular annuli and Abel derivatives have explicit bounds, and simple nonnative packet spectra saturate the trace cap. No evaluation of η, no canonical m~N estimate, no absolute path summability or original BGS conclusion. Joint positive clock/Pell-residue limits admit continuous density G<=1; complete signed joint density G-t, strict upper bound on every fixed macroscopic residue arc, no isolated exact residue. Uniform relative complete signed hard-band negativity persists in moving residue arcs of length much larger than H/N, equivalently much more than log N consecutive residues.",
+      "evidence": [
+        "evidence/research/complete_critical_clock_profile/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1159",
+      "title": "Sharp Fourier-positive threshold, general cluster autocorrelation closure and native canonical obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "For every finite even positive measure of mass at most one whose Fourier transform vanishes on [5/4,7/4], the zero atom is at most beta_*=(2+sqrt(3))/8 times total mass. An explicit positive probability with nonnegative continuous Fourier transform and the full band hole attains equality, proving sharpness in this abstract class. For literal actual fixed U_N, collapse of critical gap profiles into coarse gaps implies if eta mass>beta_* on a subsequence then liminf (H/N)V_N>0 and V_N diverges; explicit 7-cycle weaker quantitative bound and shifted Pell weighted mass obstruction also hold. No native lower bound on eta, no unconditional divergence or convergence, and the comparison optimizer is not asserted native. The general sharp-occupancy cluster closure represents each coarse gap limit as an autocorrelation mixture of probabilities. Fourier-zero cluster components have atom cap beta_* and two-atom sum cap s_*=1/(1+sin(pi/12)); integer-list majorization improves the intermediate conditional threshold to gamma_**=beta_*^2+(s_*−beta_*)^2+(1−s_*)^2≈0.367412644. Retaining the unequal-atom product sharpens the threshold to gamma_3=35-20sqrt(3)<0.359. Vague closure yields a uniform strictly positive normalized lower bound above gamma_3; the constant optimizes the atomic inequalities but is not shown optimal for Fourier-zero autocorrelation profiles. Quotient-circle autocorrelation yields total shifted Pell mass ≤ gamma_P=s_P²/2+(1−s_P)²≈0.379546 (s_P=1/(1+sin(3pi/50))) and j divisible by 20 mass ≤ gamma_3, at vanishing normalized canonical energy. Exceeding either cap forces uniform positive normalized lower bound; no native violation is established.",
+      "evidence": [
+        "evidence/research/optimal_canonical_mass_cross_scale_obstruction/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_optimal_canonical_mass_threshold.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1160",
+      "title": "Fixed nonlinear Anosov arithmetic coboundaries and exact complete isospectral form-factor divergence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "For any hyperbolic A in GL(d,Z), d≥2, and smooth real V, the fixed symplectic skew map F_V(x,xi)=(Ax,A^{-T}xi+grad V(Ax)) is Anosov and Haar mixing; its physical zero-boundary D_V P_A quantization has fixed-symbol Egorov O(q^{-2}). If V is odd and -I lies in the cyclic base subgroup mod q, all finite cycle phase products are exactly one, so the complete spectrum equals the bare one for arbitrary fixed V amplitude. The entire odd prime tower has inversion when the residue order is even with midpoint -I. For A=[[1,4],[4,17]], p=7, an open dense set within the odd smooth potential fibration class has a fixed-point Jordan obstruction to C¹ diffeomorphic conjugacy to any affine map. V=epsilon sin(2pi x1) is a real grid coboundary on every 7-power lattice but not a classical real coboundary; every Lipschitz grid transfer extension has norm at least c|epsilon|q. For N=q² the complete pair comb has w(0)=400/399, standard unfolded rooted process tends weakly to empty with divergent factorial mass, and canonical V_N/sqrt(N)→400/171. This is a genuine nonlinear arithmetic invariant-fibration class, not the original mixed kick, generic BGS, a symmetry-reduced statistic, or a priority assertion.",
+      "evidence": [
+        "evidence/research/fixed_nonlinear_odd_skew_exact_isospectral/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_fixed_nonlinear_odd_skew.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1161",
+      "title": "Literal mixed-kick polarization exclusion and exact projective freeness of arithmetic kick words",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "For the original fixed nonlinear BGS map, no constant classical line field or nonzero-homology circle factor is preserved; no nontrivial isotropic modular Weyl algebra is normalized at a nonzero algebraic kick, for odd N≥11, and no nonzero native tower power fixes an algebraic-entry commutative polarization except scalars. Fixed primitive integer-frequency leakage has a strictly positive normalized-HS distance limit to the corresponding Weyl algebra. No nontrivial spectral permutation cycle is possible. At N=41^n, exact half-Pell label root C^((T+1)/2)=s_n^{-1}[[2,1],[2,2]], s_n²=2, s_n≡17 mod41; finite Weyl supports give exact generator commutator norm and positive limsup lower bound 4(1/200)^4 sin²(pi/42). Actual exponential half-kicks do not commute projectively for all sufficiently large n. For every fixed tower level and every nonzero algebraic t, any nonzero block word in M^j exp(itA) M^{-j} with adjacent indices distinct mod5 is nonscalar, via cross-eigenline 5-adic pivot and positive imaginary-time extremal growth. With cyclic seam also distinct mod5 its trace is transcendental; any set of up to five distinct residue indices generates a projectively free subgroup. Applies to actual full Pell interaction word; no approximate kick commutator lower, canonical V_N estimate, or proof of BGS. Exact fixed-N forward/reversed chronology squared trace difference is transcendental at every repeated Pell clock, including the weighted rare canonical sector. In fact for original U_+=exp(itA)M versus U_-=exp(itA)M^-1 (same A, not inverse U), all positive-clock intensity differences and 1 are algebraically linearly independent; nonzero full canonical difference and ratio are transcendental. The 5-adic normalized contraction divided differences between distinct eigenvalues exclude any root-of-unity extreme coefficient ratio. No metric bound, sign or asymptotic claim.",
+      "evidence": [
+        "evidence/research/native_mixed_kick_polarization_half_pell_free_words/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_half_pell_root.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1162",
+      "title": "Exact dense free consecutive native kicks and order-sensitive fixed-multiplicity spectral laws",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "On the literal N=41^n tower (all n≥1), two fixed consecutive kicks K0=e^{itA_N}, K1=M_N K0 M_N^{-1} generate a projectively faithful rank-two free subgroup dense in SU(N) at any nonzero real algebraic t. Exact 5-adic reduction of the consecutive shift-three corner, two explicit Lie brackets and degree-18 sparse-root obstruction yield the missing bottom-left unit. Four Frobenius powers in arithmetic progression exclude ≤4-term relations, making cyclic-shift ordered root differences distinct; residue Lie span sl_N lifts to su_N. Also the lower-rung pair K0,K_{T/41} is dense for n≥2 by direct unique shift-one corner. At each fixed N, positivity of discrete recurrence converts balanced commutators to exact-equal-count positive words approximating arbitrary targets; V_N can be (8/3)N+O(1) vs O(1/N) with identical literal multiplicities. Uniform random order of fixed counts of the same pair tends Haar when both counts diverge (any ratio at fixed N), with representation-dependent exponential-in-min-count bound. General compact no-character group interior-count theorem holds. Packed-vs-shuffled contrast is exact-order mechanism, not the prescribed chronological word, no uniform N approximation or actual Heisenberg rate. In any compact group the fixed-count law approaches Haar on the moving coset of the closed commutator subgroup (prescribed abelianization). Haar canonical variance O(1/N) from the exact fourth determinantal cumulant bound ≤26N: choosing suitable recurrence lengths, uniform same-count shuffles converge in probability to 8/3, and almost surely along 41-power tower under any coupling, while packed words have V_N/N→8/3. No prescribed word lengths or actual canonical limit. Word-length support obstruction: for full native T-label counts r each, r=o(N/log N) forces maximal projective normalized-HS Haar Wasserstein distance sqrt(2), so full matrix mixing requires word length Omega(N²/log N) at fixed better accuracy. At the canonical degree-(m,m) polynomial moments, m/N in [5/4,7/4], Schur-Weyl Gram rank gives trace-norm distance tending to 2 for r≤10. This is a uniform moment witness, not a bound on prescribed individual squared trace.",
+      "evidence": [
+        "evidence/research/native_dense_free_consecutive_kicks_order_sensitivity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_dense_free_kicks.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1163",
+      "title": "Native relative-field Floquet phase obstruction and exact joint late-time Haar law",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal native zero-boundary 41-power tower at nonzero algebraic physical t, let X* be the algebraically independent exponential coordinates of a rational basis of the generator eigenvalues. An integer Floquet eigenvalue product belongs to Qbar(X*) exactly when all its exponents agree. The prior toric monodromy proof works for a single-valued rational RHS, not merely an algebraic constant. The same excludes any nonconstant product whose nonzero power belongs to the field, not arbitrary algebraic extensions. Projective Floquet powers and the entire literal kick-phase orbit have exact product Haar infinite-time Cesàro law for each fixed N, with all phase-invariant marked trace moments factoring. Symmetric power traces remain Laurent rational functions of X*. No finite Heisenberg-time onset, rate or canonical limit. For actual full Pell period W=U^T M^-T, chronological W^r and full-alphabet uniform shuffle have identical labelled counts, but fixed-N chronological Cesaro spectral law has independent circle phases versus CUE. Their high-clock canonical time-average means agree and variances are O(1/N), despite first trace-square mean N vs 1. Selected recurrences give chronological V_N/N→8/3 and shuffled V_N→8/3 in probability, with shuffled normalized HS distances to native commutant/unitary commutanttending respectively to 1 and sqrt(2); actual distance zero. No repeat-length rate or r=1 inference. All distinct positive literal intensity traces and 1 are algebraically linearly independent via imaginary-time unique largest clock (all odd N with 7 not dividing N). Therefore every finite full canonical weighted V_N on the native tower is transcendental; no distance to algebraic limit is implied.",
+      "evidence": [
+        "evidence/research/native_joint_floquet_kick_phase_independence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1164",
+      "title": "Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "For algebraic-entry unitary M and Hermitian H, finite projective order of exp(iλH)M at one nonzero real algebraic λ implies scalar mth power at every complex parameter and determinant-normalized projective isospectrality over the entire real family. This extends the known algebraic-time separation ingredient; converse if bare M has finite period. For the genuine two-dimensional fixed nonlinear shear of S=[[1,4],[4,17]], N=7^n, odd sine kick at any nonzero algebraic τ, the arithmetic half-period sends H_j to −H_j but a unique conic Weyl pair gives nonzero order-λ² commutator; no finite projective period at any clock. Explicit small algebraic τ is Anosov, with no rational circle factor and no C¹ diffeomorphic affine conjugacy by fixed-point trace. The finite Taylor defect is order λ⁴ at fixed N only, no quantitative separation at growing N or original BGS claim.",
+      "evidence": [
+        "evidence/research/noncommuting_parity_algebraic_revive_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_noncommuting_parity_orbits.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1165",
+      "title": "Bandwidth-independent conditional spectral inversion from approximate bispectra",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For a phase quotient r on finite abelian G, normalized mean-square multiplicativity defect Delta gives a character with L² distance ≤Delta; uniform defect δ<sqrt(2) gives sup error δ/(1−δ²/2). On integer interval |m|≤L, remove phase at L and wrap cyclically to double the uniform defect, so the error is ≤2δ/(1−2δ²) independent of L. Pair squared-modulus error ε2 and full bispectrum error ε3 with uniform nonzero bound μ*>0 imply rotated moment error E=ε2/(2μ*)+2δ/(1−2δ²), δ=2ε3/μ*³. Jackson and derivative Fourier summation imply W1≤C(L^-1+E); cyclic raw integer multiplicities reconstruct exactly if raw L² trace bound <sqrt(2). Factorial data restore labelled diagonals. Linear arithmetic spectra have raw nonzero bound 1; actual native all-clock nonvanishing gives exact inversion but no uniform conditioning μ* or Heisenberg error and transport does not transfer factorial moments without UI. Classical bispectrum uniqueness credited.",
+      "evidence": [
+        "evidence/research/quantitative_bispectrum_bandwidth_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1166",
+      "title": "Explicit fixed nonlinear Anosov even-potential family with complete Poisson factorial pair law and parity sector separation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "For explicit fixed analytic symplectic Anosov mixing skew maps on T^4 with A=[[1,2],[2,5]], p=11, q=11^n and N=q², 16 real parameters alpha are chosen once: V_alpha=sum_{s=1,2;j=0..7} alpha_sj cos(2pi(1+11j)k_s·x), k1=(2,2), k2=(4,12). For Lebesgue-a.e. fixed alpha, on the whole tower the complete positive-time form-factor measure N^-2 Σ_{m≥1}|Tr U_q^m|² δ_{m/N} converges to dt, including uniform tail control and canonical V_N→8/3. It differs strictly from CUE ramp below 1. Complete microscopic mean-spacing factorial ordered pair measure converges vaguely to Lebesgue dx (full pair dx+δ0), by two independent Abel/Stieltjes and uniform-band Poisson-summation transfers, and the same law holds separately in both inversion parity sectors unfolded with N±=(q²±1)/2. Exact norm-one cycle actions evaluated by prime-power Kloosterman sums and moment-curve separation yield summable cross-term cancellation by parameter integration; no random phases, random orders or N-dependent coupling. Genuine nonlinear analytic map, not C¹-diffeomorphically affine-conjugate for a.e. alpha; invariant Lagrangian fibration and prime tower essential. No individual algebraic alpha identified, no full Poisson process or higher correlations, no generic BGS/Sine₂ claim or solution for original map. The odd sector phase spectrum is exactly the even sector with its zero-position eigenvalue deleted and then rotated by 1/12 of a turn, since every half-cycle length is 6·11^{l−1}.",
+      "evidence": [
+        "evidence/research/fixed_even_skew_full_poisson_pair_limit/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_fixed_even_skew_norm_actions.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }
   ],
   "recovery_upgrade": {
@@ -40060,5 +40361,5 @@
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
   },
-  "last_reconciled": "2026-12-23"
+  "last_reconciled": "2026-12-24"
 }

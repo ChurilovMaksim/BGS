@@ -11714,3 +11714,1397 @@ where
 \]
 The harmonic diagonal calculation is uniform in the residue, including the zero residue; the whole-increment error is only mean absolute at that scale. For a nonresonant fixed self interval and a diverging cutoff ratio, a residue band containing asymptotically \(cT/\log(K_1/K_0)\) classes has complete signed distinct increment tending to \(-c/\pi^2\). This is a whole contribution, and remains strictly super-Heisenberg. The proof holds separately for the original W6 and the forward corrected primitive expansion after the verified library deletion. It does not bound a distinguished scaled residue or the early Pell clocks.
 \BgsSource{mathematics/fixed-map/pell_residue_resolved_high_clock_pair_increment.md}{Proof and scope}.
+
+\subsection{An arithmetic class with a complete pair law and inverse recovery}
+\mbox{BGS-TRACE-1157} concerns a different, broad class: exact finite Weyl quantizations of hyperbolic integer symplectic maps \(S\in\mathrm{Sp}(2g,\mathbb Z)\) at odd prime powers \(q=p^n\), with Hilbert dimension \(N=q^g\). It does not concern the literal fixed nonzero kick. Let \(D\) be the order of \(S\bmod p\) and \(s_i\) the finite \(p\)-adic Smith exponents of \(S^D-I\), \(s=\min_i s_i\). Exact Weyl Egorov makes the adjoint character count fixed modular vectors:
+\[
+ |\operatorname{Tr}U_n^m|^2
+       =|\ker(S^m-I\bmod p^n)|.
+\]
+An odd-prime binomial factorization over \(\mathbb Z_p\) gives the true projective clock \(T_n=Dp^{n-s}\), even for nonsimple mod-\(p\) reductions and \(p\mid D\). Set
+\[
+ \alpha_j=p^{-\sum_i(j-(s_i-s))_+}.
+\]
+Fourier inversion on the full translated clock grid, with all non-\(D\)-divisible modes contributing \(O_{S,p}(np^{-n})\) in total normalized amplitude, gives the uniform pair atom formula
+\[
+ w(k)=\sum_{j\ge0}p^j(\alpha_j-\alpha_{j+1})
+                            \mathbf1_{p^j\mid k}.
+\]
+It includes every eigenvalue multiplicity and every ordered pair. For \(g=1\) the ordinary unfolded pair law is this comb on spacing \(p^s/D\), with the identical-label term subtracted as usual. For \(g\ge2\) a uniform spectral origin sees the empty weak process, even though its normalized distinct-label factorial masses at zero diverge at least in order \((N/T_n)^{k-1}\) for each fixed \(k\ge2\).
+
+The pair law also determines the relative Smith data, not merely a forward statistic. With \(C_j=w(p^j)\) and \(C_{-1}=0\), the recurrence
+\[
+ \alpha_{j+1}=\alpha_j-p^{-j}(C_j-C_{j-1})
+\]
+recovers the integer counts \(\log_p(\alpha_j/\alpha_{j+1})\) of relative exponents at most \(j\). It recovers the rank and, from the least positive \(k\ge2\) with \(w(k)>w(1)\), the prime \(p\). Uniform atom errors give stable integer recovery in the stated initial range. Absolute depths and \(D\) individually are not recovered by this formula.
+
+For the other hyperbolic map
+\(S=\left(\begin{smallmatrix}1&2\\2&5\end{smallmatrix}\right)\), \(p=7\), direct exact evaluation of the complete canonical squared-tent form-factor series gives
+\[
+ \lim_{n\to\infty}V_{7^n}
+      =\frac{187432}{114095}
+      \ne\frac83 .
+\]
+This distinction persists for the nonlinear shear-conjugate maps with exactly unitarily conjugated quantization. It is not a statement for arbitrary nonlinear perturbations. The classic arithmetic anomalies and finite period/trace mechanism are due to earlier work including Keating and multidimensional cat-map quantization; the precise Smith-comb and inverse formulation are supplied with a conservative literature audit, not a claim of priority.
+\BgsSource{mathematics/fixed-map/general_prime_tower_full_pair_comb.md}{Proof and scope}.
+
+\paragraph{Exact pair homometry and distinct higher correlations.}
+The inverse pair law above does not recover the complete hierarchy,
+even for exact arithmetic quantizations. For odd \(p\), take
+split and inert hyperbolic maps \(A_\pm\equiv I\bmod p\) with
+\((A_\pm-I)/p\) invertible modulo \(p\). Both have period
+\(T=p^{n-1}\), \(N=p^n\), and every squared trace is exactly
+\(p^{2\min(n,1+v_p(m))}\). Hence their full and distinct-label
+pair measures coincide at every tower level. Yet, modulo independent
+overall phases, the normalized clock multiplicity profiles converge,
+under Haar coupling on \(\mathbb Z_p\), to
+\[
+ R_+(x)=(1-p^{-1})(1+v_p(x)),\qquad
+ R_-(x)=(1+p^{-1})\mathbf1_{\{v_p(x)\ {\rm even}\}}.
+\]
+The split profile follows from permutation orbit shells; the inert
+profile follows from multiplicity-free norm-one torus characters
+and the classical alternating depth-phase law (Kelmer,
+\href{https://arxiv.org/abs/0802.3237}{arXiv:0802.3237},
+Lemma 3.2 and Proposition 3.3). The proof in the source derives
+both from exact Egorov and cyclic character orthogonality.
+For arbitrary fixed integer shifts \(h_i\), the full normalized
+higher atom converges to \(\int_{\mathbb Z_p}\prod_i R_\pm(x+h_i)\,dx\).
+For repeated shifts of multiplicity \(a\), replace the power
+\(R^a\) by \(p^{-a}(pR)_a\) to count distinct labels. Dominated
+convergence uses the geometric valuation tail. In particular
+the distinct-label cubic zero atom tends respectively to
+\(1+1/p\) and \(1-1/p\).
+For \(p=7\) take the integral maps
+\[
+ A_+=\begin{pmatrix}29&70\\70&169\end{pmatrix},\qquad
+ A_-=\begin{pmatrix}2521&5432\\16296&35113\end{pmatrix}.
+\]
+They are identity modulo \(2\) and \(7\), and their depth-one
+determinants are units modulo \(7\). At the three distinct
+clock sites \(0,7,14\), their normalized cubic atoms are
+respectively \(3456/2401\) and \(3072/2401\) for every \(n\ge3\).
+Thus complete pair homometry does not determine higher correlations,
+even away from coincident sites, despite identical Smith and
+projective-period data. The known underlying character laws are
+not claimed novel; the explicit full-correlation comparison is
+a separate arithmetic mechanism, not a result on the nonlinear pin.
+
+
+There is a converse at order three in this arithmetic class.
+Every power trace is nonzero by the Weyl fixed-vector count.
+The complete oriented third difference measure has Fourier
+coefficients \(p_u p_v\overline{p_{u+v}}\), so the slice
+\(v=0\) gives the pair data. For two spectra with equal third
+measure, the quotients of their nonzero Fourier traces have
+unit modulus and satisfy \(r_{u+v}=r_ur_v\); thus they are
+a single character and the spectra differ only by a rotation.
+Distinct-label third data likewise determine the second
+factorial measure by the first marginal (factor \(N-2\)),
+and restoring the labelled diagonals recovers full third data.
+For principal cyclic \(p\)-adic profiles the three-shift integral
+is continuous by \(L^3\) translation continuity and H\"older;
+its Fourier coefficients give the same bispectral identity.
+The nonzero character coefficients \(p^{-j}\) and
+\((-1)^j p^{-j}\) of the two profiles yield the same inversion,
+now up to a coherent \(p\)-adic translation.
+This uses the classical bispectral completeness principle
+(Kakarala, \href{https://arxiv.org/abs/0902.0196}{arXiv:0902.0196});
+together with the explicit homometric pair it identifies
+third-order as necessary and sufficient in the stated class,
+rather than asserting a new general Fourier inversion theorem.
+
+\subsection{The complete signed critical-clock profile}
+\mbox{BGS-TRACE-1158} evaluates the structure of the full trace measure at its critical super-Heisenberg scale. From the actual trace bound of TRACE-113 with fixed \(a<\sqrt\lambda\), take
+\[
+ H=\left\lfloor(\log N-\sqrt{\log N})/\log a\right\rfloor,
+ \qquad L=N^2/H.
+\]
+The peak of the degree-\(H\) Fejér kernel gives the sharp uniform cap \((1+o(1))N/H\) on every fixed-radius unfolded spectral arc. With \(\nu_N\) the complete ordered gap measure normalized by \(1/N\), form
+\[
+ \eta_N=\frac HN(y\mapsto Ny/H)_*\nu_N
+\]
+using centered circular lifts. It has divergent total mass \(H\), but every subsequence has a further vague limit \(\eta\), a finite positive even measure of mass at most one. For every compact bounded-variation clock test \(w\),
+\[
+ L^{-2}\sum_{m\in\mathbb Z}w(m/L)|p_{m,N}|^2
+       \longrightarrow\int_{\mathbb R}w(t)F(t)\,dt,
+ \qquad F(t)=\int\cos(2\pi tu)\,d\eta(u).
+\]
+The kernel proof is uniform over bounded BV families with fixed compact support. Central gap tails are bounded by the sharp cap times inverse distance; outer unit shells contribute \(O(H\log N/N)\). The positivity of spectral trace measures implies \(F\ge0\), and \(F\) is even, continuous and positive-definite, with \(F(t)\le F(0)\le1\).
+
+The exact original W6 complete same-geometric diagonal at positive clocks converges to density \(t\), including repeats. Thus all complete signed distinct-geometric limits have profile \(F(t)-t\). In particular for every \(0<a<b\),
+\[
+ \limsup_N L^{-2}\!\!\sum_{aL\le m\le bL}
+        (|p_{m,N}|^2-D^{\mathrm{full}}_{m,N})
+ \le (b-a)(1-(a+b)/2).
+\]
+This is strictly negative when \(a+b>2\), for the entire signed contribution, not a selected sector. Abel tests and finite-width secular annuli have explicit companion bounds; for radial dilation \(\rho>1\) and \(hN/H\to\alpha\), the annular signed limsup is at most \(\alpha\log\rho-(1-1/\rho)\). A simple packet comparison satisfying the same exponential trace envelope saturates the constant one, showing why the trace envelope alone cannot evaluate \(F\). This theorem extends the earlier higher cutoff, but the actual limiting defect mass and the Heisenberg statistic are still unresolved.
+\BgsSource{mathematics/fixed-map/complete_critical_clock_profile.md}{Proof and scope}.
+
+At the same scale there is a joint arithmetic profile. Retain the exact
+Pell clock \(T=5N/41\). For each fixed \(r\in\mathbb Z\), recenter the
+gap measure at \(c_r=Nr/T\) before rescaling by \(N/H\), and take a
+common vague subsequence \(\eta_r\). Disjoint small arcs near any finite
+collection of these centers are all contained in one fixed unfolded
+arc; the sharp cap therefore yields
+\[
+ \sum_{r\in\mathbb Z}\eta_r(\mathbb R)\le1 .
+\]
+With \(F_r\) the Fourier transform of \(\eta_r\), the joint density
+\(G(t,z)=\sum_r F_r(t)e^{2\pi irz}\) is uniformly continuous, real and
+nonnegative, with \(G\le1\). The exact clock modulation at
+\(m/T\bmod1\) gives the same recentered gap identity. The entire
+physical distinct-geometric signed measure, with positive
+clocks tagged by their macroscopic Pell residue, has joint
+subsequential density \(G(t,z)-t\).
+Thus the strict negative band bound holds on every fixed residue
+arc as well as over all residues. Vanishing \(\eta_0\) forces
+\(G=0\) and every shifted defect measure to vanish, by positivity
+and Fourier uniqueness. No individual exact residue or
+canonical-scale conclusion follows.
+
+A growing Fourier cutoff makes the signed bound quantitatively local
+in the Pell residue: uniformly over moving arcs \(I_N\) of length
+\(\ell_N\gg H/N\), for each fixed nonnegative compact BV weight \(w\),
+\[
+ \frac1{\ell_N L^2}\sum_{\substack{m\ge1\\ m/T\bmod1\in I_N}}
+ w(m/L)(|p_{m,N}|^2-D^{\mathrm{full}}_{m,N})
+ \le \int_0^\infty(1-t)w(t)\,dt+o(1).
+\]
+The lower bound is \(-\int_0^\infty tw(t)\,dt+o(1)\).
+The proof uses the sharp Fejér peak on a growing unfolded arc with
+\(HD_N/N\to0\), and sums the far reciprocal distances to the
+separated shifted centers collectively. A positive residue Fejér
+smoothing controls the moving arc at relative error \(o(\ell_N)\);
+the complete W6 diagonal satisfies the same relative Riemann-sum
+normalization. In particular every hard clock band with \(a+b>2\)
+has a negative complete signed bound even in shrinking windows
+containing \(\gg\log N\) consecutive Pell residues. The singleton
+residue is not included.
+
+\subsection{An optimal band-hole threshold and a literal cross-scale obstruction}
+\mbox{BGS-TRACE-1159} gives a standalone extremal statement for any finite even positive measure \(\zeta\) on the real line. If its characteristic function vanishes throughout \([5/4,7/4]\), then
+\[
+ \zeta(\{0\})\le\beta_*\zeta(\mathbb R),\qquad
+             \beta_*=\frac{2+\sqrt3}{8}.
+\]
+The bound does not require the characteristic function to be nonnegative and is sharp even in that smaller class. Indeed the explicitly nonnegative polynomial
+\[
+ P(x)=1+\frac{7(8-4\sqrt3)}{12}T_5(x)
+ +(7-4\sqrt3)T_6(x)+\frac{5(8-4\sqrt3)}{12}T_7(x)
+\]
+has \(P(1)=1/\beta_*\). Its exact factorization and positive quadratic remainder give the certificate on \([-1,1]\). Integrating \(P(\cos(2\pi y/4))\) uses only the three vanishing Fourier values. A three-periodic nonnegative piecewise-linear characteristic function with knots one-quarter apart, nonnegative discrete nodal Fourier weights and a triangular interpolation kernel, is zero on the whole band and has an even positive representing probability with zero mass exactly \(\beta_*\). This proves sharpness in the stated abstract comparison class.
+
+In the actual native model, on a subsequence with critical profile \(\eta\), the corresponding coarse gap limit \(\zeta\) has \(\zeta(\mathbb R)\le1\), nonnegative Fourier transform \(F_{\rm c}\), and \(\zeta(\{0\})\ge\eta(\mathbb R)\) by collapse of the shrinking gap scale. The full canonical statistic obeys
+\[
+ (H/N)V_N\longrightarrow\int w(t)F_{\rm c}(t)\,dt
+\]
+on each common subsequence. If \(\eta(\mathbb R)>\beta_*\), compactness and the optimal band-hole theorem imply a strictly positive lower bound for \(\liminf(H/N)V_N\); hence the original canonical form factor diverges along this subsequence. The bound is uniform given a fixed critical mass lower bound strictly greater than \(\beta_*\). A separate seven-cycle positive-semidefinite certificate gives an explicit weaker quantitative inequality.
+
+The shifted critical Pell mass measures also collapse at distinct coarse centers \(c_r=41r/5\). If the normalized canonical energy vanishes, their masses satisfy
+\[
+ \sum_r P(\cos(2\pi c_r/4))\,\eta_r(\mathbb R)\le1.
+\]
+In particular the sum over \(r\in20\mathbb Z\) is bounded by \(\beta_*\). These conditions are conditional discriminators for the complete actual statistic. Neither positive native critical mass above the threshold nor its vanishing is established. The comparison optimizer demonstrates sharpness of the abstract positivity principle, not attainment by the native map.
+\BgsSource{mathematics/fixed-map/optimal_canonical_mass_cross_scale_obstruction.md}{Proof and scope}.
+
+There is a stronger structural restriction for actual fine spectra
+than Fourier positivity alone. For any deterministic unfolded
+point sets satisfying the fixed-radius sharp occupancy cap, every
+coarse pair-measure limit is a mixture
+\[
+  \zeta=\int_{\mathcal P(\mathbb R)}
+                       \sigma*\widetilde\sigma\,d\Pi(\sigma),
+  \qquad \Pi(\mathcal P(\mathbb R))=\zeta(\mathbb R)\le1 .
+\]
+Translated equal bins give the exact triangular taper, and
+median recentering plus average tightness of the difference
+distributions proves this representation without a fixed
+cluster-diameter assumption. If the canonical normalized energy
+vanishes, \(\int|\widehat\sigma(t)|^2\,d\Pi(\sigma)=0\) on the
+canonical band, hence almost every component characteristic
+function vanishes throughout it. Applying the polynomial
+certificate after translating each atom shows each atom has
+mass at most \(\beta_*\). For two atoms of masses \(p,q\) with
+distance \(d\), the remaining probability must cancel their
+two phasors throughout the band, so
+\[
+  2(p+q)-1\le 4pq\min_{5/4\le t\le7/4}\sin^2(\pi td).
+\]
+The sharp elementary maximum over \(d\) of this minimum is
+\((2+\sqrt3)/4\), attained at \(d=1/3\), giving
+\[
+ s_*=\frac{1}{1+\sin(\pi/12)},\qquad p+q\le s_* .
+\]
+The atom list is therefore majorized by
+\((\beta_*,s_*-\beta_*,1-s_*)\); its squared mass is bounded by
+\[
+ \gamma_{**}=\beta_*^2+(s_*-\beta_*)^2+(1-s_*)^2
+             =0.367412644\ldots .
+\]
+Integrating the component autocorrelation diagonal shows
+\(\eta(\mathbb R)\le\zeta(\{0\})\le\gamma_{**}\)
+if the normalized canonical energy vanishes. The class of
+median-centered autocorrelation mixtures of total weight at
+most one is vaguely closed by the same translated-bin and
+tightness argument. Consequently a strict actual critical
+mass lower bound above \(\gamma_{**}\) would imply a uniform
+strict positive normalized canonical lower bound. Unlike
+\(\beta_*\), the bound \(\gamma_{**}\) is not shown optimal
+in the autocorrelation-mixture class. No such native mass
+lower bound has yet been obtained.
+
+Retaining the product in the pair inequality gives the sharper
+bound \(q\le Q(p)=(1-2p)/(2-(2+\sqrt3)p)\) for every other
+atom when \(p\) is the largest mass. Put \(p_0=s_*/2\) and
+\(p_*=2\sqrt3-3\). For \(p\le p_0\) the squared sum is at most
+\(2p_0^2+(1-2p_0)^2\). For \(p_0\le p\le p_*\), convex mass
+filling bounds it by \(p^2+Q^2+(1-p-Q)^2\). As
+\(2(p+Q)-1=(2+\sqrt3)pQ\), this bound is a convex quadratic in
+\(p+Q\), whose range is \([\sqrt3-1,s_*]\). Its larger endpoint
+value is \(35-20\sqrt3\). For \(p\ge p_*\) the weaker bound
+\(p^2+Q(1-p)\) is decreasing: indeed \(Q'\le-(2+\sqrt3)\),
+\(p<1/2\), and \(Q\ge0\). Its value at \(p_*\) equals the
+same maximum. Thus the strengthened uniform obstruction is
+\[
+  \eta(\mathbb R)\le\zeta(\{0\})\le
+  (35-20\sqrt3)\zeta(\mathbb R)\le35-20\sqrt3
+  =0.3589838486\ldots .
+\]
+Above this threshold the normalized canonical energy has a
+uniform positive lower bound by vague closure and continuity
+against the Fourier transform of the canonical weight. This
+is a sharp optimization of those atomic constraints, not a
+claim of sharpness for Fourier-zero cluster probabilities
+or a lower bound for the actual native mass.
+
+
+
+On projecting each cluster probability to the circle of length
+\(d\), its projected squared atomic mass is exactly
+\((\sigma*\widetilde\sigma)(d\mathbb Z)\). For \(d=4\) the
+coefficients of indices \(5,6,7\) vanish; the same sharp
+three-mode phase maximum is \(\cos^2(\pi/12)\), so the return
+mass over \(4\mathbb Z\) is at most \(\gamma_3=35-20\sqrt3\).
+For \(d=41/5\) the vanishing indices are \(11,12,13,14\);
+the sharp phase maximum is \(\cos^2(3\pi/50)\). With
+\(s_P=(1+\sin(3\pi/50))^{-1}\), the analogous atomic
+optimization gives \(\gamma_P=s_P^2/2+(1-s_P)^2
+=0.3795456973\ldots\). Consequently all shifted critical
+measures at the centers \(41j/5\) obey, at zero normalized
+canonical energy,
+\[
+ \sum_{j\in20\mathbb Z}\eta_j(\mathbb R)\le\gamma_3,\qquad
+ \sum_{j\in\mathbb Z}\eta_j(\mathbb R)\le\gamma_P .
+\]
+This constrains a joint distribution across shifted centers;
+it does not assert that the native measures have a nonzero
+mass, and does not control individual Pell clock residues.
+
+\subsection{Fixed nonlinear isospectral Anosov maps: arithmetic coboundaries}
+\mbox{BGS-TRACE-1160}.
+This separate class admits a complete answer at the Heisenberg
+scale. Let \(A\in GL(d,\mathbb Z)\) be hyperbolic, \(B=A^{-T}\)
+and \(V\) a fixed smooth real periodic potential. The map
+\[
+ F_V(x,\xi)=(Ax,B\xi+\nabla V(Ax))
+\]
+is the composition of a symplectic automorphism and a symplectic
+shear. On the zero-character Hilbert space of dimension \(N=q^d\)
+put \(P_A\psi(y)=\psi(A^{-1}y)\) and
+\[
+ D_V\psi(y)=e^{2\pi iq V(y/q)}\psi(y),\qquad U_{q,V}=D_V P_A.
+\]
+Exact ordinary midpoint Weyl covariance of \(P_A\) follows from
+preservation of the pairing \(b\cdot a\). For the multiplier,
+the phase difference on a shift \(a\) is
+\[
+ q\{V(z+a/(2q))-V(z-a/(2q))\}
+   =a\cdot\nabla V(z)+O_V(|a|^3q^{-2}).
+\]
+Absolute Fourier summation of a fixed smooth symbol gives
+operator-norm Egorov error \(O_{a,V}(q^{-2})\); this is an
+actual fixed-potential quantization, not long-time Egorov.
+
+For all amplitudes the derivative cocycle is triangular with
+diagonal hyperbolic blocks \(A,B\), off-diagonal uniformly
+bounded \(C_j=\operatorname{Hess}V(Ax_j)A\).
+With \(u\in E^s_A\), the unstable component of the stable
+graph is
+\[
+ v^u=-\sum_{j\ge0}B_u^{-j-1}\Pi_u C_j A^j u.
+\]
+The remaining stable component is arbitrary in \(E_B^s\);
+its forward evolution is bounded by the sum of an exponentially
+decaying term and \(Ct\rho^{t-1}\), \(0<\rho<1\).
+The backward graph is obtained by the corresponding inverse
+recurrence. Both converge uniformly, are complementary and
+give uniform exponential contraction on their respective sides,
+so \(F_V\) is Anosov. For \(\beta(x)=\nabla V(Ax)\) the
+continuous transfer
+\[
+ g_s(x)=\sum_{j\ge1}B_s^{j-1}\beta_s(A^{-j}x),\qquad
+ g_u(x)=-\sum_{j\ge0}B_u^{-j-1}\beta_u(A^jx)
+\]
+satisfies \(g(Ax)-Bg(x)=\beta(x)\).
+The fiber translation by \(g\) conjugates the linear map to
+\(F_V\) continuously and preserves Haar measure, proving mixing.
+
+Suppose \(-I\) is a power of \(A\) modulo an odd \(q\), and
+\(V\) is odd. Every finite permutation cycle is invariant under
+inversion, hence its real sum of \(V\) vanishes exactly. Choosing
+one phase per cycle and accumulating along the orbit gives a
+diagonal unitary \(G_q\) satisfying \(U_{q,V}=G_qP_AG_q^*\)
+exactly. The same cancellation works over any monomial
+propagator with that permutation, regardless of earlier cycle
+phases. If \(p\) is odd and the residue order \(D\) satisfies
+\(A^{D/2}=-I\bmod p\), let \(s\) be the smallest Smith exponent
+of \(A^D-I\). Matrix binomial lifting gives
+\(T_n=D p^{\max(0,n-s)}\). Then \(E=A^{T_n/2}\) has
+\(E^2=I\) and \(E-I\) invertible modulo \(p^n\), so \(E=-I\)
+on the entire prime tower.
+
+For a concrete nonlinear analytic example, use
+\[
+ A=\begin{pmatrix}1&4\\4&17\end{pmatrix},\qquad
+ V(x)=\epsilon\sin(2\pi x_1),\quad\epsilon\ne0.
+\]
+The base fixed point \(x_0=(1/4,0)\) admits a fiber fixed
+point since \(I-B\) is invertible. The derivative there is
+\(\begin{psmallmatrix}A&0\\ HA&B\end{psmallmatrix}\)
+where \(H=\operatorname{Hess}V(x_0)\). For the reciprocal
+orthogonal eigenvectors \(u_+,u_-\) of the symmetric \(A\),
+\(\langle u_-,H u_+\rangle\ne0\).
+At the repeated eigenvalue \(\lambda>1\) the bottom equation
+forces the top eigenvector component to vanish: geometric
+multiplicity is one, algebraic multiplicity two. Any \(C^1\)
+diffeomorphic conjugacy to an affine torus automorphism would
+make its linear part similar on homology to
+\(\operatorname{diag}(A,B)\), hence diagonalizable, contradicting
+the fixed derivative. The nonzero cross-Hessian condition is
+open dense within the specified odd potential space.
+There is an additional arithmetic cohomology distinction:
+the real scalar equation \(g(x)-g(A^{-1}x)=V(x)\) fails at
+\(x_0\) because \(V(x_0)\ne0\), although it has a real solution
+on every finite prime grid. A nearest grid point \(z_q\)
+satisfies \(\operatorname{dist}(z_q,A^{-1}z_q)=O(q^{-1})\),
+but the two transfer values differ by at least
+\(|\epsilon|/2\) for large \(q\); every Lipschitz extension
+has constant at least \(c_A|\epsilon|q\).
+This does not contradict the separate vector-valued continuous
+fiber conjugacy above.
+
+For \(p=7\), \(A\) has irreducible residue characteristic
+polynomial, order \(8\), and \(A^4=-I\bmod 7\).
+The entries of \((A^8-I)/7\bmod7\) form
+\(\begin{psmallmatrix}4&5\\5&3\end{psmallmatrix}\), invertible.
+Hence \(T=8q/7\) and \(N=q^2\). The complete traces are
+\(1\) for \(8\nmid m\), and \(7^{2\min(n,1+v_7(m/8))}\)
+for \(8\mid m\) (including \(N\) at period multiples).
+The complete clock-unit pair comb is obtained by Fourier
+inversion of their squares:
+\[
+ w(k)=\frac{1-7^{-4}}{1-7^{-3}}
+             (1-7^{-3(v_7(k)+1)}),\qquad
+ w(0)=400/399 .
+\]
+The error is uniform \(O(q^{-3})\). Same-label subtraction
+has size \(T/N\to0\) in clock units; in ordinary unfolded
+units the factorial zero atom grows as \((N/T)w(0)\).
+The random-root local process tends weakly to empty since
+the support has at most \(T\) sites. For every fixed continuous
+compactly supported \(f\) at positive times, uniform Riemann
+sums in the residues modulo \(T\) prove
+\[
+ \frac{V_N(f)}{N/T}\longrightarrow\frac{400}{399}\int f(t)\,dt .
+\]
+In particular the canonical \(f=w_{\rm tent}\) has integral
+\(8/3\), giving
+\[
+ \boxed{\displaystyle \frac{V_{7^{2n}}}{7^n}
+                   \longrightarrow\frac{400}{171}.}
+\]
+The fixed nonlinear potential therefore does not restore the
+CUE plateau in this invariant-fibration class. It is not a
+claim about the original mixed kick, generic Anosov universality,
+or symmetry-reduced statistics. Earlier arithmetic cat-map
+phenomena, weighted-permutation orbit phases and surviving
+quantum symmetries are credited in the proof; no priority
+claim is made.
+\BgsSource{mathematics/fixed-map/fixed_nonlinear_odd_skew_exact_isospectral.md}{Proof and scope}.
+
+\subsection{The literal mixed kick has no arithmetic cycle polarization}
+\mbox{BGS-TRACE-1161}. The preceding exact cancellation mechanism
+is absent for the actual map. Its lift has the form
+\(S^{-1}x+v(x)\), \(v\) periodic, so the mean of its derivative
+is \(S^{-1}\). Any invariant constant line would have to be
+an eigendirection of \(S^{-1}\). At the fixed origin the derivative
+is exactly
+\[
+ \begin{pmatrix}1&0\\\kappa b&1\end{pmatrix}S^{-1},\qquad
+ b/\pi^2=-19606/125,\quad\kappa=\tau/(2\pi).
+\]
+The nontrivial shear preserves only the vertical line, which is
+not an eigendirection of \(S\). Likewise a circle factor of nonzero
+winding \(\ell\) would force \(S^{-T}\ell=(\deg f)\ell\),
+impossible because the two eigenvalues are irrational.
+
+At an algebraic nonzero time suppose the native unitary normalizes
+the commutative algebra spanned by an isotropic subgroup of raw
+Weyl labels. All matrix coefficients outside this algebra of
+the conjugated subgroup Weyls are exponential polynomials with
+algebraic frequencies and coefficients. Lindemann--Weierstrass
+extends their vanishing to every real time, including zero.
+The bare cat then normalizes the algebra, as does every
+\(e^{isA_N}\). A continuous action on the finite set of minimal
+projections is trivial, hence every subgroup Weyl commutes with
+\(A_N\). The nonzero literal coefficients of both coordinate
+axes force its label to be zero. The earlier algebraic
+all-power commuting theorem also excludes normalization of any
+nonscalar commutative algebra with algebraic minimal projections
+on the native tower. Since ratios of distinct eigenvalues
+are not algebraic, no native power has the eigenvalue ratios of
+a weighted permutation having a nontrivial cycle. This leaves
+the arbitrary transcendental eigenbasis and its spectral algebra
+untouched, as required by the spectral theorem.
+
+For each fixed primitive integer frequency \(\ell\), fixed-symbol
+Egorov and Fourier truncation prove that the normalized HS leakage
+from its Weyl algebra tends to
+\[
+ d_\ell=\|(I-E_{\mathbb Z\ell})e^{2\pi i\ell\cdot F_\tau}\|_2>0.
+\]
+Strictness follows from \(S^{-T}\ell\notin\mathbb Z\ell\)
+by winding number. The distance from the native unitary to
+any normalizer of this fixed algebra has liminf at least
+\(d_\ell/2\), by the unitary telescope. This is not a bound
+uniform over varying frequencies.
+
+\paragraph{Exact half-Pell noncommutation and free words.}
+Write \(C=S^T\) in raw label convention,
+\(T=5N/41\), \(J=(T+1)/2\), and choose the compatible
+\(41\)-adic square root \(s\) of \(2\) with residue \(17\).
+Then
+\[
+  C^J=s_n^{-1}\begin{pmatrix}2&1\\2&2\end{pmatrix}
+      =s_n^{-1}B' \pmod N.
+\]
+This square root identity follows from \((B')^2=2C\) and
+the common residue order five, lifting the involution with
+identity residue. Set \(k_n=s_n^{-1}\bmod N\) in
+\([0,N)\). Irrationality of the \(41\)-adic root makes
+\((v,w)\mapsto v+s_n^{-1}B'w\) injective on the fixed finite
+support product for all sufficiently large \(n\).
+Weyl orthogonality therefore gives the exact generator norm
+\[
+ \|[A_N,M^J A_N M^{-J}]\|_{2,N}^2
+  =4\sum_{v,w}|a_v|^2|a_w|^2
+       \sin^2(\pi k_n\omega(v,B'w)/N).
+\]
+The axis \(v=w=(0,1)\) supplies a positive term with
+\(|a_v|=1/200\) and \(|\omega(v,B'w)|=1\).
+The compatible digit recurrence
+\(x_{n+1}=(x_n+d_n)/41\), \(x_n=k_n/N\), implies
+\(\limsup\operatorname{dist}(x_n,\mathbb Z)\ge1/42\):
+otherwise eventually the digits are all zero or all forty,
+contradicting irrationality. This gives a strict uniform
+limsup generator-commutator lower bound
+\(4(1/200)^4\sin^2(\pi/42)\).
+An exact projective commutation of the exponential half-kicks
+at nonzero algebraic time would extend to every complex time,
+and comparison at zero and the second Taylor coefficient
+would contradict this finite-support identity for large \(n\).
+
+More generally put \(K_j(z)=M^j e^{izA_N}M^{-j}\).
+If \(5\nmid d\), the Weil kernel of \(M^d\) has unit
+off-diagonal modular covariance and constant \(5\)-adic
+entry valuations. The \(5\)-adic Jacobi pivot in the
+eigenbasis proof consequently gives every entry of \(M^d\)
+between \(A_N\) eigenlines nonzero: after the diagonal
+valuation scaling, the unique least-valuation position is
+\((N-1,0)\), and primitive left and right eigenvectors reduce
+to the corresponding last and first vectors. No quantitative
+lower bound on those overlaps is implied.
+
+Consider any nonzero integer blocks \(K_{j_i}(z)^{m_i}\) with
+consecutive differences of indices nonzero modulo five.
+A scalar word at nonzero algebraic time has algebraic
+projective phase by determinant one and extends
+identically to complex time, with scalar one at zero.
+Along \(z=is\), \(s\to+\infty\), remove the leading
+exponential in each block. The extrema \(a_{\min}<0<a_{\max}\)
+of the traceless \(A_N\) are simple; the remaining word tends
+to a product of rank-one extremal projections.
+All adjacent overlaps are nonzero by the pivot, so the
+product is nonzero and the removed exponential has strictly
+positive exponent. This contradicts the purported scalar
+identity. If the cyclic seam also has distinct residues,
+the leading trace is nonzero by the same overlap test,
+and an algebraic trace value is likewise impossible.
+Hence up to five kicks with distinct residue indices generate
+a genuinely projectively free group at each fixed \(N=41^n\).
+All nontrivial reduced words in that group have transcendental
+trace, as does the full physical Pell word itself.
+This exact algebraic result rules out an exact arithmetic
+cycle cancellation, without assessing the size of the
+actual long signed traces at physical real time.
+
+\BgsSource{mathematics/fixed-map/native_mixed_kick_polarization_half_pell_free_words.md}{Proof and scope}.
+
+
+\paragraph{Exact full trace-square direction asymmetry.}
+There is a stronger chronological comparison for
+\(U_\pm(z)=e^{izA_N}M_N^{\pm1}\), where the minus operator
+has the same kick and inverse bare map, not the inverse of
+the original kicked operator. In the scaled Jacobi basis
+write \(\beta\) for a generator eigenvalue and
+\(R(\beta)=\langle v_\beta,Mv_\beta\rangle/
+\langle v_\beta,M^{-1}v_\beta\rangle\).
+The normalized left and right eigenvectors are polynomial
+recurrences: their components at distance \(j\) from the
+leading endpoints have valuation at least \(j/4\) and their
+divided differences at least \((j-1)/4\).
+The corner-normalized contractions have first two terms
+\[
+ S_\pm(\beta)=1+d\,e_N(\mp7/8)
+   (2\beta-d'_0-d'_{N-1})+E_\pm(\beta),
+ \qquad v_5(d)=3/4 .
+\]
+Here the endpoint Jacobi symmetry gives one common \(d\);
+the two adjacent raw phases are exactly \(\mp7/8\).
+All remainder terms have valuation at least two, their divided
+differences at least \(7/4\), by the row-column valuation offsets
+and polynomial recurrences. Thus the divided difference of
+\(S_+/S_-\) has unique lowest-valuation term
+\(2d(e_N(-7/8)-e_N(7/8))\), a nonzero term of valuation
+\(3/4\). Consequently for distinct \(\beta,\beta'\)
+\[
+ v_5\big(R(\beta)/R(\beta')-1\big)
+       =3/4+v_5(\beta-\beta')\ge1
+\]
+is finite. The quotient cannot be a root of unity: a root
+reducing to one must have pure five-power order, whose
+nontrivial roots have valuation of root minus one at most \(1/4\).
+Imaginary-time extremal projection products give leading
+coefficients of the holomorphic trace-square continuations
+for \(U_\pm^m\) with ratio
+\((R(\beta_{\rm lo})/R(\beta_{\rm hi}))^m\ne1\),
+and common growth exponent \(m(a_{\rm hi}-a_{\rm lo})\).
+The coefficients are algebraic. Lindemann--Weierstrass
+now proves arbitrary finite linear independence over algebraic
+numbers of \(1\) and the differences
+\[
+ D_m=|\operatorname{Tr}U_+(t)^m|^2
+       -|\operatorname{Tr}U_-(t)^m|^2,\quad m\ge1:
+\]
+any relation would have a unique largest positive clock with
+nonzero leading difference and hence would not be identically
+zero. In particular the difference of the two \emph{complete}
+canonical weighted statistics is nonzero transcendental at
+every literal \(N=41^n\). This applies also to the four
+canonical Pell clocks and the full reversed Pell word.
+The ratio of the two full statistics is transcendental
+as well, since bare values at zero coincide and are positive.
+These are exact finite-direction asymmetries, not quantitative
+size or sign estimates and not an asymptotic separation.
+
+\subsection{Two native consecutive kicks generate a dense free group}
+\mbox{BGS-TRACE-1162}.
+For every \(N=41^n\) and nonzero real algebraic \(t\), the
+two fixed consecutive factors
+\(K_0=e^{itA_N}\), \(K_1=M_NK_0M_N^{-1}\) generate a
+projectively faithful free group of rank two dense in \(SU(N)\).
+The proof is genuinely algebraic and does not change the
+literal kick amplitude.
+
+First, the simpler lower-rung density argument uses
+\(j=T/41=5\cdot41^{n-2}\), \(n\ge2\).
+In the raw label covariance,
+\(C^5-I=41\begin{psmallmatrix}82&58\\116&82\end{psmallmatrix}\).
+Lifting to the lower-rung power gives
+\(C^j\equiv\begin{psmallmatrix}1&b\\c&1\end{psmallmatrix}\bmod N\)
+with \(v_{41}(c)=n-1\).
+Thus a transformed raw label of shift one necessarily has
+\(p=1,q=0\) in the literal finite support. Its scaled
+coefficient is a \(5\)-adic unit. In the increasing Jacobi
+path basis the earlier diagonal scaling reduces the actual
+generator to the upper nilpotent \(J=\sum_r E_{r,r+1}\).
+The unique least-valuation corner of the conjugate generator
+reduces to \(E_{N-1,0}\).
+
+The same corner can in fact be produced for the consecutive
+kick without requiring a lower-rung shift. Its transformed
+shift is \(p'=4q+3p\); the least-valuation wrap entries
+come from \((q,p)=(0,1)\mapsto(2,3)\), whose cost \(9/4\)
+is below \(11/4\) for the competing negative input shift
+and at least \(3\) for horizontal labels. At \(N=41\)
+the only small additional residue-2 alias is of valuation
+two and cost \(7/2\), so the conclusion holds at the first
+level as well. The reduction of the conjugate is
+\[
+ F=\sum_{r=0}^2 f_r E_{N-3+r,r},\qquad
+ f_2/f_0=z^4,\quad f_1/f_0=z^2R,
+ \qquad R=z^{-8}\frac{(z^7+1)^2(z^2+1)^2}{(z+1)^2},
+\]
+where \(z\) is a primitive \(N\)-th root in characteristic
+five. The ratios use the literal mirror symmetry of the
+Jacobi bonds and the raw phase of the unique shift-three label.
+Set \(k=N-4\), odd and congruent to two modulo five.
+The exact expansion of \((\operatorname{ad}J)^kF\)
+by left/right multiplication gives
+\[
+ G=[F,(\operatorname{ad}J)^kF]
+    =u E_{N-2,0}+v E_{N-1,1},
+\quad u=2f_0f_1-kf_0f_2,\quad v=2f_1f_2-kf_0f_2.
+\]
+A second bracket therefore yields
+\[
+ [F,(\operatorname{ad}J)^kG]
+   =f_0f_2(4f_1-k(f_0+f_2)) E_{N-1,0}.
+\]
+A vanishing coefficient would force
+\(2(z^7+1)^2(z^2+1)^2-z^6(1+z^4)(z+1)^2=0\),
+a nonzero polynomial of degree eighteen.
+This is impossible because the minimal degree is
+\(\operatorname{ord}_{41^n}(5)=20\cdot41^{n-1}\).
+Hence both pairs produce the corner \(E_{N-1,0}\).
+
+For completeness, the full Lie generation has a simple
+arithmetic certificate. The integers \(1,16,31,46\) lie
+in the subgroup of units generated by \(5\) modulo
+\(41^n\); indeed the order lift follows from
+\(5^{20}\equiv288\bmod41^2\).
+For a polynomial with at most four distinct monomials over
+\(\mathbb F_5\), vanishing at a primitive root implies
+vanishing at these four Frobenius powers. The first
+\(s\le4\) rows form a nonsingular Vandermonde in the
+distinct fifteenth powers of the monomial frequencies.
+Thus no nonzero relation with at most four terms exists,
+and all ordered nonzero root differences are distinct.
+The cyclic shift \(J+E_{N-1,0}\) is diagonal in its
+Fourier basis and the corner has every entry nonzero there.
+Polynomial interpolation of its adjoint action isolates
+every off-diagonal matrix unit, whose brackets generate
+all diagonal differences. Residue Lie words therefore span
+\(\mathfrak{sl}_N\); independent minors lift to characteristic
+zero and the actual traceless Hermitian pair generates
+\(\mathfrak{su}(N)\) over the reals after multiplication by \(i\).
+
+For any algebraic \(t\ne0\) and algebraic Hermitian \(H\),
+the character annihilator of the cyclic powers of \(e^{itH}\)
+equals that of its continuous flow: \(t\sum_jm_jh_j\in
+2\pi\mathbb Z\) implies \(\sum_jm_j h_j=0\) by transcendence
+of \(\pi\). Thus the closure of the discrete fixed-kick group
+contains both full flows and, by the Lie algebra result and
+connectedness, equals \(SU(N)\). Exact freeness for the
+same consecutive pair follows from the earlier adjacent-residue
+word theorem. These are topological and algebraic facts,
+not estimates at the growing Heisenberg clock.
+
+\paragraph{Exact multiplicity does not determine ordered spectra.}
+For a dense pair, balanced signed words are dense since every
+element of \(SU(N)\) is a commutator (diagonalize and use a
+cyclic permutation). A finite list of such words can be
+approximated by positive words with exactly equal letter counts:
+simultaneous recurrence makes \(A^q,B^q\) close to identity;
+replace each inverse by a positive \(q-1\) power and pad with
+\(q\)-blocks to equalize the counts. The finite-word telescope
+bounds all errors. Approximating \(I\) and the equally spaced
+root clock to operator error \(N^{-3}\) gives respectively
+\[
+ V_N(W_1)=\tfrac83 N+O(1),\qquad V_N(W_2)=O(N^{-1})
+\]
+with precisely the same inventory of original literal kicks.
+No constraint on the lengths of those words is asserted.
+
+\paragraph{Uniform random order with fixed multiplicities.}
+More generally on a compact group without nontrivial
+continuous characters, a projectively dense finite alphabet
+has Haar limiting distribution under uniform positive random
+order at any interior count ratio. For a nontrivial
+irreducible representation \(\pi\) of dimension \(d\), use
+\(P(z)=\sum p_j z_j\pi(g_j)\).
+Equality \(\|P(z)^d\|=1\) would give a common invariant
+eigenline by equality in the Hilbert-space norm triangle
+at the first \(d\) iterates and Cayley--Hamilton on their
+cyclic span. Compactness gives a uniform strict contraction
+for fixed \(\pi\) and count ratios bounded away from zero.
+Extracting the multidegree of the fixed count vector in
+\(P(z)^L\) gives the conditioned expectation, divided by its
+multinomial probability, of order \(L^{-(r-1)/2}\).
+Thus every fixed nontrivial representation coefficient decays
+exponentially times a power of length. For two letters the
+stronger identity
+\[
+ 1-\|P^d v\|^2=p(1-p)\sum_{j=0}^{d-1}
+            \|(\pi(A)-z\pi(B))P^j v\|^2
+\]
+gives a uniform positive lower bound on the sum even at
+the endpoint probabilities: otherwise a common invariant
+eigenline follows by the same span argument. Conditioning at the
+mean now gives \(C_\pi\sqrt{\min(a,b)}
+e^{-c_\pi\min(a,b)}\) for arbitrary \(a,b\to\infty\).
+Hence uniform ordering of positive literal words with any such
+fixed two counts converges to Haar at each fixed \(N\).
+The estimate is not uniform across dimension or representations.
+
+The finite-dimensional Haar trace formula is
+\(\mathbb E|\operatorname{Tr}W^m|^2=\min(m,N)\); it follows
+by expanding the squared finite Fourier kernel of CUE.
+Since the canonical weight is supported strictly above
+\(m/N=1\), the fixed-\(N\) limit of the full shuffled
+statistic's expectation is \(N^{-1}\sum_m w(m/N)\).
+Simultaneous recurrence makes packed balanced order approach
+\(I\), with an extensive full statistic, whereas the uniform
+shuffle with those very same counts has the CUE mean.
+This is an exact distinction between order and multiplicity,
+without any assertion that the physical chronological word
+is a uniform shuffle or a sufficiently long generic word.
+The original canonical limit remains open.
+For Haar \(U(N)\), the variance of the full canonical statistic
+is \(O(N^{-1})\) without a short-time assumption.
+Indeed the joint exponential generating function for \(r\)
+bounded Fourier tests is the finite-rank determinant
+\[
+ \det_{E_N}(P_N M_{\exp(\sum_i t_i f_i)}P_N).
+\]
+Its logarithmic expansion near zero has, at degree four,
+only terms in \(\operatorname{Tr}(P_N(M_{\exp}-1)P_N)^k/k\)
+for \(k\le4\). Differentiating once in each variable yields
+ordered partitions of the four indices. Each compressed
+multiplier product has trace bounded by \(N\), so the fourth
+cumulant is bounded by
+\(N\sum_{k=1}^4 k!S(4,k)/k=26N\), uniformly in the four
+frequencies. Rotation invariance and the exact trace-square
+mean give
+\[
+ \operatorname{Cov}(|p_m|^2,|p_n|^2)
+ =\mathbf1_{m=n}\min(m,N)^2+
+                  \operatorname{cum}_4(p_m,p_{-m},p_n,p_{-n}).
+\]
+There are \(O(N)\) weighted clocks; summing these bounds in
+the canonical normalization yields variance \(O(1/N)\).
+Select balanced recurrence lengths \(2a_N\) so packed words
+are near identity and the first two moments of the corresponding
+uniform shuffle are within \(1/N\) of Haar. Fixed-dimension
+convergence ensures such a choice, not its growth rate.
+Then at identical multiplicities
+\[
+ V_N(\text{shuffle})\longrightarrow8/3\quad
+ \text{in probability},\qquad
+ V_N(\text{packed})/N\longrightarrow8/3.
+\]
+Along \(N=41^n\) the variance bounds are summable, so the first
+convergence is almost sure under arbitrary coupling of these
+chosen ensembles. These are selected diagonal lengths,
+not the actual Heisenberg-time chronology.
+For a compact group with nontrivial abelianization, the
+same representation proof instead compares with Haar on
+the packed word's coset of the closed commutator subgroup.
+One-dimensional coefficients are exactly prescribed by the
+counts; the higher-dimensional Haar-coset coefficients
+vanish by normality and irreducibility. In \(U(N)\) the
+limit is thus determinant-conditioned Haar.
+
+\BgsSource{mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md}{Proof and scope}.
+
+
+\paragraph{Physical word-length obstructions to full Haar approximation.}
+Uniform conditioning on the complete native alphabet of
+\(T=5N/41\) labels with \(r\) occurrences each leaves at most
+\(T^{rT}\) projective word images. For Haar \(Q\), Schur--Weyl
+character orthogonality gives
+\(\mathbb E|\operatorname{Tr}Q|^{2k}\le k!\) for all \(k\):
+the exact sum is \(\sum_{\lambda\vdash k,\ell(\lambda)\le N}
+(f^\lambda)^2\), bounded by the symmetric-group regular
+representation dimension. Markov at
+\(k=\lfloor\epsilon^2N^2/2\rfloor\) gives
+\(\Pr(|\operatorname{tr}_N(Q^*W)|\ge\epsilon)
+ \le e^{-(\log2)\epsilon^2N^2/4}\)
+for any fixed unitary \(W\) and \(\epsilon^2N^2\ge4\).
+The projective normalized HS distance to the finite
+word support is therefore at least
+\(\sqrt{2-2\epsilon}\) except with probability
+\[
+ \exp(rT\log T-(\log2)\epsilon^2N^2/4).
+\]
+For \(r=o(N/\log N)\) this distance tends to \(\sqrt2\)
+in probability and expectation, so any distribution on
+this support has asymptotically maximal projective HS
+Wasserstein distance from Haar. Word length
+\(\Omega(N^2/\log N)\) is necessary for any fixed better
+full-matrix accuracy. This is not a bound for one scalar spectral observable.
+
+There is even a moment obstruction at the canonical degree
+\(m\in[5N/4,7N/4]\).
+The tensor dimension identity
+\(N^m=\sum_\lambda d_\lambda f^\lambda\),
+\(\sum_\lambda (f^\lambda)^2=m!\), and at most
+\(2^{m-1}\) partitions yield an irreducible of dimension
+\(d^2\ge N^{2m}/(2^{m-1}m!)=\exp(m\log N-O(N))\).
+Its normalized vectorized representation matrices \(v(Q)\)
+have unit norm, and their Haar Gram matrix is \(I/d^2\).
+It is a projectively invariant mixed degree-\((m,m)\)
+polynomial Gram representation; the restriction to \(SU(N)\)
+remains irreducible since central scalars act as scalars.
+Every fixed-count word distribution has Gram rank at most
+\(T^{rT}\). Projection onto its range witnesses trace-norm
+distance at least \(2(1-T^{rT}/d^2)\), tending to \(2\)
+for every \(r\le10\) uniformly in the canonical band,
+since \(50/41<5/4\). This rules out uniform full polynomial
+moment approximation at physical word lengths; it does not
+rule out agreement of a particular spectral trace-square
+polynomial with its Haar value.
+
+\subsection{Relative-field phase independence of the literal operator}
+\mbox{BGS-TRACE-1163}.
+Let \(X^*_k=e^{itb_k/200}\) be the toric phase variables
+for a rational basis of the scaled generator eigenvalues.
+Lindemann--Weierstrass makes these algebraically independent.
+Writing \(\kappa_j=(X^*)^{\nu_j}\) for the kick eigenvalues,
+the actual secular family is
+\(U(X)=\operatorname{diag}(X^{\nu_j})\widetilde M\).
+The earlier wall-monodromy proof extends from algebraic
+constant relations to the entire rational-function base:
+\[
+ \prod_j\lambda_j^{u_j}\in\overline{\mathbb Q}(X^*)^\times
+ \quad\Longleftrightarrow\quad u_1=\cdots=u_N .
+\]
+Indeed a putative rational right-hand side transfers through
+the injective toric evaluation field isomorphism to a secular
+branch identity. It is fixed under monodromy. Multiplying the
+continued relations with exponents given by a nontrivial wall
+swap character cancels the right-hand side, and gives
+\((L_a/L_b)^{|G|(u_a-u_b)/2}=1\). Distinct toric orders
+force equality of the tied coefficients; the generic reversal
+of weights forces all equal. The converse follows from the
+algebraic determinant. This does not exclude symmetric trace
+expressions, which are already Laurent polynomials.
+
+Thus all nontrivial characters of the joint coordinate vector
+\((\lambda_1/\lambda_N,\ldots,\lambda_{N-1}/\lambda_N,X^*)\)
+are transcendental. The Weyl criterion makes their simultaneous
+integer powers equidistributed on the product torus at each
+fixed \(N\). Projecting the \(X^*\) coordinates to the
+generator eigenphases gives exact independent Haar marginals
+on the entire kick phase orbit and the projective Floquet torus.
+For phase-invariant marked trace moments,
+\[
+ \lim_{L\to\infty}\frac1L\sum_{m=1}^L
+  \left|\sum_j c_j\lambda_j^m\right|^{2h}g(\kappa^m)
+ =\sum_{|k|=h}\frac{(h!)^2}{\prod_j(k_j!)^2}
+                   \prod_j |c_j|^{2k_j}\int_{\mathcal K_N}g\,dH .
+\]
+The projective phase average is exactly independent of the
+generator's phase vector, not assumed a product of its individual
+coordinates. There is no uniform onset, and the prescribed
+native Heisenberg window cannot be replaced by this infinite-time
+average.
+\BgsSource{mathematics/fixed-map/native_joint_floquet_kick_phase_independence.md}{Proof and scope}.
+
+
+
+\paragraph{Exact finite intensity independence.}
+Let \(F_m(z)=\operatorname{Tr}U_N(z)^m
+\operatorname{Tr}U_N(z)^{-m}\). Each is a finite exponential
+polynomial of algebraic data. Fixed-\(N\) imaginary-time
+extreme-mode asymptotics give
+\(F_m(-is)=(d_N/d_1)^m e^{sm(a_N-a_1)}(1+o(1))\)
+with nonzero extreme coefficients and distinct exponents.
+Every finite nontrivial algebraic linear combination of
+these distinct \(m>0\) intensities and the constant is
+nonzero identically by the largest clock; algebraic-time
+separation makes it nonzero at the literal pin. In particular
+the canonical full weighted value is transcendental in each
+finite tower dimension. This neither bounds its distance
+from \(8/3\) nor precludes convergence to it.
+
+\paragraph{Actual chronological periods and same full-alphabet shuffles.}
+Let \(W=K_0\cdots K_{T-1}=U^TM^{-T}\); the last factor is
+scalar by exact Weyl covariance. Thus \(W^r\) is the
+prescribed repeated physical Pell chronology with exactly \(r\)
+occurrences of every one of the \(T\) labelled kicks.
+Uniform random order of those identical counts tends Haar at
+fixed \(N\) because the full alphabet contains the dense
+consecutive pair. In contrast the native chronological phase
+law is iid uniform circle phases modulo rotation, in Ces\`aro
+average of \(r\), by projective nonresonance. In particular
+the first trace-square Ces\`aro mean is \(N\), not the Haar
+shuffle mean \(1\).
+For the iid phase law the off-diagonal trace-square terms are
+directed edges. Two edge exponents at positive clocks \(m,n\)
+can cancel only for \(m=n\) and reversed edges; hence
+\[
+ \operatorname{Cov}(|p_m|^2,|p_n|^2)
+ =N(N-1)\mathbf1_{m=n}.
+\]
+The full canonical Ces\`aro mean is \(N^{-1}\sum_m w(m/N)\)
+and variance \((N-1)N^{-3}\sum_m w(m/N)^2=O(N^{-1})\),
+the same mean and order of variance as the shuffled Haar
+law in this high-time band. Such agreement cannot validate
+a single operator's spectral statistics.
+
+Every chronological word \(W^r\) belongs to the unitary
+commutant of the simple native \(U\).
+For the normalized HS projection \(P\) onto its diagonal
+algebra, Haar expectation \(\mathbb E\|PY\|_{2,N}^2=1/N\).
+At sufficiently late selected shuffle lengths the expectation
+is at most \(2/N\), so the distances of the shuffled operator
+to this algebra and its unitary subgroup converge in probability
+to \(1\) and \(\sqrt2\), respectively. The second exact squared
+distance is \(2-2N^{-1}\sum_j|Y_{jj}|\), bounded below by
+\(2-2\|PY\|_{2,N}\). The actual chronological distances
+are identically zero. Finally choose unbounded native
+recurrence lengths \(r_N\) making \(W^{r_N}\) arbitrarily
+near a scalar, and simultaneously making the first two
+shuffled canonical moments arbitrarily near Haar at each fixed
+\(N\). Then \(V_N(W^{r_N})/N\to8/3\), whereas the shuffle
+with the same labelled counts has \(V_N\to8/3\) in probability.
+These selected repeats have no bound on length and the result
+says nothing about the single-period or prescribed canonical
+statistic. It is an exact barrier to treating a shuffle as
+a uniformly accurate surrogate for chronology.
+
+\subsection{An algebraic-time rigidity criterion and noncommuting odd kicks}
+\mbox{BGS-TRACE-1164}.
+For algebraic-entry \(H=H^*\) and unitary \(M\), suppose
+\(U(\lambda)=e^{i\lambda H}M\) has scalar \(m\)-th power at a
+nonzero real algebraic \(\lambda_0\).
+Every off-diagonal entry and diagonal difference of
+\(U(z)^m\) is a finite exponential polynomial with algebraic
+coefficients and frequencies (use the algebraic spectral
+projections of \(H\)). Lindemann--Weierstrass makes these
+differences identically zero at all complex \(z\).
+After removing \(e^{i\lambda\operatorname{Tr}H/N}\)
+the determinant is constant; the scalar power is a continuous
+choice of one of finitely many roots, hence constant.
+The normalized eigenvalues and multiplicities are likewise
+constant on the real parameter line. Thus a single exact
+algebraic-time projective return forces projective
+isospectrality of the entire real family.
+
+Odd inversion alone does not ensure this. In dimension two
+take the hyperbolic matrix \(S=\begin{psmallmatrix}1&4\\4&17\end{psmallmatrix}\),
+the prime \(7\), a zero-boundary Weyl quantization \(M\),
+and \(H=\operatorname{Op}(\sin 2\pi x)\).
+The bare order is \(T=8\cdot7^{n-1}\), \(N=7^n\).
+The half-period sends the Weyl orbit of \(v_0=(1,0)\) to its
+negative, hence \(H_{j+T/2}=-H_j\). With the same order in
+the two halves the first-order term cancels, but the
+second-order term is minus
+\(\sum_{i<j<T/2}[H_i,H_j]\).
+To show nonzero, use the inverse label matrix
+\(R=\begin{psmallmatrix}17&-4\\-4&1\end{psmallmatrix}\).
+Each signed orbit vector satisfies the invariant conic
+\(Q(b,a)=4(b^2+4ab-a^2)=4\).
+The vector \(w=v_0+v_1=(18,-4)\) and
+\(e=v_0-v_1=(-16,4)\) form a basis modulo every \(7^n\),
+with \(Q(w)=80,\ Q(e)=-64\) and vanishing polar cross term.
+If \(Q(u)=Q(w-u)=4\), writing \(u=s w+t e\) forces
+\(s=1/2,\ t^2=1/4\). Thus the only unordered Weyl pair
+summing to \(w\) is \(\{v_0,v_1\}\).
+Its symplectic charge is \(4\) and the coefficient in the
+commutator is \(-\frac14(e_N(2)-e_N(-2))\ne0\).
+Accordingly the ordered full period power is not projectively
+constant as a function of coupling. All possible projective
+orders of the real family at algebraic nonzero coupling would
+have to be multiples of the bare order (set parameter zero);
+the same nonzero second-order coefficient multiplied by
+that integer excludes them.
+The normalized trace deficit has strictly positive
+fourth-order coefficient at each fixed \(N\), without a
+uniform perturbation radius as \(N\) grows.
+At a fixed small nonzero algebraic kick, the resulting
+classical shear is Anosov (the explicit cone proof is given
+in the source), and at its fixed point \((1/4,0)\) the
+derivative trace differs from \(18\). Its homology refutes
+affine \(C^1\)-diffeomorphic conjugacy and rational circle
+factors. This explicit example closes the exact-revival
+question in a distinct genuinely two-dimensional class; it
+does not determine its late-time asymptotic pair statistics.
+The underlying algebraic-time separation and classical
+arithmetic phenomena are prior inputs, not new priority claims.
+\BgsSource{mathematics/fixed-map/noncommuting_parity_algebraic_revive_rigidity.md}{Proof and scope}.
+
+\subsection{Uniform-in-bandwidth conditional bispectral phase recovery}
+\mbox{BGS-TRACE-1165}.
+For a unit-circle-valued function \(r\) on a finite abelian group,
+let \(\Delta^2=\mathbb E_{a,b}|r(a)r(b)-r(a+b)|^2\).
+The cubic Fourier identity gives
+\[
+ 1-\Delta^2/2
+ =\operatorname{Re}\sum_\chi|\widehat r(\chi)|^2\widehat r(\chi).
+\]
+Since the weights sum to one, some character \(\chi\)
+has \(\|r-\chi\|_2\le\Delta\). If the defect is uniformly
+bounded by \(\delta<\sqrt2\), multiply the defect by
+\(\overline{\chi(b)}\) and average \(b\) to give
+\(\|r-\chi\|_\infty\le\delta/(1-\delta^2/2)\).
+For a conjugation-symmetric sequence on the truncated band
+\([-L,L]\), remove the linear phase at \(L\) and identify
+the nonnegative residues modulo \(L\).
+For \(a+b\ge L\), put \(c=a+b-L\); the two valid triangles
+\(a+(L-a)=L\) and \(c+(L-a)=b\) give cyclic defect at most
+\(2\delta\). Consequently the uniform error relative to a
+linear phase is at most \(2\delta/(1-2\delta^2)\),
+with no factor of \(L\).
+
+For normalized Fourier moments \(z_m,z'_m\) of circle probability
+measures, assume all moduli in the band are at least \(\mu_*>0\),
+pair squared-modulus error at most \(\epsilon_2\) and
+bispectrum \(z_a z_b\overline{z_{a+b}}\) error at most
+\(\epsilon_3\) on the full triangle. The phase quotient has
+multiplicativity defect at most \(2\epsilon_3/\mu_*^3=\delta\).
+The amplitude difference is at most \(\epsilon_2/(2\mu_*)\);
+after rotation recovered moment error is uniformly bounded by
+\[
+ E=\epsilon_2/(2\mu_*)+\frac{2\delta}{1-2\delta^2}.
+\]
+The full bispectrum may be restored from factorial third and
+pair data by adding the three same-label pair terms and
+subtracting the twice-counted scalar correction.
+On a finite clock lattice, the mean-square version and raw
+Parseval recover exact integer multiplicity lists if the raw
+error bound is less than \(\sqrt2\), since a nonzero
+integer difference of equal total mass has squared norm at
+least two.
+
+A normalized squared Fej\'er Jackson kernel of degree at most
+\(L\) approximates every 1-Lipschitz test with uniform
+\(O(L^{-1})\) error. The nonconstant Fourier coefficients
+of such tests have universal \(\ell^1\) sum by the derivative
+\(L^2\) bound. Therefore the rotated probability measures satisfy
+\(W_1\le C(L^{-1}+E)\). This is a bandwidth-independent
+conditional recovery mechanism, giving genuinely stable
+finite lattice inversion where the raw traces are bounded
+away from zero. Exact nonvanishing of every literal native
+power trace suffices for exact bispectral inversion, but
+does not furnish a uniform quantitative conditioning lower
+bound at growing bandwidth, nor does transport alone control
+factorial pair moments without uniform integrability.
+
+\BgsSource{mathematics/fixed-map/quantitative_bispectrum_bandwidth_stability.md}{Proof and scope}.
+
+\subsection{A fixed nonlinear Anosov family with a complete Poisson pair law}
+\mbox{BGS-TRACE-1166}.
+A different, explicit nonlinear invariant-fibration class has a
+complete limiting two-point law. Fix \(p=11,\ q=p^n,\ N=q^2\),
+\[
+ A=\begin{pmatrix}1&2\\2&5\end{pmatrix},\qquad B=A^{-T},\qquad
+ k_1=(2,2),\quad k_2=(4,12),\quad h_j=1+11j,\quad 0\le j\le7 .
+\]
+For \(\alpha\in\mathbb R^{16}\) fixed once, set
+\[
+ V_\alpha(x)=\sum_{s=1}^2\sum_{j=0}^7
+       \alpha_{sj}\cos(2\pi h_j k_s\cdot x),\qquad
+ F_\alpha(x,\xi)=(Ax,B\xi+\nabla V_\alpha(Ax)).
+\]
+The physical zero-boundary quantization on the position grid
+is \(U_q(\alpha)=\exp(2\pi iq V_\alpha)P_A\) with
+\(P_A\psi(y)=\psi(A^{-1}y)\). The invariant graph argument of
+the nonlinear skew theorem proves that for all amplitudes the
+maps are symplectic Anosov, Haar mixing, and their fixed-symbol
+Egorov error is \(O(q^{-2})\).
+The origin is fixed and its derivative is not diagonalizable
+whenever the expanding/contracting Hessian cross term is nonzero.
+The cross term is a nontrivial linear functional of \(\alpha\)
+(the single mode \(k_1\) already witnesses this). By homology,
+outside its null hyperplane no \(C^1\) diffeomorphism conjugates
+the map to an affine torus automorphism.
+The assertion is for almost every \emph{fixed} \(\alpha\), not
+a random phase model or an amplitude tending to zero.
+
+Define the complete trace-intensity measure on positive scaled time,
+\[
+ \sigma_N=\frac1{N^2}\sum_{m\ge1}
+                |\operatorname{Tr}U_q(\alpha)^m|^2\,\delta_{m/N}.
+\]
+We prove simultaneously \(\sigma_N\to dt\) vaguely on
+\((0,\infty)\), with the low and high tail controls below,
+and the unfolded ordered full pair measure tends to
+\(dx+\delta_0\). In particular the distinct-label pair
+measure tends to \(dx\), the Poisson factorial two-point
+law, and the complete canonical high-window test tends
+to \(8/3\). All statements are along the entire prime-power
+tower and hold at almost every fixed parameter in the explicit
+family. The pair law also holds separately in both inversion
+parity sectors.
+
+\paragraph{Exact cycles and their arithmetic phase actions.}
+Set \(J=A-3I\), so \(J^2=8I\).
+For \(P=p^\ell\) identify the grid with
+\((\mathbb Z/P\mathbb Z)[\sqrt8]\) by
+\(a+b\sqrt8\leftrightarrow(a-2b,2b)\).
+Multiplication by \(3+\sqrt8\) corresponds to \(A\).
+Since \(8\) is nonsquare modulo \(11\), the norm-one group has
+order \(T_\ell=(p+1)p^{\ell-1}\): reduction to the field
+gives \(p+1\), and each next lift is controlled by the onto
+field trace. The residue order of \(A\) is \(12\), and
+\((A^{12}-I)/11\bmod11=
+\begin{psmallmatrix}1&10\\10&10\end{psmallmatrix}\)
+is invertible; binomial lifting gives order \(T_\ell\).
+Thus the cyclic group is the full norm-one group, and primitive
+position cycles at level \(P\) correspond exactly to unit norm
+values \(t\), one cycle for each. The level contains
+\(\varphi(P)T_\ell=(1-p^{-2})P^2\) labels; the remaining
+zero cycle has length one.
+If \(a_o\in\mathbb R^{16}\) is the vector of full action sums
+of a cycle \(o\), its exact trace contribution at clock \(m\)
+is
+\[
+ T_o{\bf1}_{T_o\mid m}
+     e\big(q(m/T_o)\alpha\cdot a_o\big),\qquad e(u)=e^{2\pi iu}.
+\]
+The harmonic labels are trace characters in this quadratic ring,
+corresponding to \(c_1=1,c_2=2+\sqrt8\) with opposite norm
+square classes \(1,-4\). For unit \(u\) write
+\(G_\ell(u)=\sum_{N(z)=u} e_P(\operatorname{Tr} z)\), where
+\(e_P(x)=e(x/P)\). Norm-indicator orthogonality and completion
+of the square yield
+\[
+ G_\ell(u)=(-1)^\ell
+         \sum_{v\in(\mathbb Z/P)^\times}e_P(-uv-v^{-1}).
+\]
+For nonunit \(v\) the inner Fourier sum vanishes by a translation
+in the last digit; for units the two quadratic Gauss sums give
+\((-1)^\ell P\). At even \(\ell=2h\), writing
+\(v=v_0+p^h v_1\) forces \(v_0^{-2}=u\bmod p^h\),
+and exact roots can be used as centers. At odd \(\ell=2h+1\),
+the same condition leaves a one-digit quadratic Gauss sum.
+No roots exist for nonsquare \(u\), so the sum vanishes.
+For square \(u\) let \(r^2=u\bmod P\) be the root of
+Legendre sign \(+1\); the exact formulas are
+\[
+ G_\ell(u)=
+ \begin{cases}
+  2\sqrt P\cos(4\pi r/P),&\ell\ {\rm even},\\
+  2\sqrt P\sin(4\pi r/P),&\ell\ {\rm odd},\ \ell\ge3 .
+ \end{cases}
+\]
+They follow by summing the two stationary contributions
+(\(\pm i\sqrt p\) with the sign above at odd level).
+The formula is needed for \(\ell\ge2\); the lowest level is
+bounded separately. Every unit norm at \(P=121,1331\) has
+also been tested by exact cyclotomic integer coefficient
+comparison, including the sine sign.
+
+Precisely one mode class \(s\) is active for each norm orbit.
+With \(z=e_P(2r)\), \(\zeta=z^p\), the active eight components
+of \(a_o\) are the moments at indices \(j=0,\ldots,7\) of
+the two-atom measure on \(\{\zeta,\bar\zeta\}\) with
+weights \(\sqrt P(z,\bar z)\) at even \(\ell\), and
+\(\sqrt P(z/i,-\bar z/i)\) at odd \(\ell\).
+Multiplication of \(r\) by \(h_j\equiv1\bmod p\) preserves the
+chosen Legendre sign. Every root has order \(p^{\ell-1}\)
+and at most \(p\) possible lift aliases. This exact moment
+encoding, not independent random phases, supplies the
+metric cancellation.
+
+\paragraph{Parameter integration and complete weighted trace estimates.}
+On any fixed bounded positive-volume box of coefficients,
+\[
+ |\mathbb E e(\alpha\cdot\beta)|
+       \le C\min(1,\|\beta\|_\infty^{-1}),\qquad
+ \mathbb E\min(K,\|\alpha\cdot\beta\|_{\mathbb R/\mathbb Z}^{-1})
+       \le C\log(2K)(1+\|\beta\|_\infty^{-1}).
+\]
+These follow by integrating along a largest coordinate of
+\(\beta\), in the latter case summing period intervals.
+Geometric-sum Abel summation gives the latter reciprocal
+bound for compact uniformly BV weights in the common clock.
+For distinct same-class norm cycles at level \(P\), the first
+harmonic cosine or sine difference factors into elementary
+sines/cosines of \(r\pm r'\).
+The transformation \((r,r')\mapsto(r+r',r-r')\) is invertible
+modulo \(P\). The reciprocal sine and cosine sums over
+their allowed grids are \(O(P\log P)\); hence the sum of
+inverse action gaps over same-class pairs is
+\(O(P^{3/2}\log^2 P)\). Opposite active classes have disjoint
+parameter blocks and first harmonic magnitude at least
+\(c/\sqrt P\); their all-pair inverse gap sum is
+\(O(P^{5/2})\).
+
+For a fixed nonnegative compact BV test \(f\) away from zero,
+use squared weighted norm \(q^{-4}\sum_m f(m/N)|Z(m)|^2\).
+A level \(P\le\sqrt q\) has deterministic norm at most
+\(CP^{3/2}/q\), summing geometrically to \(O(q^{-1/4})\).
+For higher levels discard individual cycles whose internal
+root pair distance is below \(\delta=q^{-1/100}\).
+There are at most \(C(\delta P+p)\) such cycles at level \(P\).
+For any subset of \(s_\ell\) cycles the diagonal and inverse gap
+estimate give
+\[
+ \mathbb E\|Z_\ell\|_f^2
+     \le C\left(Ps_\ell/q^2+P^{9/2}\log^2 P/q^5\right).
+\]
+Indeed \(m=kT_\ell\) and \(\sum 1/k=O(1)\) on the support;
+multiply the inverse action gap sum by \(T_\ell^2/q^5\).
+Minkowski summed over levels gives summable removed norm squared
+expectation, \(O(\delta+q^{-1/2}\log^2q)\), and a retained
+label fraction \(1-O(\delta+q^{-1})\).
+
+Call a distinct retained pair near when it lies in the same
+class and a root of one cycle is within \(\delta\) of a root
+of the other. The number at levels \(P,P'\) is at most
+\(C(\delta PP'+p\min(P,P'))\) by the root grid and aliases.
+At common clocks \(m=kT_{\max}\) use the Abel bound with
+frequency \(\beta=q(T_{\max}/T_\ell)a_o
+-q(T_{\max}/T_{\ell'})a_{o'}\).
+Same-level reciprocal sums above apply. At unequal levels
+the absolute atom weights differ by a factor at least \(\sqrt p\).
+A two-atom moment isolation polynomial of degree three,
+using internal separation \(\delta\), gives
+\(\|\beta\|_\infty\ge c q\sqrt{P_{\max}}\delta^3\):
+otherwise isolate a root, force its matching partner within
+\(O(s/(q\sqrt{P_{\max}}\delta^2))\), where \(s\) is the
+moment discrepancy, then a linear Lagrange polynomial isolates
+the matched weights within \(O(s/\delta^3)\), contradicting
+their fixed-factor difference. The weighted near-pair expected
+absolute sum is therefore at most
+\(C(\delta\log q+q^{-1}\log q+q^{-3/2}\log^3q)\),
+summable over the tower.
+
+For the remaining distinct pairs at every common clock, their
+full phase frequency is
+\(F=q m a_o/T_\ell-q m a_{o'}/T_{\ell'}\).
+Blockwise this is an at-most-four-atom moment vector with roots
+separated by \(\delta\) and weights of modulus at least
+\(c q^{5/2}\). Two vectors within \(q^{1/10}\) can be compared
+by a polynomial of degree at most seven vanishing at all
+other roots of both vectors. Its coefficients have bounded
+absolute sum; the one isolated weight forces a root match
+of error \(O(q^{1/10-5/2}\delta^{-6})=o(q^{-1})\).
+The common nested root grid then forces exact root coincidence,
+fixing the level by the order of the root.
+Lagrange polynomials of degree at most three isolate matched
+weights to \(O(q^{1/10}\delta^{-3})=O(q^{.13})\), much smaller
+than the modulus change \(c q/\sqrt P\ge c\sqrt q\)
+for distinct integer clocks. Thus the clock is identical,
+and finite phase aliases separated by a fixed angle force
+the same coefficients. Equal frequency multiplicity is bounded
+by \(8p^2\), from at most two cycle assignments and at most
+\(2p\) lift choices per cycle. Distinct frequencies are
+\(q^{1/10}\)-separated.
+There are \(O(q^3)\) pre-grouping terms, since for \(P\le P'\)
+the pair-count times common-clock count is \(O(PP' q^2/P')\);
+summing levels geometrically gives the bound.
+Each term has coefficient \(O(q^{-2})\).
+A smooth compact majorant of the parameter box has rapidly
+decaying Fourier transform; separated-grid packing gives
+bounded absolute kernel row sums, hence the grouped cross term
+has parameter \(L^2\) square \(O(q^{-1})\).
+These estimates are summable, so Borel--Cantelli gives
+vanishing of the removed norm and both cross sums for almost
+every fixed coefficient vector. The complete remaining diagonal is
+\[
+ \sum_o \frac{T_o}{N}
+       \left[\frac{T_o}{N}\sum_{k\ge1}f(kT_o/N)\right]
+       \longrightarrow\int f,
+\]
+because the Riemann mesh is \(O(q^{-1})\) uniformly and the
+retained label fraction tends to one.
+The weighted norm triangle inequality transfers the limit to
+all labels. A countable dense compact test family and positive
+majorants give a single full-measure set for all compact
+continuous tests away from zero. In particular this is a
+flat form factor at all positive times, not the CUE ramp
+below time one.
+
+\paragraph{Full microscopic pair law: positive Abel proof.}
+For \(\epsilon=1/10\), the initial clocks \(m\le M_0=q^{2-\epsilon}\)
+have summably small full normalized energy in expectation.
+Use the same per-level diagonal
+\(CM_0P^2/q^4\) and inverse-gap bound
+\(CP^{9/2}\log^3q/q^5\) (the harmonic sum now extends to
+\(k=1\)). Minkowski over the levels yields expectation
+\(O(q^{-\epsilon}+q^{-1/2}\log^3q)\).
+For fixed \(s>0\), apply the preceding estimates to the moving
+BV weight \(e^{-st}{\bf1}_{q^{-\epsilon}<t\le(4/s)\log q}\).
+The total variation remains uniformly bounded; the upper
+cutoff adds a logarithmic factor in the clock counts.
+Minimum good atom weight is \(c q^{5/2-\epsilon}\),
+still giving exact root matching by the same polynomial test.
+All preceding expectations remain summable: the far \(L^2\)
+square is \(O(\log q/q)\); the inverse-gap harmonic sums gain
+a logarithm; the bad subset diagonal bound is multiplied by
+\(O(\log q)\). The moving BV Riemann error is uniform because
+mesh times total variation bounds it. The diagonal tends
+to \(1/s\). Clocks above the upper cutoff have total Abel
+weight \(O(q^{-2})\) deterministically by unitarity.
+We have shown simultaneously (first rational \(s>0\), then
+monotonic squeezing)
+\[
+ \frac1{N^2}\sum_{m\ge1}e^{-s m/N}|\operatorname{Tr}U_q^m|^2
+       \longrightarrow \frac1s .
+\]
+For principal unfolded ordered gap measure \(\nu_N\) of
+mass \(N\) on \([-N/2,N/2)\), the positive Poisson kernel
+\(K_{N,s}=N^{-1}P_{e^{-s/N}}(2\pi y/N)\) gives the exact
+identity
+\[
+ \int K_{N,s}\,d\nu_N=1+\frac2{N^2}
+       \sum_{m\ge1} e^{-sm/N}|\operatorname{Tr}U_q^m|^2
+       \longrightarrow 1+2/s.
+\]
+Use the principal measure for this global periodic kernel,
+not its infinite periodic extension. Locally
+\(K_{N,s}\to k_s(y)=2s/(s^2+4\pi^2 y^2)\).
+The kernels are uniformly comparable to \(s/(s^2+y^2)\)
+on the entire principal interval for \(N\ge s\).
+For \(R\ge s'\ge s\), the ratio \(K_{N,s}/K_{N,s'}\)
+on \(|y|>R\) is at most \(C s/s'\).
+Hence taking \(s'=R\) rules out escaped weighted mass by
+the positive transform bound. Compact lower bounds on the
+kernel give vague precompactness; every subsequential even
+limit satisfies \(\int k_s\,d\nu=1+2/s\).
+The unique even measure with these Stieltjes transforms is
+\(dy+\delta_0\): push forward by \(x=4\pi^2y^2\),
+weight the pushed measure by \(1/(1+x)\), then map
+\(u=1/(1+x)\) into \([0,1]\). The recovered transforms become
+integrals of \((1+(s^2-1)u)^{-1}\); expansion near \(s=1\)
+gives all moments of this finite measure and hence uniqueness
+by polynomial density. Unweight and lift symmetrically.
+Thus the whole sequence converges. The periodically extended
+gap measure has the same compact tests, and exact same-label
+subtraction gives the full factorial limit \(dy\).
+
+An independent direct proof uses bounded-BV integer and dyadic
+bands between \(q^{-1/1000}\) and \(q^{1/1000}\): the same
+estimates are uniform in these bands because their lengths
+are at most one, endpoint ratio at most two, and the minimum
+clock and atom sizes retain the root-isolation exponents.
+Markov and a union over \(O(q^{1/1000}+\log q)\) bands give
+simultaneously summable failures at threshold \(q^{-1/200}\).
+The low missing region has summably small expectation by
+the initial-clock bound and the high tail is controlled against
+every Schwartz weight by unitarity past \(q^{1/1000}\).
+Consequently \(\int\phi\,d\sigma_N\to\int_0^\infty\phi\,dt\)
+for every Schwartz test. Periodized summation of a compact
+smooth gap test \(g\) gives the exact identity
+\(\nu_N(g)=\widehat g(0)+\int(\widehat g(t)+\widehat g(-t))
+d\sigma_N(t)\to\int g+g(0)\).
+This is a second route to the same full pair law.
+
+Finally evenness of \(V_\alpha\) makes the inversion operation
+commute with the quantization. Every nonzero cycle has even
+length, its parity restriction is a weighted half-cycle of
+length \(L_\ell=T_\ell/2\) with product phase
+\(\pm e(q\alpha\cdot a_o/2)\). The parity-sector trace is
+\(L_\ell{\bf1}_{L_\ell\mid m}(\pm1)^{m/L_\ell}
+e(qm\alpha\cdot a_o/T_\ell)\).
+At any common clock all ratios of half-cycle lengths are odd
+powers of \(p\), so the minus signs are common and cancel in
+every cross term. Sector dimensions are \(N_\pm=(q^2\pm1)/2\);
+the clock mesh, norm frequency moments and all bounds above
+change only by fixed factors. The extra fixed zero cycle
+in the plus sector is negligible. On the common full-measure
+parameter set, both parity-restricted full ordered and factorial
+pair laws are therefore \(dx+\delta_0\) and \(dx\), with
+their own unfolding. In fact a global phase rotation of $1/12$ turn multiplies the product on every even-sector nonzero cycle by $e(L_\ell/12)=-1$, exactly yielding the odd spectrum after omission of the single zero-position eigenvalue; both canonical plateaus equal \(8/3\).
+The proof retains the invariant Lagrangian fibration, and
+does not assert the full Poisson point process, higher factorial
+laws, generic BGS, a particular algebraic coefficient choice or
+the literal mixed-kick limit. Classical arithmetic and metric
+Poisson precedents are credited without priority claims.
+
+\BgsSource{mathematics/fixed-map/fixed_even_skew_full_poisson_pair_limit.md}{Proof and scope}.

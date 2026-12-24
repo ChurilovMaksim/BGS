@@ -1,0 +1,9 @@
+# Bandwidth-independent conditional spectral inversion from approximate bispectra
+
+24 December 2026. **Scope:** For a phase quotient r on finite abelian G, normalized mean-square multiplicativity defect Delta gives a character with L² distance ≤Delta; uniform defect δ<sqrt(2) gives sup error δ/(1−δ²/2). On integer interval |m|≤L, remove phase at L and wrap cyclically to double the uniform defect, so the error is ≤2δ/(1−2δ²) independent of L. Pair squared-modulus error ε2 and full bispectrum error ε3 with uniform nonzero bound μ*>0 imply rotated moment error E=ε2/(2μ*)+2δ/(1−2δ²), δ=2ε3/μ*³. Jackson and derivative Fourier summation imply W1≤C(L^-1+E); cyclic raw integer multiplicities reconstruct exactly if raw L² trace bound <sqrt(2). Factorial data restore labelled diagonals. Linear arithmetic spectra have raw nonzero bound 1; actual native all-clock nonvanishing gives exact inversion but no uniform conditioning μ* or Heisenberg error and transport does not transfer factorial moments without UI. Classical bispectrum uniqueness credited.
+
+**Independent review:** Independent audit PASS Fourier cubic identity, approximate-character estimates, wrap including a+b=L, modulus direction inequality, raw Parseval and integer multiplicity threshold, Jackson normalization, H1 absolute Fourier sum and W1 rotation. Exact factorial inclusion-exclusion checked. No priority assertion for approximate characters or general bispectral completeness; no native quantitative premise. No computer certificate or Lean proof newly asserted.
+
+This is an independently inspected analytic argument; no new numerical run is asserted.
+
+The canonical proof is [here](../../../mathematics/fixed-map/quantitative_bispectrum_bandwidth_stability.md). No new Lean certification or external peer review is asserted.
