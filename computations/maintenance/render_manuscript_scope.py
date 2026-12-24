@@ -55,7 +55,7 @@ ESCAPES = {
 # Latin accents are available in the text font. Use math glyphs for
 # symbols whose raw Unicode forms are not present in the PDF text font.
 for _symbol, _command in {
-    "α": "alpha", "δ": "delta", "ε": "varepsilon", "γ": "gamma", "η": "eta",
+    "α": "alpha", "β": "beta", "ζ": "zeta", "δ": "delta", "ε": "varepsilon", "γ": "gamma", "η": "eta",
     "θ": "theta", "κ": "kappa", "λ": "lambda", "μ": "mu", "ν": "nu",
     "ξ": "xi", "ρ": "rho", "σ": "sigma", "τ": "tau", "φ": "varphi",
     "χ": "chi", "ψ": "psi", "ω": "omega", "≠": "ne",

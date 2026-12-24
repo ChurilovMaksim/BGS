@@ -518,3 +518,5 @@ import Bgs.NativeTrianglePrimaryRigidity
 import Bgs.NativeSevenReflectionReduction
 
 import Bgs.NativeUniqueDeckRelift
+
+import Bgs.FiniteTwoDirectionLossBudget

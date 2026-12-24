@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1329 registered claims: 1237 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1338 registered claims: 1246 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1219 claims)
+### TRACE family (1228 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2455,5 +2455,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1263` | **PROVED** | Actual double-near product-scale tensor escape with exact swap role exchange |
 | `BGS-TRACE-1264` | **PROVED** | Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model |
 | `BGS-TRACE-1265` | **PROVED** | Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank |
+| `BGS-TRACE-1266` | **PROVED** | Actual negative-pressure soft monitoring and signed exponential deletion of high-density near-diagonal histories |
+| `BGS-TRACE-1267` | **PROVED** | Actual bounded-product cotangent spectrum and sharp logarithmic simultaneous monitor defect |
+| `BGS-TRACE-1268` | **PROVED** | Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence |
+| `BGS-TRACE-1269` | **PROVED** | Actual two-sided free logarithmic uncertainty at a nonpair fixed quadruple |
+| `BGS-TRACE-1270` | **PROVED** | Actual nonstationary free Gibbs gates, collective logarithmic contraction and complete Green singular-value count |
+| `BGS-TRACE-1271` | **PROVED** | Exact native hard critical-pair monitoring and coherent microscopic union trace two |
+| `BGS-TRACE-1272` | **PROVED** | Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty |
+| `BGS-TRACE-1273` | **PROVED** | Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth |
+| `BGS-TRACE-1274` | **PROVED** | Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

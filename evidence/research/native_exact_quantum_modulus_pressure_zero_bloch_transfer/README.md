@@ -9,3 +9,5 @@ This is an independently inspected analytic argument; no new numerical run is as
 The canonical proof is [here](../../../mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md). No new Lean certification or external peer review is asserted.
 
 Prepared candidate Lean module [NativeUniqueDeckRelift](../../../formalization/Bgs/NativeUniqueDeckRelift.lean): exact unique integral relift and recurrence algebra, not the analytic contraction; kernel compilation awaits CI.
+
+**Scoped Lean receipt (24 December 2026):** [mandatory formalization CI](https://github.com/ChurilovMaksim/BGS/actions/runs/51557688587/jobs/159345370454) built Bgs.NativeUniqueDeckRelift and the complete 9178-job project. The exact affine recurrence, selected character relifting and literal integral determinant/injectivity input passed; only standard axioms were reported, no sorryAx. The analytic Dyson convergence, Weyl signs, twist averages and full trace asymptotic are not Lean-certified.

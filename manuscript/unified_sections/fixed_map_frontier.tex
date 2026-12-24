@@ -16542,3 +16542,280 @@ The coherent-scale common-radius gate initially gives bounded rank. The anisotro
 \]
 This exponent is small at the literal coupling, but strictly positive; the bound is on every state in that spectral subspace, not merely a chosen outgoing profile. Uniform coverage of nonpair states at arbitrary moving centers, or evaluation of all signed excursions over the complete Green aperture, is still unproved.
 \BgsSource{mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md}{Proof and scope}.
+
+\subsection{Negative diagonal pressure and coherent deletion at the physical clock}
+The four-copy unitary \(Q_N=(\operatorname{Ad} U_N)^{\otimes 2}\) is the quantization of the fourfold product of the actual map in alternating symplectic coordinates, the negative copies conjugated by the fixed reflection \((q,p)\mapsto(q,-p)\). Let \(a\) be a fixed smooth real function in \([0,1]\), supported in a sufficiently narrow neighborhood of the full physical diagonal \(z_1=z_2=z_3=z_4\), and equal to one on a smaller tube. For a fixed sufficiently large \(C\), set
+\[
+ A_N=\frac{\operatorname{Op}_N(a)^2}{(1+C/N)^2}.
+\]
+This is an exact positive contraction. There exist fixed \(T,c,\delta>0\) such that
+\[
+ \|(A_NQ_N)^{\lceil T\log N\rceil}\|=O(\log N/N),\qquad
+ \left\|\sum_{k\ge(1-\delta)m}C_{N,m,k}\right\|\le C'e^{-cm}
+ \quad(m\asymp N),
+\]
+where \(C_{N,m,k}\) are the exact coefficients of the polynomial
+\[
+ \mathscr P_{N,m}(z)=\big[(zA_N+I-A_N)Q_N\big]^m.
+\]
+The latter inequality holds for an arbitrary subset of the indicated coefficient indices. In particular every coefficient contains all chronological products of the prescribed number of monitor and complementary factors with their actual complex amplitudes. Since \(\mathscr P_{N,m}(1)=Q_N^m\), the result removes a signed sector of the unmarked fourth-moment trace with exponentially small error, including polynomial-cost insertions.
+
+Here is the pressure mechanism. Put \(\lambda=3+2\sqrt2\). The four-copy unstable Jacobian is bounded below by \((\lambda-\epsilon_*)^4\), with \(\epsilon_*<.01\); this follows from the actual near-linear adapted cones and holds in the reflected product coordinates. The small-support torus hyperbolic dispersion estimate (\cite{Nonnenmacher2010}, Proposition 5.4 in the 41-page edition) bounds a true finite quantum word of length \(n\le C_1\log N\) by
+\[
+ C_{C_1}N^2(\lambda-\epsilon_*)^{-2n}.
+\]
+The bare blocks are identity modulo two, and the actual kicks are time-one semiclassical Hamiltonian quantizations, so the exact zero-characteristic finite torus realization and the square partition hypotheses of that estimate apply. This word estimate is not an absolute sum over unrestricted plane deck images.
+
+For a sufficiently small fixed square size \(s\), take a smooth nonnegative partition \(\sum_i\chi_i=1\) of the first physical endpoint torus using squares enlarged by \(s/10\) in each direction. A ball of radius \(s/20\) meets at most four supports. The active symbols \(p_i=a^2\chi_i(z_1)\) have small full-product supports because the other three coordinates are within the diagonal tube. Divide by \(1+\delta_c\), \(\delta_c=.05\); add a localized quadratic partition of the remaining positive square residual. The resulting real principal symbols \(b_\ell\) obey \(\sum_\ell b_\ell^2=1\). At order \(h^j\) of the square-sum error \(e_j\), the corrections \(-b_\ell e_j/2\) eliminate this residual without expanding their supports. Asymptotic summation gives selfadjoint \(\Pi_\ell\) satisfying \(\sum\Pi_\ell^2=I+O(N^{-\infty})\), so \(\|\Pi_\ell\|\le1+O(N^{-\infty})\). Consequently
+\[
+ M_N=(1+\delta_c)\sum_{\ell\,\mathrm{active}}\Pi_\ell
+ =A_N+O(N^{-1}),\qquad
+ \|(A_NQ_N)^n-(M_NQ_N)^n\|=O(n/N).
+\]
+The telescope is taken before expansion into quantum words.
+
+For a sufficiently large fixed integer \(q\), a \(q\)-word with no realizing classical segment is an arbitrary-power-small operator by fixed-time Egorov and the exact localized supports. For an admissible word the first endpoint is the only one needed to count its letters. A Bowen spanning family of first-factor paths has cardinality at most \(e^{q(\log\lambda+.02)}\), since the actual Anosov map is conjugate to the cat. Four choices per date then give at most \((4\lambda e^{.02})^q\) admissible words. Partition a long word into fixed \(q\)-blocks. Forbidden blocks are discarded at arbitrary inverse-power cost after the constant logarithmic time is set; all others are overcounted by products of the admissible counts. There is no assumption of a uniform growing-time Egorov estimate for empty words. Combined with hyperbolic dispersion the norm bound becomes
+\[
+ C_qN^2\rho_0^n+O(N^{-10}),
+ \quad \rho_0=\frac{1.05\,4\lambda e^{.02}}{(\lambda-.01)^2}<.75 .
+\]
+Taking \(n=\lceil T\log N\rceil\) with large fixed \(T\) and adding the pre-expansion telescope proves the first assertion.
+
+For the longer coherent history estimate, introduce localized complement symbols \((1-a^2)\chi'_j\) and use the same all-order square correction. If a length-\(n\) pattern has \(d\) complementary dates, at most \(d\) full \(q\)-blocks are mixed. Counting each mixed block crudely with a fixed alphabet of size \(K\), and all other blocks as above, gives
+\[
+ \|W_\omega\|\le C N^2\rho_0^n K^{qd}+O(n/N)+O(N^{-10}).
+\]
+Choose \(T\) so that \(N^2\rho_0^n=O(N^{-3})\), and then \(\epsilon>0\) satisfying \(T\epsilon q\log K<1\) and binary entropy \(H(\epsilon)<1/(4T)\). Patterns with \(d\le\epsilon n\) thus cost \(O(n/N)\) each. On the fixed complex circle \(|z|=\mathcal R>1\), the normalized step \(\mathcal R^{-1}(zA_N+I-A_N)Q_N\) is contractive by the spectral calculus of the positive contraction. Sparse complement patterns number at most \(e^{H(\epsilon)n}\); all other patterns are weighted by at most \(\mathcal R^{-\epsilon n}\). Taking \(\epsilon\log\mathcal R>\log2+1\) bounds the normalized \(n\)-block by \(e^{-c_1 n}\). Exact block iteration, contractivity of the remainder, and Cauchy's coefficient formula now yield
+\[
+ \left\|\sum_{k\ge(1-\delta)m}C_{N,m,k}\right\|
+ \le (1-\mathcal R^{-1})^{-1}\mathcal R^{\delta m}
+ e^{-c_1(m-n)}.
+\]
+For \(\delta\log\mathcal R<c_1/4\) this is exponentially small at Heisenberg times. The estimate does not depend on signs or positivity of the history sum, nor does it bound histories of lower active density or imply arbitrary hard-projector monotonicity.
+\noindent\mbox{BGS-TRACE-1266}. \BgsSource{mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md}{Proof and scope}.
+
+\subsection{Bounded product scales and the sharp logarithmic diagonal defect}
+At the intersection of the two pairing regimes let the centered relative Weyl scale \(r\) tend to infinity with \(r/N\to0\), and rescale its conjugate center by \(1/r\). The actual tensor adjoint has a fixed-time continuum limit on \(L^2(\mathbb T^2_\theta\times\mathbb R^2_a)\). It is the Koopman unitary of the cotangent lift of the actual classical map, in the pullback-state orientation of the source proof. The combined difference of the two Weyl commutators, rather than either commutator separately, gives the continuum generator: its base vector field has Fourier components \(Y_k=-ig_kJk\), and the fibre component is \(-(DY)^Ta\). In particular the term of mode \(k\) in the latter equals \(2\pi g_k[k,a]k\). The symplectic cotangent transformation has determinant one and hence preserves the underlying product measure. Its hyperbolic splitting has a measurable wandering crossing region in the nonzero fibre: almost every nonzero covector crosses a fixed stable-to-unstable ratio once, and successive images are disjoint up to null sets. The unitary is therefore represented by a bilateral shift on a direct sum over integer crossing times, with the crossing-region \(L^2\) space as multiplicity space. Its spectral type is Lebesgue with countably infinite multiplicity.
+
+The limit is quantitative on finite families with controlled derivatives, not a claim of uniform strong convergence on all rescaled states. After sampling the smooth family on the Weyl grid, the grouped sine difference differs from its Taylor generator by the sum of small inverse relative scales and seam errors: for each fixed seminorm order the estimate is polynomial in the Fourier cutoff and derivatives. Under iteration over \(M\) steps, these seminorms grow at most \(e^{CM}K^d\) for a family of profile rank \(K\), with constants depending on the chosen derivatives. Choose \(r\asymp\sqrt N\), low total cutoff \(R=N^\alpha\) with fixed \(0<\alpha<1\), and sufficiently small \(c>0\) so that \(M=\lfloor c\log N\rfloor\), \(K=\lfloor N^c\rfloor\) keep the sampling and truncation errors polynomially small. On the continuum crossing orbit form normalized sine-weighted packets over length \(M\) shifts with phase \(z\), \(|z|=1\), whose one-step residual has norm \(O(M^{-1})\). Disjoint crossing supports give the rank, and the sampled Gram differs from the identity by an inverse power. The exact low-total projection and removal of the two permutation invariants change the Gram by an inverse power as well; the latter overlaps are controlled by relative volume and the constant total index. Polar normalization therefore gives true growing-rank subspaces of the literal low-total aperture with uniform \(\|(Q_N-z)\psi\|=O(1/\log N)\) for every unit vector in the subspace.
+
+This does not contradict the preceding diagonal pressure estimate. For the actual positive contraction \(A_N\), for every unit \(\psi\) and unit phase \(z\),
+\[
+ \|(A_NQ_N-z)\psi\|\le\|(Q_N-z)\psi\|+\|(I-A_N)\psi\|.
+\]
+Telescoping the contractive powers at \(n=\lceil T\log N\rceil\) gives
+\[
+ \|(Q_N-z)\psi\|+\|(I-A_N)\psi\|
+ \ge\frac{1-\|(A_NQ_N)^n\|}{n}\ge\frac{c'}{\log N}.
+\]
+This lower bound is sharp in order. The six coordinate differences of the four endpoints are represented by exact doubled Weyl shifts and phases. Within-pair differences are diagonal characters with arguments bounded by \(O((|u|+|w|)/N)\), where \(u\) is the relative label and \(w\) the total label. The between-positive-label difference is a centered unit shift \(u\mapsto u+k\) with phase \(e([k,2u-w]/(2N))\); its residual on the sampled continuum packet is controlled by the relative derivative divided by \(r\), in addition to the small centered phase. The support \(|u|\le Cr e^{CM}\), projection tail estimates, and \(R\ll N\) keep these errors polynomially small uniformly in the chosen profile. A positive trigonometric diagonal-distance symbol sums the corresponding cosine defects and controls \(1-a^2\). Positive coherent-state quantization and fixed-symbol Weyl comparison imply \(\|(I-A_N)\psi\|=O(N^{-c''})\) on the same polynomial-rank subspaces. Thus the logarithmic defect is exactly the correct order in the diagonal region. It is a pseudospectral, singular/resolvent obstruction and not a lower bound for eigenvalues of the nonnormal compressed transfer.
+\noindent\mbox{BGS-TRACE-1267}. \BgsSource{mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md}{Proof and scope}.
+
+\subsection{Moving trapped centers and positive classical incidence of quantum escape}
+Let the actual conjugacy \(\chi\) identify the classical trapped parallelogram relation with three bare torus labels, the fourth being \(z_4=z_1-z_2+z_3\). For a real H\"older observable
+\[
+ f(z)=\log\Lambda_u(\chi z),
+\]
+the four fixed corners give distinct actual unstable multipliers; hence \(f\) is not constant-cohomologous. The variance criterion of Parry--Pollicott (Proposition 4.12) applies. For Haar on the three-torus-label product, each pair of distinct slot labels is independent at arbitrary time displacements, so the limiting covariance for the four centered expansion processes is a positive scalar multiple of the identity. More generally on the symmetric trapped half-pressure Gibbs law of the potential \(-\tfrac12\sum_i f(z_i)\), the covariance is strictly positive definite: a zero-variance linear combination would be constant-cohomologous, forcing its values at all fixed quadruples to agree. Substituting quadruples with three two-torsion pairings of two distinct fixed corners, and the all-equal quadruples, forces the sum of coefficients to vanish and each pair sum to vanish, hence every coefficient is zero.
+
+By the vector-valued almost-sure invariance principle \cite{MelbourneNicol2009} (Theorem 1.3, dimension four, error exponent \(11/23+\epsilon<1/2\)), there is a nondegenerate two-sided functional central limit theorem. The common mean for the four slots follows from transitive signed-relation permutation symmetry. Past and future normalized block fluctuations converge to independent Gaussian vectors; with probability arbitrarily close to \(1/4\), their largest expansion is in the same slot and has a positive margin from the other slots on the square-root-logarithmic scale. The positive fixed difference requirement and a compact truncation of the Gaussian values incur arbitrarily small probability loss. Finite macro pair separation can also be imposed after shrinking the excluded pair neighborhoods, since these diagonal loci have zero measure under the relevant full-support Gibbs laws by the hyperbolic symbolic description. The forward and backward stopping times when the dominant packet reaches a chosen fixed small radius are
+\[
+ L_\pm=\frac{\log(1/h)}{2\bar f}+O(\sqrt{\log N}).
+\]
+The other coordinates can start with anisotropic radii \(\sqrt h\,e^{O(\sqrt{\log N})}\), remaining suitably localized at both ends because the dominant expansion has the prescribed margin.
+
+The quantum construction uses true finite orthogonal projectors of sums of cosine position and momentum distance operators, centered at each actual physical position at each date. Fixed-time transport estimates, applied at one step before each new orthogonal projection, control the localized error by the corresponding second moments and the fixed-time semiclassical remainder. The dominant coordinate is squeezed in conjugate directions at the two ends of the block. The alternating total-aperture condition forces two incompatible directions of localization at the middle; exact finite uncertainty, plus the one-step telescope in which projection losses sum by orthogonality rather than by uncontrolled absolute histories, gives squared deficit at least \(c(1+\log N)^{-3}\). Thus at every selected center the chronological true moving-projector product, including the hard total aperture at both ends, has norm bounded by
+\[
+ \sqrt{1-c(1+\log N)^{-3}}.
+\]
+The constants are uniform on the good center set of measure at least \(1/4-\varepsilon_0\). For each \(0<\zeta<1/2\), choose centers with physical separation \(N^{-1/2+\zeta}\). If \(\chi^{-1}\) has H\"older exponent \(\beta\), the Haar-induced six-dimensional relation gives at least \(c N^{(3-6\zeta)\beta}\) separated centers in any positive-measure good set. A Bessel estimate for the selected localized central subspaces gives the same lower order of rank for their union, also after replacing them by exact subspaces of the initial total aperture. This is a union rank lower bound, not a norm contraction on that entire union.
+
+There is also a genuine classical full-clock pressure assertion. In the symbolic coding of the mixing triple cat, cylinder Gibbs comparison, with a fixed finite bridge allowed by primitivity, gives a uniform positive lower bound for the conditional probability of a good window of length \(O(\log N)\) after any earlier sampled words. Exponential mixing and uniform bounded distortion allow the small cylinder enlargement of the strict winner and separation inequalities without destroying this probability. Consequently the probability of avoiding all \(K\) disjoint windows is at most \((1-p)^K\); the same conditional estimate with an exponential weight on successes yields an exponential Chernoff lower tail for the number of good windows. For \(m\gg\log N\), the weighted sum of paths avoiding all good windows is bounded by
+\[
+ C\exp\{mP(\varphi)-c m/\log N\},\qquad \varphi=-\tfrac12\sum_i f(z_i).
+\]
+This estimates actual classical half-pressure Gibbs avoidance. The quantum losses have so far been proved for individually selected moving projector products. Equating positive Gibbs occurrence with control of arbitrary quantum histories would require a further coherent decomposition; the theorem makes no such inference.
+\noindent\mbox{BGS-TRACE-1268}. \BgsSource{mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md}{Proof and scope}.
+
+\subsection{Two-sided free endpoint uncertainty at logarithmic clocks}
+At a genuinely nonpair fixed quadruple with dominant multiplier \(\mu\) strictly larger than the other three, there are projectors \(E_N\) contained in the actual hard total aperture, of rank at least \(cN^\epsilon\), and two blocks \(B_\pm\) free in their logarithmic interiors, monitored by a fixed number of hard aperture snapshots only at their endpoints, such that
+\[
+ \|B_+\psi\|^2+\|B_-\psi\|^2\le 2-c_0
+ \quad(\psi\in E_N,\ \|\psi\|=1).
+\]
+The length of the free segment is \(\log(1/h)/(2\log\mu)+O(1)\). The proof uses the actual local Moser model in both time directions. A growing-rank family of normal profiles in the three slower factors stays localized at both endpoints; the dominant factor has conjugate longitudinal and momentum spreads after forward/backward free dilation. Uniform action-square bounds ensure the nonlinear multiplier model and true finite local FIO agree up to small error over this interval, by a unitary telescope with geometric sums of first moments. The plane-to-torus comb estimate is applied to weighted Schwartz residuals, not an uncontrolled local norm. By small-radius hyperbolic expansivity, a compact shell of either actual local leaf necessarily leaves the hard total aperture within a fixed number of endpoint observations while the other factors remain near their fixed points. Compactness makes the endpoint number uniform. The two conditions for simultaneous retention give incompatible interval projectors in a conjugate position/momentum coordinate; their product has Hilbert--Schmidt norm bounded by the square root of the interval area divided by the Planck cell area. Choosing the initial small intervals makes the overlap strictly less than one. The finite snapshot comparison by fixed-time smooth cutoffs transfers this strict uncertainty bound to the exact hard-aperture products. A two-sided chronological norm contraction follows from the sum of deficits and contractivity of the factors. No intermediate monitoring of the free segment is needed; the proof controls the stated selected subspaces rather than the whole aperture.
+\noindent\mbox{BGS-TRACE-1269}. \BgsSource{mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md}{Proof and scope}.
+
+\subsection{Nonstationary free propagation and a collective trapped-set gate}
+The moving-center theorem can be made genuinely free through the logarithmic interior, with a constant loss rather than the inverse logarithmic loss of repeated moving projections. Its successful centers again have Haar or symmetric half-pressure Gibbs measure at least \(1/4-\varepsilon\). For each center and the two free lengths given by the expansion stopping times, the sum of the forward and backward squared endpoint deficits is bounded below by a uniform constant, on growing local subspaces of rank \(\exp(c\sqrt{\log N})\). The exact endpoint aperture is sampled only a fixed number of times after each free interval.
+
+The new classical step is a uniform symplectic nonstationary normal coordinate construction. For each orbit center, linearize the contracting and expanding analytic one-dimensional local invariant leaves by rescaled backward or forward iteration, respectively. If the contracting derivative is \(1/a_j\) with \(5<a_j<7\), rescaled quadratic remainders converge geometrically on a fixed complex disk, since the uniform contraction squared divided by the lower derivative bound is strictly below one. Uniform graph transforms give all needed fixed analytic bounds. Choose symplectic tangent frames with reciprocal derivatives and use the two leaf charts as coordinate axes. Their pulled-back area density is positive and analytic. A local Darboux correction fixing both axes pointwise is obtained by the explicit axis-vanishing divergence field for the density error, or by integrating a chart-normalized density with one axis held fixed. The map between successive symplectic charts is exactly linear on both axes. Hence its mixed generating function has the form
+\[
+ S_j(x,\Xi)=\mu_j x\Xi+x^2\Xi^2 b_j(x,\Xi)
+\]
+with all fixed derivatives uniformly bounded. This divisibility is stronger than just a cubic normal-form remainder. Interpolating the mixed generating function to its linear part produces a uniformly smooth local Hamiltonian of the form \((x\xi)^2k_t\). The Weyl composition with the dilation action
+\(\widehat I_h=(xhD+hDx)/2\) terminates after finitely many derivatives; in particular the quadratic action product obeys \(I\# I=I^2+h^2/4\). It gives an exact state-dependent Duhamel error bounded by
+\[
+ C\big(h^{-1}\|\widehat I_h^2 v\|+\|\widehat I_h v\|+
+   h\|v\|\big)
+\]
+together with first moment bounds from the local FIO quotient. Alternatively the same error follows by interpolating the fixed-step mixed FIO phase, differentiating, and integrating twice against the input coordinate; this proof uses the uniform nondegenerate mixed Hessian and does not import a time-dependent quantum normal form. Weighted Schwartz sampling controls the actual finite comb restriction uniformly. The varying linear dilation products preserve the mixed action, so a true free unitary telescope accumulates only geometric first moments and summable small action errors. An early stop a fixed number of dates before the winner reaches a fixed small radius keeps the telescope uniformly small; the remaining fixed actual free iterates carry that coordinate to an escaping compact leaf shell by uniform expansivity. The conjugate direction at the opposite endpoint, with the same winning slot supplied by the two-sided FCLT, gives the constant two-ended uncertainty loss. No intermediate localizer is introduced.
+
+To combine centers coherently, restrict to Haar-induced good centers. The two integer stopping lengths lie in intervals of width \(O(\sqrt{\log N})\); hence some common pair of lengths and winning slot has measure at least \(c/\log N\). At that bin the endpoint operators \(B_\pm\) are exactly the same for every center, since all endpoint observations are the same hard total aperture. Pack centers at distance \(d_N=h^{1/2-\zeta}\) with \(0<\zeta<1/2\). The inverse conjugacy H\"older exponent \(\beta\) gives at least \(M_N\ge c N^{(3-6\zeta)\beta}/\log N\) packets. In each selected initial subspace choose a true \(\sqrt h\)-scale chart packet. For each coordinate Weyl unitary \(V\) and center value \(V(Z)\), its centered powers obey
+\[
+ \|(V-V(Z))^a v_Z\|=O_a(h^{a/2})
+\]
+at every fixed integer order \(a\). This follows by the fixed-time FIO symbol calculus: the coefficient of order \(h^j\) in the \(a\)-fold product vanishes to order at least \(\max(a-2j,0)\) at the center; coherent scaling reduces the estimate to a fixed Schwartz profile. The same bound for exact total characters gives arbitrary-power-small leakage out of the initial hard aperture. Distinct center packets have disjoint narrow bands for at least one coordinate character. Consequently their overlaps are \(O_a(h^{a\zeta})\) at arbitrarily high order. Since the packing count is polynomial, the Gram matrix is \(I+o(1)\) in operator norm.
+
+On their span the common positive operator \(H=2I-B_+^*B_+-B_-^*B_-\) has trace at least \(cM_N\) and \(0\le H\le2I\). Positive spectral extraction gives a common exact projection \(E_N\) of rank \(\ge c'M_N\) with constant two-direction deficit on its range, and the chronological two-ended block satisfies
+\[
+ \|G_N\|=\|B_+E_NB_-^*\|\le\vartheta<1.
+\]
+This is a true coherent selected-subspace result, not a sum over distinct operators or a claim that the initial profile projections commute.
+
+At block length \(\ell_N\asymp\log N\) let the complementary chronological operator be \(Q_N^{\ell_N}-G_N\); the exact identities at each endpoint and middle express it as the sum of every other projection word. For \(|z|=\mathcal R\), the marked block divided by \(\mathcal R\) has norm at most
+\[
+ \vartheta+(1+\vartheta)/\mathcal R<1
+\]
+for sufficiently large fixed \(\mathcal R\). Iterate over \(\lfloor m/\ell_N\rfloor\) aligned blocks and apply Cauchy's coefficient identity. Histories with at least a fixed sufficiently high proportion of successful blocks then have coherent signed norm \(O(e^{-c m/\log N})\) at the Heisenberg clock. Neither this deletion nor the positive classical Gibbs incidence proves that arbitrary quantum histories populate these selected blocks.
+\paragraph{A singular-value count for the complete Green compression.}
+The preceding free packet losses also give an unconditional estimate for the actual full hard Green block \(D=P_G Q_NP_G\), without choosing or marking any special operator history. Take one common integer \(n\asymp\log N\) longer than every snapshot date. Pack all good centers without the common-clock binning, giving \(M_N\ge cN^{(3-6\zeta)\beta}\) coherent packets with Gram \(I+o(1)\). For each such unit packet let \(\Delta_+=1-\|D^n v\|^2\), \(\Delta_-=1-\|(D^*)^n v\|^2\). The true unitary versus monitored pre-projection difference up to any time \(j\le n\) is the telescope of discarded vectors of total squared norm \(\Delta_\pm\); its norm is at most \(\sqrt{n\Delta_\pm}\). A free endpoint discarded norm is therefore at most \((1+\sqrt n)\sqrt{\Delta_\pm}\). The fixed number of free endpoint observations and their constant summed loss give \(\Delta_++\Delta_-\ge c/n\).
+
+On the entire Green range put \(T=D^n\), \(X=I-T^*T\), \(Y=I-TT^*\); these are positive contractions with the same eigenvalue multisets. By the Bessel estimate the compression of \(X+Y\) to the packet span has trace at least \(cM_N/n\); since it is at most \(2I\), at least \(c'M_N/n\) of its eigenvalues exceed \(c''/n\). If each of X and Y had fewer than half that many eigenvalues above \(c''/(3n)\), the extracted span would intersect the orthogonal complements of both high spectral subspaces nontrivially. On that vector their sum would be at most \(2c''/(3n)\), a contradiction. Their identical spectra now show that the full exact matrix \(D^n\) has at least \(c'N^{(3-6\zeta)\beta}/\log N\) singular values at most \(\sqrt{1-c''/\log N}\), with a corresponding lower bound for its Hilbert--Schmidt deficit.
+
+One may explicitly take \(\beta=\log\lambda/\log(\lambda+.01)>.999\). Indeed the actual adapted Lipschitz bounds for both orientations are \(\le\lambda+.01\), and the inverse conjugacy is uniformly within \(26\tau\) of identity. Physical points separated by d remain at fixed small separation \(d_0\) for \(|j|\le\lfloor\log(d_0/d)/\log(\lambda+.01)\rfloor\); their bare conjugate iterates then give short difference lifts with exact no-wrap linear recursion. Resolving their endpoint differences in stable and unstable coordinates gives a bare initial separation bounded by \(C\lambda^{-T}\le C'd^\beta\). This also states exactly the exponent used in the packed center count. The singular count is for the complete monitored Green operator; its fraction of the full growing dimension can vanish, so it is not a uniform spectral-radius gap or the sought trace asymptotic.
+
+\noindent\mbox{BGS-TRACE-1270}. \BgsSource{mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md}{Proof and scope}.
+
+\subsection{The complete monitored critical pairing sectors and their coherent union}
+Write \(V_N=\operatorname{Ad} U_N\), and let \(P_{N,r}\) be the actual hard finite orthogonal projection onto centered individual Weyl labels \(|l|_*\le r\), where \(0\le r\le N/100\). The compressed step is exponentially close in ordinary norm to the corresponding compression of the honest lifted integer-lattice transfer. Indeed the bare image has radius at most \(6r\). Short Dyson shift lists (each step has radius at most nine) remain in the central integer chart and their exact phases agree, while any residue-wrap list requires order \(cN\) steps. Both generator norms are bounded by \(4N\); the Dyson tail with \(\tau=10^{-80}\) is \(O(e^{-c'N})\), uniformly in r. The lifted operator is unweighted-unitary. On nonzero labels the established exact exponentially weighted \(\ell^1\) majorant contracts by \(\rho=e^{-.05}\); the sum of its columns is finite. Similarity of a closed finite trace to the weighted matrix therefore gives a trace error \(O(\rho^m)\), without multiplying by the maximum weight. Ordinary norm convergence costs at most \(N e^{.2r}\rho^m\). Unitary telescoping compares the finite and lifted compressed powers with exponential error at \(m\asymp N\). The scalar mode is exact. Thus each actual individual hard monitor has trace \(1+o(1)\) throughout any fixed Heisenberg band; uniform ordinary norm convergence at the full stated radius follows for \(m\ge N/20\), or the corresponding explicit exponent margin.
+
+For \(Q_N=V_N^{\otimes2}\), each of the two hard pairing sectors is given by \(P_A=P_{N,r}\otimes P_{N,r}\) and \(P_B=\mathcal S_RP_A\mathcal S_R^*\), where the exact right-swap commutes with \(Q_N\). Tensor factorization and conjugation prove the trace one separately. There is also a coherent union theorem for \(r\le N^{1/3-\delta}\). Let \(P_U\) be the exact orthogonal projection onto the span of both ranges, not their sum. Then
+\[
+ \operatorname{Tr}(P_U Q_N P_U)^m=2+o(1),\qquad
+ \|(P_U Q_N P_U)^m-P_{\rm perm}\|=o(1).
+\]
+Here \(P_{\rm perm}\) projects onto the two-dimensional span of the scalar tensor and the swap, both exact invariants.
+
+The fixed-total swap Fourier matrix has all entries of magnitude \(1/N\). In each fixed-total block, the two relative-label subsets have cardinalities \(O((r+1)^2)\); hence \(\|P_A P_B\|\le C(r+1)^2/N\). It is crucial also to control the actual one-step cross terms. The finite Dyson column-sum bound per elementary generator shift is \(O(|l|_*)\) in the central chart. Beyond enlargement to radius \(\widetilde r=C(r+1)+C'\log N\), a shift list must have at least order \(\widetilde r\) steps; a tail estimate using \(s!\ge(s/e)^s\) and the literal tiny coupling gives \(O(N^{-10})\) ordinary norm after the column-count factor. By the mixed-size swap overlap this yields
+\[
+ \|P_BQ_NP_A\|+\|P_AQ_NP_B\|
+ \le C(r+1)(r+1+\log N)/N+O(N^{-10}).
+\]
+Identify the union isometrically with the direct sum of the two ranges via the polar of the synthesis map \((x,y)\mapsto x+y\). Its Gram is \(I+O((r+1)^2/N)\); in these coordinates the exact union compression differs from the block diagonal separate compressions by the preceding cross-error order. For a block of length \(L=C(r+\log N)\), the separate compressions contract uniformly to their scalar and swap, and their accumulated polar cross error is \(o(1)\) when \(r\le N^{1/3-\delta}\). The exact invariant plane in polar coordinates is the Gram-square-root image of the embedded pair scalar plane, at distance \(o(1)\). Therefore the union compression restricted to the true invariant complement has a strict block norm gap. Iteration over \(m/L\) blocks proves the stated norm limit and, after polynomial dimension cost, the trace limit two. All coherent switches within the exact union are included. No bound is obtained for trajectories leaving this microscopic union into a broad physical aperture and subsequently returning.
+\paragraph{Extension to genuinely sub-square-root radius.}
+The coherent union cutoff can be increased to every \(r\le N^{1/2-\delta}\) (indeed wherever \(r^2\log^2(2+r)/N\to0\)). Compare the exact lifted sine kick generator with the true classical Fourier Koopman generator: the cubic Taylor remainder of its finitely many shift coefficients is bounded as an operator \(H^3\to L^2\) by \(C/N^2\). The true classical fixed-time flow has bounded \(H^3\) norm growth. Duhamel, followed by the exponentially accurate finite central comparison, yields
+\[
+ \|D_{N,r}-D_{\mathrm{cl},r}\|
+   \le C(1+r)^3/N^2+Ce^{-cN},
+\]
+with no dimension factor. Classical physical area is the invariant smooth density of the mixing Anosov map: the whole connected torus is the transitive hyperbolic attracting set under the Axiom A convention. The precise exponential mixing input for two \(C^1\) observables follows from Ruelle's Theorem 1.5(f) and Remark 1.6(b') in his Axiom A attractor paper \cite{Ruelle1976AxiomA}. Unit Fourier-band vectors have \(C^1\) norm \(O((1+r)^2)\); hence the *free* classical endpoint compression on mean-zero vectors has norm at most \(C(1+r)^4e^{-cM}\le1/2\) for \(M=C'\log(2+r)\).
+
+For the actually monitored product, let \(\Delta=1-\|D_{\mathrm{cl},r}^Mf\|^2\) for a unit mean-zero entry f. The telescope between free and monitored evolution is the sum of discarded vectors of total squared norm \(\Delta\). Comparing the free endpoint with the monitored endpoint yields \(\sqrt{1-\Delta}\le1/2+\sqrt{M\Delta}\), so \(\Delta\ge1/(16M)\). Iterating \(O(M)\) blocks gives a fixed norm contraction at \(L=O(\log^2(2+r))\); the quantum-classical one-step error telescopes to \(o(1)\) in that length. The previous exact synthesis polar and cross-block comparison now cost only
+\[
+ O\left(\log^2(2+r)\frac{(r+1)(r+1+\log N)}{N}\right)=o(1),
+\]
+for every fixed sub-square-root exponent. Thus the exact coherent union has a uniform block contraction on the true permutation complement, with error \(O(e^{-cN/\log^2N})\) at the physical band including trace after dimension cost. The critical radius of order \(\sqrt N\), where the swap overlap is no longer small, and all broader union transfers remain open.
+
+\noindent\mbox{BGS-TRACE-1271}. \BgsSource{mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md}{Proof and scope}.
+
+\subsection{Polynomial low-total bandwidth and a local-density uncertainty estimate}
+The separated macro-shell escape is uniform at polynomially increasing total bandwidth, rather than only logarithmic bandwidth. Fix a positive separation \(\varepsilon\) from both pairing sets. The actual signed total correction of a physical parallelogram after the nonlinear kick is the analytic mixed difference
+\[
+ H_{d,b}(t)=-\tau\Delta_d\Delta_b B(x+t),
+ \qquad \Phi_\tau=\mathrm{id}+\tau B .
+\]
+The fixed nonzero Fourier certificates of B at the three primitive modes guarantee that this is not identically zero for any separated pair of chords. The analytic compact parameter family consequently has a uniform finite jet order \(D\) such that at every center some derivative through order D of a component is bounded below. Otherwise a convergent sequence of centers and parameters would have all derivatives zero at its limit, contradicting analyticity and the nonzero Fourier certificate.
+
+At every translation box of side \(1/\mathfrak r\), \(\mathfrak r=\max(R,R_0)\), normalize the Taylor polynomial by its largest scaled coefficient. The uniform jet bound makes the normalization at least order \(\mathfrak r^{-D}\); the remainder has an additional inverse power. The family of normalized fixed-degree polynomials is compact and none is zero; their sublevel fractions tend uniformly to zero as the threshold tends to zero (the zero set of each nonzero polynomial has measure zero). The same holds for the exact discrete grid cells at sufficiently small mesh, by uniform polynomial compactness. Thus the set where \(|H_{d,b}|\le c\mathfrak r^{-D}\) has arbitrarily small local density on every box, not merely a small global measure.
+
+For a total-band-limited amplitude, an exact finite reproducing kernel \(K_R\) with smooth Fourier cutoff has the uniform decay
+\[
+ |K_R(t)|\le C_M\mathfrak r^2(1+\mathfrak r\operatorname{dist}(t,0))^{-M}.
+\]
+Apply the weighted Cauchy inequality to \(f=K_R*f\), then sum on the locally sparse set. Partition into boxes and sum the decaying kernel envelope: sufficiently small local density gives bad mass at most one quarter of total mass, uniformly in R. This argument avoids an exponentially deteriorating global Remez constant. The exact four-copy coherent frame has total-band covariance, so its physical common-translation amplitude obeys precisely this finite Fourier constraint. The output mask is a positive diagonal total-Weyl multiplier with physical radius \(c\mathfrak r^{-D}\). Its derivatives have polynomial growth in R; fixed-time actual Egorov and coherent-symbol comparison use only finitely many such seminorms. Taking \(R\le N^\gamma\) with sufficiently small fixed \(\gamma>0\) makes these remainders \(O(N^{-c_1})\). Hence the actual output leakage is at least half the positive input shell mass minus that vanishing error. The output centered label radius remains of order \(N\mathfrak r^{-D}\gg R\).
+
+There is an identical constant loss in the genuine both-near effective scale \(L_*=r\beta\to\infty\). Write the mixed difference divided by the two separation scales as a double integral of the mixed derivative of B. This parameter family extends continuously to both zero-scale endpoints while remaining analytic in the common translation variable; the normalized directions and the fixed Fourier certificate keep it nonzero uniformly. Compactness supplies a fixed finite jet order exactly as above. With the actual joint double-squeezed positive shell, the centered relative effective calculus and its finite-order seminorm losses replace N by \(L_*\). Taking \(R\le L_*^{\gamma_*}\) makes these losses inverse-power small and gives fixed half-mass leakage from output radius \(L_*\mathfrak r^{-D_*}\gg R\), without extra alias hypotheses. Both statements concern shrinking output apertures, and do not imply escape from the fixed wide Green aperture or arbitrary recurrent access.
+The same local-density argument applies to the single-near regime with one macro center separation and tiny relative chord scale \(r/N\): normalize the mixed difference by the small chord separation, leaving an analytic compactified directional family with a uniform nonzero Fourier witness. The effective scale is now r. The exact center-only squeezed coherent-state shell compares in operator norm to the relative Fourier multiplier by summing the frame overlaps, with error \(O(r^{-1/2})\); the polynomial-derivative fixed-time calculus and local Fourier reproducer give constant half-mass loss outside the shrinking effective output radius \(r\mathfrak r^{-D}\) for \(R\le r^\gamma\). This complements the macro and double-near cases and supplies a compatible single-scale estimate for all-center radial annular arguments.
+
+\noindent\mbox{BGS-TRACE-1272}. \BgsSource{mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md}{Proof and scope}.
+
+\subsection{Uniform all-center annular contraction at microscopic total scale}
+Let \(r\to\infty\), \(r/N\to0\), and let \(D_N\) be exact multiplication by a fixed smooth \(0\le q\le1\) of the scaled relative Weyl label \(u/r\), supported on a compact annulus away from zero. Let \(P_R\) select the centered total Weyl labels \(|w|\le R\), and put \(\widetilde Q_N=D_A T_K\), the actual strobe unitarily conjugate by the bare Weyl action to \(Q_N=T_KD_A\). For a sufficiently small fixed \(a>0\), when
+\[
+ R\le a\log(2+\min(r,N/r)),
+\]
+there are fixed \(M,c,C>0\) with
+\[
+ \|(D_N P_R\widetilde Q_N)^M D_NP_R\|^2
+ \le 1-\delta_N,qquad
+ \delta_N=\frac{c e^{-CR}}{\log(2+r)}.
+\]
+The estimate is on the entire indicated finite relative annular sector, with no center-difference assumption. It includes the bounded-product crossing regime where neither of the high-product estimates alone suffices. The exact conjugated strobe is necessary; the masks are conjugated as well.
+
+For an arbitrary normalized annulus entry in \(P_R\), divide the relative Fourier center difference into dyadic shells \(\beta\) above \(B/r\), where the effective scale is \(L=r\beta\). Use the independently proved actual mixed effective leakage theorem there, and the macro separated estimate for the largest shells. At fixed R their loss coefficient is bounded below by a positive constant; for growing R its lower bound is \(c e^{-CR}\). The center-only squeezed coherent shell differs from the exact relative Fourier shell multiplier by \(O(L^{-1/2})\), uniformly for \(L\ge B\) by the exact frame sums. The output mask is wider than the pullback of \(P_R\) by the bare permutation, for sufficiently large \(B\) relative to R. All its loss is therefore bounded above by the true total leakage at the first kick. There are \(O(\log r)\) dyadic shells and the errors sum geometrically to \(O(B^{-1/2})\). Consequently the total input mass outside the exact relative Fourier band of radius \(B/r\) is at most
+\[
+ C e^{CR}\log(2+r)\, \|(I-P_R)\widetilde Q_N\psi\|^2
+ +C e^{CR}B^{-1/2}.
+\]
+Choose \(B=B_0e^{D(1+R)}\) with fixed large D and sufficiently large \(B_0\) so the second term is arbitrarily small. This incorporates the effective shell and literal kick guards.
+
+The remaining bounded-product entry is controlled in operator norm by the cotangent continuum limit. After the exact center Fourier band, arbitrary vectors have a finite bandlimited interpolation in the scaled relative variable with uniform derivative bounds polynomial in \(B,R\), obtained directly by Cauchy--Schwarz on the finite Fourier modes. Multiplying by the fixed compact annulus symbol gives uniform weighted seminorm estimates. In the continuum cotangent lift a trajectory whose covector remains in a fixed compact annulus for M consecutive dates cannot exist for large enough fixed M: the unstable component at a middle date is exponentially small by the future bound, and the stable component is exponentially small by the past bound. Thus the product of the M annulus masks in the limit is identically zero. The quantitative sampled generator telescope for arbitrary interpolated entry bounds the actual finite product by
+\[
+ O\big((1+B+R)^K(r^{-1}+(r/N)^2+N^{-1})\big)=o(1)
+\]
+with some fixed K, taking a sufficiently small a. There is only one entry center-band mask; no subsequent insertion of that Fourier band is needed.
+
+Suppose now the norm of the true M-step total-and-annulus monitored product were near one with squared deficit much smaller than \(\delta_N\). Positivity and contractivity give a bound on each intermediate discarded mass by the total squared deficit. The initial soft-annulus factor can be replaced by a normalized admissible supported vector with small loss. The first-step dyadic estimate forces that initial state arbitrarily close to the bounded-product band. Removing all later total projections costs at most the sum of their discarded norms, bounded by the square root of M times the deficit; comparison is by telescoping the actual finite operations, not by product monotonicity. The remaining M-step pure-annulus bounded-product operator has norm tending to zero, contradicting near-preservation. This proves the claimed uniform full annular block gap.
+
+A signed full-clock consequence follows by marking the exact positive contraction \(D_N P_R\) and its complement in the actual strobe, retaining the chronological coefficients with a sufficiently high active fraction. On a circle of radius of order \(1/\delta_N\), a block has normalized norm at most \(1-c'\delta_N\), by the M-step all-active gap and the small weight of every interruption. The spectral calculus gives exact single-step contractivity. Iteration and Cauchy's coefficient identity permit a complementary fraction of order \(\delta_N/\log(1/\delta_N)\) and yield \(O(e^{-c''m\delta_N})\) signed norm. At \(m\asymp N\) and the stated small logarithmic total bandwidth this is superpolynomially small, also after the finite trace cost. It is an entire selected annular block statement, not a result about unrestricted change of radial scales or wide total aperture. The previous tangent pseudo-eigenspaces must cross a growing number of annuli and do not violate this fixed-shell theorem.
+
+\paragraph{Uniform gap at polynomial total bandwidth.}
+The preceding dyadic argument can be sharpened to a fixed gap independent of r and R, for every \(R\le\min(r,N/r)^a\) with a sufficiently small fixed \(a>0\). It is important not to charge the same total leakage separately at every dyadic scale. Retain the positive output anti-Wick loss of each polynomial local-density shell theorem before bounding it by total leakage. With a normalized center difference in a fixed annulus, the actual effective Hamiltonian flow in the literal tiny time keeps its output in a fixed enlargement of that annulus. Its output positive symbol can thus be further bounded by the product of the expanded center-shell cutoff and the total-output loss multiplier. For each dyadic scale, the exact product squeezed frame in relative and total variables factorizes this operator. Replacing the relative factor by its exact Fourier multiplier \(\Phi_j\), and the total factor by its diagonal label multiplier, costs \(O(L_j^{-1/4})\) by the earlier quantitative effective-scale bounds. The latter is at most \(I-D_A^*P_RD_A\) if the output value-one radius contains the inverse-bare total band. These exact Fourier and total multipliers commute. The \(\Phi_j\) are nonnegative with bounded dyadic overlap, so the positive operator sum of all the localized output losses is bounded by
+\[
+ C(I-D_A^*P_RD_A)+C B^{-1/4}I,
+\]
+uniformly in the number of scales. The polynomial single-near macro-center test adds only one term. Consequently the input mass outside the Fourier band \(B/r\) is now bounded by \(C\ell+C B^{-1/4}+O(r^{-1/4})\), where \(\ell\) is the true first-step total leakage. There is neither a logarithmic shell-count loss nor an exponentially small Remez coefficient.
+
+Choose \(B=B_0\max(R,R_0)^{D_0}\) with fixed \(D_0\) sufficiently large for all polynomial output-width and effective-scale guards, and choose \(B_0\) to make the summed errors small. As above, the arbitrary-entry band interpolation seminorms grow only polynomially in \(B,R\); choosing the exponent a small enough makes the sampling error in the fixed-M bounded-product annulus test vanish uniformly. The same true near-norm contradiction now applies with a fixed deficit. Thus
+\[
+ \|(D_NP_R\widetilde Q_N)^M D_NP_R\|\le\vartheta<1
+ \quad\text{for}\quad R\le\min(r,N/r)^a.
+\]
+The exact marking with the complementary positive contraction uses a fixed complex radius and fixed block length, so all coherent coefficient sums with a sufficiently high fixed active fraction have norm \(O(e^{-cm})\). This proves an all-center radial annular gap with a growing polynomial total bandwidth, not a phase-space aperture with arbitrary radial movement.
+
+\noindent\mbox{BGS-TRACE-1273}.
+\BgsSource{mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md}{Proof and scope}.
+
+\subsection{Near-unit spectral count for the complete Green compression}
+There is a global spectral bound for the complete actual hard Green compression \(D_N=P_GQ_NP_G\), without assuming normality or partitioning into selected histories. Let
+\[
+ \lambda=3+2\sqrt2,\quad \delta_*=10^{-25},\quad
+ \Lambda=\lambda+\delta_*,\quad
+ \beta_-=\frac{\log(\lambda-\delta_*)}{\log\lambda},\quad
+ \beta_+=\frac{\log\lambda}{\log\Lambda}.
+\]
+For every fixed \(0<a<1\), \(0<\kappa<1\), the number of eigenvalues of \(D_N\) with modulus at least \(1-N^{-a}\), counted algebraically, is at most
+\[
+ C_{a,\kappa}N^{4-(1-\kappa)\beta_-\beta_+}.
+\]
+Consequently in every fixed physical Heisenberg band,
+\[
+ |\operatorname{Tr}D_N^m|\le C_{a,\kappa}N^{4-(1-\kappa)\beta_-\beta_+}
+ +N^4e^{-cN^{1-a}},
+\]
+in particular \(O(N^{3.001})\) with an appropriate fixed choice of \(\kappa\). The bound is still far from order one, and is for the complete monitored Green operator rather than the uncompressed unitary.
+
+Here the half-Ehrenfest estimate can be made explicit. The literal C-three near-bare error is at most \(10^{-50}\) in the adapted frame. Both signed derivative norms are at most \(\Lambda\), and the repeated chain rule gives each fixed derivative order k the bound \(C_k\Lambda^{kj}\) under j signed iterates. For \(j\le L=\lfloor(1-\kappa)\log N/(2\log\Lambda)\rfloor\), the symbol belongs uniformly to \(S_\nu^0\) with \(\nu=(1-\kappa)/2<1/2\). The exact finite Weyl harmonic commutator for each mode of the literal generator differs from its first Poisson derivative by \(O(h^{2-3\nu})\) in the normalized symbol seminorms, from the cubic sine or finite-shift remainder. Exotic operator norm control and the plane-to-finite comparison (\cite{Nonnenmacher2010}, Proposition 5.2) permit telescoping the genuine fixed kick over the signed logarithmic interval; the bare action is exact. The finite periodized Gaussian coherent frame, by direct complete-square and Poisson summation, has Weyl character multiplier equal to the heat factor \(e^{-\pi|k|^2/(2N)}\) with exponentially small aliases in the central band. On the transported exotic symbols the heat comparison contributes \(O(h^{1-2\nu})\) in operator norm; higher Fourier aliases are arbitrary-power-small. Thus positive anti-Wick localization of all signed-time total-chord errors is uniformly valid up to L.
+
+Take the complex Schur invariant subspace of the exact contraction \(D_N\) for eigenvalues of modulus at least \(1-\epsilon\), \(\epsilon=N^{-a}\). Let E be its orthogonal range projection and M its dimension (including Jordan multiplicity). The Schur triangular form gives \(\|E Q_NE\|_{\rm HS}^2\ge(1-\epsilon)^2M\), and the adjoint compressed Hilbert--Schmidt norm is identical. Hence both forward and backward one-step squared leakage from E are at most \(2\epsilon M\). A true unitary telescope bounds the leakage from the initial Green aperture after each signed j by \(2j^2\epsilon M\) in squared Hilbert--Schmidt norm. Summing a fixed smooth loss which vanishes on the physical Green aperture and equals one past a slightly larger small total-chord radius, then using the uniform Egorov and positive coherent-frame comparison, shows that all but \(o(M)\) of the Husimi mass of E lies in the true two-sided classical trapped tube for \(|j|\le L\). The errors are \(O(L^3\epsilon)M+o(M)\), uniformly for the Schur projection, not only individual eigenvectors.
+
+The tube volume is estimated without differentiating the structural conjugacy. The true conjugacy and its inverse satisfy H\"older bounds with exponents \(\beta_-,\beta_+\), respectively. The inverse exponent uses the two-sided no-wrap bare difference recursion and actual Lipschitz bound as above; the forward exponent follows from the actual near-linear Green recurrence with exponential weights and the bound \(\delta_{\rm map}/(1-\mu/\lambda)\) absorbed for the stated tiny derivative margin. In bare coordinates, the signed total difference has small short lifts throughout \([-L,L]\), so the linear hyperbolic recursion forces its value at zero to be \(O(\lambda^{-L})\). For each fixed three physical endpoint grid coordinates the fourth must therefore lie in a physical ball of radius \(O(\lambda^{-\beta_-L})\). Its number of grid choices is bounded by \(C(N\lambda^{-\beta_-L}+1)^2\). Four-copy product coherent states have resolution \(N^{-4}\sum|g_Z\rangle\langle g_Z|=I\), so the positive density of any orthogonal projection E at each grid point is at most \(N^{-4}\). Counting the \(N^6\) choices of the first three endpoints gives
+\[
+ (1-o(1))M\le C N^{-4}N^6(N\lambda^{-\beta_-L}+1)^2
+ \le C'N^{4-(1-\kappa)\beta_-\beta_+}.
+\]
+Finally the trace of the power of a square nonnormal matrix is the algebraic eigenvalue power sum. Eigenvalues outside the near-unit region contribute at most \(N^4(1-N^{-a})^m\). This proves the global stated estimate, without a near-unit eigenvalue gap, nor any claim about the full unmarked Heisenberg statistic.
+
+\noindent\mbox{BGS-TRACE-1274}.
+\BgsSource{mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md}{Proof and scope}.

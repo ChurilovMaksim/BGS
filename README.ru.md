@@ -62,6 +62,15 @@ $$
 
 Различие принципиально: статистика ансамбля твистов исходной карты ещё не отвечает на BGS для выделенного детерминированного нулевого твиста. Равномерная оценка высших тензорных моментов могла бы приблизить решение, но дополнительные относительные метки Вейля не контролируются скалярной нуледековой контракцией. См. [актуальную открытую задачу](mathematics/open_questions.md#december-24-current-fixed-twist-frontier).
 
+## Исходный высший тензорный перенос: давление, критические спаривания и полный оператор Грина
+
+- [Отрицательное диагональное давление и знаковое исключение](mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md): положительный гладкий монитор вблизи полной диагонали сжимается за логарифмическое время; на $m\asymp N$ весь когерентный вклад историй с высокой долей таких наблюдений имеет норму $O(e^{-cm})$.
+- [Когерентное объединение критических спариваний](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md): при $r\le N^{1/2-\delta}$ полный след жёстко ограниченного объединения равен $2+o(1)$; доказана сходимость в норме к двум перестановочным инвариантам со всеми переключениями внутри объединения.
+- [Равномерный мезоскопический кольцевой выход](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) и [полиномиальный принцип локальной плотности](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): постоянный разрыв на целом относительном кольце для всех разностей центров и полиномиально растущей микроскопической полосы; истории высокой плотности исключаются экспоненциально. Произвольные переходы между кольцами не покрыты.
+- [Коллективные свободные нестационарные ворота](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) и [глобальный спектральный счёт оператора Грина](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md): положительная мера Гиббса центров выхода, когерентное выбранное подпространство ранга почти $N^3$, безусловная оценка числа почти единичных собственных значений полной жёсткой компрессии. Её знаковый след на гейзенберговских временах $O(N^{3.001})$, пока не порядка единицы.
+
+Остаётся строго контролировать когерентные переходы, попадание в эти режимы и перемещение между радиальными масштабами либо непосредственно доказать фазовое сокращение остатка. Ни одна из этих теорем с наблюдениями сама по себе не устанавливает исходный предел при нулевом твисте.
+
 ## Общие математические механизмы
 
 - **[Точный конечномерный согласованный форм-фактор примитивных орбит](mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md).** Физическое примитивное произведение Фредгольма и точное треугольное отражение дают согласованный вклад min(m,N)+O(1) равномерно до m≤BN и каноническое значение 8/3+O(1/N). Несогласованные знаковые произведения остаются открытыми; это не полный предел. [Удаление малой размерности](mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) сохраняет весь канонический статистический функционал с ошибкой o(1) и устраняет проблему низких мод для одношаговой маркировки инноваций.
@@ -78,8 +87,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1329 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1265.**
-Доказано в заявленном объёме: 1237; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1338 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1274.**
+Доказано в заявленном объёме: 1246; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -89,6 +98,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1274](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound | proved |
+| [BGS-TRACE-1273](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth | proved |
+| [BGS-TRACE-1272](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty | proved |
+| [BGS-TRACE-1271](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | Exact native hard critical-pair monitoring and coherent microscopic union trace two | proved |
+| [BGS-TRACE-1270](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) | Actual nonstationary free Gibbs gates, collective logarithmic contraction and complete Green singular-value count | proved |
+| [BGS-TRACE-1269](mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md) | Actual two-sided free logarithmic uncertainty at a nonpair fixed quadruple | proved |
+| [BGS-TRACE-1268](mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md) | Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence | proved |
+| [BGS-TRACE-1267](mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md) | Actual bounded-product cotangent spectrum and sharp logarithmic simultaneous monitor defect | proved |
+| [BGS-TRACE-1266](mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md) | Actual negative-pressure soft monitoring and signed exponential deletion of high-density near-diagonal histories | proved |
 | [BGS-TRACE-1265](mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank | proved |
 | [BGS-TRACE-1264](mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model | proved |
 | [BGS-TRACE-1263](mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md) | Actual double-near product-scale tensor escape with exact swap role exchange | proved |
@@ -96,15 +114,6 @@ $$
 | [BGS-TRACE-1261](mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md) | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test | proved |
 | [BGS-TRACE-1260](mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape | proved |
 | [BGS-TRACE-1259](mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | Exact logarithmic non-invariant low-total tensor survival and positive-pressure classical trap | proved |
-| [BGS-TRACE-1258](mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape | proved |
-| [BGS-TRACE-1257](mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments | proved |
-| [BGS-TRACE-1256](mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform | proved |
-| [BGS-TRACE-1255](mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md) | Near-balanced positive local Weyl covariance and explicit polynomial tight holonomy frame at zero | proved |
-| [BGS-TRACE-1254](mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | Uniform complete Weyl-coordinate cross Gram of actual all-Bloch Heisenberg returns | proved |
-| [BGS-TRACE-1253](mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | Exact full corrected homoclinic spectral multiplicity N² via actual dual Bloch unitary holonomies | proved |
-| [BGS-TRACE-1252](mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | Native uncorrected real homoclinic phase decay and full unit-winding Fourier leaf closure | proved |
-| [BGS-TRACE-1251](mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md) | Ordinary physical nonlinear porous-coordinate and coherent-frame gate contractions | proved |
-| [BGS-TRACE-1250](mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | Exact full quantum-corrected homoclinic Haar phase law and exponential physical displacement cancellation | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
