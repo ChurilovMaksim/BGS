@@ -53,8 +53,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1212 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1148.**
-Доказано в заявленном объёме: 1120; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1220 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1156.**
+Доказано в заявленном объёме: 1128; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -64,6 +64,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1156](mathematics/fixed-map/pell_residue_resolved_high_clock_pair_increment.md) | Pell-residue-resolved complete signed high-clock pair increments and folded endpoint Gram | proved |
+| [BGS-TRACE-1155](mathematics/fixed-map/translated_pair_covariance_lower_jackson_cutoff.md) | Lower translated-pair cutoff and positive secular-annulus equivalence for the native common zero-gap defect | proved |
+| [BGS-TRACE-1154](mathematics/fixed-map/exceptional_template_all_clock_signed_tail_localization.md) | All-clock exceptional template removal and exact signed tail on an exponential-density complement | proved |
+| [BGS-TRACE-1153](mathematics/fixed-map/fixed_window_distinct_primitive_high_clock_pair_tail.md) | Exact fixed-window signed distinct-orbit pair increment between super-Heisenberg Jackson cutoffs | proved |
+| [BGS-TRACE-1152](mathematics/fixed-map/native_force_delay_soft_gate_and_exceptional_template_entropy.md) | Actual finite force-delay rigidity, multiday soft macro gates and complete exceptional-template winding removal | proved |
+| [BGS-TRACE-1151](mathematics/fixed-map/dense_opposite_near_planck_blank_excess_full_removal.md) | Near-Planck blank-excess criterion removes a complete high-entropy family of actual dense winding directions | proved |
+| [BGS-TRACE-1150](mathematics/fixed-map/actual_two_kick_forbidden_macro_chord_smooth_gate.md) | Actual forbidden two-kick macro chord and joint smooth gate suppression | proved |
+| [BGS-TRACE-1149](mathematics/fixed-map/native_macro_bilinear_type_four_and_rail_cubic_contact.md) | Native macro-deck bilinear compression with certified fourth-order phase and protected-rail cubic obstruction | proved |
 | [BGS-TRACE-1148](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization | proved |
 | [BGS-TRACE-1147](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction | proved |
 | [BGS-TRACE-1146](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) | Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes | proved |
@@ -72,14 +80,6 @@ $$
 | [BGS-TRACE-1143](mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md) | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering | proved |
 | [BGS-TRACE-1142](mathematics/fixed-map/opposite_sign_actual_smooth_homoclinic_mixed_differences.md) | Actual opposite-sign one-impulse primitive pairs with fixed smooth geometry dephase by mixed leaf differences | proved |
 | [BGS-TRACE-1141](mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) | Growing loglog native and logarithmic corrected primitive insertion libraries can be removed with all full-band interactions | proved |
-| [BGS-TRACE-1140](mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | Actual corrected same-sign sparse winding families dephase exponentially with growing digits and physical Gaussian masks | proved |
-| [BGS-TRACE-1139](mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md) | Fixed-aperture primitive insertion shore with linearly large unsigned mass can be removed from full native canonical statistic | proved |
-| [BGS-TRACE-1138](mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) | Sharp universal Abel floor, exact Blaschke deficit, quantitative clock rigidity and canonical transfer | proved |
-| [BGS-TRACE-1137](mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | Actual distinct primitive double-tour insertion sector has positive unsigned canonical mass and vanishing signed mass | proved |
-| [BGS-TRACE-1136](mathematics/fixed-map/same_sign_sharp_homoclinic_primitive_phase.md) | Native same-sign sharp one-impulse primitive pair sector dephases in the canonical band | proved |
-| [BGS-TRACE-1135](mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | Quantitative actual odd-level corrected trace damping up to the half-density unitary threshold | proved |
-| [BGS-TRACE-1134](mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md) | Corrected native geometric orbit collision hierarchy and evaluated renormalized all-distinct factorial product | proved |
-| [BGS-TRACE-1133](mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | Actual inverse-stability weighted orbit action equidistribution with a linear-density analytic observation word | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
@@ -151,7 +151,7 @@ $$
 
 ## Чтение, воспроизведение и цитирование
 
-[Научная рукопись](manuscript/BGS_unified.pdf) — развиваемое полное изложение накопленной математики. [Самостоятельная монография](manuscript/monograph/BGS_standalone_edition.pdf) — отдельная читательская редакция. Ни одна не представляется завершённым доказательством BGS. Метаданные цитирования — в [CITATION.cff](CITATION.cff), архивные версии — по [концептуальному DOI Zenodo](https://doi.org/10.5281/zenodo.23919483). По возможности цитируйте конкретный результат и версию.
+[Научная рукопись](manuscript/BGS_unified.pdf) — развиваемое полное изложение накопленной математики. [Самостоятельная монография](manuscript/monograph/BGS_standalone_edition.pdf) — отдельная читательская редакция. Ни одна не представляется завершённым доказательством BGS. Метаданные цитирования — в [CITATION.cff](CITATION.cff), архивные версии — по [концептуальному DOI Zenodo](https://doi.org/10.5281/zenodo.23919483). По возможности цитируйте конкретный результат и версию. Опубликованный снимок от 24 декабря 2026 года: [research-2026.11.3](https://doi.org/10.5281/zenodo.25587325).
 
 [Исправления](ERRATA.md) · [Источники истины](SOURCE_OF_TRUTH.md) · [Участие](CONTRIBUTING.md) · [Рецензирование](REVIEWING.md) · [Лицензии](LICENSE_POLICY.md)
 

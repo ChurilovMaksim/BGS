@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1212 registered claims: 1120 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1220 registered claims: 1128 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1102 claims)
+### TRACE family (1110 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2338,5 +2338,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1146` | **PROVED** | Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes |
 | `BGS-TRACE-1147` | **PROVED** | Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction |
 | `BGS-TRACE-1148` | **PROVED** | Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization |
+| `BGS-TRACE-1149` | **PROVED** | Native macro-deck bilinear compression with certified fourth-order phase and protected-rail cubic obstruction |
+| `BGS-TRACE-1150` | **PROVED** | Actual forbidden two-kick macro chord and joint smooth gate suppression |
+| `BGS-TRACE-1151` | **PROVED** | Near-Planck blank-excess criterion removes a complete high-entropy family of actual dense winding directions |
+| `BGS-TRACE-1152` | **PROVED** | Actual finite force-delay rigidity, multiday soft macro gates and complete exceptional-template winding removal |
+| `BGS-TRACE-1153` | **PROVED** | Exact fixed-window signed distinct-orbit pair increment between super-Heisenberg Jackson cutoffs |
+| `BGS-TRACE-1154` | **PROVED** | All-clock exceptional template removal and exact signed tail on an exponential-density complement |
+| `BGS-TRACE-1155` | **PROVED** | Lower translated-pair cutoff and positive secular-annulus equivalence for the native common zero-gap defect |
+| `BGS-TRACE-1156` | **PROVED** | Pell-residue-resolved complete signed high-clock pair increments and folded endpoint Gram |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
