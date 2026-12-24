@@ -73,7 +73,9 @@ private theorem power_add (A : Mat2) (m n : ℕ) :
   induction n with
   | zero => simp [power, mul_unit]
   | succ n ih =>
-    simp only [Nat.add_succ, power, ih, mul_assoc]
+    change mul (power A (m+n)) A = mul (power A m) (mul (power A n) A)
+    exact (congrArg (fun X : Mat2 => mul X A) ih).trans
+      (mul_assoc (power A m) (power A n) A)
 
 private theorem power_mul (A : Mat2) (m n : ℕ) :
     power A (m*n) = power (power A m) n := by

@@ -123,6 +123,7 @@ theorem marker_mass_ge (n : ℕ) (r s : ℕ → ℕ) :
   unfold mass
   apply Finset.sum_le_sum
   intro j _
+  change ((r j : ℤ) - (s j : ℤ)).natAbs ≤ r j + s j
   by_cases h : r j ≤ s j
   · have he : (r j : ℤ) - (s j : ℤ) = -((s j - r j : ℕ) : ℤ) := by omega
     rw [he, Int.natAbs_neg, Int.natAbs_natCast]
