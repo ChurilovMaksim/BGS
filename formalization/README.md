@@ -592,23 +592,22 @@ aggregate project build remains a separate CI check.
 
 ## Principal charge and auxiliary Pell arithmetic, 24 December
 
-The active candidate modules `Bgs/NativeTowerChargeCarry.lean` and
+The kernel-checked modules `Bgs/NativeTowerChargeCarry.lean` and
 `Bgs/NativePellAuxiliaryLifting.lean` state the finite algebraic leaves of
 TRACE-1234 and TRACE-1240 respectively. The former gives a sharp general
 integer radix charge-neutral multiplicity bound; the latter records exact
-matrix order seeds and a proposed all-depth 41-adic matrix lifting proof.
-They contain complete candidate proofs with no admitted steps or extra axioms.
-Their kernel compilation must be confirmed by the mandatory `lake build`
-workflow before any claim of Lean verification. Exact Python replay of the
+matrix order seeds and an all-depth 41-adic matrix lifting proof.
+The mandatory [lake build CI](https://github.com/ChurilovMaksim/BGS/actions/runs/51544054483/jobs/159300059064) completed for both modules; no admitted steps or extra axioms were reported. Exact Python replay of the
 finite Pell seeds and Gauss residue counts is independently checked. No
 semiclassical, Lindemann--Weierstrass, trace cancellation or full BGS result
 is certified by these finite arithmetic modules.
 
-The active candidate `Bgs/NativeTrianglePrimaryRigidity.lean` states the
+The kernel-checked `Bgs/NativeTrianglePrimaryRigidity.lean` states the
 finite 41-primary coprime-order annihilator lemmas and the normalized
 triangle homometry classification in F_7^2 used in TRACE-1241. It uses
 kernel `decide` for the six-by-six finite normalization, not an external
-oracle. Exact integer replay has confirmed the finite cases. Kernel
-compilation of the candidate must still be confirmed in mandatory CI;
+oracle. Exact integer replay has confirmed the finite cases. Mandatory [CI](https://github.com/ChurilovMaksim/BGS/actions/runs/51550806160/jobs/159322376289) completed its kernel build;
 no analytic phase-fibre, transcendence, or entire BGS formalization is
 asserted by this module.
+
+The prime-43 seventh-root reduction in `Bgs/NativeSevenReflectionReduction.lean` also passed the [mandatory kernel build](https://github.com/ChurilovMaksim/BGS/actions/runs/51555787106/jobs/159338780670), including the exact integral cyclotomic quotient and transfer to complex primitive roots. It certifies the scoped seventh-root leaf of TRACE-1248, not the general-prime theorem.

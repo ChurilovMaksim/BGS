@@ -9,9 +9,9 @@ Two editions serve different purposes:
 
 ## Checked-in PDF
 
-**882 pages**; verified typesetting build on 2026-12-24 with Tectonic 0.17.0.
+**886 pages**; verified typesetting build on 2026-12-24 with Tectonic 0.17.0.
 
-SHA-256: `5c838147cd76d5172b40ba7df7c2f67ee3b88e5334b3e9aa6e46bfb6e511d0a2`.
+SHA-256: `7cb1adb2a02f59783d44770dd3855cb11f8282880dea8ce905eb8912fc14f640`.
 
 The recorded TeX input hashes match the checked-in source.
 

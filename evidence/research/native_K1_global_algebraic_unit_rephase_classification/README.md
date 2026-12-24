@@ -12,3 +12,5 @@
 The canonical proof is [here](../../../mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md). No new Lean certification or external peer review is asserted.
 
 **Finite formalization candidate:** [`NativeTrianglePrimaryRigidity.lean`](../../../formalization/Bgs/NativeTrianglePrimaryRigidity.lean) contains the finite group-primary and triangle-homometry lemmas. Kernel build pending; no full phase-rigidity Lean certification is claimed.
+
+**Scoped Lean kernel receipt (24 December 2026):** [mandatory formalization CI](https://github.com/ChurilovMaksim/BGS/actions/runs/51555787106/jobs/159338780670) completed successfully. Modules: `formalization/Bgs/NativeTrianglePrimaryRigidity.lean`, `formalization/Bgs/NativeSevenReflectionReduction.lean`. The scope is finite 41-primary annihilator and F_7 triangle normalization, and prime-43 reflection obstruction. The analytic chain and full BGS are not certified.

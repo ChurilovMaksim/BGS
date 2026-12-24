@@ -33085,7 +33085,9 @@
       "boundary": "Select per-primitive principal charge neutrality across any fixed distinct tower levels before separate center averages and finite triangular projections. Nontrivial carries require at least 42 markers; connected light cumulant has every individual source margin zero and selected connected normalized response O(product K_i^-1), so selected joint canonical sector tends (8/3)^s. No full physical joint cumulants or cross-dimension independence.",
       "state": "proved",
       "external_dependencies": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeTowerChargeCarry.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
@@ -33244,7 +33246,9 @@
       "external_dependencies": [
         "EXT-POPESCU-2023"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativePellAuxiliaryLifting.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
@@ -33277,7 +33281,10 @@
       "external_dependencies": [
         "EXT-POPESCU-2023"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeTrianglePrimaryRigidity.lean",
+        "formalization/Bgs/NativeSevenReflectionReduction.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
@@ -33448,7 +33455,9 @@
       "boundary": "For any prime p>=5 and repeat k>=2 in finite abelian groups with the complete three-unit-character triangle sector, exact modulus equality and normalized repeat compatibility force the lower multiplier to be a character. A single finite residue field detects a reflected quotient pole. The literal isolated p=7 sector is an application; general existence of such sectors and BGS remain open.",
       "state": "proved",
       "external_dependencies": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeSevenReflectionReduction.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
@@ -33796,6 +33805,77 @@
       ],
       "verifiers": [],
       "boundary": "Actual two-copy adjoint one-step kick (also exact incoming bare relabel): relative r→∞, r≤cN even r much smaller than sqrt N, fixed macro center separation and logarithmic low-total input R≤a log r; output shrinking total radius c_tau,epsilon r has strictly controlled positive loss from squeezed chord Husimi and exact effective 1/r calculus. No output macroscopic Green contraction, recurrence, bounded r or both-near intersection, no higher moment.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1263",
+      "title": "Actual double-near product-scale tensor escape with exact swap role exchange",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md",
+      "dependencies": [
+        "BGS-TRACE-1260",
+        "BGS-TRACE-1262"
+      ],
+      "dependency_scope": "Independent audits of grouped exact mixed divided difference, paired commutator residual and alias handling, double squeezed AW, joint shell test, positivity/Remez and exact fixed-total swap reciprocal Gaussian/chirp role exchange passed. Scope shrinking-output only.",
+      "evidence": [
+        "evidence/research/native_relative_tensor_double_near_pair_rescaled_escape/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Both physical relative pairing separations can vanish while effective L=r beta→∞; actual mixed rescaled Weyl quantization, double squeezed frame and logarithmic low-total input yield positive loss from shrinking output radius tau L for positive joint shell mass. Reciprocal-scale exact right swap removes the polynomial alias hypothesis under the stated both-near limits. No bounded-product, unrestricted total Green aperture or recurrent access estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1264",
+      "title": "Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md",
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1244",
+        "BGS-TRACE-1258",
+        "BGS-TRACE-1261"
+      ],
+      "dependency_scope": "Independent audits of actual fixed-point multipliers, Moser analytic saddle input and local symplectic correction, exact metaplectic spectral calculus and FIO comparison, weighted comb sampling, finite packet spans and positive-axis log-coordinate extension, exact polar projector embedding, and final actual unstable escape passed. No full coverage claim.",
+      "evidence": [
+        "evidence/research/native_high_rank_fixed_quadruple_logarithmic_moser_escape/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Literal 41-power dimensions, actual nonpair four-fixed-point configuration, any fixed delta<1, alpha<1−delta and target theta>0: orthogonal E_N inside Green aperture with rank at least c N^(4delta), t_N=alpha log(1/h)/log mu_*+O(1), exact free then final aperture norm at most theta. Primary analytic normal form plus elementary symplectification, exact logarithmic dilation and selected packet subspace. Not coherent union, full aperture, or full higher moment.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1265",
+      "title": "Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md",
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261"
+      ],
+      "dependency_scope": "Independent audits of exact finite Weyl quadratic division, one-step Egorov, discarded-piece norm interpolation, geometric telescoping, explicit literal tau constants, normalized Robertson contradiction, forward/back chronological product and anisotropic discrete Dirichlet minmax rank passed. Selected monitored gate only.",
+      "evidence": [
+        "evidence/research/native_fixed_quadruple_local_monitored_logarithmic_escape/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Literal selected four-corner actual tensor, exact moving cosine-defect spectral projectors and two-end Green aperture: chronological monitored block norm <=(1−c(1+L)^−3)^1/2 for L~log N using only fixed-step exact Weyl/Egorov and CCR. Entire anisotropic local spectral subspace has rank >=cN^epsilon_* for strictly positive exact multiplier exponent. Not free unmonitored arbitrary state, whole trapped measure or fourth moment.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],

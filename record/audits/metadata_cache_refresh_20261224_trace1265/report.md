@@ -1,0 +1,3 @@
+# Explicit reviewed hyperbolic analytic normal form source admission
+
+24 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261224_trace1262/report.md) and all sealed historical theorem contracts. Admit the single new author primary textbook by Siegel and Moser, Section 23, hyperbolic convergent normal form; original article metadata and first page checked, not the full original theorem page. Elementary symplectic correction and actual fixed-point hypotheses independently checked, all quantum gate estimates proved locally. No exhaustive aperture claim. The explicit later-source whitelist and tested count are extended from 62 to 63; historical counts unchanged. Direct and transitive closure recomputed.
