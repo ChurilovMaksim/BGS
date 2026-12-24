@@ -65,8 +65,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1291 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1227.**
-Доказано в заявленном объёме: 1199; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1297 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1233.**
+Доказано в заявленном объёме: 1205; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1233](mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md) | Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes | proved |
+| [BGS-TRACE-1232](mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | Dimension-independent rational rephase rigidity and exact zero-free closure obstruction | proved |
+| [BGS-TRACE-1231](mathematics/fixed-map/macroscopic_hook_high_count_tensor_compression.md) | Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression | proved |
+| [BGS-TRACE-1230](mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md) | Actual cross-tower matched prefix covariance vanishes at macroscopic degree | proved |
+| [BGS-TRACE-1229](mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md) | Signed mixed primitive amplitude cancellation across the actual arithmetic tower | proved |
+| [BGS-TRACE-1228](mathematics/fixed-map/native_matched_schur_cauchy_dominance_global_symbol_gap.md) | Finite-prefix Schur-Cauchy gap and global classical matched-symbol deficit | proved |
 | [BGS-TRACE-1227](mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md) | Actual cross-tower integer-charge action resonances and growing Haar-power coupling | proved |
 | [BGS-TRACE-1226](mathematics/fixed-map/native_pressure_normalized_half_seam_and_prefix_operator_convergence.md) | Fixed classical half-seam susceptibility and uniform quantum-classical matched prefix convergence | proved |
 | [BGS-TRACE-1225](mathematics/fixed-map/native_prefix_forced_compensation_and_spectral_seam.md) | Forced negative prefix compensation and distinct-eigenlabel seam identity | proved |
@@ -86,12 +92,6 @@ $$
 | [BGS-TRACE-1220](mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | Native unmatched prefix Gram and nonconstant Toeplitz bulk law | proved |
 | [BGS-TRACE-1219](mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md) | Exact native pressure-prefix comparison spectra with vanishing canonical energy | proved |
 | [BGS-TRACE-1218](mathematics/fixed-map/native_triangular_two_primitive_early_clock_feedback.md) | Signed native two-primitive feedback with exact half-clock seams and mesoscopic deletion | proved |
-| [BGS-TRACE-1217](mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md) | Unrestricted double and higher primitive imbalance deletion with a short singleton budget | proved |
-| [BGS-TRACE-1216](mathematics/fixed-map/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion.md) | Smooth rank aperture and all-color fixed-lag signed recurrence deletion | proved |
-| [BGS-TRACE-1215](mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md) | Signed hard-core replacement of mesoscopic and macroscopic native primitive multiplicities | proved |
-| [BGS-TRACE-1214](mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md) | Deletion of unrestricted high multiplicity differences and short single/double imbalance | proved |
-| [BGS-TRACE-1213](mathematics/fixed-map/native_triangular_short_total_primitive_imbalance_deletion.md) | Signed deletion of short total primitive imbalance with arbitrary common repetitions | proved |
-| [BGS-TRACE-1212](mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md) | Exact macroscopic wedge localization of the native unmatched determinant ratio | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
