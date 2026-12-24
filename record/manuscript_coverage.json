@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "20c1ca8d96396ab8e69381eceabe9b2fbbd17459db7961ef60ff8118a8a0be51",
+  "registry_sha256": "188fa87f4a124bb486ef79846dddb485a44be074a80c233d9529a9af56f45188",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1318,
-    "claim_sources": 1085,
-    "claims_with_prose_locator": 1172,
-    "claims_with_primary_source_breadcrumb": 412,
+    "claims": 1322,
+    "claim_sources": 1089,
+    "claims_with_prose_locator": 1176,
+    "claims_with_primary_source_breadcrumb": 416,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1318,
+    "claims_with_either_locator": 1322,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1589,
+    "maintained_topic_paths": 1593,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -47355,6 +47355,148 @@
       "formalization": [],
       "registered_boundary": "Actual all-invariant-twist ensemble has full N²-dimensional canonical Weyl readout Gram I+O(N² exp(.1N−.14(m−1))) uniformly m>=N, from exact marked integer relift and sharpened zero-deck weighted contraction. This is canonical varying Weyl coordinates, not same-algebra design or a fixed zero-twist statistic.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1255",
+      "state": "proved",
+      "title": "Near-balanced positive local Weyl covariance and explicit polynomial tight holonomy frame at zero",
+      "source": "mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16240
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16271
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1254"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For actual odd N, N<=m<=2N, common aperture retains all Fourier coefficients up to lambda^(m/2) N^-K; positive Fejer local covariance I+O(N^-D) without exponential coefficient sum. Actual zero-twist dual loop library polynomial size gives tight all-matrix frame. Does not bound the distinguished zero-twist scalar trace or establish a polynomial cost in log N.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1256",
+      "state": "proved",
+      "title": "Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform",
+      "source": "mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16274
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16299
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1250",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1254",
+        "BGS-TRACE-1255"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Uniform actual dual holonomy coefficient-vector Wiener norm and polynomial index tail, local marked holonomy cross readouts from common near-balanced aperture, exact corrected homoclinic representation to whole adjoint Bloch section space and Koopman intertwining; separate quadratic principal seam comparison. Quantitative finite fixed-twist adjoint and trace reconstruction from polynomial-index cross means, using the tight frame; no asymptotic evaluation or unrestricted finite sampling.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1257",
+      "state": "proved",
+      "title": "Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments",
+      "source": "mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16302
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16326
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1253"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_SU_dual_holonomy_all_fixed_dimension_moments/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "On literal sufficiently large 41-power N, the dual actual closed holonomy group contains SU(N); proof uses full actual projective torus normalization and odd arithmetic block-cover monodromy. At FIXED N,k, all-twist trace 2k moments tend exponentially to the exact permutation-commutant dimension (k! for k<=N), and projective class statistics tend to Haar. Higher-tensor total-label absolute contraction fails on relative channels. No uniform Heisenberg moment rate, local fourth moment bound or zero-twist conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1258",
+      "state": "proved",
+      "title": "Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape",
+      "source": "mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16329
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16355
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-017"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_all_time_open_plane_dispersive_kernel/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Literal same-map open plane V_h at sufficiently large odd N: kernel <=C sqrt(N)(.42)^m uniformly all positive times and real endpoints, all-time moving finite-position apertures and purely absolutely continuous spectrum of countably infinite multiplicity. Finite torus comb still requires coherent image summation; no zero-twist or Heisenberg finite-torus bound.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -50180,6 +50322,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1258"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md",
       "topics": [
         "fixed-map"
@@ -50724,6 +50875,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-968"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1257"
       ]
     },
     {
@@ -51305,6 +51465,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1255"
+      ]
     },
     {
       "source": "mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md",
@@ -51934,6 +52103,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1090"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1256"
       ]
     },
     {

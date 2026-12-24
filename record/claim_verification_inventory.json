@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "1114cdd6b0c459ebb0c3bdd8b7bf4710a87c9fdb",
+  "source_blob_sha": "e31bf7b6d272da1081e12f1a308fefdf85dcb1ed",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -42478,6 +42478,118 @@
       "boundary": "Actual all-invariant-twist ensemble has full N²-dimensional canonical Weyl readout Gram I+O(N² exp(.1N−.14(m−1))) uniformly m>=N, from exact marked integer relift and sharpened zero-deck weighted contraction. This is canonical varying Weyl coordinates, not same-algebra design or a fixed zero-twist statistic.",
       "evidence": [
         "evidence/research/native_uniform_marked_weyl_cross_gram_all_bloch/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1255",
+      "title": "Near-balanced positive local Weyl covariance and explicit polynomial tight holonomy frame at zero",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For actual odd N, N<=m<=2N, common aperture retains all Fourier coefficients up to lambda^(m/2) N^-K; positive Fejer local covariance I+O(N^-D) without exponential coefficient sum. Actual zero-twist dual loop library polynomial size gives tight all-matrix frame. Does not bound the distinguished zero-twist scalar trace or establish a polynomial cost in log N.",
+      "evidence": [
+        "evidence/research/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1256",
+      "title": "Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Uniform actual dual holonomy coefficient-vector Wiener norm and polynomial index tail, local marked holonomy cross readouts from common near-balanced aperture, exact corrected homoclinic representation to whole adjoint Bloch section space and Koopman intertwining; separate quadratic principal seam comparison. Quantitative finite fixed-twist adjoint and trace reconstruction from polynomial-index cross means, using the tight frame; no asymptotic evaluation or unrestricted finite sampling.",
+      "evidence": [
+        "evidence/research/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1257",
+      "title": "Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "On literal sufficiently large 41-power N, the dual actual closed holonomy group contains SU(N); proof uses full actual projective torus normalization and odd arithmetic block-cover monodromy. At FIXED N,k, all-twist trace 2k moments tend exponentially to the exact permutation-commutant dimension (k! for k<=N), and projective class statistics tend to Haar. Higher-tensor total-label absolute contraction fails on relative channels. No uniform Heisenberg moment rate, local fourth moment bound or zero-twist conclusion.",
+      "evidence": [
+        "evidence/research/native_full_SU_dual_holonomy_all_fixed_dimension_moments/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1258",
+      "title": "Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal same-map open plane V_h at sufficiently large odd N: kernel <=C sqrt(N)(.42)^m uniformly all positive times and real endpoints, all-time moving finite-position apertures and purely absolutely continuous spectrum of countably infinite multiplicity. Finite torus comb still requires coherent image summation; no zero-twist or Heisenberg finite-torus bound.",
+      "evidence": [
+        "evidence/research/native_all_time_open_plane_dispersive_kernel/README.md"
       ],
       "verifiers": [],
       "formalization": [],

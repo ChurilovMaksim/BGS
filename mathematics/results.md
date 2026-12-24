@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1318 registered claims: 1226 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1322 registered claims: 1230 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1208 claims)
+### TRACE family (1212 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2444,5 +2444,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1252` | **PROVED** | Native uncorrected real homoclinic phase decay and full unit-winding Fourier leaf closure |
 | `BGS-TRACE-1253` | **PROVED** | Exact full corrected homoclinic spectral multiplicity N² via actual dual Bloch unitary holonomies |
 | `BGS-TRACE-1254` | **PROVED** | Uniform complete Weyl-coordinate cross Gram of actual all-Bloch Heisenberg returns |
+| `BGS-TRACE-1255` | **PROVED** | Near-balanced positive local Weyl covariance and explicit polynomial tight holonomy frame at zero |
+| `BGS-TRACE-1256` | **PROVED** | Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform |
+| `BGS-TRACE-1257` | **PROVED** | Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments |
+| `BGS-TRACE-1258` | **PROVED** | Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

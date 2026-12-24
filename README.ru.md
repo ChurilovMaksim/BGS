@@ -65,8 +65,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1318 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1254.**
-Доказано в заявленном объёме: 1226; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1322 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1258.**
+Доказано в заявленном объёме: 1230; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1258](mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | Exact all-time native plane dispersion, Lebesgue multiplicity and moving-aperture escape | proved |
+| [BGS-TRACE-1257](mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | Full special-unitary dual holonomy and exact fixed-dimensional all-Bloch projective moments | proved |
+| [BGS-TRACE-1256](mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | Uniform anisotropic Wiener holonomy readouts and exact corrected-phase Bloch section transform | proved |
+| [BGS-TRACE-1255](mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md) | Near-balanced positive local Weyl covariance and explicit polynomial tight holonomy frame at zero | proved |
 | [BGS-TRACE-1254](mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | Uniform complete Weyl-coordinate cross Gram of actual all-Bloch Heisenberg returns | proved |
 | [BGS-TRACE-1253](mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | Exact full corrected homoclinic spectral multiplicity N² via actual dual Bloch unitary holonomies | proved |
 | [BGS-TRACE-1252](mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | Native uncorrected real homoclinic phase decay and full unit-winding Fourier leaf closure | proved |
@@ -88,10 +92,6 @@ $$
 | [BGS-TRACE-1245](mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | Global C1 cohomology and exact rigidity of analytic realizable rational action shifts | proved |
 | [BGS-TRACE-1244](mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | Local analytic cohomology and full transition-germ rigidity under the convergent hyperbolic normal-form input | proved |
 | [BGS-TRACE-1243](mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | Smooth realizable rational action shifts have exact homoclinic stabilization and separated additivity | proved |
-| [BGS-TRACE-1242](mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | Exact auxiliary algebraic-frequency closure and uniform cyclotomic conductor bound | proved |
-| [BGS-TRACE-1241](mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | Global exact algebraic-unit auxiliary phase rigidity and dyadic twist classification | proved |
-| [BGS-TRACE-1240](mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | Exact algebraic auxiliary twist rigidity for 41-primary rational primitive shifts | proved |
-| [BGS-TRACE-1239](mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | Exact all-twist quadratic determinant phase and Fourier secular closure | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
