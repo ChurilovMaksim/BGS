@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1575 maintained proof notes; 10 topic views; 1304 core claim IDs.**
+**1579 maintained proof notes; 10 topic views; 1308 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1212 |
+| proved | 1216 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1373 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1377 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -324,6 +324,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Explicit finite signed and undressed two-hop deficits at the actual first Pell return](../mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | `BGS-TRACE-1107` (proved) |
 | [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |
 | [Literal 41-tower character scattering and failure of near oldform intertwining](../mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | `BGS-TRACE-1064` (proved) |
+| [Global exact auxiliary cap rigidity up to a common scalar action, by a three-point homometry argument](../mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | `BGS-TRACE-1241` (proved) |
 | [Sharp fixed-width Abel floor, exact Blaschke deficit, and microscopic clock rigidity](../mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) | `BGS-TRACE-1138` (proved) |
 | [Actual affine displacement spectral-projector escape, rank-one split eigenbasis mixing and uniform two-time collision factorization](../mathematics/fixed-map/native_affine_spectral_projector_and_eigenbasis_mixing.md) | `BGS-TRACE-1189` (proved) |
 | [Exact parametric transversality at the algebraic physical pin](../mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | `BGS-TRACE-1056` (proved) |
@@ -335,8 +336,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
 | [Exact quadratic determinant phase and Fourier self-inverse closure on every literal return-twist group](../mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | `BGS-TRACE-1239` (proved) |
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
+| [Analytic local cohomology and full homoclinic transition-germ rigidity from the arithmetic action constraint](../mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | `BGS-TRACE-1244` (proved) |
 | [Actual microscopic bulk resolvent escapes critical-size output masks](../mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md) | `BGS-TRACE-1085` (proved) |
 | [Finite-shift phase coherence in attainable native semiclassical joinings](../mathematics/fixed-map/native_attainable_joining_graph_masses.md) | `BGS-TRACE-1071` (proved) |
+| [Algebraic auxiliary closure transfer for rational common-action primitive rephasings](../mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | `BGS-TRACE-1242` (proved) |
 | [Exact auxiliary one-dimensional all-twist rigidity of rational primitive phase changes](../mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | `BGS-TRACE-1240` (proved) |
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
 | [Signed chronology tails at bounded and growing lag scales (BGS-TRACE-996)](../mathematics/fixed-map/native_bounded_lag_resolvent_tail.md) | `BGS-TRACE-996` (proved) |
@@ -494,6 +497,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Entire signed color hit sector through the Schur logarithm](../mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | `BGS-TRACE-1123` (proved) |
 | [Short signed dephasing and the connected Hamiltonian rectangle](../mathematics/fixed-map/native_signed_short_dephasing_limit.md) | `BGS-TRACE-1054` (proved) |
 | [Smooth rank aperture: globally equivalent full canonical statistic and all fixed-lag polynomial-density innovation deletion, including low colors](../mathematics/fixed-map/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion.md) | `BGS-TRACE-1216` (proved) |
+| [Exact arithmetic homoclinic stabilization and separated-excursion additivity for smooth realizable rational primitive action shifts](../mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | `BGS-TRACE-1243` (proved) |
 | [Smooth microscopic path: canonical energy stability with quadratic occupancy control](../mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md) | `BGS-TRACE-1042` (proved) |
 | [Strengthened literal split Markov theorem: asymptotic rank-one transition via cohomological phase rigidity and sparse-grid Gram cancellation](../mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md) | `BGS-TRACE-1173` (proved) |
 | [Native split Weyl orbit averages, temporal Fourier bounds and functional calculus](../mathematics/fixed-map/native_split_cartans_operator_partial_cancellation.md) | `BGS-TRACE-1167` (proved) |
