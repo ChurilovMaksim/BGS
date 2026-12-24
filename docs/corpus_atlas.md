@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1585 maintained proof notes; 10 topic views; 1314 core claim IDs.**
+**1589 maintained proof notes; 10 topic views; 1318 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1222 |
+| proved | 1226 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1383 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1387 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -363,6 +363,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Dimension-independent rational primitive phase compatibility: rigidity threshold and approximate determinant countermodel (exact finite closure excluded)](../mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | `BGS-TRACE-1232` (proved) |
 | [Exact noncancellation of the native disjoint-position sector](../mathematics/fixed-map/native_disjoint_position_nonzero.md) | `BGS-TRACE-985` (proved) |
 | [Drifting-offset product mass and arbitrary-shift native two-hop constraints](../mathematics/fixed-map/native_drifting_clock_joinings_and_twohop_constraints.md) | `BGS-TRACE-1075` (proved) |
+| [Native dual-Bloch unitary holonomies and exact cross-spectral densities: joint multiplicity N²](../mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | `BGS-TRACE-1253` (proved) |
 | [A dynamical transport gap for the original long-time Hamiltonian echo](../mathematics/fixed-map/native_dynamical_joining_transport_gap.md) | `BGS-TRACE-1070` (proved) |
 | [Actual negative distinct-orbit cancellation for vanishing endpoint shifts](../mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md) | `BGS-TRACE-1129` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
@@ -468,6 +469,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Native p-adic porous cross-polarization transfer and quantitative signed deletion](../mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | `BGS-TRACE-1246` (proved) |
 | [Paired alphabet gap, even-clock sewing, and a derivative odd-clock decomposition](../mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | `BGS-TRACE-1036` (proved) |
+| [Physical ordinary-coordinate and coherent-aperture uncertainty for the actual nonlinear quantum map](../mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md) | `BGS-TRACE-1251` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [A polynomial commutant gap for the original Hamiltonian and Floquet operator](../mathematics/fixed-map/native_polynomial_commutant_gap.md) | `BGS-TRACE-1096` (proved) |
 | [Actual native cyclic ramp is polynomially diffuse across all nonidentity alignments; exact rotational baseline for every fixed collision moment](../mathematics/fixed-map/native_polynomial_diffuse_cyclic_ramp_collision_baseline.md) | `BGS-TRACE-1187` (proved) |
@@ -528,7 +530,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full cyclicity at two adjacent native coordinates](../mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | `BGS-TRACE-1115` (proved) |
 | [Hall–Littlewood projection of the uncharged shell and the grouped CUE reference](../mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | `BGS-TRACE-1048` (proved) |
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
+| [Actual uncorrected real and full unit-winding homoclinic phase dephasing](../mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | `BGS-TRACE-1252` (proved) |
 | [Undressed native two-hop bound from the signed echo](../mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | `BGS-TRACE-1090` (proved) |
+| [Uniform complete Weyl-coordinate cross Gram of the actual all-Bloch returns](../mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | `BGS-TRACE-1254` (proved) |
 | [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |
 | [Leading trace-norm profile of the actual vertical mark, and its non-Hermitian component](../mathematics/fixed-map/native_vertical_szego_profile.md) | `BGS-TRACE-1039` (proved) |

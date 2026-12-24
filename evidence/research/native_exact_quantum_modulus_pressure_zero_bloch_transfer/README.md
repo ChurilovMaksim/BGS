@@ -7,3 +7,5 @@
 This is an independently inspected analytic argument; no new numerical run is asserted.
 
 The canonical proof is [here](../../../mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md). No new Lean certification or external peer review is asserted.
+
+Prepared candidate Lean module [NativeUniqueDeckRelift](../../../formalization/Bgs/NativeUniqueDeckRelift.lean): exact unique integral relift and recurrence algebra, not the analytic contraction; kernel compilation awaits CI.

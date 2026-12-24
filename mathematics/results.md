@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1314 registered claims: 1222 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1318 registered claims: 1226 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1204 claims)
+### TRACE family (1208 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2440,5 +2440,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1248` | **PROVED** | All-prime finite triangle character rigidity from exact repeat compatibility |
 | `BGS-TRACE-1249` | **PROVED** | Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap |
 | `BGS-TRACE-1250` | **PROVED** | Exact full quantum-corrected homoclinic Haar phase law and exponential physical displacement cancellation |
+| `BGS-TRACE-1251` | **PROVED** | Ordinary physical nonlinear porous-coordinate and coherent-frame gate contractions |
+| `BGS-TRACE-1252` | **PROVED** | Native uncorrected real homoclinic phase decay and full unit-winding Fourier leaf closure |
+| `BGS-TRACE-1253` | **PROVED** | Exact full corrected homoclinic spectral multiplicity N² via actual dual Bloch unitary holonomies |
+| `BGS-TRACE-1254` | **PROVED** | Uniform complete Weyl-coordinate cross Gram of actual all-Bloch Heisenberg returns |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
