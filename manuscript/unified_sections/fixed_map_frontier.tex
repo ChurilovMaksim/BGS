@@ -15991,3 +15991,141 @@ Reflection is ruled out without enumerating cyclotomic powers. At a character va
 \]
 cannot be a root of unity: if $k\not\equiv1\pmod p$, the numerator survives this field reduction and the denominator vanishes; otherwise it is $R(z)^{k-1}$. The repeat compatibility would force one of these impossible root-of-unity relations. Thus reflection cannot occur. This proves an all-prime and all-repeat rigidity theorem under the stated complete three-label Fourier-sector hypotheses. The actual isolated period-three class uses $p=7,k=2$; in that case $\ell=43$. No assumption that generic quantum maps contain the required complete class is made. The special cyclotomic prime reduction is prepared for independent formal checking; the general Fourier theorem is an ordinary proof.
 \BgsSource{mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md}{Proof and scope}.
+
+\subsection{Exact quantum modulus pressure and the actual Bloch adjoint transfer}
+\noindent\mbox{BGS-TRACE-1249}. The scalar pressure drift in the true Gaussian ground modulus is identically zero:
+\[
+                  P(p_h)=0,\qquad h=(2\pi N)^{-1},
+\]
+for every sufficiently large fixed odd physical dimension, at the literal coupling. In particular this is an identity, not merely the former estimate $|P(p_h)|\le Ch^2$. The full exact positive all-twist Parseval statistic obeys
+\[
+ H_{2,N,m}=\sum_{z\in G_m}|\beta_{N,m}(z)|^2
+       =|G_m|^{-1}\sum_{\chi\in\widehat G_m}|\operatorname{Tr}U_{\chi,m}|^2
+       =1+O(e^{-c m}).
+\]
+The final error has constants uniform for sufficiently large odd $N$, by the already established uniform scalar pressure-neighborhood theorem. It does not assert that a single twist has this trace law.
+
+\paragraph{Exact periodic inputs.}
+The native all-period Gaussian sector formula, with the bare quadratic refinement $Q_m$, actual stationary potential $V_\tau$ and ground subprincipal phase $\theta_h$, is
+\[
+ \beta_{N,m}(z)=\zeta_{N,m}e(N[Q_m(z)+S_mV_\tau(z)])
+       \exp(S_mp_h(z)/2+iS_m\theta_h(z))(1+O(e^{-c m})).
+\]
+The relative error is uniform: the complementary Gaussian trace decays geometrically relative to the nonzero ground product. By the exact full-character return on every invariant odd Bloch fibre, Parseval and unitarity give $H_{2,N,m}\le N^2$. Uniform periodic pressure asymptotics apply to $p_h$ in its fixed H\"older neighborhood, including the geometric Markov-boundary correction by $p_h-p_0=O(h^2)$ and $P(p_h)=O(h^2)$. Consequently
+\[
+ H_{2,N,m}=e^{mP(p_h)}(1+O(e^{-c m})).
+\]
+The upper bound implies $P(p_h)\le0$ at each fixed $N$. The reverse inequality is not a perturbation argument.
+
+\paragraph{Actual cocycle and future reduction.}
+The exact plane native propagator intertwines the integral deck translations with the bare linear automorphism; the periodic kick commutes with them and the odd refinement is preserved because the bare map is the identity modulo two. Hence the $N$-dimensional Bloch fibres over the twist torus form an actual possibly nontrivial unitary bundle, and the one-step map over the hyperbolic twist automorphism is smooth in local coordinates. Explicitly at any chart center choose $N$ fixed Schwartz functions whose comb coordinates form a basis, and use that locally invertible comb matrix to express the one-step map. Rapid decay of Schwartz translates gives smooth coordinate dependence; the native plane propagator preserves the Schwartz class. Local orthonormalization preserves the Hilbert--Schmidt unitary structure of the adjoint cocycle. On a sufficiently fine mixing Markov coding, local charts chosen cylinder by cylinder give a H\"older cocycle $A(x)\in U(N^2)$, fixing the scalar identity direction. A periodic product has trace exactly $|\operatorname{Tr}U_{\chi,m}|^2$.
+
+For sequences $x,y$ with the same future define the convergent stable holonomy
+\[
+ H(x,y)=\lim_{j\to\infty}A^{(j)}(y)^{-1}A^{(j)}(x).
+\]
+Telescoping increments are summable by H\"older continuity and unitary norms. The holonomy composes, preserves the identity vector, and obeys the covariance identity under the shift. A fixed admissible past chosen for each future yields a H\"older gauge (possibly smaller exponent) making $A^+$ dependent only on the future. Periodic traces are exactly preserved.
+
+\paragraph{Periodic trace and pressure closure.}
+Let $g$ be the normalized Perron predecessor weight for the bare maximum-entropy measure, so $\sum_{\sigma y=x}g(y)=1$ and the weight around every closed $m$-orbit is $\lambda^{-m}$. The normalized vector transfer
+\[
+ (\mathcal L F)(x)=\sum_{\sigma y=x}g(y)A^+(y)F(y)
+\]
+contracts the supremum norm and satisfies $[\mathcal LF]\le\theta[F]+C_N\|F\|_\infty$ in a fixed weaker future H\"older metric, $0<\theta<1$. Iteration gives a power bound and finite-cylinder evaluation approximations prove essential radius at most $\theta$. Therefore the peripheral eigenvalues $\upsilon_i$ lie on the unit circle, are semisimple, and include $1$.
+
+Approximate $A^+$ by the unitary first-$v$-cylinder cocycle $A_v$, preserving the scalar direction and converging exponentially in the weaker H\"older norm. Its transfer preserves the finite subspace $\mathcal E_v$ of $(v-1)$-cylinder functions, of dimension at most $N^2 k^{v-1}$. On the quotient, the within-cylinder H\"older seminorm contracts by $\theta$, so every generalized eigenspace outside that radius belongs to $\mathcal E_v$. For a fixed $N$, choose $r\in(\theta,1)$ above all nonperipheral spectral moduli. Riesz projections and the semisimple peripheral resolvent give the approximation
+\[
+ \operatorname{Tr}_{\mathcal E_v}\mathcal L_v^m
+   =\sum_i\upsilon_i^m+O_N(me^{-b_N v}+k^v r^m).
+\]
+The left side equals the normalized rooted periodic trace in the finite overlapping-word graph, with repetitions included. Replacing $A_v$ by the true cocycle costs $O_N(me^{-b_Nv})$ after normalization by $\lambda^m$. Take $v=\lfloor\eta m\rfloor$ with $k^\eta r<1$. The normalized symbolic/physical boundary discrepancy is exponentially small, including larger-period symbolic lifts, by the bare maximum-entropy word-avoidance bound and the bound $N^2$ on the periodic fibre trace square. Since $|G_m|/\lambda^m=1+O(\lambda^{-m})$, this proves
+\[
+ H_{2,N,m}=\sum_i\upsilon_i^m+O_N(e^{-c_Nm}).
+\]
+There is an unbounded recurrence subsequence along which every peripheral phase tends to one; hence $H_{2,N,m}$ cannot decay to zero for fixed $N$. This contradicts negative pressure and proves $P(p_h)=0$. Combine with the uniform scalar pressure formula to obtain the stated uniform $H_2=1+O(e^{-cm})$. The same simultaneous recurrence now forces precisely one peripheral eigenvalue of algebraic multiplicity one, namely the scalar at $1$. This last spectral assertion concerns fixed $N$; it does not provide a uniform norm estimate for the twisted transfer at a clock comparable to $N$.
+
+\paragraph{Uniform spectral-radius gap, without uniform norm control.}
+The scalar normalization moreover forces a common spectral-radius gap of the normalized adjoint transfer on a fixed weaker H\"older exponent. The coding exponent is fixed; finite local chart refinements and the future holonomy reduce it by only a fixed factor, although their constants may depend on \(N\). Thus the essential-radius bound \(\theta<1\) and the cylinder-approximation rate \(b>0\) can be taken common. Choose fixed \(\theta<r_0<r_1<1\) and, for each fixed \(N\), a spectral-free circle of radius \(r_N\in(r_0,r_1)\). On the annulus bounded by that circle and \(|z|=s>1\), Riesz projections \(\Pi,\Pi_v\) onto the exterior spectrum have equal finite rank for large \(v\). The resolvent identity and functional calculus give
+\[
+ \|\mathcal L_v^m\Pi_v-\mathcal L^m\Pi\|\le C_Ns^m e^{-bv}.
+\]
+Bounding the finite-rank trace by rank times norm avoids a loss in the exponential rate from nontrivial Jordan blocks. The remaining matrix eigenvalues on \(\mathcal E_v\) contribute at most \(C_N k^v r_1^m\). Choose fixed \(\eta>0\) with \(k^\eta r_1<1\) and \(s>1\) sufficiently close to one that \(\log s<b\eta/2\). Taking \(v=\lfloor\eta m\rfloor\) yields
+\[
+ H_{2,N,m}=\sum_{|\upsilon|>r_N}\upsilon^m+O_N(e^{-c_*m})
+\]
+with \(c_*>0\) independent of \(N\). The unique simple peripheral scalar is one. Because the separately obtained scalar error \(H_{2,N,m}-1\) also decays at a uniform exponential rate, maximal-modulus simultaneous recurrence of the remaining finite eigenvalue powers excludes any nontrivial eigenvalue of modulus larger than \(e^{-\min(c,c_*)}\). Hence \(\operatorname{spec}\mathcal L_N\setminus\{1\}\subset\{|z|\le r_*\}\) for one fixed \(r_*<1\). This is a genuine uniform spectral-radius bound, but the contour norms and prefactors can still depend on \(N\); a uniform mixing norm at \(m\asymp N\) or distinguished-twist readout remains unproved.
+
+\paragraph{Independent direct proof: an untruncated weighted zero-deck transfer.}
+There is also a constructive quantitative proof of the scalar pressure identity. In the exact full-twist characteristic expansion, a finite Weyl-adjoint loop with lifted jump list \(u_j\) has character label \(b=(\sum_j A^{m-1-j}u_j+(A^m-I)w)/N\), where \(A=S^\mathsf T\) and \(w\) represents its finite starting residue. Full Bloch averaging selects precisely \(b\in(A^m-I)\mathbb Z^2\). The unique relifting of \(w\) by an \(N\)-multiple produces an integer-closed path \(l_{j+1}=Al_j+u_j,\ l_m=l_0\), with exact endpoint sign one. Conversely each such path corresponds to one selected actual path. At each fixed \(N,m\) the elementary finite Dyson series is absolutely summable in path contributions (a crude total bound \(N^2e^{4|\tau|Nm}\) suffices), permitting termwise averaging and exact untruncated relifting.
+
+On the lifted label space let \(T_N=e^{\tau G_N}D_A\), \(D_A e_l=e_{Al}\), where the ordinary literal generator has entries \(G_N(l+u,l)=2N\widehat g_u\sin(\pi\omega(u,l)/N)\) with the fixed consistent sign. In the adapted norm \(|l|_*=\max(|l_q|,|l_p|/\sqrt2)\), choose \(Q(l)=e^{-(|l_u|-|l_s|)/10}\). Dilation costs \(Q(Al)/Q(l)\le e^{-.08|l|_*}\) and \(|Al|_*\le6|l|_*\). The finite symbol has \(|u|_*\le9,\ \sum|\widehat g_u|<2\). The exact sine inequality bounds the weighted absolute elementary jump column by \(600|l|_*\); along \(r\) elementary jumps the norm is at most \(|l|_*+9j\) at step \(j\). The complete Dyson column is thus bounded by
+\[
+ \sum_{r\ge0}\frac{(600|\tau|)^r}{r!}\prod_{j<r}(|l|_*+9j)
+ =(1-5400|\tau|)^{-|l|_*/9}\le e^{1200|\tau||l|_*}.
+\]
+It follows that the positive majorant \(B_N\) of the diagonally weighted transfer, with absolute values even before summing elementary jump multiplicities, has column sums at most \(\exp[-(.08-7200|\tau|)|l|_*]\). The scalar zero label is isolated because the exact sine vanishes on entering or leaving it. On the nonzero integer labels, \(|l|_*\ge1/\sqrt2\); hence \(\|B_N\|_{\ell^1}\le\rho=e^{-.05}<1\) and the total nonzero column mass is bounded by the fixed convergent series \(C=\sum_{l\ne0}e^{-.07|l|_*}\). Consequently
+\[
+ \sum_{l\ne0}(B_N^m)(l,l)\le C\rho^{m-1}.
+\]
+All closed-path weights telescope, and the zero-label loop contributes exactly one. This proves \(H_{2,N,m}=1+O(\rho^{m-1})\) directly, for every odd \(N\ge3\) and every positive integer \(m\), without any growing cutoff, dimension factor, or appeal to the marked periodic transfer spectral asymptotic. The weighted lift is a genuine bounded nuclear \(\ell^1\) transfer (absolutely summable column expansion). Together with the exact scalar Gaussian pressure formula at fixed large \(N\), this supplies a second proof of \(P(p_h)=0\). The distinct Bloch-adjoint spectral-radius theorem still uses the preceding transfer argument. General displaced characters instead have affine deck digits and a sine depending on \(l-c_j\); the zero-deck column inequality does not control their signs jointly.
+
+
+\BgsSource{mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md}{Proof and scope}.
+
+\subsection{Exact Haar law of the complete quantum-corrected homoclinic action}
+\noindent\mbox{BGS-TRACE-1250}. The full homoclinic representation acquires a different spectral type from that of the real correction alone. Let $S=(3,4;2,3)$ in the forward label convention, $P_s$ its real stable projection, and $a(n)=-P_sn\pmod {\mathbb Z^2}$ for every $n\in\mathbb Z^2$. Then $a$ is injective by irrationality of the two eigendirections, its translates are homoclinic, and $a(Sn)=Sa(n)$. Denote the symplectic form by $\omega(x,y)=x_qy_p-x_py_q$. Define the exact limiting odd bare refinement
+\[
+ q_\infty(n)=\tfrac12\{\omega(a(n),n)-n_qn_p\},
+\]
+using real lifts of $a(n)$. The finite physical periodization is $a_m(n)=(S^m-I)^{-1}n$. The exact bare finite polarization law gives the analogous $q_m(a_m(n))$ and the character $\omega(z,n)$ at every rooted $z\in G_m$. The alternating identity
+\[
+ \omega(a(n),n')-\omega(a(n'),n)=-\omega(n,n')
+\]
+makes the defect of $q_\infty$ from the required cocycle precisely $-n'_qn_p\in\mathbb Z$. The parity $S\equiv I\pmod2$ ensures covariance. Thus $e(N[q_\infty(n)+\omega(z,n)])$ is a genuine commuting homoclinic translation cocycle for integral $N$ on the entire lattice, with no index-four restriction.
+
+Let $C_f(z,a)=\sum_{j\in\mathbb Z}[f(S^j(z+a))-f(S^jz)]$ for the actual native H\"older potentials. In the native quantum modulus Gibbs law $\nu_h$, write the positive RN derivative as $R^{(h)}_{-a}$, using the exact homoclinic sum for $p_h$ with the indicated sign. The full actual corrected unitaries are
+\[
+ \begin{split}
+ (\mathcal U_n f)(z)={}&e(N[q_\infty(n)+\omega(z,n)+C_{V_\tau}(z,a(n))])\\
+ &\cdot \exp(iC_{\theta_h}(z,a(n)))\sqrt{R^{(h)}_{-a(n)}(z)} f(z+a(n)).
+ \end{split}
+\]
+Additive phase and positive RN covariance give an exact unitary representation of $\mathbb Z^2$. The spectral probability $\xi_{N,h}$ of the vector $1$ has Fourier coefficients $\langle \mathcal U_n1,1\rangle$ and is invariant under the dual hyperbolic torus automorphism $S^\mathsf T$, by the stationary Gibbs law.
+
+\paragraph{A uniform exponentially growing displacement bridge.}
+For a centered period $m$, the difference between $a_m(n)$ and the limiting lift, as well as homoclinic tail errors, is controlled exponentially in $m$ with polynomial dependence on $|n|$. In particular the H\"older differences use the minimum of the tail estimate $C|n|^\alpha\lambda^{-\alpha|j|}$ and the direct spatial estimate $C\lambda^{\alpha|j|}t^\alpha$. Interpolating with a smaller common exponent gives polynomial norms in $|n|$ for the weighted oscillatory test, with a factor polynomial in $N$ from the literal phase. The exact odd bare self-phase error is $O(|n|^2\lambda^{-m})$. Uniform weighted periodic equidistribution in the same H\"older pressure neighborhood, including geometric boundary corrections, now gives the comparison of the normalized actual rooted full autocorrelation $C_{N,m}$ with $\widehat\xi_{N,h}(n)$,
+\[
+ \left|\frac{C_{N,m}(a_m(n))}{H_{2,N,m}}-\widehat\xi_{N,h}(n)\right|
+    \le C(1+N)(1+R)^K e^{-b m},\quad |n|\le R .
+\]
+Here constants are uniform on the physical sufficiently large odd family, for a fixed sufficiently small exponential window $R\le e^{\delta m}$. The comparison keeps the exact subprincipal phase and ground half-density; Cauchy--Schwarz controls the uniform relative Gaussian sector errors. It uses no independence assumption.
+
+\paragraph{Positive finite spectral measures and the pressure-to-dimension theorem.}
+The actual complete finite autocorrelation has a positive spectral probability on the dual finite torus with point masses
+\[
+ \frac{|\widehat\beta(\chi)|^2}{|G_m|H_{2,N,m}}
+      \le \frac{N^2}{|G_m|H_{2,N,m}},
+\]
+by the full Bloch unitarity cap. In the winding-coordinate dual torus the annihilator of that grid is $\Gamma_m=(S^m-I)\mathbb Z^2$. Its shortest nonzero vector has norm at least $c\lambda^{m/2}$: the product of the adapted eigencoordinates of a nonzero integer vector is bounded below by the nonzero quadratic norm, while the two eigenmultipliers of $S^m-I$ have product of order $\lambda^m$. Hence a tensor Fej\'er kernel of degree $R=e^{\delta m}$ (fixed $\delta<\frac12\log\lambda$) has exact grid average one, even after translation. It has height comparable to $R^2$ on a square of side comparable to $1/R$, is nonnegative, and uses $O(R^2)$ Fourier modes. Comparing its integral under $\xi_{N,h}$ with the actual positive grid probability and using the preceding exponential-window bridge bounds the small-square mass by
+\[
+ C N^2 e^{-mP(p_h)}R^{-2}+C(1+N)R^K e^{-bm}.
+\]
+Choose $\delta$ so that the second term is smaller than the first relevant scale. At each fixed $N$ this yields a Frostman exponent $2+P(p_h)/\delta$ on every sufficiently small radius, not just a sparse subsequence. The same small-cell entropy argument gives metric entropy at least $(1+P(p_h)/(2\delta))\log\lambda$. Exact pressure zero from the preceding theorem now forces the exponent two: $\xi_{N,h}$ has bounded density with respect to Lebesgue. Invariance and Haar ergodicity of $S^\mathsf T$ imply this density is constant. Thus
+\[
+                 \boxed{\xi_{N,h}=\mathrm{Haar},\qquad
+                   \widehat\xi_{N,h}(n)=0\quad(n\ne0).}
+\]
+This is an exact fixed-dimension full quantum-corrected joint phase law, including bare and ground subprincipal phases, not an asymptotic in $N$.
+
+\paragraph{Spectral type of the whole representation.}
+For the multiplication character $M_l(z)=e(l\cdot z)$,
+$\mathcal U_n M_l=e(l\cdot a(n))M_l\mathcal U_n$. It follows that every character vector $M_l1$ has Haar joint spectral probability. Their linear span is dense in $L^2(\nu_h)$, so every Haar-null joint spectral projection vanishes on a dense set and hence vanishes. The maximal joint spectral type of the full commuting representation is Haar (and $\{\mathcal U_n1:n\in\mathbb Z^2\}$ is orthonormal). Each nonzero individual direction has purely Lebesgue spectral type on the circle, and all matrix coefficients tend to zero along $|n|\to\infty$ by the Riemann--Lebesgue lemma. This is the corrected homoclinic representation, not the finite-dimensional physical $U_N$.
+
+\paragraph{Actual physical cancellation and remaining boundary.}
+Substitution of the exact Haar means into the uniform physical comparison, and a smaller fixed $\delta$, prove a genuine complete selected family estimate
+\[
+ \sum_{0<|n|_\infty\le e^{\delta m}}|C_{N,m}(a_m(n))|
+        \le C(1+N)e^{-c_*m}.
+\]
+The shortest-vector bound makes the entire exponential winding window injective on the finite displacement group. The result is not a deletion of all finite displacements: the full fine grid, including its complementary winding directions, is exponentially larger than this bridge. It does not yet evaluate the original zero-twist trace, or its normalized canonical two-point limit.
+\BgsSource{mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md}{Proof and scope}.
