@@ -35,7 +35,7 @@ theorem primary_coprime_trivial {G : Type*} [Monoid G]
   obtain ⟨j, hj⟩ := hd
   calc
     z = z^1 := by simp
-    _ = z^(orderOf z*j) := by rw [← hj]
+    _ = z^(orderOf z*j) := congrArg (fun k : ℕ => z^k) hj
     _ = 1 := by rw [pow_mul, pow_orderOf_eq_one, one_pow]
 
 /-- A 41-primary phase whose cube is one is exactly one. -/
