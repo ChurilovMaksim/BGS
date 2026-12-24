@@ -65,8 +65,8 @@ These results constrain the original map, rather than establish a general univer
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1300 registered claims; latest TRACE: BGS-TRACE-1236.**
-Proved at stated scope: 1208; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1304 registered claims; latest TRACE: BGS-TRACE-1240.**
+Proved at stated scope: 1212; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1240](mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | Exact algebraic auxiliary twist rigidity for 41-primary rational primitive shifts | proved |
+| [BGS-TRACE-1239](mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | Exact all-twist quadratic determinant phase and Fourier secular closure | proved |
+| [BGS-TRACE-1238](mathematics/fixed-map/native_complete_translated_all_scale_exponential_concentration.md) | Complete translated native trace windows concentrate at every diverging scale | proved |
+| [BGS-TRACE-1237](mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md) | Exact native scalar primitive divisor and uniform sharp microscopic count reconstruction | proved |
 | [BGS-TRACE-1236](mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | Actual logarithmic hard-core deletion of long denominator multiplicities | proved |
 | [BGS-TRACE-1235](mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | Finite coherent comparison preserves numerical marked repeat and cross-charge upper bounds | proved |
 | [BGS-TRACE-1234](mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | Actual charge-neutral joint represented canonical sectors factorize at all fixed tower levels | proved |
@@ -88,10 +92,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1227](mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md) | Actual cross-tower integer-charge action resonances and growing Haar-power coupling | proved |
 | [BGS-TRACE-1226](mathematics/fixed-map/native_pressure_normalized_half_seam_and_prefix_operator_convergence.md) | Fixed classical half-seam susceptibility and uniform quantum-classical matched prefix convergence | proved |
 | [BGS-TRACE-1225](mathematics/fixed-map/native_prefix_forced_compensation_and_spectral_seam.md) | Forced negative prefix compensation and distinct-eigenlabel seam identity | proved |
-| [BGS-TRACE-1224](mathematics/fixed-map/native_seam_free_matched_prefix_box_and_toeplitz_pairing.md) | Exact high-clock Toeplitz pairing and seam-free matched prefix box | proved |
-| [BGS-TRACE-1223](mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md) | Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds | proved |
-| [BGS-TRACE-1222](mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md) | Positive first half-clock seam links native earlier energy to signed high-band feedback | proved |
-| [BGS-TRACE-1221](mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md) | Exact scalar thermodynamic pressure factorization of the native matched ratio | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

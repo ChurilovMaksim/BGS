@@ -7,3 +7,5 @@
 This is an independently inspected analytic argument; no new numerical run is asserted.
 
 The canonical proof is [here](../../../mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md). No new Lean certification or external peer review is asserted.
+
+**Finite formalization candidate:** [`NativeTowerChargeCarry.lean`](../../../formalization/Bgs/NativeTowerChargeCarry.lean) states and proves the finite radix carry bound; kernel compilation is pending mandatory CI. It is not a formalization of the analytic product or cumulant theorem.
