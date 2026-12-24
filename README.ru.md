@@ -39,12 +39,22 @@ $$
 
 *Аналитический эталон, а не измерения исходного отображения. См. [канонический парный тест](mathematics/open_questions.md#canonical-two-point-test) и [мост от следов к локальной статистике](mathematics/trace-bridge/trace_to_local_statistics_bridge.md).*
 
+## В чём состоит ключевая математическая трудность
+
+Прямой орбитальный вклад уже вычислен. Требуется контролировать интерференцию остальных длинных возвратов, не заменяя их фазы независимыми случайными величинами. Три взаимодополняющих результата описывают конкретные подходы:
+
+- **Точные сокращения.** [Знаковое решето совпадений](mathematics/fixed-map/native_all_start_position_mobius_sieve.md) переорганизует перекрывающиеся условия возврата; [сокращение примитивных вставок](mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) устраняет растущее семейство коротких отклонений вместе с его взаимодействиями во всём каноническом окне. [Перенос парных статистик](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) расширяет это сокращение на сглаженные и резкие парные произведения с аддитивной ошибкой, стремящейся к нулю.
+- **Спектральные ограничения.** [Тождество Абеля — Бляшке](mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) измеряет отклонение от эквидистантного спектрального минимума, а [относительная устойчивость секулярного определителя](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) контролирует скорректированный определитель на конкретном радиальном масштабе. Сами по себе они ещё не дают оценки следов на времени Гейзенберга.
+- **Гиперболический уход.** [Точная оценка плотных ветвей наматывания](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) устраняет по знаку большой класс многократных микроскопических возвратов перецентрированных индексов Вейля. [Оценки коротких участков без ненулевых цифр](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) ограничивают оставшиеся траектории, а [когерентные хорды исходной карты](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) показывают, почему отдельные мезоскопические переходы нельзя считать сжимающими. Оставшаяся знаковая интерференция составляет непосредственное препятствие к вычислению полного детерминированного форм-фактора.
+
+Эти результаты ограничивают исходное отображение, но не устанавливают общий закон универсальности. Они доказаны в разных объёмах и не могут складываться как независимые границы полной статистики.
+
 ## Состояние вкратце
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1190 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1126.**
-Доказано в заявленном объёме: 1098; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1212 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1148.**
+Доказано в заявленном объёме: 1120; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -54,22 +64,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-1126](mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md) | Native Schur kinetic stability through the logarithmic soft regime and hard angular averages | proved |
-| [BGS-TRACE-1125](mathematics/fixed-map/native_schur_positive_stationary_mass.md) | Native microscopic compressed resolvent has a positive stationary real-part floor | proved |
-| [BGS-TRACE-1124](mathematics/fixed-map/cue_fourier_hard_schur_reference.md) | Hard Schur correction distinguishes assignments of identical CUE eigenvalues and Fourier color weights | proved |
-| [BGS-TRACE-1123](mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | Hard signed color-hit resummation and stronger full soft attenuation by Schur logarithm | proved |
-| [BGS-TRACE-1122](mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md) | Suppression of coherent color-marked diagrams and monitored canonical sums | proved |
-| [BGS-TRACE-1121](mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md) | Uniform maximal-isotropic block flatness through logarithmic clocks | proved |
-| [BGS-TRACE-1120](mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md) | Native one-step color block flatness at the four-ninths depth threshold | proved |
-| [BGS-TRACE-1119](mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | Absolute same-color microscopic Poisson square suppression by positive logarithmic clock averages | proved |
-| [BGS-TRACE-1118](mathematics/fixed-map/native_maximal_comb_flatness_individual_entropy.md) | Maximal-isotropic native color block flatness and all-state entropy | proved |
-| [BGS-TRACE-1117](mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md) | Cross-hopping logarithmic joint spectral matrix-element laws and two-clock marked frames | proved |
-| [BGS-TRACE-1116](mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md) | Relative analytic leaf-contact mixing at polynomial resolution for an open kicked-cat class | proved |
-| [BGS-TRACE-1115](mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | Exact full coordinate cyclicity at two adjacent native sites for arbitrary integer clocks | proved |
-| [BGS-TRACE-1114](mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md) | Logarithmic-clock native Weyl-color mixing from analytic leaf contact | proved |
-| [BGS-TRACE-1113](mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md) | Shifted energy-transfer and eigenbasis spreading throughout an open kicked-cat class | proved |
-| [BGS-TRACE-1112](mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | Native energy transfer in arbitrary long windows and local phase-plate volume contraction | proved |
-| [BGS-TRACE-1111](mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | Open analytic kicked-cat class with observation, coercivity and kinetic-row theorems | proved |
+| [BGS-TRACE-1148](mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization | proved |
+| [BGS-TRACE-1147](mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction | proved |
+| [BGS-TRACE-1146](mathematics/fixed-map/dense_opposite_winding_centered_blank_envelope.md) | Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes | proved |
+| [BGS-TRACE-1145](mathematics/fixed-map/dense_opposite_winding_microscopic_visit_elimination.md) | Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits | proved |
+| [BGS-TRACE-1144](mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | Relative native corrected secular stability and zero-free logarithmic collar for the half determinant | proved |
+| [BGS-TRACE-1143](mathematics/fixed-map/dense_winding_canonical_recentering_obstruction.md) | Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering | proved |
+| [BGS-TRACE-1142](mathematics/fixed-map/opposite_sign_actual_smooth_homoclinic_mixed_differences.md) | Actual opposite-sign one-impulse primitive pairs with fixed smooth geometry dephase by mixed leaf differences | proved |
+| [BGS-TRACE-1141](mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) | Growing loglog native and logarithmic corrected primitive insertion libraries can be removed with all full-band interactions | proved |
+| [BGS-TRACE-1140](mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | Actual corrected same-sign sparse winding families dephase exponentially with growing digits and physical Gaussian masks | proved |
+| [BGS-TRACE-1139](mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md) | Fixed-aperture primitive insertion shore with linearly large unsigned mass can be removed from full native canonical statistic | proved |
+| [BGS-TRACE-1138](mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) | Sharp universal Abel floor, exact Blaschke deficit, quantitative clock rigidity and canonical transfer | proved |
+| [BGS-TRACE-1137](mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | Actual distinct primitive double-tour insertion sector has positive unsigned canonical mass and vanishing signed mass | proved |
+| [BGS-TRACE-1136](mathematics/fixed-map/same_sign_sharp_homoclinic_primitive_phase.md) | Native same-sign sharp one-impulse primitive pair sector dephases in the canonical band | proved |
+| [BGS-TRACE-1135](mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | Quantitative actual odd-level corrected trace damping up to the half-density unitary threshold | proved |
+| [BGS-TRACE-1134](mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md) | Corrected native geometric orbit collision hierarchy and evaluated renormalized all-distinct factorial product | proved |
+| [BGS-TRACE-1133](mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | Actual inverse-stability weighted orbit action equidistribution with a linear-density analytic observation word | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

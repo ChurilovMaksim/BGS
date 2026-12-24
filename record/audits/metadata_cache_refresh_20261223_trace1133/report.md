@@ -1,0 +1,3 @@
+# Reviewed external dependency impact refresh
+
+23 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261223_trace1132/report.md) and accepted primary-source observations. The exact inverse-stability weighted principal and corrected action equidistribution and linear-density analytic marked discrepancy were independently checked, without half-density or native spectral-law inference. No external source or sealed-contract amendment is added. Direct and transitive coverage for the current registry has been recomputed. The unmeasured complete canonical statistic remains open.

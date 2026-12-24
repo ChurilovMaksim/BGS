@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "b763102b6be285897ccc42c231cc72a5e5fccfdc",
+  "source_blob_sha": "5b580a6b2b06a33e4c16efa21ccf39218047a139",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -38844,6 +38844,628 @@
       "boundary": "Actual pin and kinetic shifts tau+s/N^2: uniform soft log derivative gives o(1) bounded-s timed change for epsilon=o(log^2 N/N); hard angular-average derivative vanishes on log-scale arcs, not microscopic arcs. No hard canonical timed, different fixed pin, or unmarked limit.",
       "evidence": [
         "evidence/research/native_critical_soft_schur_kinetic_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1127",
+      "title": "Fixed relative color matching has a complete alternating invariant expansion with a sharp logarithmic obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact actual color permutation averaged signed expansion; two-mark contribution is a nonnegative squared two-clock covariance; higher grades alternate. Complex disk O(1) bound does not control derivative. Nonnative field comparison preserves short comb and physical-grid short mixed tests but has V_N asymptotic to (8/3)N/ell, ell of log order. No native hard or full unmarked result.",
+      "evidence": [
+        "evidence/research/native_random_relative_color_matching_anova/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1128",
+      "title": "Corrected native analytic orbit determinant transfers the complete microscopic zero and count laws",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual fixed map and corrected analytic lift: all reciprocal zeros match unfolded native eigenangles uniformly O(1/log N), common-origin weak point-process equivalence and quantitative finite-window count-law transfer without UI; corrected orbit Poisson peak tails also transfer. Neither limit nor signed unmarked sum evaluated.",
+      "evidence": [
+        "evidence/research/native_corrected_orbit_determinant_micro_matching/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1129",
+      "title": "Complete native distinct-orbit cancellation for vanishing endpoints and super-Heisenberg clock bands",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At the unchanged pin, exact physical and corrected orbit decompositions separately have explicit negative complete distinct-orbit sums for supermicroscopic endpoint increments and super-Heisenberg bands N^2/log N << M << N^2. The cancellation is not a statement at m~N, fixed positive window count law, or full BGS.",
+      "evidence": [
+        "evidence/research/native_endpoint_increment_signed_distinct_orbit_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1130",
+      "title": "Sharp nonnormal zero matching transfers native pair statistics and finite corrected orbit count polynomials in L2",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual corrected outer matrix at the literal pin: maximum unfolded matching O(log N/N), mean O(1/N), sharp pair tests additive O(1/log N), and finite Jackson orbit polynomial through 2N² clocks approximates fixed BV rooted counts in L2 O(log^-1/2 N). Squared UI equivalence, not proof of UI or limit.",
+      "evidence": [
+        "evidence/research/corrected_orbit_sharp_pair_and_jackson_L2/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1131",
+      "title": "Literal level-33 long empty windows and strengthened positive radial spectral separation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "Finite N=41^33 from existing full demodulated q_T>.96415. H_N(2)>.5788 and H_N(6.5)>.03 against CUE/Sine2 mean <.000010648; original radial G_N(9/5)>1.566 and G_N(5)>1.135. Not a new native run, no finite asymptotic matching constants, no infinite sequence or canonical V_N.",
+      "evidence": [
+        "evidence/research/actual_n33_long_void_and_strong_green/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_actual_n33_long_void_and_green.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1132",
+      "title": "Damped native pressure-zero action harmonics suppress all corrected repetitions and preserve primitive determinant zeros",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual corrected TRACE765 orbit coefficients at the literal pin: auxiliary tensor-square transfer gives signed half-repeat decay CN .6^(m/2) at all clocks, all other repeats exponentially small; strictly primitive corrected determinant shares near-unit outer zeros exactly on a common fixed disk. Exact tower old-orbit packet cannot carry Pell revival. No primitive signed correlation, literal even physical quantization or canonical limit proved.",
+      "evidence": [
+        "evidence/research/native_pressure_zero_action_dephasing_and_primitive_determinant/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1133",
+      "title": "Actual inverse-stability weighted orbit action equidistribution with a linear-density analytic observation word",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual orbit action under positive full inverse-stability weights: principal phase arc discrepancy exponentially small at m~N, corrected phase O(N^-1/2). Uniform over small linear-density finite analytic observation words in summed arc-label discrepancy. Not continuous-phase TV, half-density pair interference, microscopic eigenvalue distribution or BGS.",
+      "evidence": [
+        "evidence/research/native_marked_pressure_zero_action_equidistribution/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1134",
+      "title": "Corrected native geometric orbit collision hierarchy and evaluated renormalized all-distinct factorial product",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Corrected actual primitive-orbit coefficients: only equal-clock opposite-sign pair contractions survive exponentially accurately at canonical clocks, with all labelled orbit partitions and full Abel-count relative generating product controlled. At shrinking a with Na→∞, all-distinct product has inverse-Gaussian endpoint-incidence limit at imaginary scale and optional inward negative-Laplace log asymptotic. Not actual fixed-test count law, physical W6 exponential collision equality, high-moment UI, Sine2, or V_N.",
+      "evidence": [
+        "evidence/research/native_primitive_orbit_wick_factorial_product/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1135",
+      "title": "Quantitative actual odd-level corrected trace damping up to the half-density unitary threshold",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the original odd level and complex unstable tilt Re delta>=0, |delta|<=4Re delta, |delta|<=1/8, signed corrected p_delta bounded by CN exp[-m Re delta log lambda+.05m|delta|+Cm/N²]+CN(.54)^m. Near-critical damping exp(-c delta_N N), no improvement when tilt removed, no even physical-band assertion or unweighted limit.",
+      "evidence": [
+        "evidence/research/native_nearcritical_unstable_tilt_signed_trace/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1136",
+      "title": "Native same-sign sharp one-impulse primitive pair sector dephases in the canonical band",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed map corrected coefficients: Boolean exactly-one sharp seven-strip discrepancy primitive pair sector with independent rerootings, same-sign square contribution O(N^-eta) in canonical band. No opposite-sign estimate, exact W6 transfer, growing multi-offset extension, or complete V_N.",
+      "evidence": [
+        "evidence/research/same_sign_sharp_homoclinic_primitive_phase/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1137",
+      "title": "Actual distinct primitive double-tour insertion sector has positive unsigned canonical mass and vanishing signed mass",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed-map odd m=2d+1, exact primitive gamma-gamma-p shadows selected by a last-unstable aperture N^-1/4. Both original W6 and corrected expansions separately have canonical unsigned mass tending to 361 kappa_p²/(120 lambda_p)>0 and signed mass o(1). No statement for balanced exterior, full V_N or typical pairs.",
+      "evidence": [
+        "evidence/research/native_odd_primitive_one_step_repeat_insertion_sector/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1138",
+      "title": "Sharp universal Abel floor, exact Blaschke deficit, quantitative clock rigidity and canonical transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "Universal deterministic unitary spectrum exact sharp Abel floor and defect, near equality implies true unfolded shifted-clock law and finite canonical V_N upper by Abel deficit; literal finite n33 void implies strict deficit at a=.01>3.24e-12; protected short trace gives native liminf N^2 times deficit>0 only at lower order. No order-one actual deficit, weak Sine2, or value 8/3.",
+      "evidence": [
+        "evidence/research/native_abel_blaschke_deficit_and_clock_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_blaschke_sharp_void.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "computer_certificate",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1139",
+      "title": "Fixed-aperture primitive insertion shore with linearly large unsigned mass can be removed from full native canonical statistic",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed-pin odd clocks: exact fixed-aperture gamma-gamma-p primitive family has unsigned within-shore mass asymptotic to cN; per-clock normalized selected trace O(1/N), full energy O(1/N), deleting entire selected shore including all cross terms changes full V_N by O(log^-1/2 N). Exact physical W6 and corrected separately. Complement remains open.",
+      "evidence": [
+        "evidence/research/native_fixed_aperture_primitive_insertion_shore_removal/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1140",
+      "title": "Actual corrected same-sign sparse winding families dephase exponentially with growing digits and physical Gaussian masks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At the unchanged fixed map corrected coefficients and m~N, all direction-bounded same-sign sparse deck offsets with at most c sqrt(N) nonzero dates have aggregate O(exp(-c'N)) by exact independent-date analytic marks. Allows specified genuine Gaussian physical difference masks reaching one, strengths O(N) at arbitrary dates, and exact primitive/Boolean reroots with mask carried. No general hard source-dependent selectors, opposite-sign or physical W6 transfer, dense winding or full V_N.",
+      "evidence": [
+        "evidence/research/native_same_sign_sparse_winding_independent_dates/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1141",
+      "title": "Growing loglog native and logarithmic corrected primitive insertion libraries can be removed with all full-band interactions",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For both exact W6 and corrected expansions, every eligible rooted primitive short loop of odd length up to .1 log log N yields a distinct primitive target shore, unsigned within-shore order NW_R^2, full deletion o(1). Retaining exact localized feedback extends corrected-only library to floor(log N/16), with polynomial-growing W_R and per-loop O(A_eta N^-87/80); original V_N then equals corrected complementary energy up to o(1), not termwise exact W6 logarithmic deletion. Generic complement open.",
+      "evidence": [
+        "evidence/research/native_growing_short_primitive_insertion_library_shore/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1142",
+      "title": "Actual opposite-sign one-impulse primitive pairs with fixed smooth geometry dephase by mixed leaf differences",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal original fixed map corrected coefficients: complete rooted Boolean one-impulse opposite-sign subtotal with fixed smooth finitely many relative-date geometric marks, source-dependent allowed, O(N^-eta) canonical. Mixed leaf regularity improves one-direction estimate; hard exactly-one critical strip grid, growing marks, dense winding, exact W6 termwise and full unmasked V_N not proved.",
+      "evidence": [
+        "evidence/research/opposite_sign_actual_smooth_homoclinic_mixed_differences/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1143",
+      "title": "Native periodic-offset graph singularity and exponential obstruction to geometric canonical recentering",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed map: every nonzero periodic bare offset graph sends area to a mutually singular F^m-ergodic measure. Finite/countable families of measurable branch trackers with density ceilings M_i cover source mass at most C exp(-c r(a))(1+sum M_i) at fixed selected dates. No dense signed cancellation, no obstruction to analytic independent-date chords or abstract anisotropic norms.",
+      "evidence": [
+        "evidence/research/dense_winding_canonical_recentering_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1144",
+      "title": "Relative native corrected secular stability and zero-free logarithmic collar for the half determinant",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual literal U and corrected B=U+O(N^-2): determinant ratio 1+O_a(1/log N) on fixed microscopic radial disk, relative secular coefficient near-self-inverse; exact physical half polynomial zero-free and close to full determinant out to exp(-A/H), H~log N. Credits prior determinant size bounds; no microscopic half collar, reciprocal Gram or full form factor.",
+      "evidence": [
+        "evidence/research/native_secular_relative_stability_and_mesoscopic_half_zero_free/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1145",
+      "title": "Actual opposite-sign dense winding aggregate eliminates all but a vanishing fraction of macro-deck microscopic Weyl visits",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Full rooted actual opposite-sign dense winding translation coefficients on the canonical band, including repeats. Exact affine recentering without blanks, both original labels macro, N^alpha low-low compression small for alpha<1/42. Complete signed aggregate with fixed positive visit fraction exp-small; strengthened k0=O(r loglog N/log N) threshold gives exp(-c N loglog N/log N), hence escaping remainder has o(q) such visits uniformly. Primitive-only and full V_N open.",
+      "evidence": [
+        "evidence/research/dense_opposite_winding_microscopic_visit_elimination/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1146",
+      "title": "Actual dense opposite-sign winding rare large jumps and deterministic centered short-blank envelopes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal full rooted opposite-sign signed winding aggregate in the exact aperture-cut representation at m comparable to N, excessive high-persistent short blank cores or excessive relative-force exceptional edges contribute exponentially small signed totals. After the latter removal, clean shorter blanks force the recentered label below N^(1-epsilon) at prescribed middle vertices, with an explicit bound on contamination count. The full dense-cut comparison is separate; no primitive-only, arbitrary uncut mask, remaining amplitude, or complete form-factor estimate is asserted.",
+      "evidence": [
+        "evidence/research/dense_opposite_winding_centered_blank_envelope/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1147",
+      "title": "Actual coherent chord obstruction to mesoscopic low-gate contraction and short-core contraction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every physical Weyl center, original native kick compression between bounded-eccentricity apertures of radius H with sqrt(N) much smaller than H and H=o(N) has norm at least 1-C_tau N/H^2, including winding macro dates and the traceless restriction. On the specified additionally trimmed short-blank cores and 0<epsilon<=1/20, the fully low chain has norm 1-o(1). This is an actual localized operator-norm obstruction, not a closed trace lower bound or an estimate of the complementary signed winding sum.",
+      "evidence": [
+        "evidence/research/actual_mesoscopic_low_gate_coherent_chord_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1148",
+      "title": "Actual full radial and sharp pair stability after growing primitive-loop deletion and reciprocal radial symmetrization",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal original-map positive Poisson intensity and compact BV sharp counts, signed corrected primitive short-loop library deletion on odd clocks N^(3/5) through 2N^2 gives additive o(1) stability of full smoothed pair products and, with reciprocal radial symmetrization, full sharp pair products without any bounded-variance assumption. The reflected shore is extracted from unchanged corrected outer zeros. This does not identify literal W6 orbitwise amplitudes at super-Heisenberg clocks or evaluate the remaining pair law, canonical form factor, or Sine2.",
+      "evidence": [
+        "evidence/research/native_full_radial_primitive_shore_pair_stability/README.md"
       ],
       "verifiers": [],
       "formalization": [],
