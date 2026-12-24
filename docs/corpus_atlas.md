@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1597 maintained proof notes; 10 topic views; 1326 core claim IDs.**
+**1600 maintained proof notes; 10 topic views; 1329 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1234 |
+| proved | 1237 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1395 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1398 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -391,6 +391,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-five native paired returns and the first-mark renewal](../mathematics/fixed-map/native_five_first_paired_return.md) | `BGS-TRACE-986` (proved) |
 | [Fixed-aperture primitive insertion: linearly large unsigned mass, vanishing actual signed band](../mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md) | `BGS-TRACE-1139` (proved) |
 | [Fixed-block relative deck uniformity and rare-noise trace stability](../mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md) | `BGS-TRACE-1043` (proved) |
+| [Actual logarithmic two-end monitored escape at a nonpair fixed quadruple](../mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | `BGS-TRACE-1265` (proved) |
 | [Macroscopic loss of fixed-depth Weyl color return](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | `BGS-TRACE-1020` (proved) |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |
 | [Actual force-delay rigidity, weighted multiday low gates and exceptional-direction removal](../mathematics/fixed-map/native_force_delay_soft_gate_and_exceptional_template_entropy.md) | `BGS-TRACE-1152` (proved) |
@@ -424,6 +425,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Suppression of growing arithmetic layers at fixed coupling](../mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md) | `BGS-TRACE-1003` (proved) |
 | [Every fixed lag: signed deletion of high arithmetic innovation recurrence via translated all-power FIO and disjoint interval twirls](../mathematics/fixed-map/native_high_fixed_lag_innovation_twirl_deletion.md) | `BGS-TRACE-1193` (proved) |
 | [Native high-hook energy and the microscopic Poisson-square tail](../mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | `BGS-TRACE-1053` (proved) |
+| [Actual high-rank logarithmic free escape gates near a nonpair fixed quadruple](../mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | `BGS-TRACE-1264` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [Phase-profile spectral disk and a finite echo witness](../mathematics/fixed-map/native_joining_echo_spectral_disk.md) | `BGS-TRACE-1074` (proved) |
@@ -495,6 +497,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative every-fixed-lag translated affine mixing and polynomial-density sliding-lag innovation deletion](../mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md) | `BGS-TRACE-1195` (proved) |
 | [Fixed random relative color matching: exact coherent alternating decomposition and two-clock leading covariance](../mathematics/fixed-map/native_random_relative_color_matching_anova.md) | `BGS-TRACE-1127` (proved) |
 | [Relative analytic leaf contact and logarithmic mixed clocks at polynomial resolution](../mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md) | `BGS-TRACE-1116` (proved) |
+| [Double-near tensor escape at the product effective scale, with exact swap role exchange](../mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md) | `BGS-TRACE-1263` (proved) |
 | [Mesoscopic near-pair tensor escape by rescaled exact Weyl-chord semiclassics](../mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md) | `BGS-TRACE-1262` (proved) |
 | [Native relative tensor translation rigidity, quantitative macro strip escape and log-width Remez](../mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | `BGS-TRACE-1260` (proved) |
 | [Exact alignment cancellation and bounded cutoff smoothing](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | `BGS-TRACE-1019` (proved) |

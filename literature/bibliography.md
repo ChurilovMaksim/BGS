@@ -461,3 +461,5 @@ truth of every mathematical dependency.
 - Valentino Badalucco and Leonardo Franchi, *Fractal uncertainty principle over Q_p*, [arXiv:2607.11534v3](https://arxiv.org/abs/2607.11534v3), Definition 1.3, Theorem 1.4 and Lemma 3.1. Finite porous Fourier theorem, used only within the exact native projected and transported blocks.
 
 - Semyon Dyatlov, *An introduction to fractal uncertainty principle*, [arXiv:1903.02599v2](https://arxiv.org/abs/1903.02599v2), [DOI](https://doi.org/10.1063/1.5094903), Definition 2.7 and Theorem 2.19. General-phase real porous uncertainty used for exact local nonlinear WKB charts.
+
+- Jürgen Moser, *The analytic invariants of an area-preserving mapping near a hyperbolic fixed point*, [DOI](https://doi.org/10.1002/cpa.3160090404), 1956; and C. L. Siegel and J. Moser, *Lectures on Celestial Mechanics*, [Springer DOI](https://doi.org/10.1007/978-3-642-87284-6), Section 23. Convergent hyperbolic saddle normal form used locally; primary textbook convergence and elementary symplectic correction checked.

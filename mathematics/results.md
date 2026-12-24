@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1326 registered claims: 1234 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1329 registered claims: 1237 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1216 claims)
+### TRACE family (1219 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2452,5 +2452,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1260` | **PROVED** | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape |
 | `BGS-TRACE-1261` | **PROVED** | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test |
 | `BGS-TRACE-1262` | **PROVED** | Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape |
+| `BGS-TRACE-1263` | **PROVED** | Actual double-near product-scale tensor escape with exact swap role exchange |
+| `BGS-TRACE-1264` | **PROVED** | Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model |
+| `BGS-TRACE-1265` | **PROVED** | Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

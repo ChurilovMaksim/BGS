@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f65efd17964672c503ffb58a49dad16259cebe58",
+  "source_blob_sha": "a85c52088ce93d509783646411a648389c75c97e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -41912,16 +41912,19 @@
         "evidence/research/native_multi_tower_charge_neutral_connected_factorization/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeTowerChargeCarry.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -42083,17 +42086,20 @@
         "computations/verification/replay_native_auxiliary_k1_rational_rigidity.py",
         "computations/verification/replay_native_auxiliary_k1_isolated_period3.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativePellAuxiliaryLifting.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 2,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
         "computer_certificate",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -42115,17 +42121,21 @@
         "computations/verification/replay_native_K1_global_triangle_rigidity.py",
         "computations/verification/replay_native_K1_isolated_period4.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeTrianglePrimaryRigidity.lean",
+        "formalization/Bgs/NativeSevenReflectionReduction.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 2,
-        "formalization": 0
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
         "computer_certificate",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -42312,16 +42322,19 @@
         "evidence/research/general_prime_triangle_repeat_rigidity/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeSevenReflectionReduction.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -42702,6 +42715,90 @@
       "boundary": "Actual two-copy adjoint one-step kick (also exact incoming bare relabel): relative r→∞, r≤cN even r much smaller than sqrt N, fixed macro center separation and logarithmic low-total input R≤a log r; output shrinking total radius c_tau,epsilon r has strictly controlled positive loss from squeezed chord Husimi and exact effective 1/r calculus. No output macroscopic Green contraction, recurrence, bounded r or both-near intersection, no higher moment.",
       "evidence": [
         "evidence/research/native_relative_tensor_rescaled_chord_shell_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1263",
+      "title": "Actual double-near product-scale tensor escape with exact swap role exchange",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Both physical relative pairing separations can vanish while effective L=r beta→∞; actual mixed rescaled Weyl quantization, double squeezed frame and logarithmic low-total input yield positive loss from shrinking output radius tau L for positive joint shell mass. Reciprocal-scale exact right swap removes the polynomial alias hypothesis under the stated both-near limits. No bounded-product, unrestricted total Green aperture or recurrent access estimate.",
+      "evidence": [
+        "evidence/research/native_relative_tensor_double_near_pair_rescaled_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1264",
+      "title": "Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal 41-power dimensions, actual nonpair four-fixed-point configuration, any fixed delta<1, alpha<1−delta and target theta>0: orthogonal E_N inside Green aperture with rank at least c N^(4delta), t_N=alpha log(1/h)/log mu_*+O(1), exact free then final aperture norm at most theta. Primary analytic normal form plus elementary symplectification, exact logarithmic dilation and selected packet subspace. Not coherent union, full aperture, or full higher moment.",
+      "evidence": [
+        "evidence/research/native_high_rank_fixed_quadruple_logarithmic_moser_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1265",
+      "title": "Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal selected four-corner actual tensor, exact moving cosine-defect spectral projectors and two-end Green aperture: chronological monitored block norm <=(1−c(1+L)^−3)^1/2 for L~log N using only fixed-step exact Weyl/Egorov and CCR. Entire anisotropic local spectral subspace has rank >=cN^epsilon_* for strictly positive exact multiplier exponent. Not free unmonitored arbitrary state, whole trapped measure or fourth moment.",
+      "evidence": [
+        "evidence/research/native_fixed_quadruple_local_monitored_logarithmic_escape/README.md"
       ],
       "verifiers": [],
       "formalization": [],

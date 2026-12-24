@@ -103,7 +103,8 @@ def check_external_epoch(root, epoch):
              'EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS',
              'EXT-SIU-1969-FRISCH-NOETHERIAN',
              'EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP',
-             'EXT-DYATLOV-2019-REAL-FUP'}
+             'EXT-DYATLOV-2019-REAL-FUP',
+             'EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

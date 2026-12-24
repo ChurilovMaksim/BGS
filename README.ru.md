@@ -78,8 +78,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1326 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1262.**
-Доказано в заявленном объёме: 1234; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1329 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1265.**
+Доказано в заявленном объёме: 1237; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -89,6 +89,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1265](mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank | proved |
+| [BGS-TRACE-1264](mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model | proved |
+| [BGS-TRACE-1263](mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md) | Actual double-near product-scale tensor escape with exact swap role exchange | proved |
 | [BGS-TRACE-1262](mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md) | Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape | proved |
 | [BGS-TRACE-1261](mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md) | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test | proved |
 | [BGS-TRACE-1260](mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape | proved |
@@ -102,9 +105,6 @@ $$
 | [BGS-TRACE-1252](mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | Native uncorrected real homoclinic phase decay and full unit-winding Fourier leaf closure | proved |
 | [BGS-TRACE-1251](mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md) | Ordinary physical nonlinear porous-coordinate and coherent-frame gate contractions | proved |
 | [BGS-TRACE-1250](mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | Exact full quantum-corrected homoclinic Haar phase law and exponential physical displacement cancellation | proved |
-| [BGS-TRACE-1249](mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap | proved |
-| [BGS-TRACE-1248](mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | All-prime finite triangle character rigidity from exact repeat compatibility | proved |
-| [BGS-TRACE-1247](mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | Native homoclinic measurable-gauge rigidity, weak spectral returns and weighted phase nonalignment | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

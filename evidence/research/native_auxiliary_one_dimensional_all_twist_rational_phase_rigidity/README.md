@@ -13,3 +13,5 @@ The canonical proof is [here](../../../mathematics/fixed-map/native_auxiliary_on
 **Finite formalization candidate:** [`NativePellAuxiliaryLifting.lean`](../../../formalization/Bgs/NativePellAuxiliaryLifting.lean) states the arithmetic congruence and lifting leaves. Kernel compilation is pending mandatory CI; it does not formalize the algebraic fibre analysis or Lindemann--Weierstrass.
 
 **Additional exact replay:** `python computations/verification/replay_native_auxiliary_k1_isolated_period3.py` and `python -OO computations/verification/replay_native_auxiliary_k1_isolated_period3.py` both passed; 614656 points, 7482 orbits, unique target three-cycle. Independent reviewers checked the Galois denominator and class support argument.
+
+**Scoped Lean kernel receipt (24 December 2026):** [mandatory formalization CI](https://github.com/ChurilovMaksim/BGS/actions/runs/51544054483/jobs/159300059064) completed successfully. Modules: `formalization/Bgs/NativePellAuxiliaryLifting.lean`. The scope is exact finite matrix order seeds and 41-adic matrix lifting. The analytic chain and full BGS are not certified.

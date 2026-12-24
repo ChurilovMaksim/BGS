@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "fdd11ea166c4ada7fbde0f2a4ddd3e0c3662305ebae89d712af7594b53e0f423",
+  "registry_sha256": "6502733376ddede9de439d1654c6bb85598650a766249a7d69c85bc6f3dc6f6a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1326,
-    "claim_sources": 1093,
-    "claims_with_prose_locator": 1180,
-    "claims_with_primary_source_breadcrumb": 420,
+    "claims": 1329,
+    "claim_sources": 1096,
+    "claims_with_prose_locator": 1183,
+    "claims_with_primary_source_breadcrumb": 423,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1326,
+    "claims_with_either_locator": 1329,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1597,
+    "maintained_topic_paths": 1600,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -46606,7 +46606,9 @@
         "evidence/research/native_multi_tower_charge_neutral_connected_factorization/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeTowerChargeCarry.lean"
+      ],
       "registered_boundary": "Select per-primitive principal charge neutrality across any fixed distinct tower levels before separate center averages and finite triangular projections. Nontrivial carries require at least 42 markers; connected light cumulant has every individual source margin zero and selected connected normalized response O(product K_i^-1), so selected joint canonical sector tends (8/3)^s. No full physical joint cumulants or cross-dimension independence.",
       "closure_condition": null
     },
@@ -46841,7 +46843,9 @@
         "computations/verification/replay_native_auxiliary_k1_rational_rigidity.py",
         "computations/verification/replay_native_auxiliary_k1_isolated_period3.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativePellAuxiliaryLifting.lean"
+      ],
       "registered_boundary": "At actual nonzero algebraic coupling, rational dimension-independent 41-primary rephase preserving every K=1 invariant-twist scalar modulus must respect disjoint exact action-sum classes by Lindemann-Weierstrass. For odd periods not divisible by 3 extremal two-element classes give index-two coset characters; 41-adic lifting kills their ratios at physical N when d is not divisible by N. With protected period-one phases this forces full primitive phase and trace unchanged at these canonical clocks (density 1/3); rational comparison constraint, not native trace sign. For all canonical periods except a vanishing fraction of high 41-adic conductors, at least one quarter of bare roots are additionally rigid under protected period-one and period-two phases, by cyclotomic Galois and sparse Fourier support; not weighted mass. The isolated period-three algebraic mean class and exact cyclotomic enumeration further give full physical root and trace rigidity for odd d or 3 divides d, density 2/3 of canonical clocks up to vanishing high-41-conductor exceptions. Not a trace energy bound.",
       "closure_condition": null
     },
@@ -46886,7 +46890,10 @@
         "computations/verification/replay_native_K1_global_triangle_rigidity.py",
         "computations/verification/replay_native_K1_isolated_period4.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeTrianglePrimaryRigidity.lean",
+        "formalization/Bgs/NativeSevenReflectionReduction.lean"
+      ],
       "registered_boundary": "Under exact K=1 unitary scalar cap on every invariant twist and positive period, algebraic unit-modulus primitive rephasing with genuine repeat law is completely classified: common scalar action plus one of four fixed order-two boundary characters indexed by dyadic valuation of primitive period. For 41-primary shifts only scalar possible, so exact all-dimension squared traces and full canonical statistic unchanged, without conductor/prefix exceptions. Arbitrary algebraic signs may change odd-dimension boundary twist; this is comparison rigidity not actual value.",
       "closure_condition": null
     },
@@ -47135,7 +47142,9 @@
         "evidence/research/general_prime_triangle_repeat_rigidity/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeSevenReflectionReduction.lean"
+      ],
       "registered_boundary": "For any prime p>=5 and repeat k>=2 in finite abelian groups with the complete three-unit-character triangle sector, exact modulus equality and normalized repeat compatibility force the lower multiplier to be a character. A single finite residue field detects a reflected quotient pole. The literal isolated p=7 sector is an application; general existence of such sectors and BGS remain open.",
       "closure_condition": null
     },
@@ -47636,6 +47645,113 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "Actual two-copy adjoint one-step kick (also exact incoming bare relabel): relative r→∞, r≤cN even r much smaller than sqrt N, fixed macro center separation and logarithmic low-total input R≤a log r; output shrinking total radius c_tau,epsilon r has strictly controlled positive loss from squeezed chord Husimi and exact effective 1/r calculus. No output macroscopic Green contraction, recurrence, bounded r or both-near intersection, no higher moment.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1263",
+      "state": "proved",
+      "title": "Actual double-near product-scale tensor escape with exact swap role exchange",
+      "source": "mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16484
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16501
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1260",
+        "BGS-TRACE-1262"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_relative_tensor_double_near_pair_rescaled_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Both physical relative pairing separations can vanish while effective L=r beta→∞; actual mixed rescaled Weyl quantization, double squeezed frame and logarithmic low-total input yield positive loss from shrinking output radius tau L for positive joint shell mass. Reciprocal-scale exact right swap removes the polynomial alias hypothesis under the stated both-near limits. No bounded-product, unrestricted total Green aperture or recurrent access estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1264",
+      "state": "proved",
+      "title": "Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model",
+      "source": "mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16504
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16519
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1244",
+        "BGS-TRACE-1258",
+        "BGS-TRACE-1261"
+      ],
+      "external_dependencies": [
+        "EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM"
+      ],
+      "evidence": [
+        "evidence/research/native_high_rank_fixed_quadruple_logarithmic_moser_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Literal 41-power dimensions, actual nonpair four-fixed-point configuration, any fixed delta<1, alpha<1−delta and target theta>0: orthogonal E_N inside Green aperture with rank at least c N^(4delta), t_N=alpha log(1/h)/log mu_*+O(1), exact free then final aperture norm at most theta. Primary analytic normal form plus elementary symplectification, exact logarithmic dilation and selected packet subspace. Not coherent union, full aperture, or full higher moment.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1265",
+      "state": "proved",
+      "title": "Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank",
+      "source": "mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16522
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16544
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_fixed_quadruple_local_monitored_logarithmic_escape/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Literal selected four-corner actual tensor, exact moving cosine-defect spectral projectors and two-end Green aperture: chronological monitored block norm <=(1−c(1+L)^−3)^1/2 for L~log N using only fixed-step exact Weyl/Egorov and CCR. Entire anisotropic local spectral subspace has rank >=cN^epsilon_* for strictly positive exact multiplier exponent. Not free unmonitored arbitrary state, whole trapped measure or fourth moment.",
       "closure_condition": null
     }
   ],
@@ -50964,6 +51080,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1265"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_fixed_torsion_weyl_echo.md",
       "topics": [
         "fixed-map"
@@ -51252,6 +51377,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1053"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1264"
       ]
     },
     {
@@ -51883,6 +52017,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1116"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1263"
       ]
     },
     {
