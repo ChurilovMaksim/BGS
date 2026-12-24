@@ -64,11 +64,11 @@ theorem reflected_one_clock_no_equal_powers {R : Type*} [CommRing R]
     (2+z^6)^m ≠ (2+z)^m := by
   have ha : f (2+z^6) = 23 := by
     calc
-      f (2+z^6) = 2+(f z)^6 := by simp
+      f (2+z^6) = 2+(f z)^6 := by simp [map_ofNat]
       _ = 23 := by rw [hz] <;> decide
   have hb : f (2+z)=0 := by
     calc
-      f (2+z) = 2+f z := by simp
+      f (2+z) = 2+f z := by simp [map_ofNat]
       _ = 0 := by rw [hz] <;> decide
   apply unequal_powers_of_reduction_zero f _ _ m hm
   · rw [ha]
@@ -85,12 +85,12 @@ theorem reflected_two_clock_no_equal_powers {R : Type*} [CommRing R]
   have ha : f (((2+z^6)^2)*(2+z^2))=35 := by
     calc
       f (((2+z^6)^2)*(2+z^2)) =
-          ((2+(f z)^6)^2)*(2+(f z)^2) := by simp
+          ((2+(f z)^6)^2)*(2+(f z)^2) := by simp [map_ofNat]
       _ = 35 := by rw [hz] <;> decide
   have hb : f (((2+z)^2)*(2+z^5))=0 := by
     calc
       f (((2+z)^2)*(2+z^5)) =
-          ((2+f z)^2)*(2+(f z)^5) := by simp
+          ((2+f z)^2)*(2+(f z)^5) := by simp [map_ofNat]
       _ = 0 := by rw [hz] <;> decide
   apply unequal_powers_of_reduction_zero f _ _ m hm
   · rw [ha]
@@ -154,10 +154,10 @@ theorem complex_one_clock_no_equal_powers {z : ℂ}
     (2+z^6)^m ≠ (2+z)^m := by
   intro h
   let P : Polynomial ℤ := (2+X^6)^m-(2+X)^m
-  have hP : aeval z P=0 := by simp [P,h]
+  have hP : aeval z P=0 := by simp [P,h,map_ofNat]
   have hQ := complex_vanishing_in_quotient hz P hP
   have hQ' : (2+z7^6)^m-(2+z7)^m=0 := by
-    simpa [P,z7] using hQ
+    simpa [P,z7,map_ofNat] using hQ
   exact quotient_one_clock_no_equal_powers m hm (sub_eq_zero.mp hQ')
 
 theorem complex_two_clock_no_equal_powers {z : ℂ}
@@ -165,10 +165,10 @@ theorem complex_two_clock_no_equal_powers {z : ℂ}
     (((2+z^6)^2)*(2+z^2))^m ≠ (((2+z)^2)*(2+z^5))^m := by
   intro h
   let P : Polynomial ℤ := (((2+X^6)^2)*(2+X^2))^m-(((2+X)^2)*(2+X^5))^m
-  have hP : aeval z P=0 := by simp [P,h]
+  have hP : aeval z P=0 := by simp [P,h,map_ofNat]
   have hQ := complex_vanishing_in_quotient hz P hP
   have hQ' : (((2+z7^6)^2)*(2+z7^2))^m-(((2+z7)^2)*(2+z7^5))^m=0 := by
-    simpa [P,z7] using hQ
+    simpa [P,z7,map_ofNat] using hQ
   exact quotient_two_clock_no_equal_powers m hm (sub_eq_zero.mp hQ')
 
 /-- Actual reflected complex quotient, using z^6=z^(-1).
