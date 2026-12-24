@@ -65,8 +65,8 @@ $$
 ## Исходный высший тензорный перенос: давление, критические спаривания и полный оператор Грина
 
 - [Отрицательное диагональное давление и знаковое исключение](mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md): положительный гладкий монитор вблизи полной диагонали сжимается за логарифмическое время; на $m\asymp N$ весь когерентный вклад историй с высокой долей таких наблюдений имеет норму $O(e^{-cm})$.
-- [Когерентное объединение критических спариваний](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md): при $r\le N^{1/2-\delta}$ полный след жёстко ограниченного объединения равен $2+o(1)$; доказана сходимость в норме к двум перестановочным инвариантам со всеми переключениями внутри объединения.
-- [Равномерный мезоскопический кольцевой выход](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) и [полиномиальный принцип локальной плотности](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): постоянный разрыв на целом относительном кольце для всех разностей центров и полиномиально растущей микроскопической полосы; истории высокой плотности исключаются экспоненциально. Произвольные переходы между кольцами не покрыты.
+- **[Полное критическое и логарифмически сверхкритическое объединение спариваний](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md):** при $r\le c_a\sqrt{N\log N}$ для достаточно малого фиксированного $c_a$ ровно два собственных значения с алгебраической кратностью лежат в $|z|\ge1-N^{-a}$. Полный след наблюдаемого объединения равен $2+O(N^4e^{-cN^{1-a}})$ со всеми когерентными переключениями внутри него. [Докритическая сходимость в норме](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) остаётся отдельной оценкой. Экспоненциальная обусловленность Грама ограничивает этот метод при полиномиально больших радиусах, но не опровергает предел 2.
+- [Равномерный мезоскопический кольцевой выход](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) и [полиномиальный принцип локальной плотности](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): постоянный разрыв на целом относительном кольце для всех разностей центров и полиномиально растущей микроскопической полосы; истории высокой плотности исключаются экспоненциально. Произвольные переходы между кольцами не покрыты. [Полиномиально широкая радиальная область](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) и [знаковый радиальный поток](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) контролируют более общие переходы между масштабами с явными пограничными условиями.
 - [Коллективные свободные нестационарные ворота](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) и [глобальный спектральный счёт оператора Грина](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md): положительная мера Гиббса центров выхода, когерентное выбранное подпространство ранга почти $N^3$, безусловная оценка числа почти единичных собственных значений полной жёсткой компрессии. Её знаковый след на гейзенберговских временах $O(N^{3.001})$, пока не порядка единицы.
 
 Остаётся строго контролировать когерентные переходы, попадание в эти режимы и перемещение между радиальными масштабами либо непосредственно доказать фазовое сокращение остатка. Ни одна из этих теорем с наблюдениями сама по себе не устанавливает исходный предел при нулевом твисте.
@@ -87,8 +87,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1338 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1274.**
-Доказано в заявленном объёме: 1246; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1342 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1278.**
+Доказано в заявленном объёме: 1250; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -98,6 +98,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1278](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) | Actual signed microscopic-total radial flux across all interior mesoscopic scales | proved |
+| [BGS-TRACE-1277](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | Exact monitored critical and logarithmically supercritical coherent pairing union trace two, with genuine conditioning barrier | proved |
+| [BGS-TRACE-1276](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) | Actual polynomial-width radial slab free collective escape and fully monitored gap at polynomial total bandwidth | proved |
+| [BGS-TRACE-1275](mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | Actual full-diagonal localization of critical pairing cross terms and whole hard critical-union near-unit count | proved |
 | [BGS-TRACE-1274](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound | proved |
 | [BGS-TRACE-1273](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth | proved |
 | [BGS-TRACE-1272](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty | proved |
@@ -110,10 +114,6 @@ $$
 | [BGS-TRACE-1265](mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank | proved |
 | [BGS-TRACE-1264](mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model | proved |
 | [BGS-TRACE-1263](mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md) | Actual double-near product-scale tensor escape with exact swap role exchange | proved |
-| [BGS-TRACE-1262](mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md) | Effective relative-chord semiclassics and mesoscopic near-pair shrinking-aperture escape | proved |
-| [BGS-TRACE-1261](mathematics/fixed-map/native_tensor_trapped_parallelogram_noncommuting_approximants_criterion.md) | Noncommuting smooth approximant constraints on the actual trapped parallelogram and exact conditional quantum test | proved |
-| [BGS-TRACE-1260](mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | Actual nonlinear translation rigidity and logarithmic-width low-total or single-character strip macro escape | proved |
-| [BGS-TRACE-1259](mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | Exact logarithmic non-invariant low-total tensor survival and positive-pressure classical trap | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
