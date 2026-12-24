@@ -155,7 +155,7 @@ private theorem unnormalize (a b c : V) :
 
 private theorem translate_translate (s t : V) (S : Finset V) :
     translate s (translate t S) = translate (s+t) S := by
-  simp [translate, Finset.image_image, Function.comp_def, add_assoc]
+  simp only [translate, Finset.image_image, Function.comp_def, add_assoc]
 
 private theorem translate_invertTranslate (s t : V) (S : Finset V) :
     translate s (invertTranslate t S) = invertTranslate (s+t) S := by
