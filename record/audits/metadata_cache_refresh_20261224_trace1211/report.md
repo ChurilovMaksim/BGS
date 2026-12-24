@@ -1,0 +1,3 @@
+# Reviewed external dependency update
+
+24 December 2026. Preserve previous accepted primary source observations, including explicit admitted Frisch and consolidated Bierstone–Milman. Independently audited exact W6 matched physical determinant product, finite triangular Abel and pointwise matched plateau with coefficient error, and globally equivalent pure-high compression. Literature references to Braun–Haake and Gnutzmann–Altland are contextual; no import of a diagonal approximation or independent bond phases. Unmatched native primitive interference and full canonical limit remain open. Direct/transitive coverage recomputed.

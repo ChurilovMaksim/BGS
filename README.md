@@ -51,6 +51,7 @@ These results constrain the original map, rather than establish a general univer
 
 ## General mathematical mechanisms
 
+- **[Exact finite-dimensional primitive-matched form factor](mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md).** The actual physical primitive Fredholm product and exact triangular self-inversive representation yield a matched contribution min(m,N)+O(1) uniformly m≤BN and canonical 8/3+O(1/N). The exact unmatched signed primitive products are still open; this is not the full physical limit. [Rank-small pure-high reduction](mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) preserves the entire canonical statistic to o(1) and removes the low-mode obstruction to one-step innovation marking.
 - **[Complete local Poisson spectrum in one fixed four-dimensional Anosov family](mathematics/fixed-map/fixed_t4_multiquadratic_allorder_poisson.md).** A multiquadratic norm amplifier and exact depth-by-depth alias elimination give every factorial order and the full local point process for almost every fixed analytic potential along N=11²ⁿ. This strengthens the earlier pair and prescribed-order theorems below; the known cotangent skew construction is due to Kelmer. The [inert-tower extension](mathematics/fixed-map/inert_primitive_tower_joint_parity_poisson_prevalence.md) gives joint independent Poisson limits in the two parity sectors and prevalence in the smooth-potential space of this special family. Neither is CUE nor the original literal map. On [every odd nonramified tower](mathematics/fixed-map/all_nonramified_towers_weak_poisson_prevalence.md) the weak process is Poisson for a common prevalent potential. Remarkably, [all split-tower factorial moments positive near zero gaps diverge](mathematics/fixed-map/split_prime_universal_factorial_divergence.md) for every fixed smooth potential at sharp logarithmic exponent r−1 in q. The [general inert result](mathematics/fixed-map/all_inert_orders_full_poisson_prevalence.md) removes both primitive-order and first-lift restrictions, simultaneously for all integral hyperbolic bases and odd inert primes.
 - **[Asymptotic split-basis mixing of the literal map](mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md).** The squared-modulus transition tends to the rank-one uniform transition in operator norm by cohomological phase rigidity and sparse-grid Gram cancellation. Its [dense rotational contribution](mathematics/fixed-map/native_split_singular_gap_and_dense_rotational_ramp.md) to the canonical statistic is 4. [All fixed quantum powers](mathematics/fixed-map/native_all_fixed_powers_split_mixing_and_renewal.md) now mix in the same norm, with [quantitative translated high-lag bounds](mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md) and polynomially vanishing innovation threshold on every fixed lag. The [unified arithmetic recurrence theorem](mathematics/fixed-map/native_all_fixed_lag_joint_arithmetic_subset_marginal_growth.md) removes all jointly recurrent affine displacement statistics, including low and high innovations at every fixed lag and time-dependent prescribed patterns, with exact mixed intersections. The [growing-clock relative flatness](mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md) holds on a specified slowly growing corridor. The [full eigenbasis mixing](mathematics/fixed-map/native_affine_spectral_projector_and_eigenbasis_mixing.md) controls normalized color masses at all clocks. The remaining signed diffuse interference is open.
 - **[Complete factorial Poisson laws through arbitrary prescribed finite order](mathematics/fixed-map/highdim_fixed_nonlinear_prescribed_factorial_poisson.md).** For every fixed finite target order r, an explicit finite-dimensional family of fixed analytic nonlinear Anosov skew maps has all microscopic factorial correlations through r converging to Lebesgue product for almost every fixed potential along its prime tower. The sufficiently large dimension depends on r, so this is not a single-map all-order result. All clusters are included through arithmetic alias recovery and a weighted collision estimate.
@@ -64,8 +65,8 @@ These results constrain the original map, rather than establish a general univer
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1271 registered claims; latest TRACE: BGS-TRACE-1207.**
-Proved at stated scope: 1179; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1280 registered claims; latest TRACE: BGS-TRACE-1216.**
+Proved at stated scope: 1188; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -75,6 +76,15 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1216](mathematics/fixed-map/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion.md) | Smooth rank aperture and all-color fixed-lag signed recurrence deletion | proved |
+| [BGS-TRACE-1215](mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md) | Signed hard-core replacement of mesoscopic and macroscopic native primitive multiplicities | proved |
+| [BGS-TRACE-1214](mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md) | Deletion of unrestricted high multiplicity differences and short single/double imbalance | proved |
+| [BGS-TRACE-1213](mathematics/fixed-map/native_triangular_short_total_primitive_imbalance_deletion.md) | Signed deletion of short total primitive imbalance with arbitrary common repetitions | proved |
+| [BGS-TRACE-1212](mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md) | Exact macroscopic wedge localization of the native unmatched determinant ratio | proved |
+| [BGS-TRACE-1211](mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) | Global native canonical rank-small stability and all-innovation pure-high reduction | proved |
+| [BGS-TRACE-1210](mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md) | Uniform finite-clock native primitive-matched triangular form factor equals min(m,N) up to O(1) | proved |
+| [BGS-TRACE-1209](mathematics/fixed-map/native_w6_triangular_projected_matched_abel_derivative.md) | Exact physical primitive-matched triangular projected Abel derivative with finite plateau cutoff | proved |
+| [BGS-TRACE-1208](mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | Exact physical primitive Fredholm product and all-degree native matched determinant-ratio kernel | proved |
 | [BGS-TRACE-1207](mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md) | Microscopic spectral rounding obstruction to full moments from fixed-block structural hypotheses | proved |
 | [BGS-TRACE-1206](mathematics/fixed-map/native_zero_contact_observability_singular_profile_depth_count.md) | Exact native zero-contact singular-value step and growing global deep-resonance count | proved |
 | [BGS-TRACE-1205](mathematics/fixed-map/native_tensor_higher_moment_all_fixed_lag_signed_deletion.md) | Tensorized native joint affine fixed-lag signed deletion for every fixed even trace moment | proved |
@@ -82,15 +92,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1203](mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md) | Explicit slowly growing native clock corridor for relative L² displacement flatness | proved |
 | [BGS-TRACE-1202](mathematics/fixed-map/native_polynomial_high_bin_sliding_recurrence_deletion.md) | Polynomial-size moving high-innovation bin deletion for every fixed lag family | proved |
 | [BGS-TRACE-1201](mathematics/fixed-map/native_polynomial_temporal_template_recurrence_deletion.md) | Complete native signed deletion of fixed-degree modular temporal templates | proved |
-| [BGS-TRACE-1200](mathematics/fixed-map/native_time_dependent_joint_lag_two_vertex_edge_recurrence.md) | Uniform joint time-dependent vertex, edge and lag-two recurrence deletion | proved |
-| [BGS-TRACE-1199](mathematics/fixed-map/native_time_dependent_joint_vertex_edge_growth.md) | Uniform time-dependent joint native vertex and edge marked growth | proved |
-| [BGS-TRACE-1198](mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | Polynomial relative L² flatness of native split displacement marginals at every fixed nonzero clock | proved |
-| [BGS-TRACE-1197](mathematics/fixed-map/native_time_dependent_marked_edge_joint_growth.md) | Uniform joint product growth for arbitrary time-dependent bounded-degree native edge markings | proved |
-| [BGS-TRACE-1196](mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md) | Polynomial relative L² flatness of the complete native split displacement marginal | proved |
-| [BGS-TRACE-1195](mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md) | Polynomial native mixing for translated fixed quantum powers and shrinking all-sliding high-lag innovation union | proved |
-| [BGS-TRACE-1194](mathematics/fixed-map/native_joint_vertex_edge_lag_two_recurrence_union.md) | Joint exact native signed deletion of displacement, single-edge and lag-two recurrence | proved |
-| [BGS-TRACE-1193](mathematics/fixed-map/native_high_fixed_lag_innovation_twirl_deletion.md) | Joint exact native signed deletion of high arithmetic innovations at every fixed lag | proved |
-| [BGS-TRACE-1192](mathematics/fixed-map/native_lag_two_innovation_memory_power_compact.md) | Exact native signed lag-two innovation deletion by one-register power-compact spectral transfer | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

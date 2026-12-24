@@ -32420,6 +32420,218 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1208",
+      "title": "Exact physical primitive Fredholm product and all-degree native matched determinant-ratio kernel",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-827",
+        "BGS-TRACE-1128",
+        "BGS-TRACE-1148"
+      ],
+      "dependency_scope": "Two independent full analytic audits of exact W6 winding/repetition parity, trace-class transverse gap uniform in repetitions, weight and imprimitive estimates, ratio product convergence and odd-N coefficient seam plus projection counterexample.",
+      "evidence": [
+        "evidence/research/native_exact_w6_primitive_matched_determinant_ratio/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal original physical W6 coefficients the characteristic polynomial has an exact primitive Fredholm product germ. The identical-primitive multiplicity-matched ratio sector converges to the universal rational function at microscopic close offsets with relative O(1/N) error; corrected variant O(N^-2). Odd-dimensional coefficient seam resolved algebraically, but no projected matched coefficient error or unmatched physical interference estimate, hence no full plateau or canonical limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1209",
+      "title": "Exact physical primitive-matched triangular projected Abel derivative with finite plateau cutoff",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_w6_triangular_projected_matched_abel_derivative.md",
+      "dependencies": [
+        "BGS-TRACE-1208"
+      ],
+      "dependency_scope": "Independent analytic audit checks exact self-inversive double reflection, odd seam mixed differences and exceptional shell, coefficientwise analytic-light and heavy-shell decomposition and normalized derivative; no close-offset projection shortcut.",
+      "evidence": [
+        "evidence/research/native_w6_triangular_projected_matched_abel_derivative/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Under the exact total-degree direct/reflected numerator representation, the literal W6 identical-primitive multiplicity-matched Abel mixed derivative equals (1−exp(−2a))/(4a²)+O_a(1/N). This recovers the finite CUE plateau cutoff in the selected matched sector and rigorously handles coefficient seam amplification. Unmatched primitive interference and full physical Abel/canonical limit remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1210",
+      "title": "Uniform finite-clock native primitive-matched triangular form factor equals min(m,N) up to O(1)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md",
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1209"
+      ],
+      "dependency_scope": "Independent dual audits of direct compact-clock triangular projection, exact shift seam and coefficient light/heavy shell controls, independently derived and audited exact per-clock coefficient formula with pointwise O_B(1) estimate.",
+      "evidence": [
+        "evidence/research/native_w6_projected_matched_full_canonical_plateau/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "In the exact physical triangular self-inversive representation, the selected identical-primitive multiplicity-matched form factor equals min(m,N)+O_B(1) uniformly 1<=m<=BN for fixed B. Thus its matched canonical contribution is 8/3+O(1/N), including finite plateau cutoff. The unmatched additive signed complement remains completely open; not a claim about full native form factor.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1211",
+      "title": "Global native canonical rank-small stability and all-innovation pure-high reduction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md",
+      "dependencies": [
+        "BGS-TRACE-1183",
+        "BGS-TRACE-1188",
+        "BGS-TRACE-1195",
+        "BGS-TRACE-1204"
+      ],
+      "dependency_scope": "Independent analytic audit of exact rank-Schur log Fourier bound, smooth weight summation by parts, affine commuting projections and all-color mask norms, exact bin threshold/inclusion-exclusion, rank/Frobenius exceptional higher-lag estimate.",
+      "evidence": [
+        "evidence/research/native_full_canonical_rank_aperture_pure_high_reduction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Removing every centered physical Weyl label below N^beta, beta<1/2, by exact Schur compression changes the full literal canonical weighted statistic by O(N^(2beta−1)). In the resulting compressed nonunitary trace all lag-one affine innovation masks (including low and zero) have polynomially small norm, and exact polynomial-density repeated-bin union is exponentially small. Higher fixed lags have o(N) exceptional input cosets per innovation, not uniform compressed mixing. No native masked-subsum equivalence, positivity, or full signed diffuse evaluation.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1212",
+      "title": "Exact macroscopic wedge localization of the native unmatched determinant ratio",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md",
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1209",
+        "BGS-TRACE-1210"
+      ],
+      "dependency_scope": "Two independent algebraic audits of formal support, one-source margins, shift kernel and cutoff seams.",
+      "evidence": [
+        "evidence/research/native_w6_unmatched_macroscopic_degree_localization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal original ratio, all renormalized unmatched shells with clock degree p≤min(m−N,floor((N−1)/2)) cancel exactly for m>N; in the canonical high window no p≤floor(N/4) remains. Exact residual wedge and seam formula, not a bound for the remaining unmatched coefficients.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1213",
+      "title": "Signed deletion of short total primitive imbalance with arbitrary common repetitions",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_triangular_short_total_primitive_imbalance_deletion.md",
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212"
+      ],
+      "dependency_scope": "Two independent analytic audits of balanced support, light factor margins and exact heavy-shell derivative estimates.",
+      "evidence": [
+        "evidence/research/native_triangular_short_total_primitive_imbalance_deletion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The complete balanced unequal primitive marker sector 0<sum d|δ|≤L has projected clock magnitude O_B(exp(CL)) with arbitrary common repetitions, giving O(exp(CL)/N) in bounded compact canonical weights and o(1) at small c log N. Complement remains open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1214",
+      "title": "Deletion of unrestricted high multiplicity differences and short single/double imbalance",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md",
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1213"
+      ],
+      "dependency_scope": "Two independent analytic reviews; uniform marker Cauchy radii, exponentially summable changed primitives at multiplicity ≥3, light and heavy shell projection verified.",
+      "evidence": [
+        "evidence/research/native_triangular_high_multiplicity_imbalance_deletion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "All balanced nonzero primitive difference vectors with sum _{|δ|=1,2}d|δ|≤L, unrestricted |δ|≥3 and common repetitions, have signed clock magnitude O_B(exp(CL)). Pure triple-or-higher imbalance contributes O(1/N) to canonical window; large single/double imbalance remains open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1215",
+      "title": "Signed hard-core replacement of mesoscopic and macroscopic native primitive multiplicities",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md",
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1213",
+        "BGS-TRACE-113",
+        "BGS-TRACE-684",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1148"
+      ],
+      "dependency_scope": "Two independent audits of W17 signed quadratic trace bound and Möbius inversion, transverse gap, Fejér cap and smooth logarithmic Fourier separation, full finite projection stability.",
+      "evidence": [
+        "evidence/research/native_triangular_macroscopic_primitive_hardcore_deletion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Replace all same-orientation Fredholm multiplicities ≥2 at periods M_B N/log N≤d≤BN by one-marker factors, retaining exact complex physical primitive trace. Actual full, matched and difference clock derivatives stable with error exp(−c_B N/log N), including all interactions with shorter factors; distinct primitive phase interference unresolved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1216",
+      "title": "Smooth rank aperture and all-color fixed-lag signed recurrence deletion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion.md",
+      "dependencies": [
+        "BGS-TRACE-1195",
+        "BGS-TRACE-1202",
+        "BGS-TRACE-1204",
+        "BGS-TRACE-1211"
+      ],
+      "dependency_scope": "Three independent analytic audits of rank log, lattice alias and Egorov Duhamel, classical smooth multiplier finite-type WKB, localization of defect words, exact character phases, bin and sliding union counting.",
+      "evidence": [
+        "evidence/research/native_smooth_rank_aperture_all_fixed_lag_polynomial_deletion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Globally equivalent operator C=RQR, smooth low aperture of Weyl rank O(N^{2beta}), beta<1/2, changes unrestricted canonical value by O(N^{2beta−1}). Every fixed translated lag uniformly contracts all affine cosets by a polynomial saving, including zero and low colors; recurrence union signed deletion in compressed expansion, not actual marked original terms. Full diffuse remainder unresolved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
