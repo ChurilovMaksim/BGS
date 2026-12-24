@@ -927,6 +927,11 @@ jobs:
           set -o pipefail
           python -B computations/verification/replay_general_prime_tower_pair_comb.py | tee "$RUNNER_TEMP/checks/general-prime-power-comb.txt"
           python -B -OO computations/verification/replay_general_prime_tower_pair_comb.py | cmp - "$RUNNER_TEMP/checks/general-prime-power-comb.txt"
+      - name: Replay high-dimensional prescribed-order arithmetic controls
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_highdim_poisson_order_arithmetic.py | tee "$RUNNER_TEMP/checks/highdim-poisson-order-arithmetic.txt"
+          python -B -OO computations/verification/replay_highdim_poisson_order_arithmetic.py | cmp - "$RUNNER_TEMP/checks/highdim-poisson-order-arithmetic.txt"
       - name: Replay fixed even-skew exact norm actions
         run: |
           set -o pipefail

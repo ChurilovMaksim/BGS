@@ -13108,3 +13108,1001 @@ the literal mixed-kick limit. Classical arithmetic and metric
 Poisson precedents are credited without priority claims.
 
 \BgsSource{mathematics/fixed-map/fixed_even_skew_full_poisson_pair_limit.md}{Proof and scope}.
+
+\subsection{Uniform split Cartan averaging of the literal generator}
+\mbox{BGS-TRACE-1167}.
+The split eigenline coordinates of \(C\) diagonalize the bare
+Weyl action into \((u,u^{-1})\), \(u\in H\), the subgroup of
+units of index eight. Every nonzero label of the literal
+finite support has both split coordinates units.
+For a split label \((a,b)\) the averaged Weyl kernel is
+\[
+  T^{-1}{\bf1}_{z-x\in bH}
+     e_N\!\left(\frac{ab(x+z)}{2(z-x)}\right).
+\]
+Its product with its adjoint has rational phase proportional
+to \((x-y)z/((z-x)(z-y))\). At \(v_{41}(x-y)=r\),
+reduce the phase modulo \(P=41^{n-r}\).
+The derivative numerator is proportional to \(xy-z^2\);
+on the allowed residue domain any stationary zero is simple
+because it is a nonzero residue, while if either endpoint is
+nonunit no stationary root survives. High-digit orthogonality
+bounds the unnormalized sum by \(C41^r\sqrt P\).
+The row Schur bound for \(TT^*\) is \(O(N^{-1/2})\),
+giving
+\[
+ \left\|\frac1T\sum_{j<T}A_j\right\|_{\rm op}=O(N^{-1/4}).
+\]
+A separate uniform extension of the finite-level Cartan
+eigenbasis estimate controls all temporal Fourier averages by
+\(O(nN^{-1/6})\). Fourier completion of contiguous intervals
+therefore gives
+\[
+ \left\|\sum_{j=b}^{b+L-1}A_j\right\|_{\rm op}
+       =O(N^{5/6}\log^2(2N)),\quad 0\le L\le T .
+\]
+This is a linear generator cancellation, not a result on
+the noncommutative exponential product.
+
+For an arbitrary fixed low Weyl label of radius \(R\)
+with \(2R^2<N\), the same kernel in its shift cosets can be
+reduced by the common and residual \(41\)-adic valuations.
+On dividing the full phase content, a mixed-valuation derivative
+has either a unit linear derivative or the same simple
+quadratic numerator. This gives
+\(\|\overline{D_v}\|_{\rm op}
+\le C N^{-1/4}41^{v_{41}(p_v^2-2q_v^2)/4}\).
+Counting primitive congruence solutions on the two eigenlines
+and summing their imprimitive multiples gives
+\(\sum_{0<|v|\le R}41^{v_{41}(p_v^2-2q_v^2)/2}
+\le CR^2\).
+Consequently for any operator supported on that Weyl band,
+\[
+ \left\|T^{-1}\sum_{j<T}\operatorname{Ad}(M^j)B
+        -\operatorname{tr}_N(B)I\right\|_{\rm op}
+ \le C R N^{-1/4}\|B\|_{2,N}.
+\]
+Fixed-polynomial approximation then gives scalar compression
+for every fixed continuous function of \(A_N\).
+Taylor approximation to \(e^{itA_N}\) with degree of order
+\(1+|t|+\log N\) gives the quantitative centered average
+\(O(N^{-1/4}(1+|t|+\log N))\) for subcritical
+\(|t|\le N^{1/4-\epsilon}\).
+The physical time \(t_N=N10^{-80}\) eventually lies outside
+this controlled range; none of these bounds evaluates the
+original ordered-product form factor.
+
+\BgsSource{mathematics/fixed-map/native_split_cartans_operator_partial_cancellation.md}{Proof and scope}.
+
+\subsection{Unconditional removal of sparse-deviation state paths}
+\mbox{BGS-TRACE-1168}.
+The scalar cycle mechanism of the preceding weighted permutation
+comparison is quantitatively absent in the original nonlinear
+map. In the exact split modular polarization, the bare operator
+is a scalar times a coordinate permutation \(P_b\).
+The actual one-kick ordinary center WKB formula reads
+\[
+ K_N=\operatorname{Op}_N(e^{iNS}B_0)+E_N,\qquad
+ \|E_N\|_{2,N}=O_\tau(N^{-1}).
+\]
+The error gives an operator bound \(O_\tau(N^{-1/2})\),
+uniform for any one matrix element. The real analytic center
+action retains the two independent axis Fourier coefficients
+of the literal Hamiltonian, by the small time estimate
+\(S=\tau g+O(10^{11}\tau^2)\).
+Thus \(\partial_e^3 S\) is nonidentically zero for every
+unit direction \(e\).
+
+Let \(\Lambda_N\) be the integral lifted split Weyl line.
+It has determinant \(N\) and every nonzero vector has length
+at least \(c\sqrt N\) by the nonzero integer norm
+\(p_v^2-2q_v^2\) divisible by \(N\). Pigeonholing and a reduced
+basis give both lattice basis lengths \(O(\sqrt N)\), and a
+dual basis of lengths comparable to \(N^{-1/2}\).
+The Fourier expectation of an ordinary Weyl symbol in a split
+stabilizer state is the restricted character sum on
+\(\Lambda_N\), with integer-lift sign
+\[
+ (-1)^{k_q k_p}
+    =\tfrac12(1+(-1)^{k_q}+(-1)^{k_p}-(-1)^{k_q+k_p}).
+\]
+Dual lattice orthogonality expresses it exactly as a signed
+combination of four translated grids of \(N\) physical points.
+For different split states the allowed raw labels are a single
+affine line coset; the cocycle with its fixed representative
+is again a character. The same dual-grid Fourier identity
+gives the four translates with an extra integer linear phase
+\(e^{-2\pi i v_0\cdot y}\).
+No restriction on its detuning size is needed, since its third
+derivative along a grid row vanishes identically.
+This formula accounts for all Fourier aliases before applying
+oscillatory estimates.
+
+Uniformly in the physical direction, compactness of the
+analytic nontrivial derivative family gives a positive exponent
+\(\beta\) with
+\(\operatorname{area}\{|\partial_e^3 S|\le u\}\le Cu^\beta\).
+Indeed at every direction-position pair some finite spatial
+derivative is nonzero; choose a finite product cover and apply
+one-dimensional finite-order sublevel bounds by slicing.
+Every translated dual grid has cells of area \(1/N\) and
+diameter \(O(N^{-1/2})\). Write \(L_0=\sqrt N\),
+\(\delta=L_0^{-1/100}\). There are \(O(L_0)\) oblique
+rows, each of at most \(O(L_0)\) consecutive points.
+Divide each row into \(O(\delta^{-1})\) physical intervals.
+Intervals where the midpoint derivative is small contribute
+a fraction \(O(\delta^\beta)\) of the entire grid by the
+cell estimate. On the other intervals the third derivative
+in the integer row index lies between constants times
+\(\delta/L_0\) and \(1/L_0\) with constant sign.
+Weyl differencing with cutoff \(L_0^{1/3}\) and the
+second-derivative estimate bound the partial sums by
+\(C\delta^{-1/4}L_0^{5/6}\); amplitude variation is bounded
+by smoothness and preserves this estimate.
+After all rows and intervals and division by \(N\) the
+uniform translated grid bound is
+\(O(\delta^\beta+L_0^{-1/6}\delta^{-5/4})=O(N^{-\gamma})\)
+for some \(\gamma>0\). Therefore in the actual split basis
+\[
+ \sup_{x,y}|K'_{xy}|=O_\tau(N^{-\gamma}).
+\]
+
+A closed state trace path with at most \(\epsilon m\)
+deviations from the bare coordinate permutation is specified
+by its starting state, deviation dates and their outputs;
+there are at most \(N2^mN^{\epsilon m}\) possibilities.
+Every factor has modulus at most \(C_\tau N^{-\gamma}\).
+For fixed \(\epsilon<\gamma\), the complete absolute
+selected trace subtotal \(Z_{m,N}\), including all no-deviation
+scalar cycles, therefore satisfies
+\[
+ |Z_{m,N}|\le N e^{-c_{\tau,\epsilon}m\log N}.
+\]
+The full weighted trace energy is trivially \(O(N)\) by
+unitarity. Cauchy--Schwarz gives unconditional complete
+deletion including the cross terms:
+\[
+ \frac1{N^2}\sum_m w(m/N)|\operatorname{Tr}U_N^m|^2
+ =\frac1{N^2}\sum_m w(m/N)
+             |\operatorname{Tr}U_N^m-Z_{m,N}|^2
+             +O_{\tau,w,\epsilon}(N e^{-c'N\log N})
+\]
+for fixed bounded nonnegative \(w\) supported in a positive
+finite time band. This eliminates the entire weighted
+scalar-cycle mechanism and all sparse deviations from it.
+It leaves the signed interference of paths with positive
+density of non-bare transitions as the direct canonical
+obstacle, without presupposing boundedness of the full
+statistic.
+
+\BgsSource{mathematics/fixed-map/native_split_uniform_entry_sparse_path_removal.md}{Proof and scope}.
+
+\subsection{Prescribed finite-order Poisson laws in fixed nonlinear families}
+\mbox{BGS-TRACE-1169}.
+The two-point construction extends to \emph{every prescribed
+finite order} \(r\ge2\) by using a sufficiently large
+but fixed phase-space dimension, rather than neglecting
+bad near-coincidence clusters. We state and prove the resulting
+higher-order theorem at its exact scope.
+
+Let \(M_0=4r,\ B_0=M_0+3,\ \gamma=1/(100r)\), and choose
+an integer \(g\) with
+\[
+ g/200>B_0(r-1)+3,\quad d=2g>B_0r+5,\quad
+ d>1+(2B_0-1)r+M_0r+2\gamma r+3 .
+\]
+For example \(g=1000(B_0+M_0+10)(r+1)\) suffices.
+Fix once an odd prime \(p\equiv3\bmod4\) with
+\(p>4r^2+2r+10\).
+Choose an integral hyperbolic \(A_0\in SL(2,\mathbb Z)\)
+whose residue is a primitive norm-one generator and
+whose \(A_0^{p+1}-I\) has both Smith exponents one at \(p\).
+Such \(A_0\) is explicitly constructible:
+choose a nonsquare residue and a generator of its norm-one
+group, lift over \(\mathbb Z/p^2\) to a norm-one element
+whose \((p+1)\)-st power is not one (the reduction kernel
+has order \(p\)), and lift its two-by-two multiplication
+matrix to \(SL(2,\mathbb Z)\) by elementary matrices.
+Multiplication on the left by an integer shear congruent
+to the identity modulo \(p^2\) makes the trace \(>2\)
+without changing the arithmetic data.
+Then \(T_\ell=(p+1)p^{\ell-1}\) is its exact norm-one order
+at \(P=p^\ell\) by binomial lifting.
+For \(r=3\) one concrete base is
+\(p=59,\ A_0=\begin{psmallmatrix}1&12\\12&145\end{psmallmatrix}\):
+the residue order is \(60\) and
+\((A_0^{60}-I)/59\bmod59=\begin{psmallmatrix}21&26\\26&38\end{psmallmatrix}\)
+has determinant \(4\bmod59\).
+
+Take the \(d\)-dimensional base \(A\) as \(g\) repeated
+blocks \(A_0\); the symplectic map
+\(F_V(x,\xi)=(Ax,A^{-T}\xi+\nabla V(Ax))\) and its
+ordinary zero-boundary weighted-permutation quantization have
+the same Anosov, mixing and fixed-symbol Egorov properties
+as before. Exact ordinary covariance holds for the block
+linear lift because it preserves the Weyl pairing, regardless
+of parity of the entries. Generic even potentials yield a
+nonzero Hessian cross term at the origin between the two
+irrational reciprocal eigenlines of one base block. The
+fixed-point derivative then has a defective repeated
+expanding eigenvalue, so no \(C^1\) diffeomorphic affine
+conjugacy is possible by homology. The phase dimension \(2d=4g\)
+is fixed at each chosen \(r\), and the fibration remains.
+
+\paragraph{Orbit-separating alphabet.}
+Write \(R=\mathbb Z_p[A_0]\), an unramified quadratic ring
+with perfect trace pairing. A primitive vector in
+\((R/p^\ell)^g\) has orbit length \(T_\ell=c_p P\)
+and is multiplied diagonally by the full norm-one group;
+there are \(O(P^{d-1})\) such cycles.
+Include for each nonzero \(c\in(R/p)^g\) a fixed integral
+trace-frequency lift \(k_c\). Use two opposite unit norm
+classes \(d_1=1,d_2\) and all harmonics \(h=a+pj\),
+\(1\le a<p,\ 0\le j\le M_0\), in the finite real even
+cosine potential. The coefficients are chosen once from
+Lebesgue space; repeated frequencies may be separately
+parametrized. For each coordinate pair reserve the independent
+additive coefficient blocks from \(c\) supported on that single
+coordinate.
+
+For a primitive tuple \(z\) the quadratic polynomial
+\(Q_z(c)=N(\sum_i c_i z_i)\) is nonzero modulo \(p\)
+and its coefficients determine its Hermitian Gram
+\(z_i\bar z_j\) modulo \(P\) by perfect trace pairing.
+Equality of two such Gram matrices makes the tuples differ
+by a scalar norm-one element, by division by a unit coordinate.
+Hence distinct orbits of the same level have distinct norm
+polynomials modulo \(P\). Divide each nonzero polynomial
+difference by its maximal common \(p\)-content. For a union
+of at most \(2r\) distinct coded orbits, the elementary
+Schwartz--Zippel bound \(2/p\) per constraint ensures some
+one of our finitely many \(c\) makes every trace-functional
+argument a unit and every same-level norm distinct:
+there are at most \(2r+\binom{2r}{2}\) constraints.
+Evaluation at the fixed lift of this residue keeps all
+leading polynomial differences nonzero. This is the new
+orbit-separation mechanism.
+
+The exact Salié norm action formula from the two-point theorem
+now applies in the selected \(c\) block. One norm class
+is active per orbit. For a unit norm root, \(z=e_P(2r_0)\),
+\(\zeta=z^p\), the action in harmonic \(a+pj\) is the
+moment of the two roots \(\zeta,\bar\zeta\) with weights
+\(\sqrt P z^a,\sqrt P\bar z^a\) at even level, or
+\(\chi(a)\sqrt P z^a/i,-\chi(a)\sqrt P\bar z^a/i\)
+at odd level. The root order \(p^{\ell-1}\) fixes its
+level and the prime-to-\(p\) factors are exact.
+At the finitely many special levels zero and one the action
+is constant as a function of \(j\), represented by root 1.
+
+\paragraph{All frequency collisions, without deleting close clusters.}
+An active ordered tuple of at most \(r\) distinct cycles with
+nonzero signed clocks \(m_i\), divisible by their periods
+and summing to zero, has parameter frequency
+\(F=q\sum_i(m_i/T_i)a_i\).
+Call coded clocks high for \(|m_i|>q^{B_0}\), low otherwise;
+the special levels are distinguished.
+Compare any two such frequencies within sup distance
+\(1\le R_0\le q\), choose the separating functional above
+for the union, and isolate each distinct root in the active
+blocks by a polynomial of degree at most \(4r\), including
+the possible root 1. The nested root grid has minimum spacing
+\(c/q\), so the isolated total coefficient errors are at most
+\(C R_0 q^{4r}\).
+For a root \(\zeta\ne1\) the aliases \(z\) with \(z^p=\zeta\)
+are \(z_*\omega_p^u\); divide the coefficients by \(z_*^a\)
+and the known odd-level Legendre factors. The \(p-1\)
+nonzero discrete Fourier coefficients recover the differences
+between each alias weight and any unoccupied alias
+by inverse DFT. Such an unoccupied alias exists because
+there are at most \(4r<p\) occupied ones. Distinct norm values
+of the selected functional at a fixed level mean no collision
+between different coded orbits at the same alias.
+The isolated coefficient error therefore bounds each
+signed-clock weight error by \(C R_0 q^{M_0}\).
+A high coded clock has modulus factor
+\(q|m_i|/\sqrt P\ge c q^{B_0+1/2}\), too large to be
+unmatched. Every high coded orbit of either term must
+occur in the other, and each matched signed clock differs
+by at most \(C R_0 q^{M_0}\). This proves an indexed row-count
+bound even for exactly coincident frequencies.
+
+\paragraph{Control of small Fourier clocks.}
+In one base-coordinate pair, for each \(m\ne0\) sum absolute
+parameter characteristic values over its fixed-position
+pairs, normalized by \(q^{-4}\).
+The earlier first-harmonic estimate gives a bound
+\(C q^{-1/100}\) uniformly in \(m\): remove positions at
+levels \(P<\sqrt q\) and internal root separation below
+\(\delta=q^{-1/100}\), of total fraction \(O(\delta+q^{-1})\);
+same-cycle contribution is \(O(q^{-1})\);
+same-level distinct gaps give \(O(q^{-1/2}\log^2q)\)
+using the reciprocal action bound and \(m=kT_\ell\);
+cross-level amplitude mismatch or disjoint active classes
+give \(O(q^{-1})\). These estimates use the complete
+fixed-position pair sum, not a random-phase assumption.
+Condition on all other coefficient blocks. Since fixed
+sets of the block-diagonal base are Cartesian products and
+the additive coordinate blocks are independent, their
+absolute characteristic sums multiply. Thus for every \(m\ne0\),
+\[
+ \mathbb E|\operatorname{Tr}U_q^m/N|^2
+       \le C_g q^{-g/100},\qquad N=q^d .
+\]
+
+\paragraph{Full factorial Fourier expansion and collision Schur bound.}
+For a smooth compact test \(G\) in \(k-1\) relative offsets,
+\(2\le k\le r\), distinct labels of the same cycle cannot
+enter a microscopic tuple for large \(N\) since spacing
+\(N/T_{\max}\to\infty\). Poisson summation therefore expresses
+the complete factorial test as
+\[
+ \frac1{N^k}\sum_{m_1,\dots,m_{k-1}}
+ \widehat G(m/N)
+ \sum_{o_i\ {\rm distinct}}\prod_i
+    T_i{\bf1}_{T_i\mid m_i}\,
+       e\big(q\alpha\cdot\sum_{i=0}^{k-1}m_i a_i/T_i\big),
+ \qquad m_0=-\sum_{i\ge1}m_i .
+\]
+The zero term tends to \(\widehat G(0)=\int G\);
+excluding repeated cycles changes any normalized Fourier
+coefficient by at most \(C_r T_{\max}/N=O(q^{1-d})\).
+Schwartz tails beyond \(|m_i|>Nq^\gamma\) are summably
+small using the deterministic bound one on normalized
+cycle products. All-low nonzero tuples have count
+\(O(q^{B_0(k-1)})\).
+Their unrestricted normalized product is bounded in
+modulus by any nonzero-clock normalized trace, so the
+expectation bound \(C_gq^{-g/200}\) plus the
+\(O(q^{1-d})\) correction gives a summable contribution.
+
+For the other tuples, aggregate zero-clock inactive
+cycle labels (their total weights are at most the corresponding
+power of \(N\)). There are finitely many strata with
+\(h\) high coded, \(\ell\) low coded and \(s\) special
+active clocks, \(h+\ell+s\le r\).
+If \(h=0\) there is a high special clock, chosen as
+dependent by the zero-sum constraint. Summing absolute
+weights gives \(Cq^{-d+B_0\ell+\gamma(s-1)}\), summable.
+If \(h>0\), choose one high coded clock dependent.
+At coded level \(P_i\) there are \(O(P_i^{d-1})\)
+cycles; an independent high clock has
+\(O(Nq^\gamma/P_i)\) choices, low \(O(q^{B_0}/P_i)\).
+The special orbit count is fixed and its clock count
+\(O(Nq^\gamma)\). Each coefficient is bounded by
+\(C_G\prod_{\rm active} T_i/N\).
+Summing their squares geometrically over levels gives
+\[
+ \sum |c_F|^2\le
+ C q^{1-d+(B_0-d)\ell-ds+\gamma(h+s-1)}
+\]
+where the sum is over indexed terms, not grouped by frequency.
+
+For each reference term and distance \(1\le R_0\le q\),
+all its high coded orbits must be matched in the comparison
+term by the separating lemma. They have at most
+\(C R_0 q^{M_0}\) clock possibilities each.
+There remain \(\ell\) free coded slots: they have
+\(O(q^{d-1})\) orbit choices and \(O(q^{B_0})\) clocks,
+since any additional high orbit must match a reference
+low orbit and stay within the same clock tolerance.
+Special slots have fixed orbit count and \(O(q^{d+\gamma})\)
+clocks. The total local row count is therefore
+\[
+ C R_0^h q^{M_0h+(d-1+B_0)\ell+(d+\gamma)s}.
+\]
+Against a fixed smooth parameter-box majorant, the Fourier
+kernel decays faster than any power of frequency difference.
+Dyadic summation using this row bound up to \(q\), and
+the trivial polynomial term count beyond \(q\), gives the
+same power of \(q\) as a uniform row Schur bound.
+Multiplying by the preceding squared coefficient sum yields
+\[
+ \mathbb E|\text{stratum}|^2
+ \le C q^{1-d+(2B_0-1)\ell+M_0h+\gamma(h+2s-1)} .
+\]
+Our fixed dimension choice makes the exponent less than
+\(-2\). These estimates are summable on the prime tower,
+so Tonelli/Markov/Borel--Cantelli remove all nonzero
+Fourier terms for almost every fixed parameter.
+Positivity, compact majorants and a countable dense test
+family extend simultaneously to every compact continuous
+factorial test for \(2\le k\le r\).
+We obtain the full Poisson factorial \(k\)-correlation
+limit \(dx_1\cdots dx_{k-1}\) up through the prescribed
+order, including every close cluster, with no independent
+phase substitution or omitted bad tuples.
+
+The dimension and family may depend on \(r\).
+This does not prove a single finite-dimensional fixed map
+has all-order Poisson law or weak Poisson point-process
+limit, and says nothing of convergence for the native mixed
+BGS pin. It supplies instead an explicit fixed nonlinear
+Anosov family at every chosen finite target order and a
+quantitative arithmetic mechanism for complete higher-order
+correlation control in that class.
+
+\BgsSource{mathematics/fixed-map/highdim_fixed_nonlinear_prescribed_factorial_poisson.md}{Proof and scope}.
+
+\subsection{One fixed four-dimensional family: all orders and the local Poisson process}
+\noindent\mbox{BGS-TRACE-1170}. The dimension in the prescribed-order
+construction need not grow with the correlation order. In the fixed
+cotangent skew model on $\mathbb T^4$ let $p=11$, $q=p^n$,
+$N=q^2$, $A=\left(\begin{smallmatrix}1&2\\2&5\end{smallmatrix}\right)$,
+and $U_q=D_{q,V}P_A$. The exact orbit spectral grids of this model are
+known from D.~Kelmer, \emph{Scarring for Quantum Maps with Simple
+Spectrum}, Compositio Math.\ 147 (2011), 1608--1612,
+Proposition 3.1 (arXiv:0801.2493). Our claim concerns the local
+statistical limit, not the original construction.
+Choose independently once the real even Fourier coefficients of $V$
+in intervals of widths $2\exp(-10\pi\|k\|_1)$. For almost every such
+fixed potential the full factorial $r$-point measures converge to
+Lebesgue product, simultaneously for every fixed $r$. In particular
+the entire point process rooted at a uniformly random angle converges
+in distribution to the stationary Poisson process of intensity one.
+
+The new step is arithmetic separation without increasing the spatial
+dimension. Choose finitely many actual integer norms
+$b_j=x_j^2-8y_j^2>0$, congruent to one modulo $p$, with independent
+rational squareclasses; fresh odd split primes and the Chinese
+remainder theorem give the choices. Let $\beta_j$ be the $p$-adic
+square roots congruent to one and $\beta_g$ their products indexed by
+$g\in\mathbb F_2^J$. For an affine $k$-cube of multipliers, $D=2^k$,
+and a nonzero residue $d$ modulo $Q=p^n$, denote the centered lifts of
+$d\beta_g$ by $a_g$. In the degree-$D$ multiquadratic field, write
+$\Gamma=\sum_h c_h a_{g_0+h}/\beta_h$, where the fixed positive
+integers $c_h$ account for shared radical factors. After multiplying
+by a fixed denominator the field norm is a nonzero integer divisible
+by $Q^{D-1}$: all nontrivial sign conjugates vanish modulo $Q$ by
+character orthogonality. Archimedean bounds therefore imply
+\[
+  \max_{h}|a_{g_0+h}|\ge c Q^{1-1/D}.
+\]
+Every subset of sufficiently large fixed density in $\mathbb F_2^J$
+contains an affine cube of prescribed dimension, by repeated
+intersection averaging. Thus for any fixed finite list of distinct
+root differences a single multiplier separates them all by
+$Q^{-\epsilon}$ in circular distance. Equality is preserved exactly.
+
+To distinguish signed orbit clocks, sample harmonics
+$p^v(a+pj)$ with $a\not\equiv0\pmod p$, $0\le j\le4r$, and
+$v=0,\ldots,V_r$, where $p^{V_r+1}>2r$. At depth $v$ the Sali\'e
+formula gives roots $\zeta=z^p$ and amplitudes proportional to
+$qC_o/\sqrt{p^{l-v}}$. Interpolation in $j$, using the common
+multiplier, isolates roots of each exact order. The nonzero discrete
+Fourier coefficients in the $p$-alias fiber bound pairwise
+differences of the integer clock aggregates. Their quantization
+forces exact constancy, rather than assuming the missing zero
+Fourier coefficient is zero. Recursing in depth yields constancy
+across a $p^{V_r+1}$-lift fiber, incompatible with at most $2r$
+nonzero clocks. The finitely many shallow levels are removed by
+ordinary finite Fourier inversion of their signed orbit measures.
+Consequently a frequency difference of size at most $q^{1/8}$
+forces identical active orbit-clock multisets for sufficiently large
+$q$.
+
+The full local factorial sum excludes same-cycle pairs automatically:
+their unfolded separation is of order $q$. After Poisson summation in
+the gap coordinates and truncating clocks at $Nq^\gamma$, each
+active stratum with $K$ nonzero clocks has squared coefficient norm
+$O(q^{-1+\gamma(K-1)})$ by counting cycles of each length and using
+one dependent clock. The preceding rigidity and rapid Fourier decay
+of a smooth majorant to the finite coefficient-box density give a
+uniform Schur bound on the averaging Gram matrix. All remaining
+nonzero-clock terms therefore tend to zero almost surely by
+Borel--Cantelli on the prime tower. The zero term is precisely
+Lebesgue product up to $O(q^{-1})$. Countably many tests and orders
+give the single fixed-potential statement.
+
+For clarity, the full process statement is not only the two-point
+law. Integration over the uniform root identifies smooth product
+factorial moments with gap tests. On disjoint bounded intervals the
+mixed falling-factorial moments tend to the products of the powers
+of interval lengths. The next higher factorial moments imply uniform
+integrability. Tonelli applied to the nonnegative binomial series
+then identifies each subsequential count-vector law as independent
+Poisson; approximation by interval step functions yields the
+Poisson Laplace functional. Thus this is a complete local spectral
+law for the stated fixed fibration class, not CUE, and not a
+solution for the literal original two-dimensional map.
+\BgsSource{mathematics/fixed-map/fixed_t4_multiquadratic_allorder_poisson.md}{Proof and scope}.
+
+\subsection{Literal arithmetic mixing and the dense rotation contribution}
+\noindent\mbox{BGS-TRACE-1171}. In the exact arithmetic split basis
+write $U'_N=W^{-1}U_NW$, $B_N(x,y)=|U'_N(x,y)|^2$,
+and $J_N(x,y)=1/N$. On the scalar-orthogonal split Weyl line,
+the centered transition is the compression of the kick conjugation.
+Its two-interval WKB phase has, for every nonzero displacement, a
+uniformly nondegenerate spatial Hessian patch after normalization by
+the displacement length and the fixed coupling. Remove the complement
+of this patch by a rectangular input cutoff. The distinct input Weyl
+supports are separated by order $\sqrt N$; truncation and Parseval
+bound the exact cutoff norm by the largest column norm, not by its
+Frobenius sum. The exact unitary conjugation preserves this norm.
+The remaining patch has two-dimensional stationary phase of order
+$(\tau|u|)^{-1}$ and a split-lattice count
+$O(1+R^2/N)$ on radius $R$. Uniform Schur bounds and the joint
+$O(N^{-1/2})$ symbol error give
+\[
+ \limsup_N\|B_N-J_N\|\le\sqrt{1-10^{-51}}+10^{-60}
+ <1-10^{-52}.
+\]
+The exponentially small pointwise amplitude of sparse deviations
+from the bare permutation is not used as a substitute for this
+operator-norm estimate.
+
+For a cyclic word $x$ of length $m$ let $A(x)$ denote its signed
+amplitude and $d(x)$ its least period. Its once-counted rotation
+contribution is $D_m=\sum_x d(x)|A(x)|^2$. If
+$q_N=\max_{xy}B_N(x,y)$ and $\rho=1-10^{-52}$, the exact
+proper-period estimate gives
+\[
+ D_m=m+O(mN\rho^m+m^2Nq_N^{m/2}).
+\]
+Thus the canonical weighted limit of this sector is $4$. For a
+prescribed alignment with $j$ unequal dates, compress the matched
+vertices to the equality space in $U'_N\otimes\overline{U'_N}$.
+Every nonempty mismatch run has zero constant row and column by
+unitarity. Its adjacent matched transitions can consequently be
+replaced by the centered powers of $B_N$; the signed trace is bounded
+by $N\rho^{m-2j}$. Choose a fixed small fraction $\epsilon$ satisfying
+$H(\epsilon)+(1-2\epsilon)\log\rho<0$, where $H$ is binary entropy.
+Summing masks gives exponential suppression for all positive
+$j\le\epsilon m$. To count the rotational union once, two candidate
+alignments imply that each word has at most $m/2+2\epsilon m$
+equality components after deleting comparison edges. Revealing
+vertices chronologically bounds its squared mass by
+$Nq_N^{m/2-2\epsilon m}$ per mask; a Cauchy--Schwarz estimate over
+the possible neighboring words then makes overlaps exponentially
+small for sufficiently small $\epsilon$. The previous absolute
+sparse-path bound, combined with the pointwise entry ceiling for
+each neighbor, removes sparse words even in this selected set.
+The dense once-counted near-rotation sector still has limit $4$.
+The far-dense interference, not this ramp, must account for the
+remaining signed contribution if the target $8/3$ is correct.
+\BgsSource{mathematics/fixed-map/native_split_singular_gap_and_dense_rotational_ramp.md}{Proof and scope}.
+
+\subsection{General inert towers: prevalence and desymmetrized local laws}
+\noindent\mbox{BGS-TRACE-1172}. Let $A\in SL_2(\mathbb Z)$ be
+hyperbolic and let the odd prime $p$ be inert in its quadratic
+algebra, with order $p+1$ modulo $p$ and a primitive lift modulo
+$p^2$. The full norm-one orbit is again classified by its unit norm.
+Replacing $8$ by $(\operatorname{tr}A)^2-4$ in the integer norm
+construction yields the same amplifier; a cyclic integral basis
+modulo $p^l$ provides the actual Fourier rows. The odd-level Sali\'e
+term is proportional to the sine when $p\equiv3$ modulo $4$ and
+to the cosine when $p\equiv1$ modulo $4$. Its root and orientation
+factor is constant across the alias fiber, so the exact depth
+induction still applies, for either sign of the discriminant-root
+quadratic character.
+
+Every primitive cycle is inversion symmetric, hence its even and
+odd quantum spectral grids are separately spaced by $2/T_l$ in
+circle units and shifted by one original grid spacing. Applying the
+same active-clock proof to arbitrary parity labels gives all mixed
+factorial measures with factor $2^{-r}$ in the common total
+unfolding. Each sector and their joint point process therefore have
+independent Poisson limits of intensity one half. Own-sector
+unfolding gives unit intensity. The odd part of an arbitrary smooth
+potential has zero sum on every finite orbit; solving the finite
+cycle difference equation gives an exact diagonal quantum gauge,
+so the statement extends to the transported parity blocks.
+
+The finite coefficient conditioning proof is uniform in every fixed
+smooth background. Its product probe is compactly supported in
+$C^\infty$ by uniform Fourier-tail estimates in every seminorm.
+The set where all countably many compact tests and orders converge
+is Borel by the finite spectral-grid formula. Every translate of
+this compact probe assigns probability one to that set; hence its
+complement is shy in the precise sense of Hunt, Sauer and Yorke,
+\emph{Prevalence}, Bull.\ AMS 27 (1992), 217--238. This proves
+prevalence in the smooth-potential space of this special family,
+not in the space of unrestricted Anosov maps.
+\BgsSource{mathematics/fixed-map/inert_primitive_tower_joint_parity_poisson_prevalence.md}{Proof and scope}.
+
+\subsection{Asymptotically maximal split mixing at fixed literal coupling}
+\noindent\mbox{BGS-TRACE-1173}. The uniform gap admits a qualitative
+strengthening. The normalized analytic two-interval Hessian
+determinant is nonidentically zero for every displacement and every
+limiting direction. Compactness in spatial derivative norms makes
+its small-determinant sublevel areas uniformly small. Use the
+preceding exact input-cutoff construction on this sublevel set:
+the removed norm is at most $\sqrt{2\eta}+o(1)$ for any prescribed
+$\eta>0$. Small macroscopic displacements in the good part have
+arbitrarily small Schur norm by shrinking their fixed cutoff.
+
+On the remaining compact stationary charts, two distinct input
+displacements define relative stationary phases on the output
+coordinate. Their difference cannot be quadratic, including the
+normalized directional limit when the displacements coalesce.
+Indeed the graph of the momentum map is periodic in a lifted
+spatial coordinate. A quadratic phase difference would identify
+the two graph coordinates modulo a linear symmetric transformation;
+the associated change of the canonical one-form is exact.
+Integration along fundamental torus cycles then forces the two
+displacements to be equal, or the limiting direction to vanish.
+This contradicts either case. By compactness, finitely many oblique
+integer directions and derivative orders at least three furnish
+uniform nonzero derivative witnesses on local charts. On the split
+lattice with spacing comparable to $\sqrt N$, repeated
+van der Corput differencing along one of these directions gives
+a power saving in the off-diagonal stationary-phase Gram sum.
+The normalized parameter scales from order $\sqrt N$ to order
+$N$, and the derivative test is uniform in this range. The Gram
+diagonal is $O(N^{-1})$ and its off-diagonal entries are
+$O(N^{-1-\kappa/2})$ for some $\kappa>0$ on each fixed chart.
+Schur's inequality implies vanishing norm for the full compact
+good matrix. Sending the small-displacement cutoff to zero and
+then $\eta$ to zero yields
+\[
+ \big\||U'_N|^{\circ2}-J_N\big\|\longrightarrow0.
+\]
+No convergence rate is asserted. For a single fixed alignment all
+positive mismatches with $j\le(1/2-\delta)m$, fixed $\delta>0$,
+are now exponentially suppressed by the Ward run estimate, since
+a vanishing centered norm beats the entropy of all masks. The
+large-radius rotational union still requires new overlap control;
+the far-dense signed sector is not determined by this mixing
+theorem.
+\BgsSource{mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md}{Proof and scope}.
+
+\subsection{All inert prime towers without arithmetic order restrictions}
+\noindent\mbox{BGS-TRACE-1174}. The primitive and first-lift hypotheses
+can be removed simultaneously. For hyperbolic integral $A$ and odd
+inert $p$ set $d=\operatorname{ord}(A\bmod p)$ and
+$s=v_p(A^d-I)$. In the unramified quadratic algebra, odd-prime
+binomial lifting gives $T_l=d p^{\max(l-s,0)}$. For $l\ge s$ the
+actual cyclic subgroup is exactly the inverse image of the subgroup
+modulo $p^s$. At each such level every orbit is classified by its
+unit norm $t$ and one fixed residue coset $C$ in that norm fiber.
+
+The restricted norm Fourier sum over one residue class modulo
+$p^s$ vanishes unless it contains a scalar root $\pm\sqrt t$ when
+$l\ge2s$. Parameterize by the first coordinate when the scalar
+coordinate is a nonunit and by the second otherwise. Splitting
+the latter at $\lfloor l/2\rfloor$ makes the inner sum vanish unless
+the second coordinate is zero at that depth. The even-level
+stationary weight is $p^{l/2}$ and the odd-level weight is
+$-\epsilon_p\chi(\pm\sqrt t)p^{l/2}$, by the one-dimensional
+quadratic Gauss sum. The two stationary signs need not belong to
+the same residue coset. Use both cosine and sine coefficients and
+all unit character residues modulo $p^s$ as finite probe rows,
+with norm multipliers congruent to one modulo $p^s$. A multiplier
+does not change membership of a stationary scalar root in its coset.
+
+The required harmonic stride is now $p^K$, $K=2s-1$. Given
+a frequency cluster $\zeta=z^{p^K}$, its exact order determines
+the original level. The isolated amplitudes give the unit-frequency
+discrete Fourier transform of the $p^K$ aliases; within a precise
+alias the stationary coset is unique. The difference of two
+coefficients separated by $p^{K-1}$ depends only on the unit
+frequencies, because the terms divisible by $p$ cancel identically.
+The earlier integer separation bound forces this difference to be
+zero. This is exactly constancy across one final $p$-digit of the
+root, preserving the coset modulo $p^s$. Every coset is detected
+by a unit character mapping one of its residue representatives
+to one. The depth recursion thus eliminates all high-level sparse
+clock differences for every coset, and finite full Fourier inversion
+eliminates the remaining shallow levels. The full fixed-order
+weighted Fourier argument and factorial-moment determinacy apply
+unchanged.
+
+The compact product probe with both sine and cosine coefficients
+is independent of the chosen $A,p$. The set of such pairs is
+countable; hence for every fixed smooth background almost every
+single probe works simultaneously for every hyperbolic integral
+base and every odd inert prime. This proves a simultaneous prevalent
+property in the stated smooth-potential space, not in unrestricted
+hyperbolic dynamics. When $d$ is even, the subgroup contains
+$-1$, the cosine probe suffices and the independent parity laws
+remain valid. If $d$ is odd, every nonzero cycle has a distinct
+inverse cycle. For an even potential the two sums coincide exactly,
+yielding duplicate spectral grids and a factorial zero-gap atom
+of mass at least $(N-1)/N$. This excludes a simple Poisson limit
+in precisely that even-potential setting, while the general
+real-potential probe has the complete Poisson law.
+\BgsSource{mathematics/fixed-map/all_inert_orders_full_poisson_prevalence.md}{Proof and scope}.
+
+\subsection{Split primes and the complete weak spectral law}
+\noindent\mbox{BGS-TRACE-1175}. In the split quadratic ring
+$\mathbb Z_p\times\mathbb Z_p$, separate the two coordinate
+valuations $a,b$. Fix a bound $B$ and retain both at most $B$.
+Their exact label fraction is $\theta_B=(1-p^{-B-1})^2$.
+The period comes from the larger precision, whereas the norm product
+$t$ is specified at the lower precision and a residue coset of the
+high-precision coordinate determines the cycle. No primitive-order
+or first-lift condition is needed.
+
+Choose integer character frequencies whose split coefficient
+valuations balance the selected difference of coordinate valuations.
+Every wrong imbalance vanishes by a unit first derivative and exact
+last-digit summation inside the residue coset. For a balanced
+frequency the phase on the remaining unit coordinate is
+$\alpha u+\beta t/u$. Its stationary roots and their residue
+cosets give a restricted Kloosterman formula: even-level amplitude
+$\sqrt P$, odd-level amplitude $\epsilon_p\chi(\pm r)\sqrt P$
+in the split algebra. The root order identifies the precision
+and, for a given valuation imbalance, the orbit type; a precise
+root alias determines its unique coset. The same multiquadratic
+multiplier and unit-frequency partial DFT difference therefore
+recover the last-digit clock constancy, and depth induction
+eliminates every sparse clock difference in the retained component.
+
+All factorial correlations of retained labels, unfolded by full
+$N$, converge to Lebesgue product of intensity $\theta_B$;
+the weighted Fourier proof has the same summable squared-coefficient
+estimate as in the inert case. For the full stationary process
+$\Xi_N$ and retained process $\Xi_{N,B}$ with common uniform root,
+each compact nonnegative continuous $f$ satisfies
+\[
+ \left|\mathbb E e^{-\langle f,\Xi_N\rangle}
+    -\mathbb E e^{-\langle f,\Xi_{N,B}\rangle}\right|
+ \le (1-\theta_B)\int f .
+\]
+This follows from the exact first intensity of omitted labels. First
+take the prime tower limit, then $B\to\infty$ to obtain the full
+weak unit Poisson process. It also implies convergence of the
+reduced Palm process and finite successive gaps: the compact
+counts have exact means, hence first-moment uniform integrability
+under the weak Poisson limit, sufficient for bounded empirical
+rooted tests. No higher-moment uniform integrability follows.
+A single compact sine-cosine probe works simultaneously for the
+countably many integral hyperbolic bases and odd nonramified primes;
+inert primes retain the stronger full factorial law. Ramified
+primes, composite towers and unrestricted symplectomorphism
+families are not covered.
+\BgsSource{mathematics/fixed-map/all_nonramified_towers_weak_poisson_prevalence.md}{Proof and scope}.
+
+\subsection{Weak Poisson spectra with divergent factorial moments}
+\noindent\mbox{BGS-TRACE-1176}. The missing higher-moment condition
+in the split theorem is a genuine obstruction. For every fixed
+smooth $V$, compact nonnegative local factorial test $g$ positive
+on a neighborhood of the zero gap vector, and $r\ge2$,
+\[
+  \lim_{n\to\infty}\frac{\log R_N^{(r),F}(g)}{\log q}=r-1
+  \qquad(N=q^2,\ q=p^n)
+\]
+on every split nonramified odd-prime tower of this family.
+For a fixed analytic potential the lower bound is
+$c q^{r-1}/(\log q)^{2r}$.
+
+The trace coefficient of an integral character $k$ lies in the
+quadratic number field, with fixed denominator dividing the
+discriminant $\Delta$. Its two split valuations
+$\kappa_1,\kappa_2$ satisfy
+$\kappa_1+\kappa_2\le\log_p(C\|k\|^2)$ by the nonzero integer field
+norm. Let $R=q^\epsilon$ and choose a growing second-coordinate
+valuation $b_n>\log_p(CR^2)$ with $b_n\le2\epsilon n+O(1)$.
+For type $(0,b_n)$ every nonconstant Fourier character
+$\|k\|\le R$ has wrong imbalance, and its orbit sum is zero
+exactly by the preceding unit-derivative summation. The effective
+modulus remains above the residue precision even as $b_n$ grows.
+Smooth Fourier tails $\eta_q$ satisfy $q^3\eta_q\to0$, by taking
+a sufficiently high derivative bound. Every orbit average in this
+type is consequently within $\eta_q$ of the common spatial mean.
+These orbits have identical period $T\asymp q$ and there are
+$M\asymp q p^{-b_n}$ of them. Within each one of the $T$ spectral
+teeth all $M$ distinct labels have unfolded differences $o(1)$.
+The anchored factorial sum is thus at least
+\[
+ c_g\,T(M)_r/N\ \ge\ c_{g,\epsilon}q^{r-1-2\epsilon r}.
+\]
+Letting fixed $\epsilon$ decrease gives the lower logarithmic
+exponent. For analytic $V$, the smaller cutoff $R=C_V\log q$
+gives $p^{b_n}\le C(\log q)^2$ and the stated stronger bound.
+The upper exponent follows because the total number of cycles
+of all types is $O(q)$: summing
+$O(p^{n-\max(a,b)})$ over valuations is a geometric series with
+linear multiplicity, and the zero-coordinate axes account for
+$O(n)$ further cycles. Each cycle has at most one label in a
+fixed local interval about a chosen anchor for large $q$.
+
+The exceptional labels have fraction $O(p^{-b_n})\to0$.
+A uniformly rooted compact interval sees them with probability
+tending to zero, while a hit has a diverging number of labels.
+This is explicit failure of moment uniform integrability and
+explains coexistence of weak Poisson and divergent all higher
+factorial moments, even within a common prevalent fixed family.
+Ordinary spectral-gap weak laws cannot distinguish this rare
+arithmetic clustering; the factorial laws sharply distinguish
+split and inert primes.
+\BgsSource{mathematics/fixed-map/split_prime_universal_factorial_divergence.md}{Proof and scope}.
+
+\subsection{All fixed classical powers: every-shift chord regularity}
+\noindent\mbox{BGS-TRACE-1177}. For the literal map $F=\Phi_\tau L$
+and every fixed integer $r\ge1$, the normalized endpoint chord
+$x\mapsto[F^r(x+a)-F^r(x)-L^ra]/|a|$ has nonidentically zero
+Jacobian determinant for every centered nonzero displacement $a$,
+and for each limiting unit direction at zero. This removes a
+classical exceptional-displacement obstruction to higher-power
+quantum transfer, without any growing-$r$ semiclassical estimate.
+
+Use $G=L\Phi_\tau$ and the Fourier weights
+$w(k)=\exp(\alpha(\nu_s(k)-\nu_u(k)))$ on stable and unstable
+components in the dual Pell basis. For every nonzero lattice
+frequency $\nu_s\nu_u\ge1/8$, so the bare composition operator
+$T_0:f\mapsto f\circ L$ satisfies on the zero-mean weighted
+Fourier $\ell^1$ space
+\[
+ \|T_0^j\|\le
+  \exp[-\alpha(\lambda^{j/2}-\lambda^{-j/2})/\sqrt2].
+\]
+The actual analytic kick is fixed and tiny; absolute Fourier
+column estimates give a small bounded perturbation of $T_0$.
+A finite sixteen-step block and a telescoping weighted resolvent
+estimate control both stable and unstable normalized displacement
+components uniformly in the number of powers. In the exact
+displacement sum the three low modes corresponding to the
+coordinate characters and their sum retain their independently
+computed non-collinear vector coefficients, because no later bare
+preimage contributes to these modes and the weighted perturbation
+is much smaller than the fixed witness. Every nonzero displacement,
+or directional derivative, retains at least two of these frequencies
+with independent vector coefficients.
+
+To rule out an everywhere singular chord, conjugate the given
+translation by $F^r$. Its displacement $d$ is a periodic analytic
+vector field; rank-one derivative and area preservation give
+$\operatorname{div}d=0$. Hence $d$ is a constant plus the rotated
+gradient of a periodic analytic scalar potential with zero Hessian
+determinant. The elementary analytic cylinder lemma shows that
+such a gradient takes values in a line: regular gradient-level
+curves are straight, analyticity extends each segment to a whole
+line, and distinct full level lines cannot intersect, hence are
+parallel. Analytic continuation gives a common kernel direction
+globally. This contradicts the two independent Fourier vectors.
+For directional limits, the pushforward of the constant field is
+divergence-free and the same argument applies. Compactness of the
+normalized analytic chord family at each fixed $r$ yields uniformly
+small determinant sublevel areas. The actual all-power quantum FIO
+consequence remains a separate problem; no classical-to-quantum
+inference is assumed.
+\BgsSource{mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md}{Proof and scope}.
+
+\subsection{Every fixed quantum power and low-density signed renewal}
+\noindent\mbox{BGS-TRACE-1178}. For each fixed $r\ge1$ independent of
+$N$, the exact unmeasured power of the literal quantum map obeys
+\[
+  \big\|| (U'_N)^r|^{\circ2}-J_N\big\|\longrightarrow0 .
+\]
+This is a statement about powers of the unitary, not powers of its
+squared-modulus transition. The fixed-power chord theorem supplies
+the global input. On the doubled cotangent lift use endpoints
+$x_\pm=z\pm J_s v/2$, outgoing center $Z_r$, and outgoing chord
+covector $W_r$ under $F^r$. The canonical one-form satisfies
+$W_r\,dZ_r-v\,dz=dS_r$ with periodic primitive. The input bad
+cutoff is applied before the exact conjugation; its norm is
+controlled by sparse-lattice Parseval and the uniform small
+Jacobian sublevel area, without a column-norm accumulation.
+
+The one-step Weyl kernel admits arbitrary fixed-order transport
+on compact charts. Composing a fixed number of such kernels and
+Poisson summing the intermediate covectors gives a mixed
+stationary phase in $4r-2$ variables, with ordinary Weyl lift
+phases retained. The prefactor $N^{2(r-1)}$ leaves a leading
+$N^{-1}$ and remainder $O(N^{-2})$ per macro entry. Indeed the
+critical equations encode the full exact doubled chain and the
+linearized nullspace fixes both endpoint covectors; it is trivial
+precisely when $D_zW_r$ is invertible. This yields finite local
+stationary matrices with phase $\Psi(w,v)$, with derivatives
+$-2\pi Z_r$ and $2\pi z$ at fixed stationary lift. Distinct inverse
+phase differences cannot be quadratic: if $Z'_r=Z_r+Aw+c$,
+$A$ symmetric, pull back both outgoing endpoints by the global
+analytic doubled inverse. On the connected input lift the
+analytic identity fixes the second input covector to $v'$.
+The second input center has degree one. Comparing exact one-form
+periods gives $v=v'$, since $w\,A\,dw$ is exact. The same
+differentiated identity excludes quadratic directional limits.
+Thus the compact sparse-grid phase-difference Gram argument
+extends to arbitrary fixed powers on the macro good charts.
+
+Near the zero section the outgoing center projection is a
+diffeomorphism for fixed $r$; intermediate critical covector
+lifts can be chosen central. Partial stationary integration
+leaves a smooth outgoing center integral with normalized
+Hessian controlled by the all-displacement chord regularity.
+Its size is $O((N|v|)^{-1})$ and its outgoing chord is comparable
+to $|v|$. The arithmetic lattice count again gives a Schur
+bound $o(1)+C_r c_0$ when $|v|\le c_0$. Sending $c_0$ and the
+bad-cutoff area to zero establishes the norm limit; no approximation
+at growing Heisenberg times is used.
+
+For a prescribed alignment let $P$ denote the equality projection,
+$Q=\operatorname{Ad} U'$ and $P^\perp=I-P$, and remove the constant
+invariant line. On the centered equality space each fixed
+$P Q^kP$ has vanishing norm by the theorem. The exact centered
+first-return coefficients $B_j=P Q(P^\perp Q)^j P$ are contractions;
+for fixed $j$ their finite inclusion--exclusion expansion implies
+$\|B_j\|\to0$. Consequently the renewal function
+$\Phi_N(z)=\sum_{j\ge0}z^j B_j$ has vanishing norm uniformly
+on any fixed $|z|=a<1$, by finite truncation and the geometric tail.
+The signed total over rooted cyclic masks with exactly $p$
+contacts is
+\[
+ (m/p)[z^m]\operatorname{Tr}\big[(z\Phi_N(z))^p\big]
+\]
+on the centered channel; the removed scalar contributes only
+to the all-equal mask. Cauchy's estimate bounds the remaining
+coefficient by $(m/p)N a^{-m}(a\sup\|\Phi_N\|)^p$.
+Write $s_N=\sup_{|z|=1/2}\|\Phi_N(z)\|\to0$. For example choosing
+$p\ge\max(1,\lceil2m\log2/|\log(s_N/2)|\rceil)$ makes this
+exponentially small. The threshold is $o(m)$, not merely a
+small fixed fraction; no useful rate of decay of its ratio is
+asserted. This excludes all grouped nonidentical histories above
+that contact threshold at a single prescribed alignment. The
+remaining very-low-contact and zero-contact terms, and the
+large-radius once-counted union, still require Heisenberg-scale
+control near the unit circle.
+\BgsSource{mathematics/fixed-map/native_all_fixed_powers_split_mixing_and_renewal.md}{Proof and scope}.
+
+\subsection{Split-prime trace energy on a power-wide clock band}
+\noindent\mbox{BGS-TRACE-1179}. The rare-cluster obstruction also
+forces trace-energy divergence up to Heisenberg time. Put
+$M=\lfloor cN\rfloor$ with $c>0$ fixed. The exact positive
+Fej\'er identity is
+\[
+ N^{-2}\sum_{|m|<M}(1-|m|/M)|\operatorname{Tr}U^m|^2
+  =N^{-2}\sum_{ij}F_M(\theta_i-\theta_j).
+\]
+On each of the $T\asymp q$ rare teeth the $M_n\asymp
+q p^{-b_n}$ distinct labels have gaps $o(1/N)$, so
+$F_M=(1-o(1))M$ on their distinct pairs. Positivity gives
+a lower bound of order $q^{1-4\epsilon}$ for the positive-clock
+weighted energy after removing the zero clock. For analytic
+potentials it is at least $c' q/(\log q)^4$. On the other hand
+the exact cycle expansion and Cauchy over $O(q)$ cycles imply
+\[
+ N^{-2}\sum_{1\le m\le L}|\operatorname{Tr}U^m|^2
+ \le Cq\, L/N
+\]
+for every $L\ge1$, because
+$\sum_o T_o^2\lfloor L/T_o\rfloor\le L N$.
+For any fixed $0<\vartheta<1$, the part below
+$N^{1-\vartheta}$ is at most $Cq^{1-2\vartheta}$.
+Taking $\epsilon<\vartheta/2$ and then arbitrarily small
+proves exact logarithmic exponent one in $q$ of both the
+weighted and unweighted positive band
+$N^{1-\vartheta}<m<cN$. The argument cannot restrict this
+divergence to a predetermined fixed-ratio window bounded away
+from zero, since the low part up to a fixed fraction of $N$
+is not known negligible and its shifted Fourier kernel is not
+nonnegative. This result is for the split skew family, not the
+literal native spectral statistic.
+\BgsSource{mathematics/fixed-map/split_rare_clusters_power_wide_clock_divergence.md}{Proof and scope}.
+
+\subsection{An information barrier for fixed high-clock windows}
+\noindent\mbox{BGS-TRACE-1180}. The preceding broad-band conclusion
+cannot be obtained in reverse from weak and moment laws alone.
+For example choose $0<\alpha<1/2$, $\beta<1$ with
+$\beta>1-\alpha$ and $\beta>\alpha$. In a spectrum of size $M$
+put $K=\lfloor M^\alpha\rfloor$, $T=\lfloor M^{\beta-\alpha}\rfloor$,
+$R=KT$. Use the same $M-R$ independent uniform bulk labels in
+both arrays, and add $R=o(M)$ labels in either a dense block
+with spacing $1/(MK)$ or a comb with $T$ equally spaced teeth
+and $K$ labels at every tooth. Both have the same polynomial
+factorial divergence order $(R/M)K^{r-1}$ for every fixed
+$r\ge2$ near zero gaps. The bulk can be fixed deterministically
+along the power tower: Efron--Stein controls the empirical rooted
+Laplace functional, exact iid clock covariance
+$B(B-1)\delta_{mk}$ for positive clocks controls the normalized
+high-band energy, and binomial tails give local count caps.
+These estimates are summable along the tower.
+
+The block's high-clock trace amplitude is bounded by $CK$ by
+its geometric progression, hence normalized high energy tends
+to zero; the comb contributes only at multiples of $T$, with
+energy of order $(R/M)K\to\infty$. Cross terms are controlled by
+Cauchy--Schwarz, so the first complete high band tends to
+$\int f=8/3$ for the canonical weight, whereas the second diverges.
+Replicating the spectrum on $H_N$ equally spaced translates, with
+$H_N$ a power of 41 exceeding the prescribed logarithmic
+corridor but of logarithmic size, yields exact zero traces for
+nonzero clocks in the corridor and preserves the high band and
+local laws under full unfolding. A final perturbation of all
+angles by at most $N^{-4}$ may be chosen so the phases are
+algebraically linearly independent; it changes the high weighted
+norm by $o(1)$ and the local statistics retain their limits and
+exponents. These are spectral-array comparators, not quantizations.
+In particular no conclusion about the original literal map
+follows without additional actual long-clock phase information.
+\BgsSource{mathematics/fixed-map/weak_moment_high_band_nonimplication_comparators.md}{Proof and scope}.
