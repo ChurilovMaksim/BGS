@@ -1,0 +1,3 @@
+# Reviewed external dependency impact refresh
+
+23 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261223_trace1153/report.md) and accepted primary-source observations. The all-clock exceptional-template removal, lower translated-pair cutoff and positive secular-annulus transfer, and Pell residue resolved signed high-clock increment were independently checked at their explicitly limited scopes. No external source or sealed-contract amendment is added. Direct and transitive coverage for the current registry has been recomputed. The unmeasured complete canonical statistic remains open.

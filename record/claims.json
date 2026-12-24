@@ -31061,6 +31061,200 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1149",
+      "title": "Native macro-deck bilinear compression with certified fourth-order phase and protected-rail cubic obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/native_macro_bilinear_type_four_and_rail_cubic_contact.md",
+      "dependencies": [
+        "BGS-TRACE-1145",
+        "BGS-TRACE-1147",
+        "BGS-TRACE-740"
+      ],
+      "dependency_scope": "Independent inspection of exact mixed-column phase, bounded fibre-grid sampling, separated Taylor remainder, alias and sliced variation bound, exact Chebyshev Bernstein finite-type certificate in ordinary midpoint convention, and actual protected-rail cubic derivative and localized Weyl packet. Exact replay passed both ordinary and optimized.",
+      "evidence": [
+        "evidence/research/native_macro_bilinear_type_four_and_rail_cubic_contact/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_macro_type_four_phase_certificate.py"
+      ],
+      "boundary": "For literal native macro Weyl decks at fixed positive displacement, the rank-free bilinear compression bound is C_tau[(1+R)N^(-1/21)+R^2/N], strengthened on macro decks at distance at least 1/10 to C_tau[(1+R)N^(-1/4)+R^2/N] by exact rational finite type four. The dense signed micro-visit removal thus holds for alpha<1/4. At explicit protected-rail centers (0,b) separated from zero, compression norm tends to one for R much larger than N^(1/3), through cubic contact. These are native local compression bounds, not statements about a closed trace or complete signed remainder.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1150",
+      "title": "Actual forbidden two-kick macro chord and joint smooth gate suppression",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "source": "mathematics/fixed-map/actual_two_kick_forbidden_macro_chord_smooth_gate.md",
+      "dependencies": [
+        "BGS-TRACE-1145",
+        "BGS-TRACE-1147",
+        "BGS-TRACE-1149"
+      ],
+      "dependency_scope": "Independent real derivative contraction and fixed-point trigonometric rounding audit; all 784 integer cells independently replayed and exact period verified. Actual inverse kick orientation, doubled fixed-time Egorov with vanishing smooth-symbol product, coherent affine gauges and direction entropy were inspected. Both ordinary and optimized Python replay passed.",
+      "evidence": [
+        "evidence/research/actual_two_kick_forbidden_macro_chord_smooth_gate/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_actual_two_kick_forbidden_macro_chord.py"
+      ],
+      "boundary": "The literal fixed native chord (4/17,4/17), followed by its bare image (-4/17,4/17), admits no common two-kick classical matching; the integer stationary-cell certificate covers all 784 cases, and the direction has exact period 8 modulo 17. A smooth triple-aperture block has O_tau(N^-1) norm in the actual doubled finite quantum evolution, hence sufficiently many disjoint such selected blocks are exponentially negligible in signed dense aggregate. No hard intermediate projection, required hit count for surviving paths, or complete winding conclusion is inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1151",
+      "title": "Near-Planck blank-excess criterion removes a complete high-entropy family of actual dense winding directions",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/dense_opposite_near_planck_blank_excess_full_removal.md",
+      "dependencies": [
+        "BGS-TRACE-1145",
+        "BGS-TRACE-1146",
+        "BGS-TRACE-740"
+      ],
+      "dependency_scope": "Independent review verified scalar residue removal and zero deck, exact short-blank good/bad full-block telescope, polylogarithmic central dyadic weight condition and contraction, total excess and entropy margins, absolute finite-to-lift cutoff summation over e^{o(N)} directions, and actual centered periodic Green pulse construction.",
+      "evidence": [
+        "evidence/research/dense_opposite_near_planck_blank_excess_full_removal/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal original full rooted opposite-sign winding at N<m<2N, sum of absolute full coefficients over dense directions with cumulative blank excess E_N(a)>=100 r(a) loglog(2N) beyond the two-ended near-Planck threshold plus logarithmic correction is exponentially small. Every path and unconstrained macro corridor is included. Explicit valid centered impulse words give eligible families of cardinality exp(Omega(r loglog N)) outside the earlier long-blank and low-count families. This is a whole-direction removal, not a path-mask result, primitive-only estimate, or full signed remainder.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1152",
+      "title": "Actual finite force-delay rigidity, multiday soft macro gates and complete exceptional-template winding removal",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_force_delay_soft_gate_and_exceptional_template_entropy.md",
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1145",
+        "BGS-TRACE-1146",
+        "BGS-TRACE-1147",
+        "BGS-TRACE-1149",
+        "BGS-TRACE-1150",
+        "BGS-TRACE-740"
+      ],
+      "dependency_scope": "Independent audit passed the singleton force fiber and exact derivative/rank bounds, analytic finite stratification and Anosov expansion, doubled smooth symbol calculus with uniform support disjointness, exact affine gauges, mixed masks, alternate seam-safe digit coding, literal original-support affinity, full coefficient cut error and eligible-block entropy.",
+      "evidence": [
+        "evidence/research/native_force_delay_soft_gate_and_exceptional_template_entropy/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal fixed map, finite kick-displacement delays have a finite critical set and only finitely many exact off-diagonal all-date equality pairs, with a finite invariant chord alphabet. Away from it, a fixed multiday smooth low-aperture block of radius N^(1-epsilon) has arbitrary inverse-power norm. Complete dense directions predominantly following the exceptional alphabet are absolutely negligible by circular entropy and the original physical affinity. The surviving directions supply many eligible blocks, but the remaining weighted paths may escape the low aperture; no hard-mask estimate or complete signed remainder is inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1153",
+      "title": "Exact fixed-window signed distinct-orbit pair increment between super-Heisenberg Jackson cutoffs",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/fixed_window_distinct_primitive_high_clock_pair_tail.md",
+      "dependencies": [
+        "BGS-TRACE-694",
+        "BGS-TRACE-765",
+        "BGS-TRACE-113",
+        "BGS-TRACE-1130",
+        "BGS-TRACE-1148"
+      ],
+      "dependency_scope": "Independent analytic audit passed the exact W6 re-marked diagonal with repeats and its summed error, explicit tent convolution harmonic and unequal-endpoint cancellation, native BV cap, one-sided radial bandpass Hilbert kernel L1 estimate, product increment error, primitive and library deletion. Exact high-clock scope is kept separate from canonical BGS.",
+      "evidence": [
+        "evidence/research/fixed_window_distinct_primitive_high_clock_pair_tail/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For any two fixed unfolded intervals at the literal actual map and Jackson cutoffs N^2/log(N) much smaller than K0<K1 much smaller than N^2, the full pair covariance increment is additive o(1) and the complete signed distinct-geometric-orbit increment is -Gamma_ij log(K1/K0)+o(1), where Gamma_ij is the endpoint incidence Gram divided by 2 pi^2. Holds separately for original exact W6 including repeats, and the forward corrected primitive expansion even after the audited selected library deletion. No bounded variance assumption, individual forward sharp product comparison, or conclusion at canonical m comparable to N.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1154",
+      "title": "All-clock exceptional template removal and exact signed tail on an exponential-density complement",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/exceptional_template_all_clock_signed_tail_localization.md",
+      "dependencies": [
+        "BGS-TRACE-1152",
+        "BGS-TRACE-1153",
+        "BGS-TRACE-1129"
+      ],
+      "dependency_scope": "Independent proof review verified the all-period physical affinity, alternate-lift seam-safe coding, exponential family construction and actual centered pulse responses, and weighted covariance error normalization; exact W6 scope retained.",
+      "evidence": [
+        "evidence/research/exceptional_template_all_clock_signed_tail_localization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal actual full rooted W6 coefficients at all clocks m>=a0 N, complete dense directions predominantly near the force-exception alphabet have absolute affinity sum exponentially small in m/log N. An explicit exp(c_tau m) seam-safe family follows the protected nonzero half-grid template with high centered digit density, bounded maximal blanks and lies outside previous low-count, long-blank and near-Planck removal families. Deleting the entire family leaves the exact fixed-window signed high-clock increment unchanged. No super-Heisenberg jump-cut approximation or conclusion at canonical clocks.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1155",
+      "title": "Lower translated-pair cutoff and positive secular-annulus equivalence for the native common zero-gap defect",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/translated_pair_covariance_lower_jackson_cutoff.md",
+      "dependencies": [
+        "BGS-TRACE-1153",
+        "BGS-TRACE-1148",
+        "BGS-TRACE-1130",
+        "BGS-TRACE-765"
+      ],
+      "dependency_scope": "Independent audit of all six sections passed after using only the RMS angle matching with two coordinate telescopes. Exact endpoint signs and factors, shell and bandpass estimates, radial derivative and tail, primitive-library cross terms, and physical complete diagonal were verified.",
+      "evidence": [
+        "evidence/research/translated_pair_covariance_lower_jackson_cutoff/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the actual fixed map and K0 much larger than N^(3/2)/sqrt(log N), with K0<K1 much smaller than N^2, complete mixed covariance EXPECTATION increments have L1 in relative shift o(1), for exact W6 and forward corrected primitive. For self windows and a high reference cutoff the remaining common nonnegative zero-gap defect is independent of length up to L1 o(1). When h=N/K tends to zero and hN tends to infinity, this defect is comparable to a positive exact secular annulus that transfers to reduced corrected primitive-forward amplitudes with additive o(1). Its geometric diagonal tends to 1/2; the required signed compensation remains unproved. No fixed-shift general convergence, pointwise count-product error, or canonical V_N claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1156",
+      "title": "Pell-residue-resolved complete signed high-clock pair increments and folded endpoint Gram",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/pell_residue_resolved_high_clock_pair_increment.md",
+      "dependencies": [
+        "BGS-TRACE-1153",
+        "BGS-TRACE-1148"
+      ],
+      "dependency_scope": "Independent proof audit verified exact discrete Jackson monotonicity, positive whole increment and mixed Cauchy, uniform residue progression diagonal including the zero residue, folded-Gram normalization, arbitrary-subset absolute error and shrinking-band limit; separate W6 and corrected primitive scopes.",
+      "evidence": [
+        "evidence/research/pell_residue_resolved_high_clock_pair_increment/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the exact literal original W6 and separately forward corrected primitive at N^2/log N much smaller than K0<K1 much smaller than N^2, partition complete mixed covariance increments by all m mod T, T=5N/41. The absolute sum of full increments is o(1), and scaled signed distinct-geometric increments follow the folded endpoint Gram times -log(K1/K0) in arithmetic mean absolute error, including corrected selected library deletion. For a nonresonant self interval, a shrinking band of cT/log ratio residues has complete signed increment tending to -c/pi^2. No pointwise scaled residue-zero or canonical m~N inference.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -915,6 +915,13 @@ jobs:
           set -o pipefail
           python computations/verification/replay_native_41_marked_kernel_certificates.py | tee "$RUNNER_TEMP/checks/native-marked-kernel.json"
           python -OO computations/verification/replay_native_41_marked_kernel_certificates.py | cmp - "$RUNNER_TEMP/checks/native-marked-kernel.json"
+      - name: Replay native macro fourth-order phase and forbidden two-kick chord
+        run: |
+          set -o pipefail
+          python -B computations/verification/replay_native_macro_type_four_phase_certificate.py | tee "$RUNNER_TEMP/checks/native-macro-type-four.txt"
+          python -B -OO computations/verification/replay_native_macro_type_four_phase_certificate.py | cmp - "$RUNNER_TEMP/checks/native-macro-type-four.txt"
+          python -B computations/verification/verify_actual_two_kick_forbidden_macro_chord.py | tee "$RUNNER_TEMP/checks/native-forbidden-two-kick.txt"
+          python -B -OO computations/verification/verify_actual_two_kick_forbidden_macro_chord.py | cmp - "$RUNNER_TEMP/checks/native-forbidden-two-kick.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
