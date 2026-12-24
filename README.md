@@ -65,8 +65,8 @@ These results constrain the original map, rather than establish a general univer
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1312 registered claims; latest TRACE: BGS-TRACE-1248.**
-Proved at stated scope: 1220; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1314 registered claims; latest TRACE: BGS-TRACE-1250.**
+Proved at stated scope: 1222; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1250](mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | Exact full quantum-corrected homoclinic Haar phase law and exponential physical displacement cancellation | proved |
+| [BGS-TRACE-1249](mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap | proved |
 | [BGS-TRACE-1248](mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | All-prime finite triangle character rigidity from exact repeat compatibility | proved |
 | [BGS-TRACE-1247](mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | Native homoclinic measurable-gauge rigidity, weak spectral returns and weighted phase nonalignment | proved |
 | [BGS-TRACE-1246](mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | Native p-adic porous Fourier transport with signed deletions and many-time uncertainty | proved |
@@ -90,8 +92,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1237](mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md) | Exact native scalar primitive divisor and uniform sharp microscopic count reconstruction | proved |
 | [BGS-TRACE-1236](mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | Actual logarithmic hard-core deletion of long denominator multiplicities | proved |
 | [BGS-TRACE-1235](mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | Finite coherent comparison preserves numerical marked repeat and cross-charge upper bounds | proved |
-| [BGS-TRACE-1234](mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | Actual charge-neutral joint represented canonical sectors factorize at all fixed tower levels | proved |
-| [BGS-TRACE-1233](mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md) | Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

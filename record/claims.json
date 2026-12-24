@@ -33452,6 +33452,68 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1249",
+      "title": "Exact vanishing of the native quantum modulus pressure and uniform Bloch-adjoint spectral radius gap",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-019",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1239"
+      ],
+      "dependency_scope": "Three independent audits of all-period Gaussian and full-fibre Parseval inputs, unitary local Bloch bundle and future stable holonomy, finite-block trace/Markov boundary normalization, recurrence, and two independent audits of uniform spectral-radius Riesz-contour trace extension passed. No uniform operator norm or fixed-twist conclusion asserted. Independent direct proof checked absolute untruncated Dyson regrouping, unique exact zero-character relift, summable weighted columns and trace contraction.",
+      "evidence": [
+        "evidence/research/native_exact_quantum_modulus_pressure_zero_bloch_transfer/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every sufficiently large fixed odd N at literal coupling, exact P(p_h)=0 and all-twist mean squared trace H2=1+O(exp(-cm)) uniformly by the scalar pressure theorem. Actual twist-adjoint transfer has simple scalar peripheral eigenvalue and a common spectral-radius gap on a fixed weaker Holder space. A separate fully untruncated zero-deck weighted nuclear ell^1 transfer contracts the nonscalar subspace uniformly, giving all-odd-dimension all-period positive trace directly. Uniform norm/resolvent prefactors and distinguished zero-twist readout at m~N remain unproved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md",
+        "mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md",
+        "mathematics/fixed-map/physical_dense_guarded_core_20261202.md",
+        "mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+        "mathematics/spectral_research/proofs/research_continuation_2026_10_20/gaussian_cocycle_and_modulus.md",
+        "mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1250",
+      "title": "Exact full quantum-corrected homoclinic Haar phase law and exponential physical displacement cancellation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md",
+      "dependencies": [
+        "BGS-TRACE-019",
+        "BGS-TRACE-1239",
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1249"
+      ],
+      "dependency_scope": "Three independent audits of full lattice parity, exact phase/RN covariance, uniform periodic exponential-window Fourier bridge, positive all-twist measure, shortest-lattice Fejer grid, pressure-to-dimension implication and exact invariant Haar law passed. Multiplication-character spectral type corollary checked independently. No claim for all finite displacements.",
+      "evidence": [
+        "evidence/research/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "At each sufficiently large fixed odd N, the joint full rank-two native homoclinic representation with exact bare refinement, ground subprincipal phase and h-dependent RN has Haar spectral measure, indeed purely Haar maximal spectral type. An injective physical exponential winding window has total full autocorrelation magnitude exponentially small uniformly; the entire fine displacement grid and canonical zero-twist (8/3) limit stay open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/paired_character_identity.md",
+        "mathematics/fixed-map/exact_homoclinic_potential.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md",
+        "mathematics/fixed-map/physical_dense_winding_mass_and_sign_20261202.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
