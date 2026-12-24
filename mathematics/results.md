@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1291 registered claims: 1199 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1297 registered claims: 1205 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1181 claims)
+### TRACE family (1187 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2417,5 +2417,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1225` | **PROVED** | Forced negative prefix compensation and distinct-eigenlabel seam identity |
 | `BGS-TRACE-1226` | **PROVED** | Fixed classical half-seam susceptibility and uniform quantum-classical matched prefix convergence |
 | `BGS-TRACE-1227` | **PROVED** | Actual cross-tower integer-charge action resonances and growing Haar-power coupling |
+| `BGS-TRACE-1228` | **PROVED** | Finite-prefix Schur-Cauchy gap and global classical matched-symbol deficit |
+| `BGS-TRACE-1229` | **PROVED** | Signed mixed primitive amplitude cancellation across the actual arithmetic tower |
+| `BGS-TRACE-1230` | **PROVED** | Actual cross-tower matched prefix covariance vanishes at macroscopic degree |
+| `BGS-TRACE-1231` | **PROVED** | Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression |
+| `BGS-TRACE-1232` | **PROVED** | Dimension-independent rational rephase rigidity and exact zero-free closure obstruction |
+| `BGS-TRACE-1233` | **PROVED** | Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

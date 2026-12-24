@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "320e0200efe563d5e8d81f8a9fd05eb14f0f5191eba704fb4565b2ee9b37daa1",
+  "registry_sha256": "233cc0d5a5c4616e7e53e080401c6fbe2e8721de0038725497ac5bdcc9bdffbc",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1291,
-    "claim_sources": 1058,
-    "claims_with_prose_locator": 1145,
-    "claims_with_primary_source_breadcrumb": 385,
+    "claims": 1297,
+    "claim_sources": 1064,
+    "claims_with_prose_locator": 1151,
+    "claims_with_primary_source_breadcrumb": 391,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1291,
+    "claims_with_either_locator": 1297,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1562,
+    "maintained_topic_paths": 1568,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -46342,6 +46342,231 @@
       "formalization": [],
       "registered_boundary": "For common actual period d comparable to base N, native unit primitive phases across N_j=41^j N obey exact mixed integer-charge Wiener transport with principal charge K=sum k_j41^j; zero charge has deterministic subprincipal resonance and variance, triple charge (41,-1682,41) cancels both jets pointwise with O(1/N) error. Growing levels couple in weighted mean to one Haar power curve; no independent phases or full trace sign.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1228",
+      "state": "proved",
+      "title": "Finite-prefix Schur-Cauchy gap and global classical matched-symbol deficit",
+      "source": "mathematics/fixed-map/native_matched_schur_cauchy_dominance_global_symbol_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15792
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15797
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1220",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1224",
+        "BGS-TRACE-1226"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_matched_schur_cauchy_dominance_global_symbol_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Classical actual Gaussian matched prefix Gram has all-degree positive Cauchy envelope at most (1+2e-44)I and a quantitative finite-degree Dirichlet deficit from omitted Schur partition (1,1). The classical symbol satisfies l_0(theta)<=exp(-0.005|1-exp(i theta)|^2), and fixed signed raw box boundary moment C0>0.004. Uniform physical matched operator convergence transfers finite prefix bound up to o(1), not full native trace sign.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1229",
+      "state": "proved",
+      "title": "Signed mixed primitive amplitude cancellation across the actual arithmetic tower",
+      "source": "mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15800
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15806
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-684",
+        "BGS-TRACE-802",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1227"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_cross_tower_signed_primitive_covariance/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For actual same primitive period d comparable to base N, total multiplicity M>=2 and nonzero charge K across tower levels, signed product cap |K|N exp(-(M-1)c0 d+E_mult); K=0 gives absolute (M-2) exponent, nontrivial cross-level carry requires M>=42. In particular same-geometric primitive cross-dimension amplitude covariance is exponentially small for fixed distinct levels. No bound on distinct-primitive covariance.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1230",
+      "state": "proved",
+      "title": "Actual cross-tower matched prefix covariance vanishes at macroscopic degree",
+      "source": "mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15809
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15814
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1220",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1229"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_cross_tower_matched_prefix_macroscopic_decorrelation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Identical primitive marker multiplicities matched between actual dimensions N and 41^j N, fixed j>=1, have coefficient trace norm at p in [epsilon N, BN] smaller than any power of N; quantitative polylog times exp(-c p/log N) with polynomial p factor. Same-level matched covariance retains Toeplitz bulk, two-level matched off-diagonal vanishes, actual aggregate cross term not controlled.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1231",
+      "state": "proved",
+      "title": "Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression",
+      "source": "mathematics/fixed-map/macroscopic_hook_high_count_tensor_compression.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15817
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15818
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1188",
+        "BGS-TRACE-1205",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1216",
+        "BGS-TRACE-1220"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/macroscopic_hook_high_count_tensor_compression/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual raw determinant-ratio coefficients entering canonical high window have a paired-hook trace representation at tensor degree p comparable to N. Low-high-count tensor modes removed with superexponentially small error via maximally entangled Weyl overlap and exponential hook ranks. Uniform high-count affine blocks have polynomial-per-factor contraction, but separate Young permutation graphs not summed and actual unmatched pairing remains open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1232",
+      "state": "proved",
+      "title": "Dimension-independent rational rephase rigidity and exact zero-free closure obstruction",
+      "source": "mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15821
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15822
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1219",
+        "BGS-TRACE-1223",
+        "BGS-TRACE-1227"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_dimension_compatible_rational_rephase_zero_free_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Nonnative dimension-independent shifts with protected individual primitive phases are 41-power rational; shifts decaying faster than half pressure eventually vanish. Simultaneous all-tower discrete rounded reassignment yields comparison zero set and exponentially small nonpolynomial zero-free factor, not exact degree-N determinant or W17. Any exponentially summable weighted phase alteration preserving exact degree-N unitary polynomial must preserve its spectrum identically.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1233",
+      "state": "proved",
+      "title": "Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes",
+      "source": "mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15825
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 15826
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1219",
+        "BGS-TRACE-1223",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1232"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Nonnative finite fixed tower block j=0..J uses one common primitive phase eta raised to 41^j, retains every level's full individual native pressure prefix and determinant, all marker-matched weights and charge-zero same-root relations, and exact finite unitary polynomials with zero canonical limit at every level. Not an infinite action-consistent tower, nonzero-charge or W17 caps not asserted, not actual map.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -47791,6 +48016,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1233"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/finite_cat_first_jet.md",
       "topics": [
         "fixed-map"
@@ -48865,6 +49099,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/macroscopic_hook_high_count_tensor_compression.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1231"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/marked_energy_finite_all_time.md",
       "topics": [
         "fixed-map"
@@ -49257,6 +49500,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1230"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1229"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md",
       "topics": [
         "fixed-map"
@@ -49272,6 +49533,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1185"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1232"
       ]
     },
     {
@@ -49948,6 +50218,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1087"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_matched_schur_cauchy_dominance_global_symbol_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1228"
       ]
     },
     {

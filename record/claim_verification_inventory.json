@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2d41799fb940db33c752c1842111f50ee507f509",
+  "source_blob_sha": "e059c5b746c262d187b41852091fb9730c080e51",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -41714,6 +41714,174 @@
       "boundary": "For common actual period d comparable to base N, native unit primitive phases across N_j=41^j N obey exact mixed integer-charge Wiener transport with principal charge K=sum k_j41^j; zero charge has deterministic subprincipal resonance and variance, triple charge (41,-1682,41) cancels both jets pointwise with O(1/N) error. Growing levels couple in weighted mean to one Haar power curve; no independent phases or full trace sign.",
       "evidence": [
         "evidence/research/native_cross_tower_action_charge_resonance_power_coupling/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1228",
+      "title": "Finite-prefix Schur-Cauchy gap and global classical matched-symbol deficit",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Classical actual Gaussian matched prefix Gram has all-degree positive Cauchy envelope at most (1+2e-44)I and a quantitative finite-degree Dirichlet deficit from omitted Schur partition (1,1). The classical symbol satisfies l_0(theta)<=exp(-0.005|1-exp(i theta)|^2), and fixed signed raw box boundary moment C0>0.004. Uniform physical matched operator convergence transfers finite prefix bound up to o(1), not full native trace sign.",
+      "evidence": [
+        "evidence/research/native_matched_schur_cauchy_dominance_global_symbol_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1229",
+      "title": "Signed mixed primitive amplitude cancellation across the actual arithmetic tower",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For actual same primitive period d comparable to base N, total multiplicity M>=2 and nonzero charge K across tower levels, signed product cap |K|N exp(-(M-1)c0 d+E_mult); K=0 gives absolute (M-2) exponent, nontrivial cross-level carry requires M>=42. In particular same-geometric primitive cross-dimension amplitude covariance is exponentially small for fixed distinct levels. No bound on distinct-primitive covariance.",
+      "evidence": [
+        "evidence/research/native_cross_tower_signed_primitive_covariance/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1230",
+      "title": "Actual cross-tower matched prefix covariance vanishes at macroscopic degree",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Identical primitive marker multiplicities matched between actual dimensions N and 41^j N, fixed j>=1, have coefficient trace norm at p in [epsilon N, BN] smaller than any power of N; quantitative polylog times exp(-c p/log N) with polynomial p factor. Same-level matched covariance retains Toeplitz bulk, two-level matched off-diagonal vanishes, actual aggregate cross term not controlled.",
+      "evidence": [
+        "evidence/research/native_cross_tower_matched_prefix_macroscopic_decorrelation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1231",
+      "title": "Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual raw determinant-ratio coefficients entering canonical high window have a paired-hook trace representation at tensor degree p comparable to N. Low-high-count tensor modes removed with superexponentially small error via maximally entangled Weyl overlap and exponential hook ranks. Uniform high-count affine blocks have polynomial-per-factor contraction, but separate Young permutation graphs not summed and actual unmatched pairing remains open.",
+      "evidence": [
+        "evidence/research/macroscopic_hook_high_count_tensor_compression/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1232",
+      "title": "Dimension-independent rational rephase rigidity and exact zero-free closure obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Nonnative dimension-independent shifts with protected individual primitive phases are 41-power rational; shifts decaying faster than half pressure eventually vanish. Simultaneous all-tower discrete rounded reassignment yields comparison zero set and exponentially small nonpolynomial zero-free factor, not exact degree-N determinant or W17. Any exponentially summable weighted phase alteration preserving exact degree-N unitary polynomial must preserve its spectrum identically.",
+      "evidence": [
+        "evidence/research/native_dimension_compatible_rational_rephase_zero_free_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1233",
+      "title": "Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Nonnative finite fixed tower block j=0..J uses one common primitive phase eta raised to 41^j, retains every level's full individual native pressure prefix and determinant, all marker-matched weights and charge-zero same-root relations, and exact finite unitary polynomials with zero canonical limit at every level. Not an infinite action-consistent tower, nonzero-charge or W17 caps not asserted, not actual map.",
+      "evidence": [
+        "evidence/research/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction/README.md"
       ],
       "verifiers": [],
       "formalization": [],
