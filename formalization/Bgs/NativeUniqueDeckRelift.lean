@@ -59,7 +59,8 @@ theorem relift_iff (A : M →+ M) (u : ℕ → M) (w b κ y : M)
     run A u (w+N•y) m-(w+N•y)=N•κ ↔ b+defect A m y=κ := by
   rw [endpoint_shift, hb, ← smul_add]
   constructor
-  · exact hN
+  · intro he
+    exact hN he
   · exact congrArg (fun v : M => N•v)
 
 /-- A finite path selected by the full character class has exactly one
@@ -228,7 +229,7 @@ private theorem scale_injective (N : ℤ) (hN : N≠0) :
   have hy := congrArg Prod.snd h
   change N•x.1=N•y.1 at hx
   change N•x.2=N•y.2 at hy
-  simp only [zsmul_eq_mul] at hx hy
+  simp only [Int.zsmul_eq_mul] at hx hy
   apply Prod.ext
   · apply sub_eq_zero.mp
     have hh : N*(x.1-y.1)=0 := by rw [mul_sub,hx,sub_self]
