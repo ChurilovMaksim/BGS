@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1230 registered claims: 1138 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1244 registered claims: 1152 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1120 claims)
+### TRACE family (1134 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2356,5 +2356,19 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1164` | **PROVED** | Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction |
 | `BGS-TRACE-1165` | **PROVED** | Bandwidth-independent conditional spectral inversion from approximate bispectra |
 | `BGS-TRACE-1166` | **PROVED** | Explicit fixed nonlinear Anosov even-potential family with complete Poisson factorial pair law and parity sector separation |
+| `BGS-TRACE-1167` | **PROVED** | Uniform split Pell conjugation averages and native low-Weyl-band operator cancellation |
+| `BGS-TRACE-1168` | **PROVED** | Actual literal split-basis uniform entry suppression and unconditional sparse state-path deletion |
+| `BGS-TRACE-1169` | **PROVED** | Explicit fixed nonlinear Anosov families with complete factorial Poisson laws through arbitrary prescribed finite order |
+| `BGS-TRACE-1170` | **PROVED** | Fixed-dimensional all-order Poisson spectrum and complete local process by a multiquadratic norm amplifier |
+| `BGS-TRACE-1171` | **PROVED** | Literal split-basis singular gap and dense once-counted near-rotation ramp |
+| `BGS-TRACE-1172` | **PROVED** | Prevalent all-order Poisson laws and independent parity spectra on primitive inert prime towers |
+| `BGS-TRACE-1173` | **PROVED** | Asymptotically rank-one literal split transition via cohomological phase rigidity |
+| `BGS-TRACE-1174` | **PROVED** | All inert prime towers: simultaneous prevalent full Poisson spectral process without order or lift restrictions |
+| `BGS-TRACE-1175` | **PROVED** | Simultaneous prevalent weak Poisson spectrum for every odd nonramified prime tower |
+| `BGS-TRACE-1176` | **PROVED** | Universal split-prime rare-cluster factorial divergence at the sharp logarithmic exponent |
+| `BGS-TRACE-1177` | **PROVED** | Every-displacement all-fixed-power chord regularity of the literal classical map |
+| `BGS-TRACE-1178` | **PROVED** | Literal all-fixed-power arithmetic split mixing and vanishing-density signed contact renewal |
+| `BGS-TRACE-1179` | **PROVED** | Sharp broad-clock trace-energy divergence in split prime towers |
+| `BGS-TRACE-1180` | **PROVED** | Same weak Poisson and divergent moment exponents do not determine canonical high-band energy |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

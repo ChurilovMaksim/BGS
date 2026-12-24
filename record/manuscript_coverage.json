@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "ef9f171980c378ac937c323228abc838e497b076b6aafb8f90f2ce8165b08495",
+  "registry_sha256": "4731e98b2c46761654d797f2209035480a9aab532255a9f4acdc603cf69fba2a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1230,
-    "claim_sources": 997,
-    "claims_with_prose_locator": 1084,
-    "claims_with_primary_source_breadcrumb": 324,
+    "claims": 1244,
+    "claim_sources": 1011,
+    "claims_with_prose_locator": 1098,
+    "claims_with_primary_source_breadcrumb": 338,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1230,
+    "claims_with_either_locator": 1244,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1501,
+    "maintained_topic_paths": 1515,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -44193,6 +44193,487 @@
       "formalization": [],
       "registered_boundary": "For explicit fixed analytic symplectic Anosov mixing skew maps on T^4 with A=[[1,2],[2,5]], p=11, q=11^n and N=q², 16 real parameters alpha are chosen once: V_alpha=sum_{s=1,2;j=0..7} alpha_sj cos(2pi(1+11j)k_s·x), k1=(2,2), k2=(4,12). For Lebesgue-a.e. fixed alpha, on the whole tower the complete positive-time form-factor measure N^-2 Σ_{m≥1}|Tr U_q^m|² δ_{m/N} converges to dt, including uniform tail control and canonical V_N→8/3. It differs strictly from CUE ramp below 1. Complete microscopic mean-spacing factorial ordered pair measure converges vaguely to Lebesgue dx (full pair dx+δ0), by two independent Abel/Stieltjes and uniform-band Poisson-summation transfers, and the same law holds separately in both inversion parity sectors unfolded with N±=(q²±1)/2. Exact norm-one cycle actions evaluated by prime-power Kloosterman sums and moment-curve separation yield summable cross-term cancellation by parameter integration; no random phases, random orders or N-dependent coupling. Genuine nonlinear analytic map, not C¹-diffeomorphically affine-conjugate for a.e. alpha; invariant Lagrangian fibration and prime tower essential. No individual algebraic alpha identified, no full Poisson process or higher correlations, no generic BGS/Sine₂ claim or solution for original map. The odd sector phase spectrum is exactly the even sector with its zero-position eigenvalue deleted and then rotated by 1/12 of a turn, since every half-cycle length is 6·11^{l−1}.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1167",
+      "state": "proved",
+      "title": "Uniform split Pell conjugation averages and native low-Weyl-band operator cancellation",
+      "source": "mathematics/fixed-map/native_split_cartans_operator_partial_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13113
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13175
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-1107"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_split_cartans_operator_partial_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal generator A_N on N=41^n, full bare conjugation average has operator norm O(N^-1/4) by exact split Weyl kernel TT* and simple p-adic stationary roots. All temporal Fourier averages uniformly O(n N^-1/6) extend the finite-level Cartan compression proof TRACE1107, so any contiguous partial generator sum of length≤T has norm O(N^{5/6}log²N). Mixed valuation exact kernel bound gives ||bareavg D_v||≤C N^-1/4 p^{v41(p_label²−2q_label²)/4} for 2R²<N; weighted lattice counting yields centered low-Weyl-band averaging norm≤C R N^-1/4||B||_2, hence fixed continuous functional calculus centration and subcritical exponential averaging O(N^-1/4(1+|t|+logN)) for |t|≤N^{1/4−epsilon}. These are operator averages, not actual literal ordered product t_N~N or canonical full signed statistic.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1168",
+      "state": "proved",
+      "title": "Actual literal split-basis uniform entry suppression and unconditional sparse state-path deletion",
+      "source": "mathematics/fixed-map/native_split_uniform_entry_sparse_path_removal.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13178
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13278
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-659",
+        "BGS-TRACE-1027",
+        "BGS-TRACE-1118",
+        "BGS-TRACE-1166"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_split_uniform_entry_sparse_path_removal/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For original literal K_N=exp(iNτ A_N), U_N=K_N M_N, N=41^n, in the exact split eigenline state basis, uniform sup_{x,y}|K'_xy|≤C_τ N^-gamma for some fixed gamma>0. Center ordinary Weyl WKB with normalized-HS error O(N^-1), exact lifted affine Weyl-coset grid character projection with four parity shifts, determinant-N lattice geometry and compact-direction analytic derivative sublevel plus one-dimensional third derivative cancellation. Thus for any fixed epsilon<gamma, the entire closed state-path family with at most epsilon m non-bare permutation transitions has absolute trace mass ≤N exp(-c m log N) at all clocks; its deletion from complete weighted canonical energy m~N, including EVERY cross term with complement, costs O(N exp(-c'N log N)) unconditionally. All scalar bare cycles and positive-fraction sparse deviations included. This excludes the cycle mechanism behind separate weighted-monomial pair-Poisson class as a carrier of original full energy; strictly positive density non-bare transitions and their mutual interference remain unevaluated, no sign or 8/3 limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1169",
+      "state": "proved",
+      "title": "Explicit fixed nonlinear Anosov families with complete factorial Poisson laws through arbitrary prescribed finite order",
+      "source": "mathematics/fixed-map/highdim_fixed_nonlinear_prescribed_factorial_poisson.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13281
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13525
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1160",
+        "BGS-TRACE-1166"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/highdim_fixed_nonlinear_prescribed_factorial_poisson/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_highdim_poisson_order_arithmetic.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For every prescribed finite r≥2, choose a fixed sufficiently large base dimension d=2g, p congruent to 3 modulo 4 >4r²+2r+10, a fixed integral hyperbolic A0∈SL2(Z) lifting primitive norm-one element mod p² with depth1, A repeated g blocks, and an explicit finite real analytic even potential family of trace functionals c over (F_{p²})^g, opposite unit norm classes and harmonics h=a+pj, 1≤a<p, 0≤j≤4r. For Lebesgue-a.e. ONE fixed coefficient vector, entire q=p^n, N=q^d tower has full microscopic factorial k-point measures converging vaguely to Lebesgue product simultaneously 2≤k≤r; no omitted root-cluster tuples. The non-C¹-affine Anosov mixing skew map preserves a Lagrangian fibration. Norm-polynomial Gram separation of ≤2r orbits by finite-field Schwartz-Zippel, sparse p-alias Fourier inversion and weighted local collision Schur estimates control all high clocks; independent additive coordinate blocks give uniform q^-g/100 absolute normalized trace-square expectation and remove low clocks. Explicit r=3 arithmetic base example p59, A0=[[1,12],[12,145]], order60 depth1. Dimension/family depend on r; no full all-order result for one fixed map, generic BGS, Poisson process or original mixed-kick conclusion. No independent publication priority assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1170",
+      "state": "proved",
+      "title": "Fixed-dimensional all-order Poisson spectrum and complete local process by a multiquadratic norm amplifier",
+      "source": "mathematics/fixed-map/fixed_t4_multiquadratic_allorder_poisson.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13528
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13608
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1160",
+        "BGS-TRACE-1166",
+        "BGS-TRACE-1169"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/fixed_t4_multiquadratic_allorder_poisson/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_fixed_t4_multiquadratic_amplifier.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For a single fixed real analytic potential from a specified product-almost-every nonlinear cotangent Anosov family on T4 along N=11^(2n), every factorial correlation order and the full uniformly rooted local eigenphase process converge to unit Poisson. This is not a CUE law or the original fixed-pin map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1171",
+      "state": "proved",
+      "title": "Literal split-basis singular gap and dense once-counted near-rotation ramp",
+      "source": "mathematics/fixed-map/native_split_singular_gap_and_dense_rotational_ramp.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13611
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13663
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-1168"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_split_singular_gap_and_dense_rotational_ramp/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The literal arithmetic split unistochastic transition has a strictly uniform centered singular gap. The cyclic sector and its small positive-fraction rotational Hamming neighborhood have canonical limit 4, even after removing sparse non-bare paths. The actual far-dense signed contribution and full canonical limit remain unevaluated.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1172",
+      "state": "proved",
+      "title": "Prevalent all-order Poisson laws and independent parity spectra on primitive inert prime towers",
+      "source": "mathematics/fixed-map/inert_primitive_tower_joint_parity_poisson_prevalence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13666
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13701
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1170"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/inert_primitive_tower_joint_parity_poisson_prevalence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any hyperbolic integral A with primitive non-Wieferich inert odd prime p, the fixed cotangent skew family has prevalent full local Poisson law in the real smooth potential space, jointly for both transported parity blocks with intensity 1/2 on common unfolding. Not generic in unrestricted Anosov maps; nonprimitive and deeper lifts are outside this result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1173",
+      "state": "proved",
+      "title": "Asymptotically rank-one literal split transition via cohomological phase rigidity",
+      "source": "mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13704
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13747
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1171",
+        "BGS-TRACE-659"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_split_asymptotic_rank_one_cohomological_gram/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The centered unistochastic transition of the literal fixed-coupling arithmetic split basis tends to zero in operator norm. A single fixed alignment with fewer than half mismatches by a fixed fraction is exponentially suppressed except for the exact rotation. No large-radius union or full far-dense signed correction is asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1174",
+      "state": "proved",
+      "title": "All inert prime towers: simultaneous prevalent full Poisson spectral process without order or lift restrictions",
+      "source": "mathematics/fixed-map/all_inert_orders_full_poisson_prevalence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13750
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13804
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1170",
+        "BGS-TRACE-1172"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/all_inert_orders_full_poisson_prevalence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every hyperbolic integral A and every odd inert prime p simultaneously, a prevalent set of fixed real smooth potentials in the special cotangent skew family yields all factorial Poisson correlations and the complete local process along N=p^(2n), regardless of the order or lift depth. For even order the cosine probe and independent parity processes persist; odd order with even potential gives exact paired-spectrum obstruction. No unrestricted Anosov or literal BGS theorem.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1175",
+      "state": "proved",
+      "title": "Simultaneous prevalent weak Poisson spectrum for every odd nonramified prime tower",
+      "source": "mathematics/fixed-map/all_nonramified_towers_weak_poisson_prevalence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13807
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13854
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1174"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/all_nonramified_towers_weak_poisson_prevalence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every hyperbolic integral A and every odd nonramified p simultaneously, a prevalent set of fixed smooth potentials in the special cotangent skew family yields the full weak stationary local Poisson process along N=p^(2n). For split p all factorial orders are proved only on bounded-valuation retained components; reduced Palm and finite gap laws follow from exact first-intensity uniform integrability. Untruncated factorial convergence is not asserted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1176",
+      "state": "proved",
+      "title": "Universal split-prime rare-cluster factorial divergence at the sharp logarithmic exponent",
+      "source": "mathematics/fixed-map/split_prime_universal_factorial_divergence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13857
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13909
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1175"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/split_prime_universal_factorial_divergence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every fixed smooth potential on every split nonramified odd prime tower of the skew family, every full local factorial r-test nonnegative and positive near the origin has logarithmic growth exponent r-1 in q=p^n, r>=2. Analytic potentials give lower bound c q^(r-1)/(log q)^(2r). This coexists with weak Poisson convergence for prevalent potentials; moment uniform integrability fails, not weak convergence.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1177",
+      "state": "proved",
+      "title": "Every-displacement all-fixed-power chord regularity of the literal classical map",
+      "source": "mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13912
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13960
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-747",
+        "BGS-TRACE-957"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_all_fixed_powers_every_chord_regularity/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every fixed positive integer r and every nonzero displacement on the literal classical mixed-kick map, the endpoint chord Jacobian is nonidentically zero, also for every normalized directional limit. Uniform sublevel area follows for each fixed r. This is a classical theorem, not growing-time or all-power quantum mixing.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1178",
+      "state": "proved",
+      "title": "Literal all-fixed-power arithmetic split mixing and vanishing-density signed contact renewal",
+      "source": "mathematics/fixed-map/native_all_fixed_powers_split_mixing_and_renewal.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 13963
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 14036
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1173",
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1168"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_all_fixed_powers_split_mixing_and_renewal/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every fixed integer r>=1 the exact unmeasured literal U^r transition in the split basis converges to the uniform matrix in operator norm. A single prescribed alignment has exponential signed cancellation of all non-identical pairs with contact count at least delta_N m for some delta_N tending to zero. No rate uniform in growing r, no low-contact or union-at-large-radius evaluation, and no full canonical limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1179",
+      "state": "proved",
+      "title": "Sharp broad-clock trace-energy divergence in split prime towers",
+      "source": "mathematics/fixed-map/split_rare_clusters_power_wide_clock_divergence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 14039
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 14071
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1176"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/split_rare_clusters_power_wide_clock_divergence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every fixed smooth split-tower potential, normalized positive Fejer energy below cN and both weighted and unweighted positive clock energy between N^(1-theta) and cN have exact logarithmic exponent 1 in q for fixed c>0 and 0<theta<1. Analytic potentials give broad lower q/(log q)^4. Not a fixed-ratio high window result or a native-map claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1180",
+      "state": "proved",
+      "title": "Same weak Poisson and divergent moment exponents do not determine canonical high-band energy",
+      "source": "mathematics/fixed-map/weak_moment_high_band_nonimplication_comparators.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 14074
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 14108
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1176"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/weak_moment_high_band_nonimplication_comparators/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Two abstract deterministic spectral arrays have weak Poisson law, identical divergent local factorial exponents, strong logarithmic short-trace suppression, simplicity and algebraic linear independence. One has canonical fixed-ratio high-band limit 8/3, the other divergent high energy. Not a quantized map or actual native counterexample.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -44622,6 +45103,24 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/all_inert_orders_full_poisson_prevalence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1174"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/all_nonramified_towers_weak_poisson_prevalence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1175"
+      ]
     },
     {
       "source": "mathematics/fixed-map/all_odd_one_spacing_void_20261130.md",
@@ -45812,6 +46311,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/fixed_t4_multiquadratic_allorder_poisson.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1170"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/fixed_time_wavepacket_trace_bound.md",
       "topics": [
         "fixed-map"
@@ -46158,6 +46666,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/highdim_fixed_nonlinear_prescribed_factorial_poisson.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1169"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/hook_tree_phase_current_reduction.md",
       "topics": [
         "fixed-map"
@@ -46281,6 +46798,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/inert_primitive_tower_joint_parity_poisson_prevalence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1172"
+      ]
     },
     {
       "source": "mathematics/fixed-map/inserted_trace_coboundary.md",
@@ -46853,6 +47379,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1056"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1177"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_fixed_powers_split_mixing_and_renewal.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1178"
       ]
     },
     {
@@ -47989,6 +48533,42 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1042"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1173"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_split_cartans_operator_partial_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1167"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_split_singular_gap_and_dense_rotational_ramp.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1171"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_split_uniform_entry_sparse_path_removal.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1168"
       ]
     },
     {
@@ -55313,6 +55893,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/split_prime_universal_factorial_divergence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1176"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/split_rare_clusters_power_wide_clock_divergence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1179"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/squarefree_product_abel.md",
       "topics": [
         "fixed-map"
@@ -55512,6 +56110,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/weak_moment_high_band_nonimplication_comparators.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1180"
+      ]
     },
     {
       "source": "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md",
