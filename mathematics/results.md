@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1300 registered claims: 1208 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1304 registered claims: 1212 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1190 claims)
+### TRACE family (1194 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2426,5 +2426,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1234` | **PROVED** | Actual charge-neutral joint represented canonical sectors factorize at all fixed tower levels |
 | `BGS-TRACE-1235` | **PROVED** | Finite coherent comparison preserves numerical marked repeat and cross-charge upper bounds |
 | `BGS-TRACE-1236` | **PROVED** | Actual logarithmic hard-core deletion of long denominator multiplicities |
+| `BGS-TRACE-1237` | **PROVED** | Exact native scalar primitive divisor and uniform sharp microscopic count reconstruction |
+| `BGS-TRACE-1238` | **PROVED** | Complete translated native trace windows concentrate at every diverging scale |
+| `BGS-TRACE-1239` | **PROVED** | Exact all-twist quadratic determinant phase and Fourier secular closure |
+| `BGS-TRACE-1240` | **PROVED** | Exact algebraic auxiliary twist rigidity for 41-primary rational primitive shifts |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

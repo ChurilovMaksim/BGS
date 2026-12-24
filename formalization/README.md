@@ -589,3 +589,17 @@ discrete leaf of TRACE-800: the Green bounds that supply those rules, the
 actual orbit trace identity, and the signed saturation estimate remain
 analytic. This module was checked directly with Lean 4.33.1; the prospective
 aggregate project build remains a separate CI check.
+
+## Principal charge and auxiliary Pell arithmetic, 24 December
+
+The active candidate modules `Bgs/NativeTowerChargeCarry.lean` and
+`Bgs/NativePellAuxiliaryLifting.lean` state the finite algebraic leaves of
+TRACE-1234 and TRACE-1240 respectively. The former gives a sharp general
+integer radix charge-neutral multiplicity bound; the latter records exact
+matrix order seeds and a proposed all-depth 41-adic matrix lifting proof.
+They contain complete candidate proofs with no admitted steps or extra axioms.
+Their kernel compilation must be confirmed by the mandatory `lake build`
+workflow before any claim of Lean verification. Exact Python replay of the
+finite Pell seeds and Gauss residue counts is independently checked. No
+semiclassical, Lindemann--Weierstrass, trace cancellation or full BGS result
+is certified by these finite arithmetic modules.
