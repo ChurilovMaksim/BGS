@@ -1,0 +1,9 @@
+# Actual charge-neutral joint represented canonical sectors factorize at all fixed tower levels
+
+24 December 2026. **Scope:** Select per-primitive principal charge neutrality across any fixed distinct tower levels before separate center averages and finite triangular projections. Nontrivial carries require at least 42 markers; connected light cumulant has every individual source margin zero and selected connected normalized response O(product K_i^-1), so selected joint canonical sector tends (8/3)^s. No full physical joint cumulants or cross-dimension independence.
+
+**Independent review:** Two independent audits of two-level and finite-level extensions, exact charge carries and separate center selection, analytic light factors, post-CT source removal and partition Möbius, all-heavy correction shell estimate.
+
+This is an independently inspected analytic argument; no new numerical run is asserted.
+
+The canonical proof is [here](../../../mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md). No new Lean certification or external peer review is asserted.

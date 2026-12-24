@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1297 registered claims: 1205 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1300 registered claims: 1208 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1187 claims)
+### TRACE family (1190 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2423,5 +2423,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1231` | **PROVED** | Macroscopic paired-hook coefficients admit superexponentially accurate high-count Weyl tensor compression |
 | `BGS-TRACE-1232` | **PROVED** | Dimension-independent rational rephase rigidity and exact zero-free closure obstruction |
 | `BGS-TRACE-1233` | **PROVED** | Finite coherent tower blocks admit exact polynomial rephase comparisons with all native prefixes |
+| `BGS-TRACE-1234` | **PROVED** | Actual charge-neutral joint represented canonical sectors factorize at all fixed tower levels |
+| `BGS-TRACE-1235` | **PROVED** | Finite coherent comparison preserves numerical marked repeat and cross-charge upper bounds |
+| `BGS-TRACE-1236` | **PROVED** | Actual logarithmic hard-core deletion of long denominator multiplicities |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
