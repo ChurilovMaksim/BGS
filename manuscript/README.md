@@ -11,7 +11,7 @@ Two editions serve different purposes:
 
 **853 pages**; verified typesetting build on 2026-12-24 with Tectonic 0.17.0.
 
-SHA-256: `c23f937f8c9340c8f7fb98f94af4ffa4cd42454db1453e100cfc0d80d475a0ab`.
+SHA-256: `1ee26b7f135f8125f269a4151dc154d7cf027a2505f5a96acc48de1fb3597a05`.
 
 The recorded TeX input hashes match the checked-in source.
 
