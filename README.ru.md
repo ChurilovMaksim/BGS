@@ -65,8 +65,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1287 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1223.**
-Доказано в заявленном объёме: 1195; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1291 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1227.**
+Доказано в заявленном объёме: 1199; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -76,6 +76,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1227](mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md) | Actual cross-tower integer-charge action resonances and growing Haar-power coupling | proved |
+| [BGS-TRACE-1226](mathematics/fixed-map/native_pressure_normalized_half_seam_and_prefix_operator_convergence.md) | Fixed classical half-seam susceptibility and uniform quantum-classical matched prefix convergence | proved |
+| [BGS-TRACE-1225](mathematics/fixed-map/native_prefix_forced_compensation_and_spectral_seam.md) | Forced negative prefix compensation and distinct-eigenlabel seam identity | proved |
+| [BGS-TRACE-1224](mathematics/fixed-map/native_seam_free_matched_prefix_box_and_toeplitz_pairing.md) | Exact high-clock Toeplitz pairing and seam-free matched prefix box | proved |
 | [BGS-TRACE-1223](mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md) | Primitive rephasing obstruction preserving matched plateau and marked repeat upper bounds | proved |
 | [BGS-TRACE-1222](mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md) | Positive first half-clock seam links native earlier energy to signed high-band feedback | proved |
 | [BGS-TRACE-1221](mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md) | Exact scalar thermodynamic pressure factorization of the native matched ratio | proved |
@@ -88,10 +92,6 @@ $$
 | [BGS-TRACE-1214](mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md) | Deletion of unrestricted high multiplicity differences and short single/double imbalance | proved |
 | [BGS-TRACE-1213](mathematics/fixed-map/native_triangular_short_total_primitive_imbalance_deletion.md) | Signed deletion of short total primitive imbalance with arbitrary common repetitions | proved |
 | [BGS-TRACE-1212](mathematics/fixed-map/native_w6_unmatched_macroscopic_degree_localization.md) | Exact macroscopic wedge localization of the native unmatched determinant ratio | proved |
-| [BGS-TRACE-1211](mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) | Global native canonical rank-small stability and all-innovation pure-high reduction | proved |
-| [BGS-TRACE-1210](mathematics/fixed-map/native_w6_projected_matched_full_canonical_plateau.md) | Uniform finite-clock native primitive-matched triangular form factor equals min(m,N) up to O(1) | proved |
-| [BGS-TRACE-1209](mathematics/fixed-map/native_w6_triangular_projected_matched_abel_derivative.md) | Exact physical primitive-matched triangular projected Abel derivative with finite plateau cutoff | proved |
-| [BGS-TRACE-1208](mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | Exact physical primitive Fredholm product and all-degree native matched determinant-ratio kernel | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
