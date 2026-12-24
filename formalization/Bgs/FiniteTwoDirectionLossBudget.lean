@@ -63,7 +63,7 @@ theorem snapshot_sq_le {ι : Type*} (s : Finset ι) (d : ι → ℝ)
   have hbound : x ≤ (1+Real.sqrt (n:ℝ))*Real.sqrt Δ := by
     calc
       x ≤ Real.sqrt Δ+(∑ i ∈ s, d i) := hx
-      _ ≤ Real.sqrt Δ+Real.sqrt (n:ℝ)*Real.sqrt Δ := add_le_add_left hsum _
+      _ ≤ Real.sqrt Δ+Real.sqrt (n:ℝ)*Real.sqrt Δ := by linarith only [hsum]
       _ = (1+Real.sqrt (n:ℝ))*Real.sqrt Δ := by ring
   have hnonneg : 0 ≤ (1+Real.sqrt (n:ℝ))*Real.sqrt Δ := by positivity
   calc
@@ -84,14 +84,14 @@ theorem two_direction_energy_le {ι κ Ω : Type*}
       0 ≤ x j ∧ x j ≤ Real.sqrt ΔP+(∑ i ∈ P j, dP j i))
     (hQ : ∀ j ∈ T, (Q j).card ≤ n ∧ (∑ i ∈ Q j, (dQ j i)^2) ≤ ΔQ ∧
       0 ≤ y j ∧ y j ≤ Real.sqrt ΔQ+(∑ i ∈ Q j, dQ j i)) :
-    (∑ j ∈ T, (x j)^2+(y j)^2) ≤
+    (∑ j ∈ T, ((x j)^2+(y j)^2)) ≤
       (J:ℝ)*(1+Real.sqrt (n:ℝ))^2*(ΔP+ΔQ) := by
   let C : ℝ := (1+Real.sqrt (n:ℝ))^2
   have hC : 0 ≤ C := sq_nonneg _
   have hJr : (T.card:ℝ) ≤ (J:ℝ) := by exact_mod_cast hJ
-  change (∑ j ∈ T, (x j)^2+(y j)^2) ≤ (J:ℝ)*C*(ΔP+ΔQ)
+  change (∑ j ∈ T, ((x j)^2+(y j)^2)) ≤ (J:ℝ)*C*(ΔP+ΔQ)
   calc
-    (∑ j ∈ T, (x j)^2+(y j)^2) ≤ ∑ _j ∈ T, C*ΔP+C*ΔQ := by
+    (∑ j ∈ T, ((x j)^2+(y j)^2)) ≤ (∑ _j ∈ T, (C*ΔP+C*ΔQ)) := by
       apply Finset.sum_le_sum
       intro j hj
       obtain ⟨hpN,hpD,hp0,hpx⟩ := hP j hj
@@ -117,7 +117,7 @@ theorem two_direction_defect_lower {ι κ Ω : Type*}
       0 ≤ x j ∧ x j ≤ Real.sqrt ΔP+(∑ i ∈ P j, dP j i))
     (hQ : ∀ j ∈ T, (Q j).card ≤ n ∧ (∑ i ∈ Q j, (dQ j i)^2) ≤ ΔQ ∧
       0 ≤ y j ∧ y j ≤ Real.sqrt ΔQ+(∑ i ∈ Q j, dQ j i))
-    (hc : c ≤ ∑ j ∈ T, (x j)^2+(y j)^2) :
+    (hc : c ≤ ∑ j ∈ T, ((x j)^2+(y j)^2)) :
     c/((J:ℝ)*(1+Real.sqrt (n:ℝ))^2) ≤ ΔP+ΔQ := by
   have hJr : 0 < (J:ℝ) := by exact_mod_cast hJpos
   have hC : 0 < (1+Real.sqrt (n:ℝ))^2 := by positivity
