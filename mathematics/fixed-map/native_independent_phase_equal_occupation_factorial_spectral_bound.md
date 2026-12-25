@@ -1,0 +1,29 @@
+# Independent phase equal-occupation factorial estimate in the actual kick basis
+
+**Registry:** BGS-TRACE-1349.
+
+## Equal-occupation coherence under independent phase averaging {#sec:occupation-phase-factorial}
+
+In the actual kick-generator eigenbasis, let $M'$ be the bare cat and put $D(z)=\operatorname{diag}(z_1,\ldots,z_N)$ with independent Haar circle phases. This auxiliary family is the unitary-stochastic ensemble considered by Tanner (2001); the individual phase coordinates are not independent at the literal fixed coupling. The exact rank-one averaging used below is the unitary Aleksandrov--Clark spectral averaging identity (see also Simon, *Aizenman's theorem for orthogonal polynomials on the unit circle*, 2004, Eq. (3.7)). We include the elementary finite-dimensional proof and use it to bound the actual matrix's equal-occupation subtotal; no novelty is claimed for the general spectral averaging method.
+
+For the exact occupation expansion write $$\operatorname{Tr}(D(z)M')^m=\sum_{|\mathbf n|=m} C_{m,\mathbf n}z^{\mathbf n},\quad
+ C_{m,\mathbf n}=\sum_{\operatorname{occ}(\mathbf i)=\mathbf n}
+      \prod_{\ell=1}^m M'_{i_\ell,i_{\ell+1}},\quad i_{m+1}=i_1.$$ Then independent-phase Parseval gives $\mathbb E_z|\operatorname{Tr}(D(z)M')^m|^2=\sum_{|\mathbf n|=m}|C_{m,\mathbf n}|^2$, retaining every cross term with identical occupation, not only the path diagonal.
+
+::: proposition
+[]{#prop:occupation-phase-factorial label="prop:occupation-phase-factorial"} For the original canonical clock weight $w(t)=16(1-4|t-3/2|)_+^2$, $$N^{-2}\sum_m w(m/N)\sum_{|\mathbf n|=m}|C_{m,\mathbf n}|^2\le C_w.$$ More generally, for the auxiliary independent phase ensemble, every arc I (length in radians) satisfies $$\label{eq:unitary-factorial-occupancy}
+ \mathbb E(n_I)_k\le (N|I|/(2\pi))^k,\qquad k\ge1,$$ where $n_I$ is its eigenangle count and $(n)_k$ the falling factorial. The bound applies to the actual $M'_N$ without assumptions about its entries. It neither evaluates a deterministic common-coupling average with additional occupation-frequency coincidences nor determines the literal Heisenberg statistic.
+:::
+
+::: proof
+*Proof.* Condition on all coordinates except j and put $P_j=|e_j\rangle\langle e_j|$, $U_\vartheta=e^{i\vartheta P_j}U_0$. Every positive clock entry $\langle e_j,U_\vartheta^m e_j\rangle$ is a polynomial in $e^{i\vartheta}$ with zero constant term (the leftmost row has index j). Negative clocks are its conjugates. Thus uniqueness of spectral measures from Fourier coefficients gives the exact conditional identity $$\int\langle e_j,{\bf1}_I(U_\vartheta)e_j\rangle\,d\vartheta/(2\pi)
+    =|I|/(2\pi).$$ Replacing this coordinate also changes the count in any half-open circular arc by at most one. Indeed, split off the complement of the $e_j$-cyclic subspace of $U_0$, on which the perturbation is identity. On the cyclic part the eigenphases $\phi_\ell$ are distinct, with positive spectral weights $\omega_\ell$ summing to one. The determinant lemma, for $z=e^{it}$ off these eigenvalues, gives $$1-(e^{i\vartheta}-1)\sum_\ell\omega_\ell
+                    \frac{e^{i\phi_\ell}}{e^{it}-e^{i\phi_\ell}}=0.$$ The summands equal $-1/2-(i/2)\cot((t-\phi_\ell)/2)$. For a nontrivial phase change the resulting real cotangent equation has exactly one root in each open cyclic gap by the strictly decreasing weighted cotangent sum with endpoint limits $\pm\infty$. The cyclic lists therefore interlace; the identical inactive eigenvalues do not change the bound. A trivial change needs no interlacing.
+
+Let $U^{(j)}$ replace only the j-th independent phase by a fresh independent Haar variable and denote its count by $n_I^{(j)}$. Put $w_j=\langle e_j,{\bf1}_I(U)e_j\rangle\ge0$, so $\sum_j w_j=n_I$. By interlacing $n_I-1\le n_I^{(j)}$. When $n_I>0$, monotonicity of falling factorials of nonnegative integers yields $$(n_I)_k=\sum_j w_j(n_I-1)_{k-1}\le\sum_j w_j(n_I^{(j)})_{k-1};$$ if $n_I=0$ all weighted terms vanish. Average first in the original j-th phase, conditional on its independent replacement and all other coordinates, using the exact identity above. Then $U^{(j)}$ has the same law as U, proving [\[eq:unitary-factorial-occupancy\]](#eq:unitary-factorial-occupancy){reference-type="eqref" reference="eq:unitary-factorial-occupancy"} by induction (including the first moment).
+
+Partition the circle into N equal half-open bins and write $n_i$ for their occupancies. Since $\mathbb E n_i=1$ and $\mathbb E(n_i)_2\le1$, one has $\mathbb E(N^{-1}\sum_i n_i^2)\le2$. The sampled clock kernel $\mathcal K_N(\theta)=\sum_m w(m/N)e^{im\theta}$ satisfies $|\mathcal K_N(\theta)|\le CN/(1+N^2|\theta|_{\mathbb T}^2)$ by two summations by parts, using the continuous piecewise smooth weight and its bounded derivative variation. Group eigenangle pairs into these bins. Ordinary cyclic convolution Young gives $$\mathcal V_N(U)\le C N^{-1}\sum_{i,j}n_i n_j(1+d_N(i,j)^2)^{-1}
+             \le C' N^{-1}\sum_i n_i^2.$$ Take expectations and use exact independent-phase Parseval. This controls the complete weighted occupation interference, even where the incoherent path diagonal alone is much smaller. ◻
+:::
+
+For a common coupling average, terms of equal total energy $\sum_j n_j a_j$ coalesce; equality with independent-phase averaging requires elimination of all extra collisions (full affine rational independence suffices, not merely fixed-order sparse projective nonresonance). Moreover an averaged bound does not imply a bound at the literal algebraic pin. Finally the local factorial bound alone does not evaluate a limiting plateau: a cyclic permutation as middle matrix gives a root comb with common random rotation and rare intensities $N^2$ despite those bounds. The transition delocalization of the actual $M'_N$ excludes this particular monomial mechanism, but coherent occupation cancellation beyond the bound remains necessary.

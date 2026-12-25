@@ -35921,6 +35921,108 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1348",
+      "title": "Polynomial transition delocalization in the literal kick-generator eigenbasis",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1171",
+        "BGS-TRACE-1344"
+      ],
+      "dependency_scope": "Independent PASS of Laurent quadratic discriminant/primitive irreducibility, stable Newton width and finite intersections, Hamilton flow eigenstate non-atomicity and uniform compactness, exact metaplectic energy law and Jacobian, Noetherian differential ideal and Laurent Nullstellensatz finite-type margin, quantum Fourier functional calculus and fixed-time Egorov with polynomial errors, AW positivity and shrinking exceptional energy exclusion. Independently checked all-energy discriminant factor/root count, stable Newton widths, finite trapped orbits, and exact finite-field monic critical-value resultant certificate. Common-parameter finite-N determinant and rational affine triangulation context independently reviewed; no uniform microscopic estimate. Exact finite critical-image coefficient arrays and monic resultants replayed by maintained rational/prime-field unit test; no analytic norm or spectral-gap claim is certified by this test.",
+      "evidence": [
+        "evidence/research/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier/README.md"
+      ],
+      "verifiers": [
+        "computations/maintenance/tests/test_native_kick_critical_image_certificate.py"
+      ],
+      "boundary": "For the literal generator eigenbasis, the true bare cat transition probabilities have uniform polynomially vanishing row cap outside a polynomially small exceptional energy population, global normalized moments O(N^-c_r), and hence complete incoherent closed paths Tr P^m=O(N^(1-c)) uniformly m>=2. The joint energy transition law is absolutely continuous. All-energy Laurent level finiteness removes the earlier algebraic exceptions (critical source energies still excluded); finite-energy trapped classical sets are finite periodic orbits, and exact critical-image separation excludes isolated critical-to-critical energy transfer. Exact common-parameter finite-N anti-concentration and potential occupation frequency crowding delimit averaging; coherent equal-frequency cross terms and the literal full V_N remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1349",
+      "title": "Independent phase equal-occupation factorial estimate in the actual kick basis",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1348"
+      ],
+      "dependency_scope": "Independent PASS of exact conditional row phase Fourier spectral averaging, cyclic rank-one interlacing with common inactive multiplicities, independent-coordinate replacement factorial induction, bin count and sampled convolution kernel, occupation Parseval and explicit compare-model scope. Known unitary rank-one spectral averaging and unitary-stochastic ensemble context cited, proof self-contained.",
+      "evidence": [
+        "evidence/research/native_independent_phase_equal_occupation_factorial_spectral_bound/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "In the auxiliary independently phased D(z)M instance using the exact literal kick-generator eigenbasis, all equal-occupation coherent groups together have canonical weighted normalized intensity O(1), from rank-one Haar spectral averaging and full local factorial bounds E(n_I)_k≤(N|I|/2π)^k. Any arbitrary fixed unitary matrix satisfies the auxiliary bound; the project-specific link is the exact occupation Parseval. The common single parameter may have extra frequency collisions and the literal unaveraged τ value is not controlled; no limit of the independent-phase statistic or historical priority is asserted.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1350",
+      "title": "Unrestricted native all-phase Hamiltonian-observation gap and complete kick-basis Markov mixing",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md",
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1096",
+        "BGS-TRACE-1266",
+        "BGS-TRACE-1283",
+        "BGS-TRACE-1348",
+        "BGS-TRACE-1349"
+      ],
+      "dependency_scope": "Independent PASS of actual finite signed-delay zero relation, exact doubled Weyl product/Egorov and smooth division, genuine clean ordinary norm contraction with scalar split, exact physical chord multiplier, single-body finite torus HDE with verified quantization and disjoint unique successor monitor (source checked TRACE1266), exact phase telescope, P compression orthogonal loss and Fourier Parseval all-phase block mixing; exact least-period rotation counts, repeated-word bound using uniform max P=o(1), exact canonical rotation integral.",
+      "evidence": [
+        "evidence/research/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every traceless matrix, every unit-circle phase, the actual Q-phase defect plus Hamiltonian commutator has norm at least c/log N of its norm. Exact chord cutoff and clean compression separate the diagonal from finite invariant off-diagonal delay exceptions; a true single-copy finite periodic soft monitor contracts in O(log N). In any exact generator eigenbasis the literal bare-cat transition P has eigenvalue modulus gap >=c/log^2N and ordinary power contraction in O(log^2N), so Tr P^m=1+O(N exp(-cm/log^2N)) throughout Heisenberg bands. Complete cyclic rotations of the true generator-basis words therefore give m+o(1) uniformly in Heisenberg bands, and canonical subtotal 4 independently of coupling; signed distinct-cycle interference still needs -4/3 for CUE. This is not the complete coherent occupation group or literal unmarked form factor.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1351",
+      "title": "Actual critical-rail overlap and classical energy conditional transition compact singular gap",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-1171",
+        "BGS-TRACE-1348",
+        "BGS-TRACE-1350"
+      ],
+      "dependency_scope": "Independent PASS of actual IMS/local q-square estimate, bounded Nr discrete Fourier nonatom and rescaled lattice Weyl/squeezed Husimi flow nonatom, critical image no-common-atom and global compactness; conditional classical coarea lower bounds, regular flow finite type, critical isolated transfer separation, vertical square-root conditional density, two-sided Schur truncation and good-good compact kernel; equality local constancy and compact norm attainment.",
+      "evidence": [
+        "evidence/research/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "All actual generator eigenbasis transition entries tend to zero uniformly, including critical-source energies, via exact localized IMS and rescaled rail semiclassics plus all-level algebraic finite intersections and isolated critical-image separation. Separately, the classical energy conditional operator for a and a composed with the cat is compact on the energy pushforward L2 and has strict singular gap on the mean-zero subspace, controlling critical and regular energy fibers uniformly. This classical singular gap is not a quantum P one-step singular gap; neither statement computes coherent occupations or literal V_N.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
