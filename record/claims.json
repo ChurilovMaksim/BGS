@@ -36518,6 +36518,221 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1372",
+      "title": "All-clock arbitrary growing-order staggered dense column rearrangement cancellation and boundary feedback",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_clock_growing_order_staggered_dense_column_union.md",
+      "dependencies": [
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1371"
+      ],
+      "dependency_scope": "Dual independent PASS of arbitrary row boundary unitary, permutation Gram group convolution and parity-sharpened correction, exact shortened trace factors, deterministic irregular bounded-gap list from permutation concentration, strict row translate multiplicity, partial-injection ambiguity rank, signed Cauchy and full once-counted all-offset subtraction.",
+      "evidence": [
+        "evidence/research/native_all_clock_growing_order_staggered_dense_column_union/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every m on a fixed positive Heisenberg band, growing row degree k<=N^eps above a fixed threshold, a deterministic bounded irregular gap list with controlled translates permits full once-counted true two-single-cycle signed cancellation for arbitrary independent body column permutations and a fixed positive fraction of exceptional columns. Complete subtotal m+O(k^5/N)+superpolynomial, uniformly arbitrary common real coupling and no m divisibility requirement. Exact fixed arbitrary row-gap descriptor leading feedback is the sum over conjugators of products of literal shortened trace factors with parity-refined O(k^5/N²) error. This is a dense staggered modular sector, not all global occupations or original complete V.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1373",
+      "title": "Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit.md",
+      "dependencies": [
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1364",
+        "BGS-TRACE-1365",
+        "BGS-TRACE-1367"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of exact paired characteristic and real antiunitary symmetry, uniform three-step loss, delta-relative analytic Riesz separation, covariance and variance loss, h/h* two-step control, Schur scalar cubic remainder, uniform Fourier Gaussian region and outer exponential tail. No compensation or unmarked extrapolation.",
+      "evidence": [
+        "evidence/research/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the entire actual signed paired trace with mismatch factor w^H and midpoint total energy, two symmetric coupling shifts give exact characteristic via rectangular adjoint and dephasing. For delta=1-w²>=N^-alpha, alpha<1/3, at Heisenberg m the centered trace has a Gaussian Fourier scaling and smoothed microscopic local Gaussian law, with variance uniformly between c delta and C/delta and variance-scaled Feshbach cubic O(sigma² |lambda|³/delta). This is a signed test-function law, not a probability assertion, and shrinking dephasing remains stronger than critical undephased regime.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1374",
+      "title": "Exact combinatorial coverage boundary of modular tests for global occupations",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_global_occupation_modular_coverage_combinatorial_barrier.md",
+      "dependencies": [
+        "BGS-TRACE-1370",
+        "BGS-TRACE-1371",
+        "BGS-TRACE-1372"
+      ],
+      "dependency_scope": "Independent PASS of actual Poisson second factorial moment, high-probability Markov occupation cap, multinomial denominator and Stirling bound, all bounded-width descriptor count, correct distinction of count from signed amplitude.",
+      "evidence": [
+        "evidence/research/native_global_occupation_modular_coverage_combinatorial_barrier/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Under the actual incoherent closed source law a typical occupation vector has exp[(1-o(1))m log N] distinct global rearrangements. Every union of contiguous row descriptors of width k<=N^eps, with free fraction beta and bad-column fraction alpha, has at most exp[(beta+alpha+eps+o(1))m log N] target words per source. For beta+alpha+eps<1, the covered fraction is exponentially tiny by cardinality. This is a combinatorial obstruction to coverage, not a signed-mass estimate, and intermediate permutation routing does not telescope amplitudes without uncontrolled intermediate factors.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1375",
+      "title": "Positive exact-energy projection and microscopic concentration of dephased coherent paths",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_dephased_exact_energy_coherent_positive_frequency_projection.md",
+      "dependencies": [
+        "BGS-TRACE-1359",
+        "BGS-TRACE-1364",
+        "BGS-TRACE-1373"
+      ],
+      "dependency_scope": "Independent PASS of positive definite restricted Hamming kernel, finite-N character mean and uniform all-center LLT interchange, sinc-square majorant and exact difference-frequency filter. No nonnegative signed coefficient claim.",
+      "evidence": [
+        "evidence/research/native_dephased_exact_energy_coherent_positive_frequency_projection/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The exact total-energy-equal part of the complete dephased coherent statistic defines a nonnegative measure via the tensor Hamming Gram. Common-coupling Cesaro projection eliminates all distinct total frequencies; uniform signed midpoint local limit yields its true positive microscopic interval cap C/(N sqrt(m delta)) in delta>=N^-alpha, alpha<1/3, and total mass 1+o(1). Integrable Fourier difference tests yield g(0)+o(1). Exact energy classes may be larger than occupation classes, and this result is not at w=1.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1376",
+      "title": "Full-frequency diagonal Poisson susceptibility comparison and mesoscopic classical density",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_frequency_poisson_susceptibility_unmarked_diagonal_bridge.md",
+      "dependencies": [
+        "BGS-TRACE-418",
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1367",
+        "BGS-TRACE-1373"
+      ],
+      "dependency_scope": "Independent PASS of exact Abel Schur factor, loss lower bound and inverse comparison; actual normalized weighted spectral gap measure, prior literal classical positive variance certificate, finite logarithmic Egorov, positive Fejer arc cap and Jackson first moment, shell derivative and all-width Poisson comparison.",
+      "evidence": [
+        "evidence/research/native_full_frequency_poisson_susceptibility_unmarked_diagonal_bridge/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For a unitary Q and a diagonal projection with uniform centered compression gap, the actual dephased diagonal-observable susceptibility at every phase and width is dimension-free comparable to the true unmarked weighted Poisson gap density, including widths at or below 1/N. For the native generator observable the actual unmarked Poisson density converges uniformly to the classical Green-Kubo spectral density whenever epsilon log N tends to infinity, by Fejer/Jackson averaging and logarithmic Egorov. Improved all-width bounds on the signed midpoint variance follow, but no microscopic unweighted gap or original V evaluation.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1377",
+      "title": "Exact occupation endpoint derivatives and sharp dephasing information barrier",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_endpoint_occupation_derivatives_and_dephasing_information_barrier.md",
+      "dependencies": [
+        "BGS-TRACE-1370",
+        "BGS-TRACE-1373",
+        "BGS-TRACE-1374",
+        "BGS-TRACE-1375"
+      ],
+      "dependency_scope": "Independent PASS of actual row sum/match factorial bound, cyclic endpoint derivative, positive residual coefficients, cyclic invariant polynomial G_A, near-native perturbation on huge exact class, normalized HS/PSD Cauchy and phase choice; nonnative comparison scope explicit.",
+      "evidence": [
+        "evidence/research/native_endpoint_occupation_derivatives_and_dephasing_information_barrier/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For each actual occupation class, the Hamming Gram has an exact constant-vector eigenvalue and positive coefficient representation after compensation, cyclic invariance yields exact first endpoint derivative and second derivative lag variance formula. Two explicit nonnative comparisons show that all strong dephasing data, positivity and cyclic invariance alone cannot determine the unmarked value even at order N in one clock; a supertiny amplitude-tensor perturbation of a typical actual class preserves strong dephased observables to superpolynomial errors while changing the literal endpoint by order N. Those comparisons do not preserve one-step unitary path factorization and do not refute native BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1378",
+      "title": "Deterministic low-support deletion and near-terminal Schur reveal localization",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_low_support_deterministic_deletion_near_terminal_Schur_localization.md",
+      "dependencies": [
+        "BGS-TRACE-1355",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1370"
+      ],
+      "dependency_scope": "Independent PASS of exact word amplitude/product count, uniform polynomial entry probability, support inclusion and Parseval, positive martingale increments and near-terminal reveal tail. Deterministic literal deletion distinct from comparison model remainder.",
+      "evidence": [
+        "evidence/research/native_low_support_deterministic_deletion_near_terminal_Schur_localization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For actual literal trace all rooted words using at most N^beta distinct labels, beta small relative to uniform polynomial entry exponent, have absolute total amplitude superexponentially small. For the independent-phase comparison, orthogonal reveal-order Schur moment increments before the final o(N) reveal steps contribute superpolynomially little at m comparable to N by the exact support-inclusion ratio. This localizes the complete comparator to near-terminal compression without evaluating the terminal law or implying literal phase averaging.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1379",
+      "title": "Actual unitary cyclic-path factorization global gauge rigidity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_unitary_path_amplitude_factorization_global_gauge_rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1377"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of exact mixed cyclic trace overlap, row-unitary Jensen inequality, l1 stochastic resolvent and phase gauge improvement, polynomial entry cap Schur perturbation, Riesz isolated eigenvalue and bootstrap of V stochastic gap, quadratic polarized loss and trace telescope.",
+      "evidence": [
+        "evidence/research/native_unitary_path_amplitude_factorization_global_gauge_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the actual unitary M with uniform stochastic gap and polynomial entry cap, another arbitrary unitary V whose length-m rooted cyclic amplitude tensor is close in ordinary l2, m comparable to N, must be close to a scalar diagonal-gauge conjugate of M. The mixed Schur matrix has a single near-unit pole; after bootstrap of V stochastic gap the normalized Hilbert-Schmidt gauge error is O(sqrt((eta^2+N q^m)/m)) for sufficiently small eta=o(1/logN). Consequently near-native supertiny non-factorized endpoint perturbation from preceding comparison cannot be realized by any common unitary step; even eta=o(N^-3/2) controls literal normalized canonical trace difference. No theorem that dephased data determines this l2 overlap.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1380",
+      "title": "Logarithmic aggregate spectral-arc escape and stronger actual temporal marker corridor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate.md",
+      "dependencies": [
+        "BGS-TRACE-1348",
+        "BGS-TRACE-1356",
+        "BGS-TRACE-1360",
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1376"
+      ],
+      "dependency_scope": "Independent PASS of positive bins and spectral functional calculus, analytic energy sublevel, logarithmic Egorov and smooth mixing, uniform averaged Fejer mass and cross spectral endpoint shell bound, stochastic Schur HS estimate, geometric Abel and positive gap composition marker tail. No claim individual regular-row uniform cap at this faster rate.",
+      "evidence": [
+        "evidence/research/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal generator the positive energy-bin majorant and short logarithmic Egorov plus actual classical mixing yield exponentially small normalized diagonal return mass up to c logN, and Fejer plus two-endpoint spectral Cauchy yields uniform all-start long-block normalized trace and squared Frobenius defect O(1/logN), without excluding critical rows. The complete compensated dephasing equivalence holds up to gamma <=(1-eta) loglogN/b (fixed eta>0) and uncompensated Abel log determinant improves with the same aggregate scale. This does not evaluate the original unmarked canonical statistic.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

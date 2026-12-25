@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1435 registered claims: 1343 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1444 registered claims: 1352 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1325 claims)
+### TRACE family (1334 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2561,5 +2561,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1369` | **PROVED** | Structural p-adic residue-rank obstruction and conditional global Galois partition lifting |
 | `BGS-TRACE-1370` | **PROVED** | Actual incoherent uniform occupation Poisson law and exponential occupation mismatch |
 | `BGS-TRACE-1371` | **PROVED** | Complete growing-order synchronized multiset coherent transfer and dense modular single-cycle cancellation |
+| `BGS-TRACE-1372` | **PROVED** | All-clock arbitrary growing-order staggered dense column rearrangement cancellation and boundary feedback |
+| `BGS-TRACE-1373` | **PROVED** | Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor |
+| `BGS-TRACE-1374` | **PROVED** | Exact combinatorial coverage boundary of modular tests for global occupations |
+| `BGS-TRACE-1375` | **PROVED** | Positive exact-energy projection and microscopic concentration of dephased coherent paths |
+| `BGS-TRACE-1376` | **PROVED** | Full-frequency diagonal Poisson susceptibility comparison and mesoscopic classical density |
+| `BGS-TRACE-1377` | **PROVED** | Exact occupation endpoint derivatives and sharp dephasing information barrier |
+| `BGS-TRACE-1378` | **PROVED** | Deterministic low-support deletion and near-terminal Schur reveal localization |
+| `BGS-TRACE-1379` | **PROVED** | Actual unitary cyclic-path factorization global gauge rigidity |
+| `BGS-TRACE-1380` | **PROVED** | Logarithmic aggregate spectral-arc escape and stronger actual temporal marker corridor |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

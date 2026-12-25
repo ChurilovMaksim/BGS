@@ -41046,3 +41046,959 @@ In this sector the target can swap the members of each staggered pair independen
 
 \noindent\mbox{BGS-TRACE-1371}.
 \BgsSource{mathematics/fixed-map/native_higher_tensor_synchronized_multiset_and_dense_modular_rewiring_union.md}{Proof and scope}.
+
+
+\subsection{Unequal row lengths and all-clock staggered column rearrangements}
+\label{sec:all-clock-staggered-column-rewiring}
+The preceding dense-column cancellation extends to arbitrary Heisenberg clocks, even when the row number does not divide the clock. A small deliberate irregularity of the row lengths is essential: the boundary trace changes, and multiple cyclic alignments must be controlled as partial bijections of the original positions.
+
+\begin{lemma}\label{lem:staggered-row-boundary-feedback}
+Take two single rooted words with \(k\) rows. Each row consists of \(H\) body positions, followed by \(d_a\) free gap positions in the source and \(d'_a\) in the target, with equal total gap lengths. Enforce equality of the source/target body-column multisets, allowing at most a sufficiently small fixed fraction of unequal body columns. Let \(\sigma,\pi\) be the \(k\)-cycle boundary wirings. For the fixed descriptor, the exact signed subtotal is
+\[
+ \sum_{\gamma:\ \sigma\gamma=\gamma\pi}
+     \prod_{b=1}^k\operatorname{tr}_N U^{d_{\gamma(b)}-d'_b}
+       +O(k^5/N^2)+O(N^{2k}e^{-cH}),
+ \qquad k^2/N=o(1),\quad k\le N^{\epsilon_0}.
+\]
+Here \(U=U_N(t)\) for any real common coupling and \(\epsilon_0\) is from Theorem~\ref{thm:synchronized-growing-degree}.
+\end{lemma}
+
+\begin{proof}
+Sum the freely placed gap labels at their true phases. In the row-to-next matrix convention the boundary action on matrix Hilbert--Schmidt space is exactly the unitary
+\(\mathcal B X=A_\sigma X(A'_\pi)^*\), where
+\[
+ A_\sigma=(\bigotimes_a U^{d_a})S_\sigma,\qquad
+ A'_\pi=(\bigotimes_a U^{d'_a})S_\pi
+\]
+and \(S_\sigma,S_\pi\) are the copy permutation operators with the successor orientation. The ordinary final one-step factor supplies the additional \(U\) for the edge to the next row. Thus the exact trace polynomial is \(\operatorname{Tr}(F(z)^H\mathcal B)\) with the preceding multiset marker \(F(z)\).
+
+The permutation invariant space \(\mathcal W_k\) reduces \(F(z)\), on which it is the identity, though it need not reduce \(\mathcal B\). Therefore the trace decomposes into the constant \(\operatorname{Tr}(\Pi_{\mathcal W_k}\mathcal B)\) and the complementary term, whose selected coefficients up to the allowed mismatch fraction cost \(O(N^{2k}e^{-cH})\) by the same fixed-radius Cauchy estimate and \(\|\mathcal B\|=1\).
+
+Use normalized permutation operators \(V_\gamma=N^{-k/2}S_\gamma\), with Gram matrix \(G_{\beta\gamma}=g_*(\beta^{-1}\gamma)\), \(g_*(r)=N^{\#\operatorname{cycles}(r)-k}\). The boundary matrix is
+\[
+ C_{\beta\gamma}
+   =N^{-k}\operatorname{Tr}
+        \big(S_\beta^*(\bigotimes_aU^{d_a})S_{\sigma\gamma\pi^{-1}}
+                                  (\bigotimes_bU^{-d'_b})\big).
+\]
+The exact invariant trace equals \(\operatorname{Tr}(G^{-1}C)\), by the Gram formula for the orthogonal projection onto a basis span. Moving permutations past tensor factors and contracting indices around each cycle shows
+\[
+ |C_{\beta\gamma}|\le g_*(\beta^{-1}\sigma\gamma\pi^{-1}).
+\]
+For a conjugator \(\sigma\gamma=\gamma\pi\), \(C_{\gamma\gamma}\) is exactly the product of normalized traces in the statement, since the net permutation is identity and the conjugation reindexes the tensor factors by \(\gamma\).
+
+The Gram inverse is a group convolution: write \(x=k^2/N\). For a permutation \(r\), its transposition length \(q(r)=k-\#\operatorname{cycles}(r)\) has parity equal to its sign, and there are at most \(k^{2q}\) permutations of length \(q\), by writing each as \(q\) transpositions. Hence the \(\ell^1\) mass of \(g_*\) on odd permutations is \(O(x)\), and on nonidentity even permutations is \(O(x^2)\). The inverse convolution \(f_*=\delta_e+\sum_{j\ge1}(-1)^j(g_*-\delta_e)^{*j}\) thus has odd mass in absolute value \(O(x)\), while the even part of \(f_*-\delta_e\) has absolute mass \(O(x^2)\): its linear term has that bound, and the sum of terms of degree at least two also does.
+
+The map \(\gamma\mapsto h(\gamma)=\gamma^{-1}\sigma\gamma\pi^{-1}\) has fibres of size \(k\) whenever nonempty, by the centralizer of the \(k\)-cycle \(\sigma\), and all its values are even. For each fixed \(r\), the sum of \(|C_{\gamma r,\gamma}|\) over \(\gamma\) is therefore at most \(k\sum_{h\ {\rm even}}g_*(r^{-1}h)\), which is \(O(kx)\) if \(r\) is odd and \(O(k)\) if even. The trace correction from \(G^{-1}-I\) is bounded by these sums times the corresponding absolute inverse coefficient masses, giving \(O(kx^2)=O(k^5/N^2)\). The sum of nonconjugate diagonal terms has the same bound, since then \(h(\gamma)\) is even and nonidentity. This proves the asserted formula, including its uniform dimension-independent convolution estimate.
+\end{proof}
+
+\begin{theorem}\label{thm:all-clock-growing-staggered-union}
+There are fixed \(\epsilon,\alpha>0\) such that at every integer \(m\in[aN,bN]\) a deterministic partition into \(k=\lfloor N^\epsilon\rfloor\) staggered rows can be chosen as follows. Every row has a common body length \(H=\lfloor m/k\rfloor-1\) and then a gap of length in \(\{0,1,2,3\}\). At each body column compare the two \(k\)-label multisets, allowing at most \(\lfloor\alpha H\rfloor\) unequal columns, with all gap labels unrestricted. The complete once-counted signed union of pairs satisfying this staggered multiset test at some cyclic relative offset has subtotal
+\[
+                       m+O(k^5/N)+O_D(N^{-D})=m+o(1)
+\]
+for every fixed \(D\), uniformly in all clocks on the band and every real common coupling. Its entire distinct nonrotation part is \(o(1)\) uniformly per clock. In particular it has negligible normalized canonical contribution.
+\end{theorem}
+
+\begin{proof}
+Put \(g=m-kH\in[k,2k-1]\). First construct a gap list \((d_a)_{a\bmod k}\) of sum \(g\) in \(\{0,1,2,3\}\), with a fixed \(b_0>0\) such that
+\begin{equation}\label{eq:robust-staggered-gap-shifts}
+ \#\{a:d_a=0,\ d_{a+j}=1\}\ge b_0k
+                \qquad(j\not\equiv0\bmod k).
+\end{equation}
+For this choose \(s=\lfloor k/8\rfloor\) zeroes and \(s\) ones, and fill the remaining \(k-2s\) entries with values 1,2,3 totaling \(g-s\). This is feasible because \(k-2s\le g-s\le3(k-2s)\), with every intermediate integer attainable. The resulting multiset has at least \(k/9\) zeroes and ones for large \(k\). Shuffle tagged entries uniformly. For each nonzero shift \(j\), the expected number of directed \(0\)-to-\(1\) pairs is \(n_0n_1/(k-1)\ge ck\). A transposition changes at most four terms. Revealing the tagged permutation, conditional completions for two alternative next tags are coupled by just such a transposition, so the Doob increments are bounded by four. Azuma's inequality and a union over \(k-1\) shifts show the existence of a list satisfying \eqref{eq:robust-staggered-gap-shifts} for a fixed \(b_0>0\) and sufficiently large \(k\). Choose the first such list in a fixed ordering. This is purely an existence argument for clock positions and does not randomize the physical matrix.
+
+Both words use this same gap list and row starts
+\[
+ q_a=aH+\sum_{b<a}d_b,\qquad \mathcal Q=\{q_0,\ldots,q_{k-1}\}
+                  \subset\mathbb Z/m.
+\]
+The row-start set has robust translation separation:
+\begin{equation}\label{eq:robust-staggered-row-start}
+               |\mathcal Q\cap(\mathcal Q+h)|\le(1-b_0/2)k
+                    \qquad(h\not\equiv0\bmod m).
+\end{equation}
+Indeed \(H>3k\) for large \(N\) with \(k^2=o(m)\). Any nonzero displacement between row starts determines a unique clockwise row increment \(j\in\{1,\ldots,k-1\}\), since its positive representative belongs to \([jH,jH+3j]\) and these intervals are disjoint. For a given increment, the number of hits is the multiplicity of the corresponding value of the cyclic sum of \(j\) consecutive gaps, \(S_a=\sum_{r=0}^{j-1}d_{a+r}\). But \(S_{a+1}-S_a=d_{a+j}-d_a\) is nonzero at at least \(b_0k\) places by \eqref{eq:robust-staggered-gap-shifts}. If a value occurs at all but \(B\) positions, at most \(2B\) adjacent differences can be nonzero. Thus \(B\ge b_0k/2\), proving \eqref{eq:robust-staggered-row-start}.
+
+At a single prescribed relative offset the two boundary row wirings coincide and the gap lists are identical. Lemma~\ref{lem:staggered-row-boundary-feedback} gives a leading sum over the powers of the common row cycle. The identity contributes one. Each nonidentity shift has at least \(b_0k\) normalized trace factors of gap difference \(+1\), by \eqref{eq:robust-staggered-gap-shifts}; every other normalized trace factor has modulus at most one. At every real \(t\),
+\[
+ |\operatorname{tr}_N U_N(t)|\le N^{-1}\sum_i|M'_{ii}|
+                       \le\sqrt{p_N}.
+\]
+Consequently each prescribed offset's complete signed subtotal, with the allowed unequal columns and actual free gap amplitudes, is
+\[
+          1+O(kp_N^{b_0k/2})+O(k^5/N^2)+O(N^{2k}e^{-cH}).
+\]
+This uses the stronger parity boundary estimate rather than a uniform approximation of arbitrary free paths.
+
+We now bound ambiguity among all \(m\) relative offsets. If a pair is admissible at one offset \(d\), omit the \(g\) gap positions and the at most \(kJ\) positions in its \(J=\lfloor\alpha H\rfloor\) bad columns. On each good column choose any permutation matching its equal multisets. This yields a partial bijection \(\phi_d\) of original positions, with a source position \(q_a+t\) mapped to \(q_b+t+d\bmod m\), bijectively in row indices within each good column. Repeated labels pose no problem: any compatible permutation is a valid witness.
+
+If a source can admit a target at two distinct offsets, the image sets of their two partial bijections overlap in at least \(m-2g-2kJ\) positions. Composing their inverse matches on that overlap gives a directed graph of equality edges on source positions, with indegree and outdegree at most one. A trivial self-edge for a position in column \(t\) requires the two assigned target row starts to differ by the difference of the offsets. Because the two maps use row indices bijectively within each column, the number of such loops in that column is at most the intersection size in \eqref{eq:robust-staggered-row-start}. Thus there are at least
+\[
+          b_0m/2-(1+b_0/2)g-2kJ
+\]
+nontrivial directed equalities. With small fixed \(\alpha\le b_0/16\) and \(g=O(k)=o(m)\), this is at least \(b_0m/4\) eventually. After loops are removed, a graph of indegree/outdegree at most one is a union of paths and directed cycles, whose undirected equality rank is at least half its number of edges. Each fixed witness therefore forces at least \(b_0m/8\) labels from earlier labels in the chronological source word. Dropping the closing edge, the actual squared weights \(\prod P\) of each such forced-slot condition sum to at most \(Np_N^{b_0m/8}\), using row sums at free slots and the entry bound at forced slots.
+
+There are at most \(m^2\) offset pairs, \(2^{2H}\) pairs of bad-column sets, and \((k!)^{2H}\) permutation witnesses. Hence the ambiguous-source squared mass satisfies
+\[
+ S_{\rm amb}\le m^2\,2^{2H}(k!)^{2H}N p_N^{b_0m/8}.
+\]
+For each prescribed offset the pair relation has both row and column degree at most
+\[
+ D_J\le N^g2^H(k!)^H N^{kJ},
+\]
+because a good column has at most \(k!\) orderings, a bad column at most \(N^k\), and the gap positions are free. By Cauchy--Schwarz the entire absolute ambiguity correction over all offsets is at most
+\(mD_J(S_{\rm amb}\operatorname{Tr}P^m)^{1/2}\).
+Its logarithm, using \(\operatorname{Tr}P^m\le N\), is bounded by
+\[
+ O(\log N)+2H\log2+2m\log k+(g+kJ)\log N
+                        -(b_0m/16)\log(1/p_N).
+\]
+Since \(k\le N^\epsilon,\ g=O(k)=o(m),\ kJ\le\alpha m,\ p_N\le C N^{-c_0}\), its coefficient on \(m\log N\) is at most
+\(2\epsilon+\alpha-c_0b_0/16+o(1)\).
+Choose fixed \(\epsilon,\alpha\) sufficiently small, also \(\epsilon<\min(\epsilon_0,1/5)\) and \(\alpha\) in the coefficient corridor of the preceding lemma. This is negative, so changing the offset sum to a once-counted union costs \(O(e^{-c m\log N})\).
+
+Finally the sum over all \(m\) prescribed offsets is \(m+O(mk^5/N^2)\) plus the negligible terms \(mk p_N^{b_0k/2}\) and \(mN^{2k}e^{-cH}\), because \(k=\lfloor N^\epsilon\rfloor\) and \(k\log N=o(H)\). This proves the stated subtotal. Every pure cyclic rotation is contained in the union at its exact alignment, and its true once-counted subtotal is \(m+O_D(N^{-D})\) by the ordinary stochastic mixing and repetition bound. Subtracting proves the distinct-sector result.
+\end{proof}
+
+This constructs a staggered dense rearrangement union at every clock without assuming a divisor of \(m\), and permits arbitrary frequent column permutation changes of a polynomially growing number of labels. The requirement of near agreement of synchronized column multisets is still substantive. Global agreement of occupation counts alone does not imply this property, and no claim about the complement, the full unmarked statistic, or its limiting value follows.
+
+
+\noindent\mbox{BGS-TRACE-1372}.
+\BgsSource{mathematics/fixed-map/native_all_clock_growing_order_staggered_dense_column_union.md}{Proof and scope}.
+
+
+\subsection{Signed coherent midpoint-energy local limit under dephasing}
+\label{sec:native-dephased-midpoint-energy-local-limit}
+The constant centered kick-basis gap and uniform scalar kick trace estimate permit a signed local limit for a full dephased coherent statistic, including arbitrary free mismatches. This extends the incoherent Markov law but does not approach the unmarked boundary at its critical scale.
+
+\begin{theorem}[Signed dephased Gaussian law]\label{thm:native-dephased-midpoint-energy-local-limit}
+Let $0\le w<1$, $\delta=1-w^2$, let $t$ be any real common coupling, and define for real $|\lambda|\le\tau N$
+\[
+ Q_\lambda X=U_N(t+\lambda/(2N))XU_N(t-\lambda/(2N))^*,
+ \qquad F_{\lambda,w}=(D+wE)Q_\lambda,\quad E=I-D,\quad D=D_A .
+\]
+For fixed $c,C>0$ independent of all these parameters, for all sufficiently large $N$,
+\begin{equation}\label{eq:native-midpoint-dephased-power}
+ \|F_{\lambda,w}^3\|^2\le1-c\delta\min(\lambda^2,1),\qquad
+ \|F_{0,w}^2|_{\mathbf1^\perp}\|^2\le1-c\delta .
+\end{equation}
+The first is on the full matrix Hilbert space and the second on its traceless part.
+
+For $m\in[aN,bN]$ let the real signed midpoint-energy measure be
+\[
+ \nu_{N,m,w,t}=
+ \frac{1}{\operatorname{Tr}_{HS}F_{0,w}^m}
+ \sum_{\mathbf i,\mathbf j}w^{d_{\rm Ham}(\mathbf i,\mathbf j)}
+ W_{\mathbf i}\overline{W_{\mathbf j}}e^{iNt(S_{\mathbf i}-S_{\mathbf j})}
+ \delta_{(S_{\mathbf i}+S_{\mathbf j})/2},
+\]
+where $S_{\mathbf i}=\sum_j a_{i_j}$ and $d_{\rm Ham}$ is the same-clock Hamming distance. For any fixed $0<\alpha<1/3$ allow variable $w$ with $\delta\ge N^{-\alpha}$, also covering every fixed $w<1$ eventually. Its denominator is $1+O(N^2e^{-c\delta m})>0$. There is a real variance parameter $\sigma^2=\sigma_{N,w,t}^2$ satisfying $c'\delta\le\sigma^2\le C'/\delta$. For bounded real $u$,
+\[
+ \frac{\operatorname{Tr}_{HS} F_{u/(\sigma\sqrt m),w}^m}
+      {\operatorname{Tr}_{HS} F_{0,w}^m}
+ \longrightarrow e^{-u^2/2}.
+\]
+Here the literal mean $\operatorname{tr}_N A_N$ is exactly zero for large $N$. For every Schwartz $f$ with Fourier support in $[-\tau,\tau]$,
+\begin{equation}\label{eq:native-dephased-midpoint-local-limit}
+ \sup_{x\in\mathbb R}
+ \left|N\sigma\sqrt m\int f\big(N(E-x\sigma\sqrt m)\big)\,d\nu_{N,m,w,t}(E)
+     -\frac{e^{-x^2/2}}{\sqrt{2\pi}}\int f
+ \right|\longrightarrow 0.
+\end{equation}
+The same holds for bounded integrable continuous $f$ with integrable Fourier transform of the indicated support. Convergence is uniform in the Heisenberg band, real common center $t$, and the stated shrinking dephasing corridor. This is a signed smoothed local limit, not a probability limit or a sharp positive interval estimate for $w>0$.
+\end{theorem}
+
+\begin{proof}
+Use normalized Hilbert--Schmidt inner products, so the scalar $I$ is a unit vector; denote its orthogonal projection by $\Pi$. The uniform centered one-step singular bound of $P$ is $\rho<1$. On diagonal matrices the exact compression is $DQ_\lambda D=Z(\lambda)P$, with $Z(\lambda)=\operatorname{diag}(e^{i\lambda a_i})$. Hence for any diagonal $Y$,
+\[
+ \|E Q_\lambda Y\|^2
+ =\|Y\|^2-\|P Y\|^2
+ \ge (1-\rho^2)\|(I-\Pi)Y\|^2.
+\]
+Also $Q_\lambda I=Z(\lambda)$, and its centered defect
+$d(\lambda)=\|(I-\Pi)Z(\lambda)\|_2$ satisfies
+$d(\lambda)^2\ge c_0\min(\lambda^2,1)$ on $|\lambda|\le\tau N$ by the actual uniform scalar kick trace separation in the incoherent local-limit theorem.
+
+\medskip\noindent\textbf{Uniform three-step loss.}
+For unit $X_0$ write $X_{j+1}=F_{\lambda,w}X_j$, $e_j=E Q_\lambda X_j$, and $L=\sum_{j=0}^2\|e_j\|^2$. Orthogonal projection and unitarity give the exact identities
+\[
+ \|X_j\|^2-\|X_{j+1}\|^2=\delta\|e_j\|^2,\qquad
+ EX_{j+1}=w e_j,\qquad
+ \|X_3\|^2=1-\delta L .
+\]
+In particular $\|DX_1\|^2=1-\|e_0\|^2\ge1-L$. For $j=1,2$ the diagonal emission bound implies
+\[
+ \sqrt{1-\rho^2}\|(I-\Pi)DX_j\|
+ \le\|E Q_\lambda DX_j\|
+ \le\|e_j\|+\|EX_j\|\le2\sqrt L .
+\]
+Writing $DX_1=\beta I+y$, we have $\|y\|\le C_\rho\sqrt L$ and $|\beta|\ge1/2$ whenever $L$ is below a fixed small constant. On the second step,
+$DX_2=Z(\lambda)P DX_1 +D Q_\lambda E X_1$, so its centered part has norm at least $|\beta|d(\lambda)-\rho\|y\|-\sqrt L$. The preceding upper bound at $j=2$ then gives $d(\lambda)\le C\sqrt L$. If $L$ is not small, the same lower bound $L\ge c d(\lambda)^2$ follows from $d(\lambda)\le1$. Thus $\|F_{\lambda,w}^3\|^2\le1-c\delta d(\lambda)^2$, proving the first part of \eqref{eq:native-midpoint-dephased-power}.
+
+At frequency zero, the scalar and traceless spaces reduce $Q_0,D$ and $F_{0,w}$, with scalar action one. For unit centered $X_0$, put $L_2=\|e_0\|^2+\|e_1\|^2$. Then $DX_1$ is centered and $\|DX_1\|^2\ge1-L_2$. The diagonal emission estimate gives
+$\sqrt{1-\rho^2}\sqrt{1-L_2}\le\|e_1\|+\|EX_1\|\le\sqrt{2L_2}$ when $L_2\le1$, hence $L_2\ge c_\rho>0$ (also automatic otherwise). Exact two-step loss proves the centered assertion. Iteration with contraction of remainders gives
+\begin{equation}\label{eq:native-midpoint-dephased-highfrequency}
+ \|F_{\lambda,w}^m\|\le C e^{-c m\delta\min(\lambda^2,1)},\qquad
+ \|F_{0,w}^m|_{\mathbf1^\perp}\|\le C e^{-c m\delta}.
+\end{equation}
+
+The exact characteristic identity is important: $D+wE$ at each clock multiplies the output by one for matched labels and by $w$ otherwise. The symmetric coupling shifts add phases $e^{i\lambda S_{\mathbf i}/2}$ and $e^{i\lambda S_{\mathbf j}/2}$ to the source and the conjugated target respectively. Thus the trace is the positive-sign Fourier transform of the actual signed midpoint measure in the theorem, before normalization. Swapping the words conjugates their coefficient and preserves the midpoint energy and mismatch count; the measure is real. At $\lambda=0$ the full trace is $1+O(N^2e^{-c\delta m})$ by the scalar and centered decomposition, so normalization is valid in the corridor. Positivity of the resulting energy measure is not presumed.
+
+\medskip\noindent\textbf{Analytic leading root and variance.}
+On normalized matrix HS put $\mathcal A=(L_{A_N}+R_{A_N})/2$, bounded selfadjoint. The exact symmetric coupling relation yields $Q_\lambda=e^{i\lambda\mathcal A}Q_0$ and, since $D,E$ commute with $\mathcal A$,
+\[
+ F_{\lambda,w}=e^{i\lambda\mathcal A}F_{0,w}.
+\]
+This formula defines the analytic extension for complex frequency; it agrees with the physical rectangular evolution on the real axis. Uniformly on a fixed small complex disk,
+$\|F_{\lambda,w}-F_{0,w}\|\le C|\lambda|$.
+
+Put $B=F_{0,w}|_{\mathbf1^\perp}$. By the two-step gap its resolvent is $O(\delta^{-1})$ on $|z|\ge q_\delta=1-b\delta$ for a sufficiently small fixed $b>0$, by its geometric power series: choose $b$ so that $\sqrt{1-c\delta}/q_\delta^2\le1-c'\delta$. For the full $F_{0,w}$ combine the scalar inverse. On the circles $|z|=q_\delta$ and $|z-1|=b\delta/2$, full resolvent norms are $O(\delta^{-1})$. Neumann perturbation for $|\lambda|\le b'\delta$, fixed sufficiently small $b'$, keeps the circles in the resolvent set. Continuation of their Riesz projection ranks yields one simple analytic eigenvalue $\eta(\lambda)$ in the latter contour, all others in the former. Thus $|\eta-1|\le b\delta/2$, its principal logarithm is $O(\delta)$ on this disk, and
+\begin{equation}\label{eq:native-midpoint-dephased-trace-root}
+ \operatorname{Tr}_{HS}F_{\lambda,w}^m
+     =\eta(\lambda)^m+O(N^2 q_\delta^m).
+\end{equation}
+The trace identity uses algebraic eigenvalue powers and no condition numbers.
+
+At first order $\eta'(0)=i\langle I,\mathcal A I\rangle=i\operatorname{tr}_N A_N=0$ for all large $N$. The conjugate-linear HS isometry $JX=X^*$ commutes with $D,E$ and satisfies $JQ_\lambda J=Q_{-\lambda}$ for real $\lambda$, by swapping the couplings. Therefore $\eta(-\lambda)=\overline{\eta(\lambda)}$ and its second logarithmic coefficient is real. Write
+$\log\eta(\lambda)=-\sigma^2\lambda^2/2+O(\lambda^3)$ near zero. By (1), its real quadratic coefficient gives $\sigma^2\ge c'\delta$; Cauchy's estimate on the fixed-relative disk gives $\sigma^2\le C'/\delta$.
+
+For its exact covariance expression set $v=\mathcal A I=A_N$ centered and $h=(I-B)^{-1}v$. Differentiating the simple eigenrelation with trace normalization gives derivative of the right vector $ih$. The second root derivative therefore gives
+\[
+ \sigma^2=\|v\|^2+2\sum_{j\ge1}\langle v,B^jv\rangle
+          =\|h\|^2-\|Bh\|^2=\delta\|E Q_0h\|^2.
+\]
+The series converges for each positive $\delta$ by the centered power bound; all covariance terms are real since the operators preserve Hermitian matrices. Also with $h_*=(I-B^*)^{-1}v$ one has
+$\|h_*\|^2-\|B^*h_*\|^2=\sigma^2$ by adjoint inverse symmetry. The exact defect operators on the centered space are
+$I-B^*B=\delta Q_0^* E Q_0$ and $I-BB^*=\delta E$. Since $Bh=h-v$,
+\[
+ c\delta\|h\|^2\le\|h\|^2-\|B^2 h\|^2
+ \le 3\sigma^2+2\delta\|v\|^2 .
+\]
+Indeed the first norm loss is $\sigma^2$ and the second is
+$\|(I-B^*B)^{1/2}(h-v)\|^2\le2\sigma^2+2\delta\|v\|^2$.
+Identical estimates for $h_*,B^*$ give, by $\sigma^2\ge c'\delta$ and bounded $v$,
+\begin{equation}\label{eq:native-midpoint-dephased-resolvent-variance}
+                     \|h\|+\|h_*\|\le C\sigma/\sqrt\delta.
+\end{equation}
+
+\medskip\noindent\textbf{Variance-scaled scalar Schur remainder.}
+We use \eqref{eq:native-midpoint-dephased-resolvent-variance} to obtain the stronger shrinking-strength corridor. Write $F_{\lambda,w}=e^{i\lambda\mathcal A}(\Pi+B)$ in scalar/centered blocks $a,b_1,c_1,D_\lambda$, with row $b_1$ and column $c_1$. Uniform Taylor expansion gives
+\[
+ \begin{aligned}
+ a&=1-\tfrac12\|v\|^2\lambda^2+O(|\lambda|^3),\\
+ b_1&=i\lambda v^*B+O_{\rm op}(|\lambda|^2),\\
+ c_1&=i\lambda v+O_{\rm op}(|\lambda|^2),\\
+ D_\lambda&=B+O_{\rm op}(|\lambda|).
+ \end{aligned}
+\]
+Cauchy's bound on the preceding root disk gives $|\eta-1|\le C|\lambda|$ on a smaller disk proportional to $\delta$. Put $R_0=(I-B)^{-1}$ and $\mathcal E_\lambda=(1-\eta)I+D_\lambda-B$, so $\|\mathcal E_\lambda\|\le C|\lambda|$. For $|\lambda|\le c_2\delta$ small enough,
+\[
+ R=(\eta-D_\lambda)^{-1}
+   =(I-R_0\mathcal E_\lambda)^{-1}R_0
+   =R_0(I-\mathcal E_\lambda R_0)^{-1},
+\]
+with both Neumann factors of norm at most two. Consequently
+$\|Rv\|\le2\|h\|$ and
+$\|v^*BR\|\le2\|v^*BR_0\|
+ =2\|h_*-v\|\le C\sigma/\sqrt\delta$.
+Also $R-R_0=R_0\mathcal E_\lambda R$, yielding
+\[
+ |v^*B(R-R_0)v|\le C\sigma^2|\lambda|/\delta .
+\]
+
+The exact scalar Schur equation for the leading root is $\eta=a+b_1 R c_1$. Its quadratic term is
+$-\lambda^2(\|v\|^2/2+\langle v,Bh\rangle)=-\sigma^2\lambda^2/2$.
+Replacing $R$ by $R_0$ in the two first-order terms costs
+$O(\sigma^2|\lambda|^3/\delta)$ by the preceding bound. One higher-order row or column paired with a first-order other costs
+$O(|\lambda|^3\sigma/\sqrt\delta)$ by the vector resolvent bounds; both higher terms cost $O(|\lambda|^4/\delta)$ by the operator resolvent bound. Each is bounded by $C\sigma^2|\lambda|^3/\delta$ since $\sigma^2\ge c'\delta$ and $|\lambda|\le c_2\delta$. The scalar cubic remainder has the same bound. Consequently
+$\eta=1-\sigma^2\lambda^2/2+O(\sigma^2|\lambda|^3/\delta)$.
+The logarithm correction $O(\sigma^4|\lambda|^4)$ is of that same order using $\sigma^2\le C'/\delta$. Thus the strengthened uniform expansion is
+\begin{equation}\label{eq:native-midpoint-dephased-log-root}
+ \log\eta(\lambda)=-\tfrac12\sigma^2\lambda^2+
+                O(\sigma^2|\lambda|^3/\delta),\qquad |\lambda|\le c_2\delta .
+\end{equation}
+
+\medskip\noindent\textbf{Signed microscopic local limit.}
+For $m\asymp N$, $\delta\ge N^{-\alpha}$ with $\alpha<1/3$, and bounded $u$, put $\lambda=u/(\sigma\sqrt m)$ in \eqref{eq:native-midpoint-dephased-log-root}. This is inside the root disk for all large $N$ because $\sigma\ge c\sqrt\delta$. The exponent error is at most
+$C|u|^3/(\delta\sigma\sqrt m)\le C'|u|^3/(\sqrt m\,\delta^{3/2})=o(1)$.
+Together with \eqref{eq:native-midpoint-dephased-trace-root} and the denominator estimate, this gives the standardized characteristic convergence. There is no invocation of a probability weak convergence theorem for the signed measures.
+
+For Fourier inversion, sharpen the small-frequency envelope using \eqref{eq:native-midpoint-dephased-log-root}: for $|\lambda|\le c_3\delta$ with smaller fixed $c_3$, its remainder is at most $\sigma^2\lambda^2/4$, hence $|\eta(\lambda)|^m\le e^{-m\sigma^2\lambda^2/4}$. In standardized variable $u=\lambda\sigma\sqrt m$ this is a universal Gaussian envelope and the region width is at least $c\sqrt m\,\delta^{3/2}\to\infty$. At the remaining real frequencies up to $\tau N$, \eqref{eq:native-midpoint-dephased-highfrequency} bounds the trace by $CN^2e^{-c' m\delta^3}$, because $\min(\lambda^2,1)\ge c_3^2\delta^2$. This is negligible even after integration over the standardized Fourier domain of length $O(N\sigma\sqrt m)\le C N^{3/2}\delta^{-1/2}$; indeed $m\delta^3$ grows polynomially for $\alpha<1/3$. The centered spectral remainder $N^2q_\delta^m$ is yet smaller. The denominator is uniformly close to one.
+
+Exact Fourier inversion of the finite signed measure gives
+\[
+ \begin{split}
+ N\sigma\sqrt m\int f(N(E-x\sigma\sqrt m))\,d\nu(E)
+ =\frac1{2\pi}\int_{|u|\le\tau N\sigma\sqrt m}
+ &\widehat f\!\left(\frac{u}{N\sigma\sqrt m}\right)e^{-iux}\\[-2mm]
+ &\cdot\frac{\operatorname{Tr}_{HS}F_{u/(\sigma\sqrt m),w}^m}
+ {\operatorname{Tr}_{HS}F_{0,w}^m}\,du .
+ \end{split}
+\]
+The uniform Gaussian envelope, integrated high-frequency bound, and compact pointwise characteristic convergence prove convergence of the integrand without the $x$ phase in integrated absolute error to $\widehat f(0)e^{-u^2/2}$. The phase $e^{-iux}$ cannot change that error. Gaussian Fourier integration proves \eqref{eq:native-dephased-midpoint-local-limit} uniformly over real $x$. All steps apply to integrable compactly supported Fourier transforms as specified; no probability positivity or total variation bound is used.
+\end{proof}
+
+In this theorem the variance is the actual integrated quantum covariance for the dephased operator rather than a random phase model. Already fixed $w>0$ includes coherent distinct pairs with arbitrary mismatched positions. The shrinking corridor $1-w^2\ge N^{-\alpha}$, $\alpha<1/3$, still suppresses pairs with a fixed positive mismatch density exponentially when $m\asymp N$. It does not reach the critical strength of order $1/N$ or $w=1$ and thus supplies neither a positive sharp interval bound for signed weights nor evaluation of the unrestricted unmarked BGS statistic.
+
+
+\noindent\mbox{BGS-TRACE-1373}.
+\BgsSource{mathematics/fixed-map/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit.md}{Proof and scope}.
+
+
+\subsection{Exact coverage barrier for bounded-width synchronized row tests of global occupations}\label{exact-coverage-barrier-for-bounded-width-synchronized-row-tests-of-global-occupations}
+
+The established growing-order staggered dense rearrangement theorem is a complete signed deletion of a large local modular sector. Nonetheless its membership constraints, even unioned over all contiguous row partitions of small polynomial width, cannot capture a typical source's arbitrary global equal-occupation rearrangements by \textbf{cardinality}. This distinction prevents a false inference from local simultaneous multiset gaps to the full original BGS sum.
+
+Let \(m\in[aN,bN]\) and \(\mathbb P_{\rm cyc}\) be the actual normalized nonnegative source-square closed-path law \(|W_{\mathbf i}|^2/\operatorname{Tr}P^m\). By the independently proved uniform Poisson factorial moment theorem, for the actual counts \(C_j(\mathbf i)\) we have \(\mathbb E C_j(C_j-1)\le C\) and \(\sum_j C_j=m\) uniformly in labels and clocks. Hence \[
+ \mathbb E_{\rm cyc}\sum_j C_j^2\le C' N.
+\] Markov's inequality implies that on a set of actual source probability \(1-O((\log N)^{-1/2})\) one has \(\sum_j C_j^2\le N\sqrt{\log N}\) (with harmless constants). Every such source has exactly \[
+ D_{\rm occ}(\mathbf i)=\frac{m!}{\prod_{j=1}^N C_j!}
+\] distinct rooted reorderings with the same global occupation, independent of the source order. Since \(\log(C_j!)\le C_j^2\) for every nonnegative integer, and \(\log(m!)\ge m\log m-m\) by integral comparison, this gives \[
+ D_{\rm occ}(\mathbf i)\ge \exp[(1-o(1))m\log N]
+\] uniformly on the high-probability set (m is between fixed positive multiples of N).
+
+Fix \(\epsilon,\alpha,\beta\ge0\) with \(\epsilon<1,\ \epsilon+\alpha+\beta<1\). Consider \textbf{all} descriptors obtained by partitioning each of the two rooted words into \(k\le N^\epsilon\) contiguous cyclic rows, in arbitrary row orders and arbitrary relative root offsets, each row having a body of H letters and freely unmatched tail of arbitrary nonnegative length, with total free tail length \(m-kH\le\beta m\). For each descriptor require the corresponding body-column multisets of the source and target to agree except at at most \(J=\lfloor\alpha H\rfloor\) columns. This class includes the even modular theorem, deliberate staggered all-clock theorem and arbitrary row-gap test, for their stated parameters. No common gap lists, uniform row spacing or unique row ordering is assumed in this purely combinatorial proposition.
+
+For any fixed descriptor and fixed source, the number of admissible targets (whether or not globally equal occupation) is at most \[
+ N^{m-kH}\sum_{h\le J}\binom Hh(k!)^{H-h}N^{kh}
+ \le N^{\beta m+\alpha m}2^H(k!)^H
+ \le \exp[(\beta+\alpha+\epsilon+o(1))m\log N].
+\] The bound counts arbitrary free-tail labels, any ordering of each prescribed matched multiset, and arbitrary k labels at each bad column. It overcounts repeated labels, harmless for an upper bound. The last step uses \(H\log(k!)\le kH\log k\le m\epsilon\log N\).
+
+The number of possible positional descriptors over all such k and H is \(\exp(O(N^\epsilon\log N))=\exp(o(m\log N))\). Indeed one may choose all row starts and endpoints in each word, H, k, both row permutations and offsets, with the crude upper bound \(N^{Ck+C}\) at each k for a fixed C on the Heisenberg band. Thus even their entire union has at most \[
+                   \exp[(\beta+\alpha+\epsilon+o(1))m\log N]
+\] targets per source. Intersecting it with the globally equal-occupation relation cannot increase cardinality. Consequently for every source in the preceding high-probability set the \textbf{fraction by unweighted counting of equal-occupation targets} covered by the entire union is at most \[
+ \boxed{\quad \exp[-(1-\beta-\alpha-\epsilon-o(1))m\log N]\quad}.
+\] In particular a random selection or union of contiguous synchronized row partitions with these parameters cannot directly cover most global occupation permutations. This proposition uses the actual Poisson moments only to guarantee a typical source has sufficiently many distinct reorderings; the upper counting estimate is fully deterministic.
+
+There is no implied signed-amplitude or probability-mass bound on these target subsets; their phases can cancel dramatically and their path-square weights need not be uniform. Nor does the proposition preclude a different nonlocal tensor organization. A multilevel sorting network does not itself solve this gap: factoring a positional permutation into local swaps does not insert actual intermediate quantum amplitudes in the original two-word product. For nonzero intermediate word amplitudes the algebraic telescoping identity \[
+ W_{i_0}\overline{W_{i_R}}
+ =\frac{\prod_{j=0}^{R-1}W_{i_j}\overline{W_{i_{j+1}}}}
+        {\prod_{j=1}^{R-1}|W_{i_j}|^2}
+\] contains precisely the intermediate inverse squares absent from the local signed-deletion theorems. Thus multiplying those theorem bounds is not justified by such a factorization. The actual unresolved problem remains a phase cancellation or another exact tensor mechanism for the inaccessible dense global occupation pairs (and differing occupations).
+
+\noindent\mbox{BGS-TRACE-1374}.
+\BgsSource{mathematics/fixed-map/native_global_occupation_modular_coverage_combinatorial_barrier.md}{Proof and scope}.
+
+
+\subsection{A positive exact-energy projection of the dephased coherent law}
+\label{sec:positive-exact-energy-projection}
+Although the general dephased midpoint-energy measure is signed, its complete zero-energy-difference projection is positive. This assertion does not require exact global occupation independence of the generator energies.
+
+\begin{corollary}\label{cor:positive-equal-energy-dephased}
+Retain the earlier notation \(W_{\mathbf i}\) for the stripped cyclic amplitude, \(S_{\mathbf i}\) for the total kick energy, and \(d_{\rm Ham}\) for same-clock Hamming distance. Let \(0\le w<1,\ \delta=1-w^2\), \(m\in[aN,bN]\), and \(\delta\ge N^{-\alpha}\) with fixed \(\alpha<1/3\). Define the exact-energy-class measure
+\[
+ \omega=\sum_E c_E\delta_E,\qquad
+ c_E=\sum_{S_{\mathbf i}=S_{\mathbf j}=E}
+             w^{d_{\rm Ham}(\mathbf i,\mathbf j)}
+             W_{\mathbf i}\overline{W_{\mathbf j}}.
+\]
+Then \(\omega\) is nonnegative and
+\[
+ \omega(\mathbb R)=1+O(N^2e^{-c\delta m}),\qquad
+ \sup_E \omega([E-(\tau N)^{-1},E+(\tau N)^{-1}])
+                         \le C_\tau/(N\sqrt{m\delta}).
+\]
+The weights remain dephased and the equality of total energies need not coincide with equality of global occupations.
+\end{corollary}
+\begin{proof}
+The kernel \(w^{d_{\rm Ham}(\mathbf i,\mathbf j)}\) on rooted words is the tensor product of \(m\) copies of the positive matrix \((1-w)I+w\mathbf1\mathbf1^T\). Its compression to each exact-energy class is positive semidefinite, so \(c_E\ge0\).
+
+The same-center dephased trace \(G(t)=\operatorname{Tr}_{\rm HS}F_{0,w,t}^m\) is the finite sum with phases \(e^{iNt(S_{\mathbf i}-S_{\mathbf j})}\). At fixed \(N,m,w\), its common-center Cesàro mean on \([-T,T]\), \(T\to\infty\), removes exactly the nonzero energy differences. Therefore its mean is \(\omega(\mathbb R)\). The established uniform all-real-\(t\) dephased trace bound gives the mass assertion. It likewise gives for any fixed integrable Fourier test \(f\), under ordinary Fourier inversion,
+\[
+ \sum_{\mathbf i,\mathbf j} w^{d_{\rm Ham}}W_{\mathbf i}\overline{W_{\mathbf j}}\,
+   e^{iNt(S_{\mathbf i}-S_{\mathbf j})} f(N(S_{\mathbf i}-S_{\mathbf j}))
+  =\frac1{2\pi}\int\widehat f(s)G(t+s)\,ds
+  =f(0)+O(N^2e^{-c\delta m}\|\widehat f\|_1).
+\]
+
+Use the nonnegative sinc-square test \(K(x)=(\sin(\tau x/2)/(\tau x/2))^2\), with triangular Fourier support \([-\tau,\tau]\) and a fixed positive lower bound on \(|x|\le1/\tau\). The preceding signed midpoint local limit gives an unnormalized signed \(K(N(\cdot-E))\) test bound \(C/(N\sigma_{N,w,t}\sqrt m)\), uniformly in \(t,E\), using \(G(t)=1+o(1)\). The proved variance bound \(\sigma_{N,w,t}^2\ge c\delta\) makes this at most \(C/(N\sqrt{m\delta})\). Cesàro averaging in the common center is justified term by term at each finite \(N,m\): it removes every nonzero energy difference, so the test becomes \(\int K(N(x-E))\,d\omega(x)\). The bound is uniform in the center, and no limit of the center-dependent variance is assumed. Positivity of \(\omega\) now permits the interval upper bound, unlike for the full signed midpoint measure.
+\end{proof}
+
+
+\noindent\mbox{BGS-TRACE-1375}.
+\BgsSource{mathematics/fixed-map/native_dephased_exact_energy_coherent_positive_frequency_projection.md}{Proof and scope}.
+
+
+\subsection{An all-frequency comparison with the unmarked Poisson susceptibility}
+\label{sec:all-frequency-unmarked-poisson}
+We give a dimension-free comparison between the susceptibility of actual conditional dephasing and a weighted, unmarked dynamical spectral measure. In particular the comparison does not deteriorate when the dephasing width is at or below \(N^{-1}\).
+
+\begin{theorem}[All-frequency susceptibility comparison]
+\label{thm:all-frequency-poisson-comparison}
+Let \(Q\) be a unitary operator on a finite-dimensional Hilbert space, \(D\) an orthogonal projection and \(E=I-D\). On a common reducing subspace suppose \(\|DQD\|\leq\rho<1\). Put
+\[
+ F=(D+wE)Q,\qquad 0\leq w<1,\qquad
+ \epsilon=1-w,\quad \delta=1-w^2.
+\]
+For \(A\in\operatorname{ran}D\) and \(|z|=1\), both \(I-zF\) and \(I-wzQ\) are invertible. Define
+\[
+ \begin{split}
+ H_F(z;A)&=2\Re\langle A,(I-zF)^{-1}A\rangle-\|A\|^2,\\
+ S_{Q,w}(z;A)&=\delta\|(I-wzQ)^{-1}A\|^2
+  =\int_{\mathbb S^1}\frac{1-w^2}{|1-wzu|^2}\,d\sigma_A(u),
+ \end{split}
+\]
+where \(\sigma_A\) is the spectral measure of \(Q\) against \(A\). There are positive constants \(c_\rho,C_\rho\), independent of the dimension, \(w,z,A\), such that
+\begin{equation}
+ c_\rho S_{Q,w}(z;A)\leq H_F(z;A)\leq C_\rho S_{Q,w}(z;A).
+ \label{eq:all-frequency-poisson-comparison}
+\end{equation}
+The inequalities hold simultaneously as quadratic-form comparisons on the entire diagonal subspace.
+\end{theorem}
+\begin{proof}
+The exact contraction identity is
+\[
+ \|v\|^2-\|Fv\|^2=\delta\|EQv\|^2.
+\]
+If \(Fv=z^{-1}v\) with \(|z|=1\), it gives \(EQv=0\), hence \(Fv=Qv\in\operatorname{ran}D\) and \(v\in\operatorname{ran}D\). The gap for \(DQD\) forces \(v=0\), proving invertibility in finite dimension. The other inverse exists since \(w<1\).
+
+Write \(h=(I-zF)^{-1}A\), \(r=(I-wzQ)^{-1}\), \(x=Dh\), \(e=EQh\). Expanding \(A=h-zFh\) yields
+\begin{equation}
+ H_F(z;A)=\|h\|^2-\|Fh\|^2=\delta\|e\|^2.
+ \label{eq:all-frequency-exact-dissipation}
+\end{equation}
+Taking the \(E\)-component of \(h=A+zFh\) gives \(Eh=wze\). Accordingly \(EQx=e-wzEQe\), so
+\[
+ \sqrt{1-\rho^2}\|x\|\leq\|EQx\|\leq2\|e\|
+\]
+by unitarity of \(Q\) and the compressed gap on \(x\). Thus \(\|h\|\leq C_\rho\|e\|\), also when \(w=0\). Using \(F=wQ+\epsilon DQ\) gives \(rA=h-\epsilon z rDQh\); since \(\|r\|\leq1/\epsilon\), \(\|rA\|\leq2\|h\|\leq C_\rho\|e\|\). This proves the lower estimate in \eqref{eq:all-frequency-poisson-comparison}.
+
+For the upper estimate consider the diagonal Abel compression
+\[
+ K=\epsilon z DQrD=\epsilon\sum_{n\geq1}w^{n-1}z^n DQ^nD.
+\]
+There is a constant \(\rho_1<1\) depending only on \(\rho\) for which \(\|K\|\leq\rho_1\), uniformly in \(w,z\). For \(w\leq1/2\), bound the first summand by \(\epsilon\rho\) and the others by their total weight \(w\). For \(w\geq1/2\), let \(X\) be a unit vector in the diagonal subspace and \(\sigma_X\) its spectral measure under \(Q\). The first moment has modulus at most \(\rho\), so \(\int |1-zu|^2\,d\sigma_X(u)\geq b:=2(1-\rho)>0\). Since the integrand is at most \(4\), the set \(|1-zu|^2\geq b/2\) has probability at least \(b/8\). The scalar Abel multiplier \(g(u)=\epsilon zu/(1-wzu)\) has modulus at most one and on that set satisfies
+\[
+ |g(u)|^2=\frac{\epsilon^2}{\epsilon^2+w|1-zu|^2}
+                 \leq (1+b/4)^{-1}.
+\]
+Consequently \(\|KX\|^2\leq\|g(Q)X\|^2\leq 1-(b/8)(1-(1+b/4)^{-1})\). The two regimes prove uniform strict contraction.
+
+The exact factorization
+\[
+ I-zF=(I-\epsilon zDQr)(I-wzQ)
+\]
+shows \(h=r(I-K)^{-1}A\): the inverse of the first factor on the diagonal range agrees with \((I-K)^{-1}\). Since \(\|KA\|\leq\epsilon\|rA\|\), one obtains
+\[
+ \|h\|\leq\|rA\|+\|r(I-K)^{-1}KA\|
+              \leq[1+(1-\rho_1)^{-1}]\|rA\|.
+\]
+Apply \eqref{eq:all-frequency-exact-dissipation} to complete the upper bound.
+\end{proof}
+
+For our literal quantization, let \(Q=\operatorname{Ad}U_N(t)\) on normalized Hilbert--Schmidt space, \(D\) the projection onto generator eigenbasis diagonals, and restrict to the traceless reducing subspace. Its actual uniform centered one-step singular gap supplies the hypothesis, for all sufficiently large \(N\) and every real \(t\). The midpoint variance of the partially dephased signed energy law, for the centered generator \(A_N\), is exactly \(\sigma_{N,w,t}^2=H_F(1;A_N)\). Thus \eqref{eq:all-frequency-poisson-comparison} identifies its scale with that of an unmarked pair-gap susceptibility, even for widths smaller than \(1/N\). Explicitly, if \(U_N(t)\varphi_j=e^{i\theta_j}\varphi_j\), then
+\[
+ S_{Q,w}(z;A_N)=\frac1N\sum_{j,k}
+ \frac{1-w^2}{|1-wz e^{i(\theta_j-\theta_k)}|^2}
+ |\langle\varphi_j,A_N\varphi_k\rangle|^2 .
+\]
+The same holds for every centered diagonal observable. In fact, writing \(E_i\) for the rank-one projectors of any orthonormal generator eigenbasis and \(D_0\) for the traceless diagonal projection, the trace of the compressed positive Poisson operator \(\mathcal P_w(zQ)=\delta(I-wzQ)^{-*}(I-wzQ)^{-1}\) is exactly
+\[
+ \operatorname{Tr}_{D_0}[D_0\mathcal P_w(zQ)D_0]
+ =\sum_{j,k}\frac{1-w^2}{|1-wz e^{i(\theta_j-\theta_k)}|^2}
+ \left[\sum_i |\langle\varphi_j,E_i\varphi_j\rangle|
+                |\langle\varphi_k,E_i\varphi_k\rangle|
+                   -\frac{{\bf1}_{j=k}}{N}\right].
+\]
+The bracket is the squared \(D_0\)-projection norm of the normalized-Hilbert--Schmidt unit eigenoperator \(\sqrt N|\varphi_j\rangle\langle\varphi_k|\), and is nonnegative. The trace is comparable by the same constants to the sum of dephased susceptibilities on an orthonormal basis of \(D_0\). This weighted measure is not the unweighted pair-gap measure: in particular a lower bound on individual bracket weights at microscopic gaps is not implied by the theorem.
+
+\subsubsection{The actual mesoscopic density and all-width bounds}
+The genuine susceptibility of the literal centered generator can be controlled at mesoscopic widths. Write \(c(h)=\int g(x)g(F^{-h}x)\,dx\) for its classical autocorrelation. Exponential summability of these correlations and the proved logarithmic-time Weyl calculus give fixed \(a,\eta>0\) such that
+\begin{equation}
+ c_N(h)=\langle A_N,Q^h A_N\rangle_{2,N}
+                   =c(h)+O(N^{-\eta}),\qquad |h|\leq a\log N.
+ \label{eq:poisson-logarithmic-egorov-input}
+\end{equation}
+These are the classical mixing and Egorov inputs used for the literal parametric kick echo. In particular the previously calibrated physical Green--Kubo variance satisfies
+\[
+ v=\sum_{h\in\mathbb Z}c(h),\qquad
+ \left|v-\frac{1650797}{4000000}\right|<1.3\cdot10^{-40}.
+\]
+Its strict positivity also follows without calibration: \(g\) has zero area mean and \(g(0,0)=9/10\) on the protected fixed orbit, so it is not a coboundary and the Gibbs variance-zero criterion applies.
+
+\begin{theorem}[Mesoscopic Poisson limit and logarithmic all-width variance bounds]
+\label{thm:mesoscopic-poisson-density}
+Let \(\mu_N\) be the positive spectral measure of the literal \(\operatorname{Ad}U_N(\tau)\) against \(A_N\) in radian coordinates. Its limiting classical density relative to normalized Haar is
+\[
+ f(\theta)=\sum_{h\in\mathbb Z}c(h)e^{-ih\theta},\qquad f(0)=v>0.
+\]
+For \(P_w(\theta)=(1-w^2)/|1-we^{i\theta}|^2\), let \(M=\lfloor(a/3)\log N\rfloor\), \(w=1-\epsilon\). Uniformly in the angle,
+\begin{equation}
+ \|\mu_N*P_w-f\|_\infty
+ \leq C\{MN^{-\eta}+M^{-1}
+       +\epsilon\log(1/\epsilon)+(\epsilon M)^{-1}\},
+              \quad M^{-1}\leq\epsilon\leq1/2.
+ \label{eq:mesoscopic-true-poisson-density}
+\end{equation}
+For every \(0<\epsilon\leq1/2\), one has
+\[
+ \sup_\theta(\mu_N*P_w)(\theta)\leq C(1+(\epsilon M)^{-1}).
+\]
+In particular the weighted unmarked Poisson density converges uniformly at every shrinking width \(\epsilon_N\log N\to\infty\). The actual dephased midpoint variance satisfies, for all sufficiently large \(N\) and all \(0<\epsilon\leq1/2\),
+\begin{equation}
+ c\min(1,\epsilon\log N)\leq \sigma_{N,w,\tau}^2
+                     \leq C(1+(\epsilon\log N)^{-1}).
+ \label{eq:dephased-all-width-log-bounds}
+\end{equation}
+Thus it stays in a positive compact interval throughout the full shrinking mesoscopic corridor.
+\end{theorem}
+\begin{proof}
+The function \(f\) is Lipschitz by exponential summability, and nonnegative since the positive spectral measures \(\mu_N\) converge weakly to \(f(\theta)\,d\theta/(2\pi)\) by \eqref{eq:poisson-logarithmic-egorov-input} and trigonometric polynomial approximation. All convolutions by densities below use normalized Haar.
+
+Use the positive Fejér kernel
+\[
+ B_M(x)=M^{-1}\left|\sum_{j=0}^{M-1}e^{ijx}\right|^2,
+ \qquad \int B_M=1.
+\]
+Its degree is \(M-1\), its coefficients have modulus at most one and \(B_M\geq cM\) on \(|x|\leq1/M\). By \eqref{eq:poisson-logarithmic-egorov-input} and summability, \(\|\mu_N*B_M\|_\infty\leq C\). Positivity gives a bound \(C/M\) for the mass of each arc of length \(2/M\); covering yields \(C(r+1/M)\) for any arc of length \(r\).
+
+The positive Jackson kernel \(J_M=B_M^2/\int B_M^2\) has integral one, degree at most \(2M-2\), and
+\[
+ J_M(x)\leq C\min(M,M^{-3}|x|^{-4}),\qquad
+                 \int |x|J_M(x)\,\frac{dx}{2\pi}\leq C/M
+\]
+with shortest circle distance \(|x|\leq\pi\). Indeed \(B_M\leq\min(M,C/(Mx^2))\) by the geometric sum and \(\int B_M^2\asymp M\) by Parseval (or its central lower bound and \(B_M\leq M\)); integrate the displayed bound separately below and above \(1/M\). Equation \eqref{eq:poisson-logarithmic-egorov-input}, \(|\widehat J_M|\leq1\), and Lipschitz continuity of \(f\) imply
+\[
+ \|\mu_N*J_M-f\|_\infty\leq C(MN^{-\eta}+M^{-1}).
+\]
+For \(0<\epsilon\leq1/2\), direct differentiation of the Poisson kernel gives
+\[
+ P_w(x)\leq C\epsilon(\epsilon^2+x^2)^{-1},\qquad
+ |P_w'(x)|\leq C\epsilon |x|(\epsilon^2+x^2)^{-2}.
+\]
+On either translated shell \(k\epsilon\leq |x|\leq(k+1)\epsilon\) up to \(\pi\), the bounds are respectively \(C/[\epsilon(1+k)^2]\) and \(C/[\epsilon^2(1+k)^3]\). Each shell carries \(\mu_N\)-mass at most \(C(\epsilon+1/M)\). Summing the first estimates proves the claimed all-width upper bound. If \(\epsilon\geq1/M\), the derivative sum gives \(\|(\mu_N*P_w)'\|_\infty\leq C/\epsilon\). Hence an additional convolution by \(J_M\) costs at most \(C/(\epsilon M)\) in uniform norm. By associativity the latter convolution differs from \(f*P_w\) by at most \(C(MN^{-\eta}+M^{-1})\). The direct first moment estimate \(\int |x|P_w(x)\,dx/(2\pi)\leq C\epsilon\log(1/\epsilon)\) then gives \eqref{eq:mesoscopic-true-poisson-density}.
+
+To prove the lower variance bound let \(\epsilon_0=C_0/M\) for a sufficiently large fixed \(C_0\). By \eqref{eq:mesoscopic-true-poisson-density} and \(v>0\), \((\mu_N*P_w)(0)\geq v/2\) for \(\epsilon_0\leq\epsilon\leq\epsilon_1\), with small fixed \(\epsilon_1>0\), all sufficiently large \(N\). For \(\epsilon_1\leq\epsilon\leq1/2\), positivity and the uniform positive lower bound of \(P_w\) give another fixed positive lower bound, since \(\|A_N\|_{2,N}^2\) is bounded below. For \(0<\epsilon<\epsilon_0\), direct comparison of the exact Poisson denominators gives
+\[
+ P_{1-\epsilon}(x)\geq c(\epsilon/\epsilon_0)P_{1-\epsilon_0}(x).
+\]
+Indeed the numerator ratio is bounded below by a fixed multiple of \(\epsilon/\epsilon_0\), and
+\(\epsilon_0^2+2(1-\epsilon_0)(1-\cos x)\geq
+ (1-\epsilon_0)[\epsilon^2+2(1-\epsilon)(1-\cos x)]\).
+Applying this to the positive spectral measure proves the scale \(\epsilon M\) lower bound at the smaller widths. Together with the already proved upper and \eqref{eq:all-frequency-poisson-comparison}, this establishes \eqref{eq:dephased-all-width-log-bounds}.
+\end{proof}
+At Heisenberg width the last bounds improve the crude variance comparability by logarithmic factors, but they do not evaluate the microscopic weighted spectral density or the unweighted pair-gap law. The comparison also need not identify the exact limiting variance constant of the dephased process in the mesoscopic corridor.
+
+\noindent\mbox{BGS-TRACE-1376}.
+\BgsSource{mathematics/fixed-map/native_full_frequency_poisson_susceptibility_unmarked_diagonal_bridge.md}{Proof and scope}.
+
+
+\subsection{Occupation endpoint identities and the information lost by dephasing}
+\label{sec:occupation-endpoint-derivative-barrier}
+We next record exact native endpoint identities, followed by two explicitly nonnative comparisons isolating a limitation of dephasing information. Neither comparison is claimed to preserve a unitary single-step path factorization.
+
+Fix one global occupation vector \(C=(C_a)_{a=1}^N\), \(\sum_aC_a=m\), and denote its \(D_C=m!/\prod C_a!\) distinct rooted words by \(\mathcal C\). Write \(A_C=\sum_{i\in\mathcal C}W_i\) for their actual bare coherent sum. Define
+\[
+ f_C(w)=\sum_{i,j\in\mathcal C}w^{d_{\rm Ham}(i,j)}W_i\overline{W_j},
+ \qquad
+ g_C(v)=(1+v)^m f_C((1+v)^{-1}).
+\]
+The coefficient of \(v^j\) in \(g_C\) is exactly the nonnegative sum
+\[
+ \sum_{S\subset\{0,\ldots,m-1\},\,|S|=j}\ \sum_{u\in[N]^S}
+       \left|\sum_{i\in\mathcal C:\ i|_S=u}W_i\right|^2 .
+\]
+For each fixed position \(r\) the exact cyclic root invariance gives
+\(\sum_{i\in\mathcal C:i_r=a}W_i=C_a A_C/m\):
+the left side is independent of \(r\), and summing \(r\) counts \(C_a\) visits for every word. Thus
+\begin{equation}\label{eq:occupation-endpoint-derivative}
+ g_C'(0)=\frac{\sum_a C_a^2}{m}|A_C|^2,\qquad
+ f_C'(1)=\left(m-\frac{\sum_a C_a^2}{m}\right)|A_C|^2.
+\end{equation}
+The second-order information already depends on genuine coherent open segments. Indeed let
+\(B_C(h;a,b)=\sum_{i\in\mathcal C:i_0=a,\ i_h=b}W_i\)
+for \(1\le h<m\); this is the occupation coefficient of the product of the two corresponding matrix elements of the powers \(h\) and \(m-h\) of the formally phase-marked propagator. The identity
+\(\sum_{h=1}^{m-1}B_C(h;a,b)=C_a(C_b-\delta_{ab})A_C/m\)
+and cyclic root invariance in the degree-two coefficient give
+\[
+ \begin{split}
+ g_C''(0)={}&\frac{|A_C|^2}{m(m-1)}
+                 \sum_{a,b} C_a^2(C_b-\delta_{ab})^2\\
+ &+m\sum_{h=1}^{m-1}\sum_{a,b}
+ \left|B_C(h;a,b)-\frac{C_a(C_b-\delta_{ab})A_C}{m(m-1)}\right|^2 .
+ \end{split}
+\]
+The last term is a true lag-dependent coherent amplitude deviation, not a function of the histogram.
+
+For \(w>0\) restrict the positive Hamming Gram kernel to \(\mathcal C\). All its row sums are equal by the transitive action of position permutations. Write \(X\) for the number of matches of a fixed source word in this class with a uniformly selected target in the same class. The constant vector has eigenvalue \(D_C w^m\mathbb E[w^{-X}]\). Positivity on its orthogonal complement therefore gives
+\begin{equation}\label{eq:occupation-class-sharp-psd}
+ f_C(w)\ge |A_C|^2 w^m\mathbb E[w^{-X}].
+\end{equation}
+This comparison is sharp over arbitrary complex vectors on the class, since equality holds for a constant vector. Alternatively, the compensated Gram coefficients are individually positive and invariant under position permutations, so splitting off the constant vector gives the coefficientwise exact decomposition
+\[
+ g_C(v)=|A_C|^2\mathbb E(1+v)^X+\sum_{j=0}^m e_{j,C}v^j,
+ \qquad e_{j,C}\ge0,\quad e_{0,C}=e_{1,C}=0,
+\]
+where the last equality uses \eqref{eq:occupation-endpoint-derivative}.
+
+All factorial moments of \(X\) obey
+\[
+ \mathbb E(X)_j\le\frac{(\sum_aC_a^2)^j}{(m)_j}
+             \le (e\sum_a C_a^2/m)^j.
+\]
+For the first inequality expand over ordered distinct positions and bound the exact matching probability for prescribed label multiplicities \(u_a\), namely \(\prod_a(C_a)_{u_a}/(m)_j\), by \(\prod_a C_a^{u_a}/(m)_j\). For the second use \((m)_j^{1/j}\ge(m!)^{1/m}\ge m/e\). Hence
+\begin{equation}\label{eq:occupation-class-row-sum}
+ w^m\le\mathbb E w^{m-X}
+       \le w^m\exp\!\left(e(w^{-1}-1)\frac{\sum_aC_a^2}{m}\right).
+\end{equation}
+For the typical occupation classes established by the incoherent Poisson moment theorem, \(\sum_a C_a^2/m=O(\sqrt{\log N})\) with probability tending to one. When \(1-w\) shrinks polynomially, the right side of \eqref{eq:occupation-class-row-sum} is \(w^m(1+o(1))\). Thus even restriction to such a class does not remove the exponential attenuation from the sharp positivity comparison \eqref{eq:occupation-class-sharp-psd}.
+
+\paragraph{A polynomial endpoint comparison.}
+On arbitrary word-amplitude tensors the full Hamming Gram kernel is \(((1-w)I+w\mathbf1\mathbf1^T)^{\otimes m}\). Its form has nonnegative Bernstein coefficients from conditioning sets of positions. It also has the spectral representation
+\[
+  (1+(N-1)w)^m\sum_{j=0}^m b_j r^j,\qquad
+   b_j\ge0,\qquad r=\frac{1-w}{1+(N-1)w},
+\]
+where \(b_j\) is the squared norm of projection onto tensor summands with exactly \(j\) centered coordinates. Both positivity constraints, even together with cyclic invariance, hold for the explicit comparison polynomials
+\[
+                         G_A(w)=1+A w^m,\qquad 0\le A\le N-1.
+\]
+All nonempty-marker Bernstein coefficients are those of \(1=(w+(1-w))^m\); only the unmarked one changes. Their spectral coefficients are
+\(b_j=N^{-m}\binom mj[(N-1)^j+A(-1)^j]\ge0\), with sum one.
+These are realized by cyclic-invariant norm-one tensors: in each \(j\)-centered-coordinate subspace, choose the normalized sum over all position subsets of size \(j\) of elementary tensors with a fixed centered unit vector on the subset and the constant unit vector elsewhere. The selected vectors for distinct \(j\) are orthogonal; weight them by \(\sqrt{b_j}\).
+For \(m\asymp N\) and \(|w|\le1-N^{-\alpha}\), any fixed \(\alpha<1\), the difference from 1 is at most \(N\exp(-mN^{-\alpha})\), yet \(G_A(1)=1+A\) varies by order \(N\). Thus these two positivity representations and strong dephasing bounds alone do not determine an unmarked endpoint on the canonical scale. The realizing tensors are not claimed to be unitary path products.
+
+\paragraph{A comparison arbitrarily close to the native amplitude tensor.}
+Choose an actual occupation class with \(D_C\ge \exp((1-o(1))m\log N)\) and \(\sum_aC_a^2/m\le C\sqrt{\log N}\), which exists by the earlier typical-source occupation estimates. Let \(e_C=D_C^{-1/2}\mathbf1_{\mathcal C}\). Perturb the actual stripped rooted-word amplitude vector \(W\) by
+\(\widetilde W=W+\eta e_C\), with \(|\eta|=\sqrt{A/D_C}\) and \(A=N\).
+This is a superpolynomially small Euclidean perturbation and preserves cyclic invariance. It changes every bounded squared-path-weight observable by at most
+\[
+ 2\|W\|\,|\eta|+|\eta|^2
+\]
+times the bound of the test, also superpolynomially small since \(\|W\|^2=\operatorname{Tr}P^m=1+o(1)\).
+
+At a prescribed common center \(t_0\), the additional coherent trace amplitude is
+\[
+ \eta\sqrt{D_C}\exp\!\left(iNt_0\sum_a C_a a_a\right).
+\]
+Choose its phase perpendicular in the complex plane to the actual trace at that center (arbitrary if zero). Then the unmarked squared trace increases by exactly \(A\). A perpendicular phase relative to the complete exact-energy-class sum instead increases the unmarked common-time averaged squared trace by \(A\). These are separate comparison choices.
+
+For the full positive Hamming Gram kernel, the perturbation's quadratic norm is exactly \(A\,\mathbb E w^{m-X}\). By \eqref{eq:occupation-class-row-sum}, for \(w\ge1/2\) it is at most
+\(A\exp[-m(1-w)+C(1-w)\sqrt{\log N}]\); for smaller \(w\) use monotonicity of \(\mathbb E w^{m-X}\) and the bound at \(1/2\). This is superpolynomially small in every proved strong dephasing corridor \(1-w^2\ge N^{-\alpha}\), fixed \(\alpha<1/3\). The perturbation has the same quadratic cost at every real common center, since it is supported on one occupation class. Positivity and Cauchy--Schwarz therefore bound its change in the actual cross-parametric Hamming form at any two real centers by
+\[
+ 2\big((1+o(1))A\mathbb E w^{m-X}\big)^{1/2}
+       +A\mathbb E w^{m-X},
+\]
+using the actual strong diagonal dephased trace bound \(1+o(1)\) at either center. This is superpolynomially small uniformly in both centers. In particular it preserves to negligible error the strong-dephased signed midpoint Fourier data and tests of bounded or polynomially growing Fourier \(L^1\) norm on their stated Fourier bandwidth, and the corresponding strong-dephased exact-energy averages and smoothed window tests. It does not preserve the unmarked exact-energy measure if one makes the alternative energy-aligned perturbation.
+
+Making the independent comparison at each clock with \(A=N\) changes the literal unmarked weighted canonical sum by \(N^{-1}\sum_m w(m/N)=8/3+o(1)\), where here \(w(m/N)\) denotes the canonical clock weight. This comparison is explicitly a family of amplitude tensors, not the products of one physical single-step unitary across words or clocks. The conclusion is an information limitation of the aggregate dephased and occupation constraints, not a counterexample for the actual map. It identifies why the exact common matrix-product phase structure must enter any successful inference.
+
+
+\noindent\mbox{BGS-TRACE-1377}.
+\BgsSource{mathematics/fixed-map/native_endpoint_occupation_derivatives_and_dephasing_information_barrier.md}{Proof and scope}.
+
+
+\subsection{Low-support deterministic deletion and terminal coordinate reveal}
+\label{sec:native-low-support-terminal-reveal}
+The uniform polynomial entry cap gives an exact deletion of words confined to a small label set, and a separate localization of the independent-phase comparator at the terminal portion of its coordinate reveal. The latter is not an identification of the actual literal phase with independent phases.
+
+Fix \(m\in[aN,bN]\), let \(r(\mathbf i)\) be the number of distinct labels visited by a rooted word, \(W_{\mathbf i}=\prod_{\ell\bmod m}M'_{i_\ell i_{\ell+1}}\), and choose \(0<\beta<\min(c_0/2,1/2)\), \(R=\lfloor N^\beta\rfloor\), where \(\max |M'_{ij}|^2\le CN^{-c_0}\).
+\begin{theorem}[Deterministic low-support deletion]
+\label{thm:native-low-support-deterministic-deletion}
+For some fixed \(c>0\),
+\[
+ \sum_{\mathbf i:r(\mathbf i)\le R}|W_{\mathbf i}|
+       \le e^{-c m\log N}
+\]
+uniformly on the Heisenberg band. Deleting these words and all their cross terms changes the squared trace of the actual \(U_N(t)^m\) by at most \(O(N e^{-c m\log N})\), uniformly in real common \(t\).
+\end{theorem}
+\begin{proof}
+The number of rooted words visiting at most \(R\) distinct labels is at most
+\(\sum_{r\le R}\binom Nr r^m\le RN^RR^m\); each bare amplitude has modulus at most \((CN^{-c_0})^{m/2}\). The logarithm of the total is bounded by
+\[
+ \log R+R\log N+m\log R+\tfrac m2(\log C-c_0\log N).
+\]
+This is at most \(-cm\log N\) since \(\beta<c_0/2\) and \(R=o(m)\). All actual kick factors have modulus one, and the full trace is at most \(N\) in modulus. The squared-modulus difference is at most \(2N\) times the discarded amplitude norm plus its square.
+\end{proof}
+
+\begin{theorem}[Terminal reveal localization for the independent-phase comparator]
+\label{thm:native-terminal-reveal-localization}
+For independent uniform phases \(D\) in the actual generator basis, write
+\[
+ T_m(D)=\operatorname{Tr}(DM')^m=\sum_{|n|=m}c_n D^n .
+\]
+For a uniformly chosen \(k\)-subset \(S\) of the labels define \(B_{N,k}(m)=
+ \mathbb E_{S,D}|\operatorname{Tr}(D_S M'_{S,S})^m|^2\).
+For all \(k\le N-\lceil N^{1-\beta/2}\rceil\),
+\[
+ B_{N,k}(m)\le CN^2 e^{-c' N^{\beta/2}}+e^{-cm\log N}.
+\]
+Hence in the positive coordinate-martingale decomposition of the independent-phase squared trace, all reveal steps except the last \(O(N^{1-\beta/2})=o(N)\) have a combined contribution smaller than every fixed inverse power of \(N\), uniformly at Heisenberg clocks. Equivalently this holds for the corresponding degree-\(m\) Schur-energy increments. The terminal increments are not evaluated.
+\end{theorem}
+\begin{proof}
+Each \(c_n\) is the sum of the amplitudes of words with occupation vector \(n\); thus the preceding absolute bound implies \(\sum_{|\operatorname{supp}n|\le R}|c_n|^2\le e^{-cm\log N}\) after decreasing \(c\). The principal-subset polynomial consists precisely of the monomials supported inside \(S\). Fourier orthogonality of independent phases and exact subset counting give
+\[
+ B_{N,k}(m)=\sum_{|n|=m}|c_n|^2
+           \frac{(k)_{|\operatorname{supp}n|}}{(N)_{|\operatorname{supp}n|}},
+\]
+where the ratio is zero when the support has more than \(k\) labels. For \(r>R\) that inclusion probability is at most \((k/N)^r\le\exp[-(N-k)R/N]\le e^{-c'N^{\beta/2}}\). Parseval and unitarity give \(\sum_n|c_n|^2\le N^2\). Summing high and low support contributions proves the bound.
+
+For the reveal statement, choose a uniform random order of coordinate phases independently of them. The conditional expectation of \(T_m(D)\) given the first \(k\) revealed phases equals the principal-compression trace polynomial: integration of each absent phase deletes exactly the monomials using it, whose exponents are nonnegative. This is an exact \(L^2\) martingale starting at zero for \(m\ge1\). Orthogonality of increments gives that the sum of their squared norms through step \(k\) is \(B_{N,k}(m)\), after order averaging. Extracting degree \(m\) in the earlier logarithmic determinant reveal gives the same martingale up to its fixed \(1/m\) factor, hence the identical positive degree-\(m\) Schur energies after differentiation. The bound therefore localizes their sum to the terminal sublinear layer. No propagation of a stochastic entry bound or singular gap through the random Schur eliminations is asserted.
+\end{proof}
+This identifies a necessary late-stage region for the phase-averaged comparator; it does not approximate the actual remaining Schur scatterers or evaluate the literal unmarked trace.
+
+
+\noindent\mbox{BGS-TRACE-1378}.
+\BgsSource{mathematics/fixed-map/native_low_support_deterministic_deletion_near_terminal_Schur_localization.md}{Proof and scope}.
+
+
+\subsection{Rigidity of factorizable cyclic amplitude tensors}
+\label{sec:native-word-factorization-rigidity}
+The preceding amplitude comparison made an extremely small perturbation of all word coefficients on one occupation class. Its omission of the common unitary step factorization is essential. We now prove an actual inverse stability theorem for that factorization, using the established uniform stochastic singular gap and polynomial entry maximum.
+
+\begin{theorem}\label{thm:native-factorization-global-rigidity}
+Let \(M=M'_N\) be the actual generator-eigenbasis unitary, \(P_{ij}=|M_{ij}|^2\), with \(\|P|_{\mathbf1^\perp}\|\le\rho<1\) and \(p_N=\max P_{ij}\le C N^{-c_0}\). Let \(V\) be any \(N\)-dimensional unitary, without an assumed stochastic gap. For \(m\in[aN,bN]\) define rooted cyclic amplitude vectors
+\[
+ W(M)_{\mathbf i}=\prod_{t\bmod m} M_{i_t i_{t+1}},
+ \qquad
+ W(V)_{\mathbf i}=\prod_{t\bmod m} V_{i_t i_{t+1}} .
+\]
+Suppose
+\(\inf_{|\omega|=1}\|W(M)-\omega W(V)\|_{\ell^2}\le\eta\)
+for sufficiently small fixed \(\eta\le\eta_0\), possibly shrinking with \(N\). Then for fixed \(q<1,C>0\) there exist a diagonal unitary \(D\) and \(|\zeta|=1\) such that
+\[
+ \|V-\bar\zeta D^*MD\|_{2,N}
+       \le C\sqrt{\frac{(\eta+Nq^m)\log N}{m}},
+ \qquad \|T\|_{2,N}=N^{-1/2}\|T\|_{\rm HS}.
+\]
+If \(\eta=o(1/\log N)\), the bistochastic matrix \((|V_{ij}|^2)\) automatically has a uniform centered singular gap for all sufficiently large \(N\), and the estimate strengthens to
+\begin{equation}\label{eq:native-factorization-rigidity-sharp}
+             \|V-\bar\zeta D^*MD\|_{2,N}
+                     \le C\sqrt{\frac{\eta^2+Nq_1^m}{m}}
+\end{equation}
+with fixed \(q_1<1\). The stronger estimate also holds if \(V\)'s centered stochastic gap is known beforehand, without the additional shrinking assumption.
+
+In the stronger regime, for any unitary diagonal phase matrix \(Z\) and every \(n\ge1\),
+\[
+ \left|\,|\operatorname{Tr}(ZV)^n|^2-
+                |\operatorname{Tr}(ZM)^n|^2\,\right|
+          \le C N^2 n\sqrt{\frac{\eta^2+Nq_1^m}{m}}.
+\]
+In particular superpolynomial closeness of two actual factorizable amplitude tensors at just one Heisenberg clock forces superpolynomial closeness of the squared coherent traces at all clocks on positive Heisenberg bands, uniformly in the common diagonal kick.
+\end{theorem}
+
+\begin{proof}
+Write \(K=M\odot\overline V\) for the entrywise product. Its absolute row and column sums are at most one by Cauchy--Schwarz and row/column unitarity, so \(\|K\|\le1\). Exact cyclic expansion gives
+\[
+ \langle W(V),W(M)\rangle=\operatorname{Tr}K^m,\qquad
+ \|W(M)\|^2=\operatorname{Tr}P^m.
+\]
+The amplitude overlap assumption and the actual centered gap yield
+\[
+ |\operatorname{Tr}K^m|\ge
+ \operatorname{Tr}P^m-\eta\|W(M)\|
+ \ge1-C(\eta+N\rho^m)\ge1/2 .
+\]
+Thus \(K\) has an eigenvalue \(\lambda\) with
+\(d=1-|\lambda|\le C\log N/m\), by the algebraic trace identity. Choose an ordinary Euclidean unit eigenvector \(x\).
+
+\paragraph{1. Exact intertwining defect.}
+Project the vector of entries \(M_{ij}x_j\) in each row onto the unit row \(V_{ij}\). Its projection coefficient is \((Kx)_i=\lambda x_i\), so the row projection identities give
+\begin{equation}\label{eq:factorization-row-defect}
+ \|M\operatorname{diag}x-\lambda\operatorname{diag}x\,V\|_{\rm HS}^2
+                      =1-|\lambda|^2,\qquad
+                  P|x|^2\ge|\lambda|^2|x|^2
+                    \quad\text{entrywise}.
+\end{equation}
+For the probability vector \(u=|x|^2\) it follows that
+\(\|(P-I)u\|_1\le2(1-|\lambda|^2)\).
+On the centered space the \(\ell^1\) resolvent of \(P\) has norm at most \(C\log N\): its Neumann series uses
+\(\|P_c^h\|_{1\to1}\le\min(2,\sqrt N\rho^h)\) for \(h\ge1\), and the sum is \(O(\log N)\). Hence
+\[
+ \|u-N^{-1}\mathbf1\|_1\le C d\log N,\qquad
+ \||x|-N^{-1/2}\mathbf1\|_2^2\le C d\log N,
+\]
+using \((\sqrt s-\sqrt t)^2\le|s-t|\). Put \(D=\operatorname{diag}(x_i/|x_i|)\), using arbitrary unit values at zero coordinates, and \(\zeta=\lambda/|\lambda|\). Replacing \(\operatorname{diag}x\) by \(D/\sqrt N\) in \eqref{eq:factorization-row-defect} costs at most the last Euclidean norm on each side by unitarity. Replacing \(\lambda\) by \(\zeta\) costs \(d\). Therefore
+\begin{equation}\label{eq:factorization-initial-gauge}
+                 E_N:=\|V-\bar\zeta D^*MD\|_{2,N}
+                             \le C\sqrt{d\log N}.
+\end{equation}
+
+\paragraph{2. Isolating the true mixed eigenvalue.}
+The Schur product of \(M\) with the conjugate of \(\bar\zeta D^*MD\) is exactly \(\zeta DPD^*\). The actual entry cap gives
+\[
+ \|K-\zeta DPD^*\|
+       \le\sqrt{Np_N}\,E_N
+       \le C\sqrt{Np_N d\log N}
+       =O(\sqrt{p_N}\log N)=o(1)
+\]
+at the first bound \(d=O(\log N/m)\) and \(m\asymp N\). The reference \(\zeta DPD^*\) has one simple scalar eigenvalue \(\zeta\) and a reducing centered block of norm at most \(\rho<1\). Choose disjoint contours around \(\zeta\) and \(|z|\le q\) with fixed \(\rho<q<1\). Their resolvents for the reference are uniformly bounded by the scalar and centered Neumann estimates. The just-established \(o(1)\) perturbation preserves invertibility on the contours throughout linear homotopy, and Riesz projection ranks preserve the eigenvalue counts. Thus \(K\) has exactly one eigenvalue near \(\zeta\), necessarily our chosen \(\lambda\), and all other eigenvalues in \(|z|\le q\). In particular
+\[
+                  \operatorname{Tr}K^m=\lambda^m+O(Nq^m).
+\]
+The mixed overlap lower bound implies
+\(|\lambda|^m\ge1-C(\eta+Nq^m)\), increasing \(q\) to include \(\rho\) if needed. Taking logarithms gives \(d\le C(\eta+Nq^m)/m\). Substitution into \eqref{eq:factorization-initial-gauge} proves the first estimate, without any stochastic assumption on \(V\).
+
+\paragraph{3. Quadratic overlap and elimination of the logarithmic loss.}
+If \(\eta=o(1/\log N)\), the first estimate and \(m\asymp N\) imply that the ordinary HS distance to \(V_0=\bar\zeta D^*MD\) is \(o(1)\). For \(P'=|V|^2\), the entrywise square difference gives
+\[
+ \|P'-P\|\le
+   2\sqrt{p_N}\|V-V_0\|_{\rm HS}+\|V-V_0\|_{\rm HS}^2=o(1),
+\]
+so \(P'\) also has a fixed centered stochastic gap, since both matrices are bistochastic. With this conclusion, or if the \(P'\) gap is supplied initially, its cyclic amplitude norm is
+\(\|W(V)\|^2=\operatorname{Tr}(P')^m=1+O(N\rho_2^m)\) for fixed \(\rho_2<1\). The phase-optimized polarized overlap therefore gives
+\[
+ |\operatorname{Tr}K^m|
+ \ge(\|W(M)\|^2+\|W(V)\|^2-\eta^2)/2
+ =1-\eta^2/2+O(N\max(\rho,\rho_2)^m).
+\]
+Using the isolated eigenvalue gives \(d\le C(\eta^2+Nq_1^m)/m\) with fixed enlarged \(q_1<1\).
+
+The two stochastic gaps now remove the logarithm in the gauge estimate. For the nonnegative Euclidean unit vector \(y=|x|\) and \(e=N^{-1/2}\mathbf1\), entrywise AM--GM gives
+\[
+ |Kx|\le R y,\qquad R=(P+P')/2.
+\]
+The bistochastic \(R\) has uniform centered norm at most a fixed \(\rho'_2<1\). Consequently
+\[
+ |\lambda|^2\le\|Ry\|^2
+  \le|\langle e,y\rangle|^2+(\rho'_2)^2(1-|\langle e,y\rangle|^2).
+\]
+Hence \(\|y-e\|_2^2=2(1-\langle e,y\rangle)\le C d\), and the same diagonal replacement in \eqref{eq:factorization-row-defect} gives \(E_N\le C\sqrt d\). This proves \eqref{eq:native-factorization-rigidity-sharp}. When the second gap is given initially, the improved gauge bound already at \(d=O(\log N/m)\) suffices for the same Riesz isolation, so the argument does not then need \(\eta=o(1/\log N)\).
+
+For a unitary diagonal \(Z\), \(ZD=DZ\), and the two matrices \(ZV,\bar\zeta D^*ZMD\) are unitary at normalized HS distance \(E_N\). Telescoping powers costs at most \(nE_N\) in that norm, so their normalized traces differ by at most \(nE_N\). After rescaling by \(N\) and using the ordinary trace bound \(N\) for each, the difference of squared moduli is at most \(2N^2 nE_N\). The common phase and conjugation do not affect this squared trace. This gives the final assertion.
+\end{proof}
+
+The preceding tiny nonnative perturbation of the word tensor, which changed the literal squared trace by order \(N\), cannot therefore be realized by another unitary step \(V\) at that clock, even if \(V\) is not required beforehand to have a stochastic gap. This proves the importance of the exact matrix-product factorization. It does not assert that closeness of scalar dephased data implies the assumed amplitude-vector overlap; those quadratic measurements are substantially weaker than the hypothesis here.
+
+
+\noindent\mbox{BGS-TRACE-1379}.
+\BgsSource{mathematics/fixed-map/native_unitary_path_amplitude_factorization_global_gauge_rigidity.md}{Proof and scope}.
+
+
+\subsection{A logarithmic rate for the aggregate temporal arc escape}
+\label{sec:quantitative-temporal-energy-arc-escape}
+We strengthen the aggregate temporal escape of the generator eigenbasis to an explicit logarithmic rate. The argument is based on positive quantum energy-bin correlations at logarithmic times and includes critical energy eigenstates in the aggregate without individual WKB estimates.
+
+\begin{theorem}[Quantitative all-start temporal arc escape]
+\label{thm:quantitative-temporal-energy-arc-escape}
+Keep the literal \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\), and choose any orthonormal \(A_N\)-eigenbasis \(\psi_i\) with eigenenergies \(a_i\). Put
+\[
+ P(h)_{ij}=|\langle\psi_i,U_N^h\psi_j\rangle|^2
+\]
+and let \(\sigma_i\) be the spectral probability of \(U_N\) against \(\psi_i\). There are fixed \(a,c,\eta,C>0\), \(L=\lfloor a\log N\rfloor\), such that
+\begin{equation}
+ N^{-1}\operatorname{Tr}P(h)\leq C(e^{-ch}+N^{-\eta}),
+                         \qquad 1\leq h\leq L.
+ \label{eq:quantitative-short-energy-diagonal-return}
+\end{equation}
+For each integer \(H\geq1\) take \(J=\min(H,L)\). For every consecutive integer clock block \(I\) of length \(H\), the stochastic average
+\(\overline P(I)=H^{-1}\sum_{h\in I}P(h)\) satisfies
+\begin{equation}
+ \begin{split}
+ N^{-1}\sum_i\sup_{|I'|\leq C_0/J}\sigma_i(I')&\leq C_{C_0}/J,\\
+ \operatorname{Tr}\overline P(I)+\|\overline P(I)\|_{\mathrm{HS}}^2
+                                    &\leq CN/J .
+ \end{split}
+ \label{eq:quantitative-all-start-temporal-arc}
+\end{equation}
+The arcs \(I'\) are in radian coordinates, \(C_0>0\) is any fixed constant in the first inequality, and the Hilbert--Schmidt norm of the stochastic matrix is unnormalized. In particular both rates for \(H\geq L\) hold uniformly in the starting clock. The statement concerns the unchanged literal map; its proof also applies to each fixed nearby map with the corresponding mixing and Weyl calculus estimates.
+\end{theorem}
+\begin{proof}
+We first establish \eqref{eq:quantitative-short-energy-diagonal-return}. The ordinary midpoint generator symbol \(g\) is a nonconstant real analytic trigonometric polynomial. There are constants \(C,\beta>0\) such that its classical energy pushforward satisfies
+\begin{equation}
+ \sup_{y\in\mathbb R}|\{x:|g(x)-y|\leq d\}|\leq C d^\beta,
+                                  \quad 0<d\leq1 .
+ \label{eq:uniform-energy-sublevel-for-temporal}
+\end{equation}
+At each point some positive-order directional derivative of \(g\) is nonzero: otherwise all nonconstant Taylor coefficients vanish there, and analyticity on the connected torus forces constancy. Continuity and compactness give a finite cover by small coordinate boxes in chosen orthonormal frames, on each of which a directional derivative of a fixed order \(k\geq1\) is bounded below in modulus. The one-dimensional sublevel bound \(O(d^{1/k})\) on each slice follows by divided differences: if the sublevel set has length \(\ell>0\), choose \(k+1\) points in it separated by at least \(\ell/(2k)\). The divided difference of order \(k\) is at most \(C_k d/\ell^k\), whereas the mean-value theorem makes it equal to the derivative at an intermediate point divided by \(k!\). Fubini over the slices and summation over the cover prove \eqref{eq:uniform-energy-sublevel-for-temporal}.
+
+Fix a smooth cutoff \(0\leq\chi\leq1\), equal to one on \([-1,1]\) and supported in \([-2,2]\). For \(0<d\leq1\) set \(b_r(y)=\chi(y/d-r)\) over the \(O(d^{-1})\) integer labels covering the common fixed bounded spectrum and symbol range, with two spare labels at either end. On that range \(\sum_r b_r(y)^2\geq1\) and \(\sum_r b_r(y)\leq5\). Spectral expansion gives the exact positive inequality
+\begin{equation}
+ N^{-1}\operatorname{Tr}P(h)\leq
+    \sum_r\operatorname{tr}_N\big(b_r(A_N)U_N^h b_r(A_N)U_N^{-h}\big).
+ \label{eq:positive-energy-bin-return-bound}
+\end{equation}
+Indeed each trace equals \(N^{-1}\sum_{i,j}b_r(a_i)b_r(a_j)|\langle\psi_i,U_N^h\psi_j\rangle|^2\); retain the diagonal and use the square-cover bound. All discarded terms are nonnegative.
+
+The fixed-order ordinary midpoint Weyl product estimate, integrated by unitary Duhamel, implies for every real \(s\)
+\[
+ \|e^{isA_N}-\operatorname{Op}_N(e^{isg})\|
+                          \leq C N^{-1}|s|(1+|s|)^q
+\]
+for a fixed integer \(q\). To see this, differentiate \(\operatorname{Op}_N(e^{isg})\); its difference from the equation with generator \(iA_N\) is the product defect, bounded by \(CN^{-1}(1+|s|)^q\) because the derivatives of the fixed symbol \(g\) and of \(e^{isg}\) through a fixed order have that bound. Both propagators agree at zero. Fourier inversion of \(b_r(A_N)\), using \(|\widehat b_r(s)|=d|\widehat\chi(ds)|\), now gives
+\[
+ \|b_r(A_N)-\operatorname{Op}_N(b_r(g))\|
+                          \leq C N^{-1}d^{-q-1}
+\]
+uniformly in \(r\). The classical symbol \(b_r(g)\) has \(C^s\)-norm \(O_s(d^{-s})\) for each fixed \(s\). Apply the proved logarithmic Egorov bound \(CN^{-1}e^{Ch}\|\cdot\|_{C^s}\), then the fixed-order Weyl product and trace bounds. Including the energy-bin count in the exponent gives
+\[
+ N^{-1}\operatorname{Tr}P(h)\leq
+  \sum_r\int b_r(g(x))\,b_r(g(F^{\pm h}x))\,dx
+                  +CN^{-1}e^{C_1h}d^{-C_2}.
+\]
+One may first choose \(h\leq a\log N\), \(d\geq e^{-bh}\) with sufficiently small \(a>0\), so that every individual operator error is at most one; replacement of the bounded exact factors and the triangle inequality then justify this estimate without growth of symbol orders. The sign of the transport is immaterial by stationarity.
+
+Exponential Hölder mixing of the true invariant area for the literal hyperbolic map, and \(\|b_r(g)\|_{C^\alpha}\leq C/d\), bound the difference between this classical sum and \(\sum_r p_r^2\), \(p_r=\int b_r(g)\), by \(C e^{-\kappa h}d^{-3}\) for a fixed \(\kappa>0\). By \eqref{eq:uniform-energy-sublevel-for-temporal}, \(\sup_r p_r\leq Cd^\beta\), while \(\sum_r p_r\leq5\). Consequently
+\[
+ N^{-1}\operatorname{Tr}P(h)
+  \leq C\big[d^\beta+e^{-\kappa h}d^{-3}
+                       +N^{-1}e^{C_1h}d^{-C_2}\big].
+\]
+Choose \(d=e^{-bh}\) with \(0<b<\kappa/6\), then \(a\) sufficiently small that \(a(C_1+bC_2)<1/2\). This proves \eqref{eq:quantitative-short-energy-diagonal-return}.
+
+It remains to prove the all-start bounds. Define \(\phi_i(h)=\langle\psi_i,U_N^h\psi_i\rangle\), so \(N^{-1}\sum_i|\phi_i(h)|^2=N^{-1}\operatorname{Tr}P(h)\). The positive Fejér kernel of order \(J\) has degree \(J-1\), coefficients of modulus at most one and is bounded below by \(cJ\) on an arc of radius \(1/J\). Translating it around an arbitrary center, and covering arcs of size \(C_0/J\) by finitely many central arcs, gives
+\[
+ u_i:=\sup_{|I'|\leq C_0/J}\sigma_i(I')
+        \leq \frac{C_{C_0}}J\Big(1+2\sum_{h=1}^{J-1}|\phi_i(h)|\Big).
+\]
+Average over \(i\), use Cauchy--Schwarz and \eqref{eq:quantitative-short-energy-diagonal-return}. The convergent exponential series and \(LN^{-\eta/2}=o(1)\) give \(\sum_i u_i\leq CN/J\), with the trivial estimate if \(J=1\).
+
+For every \(i,j\) the finite complex cross spectral measure \(\nu_{ij}(B)=\langle\psi_i,\mathbf1_B(U_N)\psi_j\rangle\) has total variation at most one, and on an arc \(B\) its total variation is at most \(\sqrt{\sigma_i(B)\sigma_j(B)}\), by resolving its spectral atoms and Cauchy--Schwarz. This remains true with repeated eigenvalues. Majorize the indicator of the given block \(I\) by twice the Fejér triangular clock weights \(1-|h-m_0|/(2H)\) on \(|h-m_0|<2H\), centered at an integer midpoint \(m_0\). Expanding \(|\langle\psi_i,U_N^h\psi_j\rangle|^2\) under that majorant gives a translated Fejér kernel divided by \(H\), bounded in modulus by \(C(1+H^2 d(\theta,\theta')^2)^{-1}\), where \(d\) is circle distance; the translation phase has modulus one. Around each outer spectral angle, partition the inner circle into shells of width \(1/H\). For a fixed sufficiently large \(C_0\), each inner shell carries \(|\nu_{ij}|\)-mass at most \(\sqrt{u_i u_j}\), since \(J\leq H\). The kernel envelope is summable over the shells. Integrating also the outer measure gives the stronger two-end bound
+\begin{equation}
+                       \overline P(I)_{ij}\leq C\sqrt{u_i u_j}.
+ \label{eq:quantitative-two-ended-spectral-arc}
+\end{equation}
+In particular the trace is at most \(C\sum_i u_i\). With \(v_i=\sqrt{u_i}\), nonnegativity and the doubly stochastic operator norm at most one yield
+\[
+ \|\overline P(I)\|_{\mathrm{HS}}^2
+ \leq C\sum_{ij}\overline P(I)_{ij}v_i v_j
+ \leq C\|v\|^2=C\sum_i u_i .
+\]
+This establishes \eqref{eq:quantitative-all-start-temporal-arc}, independently of the clock start.
+\end{proof}
+In particular for any Floquet eigenbasis \(\varphi_j\),
+\(\sum_{ij}|\langle\psi_i,\varphi_j\rangle|^4/N\leq C/\log N\), since each such squared overlap is at most the corresponding \(u_i\) with \(J=L\). This is an aggregate participation estimate, not a random-wave \(O(N^{-1})\) participation law.
+
+\subsubsection{Explicit Abel and critical-marker rates}
+The preceding result gives an explicit rate in the absolute conditional-dephasing determinant comparison. Let \(w=1-\epsilon\), \(0<\epsilon\leq1\), \(F(w)=(D+w(I-D))Q\). On the generator diagonal range the exact Abel compression is
+\(K_w(z)=\epsilon\sum_{h\geq1}w^{h-1}z^hP(h)\). At \(z=1\) it is the convex mixture of prefix averages with weights \(H\epsilon^2 w^{H-1}\). By \eqref{eq:quantitative-all-start-temporal-arc}, linearity of trace and convexity of squared Hilbert--Schmidt norm,
+\[
+ \operatorname{Tr}K_w(1)+\|K_w(1)\|_{\mathrm{HS}}^2
+ \leq CN\sum_{H\geq1}\frac{H\epsilon^2w^{H-1}}{\min(H,L)}
+ \leq CN(\epsilon+1/L).
+\]
+For \(H<L\) the sum is bounded by \(\epsilon^2\sum w^{H-1}\leq\epsilon\); the other weights sum to at most one. Entrywise domination by \(K_w(1)\) extends the trace and squared Hilbert--Schmidt bounds to the closed unit disk. Subtracting the scalar costs at most one. The uniform strict centered Abel norm bound, applied to the logarithm series, gives
+\[
+ \sup_{|z|\leq1}|\log\det(I-K_{w,0}(z))|
+                                 \leq CN(\epsilon+1/L);
+\]
+the first trace term is controlled as above, while the higher powers are bounded by the squared Hilbert--Schmidt norm times the summable strict norm contraction powers.
+
+The exact determinant factorization
+\[
+ \log\det(I-K_{w,0}(z))=
+  \log\det(I-zF(w)|_0)-\log\det(I-wzQ|_0)
+\]
+and coefficient bound therefore imply, for every fixed compactly supported nonnegative clock weight \(v\) on \((0,\infty)\) with \((xv(x))''\) a finite measure,
+\begin{equation}
+ \left|N^{-2}\sum_m v(m/N)
+    [\operatorname{Tr}F(w)^m-w^m\operatorname{Tr}Q^m]\right|
+                        \leq C_v(\epsilon+1/\log N).
+ \label{eq:quantitative-abel-dephasing-comparison}
+\end{equation}
+For clarity, the coefficient kernel is \(\sum_m m v(m/N)e^{-im\theta}\), with \(L^1\)-norm \(O(N)\): its absolute bound \(O(N^2)\) and the \(O(1)\) sum of second differences yield \(O(\min(N^2,|1-e^{-i\theta}|^{-2}))\) by two summations by parts. Cauchy's coefficient formula against the logarithm gives precisely \eqref{eq:quantitative-abel-dephasing-comparison}, with scalar removal error \(O(1/N)\). The canonical tent-squared weight has the required regularity.
+
+For the compensated critical conditional marker, let \(m\leq bN\) contain the chosen compact band and \(\overline P=\overline P([1,\lfloor bN\rfloor])\). The exact positive cyclic gap composition of the marker power expansion bounds its \(k=1\) coefficient by \(C(\operatorname{Tr}\overline P)/N\), and each \(k\geq2\) coefficient by \(C b^k(k-1)\|\overline P\|_{\mathrm{HS}}^2/(k!N)\). Indeed the cyclic schedule factor is \(m/k\); keep the total-gap constraint on the last \(k-2\) positive gaps and sum the first two freely up to \(\lfloor bN\rfloor\), using
+\(\|\overline P^2\|_1\leq\|\overline P\|_{\mathrm{HS}}^2\) and stochastic contraction for the remaining product. The number of remaining gap tuples is at most \((bN)^{k-2}/(k-2)!\). Theorem~\ref{thm:quantitative-temporal-energy-arc-escape} thus gives the complete compensated estimate
+\[
+ \left|N^{-2}\sum_m v(m/N)\operatorname{Tr}
+          (Q+(\gamma/N)DQ)^m-V_N(v)\right|
+                 \leq C_v\,b|\gamma|e^{b|\gamma|}/\log N
+\]
+where \(V_N(v)=N^{-2}\sum_m v(m/N)\operatorname{Tr}Q^m\).
+For each fixed \(0<\eta<1\) it is \(o(1)\) uniformly on the explicit expanding disks \(|\gamma|\leq(1-\eta)b^{-1}\log\log N\). This rate is an unconditional improvement in the true marker removal, but the unmarked value itself remains unevaluated. In particular \eqref{eq:quantitative-abel-dephasing-comparison} retains its explicit \(w^m\) factor; it cannot be divided out for stronger attenuation without additional estimates.
+
+\noindent\mbox{BGS-TRACE-1380}.
+\BgsSource{mathematics/fixed-map/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate.md}{Proof and scope}.
