@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "fff568ee190aa51da217209e38a04182f7b4f7d9",
+  "source_blob_sha": "7a1ad44ee8e858f0f6c8acd8edb06fa827124dc3",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -43570,6 +43570,93 @@
         "analytic_proof",
         "exact_identity",
         "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1293",
+      "title": "Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal common polynomial one-design on every dual twist with shared winding probabilities and actual global near-transfer one-leg uniformization. Fixed winding principal symbols are structural-conjugacy characters. An explicit actual classical atomless off-pair joining obeys every leading character constraint, exact F-invariance and same-sign product area marginals. A separate nonnative comparison shows an exponentially small distinct-index joint gap despite exact full unitary generation, exact indexing covariance and one-design. Neither comparison asserts a native quantum near-invariant, nor a BGS counterexample; growing-winding/noncommutative quantitative mechanisms remain necessary. Actual mesoscopic winding approximation in operator norm O((1+|l|)N^{1/2-b_tau}+|l|²/N), b_tau=1/(1+10^-70), to the anti-Wick conjugacy character. Hence genuine near-joint states satisfying the simultaneous winding defects localize in signed conjugacy total on any fixed power scale N^-alpha, alpha<b_tau−1/2, with quantified vanishing lost mass. Not localization in the physical total-label projection; still no pairing.",
+      "evidence": [
+        "evidence/research/native_common_frame_and_fixed_winding_nonpair_joining/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1294",
+      "title": "Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual conditional centered Gaussian law of finitely many random-clock state overlaps; empirical centered law in probability, and stable deconvolution identifying the coherent drift law. Uniform integrability of the full amplitude energy is equivalent to the deterministic coherent energy-tail condition. Two nonnative exact comparisons have the same weak uncentered Gaussian overlap law but sharply different full canonical energies. No assertion that the actual coherent shifts are Gaussian or uniformly integrable, no evaluation of 8/3. A nonnative packet comparison has uniform vanishing positive normalized |Tr U^m|²/m throughout every fixed compact positive critical high-clock window, and vanishing compact shifted critical local gap measures uniformly over centers, yet ordinary canonical V_N diverges at order N/log N. Exact Fourier-conjugate diagonal mixing and weak Gaussian uncentered overlaps persist. This is not a W6 claim or a native signed profile.",
+      "evidence": [
+        "evidence/research/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1295",
+      "title": "Exact algebraic independence of complete trace energies on an explicit lacunary native tower",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT + EXACT FINITE CONTROLS",
+      "boundary": "Actual full unmarked canonical energies on N=41^(2^j−1), and one arbitrary nonzero finite signed algebraic aggregate of positive-clock squared intensities per selected level, are algebraically independent over the algebraic numbers. Exact toric Newton support is H times the generator difference polytope; cubic generator conductor forces new frequency directions when n>2m. No metric bound, statistical independence, convergence or nonconvergence, or sign of the canonical limit is inferred. The actual 41-adic normalized generator residue block has analytic characteristic polynomial with one simple and twenty double roots. Local inertia permutation p-primary exponent improves the separation requirement to n_next≥2n_previous, in particular N_j=41^(2^j), j≥0. This is a qualitative exact obstruction only.",
+      "evidence": [
+        "evidence/research/native_lacunary_tower_full_energy_algebraic_independence/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/native_lacunary_cubic_trace_exact.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
