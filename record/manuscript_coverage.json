@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "cf7160c959e8d221ae6341f2f0072505565fd4e7a634b77e81da810fae1ab851",
+  "registry_sha256": "d76debd1042f188893eb02dbcf248531d7cf8d58b27889aaca515ed94238abdf",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1444,
-    "claim_sources": 1211,
-    "claims_with_prose_locator": 1298,
-    "claims_with_primary_source_breadcrumb": 538,
+    "claims": 1451,
+    "claim_sources": 1218,
+    "claims_with_prose_locator": 1305,
+    "claims_with_primary_source_breadcrumb": 545,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1444,
+    "claims_with_either_locator": 1451,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1715,
+    "maintained_topic_paths": 1722,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -52004,6 +52004,261 @@
       "formalization": [],
       "registered_boundary": "For the literal generator the positive energy-bin majorant and short logarithmic Egorov plus actual classical mixing yield exponentially small normalized diagonal return mass up to c logN, and Fejer plus two-endpoint spectral Cauchy yields uniform all-start long-block normalized trace and squared Frobenius defect O(1/logN), without excluding critical rows. The complete compensated dephasing equivalence holds up to gamma <=(1-eta) loglogN/b (fixed eta>0) and uncompensated Abel log determinant improves with the same aggregate scale. This does not evaluate the original unmarked canonical statistic.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1381",
+      "state": "proved",
+      "title": "Stable near-diagonal detector frame and exact unweighted Poisson reconstruction",
+      "source": "mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42098
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42099
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1376"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the native adjoint unitary with a uniform centered diagonal contraction, small Haar-conjugate involution rotations of the generator basis preserve the gap and yield an exact isotropic detector frame with off-diagonal weight comparable to 1/N. The exact compressed dephased Schur inverse reconstructs the full unweighted Poisson trace and every Heisenberg Fourier coefficient, without an individual eigenvector-overlap bound. Critical uniform compressed response accuracy o(1/N) is sufficient but not proved. This is a readout identity, not an evaluation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1382",
+      "state": "proved",
+      "title": "Transverse Hamiltonian flow mixing and exact native mesoscopic energy susceptibility",
+      "source": "mathematics/fixed-map/native_transverse_generator_flow_mixing_exact_mesoscopic_susceptibility.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42232
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42233
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-418",
+        "BGS-TRACE-1114",
+        "BGS-TRACE-1116",
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1376",
+        "BGS-TRACE-1380"
+      ],
+      "external_dependencies": [
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+      ],
+      "evidence": [
+        "evidence/research/native_transverse_generator_flow_mixing_exact_mesoscopic_susceptibility/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal original map, every fixed smooth centered observable equilibrates conditionally in the generator eigenbasis at rate Ce^{-c|h|}+CN^{-eta} through a fixed logarithmic clock band. The full actual dephased smooth-energy covariance susceptibility converges uniformly in frequency to the classical density whenever epsilon log N tends to infinity, including complex cross-susceptibilities, and literal signed midpoint variance tends to the positive certified Green–Kubo value 1650797/4000000 within 1.3e-40. No critical Heisenberg-scale extrapolation or unweighted canonical trace evaluation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1383",
+      "state": "proved",
+      "title": "Gaussian factorized path overlap and unitary tangent gauge metric",
+      "source": "mathematics/fixed-map/native_factorized_path_overlap_gaussian_tangent_gauge_metric.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42301
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42302
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1379"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_factorized_path_overlap_gaussian_tangent_gauge_metric/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For a uniformly gapped unitary step and every bounded Hermitian left tangent, the full rooted factorized path tensors have an exact mixed Schur transfer and a uniform local Gaussian pole with variance equal to the squared residual after scalar and diagonal-gauge tangent removal. The variance is uniformly comparable to the true quotient distance; a tangent commuting with the unitary is orthogonal to diagonal-gauge directions. This is a factorized overlap law, not the coherent scalar sum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1384",
+      "state": "proved",
+      "title": "Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data",
+      "source": "mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42340
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42341
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1207",
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1373",
+        "BGS-TRACE-1377",
+        "BGS-TRACE-1379"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any unitary neighbor with operator error d=o(delta), the full signed dephased midpoint microscopic local limit is stable with relative variance error O(d/delta); in the shrinking corridor delta>=N^-alpha, alpha<1/3, the exact same-eigenvector nonnative jitter and Pell-rounding neighbors have identical standardized signed LLT data but different unmarked canonical values. The physical unitary at the literal pin is not replaced, and this is not a native counterexample.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1385",
+      "state": "proved",
+      "title": "Global equal-occupation logarithmic shared-block deletion with unrestricted remainder",
+      "source": "mathematics/fixed-map/native_global_occupation_shared_block_removal_all_target_offsets.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42496
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42497
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1370",
+        "BGS-TRACE-1374"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_global_occupation_shared_block_removal_all_target_offsets/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any fixed two collections of mutually separated source and target length-L blocks, L>=C_A log N, the once-counted signed global equal-occupation subtotal with a matched block and genuinely changed exits is O(N^-A), allowing arbitrary remaining words and even O(N/log N) preassigned starts. For a single fixed source block the union extends to every target offset including overlaps with the same superpolynomial suppression. This does not control the union over every source start, arbitrary no-shared-long-block paths, unequal occupations, or the literal unmarked statistic.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1386",
+      "state": "proved",
+      "title": "Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence",
+      "source": "mathematics/fixed-map/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42554
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42555
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1379",
+        "BGS-TRACE-1380",
+        "BGS-TRACE-1383"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The exact factorized mixed-transfer tangent expansion has uniform cubic remainder proportional to the centered variance, so for actual spectral projection of rank r<=N/2 the factorized overlap attenuation at Heisenberg m is exp(-Theta(r s²)) even for rank one. The native logarithmic temporal diagonal return yields the full uniform Haar variance metric for every bounded real trigonometric spectral function of growing degree <=c log N. This is a true spectral-tangent overlap metric, not unweighted microscopic form factor.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1387",
+      "state": "proved",
+      "title": "Exact pair and triple eigenphase nonresonance at the actual algebraic Floquet pin",
+      "source": "mathematics/fixed-map/native_actual_floquet_pair_triple_product_nonresonance.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42601
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 42602
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1354"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/native_actual_floquet_pair_triple_product_nonresonance/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every N=41^n and every nonzero real algebraic t, including the literal t=N tau, the entire degree-two and degree-three multiset product spectra of the actual Floquet operator are simple, with every ratio of distinct products transcendental. Integer-clock Cesaro moments through degree six are exactly N, 2N²−N and 6N³−9N²+4N, also along any fixed-step arithmetic progression. This is a genuine literal spectral nonresonance theorem, not any quantitative separation or a Heisenberg asymptotic.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -54811,6 +55066,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_actual_floquet_pair_triple_product_nonresonance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1387"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md",
       "topics": [
         "fixed-map"
@@ -55567,6 +55831,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1384"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_factorized_path_overlap_gaussian_tangent_gauge_metric.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1383"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md",
       "topics": [
         "fixed-map"
@@ -56003,6 +56285,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1374"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_global_occupation_shared_block_removal_all_target_offsets.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1385"
       ]
     },
     {
@@ -57396,6 +57687,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1381"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md",
       "topics": [
         "fixed-map"
@@ -57483,6 +57783,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1287"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_transverse_generator_flow_mixing_exact_mesoscopic_susceptibility.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1382"
       ]
     },
     {
@@ -57726,6 +58035,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1220"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1386"
       ]
     },
     {

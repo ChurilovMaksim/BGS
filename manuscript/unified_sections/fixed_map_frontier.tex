@@ -42002,3 +42002,601 @@ For each fixed \(0<\eta<1\) it is \(o(1)\) uniformly on the explicit expanding d
 
 \noindent\mbox{BGS-TRACE-1380}.
 \BgsSource{mathematics/fixed-map/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate.md}{Proof and scope}.
+
+
+\subsection{Stable near-diagonal probes for exact unweighted Poisson reconstruction}
+\label{sec:stable-detector-poisson-reconstruction}
+The weight in the compressed Poisson measure of Section~\ref{sec:all-frequency-unmarked-poisson} can be removed in an exact reconstruction using small rotations of a gapped diagonal detector. This removes the need for lower bounds on individual Floquet-eigenvector overlap weights without changing the original physical unitary. It uses compressed dephased resolvents, not just scalar dephased traces.
+
+\begin{theorem}[Uniformly gapped detector frame]
+\label{thm:stable-near-diagonal-detector-frame}
+Let \(Q=\operatorname{Ad}U\) on normalized Hilbert--Schmidt space \(\mathcal H=\operatorname{End}(\mathbb C^N)\), \(N\geq2\), and \(D\) be diagonal projection in one orthonormal basis, with \(\|DQD|_0\|\leq\rho<1\) on traceless space \(\mathcal H_0\). Put \(D_0=D-\Pi_{\rm sc}\), where \(\Pi_{\rm sc}\) projects onto scalars, and \(E=I-D\).
+Choose \(0<\theta_0<(1-\rho)/32\). Let \(H=V H_*V^*\), with \(V\) Haar unitary and \(H_*\) a diagonal sign involution having sign multiplicities as equal as possible and trace \(q\in\{0,1\}\). Independently let \(s=\pm1\) be symmetric and define
+\[
+ R=\cos\theta_0 I+i s\sin\theta_0 H,\qquad
+ D_R=\operatorname{Ad}R\,D\,\operatorname{Ad}R^*,
+ \qquad D_{R,0}=D_R-\Pi_{\rm sc}.
+\]
+Every detector has \(\|D_R QD_R|_0\|\leq\rho'<1\) with a uniform constant depending only on \(\rho\). There are \(a_N,b_N\geq0\) with
+\begin{equation}
+ \mathbb E_R D_{R,0}=a_ND_0+b_NE,\qquad a_N+Nb_N=1,\qquad
+       \frac{2\sin^2\theta_0\cos^2\theta_0}{N}\leq b_N\leq\frac1N .
+ \label{eq:near-diagonal-isotropic-detector-average}
+\end{equation}
+In particular a mixture with the original detector gives a lower frame bound \(c_\rho I_{\mathcal H_0}/N\).
+\end{theorem}
+\begin{proof}
+Since \(H^2=I\), \(R\) is unitary and \(\|R-I\|\leq\theta_0\). On Hilbert--Schmidt space \(\|\operatorname{Ad}R-I\|\leq2\theta_0\), hence \(\|D_R-D\|\leq4\theta_0\) and \(\|D_R QD_R-DQD\|\leq8\theta_0\). This proves stability of the centered gap.
+
+The distribution of \(R\) is invariant under unitary conjugation, and the normalizer of the diagonal algebra preserves \(D\). Hence the averaged projection on traceless space commutes with the diagonal torus and permutations. The off-diagonal matrix units have distinct nontrivial torus characters and permutations are transitive on them, so the average is scalar \(b_N\) there; on the centered diagonal space the permutation commutant acts as a scalar \(a_N\). The two subspaces have no cross terms by their distinct torus characters. Positivity and the trace \(N-1\) of the averaged projection give \(a_N,b_N\geq0\) and \(a_N+Nb_N=1\).
+
+For an off-diagonal matrix \(X\), use the exact expansion
+\[
+ R^*XR=\cos^2\theta_0 X+\sin^2\theta_0 H XH+
+              i s\sin\theta_0\cos\theta_0[X,H].
+\]
+Averaging the squared norm of its diagonal projection in the sign \(s\) removes the even/odd cross term, giving
+\[
+ \mathbb E_R\|D_RX\|_{2,N}^2
+ \geq\sin^2\theta_0\cos^2\theta_0\,
+                         \mathbb E_H\|D[X,H]\|_{2,N}^2 .
+\]
+The Haar-conjugate traceless matrix \(H-(q/N)I\) has ordinary Hilbert--Schmidt square \(N-q^2/N\). Its covariance commutes with the irreducible conjugation representation on traceless complex matrices, hence is scalar there. One can see irreducibility directly: torus averaging extracts a nonzero off-diagonal matrix unit from any invariant subspace containing an off-diagonal entry; if it contains only diagonals, a two-coordinate rotation of a nonconstant diagonal member produces an off-diagonal entry. Permutations and a further two-coordinate rotation and averaging supply all off-diagonal units and all diagonal differences. The covariance therefore has scalar \((N-q^2/N)/(N^2-1)=c_N\geq1/N\), so in particular \(\mathbb E|H_{ij}|^2=c_N\) for \(i\ne j\).
+
+In the entry \([X,H]_{ii}=\sum_{j\ne i}(X_{ij}H_{ji}-H_{ij}X_{ji})\), the \(2(N-1)\) terms have distinct diagonal-torus characters for fixed \(i\); hence their distinct cross covariances vanish. Summing their mean squares gives
+\(\mathbb E\|D[X,H]\|_{2,N}^2=2c_N\|X\|_{2,N}^2\).
+Since \(\mathbb E_R\|D_RX\|_{2,N}^2=b_N\|X\|_{2,N}^2\), the claimed lower bound on \(b_N\) follows. Its upper bound follows from \(a_N\geq0\).
+\end{proof}
+
+\begin{theorem}[Exact dephased-response reconstruction]
+\label{thm:stable-detector-unweighted-reconstruction}
+In the hypotheses of Theorem~\ref{thm:stable-near-diagonal-detector-frame}, put
+\[
+ \begin{gathered}
+ F_R=(D_R+w(I-D_R))Q,\qquad
+ \epsilon=1-w,\quad 0\leq w<1,\quad |z|=1,\\
+ G_R=D_{R,0}(I-zF_R|_0)^{-1}D_{R,0}.
+ \end{gathered}
+\]
+The ordinary response \(G_R\) is viewed on the centered diagonal range, and unrotated \(G_D\) is defined likewise. From \(G_R\) one obtains the true compressed unmarked Poisson operator by
+\begin{equation}
+ \begin{split}
+ K_R&=I-(\epsilon G_R+wI)^{-1},\\
+ C_R&=I+(w/\epsilon)(K_R+K_R^*)
+       =D_{R,0}\mathcal P_w(zQ)D_{R,0},\\
+ \mathcal P_w(zQ)&=(1-w^2)(I-wzQ)^{-*}(I-wzQ)^{-1}.
+ \end{split}
+ \label{eq:stable-compressed-poisson-readout}
+\end{equation}
+The compressed readout \(G_R\mapsto C_R\) is Lipschitz in operator norm with a constant independent of \(R,w,z,N\), whenever the input error multiplied by \(\epsilon\) is sufficiently small (depending only on \(\rho\)). Let \(T_R=\operatorname{Tr}C_R\), \(T_D\) the unrotated readout and \(T_{\rm full}=\operatorname{Tr}_{\mathcal H_0}\mathcal P_w(zQ)\). Then
+\begin{equation}
+ T_{\rm full}(z,w)=T_D(z,w)+
+           b_N^{-1}\big[\mathbb E_R T_R(z,w)-a_NT_D(z,w)\big].
+ \label{eq:stable-full-poisson-trace-reconstruction}
+\end{equation}
+\end{theorem}
+\begin{proof}
+The all-frequency comparison theorem applies to each detector with uniform constants by stability. In particular
+\(K_R=\epsilon zD_{R,0}Q(I-wzQ)^{-1}D_{R,0}\)
+on the centered diagonal range has norm at most \(\rho_1<1\). The exact Abel factorization gives
+\[
+ G_R=(I+(w/\epsilon)K_R)(I-K_R)^{-1},
+\]
+equivalently \(\epsilon G_R+wI=(I-K_R)^{-1}\). The first formula of \eqref{eq:stable-compressed-poisson-readout} follows, and the inverse involved has norm at most \(1+\rho_1\). Moreover the scalar Poisson formula \((1-wzu)^{-1}+(1-w\overline{zu})^{-1}-1\) for unit \(u\), applied to \(Q\) and compressed, proves the second formula. These formulas remain valid at \(w=0\).
+
+For two sufficiently close compressed replies \(G_R,G_R'\), the inverse bounds persist by the usual resolvent inequality when \(\epsilon\|G_R-G_R'\|\) is smaller than a fixed constant. The inverse identity gives a difference in \(K_R\) bounded by \(C_\rho\epsilon\|G_R-G_R'\|\), whence the corresponding error in \(C_R\) is bounded by \(C_\rho\|G_R-G_R'\|\). In particular the apparent \(1/\epsilon\) factor in \eqref{eq:stable-compressed-poisson-readout} causes no additional power loss in this readout.
+
+Finally take the trace against the averaged detector projection in \eqref{eq:near-diagonal-isotropic-detector-average}. It gives \(\mathbb E_R T_R=a_NT_D+b_N(T_{\rm full}-T_D)\), exactly \eqref{eq:stable-full-poisson-trace-reconstruction}.
+\end{proof}
+The full unweighted trace is obtained by adding the scalar Poisson term \(P_w(\arg z)\); on centered Hilbert--Schmidt space, for \(z=e^{i\theta}\),
+\[
+ T_{\rm full}(e^{i\theta},w)=N^2-1+
+            2\sum_{m\geq1}w^m(|\operatorname{Tr}U^m|^2-1)\cos(m\theta).
+\]
+For \(w=e^{-c/N}\), fixed \(c>0\), division of these Fourier coefficients by \(w^m\) is uniformly bounded in a compact positive Heisenberg band. Thus the unweighted canonical statistic can be reconstructed from the actual compressed-resolvent responses of these uniformly gapped diagnostic bases, without assuming a lower bound on generator-basis pair overlaps. However the factor \(b_N^{-1}\asymp_\rho N\) requires appropriately precise response data. In particular, an \(o(1/N)\) uniform operator-norm error in each compressed resolvent is sufficient for an \(o(1)\) error in the canonically normalized statistic: the error in its compressed trace is \(o(1)\), the trace reconstruction multiplies it by \(O(N)\), extracting each Fourier coefficient does not increase a uniform error, and the \(O(N)\) canonical clock weights are normalized by \(N^2\). There is no evaluation here of the microscopic compressed responses to that accuracy. Averaging the detector's Abel traces alone already contains the unknown unweighted trace and cannot be assumed small. The random probes change no physical eigenangles; they are solely a readout, not an auxiliary randomized spectral ensemble.
+
+\noindent\mbox{BGS-TRACE-1381}.
+\BgsSource{mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md}{Proof and scope}.
+
+
+\subsection{Transverse Hamiltonian-flow mixing and the exact mesoscopic response}
+\label{sec:transverse-hamiltonian-flow-mixing}
+The mesoscopic comparison of Section~\ref{sec:all-frequency-unmarked-poisson} can be sharpened to equality in the limit for every fixed smooth energy observable. The mechanism is exponential cancellation of a transported observable under generator-flow averaging, proved by thickening transverse arcs in the contracting foliation.
+
+\begin{theorem}[Logarithmic-clock conditional equilibration]
+\label{thm:transverse-hamiltonian-log-clock}
+For the literal map \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\), let \(Q=\operatorname{Ad}U_N\) and \(D\) be the generator-diagonal projection. For every fixed smooth area-centered symbol \(f\) on the torus there are constants \(a,c,\eta,C>0\) such that
+\begin{equation}
+ \|D Q^h\operatorname{Op}_N(f)\|_{2,N}
+                    \leq C(e^{-c|h|}+N^{-\eta}),
+                  \qquad |h|\leq a\log N .
+ \label{eq:actual-transverse-conditioned-equilibration}
+\end{equation}
+The constants can be taken jointly for any fixed finite family of smooth symbols. No regular-energy restriction on the diagonal basis is needed.
+\end{theorem}
+\begin{proof}
+We give the fixed-map geometric inputs and quantitative averaging argument.
+
+\medskip\noindent\emph{Leafwise finite type and transverse regularity.}
+The literal analytic cone graph construction gives stable and unstable local leaf graphs with a uniform complex disc and continuous dependence of each fixed longitudinal derivative on the real base point on smaller discs. Each global leaf is complete and dense on the torus, since the structural conjugacy sends its stable or unstable relation to that of the linear hyperbolic toral automorphism.
+
+We need \(C^{1+1/2}\) regularity of the slope fields, which follows from the same projective graph transform. In the adapted coordinates the slope iteration has the form
+\(\ell_{n+1}(x)=\Xi(G^{-1}x,\ell_n(G^{-1}x))\)
+with \(G\) the signed map having expanding longitudinal coordinate and \(\Xi\) the smooth fractional projective derivative transform on the fixed cone chart. Its slope derivative is bounded by \(r_0<1/25\), and \(\|DG^{\pm1}\|\leq7\). Indeed the actual derivative in adapted coordinates has first row within \(0.01\) of \((\lambda,0)\), \(|\ell|\leq0.01\), \(\lambda=3+2\sqrt2\); the slope derivative is the determinant of the real derivative matrix, of modulus one, divided by the squared longitudinal denominator, which is at least \((\lambda-0.02)^2\). Thus \(r_0 7^{3/2}<1\). Start with the smooth zero slope. Differentiation gives
+\[
+ \|D\ell_{n+1}\|\leq C+7r_0\|D\ell_n\|,\qquad
+ \|D\ell_{n+1}-D\ell_n\|
+ \leq 7r_0\|D\ell_n-D\ell_{n-1}\|+
+                         C\|\ell_n-\ell_{n-1}\|.
+\]
+The latter inequality uses the resulting uniform bound on the first derivatives and smoothness of the compact cone transform. Slope differences decrease geometrically in the sup norm, so differentiated differences are summable. In the differentiated equation the only increasing Hölder seminorm on the right comes multiplied by \(\partial_\ell\Xi\) and the first derivative of \(G^{-1}\), with composition by \(G^{-1}\). Its \(1/2\)-Hölder cost is therefore bounded by \(r_0 7^{3/2}\). All other coefficient terms have uniformly bounded Lipschitz seminorm by the bounded first derivatives. Thus \([D\ell_{n+1}]_{1/2}\leq C+r_0 7^{3/2}[D\ell_n]_{1/2}\). This establishes \(C^{1+1/2}\) regularity for either signed slope.
+
+Use either signed classical map \(T=F\) or \(F^{-1}\), and let \(Y\) be its contracting direction field normalized to have unit longitudinal coordinate velocity in the adapted coordinates. Its fixed local flows and flow boxes have uniform \(C^{1+1/2}\) bounds on a finite smaller-chart cover, by differentiated ODE estimates; they are uniformly bi-Lipschitz. Put \(b(x)=Yg(x)\), with \(g\) the fixed nonconstant actual generator symbol. This is Lipschitz. Along each contracting leaf it is the derivative of the analytic restriction of \(g\) in the longitudinal coordinate. It cannot vanish identically on a local arc: analytic continuation on the complete leaf and its density would make \(g\) constant on the torus. By compactness, continuous fixed leaf derivatives and the uniform complex discs, there are \(k_0,c_0>0\) such that
+\(\max_{0\leq k\leq k_0}|\partial_{\rm leaf}^k b|\geq c_0\)
+at every point. Otherwise a convergent sequence with vanishing jets of increasing orders would give an identically vanishing local restriction. Subdivide the uniform leaf intervals into boundedly many pieces on which one derivative preserves a smaller positive margin. The one-dimensional divided-difference estimate (with the zeroth-order case having empty small sublevel), followed by Fubini in the bi-Lipschitz stable flow boxes, gives
+\begin{equation}
+             \operatorname{area}\{|b|\leq\alpha\}\leq C\alpha^\beta
+                           \qquad (0<\alpha\leq1)
+ \label{eq:generator-stable-derivative-sublevel}
+\end{equation}
+with some fixed \(\beta>0\). This argument works for both signed maps with the smaller common exponent.
+
+\medskip\noindent\emph{Classical cancellation on generator-flow arcs.}
+Let \(\phi^s\), \(0\leq s\leq1\), be the fixed Hamiltonian flow of the Weyl generator in \(e^{iNs A_N}\). Its vector field is the conventionally signed fixed nonzero scalar multiple of \(J\nabla g\); it preserves area. Define
+\[
+                 B_h(x)=\int_0^1 f(T^h\phi^s x)\,ds,\qquad h\geq1 .
+\]
+We prove its exponential \(L^2\) decay. In the contracting flow box take a transverse coordinate \(u\); \(du\) annihilates \(Y\), and its transverse margin is bounded above and below. Consequently \(\partial_s u(\phi^s x)\) is a bounded scalar multiple with nonzero lower absolute factor of \(b(\phi^s x)\): \(\det(Y,J\nabla g)\) equals \(Yg\) up to the fixed sign and normalization. Thus \(|b|\geq\alpha\) guarantees transverse speed at least \(c\alpha\).
+
+Partition the time interval into equal intervals of length \(\ell\asymp c_1\alpha\) with a sufficiently small fixed \(c_1\). The Lipschitz bound for \(b\) and bounded generator-flow speed ensure that if the midpoint of such an interval satisfies \(|b|\geq2\alpha\), its entire arc is transverse with \(|b|\geq\alpha\), fixed orientation, and lies in one enlarged flow box. On the remaining, bad intervals area preservation and \eqref{eq:generator-stable-derivative-sublevel} show that the area of bad centers for each midpoint is \(O(\alpha^\beta)\). Their absolute contribution integrated over \(x\), summed with their interval lengths, is \(O(\alpha^\beta)\).
+
+On a good arc, replace its normalized interval average by a smooth unit-mass cutoff in \(s\) vanishing near the endpoints and agreeing with the constant on the bulk, with relative endpoint layers of size \(O(\alpha)\). Its \(L^1\) error costs \(O(\alpha)\), and its fixed-order norm is polynomial in \(\alpha^{-1}\). Thicken this smoothed arc by a fixed smooth unit-mass cutoff in the longitudinal contracting-flow coordinate \(v\), supported in a small fixed interval \(|v|\leq v_0\). If \(S_v\) denotes the flow of \(Y\), the thickening map is
+\(\Psi(s,v)=S_v(\phi^s x)\).
+It is injective in the rectangle: \(u(\phi^s x)\) is strictly monotone with derivative margin \(c\alpha\), and the flow coordinate then uniquely determines \(v\). The Jacobian is bounded below by \(c\alpha\), since at \(v=0\) it equals the transverse determinant and propagation by the fixed stable flow has derivative and inverse uniformly bounded. Its inverse is Lipschitz \(O(\alpha^{-1})\) in the flow box, first solving for the transverse parameter and then for the longitudinal flow coordinate. The forward \(C^{1+1/2}\) bounds are uniform in the arc.
+
+The pushforward of the two cutoffs has nonnegative density \(p\) of area integral one. Its \(C^{1/2}\)-norm is bounded by \(C\alpha^{-C'}\): divide the cutoff product by the Jacobian and compose with the inverse, whose Lipschitz bound is only polynomial in \(\alpha^{-1}\). The cutoffs vanish near the rectangle boundary, so the extension by zero has the same Hölder bound (a local segment to an exterior point crosses a boundary with value zero). These estimates use only fixed flow boxes. Contracting-leaf transport gives
+\(d(T^h S_v(y),T^h y)\leq C\Lambda^{-h}\)
+for a fixed \(\Lambda>1\) and the chosen bounded \(v\). The thickening error in the average of \(f\circ T^h\) is therefore \(O(\Lambda^{-h})\). Exponential Hölder mixing of literal area bounds \(\left|\int p(y)f(T^h y)\,dy\right|\leq C e^{-\kappa h}\alpha^{-C'}\), since \(f\) is centered. Thus every normalized good arc average is bounded by \(C(\alpha+\Lambda^{-h}+e^{-\kappa h}\alpha^{-C'})\). Combining with the bad contributions in \(L^1(dx)\) gives
+\[
+ \|B_h\|_{L^1}\leq C(\alpha^\beta+\alpha+\Lambda^{-h}
+                                             +e^{-\kappa h}\alpha^{-C'}).
+\]
+Choose \(\alpha=e^{-b_0h}\) with \(0<b_0 C'<\kappa/2\). The \(L^\infty\) bound \(\|B_h\|_\infty\leq\|f\|_\infty\) now proves the exponential \(L^2\) estimate, for either signed map.
+
+\medskip\noindent\emph{Finite quantum transfer.}
+For every matrix \(X\), \(D(e^{iNsA_N}Xe^{-iNsA_N})=DX\) exactly in the generator eigenbasis, including its degenerate eigenspaces. Since \(D\) is an orthogonal contraction,
+\[
+ \|D Q^h\operatorname{Op}_N(f)\|_{2,N}
+ \leq\left\|\int_0^1e^{iNsA_N}Q^h\operatorname{Op}_N(f)
+                       e^{-iNsA_N}\,ds\right\|_{2,N}.
+\]
+Use logarithmic Egorov for \(Q^h\), followed by bounded-flow Weyl Egorov for \(e^{iNsA_N}\), uniform in \(0\leq s\leq1\). The latter follows by differentiating the actual conjugation and comparing the Weyl sine bracket to the Poisson bracket, with loss of a fixed derivative order. The symbol \(f\circ T^{|h|}\) has these derivatives bounded by \(Ce^{C|h|}\). The averaged operator therefore differs from \(\operatorname{Op}_N(B_{|h|})\) by \(O(N^{-1}e^{C|h|})\) in operator norm, and its normalized Hilbert--Schmidt square comparison with the symbol costs \(O(N^{-1}e^{C'|h|})\) by the Weyl product and trace bounds. Choose \(a>0\) sufficiently small. Taking the square root and applying the classical cancellation proves \eqref{eq:actual-transverse-conditioned-equilibration}, with the trivial fixed bound at zero.
+\end{proof}
+
+\begin{theorem}[Exact mesoscopic energy-observable susceptibility]
+\label{thm:exact-mesoscopic-dephased-energy-susceptibility}
+Let \(b\) be any fixed smooth function of the real generator energy on a neighborhood of its common bounded spectral and symbol range, and set
+\[
+ B_N=b(A_N)-\operatorname{tr}_N b(A_N)I,\qquad
+ f=b(g)-\int b(g)\,dx.
+\]
+For the actual conditional-dephasing operator \(F_{\rm q}=(D+w(I-D))Q\), let \(\epsilon_N=1-w_N\to0\) with \(\epsilon_N\log N\to\infty\). Then its centered diagonal susceptibility
+\[
+ H_{F_{\rm q}}(z;B_N)=2\Re\langle B_N,(I-zF_{\rm q})^{-1}B_N\rangle_{2,N}
+                                     -\|B_N\|_{2,N}^2
+\]
+converges uniformly in \(|z|=1\) to the entire classical spectral density determined by the limiting autocorrelations of \(f\). Equivalently
+\[
+ \sup_{|z|=1}|H_{F_{\rm q}}(z;B_N)-S_{Q,w_N}(z;B_N)|\longrightarrow0 .
+\]
+The same uniform limit holds for the Hermitian cross-susceptibility quadratic forms of every finite family of fixed smooth energy observables. In particular for the actual signed midpoint-energy variance,
+\begin{equation}
+ \sigma_{N,w_N,\tau}^2\longrightarrow
+ v=\sum_{h\in\mathbb Z}\int g(x)g(F^{-h}x)\,dx,\qquad
+                  |v-1650797/4000000|<1.3\cdot10^{-40}.
+ \label{eq:exact-mesoscopic-green-kubo-variance}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Smooth scalar functional calculus, by the bounded-order Fourier/Duhamel argument (extend \(b\) smoothly with compact support outside the common range), gives \(\|B_N-\operatorname{Op}_N(f)\|=O_b(N^{-1})\). Thus \eqref{eq:actual-transverse-conditioned-equilibration} applies to \(B_N\), which lies exactly in the centered diagonal range. The fixed-order logarithmic Egorov moment comparison and exponential mixing give the same all-frequency positive Fejér/Jackson argument as Theorem~\ref{thm:mesoscopic-poisson-density}, with \(f\) replacing \(g\). In particular \(S_{Q,w_N}(z;B_N)\) converges uniformly to its classical density and is uniformly bounded in \(z\).
+
+For \(|z|=1\) set \(r_z=(I-wzQ)^{-1}\) and \(K_z=\epsilon z DQr_zD\) on the centered diagonal range. The all-frequency Abel contraction gives \(\|K_z\|\leq\rho_1<1\) uniformly. With \(L=\lfloor a\log N\rfloor\) from Theorem~\ref{thm:transverse-hamiltonian-log-clock}, the first \(L\) terms of
+\(K_z B_N=\epsilon\sum_{h\geq1}w^{h-1}z^hDQ^hB_N\)
+have norm \(O(\epsilon(1+L N^{-\eta}))=O(\epsilon)\). Before projection the remaining vector is precisely
+\(w^L z^L Q^L\epsilon zQr_zB_N\)
+by the convergent geometric series. Its norm is
+\[
+ w^L\epsilon\|r_zB_N\|_{2,N}
+   =w^L\sqrt{\epsilon/(1+w)}\,S_{Q,w}(z;B_N)^{1/2}
+   =o(\sqrt\epsilon),
+\]
+uniformly in \(z\), because \(w^L\to0\) and the spectral susceptibility is bounded. For \(K_z^*B_N\), use the same argument with \(Q^{-1},\overline z\) and negative clocks; the corresponding scalar Poisson multiplier has the identical modulus. Thus both \(\|K_zB_N\|\) and \(\|K_z^*B_N\|\) are \(o(\sqrt\epsilon)\) uniformly.
+
+The exact Abel diagonal resolvent identity gives
+\[
+ H_{F_{\rm q}}(z;B_N)
+ =\|B_N\|^2+(2/\epsilon)
+             \Re\langle B_N,K_z(I-K_z)^{-1}B_N\rangle .
+\]
+Split \(K_z(I-K_z)^{-1}=K_z+K_z(I-K_z)^{-1}K_z\). The absolute error from the second term is at most
+\(C_\rho\|K_z^*B_N\|\|K_zB_N\|/\epsilon=o(1)\).
+On the other hand the actual unmarked Poisson identity is
+\[
+ S_{Q,w}(z;B_N)=\|B_N\|^2+
+                         (2w/\epsilon)\Re\langle B_N,K_zB_N\rangle .
+\]
+Its difference from the first term of the split susceptibility is \(2\Re\langle B_N,K_zB_N\rangle=o(1)\). This proves the uniform convergence claim, and complex polarization gives the finite-family assertion since linear combinations are again smooth energy observables. Finally take \(b(y)=y\) and \(z=1\), using the previously certified physical Green--Kubo value for the literal generator, to obtain \eqref{eq:exact-mesoscopic-green-kubo-variance}.
+\end{proof}
+Thus weak conditional dephasing leaves the full smooth-energy correlation spectrum asymptotically unchanged throughout the shrinking mesoscopic corridor, not merely its scale. The exact tail factor \(w^L\) is important here; when \((1-w)\log N\) does not diverge it no longer tends to zero. In particular this argument evaluates neither the microscopic weighted susceptibility at width \(1/N\) nor the unweighted canonical form factor.
+
+\noindent\mbox{BGS-TRACE-1382}.
+\BgsSource{mathematics/fixed-map/native_transverse_generator_flow_mixing_exact_mesoscopic_susceptibility.md}{Proof and scope}.
+
+
+\subsection{Gaussian overlap and the gauge metric on factorized paths}
+Let \(M=M_N\) be the unitary bare step in the actual generator basis, \(P_{ij}=|M_{ij}|^2\), and \(\|P|_{\mathbf1^\perp}\|\le\rho<1\). For a cyclic rooted word \(\mathbf i\) of length \(m\), put \(W(M)_{\mathbf i}=\prod_{r\bmod m}M_{i_r i_{r+1}}\). We use the normalized Hilbert--Schmidt matrix norm \(\|\cdot\|_{2,N}\) and the diagonal inner product \(\langle a,b\rangle_\pi=N^{-1}\sum_i\overline{a_i}b_i\). This subsection concerns overlap of the full \emph{factorized path tensors}; their coherent scalar sum is a different observable.
+
+Let \(B=B^*\) satisfy \(\|B\|_{\rm op}\le B_0\), with fixed \(B_0\), and \(V_s=e^{isB}M\). Define
+\[
+ \mu=\operatorname{tr}_N B,\quad B_c=B-\mu I,\quad
+ a=\operatorname{diag}B_c,\qquad b=\operatorname{diag}(M^*B_cM),\qquad
+ h=(I-P|_{\mathbf1^\perp})^{-1}a.
+\]
+Here the diagonal of a matrix is read as a vector, and \(D_h=\operatorname{diag}(h)\) denotes the associated matrix. All \(a,b,h\) are real and centered.
+
+\begin{proposition}[Uniform tangent Gaussian law]
+There exist fixed \(s_0>0\) and \(q<1\) such that, uniformly for real \(|s|\le s_0\), bounded \(B\) as above, and \(m\asymp N\),
+\[
+ \begin{gathered}
+ \langle W(V_s),W(M)\rangle=
+ \exp\!\left(-im\mu s-\frac12m v_N(B)s^2+O(m|s|^3)\right)+O(Nq^m),\\
+ v_N(B)=\|B_c-D_h+MD_hM^*\|_{2,N}^2 .
+ \end{gathered}
+\]
+The tangent variance is comparable to the quotient metric
+\[
+ \operatorname{dist}_{2,N}(B_c,\mathfrak G_M)^2
+ \le v_N(B)\le C_\rho
+       \operatorname{dist}_{2,N}(B_c,\mathfrak G_M)^2,
+ \quad
+ \mathfrak G_M=\{D-MDM^*:D\text{ real diagonal}\}.
+\]
+In particular it vanishes exactly on scalar and diagonal-conjugation tangent directions. For bounded real \(u\) and \(s=u/\sqrt m\),
+\[
+ \inf_{|\omega|=1}\|W(M)-\omega W(V_s)\|_{\ell^2}^2
+ =2(1-e^{-v_N(B)u^2/2})+o(1).
+\]
+\end{proposition}
+
+\begin{proof}
+The mixed transfer \(K(s)=M\odot\overline{V_s}\) has analytic extension
+\(K(s)_{ij}=M_{ij}(e^{-is\bar B}\bar M)_{ij}\). Row and column Cauchy--Schwarz followed by Schur's test gives \(\|K(s)-P\|\le C|s|\) uniformly on a fixed small complex disc. On fixed disjoint contours isolating the scalar eigenvalue \(1\) of \(P\) and its centered spectrum, the resolvent is uniformly bounded by the centered norm gap. Hence \(K(s)\) has one simple analytic eigenvalue \(\lambda(s)\) near one and all remaining eigenvalues in a fixed disc \(|z|<q<1\). Its principal logarithm is uniformly bounded on a fixed smaller disc. Exact cyclic expansion gives
+\[
+ \langle W(V_s),W(M)\rangle=\operatorname{Tr}K(s)^m
+ =\lambda(s)^m+O(Nq^m).
+\]
+This is an algebraic trace identity, with no normality requirement. For the derivatives, the entrywise formulas are
+\(K'_{ij}(0)=-iM_{ij}\overline{(BM)_{ij}}\) and
+\(K''_{ij}(0)=-M_{ij}\overline{(B^2M)_{ij}}\).
+The first derivative row sums are \(-iB_{ii}\), and column sums \(-i(M^*BM)_{jj}\). The second derivative total sum divided by \(N\) equals \(-\operatorname{tr}_N B^2\). For \(e=N^{-1/2}\mathbf1\), the normalized right eigenvector derivative is \(-iD_he\), and the left eigenvector at zero is \(e^*\). Consequently
+\[
+ \lambda'(0)=-i\mu,\qquad
+ \lambda''(0)=-\operatorname{tr}_NB^2-2\langle b,h\rangle_\pi,
+ \qquad
+ -(\log\lambda)''(0)=\|B_c\|_{2,N}^2+2\langle b,h\rangle_\pi .
+\]
+Because \((I-P)h=a\), the squared norm of \(D_h-MD_hM^*\) is \(2\langle a,h\rangle_\pi\), and its inner product with \(B_c\) is \(\langle a-b,h\rangle_\pi\). This gives the stated squared residual expression for \(v_N(B)\). Cauchy's estimate gives the uniform cubic remainder for \(\log\lambda\).
+
+For any other real centered \(d\), the matrix residual \(G=B_c-D_d+MD_dM^*\) has diagonal \(a-(I-P)d\). The gap therefore gives
+\(\|h-d\|_\pi\le(1-\rho)^{-1}\|G\|_{2,N}\).
+The residual at \(h\) has norm at most \(\|G\|_{2,N}+2\|h-d\|_\pi\), which proves the upper metric bound after taking the infimum; the lower bound is immediate. Scalar diagonal gauges make no difference, and \(\mathfrak G_M\) is closed.
+
+For real small \(s\), \(P_s=|V_s|^2\) is bistochastic and
+\(\|P_s-P\|\le2\|V_s-M\|_{\rm op}\), by the same row/column argument. Its centered gap persists uniformly, so \(\|W(V_s)\|_{\ell^2}^2=\operatorname{Tr}P_s^m=1+O(Nq_1^m)\) for a fixed \(q_1<1\). Apply the exact phase-optimized distance formula and the Taylor law at \(s=u/\sqrt m\).
+\end{proof}
+
+An actual spectral phase perturbation is a distinguished direction in the quotient. For \(Z=e^{iNtA_N}\), let \(H=H^*\) commute with \(U=ZM\), and put \(B=Z^*HZ\). Then \(ZV_s=e^{isH}U\) shifts the actual eigenangles in a common joint eigenbasis, and \(M^*BM=H\). Thus \(a=b\), so \(B_c\) is orthogonal to every \(D-MDM^*\); its quotient distance equals \(\|H-\operatorname{tr}_N(H)I\|_{2,N}\). Nontrivial bounded spectral directions with nonvanishing centered variance yield a nondegenerate path-overlap crossover at \(m^{-1/2}\). For diagonal \(B\), the same tangent formula reduces to the stationary Markov integrated covariance: \(b=P^Ta\) and the residual equals \(MD_hM^*-\operatorname{diag}(Ph)\), of squared norm \(\|h\|_\pi^2-\|Ph\|_\pi^2\). Neither conclusion evaluates the unmarked coherent trace sum.
+
+
+\noindent\mbox{BGS-TRACE-1383}.
+\BgsSource{mathematics/fixed-map/native_factorized_path_overlap_gaussian_tangent_gauge_metric.md}{Proof and scope}.
+
+
+\subsection{Stability boundary for the signed dephased Gaussian law}
+The class of data determined by the signed dephased local limit remains insufficient to determine the literal canonical statistic, even among neighboring \emph{unitary-factorized} models. This is stronger than a perturbation of an arbitrary cyclic tensor.
+
+Retain \(A_N\), its generator eigenbasis, and \(M_N\). For any unitary neighbor \(V_N\) let \(\widetilde U(t)=e^{iNtA_N}V_N\), \(d_N=\|V_N-M_N\|_{\rm op}\), and use the same diagonal projection, dephasing weight \(w\), and \(\delta=1-w^2\) as for the original family. Suppose \(d_N\to0\). Then \(\widetilde P=|V_N|^2\) satisfies
+\(\|\widetilde P-P\|\le2d_N\): write their entrywise difference as the sum of \((V-M)\odot\bar V\) and \(M\odot\overline{(V-M)}\), and apply row and column Cauchy--Schwarz and Schur's test. Thus their centered stochastic norm gaps have a common uniform bound below one. The scalar generator trace bound is identical, since \(A_N\) has not changed. All the three-step and two-step contraction estimates, analytic root estimates, and variance-scaled signed Gaussian local-limit proof remain valid uniformly in the entire shrinking corridor \(\delta\ge N^{-\alpha}\), \(\alpha<1/3\), for both families.
+
+We give a relative variance estimate. On the centered Hilbert--Schmidt space put \(B=F_{0,w}|_0\), \(\widetilde B=\widetilde F_{0,w}|_0\), and \(v=A_N-\operatorname{tr}_N(A_N)I\). Then \(\|\widetilde B-B\|\le2d_N\). Set \(h=(I-B)^{-1}v\), \(h_*=(I-B^*)^{-1}v\), and use tildes for the analogous quantities. The loss-scaled resolvent inequality in the signed local-limit proof bounds
+\[
+ \|h\|+\|h_*\|\le C\sigma/\sqrt\delta,\qquad
+ \|\widetilde h\|+\|\widetilde h_*\|\le C\widetilde\sigma/\sqrt\delta.
+\]
+The exact variance identity and the resolvent identity imply
+\[
+ |\widetilde\sigma^2-\sigma^2|
+ =2\left|\Re\langle h_*,(\widetilde B-B)\widetilde h\rangle\right|
+ \le C(d_N/\delta)\sigma\widetilde\sigma .
+\]
+In particular \(|\widetilde\sigma/\sigma-\sigma/\widetilde\sigma|\le C d_N/\delta\). If \(d_N=o(\delta)\), the ratio tends uniformly to one. Thus the neighbor's full signed microscopic Gaussian local limit may be normalized using the \emph{original} variance, uniformly over the real coupling center, the clock \(m\asymp N\), admissible \(w\), and standardized location \(x\). Indeed, with \(r=\sigma/\widetilde\sigma\), the Gaussian profile rescales to \(r e^{-r^2x^2/2}\), which converges uniformly on \(\mathbb R\) to \(e^{-x^2/2}\) as \(r\to1\). The standardized bounded-frequency characteristic limits agree as well. Both unshifted dephased squared traces equal \(1+O(N^2e^{-c\delta m})\).
+
+Apply the earlier independently verified same-eigenvector jitter and Pell rounding constructions to the literal \(U_N(\tau)\). They provide deterministic unitaries \(U_N^{\rm jit},U_N^{\rm round}\) with the same original eigenvectors at this pin, with simple spectra and no nontrivial balanced integral eigenangle relation, and with
+\[
+ \|U_N^{\rm jit}-U_N(\tau)\|=O(\log N/N),\qquad
+ {\cal V}_N(U_N^{\rm jit})\longrightarrow8/3,
+\]
+\[
+ \|U_N^{\rm round}-U_N(\tau)\|=O(1/N),\qquad
+ \liminf_N{\cal V}_N(U_N^{\rm round})\ge35648/1681>21.2.
+\]
+Define the two genuinely unitary bare steps
+\(V_N=e^{-iN\tau A_N}U_N^{\rm jit}\) and
+\(V_N=e^{-iN\tau A_N}U_N^{\rm round}\), respectively. Their all-real-coupling families use exactly the original fixed generator \(A_N\), and reproduce the corresponding comparison unitary at \(t=\tau\). For both, \(d_N=o(\delta)\) throughout the proved \(\alpha<1/3\) local-limit corridor. Hence they share the original all-real-center leading signed microscopic Gaussian limits and the leading dephased count-one law while having incompatible \emph{complete unmarked} canonical statistics.
+
+These are nonnative neighbors, not alternative quantizations of the same literal bare step. They need not preserve the exact arithmetic or arbitrary subleading phase observations. Nor does equality of their leading aggregate dephased laws imply closeness of the full rooted word tensors at the much stronger scale used in the unitary factorization rigidity theorem. There is therefore no conflict with that theorem. The comparison identifies a specific further information requirement: even the full leading signed Gaussian dephased law, throughout the currently proved shrinking corridor, the original generator, unitary factorization and original pin eigenvectors, together with bare-step precision \(O(\log N/N)\), cannot determine the unmarked Heisenberg statistic.
+
+
+\noindent\mbox{BGS-TRACE-1384}.
+\BgsSource{mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md}{Proof and scope}.
+
+
+\section{Signed removal of shared blocks with unrestricted remainders}
+\label{sec:shared-block-global-occupation}
+
+Let \(M\) denote the bare step in an orthonormal eigenbasis of the kick generator. Put \(P_{ij}=|M_{ij}|^2\), \(J_N=N^{-1}\mathbf1\mathbf1^{\mathsf T}\), and \(p_*=\max_{i,j}P_{ij}\). We use the established estimates
+\begin{equation}
+ \|P-J_N\|_{2\to2}\leq\rho<1,\qquad
+ p_*\leq C N^{-c_0},
+ \label{eq:shared-block-stochastic-hyp}
+\end{equation}
+with constants independent of \(N\). A rooted cyclic word
+\(\mathbf i=(i_0,\ldots,i_{m-1})\) has amplitude
+\[
+ a(\mathbf i)=\prod_{r\bmod m} M_{i_{r+1},i_r}.
+\]
+Write \(\mathcal O_m\) for the set of ordered pairs of words with equal occupations, that is, with equal multiplicity of each label. Hence on \(\mathcal O_m\) the two physical kick phases cancel exactly, for every real value of the coupling. We establish cancellation of certain unions inside \(\mathcal O_m\), without imposing any alignment on the remainders of the words.
+
+\begin{theorem}[Shared blocks from separated position collections]
+\label{thm:shared-block-logarithmic-union}
+Fix \(0<a<b\) and \(A>0\). There is a constant \(C_A\) such that the following holds uniformly for \(aN\leq m\leq bN\). In each of the two cyclic position sets choose a deterministic collection of intervals of lengths at least \(L\geq C_A\log N\). In each collection the intervals are pairwise disjoint, and the position immediately following any interval belongs to no interval of that collection. The two collections need not have the same lengths or positions.
+
+A candidate event matches an entire source interval with an entire target interval of the same length, coordinate by coordinate, and requires that their two immediately following labels be different. Let \(\mathcal E\) be the union of all these candidate events, intersected with \(\mathcal O_m\). Then
+\begin{equation}
+ \left|\sum_{(\mathbf i,\mathbf j)\in\mathcal E}
+             a(\mathbf i)\overline{a(\mathbf j)}\right|=O(N^{-A}).
+ \label{eq:shared-block-logarithmic-cancel}
+\end{equation}
+Every member of the union is counted once. There is no condition on the remaining word positions other than the full occupation equality.
+\end{theorem}
+
+\begin{proof}
+Introduce \(U(z)=\operatorname{diag}(z_1,\ldots,z_N)M\) with \(z\in\mathbb T^N\). Integration of the pair of cyclic amplitudes built from \(U(z)\), against normalized Haar measure on this auxiliary torus, is exactly the projector onto \(\mathcal O_m\). This is a finite Fourier identity, not an assumption of independent physical phases.
+
+Expand the union by inclusion--exclusion over nonempty sets of candidate edges. The edge set is a bipartite graph on the participating interval occurrences. A connected component \(C\) identifies all its block words, with common length \(\ell_C\geq L\), and common first and last labels \(s_C,e_C\). Let \(n_s(C),n_t(C)\geq1\) be its numbers of source and target occurrences, and set \(d_C=n_s(C)+n_t(C)\). For each participating vertex \(v\), retain the label \(y_v\) immediately following its interval. The separation hypothesis ensures that these are distinct positions in their own word and outside every retained block; their values are not required to differ except where stipulated by the candidate tests.
+
+At fixed \(z\) all internal edges of a component contribute
+\[
+ \prod_{r=0}^{\ell_C-2}
+ U(z)_{x_{r+1},x_r}^{\,n_s(C)}
+ \overline{U(z)_{x_{r+1},x_r}}^{\,n_t(C)} .
+\]
+The outgoing edges of the block occurrences have factors
+\(U(z)_{y_v,e_C}\) or their conjugates, respectively. Summing over the other labels between \(y_v\) and the first label of the next participating interval in its own cyclic word gives one entry of a power of \(U(z)\), or its conjugate. Those powers are unitary; all these entries have modulus at most one. In particular they do not depend on any \(e_C\) or internal label except through the specified first and exit labels. The candidate mismatch factors are precisely
+\(\mathbf1_{y_v\ne y_w}\) for the selected edges \((v,w)\).
+
+Group inclusion--exclusion terms according to the partition of the participating vertices into connected components, with unused vertices left as singletons. Apart from its mismatch factors, the contracted network depends only on this partition. For fixed exit labels, the coefficient of a nonsingleton component is
+\[
+ c_C(y)=\sum_{\substack{F\subseteq G_C(y)\\ (C,F)\ {\rm connected}}}
+                  (-1)^{|F|},
+\]
+where \(G_C(y)\) consists of the allowed candidate edges on \(C\) for which the exit labels differ. The overall sign is minus the product of these coefficients. This grouping imposes no condition on the unselected cross-component edges.
+
+We use the bound
+\begin{equation}
+ |c_C(y)|\leq d_C^{2(d_C-1)}.
+ \label{eq:shared-block-graph-coeff}
+\end{equation}
+Indeed, fix a strict edge ordering on \(G_C(y)\). Every connected spanning subgraph has a unique minimum spanning tree \(T\) under Kruskal's algorithm. For a fixed \(T\), the subgraphs giving that tree are precisely \(T\cup S\), where \(S\) is any subset of the nontree edges later than every edge on their respective \(T\)-paths. The alternating sum over this Boolean interval has modulus at most one. The number of spanning trees is at most \(d_C^{2(d_C-1)}\), proving \eqref{eq:shared-block-graph-coeff}. In particular, a two-vertex component has coefficient exactly minus its mismatch indicator.
+
+For every two-vertex component, summation over its common internal labels gives \(P^{\ell_C-1}_{e_C,s_C}\). Write this as
+\[
+ J_N(e_C,s_C)+R_C(e_C,s_C),\qquad
+ |R_C(e_C,s_C)|\leq\rho^{\ell_C-1}.
+\]
+Any term containing even one \(J_N\) factor vanishes identically: with the other variables fixed, the sum over the corresponding last label is
+\[
+ \sum_e U(z)_{y_v,e}\overline{U(z)_{y_w,e}}
+                      =\mathbf1_{y_v=y_w},
+\]
+which annihilates that component's mismatch indicator. The other factors, including the coefficients \eqref{eq:shared-block-graph-coeff}, are independent of this last label. Thus every two-vertex component may be replaced simultaneously by \(R_C\), with no combinatorial expansion loss.
+
+For \(d_C\geq3\), the absolute internal weight is bounded by a stochastic path weight times \(p_*^{(d_C-2)(\ell_C-1)/2}\), since \(P^{d_C/2}\leq Pp_*^{(d_C-2)/2}\) entrywise. Summing the common entire label sequence therefore costs at most
+\(N p_*^{(d_C-2)(\ell_C-1)/2}\).
+For each two-vertex component, summing its first and last label after taking the absolute value costs at most \(N^2\rho^{L-1}\). The unitary gap factors and outgoing entries are bounded by one.
+
+Let \(v\) be the number of participating vertices, \(r\) the number of two-vertex components. Thus \(v=2r+\sum_{d_C\geq3}d_C\). The exit labels cost at most \(N^v\), and \eqref{eq:shared-block-graph-coeff} costs at most \(v^{2v}\). The resulting fixed-partition bound is at most
+\begin{align*}
+ &v^{2v}N^{v+2r+\#\{C:d_C\geq3\}}
+ \rho^{r(L-1)}
+ p_*^{(L-1)\sum_{d_C\geq3}(d_C-2)/2}\\
+ &\hspace{30mm}\leq v^{2v}N^{2v}\rho^{v(L-1)/6}.
+\end{align*}
+Here \(p_*\leq\rho\) for sufficiently large \(N\), with \(\rho>0\) chosen in \eqref{eq:shared-block-stochastic-hyp}, and \(d-2\geq d/3\) for \(d\geq3\).
+
+There are at most \(2bN\) available vertices. Choosing \(v\) participants costs at most \((2bN)^v\), and partitioning them at most \(v^v\). The sum of all absolute partition bounds with \(v\) participants is consequently at most
+\[
+ \big[(2bN)^4N^2\rho^{(L-1)/6}\big]^v.
+\]
+For \(L\geq C_A\log N\) the bracket is at most \(N^{-A-2}\), upon increasing \(C_A\) as necessary. Summing over \(v\geq2\), and integrating over \(z\), proves \eqref{eq:shared-block-logarithmic-cancel}. The exact inclusion--exclusion identity gives once counting.
+\end{proof}
+
+The next result dispenses with separation on one side when there is only one selected source block. Overlaps of the target blocks will then force periodicity inside the fixed source block, which supplies an additional small factor.
+
+\begin{theorem}[One source block and all target offsets]
+\label{thm:shared-block-all-target-offsets}
+Fix \(0<a<b\), \(A>0\), and one directed source interval of length \(L\geq C_A\log N\), where \(L=o(N)\). For every cyclic target starting position, take the event that its length-\(L\) target substring equals this entire source block and that the two following labels differ. Let \(\mathcal E_{\mathrm{all}}\) be their once-counted union intersected with \(\mathcal O_m\). Then, uniformly for \(aN\leq m\leq bN\),
+\begin{equation}
+ \left|\sum_{(\mathbf i,\mathbf j)\in\mathcal E_{\mathrm{all}}}
+                  a(\mathbf i)\overline{a(\mathbf j)}\right|
+              =O(N^{-A}).
+ \label{eq:shared-block-all-target-cancel}
+\end{equation}
+In particular, no disjointness or separation is imposed on the target intervals.
+\end{theorem}
+
+\begin{proof}
+Use the same exact finite Fourier projector and expand by inclusion--exclusion over nonempty sets \(T\) of target starts. Write \(S_T\) for one intersection's signed sum. A singleton start has the same row-orthogonality cancellation as above: replace \(P^{L-1}_{e,s}\) by \(1/N\), sum the two outgoing edges, and use the exit mismatch. There are at most \(N^4\) choices of first, last and two exit labels. The residual bound is \(N^4\rho^{L-1}\), so all \(m\) singleton terms together satisfy the required estimate.
+
+Suppose \(q=|T|\geq2\). List the target starts cyclically. Let \(d_1,\ldots,d_q\geq1\) be the successive gaps, with \(\sum d_j=m\). The union of target directed edges internal to the matching blocks has cardinality
+\[
+ B=\sum_{j=1}^q\min(d_j,L-1).
+\]
+To see this, consider the segment from any start to the next one. It has exactly its first \(\min(d_j,L-1)\) edges covered by some internal block edge: earlier starts cannot extend farther than the immediately preceding start. This counting also applies across the cyclic seam.
+
+Let \(x_0,\ldots,x_{L-1}\) be the common source sequence. Every covered target edge and its endpoints are determined by these labels, subject to consistency. Choose one target occurrence as anchor. Its internal edges paired with those of the source give
+\(\prod_{r=0}^{L-2}P_{x_{r+1},x_r}\).
+Every other covered target edge contributes a modulus at most \(\sqrt{p_*}\), and there are \(B-L+1\) such distinct edges. This counts physical edges, not their occurrence multiplicities.
+
+Retain the source exit label and those target exit labels which do not already lie inside a matched block. If a target start's following gap is at most \(L\), its exit is inside the next block. Hence the number of free target exit variables is at most \(c=\#\{j:d_j\geq L-1\}\). The remaining unconstrained path portions sum exactly to entries of unitary powers, of modulus at most one. Bounding mismatch tests by one, the sum over the source sequence is at most \(N\), the source exit costs \(N\), and the free target exits cost at most \(N^c\). This proves
+\begin{equation}
+ |S_T|\leq N^{2+c}p_*^{(B-L+1)/2}.
+ \label{eq:shared-block-overlap-basic}
+\end{equation}
+If there is a gap \(d<L\), the successive overlapping target occurrences force
+\(x_{d+r}=x_r\) for \(0\leq r<L-d\). In the stochastic sum of the source sequence, there are \(L-d\) forced later labels. Each costs at most \(p_*\), while the unconstrained transitions sum to one by column stochasticity. Thus
+\begin{equation}
+ |S_T|\leq N^{2+c}p_*^{(B-L+1)/2+L-d}.
+ \label{eq:shared-block-overlap-periodic}
+\end{equation}
+These bounds hold before the auxiliary phase integration.
+
+If every gap satisfies \(d<L-1\), then \(B=m\) and \(c=0\). All these intersection terms together have absolute sum at most
+\(2^m N^2p_*^{(m-L+1)/2}\), which is smaller than every negative power of \(N\).
+
+Otherwise distinguish a gap \(d\geq L-1\), and designate the start just after it as the first. There are at most \(m\) choices of this start. The distinguished final gap is determined by the other gaps, gives \(L-1\) to \(B\), and costs at most \(N\) as an exit. Allowing all such representations overcounts harmlessly. By \eqref{eq:shared-block-overlap-basic} the overall prefactor is \(mN^3\). Each of the remaining gaps of size \(d\leq L-2\) costs \(p_*^{d/2}\); any of size \(d\geq L-1\) costs \(Np_*^{(L-1)/2}\), with at most \(m\) choices of its size. Put
+\[
+ w_s=\sum_{d=1}^{L-2}p_*^{d/2}\leq2\sqrt{p_*},\quad
+ w_l=mNp_*^{(L-1)/2},\quad w=w_s+w_l=o(1).
+\]
+If all remaining gaps are at least \(L-1\), there is at least one such gap, and the summed weights are at most \(w_l/(1-w_l)\). Otherwise distinguish one short gap and apply \eqref{eq:shared-block-overlap-periodic}. Its summed modified weight is bounded by
+\[
+ w'_s=\sum_{d=1}^{L-2}p_*^{d/2+L-d}\leq Lp_*^{L/2}.
+\]
+Summing over all possible positions of the distinguished short gap and over all other gap lists gives at most \(w'_s/(1-w)^2\). We have ignored the constraint that these gaps sum to the available length, which only enlarges the upper bounds. Thus the total multi-start bound in this case is at most
+\[
+ mN^3\left(\frac{w_l}{1-w_l}+\frac{w'_s}{(1-w)^2}\right),
+\]
+again smaller than every negative power of \(N\) for \(L\geq C_A\log N\), by \eqref{eq:shared-block-stochastic-hyp}. Together with the one-start and full-coverage cases, this proves \eqref{eq:shared-block-all-target-cancel} by exact inclusion--exclusion.
+\end{proof}
+
+These two results are signed, uniformly in the real physical coupling, and allow arbitrary asynchronous behavior on unmatched positions. The first gives once counting for arbitrary predetermined separated collections on both sides; the second gives all target starts, including overlaps, for one fixed source block. Neither asserts once counting simultaneously over every source and target start. More importantly, pairs with no selected shared long block, and pairs with different global occupations, are not evaluated. The results therefore remove particular complete parts of the coherent sum but do not establish the full canonical unmarked limit.
+
+
+\noindent\mbox{BGS-TRACE-1385}.
+\BgsSource{mathematics/fixed-map/native_global_occupation_shared_block_removal_all_target_offsets.md}{Proof and scope}.
+
+
+\subsection{Variance-scaled spectral perturbations and the logarithmic Fourier metric}
+We refine the preceding tangent Gaussian theorem even for shrinking spectral ranks. Keep its notation, with \(q_B=\|B-\operatorname{tr}_N(B)I\|_{2,N}^2\). Uniformly on a fixed sufficiently small complex disc, the isolated mixed-transfer root satisfies
+\[
+ \log\lambda(s)=-i\operatorname{tr}_N(B)s-\frac12 v_N(B)s^2
+                         +O(q_B|s|^3).
+ \tag{*}
+\]
+In particular the cubic error scales with the full centered Hermitian variance, not merely with the operator-norm bound.
+
+To prove this, factor the scalar exponential exactly and take \(B\) centered. Use the scalar/centered block matrix of \(K(s)\) in label space, denoted by \(a_s,\beta_s,\gamma_s,D_s\) (scalar, row, column, centered block respectively). Unitarity gives three exact identities: the total entry sum of \(K(s)\) divided by \(N\) equals \(\operatorname{tr}_N e^{-isB}\); its row sums are the diagonal of \(e^{-isB}\); and its column sums are the diagonal of \(M^*e^{-isB}M\). These hold for the analytic extension because \(\bar B=B^T\). The exponential series and diagonal contraction give
+\[
+ \begin{split}
+ a_s&=1-\frac12q_Bs^2+O(q_B|s|^3),\\
+ \beta_s&=s\beta_1+O(\sqrt{q_B}|s|^2),\qquad
+ \gamma_s=s\gamma_1+O(\sqrt{q_B}|s|^2),\\
+ \|\beta_1\|+\|\gamma_1\|&\le2\sqrt{q_B}.
+ \end{split}
+\]
+Indeed \(\operatorname{tr}_N|B|^j\le C^{j-2}q_B\) for \(j\ge2\), while \(\|B^j\|_{2,N}\le C^{j-1}\sqrt{q_B}\). The Euclidean row and column norms above are exactly in normalized matrix units because the unit scalar vector is \(N^{-1/2}\mathbf1\). The centered resolvent \(R_s=(\lambda(s)-D_s)^{-1}\) is uniformly bounded on a fixed smaller disc, and \(\|R_s-R_0\|=O(|s|)\), by the uniform gap and analytic root bound. Insert these estimates into the exact scalar Schur equation \(\lambda(s)=a_s+\beta_sR_s\gamma_s\). The quadratic coefficient is the previously evaluated \(-v_N(B)/2\); replacing \(R_s\) by \(R_0\) costs \(O(q_B|s|^3)\), as do all higher block remainder terms. Since \(v_N(B)\le Cq_B\), taking the logarithm gives \((*)\). The other eigenvalues remain in a uniform strictly smaller disc by the same Riesz argument as before, even after factoring back the scalar on a sufficiently small complex disc.
+
+For a true spectral direction \(H=H^*\) commuting with \(U=ZM\), set \(B=Z^*HZ\) and \(q_H=\|H-\operatorname{tr}_NH\,I\|_{2,N}^2=q_B\). Its gauge-orthogonality gives \(q_H\le v_N(B)\le C_\rho q_H\). Therefore for real \(|s|\le s_0\) with a fixed sufficiently small \(s_0\),
+\[
+ e^{-Cm q_Hs^2}\le|\lambda(s)|^m\le e^{-cm q_Hs^2}.
+\]
+Its actual word overlap differs from this root power by \(O(N\rho_0^m)\), \(\rho_0<1\). Shrinking \(s_0\) if necessary, this error is exponentially small relative to the root modulus as well. For any spectral projection of rank \(r\le N/2\), \(q_H=(r/N)(1-r/N)\); consequently its factorized word overlap attenuates by \(\exp[-\Theta(rs^2)]\) at \(m\asymp N\), even for rank one and fixed small \(s\). If \(r\to\infty\), the phase-removed crossover at \(s=u/\sqrt r\) has Gaussian scale \(mv_N(B)/r\in[c,C]\) and error \(O(r^{-1/2})+O(N\rho_0^m)\), for bounded \(u\).
+
+\paragraph{Actual logarithmic phase Fourier metric.}
+Let \(D\) be the generator-diagonal projection on Hilbert--Schmidt matrix space, and retain the proved logarithmic energy-bin return bound
+\[
+ \|DU^h\|_{2,N}^2\le C(e^{-c|h|}+N^{-\eta}),
+ \qquad 1\le |h|\le a\log N
+\]
+for fixed \(a,c,\eta>0\). For every fixed nonzero \(h\), the left hand side tends to zero. In fact \(g-g\circ F^{\pm h}\) is a nonzero nonconstant real analytic function: a constant difference has zero mean and invariance of the centered nonconstant \(g\) under this iterate contradicts mixing. Its small sublevel has area \(O_h(d^{\beta_h})\) for some \(\beta_h>0\), by the finite-direction derivative covering argument. In the exact positive energy-bin estimate, the sum of classical overlapping cutoff products is bounded by \(25{\bf1}_{|g-g\circ F^{\pm h}|\le4d}\), and the fixed-clock quantum error is \(O_h(N^{-1}d^{-C})\). Choosing a sufficiently small inverse-power \(d\) proves the assertion. Thus the finite clocks converge individually, while the summed tail for \(H\le|h|\le a\log N\) is at most \(Ce^{-cH/2}+C\log N\,N^{-\eta/2}\) after taking square roots. Sending first \(N\) and then \(H\) to infinity yields
+\[
+ \sum_{1\le |h|\le a\log N}\|DU^h\|_{2,N}=o(1).
+ \tag{**}
+\]
+
+Let \(f_N\) be any real trigonometric polynomial on the phase circle with degree at most \((a/3)\log N\), and \(\|f_N\|_\infty\le C_f\) fixed; its coefficients and those of \(f_N^2\) are bounded by \(C_f\) and \(C_f^2\), respectively. Define the exact spectral direction \(H_N=f_N(U)\) by Laurent polynomial calculus. Equation \((**)\) and \(|\operatorname{tr}_N U^h|\le\|DU^h\|_{2,N}\) give, uniformly over this whole growing class,
+\[
+ \|D H_N-\widehat f_N(0)I\|_{2,N}=o(1),\quad
+ \operatorname{tr}_NH_N=\widehat f_N(0)+o(1),\quad
+ \operatorname{tr}_NH_N^2=\widehat{f_N^2}(0)+o(1).
+\]
+For \(B_N=Z^*H_NZ\), both tangent diagonal vectors \(a,b\) equal the centered generator diagonal of \(H_N\), hence have norm \(o(1)\); the fixed stochastic inverse bound gives \(\|h\|_\pi=o(1)\) as well. The exact tangent metric is therefore
+\[
+ \boxed{\quad
+ v_N(B_N)=\int_{\mathbb T}\left|f_N-\int_{\mathbb T}f_N\,d\vartheta/(2\pi)\right|^2
+                  \frac{d\theta}{2\pi}+o(1).
+ \quad}
+\]
+It coincides with Haar spectral variance uniformly in this logarithmically growing bandwidth. This is a true spectral-direction result for the fixed map and exact eigenprojectors, not an estimate at Fourier bandwidth comparable to \(N\) or an evaluation of the unmarked canonical trace.
+
+
+\noindent\mbox{BGS-TRACE-1386}.
+\BgsSource{mathematics/fixed-map/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric.md}{Proof and scope}.
+
+
+\subsection{Exact pair and triple eigenphase nonresonance at the physical pin}
+\label{sec:native-floquet-bounded-order-nonresonance}
+The additive rigidity of the generator transfers to the eigenvalues of the actual Floquet operator, not just to scalar-time averages of its entries. This exploits the algebraic one-step quantization at a nonzero algebraic coupling, rather than a quantitative dephasing estimate.
+
+\begin{theorem}[Pair and triple products of Floquet eigenvalues]
+\label{thm:native-floquet-b2-b3-products}
+Let \(N=41^n\), \(n\geq1\), and let \(A_N,M_N\) be the original matrices. For every nonzero real algebraic \(t\), put \(U(t)=e^{it A_N}M_N\), with eigenvalues \(\lambda_1(t),\ldots,\lambda_N(t)\) counted with multiplicity. For \(k=2,3\), all products
+\[
+        \lambda_{i_1}(t)\cdots\lambda_{i_k}(t),
+              \qquad 1\leq i_1\leq\cdots\leq i_k\leq N,
+\]
+are distinct. Moreover the ratio of any two different products in this same list is transcendental. Both conclusions apply at the literal physical time \(t=N\tau\), \(\tau=10^{-80}\).
+\end{theorem}
+\begin{proof}
+The earlier frozen algebraic spectral simplicity theorem applies since \(7\nmid N\) and \(N\) is odd. Order the distinct real generator eigenvalues \(a_1>\cdots>a_N\), and let \(b_j\) be the principal minor of \(M_N\) on the first \(j\) generator eigenvectors, with \(b_0=1\). All \(b_j\) are nonzero by total minor nonvanishing. The imaginary-time argument of that theorem gives eigenvalues of \(e^{s A_N}M_N\), \(s\to+\infty\), labeled by their modulus scales:
+\[
+     \Lambda_j(s)=(b_j/b_{j-1}) e^{s a_j}(1+o(1)),
+                         \qquad 1\leq j\leq N .
+\]
+This is a fixed-dimensional asymptotic; no uniformity in \(N\) is needed. By the all-\(41\)-power degree-two and degree-three generator additive rigidity theorem, the values \(a_{i_1}+\cdots+a_{i_k}\) for distinct unordered multisets of cardinality \(k\) are pairwise distinct. Consequently the products of \(k\) of the imaginary-time eigenvalues have pairwise distinct exponential modulus scales.
+
+Consider the induced map \(S_k(t)=\operatorname{Sym}^k U(t)\) on the symmetric tensor power, of dimension \(d=\binom{N+k-1}{k}\). Its characteristic coefficients, and any polynomial in those coefficients over the algebraic numbers, are finite exponential polynomials in \(t\) with real algebraic frequencies and algebraic coefficients. Indeed the generator entries and spectral projectors, and the bare matrix entries, are algebraic; the spectral resolution of \(e^{itA_N}\) has the claimed form. Entries of the symmetric tensor representation are polynomials of degree \(k\) in the entries of \(U(t)\) in the symmetric monomial basis. Multiplying and adding the finitely many exponentials preserves the assertion; equal frequencies are collected before the next step. For all complex \(t\), the spectrum of \(S_k(t)\) consists of the products of \(k\) eigenvalues of \(U(t)\) indexed by multisets, with multiplicities. This follows by triangularizing \(U(t)\) and taking the symmetric tensor representation, so does not require simplicity in advance.
+
+The discriminant of the characteristic polynomial of \(S_k(t)\) is not identically zero: at \(t=-is\) all these products have different exponential modulus scales for sufficiently large real \(s\). The Lindemann--Weierstrass theorem therefore implies that the discriminant cannot vanish at any nonzero algebraic \(t\): if \(\sum_\omega c_\omega e^{it\omega}=0\) for such a \(t\), the exponents \(it\omega\) indexed by distinct real algebraic \(\omega\) are distinct algebraic numbers and the exponentials are linearly independent over the algebraic field. Thus every collected coefficient would vanish, contradicting nonidentical vanishing.
+
+For an algebraic number \(\eta\notin\{0,1\}\), write \(p_t(z)=\det(zI-S_k(t))\). The resultant of \(p_t(z)\) and \(\eta^d p_t(z/\eta)\) is again an exponential polynomial of the same kind. At imaginary time sufficiently large, two different products cannot differ by the fixed factor \(\eta\), because their modulus ratio tends to zero or infinity; a product cannot be \(\eta\) times itself since it is nonzero and \(\eta\ne1\). Hence the resultant is not identically zero, and Lindemann--Weierstrass gives its nonvanishing at every nonzero algebraic \(t\). Together with discriminant nonvanishing, this proves all the claims.
+\end{proof}
+
+\begin{corollary}[Complete infinite-clock moments through order six]
+\label{cor:native-floquet-infinite-clock-moments}
+For each such \(N,t\), the actual deterministic infinite-clock Ces\`aro sums satisfy
+\begin{align*}
+ \lim_{L\to\infty}\frac1L\sum_{m=1}^L |\operatorname{Tr}U(t)^m|^2&=N,\\
+ \lim_{L\to\infty}\frac1L\sum_{m=1}^L |\operatorname{Tr}U(t)^m|^4&=2N^2-N,\\
+ \lim_{L\to\infty}\frac1L\sum_{m=1}^L |\operatorname{Tr}U(t)^m|^6&=6N^3-9N^2+4N.
+\end{align*}
+The same three Ces\`aro identities hold along every arithmetic progression of integer clocks with fixed positive step. The limits here are always taken in clock first, then dimension; the normalized second, fourth and sixth moments of \(N^{-1/2}\operatorname{Tr}U(t)^m\) thus approach \(1,2,6\) in this sequential regime.
+\end{corollary}
+\begin{proof}
+The spectrum is unitary for the real physical time. In the expansion of \(|\operatorname{Tr}U^m|^{2k}\), every term is the \(m\)-th power of a unit-modulus ratio of two eigenvalue products with \(k\) factors. Its ordinary integer-clock Ces\`aro average is zero unless the ratio equals one. For \(k=1\) use the earlier spectral simplicity theorem, and for \(k=2,3\) use Theorem~\ref{thm:native-floquet-b2-b3-products}. Exactly the same occupation multisets survive, with multiplicity squared. On a progression of fixed positive step $q$, a nontrivial product ratio cannot have $q$-th power one, by its transcendence; its progression mean therefore also vanishes. The resulting integer counts are \(N\), \(N+4\binom N2\), and \(N+9N(N-1)+36\binom N3\), respectively. Expanding yields the displayed values.
+\end{proof}
+This establishes exact absence of pair and triple product resonances in the literal Floquet spectrum and its complete corresponding long-time trace moments for every dimension in the tower. It neither bounds near-resonance distances uniformly nor interchanges the clock-first limit with the Heisenberg band \(m\asymp N\). In particular the full unmarked canonical statistic remains unevaluated.
+
+\noindent\mbox{BGS-TRACE-1387}.
+\BgsSource{mathematics/fixed-map/native_actual_floquet_pair_triple_product_nonresonance.md}{Proof and scope}.
