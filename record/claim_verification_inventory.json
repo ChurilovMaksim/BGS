@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "7a1ad44ee8e858f0f6c8acd8edb06fa827124dc3",
+  "source_blob_sha": "ecfae79aebc5a7995ffa4b3d557887e80b9ab96b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -43657,6 +43657,63 @@
         "exact_identity",
         "independent_review",
         "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1296",
+      "title": "Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual full exact stationary degree-two complement has quantum norm coercivity: weighted common frame defect plus two fixed anchor defects ≥c/log N. Scalar graph gap and exact collective-root Dirichlet, symmetric/exclusion/mixed representation blocks; arbitrary-phase one-copy two-anchor gap ≥c/log N, including ancillas. Fixed-order exact zero-charge and shrinking unions of independent paired bands have only mixtures of product-area paired classical limits, no occupancy hypothesis, via quantitative averaged spectral row and Schatten block decoupling. Quantified transversal obstruction: at negligible residual and defects, near-zero clusters require at least cN/log²N index transversal and disjoint-charge packing. Does not infer independent paired-band support for arbitrary near total-charge clusters, nor the full signed Heisenberg comparison.",
+      "evidence": [
+        "evidence/research/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1297",
+      "title": "Scale-resolved actual holonomy multiplicativity and noncentral curvature",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual loop characters multiply in operator norm at subcritical winding scales; genuine order-one noncentral commutator defect on a positive weight of the larger polynomial frame with one fixed nonzero-mean anchor. Fixed-by-submacro commutators vanish under explicit exponent limit. Even critical leading anti-Wick character products are asymptotically multiplicative in normalized Hilbert–Schmidt norm because the actual conjugacy has pointwise superlinear modulus almost everywhere. The true critical winding quantum correction remains uncontrolled; no gap for arbitrary near-charge clusters or signed statistic.",
+      "evidence": [
+        "evidence/research/native_holonomy_subcritical_multiplicativity_and_critical_curvature/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",

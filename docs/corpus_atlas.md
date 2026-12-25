@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1630 maintained proof notes; 10 topic views; 1359 core claim IDs.**
+**1632 maintained proof notes; 10 topic views; 1361 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1267 |
+| proved | 1269 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1428 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1430 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -381,6 +381,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact native pressure-prefix conditioned comparison with vanishing canonical high-band energy](../mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md) | `BGS-TRACE-1219` (proved) |
 | [Exact native pure-primitive zero divisor and uniform sharp-count reconstruction](../mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md) | `BGS-TRACE-1237` (proved) |
 | [Exact zero quantum modulus pressure via the actual all-twist unitary return transfer](../mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | `BGS-TRACE-1249` (proved) |
+| [Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity](../mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | `BGS-TRACE-1296` (proved) |
 | [Exact native W6 primitive determinant product and evaluated all-degree matched ratio kernel](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | `BGS-TRACE-1208` (proved) |
 | [Additive grade-offset entropy cancellation in true far dictionaries](../mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | `BGS-TRACE-1052` (proved) |
 | [A lower bound for the far-contact renewal remainder of the canonical form factor](../mathematics/fixed-map/native_far_contact_multireturn.md) | `BGS-TRACE-1012` (proved) |
@@ -442,6 +443,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Every fixed lag: signed deletion of high arithmetic innovation recurrence via translated all-power FIO and disjoint interval twirls](../mathematics/fixed-map/native_high_fixed_lag_innovation_twirl_deletion.md) | `BGS-TRACE-1193` (proved) |
 | [Native high-hook energy and the microscopic Poisson-square tail](../mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | `BGS-TRACE-1053` (proved) |
 | [Actual high-rank logarithmic free escape gates near a nonpair fixed quadruple](../mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | `BGS-TRACE-1264` (proved) |
+| [Scale-resolved actual holonomy multiplicativity and noncentral curvature](../mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | `BGS-TRACE-1297` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [Phase-profile spectral disk and a finite echo witness](../mathematics/fixed-map/native_joining_echo_spectral_disk.md) | `BGS-TRACE-1074` (proved) |

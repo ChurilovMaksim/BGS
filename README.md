@@ -96,10 +96,12 @@ The remaining issue is the distinct signed far-phase contribution of the full un
 
 The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) show why even exact fixed-winding constraints do not force pairing: a native classical invariant joining survives. [Centered state fluctuations](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) are Gaussian on random Heisenberg clocks, but the full statistic still depends on deterministic coherent trace-energy tails; weak Gaussian return laws alone cannot determine it.
 
+**[Actual exact stationary quantum norm gap](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md).** The entire degree-two exact stationary complement, not merely its classical limit, has an inverse-polylogarithmic holonomy gap. The broader fixed-order near-pair-band classical theorem is occupancy-free. Arbitrary near-total-charge clusters remain open; leading holonomy character constraints alone cannot force their pairing.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1359 registered claims; latest TRACE: BGS-TRACE-1295.**
-Proved at stated scope: 1267; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1361 registered claims; latest TRACE: BGS-TRACE-1297.**
+Proved at stated scope: 1269; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -109,6 +111,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1297](mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | Scale-resolved actual holonomy multiplicativity and noncentral curvature | proved |
+| [BGS-TRACE-1296](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity | proved |
 | [BGS-TRACE-1295](mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md) | Exact algebraic independence of complete trace energies on an explicit lacunary native tower | proved |
 | [BGS-TRACE-1294](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction | proved |
 | [BGS-TRACE-1293](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing | proved |
@@ -123,8 +127,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1284](mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) | Exact complete unmarked fourth-moment and broad signed trace renewal with finite microscopic excursion memory | proved |
 | [BGS-TRACE-1283](mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | Every fixed nonzero classical and actual quantum total bandwidth has uniform finite-block mixing including arbitrary masks | proved |
 | [BGS-TRACE-1282](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks | proved |
-| [BGS-TRACE-1281](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap | proved |
-| [BGS-TRACE-1280](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -34631,6 +34631,63 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1296",
+      "title": "Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+      "dependencies": [
+        "BGS-FM-018",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1075",
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293"
+      ],
+      "dependency_scope": "Independent proof checks of actual scalar operator cutoff/chord convolution, quadratic localization, logarithmic high fixed QE moments, exact sign/torus root energy, marginal bad column and sym/wedge/mixed forms, weighted exclusion, arbitrary-phase spectator-stable scalar lemma; fixed k product observable cross decoupling, high growing moment Gibbs transfer, clipping/partition rounding, exact multiplicity and torsion rigidity.",
+      "evidence": [
+        "evidence/research/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual full exact stationary degree-two complement has quantum norm coercivity: weighted common frame defect plus two fixed anchor defects ≥c/log N. Scalar graph gap and exact collective-root Dirichlet, symmetric/exclusion/mixed representation blocks; arbitrary-phase one-copy two-anchor gap ≥c/log N, including ancillas. Fixed-order exact zero-charge and shrinking unions of independent paired bands have only mixtures of product-area paired classical limits, no occupancy hypothesis, via quantitative averaged spectral row and Schatten block decoupling. Quantified transversal obstruction: at negligible residual and defects, near-zero clusters require at least cN/log²N index transversal and disjoint-charge packing. Does not infer independent paired-band support for arbitrary near total-charge clusters, nor the full signed Heisenberg comparison.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1297",
+      "title": "Scale-resolved actual holonomy multiplicativity and noncentral curvature",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-FM-018",
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293"
+      ],
+      "dependency_scope": "Independent checks of discrete coherent frame Gaussian Schur product, exact actual one-design noncentral defect and fixed-by-large commutator bounds, early/late finite-relative factor scale, actual entropy-gap pointwise Hölder and critical Hilbert–Schmidt dominated convergence.",
+      "evidence": [
+        "evidence/research/native_holonomy_subcritical_multiplicativity_and_critical_curvature/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual loop characters multiply in operator norm at subcritical winding scales; genuine order-one noncentral commutator defect on a positive weight of the larger polynomial frame with one fixed nonzero-mean anchor. Fixed-by-submacro commutators vanish under explicit exponent limit. Even critical leading anti-Wick character products are asymptotically multiplicative in normalized Hilbert–Schmidt norm because the actual conjugacy has pointwise superlinear modulus almost everywhere. The true critical winding quantum correction remains uncontrolled; no gap for arbitrary near-charge clusters or signed statistic.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

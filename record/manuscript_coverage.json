@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2a9bae13495e5718bce751f94695b43434395f91b7258a98f1e4597492deb0b1",
+  "registry_sha256": "6bc57b9d015ad40e09cfc1329bb88f170361ed531a03b62781cb80cbcc8ee177",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1359,
-    "claim_sources": 1126,
-    "claims_with_prose_locator": 1213,
-    "claims_with_primary_source_breadcrumb": 453,
+    "claims": 1361,
+    "claim_sources": 1128,
+    "claims_with_prose_locator": 1215,
+    "claims_with_primary_source_breadcrumb": 455,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1359,
+    "claims_with_either_locator": 1361,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1630,
+    "maintained_topic_paths": 1632,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -48870,6 +48870,87 @@
       "formalization": [],
       "registered_boundary": "Actual full unmarked canonical energies on N=41^(2^j−1), and one arbitrary nonzero finite signed algebraic aggregate of positive-clock squared intensities per selected level, are algebraically independent over the algebraic numbers. Exact toric Newton support is H times the generator difference polytope; cubic generator conductor forces new frequency directions when n>2m. No metric bound, statistical independence, convergence or nonconvergence, or sign of the canonical limit is inferred. The actual 41-adic normalized generator residue block has analytic characteristic polynomial with one simple and twenty double roots. Local inertia permutation p-primary exponent improves the separation requirement to n_next≥2n_previous, in particular N_j=41^(2^j), j≥0. This is a qualitative exact obstruction only.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1296",
+      "state": "proved",
+      "title": "Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity",
+      "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 24035
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 24036
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-018",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1075",
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293"
+      ],
+      "external_dependencies": [
+        "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010"
+      ],
+      "evidence": [
+        "evidence/research/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual full exact stationary degree-two complement has quantum norm coercivity: weighted common frame defect plus two fixed anchor defects ≥c/log N. Scalar graph gap and exact collective-root Dirichlet, symmetric/exclusion/mixed representation blocks; arbitrary-phase one-copy two-anchor gap ≥c/log N, including ancillas. Fixed-order exact zero-charge and shrinking unions of independent paired bands have only mixtures of product-area paired classical limits, no occupancy hypothesis, via quantitative averaged spectral row and Schatten block decoupling. Quantified transversal obstruction: at negligible residual and defects, near-zero clusters require at least cN/log²N index transversal and disjoint-charge packing. Does not infer independent paired-band support for arbitrary near total-charge clusters, nor the full signed Heisenberg comparison.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1297",
+      "state": "proved",
+      "title": "Scale-resolved actual holonomy multiplicativity and noncentral curvature",
+      "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 24464
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 24465
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-FM-018",
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_holonomy_subcritical_multiplicativity_and_critical_curvature/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual loop characters multiply in operator norm at subcritical winding scales; genuine order-one noncentral commutator defect on a positive weight of the larger polynomial frame with one fixed nonzero-mean anchor. Fixed-by-submacro commutators vanish under explicit exponent limit. Even critical leading anti-Wick character products are asymptotically multiplicative in normalized Hilbert–Schmidt norm because the actual conjugacy has pointwise superlinear modulus almost everywhere. The true critical winding quantum correction remains uncontrolled; no gap for arbitrary near-charge clusters or signed statistic.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -52109,6 +52190,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1296"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md",
       "topics": [
         "fixed-map"
@@ -52647,6 +52737,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1264"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1297"
       ]
     },
     {
