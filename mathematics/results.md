@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1405 registered claims: 1313 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1408 registered claims: 1316 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1295 claims)
+### TRACE family (1298 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2531,5 +2531,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1339` | **PROVED** | Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses |
 | `BGS-TRACE-1340` | **PROVED** | Actual centered seam diffraction and a quantitative one-step matched-deck singular gate |
 | `BGS-TRACE-1341` | **PROVED** | Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace |
+| `BGS-TRACE-1342` | **PROVED** | Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates |
+| `BGS-TRACE-1343` | **PROVED** | Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark |
+| `BGS-TRACE-1344` | **PROVED** | Complete critical modular innovation mark removal by kick caustics and invariant joining geometry |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
