@@ -46535,3 +46535,487 @@ theorem, not an assertion about the original physical pin.
 
 \noindent\mbox{BGS-TRACE-1423}.
 \BgsSource{mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md}{Proof and scope}.
+
+
+\section{Fixed-power anisotropic porosity on the separated geometric strata}
+
+The actual variable rectangle line-hole conclusion can be upgraded to fixed-power anisotropic porosity on rate-separated strata. This identifies a rigorous restricted setting for the primary anisotropic fractal uncertainty theorem of Jin, Zhang and Zhang~\cite{JinZhangZhang2026}, Definition 4.7 and Theorem 4.13, despite the cusp obstruction for the full exterior trap.
+
+Fix $r,c>0$, an integer $n_0$, and a compact product unstable normal chart square inside a fixed enlarged chart. Write $a_n=\Lambda_n(x)$, $b_n=\Lambda_n(y)$, with the second coordinate the fast leg. We decrease $c$ if necessary to have $c<\log\Lambda_{\max}$, where $1<\Lambda_{\min}\le\Lambda_u\le\Lambda_{\max}$. Put
+\[
+ \alpha_0=1-c/\log\Lambda_{\max}\in(0,1),\qquad
+ \alpha\in(\alpha_0,1).
+\]
+The infinite separated stratum is
+\[
+ S^u=\{(x,y)\in K_+(r): b_n/a_n\ge e^{cn}\ \text{for all }n\ge n_0\}.
+\]
+For $0<h<1$, $\sigma>1/2$ and fixed sufficiently large $K$ also define the variable fast stopping date
+\[
+ n_h(x,y)=\min\{n\ge0:b_n\ge K h^{-\sigma}\}.
+\]
+The finite stopped stratum $S_h^u$ imposes $b_n/a_n\ge e^{cn}$ only for $n_0\le n\le n_h(x,y)$ and requires diagonal avoidance for all dates $0,\ldots,n_h(x,y)+J_0$, with the uniform macroscopic hole horizon $J_0$ from Theorem~\ref{thm:native-product-trap-line-exclusion}.
+
+\begin{theorem}[Uniform anisotropic holes at fixed powers and adaptive stopping scales]
+\label{thm:native-rate-separated-anisotropic-strata}
+The coordinate image of $S^u$ in the chosen compact chart, extended as the empty set outside the chart square, is $\alpha$-anisotropically porous along the fast axis at every scale $0<l\le1$: each fast-axis segment of length $l$ has a point centered in an absent rectangle of fast and slow half widths $\gamma l,\gamma l^\alpha$, respectively, for fixed $\gamma>0$. The coordinate images of $S_h^u$ have the same uniform property on scales $h^\sigma\le l\le1$, for sufficiently large fixed $K$. All constants are uniform over the local chart base, and in the finite-time statement uniform in $h$. Identical inverse-time stable statements hold with inverse stable expansion products. Both orientations of the fast leg are allowed.
+\end{theorem}
+\begin{proof}
+Work in coordinates ordered (fast,slow), so that a recentering at a point of the compact chart changes the two coordinates affinely, with positive slopes $c_f,c_s$ bounded uniformly above and below. On either stratum, at eligible dates,
+\[
+ a_n\le b_ne^{-cn}\le b_n^{\alpha_0},
+\]
+since $b_n\le\Lambda_{\max}^n$.
+
+Consider a fast-axis segment of sufficiently small length $l$ with midpoint $p$. If its midpoint rectangle of half widths $\gamma_0l,\gamma_0l^\alpha$ has no stratum point, it already gives a hole. Otherwise recenter the two leaf charts at a stratum point in this rectangle. The image of the midpoint in the recentered coordinates has fast absolute value at most $c_f\gamma_0 l$ and slow absolute value at most $c_s\gamma_0 l^\alpha$. The full segment has fast length $c_fl$. Even if the original midpoint is outside the compact chart square, proximity to the selected point puts it in the fixed enlarged chart for small $l$.
+
+Choose the macroscopic chart radius $a_0$ and fixed hole segment length $\ell_0$ in Theorem~\ref{thm:native-product-trap-line-exclusion}, taking $\ell_0$ much smaller than $a_0/\Lambda_{\max}$. Choose $n$ first with $b_n c_fl\ge4\ell_0$. Thus $4\ell_0\le b_n c_fl<4\Lambda_{\max}\ell_0$. For uniformly small $l$, $n\ge n_0$. In the finite stopped case $l\ge h^\sigma$ gives $b_n\le C_*h^{-\sigma}$ for fixed $C_*$, so $n\le n_h$ if $K>C_*$. The eligible slow expansion bound applies. After exact diagonal rescaling the fast midpoint displacement is at most $4\Lambda_{\max}\ell_0\gamma_0$ and the slow midpoint displacement is at most
+\[
+ c_s\gamma_0a_n l^\alpha\le C\gamma_0 l^{\alpha-\alpha_0}.
+\]
+For fixed suitably small $\gamma_0$ and uniformly small $l$, the central subsegment of rescaled length $\ell_0$ lies in $[-a_0,a_0]^2$. The macroscopic hole theorem gives a ball of fixed radius $\eta$ centered on it outside forward survival through $J_0$. Pull back by the exact diagonal dynamics and the affine recentering. The resulting ellipse in the enlarged original chart has center on the original line segment and semiaxes
+\[
+ \frac{\eta}{b_n c_f}\gtrsim l,\qquad
+ \frac{\eta}{a_n c_s}\gtrsim l^{\alpha_0}\ge l^\alpha.
+\]
+Every point there enters the diagonal hole at a date $n+j$, $0\le j\le J_0$, so it misses the infinite stratum.
+
+For the finite stopped stratum there is an additional issue because the points of the ellipse have their own stopping dates. At date $n$ they are within fixed local physical unstable arclength of the recentering center on each leaf. At every earlier date $j<n$ that arclength distance is at most $C\Lambda_{\min}^{-(n-j)}$ by backward contraction along the unstable leaf. Summing the Hölder log-expansion differences gives a uniform distortion factor $D_*>1$ for their fast products $\widetilde b_n\le D_*b_n$. Choose at the outset $K>D_*C_*$. Then $\widetilde b_n<K h^{-\sigma}$, and since forward products strictly increase, the point's own stopping date is greater than $n$. Membership in the finite stratum would require it to survive through at least $n+J_0$, contradicting its entry into the hole. Thus the ellipse misses the entire varying-stop stratum.
+
+In either case inscribe a closed rectangle of fixed smaller half-width fractions of $l,l^\alpha$ strictly inside the open ellipse. Parts outside the compact chart are outside its coordinate set by definition. For larger segment lengths up to 1 use a fixed short central subsegment; its fixed positive hole widths still give the required fractions after reducing the constant. The same proof for the inverse map establishes the stable assertion.
+\end{proof}
+
+\begin{corollary}[Flat Fourier uncertainty for same-fast separated charts]
+\label{cor:native-separated-strata-flat-fup}
+Let $X,Y$ be two infinite separated chart images, for forward unstable and backward stable strata respectively, with the same fast leg. Identify their Euclidean normal-coordinate planes with fast and slow axes paired in the usual flat Fourier transform. Then for some $C,\beta>0$,
+\[
+ \|\mathbf1_X\mathcal F_h\mathbf1_Y\|_{L^2(\mathbb R^2)\to L^2(\mathbb R^2)}
+ \le Ch^\beta .
+\]
+\end{corollary}
+\begin{proof}
+Choose a common fixed $\alpha<1$ exceeding the two $\alpha_0$ exponents. Theorem~\ref{thm:native-rate-separated-anisotropic-strata} verifies Definition 4.7 of Jin, Zhang and Zhang~\cite{JinZhangZhang2026} on scales $[h,1]$. The orthogonal coordinate axes on the two shores have the required crossed perpendicularity, since the dominant axis of each is the same fast leg. Their Theorem 4.13 therefore gives the stated flat semiclassical Fourier bound.
+\end{proof}
+
+The geometric likelihood contrast in Theorem~\ref{thm:native-product-trap-exponential-lyapunov-contrast} gives relevance to fixed avoiding displacement graphs: for any fixed $\delta$ whose entire signed bare orbit stays away from zero, at physical area-almost every source $x$ the partner point $R_\delta x$ is the faster leg at a uniform strictly positive exponential ratio eventually at all dates, in both forward unstable and backward stable expansions. Intersect the two full source-area sets and decrease the rate to their minimum. Those graph points thus lie in a countable union of same-fast separated strata, with constants that may deteriorate as $n_0$ increases. This source-area law is not the conditional law of physical product area over the bare displacement, and is not an assertion for arbitrary area-marginal invariant joinings or entangled quantum states. In particular the preceding corollary neither handles opposite-fast or rate-balanced strata nor supplies the required physical semiclassical support in the normal-coordinate planes.
+
+\noindent\mbox{BGS-TRACE-1424}.
+\BgsSource{mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md}{Proof and scope}.
+
+
+\section{Anisotropic uncertainty for smooth product phase transitions}
+
+For the actual finite rate-separated normal-chart strata there is a stronger Euclidean operator conclusion than flat Fourier uncertainty: their fixed-power porosity also controls arbitrary fixed smooth separable nondegenerate phase transitions. This addresses the product chart-transition class, independently of the outstanding physical support and propagation problem.
+
+\begin{theorem}[Separable-phase anisotropic fractal uncertainty]
+\label{thm:separable-nonlinear-anisotropic-fup}
+Let $X_h,Y_h\subset\mathbb R^2$ be uniformly bounded measurable sets, both uniformly $\alpha$-anisotropically porous along the first coordinate, in the sense of Definition 4.7 of Jin, Zhang and Zhang~\cite{JinZhangZhang2026}, on scales $h^\sigma\le l\le1$, with fixed $\alpha<1$, $\alpha>0$ and $\sigma>1/2$. Let $\phi_i(x_i,y_i)$ be smooth real phases on fixed compact rectangular neighborhoods, with $|\partial_{x_i}\partial_{y_i}\phi_i|\ge c_1>0$, $i=1,2$. Let $a(x,y)$ be smooth compactly supported in the interior of the product of these neighborhoods. Define
+\[
+ (\mathcal B_h f)(x)=(2\pi h)^{-1}
+       \int_{\mathbb R^2}e^{i[\phi_1(x_1,y_1)+\phi_2(x_2,y_2)]/h}
+                               a(x,y)f(y)\,dy .
+\]
+There are $C,\beta>0$, uniform in the allowed sets and small $h$, such that
+\[
+        \|\mathbf1_{X_h}\mathcal B_h\mathbf1_{Y_h}\|_{2\to2}
+                     \le Ch^\beta .
+\]
+The estimate allows fixed smooth seminorm bounds and a fixed uniform mixed derivative lower bound, and also holds for a fixed finite sum of these local operators.
+\end{theorem}
+\begin{proof}
+We adapt the flat strip and almost-orthogonality argument of Jin, Zhang and Zhang~\cite{JinZhangZhang2026}, using the relaxed-scale one-dimensional porous FUP (Dyatlov, Jin and Nonnenmacher, \emph{Control of eigenfunctions on surfaces of variable curvature}, arXiv:1906.08923, Proposition 2.10).
+
+\medskip
+\noindent\textit{Amplitude and masks.}
+Choose smooth one-variable compact cutoffs in the phase rectangles, equal to one on the projections of the amplitude support. Extend $a$ periodically and smoothly in an enclosing box and expand its Fourier series, whose coefficients are absolutely summable. Each term, multiplied by the product cutoffs, is a tensor product $B_{1,h}\otimes B_{2,h}$ of one-dimensional phase operators with these fixed cutoffs and left/right coordinate modulations. The modulations commute with the set indicators and are unitary. It thus suffices to prove the estimate for the tensor product with a constant independent of the Fourier indices, then sum the coefficient absolute values. Each $B_i$ is uniformly $L^2$ bounded: its $B_iB_i^*$ kernel is bounded by $C_M h^{-1}(1+|x_i-x_i'|/h)^{-M}$, using integration by parts in $y_i$ when $|x_i-x_i'|\ge h$. The phase derivative difference has absolute value at least $c_1|x_i-x_i'|$ by constant sign of the mixed derivative on the connected rectangle, and its higher derivatives are $O(|x_i-x_i'|)$. Schur integration gives the uniform bound.
+
+Choose $\varepsilon>0$ small and fixed such that
+\[
+ A=\tfrac12+\varepsilon<\sigma,\qquad B=\alpha A<\tfrac12,
+ \qquad \tfrac38<\theta<1-A
+\]
+for some $\theta$. In particular $\theta<1/2<A$. Smooth indicators $\chi_X,\chi_Y$ equal to one on the sets, bounded by one and supported in anisotropic neighborhoods of fast thickness $O(h^A)$ and slow thickness $O(h^B)$, are obtained by convolution of slightly thickened indicators with compact scaled mollifiers. They have derivative bounds
+\[
+ |\partial_1^j\partial_2^k\chi|\le C_{jk} h^{-Aj-Bk}.
+\]
+It suffices to bound $\chi_X(B_1\otimes B_2)\chi_Y$. The same argument permits any fixed multiples of the stated thickening sizes, by adjustment of the constants below.
+
+Partition the fast coordinates on both shores into smooth overlapping cells of width $O(h^\theta)$ and slow coordinates into smooth overlapping strips of width $O(h^B)$, using translates of fixed smooth compact rescaled partitions of unity. Write
+\[
+ T_{jl}=m^X_j(B_1\otimes B_2)m^Y_l,\qquad
+ m^X_j=\chi_X\psi_{j_1}^{\rm fast}\psi_{j_2}^{\rm slow},
+ \quad j=(j_1,j_2),\ l=(l_1,l_2),
+\]
+and similarly for $Y$. The masks retain the preceding derivative bounds since $\theta<A$. Their sum is the required operator, with finitely many active indices for each $h$.
+
+\medskip
+\noindent\textit{Uniform small block norm.}
+For every fixed slow strip the projection of its part of the support of $\chi_X$ onto the fast axis is uniformly one-dimensionally porous on scales $[C_2h^A,1]$, and similarly for $\chi_Y$. Indeed apply the anisotropic hole on the middle line of the slow strip, using a central subsegment of the requested interval to keep the hole inside that interval. For length $l\ge C_2h^A$ with sufficiently large fixed $C_2$, the fast hole width dominates the fast thickening; the slow width $\gtrsim l^\alpha$ dominates both the strip and slow thickening since $B=\alpha A$. Thus a fixed-fraction fast subinterval misses the projected support. This scale and its fixed-fraction central subscale exceed $h^\sigma$ for small $h$ since $A<\sigma$. Intersecting the projection with a fast cell cannot worsen porosity.
+
+Insert these fast-coordinate projections, restricted to the two fast cells, immediately adjacent to the tensor operator before the masks. The block norm is bounded by the norm of $B_1$ between the two projected cell sets times the bounded slow factor. Let $x_0,y_0$ be fast cell centers (or points of the cell in the respective phase rectangle if necessary), and $d=\partial_x\partial_y\phi_1(x_0,y_0)$, bounded away from zero. On the cell product,
+\[
+ \phi_1(x,y)=\phi_1(x,y_0)+\phi_1(x_0,y)-\phi_1(x_0,y_0)
+      +d(x-x_0)(y-y_0)+O(h^{3\theta}).
+\]
+The remainder is the double integral of $\partial_x\partial_y\phi_1-d$, giving the cubic bound uniformly. Remove the separated phases by unitary multiplication. The restricted one-dimensional operator differs from its bilinear Fourier kernel by Hilbert--Schmidt norm at most $C h^{4\theta-3/2}$: the pointwise error is bounded by $Ch^{-1/2}h^{3\theta-1}$ and the square root of the cell-pair area by $Ch^\theta$. This is a positive power.
+
+Translate and rescale the cells by $h^\theta$. The bilinear Fourier parameter becomes $h'=h^{1-2\theta}/|d|$, up to a fixed bounded normalization and possible reflection. The rescaled sets remain porous on scales $[Ch^{A-\theta},1]$. Choose
+\[
+ \tfrac12<q<\min\!\left(1,\frac{A-\theta}{1-2\theta}\right).
+\]
+This is possible because $A>1/2$. For all sufficiently small $h$ the porosity holds on $[(h')^q,1]$, with constants absorbed by the strict exponent margin. Proposition 2.10 of Dyatlov, Jin and Nonnenmacher applies with lower exponent $q$ and upper exponent 0 on both shores, since the intersection of the porous and complementary scale exponent intervals has positive length $2q-1$. Consequently the bilinear block is $O(h^{\beta_1})$ for some $\beta_1>0$, uniformly over cells, including the bounded cutoff factors. Together with the Hilbert--Schmidt error and the slow bound this proves $\|T_{jl}\|\le Ch^{\beta_2}$ for some $\beta_2>0$.
+
+\medskip
+\noindent\textit{Almost orthogonality on both shores.}
+The product $T_{jl}^*T_{j'l'}$ is zero if the output cells are separated beyond a fixed number in either coordinate, by disjoint mask supports. Otherwise take a widely separated input coordinate $i$ with index separation $D_i=|l_i-l'_i|$, and set $t_1=\theta,t_2=B$. Then $|y_i-y_i'|\ge c D_i h^{t_i}$. The product kernel has prefactor $(2\pi h)^{-2}$, compact $x$-integration, and phase $\sum_i[\phi_i(x_i,y_i')-\phi_i(x_i,y_i)]$. Its derivative in the separated coordinate $x_i$ has magnitude at least $c_1|y_i-y_i'|$ and higher derivatives bounded by constants times this separation. Each derivative of the intermediate smooth masks costs at most $h^{-u_i}$, where $u_1=A,u_2=B$. Integrating by parts $M$ times in $x_i$ bounds the kernel by
+\[
+ C_M h^{-2}\left(\frac{h^{1-t_i-u_i}}{D_i}\right)^M.
+\]
+The reciprocal phase derivative and each of its fixed-order derivatives is $O(1/|y_i-y_i'|)$ by the higher phase derivative bounds, so this accounting includes derivatives hitting the integration-by-parts coefficients. Compact support avoids boundary terms. The exponents $1-\theta-A$ and $1-2B$ are strictly positive. Schur integration over fixed input support preserves the bound in norm. Choosing $M$ large yields arbitrary power decay in $h$ and in the far index separation, absorbing the initial $h^{-2}$. The estimate for $T_{jl}T_{j'l'}^*$ is identical with both shores interchanged, integrating in $y_i$ instead. Nearby pairs have both product norms bounded by $Ch^{2\beta_2}$. Summing square roots of these two sets of norm bounds over the four-dimensional index lattice (using arbitrarily high far powers) and applying Cotlar--Stein gives $\|\sum_{jl}T_{jl}\|\le Ch^\beta$. This proves the assertion.
+\end{proof}
+
+By Theorem~\ref{thm:native-rate-separated-anisotropic-strata}, the actual forward and backward finite stopped chart images satisfy the porosity assumptions here when their fast coordinate labels agree and the coordinate planes are paired in the specified dual orientation. Thus the bound applies to their small thickenings and smooth separated nondegenerate product phase transitions. It is not a general nonseparable-phase theorem and does not make a nonsmooth transverse straightening assumption. In particular a physical exterior quantum bound still requires microlocal support propagation through the adaptive stopping times, identification of the corresponding smooth chart transitions on those cutoffs, and handling the other rate strata. The present theorem alone gives neither a uniform broad-exterior quantum norm gap nor the complete unmarked statistic.
+
+\noindent\mbox{BGS-TRACE-1425}.
+\BgsSource{mathematics/fixed-map/native_separable_nonlinear_anisotropic_fractal_uncertainty.md}{Proof and scope}.
+
+
+\section{Coherent exclusion of prescribed displacement tracks}
+\label{sec:native-coherent-track-exclusion}
+
+The translation likelihood contrast has a direct consequence for the positive quantum kernel at every clock, independently of a long-time Egorov formula. Let \(F=hLh^{-1}\) be the fixed nonlinear map in bare linear coordinates, \(\lambda_0>1\) the expanding eigenvalue of \(L\), and \(\nu=(h^{-1})_*\mathrm{area}\) the pressure-zero Gibbs measure of the geometric potential. We use the nonzero coefficients of \(\nu\) at both integral basis frequencies, as established by the fixed-pin Fourier calculation, and a positive Hölder exponent \(b_h\) for \(h^{-1}\). Distances below are the flat torus distance, or an equivalent norm with fixed constants.
+
+Write \(X_N=(N^{-1}\mathbb Z/\mathbb Z)^2\). The normalized physical packets \(\psi_x\), \(x\in X_N\), have exact frame resolution \(\sum_x|\psi_x\rangle\langle\psi_x|=NI\). For any unitary \(V\) on the physical \(N\)-dimensional space put
+\[
+ \mu_{V,N}(x,y)=N^{-3}|\langle\psi_y,V\psi_x\rangle|^2,
+ \qquad u=h^{-1}x,\quad v=h^{-1}y .
+\]
+By the frame identity and unitarity this probability has both marginals exactly uniform on \(X_N\). In particular, \(V\) may be any power of the original Floquet operator, including at Heisenberg clocks.
+
+\begin{theorem}[Prescribed logarithmic coherent tracks]
+\label{thm:prescribed-log-coherent-tracks}
+Fix \(\epsilon>0\) and \(0<\gamma\le1\). For a prescribed \(\delta\in\mathbb T^2\), suppose
+\[
+ \#\{0\le j<n:d(L^j\delta,0)\ge\epsilon\}\ge\gamma n.
+\]
+There are fixed \(r_0,\kappa_0,a,c,C>0\) such that the relation
+\[
+ {\cal T}_n(\delta)=
+ \{(x,y):\#\{0\le j<n:d(L^jv,L^ju+L^j\delta)>r_0\}
+                      \le\kappa_0 n\}
+\]
+satisfies
+\[
+                 \mu_{V,N}({\cal T}_n(\delta))\le Ce^{-cn}
+\]
+uniformly in \(1\le n\le a\log N\), in the admitted displacements, and in all \(V\). The same estimate holds for every continuum coupling of physical area with itself, for all \(n\). More generally, if \(q\) informative dates are retained with sufficiently large fixed separation, the bound is \(Ce^{-cq}\) when no defects are permitted, or when the number of defects is at most a sufficiently small fixed multiple of \(q\).
+\end{theorem}
+
+\begin{proof}
+Set \(e_k(w)=e^{-2\pi i k\cdot w}\) and \(z_k=\int e_k\,d\nu\). Compactness away from the \(\epsilon\)-ball and the two nonzero coefficients give a fixed gap at one of \(k=e_1,e_2\) on a positive fraction of the informative dates. Choose one \(k\) and thin by a sufficiently large fixed separation \(M\), retaining \(q\ge c_{\gamma,M}n\) dates (bounded short calendars are absorbed in constants) on which
+\[
+ D_j=z_k(1-e_k(L^j\delta)),\qquad \kappa\le |D_j|\le2
+\]
+with \(\kappa>0\) fixed. Consider the real statistics, summing over these dates only,
+\[
+ Y(v)=\Re\sum_j\overline{D_j}e_k(L^jv),\qquad
+ X(u)=\Re\sum_j\overline{D_j}e_k(L^j\delta)e_k(L^ju).
+\]
+Their equilibrium expectations differ by exactly
+\(\mathbb E_\nu Y-\mathbb E_\nu X=\sum_j|D_j|^2\ge\kappa^2q\).
+Each statistic is a sum of uniformly bounded, uniformly Lipschitz functions of separated dates of the Gibbs orbit. The separated-time Gibbs concentration estimate proved for the affine-normalizer likelihood contrast (its equilibrium form, before transfer to periodic-point measures) bounds each wrong tail at any fixed sufficiently small positive fraction of \(\kappa^2q\) by \(Ce^{-cq}\), uniformly in the deterministic coefficients and selected times. Its separation requirement is met by the original choice of \(M\).
+
+For a related pair the Fourier Lipschitz estimate gives
+\[
+ |Y(v)-X(u)|\le C_k r_0q+4\kappa_0n .
+\]
+Choose \(r_0,\kappa_0\) sufficiently small, after the thinning constants, so this is at most \(\kappa^2q/4\). If both statistics were within \(\kappa^2q/4\) of their own equilibrium expectations, their difference would instead be at least \(\kappa^2q/2\). Thus every related pair belongs to a union of two atypical marginal events. For a continuum coupling both bare marginals are \(\nu\), proving the estimate without any assumption about the dependence of \(u,v\).
+
+For the finite frame, couple area to the uniform mesh by equal-area nearest mesh cells. The physical distance is \(O(N^{-1})\), hence the bare distance is \(O(N^{-b_h})\). Since \(\|L^j\|\le C\lambda_0^j\), choose \(a\log\lambda_0<b_h/2\). The statistics change by at most \(CqN^{-b_h/2}=o(q)\) under this coupling for all dates \(j<n\le a\log N\). The discrete marginal exceptional event at a fixed threshold is thus bounded by the continuum event at half that threshold. Apply the same marginal union bound, using the exact frame marginals. In the sparse informative-date variant the expectation gap and approximation costs are proportional to \(q\); replace \(4\kappa_0n\) by four times the admitted number of defects. All other estimates are identical.
+\end{proof}
+
+For example a union of at most \(N^{ca/2}\) predetermined tracks of length \(\lfloor a\log N\rfloor\) has polynomially small coherent mass. The theorem also applies with a fixed constant in the bound if each mesh marginal is merely dominated by a fixed multiple of uniform.
+
+\begin{corollary}[Displacement entropy under full avoidance]
+Let \(\mu\) be an \(F\times F\)-invariant coupling of area with itself supported on
+\(\{(x,y):d(F^j x,F^j y)\ge r\text{ for all }j\in\mathbb Z\}\), \(r>0\).
+Its bare displacement law \(\eta=(h^{-1}y-h^{-1}x)_*\mu\) has \(h_\eta(L)\ge c_r>0\).
+\end{corollary}
+\begin{proof}
+The law \(\eta\) is \(L\)-invariant and, by uniform continuity of \(h\), supported on a compact invariant set \(D_\epsilon=\{\delta:d(L^j\delta,0)\ge\epsilon,\ j\in\mathbb Z\}\) for some fixed \(\epsilon>0\). Every length-\(n\) forward Bowen ball about a point of \(D_\epsilon\), of radius \(r_0\) from Theorem~\ref{thm:prescribed-log-coherent-tracks}, pulls back to its no-defect track. Hence its \(\eta\)-mass is at most \(Ce^{-cn}\). Choose a finite measurable partition into sets of diameter \(\le r_0\). Every positive-mass atom of its \(n\)-fold forward join lies in the Bowen ball of a point of \(D_\epsilon\), so the partition entropy is at least \(cn-\log C\). Division by \(n\) and the partition entropy limit prove the claim.
+\end{proof}
+The same reasoning applies to a nonzero full-trap component of a limiting invariant coherent joining after normalization: the marginals of its restriction are invariant and dominated by area, so area ergodicity makes the normalized marginals exactly area. This excludes finite, periodic, and zero-entropy displacement supports for that component. It does not exclude positive-entropy trapped joinings.
+
+\subsection{Simultaneous exclusion of nonzero low-order bare torsion}
+\label{subsec:coherent-low-torsion}
+The sparse informative-date version gives a concrete arithmetic family on which the track count is affordable.
+
+\begin{theorem}[Low-order torsion tubes]
+\label{thm:coherent-low-torsion-tubes}
+There exist fixed \(\zeta,c_*,c',C>0\) such that, if
+\[
+ R_N=N^{-\zeta},\qquad H_N=\lfloor e^{c_*\sqrt{\log N}}\rfloor,\qquad
+ {\cal D}_{H_N}=\{\delta\in\mathbb T^2:2\le\operatorname{ord}\delta\le H_N\},
+\]
+then, uniformly in every unitary \(V\),
+\[
+ \sum_{\delta\in{\cal D}_{H_N}}
+       \mu_{V,N}\{d(v-u,\delta)\le R_N\}
+                     \le Ce^{-c'\sqrt{\log N}} .
+ \tag{*}
+\]
+A fixed constant multiple of \(R_N\), in particular a square in place of the ball, is also admissible.
+\end{theorem}
+\begin{proof}
+Fix \(\epsilon_0>0\) so small that \((1+\|L\|)\epsilon_0\) is below the shortest nonzero lattice norm. A nonzero rational point of order at most \(H\) cannot have \(2J_H+1\) consecutive iterates in this ball for \(J_H=C_0\lceil\log(2H)\rceil\), with \(C_0\) sufficiently large. Indeed consecutive centered small lifts then obey the homogeneous linear recursion. From the two end lifts of that block, the middle lift's stable and unstable coordinates are each bounded by \(C\epsilon_0\lambda_0^{-J_H}\), so the middle lift has ordinary sup norm \(<1/H\). The linear integral automorphism preserves the point's nonzero order, which makes this impossible. Every length-\(n\) calendar therefore contains at least \(cn/\log(2H)-1\) informative dates at radius \(\epsilon_0\), with the same form after the basis-frequency selection and fixed-gap thinning.
+
+Choose a fixed \(\zeta>0\) sufficiently small and \(a\) with \(a\log\lambda_0<\min(\zeta,b_h/2)\); set \(n=\lfloor a\log N\rfloor\). A displacement initially within \(R_N\) of \(\delta\) stays within \(C\lambda_0^nR_N=o(1)\) of its bare track during this calendar. Thus the no-defect sparse estimate of Theorem~\ref{thm:prescribed-log-coherent-tracks} bounds each tube by \(C\exp[-cn/\log(2H_N)]\). There are at most \(\sum_{h\le H_N}h^2=O(H_N^3)\) such offsets. Taking \(c_*^2\) sufficiently small compared with the fixed exponent constants proves \((*)\). A fixed radius multiplier changes neither argument. Nonzero centers have distance \(\ge c/H_N\) from zero; distinct centers have mutual distance \(\ge c/H_N^2\). Thus these neighborhoods exclude zero and are disjoint for large \(N\).
+\end{proof}
+
+\subsection{Actual holonomy echo observable}
+The preceding estimate also controls a genuine operator test. Use the native unitary bare-character holonomy insertions \(D_{N,b}\) in the ordinary-half convention. The previously proved growing-square symbol approximation (with the raw sign removed) is
+\[
+ \|D_{N,b}-\operatorname{Op}^{\square}_N(f_b)\|_{2,N}
+        \le CN^{-.009},\qquad
+ f_b(x)=e^{2\pi i b\cdot h^{-1}(x)},\quad
+ \|b\|_\infty\le N^{.001}.
+\]
+Here \(\|\cdot\|_{2,N}\) denotes normalized Hilbert--Schmidt norm and \(\operatorname{Op}^{\square}_N\) uses the centered physical Weyl square. Set \(B_N=\lfloor N^\beta\rfloor\), \(0<\beta<\min(.001,b_h/8)\), reducing \(\zeta<\beta/2\) and \(a\) above as necessary. Write the exact anti-Wick map \(A_N(f)=N^{-1}\sum_x f(x)|\psi_x\rangle\langle\psi_x|\). Uniformly in \(\|b\|_\infty\le B_N\),
+\[
+                 \|A_N(f_b)-D_{N,b}\|_{2,N}\le CN^{-\omega}
+                 \tag{**}
+\]
+for some fixed \(\omega>0\).
+Indeed \(f_b\) has Hölder norm at most \(C(1+|b|)\) at exponent \(b_h\). Positive tensor Jackson smoothing at degree \(O(N^{1/4})\) has sup error \(C(1+|b|)N^{-b_h/4}\). Anti-Wick quantization contracts the sup norm and centered-square Weyl quantization contracts \(L^2\) to normalized Hilbert--Schmidt norm. On the smoothed polynomial the exact packet covariance gives, in the consistent physical ordinary convention,
+\[
+ A_N(e_\ell)=a_{\ell,N}W_\ell,\qquad
+ |a_{\ell,N}-1|\le C|\ell|N^{-1/2}
+ \quad (|\ell|\le CN^{1/4}).
+\]
+The reference packet's modulation defect follows from its \(O(\sqrt N)\) position support, and the translation defect from telescoping its first-difference norm \(O(N^{-1/2})\); the ordinary half-phase costs \(O(|\ell|^2/N)\), which is smaller in this range. The smooth polynomial has \(L^2\) norm at most one; its alias-free Weyl expansion is orthogonal. The quantization difference on that polynomial is therefore \(O(N^{-1/4})\) in normalized Hilbert--Schmidt norm. Together with the two smoothing errors and the native symbol estimate this proves \((**)\).
+
+Define
+\[
+ {\cal E}_{N,b}(V)=\operatorname{tr}_N(D_{N,b}VD_{N,b}^*V^*),
+ \qquad
+ P_R(w)=\prod_{i=1}^2(1-\|w_i\|_{\mathbb R/\mathbb Z}/R)_+ ,
+\]
+where \(\operatorname{tr}_N=N^{-1}\operatorname{Tr}\) and \(R=R_N<1/2\).
+The exact coherent product identity gives
+\[
+ \int e^{2\pi i b\cdot(v-u)}d\mu_{V,N}
+          =\operatorname{tr}_N(A_N(f_b)V A_N(\bar f_b)V^*).
+\]
+Two telescoping factors, \((**)\), and Hilbert--Schmidt Cauchy--Schwarz bound its difference from \({\cal E}_{N,b}(V)\) by \(CN^{-\omega}\). No approximation of \(V\) itself is used.
+
+The tensor tent has nonnegative Fourier coefficients
+\(\alpha_b=R^2\operatorname{sinc}^2(Rb_1)\operatorname{sinc}^2(Rb_2)\), with \(\operatorname{sinc}(t)=\sin(\pi t)/(\pi t)\) and value one at zero. They sum to one, and their sum outside the square \(\|b\|_\infty\le B_N\) is \(O((RB_N)^{-1})\) by the elementary one-dimensional squared-sinc tail. Thus the real test
+\[
+ {\cal F}_{\delta,N}(V)=
+  \Re\sum_{\|b\|_\infty\le B_N}\alpha_b e^{-2\pi i b\cdot\delta}
+                                              {\cal E}_{N,b}(V)
+\]
+obeys
+\[
+ \left|{\cal F}_{\delta,N}(V)
+           -\int P_R(v-u-\delta)d\mu_{V,N}\right|
+       \le C\big(N^{-\omega}+(RB_N)^{-1}\big).
+\]
+The integral is positive and supported in the corresponding small square. Summing this polynomial error over \(O(H_N^3)=N^{o(1)}\) centers and using Theorem~\ref{thm:coherent-low-torsion-tubes} yields the actual all-clock estimate
+\[
+ \boxed{\displaystyle
+  \sum_{\delta\in{\cal D}_{H_N}}
+                |{\cal F}_{\delta,N}(U_N^m)|
+              \le Ce^{-c'\sqrt{\log N}}\qquad(m\in\mathbb Z).}
+\]
+In fact it holds for every unitary \(V\) in place of \(U_N^m\). The test concerns the actual low bare-character holonomy correlations on the unmarked clock, not a replacement periodic-root affine sum. The translation is in bare topological coordinates, not a physical ordinary Weyl translation in the nonlinear map. No estimate here includes zero or the full \(N\)-torsion grid.
+
+The concentration exponent is not shown to pay the entropy \(\log\lambda_0\) of the unrestricted displacement Bowen-cell cover. In particular allowing every offset chosen separately for each packet pair would simply cover the pair space; the diagonal has zero discriminatory gap. These results therefore do not estimate the full scalar trace or establish the positive Planck Abel upper bound.
+
+\noindent\mbox{BGS-TRACE-1426}.
+\BgsSource{mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md}{Proof and scope}.
+
+
+\section{Scalar spectral-residue lift and superpolynomial radial scales}
+\label{sec:scalar-residue-radial-bound}
+
+The preceding multiscale phase-volume theorem has a further
+improvement: its prefactor can be reduced to
+\(\exp(CN\log(2N))\) by replacing the common eigenbasis lift with
+scalar spectral residues. With
+\(D'=\lceil C N p^{1/10}\rceil\) and
+\(r'(j)=\max(j,2j-D')\), the joint estimate (1) of
+Section~\ref{sec:full-phase-torus-multiscale-bound} holds
+with this rank function and prefactor \(\exp(CN\log(2N))\)
+for \(R_j\le cN^{-1/20}\).
+Consequently
+\[
+ \log B_N(\rho^2)\le CN\log(2N)+D'|\log(1-\rho)|
+       +N\log(2+|\log(1-\rho)|),
+ \quad \rho\ge\tfrac12,\quad 1-\rho\le cN^{-1/20}. \tag{1}
+\]
+In particular the simultaneous normalized radial exponent tends
+to zero if \(p_N\to0\) and
+\(|\log(1-\rho_N)|/\log(2N)\to\infty\).
+This reaches superpolynomially small radial scales, not a fixed
+power of \(N^{-1}\), the Planck radial scale, or the physical
+Heisenberg statistic.
+
+\paragraph{Generic simplicity.}
+Every unitary \(M\) admits a diagonal phase twist with simple
+spectrum. Indeed, at a repeated eigenvalue with spectral
+projection \(P\) of rank \(m\ge2\), choose a coordinate \(x\)
+with \(Pe_x\ne0\).
+The perturbation \(e^{itE_{xx}}U\) has isolated-cluster
+Hermitian log differential \(P E_{xx}P\), of rank one with
+one positive eigenvalue. For sufficiently small nonzero \(t\),
+that direction splits from the other \(m-1\) directions:
+the effective logarithm is \(tP E_{xx}P+O(t^2)\),
+so this also follows by minmax.
+Other originally distinct clusters stay disjoint by spectral
+continuity. The number of distinct eigenvalues strictly
+increases. Iterating finitely often within the phase torus
+produces simplicity.
+The characteristic discriminant, or its squared modulus,
+is therefore a nonzero real analytic function on the connected
+phase torus. Its zero set has Haar measure zero.
+In deriving ensemble volume bounds, we may discard this
+multiple-spectrum set.
+
+\paragraph{Relative effective-rank refinement.}
+For a rank-\(m\) arc projection, write
+\(\alpha_m=m/N\) and \(b_m=\sqrt p/\alpha_m\).
+When \(b_m\le1\), the relative estimate of
+Section~\ref{sec:double-rank-phase-cluster} has deficit
+\[
+ C m(\delta^2+b_m^{1/5})
+ \le C N\delta^2+C Np^{1/10},
+\]
+since \(m b_m^{1/5}=m^{4/5}(N\sqrt p)^{1/5}\).
+Its singular threshold is
+\(\alpha_m b_m^{1/5}=\alpha_m^{4/5}p^{1/10}\ge\sqrt p\).
+If \(b_m>1\), then \(m<N\sqrt p\) and the ordinary
+rank-\(m\) singular bound suffices for \(r'(m)\).
+Taking all cutoffs with angular radius \(O(N^{-1/20})\)
+absorbs the width error in \(C Np^{1/10}\), because
+\(p\ge1/N\).
+The earlier universal rank-\(m\) threshold \(1/(4N)\)
+and the ambient Cayley divided difference therefore again
+give \(r'(k)\) good singular directions at threshold
+\(1/(8N)\) at every selected cutoff.
+Thus the successive derivative-row selection and joint
+area estimate require only the improved fiber count.
+
+\paragraph{Characteristic residues and regular fibers.}
+In a rational half-angle phase chart
+\(z_x=\pm(1+ix_x)/(1-ix_x)\), define
+\[
+\begin{aligned}
+ \Delta(x)&=\operatorname{diag}(1-ix_x),\\
+ A(w,x)&=\Delta(x)(wI-U)\\
+       &=w\Delta(x)-\operatorname{diag}(\pm(1+ix_x))M,\qquad
+ F(w,x)=\det A(w,x).
+\end{aligned}
+\]
+Its entries have total polynomial degree at most two,
+so \(F\) has degree at most \(2N\).
+As \(\det\Delta(x)\ne0\) in the real chart, the simple
+roots \(\xi_a\) of \(F\) are exactly the simple eigenvalues.
+By the resolvent identity
+\((wI-U)^{-1}=A(w,x)^{-1}\Delta(x)\), their spectral
+projections are the residues
+\[
+          P_a=\frac{\operatorname{adj}A(\xi_a,x)\,\Delta(x)}
+                            {\partial_wF(\xi_a,x)}.
+ \tag{2}
+\]
+In particular no eigenvector variables are necessary.
+
+Fix the rational chart, candidate cutoff choices, ranks and
+selected input/output rows as in the joint-area proof, treating
+all complementary inputs, radii, center and outputs as
+parameters. Introduce \(N\) complex scalar root variables
+\(\xi_a\), satisfying \(|\xi_a|^2=1\) and \(F(\xi_a,x)=0\).
+A single strict inequality
+\[
+              \left|\prod_{a<b}(\xi_a-\xi_b)\right|^2>0
+\]
+ensures distinctness; its degree is \(N(N-1)\).
+Thus the list enumerates exactly the \(N\) simple eigenvalues.
+Order the squared chord distances
+\(d_a=2-2\operatorname{Re}(\overline\lambda\xi_a)\)
+using adjacent weak inequalities; tied chord distances are
+allowed. Impose the two strict inequalities per cutoff
+\(d_{m_j}<c_j^2<d_{m_j+1}\), with the second omitted
+if \(m_j=N\).
+For \(a\le m_{\max}=\max_jm_j\), introduce complex scalars
+\(y_a\) and real scalars \(t_a\) subject to
+\[
+       y_a\,\partial_w F(\xi_a,x)=1,\qquad
+       t_a(1+\overline\lambda\xi_a)=i(1-\overline\lambda\xi_a).
+\]
+Their uniqueness follows from simplicity and the small
+selected chord radii. The selected output coordinates of
+the ambient partial Cayley matrices are those of
+\[
+ H_j=\sum_{a\le m_j}
+            t_a y_a\,\operatorname{adj}A(\xi_a,x)\Delta(x),
+ \tag{4}
+\]
+by (2). Equating these coordinates to the output parameters
+gives real polynomial equations of degree \(O(N)\).
+Include the chart bounds \(|x_x|<1\).
+
+There are \(O(N+L)=O(N)\) weak and strict inequalities
+in all (ordering, distinctness, cutoffs and chart bounds).
+Replace \(g\ge0\) by \(g-u^2=0\) and \(g>0\) by
+\(gu^2-1=0\), each with one real slack variable.
+Together with the selected phase coordinates, root variables,
+reciprocals and half-angle tangents, the resulting affine
+real algebraic lift has \(O(N)\) variables, and all defining
+degrees are \(O(N^2)\).
+No eigenvector entries, matrix frame variables, spectral gap
+denominators in inequalities, or coefficient-size bounds enter.
+
+The affine real algebraic component bound
+\cite[Theorem 2]{Milnor1964Betti} now gives at most
+\(\exp(CN\log(2N))\) connected components of this lift,
+uniformly over the fixed fiber parameters.
+The auxiliary reciprocal variables can be unbounded, which
+is permitted by that bound.
+The continuous projection to the selected phase coordinates
+is precisely the selected-output fiber on the simple-spectrum
+strict-cutoff domain: every permissible phase point supplies
+its ordered simple roots and their uniquely determined
+residues and half-angle tangents; conversely (2)--(4) give
+the prescribed ambient Cayley outputs.
+Permutation choices among tied chord distances do not affect
+these outputs. Regular points of the selected-coordinate
+map are isolated in that phase fiber by the inverse function
+theorem. Each such point is a separate component of the
+fiber, so a connected lifted component cannot map to two
+distinct regular isolated phase points.
+Choosing one lift per regular point proves the same
+\(\exp(CN\log(2N))\) bound on regular-preimage multiplicity.
+
+The joint area argument of
+Section~\ref{sec:full-phase-torus-multiscale-bound}
+is otherwise unchanged: there are at most
+\(\exp(O(N\log(2N)))\) discrete chart, cutoff, rank and
+minor choices, and the inverse Jacobian and coordinate
+image-volume prefactors remain of that order.
+The joint radii factors therefore acquire only the
+\(\exp(CN\log(2N))\) prefactor, uniformly over all radii
+and phase parameters. The null multiple-spectrum set
+does not enter the probability estimate.
+Dyadic summation with \(r'\) gives (1), and
+\(R_*=cN^{-1/20}\) contributes only another
+\(\exp(O(N\log N))\) outer-factor bound.
+This proves the claimed stronger simultaneous normalized
+radial regime. The prefactor still prevents an inference at
+\(|\log(1-\rho)|\asymp\log N\) or at Heisenberg coefficient
+scales. The independent-phase setting remains essential.
+
+
+\noindent\mbox{BGS-TRACE-1427}.
+\BgsSource{mathematics/fixed-map/native_scalar_residue_phase_volume_prefactor.md}{Proof and scope}.
