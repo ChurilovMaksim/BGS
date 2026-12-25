@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1375 registered claims: 1283 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1381 registered claims: 1289 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1265 claims)
+### TRACE family (1271 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2501,5 +2501,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1309` | **PROVED** | Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer |
 | `BGS-TRACE-1310` | **PROVED** | Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words |
 | `BGS-TRACE-1311` | **PROVED** | Linear-memory local all-Bloch trace bounds and the full-word compression barrier |
+| `BGS-TRACE-1312` | **PROVED** | Collision-conditioned graph Lyapunov gap and high-order localized physical packets |
+| `BGS-TRACE-1313` | **PROVED** | Superlinear native holonomy centrality and necessity of a supermacro one-design library |
+| `BGS-TRACE-1314` | **PROVED** | Relative scalar holonomy on signed apertures and two-sided fixed-map nonlinear escape |
+| `BGS-TRACE-1315` | **PROVED** | Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank |
+| `BGS-TRACE-1316` | **PROVED** | Sharp native one-copy quantum expander gap and short-word canonical readout |
+| `BGS-TRACE-1317` | **PROVED** | Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

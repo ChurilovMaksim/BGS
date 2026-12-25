@@ -29193,3 +29193,2083 @@ unitary product.
 
 \noindent\mbox{BGS-TRACE-1311}.
 \BgsSource{mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md}{Proof and scope}.
+
+
+\subsubsection{Collision-conditioned Lyapunov exponents and relative large deviations}
+
+Let \(hF=Lh\) be the actual structural conjugacy, \(\mu=h_*m_{\rm area}\), and \(H=\log\lambda\). Write \(\varphi_\tau\) for the logarithmic unstable Jacobian in conjugacy coordinates, \(\psi_\tau=-\varphi_\tau\), and \(\chi=\int\varphi_\tau\,d\mu\). On the signed relation graph \(\sum_{i=1}^{d}\sigma_i z_i=0\), \(\sigma_i\in\{-1,1\}\), let \(\nu_{\rm gr}\) be the Gibbs equilibrium of the summed potential \(\Psi=\sum_i\psi_\tau\circ\pi_i\) on the \(d-1\) free linear coordinates. Here \(\pi_i\) denotes the corresponding graph projection.
+
+\textbf{Graph mean and relative deviation theorem.}
+For each fixed \(d\), the graph-coordinate Lyapunov mean
+\[
+                \chi_i^{\rm gr}=\int\varphi_\tau\circ\pi_i\,d\nu_{\rm gr}
+\]
+obeys \(\chi_i^{\rm gr}-\chi=O_d(\tau^d)\) in the analytic coupling family. In particular for \(d=4\) at the literal coupling,
+\begin{equation}
+       |\chi_i^{\rm gr}-\chi|<10^{-244},
+       \qquad H-\chi_i^{\rm gr}>5\cdot10^{-159}.
+\label{eq:graph-localization-mean}
+\end{equation}
+The same gap holds for the physical positive inverse stable Lyapunov mean.
+
+Suppose \(x_1,\ldots,x_d\) are independent \(\mu\) coordinates. For a fixed small \(\delta_0>0\), write \(n=\lfloor H^{-1}\log(\delta_0/r)\rfloor\) and condition on \(\left|\sum_i\sigma_i x_i\right|\le r\). For each coordinate \(i\), any integer interval \(I\subset[-n,n]\) of length \(\ell\), and \(\kappa>\chi_i^{\rm gr}\),
+\begin{equation}
+ \mathbb P\left\{\sum_{j\in I}\varphi_\tau(L^j x_i)\ge\kappa\ell
+             \ \middle|\ \left|\sum_i\sigma_i x_i\right|\le r\right\}
+                            \le C_\kappa e^{-c_\kappa\ell}.
+\label{eq:graph-localization-ld}
+\end{equation}
+The same conclusion holds for the positive inverse expansion observable and lower deviations below the corresponding mean. All constants are independent of the aperture radius and the interval. In particular the failure probability, conditioned on the signed collision, of an upper bound with \(\kappa\) on at least one segment of length at least \(bn\) among these fixed \(d\) trajectories is \(O_b(e^{-c_b n})\) for any fixed \(b>0\). This is a \emph{relative} deviation estimate in a rare event.
+
+\paragraph{Analytic cancellation of the graph-coordinate mean correction.}
+Allow independent complex coupling parameters \(t_1,\ldots,t_d\), and for a fixed coordinate \(i\) introduce an auxiliary variable \(s\). Define the pressure difference
+\[
+\begin{split}
+ G(t_1,\ldots,t_d;s)
+  ={}&P_{L^{\times(d-1)}}\left(
+       \sum_j \psi_{t_j}\circ\pi_j
+       +s(\varphi_{t_i}-H)\circ\pi_i\right)+H\\
+     &\hspace{8mm}-P_L\bigl(\psi_{t_i}+s(\varphi_{t_i}-H)\bigr).
+\end{split}
+\]
+It is holomorphic on a fixed small polydisk. If \(t_j=0\) for a real parameter tuple with \(j\ne i\), the \(j\)-th term is \(-H\), and deleting that coordinate identifies the graph exactly with \(d-1\) independent torus coordinates under an integral torus automorphism commuting with the linear dynamics. The remaining pressure is the sum of its product pressures, with all but the \(i\)-th normalized to zero. If \(j=i\), the auxiliary observable vanishes, because \(\varphi_0=H\), and deletion again gives a normalized product. Thus \(G=0\) on every real coordinate hyperplane. The repeated one-variable identity theorem gives the same conclusion on the complex hyperplanes, including for complex \(s\). Consequently every Taylor term of \(G\) contains every \(t_j\). Its diagonal restriction is \(O_d(\tau^d)\) uniformly in a small \(s\)-disk. Differentiation of pressure with respect to the potential yields
+\[
+                \partial_s G(\tau,\ldots,\tau;0)=\chi_i^{\rm gr}-\chi.
+\]
+Cauchy's derivative estimate gives the asserted order.
+
+The explicit earlier geometric pressure disk yields the numerical bound at \(d=4\). Take \(|t_j|\le R=10^{-19}\), and \(|s|\le1\), with
+\(\|\varphi_{t_j}-H\|_{1/4}\le3\cdot10^{10}|t_j|\).
+In the centered graph potential, the \(i\)-th coefficient has absolute value at most two, and the other coefficients at most one. The centered coding bound
+\[
+                   5\cdot3\cdot10^{10}\cdot60^{1/4}<10^{12}
+\]
+therefore remains within the already verified fixed cohomology and normalized Parry transfer resolvent estimates. The single-coordinate correction obeys the same ceiling. Each centered pressure perturbation has modulus at most .06 on its disk, so \(|G|\le.12\). With its first four diagonal Taylor coefficients zero, at \(\tau=10^{-80}\),
+\[
+ \sup_{|s|\le1}|G(\tau,\tau,\tau,\tau;s)|
+          \le .12\,\frac{(\tau/R)^4}{1-\tau/R}<10^{-244}.
+\]
+Cauchy's derivative estimate at zero in \(s\), and the earlier actual \(H-\chi>10^{-158}\), give \eqref{eq:graph-localization-mean}.
+
+The positive inverse stable mean equals the forward unstable mean for every invariant marginal appearing here. In the physical Euclidean line norms, the two signed logarithmic Jacobians of \(F\) sum to the bounded coboundary of the logarithm of the sine of the angle between the invariant lines, because \(\det DF=1\). Integration against each invariant marginal, transported back by \(h^{-1}\), proves the equality of the two positive exponent means. Both relevant observables are H\"older by uniform hyperbolicity.
+
+\paragraph{Relative Gibbs conditioning.}
+Use the fixed-radius two-sided Bowen separated graph cover from the signed-additive collision pressure proof. For the \(d-1\) free coordinates choose its maximal separated family on \([-n,n]\). The signed residual condition places the last coordinate in an enlarged individual Bowen ball around the graph center. Each covered coordinate differs from its graph-center coordinate at the initial date by \(O(\lambda^{-n})\), hence at date \(j\in[-n,n]\) by \(O(\lambda^{|j|-n})\). For any fixed H\"older observable \(f\) of exponent \(\beta>0\), the absolute difference of Birkhoff sums on \emph{any} subinterval of this window is bounded by
+\[
+        C\sum_{j=-n}^n\lambda^{-\beta(n-|j|)}\le C'.
+\]
+The same holds between the graph center and all graph points in its smaller, disjoint Bowen ball. If a covered ambient tuple satisfies the event in \eqref{eq:graph-localization-ld}, the corresponding smaller graph ball lies entirely in the graph event with threshold \(\kappa\ell-2C'\).
+
+The ambient product Gibbs mass of each covering box is at most
+\(C\exp(S_{[-n,n]}\Psi(z))\), by independence and individual pressure zero. The graph Gibbs mass of the smaller ball is at least
+\(C^{-1}\exp(S_{[-n,n]}\Psi(z)-(2n+1)P_{\rm gr})\).
+Summing only boxes which meet the selected event and using disjointness of the smaller graph balls bounds the joint ambient probability by
+\[
+ C e^{(2n+1)P_{\rm gr}}\,
+       \nu_{\rm gr}\{S_I(\varphi_\tau\circ\pi_i)\ge\kappa\ell-2C'\}.
+\]
+The two-sided signed collision theorem bounds the conditioning probability below by a fixed multiple of \(e^{(2n+1)P_{\rm gr}}\). Division yields a bounded relative majorant by the graph Gibbs event.
+
+For any such observable \(a\), the Gibbs moment estimate on the fixed graph is
+\[
+ \int e^{t S_I a}\,d\nu_{\rm gr}
+ \le C_t \exp\{\ell[P(\Psi+ta)-P(\Psi)]\}.
+\]
+It follows by forward Bowen covers, bounded distortion and the Gibbs partition-sum bound, and is invariant under shifts of the starting date. The derivative at zero of the pressure on the right is \(\int a\,d\nu_{\rm gr}\). For \(\kappa\) strictly above this mean choose small fixed \(t>0\) with \(P(\Psi+ta)-P(\Psi)-t\kappa<0\), and apply Markov's inequality; the constant threshold shift is harmless. This proves \eqref{eq:graph-localization-ld}. Negative \(t\) treats lower deviations. There are only \(O(n^2)\) date intervals, and a fixed number of coordinates and signed observables, so the final relative exceptional bound follows by summing over the intervals of length at least \(bn\).
+
+\subsubsection{Actual local coherent propagation by positive capped moments}
+
+We next establish a pointwise propagation bound requiring only local cumulative expansion, rather than a long-time operator-norm symbolic estimate. It holds for the true signed physical evolution, and for its varying-fibre Bloch counterpart, with identical bounds on the actual coherent grids.
+
+\paragraph{A moving linear metric and exact cap inequality.}
+Let \(z_t=F^t z\) in the forward convention. At each center \(z_t\), freeze the basis of unit unstable and stable vectors, and denote by \(|\cdot|_t\) the Euclidean norm of coefficients in this basis. Uniform transversality gives fixed equivalence to the ordinary Euclidean norm. No derivatives of the invariant line fields appear in this datewise frozen linear metric. The derivative \(DF(z_t)\) between successive bases is diagonal, with expanding magnitude \(e^{\varphi(z_t)}\) and contracting magnitude less than one. Uniform \(C^2\) bounds on the physical map give, for \(|y-z_t|_t\le r\) in a sufficiently small lift,
+\[
+ |F(y)-z_{t+1}|_{t+1}\le L_t|y-z_t|_t,\qquad
+                   L_t=e^{\varphi(z_t)}+Cr\ge1.
+\]
+The inverse direction uses its own expanding line and potential in the identical argument.
+
+Choose \(r=N^{-\nu}\) with fixed small \(\nu>0\), and a smooth nondecreasing concave function \(\vartheta\), equal to the identity near zero and constant at arguments at least one. Its derivative can be chosen smooth and nonincreasing, equal to one initially and zero beyond one. Put
+\[
+                    a_t(y)=r^2\vartheta(|y-z_t|_t^2/r^2)
+\]
+in the small lift, and extend by the saturated constant outside. The extension is globally smooth for large \(N\), with derivatives of order \(q\) bounded by \(C_q r^{2-q}\), using the frozen metrics. From concavity and \(\vartheta(0)=0\) one has \(\vartheta(cu)\le c\vartheta(u)\) for \(c\ge1\). This and the local derivative bound prove the exact pointwise inequality
+\begin{equation}
+                   a_{t+1}(F y)\le L_t^2 a_t(y).
+\label{eq:graph-localization-cap}
+\end{equation}
+If \(a_t(y)\) is saturated the inequality follows at once; otherwise the small-lift derivative bound applies, with target saturation allowed.
+
+\paragraph{First-moment pointwise propagation beyond half Ehrenfest.}
+Write \(\mathcal A_N\) for positive discrete Gaussian anti-Wick quantization in the true physical fibre. Its difference from Weyl quantization has op norm at most \(C N^{-1}M_2(a)\), where
+\(M_q(a)=\sum_v(1+|v|)^q|\widehat a(v)|\).
+Indeed for small centered ordinary Weyl labels the exact Gaussian overlap differs from one by at most \(C |v|^2/N\) (and exponentially small error); larger labels use the elementary norm cap. Aliases carry unit scalar factors. The true one-step Weyl sine commutator and exact bare metaplectic covariance give the fixed-time Egorov error \(C N^{-2}M_3(a)\) for the symbols pulled through the fixed kick interval, by unitary Duhamel. The moments \(M_2,M_3\) are respectively bounded by fixed multiples of \(C^6,C^8\) norms using Fourier integration. Thus for these capped symbols, with the conservative fixed \(K=10\),
+\[
+  \|U^*\mathcal A_N(a_{t+1})U-
+                   \mathcal A_N(a_{t+1}\circ F)\|
+                        \le C N^{-1}r^{-K}.
+\]
+All constants are uniform across actual fibres and both signed time directions. Exact positive anti-Wick ordering and \eqref{eq:graph-localization-cap} give, with \(\psi_j=U^j\psi_z\),
+\begin{equation}
+ E_{1,t+1}\le L_t^2 E_{1,t}+C N^{-1}r^{-K},
+ \qquad
+ E_{1,t}=\langle\psi_t,\mathcal A_N(a_t)\psi_t\rangle,
+ \qquad E_{1,0}\le C/N .
+\label{eq:graph-localization-first}
+\end{equation}
+The initial estimate follows from the exact Gaussian Husimi second moment, also on shifted grids.
+
+Suppose that every contiguous interval of length at least \(b\log N\) in the chosen signed orbit through
+\[
+                T_N=\left\lfloor(1/2+\eta)\log N/H\right\rfloor
+\]
+has cumulative unstable logarithmic Jacobian at most \(\kappa\) times its length, with \(\kappa<H\). Shorter intervals are bounded by the true fixed uniform expansion ceiling \(\Lambda\). The product of the \(L_t^2\) over any suffix of length at most \(j\le T_N\) is therefore bounded by
+\(C N^{2b\log\Lambda} e^{2\kappa j+Crj}\).
+As \(rj=o(1)\), summing \eqref{eq:graph-localization-first} gives
+\[
+                E_{1,j}\le C(1+\log N)
+                      N^{-1+K\nu+2b\log\Lambda}e^{2\kappa j}.
+\]
+For a fixed elementary Weyl harmonic \(e\), the exact Weyl quantization of
+\(|e(e\cdot y)-e(e\cdot z_j)|^2\) is the square of the corresponding operator difference, and this nonnegative classical symbol is bounded pointwise by \(Cr^{-2}a_j\). Comparing this fixed symbol to its anti-Wick version costs \(O(N^{-1})\). For the sum of the two elementary Weyl squared localization defects \(D_j(z)^2\) we obtain
+\begin{equation}
+ D_j(z)\le C(1+\log N)^{1/2}N^{-1/2+\omega}e^{\kappa j},
+ \qquad \omega=(K+2)\nu/2+b\log\Lambda .
+\label{eq:graph-localization-pointwise}
+\end{equation}
+Choose the positive \(\nu,b,\eta\) sufficiently small that
+\((K+2)\nu+2b\log\Lambda+2\kappa\eta/H<(H-\kappa)/H\).
+Then the right-hand side of \eqref{eq:graph-localization-pointwise} is a fixed inverse power up to logarithms at \(j=T_N\). This strictly beyond-half-Ehrenfest control is pointwise on the stipulated good centers, not an operator-norm long-time Egorov assertion.
+
+For signed conjugacy-total apertures \(r_A=N^{-\alpha_A}\), \(\alpha_A<b_\tau\), the relative Gibbs deviation bound applies in its two-sided Bowen interval. Choose \(\kappa_0<\kappa<H\) above the graph means. Union over its \(O((\log N)^2)\) relevant date intervals and the fixed set of legs gives an inverse-power relative bad fraction. On the true physical or shifted coherent grids, equal-area cell coupling changes the signed h-total by \(O(N^{-b_\tau})\); enlarged and shrunken aperture probabilities are comparable to \(r_A^D\) by the collision law. The cell orbit displacement through \(T_N\le(.55/H)\log N\) is \(O(\Lambda^{|j|}/N)\), so the fixed H\"older unstable Jacobian's segment sum changes by a power-small error times \(\log N\). Thus the ambient good inequality at \(\kappa_0\) transfers to the grid good inequality at \(\kappa\). This yields the same inverse-power relative exceptional fraction on the aperture grid within the conditioned window.
+
+In a slightly longer terminal interval than the conditioned Bowen window \(n_A=\alpha_A\log N/H+O(1)\), the argument uses the good segment bound only through \(n_A\) and the true uniform \(\Lambda\) beyond it. The resulting pointwise bound replaces the last exponential in \eqref{eq:graph-localization-pointwise} by
+\[
+        \exp\bigl(\kappa\min(j,n_A)+(\log\Lambda)(j-n_A)_+\bigr).
+\]
+For \(\alpha_A=1/2+\epsilon_A\), taking \(\eta>\epsilon_A\) with very small positive parameters retains an inverse-power terminal defect, by
+\[
+   -1/2+\omega+\kappa\alpha_A/H+
+           (\log\Lambda)(\eta-\epsilon_A)/H<0 .
+\]
+The exact scalar replacement of late holonomy factors on the original packet has error bounded by a constant times
+\[ |l|\sum_{j\ge J}^{T_N}\lambda^{-j}D_j(z)
+        +|l|^2N^{-1}\lambda^{-2J}+|l|\lambda^{-T_N}. \]
+With \(J=\lfloor a\log N\rfloor\), at \(|l|\le C N^{1/2+\epsilon}\) the portion of the sum through \(n_A\) is bounded by
+\[ C\sqrt{\log N}\,N^{\epsilon+\omega-a(H-\kappa)}. \]
+The remaining portion is at most
+\[
+ C(1+\log N)^{3/2}
+ N^{\epsilon+\omega-(H-\kappa)\alpha_A/H+
+                      (\log\Lambda-H)(\eta-\epsilon_A)/H}.
+\]
+The two remaining exact tails are \(O(N^{2\epsilon-2aH}+N^{\epsilon-\eta})\).
+For sufficiently small fixed choices, including
+\(\epsilon+\omega<a(H-\kappa)\) and \(\epsilon<\eta\), all three contributions vanish polynomially. The good-center result is thus a localized pointwise supercritical late-holonomy tail estimate. The early oscillator phase coefficients are a separate input. Neither global good-center control nor a macro \(|l|\asymp N\) statement follows.
+
+\paragraph{Arbitrary fixed-order positive moments and hard-aperture packet leakage.}
+There is a stronger local result requiring only the accumulated one-sided physical expansion, not the preceding segment good condition. For every fixed integer \(p\ge1\), choose a sufficiently small positive \(\nu\). The same caps satisfy
+\begin{equation}
+ E_{p,t}:=\langle\psi_t,\mathcal A_N(a_t^p)\psi_t\rangle
+        \le C_p(1+t)^p N^{-p}\left(\prod_{j<t}L_j\right)^{2p}.
+\label{eq:graph-localization-high}
+\end{equation}
+Consequently if \(\sum_{j<t}\varphi(z_j)\le(1/2-\mu)\log N\), with fixed \(\mu>0\) and \(t=O(\log N)\), the positive Husimi mass outside radius \(Cr=N^{-\nu}C\) is at most
+\begin{equation}
+                C_p(1+\log N)^p N^{-2p(\mu-\nu)}.
+\label{eq:graph-localization-high-tail}
+\end{equation}
+For any prescribed inverse power, choose a sufficiently large fixed \(p\), then take \(\nu\) sufficiently small (in particular \(\nu<\mu/2\)). This is a statement about the actual packet, not an assumption of Gaussian shape after growing times.
+
+We justify the fixed-step high-order estimate underlying \eqref{eq:graph-localization-high}. In the exact physical fibre, the per-harmonic Gaussian overlap and absolute Fourier tail estimates give anti-Wick and inverse heat expansions through any fixed order \(p\):
+\[
+ \mathcal A_N(b)=
+ \operatorname{Op}_N\Bigl(\sum_{q=0}^p (h_c\Delta)^q b/q!\Bigr)
+      +O(N^{-p-1}\|b\|_{C^{L'_p}}),\qquad h_c=(8\pi N)^{-1},
+\]
+and conversely
+\[
+ \operatorname{Op}_N(b)=
+ \mathcal A_N\Bigl(\sum_{q=0}^p (-h_c\Delta)^q b/q!\Bigr)
+      +O(N^{-p-1}\|b\|_{C^{L''_p}}).
+\]
+Indeed the low ordinary-mode overlap is
+\(e^{-\pi|v|^2/(2N)}+O(e^{-cN})\). The complement is controlled by sufficiently many integrations by parts, and ordinary aliases carry unit scalars. Taylor expansion of the heat multiplier has remainder bounded by the absolute Fourier moment of a fixed order. For the inverse formula the multiplier
+\(e^{-s}\sum_{q=0}^p s^q/q!\) differs from one by at most \(C_p s^{p+1}\) for all \(s\ge0\); the finite polynomial factors on the large-mode complement are absorbed by extra Fourier integrations. This is a controlled finite-order inverse, not an application of an unbounded inverse heat operator.
+
+The exact finite Fourier sine-commutator expansion of the kick has principal Poisson term \(L_0\) and corrections \(N^{-2j}\mathcal D_{2j+1}\), \(j\ge1\), with \(\mathcal D_{2j+1}\) differential of order at most \(2j+1\) and smooth fixed coefficients. Remainders in operator norm are bounded by fixed inverse powers of \(N\) times finite Fourier moments. Construct the finite fixed-time symbolic approximation \(\sum_{q=0}^p N^{-q}b_{q,s}\). The leading \(b_{0,s}\) is the classical pullback; the other coefficients have zero initial data and satisfy
+\[
+ \partial_s b_{q,s}
+   =L_0 b_{q,s}+\sum_{2j\le q}\mathcal D_{2j+1}b_{q-2j,s}.
+\]
+Solve by classical transport and time integration through the single fixed kick interval. Factoring out the fixed classical pullback, the differential order of each \(b_q\) is at most \(2q\): inductively \(2(q-2j)+(2j+1)\le2q\). Composition with a fixed smooth flow preserves differential order. The residual of the finite approximant in the Heisenberg equation is \(O(N^{-p-1}\|b\|_{C^{L'''_p}})\); unitary Duhamel controls the actual propagator by the same error. Exact bare metaplectic covariance contributes the linear pullback. The signed inverse and varying-fibre versions use the same ordinary Weyl identities.
+
+Composing the heat expansion, fixed-step Weyl expansion and finite inverse heat expansion gives
+\begin{equation}
+ U^*\mathcal A_N(b)U
+ =\mathcal A_N(b\circ F)+
+    \sum_{q=1}^{p}N^{-q}\mathcal A_N(B_q[b\circ F])
+             +O(N^{-p-1}\|b\|_{C^{L_p}}).
+\label{eq:graph-localization-egorov-high}
+\end{equation}
+Each \(B_q\) is differential of order at most \(2q\), with smooth bounded coefficients, and can be taken real on real \(b\) by self-adjointness. All derivative orders and constants are fixed at each \(p\), independent of the moving centers, caps and fibres.
+
+Take \(b=a_{t+1}^p\). For all \(1\le q\le p\),
+\[
+                     |B_q[b\circ F](y)|\le C_p a_t(y)^{p-q}.
+\]
+Near a small fixed fraction of the radius-r lift, \(b\circ F\) vanishes to order \(2p\) at \(z_t\) since the cap is exactly the squared norm there. Its derivative of order \(j\le2q\) is bounded by \(C_p |y-z_t|^{2p-j}\), and \(a_t\) is comparable to squared distance. Outside that fraction the cap is bounded below by \(cr^2\), while derivatives of \(b\circ F\) of order \(j\) have global bound \(C_p r^{2p-j}\) by the fixed smooth chain rule. The stated comparison follows in both regions. In particular no inverse power of \(r\) occurs in these lower-order moment terms. Exact positivity and \eqref{eq:graph-localization-cap} give
+\[
+ E_{p,t+1}\le L_t^{2p} E_{p,t}
+       +C_p\sum_{q=1}^p N^{-q}E_{p-q,t}
+       +C_p N^{-p-1}r^{-L_p},
+ \qquad E_{0,t}=1 .
+\]
+Choose \(\nu<1/(2\max_{1\le q\le p} L_q)\), enlarging the fixed derivative orders if necessary. In every recurrence of order at most \(p\) the residual is absorbed in its final \(E_0\) term. The initial Gaussian Husimi even moments satisfy \(E_{q,0}\le C_q N^{-q}\), uniformly in grid shifts. With \(P_t=\prod_{j<t}L_j\ge1\), normalize \(F_{q,t}=N^qP_t^{-2q}E_{q,t}\). The recurrence becomes
+\[
+ F_{q,t+1}\le F_{q,t}+C_q\sum_{i=1}^q F_{q-i,t},
+\]
+since all lower-order coefficients have factors \(P_t^{-2i}L_t^{-2q}\le1\). Induction over the order \(q\), summation over dates and \(F_{0,t}=1\) give \(F_{q,t}\le C_q(1+t)^q\). This proves \eqref{eq:graph-localization-high}. If cumulative expansion is at most \((1/2-\mu)\log N\), then \(P_t\le C N^{1/2-\mu}\) at logarithmic dates because \(rt=o(1)\). Outside the saturated radius the symbol \(a_t^p\) is at least \(c_p r^{2p}\). Divide \eqref{eq:graph-localization-high} by this value to obtain \eqref{eq:graph-localization-high-tail}.
+
+Finally let \(P_G\) be an exact hard ordinary signed total-residue aperture of small fixed physical radius in a fixed balanced tensor degree. The collective ordinary Weyl harmonics acting on all legs with equal labels and their conjugates commute, because their scalar Weyl phases cancel. Therefore a smooth ordinary total-symbol cutoff \(b\), equal to one on the hard aperture and zero outside a slightly wider fixed ball, gives exact diagonal positive quantization
+\(0\le P_G\le\operatorname{Op}_N(b)\le I\).
+This is ordinary physical total functional calculus, not the nonlinear conjugacy aperture. Suppose the actual propagated classical product center has signed physical total outside a fixed buffer about the support of \(b\), and every leg satisfies the accumulated expansion bound at that date. The symbol \(b\) and all its derivatives vanish on a fixed neighborhood of that product center. The finite inverse heat expansion above applies in the fixed tensor dimension. The evolved tensor coherent state is exactly the product of individually propagated packets, with conjugate frames on negative legs, so its positive tensor Husimi probability is a product. Outside the indicated fixed neighborhood, at least one leg is outside its radius-\(Cr\) local neighborhood; \eqref{eq:graph-localization-high-tail} bounds this probability by any prescribed inverse power, using the corresponding fixed moment order. Each inverse-heat symbol has bounded magnitude and vanishes within the neighborhood. Its expectation is therefore power-small, as is the inverse-heat remainder with a sufficiently high fixed order. We conclude
+\begin{equation}
+                    \|P_GQ_N^j\psi_{\boldsymbol z}\|^2
+                              =O_A(N^{-A})
+\label{eq:graph-localization-hard}
+\end{equation}
+for any fixed \(A>0\), uniformly on these buffered product centers and relevant signed logarithmic dates. This is a genuine hard projector leakage estimate for locally propagated packets, not a signed trace estimate. The use of fixed arbitrarily high moments and of inverse-heat symbols supported away from the center is necessary here: a first-order global \(O(N^{-1})\) anti-Wick comparison would not give the required inverse powers.
+
+
+\noindent\mbox{BGS-TRACE-1312}.
+\BgsSource{mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md}{Proof and scope}.
+
+
+\subsection{Superlinear winding holonomy centrality by separately
+centered propagated frames}\label{sec:native-superlinear-centrality}
+
+\begin{theorem}\label{thm:native-superlinear-centrality} Write \(H=\log\lambda\), \(\lambda=3+2\sqrt2\). There exist fixed \(\epsilon,\gamma>0\), depending on the actual map and fixed coupling, with the following properties. For every fixed \(C_0<\infty\), uniformly in the physical dual twist \(\xi\) and integer windings \(|l|\le C_0N^{1+\epsilon}\), both actual stable and unstable homoclinic holonomies \(\mathsf S_l,\mathsf U_l:E_\xi\to E_{\xi+b_l}\) intertwine each fixed smooth physical observable in normalized Hilbert--Schmidt norm:
+\begin{equation}
+\|\operatorname{Op}_{\xi+b_l,N}(a)\mathsf S_l
+       -\mathsf S_l\operatorname{Op}_{\xi,N}(a)\|_{2,N}
+ +\|\operatorname{Op}_{\xi+b_l,N}(a)\mathsf U_l
+       -\mathsf U_l\operatorname{Op}_{\xi,N}(a)\|_{2,N}
+ \le C_a N^{-\gamma}.                                  \label{eq:native-superlinear-1}
+\end{equation}
+Here an inter-fibre map is measured by its normalized Hilbert--Schmidt norm with trace in its source fibre. Consequently \(W_l=\mathsf S_l^*\mathsf U_l\) commutes with any fixed physical smooth observable to this accuracy. This is a superlinear \emph{commutator} corridor, not an approximation to the full scalar symbol of \(W_l\), nor a claim that \(W_l\) is near scalar.
+
+\end{theorem}
+
+The proof uses the actual strict entropy gap \(\chi<H\), exact dual
+fractional-Weyl physical transports, the exact relative
+kick scalar replacement for an arbitrary vector with small elementary
+defects, and the moving adapted-cap pointwise
+propagation theorem. The two separate reference frames are crucial: we
+do not require a single packet simultaneously squeezed in both
+directions. Both frames are exact tight frames by evolution unitarity.
+
+\subsubsection{Good centers and
+parameters}\label{sec:native-superlinear-good-centers-and-parameters}
+
+Let \(\chi\) be physical area entropy, equal to the positive Lyapunov
+mean in either signed direction. Fix \(\chi<\kappa'<\kappa<H\). Choose
+\(\eta>0\) so small that \(\eta<1/20\) and \[
+ d_*=1/2-\kappa(1/2+\eta)/H>0,\qquad
+ J=\lfloor(1/2+\eta)\log N/H\rfloor.
+\] Choose the cap exponent \(\nu>0\) and short interval threshold
+\(b>0\) so small that
+\(\omega=(K+2)\nu/2+b\log\Lambda<\min(d_*,\eta)/4\), with \(K=10\) and
+the actual global derivative ceiling \(\log\Lambda/H<1+10^{-69}\) (a
+fixed small equivalent metric ceiling suffices for the grid comparison).
+Finally choose \(0<\epsilon<\eta/4\).
+
+Call y good if every interval of length at least \(b\log N\) in the
+first J dates of each signed orbit from y has corresponding unstable
+logarithmic Jacobian sum at most \(\kappa\) times its length. The
+fixed-observable Gibbs large-deviation estimate at threshold \(\kappa'\)
+has probability \(Ce^{-c\ell}\) for an interval of length \(\ell\),
+uniformly in its starting date by area invariance. Summing over both
+directions and \(O(J^2)\) intervals gives exceptional area
+\(O(N^{-c_0})\) after decreasing \(c_0>0\). The shifted physical
+coherent grids have equal-area cells of diameter \(O(N^{-1})\). At times
+\(|t|\le J\), the orbit discrepancy for a cell point is
+\(O(\Lambda^J/N)=O(N^{-c_1})\); the fixed Hölder logarithmic Jacobian
+sums therefore differ by \(O(JN^{-c_2})\). The positive gap
+\(\kappa-\kappa'\) transfers the event from grid center to the entire
+cell. Consequently the exceptional grid fraction is \(O(N^{-c_0})\)
+uniformly over all fibre twists. A bounded additional kick or date at
+the endpoints changes only constants.
+
+The moving adapted-cap estimate, with \(r=N^{-\nu}\), states that a unit
+state evolved for a signed segment of \(0\le q\le J\) from a good y has
+elementary Weyl defects at the classical center \(F^{\pm q}y\) bounded
+by \begin{equation}
+D_q\le C(1+\log N)^{1/2}N^{-1/2+\omega}e^{\kappa q},       \label{eq:native-superlinear-2}
+\end{equation} provided its initial expectation of the positive cap
+\(a_0=r^2\chi_{\rm cap}(|\cdot-y|_0^2/r^2)\) is \(O(N^{-1})\). This last
+formulation applies to arbitrary initial vectors with that expectation:
+in the Gaussian input in the cap estimate is used only to establish
+\(E_0\le C/N\), after which the exact anti-Wick recurrence
+\(E_{q+1}\le L_q^2 E_q+CN^{-1}r^{-K}\) uses positivity and unitarity
+alone. In particular \eqref{eq:native-superlinear-2} holds for a coherent Gaussian translated
+physically by \(O(N^{-1/2})\) away from y, in any target fibre. Its
+elementary defects relative to y remain \(O(N^{-1/2})\) by exact Weyl
+covariance plus the \(O(N^{-1/2})\) change in elementary phase. The
+squared physical distance on the torus is bounded by a constant times
+the sum of squared elementary character differences. Their positive
+anti-Wick expectations equal the corresponding Weyl defect squares up to
+\(O(N^{-1})\) (fixed elementary Gaussian multiplier). Thus the cap
+expectation is \(O(N^{-1})\). All constants are uniform in the actual
+varying fibre. At q=J the bound \eqref{eq:native-superlinear-2} tends to zero at a fixed inverse
+power since \(\omega<d_*/4\).
+
+\subsubsection{Stable comparison on an exact backward-propagated tight
+frame}\label{sec:native-superlinear-stable-comparison-on-an-exact-backward-propagated-tight-frame}
+
+Use the physical dual conventions of the native holonomy theorem:
+\(B=L^{-T}\), \(T_c=\mathcal T_{(c_2,-c_1)/N}:E_\xi\to E_{\xi+c}\) for a
+real dual lift c, and the actual one-step operator
+\(V_\xi:E_\xi\to E_{B\xi}\). Put \(u_s=P_s^B l,\ u_u=-P_u^B l=u_s-l\);
+both give the same target twist \(b_l\) modulo the integer lattice.
+Stable finite comparison is exactly \begin{equation}
+\mathsf S_{l,q}=(V_{\xi+b_l}^{(q)})^*\,T_{B^q u_s}\,V_\xi^{(q)}
+       :E_\xi\to E_{\xi+b_l}.                            \label{eq:native-superlinear-3}
+\end{equation} These formulas are intrinsic inter-fibre maps. When using unwrapped
+real lifts, integer changes of lift are implemented by the corresponding
+exact physical fractional Weyls; no independently chosen chart phase is
+introduced.
+
+At the future fibre \(E_{B^J\xi}\), take the actual physical Gaussian
+frame \((\psi_y)\) at its N² shifted grid centers, satisfying
+\(N^{-1}\sum_y|\psi_y\rangle\langle\psi_y|=I\). On \(E_\xi\) put \[
+ \phi_y=(V_\xi^{(J)})^*\psi_y .
+\] This is an exact tight frame by unitarity, with the same
+normalization. For every good y, the vector \(\phi_y\) is localized at
+\(z_y=F^{-J}y\), with \eqref{eq:native-superlinear-2} for backward evolution through J.
+
+By \eqref{eq:native-superlinear-3}, \[
+  \mathsf S_{l,J}\phi_y=(V_{\xi+b_l}^{(J)})^* T_{B^J u_s}\psi_y.
+\] The middle fractional Weyl is an exact inter-fibre physical
+translation of displacement \(D B^Ju_s/N\), \(D(c_1,c_2)=(c_2,-c_1)\).
+Its size is \[
+ C|l|\lambda^{-J}/N=O(N^{-1/2+\epsilon-\eta})=O(N^{-1/2}).
+\] Thus the middle translated Gaussian has initial cap expectation
+\(O(N^{-1})\) at the \textbf{same physical y}, by §1. The actual
+physical classical map underlying every fibre is the same F; the exact
+one-step varying-fibre cap recurrence therefore localizes its backwards
+propagated vector at the same \(z_y=F^{-J}y\) with \eqref{eq:native-superlinear-2}. No
+good-trajectory event for a separately perturbed classical orbit is
+required. In particular both \(\phi_y\) and \(\mathsf S_{l,J}\phi_y\)
+have elementary physical defects \(O(N^{-c_3})\) at \(z_y\).
+
+Now compare to the infinite actual stable map without making a long-time
+Egorov approximation. In the exact normalized comparison
+\(\mathsf S_{l,q}=T_{u_s} A_q^s\), the stable relative factors are
+appended on the right: \[
+ A_{j+1}^s=A_j^s E_j^s,\qquad
+ E_j^s=(V_\xi^{(j)})^*M^*K_{d_j,\tau}^*K_\tau M V_\xi^{(j)}
+\] with the appropriate intermediate fibre restrictions and physical
+displacement \(d_j=D B^{j+1}u_s/N\) (a fixed shift by one date in the
+convention is immaterial to all estimates). This is the exact translated
+kick recursion. For \(j\ge J\), propagation of the \textbf{original}
+vector \(\phi_y\) by \(V_\xi^{(j)}\) equals actual forward propagation
+of \(\psi_y\) from its future fibre for \(j-J\) dates. Hence \eqref{eq:native-superlinear-2} applies
+at good y for every \(J\le j\le2J\).
+
+Recall the arbitrary-vector version of the exact relative scalar
+estimate. For a unit vector \(v\) with elementary Weyl defect D at its
+classical center, the relative kick factor with displacement d differs
+on v from scalar multiplication by a unit integrated real phase by at
+most \(C\tau N|d|(D+N^{-1})\). The finite Fourier difference
+\(g-g(\cdot+d)\) has all needed coefficient bounds \(O(|d|)\), uniformly
+even for unwrapped d.~In the exact right-generated ODE
+\(Y'_s=iN Y_s K_s^*(G-G_d)K_s\), subtract the real scalar along the
+fixed kick trajectory. The elementary product defect bound and
+fixed-time defect propagation apply to any v, including the present
+propagated frame states. Variation of constants, using unitarity, bounds
+the error by the integral of the generator's scalar-defect norm on v
+(equivalently apply the left-generated adjoint equation and adjoint
+back). A fixed metaplectic or reference kick conjugation changes the
+defect bound only by a fixed factor and an \(O(N^{-1})\) term. The
+reversed unstable relative factor is the adjoint conjugated by the fixed
+reference kick and obeys the same estimate. No Gaussian property of v,
+scalar Taylor expansion, or smallness of \(N|d|\) is assumed.
+
+Applying this estimate to each late \(E_j^s\) on \(\phi_y\), the sum of
+scalar replacement errors between J and 2J is bounded by \begin{equation}
+\begin{split}
+ &C|l|\lambda^{-J}
+   \bigg[\sqrt{1+\log N}\,N^{-1/2+\omega}
+                \sum_{t=0}^{J} e^{-(H-\kappa)t}
+       +N^{-1}\sum_{t=0}^{J}\lambda^{-t}\bigg]\\
+ &\hspace{20mm}\le C\sqrt{1+\log N}\,N^{\epsilon+\omega-\eta}
+                   + C N^{-1/2+\epsilon-\eta}
+        =O(N^{-c_4}).                                    \label{eq:native-superlinear-4}
+ \end{split}
+\end{equation} Replace the late factors from right to left. Since the recursion
+appends on the right, every replacement uses the original \(\phi_y\),
+not a vector already acted upon by any early factor; scalar factors and
+all remaining operators have norm one. Finally the exact unwrapped
+operator tail of the actual stable holonomy after 2J is
+\(C\tau|l|\lambda^{-2J}=O(N^{\epsilon-2\eta})\) by the geometric
+translated-kick estimate. Restore the target unitary \(T_{u_s}\) without
+changing the norm. We have proved \[
+ \|\mathsf S_l\phi_y-c_{l,y}\mathsf S_{l,J}\phi_y\|\le C N^{-c_5},
+ \qquad |c_{l,y}|=1,
+\] uniformly good y, twist, and winding in the stated superlinear
+corridor. Exact real scalar phases suffice; no approximation to their
+values has been used.
+
+For an elementary physical Weyl
+\(W_e^\xi=\operatorname{Op}_{\xi,N}(e(e\cdot z))\), with e one of the
+two coordinate characters, the common physical center \(z_y\) gives
+scalar \(e(e\cdot z_y)\) in BOTH fibres. Both vectors
+\(\phi_y,\mathsf S_l\phi_y\) have defects tending to zero at inverse
+powers at that center. Thus \[
+ \|(W_e^{\xi+b_l}\mathsf S_l-\mathsf S_l W_e^\xi)\phi_y\|
+       \le C N^{-c_6}.
+\] Integer chart transitions conjugate the observable and the packet
+consistently; this estimates the intrinsic physical symbol, not a Weyl
+matrix wrongly held fixed across real-lift changes. At a bad y the bound
+is two. The exact tight frame identity for any inter-fibre operator E,
+\[
+ \|E\|_{2,N}^2=N^{-2}\sum_y\|E\phi_y\|^2,
+\] and the polynomially small bad grid fraction of §1 prove the stable
+part of \eqref{eq:native-superlinear-1} for elementary Weyls.
+
+\subsubsection{Independent forward-propagated frame for unstable
+comparison}\label{sec:native-superlinear-independent-forward-propagated-frame-for-unstable-comparison}
+
+The finite unstable comparison is the exact reverse-time counterpart \[
+ \mathsf U_{l,q}=
+    V_{B^{-q}(\xi+b_l)}^{(q)}\,T_{B^{-q}u_u}\,
+                       (V_{B^{-q}\xi}^{(q)})^* .
+\] Take an actual Gaussian frame at the past fibre \(E_{B^{-J}\xi}\) and
+use \(\phi_y^u=V_{B^{-J}\xi}^{(J)}\psi_y\) on \(E_\xi\). This is again
+exact tight. The finite comparison sends \(\phi_y^u\) to the forward
+propagation of \(T_{B^{-J}u_u}\psi_y\) into the shifted target fibre.
+The middle displacement is \(O(N^{-1/2+\epsilon-\eta})\); both initial
+cap moments at y are \(O(N^{-1})\), and good forward propagation puts
+both packets at the same \(F^Jy\) after J dates. In the exact
+reference-coordinate backward relative recursion new factors also append
+to the right, now with reversed relative kick order. For dates \(j\ge J\) the
+backwards propagation of the original \(\phi_y^u\) is exactly backwards
+propagation of \(\psi_y\) through \(j-J\) dates from its past fibre. The
+same good negative direction \eqref{eq:native-superlinear-2}, \eqref{eq:native-superlinear-4}, and operator tail after 2J prove
+the unstable elementary intertwining. No use of the stable frame is made
+for this step.
+
+For the full \(W_l=\mathsf S_l^*\mathsf U_l\) the two intertwinings
+combine by the triangle inequality and unitary norm invariance to give
+the small elementary commutator. Both estimates use normalized HS, so
+there is no requirement that their two reference frames be the same. The
+Weyl product rule generates any fixed Fourier harmonic by elementary
+ones. Telescoping costs \(C|v|\) for harmonic index v, including
+conjugations; scalar Weyl product phases cancel from the commutator or
+intertwining. Absolute summation with the finite first Fourier moment
+proves \eqref{eq:native-superlinear-1} for every fixed smooth observable. This proves the theorem.
+
+\subsubsection{Low-chord concentration and necessity of winding beyond
+the superlinear corridor in any actual tight
+design}\label{sec:native-superlinear-low-chord-concentration-and-necessity-of-winding-beyond-the-superlinear-corridor-in-any-actual-tight-design}
+
+In a fixed fibre expand \(W_l=\sum_w c_w W_w\) over centered finite Weyl
+residues, with \(\sum_w|c_w|^2=1\). The exact elementary Weyl commutator
+gives \[
+ \|[W_{e_i},W_l]\|_{2,N}^2
+       =\sum_w|c_w|^2|1-e(\sigma(e_i,w)/N)|^2,
+\] where \(\sigma\) is the integer symplectic pairing. For centered
+residues, the elementary sine lower bound is a fixed constant times
+\(|w_j|/N\) in the corresponding other coordinate. Let \(P_N\) project
+onto the span \(|w|_\infty\le N^{1-\gamma/2}\), decreasing \(\gamma\) if
+needed so \(0<\gamma<1\). It follows uniformly in the entire superlinear
+l corridor that \begin{equation}
+\|(I-P_N)W_l\|_{2,N}^2=O(N^{-\gamma}),\qquad
+ \dim P_N=O(N^{2-\gamma}).                                \label{eq:native-superlinear-5}
+\end{equation} In particular this is one common proper chord subspace for all those
+matrices, not individually selected sparse projections.
+
+Suppose actual holonomy weights \(p_l\ge0,\ \sum_l p_l=1\) form any
+approximate one-design as in the preceding complete holonomy frame theorem: in unnormalized Weyl
+trace-coordinate vectors \(w_l\) of Euclidean norm N,
+\(\|\sum_l p_l w_lw_l^*-I\|_{\rm op}\le o(1)\). Project and trace this
+covariance onto the coordinate counterpart of \(P_N\), then divide by
+\(N^2\). It gives
+\(\sum_l p_l\|P_N W_l\|_{2,N}^2\le(1+o(1))\dim P_N/N^2=O(N^{-\gamma})\).
+By \eqref{eq:native-superlinear-5}, every \(|l|\le C_0N^{1+\epsilon}\) summand has projection mass
+\(1-O(N^{-\gamma})\), so \begin{equation}
+\sum_{|l|\le C_0N^{1+\epsilon}}p_l
+                                  =O(N^{-\gamma}).        \label{eq:native-superlinear-6}
+\end{equation} Thus virtually all probability weight of a complete actual tight
+holonomy design must use windings beyond a strictly superlinear radius.
+This holds also at the distinguished fixed twist and for the
+logarithmic-reference polynomial frame already constructed. It does not
+contradict that frame, whose winding bound is a substantially higher
+fixed polynomial.
+
+For fixed native loop indices v,k at zero twist, exact covariance gives
+\(\operatorname{Ad}(U_0^m)W_v=W_{B^m v}\). When
+\(|m|\le (1+\epsilon)\log_\lambda N\), the winding is in the proved
+corridor. A fixed \(W_k\) is approximable in operator norm by a fixed
+smooth physical symbol with arbitrarily small error, from the
+finite-cutoff fixed-winding scalar construction (first hold cutoff
+fixed, then take \(N\to\infty\), and finally enlarge cutoff using the
+uniform geometric tail). By \eqref{eq:native-superlinear-1}, the commutator with that smooth
+approximation vanishes uniformly in m. Sending the fixed approximation
+error to zero proves \begin{equation}
+\sup_{|m|\le(1+\epsilon)\log_\lambda N}
+       \|[U_0^m W_v U_0^{-m},W_k]\|_{2,N}=o(1).            \label{eq:native-superlinear-7}
+\end{equation} This strictly delays fixed-anchor OTOC onset beyond the full bare
+logarithmic time. It does not predict onset afterward or yield a scalar
+character approximation at these windings.
+
+\subsubsection{Actual unmarked common-frame correlation and its limit of
+applicability}\label{sec:native-superlinear-actual-unmarked-common-frame-correlation-and-its-limit-of-applicability}
+
+For one polynomial logarithmic-reference library satisfying the
+preceding normalized frame bound to arbitrary fixed inverse-power
+precision, write \(Q=\operatorname{Ad}U_0\) on
+\(\operatorname{End}(E_0)\). The frame operator in normalized HS on the
+unit vectors \(W_l\) is \(N^{-2}(I+E)\), \(\|E\|\le C_D N^{-D}\). Thus,
+uniformly in integer m, \begin{equation}
+N^{-2}|\operatorname{Tr}U_0^m|^2
+    =\sum_l p_l\operatorname{tr}_N(W_l^*W_{B^m l})
+                           +O_D(N^{-D}),                 \label{eq:native-superlinear-8}
+\end{equation} by exact covariance \(Q^mW_l=W_{B^m l}\),
+\(\operatorname{Tr}_{\rm End}Q^m=|\operatorname{Tr}U_0^m|^2\) and the
+normalized trace error bound. Consequently its canonical weighted sum
+over \(m\asymp N\) has \(o(1)\) error for \(D>1\). Also the same frame,
+using the adjoint vectors (antiunitary normalized HS conjugation
+preserves a frame), gives uniformly in integers a,b the special actual
+mixed-clock identity \begin{equation}
+\sum_l p_l \operatorname{Tr}(W_lU_0^a)
+                 \overline{\operatorname{Tr}(W_lU_0^b)}
+     =\operatorname{tr}_N(U_0^{a-b})+O_D(N^{-D}).          \label{eq:native-superlinear-9}
+\end{equation} The exact finite homoclinic trace shift theorem replaces the marked
+traces in \eqref{eq:native-superlinear-9} by the actual corresponding returns at each clock's own
+nearby periodic twist \(u_t(l)=-(B^t-I)^{-1}l\), for both t=a,b if they
+are positive Heisenberg clocks. Since the common library has polynomial
+winding, each replacement error is exponentially small in \(\min(a,b)\).
+Thus \eqref{eq:native-superlinear-9} is a genuine actual unmarked normalized cross-clock
+representation, not a universal scalar marker. It does not evaluate the
+cross-clock covariance on the coupled homoclinic labels.
+
+There is a strict scale barrier to applying \eqref{eq:native-superlinear-1} or previous
+scalar corridor directly to \eqref{eq:native-superlinear-8}: the common frame places only the
+negligible weight \eqref{eq:native-superlinear-6} in the entire superlinear corridor. In addition,
+two nonzero integer labels l and \(B^m l\) cannot both satisfy
+polynomial size bounds at \(m\asymp N\). In the quadratic irrational
+eigenframe \(|l_u l_s|\ge c>0\) for any integer nonzero l, whereas
+\((B^m l)_u=\lambda^m l_u\). If \(|l|\le R\) and \(|B^m l|\le R\) for polynomial \(R\), then
+\(|l_u l_s|\le C R^2\lambda^{-m}\to0\), contradiction. The fixed
+distinguished unmarked canonical limit remains open. Equations \eqref{eq:native-superlinear-1},
+\eqref{eq:native-superlinear-5}--\eqref{eq:native-superlinear-7} are quantitative scale statements, rather than an
+assumption of quantum transfer from the classical collision joining.
+
+
+\subsection{Constructive logarithmic noncentral holonomy onset at zero
+twist}\label{sec:native-sorted-digit-otoc}
+
+\begin{theorem}\label{thm:native-sorted-digit-otoc} At the literal native fixed map, let \(Q=\operatorname{Ad}U_0\) on \(E_0\), and fix any nonzero integer loop index \(k\). There are a fixed finite set \(D\subset\mathbb Z^2\), constants \(C,c>0\), and fixed \(\epsilon,\gamma>0\), independent of \(N=41^n\), with the following statements.
+\begin{equation}
+\sup_{d\in D,\ |j|\le (1+\epsilon)\log_\lambda N}
+       \|[Q^j W_d(0),W_k(0)]\|_{2,N}\le C N^{-\gamma},
+                                                               \label{eq:native-sorted-otoc-1}
+\end{equation}
+whereas for all sufficiently large \(N\),
+\begin{equation}
+\max_{d\in D,\ |j|\le C\log_\lambda N}
+       \|[Q^j W_d(0),W_k(0)]\|_{2,N}\ge c/\log N.          \label{eq:native-sorted-otoc-2}
+\end{equation}
+Thus some finite fixed-anchor pair has an actual, quantitatively nonzero commutator at a zero-twist integer clock between the superlinear lower horizon \((1+\epsilon)\log_\lambda N\) and \(C\log_\lambda N\), in the indicated sense for every large tower dimension. If the witness j is negative, conjugate both arguments by \(Q^{-j}\) to obtain a positive clock with the two anchor roles interchanged. On an infinite subsequence, one may fix the successful anchor pair and orientation by the finite pigeonhole principle. The lower bound is logarithmically small in norm, not order one. This proves constructive onset at logarithmic scale to that precision, and not any Heisenberg trace law.
+
+\end{theorem}
+
+Use the superlinear one-sided intertwining theorem, the actual bounded
+stable/unstable base-path invisibility theorem (uniform all-twist scalar
+corridor), the exact holonomy covariance/composition laws, and the
+earlier actual polynomial complete one-matrix frame. No projective
+multiplication beyond the scalar corridor is assumed. The main point is
+to sort hyperbolic digits by decreasing absolute boost: at a digit of
+clock j the accumulated \emph{real representative} of the base is
+\(O(\lambda^{-|j|})\), so after the inverse boost it is a bounded
+physical leaf path, even though individual windings could be high
+polynomial.
+
+\subsubsection{Bounded real leaf transport of fixed loop
+anchors}\label{sec:native-sorted-otoc-bounded-real-leaf-transport-of-fixed-loop-anchors}
+
+Denote by \(H(\theta,b)\) the physical stable holonomy if b lies on the
+real B-stable line or the physical unstable holonomy if b lies on the
+real B-unstable line. It is an intrinsic unitary from \(E_\theta\) to
+\(E_{\theta+b\bmod\mathbb Z^2}\). Both comparisons are defined by the
+exact geometric unitary limits with fractional Weyls on the unwrapped
+real displacement; these definitions work for any bounded real b, not
+only the homoclinic lattice. The exact covariance for any signed integer
+j is \begin{equation}
+V^{[j]}_{\theta+b}H(\theta,b)
+    =H(B^j\theta,B^jb)V^{[j]}_\theta.                       \label{eq:native-sorted-otoc-3}
+\end{equation} Here \(V^{[j]}\) denotes the actual signed-time varying-fibre
+transport; negative-time identity follows from the positive-time one by
+invertibility. Along a given stable or unstable line, transports compose
+exactly under addition of their real lifts, since the inserted
+fractional Weyls on that line have zero symplectic product and the
+intervening parallel cocycle products cancel.
+
+For any bounded real stable/unstable piece path \(\theta\to\theta+b\),
+with a fixed bound on number of pieces and total unwrapped length, let
+\(A\) be its actual physical transport. For every fixed finite set of
+loop indices v one has \begin{equation}
+\|W_v(\theta+b)A-AW_v(\theta)\|_{2,N}=O(N^{-\gamma_0}).    \label{eq:native-sorted-otoc-4}
+\end{equation} This is the bounded short-path invisibility theorem, in its identical
+version starting at any physical fibre. To see the uniform starting-base
+version directly, each bounded real piece sends each actual coherent
+packet to its fractionally translated coherent packet up to scalar and
+\(O(N^{-\delta_0})\) norm error by the exact relative ODE comparison
+(geometric scalar replacements at
+\(J=\lfloor\log N/(2\log\Lambda)\rfloor\); all constants uniform in the
+fibre). The fixed number of pieces composes with the same type of error.
+The all-twist scalar coherent approximation for \(W_v(\theta)\) and for
+\(W_v(\theta+b)\) is inverse-power in squared grid mean with the same
+\(e(vh(z))\) and the same scalar quadratic coefficient. Their coherent
+centers differ by \(D_0 b/N\). Its character change is
+\(O_v(N^{-b_\tau})\) by uniform conjugacy Hölder continuity; normalized
+phases from the transport cancel. The exact coherent tight frame
+identity converts the squared mean to \eqref{eq:native-sorted-otoc-4}. Thus \eqref{eq:native-sorted-otoc-4} is intrinsic,
+including bounded real paths that cross chart seams.
+
+For later use, fixed W\_k has normalized trace tending to
+\(\int e(k\cdot h(z))\,dz\) by the all-twist scalar approximation and
+positive AW trace formula (its scalar phase tends to one). This number
+has absolute value strictly less than one for k nonzero: h is a torus
+homeomorphism, hence pushforward area has full support, and the
+nontrivial unitary character is not constant on that support.
+
+The macro lower bound for a fixed loop rather than a fixed physical
+smooth harmonic also has a positive inverse-power rate. Indeed the
+all-twist scalar theorem for fixed k gives
+\(W_k=\mathcal A_N(e(kh))+O(N^{-\delta_1})\) in normalized HS, since its
+quadratic phase differs from one by \(O(N^{-1})\). Mollify \(e(kh)\)
+with a smooth periodic kernel at scale \(s=N^{-\beta}\), \(\beta>0\)
+fixed sufficiently small, to a smooth \(f_{k,N}\). Uniform Hölder gives
+\(O(s^{b_\tau})\) sup error. Fixed C-norm Fourier estimates give
+\(M_1(f_{k,N})=O(s^{-4})\), \(M_2(f_{k,N})=O(s^{-5})\) (dimension two,
+using repeated integrations in a largest Fourier coordinate). The
+positive AW versus ordinary Weyl bound costs \(O(N^{-1}M_2)\), so
+\(W_k-\operatorname{Op}_N(f_{k,N})\) tends to zero at an inverse power
+in normalized HS. Our superlinear elementary-harmonic commutator bound
+extends to this mollified symbol by ordinary Fourier summation at cost
+\(M_1\). Choose \(4\beta\) less than half the superlinear elementary
+bound exponent and \(5\beta<1/2\). Thus all
+\(|l|\le C_0 N^{1+\epsilon}\) satisfy \begin{equation}
+\|[W_l(0),W_k(0)]\|_{2,N}=O(N^{-\gamma_1}).               \label{eq:native-sorted-otoc-5}
+\end{equation} By exact covariance \(Q^j W_d(0)=W_{B^jd}(0)\), for each fixed
+bounded set D this proves \eqref{eq:native-sorted-otoc-1}, since \(|B^j d|\le C_D\lambda^{|j|}\).
+The argument has used HS, not an unproved operator-norm scalar limit of
+the holonomy.
+
+\subsubsection{Bounded digits, decreasing absolute boost order, and
+small lifted partial
+base}\label{sec:native-sorted-otoc-bounded-digits-decreasing-absolute-boost-order-and-small-lifted-partial-base}
+
+Every integer l has a decomposition \begin{equation}
+l=\sum_{t=1}^{L} r_t,\qquad r_t=B^{j_t}d_t,
+ \quad d_t\in D,\qquad
+ L\le C_1\log(2+|l|),\ \ |j_t|\le C_1\log_\lambda(2+|l|),
+                                                               \label{eq:native-sorted-otoc-6}
+\end{equation} where D is a fixed finite set and the number of summands at any fixed
+absolute boost index \(|j|\) is bounded by a fixed constant. Here is the
+constructive arithmetic proof. Round \(P_u l\) to a nearest integer
+\(x^u\), put \(x^s=l-x^u\). The stable component of \(x^u\) and unstable
+component of \(x^s\) are bounded by fixed constants. For the first,
+iterate \(x_{q+1}=B^{-1}x_q-d_q\), choosing \(d_q\) as a rounded
+\(P_sB^{-1}x_q\). Each stable component remains bounded by the same
+rounding constant; hence each integer digit remains bounded. The
+unstable component contracts by \(\lambda^{-1}\) plus bounded error.
+After \(J=O(\log_\lambda(2+|l|))\) dates the terminal x\_J is bounded.
+Unwind to \(x^u=\sum_{q<J}B^{q+1}d_q+B^Jx_J\). Do the same on \(x^s\),
+interchanging stable and unstable and using B in the recurrence,
+yielding powers \(B^{-q-1}\). Each orientation has one bounded digit per
+clock plus a bounded terminal digit, so absolute-clock multiplicity is
+at most four. Include all bounded digits and terminals in D, deleting
+zero terms if convenient. This proves \eqref{eq:native-sorted-otoc-6}. Integer powers of B preserve
+the integer lattice.
+
+Sort all the summands of \eqref{eq:native-sorted-otoc-6} by decreasing \(|j_t|\). They are ordinary
+integer additions, so no ordering constraint is imposed by the
+decomposition. For a summand r=B\^{}jd choose a \textbf{small real
+representative of its homoclinic base displacement}: \[
+  b_r^{\rm small}=
+  \begin{cases}P_s r,& j\ge0,\\-P_u r,& j<0.\end{cases}
+\] The two possible real lifts differ by the integer r and therefore
+define the same target torus fibre. In this chosen representative
+\(|b_r^{\rm small}|\le C_D\lambda^{-|j|}\). Before digit t define the
+real lift \[
+        \xi_t=\sum_{s<t} b_{r_s}^{\rm small}.
+\] By sorted order and bounded absolute-clock multiplicity, \begin{equation}
+|\xi_t|\le C\sum_{n\ge |j_t|}\lambda^{-n}
+         \le C'\lambda^{-|j_t|},\qquad
+ |\eta_t|:=|B^{-j_t}\xi_t|\le C''.                          \label{eq:native-sorted-otoc-7}
+\end{equation} No independent regularity of a large-winding holonomy in its base is
+assumed here. The small lift \eqref{eq:native-sorted-otoc-7} is precisely what permits reduction to
+a fixed winding at a bounded base by exact covariance.
+
+\subsubsection{Large digit commutator at its intermediate base reduces
+to zero-anchor
+OTOC}\label{sec:native-sorted-otoc-large-digit-commutator-at-its-intermediate-base-reduces-to-zero-anchor-otoc}
+
+For digit \(r=B^jd\) at intermediate real base \(\xi=\xi_t\), let
+\(\eta=B^{-j}\xi\) as in \eqref{eq:native-sorted-otoc-7}. For any such real lift x define
+\(A_x:E_0\to E_x\) by the stable path from 0 with displacement
+\(P_s x\), followed by the unstable path with displacement \(P_u x\).
+These are \textbf{real line lifts}, not independently chosen
+fundamental-domain representatives. At \(x=\eta\) and \(x=\xi\) both pieces are
+bounded uniformly by \eqref{eq:native-sorted-otoc-7}. Applying the exact covariance \eqref{eq:native-sorted-otoc-3} to each
+piece gives the intrinsic operator identity \begin{equation}
+V^{[j]}_\eta A_\eta=A_\xi U_0^j .                  \label{eq:native-sorted-otoc-8}
+\end{equation} The stable-then-unstable order is the same on both sides because B
+preserves both eigenspaces. Equations \eqref{eq:native-sorted-otoc-4}, \eqref{eq:native-sorted-otoc-8}, and exact holonomy
+covariance for a fixed index d yield \begin{equation}
+\begin{split}
+ \|W_r(\xi)-A_\xi(Q^jW_d(0))A_\xi^*\|_{2,N}
+ &=\|W_d(\eta)-A_\eta W_d(0)A_\eta^*\|_{2,N}\\
+ &\le C N^{-\gamma_0}.                                    \label{eq:native-sorted-otoc-9}
+ \end{split}
+\end{equation} There is no long product approximation, and unitary conjugation
+preserves normalized HS. Applying \eqref{eq:native-sorted-otoc-4} to the fixed k at bounded \(x=\xi\)
+gives likewise
+\(\|W_k(\xi)-A_\xi W_k(0)A_\xi^*\|_{2,N}=O(N^{-\gamma_0})\). Taking
+commutators in these two comparisons, using all matrices' unitary norm
+caps, proves \begin{equation}
+\|[W_r(\xi),W_k(\xi)]\|_{2,N}
+   \le \|[Q^jW_d(0),W_k(0)]\|_{2,N}+C N^{-\gamma_0}.       \label{eq:native-sorted-otoc-10}
+\end{equation}
+
+\subsubsection{Exact composition of one-sided transports over the sorted
+list}\label{sec:native-sorted-otoc-exact-composition-of-one-sided-transports-over-the-sorted-list}
+
+The actual S\_r and U\_r for digit r transport from \(E_\xi\) to the
+same target fibre \(E_{\xi+b_r}\), using respectively real stable lift
+\(P_s r\) and real unstable lift \(-P_u r\). This remains true if the
+intermediate base is represented by \(\xi_t\) and the target by
+\(\xi_{t+1}=\xi_t+b_r^{\rm small}\), because the two possible endpoint
+lifts differ by integer r; the maps themselves are intrinsic
+plane-comparison limits. Thus the exact stable/unstable addition laws
+apply at the very same ordered intermediate torus fibres: \begin{equation}
+\mathsf S_l(0)=\mathsf S_{r_L}(\xi_L)\cdots\mathsf S_{r_1}(0),
+ \quad
+ \mathsf U_l(0)=\mathsf U_{r_L}(\xi_L)\cdots\mathsf U_{r_1}(0).
+                                                               \label{eq:native-sorted-otoc-11}
+\end{equation} For the first equality the stable \textbf{transport displacements}
+sum on the stable real line to \(P_s l\), and for the second the
+unstable displacements sum to \(-P_u l\) on its real line. The small
+representatives \(\xi_t\) only label the intermediate physical fibres;
+they do not replace the large real leaf displacements in either holonomy
+definition. The addition law follows by cancelling intermediate cocycle
+products and using zero symplectic pairing of the same-line real
+fractional displacements. It is unaffected by integer chart
+relabellings, which merely express the maps in different unitary bases.
+
+If digit \(j\ge0\), the stable real lift \(P_s r\) is bounded and its stable
+transport satisfies \eqref{eq:native-sorted-otoc-4} for the fixed k at starting base \(\xi_t\).
+Because \(\mathsf U_r=\mathsf S_r W_r(\xi_t)\), the unstable
+intertwining defect for \(W_k\) is at most this stable defect plus the
+loop commutator \eqref{eq:native-sorted-otoc-10}. If \(j<0\), the unstable real lift is bounded
+instead and one uses \(\mathsf S_r=\mathsf U_r W_r(\xi_t)^*\); the
+adjoint loop has the same commutator norm with a unitary anchor.
+Consequently the sum of the two intertwining defects at every digit is
+at most \[
+        \|[Q^j W_d(0),W_k(0)]\|_{2,N}+C N^{-\gamma_0}.
+\] All maps are unitary between consecutive fibres. Telescope each full
+composition \eqref{eq:native-sorted-otoc-11} against the fixed anchor's actual values on those
+fibres. Compose the resulting two intertwinings in
+\(W_l(0)=\mathsf S_l(0)^*\mathsf U_l(0)\). This proves, for every
+integer l, \begin{equation}
+\|[W_l(0),W_k(0)]\|_{2,N}\le
+ \sum_{t=1}^L\|[Q^{j_t}W_{d_t}(0),W_k(0)]\|_{2,N}
+                     +C L N^{-\gamma_0}.                  \label{eq:native-sorted-otoc-12}
+\end{equation} Constants are uniform in all l, independently of the size of the
+large real displacements, because only bounded inverse-boost paths and
+exact composition are used. No approximation to a large loop as a
+product of loop matrices (rather than these two actual transported
+paths) is made.
+
+\subsubsection{Tight-frame obstruction forces constructive actual
+fixed-anchor
+witness}\label{sec:native-sorted-otoc-tight-frame-obstruction-forces-constructive-actual-fixed-anchor-witness}
+
+Use an actual polynomial complete tight holonomy frame at zero twist to
+fixed accuracy \(N^{-D_0}\), e.g.~any \(D_0\ge1\). Its weights p\_l are
+supported in \(|l|\le C N^{K_0}\) with fixed K\_0. In normalized HS on
+unit vectors W\_l it has frame operator \(N^{-2}(I+E)\),
+\(\|E\|\le C N^{-D_0}\). Adjoint conjugation \(\rho(W_k)\) on End has
+trace \(|\operatorname{Tr}W_k|^2\). Exact unitary squared deficit and
+the frame give \begin{equation}
+\sum_l p_l\|[W_l,W_k]\|_{2,N}^2
+   =2-2\Re\sum_l p_l \langle W_l,\rho(W_k)W_l\rangle_{2,N}
+   =2(1-|\operatorname{tr}_N W_k|^2)+O(N^{-D_0}).           \label{eq:native-sorted-otoc-13}
+\end{equation} By §1 this is bounded below by a fixed positive constant. Therefore
+at least one library winding has commutator bounded below by a fixed
+positive constant. On every library winding, \eqref{eq:native-sorted-otoc-6} has length at most
+\(C_2\log N\) and clocks at most \(C_3\log_\lambda N\). Apply \eqref{eq:native-sorted-otoc-12} to
+that winding to obtain \[
+ c_0\le C_2\log N
+ \left(\max_{d\in D,\ |j|\le C_3\log_\lambda N}
+         \|[Q^j W_d(0),W_k(0)]\|_{2,N}
+                     +CN^{-\gamma_0}\right).
+\] Absorb the polynomial error for large N. This proves \eqref{eq:native-sorted-otoc-2}, and \eqref{eq:native-sorted-otoc-1}
+excludes these witnesses from the superlinear lower horizon. The result
+gives an actual fixed-zero-twist finite-anchor witness, not merely a
+noncentral one-sided transport at an unspecified base. No canonical
+unmarked trace, order-one OTOC onset, or universal mixing time follows
+from the logarithmic lower amplitude.
+
+\subsubsection{Order-one fixed-zero witness with arbitrarily mildly
+polynomially growing
+anchors}\label{sec:native-sorted-otoc-order-one-fixed-zero-witness-with-arbitrarily-mildly-polynomially-growing-anchors}
+
+There is a useful distinct strengthening in amplitude, at the expense of
+allowing a polynomially growing first anchor. Fix any
+\(0<a<\min(\frac12+\epsilon_*,\,1+\epsilon)\), where \(\epsilon_*>0\) is
+the already certified uniform all-twist scalar supercritical exponent
+and \(\epsilon>0\) the superlinear commutator exponent. Then constants
+\(c_a,C_a,C>0\) exist such that, for every sufficiently large tower N,
+some integer \(d_N\) and signed integer j satisfy \begin{equation}
+|d_N|\le C_a N^a,\qquad
+  (1+\epsilon-a)\log_\lambda N-O(1)<|j|\le C\log_\lambda N,
+  \qquad \|[Q^jW_{d_N}(0),W_k(0)]\|_{2,N}\ge c_a.       \label{eq:native-sorted-otoc-14}
+\end{equation} The exponent a may be any arbitrarily small fixed positive number.
+The constants, including the signal lower bound, can depend on a. This
+is an order-one witness for an actual zero-twist OTOC with one growing
+anchor, not an upgrade of \eqref{eq:native-sorted-otoc-2} to fixed anchors.
+
+To prove it, before sorting the elementary digit list of §2, group each
+sign of boosts into fixed-index intervals of length
+\(L_N=\max(1,\lfloor a\log_\lambda N\rfloor)\), starting at exponent
+magnitude zero. For positive exponent interval \([s,s+L_N)\), write its
+sum as \(r=B^s d\), \(d=\sum_{j\in[s,s+L_N)} B^{j-s}d_j\), retaining the
+bounded multiplicity of the original digits. Then
+\(|d|\le C\lambda^{L_N}\le C N^a\), while
+\(|P_s^B d|\le C\sum_{q\ge0}\lambda^{-q}\le C'\). For the negative
+exponent block with absolute magnitudes in this interval, factor
+\(B^{-s}\) instead, and the resulting \(|P_u^B d|\) is uniformly bounded
+by the same contraction sum. A zero exponent can be put in the
+nonnegative group. Empty blocks may be dropped. Thus every grouped
+summand has a bounded one-sided real displacement in its small-lift
+direction, and small homoclinic base representative of magnitude
+\(O(\lambda^{-s})\). On the polynomial library the number of nonempty
+groups is bounded by a fixed \(C_a\), since all original absolute boosts
+are at most \(C\log_\lambda N\).
+
+Sort these groups by decreasing s (with sign arbitrary at ties). At each
+group before boost signed j=±s (j=0 either convention), the real partial
+base \(\xi\) has size \(O(\lambda^{-s})\): there are at most two groups
+per interval start s, their starts differ by \(L_N\ge1\), and the same
+geometric sum as \eqref{eq:native-sorted-otoc-7} applies. Hence \(B^{-j}\xi\) is again bounded. The
+short-path invisibility comparison for the first anchor d remains
+uniform at \(|d|\le C N^a\), by the proven growing-winding bounded-path
+theorem and \(a<\frac12+\epsilon_*\). The second anchor k remains fixed,
+and the short bounded \textbf{one-sided} comparison against fixed k is
+unchanged. Therefore the exact same equations \eqref{eq:native-sorted-otoc-8}--\eqref{eq:native-sorted-otoc-12} apply to the
+grouped list, with uniform polynomial error per group. The number of
+summands in \eqref{eq:native-sorted-otoc-12} is now a fixed \(C_a\) instead of \(O(\log N)\). The
+actual tight-frame commutator average \eqref{eq:native-sorted-otoc-13} again forces some grouped
+zero-twist anchor and boost with order-one lower bound \(c_a>0\). For
+\(|j|\le (1+\epsilon-a)\log_\lambda N-O(1)\), its winding obeys
+\(|B^j d|\le C_aN^{1+\epsilon}\), and \eqref{eq:native-sorted-otoc-5} rules it out. This proves
+\eqref{eq:native-sorted-otoc-14}, without a growing-index fixed-winding operator-norm estimate and
+without changing the actual map.
+
+
+\subsection{Phase-integrated actual logarithmic OTOC mass and all-clock
+observability}\label{sec:native-phase-integrated-otoc}
+
+\begin{theorem}\label{thm:native-phase-integrated-otoc}
+Fix any nonzero integer loop index k and the two actual fixed anchors
+\(l_1=(7,0)\), \(l_2=(0,1)\). At the distinguished zero twist put
+\(Q=\operatorname{Ad}U_0\). There are constants \(C,c>0\) independent of
+N, and the positive superlinear lower exponent \(\epsilon\), such that
+for all sufficiently large \(N=41^n\), \begin{equation}
+\sum_{\substack{(1+\epsilon)\log_\lambda N<|j|\le C\log_\lambda N\\ i=1,2}}
+       \|[Q^j W_k(0),W_{l_i}(0)]\|_{2,N}^2
+                                     \ge c/\log N.        \label{eq:native-phase-otoc-1}
+\end{equation} In particular one of these actual finite-anchor commutators is at
+least \(c'/\log N\) in norm at a clock in this logarithmic annulus; an
+inverse clock converts to a positive clock by interchanging the anchor
+roles. This is a stronger aggregate lower bound than the constructive
+fixed-anchor witness from sorted digits, and uses precisely the two
+anchors of the arbitrary-phase one-copy gap. The separate grouped-digit
+theorem gives an order-one signal for a mildly polynomially growing
+first anchor, which does not follow from \eqref{eq:native-phase-otoc-1}.
+\end{theorem}
+
+The actual phase-uniform one-copy result states for each traceless \(X\)
+and each \(|\zeta|=1\), \[
+ \|(Q-\zeta I)X\|_{2,N}+
+       \sum_{i=1}^2\|(R_i-I)X\|_{2,N}
+                  \ge \frac{c_0}{\log N}\|X\|_{2,N},\qquad
+ R_i=\operatorname{Ad}W_{l_i}(0).
+\] Homogeneity extends the unit-vector form and includes X=0. Thus by
+Cauchy applied to the three nonnegative summands, \begin{equation}
+\|(Q-\zeta I)X\|_{2,N}^2+
+       \sum_i\|(R_i-I)X\|_{2,N}^2
+          \ge\frac{c_0^2}{3\log^2 N}\|X\|_{2,N}^2.         \label{eq:native-phase-otoc-2}
+\end{equation} This is unchanged by using normalized rather than unnormalized HS.
+
+Put \(A=W_k(0)-\operatorname{tr}_N(W_k(0))I\), which is traceless. As
+established by the fixed-symbol all-twist scalar approximation and the
+positive AW trace formula,
+\(\operatorname{tr}_N W_k(0)\to\int e(k\cdot h(z))\,dz\). Since h is a
+homeomorphism and k nonzero, the integral of this unitary character
+against full-support pushed-forward area has modulus strictly less than
+one. Consequently
+\(\|A\|_{2,N}^2=1-|\operatorname{tr}_N W_k|^2\ge a_0>0\) for all large
+N.
+
+Take a fixed nonzero real \(C^1\) cutoff \(f\) supported in \((-1,1)\),
+put \(T=\lceil C_1\log N\rceil\), \(f_j=f(j/T)\), and for all
+\(|\zeta|=1\) form the finite Fourier sum \[
+                 A_T(\zeta)=\sum_{j\in\mathbb Z}
+                                  f_j\zeta^{-j}Q^j A .
+\] Every summand is traceless, including signed j by unitarity. Apply
+\eqref{eq:native-phase-otoc-2} to this vector and integrate in normalized Haar measure on the unit
+\(\zeta\)-circle. Exact circle Fourier orthogonality gives \begin{equation}
+\begin{split}
+ \int\|A_T(\zeta)\|_{2,N}^2\,d\zeta
+                 &=\|A\|_{2,N}^2\sum_j |f_j|^2,\\
+ \int\|(Q-\zeta I)A_T(\zeta)\|_{2,N}^2\,d\zeta
+                 &=\|A\|_{2,N}^2\sum_j |f_{j-1}-f_j|^2,\\
+ \int\|(R_i-I)A_T(\zeta)\|_{2,N}^2\,d\zeta
+                 &=\sum_j |f_j|^2\|(R_i-I)Q^jA\|_{2,N}^2.
+ \end{split}                                               \label{eq:native-phase-otoc-3}
+\end{equation} For the middle line the actual signed-index shift is exact:
+\((Q-\zeta I)A_T=\sum_j(f_{j-1}-f_j)\zeta^{1-j}Q^jA\). Thus no spectral
+gap spacing or approximation of Q powers is needed.
+
+The elementary cutoff estimates are \(\sum_j |f_j|^2\ge c_f T\),
+\(\sum_j |f_{j-1}-f_j|^2\le C_f/T\), and \(|f_j|\le\|f\|_\infty\).
+Choose fixed \(C_1\) so large that \(C_f/T\le (c_0^2/(6\log^2N))c_f T\)
+for large N. Equations \eqref{eq:native-phase-otoc-2}--\eqref{eq:native-phase-otoc-3} imply \[
+  \sum_{i,j}|f_j|^2\|(R_i-I)Q^j A\|_{2,N}^2
+            \ge \frac{c_2 T}{\log^2N}\ge c_3/\log N .
+\] Since scalars commute, each defect is exactly the norm of
+\([W_{l_i}(0),Q^jW_k(0)]\). The proved superlinear intertwining theorem,
+extended to fixed holonomy anchors by the Hölder mollification argument
+in the sorted-digit theorem, bounds these commutators by
+\(O(N^{-\gamma})\) uniformly over \(|j|\le(1+\epsilon)\log_\lambda N\).
+Therefore their weighted inner-window square sum is
+\(O(TN^{-2\gamma})=o(1/\log N)\). Remove it, use the fixed cutoff
+supremum, and absorb the constant base-change between \(\log N\) and
+\(\log_\lambda N\). This proves \eqref{eq:native-phase-otoc-1} and, by the \(O(\log N)\) number of
+annular dates and two anchors, the claimed point witness. No assumption
+about eigenphase independence, the full tensor common-charge gap, or
+canonical unmarked statistics is used.
+
+\subsubsection{All-clock finite-window observability and actual
+Heisenberg-scale OTOC
+mass}\label{sec:native-phase-otoc-all-clock-finite-window-observability-and-actual-heisenberg-scale-otoc-mass}
+
+In fact the same proof yields the following uniform statement, without
+selecting any special initial observable. For some fixed \(C_*,c_*>0\),
+every integer starting clock \(m_0\) and every traceless one-copy
+Hilbert--Schmidt vector A obey \begin{equation}
+\sum_{j=m_0}^{m_0+\lceil C_*\log N\rceil}
+       \sum_{i=1}^2 \|(R_i-I)Q^j A\|_{2,N}^2
+                       \ge \frac{c_*}{\log N}\|A\|_{2,N}^2. \label{eq:native-phase-otoc-4}
+\end{equation} This is an operator lower bound for the corresponding sum of positive
+dynamic anchor-defect forms on the exact traceless subspace. The same
+result holds with any Hilbert spectator tensored to the one-copy
+operators, on the subspace orthogonal to the scalar in the first factor,
+using the actual ancilla-stable phase gap; the constant does not depend
+on spectator dimension.
+
+Indeed choose the cutoff f supported in \((0,1)\) instead of \((-1,1)\), and
+replace A by \(Q^{m_0}A\) in the phase integrated proof. Its norm and
+tracelessness are exactly unchanged by unitarity. All identities
+\eqref{eq:native-phase-otoc-2}--\eqref{eq:native-phase-otoc-3} use only this and the common time shift; no property of k or
+any fixed winding enters. The \(f_j\)-weighted lower bound is
+\(cT\|A\|^2/\log^2N\), uniformly in A and \(m_0\). Divide by the fixed
+maximum of \(|f|^2\) to obtain \eqref{eq:native-phase-otoc-4}. The spectator case is identical by
+the proved uniform one-copy spectral-phase inequality on the
+spectator-traceless subspace.
+
+For fixed nonzero k and \(A=W_k-\operatorname{tr}_N W_k I\), the norm
+lower bound already proved gives, for every signed-time window of length
+\(C_*\log N\), \begin{equation}
+\sum_{j=m_0}^{m_0+\lceil C_*\log N\rceil}
+      \sum_{i=1}^2\|[Q^j W_k,W_{l_i}]\|_{2,N}^2
+                                     \ge c'_*/\log N .     \label{eq:native-phase-otoc-5}
+\end{equation} This includes actual Heisenberg clocks \(m_0\asymp N\). Every such
+window contains a fixed-anchor witness of norm at least
+\(c''_*/\log N\). Taking disjoint windows in any interval of length
+\(\gg\log N\) yields a squared OTOC mean at least a fixed constant times
+\(1/\log^2 N\), with an endpoint loss of at most one window.
+
+For completeness there is a weak actual scalar-return consequence. For
+\(q_j=\operatorname{tr}_N U_0^j\), choose a scalar \(z_j\) of unit
+modulus minimizing the normalized HS distance to \(U_0^j\). Then
+\(\|U_0^j-z_j I\|_{2,N}^2=2-2|q_j|\). Unitary product telescoping gives
+\(\|Q^j W_k-W_k\|_{2,N}\le2\|U_0^j-z_jI\|_{2,N}\). The two anchors have
+initial commutator \(O(N^{-\gamma})\) by the fixed-loop version of
+superlinear centrality. Consequently \[
+ \|[Q^j W_k,W_{l_i}]\|_{2,N}
+     \le4\sqrt{2-2|q_j|}+C N^{-\gamma}.
+\] Square, use \(1-|q_j|\le 1-|q_j|^2\), and sum \eqref{eq:native-phase-otoc-5}. The polynomially
+small error \(O((\log N)N^{-2\gamma})\) is negligible compared with
+\(1/\log N\), giving \begin{equation}
+\sum_{j=m_0}^{m_0+\lceil C_*\log N\rceil}
+                              (1-|q_j|^2)\ge c'''_*/\log N. \label{eq:native-phase-otoc-6}
+\end{equation} This only rules out uniformly much smaller scalar return deficits
+throughout a whole window. It is not a bound on an individual Heisenberg
+return, and its summed deficit tends to zero; it gives no canonical BGS
+limit or sharp spectral rigidity estimate. The substantive statement
+here is the uniform actual anchor observability \eqref{eq:native-phase-otoc-4}--\eqref{eq:native-phase-otoc-5}.
+
+\noindent\mbox{BGS-TRACE-1313}.
+\BgsSource{mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md}{Proof and scope}.
+
+
+\subsubsection{Relative scalar holonomy on signed-total coherent apertures}
+
+The preceding relative graph deviation estimate admits a useful extension to the long coefficient tails in the holonomy expansion. In a fixed balanced degree with the certified graph Lyapunov gap (in particular degree two), let \(r_A=N^{-\alpha_A}\), \(0<\alpha_A<b_\tau\), and condition the physical shifted coherent product grid on
+\[
+                  \left|u\right|
+                 =\left|\sum_i\sigma_i h(z_i)\right|\le r_A .
+\]
+There is a fixed positive supercritical exponent \(\epsilon_{\rm rel}\) such that, outside a relative \(O(N^{-\gamma})\) fraction of this grid aperture, for every leg simultaneously and all \(|l|\le C_0N^{1/2+\epsilon_{\rm rel}}\), one has the actual vector estimate
+\begin{equation}
+ \|W_l(\theta)\psi_{z_i}^{\theta}
+     -c_l e(l\cdot h(z_i))\psi_{z_i}^{\theta}\|
+                         \le C N^{-\gamma'},\qquad
+ c_l=\exp\bigl(i c_\tau(l/\sqrt N)_u(l/\sqrt N)_s\bigr),
+\label{eq:relative-scalar-aperture-1}
+\end{equation}
+with \(\gamma,\gamma'>0\). The corresponding conjugate-leg statement is obtained by conjugation. All constants are uniform in the starting twist. The phase \(c_l\) is the same as in the actual area-determined scalar theorem. This is a pointwise estimate with a \emph{relative} aperture exceptional fraction, not merely normalized Hilbert--Schmidt convergence in the full fibre. It does not assert a macro-winding approximation.
+
+\paragraph{Uniform conditional Gibbs deviations outside the initial Bowen interval.}
+We first record the one-coordinate tail estimate used to extend the finite-window graph-conditioned deviations. Let \(B_{[-n,n]}(a,\delta)\) be an individual fixed small-radius two-sided Bowen ball of the linear map under its true geometric Gibbs measure \(\mu\) and pressure-zero potential \(\psi\). If \(I\) is an interval of \(\ell\) dates entirely after \(n\) or before \(-n\), then for a fixed H\"older observable \(f\) and \(\kappa>\int f\,d\mu\),
+\begin{equation}
+ \mu\bigl(B_{[-n,n]}(a,\delta)\cap\{S_I f\ge\kappa\ell\}\bigr)
+        \le C e^{-c\ell}\mu\bigl(B_{[-n,n]}(a,\delta)\bigr).
+\label{eq:relative-scalar-tail-LD}
+\end{equation}
+The constants are uniform in the prefix center and length, and the gap and length of the tail interval.
+
+For a forward tail starting at \(n+1+g\), cover its preceding free gap of length \(g\) and the length-\(\ell\) tail by fixed small-radius forward Bowen covers of maximal separated sets, omitting the gap if \(g=0\). For every pair of gap and tail boxes meeting the initial constrained ball and the selected event, choose one point in the intersection. Every point of the intersection lies within a fixed enlarged Bowen radius of this representative throughout the joined prefix, gap and tail. The initial center bounds their prefix distance, and the assigned covering centers bound the two subsequent blocks. Uniform linear endpoint-geometric distortion gives bounded variation of any fixed H\"older Birkhoff sum on each block. In particular the prefix sum of \(\psi\) differs from that of \(a\) by at most a constant, the gap sum from the gap cover center's, and the sum of \(\psi+t f\) on the selected tail from the tilted tail cover center's. Choose \(t>0\) and insert \(e^{-t\kappa\ell}e^{tS_I f}\ge1\) at the selected representative. Full-block Gibbs upper bounds and the two independent block partition sums show the joint mass is at most
+\[
+ C_t e^{S_{[-n,n]}\psi(a)}
+      \exp\{gP(\psi)+\ell[P(\psi+t f)-t\kappa]\}.
+\]
+The Gibbs lower bound for the initial ball and \(P(\psi)=0\) cancel the prefix and gap factors after division. The pressure derivative at \(t=0\) equals \(\int f\,d\mu\), so small positive \(t\) gives a negative exponent. This proves \eqref{eq:relative-scalar-tail-LD}; negative \(t\) handles lower deviations and reversing time handles the past. The proof does not assume uniqueness of a symbolic cylinder at the prefix center.
+
+Cover the signed collision event by the graph-centered product of individual enlarged Bowen balls exactly as in the preceding relative collision law. For an interval outside its two-sided Bowen window, apply \eqref{eq:relative-scalar-tail-LD} to the affected coordinate. Independence of the original samples and the same graph partition-sum and collision lower bound imply the uniform relative deviation estimate outside it, with upper threshold above the ordinary area mean. If an interval crosses either endpoint of the window, divide it into at most three pieces, the inside block and the two tails. Choose \(\kappa'\) strictly between the larger of the area and graph means and the requested threshold \(\kappa\). If the whole interval of length \(\ell\) has average at least \(\kappa\), then one piece of length at least \(c_0\ell\) has average at least \(\kappa'\): otherwise the at most three short pieces, of total length at most \(3c_0\ell\), can alter the overall average by only \(3c_0(\|f\|_\infty+|\kappa'|)\); take \(c_0\) sufficiently small. The graph relative estimate inside the window and \eqref{eq:relative-scalar-tail-LD} outside it now give
+\begin{equation}
+ \mathbb P\{S_I f(x_i)\ge\kappa |I|
+                  \mid |\sum_j\sigma_j x_j|\le r_A\}
+                           \le C e^{-c|I|} .
+\label{eq:relative-scalar-all-interval}
+\end{equation}
+This holds for all integer intervals \(I\), of arbitrary location and length, and for \(\kappa\) strictly above both means.
+
+Choose \(\kappa_0<\kappa<H\) both above the corresponding area and graph Lyapunov means. Fix \(j_0=\lfloor b\log N\rfloor\). Summing \eqref{eq:relative-scalar-all-interval} over all \(j\ge j_0\) bounds the conditional failure of any signed expansion prefix of length \(j\), in either direction, by \(O(e^{-c j_0})\). Summing also over the \(O((\log N)^2)\) contiguous intervals of length at least \(j_0\) within a prescribed signed logarithmic packet propagation window gives \(O((\log N)^2e^{-c j_0})\). Both are fixed inverse powers after a decrease of exponent. These events concern the ambient product-area tuple conditioned on a positive-radius event; no graph-equilibrium outside-window continuation is invoked.
+
+\paragraph{Ambient good points and finite smooth coefficient transfer.}
+Associate every shifted coherent-grid tuple to its equal-volume ambient product-area cell, of physical displacement \(O(N^{-1})\). The signed h-total discrepancy is \(O(N^{-b_\tau})\). Thus all points in each grid aperture cell lie in the slightly enlarged ambient aperture, and the smaller ambient aperture is covered by the grid aperture cells. By the two-sided pressure collision estimate, their probabilities are comparable to \(r_A^D\). The relative conditional probability estimates just proved therefore show that only a relative \(O(N^{-\gamma})\) fraction of grid aperture cells lack a good ambient area point. Require in addition the earlier full-area-measure identities \(Dh=0\) and \(\Phi(z,\xi)=c_\tau\xi_u\xi_s\) for the real quadratic holonomy phase. They hold almost everywhere in each positive-radius conditional event, so imposing them does not change this count. From each good cell choose an ambient tuple with these properties. This step does not identify the measurable area phase on a potentially singular graph Gibbs marginal.
+
+For packet propagation through \(T_N\le(.55/H)\log N\), the global derivative bound gives physical orbit discrepancy \(O(\Lambda^{|j|}/N)\) between the grid center and its ambient point. Their H\"older expansion sums on every such interval differ by an inverse power times \(\log N\). The ambient \(\kappa_0\) inequalities thus imply the grid \(\kappa\) inequalities on those intervals for large \(N\). For the all-date coefficient convergence there is no such transfer of derivative estimates to the grid at arbitrary late times.
+
+Use the actual finite early oscillator computation with cutoff \(J=\lfloor a\log N\rfloor\), \(a>0\) sufficiently small, and \(\xi_N=l/\sqrt N\). In that computation the phases and displacement on the initial coherent vector are respectively
+\[
+          e(l\cdot h_J(z)),\qquad e^{i\Phi_J(z,\xi_N)},
+                      \qquad \beta_J(z,\xi_N)=2\pi Dh_J(z)^T\xi_N .
+\]
+The uniform early-oscillator remainder bounds apply at a sufficiently small fixed positive supercritical exponent, with the same bounds in each shifted fibre by the exact fibre Weyl identity. At the chosen ambient area points, the all-date prefix estimate from \eqref{eq:relative-scalar-all-interval}, starting at \(j_0=b\log N\), gives the earlier derivative and quadratic tail bounds. In particular with \(\delta=H-\kappa_0>0\), the derivative tail after J is \(O(e^{-\delta J})\); the entire early gradient envelope is bounded by \(C(1+\log N)N^{b(\log\Lambda-H)}\). The area derivative-zero and real scalar phase identities consequently give
+\[
+\begin{split}
+ |\beta_J(z'_i,\xi_N)|&\le C N^{\epsilon_{\rm rel}}e^{-\delta J},\\
+ |\Phi_J(z'_i,\xi_N)-c_\tau(\xi_N)_u(\xi_N)_s|
+   &\le C(1+\log N)
+              N^{2\epsilon_{\rm rel}+b(\log\Lambda-H)-a\delta}.
+\end{split}
+\]
+Choose \(0<b<a\) and \(\epsilon_{\rm rel}>0\) sufficiently small that both powers are negative. These are finite smooth early coefficients evaluated at the ambient point. Their already proved derivative ceilings in J imply a power-small transfer error across the physical cell of diameter \(O(N^{-1})\), on taking \(a\) sufficiently small. The actual conjugacy character transfers by uniform H\"older continuity since \(1/2+\epsilon_{\rm rel}<b_\tau\). Thus the finite early coefficient and phase approximation holds on the actual grid. At no stage is a derivative of the full measurable phase or conjugacy used in transferring across cells.
+
+\paragraph{Relative full vector approximation.}
+The actual initial-coherent-vector late holonomy factor estimate now applies at these good grid centers: the pointwise capped moment bound controls the weighted error through \(T_N=(1/2+\eta)\log N/H+O(1)\), and the exact operator tail controls the remainder. All parameters can be fixed positive with \(\epsilon_{\rm rel}<\eta\) and \(\epsilon_{\rm rel}+\omega<a(H-\kappa)\), and with the early oscillator margins. The all-interval relative deviation bound covers the full signed propagation window irrespective of the initial aperture's Bowen length. The late scalar replacements use the exact right-append order on each of the two original packet comparisons. They restore \(e(l\cdot h(z_i))\) with a uniform power-small error. The finite early Gaussian overlap at displacement \(\beta_J\) differs from one by \(O(|\beta_J|^2)\). Consequently the full true loop has diagonal coherent expectation equal to \(c_l e(l\cdot h(z_i))\) up to a uniform inverse power. The loop is unitary and the scalar has modulus one; the exact squared real-deficit identity gives \eqref{eq:relative-scalar-aperture-1}, with at most a square-root loss in the power.
+
+The proof yields explicit admissible small corridor choices from the independently certified mean gap. For example at the literal four-leg graph one may use \(\kappa_0=H-4\cdot10^{-159}\), \(\kappa=H-2\cdot10^{-159}\), \(a=10^{-12}\), and a corridor exponent \(10^{-174}\) with terminal excess \(10^{-160}\), provided the cap and segment exponents are chosen still smaller so \(\omega<10^{-173}\) and all earlier early-coefficient margins are strict. The exceptional relative exponent and the vector error exponent are positive, not claimed to have that same numerical magnitude; in particular any subsequent clock increase must be chosen within their own proved margins. The earlier explicit derivative ceilings and the actual graph mean gap are sufficient for these parameter inequalities. There is no numerical onset assertion.
+
+
+
+\subsubsection{Actual fixed-twist mixed nonlinear aperture escape}
+
+Let \(Q=\rho_k(U_0)\) be the balanced tensor adjoint of the literal unitary at zero twist. Use the physical product coherent frame \(\psi_z\), with \(N^{4k}\) grid tuples, and write \(u=\sum_i\sigma_i h(z_i)\) for their nonlinear total. Choose a fixed exponent \(\alpha>1/2\) strictly below the relative scalar corridor exponent (in particular the conservative choice \(\alpha=1/2+10^{-175}\) at degree two is available), and put \(R=\lceil N^\alpha\rceil\), \(r=N^{-\alpha}\). Define the positive contraction and the averaged holonomy operator
+\[
+ A_r=\mathcal A_N^{\otimes 2k}(1_{|u|\le r}),\qquad
+ S_R=\frac1{(2R+1)^2}\sum_{|l|_\infty\le R}\rho_k(W_l),\qquad
+ \|S_R\|\le1 .
+\]
+Here \(A_r\) is the nonlinear conjugacy-total aperture, not the ordinary hard Green aperture. The pressure estimate and grid cell coupling give
+\(\operatorname{Tr}A_r\asymp N^{2k}r^{D_k}\).
+
+For \(t=\lfloor a\log N\rfloor\), define
+\[
+ S_+=Q^{-t}S_R Q^t,\qquad S_-=Q^t S_R Q^{-t},
+                       \qquad T=S_+S_- .
+\]
+There is a sufficiently small fixed \(a>0\) such that
+\begin{equation}
+ \operatorname{Tr}(A_r T^*T)
+      \le C N^{2k} r^{D_k}\lambda^{-tD_k}
+      =O(N^{2k-(\alpha+aH)D_k}).
+\label{eq:mixed-aperture-fixed-1}
+\end{equation}
+For the one-sided test \(S_+^*S_+\), the factor on the right is
+\(\lambda^{-tD_k/2}\) instead. These are actual fixed-zero-twist \emph{mixed} monitored traces, with relative power-small escape inside the rare initial aperture. The clock constant \(a\) must be chosen within the positive relative exceptional/error exponents, not assigned an unverified numerical value.
+
+\paragraph{Relative true coherent comparison.}
+The pointwise scalar corridor on the rare aperture has an exceptional grid fraction \(O(N^{-\gamma})\), and for every remaining tuple the vector approximation to each one-particle holonomy holds uniformly with error \(O(N^{-\gamma'})\), for all labels through the larger corridor. Tensor telescoping uses only the fixed leg count and unit/contraction norms; its scalar quadratic phases cancel in the balanced representation. Since the transformed labels \(B^{\pm t}l\) have size at most \(C R\lambda^t\), they fit the relative corridor for sufficiently small \(a\). Exact covariance and \(B=L^{-T}\) give
+\[
+ Q^{-t}\rho_k(W_l)Q^t=\rho_k(W_{B^{-t}l}).
+\]
+Writing \(D_R(x)=(2R+1)^{-1}\sum_{q=-R}^R e(qx)\), we have on every good aperture packet
+\[
+ \|S_\pm\psi_z-d_\pm(u)\psi_z\|\le C N^{-\gamma'},\qquad
+ d_\pm(u)=D_R((L^{\pm t}u)_1)D_R((L^{\pm t}u)_2).
+\]
+Because both operators and both scalars are contractions,
+\(\|T\psi_z-d_+(u)d_-(u)\psi_z\|\le 2C N^{-\gamma'}\).
+The squared-norm error is of the same order. Bad tuples have packet operator norm at most one. The exact coherent frame formula
+\[
+          \operatorname{Tr}(A_r T^*T)
+                    =N^{-2k}\sum_{|u|\le r}\|T\psi_z\|^2
+\]
+therefore reduces the trace to the corresponding grid sum with weight
+\(|d_+(u)d_-(u)|^2\), with absolute error
+\(O(N^{2k}r^{D_k}N^{-\gamma_0})\) for some \(\gamma_0>0\).
+In particular the error is relative to the aperture probability, with no loss from the global fibre dimension.
+
+\paragraph{Two-sided Dirichlet weighting and anisotropic pressure.}
+For \(|u|\le r\), the linear images satisfy
+\(|L^{\pm t}u|\le C r\lambda^t=o(1)\) once \(aH<\alpha\); hence they can be evaluated on the small real lifts without modular excursions. The elementary bound
+\(|D_R(x)|\le\min(1,C/(R|x|_{\mathbb T}))\)
+shows that on the dyadic shells \(|L^{\pm t}u|\le C2^{j_\pm} r\) (each with the preceding smaller radius excluded when \(j_\pm>0\)), the product squared is at most
+\(C2^{-2(j_++j_-)}\). These two upper shell constraints and \(|u|\le r\) impose expanding and contracting component widths at most
+\[
+ x=C r\min(1,2^{j_+}\lambda^{-t}),\qquad
+ y=C r\min(1,2^{j_-}\lambda^{-t}).
+\]
+The ambient signed-total distribution is exactly invariant under \(L\), since linear addition commutes with its action and all conjugacy-coordinate factors are invariant. Choose an integer nearest to \(\frac12\log_\lambda(y/x)\). Applying this power of \(L\) to the real eigenrectangle maps it inside a ball of radius at most \(C\sqrt{xy}\) (and then modulo the torus). The two-sided signed-additive collision pressure theorem bounds its probability by
+\[
+ C(xy)^{D_k/2}
+       \le C r^{D_k} 2^{D_k(j_++j_-)/2}\lambda^{-tD_k}.
+\]
+Sum against the squared Dirichlet dyadic weights. Since \(0<D_k<2\), both geometric sums converge uniformly, and the ambient estimate is \(C r^{D_k}\lambda^{-tD_k}\).
+
+To apply this estimate to the grid, couple each physical tuple to the product-area point in its equal-volume cell. Their nonlinear total differs by \(O(N^{-b_\tau})\); its images through \(L^{\pm t}\) by \(O(\lambda^tN^{-b_\tau})=o(r)\) if \(aH<b_\tau-\alpha\). Every grid tuple in any selected dyadic upper-shell event then couples into the same enlarged ambient event with only fixed changes in its radius constants, uniformly over the shell indices. The same probability estimate and dyadic summation apply. This uses neither point samples of graph equilibrium marginals nor an assumed uniform microscopic angular law.
+
+Combining this grid estimate with the relative quantum error, choose \(a>0\) also such that \(aHD_k<\gamma_0\); rounding the clock changes only fixed constants. This proves \eqref{eq:mixed-aperture-fixed-1}. The argument with only the forward shells uses one component width \(r\min(1,2^j\lambda^{-t})\) and the other width \(r\), giving the stated one-sided factor.
+
+\paragraph{Near-invariant family consequence.}
+Suppose an orthonormal family of actual physical unit vectors \(X\) has uniform \(Q\)-residual \(o((\log N)^{-1})\) relative to unit phases (which may differ among family members), uniform vanishing loop defects for \(|l|_\infty\le R\), and the uniform frame marginal control that gives
+\(\langle X,A_rX\rangle\ge1-o(1)\) by positive Dirichlet localization. Then
+\[
+ \|S_\pm X-X\|\le
+       \sup_{|l|_\infty\le R}\|(\rho_k(W_l)-I)X\|
+            +2|t|\|(Q-\zeta_X)X\|=o(1).
+\]
+Thus \(TX=X+o(1)\). Since \(0\le A_r\le I\), its mass hypothesis also implies
+\(\|A_r^{1/2}X-X\|=o(1)\), so \(\|TA_r^{1/2}X\|^2\ge1-o(1)\).
+Bessel's inequality for these original orthonormal vectors, followed by
+\eqref{eq:mixed-aperture-fixed-1}, bounds the family cardinality by
+\(C N^{2k-(\alpha+aH)D_k}\). In particular this gives a strict positive additional exponent relative to the chosen initial aperture; its size need not exceed numerical exponents from other, larger winding corridors. The new content is the actual propagated two-sided nonlinear holonomy trace escape at fixed zero twist, not an assertion that arbitrary near-unit Green vectors have these nonlinear loop defects, nor an estimate of the full unmarked return.
+
+
+\noindent\mbox{BGS-TRACE-1314}.
+\BgsSource{mathematics/fixed-map/native_relative_scalar_holonomy_and_fixed_Q_mixed_aperture_escape.md}{Proof and scope}.
+
+
+\subsubsection{Adaptive expansion clocks and actual hard Green near-unit rank}
+
+Let \(Q_N\) denote the literal balanced tensor adjoint of degree \(k\) on the physical Hilbert space of dimension \(N^{2k}\), and let \(P_G\) be its small fixed-radius hard ordinary total-residue aperture. The literal broad four-endpoint Green choice is the case \(k=2\). Write \(D_N=P_GQ_NP_G\) on its retained space.
+
+\textbf{Actual algebraic and singular rank theorem.}
+For every fixed \(a>0\) and \(\varepsilon>0\), the number of eigenvalues of \(D_N\) with modulus at least \(1-N^{-a}\), counted with algebraic multiplicities, satisfies
+\begin{equation}
+                         M_N(a)\le C_{a,k,\varepsilon}
+                                        N^{2k-1+\varepsilon}.
+\label{eq:adaptive-green-1}
+\end{equation}
+If \(0<a<1\), on any positive fixed Heisenberg band the complete monitored trace satisfies
+\[
+ |\operatorname{Tr}D_N^m|
+   \le C_{a,k,\varepsilon} N^{2k-1+\varepsilon}
+                               +N^{2k}e^{-cN^{1-a}}.
+\]
+For the powers \(D_N^m\), at any threshold \(0<s_N\le1\) with
+\(s_N\sqrt m/(\log N)^{3/2}\to\infty\), the singular count obeys
+\begin{equation}
+ \#\{j:\sigma_j(D_N^m)\ge s_N\}
+                    \le C_{k,\varepsilon} N^{2k-1+\varepsilon}.
+\label{eq:adaptive-green-2}
+\end{equation}
+In particular arbitrary fixed inverse-power operator approximations of these true monitored powers have rank \(O_{A,k,\varepsilon}(N^{2k-1+\varepsilon})\), and their nuclear norms are \(O_{k,\varepsilon}(N^{2k-1+\varepsilon})\). At \(k=2\) this removes the previous fixed derivative-margin excess from the Green count exponent. The proof is adaptive in the expansion clock of every physical product-coherent center, including unusually fast trajectories. It is not a subcubic hard Green count, a norm gap, or a bound for the original uncompressed canonical statistic.
+
+\paragraph{The adaptive packet clock and escaped coherent mass.}
+Let \(E\) be the orthogonal range projection onto the generalized invariant space of the compression corresponding to the band in \eqref{eq:adaptive-green-1}; put \(M=\operatorname{rank}E\). The case \(M=0\) is immediate. Schur triangularization on that invariant space gives
+\[
+             \|EQ_NE\|_{\rm HS}^2\ge (1-N^{-a})^2 M .
+\]
+The full \(Q_N\) is unitary, and \(E\le P_G\). The same compressed Hilbert--Schmidt norm holds for the inverse, by adjunction. Telescoping the one-step leakage therefore yields
+\begin{equation}
+ \|(I-E)Q_N^{\pm1}E\|_{\rm HS}^2\le 2N^{-a}M,\qquad
+ \|(I-P_G)Q_N^jE\|_{\rm HS}^2\le C j^2 N^{-a}M
+                         \quad (j\in\mathbb Z).
+\label{eq:adaptive-green-leak}
+\end{equation}
+Here and below the Hilbert--Schmidt norm is the ordinary unnormalized matrix norm. The argument uses the invariant Schur subspace, not eigenvector orthogonality or a normal spectral projector.
+
+Choose fixed \(0<\mu<1/4\) and put \(A_N=(1/2-\mu)\log N\). For a tuple \(\boldsymbol z\) of physical coherent-frame centers, let \(n_+\) be the greatest integer \(j\ge0\) for which the cumulative positive forward unstable logarithmic Jacobian over its first \(j\) dates is at most \(A_N\) on every leg. Define \(n_-\) by the identical rule in reverse time. The actual near-linear hyperbolicity gives a uniform lower positive expansion bound \(\underline\varphi\), close to \(H\), and an upper bound \(\log\Lambda\). Hence both dates lie between positive constant multiples of \(\log N\), with
+\[
+ A_N/\log\Lambda-1\le n_\pm\le A_N/\underline\varphi+1 .
+\]
+At the first failure in each direction, at least one leg \(i_\pm\) has accumulated expansion over the preceding \(n_\pm\) dates at least \(A_N-C\). The inverse expansion can be expressed in terms of forward unstable logarithms with a bounded angle coboundary: if \(\ell(z)\) is log sine of the physical stable/unstable line angle, symplecticity gives
+\(\varphi^-(z)=\varphi(F^{-1}z)+\ell(z)-\ell(F^{-1}z)\).
+Thus the two failure certificates are
+\begin{equation}
+ \sum_{j=0}^{n_+-1}\varphi(F^j z_{i_+})\ge A_N-C,\qquad
+ \sum_{j=-n_-}^{-1}\varphi(F^j z_{i_-})\ge A_N-C .
+\label{eq:adaptive-green-stops}
+\end{equation}
+The indices may coincide; the two date blocks are disjoint.
+
+At every signed date \(-n_-\le j\le n_+\), each individual packet satisfies the accumulated expansion premise of the positive higher-moment propagation theorem. Choose any fixed \(B>2k+1\), then its sufficiently high fixed moment order, and subsequently the cap exponent sufficiently small compared with \(\mu\). If the classical physical signed total at that date is outside a fixed buffer \(\delta_0\) about the actual aperture, the hard-aperture packet estimate gives
+\begin{equation}
+                        \|P_GQ_N^j\psi_{\boldsymbol z}\|^2
+                                  =O(N^{-B}).
+\label{eq:adaptive-green-packet}
+\end{equation}
+Choose the buffer below the fixed linear lift uniqueness radius but larger than the very small actual aperture and structural-conjugacy displacement. This uses the ordinary physical cutoff and its buffered support, not a nonlinear-total replacement of the hard projection.
+
+Call such a tuple escaped and assign it one offending date \(j\). Then
+\[
+ \|E\psi_{\boldsymbol z}\|^2
+ \le2\|P_GQ_N^j\psi_{\boldsymbol z}\|^2+
+       2\|EQ_N^{-j}(I-P_G)Q_N^j\psi_{\boldsymbol z}\|^2.
+\]
+The product coherent resolution has coefficient \(N^{-2k}\) and \(N^{4k}\) centers. In the escaped-frame sum the first term is \(O(N^{2k-B})\) by \eqref{eq:adaptive-green-packet}. To bound the second, group escaped tuples by their assigned dates and enlarge each group to the full frame. The total after this enlargement is at most
+\[
+      C\sum_{|j|\le C\log N}\|(I-P_G)Q_N^jE\|_{\rm HS}^2
+                     =O(N^{-a}(\log N)^3M)=o(M).
+\]
+Thus, for \(M\ge1\), all but \(o(M)\) of the positive frame trace of \(E\) lies on survivor centers, at which the ordinary physical total stays in the fixed buffer at every signed date up to the adaptive stops. This avoids making any global good-area assumption about rapidly expanding centers.
+
+\paragraph{Anisotropic survivor aperture and exact tilted pressure cancellation.}
+Write \(x_i=h(z_i)\), and \(u_h=\sum_i\sigma_i x_i\) in the genuine structural-conjugacy coordinates. Since \(h\) is uniformly within \(C\tau\) of identity, survival implies that \(L^j u_h\) stays in a fixed small real lift ball for all \(-n_-\le j\le n_+\). Uniqueness of the small lifts ensures linear tracking across every successive date. Bounding the expanded component at the positive endpoint, and the contracted component at the negative endpoint, gives
+\begin{equation}
+  |(u_h)_u|\le C\delta_0\lambda^{-n_+},\qquad
+  |(u_h)_s|\le C\delta_0\lambda^{-n_-}.
+\label{eq:adaptive-green-rect}
+\end{equation}
+This is the anisotropic nonlinear total condition associated to the \emph{actual} stopping dates. The mass estimate below includes both certificates in \eqref{eq:adaptive-green-stops}.
+
+For the coherent-grid count, couple each physical grid tuple to ambient product area in its equal-volume grid cell. The signed h-total changes by \(O(N^{-b_\tau})\), which is negligible compared with both rectangle sides in \eqref{eq:adaptive-green-rect}: the explicit near-linear constants give \(H(1/2-\mu)/\underline\varphi<b_\tau\). Similarly at every date in this window the orbit displacement is
+\(O(\Lambda^{|j|}/N)=O(N^{-c_1})\) for a fixed \(c_1>0\).
+The H\"older unstable Jacobian sums in \eqref{eq:adaptive-green-stops} thus change by \(O((\log N) N^{-c_2})\). Absorb this in their fixed constants. Therefore for each fixed stopping-date pair and certificate-leg pair, its grid fraction is bounded by ambient product area of an enlarged rectangle with the same side exponents and the corresponding two certificates, expressed in the conjugacy coordinates of independent \(\mu\) samples.
+
+Use the signed graph on \(2k-1\) free linear coordinates, summed normalized geometric potential
+\(\Psi=\sum_i\psi\circ\pi_i\), with \(\psi=-\varphi\) and \(P_L(\psi)=0\).
+The unequal time window \([-n_-,n_+]\) has the usual adapted Bowen rectangle shape: a small two-sided Bowen ball controls unstable width by \(C\lambda^{-n_+}\) and stable width by \(C\lambda^{-n_-}\). Conversely such a sufficiently small rectangle lies in a fixed-radius Bowen ball on that window. The center lift estimates are uniform in the imbalance of these two times.
+
+Cover the free coordinates under \eqref{eq:adaptive-green-rect} using a maximal fixed-radius separated graph-center family for this unequal window. The residual rectangle ensures that the last dependent coordinate lies in an enlarged individual Bowen ball around the signed graph-center coordinate. The buffer and covering radii are fixed small enough for the Gibbs estimates. Bounded distortion of a fixed H\"older observable is uniform on the unequal window: at each date the linear difference is bounded by
+\(C(\lambda^{j-n_+}+\lambda^{-j-n_-})\), whose H\"older powers sum to a bounded constant. Thus the product Gibbs mass of the enlarged ambient tuple box at a graph center \(z\) is at most \(C\exp(S_{[-n_-,n_+]}\Psi(z))\), and if some covered tuple has the two certificates in \eqref{eq:adaptive-green-stops}, the graph center has them with an additional fixed error. Weight these selected boxes by the exponential certificates. Their total mass is at most
+\begin{equation}
+ C e^{-2A_N}\sum_{z\ {\rm separated}}
+    \exp\left(
+      S_{[-n_-,-1]}(\Psi+\varphi\circ\pi_{i_-})(z)
+      + S_{[0,n_+-1]}(\Psi+\varphi\circ\pi_{i_+})(z)
+      +\Psi(L^{n_+}z)\right).
+\label{eq:adaptive-green-tilted}
+\end{equation}
+Each tilted block has the exact pressure
+\begin{equation}
+      P_{L^{\times(2k-1)}}(\Psi+\varphi\circ\pi_i)=0.
+\label{eq:adaptive-green-pressure-zero}
+\end{equation}
+Indeed the \(i\)-th term \(\psi=-\varphi\) cancels, and deleting coordinate \(i\) identifies the signed graph by an integral torus automorphism with \(2k-1\) independent coordinates, commuting with the linear product dynamics. The remaining normalized product pressures are zero. There is no residual constant in \eqref{eq:adaptive-green-pressure-zero}.
+
+We make explicit the inhomogeneous separated partition sum bound in
+\eqref{eq:adaptive-green-tilted}. Cover the first time block of length \(n_-\), after translating its start date, by a maximal separated forward Bowen cover of radius a fixed \(\delta/4\), and similarly cover the segment beginning at zero of length \(n_++1\). Assign each full-window \(\delta\)-separated center to its two covering centers. The assignment is injective: two centers with identical assignments would be within \(\delta/2\) at every full-window date, contradicting separation. The fixed H\"older distortion estimates on the two forward blocks compare their sums to the corresponding covering centers up to bounded errors. The extra last endpoint term in \eqref{eq:adaptive-green-tilted} is likewise bounded when including that date in the second block. Hence the separated sum is bounded by a fixed multiple of the product of the two tilted block partition sums. The genuine fixed real H\"older Gibbs bounds give at most \(C e^{n_-P_-+(n_++1)P_+}=C\) by \eqref{eq:adaptive-green-pressure-zero}. All constants are independent of the stopping times. Thus \eqref{eq:adaptive-green-tilted} is at most \(C e^{-2A_N}\).
+
+There are \(O((\log N)^2)\) possible stopping-date pairs and a fixed number \((2k)^2\) of certificate-leg choices. Summing and using the grid coupling gives the survivor fraction
+\[
+ \frac{\#\{\text{survivor centers}\}}{N^{4k}}
+              \le C(\log N)^2 e^{-2A_N}
+               =C(\log N)^2 N^{-1+2\mu}.
+\]
+Since \(\|E\psi_{\boldsymbol z}\|^2\le1\), and the escaped coherent mass is \(o(M)\), the exact frame trace yields
+\[
+           M\le o(M)+O(N^{2k-B})+
+                           C(\log N)^2N^{2k-1+2\mu}.
+\]
+Absorb the relative term, choose \(\mu<\min(1/4,\varepsilon/4)\), and absorb the logarithm in the remaining exponent slack. This proves \eqref{eq:adaptive-green-1}. The stated signed monitored trace upper bound follows by summing all algebraic eigenvalue powers: the band contributes at most \(M\), and the interior contributes at most \(N^{2k}(1-N^{-a})^m\). The pressure-zero identity in the adaptive geometry, rather than a uniform expansion bound or a dismissal of the rare fast centers, is the key cancellation.
+
+\paragraph{Long-power singular rank of the actual hard Green compression.}
+We now prove \eqref{eq:adaptive-green-2} without any generalized-eigenspace assumption. Let \(J\) be an isometric column frame of the right singular subspace of \(D_N^m\) at threshold \(s\), of dimension \(M\). Put \(F_t=D_N^tJ\) and \(G_t=F_t^*F_t\). Since \(D_N\) is a contraction and the final time has singular lower bound \(s\) on this source space,
+\[
+ s^2 I\le G_t\le I,\qquad G_{t+1}\le G_t,\qquad
+ Q_N F_t-F_{t+1}=(I-P_G)Q_N F_t .
+\]
+The one-step loss has square Frobenius norm
+\(\operatorname{Tr}(G_t-G_{t+1})\), so the sum over \(m\) dates is at most \(M\). Choose \(h=\lceil C_h\log N\rceil\) large enough for all adaptive stops, and split the clock into full blocks of length \(2h+2\). One block with central date \(t_0\) has total loss \(O(Mh/m)\), with both \(h\) buffers available. Right-precondition every column in this block by the fixed \(H_0^{-1/2}\), \(H_0=G_{t_0}\ge s^2I\), and write \(\widetilde F_t=F_tH_0^{-1/2}\). The central frame \(X=\widetilde F_{t_0}\) is orthonormal in the actual physical aperture; \(E=XX^*\) is an orthogonal projection. The preconditioned summed residuals squared are at most \(C Mh/(s^2m)\).
+
+For positive \(j\) telescope \(Q_N^j X-\widetilde F_{t_0+j}\) with the true forward unitary and one-step residuals. For negative \(j\) use
+\[
+ Q_N^{-1}\widetilde F_{t+1}-\widetilde F_t
+       =-Q_N^{-1}(I-P_G) Q_N\widetilde F_t .
+\]
+Thus negative time uses the true inverse unitary and already available earlier columns, not an inverse compressed matrix. By Cauchy--Schwarz over at most \(|j|\) steps, for \(|j|\le h\),
+\[
+ \|Q_N^jX-\widetilde F_{t_0+j}\|_{\rm F}^2
+                         \le C |j| Mh/(s^2m).
+\]
+All comparison columns remain in \(P_G\). Summation yields
+\[
+ \sum_{|j|\le h}\|(I-P_G)Q_N^jE\|_{\rm HS}^2
+                          \le C M h^3/(s^2m)=o(M)
+\]
+under the stated threshold condition. This replaces \eqref{eq:adaptive-green-leak} in the escaped coherent-frame argument, which uses only the summed leakage over the adaptive dates. The survivor pressure geometry is independent of that argument's projection. It gives the same rank bound and proves \eqref{eq:adaptive-green-2}.
+
+Fix \(0<\beta<1/2\) and split \(m\asymp N\) into a fixed \(q\) equal-length blocks and a remainder. Each equal block remains in a positive Heisenberg band. Its singular count at \(N^{-\beta}\) is at most \(R_N=C N^{2k-1+\varepsilon}\). Successive singular-value product inequalities
+\(s_{i+j-1}(AB)\le s_i(A)s_j(B)\) imply \(s_{qR_N+1}(D_N^m)\le N^{-q\beta}\), with the remainder a contraction. Taking \(q\beta>A\) gives the prescribed inverse-power SVD truncation. Taking \(q\beta>2k+1\) also bounds the nuclear norm by \(qR_N+N^{2k-q\beta}\). These are true statements for the hard physical Green compression, including nonnormal long powers. They neither bound the unmonitored fixed-twist unitary in trace norm nor settle the original canonical statistic.
+
+
+
+\paragraph{Sharpness of the adaptive classical survivor-volume exponent.}
+The preceding Green argument bounds the number of possible physical center survivors by a quantity with an explicit logarithmic exponent. This exponent is sharp for the \emph{geometric survivor fraction}, not necessarily for the quantum spectral count. Fix \(0<\mu<1/4\) as in the adaptive expansion clock, with threshold \(A_N=(1/2-\mu)\log N\), and denote by \(\mathcal S_N\) the product coherent-grid centers surviving in the fixed ordinary signed total buffer throughout their two adaptive stops. For every \(\varepsilon>0\),
+\begin{equation}
+ c_\varepsilon N^{-1+2\mu-\varepsilon}
+      \le \frac{\#\mathcal S_N}{N^{4k}}
+      \le C(\log N)^2 N^{-1+2\mu}.
+\label{eq:adaptive-green-geometric-sharp}
+\end{equation}
+The upper bound is the count already proved. For the lower bound, use on the same signed graph the tilted potential
+\(\Psi_i=\Psi+\varphi\circ\pi_i\) for any one fixed leg \(i\).
+By the exact pressure cancellation \eqref{eq:adaptive-green-pressure-zero}, its pressure is zero. Let \(\nu_i\) be its mixing Gibbs measure and write
+\(\kappa_i^*=\int\varphi\circ\pi_i\,d\nu_i>0\).
+The positivity follows from the actual uniform positive expansion; convexity of the tilted pressure also gives
+\(\kappa_i^*\ge-P_{\rm gr}(\Psi)\), though no strict mean comparison is needed here.
+
+Fix a sufficiently small \(\delta>0\) and put
+\(n=\lceil A_N/(\kappa_i^*-\delta)\rceil\).
+By ergodicity and invariance of \(\nu_i\), with probability tending to one the two leg-\(i\) sums on forward and backward blocks of length \(n\) are within \((\kappa_i^*\pm\delta/2)n\). Their lower values exceed \(A_N\) with a positive multiple of \(n\) as slack. The actual inverse sum differs from the corresponding negative-date forward sum only by the bounded line-angle coboundary. Their combined two-sided sum is at most
+\((2n+1)(\kappa_i^*+\delta)\), up to a fixed additive constant. Use a fixed-small-radius maximal two-sided Bowen separated family of graph centers for \([-n,n]\), keeping those whose cover balls meet this typical set. Their block certificates and total upper sum persist up to fixed constants, by bounded H\"older distortion. Their covering balls carry \(\nu_i\)-probability at least \(1-o(1)\). The exact zero pressure and Gibbs upper bounds give
+\[
+                    \sum_{z\ {\rm selected}}e^{S_{[-n,n]}\Psi_i(z)}
+                                                             \ge c>0 .
+\]
+
+Around each selected center take the product of small fixed-radius individual \(\mu\)-Bowen balls on the same two-sided dates. These boxes are disjoint already on their free graph coordinates by separation. Each product mass is at least \(C^{-1}\exp(S_{[-n,n]}\Psi(z))\) because the individual Gibbs pressures are zero. The independent ambient coordinates in each box have a signed conjugacy total uniformly small throughout those dates, since the graph center's total is identically zero. Under \(h^{-1}\), their ordinary physical total stays within the chosen fixed buffer with a fixed margin, by the small structural-conjugacy displacement and by choosing the Bowen radius sufficiently small. Bounded distortion preserves both expansion certificates with their order-\(n\) slack. Thus both of the tuple's true adaptive stop times are at most \(n\), and it survives throughout those adaptive dates. No certificate for every other leg is necessary: failure of the threshold by even one leg determines that stop.
+
+The probability of the disjoint ambient boxes is bounded below by
+\[
+\begin{split}
+ C^{-1}\sum_{z\ {\rm selected}}e^{S_{[-n,n]}\Psi(z)}
+ &\ge c' e^{-(2n+1)(\kappa_i^*+\delta)}
+                \sum_{z\ {\rm selected}}e^{S_{[-n,n]}\Psi_i(z)}\\
+ &\ge c''e^{-(2n+1)(\kappa_i^*+\delta)}.
+\end{split}
+\]
+Since \(2A_N=(1-2\mu)\log N\), a sufficiently small fixed \(\delta>0\) in terms of \(\varepsilon,\mu,\kappa_i^*\) gives the lower exponent in \eqref{eq:adaptive-green-geometric-sharp}. The small perturbation bounds also allow this choice with \(n\le(.55/H)\log N\). Coupling the ambient points to their nearest shifted or ordinary coherent-grid cells displaces each physical coordinate by \(O(N^{-1})\), and through this logarithmic window their orbits by \(O(\Lambda^{|j|}/N)=o(1)\). The buffer has a fixed interior margin, and the H\"older expansion sums change by \(o(1)\), so both stop certificates and survival persist at the grid centers. Equal-volume cell coupling therefore proves the same probability lower bound for the grid survivor fraction. This completes \eqref{eq:adaptive-green-geometric-sharp}.
+
+The logarithmic probability exponent of this positive geometric survivor set is exactly \(-1+2\mu\). Its sharpness does not show that the associated packets survive repeated quantum projection, nor that the Green compression has a matching number of large singular values or eigenvalues. It identifies why a better-than-geometric spectral estimate must use further quantum constraints or signed cancellation rather than merely count these possible surviving centers.
+
+
+\noindent\mbox{BGS-TRACE-1315}.
+\BgsSource{mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md}{Proof and scope}.
+
+
+\subsection{Sharp logarithmic mixing of a two-anchor conjugation channel}
+
+Let \(Q=\operatorname{Ad}U_N\) act on \(\mathcal H_N=\operatorname{End}(\mathbb C^N)\), with inner product
+\(\langle X,Y\rangle=\operatorname{tr}_N(X^*Y)\).  The fixed holonomy operators
+\[
+ V_1=W_{(7,0)}(0),\qquad V_2=W_{(0,1)}(0),\qquad
+ R_i=\operatorname{Ad}V_i
+\]
+are evaluated in the distinguished zero-twist fibre.  Write
+\(P_{\rm sc}X=\operatorname{tr}_N(X)I\) for the orthogonal scalar projection.
+
+\begin{theorem}[Sharp two-anchor gap]
+\label{thm:native-sharp-two-anchor-expander}
+For the literal fixed map, there are constants \(c,C>0\), independent of
+\(N=41^n\) and \(\zeta\in\mathbb S^1\), such that
+\[
+ \frac{c}{\log N}
+ \le
+ \inf_{\substack{\operatorname{tr}_N X=0\\\|X\|_{2,N}=1}}
+ \left(\|(Q-\zeta I)X\|_{2,N}+
+ \sum_{i=1}^2\|(R_i-I)X\|_{2,N}\right)
+ \le \frac{C}{\log N}.
+ \tag{1}
+\]
+The self-adjoint lazy channel
+\[
+ \mathcal M_N=\tfrac12 I_{\mathcal H_N}
+  +\tfrac1{12}(Q+Q^*+R_1+R_1^*+R_2+R_2^*)
+\]
+has eigenspace \(\mathbb CI\) at eigenvalue one, is positive semidefinite,
+and has spectral gap
+\[
+ \Delta_N=1-\|\mathcal M_N|_{\mathcal H_N\ominus\mathbb CI}\|,
+ \qquad c'(\log N)^{-2}\le\Delta_N\le C'(\log N)^{-2}.
+ \tag{2}
+\]
+For each fixed \(D>0\), a product \(G\) of
+\(L=\lceil C_D(\log N)^3\rceil\) independent letters, chosen as identity
+with probability \(1/2\) and as each of
+\(U_N,U_N^*,V_1,V_1^*,V_2,V_2^*\) with probability \(1/12\), satisfies
+\[
+ \|\mathbb E_G\operatorname{Ad}G-P_{\rm sc}\|_{\mathcal H_N\to\mathcal H_N}
+ \le N^{-D}.
+ \tag{3}
+\]
+This order of the word length for inverse-power accuracy is sharp for the
+specified walk. The bound in (3) is unchanged when tensored with the
+identity on an arbitrary finite Hilbert spectator.
+
+In particular, uniformly in every integer \(m\),
+\[
+ \left|\mathbb E_G\operatorname{tr}_N(U_N^mG U_N^{-m}G^*)
+              -|\operatorname{tr}_NU_N^m|^2\right|
+ \le N^{-D}.
+ \tag{4}
+\]
+For the complete canonical statistic with its prescribed weight \(w_0\),
+\[
+ V_N=\sum_m w_0(m/N)\,\mathbb E_G
+       \operatorname{tr}_N(U_N^mG U_N^{-m}G^*)+O(N^{1-D}).
+ \tag{5}
+\]
+The result is a one-copy conjugation design and does not evaluate the
+right side of (5) at the Heisenberg clock.
+\end{theorem}
+
+\begin{proof}
+\emph{Lower gap.}
+The uniform two-anchor, degree-one gap at arbitrary unit Floquet phase,
+proved above, gives the first inequality in (1).  For a traceless unit
+vector \(X\), the exact real unitary-deficit formula yields
+\[
+ 1-\langle X,\mathcal M_NX\rangle
+ =\tfrac1{12}
+ \left(\|(Q-I)X\|_{2,N}^2+
+       \|(R_1-I)X\|_{2,N}^2+\|(R_2-I)X\|_{2,N}^2\right).
+ \tag{6}
+\]
+Cauchy--Schwarz and (1) at \(\zeta=1\) show that this is bounded below by
+\(c'(\log N)^{-2}\).  The six-term symmetric nonlazy average has norm at
+most one, hence \(\mathcal M_N\) is positive semidefinite. It fixes the
+scalar matrix and preserves its orthogonal complement. Formula (6)
+therefore proves simplicity of the scalar eigenspace and the lower
+inequality in (2).
+
+\emph{Classical detector density and actual short-time Gram.}
+Let \(A=W_{(1,-2)}^{\rm phys}\) be the ordinary midpoint Weyl
+observable, distinct from the homoclinic loop of that index. It has unit
+normalized Hilbert--Schmidt norm and is exactly traceless. The
+rank-one gap-return calculation gives its classical limiting
+correlations
+\[
+ c_t=\lim_{N\to\infty}\langle A,Q^tA\rangle,\quad c_0=1,\quad
+ c_{-t}=\overline{c_t},\qquad
+ g_\infty(z)=1+\sum_{t\ge1}c_tz^t
+             =\frac1{1-zf_\infty(z)}.
+\]
+For this detector the explicit classical Schur estimate gives
+\(\sup_{|z|\le1}|f_\infty(z)|<1/2\); the correlation series is absolutely
+convergent by exponential classical mixing. The density
+\[
+ \rho(\theta)=2\Re g_\infty(e^{-i\theta})-1
+       =\frac{1-|f_\infty(e^{-i\theta})|^2}
+                   {|1-e^{-i\theta}f_\infty(e^{-i\theta})|^2}
+\]
+therefore satisfies
+\[
+  \tfrac13\le\rho(\theta)\le3,\qquad
+ c_t=\int_{-\pi}^{\pi}e^{it\theta}\rho(\theta)\,\frac{d\theta}{2\pi}.
+ \tag{7}
+\]
+Indeed for \(|b|\le r<1/2\),
+\((1-r)/(1+r)\le (1-|b|^2)/|1-b|^2\le (1+r)/(1-r)\).
+
+We need the correlation comparison on a logarithmic, not just fixed,
+time interval. For fixed smooth physical \(a\), the actual one-step
+unitary Egorov error is bounded by \(C N^{-1}\) times a fixed finite
+derivative norm of the current symbol. The derivatives of \(a\)
+composed with a signed \(t\)-step physical map grow at most
+\(C_k\exp(C_k'|t|)\) in each fixed order \(k\) by the chain rule and
+compactness. Telescoping through the actual unitary steps therefore
+bounds the operator correspondence error by
+\(C N^{-\beta_0}\exp(C_2|t|)\) for fixed positive
+\(\beta_0,C_2\). For the normalized trace pairing with \(A\), the
+additional Fourier alias terms occur at distances at least \(N-O(1)\)
+in the ordinary Fourier lattice. They are bounded by the same
+exponential derivative growth times a fixed inverse power using
+Fourier integration by parts. Negative times follow by conjugation.
+Thus choose a fixed \(c_0>0\) sufficiently small and set
+\(T=\lfloor c_0\log N\rfloor\), with also
+\(T\le\log N/(2\log\lambda)\). Uniformly for \(|t|\le2T+4\),
+\[
+ |\langle A,Q^tA\rangle-c_t|\le C N^{-\beta}
+ \tag{8}
+\]
+for some fixed \(\beta>0\).
+
+The Gram matrix of the vectors \(Q^sA\),
+\(-T-1\le s\le T+1\), consequently differs from the classical Toeplitz
+Gram \((c_{t-s})_{s,t}\) in operator norm by at most
+\(C(2T+3)N^{-\beta}=o(1)\).  The quadratic form of the latter matrix
+equals the integral of the squared absolute value of a trigonometric
+polynomial against \(\rho(\theta)\,d\theta/(2\pi)\).
+Equation (7) and Parseval imply, uniformly for any coefficient array
+supported in this interval,
+\[
+ c_2\sum_s|b_s|^2
+   \le\left\|\sum_s b_s Q^sA\right\|_{2,N}^2
+   \le C_2\sum_s|b_s|^2 .
+ \tag{9}
+\]
+
+\emph{Logarithmic approximate phase eigenvectors.}
+Fix a nonzero smooth real function \(f\) compactly supported in
+\((-1,1)\), extended by zero.  For arbitrary \(|\zeta|=1\), define
+\[
+ a_s=\zeta^{-s}f(s/T),\qquad
+ Z_{\zeta,T}=\sum_s a_sQ^sA,\qquad
+ X_{\zeta,T}=\frac{Z_{\zeta,T}}{\|Z_{\zeta,T}\|_{2,N}}.
+\]
+Riemann sums and (9) show
+\(\|Z_{\zeta,T}\|_{2,N}\asymp\sqrt{T}\), uniformly in \(\zeta\).
+The vector is exactly traceless because \(Q\) preserves trace. In the
+difference \((Q-\zeta I)Z_{\zeta,T}\), the coefficient at \(Q^sA\)
+is
+\[
+ a_{s-1}-\zeta a_s
+ =\zeta^{1-s}\{f((s-1)/T)-f(s/T)\}.
+\]
+There are \(O(T)\) potentially nonzero coefficients, each of modulus
+\(O(T^{-1})\), including those at the ends, since the zero extension is
+smooth. Their squared Euclidean norm is \(O(T^{-1})\). Applying (9)
+and normalizing gives
+\[
+ \|(Q-\zeta I)X_{\zeta,T}\|_{2,N}=O(T^{-1}).                \tag{10}
+\]
+
+For either fixed anchor \(V_i=W_{l_i}(0)\), exact winding covariance
+at the zero twist implies
+\[
+ R_iQ^sA-Q^sA
+ =Q^s(\operatorname{Ad}W_{B^{-s}l_i}(0)A-A).
+\]
+For \(|s|\le T\) the transformed winding has magnitude at most
+\(C\lambda^T\le C\sqrt N\). The actual superlinear holonomy
+centrality theorem, applied to the fixed ordinary physical harmonic
+\(A\), bounds each displayed difference in normalized
+Hilbert--Schmidt norm by \(CN^{-\gamma}\), for fixed \(\gamma>0\).
+Consequently the triangle inequality before normalization yields
+\[
+ \|(R_i-I)X_{\zeta,T}\|_{2,N}
+ \le C\sqrt T N^{-\gamma}=o(T^{-1}).                       \tag{11}
+\]
+Equations (10)--(11) prove the matching upper inequality of (1),
+uniformly in phase. At \(\zeta=1\) they also give an upper bound
+\(C'T^{-2}\) for the Rayleigh quotient in (6). This proves (2).
+
+\emph{Finite random-word readout.}
+Independence of the letters and composition of adjoints show exactly
+\(\mathbb E_G\operatorname{Ad}G=\mathcal M_N^L\). By positivity,
+self-adjointness and the scalar/traceless decomposition,
+\[
+ \|\mathcal M_N^L-P_{\rm sc}\|=(1-\Delta_N)^L
+ \le\exp[-c'L/(\log N)^2].
+\]
+This proves (3) with the specified length. Conversely the upper bound
+in (2) gives
+\((1-\Delta_N)^L\ge\exp[-2C'L/(\log N)^2]\) for all
+sufficiently large \(N\), requiring \(L\ge c_D(\log N)^3\) to
+achieve \(N^{-D}\) accuracy for this walk. Tensoring with a Hilbert
+space identity preserves the operator norm.
+
+Put \(D_m=U_N^m\). The exact cyclic trace formula is
+\[
+ \mathbb E_G\operatorname{tr}_N(D_mG D_m^*G^*)
+   =\langle D_m^*,\mathcal M_N^L(D_m^*)\rangle.
+\]
+The scalar pairing equals
+\(\langle D_m^*,P_{\rm sc}D_m^*\rangle
+ =|\operatorname{tr}_ND_m|^2\), and \(\|D_m^*\|_{2,N}=1\)
+uniformly in \(m\). Apply (3) to prove (4). Since the channel power is
+positive on the Hilbert space, this averaged complex trace is in fact
+real and nonnegative. Equivalently,
+\[
+ \mathbb E_G\|[D_m,G]\|_{2,N}^2
+  =2(1-|\operatorname{tr}_ND_m|^2)+O(N^{-D}).
+\]
+There are \(O(N)\) nonzero terms in the canonical weighted sum, with
+bounded weights. This proves (5), for the actual fixed twist and with
+no unobserved charge sector.
+\end{proof}
+
+
+\noindent\mbox{BGS-TRACE-1316}.
+\BgsSource{mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md}{Proof and scope}.
+
+
+\subsection{Nonlinear holonomy cutoffs for the physical hard Green aperture}
+
+Consider the actual four-endpoint dynamics
+\(Q_N=(\operatorname{Ad}U_N)^{\otimes2}\).
+In the consistent reflected endpoint convention write
+\[
+ u(Z)=z_1-z_2+z_3-z_4,\qquad
+ u_h(Z)=h(z_1)-h(z_2)+h(z_3)-h(z_4)
+\]
+for the signed physical and nonlinear conjugacy totals. The projector
+\(P_G\) is the hard ordinary total-residue aperture of fixed small
+radius \(C_G\tau\). In the following statements the Hilbert--Schmidt
+norm of a finite matrix acting on the four-endpoint Hilbert space is
+unnormalized.
+
+\begin{theorem}[Separated holonomy cutoff and transported loss]
+\label{thm:native-hard-Green-holonomy-cutoff}
+There is a fixed smooth real function \(0\le b\le1\) on the total torus,
+zero on a fixed enlarged neighborhood of the hard aperture in
+conjugacy coordinates and one outside a larger fixed small buffer,
+and a fixed \(\delta>0\), with the following properties. Define
+\[
+ \begin{split}
+ C_N^{h}&=\sum_{|v|_\infty\le N^\delta}
+                  \widehat b(v)\rho_2(W_v(0)),\\
+ B_N&=\tfrac12(C_N^{h}+(C_N^{h})^*),\qquad
+ B_{N,j}=Q_N^{-j}B_NQ_N^j ,
+ \end{split}
+\]
+where \(\rho_2\) is the balanced four-factor holonomy representation.
+For some fixed \(\gamma>0\),
+\[
+ \|B_N-\operatorname{AW}_N(b(u_h))\|_{\rm op}\le CN^{-\gamma},
+ \qquad \|B_NP_G\|_{\rm op}\le CN^{-\gamma}.
+ \tag{1}
+\]
+Let \(E\) be the orthogonal range projection onto the complete
+generalized eigenspace of \(P_GQ_NP_G\) with eigenvalues
+\(|z|\ge1-\varepsilon_N\), \(\varepsilon_N=N^{-a}\), and set
+\(M=\operatorname{rank}E\). Then for every signed integer \(j\),
+\[
+ \|B_{N,j}E\|_{\rm HS}
+ \le C\sqrt M\bigl(N^{-\gamma}+|j|\sqrt{\varepsilon_N}\bigr).
+ \tag{2}
+\]
+The Fourier terms of \(B_{N,j}\) have exactly the transported windings
+\(B^{-j}v\).
+
+There is also a relative pointwise form. Fix a nonlinear total aperture
+of radius \(r=C_0N^{-\alpha}\), \(0<\alpha<b_\tau\), on the physical
+coherent grid, where \(b_\tau\) is the established conjugacy H\"older
+exponent. Its grid cardinality is comparable to \(N^8r^{D_2}\), with
+\(D_2\) the signed additive collision exponent. For some fixed
+\(\epsilon',\gamma',c'>0\), outside at most
+\(CN^{-c'}N^8r^{D_2}\) exceptional tuples in this aperture,
+\[
+ \left\|\left(B_{N,j}-b(L^ju_h(Z))I\right)\Gamma_Z\right\|
+       \le CN^{-\gamma'},
+ \qquad |j|\le(\tfrac12+\epsilon')\log_\lambda N .
+ \tag{3}
+\]
+Here \(B=L^{-T}\) is the dual winding automorphism and \(\Gamma_Z\) is the
+actual normalized coherent product vector. Neither (2) nor (3) asserts
+that the full signed Green trace is determined by the nonlinear total.
+\end{theorem}
+
+\begin{proof}
+\emph{Cutoff separation.}
+In the fixed adapted torus metric,
+\(\|u_h(Z)-u(Z)\|\le C_h\tau\) by the uniform near-identity conjugacy
+bound. Choose fixed radii
+\[
+ C_G\tau<r_1<r_2<r_3<r_4,\qquad r_3>r_2+C_h\tau ,
+\]
+all in a sufficiently small no-wrap neighborhood. Choose a smooth real
+\(0\le c\le1\), equal one on the hard aperture and supported within
+radius \(r_1\), and take \(b\) zero within radius \(r_3\) and one outside
+radius \(r_4\). Smooth cutoffs with these properties are obtained using
+fixed norm-equivalent coordinate balls and support margins. The
+ordinary total Weyl harmonics commute exactly, because the balanced
+outgoing and incoming endpoint signs cancel their symplectic
+multiplier. Thus
+\[
+ C_N=\operatorname{Op}_N(c(u)),\qquad C_NP_G=P_G
+ \tag{4}
+\]
+exactly, as a scalar multiplier on simultaneous total-residue labels.
+No smoothing of \(P_G\) is required.
+
+The subcritical operator-norm holonomy comparison gives
+\[
+ \|\rho_2(W_v)-\operatorname{AW}_N(e(v\cdot u_h))\|_{\rm op}
+ \le C\{(1+|v|)N^{1/2-b_\tau}+|v|^2/N\}.
+\]
+Choose \(\delta<\min(b_\tau-1/2,1/2)\). Smoothness of \(b\) gives
+absolute Fourier summability and a rapidly decreasing tail outside
+the truncated square. Summation of the displayed bound and
+contractivity of anti-Wick quantization give
+\[
+ \|B_N-\operatorname{AW}_N(a)\|_{\rm op}\le CN^{-\gamma_0},
+ \qquad a(Z)=b(u_h(Z))
+ \tag{5}
+\]
+for fixed \(\gamma_0>0\), and in particular
+\(\|B_N\|_{\rm op}\le1+CN^{-\gamma_0}\). Symmetrization costs no extra
+error because \(a\) is real.
+
+Mollify the physical H\"older symbol \(a\) with a smooth nonnegative
+compactly supported mollifier at radius \(s=N^{-\nu}\), yielding
+\(a_s\). It differs in supremum norm from \(a\) by \(O(s^{b_\tau})\);
+its fixed-order derivatives satisfy
+\(\|a_s\|_{C^p}\le C_p s^{-p}\). Since \(a\) vanishes on a fixed
+neighborhood of the support of \(c(u)\),
+\[
+                         a_s c(u)=0
+ \tag{6}
+\]
+for all large \(N\). For a smooth periodic symbol \(p\) on the
+eight-dimensional physical torus set
+\(M_j(p)=\sum_k(1+|k|)^j|\widehat p(k)|\).
+Repeated integration in a largest coordinate gives
+\(M_1(a_s)+M_2(a_s)\le Cs^{-14}\).
+The exact Gaussian anti-Wick multiplier for an ordinary Weyl harmonic
+differs from one by \(O(|k|^2/N)\) in the small centered range;
+outside that range the cap two is bounded by the same expression.
+Consequently,
+\[
+ \|\operatorname{AW}_N(a_s)-\operatorname{Op}_N(a_s)\|_{\rm op}
+       \le CN^{-1}M_2(a_s).
+\]
+The exact Weyl product law has scalar phase whose difference from one
+is bounded by \(C|k||l|/N\) on unwrapped Fourier indices. Absolute
+summation therefore yields
+\[
+ \|\operatorname{Op}_N(a_s)C_N
+       -\operatorname{Op}_N(a_s c(u))\|_{\rm op}
+ \le CN^{-1}M_1(a_s)M_1(c(u))\le CN^{-1}s^{-14}.
+\]
+This estimate includes possible finite-lattice aliases. Choose
+\(0<\nu<1/28\). Equations (4)--(6), the anti-Wick comparison and its
+supremum contraction now give
+\[
+ \|B_NP_G\|_{\rm op}
+ \le C\bigl(N^{-\gamma_0}+s^{b_\tau}+N^{-1}s^{-14}\bigr)
+ =O(N^{-\gamma})
+\]
+for a fixed positive \(\gamma\), proving (1).
+
+\emph{Complete algebraic near-unit loss.}
+The Schur triangular form on the invariant generalized eigenspace
+gives
+\(\|EQ_NE\|_{\rm HS}^2\ge(1-\varepsilon_N)^2M\).
+The backward compressed adjoint has the same Hilbert--Schmidt norm.
+Thus \(\|(I-E)Q_N^{\pm1}E\|_{\rm HS}\le\sqrt{2\varepsilon_NM}\).
+By exact signed unitary telescoping and \(E\le P_G\),
+\[
+ \|(I-P_G)Q_N^jE\|_{\rm HS}\le |j|\sqrt{2\varepsilon_NM}.
+\]
+Apply (1) to the retained part of \(Q_N^jE\) and the uniform operator
+bound on \(B_N\) to its complement:
+\[
+ \|B_{N,j}E\|_{\rm HS}
+ =\|B_NQ_N^jE\|_{\rm HS}
+ \le\|B_NP_G\|_{\rm op}\sqrt M
+      +\|B_N\|_{\rm op}|j|\sqrt{2\varepsilon_N M}.
+\]
+This proves (2) without normality. Winding covariance is exact term
+by term under \(Q_N^{-j}(\cdot)Q_N^j\).
+
+\emph{Relative good packets beyond the half-Ehrenfest date.}
+We use the relative signed collision conditioned Gibbs estimate and
+its external-block extension established in the relative
+supercritical corridor. Recall that the signed collision event of
+radius \(r\) has probability comparable to \(r^{D_2}\). A sufficiently
+small expansion threshold \(\kappa<H=\log\lambda\) can be chosen
+strictly above both the ordinary coordinate Gibbs Lyapunov mean and
+each coordinate graph Gibbs mean, in both signed time directions.
+Outside relative probability \(O(N^{-c_b})\), all signed trajectory
+prefixes longer than \(b_0\log N\), including prefixes beyond the
+collision Bowen window, have expansion sum at most \(\kappa\) times
+their length. The same holds for every contiguous segment of length
+at least \(b_0\log N\) up to any fixed \(O(\log N)\) terminal date.
+Here \(b_0>0\) is any sufficiently small fixed threshold. The
+external-block estimate is essential: the product Gibbs bound
+relative to a central Bowen box factors into its central weight,
+a pressure-zero partition sum for the free gap, and an exponentially
+small tilted partition sum for the external exceptional block.
+
+Physical grid cells have equal area and diameter \(O(N^{-1})\), so
+their \(h\)-images change the signed total by \(O(N^{-b_\tau})=o(r)\).
+Apply the collision pressure bounds to slightly enlarged and shrunk
+apertures to obtain the grid count \(N^8r^{D_2}\) up to fixed
+multiplicative constants. The retained cells failing to meet the
+relative good set number \(O(N^{8-c_b}r^{D_2})\). Choose in every
+other cell a good physical point at which the full-measure scalar
+quadratic identity and derivative identities hold. These identities
+are not sampled directly at the grid centers.
+
+Choose a terminal date
+\(T_N=\lfloor(\frac12+\eta)\log N/H\rfloor\) with fixed
+\(\eta>0\) so small that \(\kappa(\frac12+\eta)<H/2\) with spare
+margin. Signed finite segment expansion transfers from the selected
+area points to grid centers with a slight fixed threshold increase
+still below \(H\), since their orbit discrepancies through \(T_N\)
+are bounded by \(CN^{-1}\Lambda^{T_N}=O(N^{-c})\) with the actual
+near-linear adapted derivative ceiling \(\Lambda\). The H\"older
+distortion of the log-length observable sums is \(o(1)\). The
+moving adapted-cap pointwise recurrence for the coherent leg
+therefore gives
+\[
+ D_j\le C\sqrt{1+\log N}\,N^{-1/2+\omega}e^{\kappa j},
+ \qquad0\le j\le T_N ,
+\]
+where \(\omega>0\) can be made arbitrarily small by choosing the cap
+and segment exponents. Set \(J=\lfloor a_0\log N\rfloor\), where
+\(a_0>0\) is small enough for the uniform growing early oscillator
+calculation, and take \(\omega<a_0(H-\kappa)/4\). For all
+\(|l|\le C N^{1/2+\epsilon_l}\), with a sufficiently small fixed
+\(\epsilon_l>0\), the late-factor scalar error on the original
+packet is bounded by
+\[
+ C|l|\sum_{j=J}^{T_N}\lambda^{-j}(D_j+N^{-1})
+ +C|l|^2N^{-1}\lambda^{-2J}
+ +C|l|\lambda^{-T_N}.
+\]
+Each term is an inverse power, by
+\(\epsilon_l+\omega<a_0(H-\kappa)\),
+\(2\epsilon_l<2a_0H\), and \(\epsilon_l<\eta\).
+Late factors are replaced from right to left on the original stable
+and unstable packets separately.
+
+The early oscillator displacement and real quadratic phase error at
+the chosen area-good points have bounds respectively
+\[
+ C|l|N^{-1/2}e^{-(H-\kappa)J},\qquad
+ C|l|^2N^{-1}(1+\log N)
+     N^{b_0(\log\Lambda-H)}e^{-(H-\kappa)J}.
+\]
+These follow from the all-prefix derivative envelopes of the
+relative good event and the exact scalar quadratic tail
+decomposition in the growing oscillator proof. They are inverse
+powers after taking \(b_0,\epsilon_l\) sufficiently small. The
+smooth finite early coefficients transfer from the chosen area
+points to the cell centers by their fixed-order log-time derivative
+bounds, with a spare inverse-power margin. Combining the early
+oscillator formula, the late scalar comparison and the real
+unitary-deficit identity gives at every retained good leg
+\[
+ \|W_l(0)\psi_z-
+        e^{ic_\tau(l/\sqrt N)_u(l/\sqrt N)_s}
+                  e(l\cdot h(z))\psi_z\|\le CN^{-\gamma_1}
+ \tag{7}
+\]
+for a fixed positive \(\gamma_1\). All estimates are uniform in
+the stated winding range for the actual map.
+
+In the balanced product \(\Gamma_Z\) the common scalar quadratic
+phase in (7) cancels between the two outgoing and the two conjugate
+incoming factors. Tensor telescoping gives
+\[
+ \|(\rho_2(W_l)-e(l\cdot u_h(Z))I)\Gamma_Z\|
+ \le CN^{-\gamma_1}.
+\]
+The adjoint obeys the corresponding conjugate scalar estimate by
+unitarity. Shrink the Fourier truncation exponent \(\delta\) so that
+\(0<\delta<\epsilon_l/3\); choose \(0<\epsilon'<\epsilon_l-\delta\).
+Then every transformed winding \(B^{-j}v\), \(|v|_\infty\le
+N^\delta\), \(|j|\le(\frac12+\epsilon')\log_\lambda N\), lies
+inside the corridor of (7). Absolute Fourier summation, the rapid
+tail and exact covariance prove (3), since
+\((B^{-j})^T=L^j\).
+\end{proof}
+
+The positive frame resolution shows precisely the remaining
+restriction of this estimate. Even if an algebraic near-unit
+subspace \(E\) is already concentrated on the initial aperture of
+radius \(r\), converting (3) to its positive mixed-state loss incurs
+an additive bound
+\[
+ C N^4r^{D_2}\bigl(N^{-2\gamma'}+N^{-c'}\bigr)
+\]
+per tested date. Indeed for good coherent packets one uses
+\(\|b(L^ju_h(Z))E\Gamma_Z\|^2\le
+2\|E B_{N,j}\Gamma_Z\|^2+CN^{-2\gamma'}\),
+while bad packets are bounded by one; the exact frame has weight
+\(N^{-4}\). The first term summed over the full frame is bounded
+by \(2\|B_{N,j}E\|_{\rm HS}^2\). There is no general replacement
+of the factor \(N^4r^{D_2}\) by \(\operatorname{rank}E\).
+Additional relative control on adaptive surviving sets or quantum
+interference is needed to improve the global hard Green rank
+estimate beyond this accounting. The same cutoff separation and
+subcritical operator comparison apply in degree one, with two
+physical legs instead of four.
+
+
+
+\subsubsection{Complete one-copy broad Green mixing and the canonical broad-memory renewal}
+
+\textbf{Actual hard-power theorem.}
+Let \(Q=\operatorname{Ad}U_N\) on the normalized Hilbert--Schmidt matrix space at the literal zero twist. Let \(P_G^{(1)}\) be the hard ordinary one-copy signed-total-residue aperture, the projection onto centered physical Weyl labels in the fixed small Green radius, including the scalar. Put \(D=P_G^{(1)}QP_G^{(1)}\) on its retained range. There is a sufficiently large fixed \(C_*\) such that, with
+\[
+         T_N=\left\lceil C_*(\log N)^2(1+\log\log N)^3\right\rceil ,
+\]
+the true traceless complement satisfies
+\begin{equation}
+ \|D^{T_N}|_{\operatorname{ran}P_G^{(1)}\ominus\mathbb CI}\|
+      \le\tfrac12,\qquad
+ \|D^m|_{\operatorname{ran}P_G^{(1)}\ominus\mathbb CI}\|
+      \le2^{-\lfloor m/T_N\rfloor}.
+\label{eq:one-copy-green-power-1}
+\end{equation}
+The scalar is an exact reducing eigenvector at one. Consequently the complete monitored trace is
+\[
+        \operatorname{Tr}D^m
+                    =1+O(N^2 2^{-\lfloor m/T_N\rfloor}),
+\]
+and tends to one with arbitrary inverse-power error at positive Heisenberg clocks. This is a true broad one-copy hard-compression theorem, not the earlier microscopic four-endpoint count-two result and not a gap for the uncompressed unitary adjoint. The proof controls singular vectors directly by using the actual phase-uniform two-anchor lower gap.
+
+\paragraph{Exact nonlinear cutoff and squared coherent bad-mass bound.}
+The hard Green nonlinear cutoff separation applies to degree one by the same proof with two signed endpoints. The actual conjugacy displacement is uniformly \(O(\tau)\), the ordinary hard projector is an exact commuting-Weyl total-residue multiplier, and the chosen cutoff \(b\) is smooth, real, between zero and one, identically zero on a fixed enlarged nonlinear-total neighborhood containing the hard physical aperture, and identically one beyond a larger fixed small radius \(r_4\). This radius is taken within the fixed linear lift uniqueness neighborhood. The actual symmetrized finite Fourier holonomy sum \(B_N\) satisfies
+\[
+  \|B_N-\mathcal A_N(b(u_h))\|\le C N^{-\gamma},
+      \quad \|B_NP_G^{(1)}\|\le C N^{-\gamma},\quad
+      \|B_N\|\le C ,
+ \qquad u_h=h(z_1)-h(z_2).
+\]
+For clarity, separation from the hard physical aperture is proved by choosing a smooth ordinary-total multiplier \(c\) equal to one on that aperture, whose support has a fixed physical buffer from the support of \(b(u_h)\). Its ordinary Weyl quantization obeys \(C_NP_G^{(1)}=P_G^{(1)}\) exactly. After mollifying the H\"older symbol \(b(u_h)\) at a small inverse-power radius, its symbol product with c is identically zero. The fixed-order ordinary Weyl product and Gaussian anti-Wick comparison, with absolute Fourier coefficient moments, yield an operator error \(O(N^{-\gamma})\), including the mollification's inverse-power sup error. The subcritical native holonomy character comparison gives the same order of error for the actual finite smooth Fourier sum of b. These proofs use only the fixed endpoint count, so reducing four endpoints to two preserves all estimates.
+
+Take \(J=\lceil C_J\log\log N\rceil\), \(C_J>3/H\), and let \(B_j=Q^{-j}B_NQ^j\). For \(|j|\le J\), exact covariance transforms the holonomy Fourier labels by \(B^{-j}\) (here the italic matrix \(B=L^{-T}\)). Choose the original winding cutoff with a small fixed exponent; its extra factor \(\lambda^J\) stays in a strictly subcritical operator-norm corridor. Uniform op scalar comparison and the smooth Fourier tail give, for some fixed \(\gamma'>0\),
+\[
+       \|B_j-\mathcal A_N(b_j)\|\le C N^{-\gamma'},
+                         \qquad b_j(Z)=b(L^j u_h(Z)).
+\]
+The H\"older norms of these bounded real symbols grow at most by fixed powers of \(\log N\). Mollify at a fixed small inverse-power scale, use absolute Fourier-moment Weyl product and Gaussian anti-Wick comparison for the smooth mollifications and their product, and absorb the polylogarithmic factors. This gives a further uniform inverse-power estimate
+\[
+                  \|B_j^2-\mathcal A_N(b_j^2)\|
+                                   \le C N^{-\gamma''}.
+\]
+Here no long-time Egorov error is invoked: the transformed frequencies are in the established subcritical scalar comparison.
+
+For any vector \(Y\), its product coherent Husimi measure has total mass \(\|Y\|^2\). The mass on \(|L^j u_h|\ge r_4\), where \(b_j=1\), is at most
+\(\langle Y,\mathcal A_N(b_j^2)Y\rangle
+ \le\|B_jY\|^2+C N^{-\gamma''}\|Y\|^2\).
+Off the union of these bad sets for \(|j|\le J\), exact small-lift tracking of the linear dynamics bounds \(|u_h|\le C\lambda^{-J}\).
+
+For each fixed native anchor \(R_i=\operatorname{Ad}W_{l_i}(0)\),
+\(l_1=(7,0),l_2=(0,1)\), the fixed subcritical op approximation is
+\(\mathcal A_N(e(l_i\cdot u_h))\), with inverse-power error. Anti-Wick quantization is a compression of diagonal multiplication under the coherent frame analysis isometry, so
+\(\|\mathcal A_N(f)Y\|^2\le\langle Y,\mathcal A_N(|f|^2)Y\rangle\).
+Apply this to \(f=e(l_i\cdot u_h)-1\), using the small bound outside the bad union and the cap two everywhere. We obtain the deterministic estimate
+\begin{equation}
+ \sum_{i=1}^2\|(R_i-I)Y\|^2
+   \le C(\lambda^{-2J}+J N^{-\gamma_2})\|Y\|^2
+                              +C\sum_{|j|\le J}\|B_jY\|^2
+\label{eq:one-copy-green-anchor}
+\end{equation}
+for fixed \(\gamma_2>0\). This is a squared positive cutoff bound, not an assertion that all vectors satisfy the holonomy test.
+
+\paragraph{Time-Fourier coercivity on an actual compressed trajectory.}
+Suppose a unit traceless \(X_0\) in the hard aperture survives to time \(m\) with \(\|D^mX_0\|>1/2\). Write \(F_t=D^tX_0\), \(0\le t\le m\). Every such vector is in the hard aperture, traceless, and has norm between one half and one. The exact loss budget is
+\[
+ QF_t-F_{t+1}=(I-P_G^{(1)})QF_t=:e_t,\qquad
+                     \sum_{t=0}^{m-1}\|e_t\|^2
+                            =1-\|F_m\|^2\le1.
+\]
+For a central date \(J\le t\le m-J\), true signed unitary telescoping gives
+\[
+ \|Q^jF_t-F_{t+j}\|^2
+      \le |j|\sum_{s\ {\rm between}\ t,t+j}\|e_s\|^2
+                 \qquad(|j|\le J).
+\]
+Backward steps use \(Q^{-1}F_{s+1}-F_s=-Q^{-1}e_s\); they do not use an inverse compression. Since \(F_{t+j}\) is inside the hard aperture, \(\|B_NF_{t+j}\|\le CN^{-\gamma}\). For each fixed \(j\), summing over central times counts each loss term on at most \(|j|\) intervals, and hence
+\[
+ \sum_{J\le t\le m-J}\|B_j F_t\|^2
+       \le C(mN^{-2\gamma}+j^2).
+\]
+Sum \eqref{eq:one-copy-green-anchor} over those times:
+\begin{equation}
+ \sum_{J\le t\le m-J}\sum_{i=1}^2\|(R_i-I)F_t\|^2
+        \le C\bigl(m\lambda^{-2J}+mJ N^{-\gamma_3}+(1+J)^3\bigr)
+\label{eq:one-copy-green-anchor-sum}
+\end{equation}
+for fixed \(\gamma_3>0\).
+
+Choose a nonzero real smooth \(f\) supported strictly in \((1/4,3/4)\) and \(f_t=f(t/m)\), extended by zero. For \(m>8J\) all nonzero coefficients lie in the central interval. For every phase \(|\zeta|=1\) form the actual traceless matrix \(Y_\zeta=\sum_t f_t\zeta^{-t}F_t\). Parseval on the phase circle with Haar probability gives
+\[
+ \int\|Y_\zeta\|^2\,d\zeta
+                 =\sum_t f_t^2\|F_t\|^2\ge c_f m .
+\]
+The true covariance residual has the exact expression
+\[
+ (Q-\zeta)Y_\zeta
+   =\sum_t f_t\zeta^{-t}e_t
+                +\sum_t\zeta^{1-t}(f_{t-1}-f_t)F_t .
+\]
+Its phase integral of squared norm is at most \(C\), using Parseval, the loss budget and \(O(m^{-1})\) adjacent coefficient differences. Similarly each phase-integrated anchor residual is its weighted trajectory energy, and their sum is bounded by \eqref{eq:one-copy-green-anchor-sum}.
+
+The actual phase-uniform two-anchor degree-one gap states, for every traceless \(Y\) and every \(|\zeta|=1\),
+\[
+       \|(Q-\zeta)Y\|+\sum_{i=1}^2\|(R_i-I)Y\|
+                         \ge c_0(\log N)^{-1}\|Y\| .
+\]
+Square, use Cauchy--Schwarz on the three terms and integrate over \(\zeta\) with \(Y=Y_\zeta\). We obtain
+\[
+    c_1 m/(\log N)^2\le
+         C\left(1+m\lambda^{-2J}+mJ N^{-\gamma_3}+(1+J)^3\right).
+\]
+Because \(C_J>3/H\), the terms proportional to m are absorbed into the left at large \(N\). The remaining inequality forces
+\(m\le C_2(\log N)^2(1+J)^3\), contradicting \(m=T_N\) with a sufficiently large fixed coefficient. Hence the traceless contraction at \(T_N\) is at most one half. Submultiplicativity and the exact scalar reducing direction prove \eqref{eq:one-copy-green-power-1} and the claimed trace result. This handles every surviving singular trajectory, rather than only compressed eigenstates.
+
+\paragraph{Complete broad-memory signed renewal for the original canonical second trace.}
+On the complete physical traceless space split \(P'=P_G^{(1)}-P_{\rm sc}\) and \(R=I-P_G^{(1)}\). In this orthogonal decomposition let
+\[
+             Q|_{I^\perp}=\begin{pmatrix} A&B_0\\ C&E_{\rm out}\end{pmatrix}.
+\]
+The inside block A has the true power bound \eqref{eq:one-copy-green-power-1}. For every fixed \(D_*>0\) take \(K=\lceil C_{D_*}T_N\log N\rceil\). Then throughout \(m\asymp N\) the exact full actual second trace has the renewal identity
+\begin{equation}
+ |\operatorname{Tr}U_N^m|^2
+   =1-m[z^m]\log\det\left(
+          I-z E_{\rm out}-\sum_{k=0}^{K-1}z^{k+2} C A^k B_0
+                    \right)+O(N^{-D_*}).
+\label{eq:one-copy-green-renewal}
+\end{equation}
+Unlike the earlier four-endpoint microscopic renewal, the eliminated block here is the broad one-copy inside region of the original second trace.
+
+Indeed on \(|z|\le\rho_N=e^{-1/N}\), the inside resolvent
+\(H_A(z)=(I-zA)^{-1}\) has the exact series with truncation error
+\[
+       \left\|H_A(z)-\sum_{k=0}^{K-1}z^kA^k\right\|
+                   \le C T_N\,2^{-\lfloor K/T_N\rfloor}.
+\]
+The full Schur determinant is
+\(\det(I-zQ|_{I^\perp})=\det(I-zA)\det S(z)\),
+where \(S(z)=I-zE_{\rm out}-z^2 C H_A(z)B_0\).
+Its inverse is exactly the outside block of the full contraction resolvent, so \(\|S^{-1}(z)\|\le CN\) on this disc. Replacing the inside resolvent by its finite polynomial defines \(S_K\), for which \(\|S^{-1}(S_K-S)\|\) is smaller than any prescribed inverse power by increasing \(C_{D_*}\). Thus \(S_K\) is invertible throughout the disc, and the normalized analytic logarithms satisfy
+\[
+              |\log\det S_K-\log\det S|
+                     \le C N^3 T_N\,2^{-\lfloor K/T_N\rfloor}
+\]
+by the absolutely convergent small-matrix logarithm series and dimension at most \(N^2\). Multiplication of the m-th Cauchy coefficient by m costs \(m\rho_N^{-m}=O(N)\) in the positive Heisenberg band. The inside block's own trace is superpolynomially small there by its true power bound. Restore the exact scalar in the determinant coefficient identity; this proves \eqref{eq:one-copy-green-renewal}. Weighting by the actual canonical weights preserves the arbitrary inverse-power precision by increasing \(D_*\).
+
+Thus every occurrence of a longer than K consecutive broad nonscalar inside dwell can be removed collectively in the complete signed second trace, including its arbitrary fragmentation elsewhere and the all-inside histories. The remaining outside determinant retains the actual outside block and every shorter completed return coefficient, without a probabilistic replacement. This is a direct canonical reduction, but it does not evaluate those coefficients' signed aggregate or prove the fixed-twist canonical limit.
+
+
+\noindent\mbox{BGS-TRACE-1317}.
+\BgsSource{mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md}{Proof and scope}.
