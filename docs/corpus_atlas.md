@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1679 maintained proof notes; 10 topic views; 1408 core claim IDs.**
+**1682 maintained proof notes; 10 topic views; 1411 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1316 |
+| proved | 1319 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1477 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1480 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -408,6 +408,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact zero quantum modulus pressure via the actual all-twist unitary return transfer](../mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | `BGS-TRACE-1249` (proved) |
 | [Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity](../mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | `BGS-TRACE-1296` (proved) |
 | [Exact native W6 primitive determinant product and evaluated all-degree matched ratio kernel](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | `BGS-TRACE-1208` (proved) |
+| [Exact mixed-action caustic classification and independent all-clock thin echo mechanism](../mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md) | `BGS-TRACE-1346` (proved) |
 | [Additive grade-offset entropy cancellation in true far dictionaries](../mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | `BGS-TRACE-1052` (proved) |
 | [A lower bound for the far-contact renewal remainder of the canonical form factor](../mathematics/fixed-map/native_far_contact_multireturn.md) | `BGS-TRACE-1012` (proved) |
 | [Exact relative-area cancellation in a genuinely far physical Weyl family](../mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md) | `BGS-TRACE-1047` (proved) |
@@ -578,6 +579,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal positive stationary weight inside the microscopic color Schur resolvent](../mathematics/fixed-map/native_schur_positive_stationary_mass.md) | `BGS-TRACE-1125` (proved) |
 | [Exact triangular high-clock response of the matched prefix Toeplitz bulk](../mathematics/fixed-map/native_seam_free_matched_prefix_box_and_toeplitz_pairing.md) | `BGS-TRACE-1224` (proved) |
 | [Native secular stability and a zero-free logarithmic collar for the half polynomial](../mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | `BGS-TRACE-1144` (proved) |
+| [Sharp finite quantum Schatten threshold and portable Planck codimension collapse](../mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md) | `BGS-TRACE-1345` (proved) |
 | [Sharp native one-copy quantum expander gap and short-word canonical readout](../mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | `BGS-TRACE-1316` (proved) |
 | [Actual once-counted near-affine-rotation union across every time alignment and every spatial offset](../mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md) | `BGS-TRACE-1190` (proved) |
 | [Exact signed additive collision pressure and scarcity of coherent near-charge states](../mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | `BGS-TRACE-1307` (proved) |
@@ -614,6 +616,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual two-sided free logarithmic uncertainty gate at a growing-rank nonpair quadruple](../mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md) | `BGS-TRACE-1269` (proved) |
 | [Two-sided escape of the actual commutant from every polynomial-margin Weyl ball](../mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | `BGS-TRACE-1106` (proved) |
 | [Full cyclicity at two adjacent native coordinates](../mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | `BGS-TRACE-1115` (proved) |
+| [Two-way nonnative spectral comparison under vanishing eigenangle perturbations](../mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md) | `BGS-TRACE-1347` (proved) |
 | [Hall–Littlewood projection of the uncharged shell and the grouped CUE reference](../mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | `BGS-TRACE-1048` (proved) |
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
 | [Actual uncorrected real and full unit-winding homoclinic phase dephasing](../mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | `BGS-TRACE-1252` (proved) |

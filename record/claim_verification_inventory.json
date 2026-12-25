@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "7b8d27c91e85bc2371f00090064e537504aedd88",
+  "source_blob_sha": "88ba108c0fbc525dd168fa42653c5d384556fef6",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -45036,6 +45036,93 @@
         "analytic_proof",
         "exact_identity",
         "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1345",
+      "title": "Sharp finite quantum Schatten threshold and portable Planck codimension collapse",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact literal quantum zero-innovation marker has Schatten p power order N^((3-p)/2) for 2<=p<3, cubic power order log N, and uniform bounded Schatten p for every p>3. The sharp finite threshold matches the earlier classical threshold, and the known native HS squared order sqrt N is credited. A portable codimension-k Planck WKB lemma gives scale-uniform anisotropic lower under explicit WKB accuracy and phase geometry assumptions. Chronological 2, 3 and >=4 markers have trace bounds sqrt N, log N and O(1). No signed unmarked conclusion.",
+      "evidence": [
+        "evidence/research/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1346",
+      "title": "Exact mixed-action caustic classification and independent all-clock thin echo mechanism",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal action only the exact invariant vertical lines are positive-dimensional gradient fibers; all borderline kick amplitudes localized to slowly growing vertical frequency strips. Exact all-clock thin echo commutant delocalization supplies an independent first-marker removal route. Uniform per-clock compensated critical trace equivalence and stable approximate-commuting joining argument. No evaluation of the surviving unmarked temporal diagonal mass.",
+      "evidence": [
+        "evidence/research/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1347",
+      "title": "Two-way nonnative spectral comparison under vanishing eigenangle perturbations",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Keeping the exact original finite eigenbasis, deterministic simple-spectrum nonnative angle changes O(log N/N) can force the complete canonical weighted value to converge to 8/3; a distinct O(1/N) arithmetic rounding comparison forces liminf above 21 using true Pell clocks. Both preserve fixed-time Egorov and bounded words of total o(N/log N) length. Thus leading short-time structure and even unchanged eigenvectors do not settle the literal full Heisenberg statistic. Neither family replaces the fixed original map.",
+      "evidence": [
+        "evidence/research/native_two_way_canonical_spectral_jitter_rounding_obstruction/README.md"
+      ],
+      "verifiers": [
+        "computations/maintenance/tests/test_native_caustic_rational_certificate.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
