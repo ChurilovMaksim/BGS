@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Exact direct-uniformizer base histogram rank modulo drift.
-Usage: python replay_base_histogram_rank.py /path/to/BGS
+Usage: python replay_native_kick_base_histogram_rank.py [/path/to/BGS]
 Trace826 F41² continuants are reused; the direct-pi Taylor construction and
 long Newton lift are independent of truncated logarithmic coordinates.
 """
 import json,sys
 from pathlib import Path
-if len(sys.argv)!=2: raise SystemExit(__doc__)
-sys.path.insert(0,str(Path(sys.argv[1])/'computations'/'verification'))
+if len(sys.argv)>2: raise SystemExit(__doc__)
+verification_dir = Path(sys.argv[1])/'computations'/'verification' if len(sys.argv)==2 else Path(__file__).resolve().parent
+sys.path.insert(0,str(verification_dir))
 import replay_native_41_late_clock_gaussian_plateau as prior
 P=41
 L=72
