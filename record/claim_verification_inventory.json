@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "92390c746d74f78edfba9386175d0193cad95fd7",
+  "source_blob_sha": "e1f60fa690368514db0c52be5c9521dc9adf0c27",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47046,6 +47046,90 @@
       "boundary": "At radius exp(-cs), for weak physical Gaussian T_s, the positive Poisson kernel of every actual Floquet pair is comparable to the true unmarked pair kernel uniformly in the angle and N. After a logarithmic gauge, good-pair transport is relative with the mean radial drift, uniformly over all centers and nonnegative good-pair weights; the normalized full angular L1 error vanishes. No conclusion at the physical center zero or noiseless canonical limit follows.",
       "evidence": [
         "evidence/research/native_weak_gaussian_positive_poisson_relative_good_pair_transport/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1416",
+      "title": "Sparse-mask norm control and a near-actual eigenphase cluster obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "A general sparse Bernoulli principal-mask norm estimate holds for polynomially flat unitaries. Two explicitly nonnative comparison perturbations of the actual literal Floquet unitary preserve polynomial flatness, stochastic and Cooperon operator gaps, annealed minor bound and density-one QE yet yield diverging canonical values and simple nonresonant spectra. The sharper eigenphase-only perturbation preserves every actual eigenvector and stays O(r/N) in operator norm for any sqrt(N) much smaller than r=o(N), while its V is at least c r²/N. This disproves sufficiency of qualitative eigenvector and near-unitary information, not BGS itself. The sparse-support comparison also obstructs an exponentially rare-in-N uniform constant-density mask norm failure bound.",
+      "evidence": [
+        "evidence/research/native_structural_gap_near_actual_simple_cluster_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1417",
+      "title": "Fractional inverse determinant moment and the radial annealed bound",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any fixed radius r<1, the independent phase inverse determinant fractional moment E|det(I-rDM)|^{-2 gamma} is subexponential if gamma≤(1-r²)/(2r²); the full inverse-square moment is controlled for r≤1/sqrt(3). Fixed radial logarithm deviations have exponential probability bounds. A flat symmetric Hadamard Poisson tilt shows higher positive moments cannot generically remain subexponential. This does not control the all-radius inverse-square or the critical complete occupation coefficient.",
+      "evidence": [
+        "evidence/research/native_fractional_inverse_determinant_annealed_radial_bound/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1418",
+      "title": "Quantitative relative Poisson corridor at growing weak noise",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "The good-row logarithmic-time QE estimates yield a quantitative density-one set with bad fraction O(L^{-1/6}) and column mean-drift error O(L^{-1/12}), L proportional to log N. Relative positive Poisson transfer holds for c_N much larger than L^{-1/12}+sL; compensated trace transfer for balanced and good selected pairs reaches gamma up to a fixed subthreshold multiple of log log N at s=gamma/N. This does not meet the strong-noise mixing threshold and does not provide a complete unmarked count.",
+      "evidence": [
+        "evidence/research/native_quantitative_weak_gaussian_relative_poisson_corridor/README.md"
       ],
       "verifiers": [],
       "formalization": [],

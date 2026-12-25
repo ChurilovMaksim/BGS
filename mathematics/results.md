@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1479 registered claims: 1387 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1482 registered claims: 1390 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1369 claims)
+### TRACE family (1372 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2605,5 +2605,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1413` | **PROVED** | Positional distribution of the physical cyclic rotations |
 | `BGS-TRACE-1414` | **PROVED** | Critical weak-noise localized trace transfer on balanced actual Floquet pair relations |
 | `BGS-TRACE-1415` | **PROVED** | Positive relative Poisson transport at the weak physical noise width |
+| `BGS-TRACE-1416` | **PROVED** | Sparse-mask norm control and a near-actual eigenphase cluster obstruction |
+| `BGS-TRACE-1417` | **PROVED** | Fractional inverse determinant moment and the radial annealed bound |
+| `BGS-TRACE-1418` | **PROVED** | Quantitative relative Poisson corridor at growing weak noise |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
