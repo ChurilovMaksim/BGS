@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1459 registered claims: 1367 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1466 registered claims: 1374 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1349 claims)
+### TRACE family (1356 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2585,5 +2585,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1393` | **PROVED** | Growing block-occupation localized Eulerian exponential compensation with fixed endpoints |
 | `BGS-TRACE-1394` | **PROVED** | Constructive exponential compensation inside a negligible once-counted long-block relation |
 | `BGS-TRACE-1395` | **PROVED** | Global chord-switch rank mechanism for near-extensive explicit coherent compensation |
+| `BGS-TRACE-1396` | **PROVED** | Integral chord determinant and dense once-counted fixed-system signed cancellation |
+| `BGS-TRACE-1397` | **PROVED** | Exact averaged chord determinant and sharpened near-extensive native compensation rate |
+| `BGS-TRACE-1398` | **PROVED** | Classical cotangent spectral uncertainty and native subcritical Weyl projection exclusion |
+| `BGS-TRACE-1399` | **PROVED** | Full-aperture uniform adjacent-phase gap for the bounded Planck commutator band |
+| `BGS-TRACE-1400` | **PROVED** | Arbitrary permutation short-segment certificate cancellation by a Hamiltonian copy network |
+| `BGS-TRACE-1401` | **PROVED** | Fully changed low-winding successor queue and canonical dense noninvolution cancellation |
+| `BGS-TRACE-1402` | **PROVED** | Full-aperture nonstationary hard and soft Planck energy-difference monitors |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
