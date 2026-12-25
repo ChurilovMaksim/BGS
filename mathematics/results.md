@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1451 registered claims: 1359 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1459 registered claims: 1367 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1341 claims)
+### TRACE family (1349 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2577,5 +2577,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1385` | **PROVED** | Global equal-occupation logarithmic shared-block deletion with unrestricted remainder |
 | `BGS-TRACE-1386` | **PROVED** | Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence |
 | `BGS-TRACE-1387` | **PROVED** | Exact pair and triple eigenphase nonresonance at the actual algebraic Floquet pin |
+| `BGS-TRACE-1388` | **PROVED** | All-energy angular Husimi spectral escape and portable critical-curve extension |
+| `BGS-TRACE-1389` | **PROVED** | Microscopic generator-window quantum uncertainty at every fixed multiple of inverse dimension |
+| `BGS-TRACE-1390` | **PROVED** | Exact compound-Poisson factorized overlap for microscopic spectral packets |
+| `BGS-TRACE-1391` | **PROVED** | Exponential equal-edge Eulerian rewirings and forced internal coherent compensation |
+| `BGS-TRACE-1392` | **PROVED** | Fixed-order endpoint-contact topology and canonical global-occupation suppression |
+| `BGS-TRACE-1393` | **PROVED** | Growing block-occupation localized Eulerian exponential compensation with fixed endpoints |
+| `BGS-TRACE-1394` | **PROVED** | Constructive exponential compensation inside a negligible once-counted long-block relation |
+| `BGS-TRACE-1395` | **PROVED** | Global chord-switch rank mechanism for near-extensive explicit coherent compensation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
