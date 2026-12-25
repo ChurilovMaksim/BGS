@@ -36054,3 +36054,757 @@ signed canonical limit follows from the theorem alone.
 
 \noindent\mbox{BGS-TRACE-1337}.
 \BgsSource{mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md}{Proof and scope}.
+
+
+\subsubsection{Complete mixing of matched modular innovations and their cyclic-near signed sector}
+
+The net-deck word and the modular nonlinear innovation word are distinct exact decompositions of the native step. In the ordinary Weyl Hilbert space \(E_N\), of dimension \(N^2\), write
+\[
+       (L_u)_{l',l}=\mathbf 1_{\{l'=Al+u\bmod N\}}(Q_N)_{l',l},
+       \qquad Q_N=\sum_{u\in(\mathbb Z/N)^2}L_u.
+\]
+Thus a modular innovation \(u\) groups all exact folded lift amplitudes of that residue. For a rooted word \(\omega=(u_1,\ldots,u_m)\), let \(b_\omega=\operatorname{Tr}L_{u_m}\cdots L_{u_1}\), and let \(b_\omega^\circ\) denote the same trace on the traceless one-copy space. The exact scalar term is \(b_\omega-b_\omega^\circ=\mathbf1_{\{\omega=0^m\}}\). There are positive fixed constants such that, uniformly for \(m\asymp N\),
+\begin{equation}
+  \sum_\omega|b_\omega|^2=2+O(N^4e^{-cm}),\qquad
+  \sum_\omega|b_\omega^\circ|^2=1+O(N^4e^{-cm}).
+  \label{eq:modular-innovation-full-squared-match}
+\end{equation}
+In addition the true matched channel \(M=\sum_u L_u\otimes\overline{L_u}\) leaves precisely the two exact projector invariants at its peripheral spectrum and has ordinary power norm \(O(e^{-cm/\log N})\) on their orthogonal complement, at all nonnegative integer clocks.
+
+For sufficiently small fixed \(c_0>0\), set \(j_*=\lfloor c_0m/(\log N\log\log N)\rfloor\). Write \(d_{\rm rot}\) for the minimum Hamming distance over all cyclic alignments of two words. The complete signed cyclic-near sector, once-counted, satisfies
+\begin{equation}
+ \sum_{d_{\rm rot}(\omega,\omega')\le j_*}
+             b_\omega\overline{b_{\omega'}}
+     =m+1+O(m^2N^4 e^{-cm/\log N}).
+ \label{eq:modular-innovation-cyclic-near-match}
+\end{equation}
+The identical assertion holds with no mismatches allowed. At distinct fixed positive band clocks \(m,n\asymp N\), the complete signed relation in which both words are powers of a common primitive innovation word, up to cyclic rotation, is the scalar one plus an exponentially small error. Consequently the equal-clock rotation and unequal-clock commensurate primitive-repeat contributions to the \(N^{-4}\)-normalized double clock sum with bounded band weights vanish. These are exact selected sectors of the original physical expansion; they do not identify the unrestricted unmatched pair sum.
+
+\paragraph{Exact matched channel and its difference blocks.}
+Each \(L_u\) is a weighted permutation mask and exact unitarity gives
+\(\sum_u L_u^*L_u=\sum_u L_uL_u^*=I\). Thus \(M\), the vectorization of \(X\mapsto\sum_u L_uXL_u^*\), is Hilbert--Schmidt contractive: apply the unital completely positive Schwarz inequality and then trace preservation. Also the scalar line and its complement reduce each mask. Hence \(M\) fixes the vectorized projectors \(P_{\rm sc},P_{\rm tr}\) and their span \(\mathcal W\) reduces it. The same holds for the full unitary \(T=Q_N\otimes\bar Q_N\).
+
+For exact difference label \(d=l-\ell\) on the two shores let \(P_d\) now denote its difference projection. Equality of modular innovations is exactly \(d'=Ad\), so
+\begin{equation}
+               MP_d=P_{Ad}TP_d .
+   \label{eq:modular-innovation-deterministic-difference}
+\end{equation}
+The orthogonal difference spaces, each of dimension \(N^2\), are permuted by \(A\). The linear identification of the conjugate copy by \(\overline X\mapsto X^*\) identifies this difference with the summed total Weyl label of the genuine four-endpoint representation. The translated outer total-band contraction proved above therefore gives, for any fixed \(\epsilon>0\), uniformly over centered labels with \(|d/N|_{\mathbb T,\infty}\ge\epsilon\),
+\begin{equation}
+            \|P_{Ad}TP_d\|\le\vartheta_\epsilon<1 .
+   \label{eq:modular-innovation-macro-difference-gap}
+\end{equation}
+This input permits width-zero source and target projections at arbitrary macro centers. The \(d=0\) block is precisely the unistochastic matrix \(P_{l',l}=|(Q_N)_{l',l}|^2\). Its previously proved uniform one-step singular contraction \(\rho<1\) holds on the complement of the scalar and the uniform nonzero-label vector, which are exactly \(\mathcal W\) in this representation.
+
+The arithmetic identity
+\[
+   A^5=I+41C,\qquad C=\begin{pmatrix}82&58\\116&82\end{pmatrix},
+   \qquad \det C=-4
+\]
+has invertible \(C\bmod41\). Modulo 41 the two eigenvalues of \(A\) have order five, since \(A^5=I\), \(\det(A-I)=-4\) is a unit and five is prime. For every nonzero \(d\bmod 41^n\), write \(d=41^{n-k}d_0\), \(d_0\bmod41^k\) primitive. Its exact period is \(5\cdot41^{k-1}\): a period is divisible by five, and binomial lifting gives
+\[
+  (A^{5r}-I)/41^{1+v_{41}(r)}
+      \equiv (r/41^{v_{41}(r)})C \pmod {41}.
+\]
+This matrix is invertible over \(\mathbb F_{41}\). If \(k=1\), every nonzero point is macro-separated by at least \(1/41\). If \(k\ge2\), partition the period into cosets of the subgroup of order 41 generated by \(A^{5\cdot41^{k-2}}\); each coset sweeps all 41 top digits in some coordinate, because \(Cd_0\not\equiv0\bmod41\). A fixed positive fraction, at least \(1/3\), have centered norm divided by \(N\) at least \(1/4\). Thus every nonzero difference orbit spends a fixed positive fraction of its full period in the macro gap region of \eqref{eq:modular-innovation-macro-difference-gap}, with \(\epsilon=1/100\).
+
+Only \(d\) fixed by \(A^m\) contribute to \(\operatorname{Tr}M^m\), and for every nonzero such \(d\) the clock is a multiple of its exact period. Its block trace is bounded by \(N^2\vartheta_\epsilon^{m/3}\). Summing at most \(N^2\) blocks and using the \(d=0\) gap yields the first assertion of \eqref{eq:modular-innovation-full-squared-match} by exact trace expansion. Restriction to both traceless shores gives the same argument with the sole invariant \(P_{\rm tr}\), and the second assertion follows.
+
+\paragraph{Uniform power gap and aligned near matches.}
+Every nonzero difference orbit meets the macro radius \(\epsilon=1/100\) within \(B=\lceil C_*\log N\rceil\) consecutive steps, uniformly in its starting point. Otherwise \(\epsilon(\|A\|_\infty+1)<1\) ensures the centered representatives obey the ordinary integer recurrence without any wrap. The two real eigenforms \(\ell_{u,s}(x,y)=x\pm y/\sqrt2\) have product \(x^2-y^2/2\), a nonzero half-integer for a nonzero integer vector. Thus \(|\ell_u(d_0)|\ge c/N\), and expansion by \(3+2\sqrt2\) contradicts the assumed centered bound by date \(B-1\) for sufficiently large fixed \(C_*\). The block permutation \eqref{eq:modular-innovation-deterministic-difference} and the \(d=0\) gap give \(\|M^B|_{\mathcal W^\perp}\|\le r_0<1\), proving the uniform power contraction.
+
+Use \(F(w)=M+w(T-M)\), whose true trace coefficients count pairs with exactly the indicated number of unequal innovations at aligned dates. On the invariant complement \(\|T-M\|\le2\); for \(|w|=c/B\) the ordinary block telescope gives \(\|F(w)^B-M^B\|\le2ce^{2c}\). For sufficiently small fixed c this gives a uniform block bound \(r_1<1\), with the leftover block bounded. On the two traceless shores the invariant contribution is exactly one. Hence
+\[
+       |\operatorname{Tr} F(w)^m-1|
+                 \le CN^4r_1^{\lfloor m/B\rfloor}
+\]
+there. Cauchy's coefficient estimate costs \((B/c)^j\). For sufficiently small \(c_0>0\) the complete aligned signed sum of traceless words with at most \(j_*\) mismatches is therefore \(1+O(mN^4e^{-cm/\log N})\).
+
+\paragraph{Rare repeated modular innovation words.}
+We need a probability cap for specified transitions from high source labels. The earlier normalized relative kick finite-type argument applies uniformly even when the physical incoming shift \(\delta\) tends to zero. Indeed set \(\eta(\delta)=\max_i|e^{2\pi i\delta_i}-1|\), and divide the true displacement difference \(D(x+\delta)-D(x)\) by \(\eta(\delta)\). These divided differences have compact analytic closure, including all directional limits at zero, and no member is constant because the two fixed displacement Fourier modes at \(e_1,e_2\) are nonzero. The uniform finite-directional-derivative sublevel estimate therefore holds at arbitrary levels, as in the relative kick proof. In the exact coherent trace formula for a kick coefficient, the fraction of packet centers at mismatch at most \(r\) is bounded by \(C(r/\eta(\delta)+N^{-1})^\alpha\), \(\alpha>0\); on its complement the fixed-time coherent separation costs \(CN^{-1/2}/r\). This includes all arbitrary output translations, since they only subtract a level; the finitely many seam representatives are harmless. For centered \(|l|\ge N^{3/4}\), the physical shift of the bare input \(Al\bmod N\) has \(\eta(\delta)\ge cN^{-1/4}\) by the bounded integral inverse. Taking \(r=N^{-3/8}\) proves
+\begin{equation}
+             \sup_{|l|\ge N^{3/4}}\sup_{l'} P_{l',l}
+                                     \le CN^{-\gamma},\qquad\gamma>0 .
+   \label{eq:modular-innovation-high-source-cap}
+\end{equation}
+
+A given modular innovation word and initial label specify its entire affine modular path. Thus by Cauchy--Schwarz over closed starting labels,
+\[
+ |b_\omega^\circ|^2\le (N^2-1)
+       \sum_{\substack{l_m=l_0\ne0\\l_{j+1}=Al_j+u_{j+1}}}
+                           \prod_{j=0}^{m-1}P_{l_{j+1},l_j}.
+\]
+After summing over any selected words we may drop path closure for this positive upper bound, and start at every nonzero label with total mass \(N^2-1\). The genuine Markov gap on the uniform nonzero-label complement yields, for the low set \(\mathcal L=\{0<|l|<N^{3/4}\}\) and \(K=\lceil C_1\log N\rceil\), the uniform conditional low-visit bound
+\begin{equation}
+       \mathbb P_l(l_t\in\mathcal L)
+        \le\frac{|\mathcal L|}{N^2-1}+\sqrt{|\mathcal L|}\rho^t
+        \le CN^{-\delta},\quad t\ge K,
+   \label{eq:modular-innovation-spaced-low}
+\end{equation}
+where \(\delta>0\) and \(|\mathcal L|=O(N^{3/2})\).
+
+Fix a nonzero cyclic shift \(s\bmod m\). Agreement of an innovation word with its shift up to \(2j_*\) exceptions leaves at most \(\gcd(m,s)+2j_*\le m/2+2j_*\) equality components when the exceptional comparison edges are removed. For each prescribed exception mask at least \(m/2-2j_*\) chronological transition dates are therefore forced by innovations already revealed in the same component. If at least \(m/8\) forced dates have high source, specify any such subset of \(\lfloor m/8\rfloor\) dates. Each forced innovation fixes the next output uniquely conditional on the past, so \eqref{eq:modular-innovation-high-source-cap} bounds the probability of their simultaneous success by \((CN^{-\gamma})^{\lfloor m/8\rfloor}\); the union over \(2^m\) possible subsets is exponentially small on the \(m\log N\) scale. Otherwise there are at least \(m/8\) low visits at forced dates. Select greedily \(k=\lfloor m/(16K)\rfloor\) visits separated by at least \(K\). For a prescribed such subset, \eqref{eq:modular-innovation-spaced-low} gives joint probability at most \((CN^{-\delta})^{k-1}\). The union of at most \(\binom{m}{k}\) subsets costs only \(\exp(O(m\log\log N/\log N))\), so this probability is \(O(e^{-cm})\). The union over exception masks of size at most \(2j_*\) costs \(\exp(o(m))\). Hence, including the starting mass and initial trace Cauchy factor,
+\begin{equation}
+ \sum_{\omega:\,d_H(\omega,\operatorname{rot}_s\omega)\le2j_*}
+                       |b_\omega^\circ|^2
+                    \le CN^4 e^{-cm}
+               \quad(s\ne0\bmod m).
+ \label{eq:modular-innovation-near-period-rarity}
+\end{equation}
+In particular the total squared mass of proper repeated traceless words is exponentially small. This is a positive probability estimate on forced innovations, not an independence assumption about their complex amplitudes.
+
+\paragraph{Once-counted near rotations and cross-clock root relations.}
+Each of the \(m\) cyclic alignments has the same complete signed aligned sum, by cyclic invariance of the actual trace. The number of neighbors under one alignment is bounded by
+\[
+       R_{m,j_*}=\sum_{j\le j_*}\binom mj N^{2j}=\exp(o(m)).
+\]
+A pair admitted by two different alignments makes both words agree with their own corresponding nonzero shifts up to \(2j_*\) exceptions. Cauchy--Schwarz using the row and column degree \(R_{m,j_*}\) and \eqref{eq:modular-innovation-near-period-rarity} bounds the absolute signed mass of every such intersection by \(CN^4e^{-cm}\). The overcount of the union is bounded by the sum of pair intersections. Thus the true once-counted traceless cyclic-near sum equals \(m+O(m^2N^4e^{-cm/\log N})\). The scalar word adds exactly one paired with itself; its cross terms have at most \(j_*\) nonzero-letter words on the traceless shore. Each agrees with its rotation by one except at at most \(2j_*\) dates, and the same squared mass bound and neighbor count give their exponentially small absolute sum. This proves \eqref{eq:modular-innovation-cyclic-near-match}, also for \(j_*=0\).
+
+For distinct clocks \(m,n\), a common primitive root up to cyclic rotation has least period dividing both; at least the longer word is a proper repeat. For each word there are at most \(\max(m,n)\) choices on the other shore, by length-adjusting its primitive word and cyclic origin. On the traceless repeat side use \eqref{eq:modular-innovation-near-period-rarity} summed over the possible proper shifts, and on the other shore use \eqref{eq:modular-innovation-full-squared-match}. Cauchy--Schwarz with the polynomial relation degree gives an exponentially small total. The all-zero scalar pair contributes one and its mixed traceless terms are negligible by the same repeat bound. With bounded band weights the resulting \(O(N^2)\) scalar pairs and \(O(N)\) equal-clock rotation contributions of size \(O(N)\) are \(o(1)\) upon division by \(N^4\).
+
+The full dense distant unmatched modular innovation relation is not bounded by these small-entropy or polynomial-degree estimates. In particular no estimate for the unmarked canonical \(8/3\) limit follows solely from these exact matched and near-matched sectors.
+
+\noindent\mbox{BGS-TRACE-1338}.
+\BgsSource{mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md}{Proof and scope}.
+
+
+
+\subsection{Conditional microscopic angular--radial transfer}
+
+The global angular transport can be localized by
+controlling restricted Schur columns rather than the
+normalized norm on the full \(N^2-1\)-dimensional space.
+This yields a conditional transfer of the complete
+canonical trace at Heisenberg attenuation.
+
+\begin{theorem}[Local single-coupling weak-mark transfer]
+\label{thm:native-conditional-local-weak-mark-transfer}
+In the preceding fixed-map notation suppose
+\(Ns_N\to\gamma\in(0,\infty)\) and assume
+\[
+ \#\{j:\operatorname{dist}(\vartheta_j,0)\le1/N\}=O(N),
+ \qquad
+ \mathcal E_N=o(\sqrt N),
+\]
+where \(e^{i\vartheta_j}\) are the true traceless
+\(Q_N\)-eigenvalues and \(\mathcal E_N\) is defined
+using an admissible irrational-sided positive soft box.
+These assumptions are not established here.
+There is a single doubly stochastic coupling
+\(w_{ji}\) of all true angles \(\lambda_j=e^{i\vartheta_j}\)
+and algebraic marked angles \(\zeta_i=e^{it_i}\) such that
+uniformly over arcs \(I\) of any fixed microscopic
+radius \(L_0/N\),
+\begin{equation}
+ \sum_{i:t_i\in I}\sum_j w_{ji}
+                          |\lambda_j-\zeta_i|^2=o(s_N^2 N).
+ \label{eq:native-local-coupling-1}
+\end{equation}
+Consequently both directions of local count transport
+hold with arbitrary fixed angular slack \(\delta/N\)
+and additive \(o(N)\).
+For compactly supported continuous \(g\) and continuous
+\(h\) on \([0,1]\), with principal signed angular lifts
+at any center \(\omega\),
+\[
+ \frac1N\sum_i g(N(t_i-\omega))h(\nu_i)
+ -h(p_\Omega)\frac1N\sum_j g(N(\vartheta_j-\omega))
+                                      \longrightarrow0
+\]
+uniformly in \(\omega\).
+For the canonical weight \(w_0\) in particular,
+\begin{equation}
+ N^{-2}\sum_{m\ge1}w_0(m/N)e^{\gamma p_\Omega m/N}
+                  \operatorname{Tr}T_N^m
+   -N^{-2}\sum_{m\ge1}w_0(m/N)|\operatorname{Tr}U_N^m|^2
+                       \longrightarrow0.               \label{eq:native-local-coupling-2}
+\end{equation}
+This is a conditional complete weak-mark transfer,
+not a calculation of either side of the form factor.
+\end{theorem}
+
+\begin{proof}
+\emph{Uniform true local mass and arbitrary Schur columns.}
+The zero-arc assumption bounds the true pair count
+uniformly over all fixed microscopic arcs. Indeed partition
+the Floquet angles into equal bins of width comparable
+to \(1/N\), at most \(1/N\), with occupancies \(n_b\).
+Then \(\sum_b n_b^2=O(N)\) because all within-bin pairs
+are among the indicated zero-arc pairs (restore the one
+removed scalar for this argument). Any shifted arc of
+radius \(1/N\) selects at most a fixed number of bin
+offsets \(k\), each with
+\(\sum_b n_b n_{b+k}\le\sum_b n_b^2\).
+Cover larger fixed-radius arcs by finitely many such
+intervals.
+
+Use one full orthonormal Schur form
+\(R=Z_{\rm rad}+\mathcal N=(I-sP')Q'\) as in
+Theorem~\ref{thm:native-weak-mark-angular-rms}, and put
+\(K=Q'-Z\), \(L=(KZ^*-ZK^*)/2\).
+The strict lower part of
+\(D=R^{-1}-R^*\), with \(\|D\|\le Cs\),
+is \(-\mathcal N^*\).
+For \emph{any} diagonal Schur-column selection \(E\)
+of rank \(M\), its lower entries restricted to rows
+or columns of \(E\) give
+\(\|\mathcal N E\|_{\rm HS},
+ \|\mathcal N^*E\|_{\rm HS}\le Cs\sqrt M\).
+These statements need no invariance of the selected
+Schur subspace.
+Consequently
+\begin{equation}
+ \|KE\|_{\rm HS},\ \|K^*E\|_{\rm HS},
+      \ \|LE\|_{\rm HS}\le Cs\sqrt M ,
+ \qquad \|K\|,\|L\|=O(s\log N).
+ \label{eq:native-local-coupling-3}
+\end{equation}
+For the adjoint bound use \(KK^*=ZK^*KZ^*\)
+and \(EZ=ZE\). The identity
+\(Q'=Z+LZ-\tfrac12KK^*Z\) is exact.
+
+Let \(E_I\) be the Schur-column selection of a marked
+arc of fixed radius \(L_0/N\), of rank \(M\).
+Let \(I_R\) be the true arc enlarged by buffer \(R/N\).
+The true spectral theorem and \eqref{eq:native-local-coupling-3} give
+\(\|(I-\Pi_{I_R})E_I\|_{\rm HS}\le
+ CNs\sqrt M/R\), with true projections in the same
+Schur chart.
+Choose one fixed sufficiently large \(R_0\) so the
+squared leakage at that radius is at most \(M/2\).
+The uniform true mass bound then gives
+\(M\le2\operatorname{rank}\Pi_{I_{R_0}}=O(N)\)
+uniformly, independently of the later choice of \(R\).
+
+\emph{Cross-aperture concentration with a local source.}
+The exact product entrywise row-cap proof of
+Theorem~\ref{thm:native-coherent-gap-compression}
+also controls rectangular compressions between
+the source \(I_R\) and a containing target arc \(J'\)
+of diameter \(O((\log N)^4/N)\).
+Indeed for each fixed nonzero ordinary Weyl, condition
+the squared matrix entries on a source pair and use
+the column caps of that Weyl, i.e. the row caps of its
+adjoint, for the target arc.
+The proof of the fixed-threshold cap using
+\(\mathcal E_N\) employs only fixed clock counts and
+finite ordinary Fourier duality, so all such shrinking
+target arcs are admissible for large \(N\).
+Only pairs with both source labels exceptional can
+cost more than the chosen threshold. Therefore for
+every fixed smooth \(C\) of mean \(c_0\), the same
+fixed Fourier truncation gives
+\[
+ \|\Pi_{J'}(C-c_0I)\Pi_{I_R}\|_{\rm HS}^2
+          \le\kappa\operatorname{rank}\Pi_{I_R}
+                                    +C_\kappa\mathcal E_N^2.
+\]
+The rank on the right is the \emph{source} rank.
+To extend to the hard aperture, choose fixed smooth
+\(C_\pm\) sandwiching it and with means within fixed
+\(\eta>0\) of \(p_\Omega\).
+For \(A_0=P-C_-\), positivity yields
+\[
+ \|\Pi_{J'}A_0\Pi_{I_R}\|_{\rm HS}^2
+       \le\operatorname{Tr}(\Pi_{I_R}A_0)
+       \le\operatorname{Tr}(\Pi_{I_R}(C_+-C_-)).
+\]
+The smooth compression estimate for the source
+projector alone bounds the right side by
+\((c_+-c_-)\operatorname{rank}\Pi_{I_R}\)
+plus its HS deviation times the square root of
+the source rank. With the assumptions, all errors
+divided by \(N\) tend to at most
+\(C_R(\eta+\sqrt\kappa)\).
+The smooth \(C_-\) cross bound similarly controls
+the remaining cross term.
+Let \(\eta,\kappa\) tend to zero after the limit.
+Consequently
+\begin{equation}
+                  \|\Pi_{J'}(P-p_\Omega I)\Pi_{I_R}\|_{\rm HS}
+                                                =o(\sqrt N)
+ \label{eq:native-local-coupling-4}
+\end{equation}
+uniformly in center for fixed \(R\).
+
+\emph{One global conjugation with local column estimates.}
+Take the angular buffer \(a=N^{-1}(\log N)^4\),
+with no identification between \(a\) and the mark.
+Use the global far cutoff \(\chi_a\) of the
+previous angular transport and sharpen its
+inverse multiplier estimate to
+\[
+ \left\|\widehat{\chi_a(\theta)/(e^{i\theta}-1)}\right\|_{\ell^1}
+                                                \le C/a.
+\]
+To verify it, decompose into smooth dyadic patches
+of length \(O(r)\) at distance comparable to
+\(r\ge a\), plus a fixed outer patch. Each has
+amplitude \(O(r^{-1})\) and derivatives of
+orders one and two \(O(r^{-1-k})\).
+Its Fourier coefficients are bounded by
+\(\min(C,C/(r^2k^2))\) using its \(L^1\) norm
+and second derivative \(L^1\) norm. Summation on
+each patch costs \(O(r^{-1})\) and the dyadic
+sum costs \(O(a^{-1})\).
+The ordinary far cutoff itself has bounded
+Fourier \(\ell^1\) norm by the same one-scale
+argument on \(1-\chi_a\), with amplitude one.
+
+Define the single global skew-adjoint matrix
+\(A_{ij}=-\chi_a(\arg(\zeta_i/\zeta_j))L_{ij}/
+ (e^{i\arg(\zeta_i/\zeta_j)}-1)\), zero diagonal.
+Its commutator is \([Z,A]=-L_{\rm far}Z\).
+The Fourier multiplier estimate and \eqref{eq:native-local-coupling-3} give
+\begin{equation}
+ \begin{aligned}
+ \|A\|&\le Cs\log N/a=o(1),\qquad
+ \|AE\|_{\rm HS}\le Cs\sqrt M/a,\\
+ \|[Z,A]\|&=O(s\log N),\qquad
+ \|[Z,A]E\|_{\rm HS}\le Cs\sqrt M .
+\end{aligned}
+ \label{eq:native-local-coupling-5}
+\end{equation}
+
+For the marked local interval \(I\), let \(E_J\)
+select phases within \(2a\) of \(I\) and enlarge
+this arc by buffer \(a\) to the true target \(J'\).
+Its operator-norm leakage satisfies
+\[
+                  \|(I-\Pi_{J'})E_J\|
+                               \le C\|K\|/a=o(1).
+\]
+Indeed take a smooth angular cutoff equal to one
+on \(J\) and zero outside \(J'\), supported in
+an interval of size \(O(a)\) with derivative
+bounds \(C_k a^{-k}\).
+Its Fourier first weighted \(\ell^1\) norm is
+\(O(a^{-1})\), by coefficient bounds
+\(\min(Ca,Ca^{-2}/|k|^3)\).
+The exact two-unitary power telescope bounds
+the operator-norm difference of this cutoff
+applied to \(Q'\) and \(Z\) by \(C\|K\|/a\).
+Combining the target operator leakage with
+the source HS leakage into \(I_R\) and \eqref{eq:native-local-coupling-4}
+gives
+\[
+ \limsup_{N\to\infty}
+ N^{-1/2}\|E_J(P'-p_\Omega I)E_I\|_{\rm HS}
+                                \le C_{L_0}/R .
+\]
+Here \(M_I/N\) is bounded from the fixed \(R_0\)
+above. Let \(R\to\infty\); this cross norm
+is \(o(\sqrt N)\) uniformly.
+
+For strict lower entries,
+\((KZ^*)_{ji}=sP'_{ji}+s(P'KZ^*)_{ji}\)
+by upper triangularity of \(R\). For upper entries
+use the skew transpose relation in
+\(L=KZ^*+KK^*/2\); the diagonal has only the
+imaginary part of \(s(P'KZ^*)_{ii}\).
+On source columns or their transposed rows all
+remainders have HS norm \(O(s^2\log N\sqrt M)\)
+by \eqref{eq:native-local-coupling-3} and the operator bound on K.
+The preceding hard cross estimate consequently
+gives \(\|L_{\rm near}E_I\|_{\rm HS}=o(s\sqrt N)\)
+for every fixed local source arc, uniformly.
+
+Finally Duhamel for the global unitary
+\(e^{-A}Q'e^A\) gives the restricted estimate
+\[
+ \|(e^{-A}Q'e^A-Z)E_I\|_{\rm HS}
+ \le\|L_{\rm near}E_I\|_{\rm HS}
+    +Cs^2(\log N)a^{-1}\sqrt M
+    +Cs^2\log N\sqrt M=o(s\sqrt N).
+\]
+To see the remainder directly, separate
+\([Q',A]=[Z,A]+[K,A]\) in its first
+conjugation integral.
+The \([K,A]E_I\) term is bounded by
+\(\|K\|\|AE_I\|_{\rm HS}+\|A\|\|KE_I\|_{\rm HS}\).
+The conjugation deviation of the integrand is
+bounded by \(\|e^{-tA}-I\|\|[Q',A]E_I\|_{\rm HS}\)
+plus \(\|[Q',A]\|\|(e^{tA}-I)E_I\|_{\rm HS}\).
+Use \eqref{eq:native-local-coupling-3},\eqref{eq:native-local-coupling-5} and
+\(\|(e^{tA}-I)E_I\|_{\rm HS}\le C\|AE_I\|_{\rm HS}\);
+the exact unitarity error \(KK^*ZE_I/2\)
+has the final displayed bound.
+The two unitary eigenbasis overlap probabilities
+for \(e^{-A}Q'e^A\) and \(Z\) now give \eqref{eq:native-local-coupling-1}.
+This coupling is global and independent of the
+local interval used to estimate its columns.
+
+\emph{Two-sided transport and the canonical kernel.}
+From \eqref{eq:native-local-coupling-1} the mass transported from a fixed marked
+arc outside its true enlargement by \(\delta/N\)
+is \(o(N)\).
+For the reverse direction partition the exterior
+marked angles into successive rings of width
+\(\delta/N\) at distance at least \(k\delta/N\)
+from the true arc. Each ring consists of at most
+two such arcs. Their incoming mass is bounded by
+\(o(N)\sum_{k\ge1}k^{-2}=o(N)\), using the
+same single coupling with uniform local costs.
+This proves both slack inequalities and hence
+the compact continuous local test convergence.
+The local radial anomaly estimate is \(o(N)\)
+under the two assumed inputs: use the fixed-radius
+enlargement and selected subfamily proof of
+Theorem~\ref{thm:native-full-weak-mark-radial-law},
+replacing its absolute compression bound by \eqref{eq:native-coherent-gap-2}
+of Theorem~\ref{thm:native-coherent-gap-compression}.
+For each fixed tolerance this gives
+\(\kappa O(N)+C_\kappa\mathcal E_N^2
+=\kappa O(N)+o(N)\); then let \(\kappa\) decrease.
+Uniform continuity in both local angle and radial
+coordinate proves the joint local comparison.
+
+For the complete marked trace use the normalized
+kernel
+\[
+ G_N(x,\nu)=\frac1N\sum_m w(m/N)
+       (1-(1-(1-s)^2)\nu)^{m/2}e^{imx/N}.
+\]
+On compact \(x\) and all \(\nu\in[0,1]\) this
+converges uniformly to
+\(\int w(t)e^{-\gamma\nu t}e^{itx}\,dt\).
+For the canonical weight, also after multiplying
+by \(e^{+\gamma p_\Omega t}\), its continuous
+piecewise smooth derivative has bounded variation.
+The scaled exponential factor has uniformly
+bounded derivatives on the fixed clock support.
+The total absolute second finite difference of
+the coefficient sequence in the kernel is
+\(O(N^{-1})\). Thus twice summation by parts gives
+\(|G_N(x,\nu)|\le C/(1+|x|^2)\) for principal
+\(|x|\le\pi N\), using the direct sum bound near
+zero. The uniform local \(O(N)\) counts make
+the tails of this kernel summably small after
+normalization by \(N\).
+The joint local comparison therefore transfers
+the complete weighted marked trace to the true
+trace with weight \(w(t)e^{-\gamma p_\Omega t}\),
+with error \(o(1)\).
+Apply this to \(w(t)=w_0(t)e^{+\gamma p_\Omega t}\).
+The removed scalar contributes \(O(N^{-1})\).
+This proves \eqref{eq:native-local-coupling-2}.
+\end{proof}
+
+The assumptions in this local theorem are precisely
+the presently uncontrolled stationary excess and
+boundedness of the true microscopic pair mass.
+The transfer does not establish either assumption
+and does not evaluate the full weak-marked
+canonical trace independently.
+
+
+
+
+\paragraph{Unconditional relative local transport.}
+Let \(M_*=\max_\omega\#\{j:
+ \operatorname{dist}(\vartheta_j,\omega)\le1/N\}\)
+be the actual maximum true microscopic directed gap
+count, on the traceless space.
+Without either hypothesis of
+Theorem~\ref{thm:native-conditional-local-weak-mark-transfer},
+the same global coupling gives both slack-count inequalities
+\[
+ \begin{split}
+ M_{\rm marked}(I)&\le M_{\rm true}(I^\delta)+\mathcal R_N,\\
+ M_{\rm true}(I)&\le M_{\rm marked}(I^\delta)+\mathcal R_N,
+ \end{split}
+\]
+where for every fixed \(\varepsilon,\delta,L_0>0\),
+uniformly over arcs \(I\) of radius \(L_0/N\), with
+buffer enlargement \(I^\delta\) of \(\delta/N\),
+\[
+ \mathcal R_N\le
+     \varepsilon M_*+C_\varepsilon N^{2-c_\varepsilon},
+ \qquad\text{and separately}\qquad
+ \mathcal R_N\le\varepsilon M_*+C_\varepsilon\mathcal E_N^2 .
+\]
+The second version retains the admissible irrational
+soft box; the first does not require a soft excess.
+The local count of marked radial anomalies at any fixed
+tolerance obeys the same bounds.
+
+Indeed each true fixed enlarged microscopic arc has
+rank \(O_L(M_*)\) by covering, and the first fixed
+enlargement in the arbitrary Schur-column residual
+estimate gives \(M_I=O_{L_0}(M_*)\) for marked
+arcs, without a bounded-mass assumption.
+The rectangular compression in the proof above
+holds with either polynomial bad-row remainder
+\(N^{2-c}\) or \(\mathcal E_N^2\), by the same
+exact minimum of the two source endpoint row caps;
+only pairs with both bad endpoints cost more
+than the threshold.
+The hard cross sandwich consequently gives
+\[
+ \|\Pi_{J'}(P-p_\Omega I)\Pi_{I_R}\|_{\rm HS}^2
+       \le\eta\,\operatorname{rank}\Pi_{I_R}
+                                      +C_\eta\mathcal B_N ,
+\]
+for every fixed \(\eta>0\), where \(\mathcal B_N\)
+denotes either indicated remainder.
+The mixed trace error
+\(\sqrt{\operatorname{rank}\Pi_{I_R}}\sqrt{\mathcal B_N}\)
+is absorbed into an arbitrarily small fixed
+multiple of the source rank and a corresponding
+constant times \(\mathcal B_N\).
+Choose the fixed smooth aperture sandwich thickness
+and relative compression tolerance in terms of \(\eta\).
+
+In the localized global conjugation proof, all
+remainder bounds now use the same first-enlargement
+\(O(M_*)\) marked ranks. The squared source leakage
+into the later enlarged true arc costs \(O(M_*/R^2)\);
+its constant is independent of the later enlargement
+radius \(R\). The target operator leakage costs
+\(o(M_*)\). For a prescribed local cost tolerance,
+first choose \(R\) sufficiently large and then
+\(\eta\) sufficiently small relative to the fixed
+source rank constant. The same single coupling
+therefore gives restricted squared chord cost
+at most
+\(s_N^2(\varepsilon' M_*+C_{\varepsilon'}\mathcal B_N)\)
+for every fixed local marked arc, uniformly for
+large \(N\).
+The coupling itself does not change with
+these estimate parameters.
+Divide by the microscopic buffer squared and
+use the reverse summable ring argument as before,
+absorbing its fixed constants in \(\varepsilon\).
+This gives both local inequalities.
+For the radial count use the selected anomaly
+subspace argument and the corresponding relative
+coherent compression on its fixed enlarged true arc.
+
+In particular on any subsequence with
+\(M_*=N^{2-o(1)}\), the polynomial remainder implies
+relative \(o(M_*)\) slack transport and radial
+anomaly counts. The soft-excess variant gives
+the same relative conclusion whenever
+\(\mathcal E_N^2=o(M_*)\).
+The actual bound \(\mathcal E_N=O(N/\log N)\)
+suffices for possible clusters with
+\(M_*\gg N^2/(\log N)^2\).
+These conclusions neither exclude such clusters
+nor establish a microscopic \(O(N)\) count.
+
+
+\noindent\mbox{BGS-TRACE-1339}.
+\BgsSource{mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md}{Proof and scope}.
+
+
+\subsection{Actual quantum seam diffraction in the matched-deck channel}
+\label{sec:native-deck-seam-diffraction}
+
+Keep the actual fixed-zero \(Q=\operatorname{Ad}U_N\), \(N=41^n\), \(\tau=10^{-80}\), genuine folded deck matrices \(H_\kappa\), and vectorized matched-deck channel \(\mathcal T=\sum_\kappa H_\kappa\otimes\overline{H_\kappa}\). For a physical coherent pair \(Z=(x,y)\), use the actual unwrapped output chord \(v=A\tilde u(Z)+\Delta_\tau(Z)\), as in \eqref{eq:deck-entropy-kappa}.
+
+\begin{theorem}\label{thm:native-deck-seam-diffraction}
+Assume the input chord stays at distance at least \(s_{\rm in}\) from the centered seams, with \(s_{\rm in}\) fixed or \(s_{\rm in}=N^{-a}\), \(0<a<1/2\). Suppose one coordinate \(v_i\) lies within \(A_0/\sqrt N\) of an integer-plus-half \(b+1/2\), with fixed \(A_0\), and the other coordinate stays a fixed positive distance from its seam. The two adjacent deck indices \(\kappa_\pm\) corresponding to the two sides of that boundary have positive true probabilities
+\[
+ \|H_{\kappa_\pm}\psi_Z\|^2\ge c_{A_0}>0,\qquad
+ \sup_{\|f\|=1}\|\mathcal T(\psi_Z\otimes\overline f)\|
+                             \le1-c_{A_0}'<1 .
+\]
+The second vector is arbitrary in the normalized Weyl coefficient space, not required to be coherent or have a differing classical deck. For \(A_0=\sqrt{\alpha\log N}\), sufficiently small fixed \(\alpha>0\), and \(a<1/8\) if the input margin decreases, the probabilities and contraction loss remain at least \(cN^{-\nu}\), with fixed small \(\nu>0\). In particular at least \(cN^{7/2}\) genuine single-step singular values of \(\mathcal T\) stay below a fixed constant less than one. This is not a Heisenberg-scale spectral or recurrence claim.
+\end{theorem}
+
+\begin{proof}
+In normalized deck phase \(\theta\in[0,1]^2\) the exact identity of the deck observation proof reads
+\(\mathscr Q_N(2\pi\theta)=D_{-\theta}Q^{(\theta)}D_{A^{\mathsf T}\theta}\), \(D_\eta e_l=e(\eta\cdot l/N)e_l\), where \(Q^{(\theta)}\) uses the genuine translated kick \(g(\cdot+\theta/N)\).
+Its input-label harmonic defect and actual relative-kick scalar comparison do not require any output seam margin. Thus uniformly in \(\theta\)
+\begin{equation}
+ \mathscr Q_N(2\pi\theta)\psi_Z
+   =e(\theta\cdot v)D_{-\theta}Q\psi_Z+O(\varepsilon_N),
+ \qquad \varepsilon_N=C N^{-1/2}(1+s_{\rm in}^{-1}).
+\label{eq:seam-qtheta-reference}
+\end{equation}
+The genuine output label distribution has torus-coordinate second moment \(O(N^{-1})\) about \(v\bmod1\), by the same fixed-time Gaussian Weyl harmonic defects.
+
+Let \(P_\pm\) be the two projections of the centered output labels to opposite sides of their ith coordinate sign boundary, assigned according to whether the lifted coordinate is below or above \(b+1/2\) near the seam. The other coordinate has a unique centered branch on a fixed neighborhood of the output chord. A label in this neighborhood has a unique nearby lift \(l'/N+\kappa_\pm\) according to its side. The torus distance to the output chord equals its ordinary Euclidean distance in this nearby lift from \(v\). Hence there
+\[
+ e(\theta\cdot v)e(-\theta\cdot l'/N)
+   = e(\theta\cdot\kappa_\pm)+O(d_{\mathbb T^2}(l'/N,v\bmod1)).
+\]
+Outside the neighborhood the squared label mass is \(O(N^{-1})\) by the fixed-radius second moment. Equation \eqref{eq:seam-qtheta-reference} therefore differs uniformly by \(C\varepsilon_N\) from
+\(e(\theta\cdot\kappa_-)P_-Q\psi_Z+e(\theta\cdot\kappa_+)P_+Q\psi_Z\).
+Vector-valued Fourier Parseval gives
+\begin{equation}
+ \sum_\kappa\|H_\kappa\psi_Z-v_\kappa\|^2\le C\varepsilon_N^2,
+ \qquad v_{\kappa_\pm}=P_\pm Q\psi_Z,\quad v_\kappa=0\text{ otherwise}.
+\label{eq:seam-branch-parseval}
+\end{equation}
+Thus all other deck-branch errors are controlled jointly, and the two leading output branches are exactly orthogonal.
+
+The established single-step periodized Gaussian propagation of the actual map gives \(U_N\psi_x\), modulo a scalar, within \(O(N^{-1/2})\) in norm of the genuine squeezed Gaussian at \(Fx\) with covariance given by the fixed reference covariance under \(DF_x\), times \(N^{-1}\). It is obtained by exact bare metaplectic covariance and the short Hamiltonian quadratic Duhamel comparison. These scaled positive covariances range over a compact family on the torus. The paired output \(Q\psi_Z\) is consequently within \(O(N^{-1/2})\) of the product squeezed packets. For endpoint states \(\phi_x,\phi_y\), the normalized Weyl coefficient probability is
+\(N^{-1}|\langle\phi_x,V_l\phi_y\rangle|^2\)
+by exact Weyl orthonormality. On the reference squeezed packets its squared overlap in a small common displacement lift \(\delta=-J(l'/N-v\bmod1)\) has the ordinary Gaussian form
+\[
+ C_{\Sigma_x,\Sigma_y} e^{-N\delta^{\mathsf T}M_{\Sigma_x,\Sigma_y}\delta}
+                                 +O(e^{-cN}).
+\]
+Indeed translating and rescaling by \(N^{1/2}\), the cross-ambiguity integral of two normalized complex Gaussians with positive real quadratic part is a Gaussian with nonzero determinant prefactor and negative definite real displacement form. Compact positive covariance bounds give a uniform positive lower bound for the prefactor and uniform upper bound for the quadratic matrix. The noncentral periodized images are exponentially small on this small lift. Hence the overlap has lower bound \(c e^{-CN|\delta|^2}-O(e^{-cN})\).
+
+Take two output-lift rectangles of ith coordinate between \(b+1/2+N^{-1/2}\) and \(b+1/2+2N^{-1/2}\), respectively between \(b+1/2-2N^{-1/2}\) and \(b+1/2-N^{-1/2}\), and other coordinate within an interval of width \(N^{-1/2}\) beginning at its coordinate of v. Each contains at least \(cN\) label-grid points in the opposite \(P_\pm\) branches, all at torus displacement at most \((A_0+3)N^{-1/2}\). The reference coefficient mass of each rectangle is at least \(ce^{-C(A_0+3)^2}\). The true paired packet norm error changes projection mass by at most \(CN^{-1/2}\), so
+\[
+       \|P_\pm Q\psi_Z\|^2
+         \ge ce^{-C(A_0+3)^2}-CN^{-1/2}.
+\]
+For fixed \(A_0\) this stays positive, and for \(A_0=\sqrt{\alpha\log N}\) with small enough \(\alpha\) it exceeds \(cN^{-\nu}\) with \(\nu<1/4\). In the latter case \(\varepsilon_N=O(N^{-1/2+a})=o(N^{-\nu})\) by \(a<1/8\). Equation \eqref{eq:seam-branch-parseval} gives the same asserted lower bounds for the actual two deck-piece probabilities.
+
+For any unit f, replace the first vectors of
+\(\mathcal T(\psi_Z\otimes\bar f)=\sum_\kappa H_\kappa\psi_Z\otimes\overline{H_\kappa f}\)
+by \(v_\kappa\). Cauchy--Schwarz, \eqref{eq:seam-branch-parseval}, and the exact Kraus isometry \(\sum_\kappa\|H_\kappa f\|^2=1\) bound the replacement error by \(C\varepsilon_N\). By exact orthogonality of the two leading first-factor branches, the remaining squared norm is
+\[
+ \|P_-Q\psi_Z\|^2\|H_{\kappa_-}f\|^2+
+ \|P_+Q\psi_Z\|^2\|H_{\kappa_+}f\|^2
+                      \le\max_\pm\|P_\pm Q\psi_Z\|^2 .
+\]
+The latter is below one by the minimum of the two proven masses. This gives the uniform local gate, without any assumption on the second vector.
+
+Finally take output chord near \((1/2,1/4)\bmod1\), whose bare inverse is \(A^{-1}(1/2,1/4)=(1,-5/4)\equiv(0,-1/4)\), away from seams. The actual periodic small displacement changes this by \(O(\tau)\), so an output layer of fixed width in its second coordinate and width \(A_0/\sqrt N\) in the first has a fixed input seam margin. Under independent Haar endpoints the output chord is exactly Haar. Its layer measure is at least \(c/\sqrt N\), and the fixed-time Lipschitz bound and equal-volume grid cells transfer a slightly smaller layer to at least \(cN^{7/2}\) actual coherent pair-grid centers, from the total \(N^4\) centers. For each such pair packet and each vector in an orthonormal basis of the second coefficient space (dimension \(N^2\)), the positive contraction \(\mathcal T^*\mathcal T\) has expectation bounded away from one. Its spectral projector onto \(\le1-c_0\), with a sufficiently small fixed \(c_0>0\), therefore has uniformly positive mass on each of these test vectors. Summing by the pair frame resolution \(N^{-2}\sum_Z|\psi_Z\rangle\langle\psi_Z|=I\) and the second orthonormal resolution yields rank at least \(cN^{7/2}\), proving the asserted one-step singular loss.
+\end{proof}
+
+Even the broadened polynomial-loss layer has Haar area \(O(\sqrt{\log N}/\sqrt N)\). Since each chord marginal is Haar under stationary independent endpoints, the probability of any typical visit within \(O(\log N)\) clocks is \(O((\log N)^{3/2}/\sqrt N)=o(1)\), also for an adaptive stopping time within that window. The same union bound holds for each marginal in the classical deck-conditioned joining of Theorem~\ref{thm:native-deck-observation-entropy}. Thus this actual local quantum diffraction gate cannot be turned into Heisenberg-scale mixing merely by typical short-logarithmic classical recurrence; deliberate broader propagated states or a genuine longer-time argument would be needed. No inference about algebraic near-unit multiplicities or the unmarked signed trace is made.
+
+
+\noindent\mbox{BGS-TRACE-1340}.
+\BgsSource{mathematics/fixed-map/native_quantum_seam_diffraction_matched_deck_gate.md}{Proof and scope}.
+
+
+\subsubsection{Almost-unmarked innovation attenuation and an exact original second-trace subrepresentation}
+
+Retain the matched modular innovation channel \(M\), full paired unitary \(T=Q_N\otimes\overline{Q_N}\), and their common two-dimensional invariant space \(\mathcal W\). For real \(1/2\le w\le1\) put \(F(w)=wT+(1-w)M\). Uniformly for \(m\ge1\) and all sufficiently large \(N\),
+\begin{equation}
+ |\operatorname{Tr}F(w)^m-2|
+         \le CN^4\exp\!\left(-c(1-w)m/(\log N)^2\right).
+ \label{eq:paired-innovation-almost-unmarked}
+\end{equation}
+Indeed for any vector \(x\) the exact convex norm identity is
+\[
+ \|x\|^2-\|F(w)x\|^2
+   =(1-w)(\|x\|^2-\|Mx\|^2)+w(1-w)\|(T-M)x\|^2.
+\]
+Let \(x\) be a unit vector on \(\mathcal W^\perp\), \(B=\lceil C_*\log N\rceil\) the matched-channel block length and \(\Delta=1-\|F(w)^B x\|^2\). Sum the nonnegative losses along \(F(w)^t x\), and apply Cauchy--Schwarz in the telescope with \(F(w)-M=w(T-M)\) and contractive powers of \(M\); for \(w<1\) this gives
+\[
+       \|F(w)^B x-M^B x\|
+                         \le \sqrt{wB\Delta/(1-w)}.
+\]
+The matched block has norm at most \(r_0<1\), so
+\(\sqrt{1-\Delta}\le r_0+\sqrt{wB\Delta/(1-w)}\). Necessarily \(\Delta\ge c(1-w)/B\): if \(\Delta\) is larger than a sufficiently small fixed constant the claim is immediate, and otherwise the left side exceeds \(r_0\) by a fixed positive amount. Iteration proves \eqref{eq:paired-innovation-almost-unmarked}; at \(w=1\) it reduces to the elementary dimension bound.
+
+For the \emph{original one-copy second trace}, there is a sharper exact mechanism. Let \(J_N=L_0\) be the true zero modular innovation weighted permutation, and set
+\[
+                   Q_N(w)=wQ_N+(1-w)J_N .
+\]
+This downweights every nonzero modular net innovation by \(w\), with all true zero innovations retained. The actual one-step bound
+\begin{equation}
+   \|J_N|_{I^\perp}\|\le \rho_*<1,\qquad
+   |\operatorname{Tr}Q_N(w)^m-1|
+       \le (N^2-1)\,[1-(1-\rho_*)(1-w)]^m,\quad 0\le w\le1
+ \label{eq:single-innovation-almost-unmarked}
+\end{equation}
+holds with a fixed \(\rho_*\) at the literal pin. Consequently the complete marked second-trace canonical value tends to zero whenever \(w_N\to1\) with \(N(1-w_N)/\log N\to\infty\).
+
+\paragraph{Exact multiplication bridge.}
+Realize the paired space as the Hilbert space of operators on \(E_N=\operatorname{End}(\mathbb C^N)\). The left-multiplication embedding \(X\mapsto \mathcal L_X\), \(\mathcal L_X(Y)=XY\), is isometric in normalized Hilbert--Schmidt norms, since \(N^{-2}\operatorname{Tr}_{E_N}(\mathcal L_X^*\mathcal L_X)=N^{-1}\operatorname{Tr}X^*X\). By exact adjoint covariance \(T\mathcal L_X=\mathcal L_{Q_NX}\). The matrix \(\mathcal L_{V_d}\) lies wholly in the total-difference block \(d\) by exact ordinary Weyl multiplication. Therefore \(MP_d=P_{Ad}TP_d\) gives the identity
+\[
+                   M\mathcal L_{V_d}
+                             =(Q_N)_{Ad,d}\mathcal L_{V_{Ad}} .
+\]
+The multiplication subspace reduces \(T\) and \(M\), since the corresponding backwards projection of \(T^*\) also preserves it. The restriction of \(F(w)\) to this exact subspace is thus \(Q_N(w)\).
+
+The character gauge \(D_\theta V_l=e^{2\pi i\theta\cdot l/N}V_l\), \(\theta\bmod N\), is an inner adjoint by the corresponding ordinary Weyl unitary. The true zero modular innovation component is exactly the uniform finite average of genuine adjoints \(D_\theta Q_ND_{-A^{\mathsf T}\theta}\), by finite character orthogonality. Thus \(J_N\) and \(Q_N(w)\), \(0\le w\le1\), are unital trace-preserving completely positive channels, with reducing scalar line.
+
+\paragraph{Uniform nonzero-label diagonal kick gap.}
+The nonzero-label permutation weights of \(J_N\) have moduli
+\[
+          |k_N(q)|=|\operatorname{tr}_N(V_q^*K_NV_qK_N^*)|,
+                     \qquad q=Al\bmod N .
+\]
+For any fixed nonzero ordinary \(q\), the fixed-symbol actual kick Egorov and trace limit identify its limit with the integral of the unit circle character of \(q\) applied to the true kick displacement (in the consistent direction). The two linearly independent true displacement Fourier coefficients at \(e_1,e_2\) imply this real phase lift is nonconstant. Its circle character cannot be constant by continuity; hence equality in the integral triangle inequality is impossible and the limiting absolute value is strictly below one.
+
+For every growing sequence of centered labels, use the true uniformly valid short-kick WKB, not a long-time approximation. In the ordinary symbol conventions, with \(v=q/N\), it has the form
+\[
+ (\operatorname{Ad}K_N)V_q
+  =\operatorname{Op}_N(e^{2\pi iq\cdot z}\,e^{iN T(v,z)}a(v,z))
+                                                   +O_{2,N}(N^{-1}).
+\]
+Its amplitude has uniform fixed spatial seminorms. The earlier normalized short-action construction gives compact analytic closure of \(h_v=T(v,\cdot)/(\tau|v|_\infty)\), including directional limits at \(v=0\); every member has a uniform nonzero Hessian witness. Thus a finite set of positive directional derivative lower bounds on a finite spatial/parameter cover suffices, by analyticity and absence of a constant member. A subordinate smooth spatial partition and one-dimensional oscillatory integral estimates give, uniformly in this family,
+\[
+     \left|\int e^{iLh_v(z)}a(v,z)\,dz\right|
+                                       =O(L^{-\eta}),\qquad
+           L=\tau|q|_\infty\longrightarrow\infty,\quad \eta>0 .
+\]
+For the diagonal finite Weyl coefficient, all other lift aliases have phase \(NT(v,z)-2\pi N\kappa\cdot z\), \(\kappa\ne0\). The uniform short-action gradient bound \(C\tau\ll1\) gives nonstationary integration by parts in the largest coordinate of \(\kappa\); their total is \(O(N^{-A})\) for arbitrary fixed \(A\), with exact unit folding signs. The WKB error costs \(O(N^{-1})\) in the coefficient. Hence \(k_N(q)\to0\) along every growing centered-label sequence, at the fixed nonzero literal \(\tau\).
+
+If the supremum over nonzero labels approached one, a maximizing sequence would have either a bounded subsequence, contradictory to the fixed-label strict limit, or a growing subsequence, contradictory to the uniform decay. This establishes the first part of \eqref{eq:single-innovation-almost-unmarked}. Convexity on the scalar complement gives \(\|Q_N(w)\|\le w+(1-w)\rho_*\) there, proving the displayed trace bound. The canonical time weight then costs \(O(N^{-1})+O(N e^{-cN(1-w_N)})\) on a fixed positive Heisenberg band.
+
+\paragraph{Complete full-space signed sparse-active deletion.}
+In fact there is a fixed positive fraction of active dates which can be removed in the original \emph{uncompressed} second trace, without a low-mode aperture or a deck-count restriction. On the fixed complex circle \(|w|=r\), for sufficiently small fixed \(r>0\), the same uniform gap gives
+\[
+ \|(J_N+w(Q_N-J_N))|_{I^\perp}\|\le \rho_*+2r<1 .
+\]
+Each coefficient of the actual trace polynomial counts precisely its number of nonzero modular net innovations. Taking the trace, subtracting the scalar one and applying Cauchy's estimate costs \(r^{-j}\) for coefficient \(j\); summing \(j\le c_0m\) for sufficiently small fixed \(c_0>0\) gives total absolute coefficient error \(O(mN^2e^{-c_1m})\). This is independent of the number or size of net-deck wraps and includes all exact aliases in the ordinary modular innovations.
+
+Neither \eqref{eq:paired-innovation-almost-unmarked} nor \eqref{eq:single-innovation-almost-unmarked} transfers the marked trace to exactly \(w=1\). In the real convex completely positive expansion the all-original term is covered only with probability \(w^m\); nonnegativity yields \(\operatorname{Tr}Q_N(w)^m\ge w^m\operatorname{Tr}Q_N^m\), with a penalty exceeding the attenuation exponent. The complete unmarked statistic and genuinely dense unmatched interference remain open.
+
+
+\subsubsection{Finite arbitrary-clock marker regularization and weak Poisson interpolation}
+
+There is a fixed finite integer \(p>2\) such that the actual zero modular innovation marker \(J_N\) has uniformly bounded ordinary Schatten norm \(\|J_N\|_{\mathfrak S_p}\). Indeed the normalized short-action oscillatory estimate used above gives, uniformly for all centered labels,
+\[
+          |k_N(q)|\le C(1+|q|_\infty)^{-\alpha}+CN^{-1},
+                      \qquad \alpha>0 ,
+\]
+with the fixed literal strength absorbed into the constant. The finite WKB error supplies the \(CN^{-1}\) term, and the other aliases are superpolynomial. Including the exact scalar weight, the weighted permutation singular values therefore give
+\[
+ \|J_N\|_{\mathfrak S_p}^p
+   \le C_p\left(1+\sum_{q\in\mathbb Z^2\setminus0}
+          (1+|q|_\infty)^{-p\alpha}+N^{2-p}\right)\le C_p
+\]
+for a fixed integer \(p>\max(2,2/\alpha)\). All these norms are unnormalized.
+
+Any chronological product of original \(Q_N\)'s and at least \(p\) copies of \(J_N\), at completely arbitrary dates, has bounded trace norm by noncommutative Schatten H\"older, placing \(p\) marker factors in Schatten-\(p\) and all other factors in operator norm. On the reducing scalar complement it has trace norm \(O(\rho_*^{k-p})\) when there are \(k\ge p\) markers, by the uniform zero-innovation gap. For \(1\le k<p\) markers its Schatten-\(p/k\) norm is at most \(C^k\), hence its trace norm is bounded by \(C^k(N^2)^{1-k/p}\). Thus with
+\[
+              k_0=\lfloor p/2\rfloor+1,\qquad
+              \delta=2k_0/p-1>0,
+\]
+every actual word having at least \(k_0\) markers has absolute trace \(O(N^{1-\delta})\).
+
+For bounded complex \(\gamma\) use \(w_N(\gamma)=(1+\gamma/N)^{-1}\), and define the compensated canonical response
+\[
+  G_N(\gamma)=N^{-2}\sum_m \mathsf w(m/N)(1+\gamma/N)^m
+                                \operatorname{Tr}Q_N(w_N(\gamma))^m ,
+\]
+where \(\mathsf w\) is the fixed canonical tent-squared weight. Uniformly on every bounded complex parameter set,
+\begin{equation}
+             G_N(\gamma)=\sum_{k=0}^{k_0-1}a_{N,k}\gamma^k
+                         +O_\Gamma(N^{-\delta}),\qquad
+               a_{N,k}\ge0,\quad a_{N,0}=V_N .
+ \label{eq:innovation-finite-poisson-response}
+\end{equation}
+In particular the weak response is asymptotically a fixed finite-degree polynomial after exact compensation.
+
+To verify this assertion, use the exact identity
+\((1+\gamma/N)Q_N(w_N(\gamma))=Q_N+(\gamma/N)J_N\). The trace of its \(m\)-th power expands with coefficient \(C_{m,k}\) equal to the complete trace sum over all chronological date sets of size \(k\). Each term is a completely positive map, whose matrix-space trace is nonnegative: for its finite Kraus realization the trace is the sum of squares of the ordinary Kraus traces. Thus \(a_{N,k}=N^{-2-k}\sum_m\mathsf w(m/N)C_{m,k}\ge0\), and the zero coefficient is the unmarked canonical value. The contribution of \(k\ge k_0\), before normalization at a fixed band clock, is at most
+\[
+          CN^{1-\delta}\sum_{k\ge k_0}\binom mk(\Gamma/N)^k
+                    \le C_\Gamma N^{1-\delta}.
+\]
+Division by \(N\) gives the corresponding per-clock polynomial result; summation over the band with the \(N^{-2}\) weight proves \eqref{eq:innovation-finite-poisson-response}. For the uncompensated real mark the same tail estimate uses the exact binomial probabilities \(\binom mk w^{m-k}(1-w)^k\), which sum to one, and gives an \(O(N^{-\delta})\) canonical tail uniformly for \(0\le w\le1\).
+
+Consequently for any \(k_0\) distinct fixed positive values \(\gamma_j\), the exact Lagrange evaluation at zero gives
+\begin{equation}
+      V_N=\sum_{j=1}^{k_0}
+             \left(\prod_{i\ne j}\frac{-\gamma_i}{\gamma_j-\gamma_i}\right)
+                 G_N(\gamma_j)+O(N^{-\delta}).
+ \label{eq:innovation-conditional-finite-interpolation}
+\end{equation}
+This is a conditional evaluation formula involving finitely many actual weak-innovation-marked evaluations at strength of order \(1/N\). Those evaluations have not been established. In particular the strong-attenuation norm bound at strengths larger than \((\log N)/N\) cannot supply them: the compensation factor then grows, and those parameter values do not belong to a fixed bounded set in \eqref{eq:innovation-finite-poisson-response}. No unmarked limit is inferred from the finitely many regularized marker classes.
+
+\noindent\mbox{BGS-TRACE-1341}.
+\BgsSource{mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md}{Proof and scope}.

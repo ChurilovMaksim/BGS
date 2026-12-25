@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1401 registered claims: 1309 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1405 registered claims: 1313 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1291 claims)
+### TRACE family (1295 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2527,5 +2527,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1335` | **PROVED** | Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction |
 | `BGS-TRACE-1336` | **PROVED** | Actual coherent near-gap compression and weak-mark rank saving |
 | `BGS-TRACE-1337` | **PROVED** | Actual full weak-mark radial attenuation law and subattenuation angular transport |
+| `BGS-TRACE-1338` | **PROVED** | Matched modular innovation channels: exact mixing and complete cyclic-near pairing |
+| `BGS-TRACE-1339` | **PROVED** | Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses |
+| `BGS-TRACE-1340` | **PROVED** | Actual centered seam diffraction and a quantitative one-step matched-deck singular gate |
+| `BGS-TRACE-1341` | **PROVED** | Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

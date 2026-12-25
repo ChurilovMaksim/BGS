@@ -128,10 +128,12 @@ $$
 
 **[Плотный остаток крупных обёрнутых прыжков](mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md).** Равномерная оценка настоящих макроскопических переходов и дробная диадическая норма исключают редкие крупные обёрнутые прыжки даже в полном квадратичном пространстве амплитуд. [Точные унитарные семейства переходов](mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) дают две периферические моды при фиксированной размерности и явное препятствие на коротком логарифмическом времени. [Радиальный и угловой законы слабой маркировки](mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) определяют глобальное затухание и среднеквадратический транспорт меньше масштаба маркировки. Локальная нешумовая статистика остаётся открытой.
 
+**[Точное смешивание совпадающих модульных инноваций](mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md).** У настоящего канала две фиксированные моды и равномерная щель на логарифмическом блоке. Почти циклически совпадающие пары и межвременные примитивные повторения дают исчезающий нормированный вклад; принципиально разные пары пока не контролируются. [Условный перенос слабой маркировки](mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) явно выделяет две недостающие локальные гипотезы.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1401 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1337.**
-Доказано в заявленном объёме: 1309; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1405 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1341.**
+Доказано в заявленном объёме: 1313; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -141,6 +143,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1341](mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace | proved |
+| [BGS-TRACE-1340](mathematics/fixed-map/native_quantum_seam_diffraction_matched_deck_gate.md) | Actual centered seam diffraction and a quantitative one-step matched-deck singular gate | proved |
+| [BGS-TRACE-1339](mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) | Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses | proved |
+| [BGS-TRACE-1338](mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md) | Matched modular innovation channels: exact mixing and complete cyclic-near pairing | proved |
 | [BGS-TRACE-1337](mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) | Actual full weak-mark radial attenuation law and subattenuation angular transport | proved |
 | [BGS-TRACE-1336](mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | Actual coherent near-gap compression and weak-mark rank saving | proved |
 | [BGS-TRACE-1335](mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) | Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction | proved |
@@ -153,10 +159,6 @@ $$
 | [BGS-TRACE-1328](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md) | Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility | proved |
 | [BGS-TRACE-1327](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | Actual stationary soft aperture selection and optimal short-clock filtering obstruction | proved |
 | [BGS-TRACE-1326](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) | Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases | proved |
-| [BGS-TRACE-1325](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold | proved |
-| [BGS-TRACE-1324](mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit | proved |
-| [BGS-TRACE-1323](mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | Actual exterior marking, stationary absorption and microscopic weak-mark localization | proved |
-| [BGS-TRACE-1322](mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) | Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
