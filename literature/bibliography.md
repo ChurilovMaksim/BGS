@@ -469,3 +469,5 @@ truth of every mathematical dependency.
 - David Ruelle, *A measure associated with Axiom A attractors*, American Journal of Mathematics 98 (1976), 619–654. [Author primary PDF](https://www.ihes.fr/~ruelle/PUBLICATIONS/%5B46%5D.pdf#page=11), Theorem 1.5(f) and Remark 1.6(b′); actual invariant smooth area and connected mixing Anosov hypotheses checked.
 
 - James A. Mingo, Piotr Śniady, Roland Speicher, *Second order freeness and fluctuations of random matrices: II. Unitary random matrices*, Adv. Math. 209 (2007), 212–240, [DOI](https://doi.org/10.1016/j.aim.2006.05.003), [primary arXiv](https://arxiv.org/abs/math/0405258v2). Theorem 3.15 and Definitions 2.5(3), 3.5; nonnative comparator only.
+
+- Pietro Caputo, Thomas M. Liggett, Thomas Richthammer, *Proof of Aldous’ spectral gap conjecture*, J. Amer. Math. Soc. 23 (2010), 831–851, [DOI](https://doi.org/10.1090/S0894-0347-10-00659-4), [arXiv:0906.1238v4](https://arxiv.org/abs/0906.1238v4). Theorem 1.1, exclusion corollary (4.1); exact weighted stationary antisymmetric block only.

@@ -96,10 +96,12 @@ $$
 
 [Общий голономический фрейм и главные символы](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) показывают, что точные ограничения фиксированных намоток не обеспечивают спаривание: существует допустимая неспаренная классическая инвариантная мера. [Центрированные возвраты состояния](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) имеют гауссовский закон на случайных гейзенберговских временах, однако полная статистика зависит от детерминированных когерентных энергетических хвостов.
 
+**[Действительная квантовая щель точного стационарного сектора](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md).** Во всём точном двухкопийном стационарном дополнении доказана обратнологарифмическая голономическая щель в квантовой норме. Классическое спаривание близких индивидуальных пар доказано без ограничения числа уровней в кластере. Произвольные близкие к нулевому полному заряду кластеры остаются открытыми.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1359 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1295.**
-Доказано в заявленном объёме: 1267; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1361 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1297.**
+Доказано в заявленном объёме: 1269; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -109,6 +111,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1297](mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | Scale-resolved actual holonomy multiplicativity and noncentral curvature | proved |
+| [BGS-TRACE-1296](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity | proved |
 | [BGS-TRACE-1295](mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md) | Exact algebraic independence of complete trace energies on an explicit lacunary native tower | proved |
 | [BGS-TRACE-1294](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction | proved |
 | [BGS-TRACE-1293](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing | proved |
@@ -123,8 +127,6 @@ $$
 | [BGS-TRACE-1284](mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) | Exact complete unmarked fourth-moment and broad signed trace renewal with finite microscopic excursion memory | proved |
 | [BGS-TRACE-1283](mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | Every fixed nonzero classical and actual quantum total bandwidth has uniform finite-block mixing including arbitrary masks | proved |
 | [BGS-TRACE-1282](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks | proved |
-| [BGS-TRACE-1281](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap | proved |
-| [BGS-TRACE-1280](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

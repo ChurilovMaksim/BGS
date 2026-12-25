@@ -23018,3 +23018,1448 @@ or imply a value or nonconvergence of the canonical limit.
 
 \noindent\mbox{BGS-TRACE-1295}.
 \BgsSource{mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md}{Proof and scope}.
+
+
+\subsection{Exact stationary quantum coercivity and quantitative near-pair rigidity}
+\subsubsection{Classical rigidity of the entire exact stationary two-copy sector}
+
+The nonpaired classical joining constructed above satisfies simultaneous Floquet invariance, but not the two independent clocks associated with a single exact stationary pairing. At degree two, the actual exact stationary space is the sum of the ordered and the crossed stationary pairing subspaces. We show that their coherent interference disappears in fixed smooth phase-space tests, under the already obtained one-leg delocalization. This gives a distinct leading-limit restriction on the actual exact stationary sector.
+
+\textbf{Theorem.}
+Let \(Q_1=\operatorname{Ad}U_N\), \(Q=Q_1^{\otimes2}\), and let \(X_N\) be unit vectors in the actual zero-twist tensor fibre satisfying
+\[
+ QX_N=X_N,\qquad
+ \|(\rho(W_l(0))-I)X_N\|\longrightarrow0
+ \quad\text{for every fixed }l .
+\]
+Assume also that each of the four one-leg reduced densities has trace-norm distance \(o(1)\) from \(I/N\), as follows, in particular, from vanishing defects for the actual common polynomial frame. Then every limiting positive four-endpoint Husimi measure is a convex combination of the two product-area paired measures, corresponding to the ordered and swapped matches between outgoing and incoming endpoints. In particular no limiting mass can lie on configurations with all four physical endpoints distinct.
+
+If \(X_N\) belongs to a single ordered or crossed exact stationary pairing, that component's product-area paired measure is the unique limit. The same single-pair conclusion holds with independent pair Floquet defects tending to zero, in place of exact independent stationarity. Neither the two-pair result nor the single-pair result is a quantum norm-gap estimate: orthogonal quantum vectors may have the same leading semiclassical measures. The general near-zero Floquet charge cluster, rather than the exact zero-charge space, is outside the two-pair theorem.
+
+\paragraph{Averaged small spectral row elements for a fixed centered observable.}
+Let \(U_Ne_i=\lambda_i e_i\) be the actual orthonormal Floquet eigenbasis, with \(\lambda_i=e^{i\theta_i}\). For a fixed smooth complex observable \(a\) of physical area mean zero, put \(A_N=\operatorname{Op}_N(a)\). We claim
+\[
+                    \frac1N\sum_i\max_j|(A_N)_{ij}|^2\longrightarrow0.
+\]
+This is an averaged row statement, with no assertion of uniform individual eigenstate bounds.
+
+For row \(i\), the positive transition measure \(\sigma_{N,i}=\sum_j |(A_N)_{ij}|^2\delta_{\theta_i-\theta_j}\) has Fourier coefficients
+\[
+ c_{N,i}(t)=\sum_j|(A_N)_{ij}|^2e^{it(\theta_i-\theta_j)}
+       =\langle e_i,U_N^t A_N U_N^{-t}A_N^*e_i\rangle .
+\]
+For each fixed signed \(t\), the observable on the right has smooth principal symbol \((a\circ F^{-t})\bar a\) by the actual fixed-time Egorov and Weyl product rules. The ordinary diagonal quantum ergodicity estimate for any fixed smooth complex \(f\) is
+\[
+ \frac1N\sum_i
+ \left|\langle e_i,\operatorname{Op}_N(f)e_i\rangle
+            -\int f\,dm_{\rm area}\right|^2\longrightarrow0 .
+\]
+Indeed subtract the scalar mean, average the operator over the first \(J\) true conjugation dates (its Floquet diagonal is unchanged), and bound the squared diagonal sum divided by \(N\) by the normalized Hilbert--Schmidt norm squared of the averaged operator. For fixed \(J\), the limit of this norm is the classical \(L^2\) norm of the corresponding centered time average, by fixed-time Egorov and the normalized Hilbert--Schmidt trace rule. Letting \(J\to\infty\) then gives zero by area ergodicity. This argument also handles an \(o(1)\) operator norm remainder.
+
+Thus for every fixed \(t\),
+\[
+ \frac1N\sum_i |c_{N,i}(t)-C_a(t)|\longrightarrow0,\qquad
+ C_a(t)=\int(a\circ F^{-t})\bar a\,dm_{\rm area}.
+\]
+Actual area mixing implies \(C_a(t)\to0\) as \(|t|\to\infty\), because \(a\) has mean zero. A positive height-one Fej\'er filter centered at any atom of the row measure bounds its mass by its convolution at the center. Its Fourier expansion gives
+\[
+            \max_j|(A_N)_{ij}|^2
+                 \le H^{-1}\sum_{|t|<H}|c_{N,i}(t)|.
+\]
+First average in \(i\) and let \(N\to\infty\) with \(H\) fixed. The upper bound tends to at most \(H^{-1}\sum_{|t|<H}|C_a(t)|\). Letting \(H\to\infty\) proves the claim. In fact the same double-limit argument bounds the average supremum of row mass in shrinking spectral arcs, by using the height-one filter on a small interval around its center; we only need the individual-element estimate here.
+
+\paragraph{Exact charge decomposition and vanishing cross interference.}
+The exact native projective phase independence implies that zero-charge Floquet eigenvectors have identical unordered outgoing and incoming eigenlabel pairs. In the ordinary isometric vector Hilbert coordinates, assign the repeated-label coefficients to the ordered pairing and write
+\[
+ X_N=X_D+X_S,\qquad
+ X_D=\sum_{i,j} d_{ij}|i,j,\bar i,\bar j\rangle,\qquad
+ X_S=\sum_{k,l}s_{kl}|k,l,\bar l,\bar k\rangle,\quad s_{kk}=0 .
+\]
+These are two exact orthogonal components, with
+\(\sum |d_{ij}|^2+\sum|s_{ij}|^2=1\). Their one-leg reduced matrices are diagonal in the Floquet basis. Moreover the cross one-leg reduced matrices vanish identically. For example, tracing out outgoing leg two and both incoming legs in a cross matrix unit forces \(j=l,\ i=l,\ j=k\); this makes all indices equal and the coefficient \(s_{kk}\) zero. The other three cases follow from the same three matching constraints. Thus the exact full one-leg diagonal dominates the unnormalized component row and column marginals. In particular if \(u_i\) is the full outgoing first-leg diagonal,
+\[
+ \sum_i|u_i-1/N|=o(1),\qquad
+                      \sum_j |d_{ij}|^2\le u_i ,
+\]
+and each component has the corresponding dominated row or column marginal on the other outgoing leg.
+
+Take any fixed smooth product test on the four physical endpoints and let \(A,B,C,D\) be its physical matrices in the Floquet eigenbasis, using the conjugate factors on the incoming legs. The tensor test is \(A\otimes B\otimes\bar C\otimes\bar D\), with complex conjugation of incoming symbols chosen consistently. Its cross expectation has the exact form
+\[
+ M=\langle X_D,(A\otimes B\otimes\bar C\otimes\bar D)X_S\rangle
+    =\sum_{i,j,k,l}\bar d_{ij}s_{kl}
+                      A_{ik}B_{jl}\overline{C_{il}D_{jk}}.
+\]
+Suppose first that \(A\) has a centered symbol. Fixing \(i,k\), use the operator norm bound for \(B\) on the two vectors in the \(j,l\) variables:
+\[
+ |M|\le \|B\|\sum_{i,k}|A_{ik}|
+     \Big(\sum_j |d_{ij}|^2|D_{jk}|^2\Big)^{1/2}
+     \Big(\sum_l|s_{kl}|^2|C_{il}|^2\Big)^{1/2}.
+\]
+Cauchy--Schwarz over \(i,k\) bounds the sum of squares of the second factor by
+\(\|C\|^2\sum_{k,l}|s_{kl}|^2\le\|C\|^2\).
+For the first weighted factor,
+\[
+ \begin{split}
+ \sum_{i,j}|d_{ij}|^2\sum_k|A_{ik}|^2|D_{jk}|^2
+ &\le\|D\|^2\sum_i u_i\max_k|A_{ik}|^2\\
+ &\le\|D\|^2\left(\frac1N\sum_i\max_k|A_{ik}|^2+
+                        \|A\|^2\sum_i|u_i-1/N|\right)=o(1).
+ \end{split}
+\]
+The last equality uses the averaged row estimate and the full marginal domination, not a bound on the maximum of all eigenbasis elements. Hence \(M=o(1)\).
+
+The same estimate applies if any one of the other three test symbols is centered. Swapping \(k,l\) puts the conjugated \(C\) on the first edge in the displayed estimate; swapping both \(i,j\) and \(k,l\) puts \(B\) there; combining these changes handles \(D\). This only transposes the coefficient arrays and uses the corresponding component row or column marginal, still dominated by a full one-leg diagonal. Conjugating an entry matrix leaves the absolute row estimate unchanged. For arbitrary test symbols subtract their scalar area means and expand the four factors. Every product with a centered factor then has vanishing cross expectation as just proved. The all-scalar term is identically zero by orthogonality of \(X_D\) and \(X_S\). The reverse cross expectation follows by adjointing the test. This proves vanishing cross interference for all fixed smooth product tests, also for the corresponding positive coherent tests by their fixed-symbol operator-norm comparison. Finite sums of product tests are dense in the continuous functions on the compact four-endpoint torus.
+
+\paragraph{Independent clocks and the actual torsion obstruction.}
+Pass along any subsequence to positive product-Husimi limits \(\nu_D,\nu_S\) of the two unnormalized components, with masses their limiting squared norms. The preceding cross estimate and the exact decomposition imply \(\nu_X=\nu_D+\nu_S\). Each positive component measure is therefore supported on the full measure's additive conjugacy-total relation imposed by the actual fixed-winding holonomy characters. Its one-leg marginals are dominated by physical area. A zero-mass component is immaterial.
+
+On \(X_D\), the two exact independent Floquet equations \( (Q_1\otimes I)X_D=X_D=(I\otimes Q_1)X_D\) hold in the ordered pairing. On \(X_S\) the corresponding equations hold after interchanging incoming legs. Fixed-time Egorov yields invariance of each component limit under both independent corresponding pair clocks. For a single pairing, independent Floquet defects tending to zero give the same measure invariance, since the expectation difference of any fixed bounded test is at most twice its norm times the defect. Each normalized nonzero component's one-leg marginal is thus \(F\)-invariant and absolutely continuous with respect to normalized area; area ergodicity makes it precisely area.
+
+Consider the ordered pairing, and write \(d_i=h(z_i)-h(z'_i)\) in the conjugacy coordinates, where \(hF=Lh\). The additive total relation is \(d_1+d_2=0\) on the torus. Independent first-pair clock invariance forces \(Ld_1+d_2=0\) almost surely as well. Thus \((L-I)d_1=0\); for the actual
+\[
+       L=\begin{pmatrix}3&-4\\-2&3\end{pmatrix},\qquad
+       L-I=2\begin{pmatrix}1&-2\\-1&1\end{pmatrix},
+\]
+the matrix in the last expression is unimodular, so the only possible residues are \(\delta\in\{0,1/2\}^2\), and \(d_2=-\delta\). Each such component is separately invariant under both independent clocks because \(L\delta=\delta\).
+
+Put \(\mu=h_*m_{\rm area}\), the actual geometric equilibrium in the linear coordinates (the same measure for the forward cat \(S=L^{-1}\)). If a torsion component has positive mass, its normalized restriction has each conjugacy-coordinate marginal invariant under \(L\), absolutely continuous with respect to \(\mu\) by domination. Its marginal must then be \(\mu\), since \(\mu\) is ergodic and an invariant Radon--Nikodym derivative is constant. But \(h(z_1)=h(z'_1)+\delta\) on that component, so the two marginals being equal to \(\mu\) requires \(\mu\) to be invariant under translation by \(\delta\).
+
+The actual uniform all-frequency first-response theorem gives, at the literal coupling,
+\[
+ \left|\widehat\mu(k)+\tau\sum_{j\in\mathbb Z}
+      \widehat b(-S^{Tj}k)\right|<10^{-129},\qquad
+ \widehat b(k,l)=\frac{\pi}{\sqrt2}(2k^2-l^2)c_{kl},
+ \quad k\ne0
+\]
+where \(c_{kl}\) are the ordinary midpoint coefficients. It explicitly evaluates the nonzero coefficient \(\widehat\mu(7,0)\), with leading magnitude \((441/10)(\pi/\sqrt2)\tau\). The coefficient \(\widehat\mu(0,1)\) is nonzero as well: \(c_{0,\pm1}=e^{\mp i\alpha_0}/200\), since the constant Fourier term of the shifted envelope is one. The orbit of \((0,1)\) under \(S^T\) meets the Fourier support \(|l|\le1\) only at that vector: the first forward and backward images are \((2,3)\) and \((-2,3)\), then the second coordinate grows strictly in absolute value in each direction by the hyperbolic recurrence. Therefore the response orbit sum has magnitude \(\pi/(200\sqrt2)\), and the error \(10^{-129}\) is negligible compared with this multiple of \(\tau=10^{-80}\). Translation invariance by \(\delta\) requires \(e(k\cdot\delta)=1\) at every nonzero Fourier coefficient. The two witnesses \((7,0)\) and \((0,1)\) force both half-grid coordinates of \(\delta\) to be zero.
+
+Thus only the torsion-zero component has mass, and by injectivity of \(h\) the measure is paired, \(z_1=z'_1,\ z_2=z'_2\). Its underlying distribution \(\gamma\) on \((z_1,z_2)\) has area marginals and invariance independently under \(F\times I\) and \(I\times F\). For bounded continuous \(f,g\), average \(f(F^j z_1)\) in the first coordinate. Ergodicity gives convergence of this average in area \(L^1\) to \(\int f\,dm_{\rm area}\); since the first marginal is area and \(g\) is bounded, integration against \(g(z_2)\) gives the product of the two area means. Therefore \(\gamma=m_{\rm area}\otimes m_{\rm area}\), proving the claimed single-pair limit. The crossed component satisfies the same argument with incoming labels interchanged. Combining the respective component masses yields the asserted mixture, of total mass one.
+
+For a single exact pairing, or its independently approximate stationary version, the conclusion holds on the whole sequence because all subsequential semiclassical measure limits are the same. In the exact two-copy stationary space, masses of the two components may vary; every subsequential limit is nevertheless a mixture of the two paired measures. This proves a genuine native restriction of the all-distinct leading residual on the exact stationary sector, without imposing classical pairing or decorrelation assumptions. The general approximate common Floquet eigenvalue near one need not supply an exact two-pair decomposition or independent pair clocks, and its analogous conclusion remains open. The present result also leaves microscopic angular scales and the quantitative norm of the complementary quantum sector unresolved.
+
+
+\subsubsection{Quantitative spectral-row estimates and occupancy-free rigidity of near-pair sectors}
+
+We now obtain quantitative spectral transition estimates for the fixed-coupling, zero-characteristic map. These estimates permit us to extend the preceding exact stationary rigidity theorem to the union of approximate individual pairing sectors. Use the physical orientation \(U^{-1}\operatorname{Op}_N(a)U\sim\operatorname{Op}_N(a\circ F)\); the opposite sign is harmless. Write \(\operatorname{tr}_N=N^{-1}\operatorname{Tr}\) and \(\theta_i\) for its Floquet eigenphases in any orthonormal eigenbasis.
+
+\textbf{Theorems.} There exist fixed \(c,a_*,\eta>0\) depending on the native map and fixed symbol bounds such that, with \(H=\lfloor c\log N\rfloor\), for every centered smooth symbol \(a=a_N\) with \(\|a\|_\infty\le1,\ \|\operatorname{Op}_N(a)\|\le1,\ \|a\|_{C^k}\le C_kR^k\) for \(1\le k\le6\), \(1\le R\le N^{a_*}\), one has
+\begin{equation}
+\begin{aligned}
+&\frac1N\sum_i\sup_{\operatorname{diam} I\le1/(100H)}
+       \sum_{j:\theta_i-\theta_j\in I}|A_{ij}|^2\\
+ &\le C\min\left(1,\sqrt{\frac{1+\log R}{H}},
+                    \frac{(1+\log R)\log(2+H)}{H}\right)
+       + C e^{-\eta\log N/\log(2+H)},
+\end{aligned}
+\label{eq:near-pair-1}
+\end{equation}
+where \(A=\operatorname{Op}_N(a)\). An observable with uniformly bounded operator and supremum norms can be rescaled by a fixed constant to satisfy the same statement. Fixed tests give \(O(\log\log N/\log N)\); subpolynomial \(R=N^{o(1)}\) gives \(o(1)\) by the square-root version. Small fixed polynomial \(R=N^\alpha\) gives an \(O(\sqrt\alpha)\) bound, not necessarily vanishing.
+
+Moreover, in the four-leg Hilbert space, let \(X_N\) have norm one, all one-leg densities tending in trace norm to \(I/N\), fixed-winding actual simultaneous holonomy defects tending to zero, and squared mass outside the union of the following two phase bands tending to zero:
+\begin{equation}
+\begin{aligned}
+&|\theta_i-\theta_k|_{\mathbb T},\ |\theta_j-\theta_l|_{\mathbb T}\le\delta_N,
+ \quad\text{or}\\
+ &|\theta_i-\theta_l|_{\mathbb T},\ |\theta_j-\theta_k|_{\mathbb T}\le\delta_N ,
+ \qquad \delta_N=o(1/\log N).
+\end{aligned}
+\label{eq:near-pair-2}
+\end{equation}
+Here the basis vector is \(|i,j,\bar k,\bar l\rangle\). Then every classical Husimi limit is a convex combination of the two paired product-area measures, exactly as in the earlier actual exact zero-charge result. \textbf{No spectral spacing, occupancy, simplicity, or minimum near-gap assumption is needed.} For pair sectors rounded into blocks of width \(w\) with \(\delta_N\ll w\ll1/H\), fixed smooth product test cross matrix elements are bounded by
+\begin{equation}
+C\sqrt{\frac{\log(2+H)}{H}}+C\sqrt{\varepsilon}
+\label{eq:near-pair-3}
+\end{equation}
+on the block-supported vector, where \(\varepsilon\) is the maximum one-leg trace-norm deficiency; rounding incurs the additional error \(O(\|X-\widehat X\|)\), with \(\|X-\widehat X\|^2\le e_N+2\delta_N/w\), where \(e_N\) is the squared mass outside the two pairing bands. For a centered growing test in the first leg, with other product factors uniformly bounded, the first term of \eqref{eq:near-pair-3} is instead \(C\sqrt{(1+\log R)\log(2+H)/H}+Ce^{-\eta\log N/(2\log(2+H))}\), capped by the trivial bound. This applies, for example, to a centered single Weyl wave with frequency \(R\). A uniform classical approximation for arbitrary polynomially shrinking support tests is not claimed. For the generic near-zero \emph{total charge} condition \(|\theta_i+\theta_j-\theta_k-\theta_l|\ll1\), \eqref{eq:near-pair-2} is an additional, presently unproved localization condition. We establish neither that condition nor a microscopic norm gap.
+
+\paragraph{Weighted sub-Gaussian estimates from the geometric Gibbs measure.}
+
+The actual area measure has the stationary two-sided mixing finite Gibbs Markov coding already used in the drifting-clock dephasing theorem and the native Hamiltonian transport proof. Use exactly its relative mixing assertion: for finite past and future block events with gap \(g\ge1\), their joint probability differs from the product by \(O(e^{-c_0g})\) times that product, independently of the block lengths. This follows from the normalized Ruelle operator and distortion estimate \(\|\mathcal L^{|I|}1_I\|_{\mathrm{H\ddot{o}lder}}\le C\mu(I)\), as established there. In particular for any bounded centered future cylinder random variable \(Z\), given the full past ending at least \(g\) dates earlier,
+\begin{equation}
+\|\mathbb E(Z\mid\text{past})\|_\infty \le C e^{-c_0g}\|Z\|_\infty .
+\label{eq:near-pair-4}
+\end{equation}
+Indeed the finite event relative bound extends by linearity to simple future variables, with absolute error bounded by \(Ce^{-c_0g}\mathbb E|Z|\) times the past event probability. Approximation of the past sigma field by finite cylinders then yields \eqref{eq:near-pair-4}. The same bound holds for the real and imaginary parts.
+
+First take a bounded centered radius-\(r\) cylinder function \(z\), depending on coordinates \([-r,r]\), with sup norm at most \(M\). For a weighted sum \(S=\sum_{t=0}^{H-1} b_t z\circ\sigma^t\), \(|b_t|\le1\), partition dates into \(D=2r+1\) residue classes. In a given class write their increasing times \(t_j\), and let \(\mathcal F_j\) be the full past through \(t_j+r\); set \(\mathcal F_0\) trivial. For the real part \(S_q\) of the class subtotal, the Doob increments of \(\mathbb E(S_q\mid\mathcal F_j)\) have deterministic absolute bound \(C M\): earlier summands cancel, the current one is bounded by \(2M\), while a future summand at index \(k>j\) has both conditional expectations bounded using \eqref{eq:near-pair-4} by \(CM e^{-c_0((k-j)D-2r)}\). Their sum is bounded independently of \(r,H\). The first increment obeys the same estimate, and the final conditional expectation is \(S_q\). Conditional Hoeffding's elementary bound for a centered increment bounded in absolute value by \(CM\) therefore gives
+\[
+ \mathbb E e^{u S_q}\le e^{C u^2 M^2 \#q}.
+\]
+No independence is assumed between classes. H\"older with the \(D\) equal exponents, including empty classes, gives
+\[
+ \mathbb E e^{u\operatorname{Re} S}\le e^{C u^2 M^2 DH},
+\]
+and likewise for the imaginary part and either sign.
+
+For the pullback of a centered ordinary symbol \(a\in C^1\) with \(\|a\|_\infty\le1,\|a\|_{C^1}\le CR\), conditional expectation \(a_r\) on the radius-\(r\) cylinder partition preserves its mean and sup bound. The hyperbolic Markov cylinder diameter is at most \(C e^{-c_1 r}\), hence \(\|a-a_r\|_\infty\le CR e^{-c_1 r}\) for the pullback. Take \(r_0=\lceil C_1(1+\log R)\rceil\), with \(C_1\) sufficiently large, and write the uniformly convergent centered expansion
+\[
+ a=a_{r_0}+\sum_{k\ge1}(a_{r_0+k}-a_{r_0+k-1}).
+\]
+The sup norms of these centered cylinder functions are at most \(M_0=1\) and \(M_k\le C e^{-c_1 k}\) respectively. The preceding class estimate gives sub-Gaussian variance parameters \(CH v_k^2\), where \(v_k=M_k\sqrt{2(r_0+k)+1}\). Generalized H\"older across the finitely many successive radius pieces, with reciprocal exponents \(v_k/\sum v_\ell\), bounds the variance parameter of the sum by \(CH(\sum v_k)^2\le CH(1+\log R)\). Passing to the infinite uniformly convergent expansion is legitimate for each fixed \(H,u\). For both real and imaginary parts, optimize the resulting exponential Markov bound and integrate the tails; since \(p!\le p^p\), for every integer \(p\ge1\), every real \(\theta\),
+\begin{equation}
+\int\left|\frac1H\sum_{t=0}^{H-1}e^{-it\theta}(a\circ F^{-t})\right|^{2p}
+ \le \left[\frac{C p(1+\log R)}H\right]^p.
+\label{eq:near-pair-5}
+\end{equation}
+Negative-time coding is allowed because the same two-block mixing assertion is invariant under interchanging the finite blocks and reversing time by stationarity. All constants are independent of \(\theta,H,p,R\).
+
+\paragraph{Quantum transfer up to logarithmically growing moment order.}
+
+Set \(B_\theta=H^{-1}\sum_{t=0}^{H-1}e^{-it\theta}U^t A U^{-t}\) and \(b_\theta=H^{-1}\sum e^{-it\theta}a\circ F^{-t}\). Both have norm at most one, respectively operator and sup. The actual native finite Fourier kick log-time Egorov estimate (derived using the exact \(\sin\) Weyl commutator in the centered low-Weyl escape theorem) is
+\[
+ \|U^t A U^{-t}-\operatorname{Op}_N(a\circ F^{-t})\|
+ \le C N^{-2}e^{C|t|}R^5 .
+\]
+It is valid in operator norm because the one-step absolute Fourier remainder is bounded by \(CN^{-2}\|a\|_{H^5}\), and the chain-rule growth of \(H^5\) is exponential. It holds also for signed clocks. Thus uniformly \(\|B_\theta-\operatorname{Op}_N(b_\theta)\|\le CN^{-2}E^5\), where \(E=R e^{C_2 H}\) and \(C_2\) chosen sufficiently large for the finitely many fixed derivative orders. In particular \(\|b_\theta\|_{C^k}\le C_k E^k\) for \(1\le k\le5\).
+
+For ordinary smooth torus symbols, exact Weyl product with phases gives
+\begin{equation}
+\|\operatorname{Op}_N(f)\operatorname{Op}_N(g)-\operatorname{Op}_N(fg)\|
+ \le C N^{-1}\|f\|_{H^3}\|g\|_{H^3}.
+\label{eq:near-pair-6}
+\end{equation}
+Indeed \(|e^{i\pi\sigma(k,l)/N}-1|\le C|k||l|/N\) on the entire integer lattice, and the \(\ell^1\) first Fourier weight is bounded by the \(H^3\) norm by Cauchy--Schwarz in dimension two. Aliases are already included in the absolute operator bound. Also \(\|\operatorname{Op}_N(f)\|\le C\|f\|_{H^2}\). For \(f=b_\theta^u\bar b_\theta^v,\ u+v\le2p\), the sup cap gives \(\|f\|_{C^k}\le C_k(1+p)^kE^k\) for fixed \(k\le3\), as Leibniz differentiates only a fixed number of factors. In particular there is no constant raised to the \(p\)-th power.
+
+Use \eqref{eq:near-pair-6} and the approximation for \(B_\theta\) successively on an alternating product of \(B_\theta,B_\theta^*\) of length at most \(2p\). At each step the previously accumulated operator error is multiplied by an exact contraction. The new Moyal error is at most \(CN^{-1}(1+p)^3E^6\), and replacing the next exact factor by its symbol costs at most \(CN^{-2}(1+p)^2E^7\). The normalized trace of the final Weyl symbol equals its classical integral up to \(CN^{-2}\|f\|_{H^2}\), by Cauchy--Schwarz on nonzero alias multiples of \(N\). Choose \(c,a_*\) so small that \(E\le N^{1/30}\). For \(1\le p\le\lfloor\log(2+H)\rfloor\), all these errors and their \(O(p)\) accumulation are \(O(N^{-\eta_0})\) for one fixed \(\eta_0>0\) (e.g. a smaller \(1/2\) works after increasing the large-\(N\) threshold). Combining with \eqref{eq:near-pair-5}:
+\begin{equation}
+\operatorname{tr}_N[(B_\theta B_\theta^*)^p]
+ \le \left[\frac{C p(1+\log R)}H\right]^p+CN^{-\eta_0}.
+\label{eq:near-pair-7}
+\end{equation}
+Here the power lies inside the normalized trace.
+
+The diagonal entries of \(B_\theta B_\theta^*\) are exactly
+\[
+ \sum_j |A_{ij}|^2 f_H(\theta_i-\theta_j-\theta),
+ \qquad f_H(x)=H^{-2}\left|\sum_{t<H}e^{itx}\right|^2 .
+\]
+Take a circle grid of \(O(H)\) phase centers of spacing at most \(1/(100H)\). Any arc of diameter \(\le1/(100H)\) is contained in a radius \(1/(20H)\) neighborhood about one grid center, where \(f_H\ge1/2\). Spectral Jensen at each basis vector bounds its positive diagonal entry to power \(p\) by the corresponding diagonal of \((B_\theta B_\theta^*)^p\). Taking the maximum, summing its \(p\)-th powers over all centers, and applying scalar H\"older in \(i\) bounds the row-arc mean by
+\begin{equation}
+C H^{1/p}\left\{\frac{C p(1+\log R)}H+C^{1/p}N^{-\eta_0/p}\right\}.
+\label{eq:near-pair-8}
+\end{equation}
+Choose \(p=\lfloor\log(2+H)\rfloor\), so \(H^{1/p}\) remains bounded. This gives the high-moment term in \eqref{eq:near-pair-1}, with an exponentially small remainder in \(\log N/\log H\). In particular no diagonal QE rate has been assumed.
+
+\paragraph{A complementary estimate for the growing symbol scale.}
+
+We include a different estimate since \eqref{eq:near-pair-8} alone need not vanish for every subpolynomial \(R\). Put \(c_i(t)=(U^t A U^{-t}A^*)_{ii}\), \(c(t)=\int(a\circ F^{-t})\bar a\). For \(0\le t\le H\), the classical product symbol \(f_t=(a\circ F^{-t})\bar a\) has covariance sum over the lag \(d\ge0\) bounded by \(C(1+\log R)\), uniformly in \(t\). To check this, if \(0<d\le t\), the earliest centered factor among the four dates \(0,d,t,t+d\) is isolated by the gap \(d\); the four-point expectation is bounded by \(C R^C e^{-c_3 d}\), while the product of means is similarly bounded since \(t\ge d\). If \(d>t\), the two two-date products are separated by \(d-t\), so their centered covariance is bounded by \(C R^C e^{-c_3(d-t)}\). These estimates follow directly by approximating the four symbols by cylinders of radius less than a fixed fraction of the isolating gap (uniform error \(CR e^{-c_4\,\mathrm{gap}}\)) and then using the relative mixing estimate of the preceding Gibbs argument on the separated blocks, independently of block length. When the gaps are small simply use the constant sup bound. Summing the resulting capped exponentials \(\min(C,CR^C e^{-c\,\mathrm{gap}})\) gives the stated \(O(1+\log R)\), including \(t=0\). The same reasoning bounds \(\sum_{t=1}^{H-1}|c(t)|\le C(1+\log R)\).
+
+The quantum diagonal of \(U^t A U^{-t}A^*\) is unchanged by any further conjugation average over \(J=\lfloor c\log N\rfloor\) clocks. By the same Egorov and fixed-order Moyal estimates, choosing \(c,a_*\) smaller if needed (now up to \(2H\) clocks), the normalized HS norm squared of that average minus \(c(t)I\) equals the classical variance of the average of \(f_t-c(t)\) up to \(O(N^{-\eta})\). This follows by applying the estimates of the logarithmic moment argument to each product, using the uniform \(C^k\) derivative bounds at the doubled corridor, and the exact normalized trace identity up to Fourier aliases. The diagonal compression is an HS contraction, so
+\begin{equation}
+\frac1N\sum_i |c_i(t)-c(t)|^2
+ \le C\frac{1+\log R}{J}+CN^{-\eta}.
+\label{eq:near-pair-9}
+\end{equation}
+Negative \(t\) follows by complex conjugation of the scalar row characteristic function. The same Fej\'er domination as in the logarithmic moment argument and its absolute Fourier expansion bound the row maximum for each \(i\) by \(C H^{-1}\sum_{|t|<H}|c_i(t)|\). Average, use \eqref{eq:near-pair-9}, and sum the scalar means by the covariance estimate above. This gives \(C\min(1,\sqrt{(1+\log R)/H})+CN^{-\eta/2}\) after absorbing the smaller linear term where it is nontrivial. Together with the logarithmic moment argument this proves \eqref{eq:near-pair-1}.
+
+\paragraph{Spectral-block estimates without occupancy restrictions.}
+
+Partition the circle into equal bins of width \(w\le1/(100H)\), any common offset, with projections \(P_r\) in the Floquet eigenbasis. All constants below are independent of the number of bins and their occupations. Assign each ordered bin pair \(r,t\) a grid center \(\theta\) at distance \(\le1/(100H)\) from the circular difference of their centers. Set \(A_{rt}=P_r A P_t\), \(E_{rt}=A_{rt}A_{rt}^*\). On this rectangular block, the linear map from \(A_{rt}\) to \(P_r B_\theta P_t\) is the average of left and right multiplication by the intra-bin phase unitaries and the center-difference scalar. Its difference from the identity on every Schatten \(q\)-norm is at most
+\[
+ H(w+1/(100H))\le1/50<1/2.
+\]
+Indeed choose separate lifts of the phases centered in each bin; the center-gap error is adjusted by an integer multiple of \(2\pi\), irrelevant for integer clocks. For each date \(j<H\), the deviation of each centered left or right unitary from identity is at most \(jw/2\) in operator norm; its scalar deviation is at most \(j/(100H)\). Telescope the three bounded factors and average. Therefore by a Neumann series, on the same block,
+\begin{equation}
+\|A_{rt}\|_{S_{2p}}\le 2\|P_r B_\theta P_t\|_{S_{2p}}.
+\label{eq:near-pair-10}
+\end{equation}
+All the Schatten norms in this paragraph are unnormalized. For each \(\theta\), the sum of the \(2p\)-th powers on any subset of the blocks is bounded by \(\operatorname{Tr}(B_\theta B_\theta^*)^p\). To see this for all blocks, for fixed \(r\) pinch \(B_\theta^*P_r B_\theta\) by the orthogonal family \(P_t\). Pinching is an average of diagonal unitary conjugations, hence contractive for Schatten \(p\) norms, \(p\ge1\). Its block trace powers are exactly \(\|P_r B_\theta P_t\|_{S_{2p}}^{2p}\). Now sum over \(r\), use equality of positive nonzero singular power traces of \(B_\theta^*P_r B_\theta\) and \(P_r B_\theta B_\theta^*P_r\), and pinch \(B_\theta B_\theta^*\) by \(P_r\). This proves the assertion without any operator monotonicity claim for \(x^p\).
+
+With the \(O(H)\) grid centers \eqref{eq:near-pair-10} yields
+\begin{equation}
+\frac1N\sum_{r,t}\operatorname{Tr}E_{rt}^p
+ \le4^p C H \max_\theta\operatorname{tr}_N[(B_\theta B_\theta^*)^p].
+\label{eq:near-pair-11}
+\end{equation}
+This is a stronger block statement than the scalar row maximum and is what removes any spectral cluster occupancy assumption.
+
+\paragraph{Cross-pair decoupling for the union of block pairing spaces.}
+
+For brevity label the four tests \(A,B,C,D\), with the product operator \(A\otimes B\otimes\bar C\otimes\bar D\) on the four legs. Let \(X=X_D+X_S\) lie in the union of ordered and crossed bin pairing subspaces. Here \(X_D\) is supported on tuples whose bin labels are \((r,s,r,s)\); \(X_S\) on tuples \((t,u,u,t)\) with \(t\ne u\). The overlapping all-equal-bin channel belongs to \(X_D\), so the decomposition is orthogonal. Tracing any three legs of \(|X_D\rangle\langle X_S|\) forces equality of the corresponding three bins, and these equalities force \(t=u\), excluded on \(X_S\). Thus all cross one-leg marginal matrices vanish exactly. In particular each positive one-leg density of either component is dominated by that of \(X\). The one-leg marginal of each component is also block diagonal in the \(P_r\)'s, since tracing the matched partner forces equality of bin labels on the leg that remains.
+
+Assume \(\|X\|\le1\) and its first-leg density \(\rho_X\) has trace-norm distance \(\varepsilon\) to \(I/N\). Let \(\rho_D\) be that of \(X_D\). Clipping by the positive contraction \(T=\min(I,(N\rho_D)^{-1/2})\) on its positive spectral support (take the value one on the kernel) produces \(\widetilde X_D=(T\otimes I^{\otimes3})X_D\) with density \(T\rho_DT=\min(\rho_D,I/N)\le I/N\). The clipping commutes with the bin projections by block diagonality, and retains the ordered pairing support. The squared norm of the difference between the initial and clipped component is at most \(\operatorname{Tr}(\rho_D-I/N)_+\le\varepsilon\), by the variational characterization of the trace of the positive part and \(\rho_D\le\rho_X\). In the cross matrix element this costs at most \(\sqrt\varepsilon\,\|A\|\|B\|\|C\|\|D\|\). From now on call the clipped vector \(X_D\).
+
+Write \(d_r\) for its first-leg block \(r\); this also puts its third leg into \(\bar P_r\). Write \(s_t\) for the first-leg block \(t\) of \(X_S\); this puts its fourth leg into \(\bar P_t\). For each \(r,t\) introduce
+\[
+ d_{rt}=(I\otimes I\otimes I\otimes\overline{P_tD^*})d_r,\qquad
+ s_{rt}=(I\otimes I\otimes\overline{P_r C}\otimes I)s_t .
+\]
+Moving the fourth-leg test to the bra and the third-leg test to the ket, and using these exact support projections, gives the exact rectangle identity
+\begin{equation}
+\langle d_r,(A\otimes B\otimes\bar C\otimes\bar D)s_t\rangle
+   =\langle d_{rt},(A_{rt}\otimes B\otimes I\otimes I)s_{rt}\rangle .
+\label{eq:near-pair-12}
+\end{equation}
+Apply Cauchy--Schwarz after moving \(A_{rt}^*\) to the bra and using \(\|B\|\). Sum over \(r,t\) and use Cauchy--Schwarz again:
+\begin{equation}
+\left|\langle X_D,(A\otimes B\otimes\bar C\otimes\bar D)X_S\rangle\right|
+ \le \|B\|\|C\|\left(\sum_{r,t}\operatorname{Tr}(E_{rt}\rho_{rt})\right)^{1/2},
+\label{eq:near-pair-13}
+\end{equation}
+where \(\rho_{rt}\) is the first-leg density of \(d_{rt}\). In fact \(\sum_{rt}\|s_{rt}\|^2\le\|C\|^2\|X_S\|^2\le\|C\|^2\) by the \(P_r\) partition. Likewise \(\sum_{rt}\operatorname{Tr}\rho_{rt}\le\|D\|^2\). Each \(\rho_{rt}\le\|D\|^2 I/N\): a contraction on a traced leg cannot increase a first-leg marginal beyond its operator-norm factor squared, as checked by testing against a positive first-leg matrix. Also the untransformed marginal of \(d_r\) is bounded by the clipped full marginal.
+
+Use scalar H\"older on the spectral probability weights of each positive \(E_{rt}\) against \(\rho_{rt}\), and then across \(r,t\). This is legitimate without commutation, since the weights are its nonnegative diagonal entries in the spectral basis of \(E_{rt}\). It gives
+\begin{equation}
+\sum_{rt}\operatorname{Tr}(E_{rt}\rho_{rt})
+ \le\left(\sum_{rt}\operatorname{Tr}(E_{rt}^p\rho_{rt})\right)^{1/p}
+       \left(\sum_{rt}\operatorname{Tr}\rho_{rt}\right)^{1-1/p}
+ \le \|D\|^2 \left[\frac1N\sum_{rt}\operatorname{Tr}E_{rt}^p\right]^{1/p}.
+\label{eq:near-pair-14}
+\end{equation}
+Combining \eqref{eq:near-pair-13},\eqref{eq:near-pair-14},\eqref{eq:near-pair-11},\eqref{eq:near-pair-7}, with \(p=\lfloor\log(2+H)\rfloor\), proves the claimed high-moment cross bound in the case the centered growing symbol is \(A\). The square-root of the row high-moment estimate appears; the clipping errors are added separately. No dimension of an individual spectral bin is used. If the centered test is on another leg, exchange first and second outgoing and/or third and fourth incoming labels, relabeling the two pairing patterns as necessary. One can equivalently take the complex conjugate matrix element and exchange the roles of the ordered and crossed component; the clipped component marginal remains block diagonal and dominated, so the same argument applies to each of the four edges. More explicitly, simultaneously exchange outgoing labels and incoming labels to move the second leg to the first; for a conjugate leg use adjoint matrix element after exchanging outgoing with incoming (and complex conjugate all four matrices as needed). Both transformations preserve the ordered pairing, preserve the crossed pairing with distinct bin labels, and preserve the marginal hypotheses.
+
+For fixed smooth product tests, split each symbol into its scalar mean and centered part. A term with at least one centered factor tends to zero by the above proof. The all-scalar cross term is zero by orthogonality \emph{before} clipping; or after clipping since support is preserved. Smooth finite product tests span a dense algebra for continuous functions on the compact fourfold torus. Consequently the cross Husimi interference tends to zero for all fixed continuous tests. Replacing Weyl by anti-Wick quantization for fixed smooth tests has vanishing operator norm error by the Gaussian comparison already proved in the Gaussian anti-Wick comparison; for merely bounded continuous tests use approximation. The quantitative bound stated above concerns Weyl product tests, with fixed smooth anti-Wick replacements costing \(O(N^{-1})\).
+
+\paragraph{Rounding of near-paired phases and classical rigidity.}
+
+Let \(X\) obey \eqref{eq:near-pair-2}, and put \(e_N=\|1_{\mathrm{outside}}X\|^2\to0\). Choose an equal-bin partition with width \(w=2\pi/K\) such that \(\delta_N\ll w\ll1/H\), possible because \(\delta_N=o(1/H)\) (if \(\delta_N=0\), choose any such \(w\to0\)). Shift the common bin offset uniformly in \([0,w)\). For each tuple satisfying one of the two pair-gap conditions select one witness pairing, preferring ordered if both qualify. For one pair of phases of circular distance \(\le\delta_N\), the chance of landing in different bins is at most \(\delta_N/w\). By a union bound both pairs lie in their matching bins except with probability \(\le2\delta_N/w\). Since the tuple coefficients have total squared norm one, the average lost squared mass in projecting onto the union of exact bin pairings is at most \(e_N+2\delta_N/w\). Some offset attains at most that target. The retained vector \(\widehat X\) then has norm \(\le1,\ \|X-\widehat X\|\le(e_N+2\delta_N/w)^{1/2}\). Its marginals differ from those of \(X\) by at most \(2\|X-\widehat X\|\) in trace norm by the pure-state rank-one difference inequality and trace-norm contraction under partial trace.
+
+Apply the cross-pair block argument above. The full limiting Husimi measure is the positive sum of the weak limits of the two individual pairing components along any common subsequence; all cross terms vanish. Both components separately have all one-leg marginals dominated by area in the limit. Each component is also asymptotically invariant under its \emph{two independent paired Floquet clocks}: on ordered \((r,s,r,s)\) the phases for those clocks are \(\theta_i-\theta_k\) and \(\theta_j-\theta_l\), each of magnitude at most \(w\) modulo \(2\pi\); analogously for crossed \((r,s,s,r)\). Therefore their quantum norm defects are at most \(w\) times their norms. By fixed-time Egorov each limiting component measure is invariant under the corresponding two independent classical paired clocks.
+
+The full fixed-winding native holonomy hypotheses imply support of its limit on the conjugacy-coordinate signed total relation \(h(z_1)+h(z_2)=h(z_3)+h(z_4)\), by the exact fixed-winding principal characters already established. Rounding changes the Husimi tests by \(o(1)\). Since the component measures sum positively to the full one, each independently inherits that support. The preceding single-pair rigidity theorem now applies verbatim: independent pair clocks force the conjugacy difference of each matched pair into \(\ker(L-I)=\{0,1/2\}^2\); normalized invariant restrictions have area-pushforward marginals by ergodicity and marginal domination, and the nonzero Fourier coefficients at \((7,0)\) and \((0,1)\) exclude all nonzero half-torsion translations. The two paired coordinates then agree exactly on the support, and their independent dynamics/ergodicity force product area. Summing the two components proves the theorem.
+
+\paragraph{Scope.} The spectral-band restriction \eqref{eq:near-pair-2} includes the exact zero-charge space when its native phase-product nondegeneracy gives precisely the two exact pairings; it importantly also covers nonzero but shrinking \emph{individual} pair phases with arbitrary cluster multiplicity. It is stronger than a statement restricted to isolated eigenvalues or one pairing. It does not show that the full approximate zero-total-charge space is supported in \eqref{eq:near-pair-2}, nor that prelimit vectors are microscopic norm-close to the two permutation invariants. A common total phase condition could still carry opposite nonzero individual pair phases. The existing atomless classical nonpair joining shows that fixed common-clock and holonomy-character constraints alone do not force such a localization. A genuine additional dynamical estimate is needed for the complete native near-peripheral sector and unmarked canonical BGS limit.
+
+\paragraph{Arbitrarily slowly shrinking individual gap scales.}
+
+The requirement \(\delta_N=o(1/\log N)\) in \eqref{eq:near-pair-2} is needed only to retain the particular full-logarithmic clock \(H=\lfloor c\log N\rfloor\) and its quantitative error rate. For the qualitative rigidity conclusion it can be replaced by \textbf{any} \(\delta_N\to0\). Indeed the weighted moment estimates and rectangular-block arguments above remain valid for any \(H_N\to\infty,\ H_N\le c\log N\): all derivative and alias estimates use only the upper corridor bound; the classical weighted moment proof and grid estimates use their actual \(H_N\). Choose \(H_N=\min(\lfloor c\log N\rfloor,\lfloor\delta_N^{-1/2}\rfloor)\) when \(\delta_N>0\), with the full logarithmic choice when \(\delta_N=0\). Then \(H_N\delta_N\to0\), and the equal bins can be chosen with \(\delta_N\ll w_N\ll1/H_N\). The fixed centered test cross bound is \(O(\sqrt{\log(2+H_N)/H_N})+o(1)\), hence tends to zero regardless of spectral occupancy. This is also an occupancy-free approximate pairing theorem for arbitrarily slowly shrinking individual-pair spectral gaps. It still does not infer such localization from a near-zero total charge.
+
+\paragraph{Pairing rigidity at all fixed tensor orders.}
+
+The classical rigidity theorem extends to every fixed \(k\ge2\) on \((\mathbb C^N)^{\otimes k}\otimes(\overline{\mathbb C^N})^{\otimes k}\). Suppose its unit vectors have all one-leg marginals tending to \(I/N\) in trace norm, fixed-winding simultaneous native holonomy defects tending to zero, and all but \(o(1)\) squared mass on tuples \((i_1,\ldots,i_k,j_1,\ldots,j_k)\) for which some permutation \(\pi\in S_k\) has \(|\theta_{i_a}-\theta_{j_{\pi(a)}}|_{\mathbb T}\le\delta_N\) for all \(a\), where any \(\delta_N\to0\) is allowed. Then every weak Husimi limit is a convex combination of the \(k!\) product-area permutation graph measures. For the \textbf{full exact stationary space} the phase condition holds automatically with zero width, because the projective phase-independence theorem gives exact equality of the incoming and outgoing multiplicity vectors at every balanced zero charge, at all integer coefficient sizes. This is a theorem on the entire actual zero-charge tensor space, not just a selected matching. It does not assert full near-total-charge localization.
+
+Proof. Round phases to equal bins with the same \(H_N,w_N\) choice as the preceding shrinking-gap argument. For each tuple satisfying a matching choose a witness permutation and a uniform common bin offset; probability that any pair crosses a bin boundary is at most \(k\delta_N/w_N\). The retained vector therefore differs in norm by at most \((e_N+k\delta_N/w_N)^{1/2}\). Assign each exact-bin paired tuple to the first compatible permutation in a fixed total ordering of \(S_k\). This yields orthogonal components \(X_\pi\) with disjoint bin-pattern supports. Cross one-leg partial traces between distinct components vanish exactly: tracing \(2k-1\) labels makes those bins coincide; the remaining bin is uniquely determined by equality of the outgoing and incoming bin \emph{multisets}, which both tuples satisfy. Thus the entire bin pattern is identical across the remaining matrix entry, so ownership is identical, contrary to distinct components. Each component marginal is dominated by the full marginal and itself block diagonal, since tracing any matched partner forces the same bin on the leg remaining. This justifies the clipping of the cross-pair block argument above on whichever leg is used below.
+
+For a cross product test between two permutations \(\pi,\sigma\), let \(I=\{a:\pi(a)\ne\sigma(a)\}\) be their moved outgoing leg set and \(J=\pi(I)=\sigma(I)\) their moved incoming set. Split each smooth product factor into its centered and scalar parts. If at least one centered factor is on a moved outgoing leg \(a\), decompose each component according to its bin in that leg, \(r\) for \(X_\pi\) and \(t\) for \(X_\sigma\). The distinct matched incoming legs are \(\pi(a)\) and \(\sigma(a)\). Move the test in incoming leg \(\sigma(a)\) to the bra (projected to \(\bar P_t\)), and that in incoming leg \(\pi(a)\) to the ket (projected to \(\bar P_r\)), exactly as in \eqref{eq:near-pair-12}. The remaining tests have uniformly bounded product operator norm; they are on neither the selected outgoing nor the two selected incoming legs. The very same two Cauchy--Schwarz inequalities \eqref{eq:near-pair-13}, density clipping bound \eqref{eq:near-pair-14}, and occupancy-free Schatten-block estimate \eqref{eq:near-pair-11} give vanishing cross. A centered moved incoming leg is handled by exchanging the entire outgoing/incoming systems, thus replacing permutations by their inverses and transporting the fixed ordering of ownership. Complex conjugations do not change the estimates.
+
+In the remaining terms every test on the moved outgoing and moved incoming sets \(I,J\) is scalar. Their identity matrix elements force equality of the corresponding indices across bra and ket. Hence the later-owned tuple satisfies the earlier permutation on the moved sets (it has precisely the earlier tuple's labels there), and it satisfies the earlier permutation on the remaining sets because both permutations coincide there. This contradicts the rule assigning each bin tuple to its earliest compatible permutation. Thus those cross terms are exactly zero. This exhausts the product expansion even if centered tests occur only on legs shared by both permutation patterns. Approximation by finite smooth product tests gives vanishing cross Husimi interference for every distinct pair of components and every fixed continuous test. The number of permutations is fixed.
+
+Every weak limit is consequently the positive sum of its individual component measures. Each component has all marginals dominated by area and is invariant under its \(k\) independent paired clocks (phase norm defects \(\le w_N\)), so its classical limit has those independent invariances. Fixed-winding holonomy principal characters at the given finite tensor order impose the support relation \(\sum_{a=1}^k h(z_a)=\sum_{a=1}^k h(y_a)\); positivity transfers the support to each component. Comparing this relation before and after the \(a\)-th paired clock forces each conjugacy difference \(d_a=h(z_a)-h(y_{\pi(a)})\) to lie in \(\ker(L-I)=\{0,1/2\}^2\). Each vector of these torsion differences is invariant under every paired clock. On any such component of positive mass, normalization gives each marginal absolutely continuous with respect to area and invariant under the native dynamics; ergodicity forces the normalized marginal to be area. In conjugacy coordinates this would give invariance of the actual area-pushforward \(\mu\) under translation by each \(d_a\). Its established nonzero Fourier coefficients at \((7,0)\) and \((0,1)\) exclude every nonzero half-torsion translation. Hence all matched coordinates coincide, and the independent \(k\) clocks force the \(k\) remaining coordinates to have product-area law (apply the ergodic time average successively to each factor of any continuous product test, using its area marginal for dominated convergence). This proves the claimed fixed-\(k\) theorem. No uniformity as \(k\to\infty\) is asserted.
+
+
+
+\subsection{An actual norm gap within the complete stationary tensor space}
+\label{sec:native-exact-stationary-collective-root-gap}
+
+We now control the entire exact stationary subspace of the native
+two-copy adjoint operator, including coherent combinations of the
+two possible pairings. The argument uses the physical holonomy
+loops, a scalar graph gap, and the collective infinitesimal
+generators of the unitary action on the symmetric and antisymmetric
+tensor spaces.
+
+\begin{theorem}\label{thm:native-exact-stationary-collective-root-gap}
+Let $N=41^n$ and $\tau=10^{-80}$, and let $U_0$ be the literal
+zero-twist propagator. Put $Q_1=\operatorname{Ad}U_0$,
+$Q=Q_1^{\otimes2}$, and
+\[
+ E_0=\ker(Q-I),\qquad
+ \mathcal P_N=\operatorname{span}\{I,\mathrm{Swap}\}
+       \subset\operatorname{End}(\mathcal H_N^{\otimes2}).
+\]
+Use ordinary vectorized Hilbert--Schmidt normalization.
+For the actual polynomial tight one-design holonomy library
+with probability weights $p_l$ and frame error
+$\epsilon_N=O_D(N^{-D})$, take the two fixed additional anchors
+$l_1=(7,0)$ and $l_2=(0,1)$. Write $W_l=W_l(0)$ and define
+\[
+ \begin{split}
+ \rho(W)&=(\operatorname{Ad}W)^{\otimes2},\\
+ d(X)^2&=\sum_l p_l\|\rho(W_l)X-X\|^2,\qquad
+ e_r(X)=\|\rho(W_{l_r})X-X\|\quad(r=1,2).
+ \end{split}
+\]
+There exists a fixed constant $c>0$ such that every unit
+$X\in E_0\cap\mathcal P_N^\perp$ satisfies
+\begin{equation}\label{eq:native-stationary-collective-gap}
+             d(X)+e_1(X)+e_2(X)\ge c(\log N)^{-1}
+\end{equation}
+for all sufficiently large $N$ along the tower.
+This conclusion concerns the full \emph{exact} zero-charge
+complement. It does not assert a gap on arbitrary near-charge
+spectral clusters.
+\end{theorem}
+
+\begin{proof}
+The Hilbert--Schmidt norm in the proof is unnormalized unless
+explicitly stated otherwise. Let $(e_i)_{i=1}^N$ be the actual
+$U_0$ eigenbasis.
+
+\paragraph{A phase-uniform one-copy estimate, with spectators.}
+We first prove the following uniform estimate. Let $P_{\rm sc}$
+be the orthogonal projection onto the scalar matrix line
+$\mathbb C I/\sqrt N$ in the ordinary one-copy Hilbert--Schmidt
+space. Write $R_l=\operatorname{Ad} W_l$.
+For every unit traceless one-copy matrix $A$ and every
+$|\zeta|=1$,
+\begin{equation}\label{eq:native-stationary-one-copy-phase}
+ \|(Q_1-\zeta I)A\|+
+ \|(R_{l_1}-I)A\|+\|(R_{l_2}-I)A\|
+                         \ge c_1/\log N.
+\end{equation}
+The constant is independent of the unit phase. In fact, with
+an arbitrary finite-dimensional Hilbert spectator $\mathcal K$,
+the estimate is uniform in its dimension, in the form
+\begin{equation}\label{eq:native-stationary-one-copy-spectator}
+ \begin{split}
+ &\|((I-P_{\rm sc})\otimes I_{\mathcal K})Y\|\le C\log N\Big(
+       \|((Q_1-\zeta I)\otimes I_{\mathcal K})Y\|\\[-2pt]
+ &\hspace{38mm}
+       +\sum_{r=1}^2\|((R_{l_r}-I)\otimes I_{\mathcal K})Y\|\Big).
+ \end{split}
+\end{equation}
+
+To prove this, take a unit vector $A$ in the traceless
+first-factor Hilbert--Schmidt space, tensoring with the
+spectator if present; superoperators below act with identity
+on that spectator. Put
+\[
+ r=\|(Q_1-\zeta I)A\|,qquad e_l=\|R_l A-A\|.
+\]
+The actual loop covariance is $R_{Bl}=Q_1R_lQ_1^{-1}$.
+Since $\|Q_1^{-1}A-\bar\zeta A\|=r$, the identity
+\[
+ \begin{split}
+ R_{Bl}A-A={}&Q_1R_l(Q_1^{-1}A-\bar\zeta A)
+       +\bar\zeta Q_1(R_lA-A)\\
+      &+\bar\zeta(Q_1A-\zeta A)
+ \end{split}
+\]
+gives $e_{Bl}\le e_l+2r$. In particular transfer the second
+anchor to $Bl_2=(2,3)$. The winding lattice is generated by
+these labels since
+\[
+        (1,0)=(7,0)-3(2,3)+9(0,1),\qquad (0,1)=l_2 .
+\]
+Fix a finite radius $H$.
+The previously established subcritical multiplicativity of
+the actual loops and comparison of $W_{-l}$ with $W_l^*$
+allow every loop with $|l|_\infty\le H$ to be approximated by
+a bounded-length word in these three labels and their inverses.
+The operator-norm error is an inverse power of $N$. Thus
+\begin{equation}\label{eq:native-stationary-finite-anchor}
+ \max_{|l|_\infty\le H}\|R_l A-A\|
+ \le C_H(e_{l_1}+e_{l_2}+r)+O_H(N^{1/2-b_\tau}),
+\end{equation}
+where the fixed exponent $b_\tau>1/2$ is supplied by the
+native subcritical loop comparison. All these estimates
+are unchanged with a spectator.
+
+We now use the actual mesoscopic holonomy localization
+argument in its real-deficit form. The discrete anti-Wick
+approximation of $R_l$ by the character of
+$h(z)-h(z')$ has operator-norm error $O_H(N^{1/2-b_\tau})$
+uniformly over the fixed finite library. For a unit vector,
+the real deficit is exactly
+\[
+ 1-\Re\langle A,R_l A\rangle=\tfrac12\|R_l A-A\|^2.
+\]
+Average over the nonnegative, sum-one Fourier coefficients of
+the positive two-dimensional product Fej\'er kernel, normalized
+to have height one at zero. Its deficit from one is bounded
+below by a fixed positive constant outside a fixed aperture
+of order $H^{-1}$ in the $h$-chord. Hence the positive Husimi
+mass outside this aperture is bounded by
+\[
+                   C_H (e_{l_1}+e_{l_2}+r)^2
+                        +O_H(N^{-\varepsilon_0})
+\]
+for some fixed $\varepsilon_0>0$, by
+\eqref{eq:native-stationary-finite-anchor} and the fixed
+anti-Wick approximation. This uses the squared real deficit,
+not a linear triangle bound. Uniform continuity of the actual
+inverse $h^{-1}$ lets us choose $H$ once and for all so that
+the complementary $h$-chord aperture is contained in a small
+fixed physical chord aperture, whose radius in the adapted
+norm after the physical rotation we may take at most $100\tau$.
+Although the necessary fixed $H$ may be large because the
+literal $\tau$ is small, no growing-winding approximation
+is needed.
+
+The passage from this Husimi control to the true Weyl aperture
+is an exact positive convolution. Expand the unit vector
+as
+\[
+ A=N^{-1/2}\sum_v W_v\otimes a_v,\qquad\sum_v\|a_v\|^2=1,
+\]
+where $a_v\in\mathcal K$ in the spectator case; otherwise
+they are scalar coefficients. Let $\psi_w$ denote the unit
+vectors of the discrete coherent grid. The product Husimi
+measure is the positive frame probability with weight
+$N^{-2}$ times the squared norm of the coefficient after
+taking inner products against the two coherent factors
+(and tracing the spectator). For a fixed difference $d=w-w'$,
+sum this probability over the simultaneous common translations
+of $w,w'$. Exact Weyl covariance multiplies distinct Weyl
+residues by distinct common characters up to irrelevant
+unit scalars. Finite character orthogonality removes all
+cross terms between distinct residues, also with
+spectator coefficients, since their inner products multiply
+the same characters. The remaining single-residue scalar
+amplitude has modulus
+$N^{-1/2}|\langle\psi_0,W_{v-d}\psi_0\rangle|$.
+There are $N^2$ common shifts. We obtain the exact marginal
+\begin{equation}\label{eq:native-stationary-husimi-convolution}
+ \Pr(d)=\sum_v\|a_v\|^2\pi_{d-v},
+ \qquad
+ \pi_u=N^{-1}|\langle\psi_0,W_u\psi_0\rangle|^2.
+\end{equation}
+The ambiguity probability $\pi$ has centered squared moment
+$O(N)$ by the prior discrete Gaussian Parseval estimate.
+The physical rotation divided by $N$ is incorporated in the
+adapted norm.
+
+Choose the actual scalar clean aperture $P_R$ retaining
+centered labels $|v|_*\le R$, where
+\[
+ R=2(J_0+4),\qquad
+ J_0=\big\lceil240\tau N+100(D+10)\log(2N)\big\rceil .
+\]
+This is the literal logarithmic blank-winding cutoff; we
+continue to tensor the aperture with spectator identity
+if present. For sufficiently large $N$, $R/N\ge480\tau$
+and the aperture is far inside the centered-cell seam.
+If $|v|_*>R$, a sample $d$ in the smaller physical chord
+aperture in \eqref{eq:native-stationary-husimi-convolution}
+requires an ambiguity displacement of centered norm at
+least $c\tau N$ by the cyclic triangle inequality, any
+fixed adapted-norm comparison having been incorporated in
+the smaller aperture choice. Its probability is
+$O(\tau^{-2}N^{-1})$ by the squared moment, hence eventually
+at most one half. The positive convolution consequently gives
+\begin{equation}\label{eq:native-stationary-weyl-aperture}
+ \|(I-P_R)A\|^2
+   \le C_H\big((e_{l_1}+e_{l_2}+r)^2+N^{-\varepsilon_0}\big),
+\end{equation}
+with a possibly adjusted positive fixed exponent.
+
+The other ingredient is the genuine unmarked scalar clean-deck
+compressed norm estimate. On the traceless space set
+$T=P_RQ_1P_R$, and let $T_0$ be the finite kick total-jump
+cutoff compression. Its true unweighted operator error is
+\[
+ \|T-T_0\|\le\delta_N,\qquad
+ \delta_N\le e^{-12\tau N}(2N)^{-10(D+10)} .
+\]
+For the truncated jumps $|u|_*\le J_0$, the inequality
+$\sqrt2(7R+J_0)<N$ excludes modular aliases between
+aperture labels. Thus $T_0$ is exactly the lifted clean
+zero-deck transfer on this finite aperture, excluding
+the scalar. The proved dyadic conjugation of this transfer
+has $\ell^2$ norm at most $1/8$, with conjugating weight
+condition number at most $(8R)^8$. Consequently
+\[
+ \|T_0^j\|\le(8R)^8 8^{-j},\qquad
+ \|T^j-T_0^j\|\le j\delta_N(1+\delta_N)^j.
+\]
+The second inequality follows by telescoping, using that
+$T$ is contractive and $\|T_0\|\le1+\delta_N$.
+For $L_N=\lceil C\log N\rceil$ with sufficiently large
+fixed $C$, these bounds give $\|T^{L_N}\|<1/2$ on the
+traceless space. Tensoring the estimates with spectator
+identity changes no operator norms.
+
+The approximate eigenrelation at a unit phase gives
+\[
+ (T-\zeta I)P_RA=P_R(Q_1-\zeta I)A-P_RQ_1(I-P_R)A .
+\]
+Since $T$ is contractive and $|\zeta|=1$, the phase
+telescope implies
+\[
+ \tfrac12\|P_RA\|
+ \le\|(\zeta^{L_N}I-T^{L_N})P_RA\|
+ \le L_N(r+\|(I-P_R)A\|).
+\]
+If $\|P_RA\|<1/2$, equation
+\eqref{eq:native-stationary-weyl-aperture} already implies a
+fixed positive defect. Otherwise the left side is at least
+$1/4$; substituting the square root of the outside-mass
+bound gives
+\[
+ e_{l_1}+e_{l_2}+r\ge c/L_N-O(N^{-\varepsilon_0/2}).
+\]
+This proves \eqref{eq:native-stationary-one-copy-phase}
+uniformly, including with a spectator. For an arbitrary
+vector $Y$, project onto the traceless first factor.
+All the tested superoperators preserve the exact scalar
+and traceless factors, so this projection increases none
+of the three residuals. Apply the normalized bound to the
+projected vector if nonzero, and rescale to obtain
+\eqref{eq:native-stationary-one-copy-spectator}. Its
+constant has no spectator dimension factor.
+In independently controlled paired coordinates this
+inequality may be applied to either pair with the other
+as spectator, bounding the distance to the corresponding
+scalar pairings by $C\log N$ times the independent defects.
+It does not derive those independent defects from collective
+two-copy approximate stationarity.
+
+\paragraph{The single-particle holonomy graph.}
+For $r=1,2$ set $p_{ab}^{(r)}=|(W_{l_r})_{ab}|^2$ in the
+actual eigenbasis; these are doubly stochastic matrices.
+Define nonnegative symmetric rates
+\[
+ c_{ab}=\sum_{r=1}^2(p_{ab}^{(r)}+p_{ba}^{(r)})\quad(a\ne b),
+ \qquad c_{aa}=0,
+\]
+and the form $\mathcal E(f)=\sum_{a,b}c_{ab}|f_a-f_b|^2$
+on complex scalar functions of the eigenlabels.
+We claim
+\begin{equation}\label{eq:native-stationary-graph-gap}
+ \mathcal E(f)\ge c_g(\log N)^{-2}
+              \sum_i|f_i-\bar f|^2,
+ \qquad \bar f=N^{-1}\sum_i f_i.
+\end{equation}
+Subtract the mean and normalize to $\sum_i|f_i|^2=1$.
+Then $A=\operatorname{diag} f$ is traceless,
+Hilbert--Schmidt unit, and exactly stationary for $Q_1$.
+For any unitary $W$ the exact identity
+\[
+ \|WAW^*-A\|_{\mathrm{HS}}^2
+       =\sum_{a,b}|W_{ab}|^2|f_a-f_b|^2
+\]
+shows that each anchor defect is at most $\sqrt{\mathcal E(f)}$.
+Applying \eqref{eq:native-stationary-one-copy-phase}
+at $\zeta=1$ thus proves the graph inequality. In particular
+the positive-rate skeleton of this actual weighted graph is
+connected at sufficiently large $N$.
+
+\paragraph{High fixed logarithmic moments for the two anchors.}
+The previously established actual character response theorem
+gives nonzero means
+\[
+        m_l=\int_{\mathbb T^2}e(l\cdot h(z))\,dm_{\rm area}(z)
+\]
+for the two anchor labels $l_1=(7,0)$, $l_2=(0,1)$.
+The former is the maximal nonzero Fourier response in that
+theorem. For the latter the actual symbol coefficient is
+$c_{0,\pm1}=e^{\mp i\alpha_0}/200$ in its physical Fourier
+convention. The only mode of its $S^{\mathsf T}$-orbit with
+second coordinate of modulus at most one is itself: the
+one-step neighbors are $(\pm2,3)$, and the further moduli
+increase. Its first response modulus is
+$\pi/(200\sqrt2)$ before multiplication by $\tau$,
+strictly larger at the literal strength than the
+$10^{-129}$ error in that response theorem.
+
+Using the actual fixed-loop principal-symbol estimate, fix
+one finite smooth truncation $a=a_{l,J}$ for each of these
+two labels such that its mean error and its physical operator
+norm approximation limsup are both less than $|m_l|/10$.
+It follows that a diagonal matrix element
+$|(W_l)_{ii}|<|m_l|/2$ must have the fixed smooth observable
+diagonal separated from its mean by a strictly positive
+threshold depending only on $l$. No growing family of loops
+or increasing accuracy of a fixed symbol is required.
+
+We record why arbitrary fixed moments of the eigenbasis diagonal
+deviation enjoy a logarithmic rate. For any fixed smooth
+observable $a$, threshold $t>0$, and fixed integer $p\ge1$,
+\begin{equation}\label{eq:native-stationary-log-qe}
+ \frac1N\#\{i:|\langle e_i,\operatorname{Op}_N(a)e_i\rangle
+                       -\textstyle\int a|>t\}
+                   =O_{a,t,p}((\log N)^{-p}).
+\end{equation}
+It suffices to treat fixed real centered observables by taking
+real and imaginary parts. The physical area measure is the
+Gibbs equilibrium for the fixed geometric potential $\psi$,
+with the previously established mixing Markov coding.
+The Gibbs cylinder estimates, bounded distortion, and pressure
+partition bound, uniformly on the compact family of Hölder
+potentials $\psi+s a$, give for $|s|\le s_0$,
+\[
+ \int \exp\left(s\sum_{j=0}^{T-1}a\circ F^j\right)dm
+ \le C\exp\big(T(P(\psi+s a)-P(\psi))\big).
+\]
+For example, on a length-$T$ cylinder the Gibbs probability
+for $\psi$ multiplied by the exponential test is comparable,
+with uniform constants, to the partition summand for
+$\psi+s a$. Comparison with the perturbed Gibbs probability
+and summation gives the displayed bound. The pressure has
+derivative $\int a=0$ at $s=0$ and is analytic there, so its
+difference is at most $Cs^2$ on a sufficiently small interval.
+Exponential Markov, with $s$ proportional to the threshold
+for small thresholds and a fixed $s$ for larger thresholds in
+the bounded range of the observable, shows that
+\[
+ m\{|a_T|>x\}\le C'e^{-cTx^2},
+ \qquad a_T=T^{-1}\sum_{j=0}^{T-1}a\circ F^j .
+\]
+Integrating $2p x^{2p-1}$ times this estimate yields
+$\int|a_T|^{2p}\,dm=O_p(T^{-p})$.
+
+For the actual quantum time average set
+\[
+ A_T=T^{-1}\sum_{j=0}^{T-1}
+             U_0^{-j}\operatorname{Op}_N(a)U_0^j,
+ \qquad T=\lfloor c_p\log N\rfloor ,
+\]
+with $c_p>0$ sufficiently small and fixed. In the $U_0$
+eigenbasis its diagonal equals that of the original
+observable. The real Weyl symbol $a$ makes $A_T$ selfadjoint.
+The ordinary Fourier sine commutator error is $O(N^{-2})$
+per propagation step times the third weighted Fourier
+moment of the propagated symbol. Any fixed higher derivatives
+grow at most exponentially in time by the chain rule on the
+compact smooth map, and sufficiently high fixed derivative
+norms bound each Fourier moment. Exact metaplectic covariance
+and the unitary telescope consequently give the native
+logarithmic-time estimate
+\[
+ \|A_T-\operatorname{Op}_N(a_T)\|
+                 \le C N^{-2}e^{CT}.
+\]
+The Weyl product formula for the fixed number $2p$ of factors
+gives error $O_p(N^{-1}e^{C_pT})$ in replacing
+$\operatorname{Op}_N(a_T)^{2p}$ by
+$\operatorname{Op}_N(a_T^{2p})$: all required fixed Fourier
+moments of the iterated products are bounded exponentially
+in $T$ by the same derivative and product rules.
+The normalized trace of the last operator differs from
+$\int a_T^{2p}\,dm$ by $O_p(N^{-1}e^{C_pT})$, using one
+weighted Fourier moment to sum the nonzero mod-$N$ aliases;
+central signs do not increase the absolute sum.
+The actual average is uniformly bounded in operator norm, as
+is its symbol approximant up to $o(1)$, so the corresponding
+finite-power replacement costs at most a fixed factor times
+the Egorov error. Choose $c_p$ sufficiently small that each
+of these errors is an inverse power of $N$. Jensen's inequality
+for the scalar spectral measure of the selfadjoint $A_T$
+against each unit vector $e_i$ now gives
+\[
+ \begin{split}
+ N^{-1}\sum_i|\langle e_i,A_T e_i\rangle|^{2p}
+ &\le\operatorname{tr}_N A_T^{2p}\\
+ &=\int a_T^{2p}\,dm+O(N^{-a_p})
+   =O((\log N)^{-p}).
+ \end{split}
+\]
+Markov proves \eqref{eq:native-stationary-log-qe}.
+In particular the bad columns of either fixed anchor,
+\[
+ \mathcal B_l=\{b:p_{bb}^{(l)}<|m_l|^2/4\},
+ \qquad p_{ab}^{(l)}=|(W_l)_{ab}|^2,
+\]
+satisfy
+\begin{equation}\label{eq:native-stationary-bad-columns}
+             |\mathcal B_l|/N=O_p((\log N)^{-p})
+\end{equation}
+for each fixed $p$. This does not require uniform-in-frequency
+quantum ergodicity or any eigenphase separation.
+
+\paragraph{The exact collective-root Dirichlet form.}
+By the actual phase-independence theorem, exact stationarity
+means equality of the incoming and outgoing unordered eigenlabel
+multisets. Thus every $X\in E_0$ commutes with
+$D\otimes D$ for every unitary diagonal matrix $D$ in the
+$U_0$ eigenbasis.
+Write
+\[
+ J(H)=H\otimes I+I\otimes H,qquad J_{ab}=J(E_{ab}),
+\]
+where $E_{ab}$ are matrix units. For one anchor $W=W_l$ with
+defect $e_l=\|\rho(W)X-X\|$, conjugating the exact
+diagonal commutation and taking a difference gives
+\[
+ \|[(WDW^*)^{\otimes2},X]\|\le2e_l
+\]
+for every diagonal $D$.
+
+Let $H_\sigma=\sum_i\sigma_i P_i$ where
+$P_i=|e_i\rangle\langle e_i|$ and the signs $\sigma_i$ are
+independent uniform $\pm1$. The selfadjoint collective
+generator $J(WH_\sigma W^*)$ has spectrum in $\{-2,0,2\}$.
+It equals $2\sin(\pi J(WH_\sigma W^*)/4)$ exactly by
+functional calculus. Its sine is expressed using the two
+unitary exponentials, both of the preceding conjugated
+diagonal form. The commutator with $X$ consequently has norm
+at most $4e_l$, without an infinitesimal derivative estimate.
+Averaging the squared norm over signs gives the exact control
+\[
+             \sum_i\|[J(WP_iW^*),X]\|^2\le16e_l^2 .
+\]
+Expand $WP_iW^*=\sum_{a,b}W_{ai}\overline{W_{bi}}E_{ab}$.
+Because $X$ has zero torus charge, the off-diagonal commutators
+$[J_{ab},X]$ have the distinct torus characters associated
+with the roots $(a,b)$, and hence are pairwise orthogonal in
+Hilbert--Schmidt space. The diagonal commutators are zero.
+We conclude
+\begin{equation}\label{eq:native-stationary-root-overlap}
+ \sum_{a\ne b}g_{ab}^{(l)}\|[J_{ab},X]\|^2\le16e_l^2,
+ \qquad
+ g_{ab}^{(l)}=\sum_i p_{ai}^{(l)}p_{bi}^{(l)} .
+\end{equation}
+For a good column $b\notin\mathcal B_l$ we have
+\[
+ g_{ab}^{(l)}\ge p_{ab}^{(l)}p_{bb}^{(l)}
+            \ge (|m_l|^2/4)p_{ab}^{(l)}.
+\]
+
+For the bad-column contribution it is important to retain a
+quadratic defect rather than to estimate marginal trace distance
+linearly. Let $0\le H\le I$ be any positive contraction on
+one physical factor $\nu$, and write $(H^{1/2})^{(\nu)}$
+for its extension by identity. The actual one-copy Choi frame
+bounds, valid also for the conjugate incoming factors, and the
+naturality of the one-leg marginal imply for unit $X$
+\[
+ \sum_l p_l
+   \|(H^{1/2})^{(\nu)}\rho(W_l)X\|^2
+              \le (1+\epsilon_N)\operatorname{Tr}(H)/N .
+\]
+Indeed the averaged one-leg channel has Choi operator at most
+$(1+\epsilon_N)$ times that of the completely depolarizing
+channel, so the tested average mass satisfies the displayed
+inequality. Apply the triangle inequality in the common
+$l$-weighted Hilbert direct sum:
+\[
+ \|(H^{1/2})^{(\nu)}X\|
+   \le\sqrt{(1+\epsilon_N)\operatorname{Tr}(H)/N}+d(X).
+\]
+Here the error is at most $d(X)$ because each tested contraction
+has norm at most one. Squaring gives the bound
+$2(1+\epsilon_N)\operatorname{Tr}(H)/N+2d(X)^2$ for the
+tested marginal mass.
+
+Let $u_i^{(\nu)}$ denote the physical eigenbasis diagonal of
+the indicated one-leg marginal. The collective commutator is
+the sum of the four generator actions, with right multiplication
+by $E_{ab}$ acting on the conjugate incoming leg from input $a$.
+The squared triangle inequality gives
+\[
+ \|[J_{ab},X]\|^2\le4\big(
+ u_b^{(\mathrm{out}1)}+u_b^{(\mathrm{out}2)}
+ +u_a^{(\mathrm{in}1)}+u_a^{(\mathrm{in}2)}\big).
+\]
+For the sum against $p_{ab}^{(l)}$ over bad columns $b$,
+the column sums give for each outgoing marginal the test
+$H=P_{\mathcal B_l}$, the projection onto those bad columns,
+of trace $|\mathcal B_l|$. Each incoming marginal is tested
+against the diagonal contraction with entries
+\[
+                  H_{aa}=\sum_{b\in\mathcal B_l}p_{ab}^{(l)}
+                             \in[0,1].
+\]
+Its trace is again exactly $|\mathcal B_l|$ by
+bistochasticity. The quadratic marginal estimate therefore
+bounds the entire bad-column contribution by
+$C(|\mathcal B_l|/N+d(X)^2)$. For $p_{ba}^{(l)}$ interchange
+$a,b$ and use $g_{ab}^{(l)}\ge p_{ba}^{(l)}p_{aa}^{(l)}$
+on good rows. Combining \eqref{eq:native-stationary-root-overlap}
+and \eqref{eq:native-stationary-bad-columns} for the two anchors
+yields the fully quadratic collective-root form
+\begin{equation}\label{eq:native-stationary-collective-energy}
+ \begin{split}
+ \mathcal F(X)&=\sum_{a\ne b}c_{ab}\|[J_{ab},X]\|^2,\\
+ \mathcal F(X)&\le
+ C_p\big(e_1^2+e_2^2+d(X)^2+(\log N)^{-p}\big).
+ \end{split}
+\end{equation}
+The frame error in the trace factor is harmless and bounded.
+All these estimates hold for arbitrary coherent combinations
+of exact stationary tensor components.
+
+\paragraph{Symmetric, antisymmetric and mixed representation blocks.}
+Write
+$\mathcal H_+=\operatorname{Sym}^2\mathcal H_N$ and
+$\mathcal H_-=\bigwedge^2\mathcal H_N$, and denote the
+four target-source blocks of $X$ by $X_{\sigma\sigma'}$.
+Every collective generator $J_{ab}$ preserves both spaces,
+so the commutators in these four blocks are orthogonal and
+their squared norms sum exactly. The exact zero charge
+condition means that the $++$ and $--$ blocks are diagonal
+on the unordered pair bases, while the mixed blocks map
+only corresponding distinct unordered pairs. We use oriented
+vectors
+\[
+ |ij,\pm\rangle=(|ij\rangle\pm|ji\rangle)/\sqrt2
+       \quad(i\ne j),\qquad |ii,+\rangle=|ii\rangle .
+\]
+
+For the $++$ block, extend its diagonal coefficient $f_{ij}$
+symmetrically to the full ordered pair array, including
+repeats. The ordered squared norm lies between one and
+twice the genuine unordered squared norm. For $a\ne b$
+and $j\notin\{a,b\}$, $J_{ab}$ sends
+$|bj,+\rangle$ to $|aj,+\rangle$ with coefficient one.
+At $j=a,b$ the transitions to or from repeated pairs
+have coefficient $\sqrt2$. The corresponding distinct
+commutator matrix elements therefore control all the terms in
+$\sum_j|f_{bj}-f_{aj}|^2$, including both repeated-pair
+boundary terms. Summing the roots with rates $c_{ab}$
+controls the first-coordinate graph energy on the full
+ordered array. By symmetry the same energy controls the
+second-coordinate graph form. The product Poincar\'e
+inequality follows from \eqref{eq:native-stationary-graph-gap}
+with the same order of gap, by applying the first-coordinate
+estimate to the conditional slices and the second-coordinate
+estimate to their means. Thus
+\[
+ \inf_{c\in\mathbb C}\|X_{++}-cI_+\|^2
+            \le C(\log N)^2\mathcal F(X_{++}) .
+\]
+
+For the $--$ block its diagonal coefficients are on distinct
+unordered pairs. The exact $J_{ab}$ transitions are those
+moving from $\{b,j\}$ to $\{a,j\}$ for
+$j\notin\{a,b\}$ with coefficient of modulus one in the
+antisymmetric basis. Repeated-pair transitions do not exist.
+The root-summed commutator energy is therefore the
+two-particle exclusion Dirichlet form on unordered 2-sets
+with the symmetric rates $c_{ab}$, up to the usual fixed
+factor from counting the two directed orientations.
+We apply the weighted exclusion consequence of the theorem
+of Caputo, Liggett and Richthammer
+\cite{CaputoLiggettRichthammer2010}, Theorem~1.1 and
+Section~4.1.1, equation~(4.1).
+This gives equality of the symmetric $k$-particle exclusion
+gap with the single-particle random-walk gap on a finite
+connected weighted graph. Here $k=2$, the pair measure is
+uniform, and the positive-rate skeleton is connected by
+\eqref{eq:native-stationary-graph-gap}; zero edges are
+permitted. Applying the actual graph estimate yields
+\[
+ \inf_{c\in\mathbb C}\|X_{--}-cI_-\|^2
+            \le C(\log N)^2\mathcal F(X_{--}) .
+\]
+Real and imaginary parts give the same comparison for complex
+coefficients. This is the precise use of the external
+exclusion theorem, rather than a new exclusion-gap claim.
+
+For the mixed $+-$ block define an antisymmetric full ordered
+array by
+\[
+ X_{+-}|ij,-\rangle=f_{ij}|ij,+\rangle,\qquad
+ f_{ji}=-f_{ij},\quad f_{ii}=0 .
+\]
+For $j\notin\{a,b\}$ the commutator maps
+$|bj,-\rangle$ to $(f_{bj}-f_{aj})|aj,+\rangle$.
+At the boundary $j=a$,
+$J_{ab}|ba,-\rangle=0$, whereas
+$J_{ab}X_{+-}|ba,-\rangle=\sqrt2 f_{ba}|aa,+\rangle$.
+Thus the squared contribution $2|f_{ba}|^2$
+covers both full-product boundary terms at $j=a,b$, since
+their sum is $2|f_{ba}|^2$ from the zero diagonal of the
+array. No artificial repeated antisymmetric vector is needed.
+The root-summed energy therefore controls the full ordered
+first-coordinate graph energy of $f$, and by antisymmetry
+also its second-coordinate energy. The product graph gap
+controls the squared norm of this mean-zero array, which is
+twice the mixed Hilbert--Schmidt norm, giving
+\[
+              \|X_{+-}\|^2
+                 \le C(\log N)^2\mathcal F(X_{+-}).
+\]
+The other mixed block follows on taking adjoints, since
+$\|[J_{ab},X^*]\|=\|[J_{ba},X]\|$ and the rates are
+symmetric.
+
+\paragraph{The complete exact stationary space.}
+The identities on the two representation spaces span exactly
+$\mathcal P_N$, since $I_\pm=(I\pm\mathrm{Swap})/2$.
+By the orthogonality of the four blocks, the preceding
+estimates sum to the full stationary proximity inequality
+\[
+ \|(I-P_{\mathcal P_N})X\|^2
+           \le C(\log N)^2\mathcal F(X)
+               \qquad (X\in E_0).
+\]
+For a unit complementary $X$ the left side is one.
+Insert \eqref{eq:native-stationary-collective-energy} and
+choose fixed $p>2$, absorbing the faster logarithmic error
+and using boundedness of the frame error factor. We obtain
+$e_1^2+e_2^2+d(X)^2\ge c'(\log N)^{-2}$.
+Taking square roots and using the elementary inequality
+between the Euclidean norm and sum of these three
+nonnegative defects proves
+\eqref{eq:native-stationary-collective-gap}.
+\end{proof}
+
+\paragraph{Scope.}
+Exact diagonal torus invariance, and hence orthogonality of
+the individual root commutators, is essential here. The
+argument controls coherent ordered and crossed components
+within the entire stationary space and not just its leading
+classical pairing sector. It does not estimate an arbitrary
+near-zero or nonstationary phase cluster, for which the
+exact-charge projection need not be available. No
+quantitative eigenphase separation, all-twist joint gap,
+or pinned Heisenberg-scale BGS limit is inferred.
+
+
+\subsubsection{A quantitative obstruction for near-charge clusters with small transversals}
+
+The exact stationary norm estimate has a consequence for near-charge
+clusters without assuming spectral separation. Let $X$ be a unit
+vector in the degree-two permutation complement, let $|\zeta|=1$,
+$r=\|(Q-\zeta)X\|$, and let $s>0$. Consider the family $\mathcal C$
+of nonzero charges with eigenvalue in the chord aperture of radius $s$
+around $\zeta$. Suppose its index supports have a common transversal
+$H$ of size $h$. The spectral theorem and the earlier actual
+charge-transversal bound give respectively
+\[
+ \|P_{\mathrm{outside}}X\|\le r/s,\qquad
+ \|P_{\mathcal C}X\|\le\sqrt{4(1+\epsilon_N)h/N}+d(X).
+\]
+If the aperture excludes the stationary phase $1$, these inequalities
+immediately imply the order-one restriction
+\[
+ 1\le r/s+\sqrt{4(1+\epsilon_N)h/N}+d(X).
+\]
+If the aperture includes $1$, put
+\[
+ b=r/s+\sqrt{4(1+\epsilon_N)h/N}+d(X),\qquad X_0=P_{E_0}X.
+\]
+Then $\|X-X_0\|\le b$ and $X_0$ is still complementary, since the
+permutation span is contained in $E_0$. If $b\ge1/2$ the desired
+lower bound is immediate; otherwise $\|X_0\|\ge1/2$. The defect of
+$X_0$ for any unitary loop is at most that of $X$ plus $2b$, and
+Minkowski gives the same inequality for the weighted RMS defect.
+The exact stationary gap applied to $X_0/\|X_0\|$ therefore gives
+\[
+ d(X)+e_1(X)+e_2(X)+6b\ge \frac{c}{2\log N}.
+\]
+Consequently
+\[
+ d(X)+e_1(X)+e_2(X)+r/s+\sqrt{h/N}\ge \frac{c'}{\log N}.
+\]
+In particular, for defects and relative spectral residual negligible
+compared with $1/\log N$, a near-zero cluster has transversal size
+at least $c''N/(\log N)^2$. A maximal set of pairwise disjoint
+nonzero charge supports has a union hitting every support; since
+in degree two each support contains at most four indices, its
+size must likewise be at least $c'''N/(\log N)^2$. These are
+necessary combinatorial constraints on a potential joint resonance,
+not an assertion that the actual spectrum lacks such clusters.
+
+\noindent\mbox{BGS-TRACE-1296}.
+\BgsSource{mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md}{Proof and scope}.
+
+
+\subsection{Winding multiplicativity and genuine noncentral holonomy curvature}
+\label{sec:native-winding-curvature}
+The preceding mesoscopic comparison identifies the quantitative range
+in which the actual loop matrices can be treated as nonlinear
+conjugacy characters. Here we strengthen this comparison to
+multiplicativity in operator norm, and show that genuinely
+noncentral commutators nevertheless occur with positive strength
+and weight in the larger actual polynomial library. We also
+isolate a limitation of the critically scaled principal symbol
+calculus itself.
+
+\begin{theorem}\label{thm:native-subcritical-multiplicativity}
+Write $W_l=W_l(0)$ for the true zero-twist loops, and put
+$b_\tau=(1+10^{-70})^{-1}$ as in the earlier homogeneous
+commutator estimate. Uniformly for integer windings
+$|l|,|k|\le R$,
+\begin{equation}\label{eq:native-loop-multiplicativity}
+ \|W_l W_k-W_{l+k}\|_{\rm op}
+     \le C(1+R)N^{1/2-b_\tau}+C R^2/N.
+\end{equation}
+In particular actual loop multiplication is asymptotically
+abelian and character-like in operator norm for every fixed
+subcritical polynomial radius $R\le N^\alpha$,
+$\alpha<b_\tau-\tfrac12$.
+
+There nevertheless exist a fixed integer winding $l_*\ne0$
+and fixed $c_*,p_*>0$, independent of dimension, for which the
+actual common polynomial tight library has weight at least
+$p_*$ on windings $k$ satisfying
+\begin{equation}\label{eq:native-macro-projective-defect}
+ \inf_{|c|=1}\|W_k W_{l_*}W_k^*-cW_{l_*}\|_{2,n}\ge c_*,
+ \qquad \|T\|_{2,n}^2=N^{-1}\operatorname{Tr} T^*T.
+\end{equation}
+These are true noncentral concatenated contractible holonomy
+commutators (their net winding is zero). If one winding is
+fixed, however, such a phenomenon requires nearly macroscopic
+or larger windings of the other:
+\begin{equation}\label{eq:native-fixed-macro-scale}
+ \sup_{|k|\le N^\beta}\|[W_k,W_l]\|_{\rm op}\longrightarrow0
+ \quad\text{for every fixed }l,\ \beta<b_\tau .
+\end{equation}
+No conclusion about two simultaneously growing critical
+windings, a full tensor gap or the pinned trace is asserted.
+\end{theorem}
+
+\begin{proof}
+\medskip\noindent\textbf{H\"older modulus of the literal conjugacy.}
+\par
+The actual $F,F^{-1}$ in the fixed adapted linear eigenframe have
+Lipschitz bound $\Lambda=\lambda^{1+10^{-70}}$ by the same exact
+finite Fourier derivative margin used in the homogeneous
+commutator proof. The true structural conjugacy $hF=Lh$ is
+uniformly close to the identity. For an initial distance $t$,
+the physical orbit segments through positive and negative
+dates
+$n=\lfloor\log(\varepsilon/t)/\log\Lambda\rfloor$ stay within
+a fixed small threshold $\varepsilon$. Thus their $h$-images
+under $L$ stay in a fixed small lift-tracking chart through
+these dates, since $h$ is uniformly near identity and
+$\varepsilon$ can be chosen small compared with the linear
+lift uniqueness threshold. On these dates the representatives
+of their difference obey the exact linear recursion: the
+linear image of one small representative is also smaller
+than the uniqueness threshold. The two extreme dates bound
+the initial stable and unstable components by $C\lambda^{-n}$.
+Consequently
+\[
+ |h(x)-h(y)|_{\mathbb T^2}\le C\,d(x,y)^{b_\tau}.
+\]
+For $f_l=e(l\cdot h)$ this gives the uniform modulus
+$|f_l(x)-f_l(y)|\le C|l|d(x,y)^{b_\tau}$.
+
+\medskip\noindent\textbf{Anti-Wick product estimate.}
+\par
+Use the same exact discrete Gaussian coherent frame as in the
+mesoscopic approximation. Its isometric analysis map is
+\[
+ C:H_N\longrightarrow\ell^2((\mathbb Z/N)^2),\qquad
+ (C\psi)_w=N^{-1/2}\langle\psi_w,\psi\rangle .
+\]
+Writing $\Pi=CC^*$, we have $\mathcal A_N(f)=C^*M_f C$ for
+discrete multiplication $M_f$ on the grid and
+$\Pi_{w,w'}=N^{-1}\langle\psi_w,\psi_{w'}\rangle$.
+There is a uniform Gaussian overlap bound
+\begin{equation}\label{eq:native-coherent-gaussian-overlap}
+ |\langle\psi_w,\psi_{w'}\rangle|
+       \le C\exp(-c|w-w'|_N^2/N)
+\end{equation}
+in centered finite labels. Indeed in the reference periodized
+Gaussian overlap with $W_{(q,p)}$ expand the period sums in
+the two factors, relabel the first position by $n\in\mathbb Z$
+and the difference of period indices by $r\in\mathbb Z$.
+The exponent of the two position Gaussians contains
+\[
+ n^2+(n-q+rN)^2
+   =2(n-(q-rN)/2)^2+(q-rN)^2/2.
+\]
+Apart from a scalar the modulation of the $n$ sum is
+$e(pn/N)$. Poisson summation bounds its absolute value by
+$\sqrt{N/2}\sum_{s\in\mathbb Z}
+   e^{-\pi(p+sN)^2/(2N)}$, uniformly in the shifted real center.
+The Gaussian square normalization is comparable to
+$N^{-1/2}$, cancelling the square-root factor.
+The remaining period sum contributes
+$\sum_r e^{-\pi(q-rN)^2/(2N)}$. Both period sums are bounded
+by a constant times the centered Gaussian decay, including
+the at most two comparable tails at a cell edge.
+Finite Weyl covariance gives \eqref{eq:native-coherent-gaussian-overlap}
+on the whole frame.
+
+For any two symbols the exact product difference is
+\[
+ \mathcal A_N(f)\mathcal A_N(g)-\mathcal A_N(fg)
+       =C^*M_f[\Pi,M_g]C .
+\]
+With $g=f_k$, the modulus of the commutator kernel is bounded by
+\[
+ \frac{C|k|}{N}\exp(-c|w-w'|_N^2/N)
+                  (|w-w'|_N/N)^{b_\tau}.
+\]
+The row and column sums are $O(|k| N^{-b_\tau/2})$ by the
+two-dimensional Gaussian moment sum. The Schur test gives
+\[
+ \|\mathcal A_N(f_l)\mathcal A_N(f_k)
+                 -\mathcal A_N(f_{l+k})\|
+       \le C |k| N^{-b_\tau/2}.
+\]
+Use now the previously proved genuine mesoscopic estimate
+\[
+ \|W_l-\mathcal A_N(f_l)\|
+   \le C(1+|l|)N^{1/2-b_\tau}+C|l|^2/N .
+\]
+The anti-Wick operators are contractions. A two-factor
+replacement and a final replacement of the sum symbol give
+\eqref{eq:native-loop-multiplicativity}, since
+$|l+k|\le2R$ and $b_\tau/2\ge b_\tau-1/2$.
+This argument controls products of any fixed number of
+subcritical loops; it does not silently allow a growing
+number of factors.
+
+\medskip\noindent\textbf{Non-Haar character and macroscopic curvature.}
+\par
+Let $\mu=h_*m_{\rm area}$. This is the true pushforward of
+area, not assumed Haar on the linear cat. Its strict entropy
+inequality follows directly from the already established
+literal geometric-pressure result: actual area is the
+unique Gibbs equilibrium for the negative unstable potential
+$-\phi$, $P(-\phi)=0$ and $P(0)=\log\lambda$. The four
+literal fixed-point unstable multipliers differ at every
+nonzero prescribed coupling by the exact derivative-trace
+identity in the pressure theorem, so the pressure function
+$t\mapsto P(t\phi)$ is strictly convex. Were area also the
+maximal-entropy measure, its single variational affine
+function
+$h_{\rm area}+t\int\phi\,dm_{\rm area}$ would touch pressure
+at both $t=0,-1$, contradicting strict convexity between
+them. It follows that $\mu\ne$ Haar, since $h$ conjugates
+both dynamics. This argument does not discard a remainder
+of a perturbative pressure expansion and applies to the
+physical inverse time orientation as entropy is unchanged.
+
+By uniqueness of Fourier coefficients of probability
+measures choose a fixed $l_*\ne0$ with
+$m_*=\int e(l_*\cdot z)\,d\mu(z)\ne0$. The full support
+of $\mu$ gives $|m_*|<1$, because equality in the circle
+triangle inequality would make that character constant
+on the entire support. The fixed-winding unique principal
+symbol and normalized Weyl trace identity (fixed finite
+holonomy truncation, then the uniform geometric tail)
+give
+$m_N=\operatorname{tr}_N(W_{l_*})\to m_*$.
+The actual common polynomial one-design, with
+$\epsilon_N=o(1)$, has conjugation channel
+$\Phi_N(T)=\sum p_{N,k} W_k T W_k^*$
+satisfying
+$\|\Phi_N(T)-N^{-1}\operatorname{Tr}(T) I\|_{\rm op}
+ \le C\epsilon_N$ for each contraction $T$.
+Indeed the Choi order gives this directly on positive
+inputs, and decomposing a contraction into real and
+imaginary Hermitian parts and adding identity where
+necessary gives the asserted bound.
+
+Set $A=W_{l_*}$ and use true normalized one-copy HS norm.
+Then exact expansion yields
+\[
+ \sum_k p_{N,k}\|W_k A W_k^*-A\|_{2,n}^2
+   =2-2\Re\operatorname{tr}_N(A^*\Phi_N(A))
+   =2(1-|m_N|^2)+O(\epsilon_N).
+\]
+For any unit scalar $c$, trace invariance and
+trace Cauchy--Schwarz give
+$|1-c||m_N|\le\|W_k A W_k^*-cA\|_{2,n}$.
+Hence
+\[
+ \|W_k A W_k^*-A\|_{2,n}
+ \le (1+|m_N|^{-1})
+       \inf_{|c|=1}\|W_k A W_k^*-cA\|_{2,n}.
+\]
+The averaged squared projective defect is consequently
+bounded below by a positive fixed number $q$ (a fixed
+small multiple of
+$|m_*|^2(1-|m_*|^2)/(1+|m_*|)^2$ suffices).
+Every defect is at most two. Splitting its bounded squared
+expectation shows mass at least $q/8$ on defects
+$\ge\sqrt{q/2}$, proving \eqref{eq:native-macro-projective-defect}.
+The loop commutator is the genuine concatenation of the
+four respective stable/unstable loops and inverses, with
+zero net winding, so its distance from scalar is precisely
+this noncentral contractible-holonomy defect.
+
+\medskip\noindent\textbf{Fixed winding versus larger winding.}
+\par
+For each fixed $l$ use its fixed finite-$J$ smooth approximate
+symbol $a_{l,J}$ from the principal-symbol theorem. Its
+weighted Fourier sum
+$\sum_v |v|_1|\widehat a_{l,J}(v)|$ is finite.
+The exact elementary-Weyl commutator bound of the actual
+smooth obstruction, together with the Weyl product
+telescope for unwrapped integer $v$, thus gives
+\[
+ \|[W_k,\operatorname{Op}_N(a_{l,J})]\|
+       \le C_{l,J}(1+|k|)N^{-b_\tau}.
+\]
+All alias phases disappear in these norms. The actual
+loop approximation gives
+$\limsup_N\|W_l-\operatorname{Op}_N(a_{l,J})\|
+ \le C\tau |l|\lambda^{-J}$.
+For $\beta<b_\tau$ first let $N\to\infty$ on the stated
+winding range, then $J\to\infty$. This proves
+\eqref{eq:native-fixed-macro-scale} and the scale requirement
+following \eqref{eq:native-macro-projective-defect}.
+The constants are asymptotically positive at the literal
+strength, not numerical lower bounds on moderate dimensions.
+\end{proof}
+
+\subsubsection{Why the critical finite truncation is not yet a curvature calculation}
+
+The available homogeneous commutator estimates identify
+the precise difficulty at two simultaneously growing
+windings. Let $E_i(l),E_j(k)$ be the exact normalized
+relative factors of the stable or unstable comparison
+products, with signed flow dates $i,j$ (negative for
+unstable). Their physical translated displacements obey
+$|d_i|\le C|l|\lambda^{-|i|}/N$ and
+$|d_j|\le C|k|\lambda^{-|j|}/N$.
+Before flow-date conjugation the exact relative Duhamel
+comparison for $Y_{d,s}=K_{d,s}^*K_s$ gives
+\[
+ \|[Y_{d,\tau},A]\|
+     \le CN\tau |d|\mathfrak d(A),
+ \qquad \mathfrak d(U_0^r A U_0^{-r})
+     \le \Lambda^{|r|}\mathfrak d(A).
+\]
+Reverse relative order is obtained by adjoint and
+reference-kick conjugation, with only the established
+fixed factor in the seminorm. Testing on the ordinary Weyl
+axes therefore gives
+$\mathfrak d(Y_{d_i,\tau})\le C\tau |l|\lambda^{-|i|}/N$.
+Conjugating the full pair of relative factors by the common
+original $U_0^i$, and using the homogeneous seminorm
+propagation over their date difference, yields
+\begin{equation}\label{eq:native-critical-factor-barrier}
+ \|[E_i(l),E_j(k)]\|
+    \le C\tau^2\frac{|l||k|}{N}
+               \lambda^{-|i|-|j|}\Lambda^{|i-j|}.
+\end{equation}
+Fixed bare and reference-kick factors in the relative
+recursions change only constants. This is an exact bound
+on actual finite factors, which can also be capped by the
+trivial norm two. Individually
+$\|E_i(l)-I\|\le C\tau |l|\lambda^{-|i|}$.
+At critical $|l|,|k|\asymp\sqrt N$, the first prefactor no
+longer supplies a vanishing power. For $0\le i\le j$ the
+remaining factor is
+$\lambda^{-2i}(\Lambda/\lambda)^{j-i}$, and for opposite-sign
+dates it is $(\Lambda/\lambda)^{|i|+|j|}$. The true norm tails
+of the loop comparisons are controlled by
+$C\tau \sqrt N\lambda^{-J_N}$ and become small above the
+half-logarithmic date (a positive fixed margin in
+$J_N/\log_\lambda N$ suffices for inverse powers).
+Summing \eqref{eq:native-critical-factor-barrier} over
+early-late factor pairs through these dates does not give
+a uniformly vanishing error after fixed truncation $J$,
+then $N\to\infty$ and finally $J\to\infty$:
+the upper budget has no geometric decay in the date
+separation. The trivial cap does not fix the intermediate
+range. Thus a signed/projective cancellation within the
+assembled products, or a genuinely stronger long-date
+commutator estimate, is required to justify a critical
+curvature symbol by this route. This is a limitation of
+the available estimate, not an assertion that the actual
+long tail produces a nonzero effect.
+
+\subsubsection{Singular conjugacy and the critical principal-symbol calculus}
+
+There is a further precise obstruction to extracting a
+noncentral critical signal merely by quantizing the
+classical conjugacy characters. At every fixed
+$C_0>0$ the leading anti-Wick approximants obey
+\begin{equation}\label{eq:native-critical-principal-HS}
+ \sup_{|l|,|k|\le C_0\sqrt N}
+ \|\mathcal A_N(f_l)\mathcal A_N(f_k)
+                  -\mathcal A_N(f_{l+k})\|_{2,n}\longrightarrow0 .
+\end{equation}
+Thus the principal-symbol quantizations themselves remain
+multiplicative, commutative and approximately unitary in
+normalized Hilbert--Schmidt norm at the critical radius,
+although we have not identified the true physical loops at
+that radius with these approximants.
+
+\begin{proof}
+\medskip\noindent\textbf{Pointwise higher-than-linear modulus.}
+\par
+Write $\chi$ for the positive Lyapunov exponent of
+normalized physical area, constant almost everywhere by
+ergodicity. The audited area entropy formula identifies
+it with the metric entropy of area, so the strict pressure
+argument above gives $\chi<\log\lambda$. Both time
+orientations have the same positive exponent by area
+preservation. Choose $0<\eta<(\log\lambda-\chi)/4$.
+At almost every reference point $z$, Birkhoff along both
+positive and negative time gives for every initial length
+$n$ a bound $C(z,\eta)e^{(\chi+\eta)n}$ on the product of
+the corresponding one-dimensional unstable derivative
+expansions (enlarge the prefactor to handle finitely many
+initial dates).
+
+This gives an orbit-closeness upper bound for arbitrary
+nearby points, not just typical neighbors. At each date of
+the reference orbit take a unit stable/unstable frame.
+Uniform angle and the one-step literal cone bounds
+ensure that the derivative between these frames is
+diagonal with expansion $J^u>1$ and contraction $J^s<1$;
+its max-coordinate norm is $J^u$. In either orientation,
+the mean derivative along a short real segment differs from
+the reference derivative by $O(\varepsilon)$ uniformly in
+these frames when the points are within $\varepsilon$,
+by the fixed $C^2$ bounds and uniform angle. Choose the small
+chart threshold for unique lift tracking and so that
+$J^u+C\varepsilon\le e^\eta J^u$. Then displacement growth
+along any prefix on which the chart condition holds is at
+most $C(z,\eta)e^{(\chi+2\eta)|j|}$. Induction using this
+estimate at each prefix shows that any neighbor within
+$c(z,\eta)\varepsilon e^{-(\chi+2\eta)n}$ of z stays in the
+small chart through $|j|\le n$. Choosing the threshold
+smaller if needed by uniform continuity of $h$, its
+conjugate difference under all these $L$ dates remains in a
+linear lift-tracking neighborhood. The linear extreme-date
+argument bounds the original $h$-difference by
+$C\lambda^{-n}$.
+With $n=\lfloor\log(c(z,\eta)\varepsilon/t)/(\chi+2\eta)\rfloor$
+for physical distance $t$ small, this gives uniformly over
+all sufficiently close neighboring $z'$ of this $z$
+\[
+ d(h(z'),h(z))\le C'(z,\eta)
+  d(z',z)^{\,\log\lambda/(\chi+2\eta)}.
+\]
+The exponent is strictly larger than one; in particular $h$
+has derivative zero at physical-area almost every point in
+local charts. There is no assertion about this pointwise
+regularity at exceptional periodic points, nor about global
+Lipschitz regularity.
+
+\medskip\noindent\textbf{Critical normalized HS kernel estimate.}
+\par
+With the same coherent analysis projection $\Pi$ as above,
+for a grid multiplier $g$ the identity
+\[
+ \frac1N\|[\Pi,M_g]\|_{\rm HS}^2
+ =\frac1{N^3}\sum_{w,w'}|\langle\psi_w,\psi_{w'}\rangle|^2
+                         |g(z_w)-g(z_{w'})|^2
+\]
+is the expectation over uniform center $w$ and independent
+Weyl displacement $v=w'-w$ with probability
+$p_v=N^{-1}|\langle\psi_0,W_v\psi_0\rangle|^2$, the exact
+ambiguity probabilities of the Berezin channel.
+Both centered second moments are $O(N)$ by the earlier
+modulation Parseval and Gaussian Poisson proof. Hence
+physical displacement larger than $M/\sqrt N$ has probability
+at most $C/M^2$.
+
+For $|l|\le C_0\sqrt N$ and $g=f_l$, compare the discrete center
+average with area by integrating over each grid cell while
+fixing the discrete displacement of its second endpoint.
+By the global H\"older estimate above, changing from the
+grid endpoint to the continuous cell endpoint costs at
+most $C N^{1/2-b_\tau}=o(1)$ at both phase factors, hence
+also $o(1)$ for their bounded squared difference.
+For continuous area center $z$ and every fixed $M$, the
+pointwise higher-than-linear modulus just proved implies
+\[
+ \sup_{\substack{|l|\le C_0\sqrt N\\ |t|\le M/\sqrt N}}
+        |f_l(z+t)-f_l(z)|\longrightarrow 0
+ \quad\text{for area-almost every }z.
+\]
+Indeed an exponent $\gamma>1$ bounds this by
+$C(z)M^\gamma N^{(1-\gamma)/2}$. Dominated convergence,
+followed by $M\to\infty$ for the ambiguity tail, shows
+\[
+  \sup_{|l|\le C_0\sqrt N} N^{-1}\|[\Pi,M_{f_l}]\|_{\rm HS}^2
+        \longrightarrow0 .
+\]
+The exact anti-Wick product identity used above and the HS
+ideal inequality for its isometric or norm-one outer factors
+now prove \eqref{eq:native-critical-principal-HS}. Taking
+$k=-l$ also proves
+$\|\mathcal A_N(f_l)^*\mathcal A_N(f_l)-I\|_{2,n}\to0$
+by adjoint compatibility of the anti-Wick map.
+\end{proof}
+
+It follows that any genuine noncentral curvature of the true
+loops at the two-critical-winding scale must reside in a
+correction to the leading anti-Wick conjugacy characters; a
+formal smooth Poisson bracket of $h$ is not a justified
+source of such a signal. In this setting a normalized HS
+critical comparison would already be useful: for a vector
+whose one-leg density is trace-norm close to $I/N$, the squared
+norm of a one-copy error is the trace against that marginal
+of the error adjoint square, which is small if the error is
+small in normalized HS and bounded in operator norm. No such
+comparison for actual critical loops is proved here. The
+complete near-charge tensor residual and pinned BGS limit
+remain open.
+
+
+\noindent\mbox{BGS-TRACE-1297}.
+\BgsSource{mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md}{Proof and scope}.
