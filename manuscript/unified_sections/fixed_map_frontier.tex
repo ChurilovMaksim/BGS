@@ -42600,3 +42600,737 @@ This establishes exact absence of pair and triple product resonances in the lite
 
 \noindent\mbox{BGS-TRACE-1387}.
 \BgsSource{mathematics/fixed-map/native_actual_floquet_pair_triple_product_nonresonance.md}{Proof and scope}.
+
+
+\subsection{Critical angular blow-up and full generator-eigenstate spectral arc escape}
+\label{sec:critical-angular-blowup-arc-escape}
+We remove the isolated-critical periodic-point exception in the spectral-arc escape theorem. The argument does not require identifying whether an isolated generator critical point is periodic at the literal coupling. The additional mechanism is a positive two-scale Husimi compactification: at a periodic point a shrinking Floquet spectral packet has vanishing mass in every fixed Planck-scale ball, and its remaining angular directions are incompatible with those of a generator eigenstate.
+
+\begin{theorem}[All-energy uniform spectral arc escape]
+\label{thm:all-energy-generator-arc-escape}
+For the literal \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\), \(A_N=\operatorname{Op}_N(g)\), and every sequence \(d_N\downarrow0\),
+\begin{equation}
+ \sup_{\substack{A_N\psi=E\psi,\ \|\psi\|=1\\
+                  I\text{ Floquet arc},\ |I|\leq d_N}}
+                  \|\mathbf1_I(U_N)\psi\|^2\longrightarrow0.
+ \label{eq:all-energy-uniform-spectral-arc-escape}
+\end{equation}
+This is uniform over every energy, including critical energies, every unit vector in a degenerate generator eigenspace, and every arc center. No polynomial or other explicit rate of this individual convergence is asserted.
+\end{theorem}
+\begin{proof}
+We use the exact ordinary-midpoint symbol and physical map of the fixed model, the established classification of its critical set into two vertical rails and finitely many isolated points, and the previously proved absence of generator Husimi atoms at every point of the critical rails. We also use the actual hyperbolicity and the positive-power area ergodicity already established.
+
+\medskip\noindent\emph{1. The critical Hessian separates linearized Hamiltonian and hyperbolic directions.}
+In angular coordinates \(x=2\pi q\), \(y=2\pi p\), the nonconstant part of the symbol is
+\[
+ g=\cos7x+(1-\cos7x)(1+\cos x)(1/10+\sin x/100)
+       +(1+\cos7x)(1-\cos x)\cos(y-\alpha_0)/100-1/10.
+\]
+At an isolated critical point the coefficient \(B=(1+\cos7x)(1-\cos x)/100\) is nonzero by the critical-set classification. Thus \(\cos(y-\alpha_0)=s\in\{1,-1\}\) and \(\sin(y-\alpha_0)=0\). The restriction \(A(x)+sB(x)=C(x)\cos7x+D(x)\) has
+\[
+ \begin{split}
+ C(x)&=1-(1+\cos x)/10-(1+\cos x)\sin x/100
+                                     +s(1-\cos x)/100,\\
+ D(x)&=(1+\cos x)/10+(1+\cos x)\sin x/100
+                                     +s(1-\cos x)/100-1/10 .
+ \end{split}
+\]
+Here \(C\geq.76\) and \(|C'|,|D'|,|C''|,|D''|\leq.14\), directly from \((1+\cos x)\sin x=\sin x+\tfrac12\sin2x\). The critical equation gives \(|\sin7x|\leq.28/(7\cdot.76)<.06\), hence \(|\cos7x|>.998\). The absolute \(x\)-second derivative is therefore at least
+\(49(.76)(.998)-14(.14)(.06)-.28>36\).
+The other angular Hessian diagonal entry has modulus \(|B|\in(0,.04]\) and the mixed entry vanishes. Every isolated critical point is thus nondegenerate.
+
+If its Hessian is definite, the linearized Hamiltonian flow (a fixed nonzero scalar multiple of \(JH_g\) for its infinitesimal generator) is elliptic, with no atom possible in an invariant measure on the oriented direction circle under all its time maps. If the Hessian is indefinite, its hyperbolic eigendirections have absolute slopes \(\sqrt{|g_{qq}/g_{pp}|}\geq30\) in ordinary coordinates. The actual stable and unstable directions of \(F\) have slope of modulus \(<1\) by the adapted-cone bounds. Hence the two pairs of directions are distinct. For a hyperbolic linear map, any finite invariant direction-circle measure is supported on the stable and unstable directions (both orientations): every other direction converges towards the expanding direction under the positive iterates of the squared map and is not recurrent. The analogous assertion holds for a hyperbolic linear flow.
+
+\medskip\noindent\emph{2. The scale-dependent finite Weyl estimates.}
+Write \(M_s(a)=\sum_{\ell\in\mathbb Z^2}(1+|\ell|)^s|\widehat a(\ell)|\).
+For a smooth symbol \(a_r\) supported in a lifted chart of diameter \(O(r)\) with derivative bounds \(C_jr^{-|j|}\) through sufficiently large fixed orders, integration by parts gives
+\(|\widehat a_r(\ell)|\leq C_Kr^2(1+r|\ell|)^{-K}\)
+and hence \(M_s(a_r)\leq C_sr^{-s}\). Fixed smooth classical maps and their inverses preserve such scale bounds for their corresponding local preimages. At a torus seam we use the periodized lift; there is no truncation of finite matrix coordinates.
+
+Let \(v_{x,N}\) be the discrete periodized Gaussian coherent states at lattice centers, with \(\sum_x|v_{x,N}\rangle\langle v_{x,N}|=NI\), and \(\mu_N^u=N^{-1}\sum_x|\langle v_{x,N},u\rangle|^2\delta_x\) their Husimi probability. Its operator test is positive anti-Wick quantization \(\mathcal A_N(a)\). The established ordinary midpoint Weyl estimates give
+\begin{equation}
+ \begin{split}
+ \|\mathcal A_N(a)-\operatorname{Op}_N(a)\|&\leq CN^{-1}M_2(a),\\
+ \|\operatorname{Op}_N(a)\operatorname{Op}_N(b)-\operatorname{Op}_N(ab)\|
+                           &\leq CN^{-1}M_1(a)M_1(b),\\
+ \|U_N^{-h}\operatorname{Op}_N(a_r)U_N^h-
+                  \operatorname{Op}_N(a_r\circ F^h)\|
+                           &\leq C_h N^{-2}r^{-3}
+                       \qquad(h\text{ fixed}).
+ \end{split}
+ \label{eq:all-energy-critical-scaled-weyl}
+\end{equation}
+For the last inequality each fixed Hamiltonian interval has the sine-bracket error bound \[ CN^{-2}M_3(g)M_3(a_r) \] for the pulled-back symbol, integrated by unitary Duhamel; the bare cat has exact Weyl covariance. The same estimate holds for the exact finite generator propagator and its classical flow on each fixed interval. All are absolute Fourier estimates with the ordinary Weyl alias phases. At \(r=R/\sqrt N\), the fixed-clock Egorov error is \[ O_h(N^{-1/2}R^{-3}), \] while the anti-Wick and same-scale product errors are \(O(R^{-2})\).
+
+For the reference coherent Gaussian the elementary completion of squares and Poisson sum give, uniformly for \(|k|\leq C_0\sqrt N\) with fixed \(C_0\),
+\[
+ \langle v_{0,N},W_kv_{0,N}\rangle
+              =e^{-\pi|k|^2/(2N)}+O_{C_0}(e^{-cN}).
+\]
+Indeed the wavefunction is the normalized periodization of \(e^{-\pi n^2/N}\); after combining two shifted position Gaussians the ordinary midpoint cancels the central modulation phase, leaving the position Gaussian factor, and Poisson summation gives the momentum factor. Noncentral period terms are exponentially small at the indicated scale. Exact Weyl covariance at lattice centers \(x_N\) gives the additional phase \(e^{2\pi ik\cdot x_N}\). Unit norm suffices for larger labels. Consequently for \(x_N=p+\xi_N/\sqrt N\), \(\xi_N\to\xi\) in a lift, if \(a_N(p+y/\sqrt N)=A_N(y)\) are uniformly compactly supported smooth symbols converging to \(A\) in sufficiently many fixed derivatives, then
+\begin{equation}
+ \langle v_{x_N,N},\operatorname{Op}_N(a_N)v_{x_N,N}\rangle
+                    \longrightarrow \int_{\mathbb R^2} A(y)\gamma(y-\xi)\,dy ,
+ \label{eq:scaled-weyl-reference-gaussian-limit}
+\end{equation}
+where \(\gamma\) is the centered Gaussian with Fourier transform \(e^{-\pi|k|^2/2}\). In fact
+\(\widehat a_N(k)=N^{-1}e^{-2\pi ik\cdot p}\widehat A_N(k/\sqrt N)\);
+on bounded scaled frequencies the sum is precisely a Riemann sum, and the absolute Fourier tail outside \(K\sqrt N\) is uniformly \(O_j(K^{-j})\) by the scaled derivative estimates. Let \(K\to\infty\). This is an expectation in the reference Gaussian, not an assumed propagated Gaussian state. For a fixed smooth map fixing \(p\), its pullback of such a symbol converges in the rescaled coordinates to the pullback by its derivative at \(p\).
+
+\medskip\noindent\emph{3. A periodic point has no Planck-core mass for a shrinking Floquet spectral packet.}
+Let \(p\) have fixed period \(P\) for \(F\), and let \(\varphi_N\) be unit vectors with \(\|(U_N-\zeta_N)\varphi_N\|\to0\), \(|\zeta_N|=1\). For each fixed \(R_0<\infty\) we claim
+\begin{equation}
+ \sup_{|x_N-p|\leq R_0/\sqrt N}
+            |\langle v_{x_N,N},\varphi_N\rangle|\longrightarrow0 .
+ \label{eq:periodic-planck-core-no-eigenpacket}
+\end{equation}
+Here the centers are lattice points. Put \(T_k=DF^{kP}(p)\). Hyperbolicity gives \(\|T_k\|_{\rm op}\geq c\Lambda^k\) for some \(\Lambda>1\). Choose a smooth nonnegative radial cutoff \(\chi\leq1\), equal to one on the unit disc and supported in the radius-two disc, and let \(C_N=\operatorname{Op}_N(\chi_r)\), \(\chi_r(x)=\chi((x-p)/r)\), \(r=R/\sqrt N\) with fixed \(R\geq2R_0+2\). The same-scale product and \eqref{eq:scaled-weyl-reference-gaussian-limit} applied to \((1-\chi_r)^2\) give
+\[
+ \limsup_N\sup_{|x_N-p|\leq R_0/\sqrt N}\|(I-C_N)v_{x_N,N}\|\leq C/R.
+\]
+Indeed the limiting reference Gaussian tail is exponentially small in \(R\), and the product square error is \(O(R^{-2})\). For each fixed \(k\), use \(C_N^2=\operatorname{Op}_N(\chi_r^2)+O(R^{-2})\), fixed-clock Egorov and \eqref{eq:scaled-weyl-reference-gaussian-limit}; along convergent scaled centers,
+\[
+ \limsup_N\|C_N U_N^{kP}v_{x_N,N}\|^2
+ \leq \int\chi(T_k y/R)^2\gamma(y-\xi)\,dy+C R^{-2}
+ \leq C R\Lambda^{-k}+C R^{-2}.
+\]
+The last inequality uses that \(|T_k y|\leq2R\) constrains the component in its maximally expanding right singular direction to have modulus at most \(2R/\|T_k\|\), and every Gaussian one-dimensional marginal has bounded density. The constants of the square-product error are independent of \(k\); the fixed-\(k\) Egorov error tends to zero before \(k\) grows. Sequential compactness makes the estimates uniform on the compact scaled centers. By selfadjointness of \(C_N\) the two estimates bound the fixed-clock autocorrelation:
+\[
+ \limsup_N\sup_{|x_N-p|\leq R_0/\sqrt N}
+ |\langle v_{x_N,N},U_N^{kP}v_{x_N,N}\rangle|
+                         \leq C/R+C\sqrt{R\Lambda^{-k}}.
+\]
+Choose \(R\) of order \(\Lambda^{k/3}\) separately for each fixed \(k\), with bounded \(k\) absorbed into the constant. The right side decays exponentially in \(k\). To prove \eqref{eq:periodic-planck-core-no-eigenpacket}, for a fixed \(J\) average the coherent vector over its first \(J\) period clocks with phases \(\zeta_N^{-jP}\). Approximate-eigenvector telescoping gives the same inner product with \(\varphi_N\) up to \(o_N(1)\); expanding the squared norm of this average and using the preceding fixed-clock correlations bounds its limsup by
+\(J^{-1}+2J^{-2}\sum_{k=1}^{J-1}(J-k)Ce^{-ck}\leq C'/J\).
+Let \(J\to\infty\) after \(N\to\infty\). The exact tight-frame definition and the \(O_{R_0}(N)\) centers in this ball then give
+\begin{equation}
+                     \mu_N^\varphi\{|x-p|\leq R_0/\sqrt N\}=o(1).
+ \label{eq:periodic-planck-husimi-core-vanishes}
+\end{equation}
+No statement of Gaussian evolution at a growing clock has been used.
+
+\medskip\noindent\emph{4. Augmented positive Husimi limits and invariant angular fibers.}
+Let \(p_1,\ldots,p_d\) be the isolated real generator critical points. Choose disjoint lifted charts and a smooth vector function \(\xi_p(x)\) equal to the lift displacement \(x-p\) near \(p\) and zero outside its larger chart. Compactify \(\mathbb R^2\) radially by \(\iota(y)=y/(1+|y|^2)^{1/2}\) into the closed unit disc. Push each Husimi probability forward to the compact space
+\[
+ \mathcal X=\mathbb T^2\times(\overline{\mathbb D})^d,\qquad
+ x\longmapsto(x,(\iota(\sqrt N\,\xi_p(x)))_p).
+\]
+Extract further subsequential weak limits for the two states to be compared. Their first marginals are the ordinary semiclassical measures. On the fiber \(x=p\) the other auxiliary coordinates are zero. The interior of the \(p\)-disc represents finite Planck-scale radius and its boundary \(S^1\) represents escaping directions at intermediate radii tending to zero but with \(r\sqrt N\to\infty\). Denote the boundary restriction by \(\nu^p\). By \eqref{eq:periodic-planck-husimi-core-vanishes}, the Floquet packet has zero mass in the interior fiber at a periodic \(p\): exhaust compact subdiscs, whose preimages in a fixed neighborhood of \(p\) lie in Planck-scale balls. At a nonperiodic \(p\) the ordinary invariant marginal has no atom there (otherwise its infinite orbit has equal positive atomic masses), so the entire fiber has zero mass.
+
+We verify that if a state is an exact or approximate eigenstate of a fixed quantum step whose associated classical map \(T\) fixes \(p\), then its escaping angular measure is invariant under \(\omega\mapsto DT(p)\omega/|DT(p)\omega|\). The steps in question are \(U_N^P\) at a periodic point and \(e^{isN A_N}\) at a critical point for fixed real \(s\). Both have the corresponding fixed-time Egorov estimates in \eqref{eq:all-energy-critical-scaled-weyl}.
+
+For a smooth angular test \(f\) define
+\[
+ a_N(x)=\chi((x-p)/\delta)\,[1-\chi((x-p)/(R/\sqrt N))]
+                                                f(\widehat{x-p}),
+\]
+with fixed small outer radius \(\delta\) and fixed large \(R\). It is smooth and zero near \(p\). Decompose on the annulus into a smooth dyadic partition of scales doubling from \(r_0=R/\sqrt N\) to \(O(\delta)\). Each piece has \(M_s\leq C_s r^{-s}\), by \eqref{eq:all-energy-critical-scaled-weyl}'s scaling estimate, and the same holds for fixed pullbacks since \(T\) fixes \(p\). The geometric sums yield \(M_2\leq CN/R^2\), \(M_3\leq CN^{3/2}/R^3\), with constants uniform for small outer radius. Converting to Weyl, applying dyadic Egorov, using the state's approximate eigenrelation, and converting back give
+\begin{equation}
+ \left|\int a_N\,d\mu_N-\int a_N\circ T\,d\mu_N\right|
+                                    \leq C_T/R^2+o_N(1).
+ \label{eq:all-energy-critical-angular-invariance-test}
+\end{equation}
+The Egorov portion is \(O_T(N^{-1/2}R^{-3})\). For use of the eigenrelation the operator norm is bounded by positive anti-Wick contractivity plus the \(O(R^{-2})\) Weyl difference, so there is no accumulating zero-order Fourier loss.
+
+In the augmented coordinates the first symbol is the continuous function \([1-\chi(y/R)] f(\hat y)\) of the compactified radial coordinate, multiplied by the outer cutoff; it is zero near \(y=0\) and has boundary value \(f(\omega)\). For the composed symbol let \(L=DT(p)\) and keep its outer cutoff \(\chi((T(x)-p)/\delta)\). Replace its inner and angular factor by
+\([1-\chi(L\sqrt N(x-p)/R)] f(\widehat{L(x-p)})\).
+On the supported chart \(|x-p|\leq C_T\delta\) and \(T(x)-p=L(x-p)+O_T(|x-p|^2)\), so the angular error is \(O_T(\delta)\). The radial cutoff error is \(O_T(R/\sqrt N)\): if one of the cutoffs differs, at least one argument has norm at most \(2r_0\); by invertibility \(|x-p|=O_T(r_0)\), so the quadratic remainder divided by \(r_0\) is \(O_T(r_0)\). The replacement is likewise a continuous compactified-coordinate test with boundary value \(f(L\omega/|L\omega|)\). First pass to the weak limit \(N\to\infty\), then \(\delta\downarrow0\), restricting both outer cutoffs to the fiber \(x=p\) by \(T^{-1}p=p\). Finally send \(R\to\infty\), so that finite radial coordinates are removed and the boundary value is retained. Dominated convergence and \eqref{eq:all-energy-critical-angular-invariance-test} give the asserted exact angular invariance.
+
+For a generator eigenstate \(p\) is fixed by its Hamiltonian flow; apply the last conclusion for each fixed real flow time, or just rational times and then continuity. Its escaping angular measure is invariant under the linear Hamiltonian flow at \(p\). For a Floquet packet at periodic \(p\), use \(F^P\), with the approximate eigenrelation following at the fixed period by telescoping. Its angular measure is supported on the hyperbolic stable/unstable directions, whereas the generator state's angular measure is either atomless (elliptic critical point) or supported on the distinct Hamiltonian saddle directions, by part 1. They are mutually singular. The interior Floquet mass is zero by \eqref{eq:periodic-planck-husimi-core-vanishes}, so the two full augmented measures on every isolated critical fiber are mutually singular.
+
+\medskip\noindent\emph{5. Global separation and the exact coherent overlap inequality.}
+If \eqref{eq:all-energy-uniform-spectral-arc-escape} fails, take a subsequence of exact unit generator eigenvectors \(\psi_N\) of energies converging to \(E\) and shrinking arcs \(I_N\) with projection norm bounded below. The normalized projections \(\varphi_N=\mathbf1_{I_N}(U_N)\psi_N/\|\mathbf1_{I_N}(U_N)\psi_N\|\) are unit approximate Floquet eigenvectors and satisfy \(|\langle\varphi_N,\psi_N\rangle|\) bounded below. Take their simultaneous augmented weak limits.
+
+Their ordinary first marginals are respectively supported on \(g=E\) and invariant under its Hamiltonian flow, and invariant under \(F\), by fixed-time Egorov and the exact or approximate eigenrelations. On each noncritical component of \(g=E\) the nonvanishing generator flow runs along a regular analytic curve. A nonclosed component admits no invariant mass by recurrence in the oriented nonvanishing one-dimensional flow; locally the regular level is one embedded arc, so no point on such an open-interval component is recurrent. On a closed regular component the generator marginal has no atoms, because every noncritical orbit has infinitely many distinct points. It also has no atoms on the critical vertical rails by the earlier critical-rail theorem. Thus outside the isolated critical atoms, its invariant mass is on nonatomic portions of compact analytic embedded circles (one can use the finite algebraic level-set decomposition).
+
+An \(F\)-invariant nonatomic probability gives zero mass to any such circle \(C\). Otherwise recurrence would yield some \(j>0\) with positive nonatomic mass in \(C\cap F^{-j}C\); an accumulation of intersections of analytic embedded circles forces their local, hence global, agreement. An essential circle cannot be preserved since its nonzero integral homology class would be preserved up to sign by the hyperbolic cat power. A contractible circle bounds a disk of area strictly between zero and one, preserved by the diffeomorphism because its complement has different topology, contrary to ergodicity of \(F^j\). Separating an invariant probability's atomic part proves that it gives only atomic mass to every such circle. The two ordinary marginals are therefore mutually singular off the isolated critical set, and so are their augmented measures off those fibers. On each isolated fiber mutual singularity was just proved, including a nonperiodic point with zero Floquet fiber mass.
+
+The resulting two augmented probabilities on the compact space \(\mathcal X\) are mutually singular. For any \(\epsilon>0\), choose a continuous \(0\leq b\leq1\) with integral at least \(1-\epsilon\) against the generator augmented limit and at most \(\epsilon\) against the Floquet augmented limit, by regularity and compact separation. Pull this function back to the coherent grid as \(b_N\). The exact coherent tight-frame identity and Cauchy--Schwarz, splitting its sum by \(b_N\), give
+\[
+ |\langle\varphi_N,\psi_N\rangle|
+ \leq \Big(\int b_N\,d\mu_N^\psi\int b_N\,d\mu_N^\varphi\Big)^{1/2}
+     +\Big(\int(1-b_N)\,d\mu_N^\psi
+                         \int(1-b_N)\,d\mu_N^\varphi\Big)^{1/2}.
+\]
+The limsup is at most \(2\sqrt\epsilon\). Letting \(\epsilon\downarrow0\) contradicts the assumed overlap. No quantization of the continuous augmented separator at a growing scale is needed. This completes the proof.
+\end{proof}
+
+As consequences, the largest entry \(|\langle\psi_i,\varphi_j\rangle|^2\) of the transition from any generator eigenbasis to any Floquet eigenbasis tends uniformly to zero, and for every sequence of consecutive clock blocks with lengths \(H_N\to\infty\) the maximum entry of \(H_N^{-1}\sum_{h\in I_N}P(h)\) tends to zero uniformly in the starting clock. The latter follows from the exact two-ended cross-spectral Fejér inequality \eqref{eq:quantitative-two-ended-spectral-arc}, now using \(u_i=\sup_{|I'|\leq C/H_N}\sigma_i(I')=o(1)\) uniformly in every \(i\). This is stronger individual qualitative escape than the logarithmic aggregate bounds, which remain available with their rates. In particular it no longer excludes any countable set of parameters on the grounds of possible isolated critical periodic points. The fixed-clock-then-limit arguments of this proof do not yield a uniform polynomial rate, do not give an \(O(1)\) averaged temporal return trace, and do not evaluate the original microscopic unweighted pair-gap law or its canonical form factor.
+
+
+\paragraph{Rank-one critical curves and a portable formulation.}
+The angular argument also handles critical vertical rails without importing the earlier absence of ordinary generator Husimi atoms on those rails. At \(q=0\) and \(q=1/2\) the actual symbol is constant in \(p\), its gradient vanishes, and its Hessian has only a nonzero transverse \(qq\)-entry. In angular units the corresponding \(A'',B''\) pairs are \((-39.2,.02)\) and \((49.2,.98)\); thus the transverse curvature does not vanish for any value of the \(p\)-cosine, while the \(pp\) and mixed entries vanish by the double zero of \(B\). The linear Hamiltonian flow is a nontrivial shear with vertical kernel direction. Any finite invariant angular measure is supported on the two oriented vertical directions by recurrence for a fixed nonzero shear time. These directions are distinct from the physical stable and unstable lines. The angular invariance and Planck-core exclusion arguments of Theorem~\ref{thm:all-energy-generator-arc-escape} therefore separate a generator and Floquet packet's augmented fiber masses at any periodic point of a rail.
+
+An ordinary invariant Floquet marginal gives only atomic mass to an analytic critical rail by the circle recurrence argument in that theorem; thus possible common rail masses are among countably many periodic atoms. For any \(\eta>0\) retain finitely many common rail atoms carrying all but \(\eta\) of their ordinary generator mass. In the positive radial compactification augment at these finitely many points in addition to the isolated critical points. The local Planck and angular argument requires a point fixed by the relevant step, not isolation of the critical point, so it gives mutually singular measures on all retained fibers. Off the isolated and common rail atoms the ordinary marginals are mutually singular as before. The two augmented probabilities consequently admit a continuous separating test with generator integral at least \(1-\eta-\epsilon\) and Floquet integral at most \(\epsilon\) for every \(\epsilon>0\). The coherent Cauchy inequality then bounds their overlap by \(\sqrt{\epsilon}+\sqrt{\eta+\epsilon}\) in the limit. First let \(\epsilon\to0\), then \(\eta\to0\), permitting a further subsequence of the assumed counterexample for each finite selection. This proves full rail separation without requiring the separate rescaled critical-rail atomlessness proof.
+
+In particular the proof of \eqref{eq:all-energy-uniform-spectral-arc-escape} applies to a fixed analytic area-preserving Anosov torus map homotopic to a hyperbolic integer automorphism with ergodic positive powers and a nonconstant analytic generator, under the following explicit extra conditions: the quantization has the fixed-flow ordinary Weyl, Gaussian anti-Wick and coherent frame scale estimates used above; the critical set consists of finitely many compact analytic embedded circles and isolated points with regular level components that are closed circles or open regular curve components; and at every periodic generator critical point the invariant direction measures of its linearized Hamiltonian flow give zero mass to the physical stable/unstable directions. For the last condition it suffices that the Hessian be definite and nonsingular, indefinite and nonsingular with distinct Hamiltonian and physical hyperbolic axes, or rank one with kernel different from both physical hyperbolic lines. These are substantive conditions, not automatic for every analytic generator. Finally the exact generator eigenvectors can be replaced by generator spectral packets in windows of width \(o(N^{-1})\): for each fixed \(s\) their residual against the scalar \(e^{isNE_N}\) under \(e^{isNA_N}\) tends to zero by the spectral theorem, so ordinary and angular invariance still hold. In this regime the norm of the product of a generator energy-window projection and a shrinking Floquet arc projection tends to zero uniformly in the centers. This is a joint spectral uncertainty statement, without a quantitative rate or an unweighted form-factor conclusion.
+
+\noindent\mbox{BGS-TRACE-1388}.
+\BgsSource{mathematics/fixed-map/native_all_energy_critical_angular_husimi_blowup_spectral_arc_escape.md}{Proof and scope}.
+
+
+\subsection{Joint spectral uncertainty at the microscopic generator scale}
+\label{sec:microscopic-generator-window-uncertainty}
+For the literal map, the preceding joint spectral escape can be strengthened from generator-energy packet width \(o(1/N)\) to every fixed multiple of \(1/N\). Exact generator-flow invariance is no longer available, but its bounded-residual variation estimate excludes the atoms that would be needed for an overlap.
+
+\begin{theorem}[Microscopic generator-window uncertainty]
+\label{thm:microscopic-generator-window-arc-uncertainty}
+For every fixed \(C>0\) and every sequence \(d_N\downarrow0\), the literal fixed map satisfies
+\begin{equation}
+ \sup_{\substack{E\in\mathbb R,\ I\text{ Floquet arc}\\ |I|\leq d_N}}
+ \left\|\mathbf1_I(U_N)
+          \mathbf1_{[E-C/N,E+C/N]}(A_N)\right\|\longrightarrow0 .
+ \label{eq:microscopic-generator-window-arc-uncertainty}
+\end{equation}
+The norm is operator norm, with uniformity over both spectral centers and all vectors in the first spectral range. No level-spacing assumption is made. The proof also applies under the portable hypotheses following Theorem~\ref{thm:all-energy-generator-arc-escape} if the analytic dense-leaf expanding cone graph transform used below is available.
+\end{theorem}
+\begin{proof}
+First we strengthen a classical ingredient. An \(F\)-invariant nonatomic measure has zero mass on every connected regular level component \(C_g\) of \(g=E\), even if the component is nonclosed. Suppose such a component has positive nonatomic mass. By recurrence in the intersections of \(C_g\) with a countable ambient neighborhood basis, almost every point \(x\) of this mass has both positive and negative returning sequences to \(C_g\) tending back to \(x\). For each fixed nonzero signed \(j\) remove the isolated intersection points of the analytic regular curves \(C_g\) and \(F^{-j}C_g\): these form a countable set, hence have zero nonatomic mass. This exclusion is simultaneous over all signed integer clocks. At every remaining return the two regular analytic arcs agree locally. Consequently the identity \(g(F^j y)=E\) extends along the entire connected regular analytic component through \(x\). In particular the image of any chosen subarc based at \(x\) lies in the energy level, and near a regular return it lies in that smooth level curve.
+
+Consider the tangent line at \(x\). If it is not the stable line, its images under the positive returning derivatives tend to the unstable line, by uniform hyperbolicity. Since the returned tangent lines belong to the same smooth local regular level and the centers tend to \(x\), the original tangent is then precisely unstable. If the original tangent is stable, use the negative return sequence and the inverse map instead. Thus one of the signed maps has an expanding tangent at \(x\). Choose a sufficiently small analytic graph arc of the level at \(x\) in the corresponding adapted expanding coordinate, with its holomorphic extension on a fixed small disc inside the cone. The actual centered holomorphic graph transform applies to this graph, not just to an invariant leaf: it recenters at the orbit, inverts the longitudinal coordinate on that same disc, and contracts transverse graph differences. Along the returned times its transformed graph converges to the true expanding leaf graph at the returned centers. These graphs lie in the same level because of the just-proved analytic identity on the connected component. Their returned centers converge to \(x\); choose the fixed disc small enough that the final graphs are in a regular chart there. The limit is thus an arc of the actual expanding leaf of the signed map lying in \(g=E\). Analytic continuation along its complete dense leaf makes \(g\) constant on the torus. This contradiction proves the classical assertion. The argument uses only analytic leaf geometry (no long-time quantum correspondence).
+
+Now let \(\psi_N\) be unit vectors in generator-energy windows of radius \(C/N\) centered at \(E_N\). For every real \(s\),
+\[
+       \|e^{isNA_N}\psi_N-e^{isNE_N}\psi_N\|\leq C|s|.
+\]
+The total variation norm of the difference of coherent Husimi probabilities of two unit vectors \(u,v\) is at most \(2\|u-v\|\), by the exact tight frame and Cauchy--Schwarz on the difference of their squared coefficients; an overall phase is immaterial. Thus the ordinary generator packet marginal \(\mu\) of any subsequential limit is supported on the limiting level and satisfies
+\[
+               \|\mu-(\phi^s)_*\mu\|_{\rm TV}\leq2C|s|
+\]
+under its classical generator flow, by fixed-time Egorov and anti-Wick comparison. The bound extends from smooth tests to total variation of finite measures. At a regular point \(x\), its local orbit under \(\phi^s\) is nonconstant and injective for a small time interval. Since the measure has only countably many atoms, choose arbitrarily small nonzero \(s\) with \(\mu\{\phi^{-s}x\}=0\). The variation inequality on the singleton \(\{x\}\) gives \(\mu\{x\}\leq2C|s|\), hence zero. The generator packet therefore has no ordinary atom at any regular point, even though it need not be exactly invariant.
+
+At a critical point \(p\) use the positive angular compactification of Theorem~\ref{thm:all-energy-generator-arc-escape}. Its escaping angular generator measure \(\nu^p\) now satisfies, rather than exact invariance,
+\[
+ \left\|\nu^p-(\mathcal P(e^{s cJH_g(p)}))_*\nu^p\right\|_{\rm TV}
+                                                   \leq2C|s|,
+\]
+where \(\mathcal P\) denotes the oriented direction-circle action and \(c\) the fixed nonzero Hamiltonian normalization. Indeed use the same dyadic test of that theorem with an angular test of sup norm at most one: the anti-Wick expectation changes between the original and evolved packet by at most \(2C|s|\), while fixed-step Egorov and anti-Wick conversion still cost \(O_s(R^{-2})+o_N(1)\). Take \(N\to\infty\), outer radius \(\delta\downarrow0\), and inner multiplier \(R\to\infty\) exactly as before. Smooth approximation yields the variation inequality. At a direction not fixed by the linearized generator flow choose arbitrarily small \(s\) for which the inverse image direction has zero mass, using its locally nonconstant injective time orbit and countably many atoms. The direction's mass is then at most \(2C|s|\), hence zero. In each actual critical Hessian case (elliptic, saddle with distinct axes, or rank-one critical rail shear), neither signed physical stable nor unstable direction is fixed by the linearized Hamiltonian flow. Thus the escaping generator packet measure charges none of the physical directions, whereas a shrinking-arc Floquet packet at a periodic point has its escaping angular mass supported precisely on those directions and has no Planck-interior fiber mass by the previously proved fixed-clock core bound.
+
+To conclude, if \eqref{eq:microscopic-generator-window-arc-uncertainty} fails, choose a unit generator-window vector with Floquet projection norm bounded below and normalize its projection to obtain a shrinking-arc Floquet packet \(\varphi_N\). Their inner product is bounded below. By the initial classical assertion the ordinary Floquet invariant marginal has only atomic mass on every regular component, while the generator-window marginal has no regular atoms by the variation argument. Thus their ordinary measures are mutually singular on the regular portion of the limiting level; this uses neither exact generator-flow invariance nor compactness of that regular component. On the critical circles the earlier circle recurrence argument still gives only atomic Floquet mass. Any common atom on the critical set is periodic; at such a point the just-proved angular separation and the Planck-core exclusion separate the augmented fiber masses. As in the rank-one rail extension, retain finitely many of the countably many common critical atoms with remaining generator mass at most \(\eta\), and augment at these points. The coherent tight-frame inequality bounds the limsup overlap by \(\sqrt{\epsilon}+\sqrt{\eta+\epsilon}\) after separating the two augmented measures off the omitted atom fibers. Send \(\epsilon,\eta\to0\) to contradict the positive overlap. This proves the norm uncertainty theorem for every fixed window multiple \(C\).
+\end{proof}
+No uniformity for a generator width \(C_N/N\) with \(C_N\to\infty\) or numerical rate is proved. In particular this theorem is a qualitative joint quantum spectral uncertainty at the generator spacing scale, not a law for the unweighted microscopic Floquet gaps or a determination of the canonical form factor.
+
+\noindent\mbox{BGS-TRACE-1389}.
+\BgsSource{mathematics/fixed-map/native_microscopic_energy_window_quantum_uncertainty.md}{Proof and scope}.
+
+
+\subsection{Microscopic spectral packet compound-Poisson overlap}
+Combine the all-generator-eigenstate spectral-arc escape with the preceding factorized overlap theorem. For any sequence \(d_N\downarrow0\), write
+\[
+ \epsilon_N=
+ \sup_{\substack{A_N\psi=E\psi,\ \|\psi\|=1\\ |I|\le d_N}}
+          \|\mathbf1_I(U_N)\psi\|^2=o(1).
+\]
+Let \(H=H^*\) commute with the actual \(U=ZM\), be uniformly bounded in operator norm, and satisfy \(H=\Pi_I H\Pi_I\) for a spectral projector \(\Pi_I\) of width at most \(d_N\). Put \(B=Z^*HZ\), \(\mu=\operatorname{tr}_NH\) and \(q=\|H-\mu I\|_{2,N}^2\). Then the true spectral-angle perturbation \(Ze^{isB}M=e^{isH}U\) has tangent variance
+\[
+                       q\le v_N(B)\le(1+C\epsilon_N)q
+\]
+and, uniformly on a fixed sufficiently small complex disc, its isolated mixed transfer root satisfies
+\[
+ \boxed{\quad \log\lambda(s)=\operatorname{tr}_N(e^{-isH}-I)
+                                  +O(\epsilon_N q |s|^2).\quad}
+\]
+The actual cyclic factorized overlap equals this root raised to \(m\), up to \(O(N\rho_0^m)\) for fixed \(\rho_0<1\).
+
+To prove the assertions, any \(T=\Pi_I T\Pi_I\) satisfies
+\[
+ |\langle e_j,Te_j\rangle|^2
+ \le \langle e_j,\Pi_Ie_j\rangle\langle e_j,T^*Te_j\rangle
+ \le\epsilon_N\langle e_j,T^*Te_j\rangle
+\]
+in the generator basis. Thus \(\|DT\|_{2,N}^2\le\epsilon_N\|T\|_{2,N}^2\) and \(R=\operatorname{tr}_N\Pi_I\le\epsilon_N\). In particular \(\mu^2\le R\|H\|_{2,N}^2\), so \(\|H\|_{2,N}^2\le q/(1-\epsilon_N)\). The two centered tangent diagonal vectors \(a,b\) coincide with \(DH-\mu I\), because \(M^*BM=H\) and \(Z\) is diagonal. Centering gives
+\[
+ \|a\|_\pi^2=\|DH\|_{2,N}^2-\mu^2
+      \le\epsilon_N(q+\mu^2)-\mu^2\le\epsilon_N q .
+\]
+For \(h=(I-P|_0)^{-1}a\), the fixed gap and exact gauge identity imply
+\[
+ 0\le v_N(B)-q
+   =2\langle a,h\rangle_\pi=\|D_h-MD_hM^*\|_{2,N}^2
+   \le C\epsilon_N q.
+\]
+For the analytic mixed transfer, the scalar block is exactly \(a_s=\operatorname{tr}_N e^{-isH}\), and its centered row and column blocks are the centered diagonals of \(e^{-isB}-I\) and \(M^*(e^{-isB}-I)M=e^{-isH}-I\). Both have the same diagonal as \(T_s=e^{-isH}-I\). Because \(T_s\) is supported on \(\Pi_I\) and \(\|T_s\|_{2,N}\le C|s|\sqrt q\), the preceding diagonal inequality bounds both off-diagonal block norms by \(C\sqrt{\epsilon_N q}|s|\). The centered resolvent in the scalar Schur equation is uniformly bounded by the same fixed gap and small-disc analytic perturbation argument. Hence \(\lambda(s)=a_s+O(\epsilon_N q|s|^2)\). Moreover \(|a_s-1|^2\le R\|T_s\|_{2,N}^2\le C\epsilon_N q |s|^2\), proving the logarithmic formula.
+
+For a true spectral subprojection \(H\) of rank \(r\), \(q=(r/N)(1-r/N)\) and \(e^{-isH}-I=(e^{-is}-1)H\). The actual overlap is consequently
+\[
+ \exp\!\left[\frac{mr}{N}(e^{-is}-1)
+       +O(\epsilon_N(mr/N)|s|^2)\right]+O(N\rho_0^m).
+\]
+In particular for rank one, at \(m/N\to t>0\) and fixed small real \(s\), it converges to \(\exp[t(e^{-is}-1)]\), the negative-Fourier-sign Poisson characteristic of intensity \(t\). For any bounded spectral packet direction with \(mq\to\infty\), the relative tangent estimate and variance-scaled Taylor formula at \(s=u/\sqrt{mq}\) instead give the phase-removed overlap \(e^{-u^2/2}+o(1)\) for bounded real \(u\). Both describe deterministic factorized overlaps of exact spectral perturbations of the literal map, not the coherent scalar trace sum or its unmarked canonical law.
+
+
+\noindent\mbox{BGS-TRACE-1390}.
+\BgsSource{mathematics/fixed-map/native_microscopic_spectral_packet_compound_poisson_overlap.md}{Proof and scope}.
+
+
+\section{Eulerian rewirings and exponentially large compensating sectors}
+\label{sec:eulerian-forced-compensation}
+
+The ordinary cyclic diagonal does not exhaust the pairs of paths having identical edge weights. This distinction is substantial at Heisenberg time. The following result uses the exact unitary step, uniform one-step stochastic mixing, and the polynomial entry bound, without any independent-phase hypothesis.
+
+Retain the actual kick-eigenbasis step \(M=M_N\), set \(P_{uv}=|M_{uv}|^2\), and suppose
+\[
+ \|P-J_N\|_{2\to2}\leq\rho<1,\qquad
+ p_*=\max_{u,v}P_{uv}\leq C N^{-c_0},\qquad
+ J_N=N^{-1}\mathbf1\mathbf1^{\mathsf T}.
+\]
+For the physical diagonal kick \(D_t\), write \(U_t=D_tM\). For a rooted cyclic word \(\mathbf i=(i_0,\ldots,i_{m-1})\), let
+\[
+ A_t(\mathbf i)=\prod_{r\bmod m}(U_t)_{i_{r+1},i_r},\qquad
+ E_{uv}(\mathbf i)=\#\{r:i_r=v,\ i_{r+1}=u\}.
+\]
+Its directed edge multiplicity array \(E(\mathbf i)\) determines the entire scalar amplitude, including its phase. In particular, words with the same array have identical amplitudes for every real \(t\).
+
+Let \(S_{\rm same}(m)\) denote the pair sum over all equal directed edge arrays, including all rooted words, and \(S_{\rm diff,t}(m)\) its complement. Then
+\begin{equation}
+ |\operatorname{Tr}U_t^m|^2=S_{\rm same}(m)+S_{\rm diff,t}(m).
+ \label{eq:eulerian-exact-sector-split}
+\end{equation}
+The first term is nonnegative and independent of \(t\); the second is real by pair symmetry. Denote by \(S_{\rm same,nr}\) the nonrotational part of the equal-edge sector (the target is not a cyclic rotation of the source).
+
+\begin{theorem}[Exponential equal-edge growth and complete complementary sign]
+\label{thm:eulerian-exponential-compensation}
+Fix \(0<a<b<\infty\). Along every sequence \(aN\leq m\leq bN\), \(m/N\to s\), one has
+\begin{equation}
+ \liminf_{N\to\infty}\frac1N\log S_{\rm same,nr}(m)
+ \ \geq\
+ \Phi(s):=e^{-s}\sum_{d=3}^{\infty}\frac{s^d}{d!}
+                                      \log((d-1)!)>0.
+ \label{eq:eulerian-entropy-rate}
+\end{equation}
+Consequently there is \(c>0\), uniform for \(aN\leq m\leq bN\) and real \(t\), such that, for all sufficiently large \(N\),
+\begin{equation}
+ S_{\rm same,nr}(m)\geq e^{cN},\qquad
+ S_{\rm diff,t}(m)\leq -e^{cN}.
+ \label{eq:eulerian-forced-exponential-sign}
+\end{equation}
+The two sectors thus have exponentially large compensating magnitudes; their sum is the original squared trace, bounded above by \(N^2\).
+\end{theorem}
+
+\begin{proof}
+We first establish the occupation and repeated-edge estimates needed for the enumeration. Write \(A=A_0\) and
+\[
+ Z_m=\operatorname{Tr}P^m=1+O(N\rho^m),\qquad
+ \mu_m(\mathbf i)=Z_m^{-1}|A(\mathbf i)|^2.
+\]
+This is the closed incoherent probability on rooted cyclic words. Under \(\mu_m\), write \(d_v=\#\{r:i_r=v\}\).
+
+For any fixed set of distinct labels, their occupation counts jointly converge to independent Poisson variables of mean \(s\), uniformly in the selected labels along \(m/N\to s\). Here is the factorial-moment argument. Expand a fixed mixed factorial moment of total order \(k\) over the distinct prescribed positions, whose exact joint probability is \(Z_m^{-1}\) times the product of the \(k\) required entries of the stochastic powers at the successive cyclic gaps. Choose \(H=C_k\log N\) such that long-gap entries are \(N^{-1}(1+o(1))\) uniformly. Configurations with all gaps at least \(H\) supply the limiting product of factorial moments. In the remaining configurations, group the \(k\) positions into \(q\geq1\) clusters separated by long gaps. For a given cluster-size pattern their number is \(O_k(m^qH^{k-q})\), and their weight is at most \(C_kN^{-q}p_*^{k-q}\): every short positive stochastic power has maximal entry at most \(p_*\). Thus their combined contribution is \(O_k((m/N)^q(Hp_*)^{k-q})=o(1)\) for \(q<k\). Uniform tightness and moment determinacy of independent Poisson variables complete the argument. The one- and two-label versions in particular imply, by a second moment calculation, convergence in probability of the empirical fraction of labels of each fixed occupation \(d\) to \(e^{-s}s^d/d!\).
+
+Next put
+\[
+ R(\mathbf i)=\sum_{u,v}E_{uv}(\mathbf i)(E_{uv}(\mathbf i)-1),
+\]
+the number of ordered distinct edge-start positions with coincident directed edge. For lag \(2\leq h\leq m-2\), the exact probability of coincident edges at two prescribed starts of lag \(h\) is
+\begin{equation}
+ \frac1{Z_m}\sum_{u,v}
+   P_{u,v}^2(P^{h-1})_{v,u}(P^{m-h-1})_{v,u}.
+ \label{eq:eulerian-edge-collision-bridge}
+\end{equation}
+If both bridging lags are at least \(H=C\log N\), this is \(O(p_*/N)\), by \(\sum_{u,v}P_{u,v}^2\leq Np_*\). If one positive bridging lag is less than \(H\), the other is long, and the bound is \(O(p_*^2)\) for these short-gap configurations, using the entrywise cap on every positive stochastic power. For \(h=1\) or \(h=m-1\), coincidence requires a double self-loop, with probability \(Z_m^{-1}\sum_v P_{v,v}^2(P^{m-2})_{v,v}=O(p_*^2)\). Consequently
+\begin{equation}
+ \mathbb E_{\mu_m}R=O(Np_*+N\log N\,p_*^2)=o(N).
+ \label{eq:eulerian-edge-collision-small}
+\end{equation}
+In particular the parallel-edge factorial contribution satisfies
+\begin{equation}
+ L(\mathbf i):=\sum_{u,v}\log(E_{uv}(\mathbf i)!)
+                \leq \tfrac12R(\mathbf i)=o(N)
+ \quad\text{in probability}.
+ \label{eq:eulerian-parallel-factorial}
+\end{equation}
+
+We now count Eulerian realizations of a given source word's directed multigraph. Its occupied vertices form a strongly connected balanced directed multigraph, since the original cyclic path traverses them all. Label every physical edge occurrence by a distinct auxiliary identity. Fix the root \(i_0\). At every other occupied vertex choose one outgoing edge along a shortest directed path to the root. These selected edges have strictly decreasing distance to the root and give a last-exit tree. At the root order all outgoing edge identities arbitrarily; at every other occupied vertex order its outgoing edge identities arbitrarily subject only to the selected tree edge being last.
+
+Starting at the root, successively traverse the next unused outgoing edge in these prescribed orders. A stopped trail must be at the root: at a different endpoint it would have used one more incoming than outgoing edge, contrary to balance and exhaustion of the outgoing edges there. If a stopped closed trail has not used all edges, choose a vertex with an unused outgoing edge. Its last tree edge remains unused, and hence the next vertex along that edge has an unused incoming edge. Balance of the closed trail implies that this next vertex has an unused outgoing edge as well. Following the last-exit tree reaches the root, contradicting its exhaustion. Thus every prescribed choice of orders gives a full Eulerian tour. All the orders are recoverable from the labeled tour.
+
+Writing \(F(\mathbf i)=\sum_{v:d_v\geq1}\log((d_v-1)!)\), the number of rooted labeled tours so obtained is at least
+\[
+ d_{i_0}!\prod_{v\ne i_0,\ d_v\geq1}(d_v-1)!
+               \geq e^{F(\mathbf i)}.
+\]
+A given rooted sequence of vertex labels arises from at most
+\(\prod_{u,v} E_{uv}!\) labeled tours, since this is the number of assignments of the parallel edge identities to its specified directed edge occurrences. There are therefore at least
+\begin{equation}
+ e^{F(\mathbf i)-L(\mathbf i)}-m
+ \label{eq:eulerian-nonrot-count}
+\end{equation}
+distinct nonrotational rooted target words with exactly the original directed edge array, whenever the right-hand side is positive. We subtracted the maximal possible number \(m\) of source rotations.
+
+By empirical Poisson convergence,
+\[
+ \frac{F(\mathbf i)}N\longrightarrow\Phi(s)
+                    \quad\text{in probability under }\mu_m.
+\]
+Indeed, this follows immediately for a finite truncation of \(\log((d-1)!)\), taken as zero for \(d=0,1,2\). For the remaining tail, \(\log((d-1)!)\leq d\log d\leq\eta_Dd^2\) for \(d>D\), with \(\eta_D\to0\); the uniform second occupation moment gives \(\mathbb E_{\mu_m}(N^{-1}\sum_vd_v^2)=O(1)\). Markov's inequality thus removes the tail uniformly. The displayed series for \(\Phi\) is continuous and strictly positive on compact positive \(s\)-intervals.
+
+Combining with \eqref{eq:eulerian-parallel-factorial}, for each \(\eta\in(0,\Phi(s))\), a set of source words of \(\mu_m\)-probability \(1-o(1)\) have \(F-L\geq(\Phi(s)-\eta)N\). By \eqref{eq:eulerian-nonrot-count}, each has at least \(e^{(\Phi(s)-\eta)N}-m\) distinct nonrotational equal-edge targets. Every corresponding pair has exactly the positive weight \(|A(\mathbf i)|^2\). Summing over the rooted source words gives
+\[
+ S_{\rm same,nr}(m)\geq
+ Z_m(1-o(1))\big[e^{(\Phi(s)-\eta)N}-m\big].
+\]
+This proves \eqref{eq:eulerian-entropy-rate}. Compactness of \([a,b]\) and the positive minimum of \(\Phi\) give its uniform exponential consequence. Finally \eqref{eq:eulerian-exact-sector-split} and \(|\operatorname{Tr}U_t^m|^2\leq N^2\) imply \eqref{eq:eulerian-forced-exponential-sign} after reducing \(c\).
+\end{proof}
+
+A simple local manifestation of this phenomenon is the reconnection at two interlaced double visits. Suppose distinct labels \(x,y\) occur exactly twice, at positions \(r_1,s_1,r_2,s_2\) in cyclic order. With \(\sigma(r)=r+1\), replace the successor permutation by
+\[
+ \sigma'=\sigma(r_1\,r_2)(s_1\,s_2).
+\]
+The first swap splits the cycle at the two \(x\)-visits; interlacing places the two \(y\)-visits in different resulting cycles; the second swap merges them. Since both swaps interchange successors of equal labels, the directed edge array is exactly unchanged. If the two predecessor labels and the two successor labels at each of \(x,y\) are distinct, the intrinsic predecessor-to-successor pairing map is changed precisely at these labels. The resulting cyclic word is not a rotation of the source. This explicit reconnection illustrates how coherently identical edge weights can occur without any short shift or common long positional alignment.
+
+For nonnegative canonical weights on a fixed Heisenberg interval, the exact splitting \eqref{eq:eulerian-exact-sector-split} must retain both sectors: their normalized aggregates can still be exponentially large with opposite signs. The theorem is not an estimate of their compensated difference. In particular it neither proves nor disproves the convergence of the complete unmarked canonical statistic to its random-matrix benchmark. It establishes instead a required mechanism of nonperturbative cancellation, even for a uniformly mixing one-step transition and uniformly delocalized individual kick-basis entries.
+
+\begin{corollary}[Compensation within globally equal occupations]
+\label{cor:eulerian-equal-occupation-compensation}
+Under the same hypotheses, the complete signed pair sum over equal occupations but different directed edge arrays is at most \(-e^{cN}\), uniformly in the Heisenberg interval and real coupling.
+\end{corollary}
+\begin{proof}
+The equal-edge sector belongs to the equal-occupation sector. The complete equal-occupation signed sum is exactly
+\[
+ \int_{\mathbb T^N}
+       |\operatorname{Tr}(\operatorname{diag}(z)M)^m|^2\,dz ,
+\]
+by the finite Fourier occupation projector, with normalized Haar measure. It lies in \([0,N^2]\) by unitarity. Subtract the equal-edge lower bound in Theorem~\ref{thm:eulerian-exponential-compensation}. The physical diagonal phases cancel throughout this equal-occupation sector, so the resulting complete complementary sign holds at every real coupling, including the literal pin.
+\end{proof}
+Thus exponential compensation is already necessary inside the exact global occupation class, without invoking contributions of differing occupations. The latter still remain part of the unmarked problem.
+\begin{corollary}[Occupation classes weighted by their edge-diagonal mass]
+\label{cor:eulerian-classwise-cancellation}
+For an occupation vector \(\mathbf n\), let \(\mathcal E(\mathbf n)\) be its directed edge arrays which occur among rooted words. For \(e\in\mathcal E(\mathbf n)\), put
+\(B_e=\sum_{\mathbf i:E(\mathbf i)=e}A_0(\mathbf i)\). Define
+\[
+ D_{\mathbf n}=\sum_{e\in\mathcal E(\mathbf n)}|B_e|^2,\qquad
+ F_{\mathbf n}=\left|\sum_{e\in\mathcal E(\mathbf n)}B_e\right|^2,
+ \qquad
+ \nu_N(\mathbf n)=\frac{D_{\mathbf n}}{\sum_{\mathbf u}D_{\mathbf u}} .
+\]
+If \(c>0\) is chosen so that the equal-edge sector is at least \(e^{cN}\) as in Theorem~\ref{thm:eulerian-exponential-compensation}, then
+\[
+ \nu_N\left\{\mathbf n:
+          F_{\mathbf n}\geq e^{-cN/2}D_{\mathbf n}\right\}
+               \leq N^2e^{-cN/2}.
+\]
+The ratio is considered only when \(D_{\mathbf n}>0\), which has full \(\nu_N\)-measure.
+\end{corollary}
+\begin{proof}
+Exactly \(\sum_{\mathbf n}D_{\mathbf n}=S_{\rm same}(m)\geq e^{cN}\), whereas the finite Fourier occupation projection gives \(\sum_{\mathbf n}F_{\mathbf n}\leq N^2\). Hence the \(\nu_N\)-expectation of \(F_{\mathbf n}/D_{\mathbf n}\) is at most \(N^2e^{-cN}\), and Markov's inequality proves the result.
+\end{proof}
+In particular exponential relative compensation occurs in a set of occupation classes of asymptotically full edge-diagonal mass. The measure \(\nu_N\) is not the uniform distribution on occupation vectors, nor the incoherent occupation distribution.
+
+
+\noindent\mbox{BGS-TRACE-1391}.
+\BgsSource{mathematics/fixed-map/native_eulerian_equal_edge_exponential_forced_coherent_compensation.md}{Proof and scope}.
+
+
+\subsection{Endpoint-contact topology and canonical global-occupation suppression}
+We extend the long-block topology calculation to fixed-order families of matched internal edges with contacts at endpoints. Use the actual unitary \(M\) in the generator eigenbasis, \(P=|M|^2\) with its centered singular gap \(\rho<1\) and \(p_*=\max P\le CN^{-c_0}\). Write \(U(z)=D(z)M\), where integration over independent circle variables \(z_j\) is used \emph{only} as the exact Fourier projector onto pairs of equal global occupation. Such pairs have the same contribution at every literal coupling parameter.
+
+Fix \(k\ge2\), \(m\asymp N\), and lengths \(H=\lceil C_H\log N\rceil>J+1\), \(J=\lceil C_J\log N\rceil\). Mark \(k\) pairs of matching directed \(H\)-vertex substrings, their internal edge sets pairwise disjoint within each word, but allowing endpoint contacts. Let \(\sigma,\pi\) be the two successor \(k\)-cycles of the labeled markers, and \(g,g'\) the numbers of physical gap edges from a marker's end to its successor's start. Each gap is either zero (a shared endpoint) or at least \(J\), and both gap sums equal \(L=m-k(H-1)\). Impose at every marker its coarse exit, namely that the next \(J\) aligned letters are not all equal. This predicate is exactly the difference of the \(H\)-letter match and the extended \(H+J\)-letter match.
+
+\paragraph{Exact loop evaluation.}
+Before exits, let \(s_a,e_a\) be the common start and end labels of marker \(a\). Assign the diagonal phase of \(U(z)\) to the arriving endpoint of each directed edge, so there is no duplicated phase at an endpoint contact. The internal matched edge amplitudes pair to \(P\). Exact summation of free gaps gives
+\[
+ \sum_{\mathbf s,\mathbf e}\prod_{a=1}^k
+ (P^{H-1})_{e_a,s_a}
+ (U(z)^{g_a})_{s_{\sigma(a)},e_a}
+ \overline{(U(z)^{g'_a})_{s_{\pi(a)},e_a}} .
+\]
+Here a zero gap is the identity and imposes exactly the shared physical endpoint. Replace the matched kernels by \(1/N\), with error \(O(kN\rho^{H-1})\): bound the relative product error entrywise, sum end labels by unitary row Cauchy--Schwarz, and then sum starts against \(N^{-k}\). Summing the flat end labels and then the cyclic starts gives the loop expression
+\[
+ N^{-k}\prod_{C\in\operatorname{cyc}(\theta)}\operatorname{Tr}U(z)^{r_C},
+ \quad \theta=\sigma\pi^{-1},\quad
+ C(a)=\text{cycle containing }\pi(a),\quad
+ r_C=\sum_{a:C(a)=C}(g_a-g'_a).
+ \tag{*}
+\]
+
+If a marker has zero gaps on both sides and the same successor, its coarse exit is impossible. Exclude these empty patterns. Expanding the coarse exit predicates, any extension at a remaining contacted end produces a distinct-offset overlap of at least \(J\) vertices in one word. Indeed equality of the two alignment offsets at this contact would force the same contact to the same successor on both sides, the already excluded case. The cross-alignment equality-rank estimate, obtained by exact summation of free gaps and chronological forced-slot stochastic bounds, bounds each such extended intersection by
+\(N^{k+1}p_*^{(J/2-2k-2)_+/2}\), uniformly in \(z\). This beats any prescribed inverse power after counting at most \(2^km^{2k}\) terms and \(O(N)\) clocks. Extensions of contact-free ends, on the other hand, consume \(J\) edges from both positive outgoing gaps and leave the internal sets disjoint (possibly creating contacts). Thus the differences \(g_a-g'_a\) and the flat loop expression are unchanged. The alternating sum over all subsets of these safe extensions cancels exactly whenever any contact-free end exists. Otherwise only the unextended leading term survives. Choosing \(C_H,C_J\) sufficiently large for each fixed \(k\) beats all accumulated entrywise errors. Thus the surviving coarse-exit topology is precisely \((*)\) integrated in \(z\), with every end contacting at least one side and no same-successor mutual contact.
+
+\paragraph{Canonical topology bound.}
+Specify the sets \(S,T\) of positive source and target gaps; by the preceding reduction \(S\cap T=\varnothing\), both nonempty. Put \(p=|S|+|T|\), \(d=k-p\), the number of double contacts. For each prescribed pair of gap compositions the start positions of marker 1 on the two circles give exactly \(m^2\) labeled placements; proceeding around the respective successor cycles recovers each placement uniquely. Dividing by \(k!\) when summing all labeled topologies counts each unordered intersection exactly once. Put \(p_C=\#\{a\in S:C(a)=C\}\), \(q_C=\#\{a\in T:C(a)=C\}\), and let \(c_0\) count cycles with \(p_C=q_C=0\). Such an inactive cycle consumes only double-contact indices, and cannot have length one, since that would be an excluded same-successor mutual contact. Hence \(c_0\le d/2\).
+
+For fixed \(\sigma,\pi,S,T\), we claim that its complete canonical weighted signed contribution, with the root factor \(m^2/k!\) and exact global occupation projection, is
+\[
+                             O_k(N^{p+c_0-k})=O_k(N^{-d/2}).
+ \tag{**}
+\]
+To prove this, expand the loop traces in \((*)\) over their eigenvalues. The full gap sum is the coefficient \([x^L y^L]\prod_C Q_C(x,y;U(z))\), where
+\[
+ Q_C=\sum_{\lambda\in\operatorname{spec}U(z)}
+   \frac{(x\lambda)^{Jp_C}(y\bar\lambda)^{Jq_C}}
+        {(1-x\lambda)^{p_C}(1-y\bar\lambda)^{q_C}} .
+\]
+Use radial coefficient integrals \(x=re^{i\vartheta}, y=re^{i\phi}\), \(r=e^{-1/N}\). The normalized root count absorbs \(m^2/N^2\) into the bounded sampled weight
+\(W_L=k!^{-1}w(m/N)(m/N)^2\), \(m=L+k(H-1)\).
+The resulting double-integral kernel is
+\(\sum_L W_L r^{-2L}e^{-iL(\vartheta+\phi)}\), with uniformly bounded \(L^1\) norm on the circle: its supremum is \(O(N)\) and its second-difference coefficient sum is \(O(N^{-1})\), so its absolute value is bounded by \(CN/(1+N^2|\vartheta+\phi|_{\mathbb T}^2)\).
+
+It remains to bound \(\mathbb E_z|\prod_C Q_C|\le C_kN^{p+c_0}\), uniformly in both angles. The earlier independent-phase rank-one spectral averaging factorial bounds give all fixed moments of every \(O(1/N)\)-arc count uniformly bounded. By partitioning into such bins and Minkowski's inequality, for each fixed \(v\ge2\) and each fixed \(q\ge1\),
+\[
+ \left\|\sum_{\lambda}|1-re^{i\vartheta}\lambda|^{-v}\right\|_{L^q(z)}
+                                    \le C_{v,q}N^v,
+\]
+using summability of the bin weights \((1+|j|)^{-v}\). For \(p_C+q_C=v\ge2\), drop the unit-bounded numerator and apply H\"older to the two denominator factors, first across eigenvalues and then across \(z\). This gives \(\|Q_C\|_{L^q(z)}\le CN^v\).
+
+For \(p_C+q_C=1\), retain the complex trace. In the source-only case it is the Fourier tail of indices at least \(J\) of \(F(\vartheta)=\operatorname{Tr}(I-re^{i\vartheta}U(z))^{-1}\). Its real part equals \(N/2+(1-r^2)\sum_\lambda|1-re^{i\vartheta}\lambda|^{-2}/2\), of \(L^q(z,\vartheta)\) norm \(O_q(N)\). We need only an elementary even-exponent Fourier projection estimate. For a real trigonometric polynomial \(f\), let \(\mathcal H f\) be its mean-zero conjugate function (Fourier multiplier \(-i\,\mathrm{sgn}(\ell)\)). Then \(f+i\mathcal H f\) has only nonnegative Fourier indices and real mean \(\widehat f(0)\). Consequently the integral of \((f+i\mathcal H f)^{2j}\) equals \(\widehat f(0)^{2j}\) for every integer \(j\ge1\). Taking real parts of its binomial expansion, isolating the highest even term, and applying H\"older gives, for \(A=\|f\|_{L^{2j}}\) and \(B=\|\mathcal H f\|_{L^{2j}}\),
+\[
+ B^{2j}\le C_j A^{2j}+\sum_{h=1}^{j-1}C_{j,h}A^{2j-2h}B^{2h}.
+\]
+If \(A=0\) the bound is trivial; otherwise this polynomial inequality implies \(B\le C'_jA\). Extension by real and imaginary parts and density gives the same bounded conjugate-function operator on complex \(L^{2j}\). The nonnegative Fourier projection is \((I+i\mathcal H)/2\) plus half the constant projection, hence bounded there; its modulation to indices at least \(J\) has the same norm. Choose one fixed even exponent \(q=2j\ge2k\) for all the moment and H\"older bounds. This proves the full analytic trace and its Fourier tail have the same \(O_q(N)\) norm, independently of \(J\). Global scalar rotation invariance of the phase ensemble makes its \(L^q(z)\) norm independent of \(\vartheta\), so this is the required uniform \(O_q(N)\) bound. The target-only case follows by conjugation. Inactive cycles give exactly \(N\). H\"older across the at most \(k\) cycles proves the desired product bound. The bounded \(L^1\) kernel and \(N^{-k}\) normalization now prove \((**)\). In particular all double-contact patterns have vanishing canonical signed subtotal; singly-contact patterns are bounded, not asserted to vanish.
+
+\paragraph{Explicit nonzero one-loop feedback.}
+For singly-contact support \(d=0\), put \(s=|S|,\ t=|T|=k-s\). If \(\theta\) is a single \(k\)-cycle (possible for odd \(k\ge3\)), its sole loop exponent is zero. The flat loop value is identically \(N^{1-k}\), even before global occupation projection. The gap composition counts are
+\[
+ \binom{L-sJ+s-1}{s-1}\binom{L-tJ+t-1}{t-1}.
+\]
+Since \(H,J=O(\log N)\) at fixed \(k\), the total labeled-topology canonical contribution with the root factor \(m^2/k!\) converges by a Riemann sum to the strictly positive constant
+\[
+ \frac1{k!(s-1)!(t-1)!}\int w(x)x^k\,dx.
+\]
+This calculation rigorously distinguishes suppressed double contacts from nonvanishing deterministic one-loop intersection terms and bounded spectral-feedback terms. It does not turn alternating intersection sums into a once-counted full union, cover arbitrary long overlapping matched intervals or unequal occupations, or establish the original canonical limit.
+
+
+\noindent\mbox{BGS-TRACE-1392}.
+\BgsSource{mathematics/fixed-map/native_fixed_order_contact_topology_global_occupation_canonical_suppression.md}{Proof and scope}.
+
+
+\subsection{Exponential compensation inside many separate occupation locks}
+The equal-edge cancellation can be localized within growing deterministic blocks of clocks. Retain the actual \(M,P=|M|^2\), centered gap, and \(p_*=\max P\le CN^{-c_0}\). Fix \(m\in[aN,bN]\) and \(0<\alpha<\min(c_0,1/2)\); partition the \(m\) cyclic \emph{edge dates} into \(K=\lfloor N^\alpha\rfloor\) contiguous deterministic blocks of lengths \(w_b=m/K+O(1)\). Let \(\mathcal O_{\rm block}\) be equality of the arrival-label occupations in every block, and \(\mathcal E_{\rm block}\) equality of the directed edge multiplicity arrays in every block. Then, uniformly in the Heisenberg interval and real literal coupling, the positive nonrotation \(\mathcal E_{\rm block}\) subtotal is at least \(\exp(c_\alpha N^{1-2\alpha})\), whereas the complete signed \(\mathcal O_{\rm block}\setminus\mathcal E_{\rm block}\) subtotal is at most \(-\exp(c'_\alpha N^{1-2\alpha})\) for large \(N\).
+
+The exact Fourier integral of the squared trace of the ordered product of \(U_b^{w_b}\), with independently varying circle diagonal phases \(U_b=D(z^{(b)})M\) in every block, selects precisely \(\mathcal O_{\rm block}\), by attaching the phase to each arriving vertex. Every product is unitary, so this entire signed subtotal is at most \(N^2\). Since block occupation equality implies total occupation equality, it is also the literal subtotal. This is an exact projector, not a hypothesis of random physical phases.
+
+To lower-bound the positive sector, fix a source word and one block, including its entrance and terminal label \(e\). Give each physical edge occurrence a distinct auxiliary identity, and regard the block as an open Eulerian trail (possibly closed). From each occupied vertex there is a path to \(e\) along a suffix of the original trail. At every vertex other than \(e\) with positive outdegree choose a last-exit edge along a shortest directed path to \(e\); the chosen edges form an arborescence toward \(e\). Order the remaining outgoing identities freely; at \(e\) freely order all outgoing edges. Starting at the original entrance, follow the next unused edge. The degree imbalances imply the trail can stop only at \(e\). Its residual unused graph is then balanced, since it has the same entrance and terminal as the original trail. If an unused departure remains, the last tree edge of that vertex is unused, so its successor also has an unused departure by balance. Following the tree reaches the exhausted terminal, a contradiction. The traversal therefore exhausts the block and preserves both boundary labels.
+
+Each labeled tour determines all its outgoing identity orders. Forgetting edge identities identifies at most \(\prod_{u,v}E_{uv}^{(b)}!\) tours, where \(E^{(b)}\) is the block's edge array. Consequently the number of rooted block paths with these fixed endpoints and edge counts is at least \(\exp(F_b-R_b)\), where
+\[
+ F_b=\sum_{v:d_v\ge1}\log((d_v-1)!),\qquad
+ R_b=\sum_{u,v}\log(E_{uv}^{(b)}!)
+\]
+and \(d_v\) counts departures in the block. Concatenating arbitrary choices across blocks gives distinct full rooted target words in \(\mathcal E_{\rm block}\), with count at least \(\exp(\sum_b(F_b-R_b))\); subtracting at most \(m\) eliminates rotations. All such target amplitudes agree exactly with the source amplitude at every real coupling.
+
+Normalize squared source amplitudes by the exact closed incoherent mass \(Z_m=\operatorname{Tr}P^m=1+O(N\rho^m)\). A fixed label has exactly three departure occurrences in a given block with probability at least \(c(w_b/N)^3\), uniformly over labels and blocks. Indeed, choose three distinct dates in that block of pairwise cyclic separation at least \(H_0=(\log N)^2\); there are \((1-o(1))\binom{w_b}{3}\) choices. The exact three-anchor closed path probability is \(N^{-3}(1+o(1))\), by the centered gap. Conditional on these anchors, any additional date at distance at least \(H=C\log N\) from them has the same-label probability \(O(1/N)\), by the four-anchor bridge formula. A date within \(H\) of an anchor has conditional probability \(O(p_*)\), since at most one gap is short and the other long factors cancel the anchor normalizer. There are only \(O(H)\) near dates, so the probability of any further departure of this label inside the block is \(O(w_b/N+Hp_*)=o(1)\). Exact-three events are disjoint for distinct triples. Hence, using \(F_b\ge(\log2)\sum_v{\bf1}_{d_v=3}\),
+\[
+ \mathbb E\sum_b F_b\ge c\sum_b N(w_b/N)^3\asymp N^{1-2\alpha}.
+\]
+On the other hand \(R_b\le\tfrac12\sum_{u,v}E_{uv}^{(b)}(E_{uv}^{(b)}-1)\). The earlier exact repeated-edge bridge bounds give probability \(Cp_*/N\) for each pair of edge dates with both bridge lags at least \(H\), and \(Cp_*^2\) for a short lag, including adjacent repeated self-loops. Summing only pairs inside the same block gives
+\[
+ \mathbb E\sum_bR_b
+ \le C\left(\sum_b w_b^2 p_*/N+mH p_*^2\right)
+ =O(N^{1-\alpha}p_*+N\log N\,p_*^2)=o(N^{1-2\alpha}).
+\]
+No independence of the blocks is used. Jensen's inequality now bounds the positive nonrotation subtotal from below by
+\[
+ Z_m\left[\exp\!\left(\mathbb E\sum_b(F_b-R_b)\right)-m\right]
+ \ge\exp(c_\alpha N^{1-2\alpha}).
+\]
+Subtract this from the exact \(\mathcal O_{\rm block}\) bound \(N^2\) to obtain the stated negative complement. Thus exponentially large coherent compensation is already forced within fine growing deterministic occupation locks; it does not require unequal block occupations, nor does it determine the compensated unmarked canonical value.
+
+
+\noindent\mbox{BGS-TRACE-1393}.
+\BgsSource{mathematics/fixed-map/native_growing_block_occupation_localized_eulerian_cancellation.md}{Proof and scope}.
+
+
+\section{Constructive compensation inside a negligible reordering relation}
+\label{sec:explicit-local-rewire-compensation}
+
+The exponential Eulerian growth theorem identifies compulsory compensation in a large sector. We next locate compensation in a geometrically specified, once-counted relation and prove its small total by an independent exact row-orthogonality calculation. In particular, its negative part is not obtained by subtraction from the full trace bound.
+
+Retain the hypotheses \(\|P-J_N\|_{2\to2}\leq\rho<1\) and \(\max P_{ij}\leq CN^{-c_0}\) for the actual kick-basis bare step \(M\) and \(P_{ij}=|M_{ij}|^2\). Fix \(aN\leq m\leq bN\) with \(0<a<b\). Given \(A>0\), set
+\[
+ L=\lceil C_A\log N\rceil,\qquad
+ H=\lfloor m/L\rfloor,\qquad
+ K=\left\lfloor\frac{\sqrt N}{\log N}\right\rfloor .
+\]
+Choose \(C_A\) sufficiently large. Partition the cyclic word positions into \(H\) consecutive blocks, each of length \(L\) except the final block, whose length lies between \(L\) and \(2L\). Partition the ordered blocks into \(K\) successive groups, each containing \(H/K+O(1)\) blocks. The numbers of blocks per group are therefore of order \(\sqrt N\).
+
+For a local reordering, choose any four distinct internal block-ending indices \(a,b,c,d\) in their order in a group, and swap outgoing block continuations in the interlaced pairs \((a,c),(b,d)\). The first and last blocks of the group are not chosen. Equivalently, if \(\sigma_0\) is the original block successor, the new successor is \(\sigma_0(a\,c)(b\,d)\). The first swap splits the cyclic continuation, and interlacing makes the second merge it; the resulting group traversal is one path preserving its first and last block. All moved blocks have length \(L\), so the positions of the block boundaries are unchanged.
+
+Require that each of the four changed ends have a genuinely differing next label (not merely a differing next position). Within a group, keep all such ordered pairs once, retaining only unequal local label paths. Globally, independently choose either no change or one of these local nonidentity pairs in each group, with at least one changed group. Denote this exact relation by \(\mathcal W\); let \(\mathcal W_{\rm same}\) and \(\mathcal W_{\rm diff}\) be its equal- and different-directed-edge parts. Every pair in \(\mathcal W\) has the same occupation in each group, hence equal total occupations as well.
+
+\begin{theorem}[Explicit local compensation at logarithmic block length]
+\label{thm:explicit-local-compensation}
+For every \(A>0\) the above choice of \(C_A\) can be made so that
+\begin{equation}
+ \left|\sum_{(\mathbf i,\mathbf j)\in\mathcal W}
+          A_0(\mathbf i)\overline{A_0(\mathbf j)}\right|=O(N^{-A}).
+ \label{eq:local-compensation-negligible}
+\end{equation}
+At the same time there are positive constants \(c_A,c'_A\) such that, uniformly in the Heisenberg interval,
+\begin{align}
+ \sum_{(\mathbf i,\mathbf j)\in\mathcal W_{\rm same}}
+          A_0(\mathbf i)\overline{A_0(\mathbf j)}
+     &\geq \exp\!\left(c_A\frac{\sqrt N}{\log N}\right),\\
+ \sum_{(\mathbf i,\mathbf j)\in\mathcal W_{\rm diff}}
+          A_0(\mathbf i)\overline{A_0(\mathbf j)}
+     &\leq -\exp\!\left(c'_A\frac{\sqrt N}{\log N}\right).
+ \label{eq:local-compensation-negative}
+\end{align}
+The same results hold for the physical amplitudes \(A_t\) at every real coupling \(t\).
+\end{theorem}
+
+\begin{proof}
+The local relation is symmetric in its two label paths. Indeed the same two transpositions on the block identities invert a reordering. In the new order they must again interlace, since their combined action transforms a single cyclic continuation into a single cyclic continuation, and the first transposition splits it. The first and last blocks remain fixed, the changed-index windows here consist of all internal indices, and the next-label mismatch test is symmetric under inversion. The block partition itself is unchanged since all moved blocks have equal length. The nonidentity restriction is symmetric as well. The local and global signed relations, and their two edge-multiplicity sectors, therefore have real sums.
+
+\paragraph{A local kernel with fixed endpoint labels.}
+For a group \(g\) of \(w_g\) positions, let \(B_g(e,s)\) be its complete local signed nonidentity sum with shared first label \(s\) and last label \(e\), excluding the edge from this last position to the next group. Consider first a specified four-cut descriptor. Write \(s_i,e_i\) for each block's first and last labels, and let \(\ell_i\geq L\) be its length. Summing the common internal labels gives a factor \((P^{\ell_i-1})_{e_i,s_i}\) for every block. At a changed end \(i\), the outgoing factors are
+\[
+ M_{s_{\sigma_0(i)},e_i}\,
+ \overline{M_{s_{\sigma(i)},e_i}},
+ \qquad s_{\sigma_0(i)}\ne s_{\sigma(i)}.
+\]
+At *each* of the four changed ends write
+\(P^{\ell_i-1}=J_N+R_i\), with
+\(|R_i(u,v)|\leq\rho^{L-1}\).
+Every term with even one \(J_N\) factor vanishes by the independent row orthogonality sum over its last label:
+\[
+ \sum_u M_{v,u}\overline{M_{v',u}}
+                  =\mathbf1_{v=v'}.
+\]
+The mismatch condition excludes this equality. The changed ends are internal, so no endpoint is fixed there, and all other factors are independent of the last label at the specified end when the starts are fixed. Thus simultaneously replacing all four propagators by their residuals is an exact equality of signed sums.
+
+After this equality, the absolute sum over each changed last label is at most \(\rho^{L-1}\) by Cauchy--Schwarz on the two unit rows. For each unchanged boundary the same sum gives \(P^{\ell_i}_{s_{\sigma_0(i)},s_i}\). Dropping the last internal factor constrained to \(e\) (which is bounded by one), and the remaining mismatch tests, leaves at most five disjoint stochastic paths along the original order after removing the four changed transitions. Their start-label sum costs at most \(N^5\), with the first start actually fixed. Hence the fixed-endpoint signed subtotal of each descriptor has modulus at most
+\[
+ N^5\rho^{4(L-1)}.
+ \tag{1}\label{eq:local-compensation-descriptor}
+\]
+
+We justify the once-counting correction at these fixed endpoints. Put \(r_0=\lfloor L/5\rfloor\), and call a source group path good if no two distinct starting positions in the group have identical length-\(r_0\) directed substrings contained in it. A retained descriptor maps target positions bijectively to source positions, preserving consecutive order along runs of length at least \(L\), with a genuinely changed next label at every cut between the runs. If two such maps produce the same target word, they agree on every length-\(r_0\) subinterval lying inside runs of both, by source substring uniqueness. Each cut of one map has a cut of the other within distance \(r_0\): otherwise the common alignment immediately before and after that cut contradicts its changed next label. Such paired cuts are unique by the minimum run lengths. If the two dates differ, the common alignment in the length-\(r_0\) interval immediately before the earlier date shows that the map with the later cut continues the same source order at the earlier date, again contradicting the earlier one's changed next label. The length-\(r_0\) comparison intervals stay inside the group since no first or last block was switched and \(L\geq5r_0\). The cuts thus coincide, and the maps agree on each run. Equality of the position permutation determines the descriptor. The identical argument against the identity position map, which has no cuts, excludes an identity target on a good source.
+
+The bad-source internal squared weight at fixed endpoints is at most
+\[
+ N w_g^2p_*^{r_0/2}.
+ \tag{2}\label{eq:local-compensation-bad-path}
+\]
+Indeed two equal substrings impose \(r_0\) directed equality edges on source positions, with each position incident to at most one outgoing and one incoming equality edge and no self-loop. Their connectedness rank (number of vertices minus number of components) is at least \(r_0/2\), using the decomposition into directed paths and cycles. Revealing positions in original order, each nonminimal member of a component is forced to an earlier label, giving one factor at most \(p_*\), while unconstrained transitions sum to one by column stochasticity. Dropping the terminal condition and allowing an unconstrained first label yields the upper bound (2), after summing the two substring starts. The total unconstrained fixed-endpoint squared weight is \((P^{w_g-1})_{e,s}\leq1\).
+
+There are at most \(H^4=O(N^4)\) descriptors in a given group; each position permutation maps a fixed-endpoint source path to a uniquely determined target path and vice versa. By Cauchy--Schwarz, their total absolute bad-source certificate weight is bounded by
+\[
+ O(N^4)\left(Nw_g^2p_*^{r_0/2}\right)^{1/2}.
+\]
+This bounds both the excess multiplicity and removal of identity targets on bad sources. It is \(\exp[-c(\log N)^2]\) for the logarithmic choice of \(L\). Combining with \eqref{eq:local-compensation-descriptor},
+\[
+ |B_g(e,s)|\leq O(N^9)\rho^{4(L-1)}
+                          +\exp[-c(\log N)^2].
+\]
+We may therefore choose \(C_A\) so large that
+\(\|B_g\|_{2\to2}\leq N\max_{e,s}|B_g(e,s)|\leq N^{-A-3}\)
+uniformly in the groups.
+
+\paragraph{Exact product and signed cancellation.}
+In each group the no-change choice has kernel \(P^{w_g-1}\). The other choice has kernel \(B_g\). They are disjoint by the nonidentity definition. Since the boundary labels of both paths agree, every intergroup boundary-edge factor is \(P\). Thus the complete global pair sum allowing also all groups unchanged is exactly the trace of the chronological product of
+\[
+ P\big(P^{w_g-1}+B_g\big).
+\]
+There is no decomposition multiplicity: a changed group is detected by the inequality of its two local label paths. Subtract the all-unchanged trace \(\operatorname{Tr}P^m\), and telescope, using the stochastic operator norm bound. The absolute trace difference is at most
+\[
+ N\left[(1+N^{-A-3})^K-1\right]=O(N^{-A}),
+\]
+which establishes \eqref{eq:local-compensation-negligible}.
+
+\paragraph{Positive same-edge rewires in the same relation.}
+Use the closed incoherent probability \(\mu_m(\mathbf i)=|A_0(\mathbf i)|^2/Z_m\), with \(Z_m=\operatorname{Tr}P^m=1+O(N\rho^m)\). Its complete joint law of block-end labels \((e_1,\ldots,e_H)\) has exact mass
+\[
+ Z_m^{-1}\prod_{i=1}^H(P^{\ell_{i+1}})_{e_{i+1},e_i},
+\]
+with cyclic indices. It differs uniformly in relative size from \(N^{-H}\) by \(o(1)\), because \(H N\rho^L=o(1)\) by our choice of \(C_A\). Thus the entire end-label law is within \(o(1)\) total variation of independent uniform labels. Conditional on all these end labels the intermediate bridges are independent. In particular the first label \(u\) of block \(i+1\) has conditional probability
+\[
+ P_{u,e_i}
+ \frac{(P^{\ell_{i+1}-1})_{e_{i+1},u}}
+      {(P^{\ell_{i+1}})_{e_{i+1},e_i}}
+ \leq 2p_*
+\]
+for sufficiently large \(N\), uniformly in the conditioned end labels. These first labels in distinct bridges are independent conditional on the ends.
+
+In each group choose four separated internal windows of comparable numbers \(n\asymp\sqrt N\) of its block-end dates, in chronological order. For iid uniform end labels, the count of matching pairs between windows one and three has mean \(\lambda\asymp1\) and variance at most \(\lambda\), since different match indicators are pairwise independent even when one date is shared. By Cauchy--Schwarz its probability of being positive is at least \(\lambda/(1+\lambda)\), uniformly bounded below. After selecting a matching label \(x\), the independent windows two and four also have a match with uniformly positive probability. Their expected number of matches with the specified label \(x\) is \(O(n^2/N^2)=o(1)\), so a distinct matching label \(y\) may be chosen. The resulting four dates interlace. The conditional probability that either selected pair has equal immediate successor labels is at most \(4p_*\) by the bridge bound. The iid comparison consequently proves a uniform positive probability \(c_0'>0\) of a group with such an interlaced choice and both successor mismatches.
+
+The probability of any bad source group, in the previous substring sense, is superpolynomially small: use the same rank argument over all cyclic starting pairs in the original word and obtain \(m^2Np_*^{r_0/2}/Z_m\). On the remaining source words the described good groups admit a nonidentity rewire. Swapping outgoing continuations at two ends carrying the same label preserves the directed edge multiplicity array exactly; the second transposition does so as well. The intergroup edges have not changed. Thus selecting these rewires in any subset of such groups yields distinct rooted targets of the same directed edge array, and every nonempty subset contributes exactly \(|A_0(\mathbf i)|^2\) in \(\mathcal W_{\rm same}\).
+
+Let \(G\) be the number of groups possessing the indicated switches when no source group is bad, and zero otherwise. Then \(\mathbb E_{\mu_m}G\geq(c'_0-o(1))K\), with no claim of independence between groups. The constructed families give
+\[
+ \sum_{\mathcal W_{\rm same}} A_0(\mathbf i)\overline{A_0(\mathbf j)}
+ \geq Z_m\,\mathbb E_{\mu_m}(2^G-1)
+ \geq Z_m\big(2^{(c'_0-o(1))K}-1\big)
+ \geq\exp(c_A\sqrt N/\log N),
+\]
+by Jensen's inequality. Since the complete union has the signed bound \eqref{eq:local-compensation-negligible} and is symmetric, subtracting its positive equal-edge sector proves \eqref{eq:local-compensation-negative}. All pairs have equal occupation, so their physical coupling phases cancel.
+\end{proof}
+
+This construction demonstrates an explicit family in which exact unitarity at independent changed ends, followed by a once-counted product over fixed endpoints, cancels an exponentially growing positive Eulerian contribution against its own differing-edge complement. It requires neither bounds on the full trace nor estimates of unequal-occupation terms. It remains a localized reordering relation; fully asynchronous remainders outside it are not estimated.
+
+
+\noindent\mbox{BGS-TRACE-1394}.
+\BgsSource{mathematics/fixed-map/native_explicit_local_endpoint_product_eulerian_compensation.md}{Proof and scope}.
+
+
+\subsection{Global chord-switch compensation at a logarithmically near-extensive rate}
+The exact compensation inside long-oriented rewirings can be increased from separate local switches to a global binary chord mechanism. Retain the actual generator-basis \(M\), \(P=|M|^2\) with uniform centered gap \(\rho<1\) and \(p_*=\max P\le CN^{-c_0}\). Fix \(m\in[aN,bN]\). Let \(\mathcal R_N\) be the previously proved maximal once-counted long-oriented reordering relation, with minimum intact segment length \(H_{\min}=\lceil C_D\log N\rceil\), between 3 and \(\lfloor m/H_{\min}\rfloor\) cuts, a genuinely changed next label at every cut, and cyclic rotations and reversals excluded. Its complete signed subtotal is \(O_D(N^{-D})\) by the constant one-step-gap version of the maximal cancellation theorem. Let \(\mathcal E\) be equality of complete directed edge multiplicity arrays.
+
+\begin{proposition}[Global compensation inside the controlled relation]
+There are \(c,c'>0\) such that uniformly in the Heisenberg band and every real common coupling,
+\[
+ \sum_{\mathcal R_N\cap\mathcal E}A(i)\overline{A(j)}
+       \ge \exp\!\left(cN/(\log N)^2\right),\qquad
+ \sum_{\mathcal R_N\setminus\mathcal E}A(i)\overline{A(j)}
+       \le-\exp\!\left(c'N/(\log N)^2\right).
+\]
+These are real signed subtotals of the same once-counted relation, whose total is negligible.
+\end{proposition}
+
+\paragraph{Binary chord algebra.}
+Let a directed circle have \(B\) positions with successor \(\sigma(a)=a+1\bmod B\), and let disjoint endpoint pairs be chords. For a selected subset \(S\), switch successors at both endpoints of every selected chord, obtaining \(\sigma\prod_{(a,b)\in S}(a\,b)\). Write \(A_S\) for the crossing adjacency matrix over \(\mathbb F_2\), i.e.\ entry one when the two chords interlace. The number of cycles of the switched permutation is
+\[
+                         1+\operatorname{nullity}_{\mathbb F_2} A_S.
+ \tag{1}
+\]
+Indeed a binary function \(f\) constant on its cycles has dimension equal to their number. On the original circle define jumps \(j_v=f(v+1)+f(v)\). Unselected positions have zero jump; at the two endpoints \(a,b\) of a selected chord \(c\), the switched equalities give the identical jump \(x_c=f(a)+f(b)\). Conversely any base value of \(f\) and equal pair jumps \(x_c\) determine \(f\) consistently around the original circle since the total jump vanishes. Orient \(a<b\); the recovered difference \(f(a)+f(b)\) equals
+\(x_c+\sum_{d\text{ crossing }c}x_d\), because each fully interior chord contributes twice and each crossing once. Thus the switched requirements are precisely \(A_Sx=0\). This establishes (1). The selected chords give one full cycle iff \(A_S\) is nonsingular.
+
+An alternating matrix \(A\) over \(\mathbb F_2\) of rank \(r\) has at least \(2^{r/2}\) nonsingular principal subsets, including the empty one. Successive nonzero off-diagonal two-by-two pivots have alternating Schur complements and lower the rank by two. Induction using a nonsingular principal subset of the complement and both pivot endpoints therefore finds a nonsingular principal matrix of order \(r\), and it suffices to prove the count in that matrix. For an invertible alternating matrix, its determinant in characteristic two equals the parity of perfect matchings of its off-diagonal graph: terms containing a cycle of length at least three cancel with reversal of a canonically chosen such cycle by symmetry, while fixed points give zero and the remaining disjoint transpositions are matchings. Fix a vertex \(u\). Grouping matchings by its partner gives some edge \(uv\) for which the complementary principal matrix is invertible. The Schur complement of the two-by-two pivot on \(uv\) is also invertible alternating, of order \(r-2\). Inductively the complementary principal matrix supplies at least \(2^{(r-2)/2}\) nonsingular subsets excluding both pivot vertices; the Schur complement supplies as many subsets which, adjoined to both pivot vertices, are nonsingular by the block determinant identity. The classes are disjoint, proving the assertion from order zero.
+
+\paragraph{Rank of a uniform matching on cyclic endpoints.}
+Let \(\pi\) be a uniform perfect matching involution on \(n=2q\) endpoints and \(\sigma(v)=v+1\bmod n\). For each fixed \(\ell\), the expected number of \(\ell\)-cycles of \(\sigma\pi\) is \(O_\ell(1)\). To prove this, an ordered list \(v_1,\ldots,v_\ell\) of distinct cycle vertices, indices cyclic modulo \(\ell\), prescribes \(\pi(v_i)=v_{i+1}-1\). Classify by the pattern of internal matching pairs among the chosen vertices, say \(t\) unordered pairs; there are only finitely many such patterns for fixed \(\ell\). Each internal pair of indices \(i,j\) imposes \(v_{i+1}=v_j+1,\ v_{j+1}=v_i+1\). The resulting \(2t\) directed adjacency constraints have indegree and outdegree at most one. A directed constraint cycle of length at most \(\ell<n\) is impossible, as it would advance a physical index by a nonzero length less than \(n\) and return to itself. Therefore the constraints form paths and isolated variables, and there are at most \(n^{\ell-2t}\) assignments (one free index per component). Any inconsistent external partner invalidates an assignment. For a valid assignment the number of distinct prescribed matching edges is \(\ell-t\); its probability under a uniform matching is
+\[
+ \big[(n-1)(n-3)\cdots(n-2(\ell-t)+1)\big]^{-1}
+                                      \le C_\ell n^{-\ell+t}.
+\]
+Thus the expected ordered-list contribution of this pattern is \(O_\ell(n^{-t})\), which proves the claim upon summation. For any fixed cutoff \(J\), the number of cycles of length at most \(J\) is consequently \(O_{\mathbb P,J}(1)\), and the number of longer cycles at most \(2q/(J+1)\). Letting first \(q\) and then \(J\) tend to infinity shows that the total number of cycles is \(o_{\mathbb P}(q)\). By (1) the crossing matrix of the complete random chord diagram has rank \(q-o_{\mathbb P}(q)\). Only relative cyclic order matters, so the conclusion is valid when unpaired circle positions have been suppressed.
+
+\paragraph{Actual repeated end labels.}
+Take \(L_N=\lceil C\log N\rceil\ge H_{\min}\) for sufficiently large fixed \(C\). Divide the source into \(B=\lfloor m/L_N\rfloor\) deterministic contiguous blocks with lengths \(\ell_a\in[L_N,2L_N]\). Under the exact closed incoherent probability \(\mu_m(i)=|A(i)|^2/Z_m,\ Z_m=\operatorname{Tr}P^m=1+O(N\rho^m)\), their end labels have joint law
+\[
+ Z_m^{-1}\prod_{a\bmod B}(P^{\ell_{a+1}})_{e_{a+1},e_a}.
+\]
+Every factor is \(N^{-1}(1+O(N\rho^{L_N}))\), uniformly. Choose \(C\) with \(BN\rho^{L_N}\to0\); the likelihood ratio to \(B\) independent uniform end labels tends uniformly to one, and in particular their joint law is \(o(1)\)-close in total variation.
+
+Use as chords the two end dates of every label occurring exactly twice among these endpoints (not necessarily exactly twice in the full word). In the independent-uniform comparison their number \(q\) has
+\[
+ \mathbb E q=N\binom B2N^{-2}(1-1/N)^{B-2}\sim B^2/(2N).
+\]
+For two distinct specified labels their exact-two joint probability is \((B)_4(2!)^{-2}N^{-4}(1-2/N)^{B-4}\), asymptotic to the product of marginal probabilities. Since \(B^2/N\asymp N/\log^2 N\to\infty\), the second moment gives \(q=(1+o_{\mathbb P}(1))B^2/(2N)\), uniformly on the band. Conditional on the label histogram and the endpoint positions occupied by exact-two labels, every matching of these positions is equally likely: assigning its \(q\) pairs to the specified labels gives \(q!\) equally weighted multiset assignments, independent of the matching. Thus the preceding rank conclusion applies conditionally, and both high-probability estimates transfer to the actual end law.
+
+Remove a chord if the labels immediately succeeding its two end dates are equal. Conditional on all end labels, interiors of distinct bridges are independent; each immediate successor \(u\) after \(e_a\) has distribution
+\[
+ \frac{P_{u,e_a}(P^{\ell_{a+1}-1})_{e_{a+1},u}}
+             {(P^{\ell_{a+1}})_{e_{a+1},e_a}},
+\]
+whose maximal atom is at most \(2p_*\) for sufficiently large \(N\). Distinct end dates involve different bridge variables. Hence the conditional expected fraction of failed chords is at most \(2p_*\); Markov's inequality gives \(o_{\mathbb P}(q)\) deletions. Removing a row and column reduces rank by at most two, so the remaining eligible chord matrix still has rank \(q-o_{\mathbb P}(q)\). This uses actual stochastic gap and entry cap, not independence of the physical quantum phases.
+
+\paragraph{Distinct positive targets in the exact relation.}
+Retain also the globally good-source condition of the maximal-rewire theorem, namely distinct cyclic forward length-\(L_0\) substrings and absence of equal forward/backward windows of that length, where \(L_0=A\log N\). Its forced-slot bound gives bad probability at most \(2m^2Np_*^{(L_0-2)/2}/Z_m=o(1)\). Thus the good-source, chord count, rank and successor conditions hold simultaneously with probability tending uniformly to one.
+
+Each nonempty eligible subset with nonsingular crossing matrix yields a single full block cycle by (1). Traverse the intact blocks in its new order, rooting at the original first block. Both endpoints of any chord have the same end label, so their swapped outgoing edges are merely exchanged; hence every directed edge multiplicity is unchanged. Eligibility ensures truly different successor labels at all switched ends. Merge intact adjacent blocks across unchanged ends. The selected endpoints are exactly the cuts, at most \(B\le\lfloor m/H_{\min}\rfloor\), and every intact segment has length at least \(L_N\ge H_{\min}\). A nonempty nonsingular alternating subset has at least two chords, hence at least four cuts. The unique forward-substring condition and genuine cut mismatch exclude a full cyclic rotation; absence of forward/backward coincidence excludes reversal. Thus every target belongs to \(\mathcal R_N\cap\mathcal E\).
+
+Distinct chord subsets specify distinct successor permutations; on good sources the exact maximal-rewire theorem's detectable-endpoint argument ensures every admitted rooted target has a unique intact-segment positional descriptor. Thus distinct subsets give distinct rooted targets even with repeated individual labels. By the elementary matrix count there are at least \(2^{(1-o(1))q/2}-1\) distinct positive targets for each typical source, every pair having weight \(|A(i)|^2\). Summing them proves the quantitative bound; more precisely along \(m/N\to s\),
+\[
+ \liminf_{N\to\infty}
+   \frac{\log^2N}{N}\log\!\left(
+        \sum_{\mathcal R_N\cap\mathcal E}A(i)\overline{A(j)}\right)
+                   \ge \frac{s^2\log2}{4C^2}.
+\]
+Indeed \(B\sim sN/(C\log N)\), \(q\sim B^2/(2N)\), and rank is \((1-o(1))q\) with probability tending to one; apply these estimates with arbitrarily small fixed tolerance and \(Z_m\to1\). The positive exponent is uniform on the compact band. The two parts of the relation are symmetric in source and target (inverse segment reordering preserves the cut mismatch and length conditions, and the exclusions are symmetric), so their signed sums are real. Subtracting the positive part from the already established complete \(O_D(N^{-D})\) signed subtotal proves the negative bound.
+
+The enormous compensation is therefore located inside the same exactly controlled long-oriented reordering relation, for a number of potential cuts of order \(N/\log N\) and with logarithmically near-extensive signed exponents. This is stronger than deduction from the global bound \(|\operatorname{Tr}U^m|^2\le N^2\). It does not cover arbitrary dense short-segment reordering or evaluate the unmarked canonical statistic.
+
+
+\noindent\mbox{BGS-TRACE-1395}.
+\BgsSource{mathematics/fixed-map/native_global_chord_switch_extensive_long_rewire_compensation.md}{Proof and scope}.
