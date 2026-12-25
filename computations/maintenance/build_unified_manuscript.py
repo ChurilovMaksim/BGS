@@ -121,11 +121,21 @@ def main()->None:
     record={'status':'RUNNING','started_utc':dt.datetime.now(dt.timezone.utc).isoformat(),
             'scope':scope+', no horizontal overflow or unresolved references/citations, immutable TeX inputs. Mathematical truth and page-image inspection are separate.',
             'engine_kind':kind,'engine':version,'source_sha256':before,'passes':[]}
-    dated = re.search(r"\\date\{Research manuscript --- ([0-9]{1,2} [A-Za-z]+ [0-9]{4})\}",
-                      (MANUSCRIPT/'BGS_unified.tex').read_text(encoding='utf-8'))
-    if dated is None:
-        raise SystemExit('Missing maintained edition date in unified TeX')
-    edition = dt.datetime.strptime(dated[1], '%d %B %Y').replace(tzinfo=dt.timezone.utc)
+    master = (MANUSCRIPT/'BGS_unified.tex').read_text(encoding='utf-8')
+    if r'\date{Research manuscript --- \BgsRegistryDate}' in master:
+        snapshot_text = (MANUSCRIPT/'registry_snapshot.tex').read_text(encoding='utf-8')
+        dated = re.search(r"\\newcommand\{\\BgsRegistryDate\}\{([0-9]{1,2} [A-Za-z]+ [0-9]{4})\}", snapshot_text)
+        if dated is None:
+            raise SystemExit('Missing maintained registry edition date')
+        edition = dt.datetime.strptime(dated[1], '%d %B %Y').replace(tzinfo=dt.timezone.utc)
+        registry = json.loads((ROOT/'record/claims.json').read_text(encoding='utf-8'))
+        if edition.date().isoformat() != registry['updated']:
+            raise SystemExit('Registry edition date and living manuscript disagree')
+    else:
+        dated = re.search(r"\\date\{Research manuscript --- ([0-9]{1,2} [A-Za-z]+ [0-9]{4})\}", master)
+        if dated is None:
+            raise SystemExit('Missing maintained edition date in unified TeX')
+        edition = dt.datetime.strptime(dated[1], '%d %B %Y').replace(tzinfo=dt.timezone.utc)
     record['edition_date'] = edition.date().isoformat()
     env=dict(os.environ,SOURCE_DATE_EPOCH=str(int(edition.timestamp())),FORCE_SOURCE_DATE='1',TZ='UTC')
     if kind=='pdflatex':

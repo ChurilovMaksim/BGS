@@ -1,0 +1,77 @@
+# Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil
+
+**Registry:** BGS-TRACE-1322.
+
+## Closed broad traces and the local angular scattering pencil
+
+For the literal zero-twist adjoint $Q=\operatorname{Ad}U_N$, remove its reducing scalar and split the remaining space by the broad ordinary hard Green aperture $P=P_G^{\eqref{eq:broad-delay-pencil-1}}-P_{\rm sc}$ and its outside complement. Write $$Q|_{I^\perp}=\begin{pmatrix}A&B\\ C&D\end{pmatrix},
+ \qquad d=\operatorname{rank}P .$$ The aperture radius is fixed and sufficiently small in the ordinary physical label norm (in particular the literal broad radii $C_G\tau N$, $C_G\le10^6$, with the prescribed adapted-coordinate convention). The preceding true broad power bound gives $\|A^n\|\le 2^{-\lfloor n/T\rfloor}$, with $T=O((\log N)^2(1+\log\log N)^3)$.
+
+::: theorem
+[]{#thm:native-broad-delay-static-angular-pencil label="thm:native-broad-delay-static-angular-pencil"} For every fixed integer $q\ge0$, $$\sum_{n\ge1}n^q|\operatorname{Tr}A^n|
+                               \le C_q\tau+o(1).
+ \label{eq:broad-delay-pencil-1}$$ The error can be taken to be any prescribed inverse power of $N$. In fact the actual algebraic spectral radius of $A$ is bounded by a fixed $\rho_1<1$ uniformly. This assertion is not a uniform physical operator-norm power estimate.
+
+Let $$X(z)=(z-A)^{-1}B,\qquad S(z)=D+C(z-A)^{-1}B .$$ On the unit circle, this is the exact unitary exterior scattering of the unmarked finite unitary. Its delay trace obeys $$\operatorname{Tr}(X(e^{it})^*X(e^{it}))
+ =d+2\Re\sum_{n\ge1}e^{-int}\operatorname{Tr}A^n
+ =d+O(\tau)+o(1)                                        \label{eq:broad-delay-pencil-2}$$ uniformly in $t$, and every fixed derivative of its nonconstant part has the same bound with a derivative-dependent constant.
+
+Fix $L>0$, and put $$\begin{gathered}
+ V(t)=e^{-it}S(e^{it}),\quad S_0=S(1),\quad Y(t)=S_0^*V(t),\\
+ U_c(t)=Y(t)^*,\qquad H(t)=i(I-U_c(t))(I+U_c(t))^{-1}.
+ \end{gathered}$$ The last operator is self-adjoint on $|t|\le(L+1)/N$ for all sufficiently large $N$. Let $P_+$ project onto the complement of the $-1$ eigenspace of $S_0$, and define on its range $$\begin{split}
+ H_0&=i(I-S_0)(I+S_0)^{-1},\\
+ G_+&=P_+(I+X(1)^*X(1))P_+,\\
+ H_{\rm eff}&=2G_+^{-1/2}H_0G_+^{-1/2},\\
+ K_2&=G_+^{-1/2}P_+H''(0)P_+G_+^{-1/2}.
+ \end{split}$$ The Hermitian quadratic pencil $$F_2(t)=H_{\rm eff}-tI-t^2K_2
+ \label{eq:broad-delay-pencil-3}$$ has, by its real zero crossings counted with multiplicity, the complete actual non-scalar gap-angle count on every interval of $[-L/N,L/N]$, squeezed with endpoint slack $C_L T^3/N^3$ and no additive count loss. The analogous linear pencil has slack $C_LT^2/N^2$. The one removed scalar angle is restored exactly. In particular for every fixed compact Lipschitz microscopic test on this window, the normalized gap count difference for the quadratic pencil is $O(T^3/(N\log N))=o(1)$. This local description does not evaluate the spectrum of the static exterior pencil.
+:::
+
+::: proof
+*Proof.* *Weighted closed histories.* Use the exact lifted zero-deck Weyl estimates with the bare adapted label norm $r(l)=|l_u|+|l_s|$ and weight $q(l)=\exp[-\sigma(|l_u|-|l_s|)]$, $\sigma=1/10$; the inverse convention interchanges the two adapted directions. For the bare linear label map $A_{\rm lin}$, $q(A_{\rm lin}l)/q(l)\le\exp(-0.08r(l))$. The exact sine-generator relative Dyson estimate for the kick gives the weighted total-jump column bound $\exp(1200\tau |l|_*)$, and the sub-column of nonzero total jumps is bounded by $\exp(1200\tau |l|_*)-1$. The latter follows by omitting the zeroth Dyson term. Consequently the weighted cat-then-kick nonzero-label column sum is bounded by $e^{-c r(l)}\le\rho<1$ with fixed $c>0,\rho<1$. The weighted nonzero-jump sub-column is bounded by $$C\tau r(l)e^{-c r(l)}.                                  \label{eq:broad-delay-pencil-4}$$ These bounds hold upon retaining the absolute entries of the truncated lifted kernels and projecting onto the hard aperture. They use the exact sine coefficients, including their actual finite-coupling dependence.
+
+Choose the cut radius $J_0$ for total integer kick jumps independently of the physical radius $R_P\le C_G\tau N$: $$J_0=\lceil100R_P+240\tau N+C_{D_0}\log(2N)\rceil .$$ The exact full kick tail in ordinary operator norm is at most $\delta_N\le\exp(12\tau N-J_0/10)$. The retained labels and cut jumps cannot wrap in the finite residue chart, since $6R_P+J_0$ is strictly below a fixed fraction of $N$ for the literal fixed small radius and all large $N$. Thus the cut lifted matrix is the actual cut finite matrix on these retained labels with the prescribed phases. Zero is reducing and has been removed.
+
+Let $A_{\rm cut}$ denote its nonscalar hard block. Similarity by $q(l)$ followed by absolute values produces a positive column kernel of norm at most $\rho$. Its nonzero-jump sub-kernel satisfies [\[eq:broad-delay-pencil-4\]](#eq:broad-delay-pencil-4){reference-type="eqref" reference="eq:broad-delay-pencil-4"}. Every closed retained integer path of positive length with nonzero starting label has a nonzero total jump at some step: otherwise it would satisfy $A_{\rm lin}^n l=l$ with $l\ne0$, impossible for a hyperbolic integer linear automorphism. The similarity weights cancel on a closed path. Mark a nonzero jump (allow all $n$ choices), rotate the cyclic trace to make that jump first, and sum the positive absolute weights. Its starting column cost is bounded by [\[eq:broad-delay-pencil-4\]](#eq:broad-delay-pencil-4){reference-type="eqref" reference="eq:broad-delay-pencil-4"}, and each remaining step has column norm at most $\rho$; the return condition cannot enlarge the sum. Hence $$|\operatorname{Tr}A_{\rm cut}^n|
+ \le C\tau n\rho^{n-1}
+       \sum_{l\in\mathbb Z^2\setminus0}r(l)e^{-c r(l)}
+ \le C'\tau n\rho^{n-1}.                                 \label{eq:broad-delay-pencil-5}$$ No condition-number factor is incurred in this closed trace.
+
+On the actual retained finite aperture the diagonal weight has condition ratio at most $e^{2\sigma R_P}$. Cauchy--Schwarz in a column, in dimension at most $N^2$, therefore gives the true-minus-cut weighted absolute column norm bound $$\epsilon_N\le N e^{2\sigma R_P}\delta_N
+ \le N e^{-9.8R_P-12\tau N}(2N)^{-C_{D_0}/10}.$$ This is an arbitrary inverse power by the fixed cutoff coefficient. The weighted true matrix has column norm at most $\rho+\epsilon_N\le\rho_1<1$. Similarity gives the uniform algebraic spectral-radius statement, but not a uniform unweighted physical power bound. Telescoping powers in the weighted column norm and bounding the trace by $d$ times that norm gives $$|\operatorname{Tr}A^n-\operatorname{Tr}A_{\rm cut}^n|
+                      \le d n\epsilon_N\rho_1^{n-1}.$$ Together with [\[eq:broad-delay-pencil-5\]](#eq:broad-delay-pencil-5){reference-type="eqref" reference="eq:broad-delay-pencil-5"} this proves [\[eq:broad-delay-pencil-1\]](#eq:broad-delay-pencil-1){reference-type="eqref" reference="eq:broad-delay-pencil-1"}.
+
+*Exact delay trace and derivative bounds.* The unitary row identity $AA^*+BB^*=I$ yields for $|z|=1$, with $R=(I-\bar z A)^{-1}$, $$R(I-AA^*)R^*=R+R^*-I.$$ This follows by multiplication by the two inverse factors. Since $X(z)=\bar z R B$, take the trace and use the convergent power expansion of $R$. The resulting exact series is [\[eq:broad-delay-pencil-2\]](#eq:broad-delay-pencil-2){reference-type="eqref" reference="eq:broad-delay-pencil-2"}, and [\[eq:broad-delay-pencil-1\]](#eq:broad-delay-pencil-1){reference-type="eqref" reference="eq:broad-delay-pencil-1"} controls each fixed angular derivative of its nonconstant part. The exact positive scattering delay identity $$iS(e^{it})^*\partial_t S(e^{it})=X(e^{it})^*X(e^{it})$$ therefore gives a determinant phase derivative of $-d+O(\tau)+o(1)$ uniformly in angle.
+
+For the local operator estimates, also use the exact row energy sum $\sum_{n\ge0}A^nBB^*(A^*)^n=I$. For any scalar array $a_n$, $$\Big\|\sum_{n<T}a_n A^n B\Big\|^2
+ \le \Big(\sum_{n<T}|a_n|^2\Big)
+       \Big\|\sum_{n<T}A^nBB^*(A^*)^n\Big\|
+ \le\sum_{n<T}|a_n|^2.$$ Split the Fourier resolvent series for $X(e^{it})$ into blocks of length $T$, and take $a_n=(-i(n+jT+1))^q e^{-i(n+jT+1)t}$ in block $j$. The actual power bound $\|A^{jT}\|\le2^{-j}$ then gives $$\|\partial_t^q X(e^{it})\|\le C_qT^{q+1/2}.
+ \label{eq:broad-delay-pencil-6}$$ Put $G(t)=I+X(e^{it})^*X(e^{it})$. Thus $G\ge I$ and $\|G^{(q)}\|\le C_qT^{q+1}$. The exact delay identity gives $V'=-iVG$, hence $Y'=-iYG$ and $U_c'=iG U_c$. Since $Y(0)=I$, $\|Y(t)-I\|\le CT|t|$. On the claimed window its Cayley denominator is uniformly invertible. Differentiation yields $$H(0)=0,\qquad H'(0)=G(0)/2,\qquad
+ \|H^{(q)}(t)\|\le C_qT^q\quad(q\ge1).                    \label{eq:broad-delay-pencil-7}$$ Moreover, with $J_c=U_c^*G U_c\ge I$, $$H'(t)=2(I+U_c^*)^{-1}J_c(I+U_c)^{-1}\ge I/2.
+ \label{eq:broad-delay-pencil-8}$$ To verify the sign, write $H=2i(I+U_c)^{-1}-iI$ and differentiate, using $(I+U_c)^{-1}U_c=(I+U_c^*)^{-1}$. The lower bound follows from $\|I+U_c\|\le2$.
+
+*Exact microscopic angle equation.* The unmarked Schur determinant shows that $e^{it}$ is an eigenvalue of the original $Q|_{I^\perp}$ exactly when $V(t)$ has eigenvalue one, with equal kernel dimension: the eliminated coordinate is uniquely $X(e^{it})y$. Equivalently the latter equation reads $S_0y=U_c(t)y$. Set $v=(I+U_c)y$. A solution has $v=(I+S_0)y\in P_+$ and satisfies $H_0v=P_+H(t)P_+v$. Conversely, for such $v\ne0$, set $y=(I+U_c)^{-1}v$. The latter self-adjoint equation gives $$P_+y=(I+S_0)^{-1}v$$ on the plus range, by writing each Cayley transform as $2i(I+U)^{-1}-iI$. The minus-one range automatically satisfies $(I+S_0)y=v$, because both sides vanish there. Thus $(I+S_0)y=(I+U_c)y$, proving $S_0y=U_c y$. This also shows the kernel multiplicities coincide. The possibly nontrivial minus-one subspace has therefore not been silently assumed absent.
+
+The exact Hermitian flow on $P_+$ is $$F(t)=2G_+^{-1/2}(H_0-P_+H(t)P_+)G_+^{-1/2}.$$ By [\[eq:broad-delay-pencil-8\]](#eq:broad-delay-pencil-8){reference-type="eqref" reference="eq:broad-delay-pencil-8"}, it is strictly decreasing in Loewner order, with $F'(t)\le -cT^{-1}I$, since $I\le G_+\le CTI$. Its continuous ordered eigenvalue curves cross zero at precisely the original unmarked eigenangles, including their unitary multiplicities. Taylor expansion and [\[eq:broad-delay-pencil-7\]](#eq:broad-delay-pencil-7){reference-type="eqref" reference="eq:broad-delay-pencil-7"} show $$F(t)=F_2(t)+O_{\rm op}(T^3|t|^3).$$ The quadratic model also satisfies $F_2'(t)=-I-2tK_2\le -I/2$ on the enlarged microscopic window, by $\|K_2\|\le CT^2$. Omitting the quadratic term instead gives the linear model with error $O(T^2|t|^2)$.
+
+For $\delta=C_LT^3/N^3$ with a sufficiently large coefficient, Weyl's Hermitian eigenvalue inequality bounds the difference of each ordered exact and quadratic-model eigenvalue by $\delta/4$ throughout the enlarged window. Both curves are strictly decreasing, and the model slope is at most $-1/2$. An exact crossing in the smaller window, or a model crossing there, has the unique crossing of the same ordered index in the other flow within $\delta$: the model curve's signs at the two offsets bracket the exact curve, and conversely. This gives the labelled two-sided count squeeze, counting coincident crossings with multiplicity and using strict endpoint slack. The linear case has the same proof with $C_LT^2/N^2$. Finally the actual short-clock Fejér cap bounds the true number of directed gap angles in a fixed enlarged microscopic window by $O_L(N^2/\log N)$, including stationary multiplicities. The model count is bounded by the actual count in a slightly enlarged window using the squeeze. A compact Lipschitz test $g(Nt)$ changes by at most $N\|g\|_{\rm Lip}\delta$ on a labelled pair. After normalized pair counting by $1/N$, the total error is $O_g(T^3/(N\log N))$, proving the local statement. ◻
+:::
+
+The uniform determinant delay constrains the sum, not the individual angular phase velocities of the exterior scattering. The effective pencil is assembled from the actual broad exterior block and the positive delay operator; determining their local spectral distribution remains necessary to evaluate the unmarked canonical form factor.
+
+#### Polynomial-weight improvement and complete inside determinant.
+
+The earlier exact dyadic weight estimate for zero-deck propagation also applies to every orthogonal coordinate cutoff in this retained no-wrap integer chart. Its weight is constant on the dyadic stable and unstable blocks, equal to $2^{4(k+1)}$ and $2^{-4(k+1)}$ respectively, where $k=\lfloor\log_2(4\max(|l_u|,|l_s|))\rfloor$. There are at most twelve admitted blocks in each row and column, weight ratio at most $2^{-8}$, and each admitted physical block has operator norm at most $1+\delta_N$ by compression of the true unitary kick. The disallowed weighted row and column estimates from the exact relative jump moment are both at most $.01$. These bounds persist under projection and the increased total jump cutoff. Thus the weighted cut operator norm is less than $1/8$. The polynomial weight condition ratio on the retained range is at most $C(1+R_P)^8$, and hence the true-minus-cut error after this similarity is bounded by $C(1+R_P)^8\delta_N=o(1)$. It follows that the actual nonscalar compression satisfies $$\|A^n\|\le C(1+R_P)^8\,7^{-n}.$$ Together with unweighted contractivity this permits $T=\lceil C_T\log N\rceil$ in the true power bound and throughout Theorem [\[thm:native-broad-delay-static-angular-pencil\]](#thm:native-broad-delay-static-angular-pencil){reference-type="ref" reference="thm:native-broad-delay-static-angular-pencil"}. In particular the static linear and quadratic angular slack improve to $O_L((\log N)^2/N^2)$ and $O_L((\log N)^3/N^3)$, respectively.
+
+For any fixed $r_*>1$ with $r_*\rho_1<1$, the exponentially summable true trace estimate gives, on the analytic branch vanishing at $z=0$, $$\sup_{|z|\le r_*}|\log\det(I-zA)|
+ \le\sum_{n\ge1}\frac{r_*^n}{n}|\operatorname{Tr}A^n|
+                         \le C_{r_*}\tau+o(1).$$ Thus the whole nonscalar inside determinant factor is nearly constant on a fixed disk extending beyond the unit circle. This assertion does not concern the outside determinant.
+
+#### Improved signed occupancy threshold.
+
+Write $F(w)=A+wB(I-wD)^{-1}C$ for the exact first-return operator in the complete signed occupancy identity. It is a contraction for $|w|<1$, and $\|F(w)-A\|\le |w|/(1-|w|)$. At radius $r_N=c_*/T$ with sufficiently small fixed $c_*>0$, telescoping T-th powers gives $$\|F(w)^T\|\le\|A^T\|+\frac{T|w|}{1-|w|}
+                         \le3/4\quad (|w|\le r_N).$$ The exact marked determinant coefficient formula $a_{m,j}=\frac{m}{m-j}[w^j]\operatorname{Tr}F(w)^{m-j}$ for $j<m$, with Cauchy's bound on this disk, yields $$|a_{m,j}|
+ \le \frac{m}{m-j}N^2(T/c_*)^j
+                         (3/4)^{\lfloor(m-j)/T\rfloor}.$$ For $j\le c_1m/(T\log(2T))$ with sufficiently small fixed $c_1>0$, summing these complete signed coefficients gives $O(N^2m e^{-c_2m/T})$, uniformly at $m\asymp N$. Since $T=O(\log N)$, this deletes the entire signed union with outside occupancy $O(m/(\log N\log\log N))$, including arbitrary fragmentation of inside visits. The remaining outside-dense histories are not controlled by this estimate.

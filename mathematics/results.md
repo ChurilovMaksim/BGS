@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1384 registered claims: 1292 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1387 registered claims: 1295 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1274 claims)
+### TRACE family (1277 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2510,5 +2510,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1318` | **PROVED** | Strictly subcubic true broad Green rank by square-root marginal uniformization |
 | `BGS-TRACE-1319` | **PROVED** | Complete signed high-inside occupancy deletion for the original canonical second trace |
 | `BGS-TRACE-1320` | **PROVED** | Operator-norm bounded real transport flatness and full polynomial winding access |
+| `BGS-TRACE-1321` | **PROVED** | Complete matched and cyclic-near itinerary sectors in the squared canonical statistic |
+| `BGS-TRACE-1322` | **PROVED** | Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil |
+| `BGS-TRACE-1323` | **PROVED** | Actual exterior marking, stationary absorption and microscopic weak-mark localization |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
