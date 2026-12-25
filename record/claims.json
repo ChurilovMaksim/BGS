@@ -33480,7 +33480,9 @@
       "boundary": "For every sufficiently large fixed odd N at literal coupling, exact P(p_h)=0 and all-twist mean squared trace H2=1+O(exp(-cm)) uniformly by the scalar pressure theorem. Actual twist-adjoint transfer has simple scalar peripheral eigenvalue and a common spectral-radius gap on a fixed weaker Holder space. A separate fully untruncated zero-deck weighted nuclear ell^1 transfer contracts the nonscalar subspace uniformly, giving all-odd-dimension all-period positive trace directly. Uniform norm/resolvent prefactors and distinguished zero-twist readout at m~N remain unproved.",
       "state": "proved",
       "external_dependencies": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeUniqueDeckRelift.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
@@ -33878,6 +33880,221 @@
       "boundary": "Literal selected four-corner actual tensor, exact moving cosine-defect spectral projectors and two-end Green aperture: chronological monitored block norm <=(1−c(1+L)^−3)^1/2 for L~log N using only fixed-step exact Weyl/Egorov and CCR. Entire anisotropic local spectral subspace has rank >=cN^epsilon_* for strictly positive exact multiplier exponent. Not free unmonitored arbitrary state, whole trapped measure or fourth moment.",
       "state": "proved",
       "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1266",
+      "title": "Actual negative-pressure soft monitoring and signed exponential deletion of high-density near-diagonal histories",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md",
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261"
+      ],
+      "dependency_scope": "Independent source/application audits of torus hyperbolic dispersion, four-overlap fixed-word entropy, all-order quadratic partition, sparse interruptions and complex Cauchy coefficient extraction passed (Pell, Annular, Literature).",
+      "evidence": [
+        "evidence/research/native_full_diagonal_monitored_pressure_contraction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Exact positive smooth near-full-diagonal monitor contracts in O(log N) steps; on m asymp N, all chronological operator histories with at least (1−δ)m active factors, including all coherent signs, have exponentially small total norm. No control of lower-density history coefficients or arbitrary hard Green-aperture products.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1267",
+      "title": "Actual bounded-product cotangent spectrum and sharp logarithmic simultaneous monitor defect",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md",
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1263",
+        "BGS-TRACE-1266"
+      ],
+      "dependency_scope": "Independent exact grouped generator, uniform sampled smooth-family errors, symplectic lift spectrum, permutation projection and polynomial rank estimates passed; sharp simultaneous monitor lower and upper bounds independently checked by Spectral and Annular.",
+      "evidence": [
+        "evidence/research/native_bounded_product_tangent_lift_and_low_total_near_invariants/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual fixed-time continuum limit is a cotangent-lift unitary of pure Lebesgue spectral type with infinite multiplicity. Polynomial-rank actual pseudo-eigenspaces in low-total aperture, orthogonal to the two exact permutation invariants, have Q−z defect O(1/log N) and polynomial-small diagonal-monitor leakage, saturating the universal logarithmic lower bound. No eigenvalue claim for nonnormal compression or full Heisenberg moment.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1268",
+      "title": "Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md",
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261",
+        "BGS-TRACE-1265"
+      ],
+      "dependency_scope": "Independent audits of four-dimensional functional CLT, fixed-corner nondegenerate covariance, uniform moving exact spectral distance projectors, uncertainty and Bessel packing, and primary Melbourne–Nicol and Parry–Pollicott theorem hypotheses passed (Literature, Pell).",
+      "evidence": [
+        "evidence/research/native_positive_trapped_measure_moving_monitored_gate_fclt/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual Haar-induced and symmetric half-pressure Gibbs trapped-center sets have positive measure at least 1/4−ε, each with a separate moving monitored quantum gate of norm ≤sqrt(1−c/log³N); union rank polynomial and classical Gibbs avoidance decays exp(−cm/log N). No coherent-union quantum contraction or distribution assumption on arbitrary states.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP",
+        "EXT-PP-1990"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1269",
+      "title": "Actual two-sided free logarithmic uncertainty at a nonpair fixed quadruple",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md",
+      "dependencies": [
+        "BGS-TRACE-1264",
+        "BGS-TRACE-1265"
+      ],
+      "dependency_scope": "Independent audits of actual small-radius orbit expansivity, fixed endpoint ray shell escape, exact Moser free telescope, growing rank, conjugate uncertainty and endpoint comparison passed (Annular, Spectral).",
+      "evidence": [
+        "evidence/research/native_two_sided_free_uncertainty_gate_fixed_quadruple/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Selected growing rank N^ε true forward/backward free logarithmic blocks with fixed endpoint aperture snapshots satisfy a uniform two-direction squared loss and constant chronological contraction. No intermediate moving monitor for the free interior, not a contraction of the entire Green aperture.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1270",
+      "title": "Actual nonstationary free Gibbs gates, collective logarithmic contraction and complete Green singular-value count",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md",
+      "dependencies": [
+        "BGS-TRACE-1264",
+        "BGS-TRACE-1268",
+        "BGS-TRACE-1269"
+      ],
+      "dependency_scope": "Two distinct independently validated nonstationary symplectic leaf normalizations and mixed Hamiltonian / FIO action-square estimates; collective common clock Bessel and positive deficit spectral extraction and signed Cauchy deletion independently passed (Pell, Literature, Spectral). Full Green singular count independently audited by Literature and Spectral, explicit Hölder estimate checked by adapted two-sided no-wrap recurrence.",
+      "evidence": [
+        "evidence/research/native_nonstationary_free_collective_trapped_gate/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Positive Haar and symmetric Gibbs trapped-center fraction with constant free endpoint loss; common-clock exact collective projection of rank at least c N^{(3−6ζ)β}/log N yields constant chronological contraction. High-incidence aligned successful blocks have signed norm exp(−cm/log N). The complete monitored Green logarithmic block has at least c N^{(3−6ζ)β}/log N singular values ≤sqrt(1−c/log N), explicit β>.999. No arbitrary-state capture, full gap, or unmarked result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1271",
+      "title": "Exact native hard critical-pair monitoring and coherent microscopic union trace two",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1257",
+        "BGS-TRACE-1263"
+      ],
+      "dependency_scope": "Independent audits (Annular, Spectral): central actual finite/lifted Dyson equality up to exponential tails, weighted trace similarity, swap Fourier overlap, one-step enlargement and cross terms, exact synthesis polar and invariant plane; improved sub-square-root radius via uniform H³ Duhamel classical comparison, primary Ruelle scalar mixing theorem and true projected-loss telescope independently checked.",
+      "evidence": [
+        "evidence/research/native_critical_pairing_hard_chord_monitors_exact_trace/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Each complete hard individual-chord pairing monitor has exact Heisenberg asymptotic trace one for r≤N/100; ordinary norm convergence under explicit m≥N/20 margin. Exact orthogonal span of the two pairing apertures has monitored trace two and norm convergence to the permutation span for every fixed δ>0 and r≤N^{1/2−δ}, error exp(−cN/log²N), including coherent switching within this union. No unrestricted transfer or wider aperture assertion.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-RUELLE-1976-AXIOM-A-MIXING"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1272",
+      "title": "Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md",
+      "dependencies": [
+        "BGS-TRACE-1260",
+        "BGS-TRACE-1263"
+      ],
+      "dependency_scope": "Independent Annular and Literature audits of compact analytic finite jets, normalized small-box polynomial sublevel density, exact finite Fourier reproducer and growing symbol seminorms, joint squeezed AW and both-near compactification passed; single-near extension independently checked (Pell, Annular) with exact Fourier multiplier comparison.",
+      "evidence": [
+        "evidence/research/native_polynomial_total_band_macro_escape_local_sublevel/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Uniform constant half-mass leakage out of shrinking output aperture NR^{−D} from actual separated macro shell for total bandwidth R≤N^γ. Both-near normalized mixed divided difference and squeezed frame give same estimate at effective L*=rβ with R≤L*^γ; true single-near scale r with macro center separation has the same polynomial input width and half-mass leakage. No extra alias assumption, not the wide Green aperture or full recurrence.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1273",
+      "title": "Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md",
+      "dependencies": [
+        "BGS-TRACE-1262",
+        "BGS-TRACE-1263",
+        "BGS-TRACE-1267",
+        "BGS-TRACE-1272"
+      ],
+      "dependency_scope": "Independent audits by Spectral and Literature of bounded-product arbitrary-entry interpolation, dyadic all-center squeezed shell bounds, positive localized output losses with exact commuting dyadic overlap, polynomial bandwidth and constant-gap near-preservation contradiction and exact Cauchy deletion passed.",
+      "evidence": [
+        "evidence/research/native_full_microscopic_annulus_all_center_contraction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual bare-conjugate strobe, every physical center difference on one fixed mesoscopic relative annulus, exact total P_R up to polynomial R≤min(r,N/r)^a, has constant fixed-M operator norm gap. Positive localized output loss sum avoids dyadic count; coherent high-density repeated monitored histories have signed norm exp(−cm) with a fixed complementary fraction allowed. This is not the broad Green aperture or arbitrary radial migration.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1274",
+      "title": "Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md",
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261",
+        "BGS-TRACE-1266",
+        "BGS-TRACE-1270"
+      ],
+      "dependency_scope": "Independent Spectral and Literature audits of exact finite harmonic exotic Egorov, positive periodized-Gaussian heat comparison, nonnormal Schur Hilbert–Schmidt leakage, exact two-sided trapped bare tube recurrence and explicit two-sided Hölder exponents, grid density and eigenvalue trace sum passed; primary Nonnenmacher plane/finite norm theorem checked.",
+      "evidence": [
+        "evidence/research/native_complete_green_nearunit_count_trapped_tube_egorov/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "All algebraic eigenvalues of the full hard physical Green compression with |z|≥1−N^{−a}, 0<a<1, have count O(N^{4−(1−κ)β_-β_+}) for any fixed κ>0, explicit β_-β_+ near one. At m asymp N full monitored signed trace O(N^{3.001}); no uncompressed trace, order-one bound or spectral-gap claim.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"

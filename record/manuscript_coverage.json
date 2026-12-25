@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6502733376ddede9de439d1654c6bb85598650a766249a7d69c85bc6f3dc6f6a",
+  "registry_sha256": "5012629e0cab4f3988077a167a128ba5307ec254fbaa412e36fb38a845f5ab88",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1329,
-    "claim_sources": 1096,
-    "claims_with_prose_locator": 1183,
-    "claims_with_primary_source_breadcrumb": 423,
+    "claims": 1338,
+    "claim_sources": 1105,
+    "claims_with_prose_locator": 1192,
+    "claims_with_primary_source_breadcrumb": 432,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1329,
+    "claims_with_either_locator": 1338,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1600,
+    "maintained_topic_paths": 1609,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -47179,7 +47179,9 @@
         "evidence/research/native_exact_quantum_modulus_pressure_zero_bloch_transfer/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeUniqueDeckRelift.lean"
+      ],
       "registered_boundary": "For every sufficiently large fixed odd N at literal coupling, exact P(p_h)=0 and all-twist mean squared trace H2=1+O(exp(-cm)) uniformly by the scalar pressure theorem. Actual twist-adjoint transfer has simple scalar peripheral eigenvalue and a common spectral-radius gap on a fixed weaker Holder space. A separate fully untruncated zero-deck weighted nuclear ell^1 transfer contracts the nonscalar subspace uniformly, giving all-odd-dimension all-period positive trace directly. Uniform norm/resolvent prefactors and distinguished zero-twist readout at m~N remain unproved.",
       "closure_condition": null
     },
@@ -47752,6 +47754,329 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "Literal selected four-corner actual tensor, exact moving cosine-defect spectral projectors and two-end Green aperture: chronological monitored block norm <=(1−c(1+L)^−3)^1/2 for L~log N using only fixed-step exact Weyl/Egorov and CCR. Entire anisotropic local spectral subspace has rank >=cN^epsilon_* for strictly positive exact multiplier exponent. Not free unmonitored arbitrary state, whole trapped measure or fourth moment.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1266",
+      "state": "proved",
+      "title": "Actual negative-pressure soft monitoring and signed exponential deletion of high-density near-diagonal histories",
+      "source": "mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16595
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16595
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "evidence": [
+        "evidence/research/native_full_diagonal_monitored_pressure_contraction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Exact positive smooth near-full-diagonal monitor contracts in O(log N) steps; on m asymp N, all chronological operator histories with at least (1−δ)m active factors, including all coherent signs, have exponentially small total norm. No control of lower-density history coefficients or arbitrary hard Green-aperture products.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1267",
+      "state": "proved",
+      "title": "Actual bounded-product cotangent spectrum and sharp logarithmic simultaneous monitor defect",
+      "source": "mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16612
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16612
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1263",
+        "BGS-TRACE-1266"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_bounded_product_tangent_lift_and_low_total_near_invariants/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual fixed-time continuum limit is a cotangent-lift unitary of pure Lebesgue spectral type with infinite multiplicity. Polynomial-rank actual pseudo-eigenspaces in low-total aperture, orthogonal to the two exact permutation invariants, have Q−z defect O(1/log N) and polynomial-small diagonal-monitor leakage, saturating the universal logarithmic lower bound. No eigenvalue claim for nonnormal compression or full Heisenberg moment.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1268",
+      "state": "proved",
+      "title": "Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence",
+      "source": "mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16638
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16638
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261",
+        "BGS-TRACE-1265"
+      ],
+      "external_dependencies": [
+        "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP",
+        "EXT-PP-1990"
+      ],
+      "evidence": [
+        "evidence/research/native_positive_trapped_measure_moving_monitored_gate_fclt/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual Haar-induced and symmetric half-pressure Gibbs trapped-center sets have positive measure at least 1/4−ε, each with a separate moving monitored quantum gate of norm ≤sqrt(1−c/log³N); union rank polynomial and classical Gibbs avoidance decays exp(−cm/log N). No coherent-union quantum contraction or distribution assumption on arbitrary states.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1269",
+      "state": "proved",
+      "title": "Actual two-sided free logarithmic uncertainty at a nonpair fixed quadruple",
+      "source": "mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16647
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16647
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1264",
+        "BGS-TRACE-1265"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_two_sided_free_uncertainty_gate_fixed_quadruple/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Selected growing rank N^ε true forward/backward free logarithmic blocks with fixed endpoint aperture snapshots satisfy a uniform two-direction squared loss and constant chronological contraction. No intermediate moving monitor for the free interior, not a contraction of the entire Green aperture.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1270",
+      "state": "proved",
+      "title": "Actual nonstationary free Gibbs gates, collective logarithmic contraction and complete Green singular-value count",
+      "source": "mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16688
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16688
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1264",
+        "BGS-TRACE-1268",
+        "BGS-TRACE-1269"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_nonstationary_free_collective_trapped_gate/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Positive Haar and symmetric Gibbs trapped-center fraction with constant free endpoint loss; common-clock exact collective projection of rank at least c N^{(3−6ζ)β}/log N yields constant chronological contraction. High-incidence aligned successful blocks have signed norm exp(−cm/log N). The complete monitored Green logarithmic block has at least c N^{(3−6ζ)β}/log N singular values ≤sqrt(1−c/log N), explicit β>.999. No arbitrary-state capture, full gap, or unmarked result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1271",
+      "state": "proved",
+      "title": "Exact native hard critical-pair monitoring and coherent microscopic union trace two",
+      "source": "mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16720
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16720
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1257",
+        "BGS-TRACE-1263"
+      ],
+      "external_dependencies": [
+        "EXT-RUELLE-1976-AXIOM-A-MIXING"
+      ],
+      "evidence": [
+        "evidence/research/native_critical_pairing_hard_chord_monitors_exact_trace/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Each complete hard individual-chord pairing monitor has exact Heisenberg asymptotic trace one for r≤N/100; ordinary norm convergence under explicit m≥N/20 margin. Exact orthogonal span of the two pairing apertures has monitored trace two and norm convergence to the permutation span for every fixed δ>0 and r≤N^{1/2−δ}, error exp(−cN/log²N), including coherent switching within this union. No unrestricted transfer or wider aperture assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1272",
+      "state": "proved",
+      "title": "Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty",
+      "source": "mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16741
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16741
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1260",
+        "BGS-TRACE-1263"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_polynomial_total_band_macro_escape_local_sublevel/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Uniform constant half-mass leakage out of shrinking output aperture NR^{−D} from actual separated macro shell for total bandwidth R≤N^γ. Both-near normalized mixed divided difference and squeezed frame give same estimate at effective L*=rβ with R≤L*^γ; true single-near scale r with macro center separation has the same polynomial input width and half-mass leakage. No extra alias assumption, not the wide Green aperture or full recurrence.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1273",
+      "state": "proved",
+      "title": "Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth",
+      "source": "mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16787
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16788
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1262",
+        "BGS-TRACE-1263",
+        "BGS-TRACE-1267",
+        "BGS-TRACE-1272"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_microscopic_annulus_all_center_contraction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual bare-conjugate strobe, every physical center difference on one fixed mesoscopic relative annulus, exact total P_R up to polynomial R≤min(r,N/r)^a, has constant fixed-M operator norm gap. Positive localized output loss sum avoids dyadic count; coherent high-density repeated monitored histories have signed norm exp(−cm) with a fixed complementary fraction allowed. This is not the broad Green aperture or arbitrary radial migration.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1274",
+      "state": "proved",
+      "title": "Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound",
+      "source": "mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16820
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 16821
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1261",
+        "BGS-TRACE-1266",
+        "BGS-TRACE-1270"
+      ],
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "evidence": [
+        "evidence/research/native_complete_green_nearunit_count_trapped_tube_egorov/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "All algebraic eigenvalues of the full hard physical Green compression with |z|≥1−N^{−a}, 0<a<1, have count O(N^{4−(1−κ)β_-β_+}) for any fixed κ>0, explicit β_-β_+ near one. At m asymp N full monitored signed trace O(N^{3.001}); no uncompressed trace, order-one bound or spectral-gap claim.",
       "closure_condition": null
     }
   ],
@@ -50677,6 +51002,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1267"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_canonical_kick_tangent.md",
       "topics": [
         "fixed-map"
@@ -50701,6 +51035,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1099"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1274"
       ]
     },
     {
@@ -50737,6 +51080,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1182"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1271"
       ]
     },
     {
@@ -51170,12 +51522,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1266"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1000"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1273"
       ]
     },
     {
@@ -51768,6 +52138,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1270"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md",
       "topics": [
         "fixed-map"
@@ -51876,6 +52255,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1272"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_position_direct_majority_union.md",
       "topics": [
         "fixed-map"
@@ -51891,6 +52279,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1222"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1268"
       ]
     },
     {
@@ -52368,6 +52765,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1028"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1269"
       ]
     },
     {

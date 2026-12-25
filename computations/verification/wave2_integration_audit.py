@@ -104,7 +104,9 @@ def check_external_epoch(root, epoch):
              'EXT-SIU-1969-FRISCH-NOETHERIAN',
              'EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP',
              'EXT-DYATLOV-2019-REAL-FUP',
-             'EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM'}
+             'EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM',
+             'EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP',
+             'EXT-RUELLE-1976-AXIOM-A-MIXING'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

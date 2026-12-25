@@ -1,0 +1,3 @@
+# Explicit reviewed scalar mixing admission
+
+24 December 2026. Preserve the prior [review](../metadata_cache_refresh_20261224_trace1269/report.md), including the vector ASIP, and sealed theorem contracts. Admit Ruelle’s author-hosted Axiom A attractor theorem 1.5(f) and Remark 1.6(b′): direct C1 exponential correlation bound for the actual connected mixing Anosov torus with invariant smooth area. Author PDF and bibliography entry visually checked. Extend explicit later-source whitelist and tested count from 64 to 65, with historical counts unchanged. Direct and transitive closure recomputed through TRACE-1274, including existing Nonnenmacher references.

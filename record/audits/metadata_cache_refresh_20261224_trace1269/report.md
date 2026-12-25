@@ -1,0 +1,3 @@
+# Explicit reviewed vector ASIP admission
+
+24 December 2026. Preserve the prior [review](../metadata_cache_refresh_20261224_trace1265/report.md) and sealed theorem contracts. Admit Melbourne–Nicol, Ann. Probab. 37 (2009), 478–505, Theorem 1.3, publisher PDF page 2. Reviewed the exact uniformly hyperbolic Hölder equilibrium hypothesis, dimension four, and quantitative error exponent 11/23 + epsilon < 1/2. Covariance and moving monitor are independently proved; no global quantum Gibbs capture. Extend explicitly the later source whitelist and tested count from 63 to 64; historical counts unchanged. Direct and transitive closure recomputed.

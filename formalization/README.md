@@ -611,3 +611,11 @@ no analytic phase-fibre, transcendence, or entire BGS formalization is
 asserted by this module.
 
 The prime-43 seventh-root reduction in `Bgs/NativeSevenReflectionReduction.lean` also passed the [mandatory kernel build](https://github.com/ChurilovMaksim/BGS/actions/runs/51555787106/jobs/159338780670), including the exact integral cyclotomic quotient and transfer to complex primitive roots. It certifies the scoped seventh-root leaf of TRACE-1248, not the general-prime theorem.
+
+## Exact affine deck relifting (24 December)
+
+The [complete 9178-job Lean build](https://github.com/ChurilovMaksim/BGS/actions/runs/51557688587/jobs/159345370454) verified `Bgs/NativeUniqueDeckRelift.lean`, including its exact affine recurrence, selected-character unique relift and integral determinant/injectivity of the literal Pell endpoint defect at every positive period. This is the finite algebraic leaf of TRACE-1249. No analytic convergence, Weyl phases or full trace limit are formalized.
+
+## Finite two-direction snapshot loss budget (24 December)
+
+`Bgs/FiniteTwoDirectionLossBudget.lean` is a new complete **candidate** proof of the finite real loss-budget implication used in TRACE-1270 and TRACE-1274: telescoping squared discarded mass, Cauchy's bound, snapshot squared amplitudes, and the sum of two directional defects. It is an abstract finite theorem on real inputs, not an assertion that the semiclassical hypotheses hold. Its Lean kernel verification is pending the mandatory aggregate build. No Lean receipt has been registered for these analytic results.
