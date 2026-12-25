@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1427 registered claims: 1335 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1435 registered claims: 1343 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1317 claims)
+### TRACE family (1325 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2553,5 +2553,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1361` | **PROVED** | Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision |
 | `BGS-TRACE-1362` | **PROVED** | Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation |
 | `BGS-TRACE-1363` | **PROVED** | Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators |
+| `BGS-TRACE-1364` | **PROVED** | Uniform actual incoherent energy characteristic and microscopic Gaussian local limit |
+| `BGS-TRACE-1365` | **PROVED** | Coherent cross-parametric marked decoherence at separated couplings |
+| `BGS-TRACE-1366` | **PROVED** | Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation |
+| `BGS-TRACE-1367` | **PROVED** | Uniform Abel determinant comparison for arbitrary vanishing conditional dephasing |
+| `BGS-TRACE-1368` | **PROVED** | Exact full symmetric Galois group and projective Floquet torus law at N=1681 |
+| `BGS-TRACE-1369` | **PROVED** | Structural p-adic residue-rank obstruction and conditional global Galois partition lifting |
+| `BGS-TRACE-1370` | **PROVED** | Actual incoherent uniform occupation Poisson law and exponential occupation mismatch |
+| `BGS-TRACE-1371` | **PROVED** | Complete growing-order synchronized multiset coherent transfer and dense modular single-cycle cancellation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

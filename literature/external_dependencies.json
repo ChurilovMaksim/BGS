@@ -1371,11 +1371,12 @@
       "identifier": "Author-hosted ANT301.pdf, version 3.01",
       "pinned_version": "Version 3.01, 28 September 2008 (163-page PDF)",
       "locator": "Theorem 8.23, printed p. 138 / PDF page 146; group criteria on printed p. 139 / PDF page 147",
-      "checked_on": "2026-12-10",
-      "mapping": "A monic integral characteristic polynomial of 4000 A_N has squarefree reduction at the specified split prime. Its factor degrees identify Frobenius cycle types; primitivity and a transposition give the finite S_N conclusion. This is not a time-dephasing rate or a claim about large N.",
+      "checked_on": "2026-12-25",
+      "mapping": "A monic integral characteristic polynomial of 4000 A_N has squarefree reduction at the specified split prime. Its factor degrees identify Frobenius cycle types; primitivity and a transposition give the finite S_N conclusion. This is not a time-dephasing rate or a claim about large N. TRACE-1368 uses the same monic integral scaled characteristic polynomial and squarefree split-prime factor-degree theorem at N=1681, with exact finite witnesses and prime/root guards.",
       "project_sources": [
         "mathematics/fixed-map/frozen_projective_kronecker.md",
-        "record/audits/metadata_cache_refresh_20261210_kronecker/report.md"
+        "record/audits/metadata_cache_refresh_20261210_kronecker/report.md",
+        "mathematics/fixed-map/native_finite_1681_galois_projective_torus.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261210_kronecker.json#EXT-MILNE-2008"
     },
@@ -2080,6 +2081,24 @@
         "mathematics/fixed-map/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261225_trace1303.json#EXT-THOMPSON-1965-GT"
+    },
+    {
+      "id": "EXT-JONES-2014-PRIMITIVE-CYCLES",
+      "authors": [
+        "Gareth A. Jones"
+      ],
+      "title": "Primitive permutation groups containing a cycle",
+      "identifier": "DOI:10.1017/S000497271300049X; arXiv:1209.5169",
+      "pinned_version": "Bulletin of the Australian Mathematical Society 89(1), February 2014, pp. 159–165; arXiv:1209.5169v1, 24 September 2012",
+      "locator": "Theorem 1.1, p.1 of arXiv v1; publisher abstract and published metadata",
+      "checked_on": "2026-12-25",
+      "dependency_role": "Jordan prime-cycle theorem for a primitive finite permutation group",
+      "mapping": "At N=1681 exact split-prime Frobenius degrees establish transitivity, primitivity (the 1583-cycle excludes S41 wreath S41), and an isolated prime cycle fixing 98 points; Jones Theorem 1.1 records Jordan theorem, so the group contains A_1681. A separately verified odd element yields S_1681. No unbounded-dimension group assertion.",
+      "project_sources": [
+        "mathematics/fixed-map/native_finite_1681_galois_projective_torus.md"
+      ],
+      "source_url": "https://doi.org/10.1017/S000497271300049X",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261225_trace1371.json#EXT-JONES-2014-PRIMITIVE-CYCLES"
     }
   ]
 }

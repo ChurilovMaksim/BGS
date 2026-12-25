@@ -1,0 +1,9 @@
+# Independent analytic review: Complete growing-order synchronized multiset coherent transfer and dense modular single-cycle cancellation
+
+**Claim:** BGS-TRACE-1371.
+
+Dual independent PASS of strengthened open-chain leaf unitarity and cycle norm, exact owned permutation block and repeated tuple Gram row estimates, uniform growing k block Schur, centered Cauchy missed-clock bound, exact single-cycle boundary wiring and conjugator trace, all-offset ambiguous column equality forest and chronological stochastic rank forcing, exact once counting; odd staggered unitary boundary Gram trace, literal single-clock bound and partial-injection ambiguity rank for all offsets.
+
+The actual arbitrary cycle tensor mismatch norm is at most pmax^(moved/4), a dimension-free estimate. For k<=N^eps, the exact all-multiset-matched k-copy compression has only the k! permutation invariant sector and uniform singular contraction on its complement; its complete coherent signed synchronized plateau is k!+O(exp(-cN)), even allowing a fixed positive fraction of missed synchronized columns. For the original two single length-m cycles with m=kH, cyclic row boundary wiring has invariant trace k; a full once-counted union across H relative offsets of arbitrary independent column permutations with positive-density exceptional columns has signed subtotal m plus superpolynomial error. Subtracting rotations deletes all distinct members of this dense modular rearrangement class at the literal phase. For odd m=2L+1 a staggered two-row variant yields m+O(N^-1) at the literal coupling, completing two-block dense swapping cancellation on every clock (normalized canonical o(1) at any real coupling). Arbitrary asynchronous global occupation matching remains open.
+
+Analytic internal proof checks, not external refereeing, not a proof of BGS.
