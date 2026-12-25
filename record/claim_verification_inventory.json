@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5d9dcd3bdf58801347890b885ab2468a6d98094e",
+  "source_blob_sha": "52c648266c221687c7c0da5438bc7c502fdab640",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -43166,6 +43166,118 @@
       "boundary": "Exact selfadjoint logarithmic-size finite observable gives positive one-step radial interior gain on arbitrary P_R input at polynomial total bandwidth, minus boundary feeding and total leakage. Near-unit scalar or Schur subspace has interior mass bounded by C log N times boundary mass plus square-root defect; pure interior pseudo-eigen residual o(log^−2 N) impossible, even with arbitrary radial migration. No whole Green or boundary closure.",
       "evidence": [
         "evidence/research/native_microscopic_radial_mourre_flux/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1279",
+      "title": "Complete actual microscopic total compression subpower near-unit algebraic count and Heisenberg trace",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every desired eta>0 and fixed 0<b0<1, sufficiently small a>0, whole actual total-only centered compression R≤N^a has algebraic near-unit count O(N^eta) and complete monitored Heisenberg signed trace bounded by same + exponential tail; for every fixed polylogarithmic R≤log^p N the count and trace improve to O(log^C_p N). No radial or pair monitoring, no order-one estimate or broad Green conclusion.",
+      "evidence": [
+        "evidence/research/native_full_microscopic_total_subpower_nearunit_trace/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1280",
+      "title": "Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any fixed C0 through genuine polynomial supercritical radius r≤C0 N^0.53, exact positive sequential OR H=A+(I−A)B(I−A) with rank-two invariant correction has exactly two algebraic near-unit eigenvalues and full selected Heisenberg trace 2+O(N^4 exp(−cN^{1−a})). Polynomial free-cross inputs independently checked with explicit simultaneous scale margins. Every full Green near-unit Schur space of rank M≥3 has normalized soft OR defect at least c/log^4 N. This is a soft monitor, not the true orthogonal hard union or unrestricted native transfer.",
+      "evidence": [
+        "evidence/research/native_polynomial_positive_pairing_union_trace_two/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1281",
+      "title": "Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact actual classical nonlinear difference Markov K has strict one-step mean-zero norm gap, tangent T strict full L2 norm gap via relative derivative SL2. Actual complete total-zero finite unistochastic compression has exactly two near-unit algebraic eigenvalues at threshold 1−c/log²N and full Heisenberg trace 2+O(N^4 exp(−cm/log²N)), no relative monitoring. Classical route does not alone give wider total or unmarked BGS.",
+      "evidence": [
+        "evidence/research/native_classical_difference_markov_strict_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1282",
+      "title": "Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For sufficiently small fixed a>0, arbitrary exact centered total projectors P_t supported within R≤N^a and containing total-zero have true complement product norm O(exp(−cm/log^6 N)), no relative or soft-pair observations. Fixed total-only complete near-unit gap c/log^6 N, exact trace 2+exponential polylog tail and boundary resolvent O(log^6 N). Exact signed coherent high-density microscopic mark sector equals two if all-active count included, complement negligible. No broad physical Green access or full unmarked BGS conclusion.",
+      "evidence": [
+        "evidence/research/native_complete_micro_total_soft_pairing_residence/README.md"
       ],
       "verifiers": [],
       "formalization": [],

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "7b21030a351583cab18e93506072c64856c148e7f915a2894ac41a6e50bbfb91",
+  "registry_sha256": "501d0ca2b8c799ca3f2fc0087ef98fa06d9baa8d762d69007fd7e16e6bf95eef",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1342,
-    "claim_sources": 1109,
-    "claims_with_prose_locator": 1196,
-    "claims_with_primary_source_breadcrumb": 436,
+    "claims": 1346,
+    "claim_sources": 1113,
+    "claims_with_prose_locator": 1200,
+    "claims_with_primary_source_breadcrumb": 440,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1342,
+    "claims_with_either_locator": 1346,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1613,
+    "maintained_topic_paths": 1617,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -48222,6 +48222,150 @@
       "formalization": [],
       "registered_boundary": "Exact selfadjoint logarithmic-size finite observable gives positive one-step radial interior gain on arbitrary P_R input at polynomial total bandwidth, minus boundary feeding and total leakage. Near-unit scalar or Schur subspace has interior mass bounded by C log N times boundary mass plus square-root defect; pure interior pseudo-eigen residual o(log^−2 N) impossible, even with arbitrary radial migration. No whole Green or boundary closure.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1279",
+      "state": "proved",
+      "title": "Complete actual microscopic total compression subpower near-unit algebraic count and Heisenberg trace",
+      "source": "mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17177
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17178
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1272",
+        "BGS-TRACE-1273",
+        "BGS-TRACE-1276",
+        "BGS-TRACE-1278"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_microscopic_total_subpower_nearunit_trace/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every desired eta>0 and fixed 0<b0<1, sufficiently small a>0, whole actual total-only centered compression R≤N^a has algebraic near-unit count O(N^eta) and complete monitored Heisenberg signed trace bounded by same + exponential tail; for every fixed polylogarithmic R≤log^p N the count and trace improve to O(log^C_p N). No radial or pair monitoring, no order-one estimate or broad Green conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1280",
+      "state": "proved",
+      "title": "Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius",
+      "source": "mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17274
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17275
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1271",
+        "BGS-TRACE-1277"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_polynomial_positive_pairing_union_trace_two/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any fixed C0 through genuine polynomial supercritical radius r≤C0 N^0.53, exact positive sequential OR H=A+(I−A)B(I−A) with rank-two invariant correction has exactly two algebraic near-unit eigenvalues and full selected Heisenberg trace 2+O(N^4 exp(−cN^{1−a})). Polynomial free-cross inputs independently checked with explicit simultaneous scale margins. Every full Green near-unit Schur space of rank M≥3 has normalized soft OR defect at least c/log^4 N. This is a soft monitor, not the true orthogonal hard union or unrestricted native transfer.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1281",
+      "state": "proved",
+      "title": "Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap",
+      "source": "mathematics/fixed-map/native_classical_difference_markov_strict_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17332
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17333
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1271",
+        "BGS-TRACE-1278",
+        "BGS-TRACE-1279"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_classical_difference_markov_strict_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Exact actual classical nonlinear difference Markov K has strict one-step mean-zero norm gap, tangent T strict full L2 norm gap via relative derivative SL2. Actual complete total-zero finite unistochastic compression has exactly two near-unit algebraic eigenvalues at threshold 1−c/log²N and full Heisenberg trace 2+O(N^4 exp(−cm/log²N)), no relative monitoring. Classical route does not alone give wider total or unmarked BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1282",
+      "state": "proved",
+      "title": "Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks",
+      "source": "mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17478
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 17479
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1272",
+        "BGS-TRACE-1273",
+        "BGS-TRACE-1276",
+        "BGS-TRACE-1277",
+        "BGS-TRACE-1280",
+        "BGS-TRACE-1281"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_complete_micro_total_soft_pairing_residence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For sufficiently small fixed a>0, arbitrary exact centered total projectors P_t supported within R≤N^a and containing total-zero have true complement product norm O(exp(−cm/log^6 N)), no relative or soft-pair observations. Fixed total-only complete near-unit gap c/log^6 N, exact trace 2+exponential polylog tail and boundary resolvent O(log^6 N). Exact signed coherent high-density microscopic mark sector equals two if all-active count included, complement negligible. No broad physical Green access or full unmarked BGS conclusion.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -51182,12 +51326,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_classical_difference_markov_strict_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1281"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1274"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1282"
       ]
     },
     {
@@ -51708,6 +51870,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1273"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1279"
       ]
     },
     {
@@ -52414,6 +52585,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1202"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1280"
       ]
     },
     {

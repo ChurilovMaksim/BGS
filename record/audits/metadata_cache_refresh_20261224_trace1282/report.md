@@ -1,0 +1,3 @@
+# Reviewed external dependency impact refresh
+
+24 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261224_trace1280/report.md), all primary-source observations, and sealed theorem contracts. Independently audited intrinsic difference Markov and tangent gap, complete total-zero spectral count, complete small-polynomial microscopic total-only uniform norm mixing and signed occurrence extraction use previously admitted exact nonlinear chord regularity, finite Weyl, true classical mixing and torus calculus; no changed source observation or new external source is claimed. Direct and transitive closure recomputed; metadata identity is not a proof of the new theorems.

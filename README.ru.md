@@ -69,6 +69,9 @@ $$
 - [Равномерный мезоскопический кольцевой выход](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) и [полиномиальный принцип локальной плотности](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): постоянный разрыв на целом относительном кольце для всех разностей центров и полиномиально растущей микроскопической полосы; истории высокой плотности исключаются экспоненциально. Произвольные переходы между кольцами не покрыты. [Полиномиально широкая радиальная область](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) и [знаковый радиальный поток](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) контролируют более общие переходы между масштабами с явными пограничными условиями.
 - [Коллективные свободные нестационарные ворота](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) и [глобальный спектральный счёт оператора Грина](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md): положительная мера Гиббса центров выхода, когерентное выбранное подпространство ранга почти $N^3$, безусловная оценка числа почти единичных собственных значений полной жёсткой компрессии. Её знаковый след на гейзенберговских временах $O(N^{3.001})$, пока не порядка единицы.
 
+- **[Полная микроскопическая компрессия, сходимость в норме](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md):** для достаточно малого фиксированного $a>0$ произвольная последовательность точных суммарных проекторов, содержащих нулевую метку и поддержанных в полосе $R\le N^a$, сжимает дополнение двух перестановочных инвариантов как $O(e^{-cm/\log^6N})$. След равен $2+o(1)$ без наблюдений относительных радиусов и спариваний. [Классический разрыв разностного оператора и полный нулевой квантовый канал](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) дают более сильную спектральную границу $1-c/\log^2N$ при нулевой суммарной метке.
+- [Положительное мягкое объединение спариваний](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md): для другого точного положительного монитора без обращения почти вырожденного Грама след равен двум вплоть до радиуса $C_0 N^{0.53}$. Это не утверждение о жёстком ортогональном объединении.
+
 Остаётся строго контролировать когерентные переходы, попадание в эти режимы и перемещение между радиальными масштабами либо непосредственно доказать фазовое сокращение остатка. Ни одна из этих теорем с наблюдениями сама по себе не устанавливает исходный предел при нулевом твисте.
 
 ## Общие математические механизмы
@@ -87,8 +90,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1342 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1278.**
-Доказано в заявленном объёме: 1250; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1346 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1282.**
+Доказано в заявленном объёме: 1254; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -98,6 +101,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1282](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks | proved |
+| [BGS-TRACE-1281](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap | proved |
+| [BGS-TRACE-1280](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius | proved |
+| [BGS-TRACE-1279](mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md) | Complete actual microscopic total compression subpower near-unit algebraic count and Heisenberg trace | proved |
 | [BGS-TRACE-1278](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) | Actual signed microscopic-total radial flux across all interior mesoscopic scales | proved |
 | [BGS-TRACE-1277](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | Exact monitored critical and logarithmically supercritical coherent pairing union trace two, with genuine conditioning barrier | proved |
 | [BGS-TRACE-1276](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) | Actual polynomial-width radial slab free collective escape and fully monitored gap at polynomial total bandwidth | proved |
@@ -110,10 +117,6 @@ $$
 | [BGS-TRACE-1269](mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md) | Actual two-sided free logarithmic uncertainty at a nonpair fixed quadruple | proved |
 | [BGS-TRACE-1268](mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md) | Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence | proved |
 | [BGS-TRACE-1267](mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md) | Actual bounded-product cotangent spectrum and sharp logarithmic simultaneous monitor defect | proved |
-| [BGS-TRACE-1266](mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md) | Actual negative-pressure soft monitoring and signed exponential deletion of high-density near-diagonal histories | proved |
-| [BGS-TRACE-1265](mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | Actual two-end monitored logarithmic uncertainty at distinct fixed corners with anisotropic growing rank | proved |
-| [BGS-TRACE-1264](mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | Actual high-rank logarithmic free tensor escape gate via exact Moser dilation model | proved |
-| [BGS-TRACE-1263](mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md) | Actual double-near product-scale tensor escape with exact swap role exchange | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

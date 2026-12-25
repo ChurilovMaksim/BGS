@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1342 registered claims: 1250 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1346 registered claims: 1254 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1232 claims)
+### TRACE family (1236 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2468,5 +2468,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1276` | **PROVED** | Actual polynomial-width radial slab free collective escape and fully monitored gap at polynomial total bandwidth |
 | `BGS-TRACE-1277` | **PROVED** | Exact monitored critical and logarithmically supercritical coherent pairing union trace two, with genuine conditioning barrier |
 | `BGS-TRACE-1278` | **PROVED** | Actual signed microscopic-total radial flux across all interior mesoscopic scales |
+| `BGS-TRACE-1279` | **PROVED** | Complete actual microscopic total compression subpower near-unit algebraic count and Heisenberg trace |
+| `BGS-TRACE-1280` | **PROVED** | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius |
+| `BGS-TRACE-1281` | **PROVED** | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap |
+| `BGS-TRACE-1282` | **PROVED** | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
