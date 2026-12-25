@@ -6,15 +6,12 @@ continuant/Hensel primitives, extends their precision to 38, and makes none
 of the claimed pair-sum or derivative-separation checks implicit.  Exact
 arithmetic in F_41^2[eta]/eta^38 only. No eigensolver or network.
 
-Usage: python replay_kick_sidon.py /path/to/BGS
+Usage: python /path/to/BGS/computations/verification/replay_native_kick_sidon.py
+The optional historical repository argument is no longer needed: normal
+script execution resolves the audited sibling module from the script folder.
 """
-import sys
 import json
 from itertools import combinations, combinations_with_replacement
-from pathlib import Path
-if len(sys.argv)!=2:
-    raise SystemExit(__doc__)
-sys.path.insert(0,str(Path(sys.argv[1])/'computations'/'verification'))
 import replay_native_41_late_clock_gaussian_plateau as prior
 P=41
 PREC=38

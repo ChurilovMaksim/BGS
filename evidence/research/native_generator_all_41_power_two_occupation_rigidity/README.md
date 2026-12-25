@@ -9,3 +9,5 @@ For every N=41^n, n>=1, sums of any two or three generator eigenenergies agree o
 Analytic internal proof checks, not external refereeing, not a proof of BGS.
 
 The full cubic entry is now guarded against optimized execution under the repository’s conservative import-closure policy. Its mathematical arithmetic and ordinary replay are unchanged; regression tests require optimized execution to fail before imports. The explicit-check-only pair entry still replays in both modes.
+
+The verifier entrypoints now resolve their audited replay dependencies using the sibling script directory and accept ordinary zero-argument execution, matching the maintained workspace runner. Exact arithmetic and mathematical checks are unchanged.

@@ -14,7 +14,7 @@ VERIFY = ROOT / 'computations' / 'verification'
 
 class NativeKickAdditiveRigidityCertificate(unittest.TestCase):
     def replay(self, filename):
-        command = [str(VERIFY / filename), str(ROOT)]
+        command = [str(VERIFY / filename)]
         normal = subprocess.check_output([sys.executable, '-B', *command])
         if filename == 'replay_native_kick_full_b3.py':
             # The conservative import-closure policy protects this entry point.
