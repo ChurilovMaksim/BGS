@@ -45356,3 +45356,610 @@ since multiplication by $e^{\mu sm}$ amplifies the normalized relative error by 
 
 \noindent\mbox{BGS-TRACE-1418}.
 \BgsSource{mathematics/fixed-map/native_quantitative_weak_gaussian_relative_poisson_corridor.md}{Proof and scope}.
+
+
+\section{Planck-resolution phase stability, crowding, and spectral perturbation obstructions}
+\label{sec:planck-phase-crowding-stability}
+
+In this section the canonical weight \(w\) is nonnegative, compactly supported in \([a,b]\subset(0,\infty)\). We use that \(f_j(t)=t^j w(t)\), \(j=0,1,2\), is absolutely continuous, with first derivative of bounded variation; the prescribed continuous piecewise quadratic weight satisfies these conditions. For a multiset of \(N\) angles \(\boldsymbol\theta\), let
+\[
+ V_N(\boldsymbol\theta)=N^{-2}\sum_m w(m/N)
+                    \left|\sum_i e^{im\theta_i}\right|^2 .
+\]
+We first give sufficient deterministic stability estimates with microscopic occupancy hypotheses and then identify sharp counterexamples without these hypotheses. A conditional consequence for the original one-parameter propagator uses its actual quantitative quantum ergodicity.
+
+\paragraph{Weighted occupancy and the clock kernel.}
+Let \(d(x,y)\) be circular angular distance. Partition the circle into the \(N\) half-open bins \(I_k=[2\pi k/N,2\pi(k+1)/N)\), put \(n_k=\#\{i:\theta_i\in I_k\}\), \(M_N=\max_k n_k\), \(C_N=N^{-1}\sum_k n_k^2\), and set
+\[
+             L_i=\sum_j(1+N d(\theta_i,\theta_j))^{-2}.
+\]
+The microscopic collision count is controlled by this average bin cap: for every \(R\geq1\),
+\[
+ \#\{(i,j):Nd(\theta_i,\theta_j)\leq R\}\leq C R\sum_k n_k^2.
+ \tag{1}\label{eq:dyadic-phase-pair-count}
+\]
+Indeed only \(O(R)\) cyclic bin offsets can occur, and at each offset \(h\), \(\sum_k n_k n_{k+h}\leq\sum_k n_k^2\) by Cauchy--Schwarz. The analogous single-row count is at most \(C R M_N\). Dyadic summation proves
+\[
+              \max_i L_i\leq C M_N,\qquad
+              \sum_i L_i\leq C\sum_k n_k^2 .
+\]
+For any fixed \(\eta>0\) we will also use
+\begin{equation}
+       N^{-1}\sum_i L_i^{1+\eta}
+                   \leq C_\eta N^{-1}\sum_k n_k^{2+\eta}.       \label{eq:weighted-phase-moment}
+\end{equation}
+For a label in bin \(k\), \(L_i\leq C\sum_l a_{k-l}n_l\) with \(a_h=(1+d_{\rm cyc}(h,0))^{-2}\) and uniformly bounded total mass. Jensen gives a bound by \(C_\eta\sum_l a_{k-l} n_l^{1+\eta}\) for its power \(1+\eta\). Multiply by \(n_k\) and sum; the inequality \(n_k n_l^{1+\eta}\leq (n_k^{2+\eta}+(1+\eta)n_l^{2+\eta})/(2+\eta)\) proves \eqref{eq:weighted-phase-moment}.
+
+The finite Fourier kernel \(K_N(x)=\sum_m w(m/N)e^{imx}\) satisfies
+\begin{equation}
+               |K_N^{(j)}(x)|\leq C_w N^{j+1}
+                         (1+Nd(x,0))^{-2},\qquad j=0,1,2 .
+                                                               \label{eq:phase-kernel-decay}
+\end{equation}
+The trivial sum is \(O(N^{j+1})\). For the second-difference estimate write, with \(h=1/N\),
+\[
+ \Delta_h^2 f_j(mh)=\int_0^h
+              \big(f_j'(mh+h+t)-f_j'(mh+t)\big)\,dt .
+\]
+Summation of absolute values is at most \(h\operatorname{Var}(f_j')\). Two discrete summations by parts in \(K_N^{(j)}=i^jN^j\sum_m f_j(m/N)e^{imx}\) therefore bound its product with \((1-e^{ix})^2\) by \(C_w N^{j-1}\). Combine with \(|1-e^{ix}|\asymp d(x,0)\) to obtain \eqref{eq:phase-kernel-decay}.
+
+\paragraph{Matched phase displacement theorem.}
+Suppose \(\phi_i=\theta_i+\delta_i\bmod 2\pi\) are bijectively matched and the real circular displacements satisfy \(\max|\delta_i|\leq R_0/N\) for fixed \(R_0<\infty\). Then
+\begin{equation}
+ \left|\sqrt{V_N(\boldsymbol\phi)}
+                -\sqrt{V_N(\boldsymbol\theta)}\right|^2
+          \leq C_{w,R_0}N\sum_i\delta_i^2L_i .                \label{eq:weighted-planck-stability}
+\end{equation}
+Consequently, with RMS displacement \(\sigma^2=N^{-1}\sum_i\delta_i^2\),
+\[
+ \left|\sqrt{V_N(\boldsymbol\phi)}-\sqrt{V_N(\boldsymbol\theta)}\right|
+ \leq C N\sqrt{M_N}\,\sigma,\qquad
+ \left|\sqrt{V_N(\boldsymbol\phi)}-\sqrt{V_N(\boldsymbol\theta)}\right|
+ \leq C N\max_i|\delta_i|\sqrt{C_N}.
+\]
+Bounded maximal crowding and RMS \(o(1/N)\), or bounded average collision cap and maximum shift \(o(1/N)\), thus imply vanishing square-root discrepancy, and vanishing canonical-value discrepancy whenever the original canonical value is bounded. Arbitrary displacements on \(o(\sqrt N)\) exceptional labels may be removed at cost \(o(1)\) in square-root norm.
+
+To prove the theorem, let \(F(\boldsymbol\theta)\) be the vector with component
+\(N^{-1}\sqrt{w(m/N)}\sum_i e^{im\theta_i}\), of Euclidean norm \(\sqrt{V_N}\). Along the angle interpolation \(\xi_i(t)=\theta_i+t\delta_i\),
+\[
+ F(\boldsymbol\phi)-F(\boldsymbol\theta)
+     =\int_0^1\left(\frac{im\sqrt{w(m/N)}}N
+                           \sum_i\delta_i e^{im\xi_i(t)}\right)_m\,dt .
+\]
+The squared norm is at most the integral of the squared derivative norms. Their kernel is \(-K_N''\), bounded by \eqref{eq:phase-kernel-decay}. The triangle inequality gives
+\[
+  1+Nd(\theta_i,\theta_j)
+        \leq(1+2R_0)(1+Nd(\xi_i(t),\xi_j(t))).
+\]
+Thus after dividing by \(N^2\) the integral is at most
+\(C N\sum_{i,j}|\delta_i\delta_j|(1+Nd(\theta_i,\theta_j))^{-2}\).
+Apply \(2|\delta_i\delta_j|\leq\delta_i^2+\delta_j^2\), symmetry and the norm triangle to get \eqref{eq:weighted-planck-stability}. The other bounds follow from the occupancy comparisons. Altering at most \(r\) additional arbitrary angles has norm cost at most
+\(2r N^{-1}(\sum_m w(m/N))^{1/2}=O(r/\sqrt N)\), proving the trimmed claim.
+
+The Planck scale is sharp at bounded crowding. Take the equally spaced clock on \(N=41^n\), whose canonical value for the prescribed band strictly between \(1\) and \(2\) is zero. Choose a fixed \(K=41^j\) sufficiently large that a noninteger \(\ell/K\) lies where the weight is positive. For \(n\geq j\), change just the residue class \(i=0\bmod K\) by \(c/N\), where \(c>0\) is any sufficiently small fixed constant. The phases remain simple and uniformly bounded-crowding, with separation at least \((2\pi-c)/N\). The normalized trace at \(m=\ell N/K\) is exactly \((e^{i\ell c/K}-1)/K\), since the unperturbed geometric sum over a \(K\)-block is zero. Thus the perturbed canonical value has a strictly positive fixed lower bound, despite RMS displacement only \(c/(\sqrt K N)\). One cannot replace the little-\(o\) in the sufficient Planck condition by a general big-\(O\) condition.
+
+\paragraph{Relative angular distortion.}
+Suppose \(\phi_i=g_N(\theta_i)\) where \(g_N\) is an orientation-preserving circle map with absolutely continuous lift \(G_N(x+2\pi)=G_N(x)+2\pi\) and \(\|G_N'-1\|_\infty\leq\epsilon_N\to0\). No Planck radius restriction on its absolute displacement is required. Then
+\begin{equation}
+   |V_N(\boldsymbol\phi)-V_N(\boldsymbol\theta)|
+      \leq C_w C_N\epsilon_N(1+\log(1/\epsilon_N)),
+                                                               \label{eq:relative-angle-stability}
+\end{equation}
+with equality of the two values when \(\epsilon_N=0\). In particular bounded \(C_N\) suffices for stability.
+
+To see this, expand the canonical as \(N^{-2}\sum_{i,j}K_N(\theta_i-\theta_j)\). In a pair choose the signed shorter lifted arc of length \(x\), \(|x|=d(\theta_i,\theta_j)\). Along the homotopy \(G_t=(1-t)\operatorname{id}+t G_N\) its shifted angular difference lifts to \(x+th\) with \(|h|\leq\epsilon_N|x|\). The shorter circular distance along the homotopy is comparable to \(|x|\): both arc lengths between the endpoints change by at most factors \(1\pm\epsilon_N\), including when the shorter arc switches at the antipode. Combining the endpoint and derivative bounds of \eqref{eq:phase-kernel-decay},
+\[
+ |K_N(x+h)-K_N(x)|
+ \leq C_w N(1+N|x|)^{-2}\min(1,\epsilon_N N|x|).
+\]
+By \eqref{eq:dyadic-phase-pair-count} the shell \(Nd\leq1\) contributes at most \(C_w C_N\epsilon_N\) after normalization. The dyadic shell \(Nd\asymp2^j\) contributes at most \(C_w C_N2^{-j}\min(1,\epsilon_N2^{j+1})\). Summation before and after \(2^j\asymp1/\epsilon_N\) gives \eqref{eq:relative-angle-stability}. This theorem measures the relative deformation of gaps and is insensitive to a common rotation.
+
+\paragraph{Conditional original parameter stability.}
+Consider the actual one-parameter family \(U_N(t)=e^{iNtA_N}M_N\), with literal value at \(t=\tau\). Uniformly for \(|t-\tau|\leq C/N^2\), the actual short-log Egorov and the mixing area law give, in any orthonormal Floquet eigenbasis at \(t\),
+\begin{equation}
+       N^{-1}\sum_i|\langle\phi_i(t),A_N\phi_i(t)\rangle|^2
+                              \leq C'/\log N.                 \label{eq:parameter-qe}
+\end{equation}
+Indeed diagonal expectations are unchanged by conjugation with \(U_N(t)^j\). Use the normalized Hilbert--Schmidt squared norm of the \(L=\lfloor b_0\log N\rfloor\) Ces\`aro average of \(A_N\), for sufficiently small fixed \(b_0\). At the literal parameter its norm squared is \(O(1/L)\) by logarithmic Egorov and summable centered classical \(g\)-correlations, with exact area mean zero. The unitary change from \(t=\tau\) has operator norm \(O(N|t-\tau|)=O(N^{-1})\); elementary telescoping changes the Ces\`aro average by at most \(O(L/N)\) in operator norm, negligible for the squared estimate. This proves \eqref{eq:parameter-qe} without any eigenangle separation hypothesis.
+
+Track the N continuous lifted eigenangle branches on the small parameter interval. They are locally absolutely continuous and analytic away from crossings; the actual discriminant is analytic and not identically zero, since the original spectrum is simple at \(\tau\). At every simple angle differentiation of the unitary gives
+\(\dot\theta_i(t)=N\langle\phi_i(t),A_N\phi_i(t)\rangle\), and the speeds are bounded by \(N\|A_N\|\); use this almost everywhere on the branches. The displacements from \(\tau\) satisfy by time Cauchy--Schwarz and \eqref{eq:parameter-qe}
+\[
+ \max_i|\delta_i(t)|\leq C'/N,\qquad
+ \frac1N\sum_i|\delta_i(t)|^2\leq
+       \frac{C' N^2|t-\tau|^2}{\log N}
+       =O((N^2\log N)^{-1}).
+\]
+At the original spectrum, if its maximal microscopic crowding satisfies \(M_N=o(\log N)\), then uniformly on the same interval \eqref{eq:weighted-planck-stability} implies
+\[
+ \left|\sqrt{V_N(U_N(t))}-\sqrt{V_N(U_N(\tau))}\right|
+                  \leq O(\sqrt{M_N/\log N})=o(1).
+\]
+The same conclusion holds if the original \(L_i\) are uniformly integrable with respect to the uniform label measure: in \eqref{eq:weighted-planck-stability}, set \(e_i=N|\delta_i|\) bounded uniformly and having mean square \(O(1/\log N)\). The squared error is at most \(C N^{-1}\sum_i e_i^2 L_i\). Split high \(L_i\) at a fixed threshold, using uniform integrability on the tail. In particular the explicit sufficient condition \(N^{-1}\sum_k n_k^{2+\eta}=O(1)\) for any fixed \(\eta>0\) implies, by \eqref{eq:weighted-phase-moment} and H\"older, squared-error rate \(O((\log N)^{-\eta/(1+\eta)})\). This is a conditional Planck-parameter stability theorem for the actual centered generator, exploiting its small average phase velocities. Neither local crowding hypothesis has been established on the literal original spectrum.
+
+\paragraph{Full-phase lattice rounding obstruction.}
+For any sequence \(K_N\to\infty\), \(K_N=o(N)\), put \(q_N=\lfloor N/K_N\rfloor\). Round every eigenangle of a unitary \(U_N\) to the nearest multiple of \(2\pi/q_N\), retaining every eigenvector. The rounded unitary \(W_N\) satisfies \(\|W_N-U_N\|\leq\pi/q_N=O(K_N/N)\) and \(W_N^{q_N}=I\). Consequently
+\[
+ V_N(W_N)\geq\sum_{\ell\geq1}w(\ell q_N/N)
+                   =(1+o(1))K_N\int w .
+\]
+The last equality follows by Riemann summation. Make generic perturbations of all rounded angles of size at most \(N^{-10}\), avoiding the countable union of proper integer-relation hyperplanes, so that the spectrum is simple and exactly integer-nonresonant. The aligned traces change by at most \(mN\,N^{-10}=O(N^{-8})\) at clocks \(m\leq bN\), and the full canonical value changes by \(O(N^{-8})\). Thus arbitrarily slowly super-Planck operator displacement produces divergent comparison values even with every original Floquet eigenvector preserved.
+
+For a fixed prescribed higher value choose a sufficiently large fixed integer \(K\), for which \(\sum_\ell w(\ell/K)\) exceeds that value by a fixed margin; these sums grow as \(K\int w\). Conditional on the original values lying below the target, continuous angle interpolation realizes it up to the negligible generic jitter, at operator distance \(O(1/N)\). If the original spectrum has bounded crowding, these fixed-\(K\) comparisons also have bounded crowding, by interval enlargement.
+
+When applied to the original literal propagator, multiplication on the left by the inverse diagonal kick gives a nearby but nonnative bare step with the same generator labels and fixed \(\tau\). The stochastic and positive Cooperon matrices change in operator norm by \(O(K_N/N)\) by the row--column Schur estimates in the preceding construction. The entry cap still tends to zero and remains polynomial for subpolynomial \(K_N\), and the corresponding annealed minor theorem applies. Every comparison spectral projector is dominated by the original projector on the arc enlarged by \(O(K_N/N)\); exact eigenvectors and qualitative all-energy shrinking-arc projector escape are retained. Qualitative bounded-symbol operator Egorov at time \(t\) costs \(O(|t|K_N/N)\). The exact original arithmetic and operator identities need not persist. This is not a literal-map counterexample or an independent-phase occupation proof.
+
+\paragraph{Necessity of crowding control even for sub-Planck smooth maps.}
+The following simple spectral comparison shows why bounded canonical band values and macroscopic equidistribution cannot substitute for a positive local collision cap. Write \(N=q r\) with \(q,r\to\infty\), possible on the prime-power tower by splitting the powers of 41, and choose \(K\to\infty\) with \(K^2=o(r)\). Set
+\[
+       \theta_{a,j}=\frac{2\pi a}{q}+\frac{j}{qKr},
+       \qquad 0\leq a<q,\quad 0\leq j<r .
+\]
+The \(q\) clusters have macroscopic Haar law because \(q\to\infty\) and their widths vanish. The intra-cluster separation is \(1/(NK)\) and the clusters are far apart on this scale. Every bin contains at most \(CK\) labels, and each cluster occupies at most \(Cr/K\) bins, so Cauchy--Schwarz gives \(C_N\asymp K\). Yet the trace vanishes except at \(m=\ell q\), where
+\[
+ |\operatorname{Tr}U^m|=q\left|\sum_{j=0}^{r-1}e^{i\ell j/(Kr)}\right|
+                     \leq C qK
+ \qquad (a r\leq\ell\leq b r).
+\]
+The last inequality is the geometric sum with phase increment \(\asymp1/K\). Hence \(V_N=O(K^2/r)\to0\).
+
+Fix \(t_0\) strictly inside a positive-weight interval, take \(\ell_0\) nearest to \(t_0r\), \(m_0=q\ell_0\) and \(\eta=K^{-1/2}\). Perturb via the circle diffeomorphism
+\[
+             g_N(x)=x+\frac{\eta}{N}\sin(m_0x)\pmod{2\pi}.
+\]
+Its uniform displacement is \(o(1/N)\) and \(\|g_N'-1\|_\infty=O(\eta)\to0\). It preserves the common intra-cluster perturbation since \(m_0\) is a multiple of q. At \(m=q\ell\) with \(|\ell-\ell_0|\leq c_1K\), first-order expansion gives
+\[
+ \operatorname{Tr}U_{\rm new}^m
+ =q\sum_j e^{i\ell j/(Kr)}
+ +\frac{m\eta q}{2N}
+    \left[\sum_j e^{i(\ell+\ell_0)j/(Kr)}
+           -\sum_j e^{i(\ell-\ell_0)j/(Kr)}\right]
+ +O(N\eta^2)
+\]
+uniformly in these clocks. The sum-frequency series and the unperturbed trace are \(O(K)\) and \(O(qK)\), respectively. For sufficiently small \(c_1>0\), all phases of the difference-frequency series have absolute value at most \(c_1\), so its magnitude is at least \(r\cos c_1\). The associated term is at least \(cN\eta\) in modulus. Both \(qK=o(N\eta)\) (since \(K^{3/2}/r\to0\)) and \(N\eta^2=o(N\eta)\), so the perturbed trace is at least \(c'N\eta\) throughout the window. There are \(\Theta(K)\) such aligned clocks and their weights are bounded below, since \(K/r\to0\) and \(t_0\) is interior. It follows that \(\liminf V_N(U_{\rm new})>0\), as \(K\eta^2=1\), despite the original value tending to zero.
+
+Finally perturb the initial phases by generic shifts of size at most \(N^{-10}\), and apply the same \(g_N\) to that list. The forbidden integer-relation hyperplanes for the initial list and their inverse images under the product diffeomorphism form a countable union of null sets. Thus both lists may be made simple and integer-nonresonant, with the exact smooth shift relation maintained. Their canonical limits, macroscopic laws and crowding order are unaffected by the negligible jitter. This is a nonnative example of instability even under uniform sub-Planck shifts and smooth nearly isometric angular deformation. It demonstrates that the positive crowding hypotheses of \eqref{eq:weighted-planck-stability} and \eqref{eq:relative-angle-stability} cannot be discarded merely because the original band value is bounded. Neither the example nor the sufficient stability statements determine the full unmarked canonical limit of the literal original map.
+
+
+\paragraph{The positive Abel bridge for the actual weak Gaussian operator.}
+The microscopic crowding condition has an equivalent positive-resolvent formulation. For a unitary adjoint \(Q=\operatorname{Ad}U\) and fixed exterior coefficient \(c>0\), set
+\[
+ {\cal A}_{Q,N}(s)=N^{-2}\operatorname{Tr}K_Q(e^{-cs})
+    =N^{-2}\sum_{i,j}\frac{1-e^{-2cs}}
+             {|1-e^{-cs+i(\theta_i-\theta_j)}|^2}.
+\]
+Here \(K_Q\) is the positive Poisson kernel of the earlier theorem. For small \(s\), the scalar kernel is comparable, with constants depending on \(c\), to \(s/(s^2+d^2)\). At the Planck scale \(s=1/N\), this is comparable to \(N(1+Nd)^{-2}\). By the same-bin lower bound and (1), therefore,
+\[
+                          {\cal A}_{Q,N}(1/N)\asymp_c C_N .
+\]
+More generally, for \(\gamma_N\geq1\) and \(s=\gamma_N/N\to0\), same-bin pairs have \(d\leq2\pi/N\leq2\pi s\), so that
+\[
+                          C_N\leq C_c\gamma_N\,{\cal A}_{Q,N}(\gamma_N/N).
+\]
+For the true weak physical Gaussian adjoint \(T_s=e^{-s(\operatorname{ad}A_N)^2}Q\), the previously proved unconditional positive Poisson comparison at fixed \(c\) gives
+\({\cal A}_{T,N}(s):=N^{-2}\operatorname{Tr}K_{T_s}(e^{-cs})
+\asymp_c{\cal A}_{Q,N}(s)\), using the fixed generator norm bound. Thus an \(O(1)\) \emph{full positive noisy} Abel mass at \(s=1/N\) would give the precise average microscopic crowding cap needed for Planck stability. More generally, if \({\cal A}_{T,N}(\gamma_N/N)\leq B_N\), then the sufficient criteria in \eqref{eq:weighted-planck-stability} and \eqref{eq:relative-angle-stability} include, respectively,
+\[
+ N\max_i|\delta_i|\sqrt{\gamma_NB_N}\longrightarrow0,\qquad
+ \gamma_NB_N\epsilon_N(1+\log(1/\epsilon_N))\longrightarrow0
+\]
+for the stated bounded Planck-radius matching and smooth near-isometric map. This is a positive Abel bridge to the stability hypotheses, not an estimate of the missing Abel upper bound. Long-clock noisy trace mixing cannot alone supply that bound, since the positive Poisson series includes the entire earlier range.
+
+
+\paragraph{Additive estimates and unconditional constrained native stability.}
+For arbitrary matched Planck-radius displacements, a derivative argument directly on the pair kernel gives
+\begin{equation}
+ |V_N(\boldsymbol\phi)-V_N(\boldsymbol\theta)|
+           \leq \frac{C_{w,R_0}}N\sum_i e_i L_i,\qquad
+                                     e_i=N|\delta_i|.          \label{eq:additive-matched-phase-stability}
+\end{equation}
+Indeed interpolate each pair argument, apply \eqref{eq:phase-kernel-decay} to \(K_N'\) and the same bounded-radius comparison of pair distances as before; division by \(N^2\) bounds the difference by \(C\sum_{i,j}|\delta_i-\delta_j|(1+Nd(\theta_i,\theta_j))^{-2}\). Symmetry and \(|\delta_i-\delta_j|\leq|\delta_i|+|\delta_j|\) prove \eqref{eq:additive-matched-phase-stability}. In particular, if \(N^{-1}\sum_i e_i^2\to0\) and the squared bin occupancies are uniformly integrable under uniform bin sampling, then the additive difference is \(o(1)\) without a separate original-value bound. In fact use \(L_i\leq C(a*n)_{k(i)}\) as above and split \(n\) at a threshold \(D\). The bounded part has convolution at most \(CD\), and for the tail use \(e_i\leq R_0\), Cauchy--Schwarz and Young's convolution inequality. This gives
+\[
+ |V_N(\boldsymbol\phi)-V_N(\boldsymbol\theta)|
+ \leq C\left[D\left(N^{-1}\sum_i e_i^2\right)^{1/2}
+ +\left(N^{-1}\sum_k n_k^2\right)^{1/2}
+   \left(N^{-1}\sum_{n_k>D}n_k^2\right)^{1/2}\right].
+\]
+First pass to the dimension limit with fixed \(D\), then send \(D\) to infinity. The finite-matching formulation extends the signed pair-derivative and bin-tail principle already used for the specific finite-history response in the project; it is not a new derivation of its original hypotheses.
+
+For the literal spectrum the existing short-clock Abel and local Fej\'er estimates of TRACE-115/116 and the later marked-log frame give \(C_N=O(N/\log N)\) and \(M_N=O(N/\log N)\). Combining \eqref{eq:additive-matched-phase-stability} with the actual generator phase velocity bound \eqref{eq:parameter-qe} and its integrated displacement estimate yields unconditionally
+\[
+ |V_N(U_N(t))-V_N(U_N(\tau))|
+       \leq C |t-\tau|\,N^3/(\log N)^{3/2},
+                              \qquad |t-\tau|\leq C_0/N^2 .
+\]
+Here \(N^{-1}\sum_i e_i\leq C N^2|t-\tau|/\sqrt{\log N}\) and \(\max L_i\leq C M_N\). Thus additive stability holds for \(|t-\tau|=o((\log N)^{3/2}/N^3)\), a square-root logarithmic improvement over the generic TRACE-115 operator bound by the generator QE velocity mechanism. The stronger conditional \(N^{-2}\) interval requires the explicit microscopic crowding control above.
+
+There is also an unconditional stability criterion for Planck-size operator perturbations with small trace norm. Let \(U=U_N(\tau)\) and \(V\) be any comparison unitary with \(\|V-U\|\leq C_0/N\). Put \(H=-i\log(VU^*)\) using the principal unitary logarithm. Then \(V=e^{iH}U\), \(\|H\|\leq C/N\), and \(\|H\|_1\leq C\|V-U\|_1\), where this trace norm is unnormalized; this follows by comparing the short angles with their chords. Along the analytic unitary path \(e^{itH}U\), track continuous eigenangle branches. Their velocities are diagonal expectations of \(H\) in a suitable instantaneous orthonormal eigenbasis at almost every \(t\), including the usual compressed derivative choice in multiple eigenspaces. Hence \(\max|\dot\theta_i|\leq\|H\|\) and \(\sum_i|\dot\theta_i|\leq\operatorname{Tr}|H|\). Integration produces a matching with \(\max|\delta_i|\leq C/N\) and \(\sum_i|\delta_i|\leq\|H\|_1\). The additive estimate consequently gives \( |V_N(V)-V_N(U)|\leq C M_N\|V-U\|_1\). For the inherited actual cap this reads
+\begin{equation}
+ |V_N(V)-V_N(U_N(\tau))|
+      \leq \frac{C N}{\log N}\|V-U_N(\tau)\|_1,
+                           \qquad \|V-U_N(\tau)\|\leq C_0/N .
+\end{equation}
+Thus Planck-size operator perturbations with trace norm \(o(\log N/N)\), in particular rank-\(o(\log N)\) perturbations of that operator size, allow full additive canonical transfer without any bounded-value or sharper crowding assumption. This improves the generic operator-bound scale of TRACE-115 for these constrained perturbations. No low-rank approximation giving a solved limiting statistic is asserted.
+
+\noindent\mbox{BGS-TRACE-1419}.
+\BgsSource{mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md}{Proof and scope}.
+
+
+\section{Effective doubled rank of spectral-cluster phase response}
+\label{sec:double-rank-phase-cluster}
+
+Let \(M\) be a unitary \(N\times N\) matrix with
+\(p=\max_{xy}|M_{xy}|^2\), and \(U=D(z)M\) for arbitrary diagonal
+unitary \(D(z)\). Let \(P\) be its spectral projection onto an
+angular arc of radius \(0\le\delta\le1\) centered at \(\lambda\),
+with rank \(k\). Consider the real linear map
+\[
+ {\cal L}_P(h)=P\operatorname{diag}(h)P,\qquad h\in\mathbb R^N,
+\]
+from the Euclidean norm to the ordinary Hilbert--Schmidt norm
+on Hermitian operators. Its Gram matrix is
+\(G_{xy}=|P_{xy}|^2\), real positive semidefinite.
+There is a numerical \(C\) such that \(G\) has at least
+\[
+ 2k-CN(\delta^2+p^{1/12})
+ \quad\text{eigenvalues }\ge p^{1/6}. \tag{1}
+\]
+More sharply, let \(\alpha=k/N>0\) and \(b=\sqrt p/\alpha\le1\).
+Then \(G\) has at least
+\[
+ [2-C(\delta^2+b^{1/5})]k
+ \quad\text{eigenvalues }\ge\alpha^2 b^{2/5}. \tag{2}
+\]
+A nonpositive lower count is vacuous. In particular the effective
+dimension doubles asymptotically whenever
+\(k\gg N\sqrt p\) and \(\delta\to0\); the corresponding singular
+threshold for the phase-response map in (2) is \(\alpha b^{1/5}\).
+These statements are uniform in the phase vector and center.
+They use the entry cap but no stochastic mixing or semiclassical
+hypothesis.
+
+\paragraph{Proof by leverage truncation.}
+Put \(d_x=P_{xx}\). For a coordinate set \(B\) let \(P_B,U_B\)
+denote the principal compressions. The spectral arc gives, for
+every vector \(x\) supported in \(B\),
+\[
+ \operatorname{Re}\langle x,\overline\lambda Ux\rangle
+ \ge (1+\cos\delta)\langle x,Px\rangle-\|x\|^2.
+\]
+Consequently
+\[
+ 0\le P_B\le \frac{1+\|U_B\|}{1+\cos\delta}I_B,\qquad
+ \|U_B\|\le\min(1,|B|\sqrt p). \tag{3}
+\]
+For a threshold \(\eta>0\), restrict to \(I=\{x:d_x\ge\eta\}\)
+and set \(Q_{xy}=|P_{xy}|^2/\sqrt{d_xd_y}\) on \(I\).
+Then \(Q\ge0\), \(\operatorname{Tr}Q\ge k-N\eta\), and
+\(\|Q\|\le1\): the latter is the weighted Schur bound
+with weights \(\sqrt{d_x}\), since
+\(\sum_y|P_{xy}|^2=d_x\).
+
+First split \(Q=Q_{\rm lg}+Q_{\rm sm}\) according as
+\(|P_{xy}|\ge\epsilon\) or not. The set \(B_x\) of such large
+indices together with \(x\) has cardinality at most
+\(1+\epsilon^{-2}\). By (3),
+\[
+ \sum_{y\ {\rm large}}|P_{xy}|^2
+ \le (P_{B_x}^2)_{xx}\le\|P_{B_x}\|d_x\le a\,d_x,
+ \quad a\le\tfrac12+C(\delta^2+\epsilon^{-2}\sqrt p).
+\]
+The same weighted Schur bound implies \(\|Q_{\rm lg}\|\le a\).
+It need not be positive semidefinite. Moreover
+\[
+ \|Q_{\rm sm}\|_{\rm F}^2
+ \le \epsilon^2\eta^{-2}\sum_{xy}|P_{xy}|^2
+ \le N\epsilon^2\eta^{-2}.
+\]
+If orthonormal eigenvectors of \(Q\) have eigenvalues exceeding
+\(a+s\), their expectations of \(Q_{\rm sm}\) exceed \(s\).
+Cauchy--Schwarz and summation bound their number by
+\(N\epsilon^2/(\eta^2s^2)\). Hence, with \(r\) eigenvalues
+of \(Q\) at least \(t\),
+\[
+ k-N\eta\le r(a+s)+Nt+N\epsilon^2/(\eta^2s^2).
+ \tag{4}
+\]
+Choose \(\epsilon=p^{5/24}\) and
+\(\eta=s=t=p^{1/12}\), giving the count in (1).
+The congruence
+\(G_I=\operatorname{diag}(\sqrt{d_x})Q
+        \operatorname{diag}(\sqrt{d_x})\)
+and minmax transfer the threshold \(t\) to \(\eta t\);
+compression interlacing transfers it from \(G_I\) to \(G\).
+
+For (2), redefine the large entries on \(I\) by
+\(|P_{xy}|^2\ge\epsilon d_xd_y\).
+Since each such \(y\) has \(d_y\ge\eta\), at most
+\(1/(\epsilon\eta)\) of them occur in a row. The argument
+above now uses
+\[
+ a\le\tfrac12+C(\delta^2+\sqrt p/(\epsilon\eta)),\qquad
+ \|Q_{\rm sm}\|_{\rm F}^2\le\epsilon\sum_{xy}|P_{xy}|^2=\epsilon k.
+\]
+Thus (4) sharpens to
+\(k-N\eta\le r(a+s)+Nt+\epsilon k/s^2\).
+Take
+\(\eta=t=\alpha b^{1/5}\), \(s=b^{1/5}\), and
+\(\epsilon=b^{3/5}\).
+All relative errors in this bound are
+\(O(\delta^2+b^{1/5})\), and the transferred threshold
+is \(\eta t=\alpha^2 b^{2/5}\), proving (2).
+All thresholds may be restricted to sufficiently small \(p\)
+or \(b\), since the count is otherwise vacuous after increasing
+the numerical constant.
+
+\paragraph{An exact local multiplicity implication.}
+At a phase point with a rank-\(k\) eigenvalue centered at
+\(\lambda\), continue the separated projection analytically,
+identify it with its base range by a normalized analytic
+isometric frame, and take its relative Hermitian logarithm.
+At this scalar compression the logarithm differential is
+precisely \({\cal L}_P\), as also proved below.
+The zero set forcing all \(k\) eigenvalues to remain exactly
+\(\lambda\) is therefore locally contained in a real-analytic
+submanifold of codimension at least the effective-rank count
+in (1) or (2), by the implicit function theorem on that many
+independent coordinate functionals.
+A variable common center loses at most one dimension.
+The following quantitative version makes the chart size and
+the local probability estimate explicit.
+
+\subsection{Nonlinear whole-cluster small-ball estimate}
+
+Suppose the base \(U\) has a cluster of \(k\) eigenangles
+within \([-\delta,\delta]\) relative to \(\lambda\), where
+\(0\le\delta\le1/4\), and all other eigenangles lie outside
+\((-\delta-g,\delta+g)\) for \(0<g\le1/4\).
+Let \(r\ge1\) be an integer effective-rank count from (1) or (2)
+and \(s_0\) its respective singular threshold
+\(p^{1/12}\) or \(\alpha b^{1/5}\).
+Take \(h_x\) independent centered real Gaussians of variance
+\(\sigma^2\) and \(U(h)=e^{i\operatorname{diag}(h)}U\).
+There is an absolute \(c>0\) such that the cluster
+continues on the cube \(\|h\|_\infty\le a=cg^4s_0\), and
+\[
+ \mathbb P\left\{\begin{array}{l}
+       \text{all continued \(k\) eigenangles are within \(R\) of
+       \(\lambda\)},\\ \|h\|_\infty\le a
+       \end{array}\right\}
+ \le \min\left(1,
+      \left[\frac{C\sqrt{k/r}\,R}{\sigma s_0}\right]^r\right).
+ \tag{5}
+\]
+Adding \(2N\exp(-a^2/(2\sigma^2))\) bounds the unrestricted
+experiment, regardless of how the event is defined outside
+the continuation cube. A common center allowed to vary within
+the logarithm branch replaces \(r\) by \(r-1\), if positive.
+
+\paragraph{Uniform analytic chart.}
+Rotate the center to one. Use the positively oriented boundary
+of the annular sector with radii \(1\pm g/8\) and angles
+\(\pm(\delta+g/4)\) as a separating contour.
+Its length is bounded and its distance from the base spectrum
+is \(\ge c_1g\).
+For real \(h\) with \(\|h\|_\infty\le c_2g^2\), the
+perturbation has operator norm \(\le\|h\|_\infty\).
+The contour resolvent is bounded by \(C/g\) by the Neumann
+identity applied to the normal base resolvent.
+Let \(P(h)\) be the Riesz projection, orthogonal of rank \(k\).
+Resolvent differentiation gives, for real directions \(u,v\),
+\[
+ \begin{split}
+ \|D P(h)[u]\|_{\rm op}&\le Cg^{-2}\|u\|_\infty,\\
+ \|D P(h)[v]\|_{\rm F}&\le Cg^{-2}\|v\|_2,\\
+ \|D^2P(h)[u,v]\|_{\rm F}&\le
+                Cg^{-3}\|u\|_\infty\|v\|_2 .
+ \end{split} \tag{6}
+\]
+Indeed the first unitary derivative is \(i\operatorname{diag}(u)U(h)\),
+bounded in operator norm by \(\|u\|_\infty\) or, in direction
+\(v\), in Frobenius norm by \(\|v\|_2\).
+The mixed derivative is bounded in Frobenius norm by
+\(\|u\|_\infty\|v\|_2\).
+A first resolvent derivative inserts one between two resolvents;
+the mixed derivative inserts either two between three resolvents
+or one mixed derivative. Integration over the bounded-length
+contour and ideal-norm inequalities prove (6).
+The first estimate ensures \(\|P(h)-P(0)\|\le1/4\)
+for a sufficiently small \(c_2\).
+
+Choose an isometry \(V_0\) onto the base range and write
+\(A(h)=V_0^*P(h)V_0\). The normalized frame
+\[
+ V(h)=P(h)V_0 A(h)^{-1/2}
+\]
+is isometric onto \(P(h)\), and \(A(h)\) has spectrum in
+\([3/4,5/4]\).
+The integral representation
+\[
+ A^{-1/2}=\frac1\pi\int_0^\infty t^{-1/2}(A+tI)^{-1}\,dt
+\]
+gives dimension-independent first and mixed derivative bounds
+for the inverse square root, using one differentiated factor
+in Frobenius norm and the other in operator norm. All resulting
+integrals with denominators \((3/4+t)^j\), \(j=1,2,3\),
+are finite. Thus the first operator and Frobenius derivatives
+of \(V\) are bounded respectively by
+\(Cg^{-2}\|u\|_\infty\) and \(Cg^{-2}\|v\|_2\);
+the mixed Frobenius derivative by
+\(Cg^{-4}\|u\|_\infty\|v\|_2\).
+
+The relative compressed unitary
+\(B(h)=\overline\lambda V(h)^*U(h)V(h)\)
+satisfies the same derivative bounds by the product rule.
+Its eigenvalues are within angles \(\pm(\delta+g/4)\);
+hence \(\|B(h)-I\|<1/2\).
+The Hermitian logarithm \(H(h)=-i\log B(h)\)
+is given by the convergent power series at \(I\).
+Differentiated series, with the same ideal-norm bounds,
+give
+\[
+ \|D^2H(h)[u,v]\|_{\rm F}
+          \le Cg^{-4}\|u\|_\infty\|v\|_2. \tag{7}
+\]
+All constants are independent of the dimension, since denominators
+are bounded away from zero and the remaining power-series
+factors are summable.
+
+At zero, \(P DP P=0\) follows from differentiation of \(P^2=P\).
+The first frame derivative therefore lies in the perpendicular
+complement of the base range. Its two terms in the compression
+derivative vanish because the base unitary preserves that range
+and its complement. Writing
+\(L(h)=V_0^*\operatorname{diag}(h)V_0\), we obtain
+\(DB(0)[h]=iL(h)B(0)\).
+In an eigenbasis of \(B(0)\) with eigenvalues \(e^{i\theta_j}\),
+the analytic logarithm divided difference gives
+\[
+ (DH(0)[h])_{ij}=
+ \frac{\theta_i-\theta_j}{2\sin((\theta_i-\theta_j)/2)}
+        e^{-i(\theta_i-\theta_j)/2}L(h)_{ij},
+\]
+with continuous value one when \(\theta_i=\theta_j\).
+Every multiplier has modulus at least one. Thus \(DH(0)\)
+has at least \(r\) singular values \(\ge s_0\).
+
+\paragraph{Gaussian sections of the chart.}
+Let \(E\subseteq\mathbb R^N\) be spanned by the corresponding
+\(r\) orthonormal right singular vectors and \(F\) by their left
+singular vectors. Integration of (7) from zero gives on the cube
+\[
+ \|DH(h)-DH(0)\|_{\ell^2\to{\rm HS}}
+       \le Cg^{-4}\|h\|_\infty\le s_0/2 .
+\]
+For fixed \(v\in E^\perp\), the admissible \(u\in E\) with
+\(u+v\) in the cube form a convex set. The projected map
+\(u\mapsto\Pi_FH(u+v)\) has derivative within \(s_0/2\)
+of the fixed invertible linear map \(DH(0)|_E:E\to F\).
+Integrating their difference along segments shows
+\[
+ \|\Pi_F H(u+v)-\Pi_F H(u'+v)\|_{\rm F}
+          \ge (s_0/2)\|u-u'\|_2 .
+\]
+In particular the map is injective on the slice and its
+Jacobian absolute determinant on the interior is at least
+\((s_0/2)^r\).
+The change-of-variables theorem bounds the \(r\)-dimensional
+volume of the preimage of a ball of radius \(\sqrt{k}R\)
+by \((2/s_0)^r\) times that ball's volume.
+A lower-dimensional boundary slice has zero Lebesgue measure.
+The Gaussian splits independently over \(E,E^\perp\);
+its conditional density on \(E\) is at most
+\((2\pi\sigma^2)^{-r/2}\).
+The spectral event forces \(\|H(h)\|_{\rm F}\le\sqrt{k}R\).
+Combining the Gaussian density bound, the \(r\)-ball volume
+bound \((C\sqrt{k/r}R)^r\), and the inverse Jacobian proves (5).
+The Gaussian cube-complement probability follows by the
+one-dimensional tail and union bound.
+
+If the center may vary, first project the Hermitian output
+onto its traceless subspace. Removing this one-dimensional
+output decreases the count of singular values above \(s_0\)
+by at most one, by minmax for the rank-one Gram subtraction.
+A common interval of radius \(R\) in the branch implies the
+traceless Hilbert--Schmidt norm bound \(\sqrt{k}R\).
+The same argument therefore gives the claimed modification.
+
+This is a dimension-uniform local small-ball estimate for the
+\emph{entire isolated cluster}, not for an arbitrary subset of
+a larger cluster. Its gap and cube conditions must be retained.
+It does not assert a global inverse determinant bound, a
+microscopic angular-count estimate at the physical pin, or the
+unmarked Heisenberg limit.
+
+
+\subsection{Global phase volume for an isolated narrow cluster}
+
+Let the diagonal phases be independent Haar variables, and fix
+\(0<G\le1/4\), \(0<R\le G/8\).
+Denote by \(E_{k,R,G}(\lambda)\) the event that precisely \(k\)
+eigenangles lie within angular radius \(R\) of \(\lambda\)
+and all others have angular distance at least \(G\) from
+\(\lambda\).
+Use the parameters \(\delta=g=G/4\) in the preceding theorem,
+with effective count \(r\ge1\) and singular threshold \(s_0\).
+Then
+\[
+ \mathbb P_{\rm Haar}(E_{k,R,G}(\lambda))
+ \le \min\left(1,2
+       \left[\frac{C\sqrt{k/r}\,R\sqrt{\log(2N)}}
+                    {G^4s_0^2}\right]^r\right).
+ \tag{8}
+\]
+For existence of such a cluster at some center, \(r\ge2\),
+the corresponding bound is
+\[
+ \mathbb P_{\rm Haar}\{\exists\lambda:E_{k,R,G}(\lambda)\}
+ \le \min\left(1,\frac{C}{G}
+       \left[\frac{C\sqrt{k/(r-1)}\,R\sqrt{\log(2N)}}
+                    {G^4s_0^2}\right]^{r-1}\right).
+ \tag{9}
+\]
+
+To prove this, start from an independent Haar diagonal \(D_0\).
+Use the Gaussian phase noise of the chart, conditioned on
+\(\|h\|_\infty\le a=c(G/4)^4s_0\), with
+\(\sigma=a/\sqrt{4\log(2N)}\).
+The conditioning probability is at least one half by the
+Gaussian maximum bound. The translated diagonal
+\(D_1=e^{i\operatorname{diag}(h)}D_0\) is Haar by translation
+invariance, whatever the conditioned independent noise law.
+Choose \(c\) so \(a\le G/16\).
+
+The spectra at the endpoints of the unitary path
+\(e^{it\operatorname{diag}(h)}D_0M\) admit a continuous angle
+matching with displacement at most \(\|h\|_\infty\).
+Indeed local analytic Hermitian logarithms allow angle branches
+whose slopes at simple angles are diagonal expectations of
+\(\operatorname{diag}(h)\); at degeneracy the slopes are those
+of the compressed generator. In either case their absolute
+values are bounded by \(\|h\|_\infty\).
+Thus, if \(D_1M\) realizes \(E_{k,R,G}(\lambda)\), the base
+\(D_0M\) has exactly \(k\) angles within radius \(G/4\) and
+all remaining angles outside radius \(G/2\):
+\(R+a<G/4\) and \(G-a>G/2\).
+The continued base cluster is exactly the \(k\) target angles.
+
+For any fixed base satisfying those requirements, apply (5)
+to the target event intersected with the noise cube; conditioning
+costs at most two. If the base fails those requirements the
+event is impossible. Integrating over Haar \(D_0\) and inserting
+\(\sigma\) proves (8).
+For a variable center, choose an angular grid of spacing at most
+\(G/16\), with at most \(C/G\) points. The closest grid center
+differs from the target center by at most \(G/32\).
+The same base requirements hold at that grid center, with the
+additional center error included. The target interval fits in
+the associated single logarithm branch, so the traceless
+version of (5) applies, losing at most one effective rank.
+A union over the grid proves (9).
+
+One limited radial determinant consequence makes the scope precise.
+Set \(R=1-\rho\le G/8\), \(\rho\ge1/2\), and fix center one.
+For every point of \(E_{k,R,G}(1)\), the \(k\) near factors
+in \(\det(I-\rho D M)\) have modulus at least \(1-\rho\)
+and the other factors modulus at least \(cG\), by
+\(|1-\rho e^{i\theta}|^2=(1-\rho)^2+4\rho\sin^2(\theta/2)\).
+Thus
+\[
+ \begin{split}
+ &\mathbb E_{\rm Haar}\left[|\det(I-\rho D M)|^{-2};
+                        E_{k,1-\rho,G}(1)\right]\\
+ &\qquad\le
+  2(cG)^{-2(N-k)}(1-\rho)^{-2k}
+   \left[\frac{C\sqrt{k/r}\,(1-\rho)\sqrt{\log(2N)}}
+                       {G^4s_0^2}\right]^r .
+ \end{split}
+\]
+This controls the radial power \(2k-r\) on the isolated complete
+collapse, with explicit prefactors. The empty collar must
+be retained. Configurations in which different groups approach
+the same angular point at nested scales, and the resulting
+full inverse determinant integral, are not covered by this
+argument. Independent diagonal-phase averaging is not the
+noiseless physical pin.
+
+
+\noindent\mbox{BGS-TRACE-1420}.
+\BgsSource{mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md}{Proof and scope}.

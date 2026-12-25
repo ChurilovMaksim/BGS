@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1482 registered claims: 1390 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1484 registered claims: 1392 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1372 claims)
+### TRACE family (1374 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2608,5 +2608,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1416` | **PROVED** | Sparse-mask norm control and a near-actual eigenphase cluster obstruction |
 | `BGS-TRACE-1417` | **PROVED** | Fractional inverse determinant moment and the radial annealed bound |
 | `BGS-TRACE-1418` | **PROVED** | Quantitative relative Poisson corridor at growing weak noise |
+| `BGS-TRACE-1419` | **PROVED** | Planck phase stability, microscopic crowding, and spectral perturbation obstructions |
+| `BGS-TRACE-1420` | **PROVED** | Doubled effective phase-cluster response and isolated-cluster transversality |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
