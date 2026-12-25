@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1682 maintained proof notes; 10 topic views; 1411 core claim IDs.**
+**1686 maintained proof notes; 10 topic views; 1415 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1319 |
+| proved | 1323 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1480 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1484 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -333,10 +333,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal 41-tower character scattering and failure of near oldform intertwining](../mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | `BGS-TRACE-1064` (proved) |
 | [Global exact auxiliary cap rigidity up to a common scalar action, by a three-point homometry argument](../mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | `BGS-TRACE-1241` (proved) |
 | [Sharp fixed-width Abel floor, exact Blaschke deficit, and microscopic clock rigidity](../mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) | `BGS-TRACE-1138` (proved) |
+| [Polynomial transition delocalization in the literal kick-generator eigenbasis](../mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md) | `BGS-TRACE-1348` (proved) |
 | [Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words](../mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | `BGS-TRACE-1310` (proved) |
 | [Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank](../mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | `BGS-TRACE-1315` (proved) |
 | [Actual affine displacement spectral-projector escape, rank-one split eigenbasis mixing and uniform two-time collision factorization](../mathematics/fixed-map/native_affine_spectral_projector_and_eigenbasis_mixing.md) | `BGS-TRACE-1189` (proved) |
 | [Exact parametric transversality at the algebraic physical pin](../mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | `BGS-TRACE-1056` (proved) |
+| [Actual critical-rail overlap and classical energy conditional transition compact singular gap](../mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md) | `BGS-TRACE-1351` (proved) |
 | [All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints](../mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md) | `BGS-TRACE-1298` (proved) |
 | [All fixed arithmetic lags, including low innovations: time-dependent joint signed deletion by subset-marginal augmentation and interior compactness](../mathematics/fixed-map/native_all_fixed_lag_joint_arithmetic_subset_marginal_growth.md) | `BGS-TRACE-1204` (proved) |
 | [All fixed-power native chord regularity at every nonzero displacement (including directional limits)](../mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md) | `BGS-TRACE-1177` (proved) |
@@ -461,6 +463,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Growing library of actual short primitive loop insertions: deletion of the entire shoreline](../mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md) | `BGS-TRACE-1141` (proved) |
 | [Actual three-clock Hamiltonian ellipticity and positive two-hop crowding bridge](../mathematics/fixed-map/native_hamiltonian_ellipticity_two_hop_frame.md) | `BGS-TRACE-1045` (proved) |
 | [Actual Hamiltonian and bare transition transport at Heisenberg clocks](../mathematics/fixed-map/native_hamiltonian_heisenberg_transport.md) | `BGS-TRACE-1044` (proved) |
+| [Unrestricted native all-phase Hamiltonian-observation gap and complete kick-basis Markov mixing](../mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md) | `BGS-TRACE-1350` (proved) |
 | [Level 30: a negative projected hard response for the native causal inverse](../mathematics/fixed-map/native_hard_fejer_n30.md) | `BGS-TRACE-1006` (proved) |
 | [True chronology at levels 28 and 29](../mathematics/fixed-map/native_hard_fejer_through29/level28_causal_closure.md) | `BGS-TRACE-1002` (proved) |
 | [Level 28: Schur–Weyl rescue of the double-direct radial Ward bound](../mathematics/fixed-map/native_hard_fejer_through29/level28_physical_power_comparison.md) | Consult proof and full ledger |
@@ -476,6 +479,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Scale-resolved actual holonomy multiplicativity and noncentral curvature](../mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | `BGS-TRACE-1297` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
 | [Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling](../mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | `BGS-TRACE-1305` (proved) |
+| [Independent phase equal-occupation factorial estimate in the actual kick basis](../mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) | `BGS-TRACE-1349` (proved) |
 | [Integer multiclock separation and absence of central reflection](../mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md) | `BGS-TRACE-1300` (proved) |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [Phase-profile spectral disk and a finite echo witness](../mathematics/fixed-map/native_joining_echo_spectral_disk.md) | `BGS-TRACE-1074` (proved) |

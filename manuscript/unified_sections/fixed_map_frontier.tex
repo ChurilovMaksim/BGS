@@ -37832,3 +37832,671 @@ The comparison does not yield either result for the original physical generator;
 
 \noindent\mbox{BGS-TRACE-1347}.
 \BgsSource{mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md}{Proof and scope}.
+
+
+\section{Transition delocalization in the kick eigenbasis}
+\label{sec:native-kick-eigenbasis-transition}
+\begin{theorem}[Bare cat transition law in the generator eigenbasis]
+\label{thm:native-kick-eigenbasis-transition}
+Let \(\psi_{j,N}\) be the normalized eigenvectors of the literal \(A_N\), with eigenvalues \(a_{j,N}\), and let
+\[
+ M'_{ij,N}=\langle\psi_{i,N},M_N\psi_{j,N}\rangle,\qquad
+ P_{ij,N}=|M'_{ij,N}|^2 .
+\]
+These are generator eigenvectors, not the Floquet eigenvectors. There is a finite exceptional algebraic energy set \(\mathcal E_{\rm alg}\) and the compact set \(\mathcal E_{\rm crit}\) of real critical values of the classical generator \(a\), such that for every compact \(K\) outside these sets,
+\[
+ \sup_{i:\,a_{i,N}\in K,\ j}|M'_{ij,N}|\longrightarrow0.
+\]
+Consequently for every fixed \(r>1\),
+\[
+       N^{-1}\sum_{ij}P_{ij,N}^r\longrightarrow0 .
+\]
+The average row Shannon entropy tends to infinity. The complete incoherent closed-path diagonal subtotal satisfies
+\[
+ \sum_{j_1,\ldots,j_m}\left|\prod_{\ell=1}^m M'_{j_\ell,j_{\ell+1},N}\right|^2
+          =\operatorname{Tr}P_N^m=o(N),\qquad m\ge2,
+\]
+uniformly in \(m\), where \(j_{m+1}=j_1\).
+
+For continuous energy tests \(f,g\) there is moreover the joint law
+\[
+ N^{-1}\sum_{ij}f(a_{i,N})g(a_{j,N})P_{ij,N}
+   \longrightarrow \int_{\mathbb T^2}f(a(z))g(a(L^{-1}z))\,dz .
+\]
+The joint limiting probability is absolutely continuous; the opposite metaplectic convention interchanges \(L\) and \(L^{-1}\).
+\end{theorem}
+\begin{proof}
+Begin with the exact Laurent representation, \(x=e^{2\pi iq}, y=e^{2\pi ip}\):
+\[
+ a(x,y)=A(x)+\tfrac12B(x)(e^{-i\alpha_0}y+e^{i\alpha_0}y^{-1}).
+\]
+Here \(A,B\) are the literal generator functions displayed in the caustic calculation. Their two combinations \(A\pm B\) are nonconstant Laurent polynomials with positive and negative frequency support (the nonzero cosine-seven coefficient alone suffices). Exclude the finitely many complex critical values of \(A+B,A-B\) in \(\mathbb C^\times\), and the values \(A(x_0)\) at the finitely many nonzero complex roots of \(B\). Define \(\mathcal E_{\rm alg}\) as the intersection of that finite union with \(\mathbb R\).
+
+For any unexcluded energy \(E\), the Laurent polynomial \(y(a-E)\) is a quadratic in \(y\), of discriminant
+\[
+                     (A-E)^2-B^2=(A+B-E)(A-B-E).
+\]
+After clearing a power of \(x\), each of these factors has nonzero constant and leading coefficient independent of \(E\) and positive degree. Its nonzero roots are simple by the critical-value exclusion; the two factors have no common root by the \(B\)-zero exclusion. The discriminant is thus not a square in \(\mathbb C(x)\). The quadratic is irreducible over \(\mathbb C(x)\), and primitive over \(\mathbb C[x,x^{-1}]\), since any common root of its coefficients would be an excluded \(B\)-zero. Gauss's lemma gives irreducibility of \(a-E\) in \(\mathbb C[x^{\pm1},y^{\pm1}]\); the constant quadratic coefficient is nonzero, so localization introduces no additional factor.
+
+The Newton polygon \(P\) of \(a-E\) is full-dimensional and independent of \(E\). Indeed its nonzero Fourier support has two independent axis frequencies and is centrally symmetric by reality; exponent zero is strictly interior and subtraction of \(E\) cannot change the polygon. The corresponding polygon of \(a\circ L-E'\) is exactly \(L^TP\) at every \(E'\), since \(L\) is integer unimodular. If \(a-E\) divided \(a\circ L-E'\), Newton polygons would add by Minkowski sum. For any real covector the leading face polynomials multiply without cancellation in the Laurent domain, so their support-function values, and hence widths, add. Divisibility would thus imply \(w_{L^TP}(\xi)\ge w_P(\xi)\) for all \(\xi\). For a nonzero stable eigenvector \(\xi\) of \(L\), however,
+\(w_{L^TP}(\xi)=w_P(L\xi)=|\lambda_s|w_P(\xi)<w_P(\xi)\).
+The same argument uses the stable direction of \(L^{-1}\) in the inverse convention. Irreducibility therefore excludes a common algebraic component of the two curves at every \(E'\). Clearing Laurent denominators, omitting coordinate-axis factors outside the torus, and the finite algebraic intersection theorem show that their real torus intersection is finite.
+
+Suppose the uniform overlap limit failed. Extract a sequence with \(a_{i,N}\to E\in K\), \(a_{j,N}\to E'\) in the bounded energy range, and overlap bounded away from zero. Extract coherent Husimi probability limits \(\mu,\nu\) of \(\psi_{i,N}\) and \(M_N\psi_{j,N}\). Fixed-symbol product comparison and the exact eigenvalue equations give
+\[
+ \operatorname{supp}\mu\subset X=\{a=E\},\qquad
+ \operatorname{supp}\nu\subset Y=\{a\circ L^{-1}=E'\},
+\]
+using exact metaplectic covariance for the second. The first measure is invariant under the Hamiltonian flow of \(a\), since \(e^{isNA_N}\psi_{i,N}=e^{isNa_{i,N}}\psi_{i,N}\) and fixed-time Egorov applies. The energy \(E\) is regular, so this flow has no zero on \(X\). An invariant atom would produce infinitely many distinct orbit points of the same positive mass; hence \(\mu\) has no atoms. In particular \(\mu(X\cap Y)=0\), by finiteness of that intersection. This uses no regularity hypothesis on \(E'\).
+
+Choose an open neighborhood \(O\) of \(X\cap Y\) with \(\mu(O)<\epsilon\), and a smooth real \(0\le h\le1\) equal to one near \(X\setminus O\) and zero near \(Y\). Decompose the inner product using the selfadjoint \(\operatorname{Op}_N(h)\). The part applying this operator to \(M_N\psi_{j,N}\) tends to zero by the squared-norm limit \(\int h^2d\nu=0\). The complementary part is bounded by a norm with limit \((\int(1-h)^2d\mu)^{1/2}\le\sqrt\epsilon\). Letting \(\epsilon\downarrow0\) contradicts the assumed overlap. Compactness therefore proves the uniform assertion.
+
+The normalized empirical energy law of \(A_N\) converges to \(a_*m\) by fixed-power Weyl product/trace comparison and uniform polynomial approximation of continuous energy tests. This pushforward is absolutely continuous: the nonconstant analytic symbol's critical set has source area zero, and inverse coordinate charts on the regular set give absolute continuity. Sard's theorem makes \(\mathcal E_{\rm crit}\) null, while \(\mathcal E_{\rm alg}\) is finite, so the limiting energy law charges neither. Choose compact good energies \(K\) with arbitrarily small limiting complement and null boundary. On each good row, unitarity and the uniform overlap bound give
+\(\sum_jP_{ij}^r\le\sup_{i\text{ good},j}P_{ij}^{r-1}=o(1)\).
+All other rows contribute at most one. Divide by \(N\), apply the empirical law, and exhaust the exceptional null set. This proves the aggregate moment assertion. Jensen and the Renyi entropy comparison give mean Shannon entropy at least \(-\log(N^{-1}\sum P_{ij}^2)\), hence divergence. The doubly stochastic matrix \(P\) has operator norm at most one by Schur's test. For all \(m\ge2\),
+\[
+             |\operatorname{Tr}P^m|
+                       \le\|P^m\|_1
+                       \le \|P\|_{\rm HS}^2\|P\|^{m-2}
+                       =o(N).
+\]
+Expand the nonnegative matrix power to obtain the exact incoherent-path subtotal.
+
+Finally the joint transition sum in the statement is exactly
+\(\operatorname{tr}_N(f(A_N)M_Ng(A_N)M_N^*)\). Polynomial approximation and the fixed-symbol calculus prove its stated limit. The analytic Jacobian of \((a,a\circ L^{-1})\) cannot vanish identically: otherwise on a regular, unexcluded energy chart the second symbol would be constant along a local first-symbol level arc, contradicting the no-common-component proof above. Its zero set has source measure zero and inverse coordinate charts elsewhere give the joint absolute continuity.
+\end{proof}
+
+The path-diagonal bound controls actual squared amplitudes in the common-coupling expansion. Distinct temporal paths with equal or close total kick occupations still occur coherently in that expansion. This theorem alone therefore gives neither an averaged Heisenberg form factor nor the literal unmarked canonical limit.
+
+
+
+\begin{corollary}[Polynomial generator-eigenbasis transition suppression]
+\label{cor:native-kick-eigenbasis-polynomial-suppression}
+The preceding actual generator-eigenbasis transition law has a polynomial refinement. For each fixed \(r>1\) there is a fixed exponent \(c_r>0\) such that
+\[
+          N^{-1}\sum_{ij}P_{ij,N}^r=O_\tau(N^{-c_r}).
+\]
+More precisely, a finite exceptional energy set can be excluded at a radius \(N^{-\kappa}\), with omitted row fraction \(O(N^{-c_2})\). Every remaining row has a uniform entry probability cap \(O(N^{-c_1})\), for fixed \(\kappa,c_1,c_2>0\). In particular the complete incoherent closed-path diagonal subtotal in Theorem~\ref{thm:native-kick-eigenbasis-transition} is \(O_\tau(N^{1-c})\) uniformly in all \(m\ge2\) for some \(c>0\). No numerical size for these exponents, and no estimate of the coherent occupation-frequency terms, is asserted.
+\end{corollary}
+\begin{proof}
+Let \(b=a\circ L^{-1}\). The Hamiltonian derivation \(X_a\) preserves the Laurent ring \(\mathbb C[x^{\pm1},y^{\pm1}]\). By Noetherianity the ideal generated by \(X_a b,X_a^2b,\ldots\) stabilizes at a fixed finite order \(J\). If a point of the complex algebraic torus annihilates these first \(J\) expressions, analyticity of its local complex Hamiltonian flow implies that \(b\) is constant along the flow. At a noncritical point with nonexceptional complex energy this contradicts the no-common-component argument of the preceding proof, which holds for complex energies as well. The complex critical energies of \(a\) also form a finite set: its \(y\)-derivative vanishes only at \(B=0\) or \(y^2=e^{2i\alpha_0}\). The former gives finitely many values of \(A\), the latter critical values of the nonconstant Laurent functions \(A\pm B\).
+
+Let \(\Pi(E)\) be the polynomial whose roots comprise the finite union of complex exceptions and complex critical energies. By the Hilbert Nullstellensatz in the Laurent ring there exist a fixed integer \(L\) and Laurent polynomials \(R_j\) such that
+\[
+                    \Pi(a)^L=\sum_{j=1}^{J}R_jX_a^j b .
+\]
+On the real torus all coefficients \(R_j\) are bounded, and nonreal exceptional energies have positive distance from the real energy range. Thus at energy distance at least \(\eta\), \(0<\eta<1\), from all real exceptions we obtain
+\[
+                    \max_{1\le j\le J}|X_a^jb|\ge c\eta^D
+\]
+for some fixed exponent \(D>0\). This estimate persists on any fixed flow-time interval by energy conservation. All derivatives through order \(J+1\) are bounded. Partition \([-1,1]\) into intervals of length \(c'\eta^D\) on which a selected derivative of order at most \(J\) keeps half its margin. The one-dimensional derivative sublevel estimate on these intervals yields uniformly in the target energy \(E'\)
+\begin{equation}
+ \int_{-1}^1{\bf1}_{|b(\kappa_t z)-E'|\le\delta}\,dt
+                         \le C\eta^{-2D}\delta^{1/J},
+                  \qquad 0<\delta<1,
+ \label{eq:native-kick-energy-flow-sublevel}
+\end{equation}
+on the admitted source energies. Indeed a single interval contributes at most \(C\delta^{1/j}\eta^{-D/j}\) for its chosen order \(j\), and their number is \(O(\eta^{-D})\).
+
+At the quantum level let \(B_N=M_N A_NM_N^*=\operatorname{Op}_N(b)\).
+Choose a fixed \(F\in C_c^\infty([-1,1])\), \(0\le F\le1\), \(F(0)=1\). For \(E'=a_{j,N}\) the spectral theorem gives
+\[
+ P_{ij,N}\le
+      \langle\psi_{i,N},F((B_N-E')/\delta)\psi_{i,N}\rangle .
+\]
+Fourier functional calculus and the ordinary Weyl product estimate yield uniformly
+\[
+ F((B_N-E')/\delta)
+          =\operatorname{Op}_N(F((b-E')/\delta))
+                                 +O_{\rm op}(N^{-1}\delta^{-4}).
+\]
+To verify the error, compare \(e^{isB_N}\) with \(\operatorname{Op}_N(e^{isb})\) by differentiating. The Weyl product residual is bounded by \(CN^{-1}|b|_1|e^{isb}|_1\), with \(|f|_1=\sum(1+|u|)|\widehat f(u)|\). The first absolute Fourier moment is bounded by \(CH^3\) in dimension two. Unitary Duhamel thus gives \(CN^{-1}(1+|s|)^4\) norm error. In the Fourier functional calculus integrate against \(\widehat F(t)e^{-itE'/\delta}\) at \(s=t/\delta\), using its fixed fourth moment. Exact ordinary Weyl multiplication includes the alias signs.
+
+The expectation is invariant under conjugation by \(e^{iNt A_N}\). Average over \([-1,1]\) and apply fixed-time sine-commutator Egorov to replace the symbol by
+\(h_\delta=\frac12\int_{-1}^1F((b\circ\kappa_t-E')/\delta)\,dt\), at an additional \(O(N^{-2}\delta^{-5})\) operator error. The absolute third Fourier moment bound here follows from \(H^5\); derivatives of order \(k\) of \(h_\delta\) cost at most \(C_k\delta^{-k}\).
+
+For a source energy at distance at least \(2\eta\) from all real exceptions, let \(\chi_\eta(E)\) be a fixed-range smooth energy cutoff equal to one there, vanishing at distance below \(\eta\). It can be taken as a fixed range cutoff times the finite product of scaled exceptional-set complements. Then \(\chi_\eta(A_N)\psi_{i,N}=\psi_{i,N}\). The Fourier functional calculus as above approximates \(\chi_\eta(A_N)\) by \(\operatorname{Op}_N(\chi_\eta(a))\), with operator error bounded conservatively by \(CN^{-1}\eta^{-6}\). Put this cutoff on both sides of \(\operatorname{Op}_N(h_\delta)\), using Weyl multiplication and its Fourier first-moment errors to replace the resulting operator by \(\operatorname{Op}_N(\chi_\eta(a)^2 h_\delta)\). All additional errors are bounded by \(CN^{-1}\eta^{-8}\delta^{-8}\): the triple product estimate uses the absolute first moments of the three factors, bounded by \(C\eta^{-6}\delta^{-3}\) in product, and functional cutoff replacement costs no worse. We can restrict to \(N^{-1}\eta^{-6}\le1\), as otherwise the asserted probability estimate below is trivial. Coherent anti-Wick comparison bounds the further error by \(CN^{-1}\|\chi_\eta(a)^2 h_\delta\|_{H^4}\le CN^{-1}\eta^{-4}\delta^{-4}\), while the norm of that nonnegative anti-Wick symbol is at most its supremum. By \eqref{eq:native-kick-energy-flow-sublevel} we conclude
+\[
+ P_{ij,N}\le C\bigl(\eta^{-2D}\delta^{1/J}
+                  +N^{-1}\eta^{-8}\delta^{-8}+N^{-2}\delta^{-5}\bigr)
+\]
+uniformly in \(j\) and the admitted rows.
+
+Choose \(\delta=N^{-\varepsilon}\) with, for example, \(\varepsilon=1/100\), and \(\eta=N^{-\kappa}\) with a sufficiently small fixed \(\kappa>0\) so that \(2D\kappa<\varepsilon/(2J)\) and \(8(\varepsilon+\kappa)<1\). The good-row probability cap follows with a fixed \(c_1>0\). For each of the finitely many real exceptional energies, nonconstancy and real analyticity of \(a\) give a finite directional derivative type on a compact spatial cover, hence by slicing \(\operatorname{area}\{|a-E|\le4\eta\}\le C\eta^\alpha\) for some fixed \(\alpha>0\). A nonnegative smooth energy bump at scale \(\eta\) majorizes the omitted quantum eigenenergy indicator. Its normalized trace equals the classical integral up to \(O(N^{-1}\eta^{-4}+N^{-2}\eta^{-4})\) by the fixed-symbol Fourier functional calculus and trace alias estimate. The fraction of omitted rows is therefore \(O(\eta^\alpha+N^{-1}\eta^{-4})=O(N^{-c_2})\), on further decreasing \(\kappa\) if necessary. Finally each row sums to one, so
+\[
+ N^{-1}\sum_{ij}P_{ij,N}^r
+        \le C_r\bigl(N^{-(r-1)c_1}+N^{-c_2}\bigr),\qquad r>1.
+\]
+Taking \(r=2\) and the previously proved trace-norm bound for \(P_N^m\) proves the incoherent path assertion.
+\end{proof}
+
+
+
+\subsection{Every pair of kick-energy levels has finite intersection}
+
+The finite algebraic exceptional set in the preceding level-curve argument can in fact be removed completely. Write $x=e^{i\theta}$, $\theta=2\pi q$, and $y=e^{2\pi ip}$. In the ordinary symbol notation,
+\[
+a=A(x)+\tfrac12 B(x)(e^{-i\alpha}y+e^{i\alpha}y^{-1}),\qquad
+ B(x)=-\frac{(x^7+1)^2(x-1)^2}{400x^8}.
+\]
+
+\begin{theorem}
+For every $E,E'\in\mathbb C$, the two Laurent level curves $a=E$ and $a\circ L^{\pm1}=E'$ have finitely many intersections in $(\mathbb C^*)^2$. In particular, the set of actual classical orbits whose kick energies belong to any given finite real set at all integer dates consists of finitely many periodic orbits.
+\end{theorem}
+
+\begin{proof}
+Put $C=A-E$. The eight distinct roots of $B$ (namely $x=1$ and $x^7=-1$) each have order two. Their eight $A$-values are distinct: the values at $\theta=0,\pi$ are $0.9,-1.1$, respectively. At the remaining angles $\theta=\pm\pi/7,\pm3\pi/7,\pm5\pi/7$, the values are
+\[
+ -1.1+0.2(1+\cos\theta)(1+0.1\sin\theta).
+\]
+Opposite angles give distinct values; the three absolute-angle groups are disjoint because the product in parentheses is above $1.65$ in the first group, strictly between $0.9$ and $1.65$ in the second, and below $0.55$ in the third. All six values lie strictly between $-1.1$ and $-0.66$. At these six roots
+\[
+ A'(\theta)=-0.2\sin\theta+0.02(\cos\theta+\cos 2\theta)\ne0,
+\]
+using $\sin(\pi/7)>2/7$. At $0,\pi$, the respective second derivatives of $A$ are $-39.2,49.2$, and those of $B$ are $0.02,0.98$. Thus at most one common root of $B,C$ exists; its $C$-order is one or two, with order two precisely at $x=\pm1$ and with leading coefficient different from either sign of that of $B$.
+
+We claim that $\Delta=C^2-B^2$ is never a square in $\mathbb C(x)$. Otherwise its square root $D$ would be Laurent, since the Laurent ring is integrally closed. The Laurent factors $F=C+D,G=C-D$ satisfy $FG=B^2$. The extreme coefficients of $C$ are $C_9=i/800$, $C_{-9}=-i/800$, and $C_8=-1/40+i/400$; those of $B$ at exponents $\pm8$ are $-1/400$. These follow by direct expansion of $r=(1-\cos7\theta)(1+\cos\theta)$, whose coefficients at $7,8$ are $-1/2,-1/4$. The maximum exponents of $F,G$ are therefore $9,7$ in some order, and their minimum exponents $-9,-7$ in some order. The two root counts in $\mathbb C^*$ consequently are $(18,14)$ or $(16,16)$.
+
+If $C$ is nonzero at every root of $B$, each order-four zero of $B^2$ belongs entirely to one factor, and the counts must be $16,16$. The factor with exponents $[-7,9]$ is $(i/400)x^{-7}\prod_{s\in S}(x-s)^4$ for a four-element subset $S$ of the unit-circle roots. Its exponent-eight coefficient equals $2C_8$, since the other factor ends at exponent seven. This forces
+\[
+ -\frac{i}{100}\sum_{s\in S}s=-\frac1{20}+\frac{i}{200},
+ \qquad \sum_{s\in S}s=-\tfrac12-5i,
+\]
+contrary to $|\sum_{s\in S}s|\le4$. If the common root has $C$-order one, the product and sum identities force multiplicities one and three there, and multiples of four elsewhere, giving two odd root counts, again impossible. If the common root is $x_0=\pm1$ with order two, both factor orders there are two (the leading coefficients of $C,B$ differ in both signs); all other multiplicities are multiples of four. Thus the counts are $18,14$. The factor with exponents $[-9,9]$ has extreme coefficients $i/400,-i/400$. Vi\`ete's formula for this factor times $x^9$ forces the product of its roots to be $-1$. But the exceptional root contributes $x_0^2=1$, and all other contributions are fourth powers of roots $s$ with $s=1$ or $s^7=-1$, hence seventh roots of unity. Their product cannot be $-1$. The claim follows.
+
+Multiplying $a-E$ by the Laurent unit $y$, extract the common polynomial divisor $d(x)$ of its three coefficients. Its degree $g$ is $0,1,$ or $2$, with nonzero constant, by the preceding root-order analysis. The residual quadratic in $y$ is primitive and has discriminant $\Delta/d^2$, still nonsquare. Gauss's lemma and localization in $y$ show that this nonvertical factor is Laurent-irreducible. Thus only a possible vertical factor $x-x_0$ remains.
+
+The Newton polygon $P$ of $a-E$ has vertices $(\pm9,0),(\pm8,\pm1)$, independent of $E$. The residual primitive polygon $P_0$ satisfies $P=P_0+[0,g]e_1$ up to translation. For either cat direction choose its stable eigenvector $\xi=(\pm\sqrt2,1)$, whose eigenvalue is $\lambda_s=3-2\sqrt2$. The polygon widths obey
+\[
+ w_{P_0}(\xi)=(18-g)\sqrt2\ge16\sqrt2,
+ \qquad w_{(L^{\pm1})^TP}(\xi)=18\lambda_s\sqrt2<16\sqrt2.
+\]
+Minkowski addition of Newton polygons under multiplication therefore precludes divisibility of $a\circ L^{\pm1}-E'$ by the nonvertical factor. A vertical factor cannot divide it either: the transformed $y$ exponent is $\pm4u+3v$, whose maximum on $P$ is $36$ at the unique pure horizontal extreme vertex. On $x=x_0\ne0$ its coefficient remains nonzero. No common Laurent factor is possible. Clearing invertible monomials and using plane algebraic intersection proves finiteness.
+
+For the literal classical map $F=\kappa L$, the Hamiltonian kick preserves $a$, so $a\circ F=a\circ L$. If $H$ is any finite set of real energies, the set $S=\{z:a(z),a(Fz)\in H\}$ is therefore finite. An orbit with all energies in $H$ lies at every date in $S$ and, by invertibility, is periodic with period at most $|S|$.
+\end{proof}
+
+The Laurent finite-type argument above can now use only the finitely many complex critical energies: a nonzero complex Hamiltonian vector on a joint level of $a$ and $a\circ L^{-1}$ cannot generate a common level arc for any $E$. In the qualitative semiclassical overlap argument this removes the finite algebraic exclusions on the source energy; the source must still be regular to use the non-atomic invariant-flow proof. The result also identifies the exact zero-width trapped set for any finite energy aperture, without providing a quantum long-survival estimate for its shrinking neighborhoods.
+
+
+\subsubsection{An exact critical-image energy certificate}
+
+The preceding all-energy level intersection theorem admits a sharper finite critical-energy statement for the literal symbol. Put
+\(x=e^{2\pi iq}\), \(y=e^{2\pi ip}\), \(\zeta=(-3+4i)/5\), and write
+\[
+ a(x,y)=A(x)+\tfrac12B(x)(y/\zeta+\zeta/y),
+ \qquad B=-(x^7+1)^2(x-1)^2/(400x^8),
+\]
+with A as above. The complex critical equation \(a_y=0\) implies either \(B=0\) or \(y=\pm\zeta\). Every B-zero is double. Exact Laurent coefficient calculation, after clearing denominators, gives monic gcd \(x^2-1\) of cleared B and \(x^9x\partial_x(A\pm B)\), for both signs. The only critical vertical lines are consequently \(x=1,-1\), with energies \(9/10,-11/10\). All remaining isolated critical points have \(y=s\zeta\), \(s\in\{1,-1\}\), and x among the roots of
+\[
+ C_s(x)=\operatorname{monic}
+ \left[\frac{x^9x\partial_x(A+sB)}{x^2-1}\right].
+\]
+These are degree 16 with constant coefficient -1. In particular x and its Laurent inverse are units in the corresponding finite algebras. Coefficients and all divisions here have denominators prime to 101.
+
+Let \(\mathcal N_C(u)=\det(EI-\mathrm{mult}_{u}\mid\mathbb Q(i)[x]/(C))\), the monic norm polynomial of a residue u. Form the degree-34 and degree-32 monic energy polynomials
+\[
+\begin{aligned}
+ F(E)&=(E-9/10)(E+11/10)\prod_{s=\pm1}\mathcal N_{C_s}(A+sB),\\
+ G_e(E)&=\prod_{s=\pm1}\mathcal N_{C_s}\bigl(
+ a(x^3(s\zeta)^{4e},\,x^{2e}(s\zeta)^3)\bigr),\quad e=\pm1.
+\end{aligned}
+\]
+Here the two exponents e account for the two bare cat orientations. Every critical energy is a root of F, and every energy of a forward or backward bare-cat image of an isolated critical point is a root of the corresponding \(G_e\). Polynomial coefficient reduction at 101 with \(i\mapsto10\) is valid (\(10^2=-1\) in the residue field); all x inverses remain units by the constant coefficient -1. Monicity rules out degree drop. Exact Euclidean division in \(\mathbb F_{101}[E]\) gives the final nonzero constant 75 for \((F,G_+)\) and 48 for \((F,G_-)\). For reproducibility the maintained exact checker \texttt{test\_native\_kick\_critical\_image\_certificate.py} reconstructs all monic polynomials via multiplication matrices, checks the complete coefficient arrays, and checks both gcd constants using rational and finite-field arithmetic. The independent computation agrees. Hence the characteristic-zero resultants are nonzero: no isolated critical point has a bare cat image or inverse image at any critical energy, even over the complex torus.
+
+The exceptional vertical critical lines are different: on either \(x=\pm1\), the substituted symbol \(a\circ L^{\pm1}\) is nonconstant. Its unique extreme y-frequency of magnitude 36 arises from the nonzero horizontal frequency-nine coefficient of A; the B harmonics have magnitude at most 35 after the substitution. The extreme coefficient cannot cancel. Thus the literal critical-energy geometry separates isolated critical-to-critical transfer and the nonconstant vertical critical transport. This is a geometric input for a conditional energy transfer, not by itself a quantum transition spectral gap or a Heisenberg-clock estimate.
+
+
+\subsubsection{Common-coupling averaging: finite-dimensional anti-concentration and frequency crowding}
+
+The generator-basis transition estimates must be distinguished from an average over the single physical coupling. For the actual analytic family
+\(U_N(t)=e^{iNtA_N}M_N\), let \(Q_N(t)=\operatorname{Ad}U_N(t)\)
+(on complex t extend by conjugation with the inverse) and define
+\[
+ D_N(t,z)=2^{-N(N-1)}\frac{\det(zI-Q_N(t))}{(z-1)^N}.
+\]
+The monic factor divides the characteristic polynomial: for real t the unitary commutant has dimension at least N, and polynomial division then extends holomorphically. On real t and \(|z|=1\) this is the normalized product over all ordered off-diagonal phase ratios, counted with multiplicity. In the kick eigenbasis \(Q_N(t)\) is the product of the diagonal-frequency multiplier with \(Q_N(0)\). Expansion of principal minors and monic division in z give
+\[
+ D_N(t,z)=\sum_{\omega\in\Omega_N}c_\omega(z)e^{i\omega t},
+ \qquad \omega=N\sum_j n_j a_j,\quad |n_j|\le N,
+ \quad \sum_j n_j=0.
+\]
+The frequencies are distinct after grouping, with \(L_N=|\Omega_N|\le(2N+1)^N\). At t=0 all phase ratios are algebraic; at the literal \(t_*=10^{-80}\), the exact projective independence theorem (TRACE-1005) excludes algebraic nontrivial ratios, including further unit ratios after removing the stationary factor. Therefore
+\[
+ R_N=\min_{|z|=1}\bigl(|D_N(0,z)|^2+|D_N(t_*,z)|^2\bigr)^{1/2}>0.
+\]
+The Vandermonde matrix \(V=((i\omega)^j)_{0\le j<L_N,\,\omega\in\Omega_N}\) is invertible. The coefficient norm is at least \(R_N/\sqrt{2L_N}\) by the two evaluations. Since real-time phases are unitary multipliers, one derivative of order less than \(L_N\) of \(D_N(t,z)\) has modulus at least
+\(c_N=R_N\sigma_{\min}(V)/(\sqrt2 L_N)>0\), uniformly for real t and unit z. Derivatives through order \(L_N\) have a finite common bound \(B_N\), from the finite exponential sum and compact z circle. Partition any fixed compact interval I into pieces of length at most \(c_N/(10B_N)\); on each choose the real or imaginary derivative with a lower bound at the midpoint. The one-dimensional derivative sublevel inequality (or the elementary divided-difference argument on separated quantile points) gives
+\[
+ \bigl|\{t\in I:|D_N(t,z)|\le u\}\bigr|
+ \le C_{N,I}u^{1/\max(1,L_N-1)},\qquad 0<u\le1.
+\]
+A zero-order derivative simply excludes sufficiently small u. A phase ratio within chord radius \(\epsilon\) of z forces the normalized product below \(\epsilon/2\), so the integrated count is at most \(N(N-1)C_{N,I}\epsilon^{1/\max(1,L_N-1)}\). This is only a fixed-dimensional estimate: neither its exponent nor constant is controlled at microscopic scale as N grows. Local analytic phase branches exist by finite-dimensional analytic diagonalization of a local Hermitian logarithm (subdivide clusters at the first nonscalar Taylor order). No off-diagonal branch can be constant, by the deflated determinant's two evaluations. Finite-type oscillatory integration on a compact real parameter interval then yields, at fixed N,
+\[
+ |I|^{-1}\int_I|\operatorname{Tr}U_N(t)^m|^2\,dt
+       =N+O_{N,I}(m^{-1/r_{N,I}}),\quad m\to\infty,
+\]
+with some finite derivative order. Taking m comparable to a growing N is not justified by this formula.
+
+The common parameter has an exact coherent occupation expansion:
+\[
+ \operatorname{Tr}U_N(t)^m
+   =\sum_{\boldsymbol j}e^{iNt\sum_\ell a_{j_\ell}}
+       \prod_{\ell=1}^m M'_{j_\ell,j_{\ell+1}},\quad j_{m+1}=j_1.
+\]
+Writing \(C_\xi\) for all coefficients of total real energy \(\xi=\sum_\ell a_{j_\ell}\), the mean squared trace on an interval of length b centered at \(t_c\) is exactly
+\[
+ \sum_{\xi,\xi'} C_\xi\overline{C_{\xi'}}
+       e^{iNt_c(\xi-\xi')}\operatorname{sinc}(Nb(\xi-\xi')/2).
+\]
+The literal kick eigenvalues are simple and no three are rationally affinely collinear (TRACE-826). Regard them as vectors in their affine rational span and take a generic real linear projection to the plane preserving every triple noncollinearity (avoid finitely many nonzero determinant polynomials). A triangulation of the projected N vertices has at least \(N-2\) triangles with disjoint interiors. Each triangle contributes \(\binom{m-1}{2}\) different positive integral barycentric combinations of weight m; across triangles these combinations remain distinct by their projected interiors. Thus at least \((N-2)\binom{m-1}{2}\) distinct potential real occupation frequencies lie in an interval of length \(O(m)\). Their minimum spacing is at most \(C/(Nm)\) for \(m\asymp N\). Partition into cells of width \(1/(Nb)\) for fixed b; the number of cells is \(O_b(Nm)\), and Cauchy--Schwarz forces \(\Omega_b(Nm^3)\) pairs in the same cell. The corresponding sinc factors need not be small. This is a precise obstruction to uniform separation of the potential frequencies, not a lower bound on their coefficients. Neither fixed-N analytic averaging nor the suppressed incoherent path diagonal substitutes for the unresolved coherent occupation sums; no inference for the literal fixed-coupling form factor is made.
+
+\noindent\mbox{BGS-TRACE-1348}.
+\BgsSource{mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md}{Proof and scope}.
+
+
+\subsection{Equal-occupation coherence under independent phase averaging}\label{sec:occupation-phase-factorial}
+In the actual kick-generator eigenbasis, let $M'$ be the bare cat and put $D(z)=\operatorname{diag}(z_1,\ldots,z_N)$ with independent Haar circle phases. This auxiliary family is the unitary-stochastic ensemble considered by Tanner (2001); the individual phase coordinates are not independent at the literal fixed coupling. The exact rank-one averaging used below is the unitary Aleksandrov--Clark spectral averaging identity (see also Simon, \emph{Aizenman's theorem for orthogonal polynomials on the unit circle}, 2004, Eq.~(3.7)). We include the elementary finite-dimensional proof and use it to bound the actual matrix's equal-occupation subtotal; no novelty is claimed for the general spectral averaging method.
+
+For the exact occupation expansion write
+\[
+ \operatorname{Tr}(D(z)M')^m=\sum_{|\mathbf n|=m} C_{m,\mathbf n}z^{\mathbf n},\quad
+ C_{m,\mathbf n}=\sum_{\operatorname{occ}(\mathbf i)=\mathbf n}
+      \prod_{\ell=1}^m M'_{i_\ell,i_{\ell+1}},\quad i_{m+1}=i_1.
+\]
+Then independent-phase Parseval gives $\mathbb E_z|\operatorname{Tr}(D(z)M')^m|^2=\sum_{|\mathbf n|=m}|C_{m,\mathbf n}|^2$, retaining every cross term with identical occupation, not only the path diagonal.
+\begin{proposition}[Full weighted equal-occupation bound]\label{prop:occupation-phase-factorial}
+For the original canonical clock weight $w(t)=16(1-4|t-3/2|)_+^2$,
+\[
+ N^{-2}\sum_m w(m/N)\sum_{|\mathbf n|=m}|C_{m,\mathbf n}|^2\le C_w.
+\]
+More generally, for the auxiliary independent phase ensemble, every arc I (length in radians) satisfies
+\begin{equation}\label{eq:unitary-factorial-occupancy}
+ \mathbb E(n_I)_k\le (N|I|/(2\pi))^k,\qquad k\ge1,
+\end{equation}
+where $n_I$ is its eigenangle count and $(n)_k$ the falling factorial. The bound applies to the actual $M'_N$ without assumptions about its entries. It neither evaluates a deterministic common-coupling average with additional occupation-frequency coincidences nor determines the literal Heisenberg statistic.
+\end{proposition}
+\begin{proof}
+Condition on all coordinates except j and put $P_j=|e_j\rangle\langle e_j|$, $U_\vartheta=e^{i\vartheta P_j}U_0$. Every positive clock entry $\langle e_j,U_\vartheta^m e_j\rangle$ is a polynomial in $e^{i\vartheta}$ with zero constant term (the leftmost row has index j). Negative clocks are its conjugates. Thus uniqueness of spectral measures from Fourier coefficients gives the exact conditional identity
+\[
+ \int\langle e_j,{\bf1}_I(U_\vartheta)e_j\rangle\,d\vartheta/(2\pi)
+    =|I|/(2\pi).
+\]
+Replacing this coordinate also changes the count in any half-open circular arc by at most one. Indeed, split off the complement of the $e_j$-cyclic subspace of $U_0$, on which the perturbation is identity. On the cyclic part the eigenphases $\phi_\ell$ are distinct, with positive spectral weights $\omega_\ell$ summing to one. The determinant lemma, for $z=e^{it}$ off these eigenvalues, gives
+\[
+ 1-(e^{i\vartheta}-1)\sum_\ell\omega_\ell
+                    \frac{e^{i\phi_\ell}}{e^{it}-e^{i\phi_\ell}}=0.
+\]
+The summands equal $-1/2-(i/2)\cot((t-\phi_\ell)/2)$. For a nontrivial phase change the resulting real cotangent equation has exactly one root in each open cyclic gap by the strictly decreasing weighted cotangent sum with endpoint limits $\pm\infty$. The cyclic lists therefore interlace; the identical inactive eigenvalues do not change the bound. A trivial change needs no interlacing.
+
+Let $U^{(j)}$ replace only the j-th independent phase by a fresh independent Haar variable and denote its count by $n_I^{(j)}$. Put $w_j=\langle e_j,{\bf1}_I(U)e_j\rangle\ge0$, so $\sum_j w_j=n_I$. By interlacing $n_I-1\le n_I^{(j)}$. When $n_I>0$, monotonicity of falling factorials of nonnegative integers yields
+\[
+ (n_I)_k=\sum_j w_j(n_I-1)_{k-1}\le\sum_j w_j(n_I^{(j)})_{k-1};
+\]
+if $n_I=0$ all weighted terms vanish. Average first in the original j-th phase, conditional on its independent replacement and all other coordinates, using the exact identity above. Then $U^{(j)}$ has the same law as U, proving \eqref{eq:unitary-factorial-occupancy} by induction (including the first moment).
+
+Partition the circle into N equal half-open bins and write $n_i$ for their occupancies. Since $\mathbb E n_i=1$ and $\mathbb E(n_i)_2\le1$, one has $\mathbb E(N^{-1}\sum_i n_i^2)\le2$. The sampled clock kernel $\mathcal K_N(\theta)=\sum_m w(m/N)e^{im\theta}$ satisfies $|\mathcal K_N(\theta)|\le CN/(1+N^2|\theta|_{\mathbb T}^2)$ by two summations by parts, using the continuous piecewise smooth weight and its bounded derivative variation. Group eigenangle pairs into these bins. Ordinary cyclic convolution Young gives
+\[
+ \mathcal V_N(U)\le C N^{-1}\sum_{i,j}n_i n_j(1+d_N(i,j)^2)^{-1}
+             \le C' N^{-1}\sum_i n_i^2.
+\]
+Take expectations and use exact independent-phase Parseval. This controls the complete weighted occupation interference, even where the incoherent path diagonal alone is much smaller.
+\end{proof}
+For a common coupling average, terms of equal total energy $\sum_j n_j a_j$ coalesce; equality with independent-phase averaging requires elimination of all extra collisions (full affine rational independence suffices, not merely fixed-order sparse projective nonresonance). Moreover an averaged bound does not imply a bound at the literal algebraic pin. Finally the local factorial bound alone does not evaluate a limiting plateau: a cyclic permutation as middle matrix gives a root comb with common random rotation and rare intensities $N^2$ despite those bounds. The transition delocalization of the actual $M'_N$ excludes this particular monomial mechanism, but coherent occupation cancellation beyond the bound remains necessary.
+
+\noindent\mbox{BGS-TRACE-1349}.
+\BgsSource{mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md}{Proof and scope}.
+
+
+\subsection{Logarithmic Hamiltonian observation gap and kick-basis stochastic mixing}
+\label{sec:native-hamiltonian-observation-log-gap}
+
+The finite equality relation of Hamiltonian delays established above can be combined with the exact clean Weyl aperture and the single-body hyperbolic dispersion estimate. This gives an unrestricted quantitative estimate at arbitrary adjoint phase and, as a consequence, a genuine mixing mechanism for the stochastic matrix in the kick-generator basis.
+
+\begin{theorem}[All-phase observation gap and stochastic power mixing]\label{thm:native-hamiltonian-observation-log-gap}
+For the literal zero-twist map at $\tau=10^{-80}$ and $N=41^n$, write
+\[
+ A_N=\operatorname{Op}_N(g),\qquad U_N=e^{iN\tau A_N}M_N,\qquad
+ Q_NX=U_NXU_N^*.
+\]
+There is $c>0$ such that for all sufficiently large $N$, every traceless $X$, and every $|\zeta|=1$,
+\begin{equation}\label{eq:native-hamiltonian-observation-log-gap}
+ \|(Q_N-\zeta I)X\|_{2,N}+\|[A_N,X]\|_{2,N}
+ \ge \frac{c}{\log N}\|X\|_{2,N}.
+\end{equation}
+In any orthonormal exact $A_N$ eigenbasis, let $M'$ denote the matrix of $M_N$ and put $P_{ab}=|M'_{ab}|^2$. Its only peripheral eigenspace is the scalar line, algebraically simple. There are fixed constants $c',C>0$ such that
+\begin{equation}\label{eq:native-kick-basis-polylog-mixing}
+ \max_{\lambda\in\operatorname{spec}P,\ \lambda\ne1}|\lambda|
+ \le 1-\frac{c'}{\log^2N},\qquad
+ \|P^m|_{\mathbf 1^\perp}\|_{2\to2}
+ \le 2^{-\lfloor m/\lceil C\log^2N\rceil\rfloor}.
+\end{equation}
+In particular $\operatorname{Tr}P^m=1+O(N e^{-c''m/\log^2N})$, with $c''>0$, uniformly in $m$. No rank, normality, or bounded-operator-norm assumption on $X$ is made, nor is spectral simplicity of $A_N$ required.
+\end{theorem}
+
+\begin{proof}
+Use normalized Hilbert--Schmidt norms throughout. Let $F$ be the physical classical map, and let $\mathcal J\subset\mathbb Z$ be the finite list of signed Hamiltonian observation times constructed in the finite-exception theorem. Thus
+\[
+ d_j(x,y)=g(F^j x)-g(F^j y),\qquad
+ \bigcap_{j\in\mathcal J}\{d_j=0\}
+ =\mathcal E=\Delta\cup\mathcal B_{\rm off},
+\]
+where $\Delta$ is the full diagonal and $\mathcal B_{\rm off}$ is a finite set of off-diagonal periodic pairs, invariant under $F\times F$ and its inverse. This is the exact all-date equality relation; in particular the finite defects cannot be replaced by an injective delay map. Denote its first exceptional projection by $B_0$. It is a finite set permuted by $F$.
+
+\medskip\noindent\textbf{Fixed-symbol division.}
+Normalize $\|X\|_{2,N}=1$ and put $r=\|(Q_N-\zeta)X\|_{2,N}$,
+$e=\|[A_N,X]\|_{2,N}$, $s=r+e+N^{-1}$. For fixed signed $j$,
+$\|Q_N^jX-\zeta^jX\|_{2,N}\le |j|r$, so for
+$A_j=U_N^{-j}A_NU_N^j$,
+\[
+ \|[A_j,X]\|_{2,N}=\|[A_N,Q_N^jX]\|_{2,N}
+ \le e+2|j|\|A_N\|_{\rm op}r .
+\]
+Fixed-time Egorov gives $A_j=\operatorname{Op}_N(g\circ F^j)+O_j(N^{-1})$ in operator norm. On the Hilbert--Schmidt matrix space denote by $D_N(f)$ the doubled physical quantization of $f$, taking the Fourier harmonic $e^{2\pi i(v\cdot x+w\cdot y)}$ to left $V_v$ and right $V_w$ multiplication, for ordinary midpoint Weyls $V_v$. This has the opposite symplectic form on the two physical endpoints. Absolute fixed Fourier moments give $D_N(f)D_N(h)=D_N(fh)+O_{f,h}(N^{-1})$ in Hilbert--Schmidt operator norm: termwise the product phase error is at most $C(|v||v'|+|w||w'|)/N$. Fixed doubled Egorov gives
+\[
+ Q_N^{-1}D_N(f)Q_N=D_N(f\circ(F\times F))+O_f(N^{-1}),
+\]
+equivalently the fixed-time Egorov on the exact vectorization $U_N\otimes\overline U_N$ with its second torus reflected. It follows that $\|D_N(d_j)X\|_{2,N}\le C_js$.
+
+If a fixed smooth function $f$ vanishes on a whole neighborhood of $\mathcal E$, the functions $f_j=f d_j/\sum_{k\in\mathcal J}d_k^2$, defined away from the common zero locus and set to zero near it, are globally smooth. Quantizing $f=\sum_j f_j d_j$ in that product order yields
+\begin{equation}\label{eq:native-observation-fixed-division}
+ \|D_N(f)X\|_{2,N}\le C_f s.
+\end{equation}
+No division of functions vanishing merely at the exceptional points or critical diagonal is used.
+
+\medskip\noindent\textbf{Diagonal chord component.}
+Choose a fixed smooth even real chord function $0\le b\le1$, equal to one near zero, supported sufficiently near zero to avoid all exceptional off-diagonal chords. Further shrink its support for the aperture below. Put $C_N=D_N(b(x-y))$. This is an exact positive contraction: the Fourier harmonic of the chord acts by $\operatorname{Ad}V_v$, and hence on a Weyl label $V_w$ the multiplier of $C_N$ is exactly $b(\pm Jw/N)$, with the same value for either sign because $b$ is even. It preserves both the scalar and traceless subspaces.
+
+Use the actual clean zero-deck Weyl projection $E_N$ onto centered labels $|w|_*\le R_N$, including the scalar, where
+\[
+ J_0=\lceil240\tau N+100(D+10)\log(2N)\rceil,\qquad R_N=2(J_0+4)
+\]
+for sufficiently large fixed $D$. The earlier clean-aperture estimate gives, on its traceless part,
+\begin{equation}\label{eq:native-observation-clean-contraction}
+ T_N=E_NQ_NE_N,\qquad
+ \|T_N^{L_N}\|\le\tfrac12,\qquad L_N=\lceil C_0\log N\rceil .
+\end{equation}
+Indeed the true finite total-jump cutoff error satisfies
+$\delta_N\le e^{-12\tau N}(2N)^{-10(D+10)}$. There are no modular aliases on this aperture; the dyadic similarity bounds the truncated nonscalar step by $1/8$, with condition number at most $(8R_N)^8$. Undoing the similarity only at both ends of the block and adding the true op-norm telescope $L_N\delta_N(1+\delta_N)^{L_N}$ proves \eqref{eq:native-observation-clean-contraction} for fixed sufficiently large $C_0$. Because $R_N/N\to480\tau>0$, the fixed support of $b$ can be chosen so that $E_NC_N=C_N$ exactly for all large $N$.
+
+Write $X_\Delta=C_NX$ and $X_{\rm exc}=(I-C_N)X$. The function
+$b(x-y)\circ(F\times F)^{-1}-b(x-y)$ is zero on a neighborhood of $\mathcal E$: both terms are one near the invariant compact diagonal, zero near every exceptional pair, and the latter are permuted. Equation \eqref{eq:native-observation-fixed-division} with doubled Egorov gives
+\[
+ \|(Q_N-\zeta)X_\Delta\|_{2,N}
+ \le \|(Q_NC_NQ_N^{-1})(Q_N-\zeta)X\|_{2,N}
+     +\|(Q_NC_NQ_N^{-1}-C_N)X\|_{2,N}
+ \le C_1s.
+\]
+The same estimate, enlarging $C_1$, holds for $X_{\rm exc}$. Since $X_\Delta$ lies exactly in the traceless part of $E_N$, compression yields $\|(T_N-\zeta)X_\Delta\|_{2,N}\le C_1s$. By contractivity and the phase telescope,
+\begin{equation}\label{eq:native-observation-diagonal-bound}
+ \tfrac12\|X_\Delta\|_{2,N}
+ \le \|(\zeta^{L_N}-T_N^{L_N})X_\Delta\|_{2,N}
+ \le C_1 L_Ns.
+\end{equation}
+The approximate phase relation for the localized component, rather than only localization of its mass, is crucial.
+
+\medskip\noindent\textbf{Single-body monitor of finite exceptional points.}
+If $B_0$ is empty take the following monitor zero. Otherwise choose pairwise disjoint fixed tiny neighborhoods $O_a$ of $a\in B_0$, one small phase-space chart each, such that $F(\overline O_a)\cap\overline O_{a'}=\varnothing$ unless $a'=F(a)$; this can hold with slightly enlarged supports, by continuity and separation of the finite points. Let $0\le q_a\le1$ be smooth, supported in $O_a$, one near $a$, and set $q=\sum_a q_a$, $p_a=q_a^2$. Then $\sum_a p_a=q^2$, $0\le q\le1$. The exact positive contraction
+\[
+ H_N=\operatorname{Op}_N(q)^2/(1+C_q/N)^2
+\]
+for fixed sufficiently large $C_q$ satisfies $H_N=\operatorname{Op}_N(q^2)+O(N^{-1})$.
+
+For this single-copy monitor use the finite-torus hyperbolic dispersion estimate of \cite[Proposition 5.4, Sections 5.2 and 5.4]{Nonnenmacher2010}. In configuration dimension $d$, it bounds any small-support microlocal quantum partition word of length $k\le C_2\log N$, for arbitrary fixed sufficiently large $C_2$, by $C_{C_2}N^{d/2}$ times the inverse square root of the product of coarse unstable Jacobians. This is the true finite-torus estimate, not a plane estimate omitting periodization. Here $d=1$: the bare cat $S^{-1}\equiv I\bmod2$ obeys its checkerboard condition, the ordinary midpoint metaplectic is its finite zero-characteristic restriction up to scalar, and the real Hamiltonian $-\tau g/(2\pi)$ gives exactly the kick in $U_N$ with its $h=(2\pi N)^{-1}$. The actual adapted cones give $J^u\ge\lambda-\varepsilon_*$ with $\lambda=3+2\sqrt2$ and $\varepsilon_*<.01$. The supports may be chosen arbitrarily small for the fixed-chart hypotheses. Thus we apply the estimate directly in one body rather than inferring it from a four-body bound.
+
+Here are the partition and word-count details. Fix $\delta=.05$. The active principal symbols are $p_a/(1+\delta)$; add residual symbols
+\[
+ \left(1-\sum_a[p_a/(1+\delta)]^2\right)^{1/2}r_j
+\]
+where $\sum_jr_j^2=1$ is any fixed real smooth small-support quadratic partition. Their total squares sum to one and the residual is smooth positive. As in the preceding torus monitor construction, correct the principal partition to all symbol orders: if the residual order-$N^{-k}$ coefficient of the sum of squares is $e_k$, add $-b_i e_k/2$ at that order to the symbol with principal term $b_i$. This cancels the residual, preserves supports and reality. Asymptotic summation gives selfadjoint operators $\Pi_i$ with
+$\sum_i\Pi_i^2=I+O(N^{-\infty})$,
+$\|\Pi_i\|\le1+O(N^{-\infty})$. Put $H'_N=(1+\delta)\sum_{a\ {\rm active}}\Pi_a$. It differs from $H_N$ by $O(N^{-1})$ and $\|H'_N\|\le1+O(N^{-1})$, so
+\[
+ \|(H_NU_N)^k-(H'_NU_N)^k\|=O(\log N/N),\qquad k=O(\log N).
+\]
+This comparison precedes the word expansion.
+
+For every forbidden transition $a\to a'\ne F(a)$ the two-factor product $\Pi_{a'}U_N\Pi_a$ is $O(N^{-A})$ for any fixed $A$, by fixed-time full-symbol Egorov and disjoint supports. The finitely many such pair constants are uniform. A word containing a forbidden pair has the same bound times $(1+O(N^{-\infty}))^k$. At most $|B_0|^k$ words need discarding; after fixing the logarithmic length coefficient choose $A$ large enough that their entire norm sum, also including $(1+\delta)^k$, is $O(N^{-10})$. Every remaining word has uniquely prescribed successor at each date, so there are at most $|B_0|$ of them, not an entropy or overlap factor per date. The single-body hyperbolic estimate above gives
+\[
+ \|(H'_NU_N)^k\|
+ \le |B_0|C_{C_2}N^{1/2}
+       \big[(1+\delta)(\lambda-\varepsilon_*)^{-1/2}\big]^k+O(N^{-10}),
+\]
+absorbing a fixed endpoint-length convention into the constant. The bracket is less than $.45$. Choosing $k=K_N=\lceil C_3\log N\rceil$ with fixed sufficiently large $C_3$ and then the hyperbolic word bound with $C_2>C_3$ proves
+\begin{equation}\label{eq:native-observation-exceptional-monitor}
+ \|(H_NU_N)^{K_N}\|=O(\log N/N)\le\tfrac12 .
+\end{equation}
+
+\medskip\noindent\textbf{Removal of the exceptional component.}
+The fixed symbol $(1-q(x)^2)(1-b(x-y))$ vanishes on a neighborhood of $\mathcal E$. Its second factor vanishes near the diagonal, its first near all off-diagonal exceptional pairs. Equation \eqref{eq:native-observation-fixed-division}, the monitor symbol, and doubled product calculus give
+$\|(I-L_{H_N})X_{\rm exc}\|_{2,N}\le C_4s$. Therefore
+$\|(L_{H_N}Q_N-\zeta)X_{\rm exc}\|_{2,N}\le C_5s$.
+The operator $L_{H_N}Q_N$ is contractive and its $k$th power acts exactly by
+$Y\mapsto(H_NU_N)^kY(U_N^*)^k$; its Hilbert--Schmidt operator norm is precisely $\|(H_NU_N)^k\|$. Consequently \eqref{eq:native-observation-exceptional-monitor} and the phase telescope give $\tfrac12\|X_{\rm exc}\|_{2,N}\le C_5K_Ns$. Combine with \eqref{eq:native-observation-diagonal-bound} and $X=X_\Delta+X_{\rm exc}$ to obtain
+\[
+ 1\le C_6\log N\,(r+e+N^{-1}).
+\]
+For all large $N$ this proves \eqref{eq:native-hamiltonian-observation-log-gap}.
+
+\medskip\noindent\textbf{Stochastic eigenvalue and power bounds.}
+Let $D_A$ be orthogonal projection onto the diagonal matrices in the chosen kick-generator eigenbasis. On that space $D_AQ_ND_A=P$ exactly, because the diagonal phases from $e^{iN\tau A_N}$ cancel. Unitarity makes $P$ doubly stochastic and a contraction. Its centered subspace is invariant. For any unit centered eigenvector with eigenvalue $\lambda\ne0$ set $\zeta=\lambda/|\lambda|$. As this vector commutes with $A_N$,
+\[
+ \|(Q_N-\zeta)X\|_{2,N}^2
+ =2-2\Re(\bar\zeta\langle X,Q_NX\rangle)=2(1-|\lambda|).
+\]
+The first inequality of \eqref{eq:native-kick-basis-polylog-mixing} follows from the all-phase gap (the case $\lambda=0$ is automatic). This also excludes any centered fixed vector and contractivity excludes peripheral Jordan blocks.
+
+For the power bound, take centered diagonal $X_0$ and set $X_j=P^jX_0$ for $0\le j\le m$. The exact orthogonal losses $E_j=Q_NX_j-X_{j+1}$ satisfy
+$\sum_{j<m}\|E_j\|_{2,N}^2=\|X_0\|_{2,N}^2-\|X_m\|_{2,N}^2$.
+For $|\zeta|=1$ define $Y_\zeta=\sum_{j<m}\zeta^{-j}X_j$, a centered matrix commuting with $A_N$. The exact residual identity is
+\[
+ (Q_N-\zeta)Y_\zeta
+  =\sum_{j<m}\zeta^{-j}E_j+\zeta(\zeta^{-m}X_m-X_0).
+\]
+By \eqref{eq:native-hamiltonian-observation-log-gap}, normalized Haar Parseval in $\zeta$, and the squared triangle inequality,
+\[
+ \frac{c^2}{\log^2N}\sum_{j<m}\|X_j\|_{2,N}^2
+ \le\int\|(Q_N-\zeta)Y_\zeta\|_{2,N}^2\,d\zeta
+ \le 6\|X_0\|_{2,N}^2.
+\]
+The first residual sum has mean square bounded by $\|X_0\|_{2,N}^2$ and the second by $2\|X_0\|_{2,N}^2$. Since the orbit norms decrease, $\|P^mX_0\|_{2,N}\le C'\log N\,\|X_0\|_{2,N}/\sqrt m$. For $m_0=\lceil C\log^2N\rceil$ with fixed large $C$, this norm is at most one half of $\|X_0\|_{2,N}$. Iterating blocks and using remainder contractivity gives the second bound of \eqref{eq:native-kick-basis-polylog-mixing}. The trace on the centered subspace is bounded by $(N-1)$ times this operator norm, proving the asserted trace estimate.
+\end{proof}
+
+This is a polylogarithmic power-mixing theorem for the actual kick-basis stochastic matrix, distinct from the reversible chain built from the Hamiltonian in a Floquet eigenbasis. It is not a bound for the one-step nontrivial singular values. In every fixed band $aN\le m\le bN$ with $a>0$, the sum of squared closed path amplitudes before occupation-group interference, $\operatorname{Tr}P^m$, tends to one. The gap is of an order consistent with the stochastic spectral universality conjecture proposed for auxiliary random-phase ensembles by Tanner \cite{Tanner2001USE}; that conjecture is not a theorem yielding the microscopic form factor here, and the literal common kick phases are not independent. In particular neither the same-occupation cross terms nor the full signed unmarked canonical statistic have been evaluated by this argument.
+
+
+
+\begin{theorem}[Complete cyclic diagonal in the kick-eigenbasis expansion]
+\label{thm:native-kick-eigenbasis-cyclic-diagonal}
+In addition to the classical corrected-orbit diagonal, the full trace of the actual fixed map has an exact quantum-word cyclic diagonal whose subtotal \({\cal D}_N(m)\) satisfies
+\[
+                {\cal D}_N(m)=m+o(1)
+\]
+uniformly in all integer \(m\ge C(\log N)^3\), for some fixed \(C\). At the original Heisenberg window its canonically normalized contribution tends to \(4\). This is a distinct exact representation-level diagonal, not an identification of its complementary pairs with those of the classical orbit formula.
+\end{theorem}
+\begin{proof}
+In the eigenbasis of the Hermitian kick \(A_N\), put \(M'_{ij}=\langle\psi_i,M_N\psi_j\rangle\), \(P_{ij}=|M'_{ij}|^2\), and \(a_j\) the generator eigenenergy. At any common real coupling \(t\) the exact trace is
+\[
+ \operatorname{Tr}(e^{iNtA_N}M_N)^m
+     =\sum_{\mathbf j}W_{\mathbf j}e^{iNt\sum_{\ell=1}^m a_{j_\ell}},
+ \qquad
+ W_{\mathbf j}=\prod_{\ell=1}^m M'_{j_\ell,j_{\ell+1}},
+                 \quad j_{m+1}=j_1 .
+\]
+An ordered length-\(m\) word \(\mathbf j\) of least cyclic period \(d(\mathbf j)\mid m\) possesses precisely \(d(\mathbf j)\) distinct cyclic rotations. Each has the same product amplitude and occupation sum as the original word. Thus the complete ordered-pair subtotal in the squared trace where the second word is a cyclic rotation of the first is exactly the positive, parameter-independent quantity
+\[
+                 {\cal D}_N(m)=\sum_{\mathbf j}d(\mathbf j)|W_{\mathbf j}|^2 .
+\]
+This counts every actual pair once, including words with repeated periods.
+
+By the actual kick-eigenbasis Markov power mixing proved above,
+\[
+        \operatorname{Tr}P^m
+           =1+O\bigl(N2^{-\lfloor m/(C_0\log^2N)\rfloor}\bigr).
+\]
+By the uniform overlap theorem including the critical rails,
+\(\rho_N=\max_{ij}P_{ij}\to0\).
+If \(d\mid m\) and \(d<m\), words of period dividing \(d\) are repetitions of \(d\)-letter words, so
+\[
+ \sum_{\mathbf j:d(\mathbf j)\mid d}|W_{\mathbf j}|^2
+  =\sum_{j_1,\ldots,j_d}\left(\prod_{\ell=1}^dP_{j_\ell,j_{\ell+1}}\right)^{m/d}
+  \le \rho_N^{m-d}\operatorname{Tr}P^d
+  \le N\rho_N^{m/2}.
+\]
+The last bound uses \(d\le m/2\) and stochasticity. As the full squared-amplitude sum is exactly \(\operatorname{Tr}P^m\), it follows that
+\[
+ 0\le m\operatorname{Tr}P^m-{\cal D}_N(m)
+   =\sum_{\mathbf j}(m-d(\mathbf j))|W_{\mathbf j}|^2
+   \le m^2 N\rho_N^{m/2}.
+\]
+For sufficiently large \(N\), \(\rho_N\le1/2\). Both this error and
+\(mN2^{-\lfloor m/(C_0\log^2N)\rfloor}\) tend uniformly to zero for \(m\ge C(\log N)^3\) with sufficiently large fixed \(C\). For the canonical weight \(w(t)=16(1-4|t-3/2|)_+^2\), therefore,
+\[
+ N^{-2}\sum_m w(m/N){\cal D}_N(m)
+                      \longrightarrow\int t\,w(t)\,dt
+                      =\tfrac32\cdot\tfrac83=4.
+\]
+The equality of all phases within cyclic rotations holds at the original literal \(t=\tau\) and needs no parameter average.
+\end{proof}
+The full canonical value \(8/3\), if established, would require this representation's signed distinct-cycle complement to tend to \(-4/3\). Its evaluation remains open; the diagonal assertion does not imply the sign of the complement.
+
+
+\noindent\mbox{BGS-TRACE-1350}.
+\BgsSource{mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md}{Proof and scope}.
+
+
+\subsection{Uniform kick-eigenbasis delocalization at critical energies}
+The preceding finite-intersection result also permits removal of the critical-energy exclusions from the qualitative transition statement. The additional ingredient is the absence of atomic semiclassical measures on the two critical vertical rails, including eigenenergies approaching their critical values on the lattice scale.
+
+\begin{theorem}
+For the literal kick generator $A_N$ and bare cat $M_N$, in any orthonormal $A_N$-eigenbasis $(\psi_i)$,
+\[
+                  \max_{i,j}|\langle\psi_i,M_N\psi_j\rangle|\longrightarrow0.
+\]
+This is a qualitative uniform statement over all energies, not a uniform polynomial rate or a cancellation of coherent occupation amplitudes.
+\end{theorem}
+\begin{proof}
+Use ordinary normalized finite-coordinate vectors and $h=N^{-1}$. The exact midpoint matrix is
+\[
+ (A_Nv)_j=A(q_j)v_j+\sum_{\ell=\pm1}a_\ell(q_j+\ell h/2)v_{j+\ell},\qquad
+ a_{\pm1}=Be^{\mp i\alpha}/2.
+\]
+At either critical rail $q_0=0,1/2$ of energy $E_0$, the symbol has the local form
+\[
+ a(q_0+s,p)=E_0+s^2 H(p)+O(s^3),\qquad
+ H(p)=\tfrac12(2\pi)^2(A''+B''\cos(2\pi p-\alpha)),
+\]
+where the derivatives are in angular coordinate at the rail. The pairs of derivatives are $(-39.2,0.02)$ and $(49.2,0.98)$, so $H$ has strict fixed sign. On a sufficiently small fixed interval of the rail, with this sign $\sigma$, the diagonal satisfies $\sigma(A(q)-E_0)\ge c_A|q-q_0|^2$ and $|B(q)|\le c_B|q-q_0|^2$ with $c_A>4c_B$. The literal tridiagonal matrix and $2|v_jv_{j+1}|\le|v_j|^2+|v_{j+1}|^2$ therefore give, for vectors supported in the interval,
+\[
+ \langle v,\sigma(A_N-E_0)v\rangle\ge c\sum_jd(q_j,q_0)^2|v_j|^2-Ch^2\|v\|^2 .
+\]
+For any smooth fixed cutoff $\chi$ supported there and a normalized eigenvector $A_N\psi_N=E_N\psi_N$ with $E_N\to E_0$, the exact double-commutator identity is
+\[
+ \langle\chi\psi_N,(A_N-E_0)\chi\psi_N\rangle
+ =(E_N-E_0)\|\chi\psi_N\|^2-\tfrac12\langle\psi_N,[\chi,[\chi,A_N]]\psi_N\rangle.
+\]
+The last term is $O(h^2)$ because each off-diagonal matrix entry contains a squared neighboring cutoff difference. Hence for $r_N=(|E_N-E_0|+h^2)^{1/2}$,
+\begin{equation}
+ \sum_jd(q_j,q_0)^2|\chi(q_j)\psi_N(j)|^2\le C_\chi r_N^2 .            \label{eq:rail-local-tightness-1340}
+\end{equation}
+
+If $Nr_N$ is bounded, Cauchy--Schwarz with weights $1+N^2d(q_j,q_0)^2$ in \eqref{eq:rail-local-tightness-1340} shows $\|\chi\psi_N\|_{\ell^1}\le C$ (the reciprocal weights have bounded sum, also at the half-grid rail). Its normalized discrete Fourier transform hence has probability at most $C/N$ at each momentum site. A momentum arc of width $\ell$ receives mass at most $C(\ell+N^{-1})$. Fixed-symbol product calculus, with $\chi=1$ near the rail, transfers this estimate to smooth momentum tests of any ordinary semiclassical measure of $\psi_N$. Sending $\ell$ to zero excludes an atom at $(q_0,p_0)$ for every $p_0$.
+
+Otherwise pass to a subsequence $Nr_N\to\infty$, set $h'=h/r_N$, and rescale $X=(q-q_0)/r_N$ in the local lift. The rescaled eigenenergy $\epsilon_N=(E_N-E_0)/r_N^2$ tends along a further subsequence to $\epsilon\in\{-1,1\}$. For smooth compact-$X$ tests with finite $p$ Fourier series $f(X,p)=\sum_l f_l(X)e^{2\pi ilp}$, use the actual local midpoint quantization
+\[
+ (\operatorname{Op}_N^r(f)v)_j=\sum_l f_l(X_j+l h'/2)v_{j+l}.
+\]
+In the product of two tests, about the midpoint of total shift $l+k$, the factors are exactly $f_l(X-kh'/2)g_k(X+lh'/2)$. Taylor expansion and finite-shift row/column sums give the first-order product and commutator calculus with norm remainder $O((h')^2)$. The rescaled actual generator $B_N=(A_N-E_0)/r_N^2$ has just three shift coefficients, with symbol locally converging in every fixed smooth norm to $g_0(X,p)=X^2 H(p)$. Products with a compact test involve only a fixed enlarged compact $X$ interval because shifts are finite; no global derivative bound for $B_N$ is required. Thus, with the plus-shift bracket convention,
+\begin{align*}
+ B_N\operatorname{Op}_N^r(f)&=\operatorname{Op}_N^r(g_0f)+O(h'+r_N),\\
+ (2\pi i/h')[B_N,\operatorname{Op}_N^r(f)]&=\operatorname{Op}_N^r(\{g_0,f\})+O(h'+r_N).
+\end{align*}
+
+For positivity use the normalized periodized real Gaussian coordinate packet $\varphi_N$ of width $s_N=\sqrt{Nr_N}$ lattice sites. Its second lattice moment is $O(s_N^2)$ and the norm defect of any fixed shift $l$ is $O_l(s_N^{-1})$. All translations and modulations give the exact tight frame $\sum_{u,v}|\varphi_{u,v}\rangle\langle\varphi_{u,v}|=NI$. Push its Husimi probability $N^{-1}|\langle\varphi_{u,v},\psi_N\rangle|^2$ into $(X_u,p_v)$. For a finite-mode test the associated anti-Wick entry at column $j+l$ is
+\[
+ \sum_u f_l(X_u)\varphi_N(j-u)\overline{\varphi_N(j+l-u)}.
+\]
+The overlap defect and Lipschitz variation cost $O_l(s_N^{-1})+O_f(s_N/(Nr_N))=O_f(s_N^{-1})$ by the packet moment. Hence the anti-Wick operator differs from $\operatorname{Op}_N^r(f)$ by $o(1)$ in norm. For fixed smooth tests in the original $(q,p)$ variables the same estimates and Fourier truncation give agreement with ordinary quantization, since $s_N/N\to0$.
+
+Extract a vaguely convergent rescaled Husimi subprobability $\nu$ on the cylinder. Using $B_N\psi_N=\epsilon_N\psi_N$, the last product/commutator identities yield
+\[
+ \int (g_0-\epsilon) f\,d\nu=0,\qquad \int\{g_0,f\}\,d\nu=0.
+\]
+Finite Fourier tests are dense in the requisite smooth compact test norms, so $\nu$ is supported on $X^2H(p)=\epsilon$ and invariant under its Hamiltonian flow. When nonempty this energy set is compact, has $|X|$ bounded away from zero, and its momentum velocity $-2XH(p)$ is nowhere zero. In particular each $p=p_0$ intersects the energy level in at most two points, and an invariant finite measure has no atoms there. The momentum marginal of $\nu$ is therefore atomless.
+
+To transfer this back to an ordinary semiclassical measure $\mu_i$, use again a fixed $\chi$ equal one near the rail. The squeezed Husimi $q$ marginal is exactly the convolution of $|\psi_N(j)|^2$ with $|\varphi_N(j-u)|^2$. Since $d(q,q_0)\chi(q)$ is Lipschitz, its squared convolution moment is bounded by twice the left side of \eqref{eq:rail-local-tightness-1340} plus $C(s_N/N)^2$. Dividing by $r_N^2$ gives a uniform bound on the moment $X^2\chi(q_0+r_NX)^2$ and thus weighted tails $O(R^{-2})$ outside $|X|\le R$. The fixed-test comparison and vague convergence, first on a compact $X$ interval and then letting its size grow, now identify $\int\chi(q)^2 f(p)\,d\mu_i$ with $\int f(p)\,d\nu$. This excludes any atom at $(q_0,p_0)$. Together with the bounded lattice-scale case it covers every eigenenergy subsequence tending to either critical rail value.
+
+Finally suppose a sequence of transition entries has absolute value bounded below. Extract limiting energies $E,E'$ and ordinary semiclassical probability measures $\mu_i,\nu_j$ of $\psi_i$ and $M_N\psi_j$. These are supported on $a=E$ and $a\circ L^{-1}=E'$, respectively, with the interchangeable inverse convention. Their intersection is finite by the all-energy theorem. An atom of $\mu_i$ must be a critical point by Hamiltonian invariance; it cannot lie on a critical rail by what was just proved. It must therefore be an isolated critical point. The exact isolated-critical-image certificate says its image energy under the other cat direction is not any critical value. If that point also lies on the second level, $E'$ is thus regular and $\nu_j$ is atomless. In particular the two measures have no common atom on their finite intersection. Remove neighborhoods of the intersection points of total $\mu_i$-mass $<\delta$ where $\mu_i$ has no atom, and of total $\nu_j$-mass $<\delta$ at the remaining points. The remaining compact level sets are disjoint. A smooth cutoff equal one near the first and zero near the second, together with the ordinary Weyl product rule and Cauchy--Schwarz, bounds the limiting transition amplitude by $2\sqrt{\delta}$. Sending $\delta$ to zero contradicts the lower bound and proves the uniform theorem.
+\end{proof}
+
+
+\section{Classical conditional mixing in the kick energy}
+\label{sec:native-classical-energy-transition-gap}
+\begin{theorem}[Compact conditional transfer with a strict singular gap]
+\label{thm:native-classical-energy-transition-compact-gap}
+Let \(a\) be the actual classical kick generator and set \(b=a\circ L^{-1}\) in the physical convention. With normalized area \(m\), put \(\mu=a_*m=b_*m\) and define on \(L^2(\mu)\)
+\[
+                 Tf(E)=\mathbb E_m[f(b)\mid a=E].
+\]
+The classical conditional energy transition is compact and there is a fixed \(\rho<1\) for which
+\[
+                   \|Tf\|_{L^2(\mu)}\le\rho\|f\|_{L^2(\mu)}
+                         \qquad\text{if }\int f\,d\mu=0.
+\]
+Consequently its powers converge exponentially in operator norm to the averaging projection. This theorem concerns the classical coarse energy kernel, not the full finite quantum eigenbasis transition matrix.
+\end{theorem}
+\begin{proof}
+The inputs are the all-energy Laurent level-intersection theorem, the exact critical-set classification and the critical-image separation certificate. In particular every joint level of \(a,b\) contains just finitely many points, the isolated critical points of \(a\) map under \(b\) to noncritical energies, and the two vertical critical lines have constant energies \(9/10,-11/10\) with uniformly nonzero transverse quadratic coefficients, while \(b\) is nonconstant analytic along each line. These inputs hold also in the opposite cat direction. The measure \(\mu\) is absolutely continuous as established above.
+
+\emph{Coarea normalization.}
+At a regular energy write
+\[
+                  w(E)=\int_{a=E}|\nabla a|^{-1}\,d\ell .
+\]
+There is a fixed lower bound \(w(E)\ge c>0\) throughout the regular energy range. Pick a regular point of this level, put \(g=|\nabla a|>0\) there, and choose local orthonormal coordinates \(u,v\) with \(u\) along the gradient. Let \(H=1+\|\nabla^2a\|_\infty+\|\nabla a\|_\infty\). On a rectangle of size \(r=c_0g/H\) for sufficiently small fixed \(c_0\), the \(u\)-derivative lies in \([g/2,2g]\). The change of \(a\) along \(u=0\) is \(O(Hr^2)\) because the transverse derivative vanishes at the center. Hence each \(|v|\le r/2\) has a unique \(u\)-root of \(a=E\) in the rectangle. The coarea integral there is at least \(cr/g\ge c'/H\). On compact sets of regular energy values \(w\) is also uniformly bounded above, by finite regular level charts with gradient bounded away from zero. Denote normalized regular-level coarea measure by \(\mu_E\); essential suprema over \(\mu\) can ignore critical energies.
+
+\emph{Control of the singular critical-energy layer.}
+Let \(\mathcal C\) be the finite set of real critical energies and \(B_\delta=\{E:\operatorname{dist}(E,\mathcal C)<\delta\}\). We first prove
+\begin{equation}
+       \sup_{E\text{ regular}}\mu_E\{b\in B_\delta\}
+                         \le C\delta^\alpha                  \label{eq:native-energy-critical-row}
+\end{equation}
+for some fixed \(\alpha>0\). Take fixed disjoint small neighborhoods of isolated critical points and fixed narrow tubes around the two critical lines. The isolated neighborhoods never contribute for sufficiently small \(\delta\), by exact critical-image separation and continuity.
+
+On the compact complement of these neighborhoods and tubes, the \(a\)-gradient is bounded away from zero. Use finitely many analytic regular level charts with local coordinates \((E,v)\), \(E=a(z)\), and compact supports in enlarged rectangles. The unnormalized coarea weights there are bounded. On each chart the analytic function \(v\mapsto b(E,v)\) is nonconstant on every open interval, since otherwise a joint level would contain that arc. Thus some positive-order \(v\)-derivative is nonzero at every point. Compactness gives a uniform finite derivative-order cover; subdividing into finitely many intervals on which the appropriate margin remains valid, the one-dimensional sublevel estimate gives \(O(\delta^\alpha)\) for the unnormalized coarea mass with \(|b-E'|<\delta\), uniformly in \(E,E'\). Sum over the finite critical centers and use \(w(E)\ge c\).
+
+To check the remaining critical-line tubes, write \(x=q-q_0\), \(E_0=a(q_0,p)\). On a fixed enlarged tube,
+\[
+                     a(q,p)-E_0=x^2 C(x,p)
+\]
+with analytic \(C\) of fixed sign, uniformly away from zero. For sufficiently small \(s=\sqrt{|E-E_0|}>0\) on the allowed side, the level has two analytic periodic graphs \(x=x_\pm(s,p)\), obtained by solving \(x\sqrt{|C(x,p)|}=\pm s\) by uniform implicit inversion. Choose the smaller tube so every contributing regular level is in this regime and its enlarged-tube graphs exist on the full \(p\)-circle. On them \(|\partial_q a|\asymp s\), so the coarea measure is \(dp/|\partial_q a|\), while \(w(E)\ge c/s\) from the enlarged tube alone. Therefore the normalized sublevel probability in the smaller tube is bounded by a constant times the ordinary \(p\)-measure of the sublevel of \(b(q_0+x_\pm(s,p),p)\). At \(s=0\) this is the nonconstant analytic function \(b(q_0,p)\). A uniform finite positive derivative-order cover at zero persists for small \(s\); its sublevel bound is \(O(\delta^\alpha)\), uniformly in \(s\) and target center. The wrong energy side contributes nothing. This proves \eqref{eq:native-energy-critical-row}, including the singular coarea normalization.
+
+By area preservation the adjoint \(T^*\) is the same conditional construction with target \(a\circ L\), after changing source coordinates by the cat. The exact geometry is valid for that direction too; hence \eqref{eq:native-energy-critical-row} applies to both. Let \(B\) denote multiplication by \({\bf1}_{B_\delta}\), \(G=I-B\). Pointwise conditional Cauchy--Schwarz and invariance of \(\mu\) give
+\[
+ \|TBf\|_2^2\le
+       \int(T{\bf1}_{B_\delta})\,T(|Bf|^2)\,d\mu
+                         \le C\delta^\alpha\|Bf\|_2^2 .
+\]
+Similarly \(\|BT\|\le C\delta^{\alpha/2}\) from the adjoint. Thus
+\begin{equation}
+                         \|T-GTG\|\le C\delta^{\alpha/2}.
+ \label{eq:native-energy-critical-compression-error}
+\end{equation}
+
+\emph{Compactness on regular energies.}
+For fixed \(\delta\), the admitted energy sets are compact regular sets. Let \(J(z)=\det(\nabla a,\nabla b)\). The restriction of \(J\) to any regular \(a\)-level chart cannot vanish identically on an arc: this would force \(b\) constant there, contradicting finite joint intersections. At each point some finite-order level derivative of \(J\), possibly order zero, is therefore nonzero. The same compact-chart finite-type argument bounds the conditional mass of \(|J|<\epsilon\) uniformly by \(O_\delta(\epsilon^{\beta_\delta})\) for admitted \(a\)-source energies. Interchange \(a,b\) for the other conditional mass.
+
+Restrict the energy joint pushforward to both admitted energy sets and \(|J|\ge\epsilon\). Its ordinary joint density \(\rho_{\delta,\epsilon}(E,E')\) is bounded by \(C/\epsilon\) by the two-dimensional area formula and the uniform finite fibre multiplicity from the finite-degree Laurent intersection bound. The kernel with respect to \(\mu\times\mu\) is \(\rho_{\delta,\epsilon}/[w(E)w(E')]\), bounded and therefore Hilbert--Schmidt. The omitted joint region has both row and column conditional masses \(O_\delta(\epsilon^{\beta_\delta})\), so Schur's test makes its norm small. Thus \(GTG\) is compact as the norm limit of Hilbert--Schmidt operators. Equation~\eqref{eq:native-energy-critical-compression-error} proves compactness of \(T\).
+
+\emph{Strict contraction.}
+Equality in Jensen, \(\|Tf\|_2=\|f\|_2\), implies \(f(b(z))=g(a(z))\) almost everywhere for some \(g=Tf\). In a transverse joint chart \(J\ne0\), the map \(z\mapsto(a(z),b(z))\) gives positive area density on an open rectangle of energy pairs. Fubini then makes \(f\) almost everywhere constant on the target interval of that rectangle.
+
+Every interior target energy has a regular point of its \(b\)-level. If a level at such a value were entirely critical, it would consist only of finitely many isolated points and the cat-transformed critical vertical lines. Join lower- and higher-energy points by a path avoiding the isolated points and crossing these straight closed lines transversely finitely many times. At a critical-line crossing, the energy difference has the same sign on both sides because of its transverse quadratic zero with nonzero coefficient. If these were the only level crossings the sign could not change, a contradiction. This proves regular-point existence. On its regular level arc \(J\) cannot vanish identically, by the all-energy intersection theorem, so a transverse joint chart exists about that target value. Hence \(f\) is locally almost everywhere constant throughout the open energy interval. Overlaps of those target intervals force the constants to coincide, and \(\mu\) is absolutely continuous, so \(f\) is constant \(\mu\)-almost everywhere.
+
+On the invariant mean-zero subspace the compact contraction cannot have norm one: a maximizing sequence would have a weakly convergent subsequence with strongly convergent image, yielding a unit vector attaining equality, necessarily a constant, which is excluded. Therefore its norm is some fixed \(\rho<1\), and iteration proves the asserted exponential operator-norm mixing.
+\end{proof}
+This provides a classical singular-gap mechanism for the actual energy kernel, with the critical coarea boundary layer treated rather than discarded. Coarse energy convergence alone does not transport its spectral gap to microscopic quantum eigenbasis functions.
+
+
+\noindent\mbox{BGS-TRACE-1351}.
+\BgsSource{mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md}{Proof and scope}.
