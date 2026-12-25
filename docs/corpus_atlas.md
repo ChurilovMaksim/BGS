@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1668 maintained proof notes; 10 topic views; 1397 core claim IDs.**
+**1672 maintained proof notes; 10 topic views; 1401 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1305 |
+| proved | 1309 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1466 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1470 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -366,6 +366,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native exclusion of exact commutant concentration in a polynomially small centered Weyl ball](../mathematics/fixed-map/native_centered_weyl_low_band_escape.md) | `BGS-TRACE-1099` (proved) |
 | [The actual nonlinear difference Markov operator has a strict L² gap, including all tangent radial scales](../mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | `BGS-TRACE-1281` (proved) |
 | [Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier](../mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | `BGS-TRACE-1333` (proved) |
+| [Actual coherent near-gap compression and weak-mark rank saving](../mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | `BGS-TRACE-1336` (proved) |
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
 | [Complete native Green compression: near-unit spectral count and Heisenberg trace bound from a two-sided physical trapped tube](../mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | `BGS-TRACE-1274` (proved) |
@@ -397,6 +398,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual negative distinct-orbit cancellation for vanishing endpoint shifts](../mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md) | `BGS-TRACE-1129` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
 | [Relative L² flatness of the actual complete split displacement marginal at every fixed nonzero clock](../mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | `BGS-TRACE-1198` (proved) |
+| [Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction](../mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) | `BGS-TRACE-1335` (proved) |
 | [Exact native pressure-prefix conditioned comparison with vanishing canonical high-band energy](../mathematics/fixed-map/native_exact_pressure_prefix_zero_canonical_comparator.md) | `BGS-TRACE-1219` (proved) |
 | [Exact native pure-primitive zero divisor and uniform sharp-count reconstruction](../mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md) | `BGS-TRACE-1237` (proved) |
 | [Exact zero quantum modulus pressure via the actual all-twist unitary return transfer](../mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md) | `BGS-TRACE-1249` (proved) |
@@ -445,6 +447,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact signed renewal of the full native Heisenberg trace, with polylogarithmic micro-excursion memory](../mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) | `BGS-TRACE-1284` (proved) |
 | [An all-label conductor bound for the final two-factor clock slice](../mathematics/fixed-map/native_full_twofactor_cosine_through32.md) | `BGS-TRACE-999` (proved) |
 | [Full native linear charge reduced to pure vertical branches](../mathematics/fixed-map/native_full_vertical_reduction.md) | `BGS-TRACE-1033` (proved) |
+| [Actual full weak-mark radial attenuation law and subattenuation angular transport](../mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) | `BGS-TRACE-1337` (proved) |
 | [Collision-conditioned graph Lyapunov gap and high-order localized physical packets](../mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md) | `BGS-TRACE-1312` (proved) |
 | [Quantitative native kinetic-row exclusion on a growing number of moving arcs](../mathematics/fixed-map/native_growing_arc_row_exclusion.md) | `BGS-TRACE-1110` (proved) |
 | [Explicit growing corridor for relative L² split displacement flatness](../mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md) | `BGS-TRACE-1203` (proved) |
@@ -480,6 +483,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Microscopic equivalence of a one-site opening and a logarithmic Krylov opening](../mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md) | `BGS-TRACE-1062` (proved) |
 | [Exact arithmetic independence of complete canonical energies across the literal tower](../mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md) | `BGS-TRACE-1295` (proved) |
 | [Native signed lag-two innovation recurrence deletion by an exact one-register lift and power-compact spectral transfer](../mathematics/fixed-map/native_lag_two_innovation_memory_power_compact.md) | `BGS-TRACE-1192` (proved) |
+| [Actual large wrapped nonlinear jump deletion in signed and deck-word squared norms](../mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md) | `BGS-TRACE-1334` (proved) |
 | [Literal late-Pell obstruction to removing the matched covariance](../mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md) | `BGS-TRACE-1094` (proved) |
 | [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
 | [Linear-memory local all-Bloch trace bounds and the full-word compression barrier](../mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) | `BGS-TRACE-1311` (proved) |

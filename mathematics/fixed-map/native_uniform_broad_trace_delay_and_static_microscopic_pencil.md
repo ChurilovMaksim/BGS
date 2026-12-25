@@ -4,7 +4,7 @@
 
 ## Closed broad traces and the local angular scattering pencil
 
-For the literal zero-twist adjoint $Q=\operatorname{Ad}U_N$, remove its reducing scalar and split the remaining space by the broad ordinary hard Green aperture $P=P_G^{\eqref{eq:broad-delay-pencil-1}}-P_{\rm sc}$ and its outside complement. Write $$Q|_{I^\perp}=\begin{pmatrix}A&B\\ C&D\end{pmatrix},
+For the literal zero-twist adjoint $Q=\operatorname{Ad}U_N$, remove its reducing scalar and split the remaining space by the broad ordinary hard Green aperture $P=P_G^{(1)}-P_{\rm sc}$ and its outside complement. Write $$Q|_{I^\perp}=\begin{pmatrix}A&B\\ C&D\end{pmatrix},
  \qquad d=\operatorname{rank}P .$$ The aperture radius is fixed and sufficiently small in the ordinary physical label norm (in particular the literal broad radii $C_G\tau N$, $C_G\le10^6$, with the prescribed adapted-coordinate convention). The preceding true broad power bound gives $\|A^n\|\le 2^{-\lfloor n/T\rfloor}$, with $T=O((\log N)^2(1+\log\log N)^3)$.
 
 ::: theorem

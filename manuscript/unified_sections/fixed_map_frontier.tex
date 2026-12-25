@@ -32598,7 +32598,7 @@ interference can carry the complete unmarked canonical statistic.
 
 For the literal zero-twist adjoint \(Q=\operatorname{Ad}U_N\), remove its
 reducing scalar and split the remaining space by the broad ordinary
-hard Green aperture \(P=P_G^{\eqref{eq:broad-delay-pencil-1}}-P_{\rm sc}\) and its outside
+hard Green aperture \(P=P_G^{(1)}-P_{\rm sc}\) and its outside
 complement. Write
 \[
  Q|_{I^\perp}=\begin{pmatrix}A&B\\ C&D\end{pmatrix},
@@ -35111,3 +35111,946 @@ estimate required for the unmarked canonical bias.
 
 \noindent\mbox{BGS-TRACE-1333}.
 \BgsSource{mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md}{Proof and scope}.
+
+
+\subsubsection{Uniform macroscopic kick transitions and deletion by the size of wrapped jumps}
+
+Continue with the full centered-chart representation \(Q_N=Z_N+H_N\), in which a true step has unreduced endpoint \(Al+u=l'+N\kappa\). For a sufficiently small fixed \(\beta>0\) split the wrapped component into \(H_N^{\rm sm}\), retaining exactly \(\kappa\ne0,\ |u|_*\le N^\beta\), and \(H_N^{\rm lg}\), retaining exactly \(\kappa\ne0,\ |u|_*>N^\beta\). All exact amplitudes and folding signs are retained; no condition is imposed on nonlinear net jumps at the unwrapped steps. There are positive fixed constants \(\gamma,c_0,c_1,C\) for which
+\begin{equation}
+ \|H_N^{\rm sm}\|\le CN^{-\gamma},
+ \qquad
+ \sum_{j\le c_0m/\log N}
+         |a_{m,j}-\mathbf 1_{\{j=0\}}|
+      \le C mN^2 e^{-c_1m},\qquad m\asymp N,
+ \label{eq:full-chart-large-wrap-deletion}
+\end{equation}
+where
+\[
+  \operatorname{Tr}(Z_N+H_N^{\rm sm}+wH_N^{\rm lg})^m
+      =\sum_{j=0}^m a_{m,j}w^j.
+\]
+Thus the complete signed contribution with relatively few large wrapped jumps is the scalar one up to the displayed exponentially small error. Small wrapped jumps and arbitrary unwrapped net kicks may occur at all remaining dates.
+
+\paragraph{Uniformity of the actual translated relative kick.}
+For any fixed \(d_*>0\), on the macroscopic centered input region
+\(\lvert \overline q\rvert_\infty/N\ge d_*\) the exact finite kick adjoint satisfies
+\[
+  \sup_{q'}|\operatorname{tr}_N(V_{q'}^*K_N V_q K_N^*)|
+       \le CN^{-\gamma_0}
+\]
+with some fixed \(\gamma_0>0\). To see the uniformity in \(q'\), write \(q'=q+v\) modulo \(N\). The ordinary Weyl product law represents the unitary inside this trace, up to a scalar of modulus one, as the relative kick commutator with physical shift \(\delta=-Jq/N\) composed with an arbitrary translation of shift \(\eta=-Jv/N\). Its corresponding classical map cannot be the identity for any output translation. Indeed the relative kick displacement has first variation the difference of the Hamiltonian vector field at arguments separated by \(\delta\); the nonzero literal Fourier coefficients at \((1,0)\) and \((0,1)\) give at least one nonconstant displacement mode uniformly separated from zero for these macroscopic shifts. The actual short-flow remainder is \(O(\tau^2)\), and at the fixed literal \(\tau=10^{-80}\) is smaller than the first-order lower bound. The relative displacement has a global small lift; for a translation to make the composition the identity modulo one, this displacement would have to be constant by continuity.
+
+Uniform analytic finite type now applies jointly to \(\delta,\eta\). For example, use the real and imaginary parts of the two analytic circle-character differences \(e^{2\pi i(G(x)-x)_j}-1\), where \(G\) is the translated relative map. They avoid any lift across the output chart seam. At every parameter and spatial point some finite directional derivative, possibly order zero, of a component is nonzero; otherwise analyticity on the connected torus would imply \(G=\mathrm{id}\). Compactness supplies finitely many lower derivative bounds, hence the one-dimensional sublevel estimate on the corresponding patches gives a uniform area bound \(C r^\alpha\), \(\alpha>0\), for displacements at most \(r\). The actual fixed-time Weyl Egorov estimate, Gaussian coherent packet defects and exact coherent trace frame bound the coherent overlap at separated points by \(CN^{-1/2}/r\). On the sublevel set use one; coupling the coherent mesh cells to area changes the displacement threshold by \(O(N^{-1})\). Taking \(r=N^{-1/4}\) proves the stated transition estimate.
+
+It also holds for the individual infinite lifted kick coefficients:
+\begin{equation}
+ |(K_N^\infty)_{q+u,q}|\le CN^{-\gamma_0}
+ \quad\text{for every \(u\) and macroscopic centered reduction of \(q\)}.
+ \label{eq:macro-all-outputs-lift-cap}
+\end{equation}
+For \(|u|_*\le N/10\), every other lift of the finite residue coefficient has displacement of fixed macroscopic size; their total is exponentially small by the actual absolute Dyson moment at exponent \(0.1\), bounded by \(e^{12\tau N}\). For \(|u|_*>N/10\) that moment bounds the individual coefficient exponentially. The exact finite folding signs have modulus one, and the moment bound is independent of the unreduced input.
+
+\paragraph{A sparse operator estimate, not an absolute word count.}
+Take \(0<\beta<\min(1/4,\gamma_0/4)\). Every wrapped-small contribution has \(\lvert\overline {Al}\rvert_\infty\ge N/28\). Otherwise the literal integer inverse, of maximum row norm seven, takes \(\overline{Al}\) strictly inside the centered chart; by unimodularity this inverse is the centered \(l\), so \(Al=\overline{Al}\) exactly. Adding a displacement of size \(O(N^\beta)=o(N)\) cannot leave the centered chart, contrary to the wrap. For every input there are at most \(CN^{2\beta}\) allowed displacements, each giving a unique output and deck. Conversely an output and displacement determine the input uniquely modulo \(N\) by the integral inverse \(A^{-1}\). Hence the absolute row and column sums of the small-wrap component are each at most \(CN^{2\beta-\gamma_0}\) by \eqref{eq:macro-all-outputs-lift-cap}; ordinary matrix Schur gives its operator norm bound. This pays the two-dimensional branching explicitly. The unrestricted large-wrap component has norm at most \(2+CN^{-\gamma}\), since \(H_N=Q_N-Z_N\) and \(Z_N\) is a contraction.
+
+\paragraph{Complex mark and the true cyclic coefficient.}
+The scalar is exactly fixed by \(Z_N\) and annihilated by both wrapped components. On its orthogonal complement the preceding true full-chart dyadic estimate provides a positive diagonal weight \(D_N\) of condition number at most \(CN^8\) with \(\|D_N Z_N D_N^{-1}\|\le1/8\), while \(\|Z_N\|\le1\). On the strip \(0\le\Re z\le1\) use the analytic family \(D_N^z Z_N D_N^{-z}\). The imaginary powers of the positive diagonal matrix are unitary, so the operator norms on the two boundary lines are the real-endpoint norms. Scalar three-lines applied to matrix coefficients between any two unit vectors, followed by their supremum, gives
+\[
+          \|D_N^a Z_N D_N^{-a}\|\le8^{-a},
+                          \qquad 0<a<1.
+\]
+Each finite-dimensional family is bounded on the strip, as required by three-lines. The fractional weight has condition number at most \(C^aN^{8a}\). Taking a fixed \(0<a<\min(1,\gamma/16)\) spends only a small part of the polynomial small-wrap norm saving: \(\|D_N^a H_N^{\rm sm}D_N^{-a}\|=O(N^{8a-\gamma})=o(1)\), while \(\|D_N^a H_N^{\rm lg}D_N^{-a}\|=O(N^{8a})\).
+
+For \(S(w)=Z_N+H_N^{\rm sm}+wH_N^{\rm lg}\) on the complex circle \(|w|=N^{-9a}\), its weighted one-step norm on the scalar complement is consequently at most \(r_a<1\) for all sufficiently large \(N\), with a fixed \(r_a\in(8^{-a},1)\). Similarity preserves trace and the scalar remains exactly split. Hence
+\[
+      |\operatorname{Tr} S(w)^m-1|\le N^2 r_a^m .
+\]
+Cauchy's coefficient estimate costs \(N^{9aj}\). Taking a sufficiently small fixed \(c_0>0\) such that \(9ac_0<-\tfrac12\log r_a\), then summing the coefficients up to \(j\le c_0m/\log N\), proves \eqref{eq:full-chart-large-wrap-deletion}. The fractional similarity is essential: it retains a fixed one-step contraction without paying the full dyadic polynomial condition number against the much smaller small-wrap gain.
+
+The theorem removes a densely active wrapping family with unrestricted unwrapped jumps and arbitrary small wrapped jumps; the surviving contribution requires many genuinely large wrapped nonlinear displacements. Neither the uniform transition bound nor the restricted operator contraction controls the full unrestricted large-wrap matrix. Accordingly the remaining dense-large-wrap signed trace and the original complete canonical limit remain open.
+
+
+\subsection{Sparse large-wrap deletion in the full deck-amplitude space}
+\label{sec:native-sparse-large-wrap-deck-l2}
+
+The preceding exact signed deletion can be strengthened in a way
+that is compatible with the complete matched-deck history estimate.
+For the literal map write \(Q_N=\sum_{\kappa\in\mathbb Z^2}H_\kappa\)
+using the exact centered-chart lift and native folding signs. Work
+on the traceless Weyl space \(\mathcal H'=I^\perp\), of dimension
+\(D=N^2-1\). Put \(H_0=Z\); for \(\kappa\ne0\) split
+\(H_\kappa=L_\kappa+G_\kappa\) according to whether the lifted net
+nonlinear kick has adapted magnitude at most \(N^\beta\) or exceeds
+it, for the fixed small \(\beta>0\) of the macroscopic transition
+bound. Define
+\[
+ H_0(w)=Z,\qquad H_{\kappa\ne0}(w)=L_\kappa+wG_\kappa,
+\]
+and for an ordered cyclic deck word \(\omega=(\kappa_1,\ldots,\kappa_m)\)
+let
+\[
+ b_\omega(w)=\operatorname{Tr}_{\mathcal H'}
+       (H_{\kappa_m}(w)\cdots H_{\kappa_1}(w)),\qquad
+ b_{\omega,j}=[w^j]b_\omega(w).
+\]
+All entries retain the true folded phases and all Dyson terms of the
+given net kick.
+
+\begin{theorem}\label{thm:native-sparse-large-wrap-deck-l2}
+For some fixed constants \(c,c'>0\), uniformly for positive
+Heisenberg bands, \(J=\lfloor cm/\log N\rfloor\),
+\begin{equation}
+ \sum_{j\le J}\biggl(\sum_\omega |b_{\omega,j}|^2\biggr)^{1/2}
+       \le C m N^2 e^{-c'm}.
+ \label{eq:native-sparse-large-wrap-deck-l2}
+\end{equation}
+In particular the entire sparse large-wrapped-jump part of the trace
+is exponentially small as a vector over deck words, not only after
+signed summation over distinct words. This also removes the sparse
+part from the previously proved unconditional matched-deck squared
+sector bound without an overlapping signed-union assumption. The
+full dense-large-wrap unmatched interference remains open.
+\end{theorem}
+
+\begin{proof}
+The exact lifted finite deck partition is a Kraus isometry,
+\(\sum_\kappa H_\kappa^*H_\kappa=I\). Its restrictions to
+\(\mathcal H'\) have the same identity: all nonzero deck components
+vanish on the scalar row and column, and the zero component fixes
+the scalar. The individual small or large splits also preserve
+this decomposition, since multiples of \(N\) never mix with other
+residues under the exact lifted sine generator. The actual
+macroscopic transition bound, with the finite row and column count
+for small wrapped net kicks, implies uniformly in \(\kappa\ne0\)
+\(\|L_\kappa\|\le CN^{-\gamma'}\) for a fixed \(\gamma'>0\).
+Only a fixed finite set of decks can have nonzero \(L_\kappa\):
+for its centered input and output labels \(l,l'\), the integer
+identity \(N\kappa=Al+u-l'\), with \(|u|_*\le N^\beta\), bounds
+all deck coordinates by a constant. Hence
+\(\sum_{\kappa\ne0}\|L_\kappa\|^2=O(N^{-2\gamma'})\).
+For the large pieces,
+\[
+ \sum_{\kappa\ne0}\|G_\kappa\|^2
+ \le 2\sum_\kappa\|H_\kappa\|_{\rm HS}^2
+       +2\sum_{\kappa\ne0}\|L_\kappa\|^2=O(N^2),
+\]
+where the unnormalized Hilbert--Schmidt norm sum is exactly \(D\)
+by the isometry. No dimension-free sum of operator norms is assumed.
+
+Use the native positive dyadic label weight \(q\) of the full
+zero-net-deck matrix, so that \(\|Z\|\le1\),
+\(\|qZq^{-1}\|\le1/8\), and its condition ratio is \(O(N^8)\).
+The fractional-weight strip estimate gives, for fixed
+\(0<\vartheta<\gamma'/16\),
+\[
+ \|q^\vartheta Zq^{-\vartheta}\|\le8^{-\vartheta},\qquad
+ \operatorname{cond}(q^\vartheta)=O(N^{8\vartheta}).
+\]
+Consequently the weighted small Kraus norm squares sum to
+\(O(N^{16\vartheta-2\gamma'})=o(1)\), and the weighted large
+ones sum to \(O(N^{16\vartheta+2})\). On the complex marker
+circle \(|w|=N^{-b}\), \(b=2+8\vartheta\), Minkowski in the
+nonnegative vector of Kraus norms yields
+\[
+ \sum_{\kappa\ne0}\|q^\vartheta H_\kappa(w)q^{-\vartheta}\|^2=o(1)
+\]
+uniformly on the circle. The zero deck contributes at most
+\(8^{-2\vartheta}<1\).
+
+Define on \(\mathcal H'\otimes\overline{\mathcal H'}\) the exact
+paired transfer \(T(w)=\sum_\kappa H_\kappa(w)\otimes\overline{H_\kappa(w)}\).
+The operator series converges absolutely by the norm-square bound.
+With similarity \(q^\vartheta\otimes\overline{q^\vartheta}\) its
+norm is at most \(8^{-2\vartheta}+o(1)\le\rho<1\) on the marker
+circle. This holds for complex numerical \(w\), with its conjugate
+in the second copy; no analyticity of \(T(w)\) is needed. The
+exact product trace and absolute norm-sum convergence give
+\[
+  \sum_\omega|b_\omega(w)|^2=\operatorname{Tr}T(w)^m
+                   \le D^2\rho^m.
+\]
+For every fixed \(N,m\) the polynomial-valued amplitude vector is
+in \(\ell^2\) on its entire domain (the Kraus norm sums are finite
+there as well), and its coefficients are in \(\ell^2\) by finite
+polynomial interpolation. Fourier coefficient integration on the
+circle and Minkowski now give
+\[
+  \|(b_{\omega,j})_\omega\|_2\le N^{b j} N^2\rho^{m/2}.
+\]
+Taking \(bc<-\log\rho/4\) and summing proves
+\eqref{eq:native-sparse-large-wrap-deck-l2}. No independence or
+positivity of individual physical amplitudes is assumed.
+
+At \(w=1\) the complete traceless deck amplitude vector has
+\(\ell^2\) norm at most \(D\), since the paired transfer is the
+vectorization of a trace-preserving completely positive map, has
+spectral radius at most one, and its power trace is a squared
+amplitude. The scalar word restores amplitude one exactly and is
+removed with the sparse sector. Thus subtracting the exponentially
+small vector in \eqref{eq:native-sparse-large-wrap-deck-l2} can
+change the full matched-deck squared estimate only by an error
+smaller than any inverse power, by Cauchy--Schwarz. Likewise any
+relation matrix on the two words with polynomially bounded row
+and column degrees has polynomial operator norm on \(\ell^2\),
+so all terms having the sparse vector on one side remain negligible,
+including after cyclic offsets and a polynomial number of clock
+pairs. This does not control the unrestricted exponentially large
+unmatched relation or the full canonical statistic.
+\end{proof}
+
+\noindent\mbox{BGS-TRACE-1334}.
+\BgsSource{mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md}{Proof and scope}.
+
+
+\subsection{Exact Fourier fibres and the two peripheral matched-deck modes}
+\label{sec:native-matched-deck-peripheral-two}
+
+\begin{theorem}\label{thm:native-matched-deck-peripheral-two}
+For the actual fixed-zero Weyl deck matrices \(H_\kappa\) of Theorem~\ref{thm:native-matched-deck-itineraries}, the auxiliary channel
+\(\mathcal E_N(X)=\sum_\kappa H_\kappa XH_\kappa^*\) on the endomorphisms of the one-copy Weyl coefficient space is exactly bistochastic. In fact
+\[
+ \mathscr Q_N(\theta)=\sum_{\kappa\in\mathbb Z^2}
+                         e^{i\kappa\cdot\theta}H_\kappa
+\]
+is unitary at every \(\theta\in(\mathbb R/2\pi\mathbb Z)^2\), and \(\mathcal E_N\) is the uniform average of its unitary conjugations. This family is the true dual-Bloch adjoint cocycle in its ordinary centered physical Weyl coefficient bases.
+
+At each sufficiently large \emph{fixed} literal \(N\), its peripheral spectrum consists precisely of eigenvalue one of algebraic multiplicity two; the stationary range is spanned by the scalar-line and traceless-range projectors of the one-copy coefficient space. Consequently the complete matched-deck word square sum tends to two as \(m\to\infty\) at fixed \(N\), exponentially with potentially \(N\)-dependent constants. No Heisenberg-scale rate is asserted; the strict subcubic bound in Theorem~\ref{thm:native-matched-deck-itineraries} remains the available uniform bound.
+\end{theorem}
+
+\begin{proof}
+Write \(\gamma(l,\kappa)=(-1)^{N\kappa_1\kappa_2}e(\Omega(l,\kappa)/2)\) for the exact centered ordinary fold phase, \(e(t)=e^{2\pi it}\). On the lifted integer lattice define \(G_\kappa e_l=\gamma(l,\kappa)^{-1}e_{l+N\kappa}\).
+These translations form a unitary representation by the exact Weyl fold cocycle identity. Under input shift \(N\kappa\) the lifted sine generator coefficient for shift \(k\) gains the factor
+\((-1)^{\Omega(k,\kappa)}=\gamma(l+k,\kappa)/\gamma(l,\kappa)\);
+thus the lifted kick commutes with \(G_\kappa\). The literal bare \(A=S^{\mathsf T}\) preserves the symplectic form and is identity modulo two, so \(\gamma(Al,A\kappa)=\gamma(l,\kappa)\). In consequence the actual full lifted unitary obeys \(L_NG_\kappa=G_{A\kappa}L_N\).
+With \(P_\Lambda\) the centered chart projection,
+\(H_\kappa=P_\Lambda G_\kappa^{-1}L_NP_\Lambda\). Translated chart projectors partition the lifted identity. Thus for every integer \(r\),
+\[
+ \sum_\kappa H_\kappa^* H_{\kappa+r}
+ =P_\Lambda L_N^*G_{-r}L_N P_\Lambda
+ =P_\Lambda G_{-A^{-1}r}P_\Lambda
+ ={\bf1}_{r=0}P_\Lambda .
+\]
+All sums converge absolutely at fixed finite \(N\), since the lifted Dyson columns are absolutely summable and there are finitely many input labels. Fourier multiplication now proves \(\mathscr Q_N^*\mathscr Q_N=I\), hence unitarity and the average-channel formula. One can also compute
+\(\sum H_\kappa H_\kappa^*=P_\Lambda L_N
+(\sum G_{A^{-1}\kappa}^{-1}P_\Lambda G_{A^{-1}\kappa})L_N^*P_\Lambda=I\)
+directly. Scalar and traceless blocks reduce the entire family.
+
+Let the actual dual Bloch character be \(R_n\mapsto e(\xi\cdot n)\), with base \(B=A\) and actual unitary fibre map \(V_\xi:E_\xi\to E_{B\xi}\). Let \(C_\xi\) identify the common centered coefficient basis with the normalized ordinary Weyl operators on \(E_\xi\). These are continuous sections in local fractional Weyl trivializations; the periodic character gives the same restrictions on integer-related charts. At twist \(\xi'\) the ordinary fold has the additional center phase
+\(R_{-J\kappa}\mapsto e(\xi'\cdot(-J\kappa))=e((J\xi')\cdot\kappa)\).
+The exact lifted sine identity and bare covariance then give the true fibre equality
+\[
+ C_{B\xi}^{-1}(\operatorname{Ad}V_\xi) C_\xi
+                 =\mathscr Q_N(2\pi J B\xi).
+\]
+The source character agrees by \(A^{\mathsf T}JA=J\); all phases on the frequency torus are covered.
+
+Suppose \(\mathcal E_N(X)=\zeta X\) with \(|\zeta|=1\) and \(\|X\|_{\rm HS}=1\). The ordinary unitary squared-defect identity averaged over \(\theta\) gives zero for
+\(\int\|\mathscr Q_N(\theta) X\mathscr Q_N(\theta)^*-\zeta X\|_{\rm HS}^2d\theta/(2\pi)^2\).
+Continuity implies equality at every phase. Hence \(X_\xi=C_\xi X C_\xi^{-1}\) is a continuous section covariant under the actual dual adjoint cocycle with constant phase \(\zeta\). Its representation on vectorization is the balanced degree-two tensor. The established stable and unstable holonomy limits transport this section: iterate the covariance along a stable or unstable pair, cancel the unit common phase, and use uniform continuity as the base points approach in local fractional charts. At zero all actual homoclinic loops therefore fix \(X_0\) under conjugation by \(\operatorname{Ad}W_l(0)\).
+The verified fixed-dimensional dual full-\(SU(N)\) holonomy theorem implies that the commutant of this adjoint action on ordinary matrices consists exactly of the two stated projectors (the complex traceless adjoint representation is irreducible). Both are fixed by the true one-body adjoint, so evaluation of covariance at zero forces \(\zeta=1\). They are indeed fixed by every fibre map. Hilbert--Schmidt contraction makes this peripheral eigenvalue semisimple, as a nontrivial Jordan block would have unbounded powers. Thus every other eigenvalue has strict modulus less than one at the fixed \(N\). Taking algebraic traces of powers and using the exact matched-deck identity proves the conclusion.
+\end{proof}
+
+\subsection{Actual deck observation, classical conditional entropy and short logarithmic singular survival}
+\label{sec:native-deck-observation-entropy}
+
+Use the true classical physical state map \(F=\Phi_g^{-\tau/(2\pi)}\circ S^{-1}\) and \(\mathcal F=F\times F\) on independent endpoints \(Z=(x,y)\). Let \(u(Z)=J(x-y)\bmod\mathbb Z^2\), where \(J(a,b)=(b,-a)\), and write \(\tilde u\) for the half-open centered lift. Put \(d_\tau(v)=\Phi_g^{-\tau/(2\pi)}(v)-v\) in its small periodic lift and \(\Delta_\tau(Z)=J[d_\tau(S^{-1}x)-d_\tau(S^{-1}y)]\). The true classical discrete deck observation is
+\begin{equation}
+ \kappa(Z)=A\tilde u(Z)+\Delta_\tau(Z)-\tilde u(\mathcal F Z)
+                       \in\mathbb Z^2 .
+\label{eq:deck-entropy-kappa}
+\end{equation}
+This follows from \(JS^{-1}=AJ\); the fixed literal flow estimate \(\|\Delta_\tau\|_\infty\le800|\tau|/(2\pi)\) bounds the alphabet, for instance by \([-5,5]^2\).
+
+\begin{theorem}\label{thm:native-deck-observation-entropy}
+The true single-step deck matrix selects the classical symbol \eqref{eq:deck-entropy-kappa} on product coherent packets up to error \(C N^{-1/2}(1+s^{-1})\) when the centered physical input and output chords have seam distance at least \(s\).
+Under independent Haar endpoints, the conditional measures on the full two-sided classical deck word are atomless. The relatively independent joining over that word is invariant, has the original pair measure as each marginal, and has equal deck symbols at all dates but almost surely unequal endpoint pairs (indeed no finite-valued pairing). Its typical wrap density is positive. This assertion does not construct quantum near-unit vectors.
+
+Quantitatively, for sufficiently small fixed \(c>0\) and some fixed \(\gamma>0\) the vectorized genuine matched-deck channel \(\mathcal T_N=\sum H_\kappa\otimes\overline{H_\kappa}\) has at time \(T=\lfloor c\log N\rfloor\) at least
+\[
+              N^{\,4-c h_* -o(1)}
+\]
+singular values at least \(1-CN^{-\gamma}\), where
+\(h_*=\log\lambda+H_b(e)+e\log|\mathcal A|\), \(e\le10^6|\tau|\), \(\lambda=3+2\sqrt2\), \(\mathcal A=[-5,5]^2\cap\mathbb Z^2\) and \(H_b\) is binary entropy. In particular \(c\) can be decreased so that this exponent is above \(3.9\). This is short-logarithmic singular survival, not algebraic near-unit multiplicity or a Heisenberg-time lower bound.
+\end{theorem}
+
+\begin{proof}
+\medskip\noindent\textbf{Single-step selection.}
+For \(\psi_Z=\psi_x\otimes\overline{\psi_y}\) the exact ordinary Weyl coefficient distribution \(p_l=|\langle V_l,\psi_Z\rangle|^2\) has
+\[
+       \sum_lp_l\,d_{\mathbb T^2}(l/N,u(Z))^2\le C/N .
+\]
+Indeed the two elementary signed Weyl harmonics, of coefficient eigenvalues \(e(l_i/N)\), have Gaussian phase defects \(O(N^{-1/2})\) relative to \(e(u_i(Z))\); summing squared defects gives the displayed bound. On \(Q\psi_Z\) the same estimate centered at \(u(\mathcal FZ)\) follows by true fixed-time Egorov and Gaussian Fourier-symbol defects.
+
+Use normalized deck phase \(\theta\in[0,1]^2\), and \(D_\eta e_l=e(\eta\cdot l/N)e_l\). The exact translated-symbol operator \(Q^{(\theta)}\) with \(g(x+\theta/N)\) in its kick satisfies
+\[
+              \mathscr Q_N(2\pi\theta)=D_{-\theta}Q^{(\theta)}
+                                               D_{A^\mathsf T\theta}.
+\]
+For the net endpoint equation \(Al+u=l'+N\kappa\), its deck phase equals \(e(\theta\cdot(Al+u-l')/N)\). The middle factor gives \(e(k\cdot\theta/N)\) per elementary shift, hence \(e(u\cdot\theta/N)\), proving this identity with the exact folded phases. For input chord at seam distance at least \(s\), the displayed label moment bounds
+\(\|(D_\eta-e(\eta\cdot\tilde u))\psi_Z\|
+\le C N^{-1/2}(1+s^{-1})\) uniformly for bounded \(\eta\): use the common chart on the labels within \(s/2\), and squared probability \(O((Ns^2)^{-1})\) outside. The corresponding output estimate holds on \(Q\psi_Z\).
+
+The translated kick scalar is also actual. Write \(K_\theta(v)=e^{iNv\operatorname{Op}(g(\cdot+\theta/N))}\), \(K(v)=e^{iNv\operatorname{Op}(g)}\) and \(Y(v)=K(v)^*K_\theta(v)\). Its exact right-path generator is
+\(Y'=iK(v)^*\operatorname{Op}(N(g(\cdot+\theta/N)-g))K(v)Y\).
+The symbol in parentheses is \(\theta\cdot\nabla g+O(N^{-1})\) in fixed derivative norms. Fixed-time Egorov and the Gaussian symbol defect approximate the generator on the reference coherent packet centered at b by \(\theta\cdot\nabla g(\Phi_g^{-v/(2\pi)}b)\), with vector error \(O(N^{-1/2})\). The same is true on the fixed bare-metaplectic propagated packet by exact bare Egorov. Duhamel for the scalar comparison gives relative phase
+\[
+ \exp\left(i\int_0^\tau\theta\cdot\nabla g(\Phi_g^{-v/(2\pi)}b)\,dv\right)
+                              =e(\theta\cdot Jd_\tau(b)).
+\]
+The equality is the actual Hamiltonian equation \(X_g=J\nabla g\) and \(J^2=-I\). Incoming conjugate phases therefore yield \(e(\theta\cdot\Delta_\tau(Z))\). Combining with the two diagonal phases proves
+\[
+ \sup_{\theta\in[0,1]^2}
+ \|\mathscr Q_N(2\pi\theta)\psi_Z-
+               e(\theta\cdot\kappa(Z))Q\psi_Z\|
+                       \le C N^{-1/2}(1+s^{-1}).
+\]
+Fourier extraction gives the single-step selection by \(H_\kappa\). Integrating the product with its conjugate on two such pair packets likewise gives true four-endpoint propagation when the two deck digits agree, and vector norm at most the same error otherwise. This is a fixed-step, not a long-time, estimate.
+
+\medskip\noindent\textbf{Entropy of the coarse observation.}
+The literal area-preserving Anosov map is mixing for Haar, so \(\mathcal F\) is ergodic under independent Haar endpoints. The established near-identity topological conjugacy \(h_cF=S^{-1}h_c\) satisfies \(\|h_c-\mathrm{id}\|_\infty\le8400|\tau|/(2\pi)\). Its chord \(v(Z)=J(h_c(x)-h_c(y))\) evolves exactly by \(A\). Let \(\kappa_h=A\tilde v-\tilde v\circ\mathcal F\). The chord distance \(d(u,v)\le16800|\tau|/(2\pi)\). If v at both adjacent dates is more than \(33600|\tau|/(2\pi)\) from the centered seams, the centered u and v lifts differ by this small torus displacement. Subtracting their deck equations gives an integer vector bounded in max norm by
+\((7\cdot16800+800+16800)|\tau|/(2\pi)<1\).
+Thus the digits agree. The actual u is uniform under independent Haar endpoints, so each exceptional seam strip has total area at most four times its width enlarged by the chord discrepancy. Stationarity at the successor date gives total symbol disagreement probability \(e\le10^6|\tau|\).
+
+By the finite-alphabet chain rule at every block length \(T\),
+\[
+ H_T(\kappa)\le H_T(\kappa_h)+T[H_b(e)+e\log(|\mathcal A|-1)] .
+\]
+The linear chord factor has entropy at most the topological entropy \(\log\lambda\) of A (stable-width \(O(\varepsilon)\), unstable-width \(O(\varepsilon\lambda^{-T})\) rectangles give the usual Bowen-cover upper bound). The actual Haar entropy of each physical endpoint is at least \(\log5\): in a sufficiently small common forward Bowen ball, along each fixed stable-coordinate slice the initial difference is in the strict unstable cone, and the mean derivative of the actual map in the tracked lift preserves that cone and expands its unstable coordinate by at least 5 at each date. Slice diameter is \(O(\varepsilon5^{-T})\), stable extent \(O(\varepsilon)\), hence each such ball has area \(O(\varepsilon^2 5^{-T})\). Every atom of a small-diameter partition's T-join is inside a Bowen ball, giving entropy at least \(T\log5-O(1)\). Independent product partitions give \(h(\mathcal F)\ge2\log5\). The fixed tiny coupling makes
+\(\log\lambda+H_b(e)+e\log|\mathcal A|<2\log5\), so strict relative entropy remains after observing the full deck word.
+
+Disintegrate the product Haar measure over the bi-infinite deck factor as \(\nu_y\). Conditional equivariance holds by uniqueness of disintegration. The mass \(p(Z)=\nu_{Y(Z)}(\{Z\})\) is measurable via shrinking balls and invariant by \(\mathcal F\); its ergodicity forces a constant. If positive, a.e. conditional law would be supported on exactly \(1/p\) atoms; conditional entropy of every finite partition's T-join would be bounded by \(\log(1/p)\), hence zero relative entropy by entropy addition, contradicting the strict gap. Thus the conditional measures are atomless. The relatively independent joining over the deck factor is invariant with the original marginals, equal at all deck dates but zero probability on any finite-valued pairing relation. Its wrap density is positive: the physical chord rectangle \([1/5,3/10]^2\) has Haar probability \(1/100\), and the actual bounded displacement cannot keep \(A\tilde u+\Delta_\tau\) inside the centered chart there. Ergodicity gives at least this asymptotic wrap frequency.
+
+\medskip\noindent\textbf{Actual logarithmic singular survival.}
+For a finite block of length \(T\), the linear chord word is constant on faces of the torus geodesic arrangement \((A^jv)_i=1/2\bmod1\), \(0\le j\le T,\ i=1,2\).
+Rows of unimodular \(A^j\) are primitive. The intersection count of two such nonparallel geodesics is the absolute determinant of their normals, bounded by \(C\lambda^{|j-k|}\) by factoring a common determinant-one power; coincident or parallel lines cause no extra intersections. Adding the lines successively bounds all cells, edges and vertices by \(C(T+1)^2\lambda^T\), with half-open seam ties fixed on faces. Hence \(H_T(\kappa_h)\le T\log\lambda+O(\log(T+1))\), and the conditional entropy bound above gives \(H_T(\kappa)\le Th_*+O(\log(T+1))\). The probability of two independent pair states having the same length-T word is \(\sum_wp_w^2\ge e^{-H_T(\kappa)}\) by log concavity. For \(T=\lfloor c\log N\rfloor\) it is at least \(N^{-ch_*-o(1)}\).
+
+Take \(s=N^{-a}\) with \(a>ch_*\). Removing both physical endpoint-pair chords within \(2s\) of any seam at dates \(0,\ldots,T\) costs \(O(Ts)\) under Haar and stationarity, negligible relative to the collision probability. If \(c\) is small, moving each surviving continuum point to its coherent-grid cell center shifts chords through T dates by \(O(N^{-1+C_1c})=o(s)\), by the fixed Lipschitz growth estimate for the actual map. The deck digits remain unchanged, and seam distance is at least s. The equal-volume \(N^8\) four-endpoint grid cells therefore give at least \(M_N=N^{8-ch_*-o(1)}\) good centers.
+
+The single-step packet comparison also holds on the actual propagated reference \(Q^j\psi_Z\), \(j\le T\), with error \(C N^{-1/2}e^{C_2j}(1+s^{-1})\). To see this, each fixed smooth symbol test for the coordinate harmonic or relative generator has exact short-time Weyl Egorov error \(O(N^{-1}e^{Cj})\) by telescoping and fixed derivative chain-rule growth, and initial Gaussian symbol defect \(O(N^{-1/2}e^{Cj})\) for the composed test. The fixed short kick time/translation parameters have bounded seminorms, so the relative-generator Duhamel argument and centered diagonal split apply on these true reference vectors. Choose \(c,a>0\) with \(a>ch_*\) and \(a+C_2c<1/2\), also \(a+C_1c<1\). Thus all single-step errors are \(O(N^{-\beta})\) for some fixed \(\beta>0\).
+On each of the good paired reference trajectories the two actual deck symbols match, so telescoping the matched channel (an ordinary contraction by Theorem~\ref{thm:native-matched-deck-peripheral-two}) against the true four-endpoint unitary gives \(\|\mathcal T_N^T\Gamma_Z\|\ge1-\eta_N\) with \(\eta_N=O(TN^{-\beta})\). Let \(P_+\) be the spectral projection of \((\mathcal T_N^T)^*\mathcal T_N^T\) onto eigenvalues at least \(1-\sqrt{\eta_N}\). Positivity and contraction imply \(\langle\Gamma_Z,P_+\Gamma_Z\rangle\ge1-2\sqrt{\eta_N}\) at each good center. The exact coherent frame resolution \(N^{-4}\sum_Z|\Gamma_Z\rangle\langle\Gamma_Z|=I\) gives \(\operatorname{rank}P_+\ge(1-o(1))M_N/N^4\), proving the claimed singular bound after slightly reducing \(\gamma\).
+\end{proof}
+
+The classical conditional joining above is not assumed to lift to quantum invariant vectors, and short-logarithmic singular survival does not imply near-unit algebraic eigenvalues. Fixed-\(N\) eventual peripheral mixing and this large early surviving dimension can coexist. The complete unequal-deck, dense-large-wrap coherent interference of the unmarked physical trace remains unresolved.
+
+
+\noindent\mbox{BGS-TRACE-1335}.
+\BgsSource{mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md}{Proof and scope}.
+
+
+
+\subsection{Coherent near-gap compression and weak-mark rank bounds}
+
+The diagonal absorption estimates can be extended to
+coherent superpositions of nearby directed gap
+eigenoperators. This gives a genuine exceptional-rank
+estimate for weak exterior marking, without supposing
+that each marked eigenvector is close to a single
+unmarked gap eigenoperator.
+
+\begin{theorem}[Near-gap aperture concentration]
+\label{thm:native-coherent-gap-compression}
+Let \(C_N\) be a fixed smooth positive ordinary
+total multiplier supported in the broad hard aperture,
+with scalar mean \(c_0>0\), and let \(\Pi_I\) denote
+the true \(Q\)-spectral projection onto a circular
+gap arc \(I\), of rank \(M_I\).
+For fixed \(L_0\), uniformly over arcs of radius
+at most \(L_0/N\),
+\[
+ \|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2
+                         \le C_{L_0}N^2
+                              \frac{\log\log N}{(\log N)^2}.
+\]
+All compressed-space Hilbert--Schmidt norms in this
+section are unnormalized.
+For any fixed \(\kappa>0\), uniformly for arcs of
+diameter at most \(1/(100H_N)\), where
+\(H_N\to\infty\), \(H_N\le c_*\log N\), one has
+\begin{equation}
+ \|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2
+               \le\kappa M_I+C_\kappa N^2 e^{-c_\kappa H_N}.
+ \label{eq:native-coherent-gap-1}
+\end{equation}
+For \(H_N=\lfloor c_*\log N\rfloor\) the error term
+in \eqref{eq:native-coherent-gap-1} is \(C_\kappa N^{2-\delta_\kappa}\)
+with \(\delta_\kappa>0\).
+If the positive ordinary soft box defining
+\(\mathcal E_N\) has irrational side proportions,
+sufficiently small as before, the following separate
+relative bound holds on the same arcs:
+\begin{equation}
+ \|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2
+                         \le\kappa M_I+C_\kappa\mathcal E_N^2.
+ \label{eq:native-coherent-gap-2}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Write \(C_N=\sum_u\widehat c(u)\rho(W_u)\), where
+\(\rho(W_u)X=W_u XW_u^*\) and all ordinary finite
+Weyl aliases are included. The smooth coefficient
+sequence has every weighted logarithmic moment.
+In the actual Floquet gap basis \(E_{ab}\), put
+\(S_I=\{(a,b):\theta_a-\theta_b\in I\}\).
+For a fixed nonzero \(u\), denote by \(r_{a,u}(h)\)
+the maximum row probability
+\(\sum_{\theta_c\in J}|(W_u)_{ac}|^2\) over
+arcs \(J\) of diameter at most \(h\).
+Exact unitarity bounds every such quantity by one.
+The factorization
+\[
+ \langle E_{ab},\rho(W_u)E_{cd}\rangle
+                    =(W_u)_{ac}\overline{(W_u)_{bd}}
+\]
+implies, conditioning the squared sum on either endpoint,
+\begin{equation}
+ \|\Pi_I\rho(W_u)\Pi_I\|_{\rm HS}^2
+     \le\sum_{(a,b)\in S_I}
+                        \min(r_{a,u}(|I|),r_{b,u}(|I|)).
+ \label{eq:native-coherent-gap-3}
+\end{equation}
+In particular only pairs with both endpoints exceptional
+can violate a given row threshold.
+
+For \(H=\lfloor c_*\log N\rfloor\) the established
+actual spectral-row bound gives, throughout the small
+polynomial ordinary Weyl corridor,
+\[
+ N^{-1}\sum_a r_{a,u}((100H)^{-1})
+  \le C(1+\log(2+|u|))\frac{\log(2H)}H
+                                 +Ce^{-c\log N/\log(2H)}.
+\]
+On the indicated microscopic arcs, the true short-clock
+Fej\'er phase cap bounds each row degree of \(S_I\)
+by \(C_{L_0}N/\log N\).
+Insert these estimates into \eqref{eq:native-coherent-gap-3}, one endpoint being
+sufficient for this bound. Sum the resulting compressed
+operator norms by Hilbert--Schmidt Minkowski using the
+weighted square-root logarithmic Fourier moment of \(c\).
+Outside the polynomial corridor the compression norm
+of each exact Weyl unitary is at most \(\sqrt{M_I}\le N\);
+the arbitrary fixed-power smooth Fourier tail thus
+costs an inverse power. This proves the first assertion.
+
+For the relative bound we use the existing weighted
+logarithmic moment proof of the row estimate with
+\(H=H_N\). It applies also at moment orders
+\(p=O(H)\) for a fixed Weyl label \(u\).
+Indeed the classical cylinder sub-Gaussian estimate
+holds at every integer moment order and the quantum
+product estimate uses only fixed derivative orders.
+For a product of at most \(2p\) of the bounded
+averaged classical symbols and their conjugates,
+a fixed derivative order \(k\) costs at most
+\(C_k(1+p)^k E^k\), with \(E=(1+|u|)e^{C H}\).
+The finite one-step Egorov errors and Moyal errors
+accumulate \(O(p)\) times with exact contraction
+factors, with respective orders
+\(N^{-2}(1+p)^2 E^7\) and \(N^{-1}(1+p)^3E^6\);
+trace alias estimates also use only fixed derivatives.
+Taking \(c_*\) sufficiently small gives a uniform
+inverse-power error even for \(p=O(\log N)\).
+The resulting trace moment bound for
+\(B_\vartheta=H^{-1}\sum_{j<H}e^{-ij\vartheta}Q^jW_u\)
+is
+\[
+ \operatorname{tr}_N[(B_\vartheta B_\vartheta^*)^p]
+                    \le (C_u p/H)^p+CN^{-\eta}.
+\]
+The exact positive Fej\'er diagonals, a grid of
+\(O(H)\) centers, and spectral Jensen as in the
+row-cap proof give
+\[
+ N^{-1}\sum_a r_{a,u}((100H)^{-1})^p
+              \le C_1^p H\{(C_u p/H)^p+CN^{-\eta}\}.
+\]
+For any fixed row threshold \(b>0\), take
+\(p=\lfloor a_bH\rfloor\) with sufficiently small
+fixed \(a_b>0\). Markov's bound shows that the
+number of rows with cap greater than \(b\)
+is at most \(C_{b,u}N e^{-c_{b,u}H}\);
+the inverse-power quantum error is absorbed since
+\(H\le c_*\log N\).
+By \eqref{eq:native-coherent-gap-3} the squared compression has bound
+\(b M_I+C_{b,u}N^2e^{-2c_{b,u}H}\).
+Truncate the smooth Fourier series to a finite set
+with tail an appropriately small fixed multiple
+of \(\sqrt\kappa\), choose \(b\) small in terms
+of the finite coefficient sum and \(\kappa\),
+and sum the norms by Minkowski. This proves \eqref{eq:native-coherent-gap-1}
+uniformly in the arc center.
+
+For \eqref{eq:native-coherent-gap-2}, the irrational physical box proportions
+give strictly positive limiting dual Fourier
+weights \(\gamma_{\infty,v}\) for every fixed
+integer \(v\). The exact soft stationary excess
+identity reads
+\[
+ e_a=\alpha_N\sum_{v\ne0}\gamma_{N,v}
+                  |\langle\psi_a,W_v\psi_a\rangle|^2\ge0,
+ \qquad \sum_a e_a=\mathcal E_N .
+\]
+Every fixed ordinary smooth symbol \(b_0\) can be
+approximated in finite Weyl operator norm by a fixed
+finite Fourier sum to arbitrary prescribed error
+\(\eta_0>0\), using its absolute Fourier coefficient
+tail. On this finite sum the dual weights are eventually
+bounded below, and weighted Cauchy--Schwarz gives
+\[
+ |\langle\psi_a,\operatorname{Op}_N(b_0)\psi_a\rangle
+                       -\textstyle\int b_0|
+                 \le C_{b_0,\eta_0}\sqrt{e_a}+\eta_0 .
+\]
+For a fixed nonzero ordinary \(u\), choose a fixed
+clock count \(J\) sufficiently large that the
+absolutely summable classical autocorrelations
+give a Fej\'er row cap below \(b/4\) in arcs of
+diameter \(1/(100J)\).
+The actual row Fourier moments for these finitely
+many lags are diagonals of \(Q^t W_u W_u^*\) in
+the matching convention. Actual fixed-time Egorov
+and product estimates approximate these by the
+corresponding fixed ordinary classical product symbols.
+Use the preceding finite Fourier estimate at each lag
+with small fixed error. The absolute Fej\'er row
+bound implies \(r_{a,u}\le b\) whenever
+\(e_a\le c_{b,u}\) for a sufficiently small fixed
+\(c_{b,u}>0\). The number of other rows is
+at most \(\mathcal E_N/c_{b,u}\).
+Equation \eqref{eq:native-coherent-gap-3} therefore gives
+\(bM_I+C_{b,u}\mathcal E_N^2\).
+The same fixed Fourier truncation and summation
+prove \eqref{eq:native-coherent-gap-2}.
+\end{proof}
+
+\paragraph{Near-unit weak-mark rank.}
+Let \(P=P_G-P_{\rm sc}\), \(T=(I-sP)Q\) on
+the traceless space, and \(s\asymp N^{-1}\).
+For any selected generalized invariant subspace \(E\)
+of almost undamped marked eigenvalues with
+\(1-|z|=o(N^{-1})\) and \(|\arg z|=o(N^{-1})\),
+the proved weak-mark Schur lemma gives
+\(\|PE\|_{\rm HS}^2=o(\dim E)\) and
+\(\|(I-\Pi_I)E\|_{\rm HS}^2=o(\dim E)\), for a
+sufficiently slowly shrinking true arc of radius
+\(\delta_N/N\), \(\delta_N\to0\).
+Because \(C_N\le P\) on the traceless space,
+the trace of \(E\) on the spectral subspace of
+\(\Pi_I C_N\Pi_I\) above \(c_0/2\) is
+\(o(\dim E)\), by the squared triangle
+leakage estimate. The low spectral subspace has
+rank at most
+\(4c_0^{-2}\|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2\).
+The outside spectral leakage is also \(o(\dim E)\).
+Consequently the complete algebraic rank of these
+marked roots is \(O(N^2\log\log N/(\log N)^2)\)
+unconditionally. The relative estimates \eqref{eq:native-coherent-gap-1},\eqref{eq:native-coherent-gap-2}
+replace that bound respectively by
+\[
+ \kappa\{N+D_N^{\rm nz}(\delta_N/N)\}
+       +C_\kappa N^{2-\delta_\kappa},
+ \qquad
+ \kappa\{N+D_N^{\rm nz}(\delta_N/N)\}
+       +C_\kappa\mathcal E_N^2 ,
+\]
+with any fixed \(\kappa>0\) after rescaling constants.
+In particular the last bound is \(o(N)\) if the true
+shrinking microscopic gap count is \(O(N)\) and
+\(\mathcal E_N=o(\sqrt N)\). These are marked-sector
+statements, not unmarked local pair laws.
+
+
+\noindent\mbox{BGS-TRACE-1336}.
+\BgsSource{mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md}{Proof and scope}.
+
+
+
+\subsection{Global angular--radial law of the vanishing weak mark}
+
+The compression result yields a radial law for the
+entire algebraic spectrum of the actual weak exterior
+mark, despite the nonnormality of the marked operator.
+
+\begin{theorem}[Full weak-mark attenuation law]
+\label{thm:native-full-weak-mark-radial-law}
+Let \(P=P_G^{(1)}-P_{\rm sc}\) on the traceless
+matrix space of dimension \(n_N=N^2-1\), with fixed
+physical aperture area \(p_\Omega\).
+For every positive sequence \(s_N\to0\), put
+\(w_N=1-s_N\) and \(T_N=(I-s_N P)Q_N\).
+For each eigenvalue \(z_i\), counted with algebraic
+multiplicity, set
+\[
+ e^{it_i}=z_i/|z_i|,\qquad
+ \nu_i=\frac{1-|z_i|^2}{1-w_N^2}\in[0,1].
+\]
+Then the complete empirical angular--radial measure obeys
+\[
+ \frac1{n_N}\sum_i\delta_{(e^{it_i},\nu_i)}
+          \ \Longrightarrow\
+                 m_{\mathbb S^1}\otimes\delta_{p_\Omega}.
+\]
+There is no restriction \(s_N=O(N^{-1})\) or
+\(s_N\log N\to0\).
+At the natural weak attenuation \(s_N\asymp N^{-1}\),
+uniformly in arcs of fixed microscopic radius \(L_0/N\),
+\[
+ \#\{i:t_i\in I,\ |\nu_i-p_\Omega|\ge\delta\}
+          \le C_{L_0,\delta,\tau}
+                         N^2\frac{\log\log N}{(\log N)^2}
+\]
+for every fixed \(\delta>0\).
+Moreover, with \(d_N=1-w_N^2\) and
+\(p_N=\operatorname{rank}P/n_N\), the strict upper
+part \(\mathcal N_N\) of a full orthonormal Schur
+form satisfies
+\[
+ \frac{n_N^{-1}\sum_i\nu_i-p_N}{d_N}\longrightarrow
+ \frac{p_\Omega(1-p_\Omega)}2,\qquad
+ \frac{\|\mathcal N_N\|_{\rm HS}^2}{n_N d_N^2}
+                     \longrightarrow\frac{p_\Omega(1-p_\Omega)}2 .
+\]
+\end{theorem}
+
+\begin{proof}
+\emph{True-phase leakage and selected attenuation.}
+The least singular value of \(T=T_N\) is at least
+\(w=1-s\); its norm is at most one. Let \(E\) be
+any selected complete generalized invariant subspace,
+of dimension \(M\). In its orthonormal Schur basis
+\(x_i\), \(T_E=\operatorname{diag}(z_i)+\mathcal N\)
+with strict upper \(\mathcal N\).
+The exact inverse-adjoint identity established for
+the weak exterior mark, applied to
+\(H_E=I_E-T_ET_E^*\), gives
+\[
+ 0\le H_E\le (1-w^2)I_E,\qquad
+ \|\mathcal N\|_{\rm HS}^2\le
+       w^{-2}\operatorname{Tr}H_E^2\le Cs^2M .
+\]
+As \(\|Q-T\|\le s\) and \(1-|z_i|\le s\),
+with \(\zeta_i=z_i/|z_i|\) we obtain
+\begin{equation}
+             \sum_i\|(Q-\zeta_i)x_i\|^2\le Cs^2M .
+ \label{eq:native-global-weak-radial-3}
+\end{equation}
+The exact loss satisfies
+\[
+ \sum_i(1-|z_i|^2)-\|\mathcal N\|_{\rm HS}^2
+           =M-\|T_E\|_{\rm HS}^2
+           =(1-w^2)\|P Q E\|_{\rm HS}^2 .
+\]
+Here \(E\) on the right denotes the orthogonal range
+projection. By \eqref{eq:native-global-weak-radial-3}, the projected column families
+\(P Qx_i\) and \(P\zeta_i x_i\) differ by
+\(O(s\sqrt M)\) in column norm. Their squared norms
+differ by \(O(sM)\). Dividing the loss by \(1-w^2\)
+therefore gives
+\begin{equation}
+                  \left|\sum_i\nu_i-\operatorname{Tr}(EP)\right|
+                                             \le CsM . \label{eq:native-global-weak-radial-4}
+\end{equation}
+This identity concerns any selected algebraic subfamily,
+not only a fixed-N analytic eigenvalue derivative.
+
+If the selected marked angles lie in an arc \(I\)
+and its enlargement \(J\) leaves angular buffer \(b\),
+the true \(Q\) spectral theorem applied to \eqref{eq:native-global-weak-radial-3} gives
+\[
+ \operatorname{Tr}(E(I-\Pi_J))\le C(s/b)^2M .
+\]
+For any contraction \(C\) on this space, expanding
+the two products of the column maps of \(E\) and
+\(\Pi_J E\) bounds the trace difference by
+\begin{equation}
+ |\operatorname{Tr}(EC)-\operatorname{Tr}(E\Pi_JC\Pi_J)|
+       \le 2\sqrt M\,\|(I-\Pi_J)E\|_{\rm HS}
+       \le C(s/b)M .                                    \label{eq:native-global-weak-radial-5}
+\end{equation}
+
+\emph{Selected upper and lower anomalies.}
+Fix \(\delta>0\). Choose the fixed smooth ordinary
+multipliers \(C_-\le P_G\le C_+\) from the physical
+sandwich, taking their respective means \(c_\pm\)
+within \(\delta/8\) of \(p_\Omega\).
+On the traceless space they sandwich \(P\).
+For a generalized subspace \(E\) selected by all
+marked roots in \(I\) with
+\(\nu_i\ge p_\Omega+\delta\), equation \eqref{eq:native-global-weak-radial-4} implies
+\(\operatorname{Tr}(EP)\ge(p_\Omega+\delta-Cs)M\).
+Use \(P\le C_+\) and \eqref{eq:native-global-weak-radial-5}, taking \(s/b\) sufficiently
+small in terms of \(\delta\).
+Subtracting \(c_+\operatorname{Tr}(E\Pi_J)\)
+leaves a trace at least \(\delta M/2\).
+The analogous lower anomaly set
+\(\nu_i\le p_\Omega-\delta\) satisfies the opposite
+trace bound with \(C_-\): use \eqref{eq:native-global-weak-radial-4}, \eqref{eq:native-global-weak-radial-5}, \(C_-\le P\),
+and \(\operatorname{Tr}(E\Pi_J)\ge(1-C(s/b)^2)M\).
+Thus Cauchy--Schwarz in either case yields
+\begin{equation}
+ M\le C_\delta
+             \|\Pi_J C_\pm\Pi_J-c_\pm I_{\Pi_J}\|_{\rm HS}^2.
+ \label{eq:native-global-weak-radial-6}
+\end{equation}
+The estimate tracks individual anomalies by selecting
+the entire corresponding algebraic subfamily before
+taking its mean, and uses no eigenvector conditioning.
+For \(s_N\asymp N^{-1}\) and a fixed microscopic
+arc radius \(L_0/N\), choose \(b=R_\delta/N\)
+with fixed sufficiently large \(R_\delta\).
+The coherent microscopic gap-compression bound in
+Theorem~\ref{thm:native-coherent-gap-compression},
+with this enlarged fixed radius, proves the asserted
+local exceptional count.
+
+\emph{All vanishing strengths.}
+Take
+\[
+ H_N=\min\{\lfloor c_*\log N\rfloor,
+                              \lfloor s_N^{-1/2}\rfloor\}.
+\]
+Then \(H_N\to\infty\) and \(s_NH_N\to0\).
+Partition the angle circle into \(O(H_N)\) equal bins
+with length comparable to \(1/(1000H_N)\).
+Their threefold enlargements have diameter at most
+\(1/(100H_N)\), buffer \(b\asymp H_N^{-1}\), and
+bounded overlap. In particular \(s_N/b\to0\).
+For each bin and each of its two anomaly sets,
+\eqref{eq:native-global-weak-radial-6} and the variable-clock relative compression
+bound in Theorem~\ref{thm:native-coherent-gap-compression}
+give
+\[
+ \#\{\text{anomalies}\}\le
+ C_\delta\{\kappa\operatorname{rank}\Pi_J+
+                           C_\kappa N^2e^{-c_\kappa H_N}\}.
+\]
+The enlarged projection ranks sum to \(O(N^2)\)
+by bounded overlap, while the summed remainder is
+\(O_\kappa(N^2H_Ne^{-c_\kappa H_N})=o(N^2)\).
+The upper limit of the anomalous fraction is therefore
+at most \(C_\delta\kappa\) for every fixed \(\kappa>0\).
+Let \(\kappa\) tend to zero.
+
+For the joint angular statement apply \eqref{eq:native-global-weak-radial-3} to the
+full orthonormal Schur basis \(x_i\).
+If \(e_j\) is an orthonormal eigenbasis of the true
+unitary \(Q\), with eigenvalues \(\lambda_j\), the
+doubly stochastic overlap matrix supplies the exact
+coupling of the marked and unmarked empirical
+angular measures with squared chord cost
+\[
+ \frac1{n_N}\sum_{i,j}|\langle e_j,x_i\rangle|^2
+                      |\lambda_j-\zeta_i|^2
+       =\frac1{n_N}\sum_i\|(Q-\zeta_i)x_i\|^2
+                                      \le Cs_N^2 .
+\]
+The true angular empirical measure has Haar weak
+limit: at each fixed nonzero integer clock \(m\)
+its moment is \((|\operatorname{Tr}U_N^m|^2-1)/n_N\),
+which tends to zero by the established native
+fixed-clock trace cap. Trigonometric polynomial
+approximation therefore gives angular Haar.
+The radial marginal converges to a single point,
+so uniform continuity of joint tests proves the
+asserted product weak limit.
+
+\emph{Second-order nonnormality.}
+The exact determinant modulus of \(T_N\) is
+\(w_N^{\operatorname{rank}P}\). Since all eigenvalues
+are nonzero, taking logarithms gives
+\[
+                   n_N^{-1}\sum_i\log(1-d_N\nu_i)
+                                      =p_N\log(1-d_N).
+\]
+Use the uniform second-order Taylor formula on
+\(\nu_i\in[0,1]\). With bars denoting empirical means,
+\[
+ \frac{\overline\nu-p_N}{d_N}
+                 =\tfrac12(p_N-\overline{\nu^2})+O(d_N).
+\]
+The proved radial law implies
+\(\overline{\nu^2}\to p_\Omega^2\), and lattice
+rank convergence gives \(p_N\to p_\Omega\).
+This proves the first second-order limit with
+the exact finite rank retained even at very
+small \(s_N\).
+Finally the Schur Frobenius identity is
+\[
+ \|\mathcal N_N\|_{\rm HS}^2
+          =\|T_N\|_{\rm HS}^2-\sum_i|z_i|^2
+          =n_N d_N(\overline\nu-p_N).
+\]
+The second limit follows.
+\end{proof}
+
+The convergence is a global actual weak-mark
+spectral law and the local estimate is an absolute
+exceptional-rank bound. Neither determines an
+\(O(N)\) microscopic unmarked pair count or its
+signed Heisenberg-scale form factor.
+
+
+
+
+\subsection{Angular displacement smaller than the weak attenuation}
+
+The global angular coupling in the weak-mark theorem
+admits a strictly smaller mean-square error at natural
+Heisenberg attenuation.
+
+\begin{theorem}[Subattenuation angular transport]
+\label{thm:native-weak-mark-angular-rms}
+Under the preceding full weak-mark hypotheses, suppose
+\(s_N(\log N)^3\to0\).
+There is a probability coupling between all actual
+marked eigenangles \(\zeta_i=z_i/|z_i|\), counted
+with algebraic multiplicity, and the empirical
+unitary \(Q_N\)-eigenangle measure on the traceless
+space, with mean squared chord cost \(o(s_N^2)\).
+In particular at \(s_N\asymp N^{-1}\) the global
+root-mean-square displacement is \(o(N^{-1})\).
+\end{theorem}
+
+\begin{proof}
+Work in a full orthonormal Schur basis of \(T_N\);
+write its upper triangular form as
+\(R=Z_{\rm rad}+\mathcal N\), \(Z=\operatorname{diag}(\zeta_i)\),
+\(Q'=V^*Q_NV\), \(P'=V^*PV\), \(n=N^2-1\).
+Exactly \(R=(I-sP')Q'\).
+The preceding Schur residual estimate gives
+\(\|Q'-Z\|_{\rm HS}\le Cs\sqrt n\).
+The inverse-adjoint defect satisfies
+\(\|R^{-1}-R^*\|\le Cs\) and its strict
+lower triangle equals \(-\mathcal N^*\).
+Strict triangular truncation has operator norm
+\(O(\log(2n))\): express it by conjugation with
+diagonal phase matrices and integration against
+the appropriate one-sided Dirichlet sum, whose
+\(L^1\) norm is \(O(\log(2n))\) by
+the bound \(\min(n,C/|t|)\).
+Using \(Q'=(I-sP')^{-1}R\) and
+\(\|Z_{\rm rad}-Z\|\le s\) we have, for \(K=Q'-Z\),
+\[
+            \|K\|\le Cs\log N,\qquad
+            \|K\|_{\rm HS}\le Cs\sqrt n .
+\]
+Unitarity gives \(KZ^*+ZK^*=-KK^*\).
+Consequently for the skew-adjoint
+\(L=(KZ^*-ZK^*)/2\),
+\begin{equation}
+ Q'=Z+LZ+O_{\rm HS}(s^2\log N\sqrt n).
+ \label{eq:native-angular-rms-1}
+\end{equation}
+
+Choose \(H=\lfloor c\log N\rfloor\) and
+\(w=1/(10000H)\).
+Partition the Schur angles into bins of width
+comparable to \(w\).
+All pairs with circular phase difference at most
+\(2w\) lie within a bounded-overlap family of
+orthogonal Schur-column subspaces \(E_b\) formed
+by a fixed number of adjacent bins.
+Enlarge their associated angle arcs to \(J_b\)
+with buffer comparable to \(w\) and diameter
+at most \(1/(100H)\).
+The full genuine Schur residual bound and true
+unitary spectral theorem give
+\[
+ \sum_b\|(I-\Pi_{J_b})E_b\|_{\rm HS}^2
+                             \le C(s/w)^2 n=o(n);
+\]
+individual Schur-column unions need not be invariant.
+For a fixed smooth physical multiplier \(C\)
+of scalar mean \(c_0\),
+\[
+ \|E_b(C-c_0I)E_b\|_{\rm HS}
+ \le\|\Pi_{J_b}C\Pi_{J_b}-c_0 I_{\Pi_{J_b}}\|_{\rm HS}
+                         +C\|(I-\Pi_{J_b})E_b\|_{\rm HS}.
+\]
+Sum squares and use the relative coherent compression
+bound of Theorem~\ref{thm:native-coherent-gap-compression}
+with arbitrary fixed tolerance, together with bounded
+overlap. The normalized sum tends to zero.
+The smooth positive sandwich for the hard \(P\), with
+means arbitrarily close to \(p_\Omega\), gives the
+corresponding hard-compression conclusion by minmax
+on each \(E_b\): its squared deviation is bounded by
+twice both smooth squared deviations plus the squared
+mean discrepancy times dimension.
+Let this fixed discrepancy tend to zero after the
+large-\(N\) limit. We conclude that
+\begin{equation}
+ \sum_{|\arg(\zeta_i/\zeta_j)|\le2w}
+                |(P'-p_\Omega I)_{ij}|^2=o(n).
+ \label{eq:native-angular-rms-2}
+\end{equation}
+
+For strict lower indices, triangularity of \(R\)
+gives the exact identity
+\((KZ^*)_{ij}=sP'_{ij}+s(P'KZ^*)_{ij}\).
+The last term has Hilbert--Schmidt norm
+\(O(s^2\sqrt n)\).
+On the diagonal,
+\((KZ^*)_{ii}=|z_i|-1+sP'_{ii}+s(P'KZ^*)_{ii}\);
+the first two terms are real, so only the
+last contributes to its imaginary diagonal.
+Use \eqref{eq:native-angular-rms-2} for strict lower near-angle entries and
+the skew-adjoint identity
+\(L=KZ^*+KK^*/2\) to handle the upper entries.
+The correction has Hilbert--Schmidt size
+\(O(s^2\log N\sqrt n)\).
+Hence the Hilbert--Schmidt norm of the entries
+of \(L\) at circular angle difference at most \(2w\)
+is \(o(s\sqrt n)\).
+
+Take a real even smooth periodic cutoff \(\chi_w\),
+zero at angle differences of size at most \(w\),
+one at sizes at least \(2w\), with derivative
+\(O(w^{-1})\), and define the skew-adjoint matrix
+\[
+ A_{ij}=-\frac{\chi_w(\arg(\zeta_i/\zeta_j))L_{ij}}
+                         {e^{i\arg(\zeta_i/\zeta_j)}-1},
+\]
+with diagonal zero. The smooth periodic quotient
+has Fourier coefficient \(\ell^1\) norm at most
+its \(H^1\) norm times a fixed constant, hence
+\(O(w^{-2})\). Its entrywise action is the
+corresponding absolutely summable combination of
+unitary conjugations by powers of \(Z\). Thus
+\[
+ \|A\|\le Cw^{-2}\|L\|=O(s(\log N)^3)=o(1).
+\]
+The exact commutator is \([Z,A]=-L_{\rm far}Z\),
+where \(L_{\rm far}\) is the entrywise cutoff;
+its Hilbert--Schmidt norm is \(O(s\sqrt n)\).
+The near complement has norm \(o(s\sqrt n)\)
+by the preceding estimate.
+
+Duhamel applied to exact unitary conjugation gives
+\[
+ e^{-A}Q'e^A=Q'+[Z,A]+
+ O_{\rm HS}\big(\|A\|\|K\|_{\rm HS}
+                      +\|A\|\|[Z,A]\|_{\rm HS}\big).
+\]
+Indeed integrate \(e^{-tA}[Q',A]e^{tA}\), separate
+\([K,A]\), and estimate the conjugation difference
+of \([Z,A]\) by a second commutator.
+The error is \(o(s\sqrt n)\).
+Combining with \eqref{eq:native-angular-rms-1} yields
+\(\|e^{-A}Q'e^A-Z\|_{\rm HS}=o(s\sqrt n)\).
+Both these matrices are unitary, so their orthonormal
+eigenbasis overlap matrix gives a doubly stochastic
+coupling of their eigenangle measures of squared chord
+cost exactly the squared Hilbert--Schmidt difference
+divided by \(n\).
+\end{proof}
+
+The transport metric in this theorem is normalized by
+the full dimension \(N^2-1\). A small exceptional
+population may still dominate an \(N\)-normalized
+microscopic gap count. No such local count or
+signed canonical limit follows from the theorem alone.
+
+
+\noindent\mbox{BGS-TRACE-1337}.
+\BgsSource{mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md}{Proof and scope}.

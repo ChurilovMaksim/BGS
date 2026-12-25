@@ -126,10 +126,12 @@ $$
 
 **[Полный количественный шумовой детерминант](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md).** Сходимость на всей комплексной плоскости, явная скорость в точной центральной калибровке и полный шумовой след на всех временах дополняют общий спектральный закон. [Резкий порог для линейной башни и препятствие шумовой экстраполяции](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) отделяют шумовой результат от нешумовой статистики. В настоящей карте [маркировка переходов по листам](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) и [совпадающие последовательности переходов](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) исключают целые разреженные и совпадающие секторы. Плотный несовпадающий остаток открыт.
 
+**[Плотный остаток крупных обёрнутых прыжков](mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md).** Равномерная оценка настоящих макроскопических переходов и дробная диадическая норма исключают редкие крупные обёрнутые прыжки даже в полном квадратичном пространстве амплитуд. [Точные унитарные семейства переходов](mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) дают две периферические моды при фиксированной размерности и явное препятствие на коротком логарифмическом времени. [Радиальный и угловой законы слабой маркировки](mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) определяют глобальное затухание и среднеквадратический транспорт меньше масштаба маркировки. Локальная нешумовая статистика остаётся открытой.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1397 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1333.**
-Доказано в заявленном объёме: 1305; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1401 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1337.**
+Доказано в заявленном объёме: 1309; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -139,6 +141,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1337](mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) | Actual full weak-mark radial attenuation law and subattenuation angular transport | proved |
+| [BGS-TRACE-1336](mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | Actual coherent near-gap compression and weak-mark rank saving | proved |
+| [BGS-TRACE-1335](mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) | Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction | proved |
+| [BGS-TRACE-1334](mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md) | Actual large wrapped nonlinear jump deletion in signed and deck-word squared norms | proved |
 | [BGS-TRACE-1333](mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier | proved |
 | [BGS-TRACE-1332](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | Complete matched net-deck itinerary sector and native subcubic bound | proved |
 | [BGS-TRACE-1331](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion | proved |
@@ -151,10 +157,6 @@ $$
 | [BGS-TRACE-1324](mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit | proved |
 | [BGS-TRACE-1323](mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | Actual exterior marking, stationary absorption and microscopic weak-mark localization | proved |
 | [BGS-TRACE-1322](mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) | Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil | proved |
-| [BGS-TRACE-1321](mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | Complete matched and cyclic-near itinerary sectors in the squared canonical statistic | proved |
-| [BGS-TRACE-1320](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | Operator-norm bounded real transport flatness and full polynomial winding access | proved |
-| [BGS-TRACE-1319](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | Complete signed high-inside occupancy deletion for the original canonical second trace | proved |
-| [BGS-TRACE-1318](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | Strictly subcubic true broad Green rank by square-root marginal uniformization | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
