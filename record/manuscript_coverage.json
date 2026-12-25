@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "bddb3fe01feb260b7201c78c148d97dcce35102528d9d2052ee7cc2938c3eb8c",
+  "registry_sha256": "46d023b560568a0d49e277e2839df801aa992ae92ec45ed6bb28bff21b64d45c",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1363,
-    "claim_sources": 1130,
-    "claims_with_prose_locator": 1217,
-    "claims_with_primary_source_breadcrumb": 457,
+    "claims": 1367,
+    "claim_sources": 1134,
+    "claims_with_prose_locator": 1221,
+    "claims_with_primary_source_breadcrumb": 461,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1363,
+    "claims_with_either_locator": 1367,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1634,
+    "maintained_topic_paths": 1638,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -49029,6 +49029,155 @@
       "formalization": [],
       "registered_boundary": "Literal actual spectrum has at least c r N^4 distinct four-endpoint nonzero charges near zero on the stated physical and slightly narrower scales, a transversal of size N−o(N) is necessary, and disjoint matching constructs exact-zero-charge complementary vectors with near-zero phase residual and uniform one-leg marginals up to o(1). Below Heisenberg scale rN²→∞ and Nr→0, a small transversal forces positive microscopic pair-measure divergence; conversely locally bounded pair mass forces a matching covering N−o(N). No small holonomy defect asserted, no weak point-process or canonical signed implication.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1300",
+      "state": "proved",
+      "title": "Integer multiclock separation and absence of central reflection",
+      "source": "mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 25235
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 25236
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1252",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1298"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_integer_multiclock_profile_and_no_reflection/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual geometric measure has neither nontrivial translations nor central reflections. Fixed integer Floquet clock profiles extract independent finite-index winding sublattices on all exponent classes; singleton and same-sign pair classes are impossible for small defects, and opposite-sign pairs obey quantitative norm rigidity. Does not produce the independent clocks from a common near-total charge.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1301",
+      "state": "proved",
+      "title": "Diagonal phase concentration, finite clock certificates, and sparse eigenbasis support delocalization",
+      "source": "mathematics/fixed-map/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 25794
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 25795
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1299"
+      ],
+      "external_dependencies": [
+        "EXT-THOMPSON-1965-GT"
+      ],
+      "evidence": [
+        "evidence/research/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual full diagonal torus overlap concentrates, and a set of O(log^3 N) actual integer clocks certifies the collective gap globally; clock positions are ineffective. Any actual common-charge near-invariant with frame and anchor defects tending to zero has vanishing mass uniformly on every spectral-coordinate support of size O(N). Excludes sparse matching candidates; no uniform finite-time discrepancy or full near-charge gap.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1302",
+      "state": "proved",
+      "title": "Operator-Schmidt delocalization for arbitrary common-charge near invariance",
+      "source": "mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 25869
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 25870
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1300"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_arbitrary_common_charge_operator_schmidt_delocalization/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual common-charge unit complementary near-invariants with polynomial common-clock and fixed-winding defects and frame defect o(1/log N) have largest reduced Schmidt eigenvalue tending to zero in either paired split for which the corresponding scalar permutation vector is orthogonal. No independent pair clocks or phase-cluster sparsity assumed. Does not exclude high-Schmidt-rank near-invariants.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1303",
+      "state": "proved",
+      "title": "Critical-winding coherent holonomy tails beyond half-Ehrenfest time",
+      "source": "mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 26010
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 26011
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_critical_winding_good_center_holonomy_tail/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual normalized Hilbert-Schmidt Egorov controls a longer-than-half-Ehrenfest corridor. Strict entropy gap, Gibbs large deviations and good-center distortion give summably weighted coherent defects at winding O(sqrt N), controlling the entire late relative-holonomy tail in averaged coherent norm by a vanishing fixed-cutoff error. Finite early displacement phase and full critical symbol still require a separate argument.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -51926,6 +52075,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1302"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_attainable_joining_graph_masses.md",
       "topics": [
         "fixed-map"
@@ -52121,6 +52279,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-987"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1303"
       ]
     },
     {
@@ -52851,6 +53018,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1247"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1300"
       ]
     },
     {
@@ -53824,6 +54000,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1197"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1301"
       ]
     },
     {

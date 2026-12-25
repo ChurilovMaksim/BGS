@@ -107,7 +107,8 @@ def check_external_epoch(root, epoch):
              'EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM',
              'EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP',
              'EXT-RUELLE-1976-AXIOM-A-MIXING',
-             'EXT-MSS-2007-SECOND-ORDER'}
+             'EXT-MSS-2007-SECOND-ORDER',
+             'EXT-THOMPSON-1965-GT'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
