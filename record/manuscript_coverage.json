@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "41bf0ea3292444107b9dc8e7bc29a1a7b3795a7ff2a94f2e2c75f80ea6c4080d",
+  "registry_sha256": "1e20d0b10b314811e4605b92d96846ed08425b29e8f281e9c76682aef9f31594",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1387,
-    "claim_sources": 1154,
-    "claims_with_prose_locator": 1241,
-    "claims_with_primary_source_breadcrumb": 481,
+    "claims": 1391,
+    "claim_sources": 1158,
+    "claims_with_prose_locator": 1245,
+    "claims_with_primary_source_breadcrumb": 485,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1387,
+    "claims_with_either_locator": 1391,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1658,
+    "maintained_topic_paths": 1662,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -49921,6 +49921,145 @@
       "formalization": [],
       "registered_boundary": "Exterior-heavy complete signed histories for complex marks have polynomial rank and trace savings from N^2, not canonical o(1). Exact exterior peripheral modes are o(N), with stationary absorption for all but o(N) eigenvalues. Weak real mark gives improved Schur off-diagonal defect and microscopic exterior localization in terms of actual nonstationary near-zero gap mass. No evaluation of that gap mass or full canonical limit.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1324",
+      "state": "proved",
+      "title": "Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit",
+      "source": "mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 33330
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 33331
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1322"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any fixed hyperbolic symplectic integer label map in the stated quantization convention and sufficiently small fixed analytic kick, true centered nonscalar hard compressions have a uniform spectral gap and summable signed trace powers O(tau), and after exact anisotropic similarity converge in trace norm to the classical trace-class Fourier transfer. Full Fredholm determinant convergence and all nonzero monitored eigenvalues with multiplicity; intrinsic correlation pole interpretation and true exterior delay convergence. No unmarked spectral law or priority claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1325",
+      "state": "proved",
+      "title": "Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold",
+      "source": "mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 33533
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 33534
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1324"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For sufficiently weak fixed analytic Hamiltonian kicks of hyperbolic symplectic integer torus maps, the complete actual noisy quantum spectrum converges locally away from zero with multiplicities to the classical correlation resonances whenever epsilon_N→0 and N epsilon_N/sqrt(log N)→infinity, including the log N/N scale proposed by Nonnenmacher (2003) for perturbed cat maps. Classical noisy spectrum has the same limit. Uniform physical noisy decay and optimal logarithmic relaxation at almost-Planck scale, all-clock fixed Fourier correlations. Bare hyperbolic odd-period arithmetic subsequences exhibit a nonzero noisy radius at bounded threshold ratio, proving universal-scale sharpness over the class. No unmarked result, no claim of general Anosov/large kick coverage or priority.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1326",
+      "state": "proved",
+      "title": "Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases",
+      "source": "mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 33616
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 33617
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1288",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1323"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Two explicit nonnative Ad-unitary comparator families with arbitrary hard projectors have exact zero inside compression, equal aperture rank, identical normalized analytic scattering and weak-mark delay metrics up to unitary identification, simple one-body spectra and distinct nonstationary charge phases after exact graph correction, sharp gap caps and bulk/stationary absorption; nevertheless their complete signed canonical values differ (one tends to zero, other liminf at least 16). Thus these abstract data alone do not determine canonical BGS. Does not replicate native physical Weyl aperture or literal map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1327",
+      "state": "proved",
+      "title": "Actual stationary soft aperture selection and optimal short-clock filtering obstruction",
+      "source": "mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34068
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34069
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1323"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_positive_soft_aperture_stationary_excess_and_filter_barriers/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual density-one directed crossing velocity, exact positive soft aperture PSD excess comparison, full nonnegative-clock canonical detection bias bounded by C E_N/log N without angular-tail assumption. Actual E_N=O(N/log N), insufficient for required o(log N). Optimal positive short-clock filtering shows where the present method cannot reach the necessary stationary variance; no lower bound on E_N itself and no full canonical law.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -51858,11 +51997,38 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1326"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/gaussian_pell_bounded_onset_20261129.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1324"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1325"
+      ]
     },
     {
       "source": "mathematics/fixed-map/general_cat_exact_bin_ward_screening.md",
@@ -54446,6 +54612,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1222"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1327"
       ]
     },
     {

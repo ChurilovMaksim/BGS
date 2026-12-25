@@ -33221,3 +33221,849 @@ Hence the compression of \(K_{\rm abs}\) to that kernel is unitarily equivalent 
 
 \noindent\mbox{BGS-TRACE-1323}.
 \BgsSource{mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md}{Proof and scope}.
+
+
+\subsection{Analytic hyperbolic torus maps: a monitored Fredholm determinant limit}
+\label{sec:general-analytic-monitored-fredholm}
+
+\begin{theorem}\label{thm:general-analytic-monitored-fredholm}
+Let \(A\in\operatorname{Sp}(2d,\mathbb Z)\) be a fixed hyperbolic Weyl-label automorphism. Let the real Hamiltonian symbol be
+\(g(x)=\sum_k g_k e^{2\pi i k\cdot x}\), with
+\(\sum_k|g_k|e^{b|k|_*}<\infty\) for some \(b>0\), where
+\(|\ell|_*=|\ell_u|+|\ell_s|\) is an adapted unstable/stable norm.
+Consider the finite torus Weyl quantizations along odd \(N\) of
+\(U_N=e^{i\tau N\operatorname{Op}_N(g)}M_{A,N}\), with exact finite Weyl multiplication and exact bare relabel \(A\) up to unit scalar phases. For the limit assertions take a fixed local Weyl gauge with convergent fixed-label bare phases and linear sine-generator coefficients (in the standard parity-compatible midpoint convention these are the classical Poisson coefficients).
+For \(R_N\to\infty\), \(R_N\le r_0N\), let \(P_N\) be the centered label projection onto \(0<|\ell|_*\le R_N\), and \(D_N=P_N\operatorname{Ad}(U_N)P_N\).
+There are fixed \(r_0,\tau_0,c,C>0\) and \(0<\rho_0<\rho_1<1\), depending on \(A,g,b\), such that for fixed real \(|\tau|\le\tau_0\) and all sufficiently large \(N\):
+\begin{enumerate}
+\item The true algebraic spectral radius is at most \(\rho_1\), and
+\begin{equation}
+ |\operatorname{Tr}D_N^m|
+ \le C|\tau|m\rho_0^{m-1}
+      +CN^{2d}me^{-cN}\rho_1^{m-1},\qquad m\ge1 .
+\label{eq:ga-mf-trace}
+\end{equation}
+These bounds do not require phase convergence.
+\item For \(q(\ell)=e^{-\sigma(|\ell_u|-|\ell_s|)}\) with a sufficiently small fixed \(0<\sigma<b\), the weighted finite matrices \(B_N=qD_Nq^{-1}\), zero extended on the infinite Fourier lattice, converge in entrywise absolute summation norm, hence trace norm, to the anisotropic limiting Fourier operator \(B_\infty\). It is trace class on \(\ell^2(\mathbb Z^{2d}\setminus\{0\})\) and has spectral radius at most \(\rho_0\). In particular,
+\begin{equation}
+ \det(I-zD_N)\longrightarrow\det(I-zB_\infty)
+\label{eq:ga-mf-fredholm}
+\end{equation}
+locally uniformly in \(z\in\mathbb C\); all nonzero monitored eigenvalues converge with their algebraic multiplicities, without spurious nonzero limits.
+\item If \(S_N(e^{it})\) is the true complementary exterior scattering matrix, its determinant delay minus \(\operatorname{rank}P_N\) converges uniformly in \(t\), with every fixed derivative, to
+\(2\Re\sum_{m\ge1}e^{-imt}\operatorname{Tr}B_\infty^m\).
+\end{enumerate}
+This concerns monitored compression, not the unmarked unitary spectrum.
+\end{theorem}
+
+\begin{proof}
+Choose \(\lambda>1\) smaller than the expanding moduli and inverse contracting moduli. The convergent sums of \(\lambda^j\) times Euclidean norms of \(A^j\) on the stable space and \(A^{-j}\) on the unstable space give equivalent norms with
+\(|As|\le\lambda^{-1}|s|\), \(|Au|\ge\lambda|u|\).
+Writing \(H=\|A\|_*\), one has
+\[
+ q(A\ell)/q(\ell)\le e^{-c_0|\ell|_*},\quad
+ c_0=\sigma\min(\lambda-1,1-\lambda^{-1}),\qquad
+ q(\ell+k)/q(\ell)\le e^{\sigma|k|_*}.
+\]
+The positive minimum of \(|\ell|_*\) on nonzero integer labels is independent of \(N\).
+
+\medskip\noindent\textbf{Relative analytic path estimate.}
+The genuine sine kick derivation for integer shift \(k\) from a lifted label \(\ell\) has coefficient magnitude bounded both by \(C|k|_*|\ell|_*|g_k|\) and by \(2N|g_k|\). This uses the exact sine bound by its argument and by one. Integer aliases retain their exact scalar phases. Put \(r=|\ell|_*\); for a path of \(n\) jumps let \(S_n=\sum_{j=1}^n|k_j|_*\).
+The positive sum \(F_N(\eta,t)\) of Dyson absolute path products with weights \(e^{\eta S_n}t^n/n!\) is bounded by
+\(\exp(2Nt\sum|g_k|e^{\eta|k|_*})\), for \(\eta<b\).
+Thus on a compact interior exponent interval termwise differentiation is justified with positive slack in \(\eta\). Before an appended jump the label norm is at most \(r+S_n\), so
+\[
+ \partial_t F_N\le L(\eta)(rF_N+\partial_\eta F_N),
+ \qquad L(\eta)=C\sum_k |k|_*|g_k|e^{\eta|k|_*}.
+\]
+Choose \([\sigma,\sigma+\Delta]\subset(0,b)\), let \(L_*\) be its maximum of \(L\), and assume \(|\tau|L_*\le\Delta\). Along \(\eta(s)=\sigma+L_*(|\tau|-s)\), positivity gives
+\(dF_N(\eta(s),s)/ds\le L_*rF_N(\eta(s),s)\).
+Consequently \(F_N(\sigma,|\tau|)\le e^{L_*|\tau|r}\), and its positive-order subseries is at most \(e^{L_*|\tau|r}-1\). The same bound holds for the explicit majorant with path products \(C^n\prod_{j<n}(r+S_j)\prod_{j\le n}|k_j|_*|g_{k_j}|\): prove the identical differential inequality for finite Fourier support and truncated Dyson orders, then use monotone exhaustion. This gives a summable majorant also for the limiting infinite generator.
+
+\medskip\noindent\textbf{True cut, closed traces, and spectral radius.}
+By norm equivalence choose \(\kappa>0\) so that \(|\ell|_*<\kappa N\) lies in the centered residue chart. Take \(j_0>0\) small, then \(r_0,\tau_0\) smaller, so
+\[
+ Hr_0+j_0<\kappa,\qquad
+ 2\sigma r_0+C_g\tau_0-\sigma j_0<-c,\qquad
+ L_*\tau_0 H\le c_0/2,\qquad
+ C_g=2\sum_k |g_k|e^{\sigma|k|_*}.
+\]
+Cut the actual kick paths at total jump length \(S_n\le j_0N\). Every retained inside path begins at \(A\ell\) and remains in the centered chart, with no wraps. Discarded ordinary column sums are bounded by \(e^{C_g|\tau|N-\sigma j_0N}\) using the global Dyson moment. The diagonal similarity ratio on the aperture is at most \(e^{2\sigma R_N}\), so the weighted true-minus-cut column sum is at most \(e^{-cN}\).
+
+The weighted cut column sums from \(\ell\ne0\) are at most
+\(e^{-c_0|\ell|_*/2}\le\rho_0<1\).
+For nonzero net jump they are at most
+\(e^{-c_0|\ell|_*}(e^{L_*|\tau|H|\ell|_*}-1)
+\le C|\tau|\,|\ell|_*e^{-c_0|\ell|_*/2}\),
+summable over the lattice. Every closed cut path through a nonzero label has a nonzero net jump at some step, since absent such jumps \(A^m\ell=\ell\), impossible by hyperbolicity. Mark such a step (allow all \(m\) choices), rotate it to the first column, and sum absolute products after telescoping the closed diagonal weights. The first marked column is summably bounded as above and the remaining ones have norm at most \(\rho_0\). Dropping the final return restriction proves the first summand of \eqref{eq:ga-mf-trace}. The true weighted matrix has \(\ell^1\) norm at most \(\rho_1\) for large \(N\). Telescoping its powers against the cut matrix costs at most \(me^{-cN}\rho_1^{m-1}\) in \(\ell^1\) norm, hence at most \(CN^{2d}\) times this in trace. Similarity preserves trace and spectrum, proving part one.
+
+\medskip\noindent\textbf{Trace-class limit.}
+For fixed starting integer label every fixed lifted path is eventually unwrapped, its endpoint is retained, and its coefficient converges in the assumed fixed Weyl convention. The positive summable relative majorant just established dominates all these paths including the polynomial or slightly enlarged exponential endpoint factors when there is exponent slack. Thus cut columns converge in \(\ell^1\) by dominated convergence. The limiting column is the short Poisson-generator evolution after bare relabel in the classical convention, or equivalently is defined by the convergent lifted limiting Dyson series. Both the finite cut and infinite weighted columns have summable bound \(e^{-c_0|\ell|_*/2}\). A second dominated convergence over all starting labels gives entrywise absolute summation convergence; the true-minus-cut error has total absolute sum \(O(N^{2d}e^{-cN})\). Summation of coordinate rank-one matrices shows this implies trace norm convergence to a trace-class operator. Every nonzero \(\ell^2\) eigenvector of \(B_\infty\) lies in \(\ell^1\) since the entrywise summable matrix maps \(\ell^2\) to \(\ell^1\); its modulus is bounded by the \(\ell^1\) spectral bound \(\rho_0\). Compactness gives the spectral radius assertion. Trace-norm continuity of the Fredholm determinant gives \eqref{eq:ga-mf-fredholm}; Rouch\'e's theorem on isolating circles and nonvanishing on compact annuli away from zeros yield the full nonzero spectral multiplicity correspondence.
+
+\medskip\noindent\textbf{Complementary delay.}
+Split the nonscalar finite unitary as \(Q_N=\left(\begin{smallmatrix}D_N&B\\ C&E\end{smallmatrix}\right)\).
+For \(z=e^{it}\), put \(X=(z-D_N)^{-1}B\) and \(S_N(z)=E+CX\). The exact unitary Schur identity is \(iS_N^*\partial_t S_N=X^*X\).
+Writing \(R=(I-\bar zD_N)^{-1}\), the row identity \(D_ND_N^*+BB^*=I\) gives \(RBB^*R^*=R+R^*-I\). Thus
+\[
+ \operatorname{Tr}X^*X=\operatorname{rank}P_N+
+              2\Re\sum_{m\ge1}z^{-m}\operatorname{Tr}D_N^m .
+\]
+The spectral bound just proved ensures the series is convergent for each finite \(N\); \eqref{eq:ga-mf-trace} supplies uniform exponential summability with every fixed power of \(m\). Part two gives each fixed trace limit, proving all stated delay convergence.
+\end{proof}
+
+\medskip\noindent\textbf{Intrinsic classical poles.}
+In the centered classical convention let \(Q_{\rm cl}\) be ordinary unitary classical transfer with scalar removed (the linear or affine-character cat relabel followed by the analytic short Hamiltonian evolution). For fixed \(m,j,\ell\),
+\[
+ (Q_{\rm cl}^m)_{j,\ell}=q(\ell)q(j)^{-1}(B_\infty^m)_{j,\ell}.
+\]
+Indeed the ordinary coordinate hard projections \(P_L\) tend strongly to identity and \((P_LQ_{\rm cl}P_L)^m\) tends strongly to \(Q_{\rm cl}^m\) by contraction and telescoping. The finite weighted similarity equals \(P_LB_\infty P_L\), convergent in trace norm. Taking fixed entries proves the formula without bounded exponential weights on unweighted \(L^2\). Classical polynomial-pair correlation generating functions are consequently finite linear combinations of entries of \((I-zB_\infty)^{-1}\) near zero and extend meromorphically. Every pole of this compact resolvent is detected by some coordinate pair, since a nonzero finite-rank Laurent coefficient cannot have all coordinate entries zero. Thus its reciprocal nonzero eigenvalues are exactly the collection of classical polynomial correlation poles; algebraic multiplicity is encoded by the finite-dimensional Riesz projector. This supplies intrinsic classical meaning to the common limiting monitored spectrum.
+
+Anisotropic classical resonance constructions precede this finite monitored correspondence; see Faure--Roy~\cite{FaureRoy2006} and Nonnenmacher~\cite{Nonnenmacher2003Noise}. The result concerns sufficiently small analytic Hamiltonian kicks in a fixed Weyl convention and makes no claim about general Anosov maps, larger kicks, or the unmarked canonical law.
+
+
+\medskip\noindent\textbf{Applicability to the literal map.}
+For the prescribed midpoint model \(N=41^n\), \(\tau=10^{-80}\), the exact bare label map is \(A=S^{\mathsf T}\), with eigenvectors \((1,\pm\sqrt2)\), eigenvalues \(\lambda=3+2\sqrt2\), \(\lambda^{-1}\), and adapted norm
+\(|\ell|_*=|\ell_u|+|\ell_s|=\max(|\ell_1|,|\ell_2|/\sqrt2)\).
+Thus \(\|A\|_*\le6\) and \(c_0\ge0.08\) at \(\sigma=0.1\). Here the centered midpoint symbol has \(|k|_*\le9\) on Fourier support and \(\sum_k|g_k|<2\). The exact total-jump Dyson estimates of the zero-deck calculation yield global exponential moment \(e^{12|\tau|N}\) and relative moment \(e^{1200|\tau||\ell|_*}\) at \(\sigma=0.1\): the former sums \(2N|g_k|e^{0.1|k|_*}\), and the latter by the sine bound has positive series majorized by \((1-5400|\tau|)^{-|\ell|_*/9}\). These use actual midpoint Weyl coefficients. Set \(r_0=10^{-4}\), \(j_0=1/16\), \(\kappa=1/4\). Then \(6r_0+j_0<\kappa\), \(2\sigma r_0+12|\tau|<\sigma j_0\), and \(1200|\tau|\cdot6<c_0/2\). The exact midpoint bare covariance and the usual fixed-label sine limit hold. Consequently the literal map meets the theorem's smallness and convention hypotheses without an unspecified kick threshold.
+
+
+\noindent\mbox{BGS-TRACE-1324}.
+\BgsSource{mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md}{Proof and scope}.
+
+
+\subsection{Simultaneous vanishing Gaussian noise and the full noisy spectrum}
+\label{sec:general-analytic-simultaneous-noise}
+
+\begin{theorem}\label{thm:general-analytic-simultaneous-noise}
+Under the hypotheses and sufficiently small fixed analytic kick of Theorem~\ref{thm:general-analytic-monitored-fredholm}, let \(Q_N=\operatorname{Ad}U_N\) and let \(d_N\) be a true diagonal Weyl-label multiplier with \(0\le d_N(\ell)\le1\), \(d_N(0)=1\), \(d_N(\ell)\to1\) for every fixed integer label, and
+\begin{equation}
+ \sup_{|\ell|_*\ge cN,\ \ell\ {\rm centered}}d_N(\ell)
+               =O_{c,K}(N^{-K})\qquad(c,K>0).
+\label{eq:ga-noise-tail}
+\end{equation}
+Then the spectrum of the full finite noisy quantum operator \(d_NQ_N\) in every fixed annulus away from zero converges, with algebraic multiplicity, to the classical anisotropic Fredholm spectrum of Theorem~\ref{thm:general-analytic-monitored-fredholm}, with the exact scalar eigenvalue one restored.
+
+In particular this is true for the genuine periodized Gaussian multiplier
+\begin{equation}
+ d_N(\ell)=
+ \frac{\sum_{k\in\mathbb Z^{2d}}e^{-\epsilon_N^2|\ell+Nk|_{\rm Eucl}^2}}
+ {\sum_{k\in\mathbb Z^{2d}}e^{-\epsilon_N^2|Nk|_{\rm Eucl}^2}},
+ \qquad
+ \epsilon_N\to0,\quad\frac{N\epsilon_N}{\sqrt{\log N}}\to\infty .
+\label{eq:ga-noise-gaussian}
+\end{equation}
+This includes \(\epsilon_N=\log N/N\), a simultaneous vanishing-noise limit for the stated analytic kicked class, not a conclusion about the unmarked unitary.
+\end{theorem}
+
+\begin{proof}
+For the Gaussian, periodization and the Fourier transform of a Gaussian give nonnegative Fourier coefficients on the continuous torus of side \(N\). Restricting to the finite lattice aliases these nonnegative coefficients into finite nonnegative dual weights, which sum to one by normalization at zero. Thus it is a genuine mixture of conjugations by Weyl translations (the nondegenerate finite symplectic form identifies dual labels), and \(0<d_N\le1\). For fixed label the principal Gaussian term tends to one and the other replicas tend to zero. In the centered chart \(|\ell|_*\ge cN\) implies Euclidean distance at least \(c'N\) from the modular zero: norm equivalence and the centered Euclidean shortest representative give this. The replica sum is then bounded by \(C e^{-c''(N\epsilon_N)^2}\), using finitely many nearby shifts and a Gaussian bound on the remaining lattice tail. The condition in \eqref{eq:ga-noise-gaussian} gives \eqref{eq:ga-noise-tail}.
+
+\medskip\noindent\textbf{Polynomial conic weights and admitted blocks.}
+Use equivalent adapted stable and unstable norms with \(|Au|\ge\lambda |u|\), \(|As|\le\lambda^{-1}|s|\), \(\lambda>1\), and put \(r(\ell)=\max(|\ell_u|,|\ell_s|)\). The stable cone is \(|s|\ge|u|\) and the unstable cone its complement. Fix a sufficiently small \(\eta>0\). If an endpoint is \(\ell'=A\ell+k\), \(|k|_*\le\eta r(\ell)\), an unstable input stays unstable and has \(r(\ell')\ge(\lambda-\eta)r(\ell)\); a stable input that stays stable has \(r(\ell')\le(\lambda^{-1}+\eta)r(\ell)\). In the possible stable-to-unstable case and all other cases the endpoint radius lies between fixed positive multiples of \(r(\ell)\), by invertibility and the small displacement. Choose \(1<\chi\) sufficiently close to one that \(\lambda-\eta>\chi^2\), \(\lambda^{-1}+\eta<\chi^{-2}\). Partition the high integer labels into the two cones and annuli \(r\in[\chi^j,\chi^{j+1})\). For any fixed \(p>0\) give these whole blocks the weights \(q_p=\chi^{p(j+1)}\) on the stable blocks, \(\chi^{-p(j+1)}\) on the unstable blocks, using bounded positive weights on finitely many low labels.
+
+A block pair is admitted if any endpoints obey the relative displacement inequality. On every high admitted pair the block weight ratio is at most \(\chi^{-p}\), by the strict annular advance/retreat margins and the stable-to-unstable sign change. The norm comparability gives a uniform bound \(D\) on the number of admitted blocks per row or column. The entire genuine unweighted block is a compression of a unitary, so its norm is at most one; entry selection within that block is not needed. Additional diagonal multipliers in \([0,1]\) commute with this similarity and do not increase block norms. The weighted admitted block matrix therefore has norm at most \(D\chi^{-p}\) by block Schur.
+
+\medskip\noindent\textbf{Disallowed high tails.}
+Take the no-wrap aperture \(r_0N\) from Theorem~\ref{thm:general-analytic-monitored-fredholm}, reducing it by a fixed norm-equivalence factor if necessary. In this aperture cut kick paths at total jump length \(j_0N\) as before. True-minus-cut entrywise sums are exponentially small even after the polynomial similarity, whose finite condition ratio is \(O_p(N^{2p})\). Every retained path in a disallowed pair has total jump length \(S_n>\eta r(\ell)\). Along such an integer path the polynomial weight ratio is bounded by
+\(C_p(1+r(\ell))^{2p}(1+S_n)^{2p}\).
+Use the relative exponential moment of the preceding theorem at a fixed positive exponent \(\sigma\) with slack: absorb the polynomial in \(S_n\) into \(C_{p,\sigma}e^{\sigma S_n/4}\) and the indicator \(S_n>\eta r\) into \(e^{\sigma S_n/2-\sigma\eta r/2}\). For sufficiently small fixed \(|\tau|\), independent of \(p\), the weighted absolute disallowed column sum is at most
+\[
+ C_p(1+r(\ell))^{2p}e^{-c_\eta r(\ell)} ,
+\]
+because the relative moment costs at most \(e^{C|\tau|r(\ell)}\). Summing over \(r(\ell)\ge L\) tends to zero as \(L\to\infty\) independently of \(N\). Separating true-minus-cut after deleting whole disallowed blocks is legitimate using the same total entrywise bound. Thus the high-high weighted hard compression, and the corresponding symmetric soft compression, have norm at most \(D\chi^{-p}+\delta_p(L)+o_N(1)\), with \(\delta_p(L)\to0\).
+
+\medskip\noindent\textbf{Full noisy operator.}
+Write \(D_N=d_N^{1/2}\) on the nonscalar space, and use the symmetric operator \(S_N=D_NQ_ND_N\). Its nonzero algebraic eigenvalues agree with those of \(d_NQ_N\) by the finite identity \(\det(I-zAB)=\det(I-zBA)\), even if the multiplier has zeros. Extend the conic weights to the entire centered chart with polynomial condition ratio \(O_p(N^{2p})\). Every block of \(S_N\) with at least one endpoint outside the no-wrap aperture has unweighted norm \(O_K(N^{-K})\) for all \(K\) by \eqref{eq:ga-noise-tail} and unitary norm one; this remains \(o(1)\) after similarity. Consequently the full noisy weighted matrix \(\mathcal T_N=q_p S_N q_p^{-1}\) has the following key property: for each fixed \(r_*>0\), choose \(p\) large and then a fixed finite low-label projection \(E=1_{r(\ell)<L}\), with boundary a conic annular boundary, such that
+\begin{equation}
+ \|(I-E)\mathcal T_N(I-E)\|\le r_*/4
+\label{eq:ga-noise-high}
+\end{equation}
+for all large \(N\). The same proof applies to all large finite hard truncations of the limiting classical unweighted Fourier transfer: limiting analytic path bounds hold, and the admitted whole classical blocks are compressions of the ordinary unitary pullback. The latter property is ensured by the stated fixed centered classical Weyl convention (a unitary limiting bare diagonal-phase permutation and the short Poisson Hamiltonian evolution).
+
+\medskip\noindent\textbf{Rows, columns, and a finite Schur determinant.}
+Zero extend the matrices on the infinite nonscalar integer lattice. Their fixed input columns converge in \(\ell^2\) to those of the polynomial-weighted classical matrix, because lifted coefficients converge, \(d_N(\ell)\to1\), and the relative exponential moment with slack bounds all polynomial endpoint moments for fixed input. The exterior chart contribution is \(o(1)\) even in weighted norm. For each fixed output label, sufficiently high input cannot be admitted by norm comparability; the summable disallowed column bound controls the entire fixed row tail uniformly. Thus rows also converge in \(\ell^2\). The limiting infinite weighted matrix \(\mathcal T_\infty\) is bounded: its high-high block satisfies \eqref{eq:ga-noise-high} on finitely supported vectors by passage from finite compressions, and all remaining finite row/column blocks are bounded. The finite matrices are uniformly bounded and converge strongly, as do their adjoints. Their two cross blocks to \(E\) and low-low block converge in operator norm, since \(E\) has finite rank and both fixed rows and columns converge.
+
+For \(|z|>r_*/2\) the high-high resolvents are uniformly bounded on compact subsets; their Neumann series converge strongly locally uniformly by \eqref{eq:ga-noise-high} and strong convergence of fixed powers. Hence the fixed finite analytic Schur matrices
+\[
+ F_N(z)= zE-E\mathcal T_NE-
+ E\mathcal T_N(I-E)
+ \bigl[z-(I-E)\mathcal T_N(I-E)\bigr]^{-1}
+ (I-E)\mathcal T_NE
+\]
+converge in finite matrix norm locally uniformly to \(F_\infty(z)\). Indeed the cross-block norm convergence and strong-resolvent convergence on the finite-dimensional actual images suffice. Their determinants converge locally uniformly. The limiting determinant is not identically zero, since it is invertible for sufficiently large \(z\). For each finite matrix, exact block determinant identifies its zeros, with multiplicity, with the eigenvalues outside the high disk. The same finite Schur convergence holds for classical hard finite-radius truncations. Their finite spectra coincide with their exponential weighted similarities, which converge in trace norm to \(B_\infty\) by Theorem~\ref{thm:general-analytic-monitored-fredholm} (or directly by trace-class truncation). Fredholm determinant convergence and Rouch\'e's theorem thus identify the zeros and multiplicities of \(\det F_\infty\) with the Fredholm spectrum. Applying the same argument to the finite noisy matrices gives exactly the announced eigenvalue convergence without spurious nonzero limits. The scalar adds the exact eigenvalue one. This uses a fixed finite Schur determinant, not norm convergence of the full unweighted matrices.
+\end{proof}
+
+The simultaneous scale \(\epsilon_N=\log N/N\) was explicitly conjectured in perturbed cat examples by Nonnenmacher~\cite{Nonnenmacher2003Noise}; the weaker sufficient scale in \eqref{eq:ga-noise-gaussian} is also the threshold discussed there for short arithmetic linear-cat orbits. The present argument proves this scale of full noisy spectral convergence for sufficiently small analytic kicked hyperbolic maps, without asserting that the particular perturbation amplitude in those examples is covered. It does not establish the same conclusion for arbitrary Anosov systems or for noise-free unitary evolution.
+
+\medskip\noindent\textbf{Direct comparison to classical noisy evolution.}
+For the ordinary classical operator let \(d_\epsilon(\ell)=e^{-\epsilon^2|\ell|_{\rm Eucl}^2}\) multiply integer Fourier coefficients. In the same polynomial-weighted space the symmetric noisy transfer \(d_\epsilon^{1/2}Q_{\rm cl}d_\epsilon^{1/2}\) obeys the foregoing high-high bound, with no modular exterior chart: diagonal multipliers only decrease the admitted block and disallowed entry bounds. As \(\epsilon\downarrow0\) its fixed rows and columns converge in norm to the corresponding weighted classical matrix by the summable row and column tails. The same uniform boundedness, strong and adjoint convergence, and finite Schur argument apply. For each \(\epsilon>0\) the symmetric noisy operator is compact both in ordinary and polynomial-weighted spaces, because the two diagonal Gaussian factors are compact and the intervening transfer is bounded in either space. Its finite coordinate compressions converge in operator norm in each space. Their finite matrices are diagonally similar, so their nonzero spectral limits with multiplicities are identical; hence the two compact noisy operators have the same nonzero algebraic spectrum. The nonsymmetric classical operator \(d_\epsilon Q_{\rm cl}\) has the same nonzero algebraic spectrum as the symmetric one: the factors in \(AB\) and \(BA\) intertwine the corresponding generalized eigenspaces, and for nonzero eigenvalue each factor is injective on the appropriate generalized eigenspace, giving equality of dimensions in both directions. Therefore at \(\epsilon=\epsilon_N\) both the full true quantum and ordinary classical noisy spectra converge to the same intrinsic classical correlation poles. Local multiplicity is understood at each isolated nonzero resonance; eventual exact counts on annuli require their boundaries to avoid the limiting spectrum. This is the direct simultaneous comparison in the older noise-scale formulation, restricted to the stated small analytic kicked subclass.
+
+\subsection{Logarithmic relaxation and uniform all-clock noisy correlations}
+\label{sec:general-analytic-noisy-relaxation}
+
+\begin{theorem}\label{thm:general-analytic-noisy-relaxation}
+Under Theorem~\ref{thm:general-analytic-simultaneous-noise}, with Gaussian noise \eqref{eq:ga-noise-gaussian}, let \(T_N=d_N Q_N\) on the traceless normalized-Hilbert--Schmidt space and let \(\rho_{\rm cl}<1\) be the spectral radius of the nonscalar classical trace-class transfer. For each fixed \(\rho_{\rm cl}<r<1\), there are fixed \(p,C\) such that
+\begin{equation}
+ \|T_N^m\|\le \min(1,CN^{2p}r^{m-1}),\qquad m\ge1.
+\label{eq:ga-noise-relax}
+\end{equation}
+Thus every prescribed inverse-power norm is reached after a sufficiently large multiple of \(\log N\).
+For fixed zero-mean trigonometric-polynomial symbols \(a,b\), with their finite quantizations \(a_N,b_N\), the noisy correlations are bounded by \(C_{a,b,r}r^{m-1}\) uniformly in \(N,m\ge1\) and converge uniformly over all \(m\ge0\) to the ordinary unnoisy classical correlations. The norm relaxation time \(\inf\{m:\|T_N^m\|\le1/2\}\) is bounded below by \(c\log(1/\epsilon_N)\), and is \(\Theta(\log N)\) when additionally \(\epsilon_N=N^{-1+o(1)}\).
+\end{theorem}
+
+\begin{proof}
+For the prescribed circle \(|z|=r\), choose the finite low block \(E\) and conic similarity \(q_p\) in \eqref{eq:ga-noise-high} with \(r_*=r\). Its limiting finite Schur matrix is invertible on that circle, by the identified Fredholm zeros and \(r>\rho_{\rm cl}\). Uniform finite-matrix convergence gives a uniform inverse bound, while the high resolvent has norm at most \(4/(3r)\), and both cross-block norms are bounded. Exact block inversion therefore gives a uniform bound on \((z-\mathcal T_N)^{-1}\) on the circle. All true nonscalar eigenvalues lie inside the circle for large \(N\). Cauchy integration of the resolvent yields
+\(\|\mathcal T_N^m\|\le C_r r^m\) for all \(m\ge0\).
+The conic similarity costs at most \(CN^{2p}\). With \(D_N=d_N^{1/2}\), \(S_N=D_NQ_ND_N\), the exact identity
+\[
+                   T_N^m=D_N S_N^{m-1}D_NQ_N,\qquad m\ge1,
+\]
+follows by multiplication even when the multiplier has zeros. Its outer factors are contractions. This proves \eqref{eq:ga-noise-relax}, including the minimum from contraction.
+
+For fixed polynomial symbols the finite coefficients of \(a_N,b_N\) have fixed support for large \(N\). The two testing norms \(\|q_p^{-1}D_Nb_N\|\) and \(\|q_pD_NQ_Na_N\|\) are uniformly bounded: the first directly on fixed support, the second by the fixed-column norm bounds of the conic theorem, dividing the input coefficients by \(D_N(\ell)\to1\) on that support. Hence
+\[
+ \langle b_N,T_N^m a_N\rangle
+ =\langle q_p^{-1}D_Nb_N,\mathcal T_N^{m-1}q_pD_N Q_Na_N\rangle
+\]
+has the uniform exponential bound. For each fixed \(m\), the ordinary finite columns converge to the classical ones by the lifted Dyson comparison and \(d_N(\ell)\to1\); contraction and density extend the convergence for fixed powers. Thus these correlations converge at each fixed clock to \(\langle b,Q_{\rm cl}^m a\rangle\), which inherits the same exponential bound. Truncating at a large fixed clock and taking \(N\to\infty\) on the finite remainder gives uniform all-clock convergence.
+
+\medskip\noindent\textbf{Lower relaxation from exact modular Weyl Sobolev propagation.}
+Use the shortest Euclidean modular label norm
+\(u_N(\ell)=\min_{k\in\mathbb Z^{2d}}|\ell+Nk|_{\rm Eucl}\), and let \(M_s\) be the finite diagonal weight \((1+u_N(\ell))^s\) for any fixed integer \(s\ge1\). Since
+\(|u_N(\ell+k)-u_N(\ell)|\le |k|\), the positive-power mean value inequality gives
+\[
+ \left|\frac{M_s(\ell+k)}{M_s(\ell)}-1\right|
+ \le C_s\frac{|k|(1+|k|)^s}{1+u_N(\ell)} .
+\]
+The exact finite skew-Hermitian kick generator \(\mathcal L_N=iN[\operatorname{Op}_N(g),\cdot]\) has integer shift \(k\) coefficient bounded by \(C|k|u_N(\ell)|g_k|\) from the relative sine bound on a shortest representative, with unit alias phases. Consequently each shift in \([M_s,\mathcal L_N]M_s^{-1}\) has coefficient bound \(C_s|k|^2(1+|k|)^s|g_k|\). Each shift is a permutation of finite labels, so summing over \(k\) bounds both row and column absolute sums by a fixed finite constant. Since \(\mathcal L_N\) is skew-Hermitian, the exact decomposition
+\(M_s\mathcal L_NM_s^{-1}
+=\mathcal L_N+[M_s,\mathcal L_N]M_s^{-1}\)
+and differentiation of squared norm give
+\(\|M_s e^{\tau\mathcal L_N}M_s^{-1}\|\le e^{C_s|\tau|}\).
+The exact cat relabel satisfies \(u_N(A\ell)\le\|A\|_{\rm Eucl}u_N(\ell)\), using integer \(A\), and all scalar phases are unit. Hence for \(s=2\), every fixed nonzero normalized Weyl vector \(W_\ell\) obeys
+\[
+                \|M_2 Q_N^j W_\ell\|\le K^j(1+|\ell|)^2
+\]
+for fixed \(K\ge1\), independent of \(N\). This is entirely finite and uses no growing-time Egorov approximation.
+
+The Gaussian denominator equals \(1+O(e^{-c(N\epsilon_N)^2})\), so keeping the minimal-distance term in the numerator yields
+\(0\le1-d_N(\ell)\le \epsilon_N^2u_N(\ell)^2+Ce^{-c(N\epsilon_N)^2}\).
+It follows that
+\[
+ \|(I-d_N)Q_N^jW_\ell\|\le C_\ell \epsilon_N^2K^j+Ce^{-c(N\epsilon_N)^2}.
+\]
+Telescoping the noisy and true unitary powers, both contractions, sums these errors over \(1\le j\le m\). Take \(m=\lfloor c_1\log(1/\epsilon_N)\rfloor\) with fixed \(c_1\log K<1\) (arbitrary small positive \(c_1\) when \(K=1\)). The first sum is \(O(m\epsilon_N)=o(1)\); the second is \(o(1)\) since \(m=O(\log N)\) and \(N\epsilon_N/\sqrt{\log N}\to\infty\). The chosen vector is traceless, and its actual unitary evolution has norm one, so \(\|T_N^m W_\ell\|\ge1-o(1)\). Norms of contraction powers are nonincreasing in the clock. This proves the lower relaxation time and, together with \eqref{eq:ga-noise-relax}, the logarithmic order at the indicated near-inverse-dimension noise scale. It gives no leading asymptotic constant and no statement about the unmarked BGS statistic.
+\end{proof}
+
+
+\medskip\noindent\textbf{Literal fixed-map noisy specialization.}
+For the exact midpoint model \(N=41^n,\ \tau=10^{-80}\), the preceding explicit eigenframe norm and Fourier bounds apply. In the conic construction use \(r(\ell)=\max(|\ell_u|,|\ell_s|)\), \(\eta=1/20\); the expanding and stable inequalities are strict at this value since \(\lambda=3+2\sqrt2\). Also \(|A\ell|_*\le12r(\ell)\), so the exact relative moment cost is at most \(e^{14400|\tau|r(\ell)}\), strictly smaller in exponent than \(\sigma\eta r(\ell)/2\) with \(\sigma=0.1\) by a fixed margin. The polynomial endpoint factors in the disallowed estimate use only \(3\sigma/4\) of the available moment. The no-wrap choices \(r_0=10^{-4},j_0=1/16,\kappa=1/4\) and the true finite tail \(e^{12|\tau|N-\sigma j_0N}\) meet all the required conditions. The exact midpoint covariance supplies the fixed-label classical limit. Thus the true noisy map obtained by adding \eqref{eq:ga-noise-gaussian} to the literal physical model has the stated full noisy spectrum, logarithmic relaxation at \(\epsilon_N=N^{-1+o(1)}\), and uniform polynomial-observable correlations. This does not replace the original unreduced noise-free statistic or settle its Heisenberg-scale limit.
+
+
+
+\subsubsection{Order-sharp simultaneous noise scale over the analytic kicked class}
+
+The Gaussian theorem only requires superpolynomial tail suppression on each fixed macroscopic centered label aperture. Thus its hypothesis on the true Gaussian multiplier is satisfied whenever
+\begin{equation}
+           \epsilon_N\longrightarrow0,\qquad
+           \frac{N\epsilon_N}{\sqrt{\log N}}\longrightarrow\infty .
+ \label{eq:sharp-noise-sufficient-regime}
+\end{equation}
+Indeed the exterior tail is \(O(e^{-c(N\epsilon_N)^2})\), which is smaller than every fixed inverse power under this condition, while every fixed-label multiplier tends to one. In particular the conclusion includes widths \((\log N)^{1/2+\eta}/N\) for every \(\eta>0\), as well as slowly diverging multiples of \(\sqrt{\log N}/N\).
+
+\textbf{Sharp-scale arithmetic obstruction.}
+For each hyperbolic symplectic integer label map \(A\) there exists an infinite sequence of odd dimensions \(N_m\) along which the genuine nonscalar noisy quantum cat (zero kick) has eigenvalues of modulus bounded below by a strictly positive constant if \(N_m\epsilon_{N_m}/\sqrt{\log N_m}\) is bounded. If that ratio tends to zero, its nonscalar spectral radius tends to one. The classical noiseless anisotropic nonscalar spectrum of this cat is just \(\{0\}\). Consequently convergence of the full noisy quantum spectrum to classical resonances fails on these odd dimensions at fixed constant multiples of \(\sqrt{\log N}/N\) and below. This identifies an order-sharp noise scale for a uniform theorem over the stated analytic kicked class, including its bare cat, and over all odd dimensions. The necessity does not assert failure on every prescribed dimension sequence or for strictly nonzero kicks, in particular not for the literal nonlinear prime-power sequence. Nor does it assert historical priority.
+
+\paragraph{An odd arithmetic sequence with logarithmic-return labels.}
+Write \(D=2d\) for the fixed label dimension. Choose arbitrarily large odd primes \(m\) coprime to the finite order of \(A\) modulo two, and put
+\[
+ k_0=2^{v_2(\det(A-I))},\qquad
+                  N_m=|\det(A^m-I)|/k_0 .
+\]
+These integers are odd: factor \(A^m-I=(A-I)g_m(A)\), where
+\(g_m(t)=1+t+\cdots+t^{m-1}\). Each eigenvalue \(\beta\) of the residue of \(A\) over the algebraic closure of \(\mathbb F_2\) has multiplicative order dividing that fixed group order. At \(\beta=1\), \(g_m(1)=m=1\) in characteristic two, and otherwise \(g_m(\beta)=(\beta^m-1)/(\beta-1)\ne0\). Hence \(g_m(A)\) is invertible modulo two even without diagonalizability. The two-adic determinant valuation equals the fixed valuation of \(\det(A-I)\). Hyperbolicity gives
+\[
+ \log N_m=h_A m+O(1),\qquad
+            h_A=\sum_{|\lambda_i(A)|>1}\log|\lambda_i(A)|>0 ,
+\]
+by separating stable and unstable determinant factors, counted with algebraic multiplicity.
+
+Choose a fixed integer vector \(v\) with nonzero stable projection \(v_s\). The torus point
+\[
+                   x_m=(A^m-I)^{-1}k_0v\pmod{\mathbb Z^D}
+\]
+has denominator dividing \(N_m\), by the adjugate formula, and period dividing \(m\). For all large primes \(m\) it is not fixed: in the displayed real lift
+\((A-I)x_m\to-k_0(A-I)v_s\), a nonzero stable vector. A nonzero stable integer vector cannot exist, since its integer forward iterates would tend to zero and would hence eventually be zero, contrary to invertibility. The limit has strictly positive distance from the integer lattice, excluding \((A-I)x_m\in\mathbb Z^D\) for all sufficiently large \(m\). Primality of \(m\) gives exact period \(m\), with no zero label on this orbit.
+
+Use the invariant adapted stable and unstable norms of the general theorem. The stable component of the real lift of \(x_m\) is uniformly bounded, and contracts at rate \(O(\lambda^{-j})\). Its unstable component obeys
+\[
+ A_u^j(A_u^m-I)^{-1}k_0v_u
+         =A_u^{-(m-j)}(I-A_u^{-m})^{-1}k_0v_u,
+\]
+hence is \(O(\lambda^{-(m-j)})\) for \(0\le j\le m\). Euclidean norm equivalence gives the total bound
+\(|A^j x_m|\le C(\lambda^{-j}+\lambda^{-(m-j)})\) on the displayed real lifts. Coordinate centering does not increase the Euclidean distance to zero. The exact centered Weyl labels
+\(\ell_j=N_m\operatorname{center}(A^j x_m)\) are therefore an orbit of \(m\) distinct nonzero residues and satisfy
+\begin{equation}
+                    \sum_{j=0}^{m-1}|\ell_j|^2\le C N_m^2 .
+ \label{eq:sharp-noise-orbit-sum}
+\end{equation}
+The constant is independent of \(m\).
+
+\paragraph{True noisy eigenvalues, not singular transients.}
+At zero kick, exact finite quantum covariance relabels the ordinary Weyls by \(A\) modulo \(N_m\), up to unit scalar phases. The span of the above \(m\) residue vectors is thus a reducing subspace of the genuine full noisy step. Its weighted cyclic shift has an \(m\)-th power equal to the product of its positive Gaussian weights and unit phases, so all its eigenvalues have equal modulus
+\[
+                 R_m=\left(\prod_{j=0}^{m-1}
+                                   d_{N_m}(\ell_j)\right)^{1/m}.
+\]
+With \(L_m=N_m\epsilon_{N_m}\) and
+\(Z(L)=\sum_{k\in\mathbb Z^D}e^{-L^2|k|^2}\), retain just the centered numerator term of the periodized Gaussian and use \eqref{eq:sharp-noise-orbit-sum}:
+\begin{equation}
+                  R_m\ge Z(L_m)^{-1}\exp(-C L_m^2/m).
+ \label{eq:sharp-noise-radius}
+\end{equation}
+If \(L_m\to\infty\), then \(Z(L_m)\to1\). Since \(m\asymp\log N_m\), bounded \(L_m/\sqrt{\log N_m}\) gives the asserted positive lower bound, and a vanishing ratio gives \(R_m\to1\).
+
+For bounded \(L_m\), write the periodic Gaussian ratio as
+\(
+ d_L(x)=\sum_ke^{-L^2|x+k|^2}/Z(L)
+\) on the torus. For \(L>0\) it is smooth, strictly positive, even, and \(d_L(0)=1\). Gaussian Poisson summation extends it uniformly in all fixed spatial derivatives to the constant one as \(L\downarrow0\). For bounded \(L\) its positive minimum is therefore uniform and the Hessian of \(\log d_L\) is uniformly bounded. Its gradient at zero vanishes by evenness. Taylor near zero and the positive lower bound away from zero yield \(\log d_L(x)\ge-C|x|^2\) in the centered chart. Sum at the orbit points using \eqref{eq:sharp-noise-orbit-sum} divided by \(N_m^2\), giving \(R_m\ge e^{-C/m}\to1\). Splitting subsequences into bounded \(L_m\) and \(L_m\to\infty\) proves the complete assertions. The upper bound one comes from the true noisy contraction.
+
+For zero kick the classical anisotropically weighted transfer is a trace-class weighted permutation with no nonzero integer-label cycles. Its trace powers are all zero and consequently its Fredholm determinant is identically one, by the trace-log expansion and analyticity. The nonscalar spectrum has no nonzero eigenvalues. The arithmetic return \eqref{eq:sharp-noise-radius} therefore obstructs convergence at and below the stated threshold, even when the noise vanishes with \(N_m\epsilon_{N_m}\to\infty\). Its mechanism is the amortization of a total Gaussian damping of order \((N_m\epsilon_{N_m})^2\) over a logarithmic-period orbit. This exact construction concerns the bare noisy cat and the universal-class threshold, not the unmarked form factor.
+
+\noindent\mbox{BGS-TRACE-1325}.
+\BgsSource{mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md}{Proof and scope}.
+
+
+\subsubsection{Identical normalized exterior scattering does not determine a canonical law}
+
+This comparison construction concerns genuine adjoint gap operators of simple one-body unitaries with artificial hard projections, not the Weyl aperture or propagator of the literal nonlinear map. It retains nondegenerate balanced phase relations, microscopic angular occupancy bounds, asymptotically uniform stationary and bulk absorption, and identical full normalized exterior scattering (not merely finitely many derivatives). Nevertheless the complete canonical tent statistics differ.
+
+\textbf{Theorem.}
+Fix \(0<\alpha<1/4\) and odd \(N=41^n\). There are two one-body unitaries \(U_N^{(b)}\), \(b=0,1\), with simple spectra and no nontrivial balanced integer phase relations, and hard projections \(P_N^{(b)}\) on their traceless adjoint spaces. Both projections have rank
+\(d_N=(N-1)\lfloor\alpha N\rfloor\), and their interior compressions \(P_N^{(b)}\operatorname{Ad}(U_N^{(b)})P_N^{(b)}\) are exactly zero. If \(E_N^{(b)}\) is the traceless stationary projection then \(\|E_N^{(b)}P_N^{(b)}E_N^{(b)}-\alpha E_N^{(b)}\|\to0\); all but \(o(N^2)\) nonstationary product Floquet eigenvectors have aperture expectation \(\alpha+o(1)\) uniformly. For every fixed \(L\), each one-body arc of length \(L/N\) has \(O_L(1)\) eigenangles, and no nonzero gaps have size \(o(N^{-1})\). The two exact normalized analytic scattering increments, all their derivatives, determinant delays, delay-metric spectra and corresponding weak-mark increments agree up to fixed exterior unitary conjugacy. Yet for the literal tent-weight statistic
+\[
+ V_N^{(b)}=\frac1{N^2}\sum_m
+       w_0(m/N)|\operatorname{Tr}(U_N^{(b)})^m|^2,\qquad
+           w_0(x)=16(1-4|x-3/2|)_+^2,
+\]
+one has \(V_N^{(0)}\to0\) and \(\liminf V_N^{(1)}\ge16\). This does not furnish an actual-map counterexample.
+
+\paragraph{Zero interior compression.}
+Write a unitary \(Q\) in a hard split \((A,B;C,D)\) with \(A=0\) on a \(d\)-dimensional inside range. Unitarity gives
+\[
+ BB^*=C^*C=I_d,\qquad D^*D=I-B^*B,\qquad D^*C=BD^*=0 .
+\]
+Here \(J=B^*B\) is an exterior rank-\(d\) projection. Its true scattering is \(S(z)=D+z^{-1}CB\), \(S_0=S(1)\). Thus
+\begin{equation}
+ Y(t)=S_0^*e^{-it}S(e^{it})
+              =e^{-it}(I-J)+e^{-2it}J,\qquad
+       X(e^{it})^*X(e^{it})=J.
+ \label{eq:exact-comparator-increment}
+\end{equation}
+These are exact analytic identities (the delay identity is evaluated on the real circle). Its determinant delay is \(d\), its metric is \(I+J\), and the inverse Cayley transform of the normalized increment is
+\[
+ i(I-Y(t)^{-1})(I+Y(t)^{-1})^{-1}
+               =\tan(t/2)(I-J)+\tan(t)J.
+\]
+For the real weak mark \(w=e^{-s}\) the increment appearing in the damped pencil is
+\(e^{-s}Y(t-is)^{-1}=e^{it}(I-J)+e^{2it+s}J\).
+All these data are fixed by the exterior dimension and the rank of \(J\), not by the unknown \(S_0\).
+
+An elementary construction on a reducing copy consisting of one eigenvector for each \(M\)-th root of unity will be used repeatedly. Fourier transform this eigenbasis to a cyclic orthonormal basis \(f_0,\ldots,f_{M-1}\) in which \(Qf_j=f_{j+1}\) cyclically. Project onto \(r\) selected indices with circular spacing at least three, possible for \(r\le\lfloor M/3\rfloor\). The interior compression is zero and every original root eigenvector has aperture expectation \(r/M\). For \(w>0\) the exact marked step \((I-P+wP)Q\) on this copy has \(M\)-th power \(w^r I\), with eigenvalues \(w^{r/M}e^{2\pi i j/M}\).
+
+\paragraph{Two root-lattice models before perturbation.}
+First use the uniform one-body lattice \(U_N^{(0)}\psi_a=e^{2\pi i a/N}\psi_a\). Its gap spectrum contains \(N\) copies of each \(N\)-th root on the full Hilbert--Schmidt space, and \(N-1\) copies of one on removing the scalar. Make \(N-1\) disjoint complete \(N\)-root reducing copies, using all traceless stationary vectors and product Floquet eigenvectors for the other roots. On each select \(r_N=\lfloor\alpha N\rfloor\) circularly spaced indices, leaving the remaining \(N-1\) nonstationary vectors unprojected. This gives exactly \(d_N\) inside rank, zero compression, stationary absorption \(r_N/N\) and that same bulk expectation. The unperturbed canonical statistic is zero, since only clocks divisible by \(N\) give nonzero one-body trace and the tent supports \([5N/4,7N/4]\).
+
+For the resonant model let \(M=\lfloor3N/2\rfloor\). There exists a subset \(\mathcal S\subset\mathbb Z/M\mathbb Z\) of size exactly \(N\) with directed nonzero gap multiplicities
+\begin{equation}
+                c_j=\#\{(x,y)\in\mathcal S^2:x-y=j\}
+                       =N^2/M+O(N^{2/3}),\qquad j\ne0,
+ \label{eq:exact-comparator-gap-count}
+\end{equation}
+uniformly. To verify this, independently include every site with probability \(N/M\). The expected size is \(N\), and the expected directed nonzero count is \(N^2/M\). Flipping one bit changes a gap count by at most two, and the size by at most one. The bounded Doob-martingale increment inequality gives failure probability at most \(2\exp(-t^2/(8M))\) for each variable at deviation \(t\). Take \(t=N^{2/3}\) and union over \(M\) events; a valid realization exists. Add or remove at most \(t\) sites to obtain its exact prescribed size, changing each count by at most \(2t\). This proves \eqref{eq:exact-comparator-gap-count} with constant three. Let its one-body eigenvalues be the distinct roots \(e^{2\pi i x/M}\), \(x\in\mathcal S\). At \(m=M\), their powers are all one, and the unperturbed tent statistic is at least \(w_0(M/N)\to16\). Both one-body root meshes give the uniform microscopic arc cap and a fixed positive multiple of \(1/N\) minimal gap.
+
+Set \(L_N=\lfloor N^2/M-5N^{2/3}\rfloor\) and \(K_N=N-1-L_N\). There are \(L_N\sim2N/3\) disjoint complete \(M\)-root reducing copies, with distinct stationary vectors, by \eqref{eq:exact-comparator-gap-count}. The remaining multiplicity of every nonzero root is at least \(2N^{2/3}\). Reserve \(K_N\sim N/3\) remaining stationary vectors for mutually disjoint five-vector blocks: for each stationary vector \(e\), choose four nonstationary product eigenvectors \(f_+,f_-,g_+,g_-\) with phases \(e^{i\theta},e^{-i\theta},e^{i\phi},e^{-i\phi}\). The positive angles \(\theta,\phi\) may be chosen in two fixed disjoint compact phase intervals strictly away from zero and \(\pi\), with
+\[
+             \cos\theta<-\alpha/(1-\alpha)<\cos\phi .
+\]
+Such intervals have order \(N\) roots and each reflected root has the stated ample unused multiplicity. Select these eigenvectors without repetition. Let \(t\in(0,1)\) solve
+\(t\cos\theta+(1-t)\cos\phi=-\alpha/(1-\alpha)\), and project in this block onto
+\[
+ \sqrt\alpha\,e+
+ \sqrt{(1-\alpha)t/2}\,(f_++f_-)
+ +\sqrt{(1-\alpha)(1-t)/2}\,(g_++g_-).
+\]
+Its norm is one, its Q-expectation is exactly zero, and its stationary aperture expectation is exactly \(\alpha\). Allocate the remaining inside rank \(d_N-K_N\) among the \(L_N\) complete copies with integer ranks \(r_i\) differing by at most one. Then \(r_i/M=\alpha+O(N^{-1/3})<1/3\) for large N, because \(L_N M=N^2+O(N^{5/3})\). Select circularly separated cyclic indices in each. The orthogonal direct sum of all these projections is the prescribed rank, has zero interior compression, and gives stationary absorption \(\alpha+o(1)\) in operator norm. The \(L_N(M-1)=N^2-O(N^{5/3})\) nonstationary eigenvectors in the complete copies have the same bulk expectation. All remaining reducing ranges are unprojected.
+
+\paragraph{Exact zero compression after removing phase relations.}
+To ensure genuine distinct nonstationary gap phases and indeed no nontrivial balanced phase equalities, perturb the original one-body phases by at most \(e^{-N^2}\), avoiding the countable union of proper integer relation hyperplanes modulo \(2\pi\). Keep the original one-body eigenbases. Every previously selected set of product eigenvectors still spans a reducing block; all traceless stationary vectors retain phase one. Write the old cyclic-copy split as \((0,B_0;C_0,D_0)\). Circular spacing at least three ensures that the ranges of \(B_0^*\) and \(C_0\) (predecessors and successors) are orthogonal, with \(B_0B_0^*=I\). For its perturbed unitary \(Q'\) write blocks \((A',B';C',D')\) in the old split, and set \(\delta=\|Q'-Q_0\|\). A graph subspace over the original inside with graph map \(B_0^*Z\) has exactly zero compression if
+\[
+    A'+B'B_0^*Z+Z^*B_0C' +Z^*B_0D'B_0^*Z=0 .
+\]
+This follows by sandwiching the displayed matrix by \((I+Z^*Z)^{-1/2}\) in its graph isometry. The equivalent fixed point map is
+\[
+ Z\longmapsto -A'-(B'B_0^*-I)Z-Z^*B_0C'
+                                      -Z^*B_0D'B_0^*Z.
+\]
+Since \(B_0 C_0=0\), both linear error coefficients have norm at most \(\delta\). On the operator ball \(\|Z\|\le2\delta\) the map has norm at most \(\delta+8\delta^2\le2\delta\), and Lipschitz constant at most \(6\delta<1\). Thus the real Banach fixed point theorem yields a rank-preserving exact zero-compression graph projection, at operator distance \(O(\delta)\) from its old projection uniformly in the cyclic-copy dimension.
+
+In each auxiliary five-vector block the four original nonstationary phases have the fixed real target \(-\alpha/(1-\alpha)\) strictly inside their convex quadrilateral, with uniform margin by the choice of compact intervals. After the tiny phase perturbation adjust their four convex weights continuously by \(O(\delta)\) so that this same real target remains their weighted mean. This follows by solving the two real barycenter equations and the sum-one equation with a uniformly bounded right inverse; the original strictly positive weights have uniform positive lower bounds. Keeping the stationary weight \(\alpha\) gives a rank-one exact zero-compression projection at distance \(O(\delta)\) from the old one. The whole new projection is the direct orthogonal sum: its rank is unchanged, inside compression identically zero, and distance to the original projection is \(O(e^{-N^2})\). Therefore \eqref{eq:exact-comparator-increment} and all normalized weak-mark data agree \emph{exactly} across the two perturbed models, not only asymptotically. All stationary and bulk aperture estimates persist. The balanced phase exclusion is an exact property of the new spectra, although their artificial projections have no asserted physical geometry.
+
+The root meshes and tiny perturbations preserve the uniform arc cap and exclude distinct gaps of size \(o(N^{-1})\). For \(m\asymp N\) the one-body trace changes by at most \(CNm e^{-N^2}\). Thus the two full canonical statistics change by \(O(N^2e^{-N^2})\); their asymptotic contrast survives. More explicitly, at the resonant clock \(m=M\) before perturbation and real weak mark \(w=e^{-\sigma/N}\), all complete copies contribute \(M w^{r_i}\) each to the trace, and the complementary reducing range has dimension \(O(N^{5/3})\) and contraction norm one. Consequently the normalized trace at that clock tends to \(e^{-(3/2)\sigma\alpha}\). In the uniform model the marked complete copies have trace zero throughout the tent support, with at most \(O(N)\) contribution on the unused range. The perturbations preserve these pointwise normalized marked contrasts by ordinary contraction telescoping, with error \(O(m e^{-N^2})\).
+
+These honest gap-operator comparisons identify why even exact normalized delay and absorption data, strong arc bounds and exact phase distinction cannot by themselves determine the canonical limit without the actual geometric outside scattering value. Their hard projections and dynamics are artificial, and no counterexample to the literal fixed-map conjecture is asserted.
+
+\noindent\mbox{BGS-TRACE-1326}.
+\BgsSource{mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md}{Proof and scope}.
+
+
+\subsection{Individual angular crossing velocities}
+For the fixed broad one-copy physical hard aperture and exterior scattering construction above, let
+\(\alpha_G=m_{\rm area}\{u:\|u\|_*\le r_G\}\).
+Every nonstationary directed gap \(t_{ab}=\arg(\lambda_a/\lambda_b)\)
+is simple by exact projective charge distinction.
+For its actual normalized product eigenvector \(E_{ab}
+=\psi_a\otimes\overline{\psi_b}\), set
+\(p_{ab}=\|P E_{ab}\|^2\).
+For every fixed \(\epsilon>0\) and integer \(p\ge1\),
+outside at most \(C_{\epsilon,p}N/(\log N)^p\) exceptional
+Floquet labels, one has
+\[
+                  |p_{ab}-\alpha_G|\le\epsilon
+\]
+uniformly for ordered distinct pairs of the remaining labels.
+Indeed bound the exact ordinary hard total projection above and
+below by the ordinary Weyl quantizations of fixed smooth total
+cutoffs whose integrals differ from the ball's area by arbitrarily
+little. They are ordered scalar multipliers of the exact commuting
+balanced total harmonics. Approximate these smooth cutoffs by
+finite Fourier sums with a fixed sufficiently small operator
+error; each nonzero total harmonic on a product eigenvector
+factors into the two ordinary one-particle diagonal Fourier
+matrix elements, with the incoming one conjugated. The established
+high fixed logarithmic moment quantum ergodicity estimate for
+each fixed smooth harmonic and fixed threshold bounds its bad
+eigenstate fraction by \(O_p((\log N)^{-p})\). A finite union
+over the fixed Fourier labels proves the asserted estimate.
+
+At the true gap crossing, the actual eigenvector of the
+unmarked gap operator has split \((X(e^{it})y,y)\), with
+\(t=t_{ab}\). Its squared inside and outside norms are
+\(p_{ab}\) and \(1-p_{ab}\). Since the corresponding eigenvalue
+one of \(V(t)\) is simple, its locally lifted eigenphase
+\(\phi_{ab}\) satisfies the exact unitary derivative formula
+\[
+ -\phi_{ab}'(t_{ab})
+ =\frac{\langle y,(I+X(e^{it_{ab}})^*X(e^{it_{ab}}))y\rangle}
+              {\|y\|^2}
+ =\frac1{1-p_{ab}}.
+\]
+Consequently the individual actual crossing speed is within
+\(C\epsilon\) of \(1/(1-\alpha_G)\) on every good pair
+(take \(\epsilon<(1-\alpha_G)/4\)); the corresponding
+exterior \(S\)-phase speed has signed derivative within
+\(C\epsilon\) of \(-\alpha_G/(1-\alpha_G)\).
+This statement is about actual crossing instant eigenvectors,
+not eigenvectors of the frozen exterior matrix.
+
+For any arc \(I\) of radius at most \(L/N\), let \(M_N(I)\)
+denote its nonstationary directed gap count. The true
+short-clock Fej\'er cap bounds the number of possible partner
+labels for a fixed bad eigenstate by \(C_LN/\log N\).
+Thus the count of pairs touching bad labels is
+\(O_{L,\epsilon,p}(N^2/(\log N)^{p+1})\), uniformly in the
+arc center. The reciprocal-speed weighted angular count obeys
+\[
+ \left|\sum_{t_{ab}\in I}\frac1{-\phi_{ab}'(t_{ab})}
+             -(1-\alpha_G)M_N(I)\right|
+  \le\epsilon M_N(I)+C_{L,\epsilon,p}\frac{N^2}{(\log N)^{p+1}} .
+\]
+This is an actual constraint on the crossing velocities even
+in a microscopic interval, particularly for a potential
+large cluster at the coarse maximal Fej\'er-cap scale. It
+does not control the unweighted count at order \(N\) or the
+crossing positions themselves. The stationary multiplicity
+is treated by the static pencil, not assigned to simple
+crossing branches in this calculation.
+
+
+\subsection{Positive soft aperture and stationary absorption}
+
+A positive soft ordinary Weyl aperture gives an exact comparison
+between the physical detector measure and unweighted gap counts. Unlike
+a general hard projection, this aperture is chosen so that its
+associated Weyl conjugation channel is positive on the matrix
+Hilbert space.
+
+\begin{theorem}[Stationary-excess control of angular and canonical bias]
+\label{thm:native-soft-aperture-stationary-excess}
+Let \(\mathscr B_N\) be an ordinary integer rectangle of side lengths
+proportional to the fixed broad hard physical radius \(\tau N\),
+chosen sufficiently small that its centered difference box lies
+within the actual broad hard one-copy aperture. Define its cyclic
+autocorrelation on the finite Weyl label group by
+\[
+ f_N(v)=\frac{|\mathscr B_N\cap(\mathscr B_N+v)|}{|\mathscr B_N|},
+ \qquad S_N=\sum_v f_N(v)=|\mathscr B_N|,\qquad
+ \alpha_N=S_N/N^2 .
+\]
+Then \(0\le f_N\le1\), \(f_N(0)=1\), and \(\alpha_N\asymp_\tau1\)
+with its fixed small physical value of order \(\tau^2\).
+Let
+\[
+ P_f=\sum_v f_N(v)|W_v\rangle\langle W_v|,\qquad
+ p_{ab}=\langle E_{ab},P_f E_{ab}\rangle,\qquad
+ e_a=p_{aa}-\alpha_N,\quad
+ \mathcal E_N=\sum_a e_a,
+\]
+where \(E_{ab}\) are the actual normalized Hilbert--Schmidt gap
+eigenoperators of the zero-twist \(Q=\operatorname{Ad}U_N\).
+The stationary excess satisfies
+\begin{equation}
+ \mathcal E_N=\operatorname{Tr}(P_fP_{\rm stat})-\alpha_NN,
+ \qquad p-\alpha_N{\bf1}{\bf1}^{T}\succeq0,\qquad
+ e_a\ge0,\quad |p_{ab}-\alpha_N|\le\sqrt{e_ae_b}.           \label{eq:native-soft-selection-1}
+\end{equation}
+For an arbitrary angular interval \(I\) of radius at most \(L/N\),
+with \(M_N(I)\) its actual directed gap count,
+\begin{equation}
+ \left|\sum_{\theta_{ab}\in I}p_{ab}
+                -\alpha_N M_N(I)\right|
+       \le C_L\frac{N}{\log N}\mathcal E_N .               \label{eq:native-soft-selection-2}
+\end{equation}
+The estimate also holds if the stationary pairs are omitted
+from both sums.
+
+For bounded nonnegative \(w_m\) supported in a semi-discrete clock
+interval of length \(O(N)\), in particular the original canonical
+tent, the complete normalized bias satisfies
+\begin{equation}
+ 0\le\frac1{N^2}\sum_m w_m\bigl\{
+          \operatorname{Tr}(P_fQ^m)
+                 -\alpha_N|\operatorname{Tr}U_N^m|^2\bigr\}
+       \le C\frac{\mathcal E_N}{\log N}.                  \label{eq:native-soft-selection-3}
+\end{equation}
+The lower inequality alone holds for every finitely supported
+nonnegative clock weight. The actual stationary excess has the
+bound
+\begin{equation}
+                        \mathcal E_N=O_\tau(N/\log N).
+ \label{eq:native-soft-selection-4}
+\end{equation}
+In particular \(\mathcal E_N=o(\log N)\) would eliminate the
+physical detector bias for both compact microscopic tests and the
+whole canonical clock band, regardless of gap clustering. Estimate
+\eqref{eq:native-soft-selection-4} is not strong enough for that conclusion.
+\end{theorem}
+
+\begin{proof}
+\emph{Positive channel and exact stationary excess.}
+By its cyclic autocorrelation definition the finite symplectic
+Fourier transform of \(f_N\) is a normalized squared modulus.
+Consequently the actual Weyl conjugation channel
+\[
+                  \Phi(Y)=S_N^{-1}
+                             \sum_v f_N(v)W_vYW_v^*
+\]
+is self-adjoint and positive semidefinite on the normalized
+Hilbert--Schmidt matrix space: every ordinary Weyl \(W_u\)
+is an eigenvector with eigenvalue
+\begin{equation}
+ \gamma_u=\left|S_N^{-1}
+            \sum_{v\in\mathscr B_N}e_N(\sigma(u,v))\right|^2,
+ \qquad \gamma_0=1 .
+ \label{eq:native-soft-selection-5}
+\end{equation}
+Here \(e_N(t)=e^{2\pi i t/N}\), and \(\sigma\) is the
+ordinary integer symplectic pairing in the consistent Weyl
+convention. The channel is unital and trace preserving.
+
+Compress \(\Phi\) to the actual Floquet diagonal matrix subspace.
+In its orthonormal diagonal basis the matrix entries are
+\[
+ D_{ab}=S_N^{-1}\sum_v f_N(v)|(W_v)_{ab}|^2 .
+\]
+This is real symmetric, positive semidefinite and bistochastic,
+by positivity of the compressed channel and unitarity of every
+\(W_v\). Removing its scalar eigenvector gives
+\(D-N^{-1}{\bf1}{\bf1}^T\succeq0\).
+On the other hand the exact squared normalized Weyl coefficient
+of \(E_{ab}\) is \(|(W_v)_{ab}|^2/N\). Thus
+\(p_{ab}=(S_N/N)D_{ab}\), proving the positive matrix in \eqref{eq:native-soft-selection-1}.
+Its diagonal is \(e_a\), and its two-by-two principal minors
+give \(|p_{ab}-\alpha_N|\le\sqrt{e_ae_b}\).
+The exact stationary projector includes all \(N\) actual
+diagonal eigenoperators, giving the trace expression for
+\(\mathcal E_N\) without discarding the scalar.
+
+For each reference eigenangle, the actual short-clock Fej\'er
+cap bounds the number of other phases in an arc of radius
+\(L/N\) by \(C_LN/\log N\).
+The same estimate holds in both orientations. Summing
+\(2\sqrt{e_ae_b}\le e_a+e_b\) over the directed condition
+\(\theta_{ab}\in I\) proves \eqref{eq:native-soft-selection-2}.
+
+\emph{The complete signed bias.}
+For nonnegative \(w_m\), the matrix
+\[
+                    K_{ab}=\sum_m w_m e^{im(\theta_a-\theta_b)}
+\]
+is positive semidefinite, as a nonnegative sum of rank-one
+outer products. The trace pairing of \(K\) with the positive
+real matrix \(G=p-\alpha_N{\bf1}{\bf1}^{T}\) is therefore
+nonnegative. Because \(p\) is real symmetric the pairing,
+independently of the directed gap sign convention, is the
+weighted detector trace minus the weighted full trace
+multiplied by \(\alpha_N\). This proves the lower inequality.
+
+For the upper bound, write \(G=\sum_r g_rg_r^*\), so
+\(\sum_r\|g_r\|^2=\operatorname{Tr}G=\mathcal E_N\).
+The exact pairing is
+\[
+        \sum_r\sum_m w_m
+                   \left|\sum_a\overline{g_r(a)}
+                                      e^{im\theta_a}\right|^2 .
+\]
+Majorize the bounded nonnegative weights on their interval by
+a constant times shifted triangular Fej\'er coefficients
+\((1-|m-m_0|/M)_+\), with \(M=C_0N\) and integer \(m_0\)
+chosen so they are bounded below on the support. Their shifted
+Fourier kernel has absolute value at most
+\[
+ \frac{CN}{1+N^2
+       \operatorname{dist}(\theta_a-\theta_b,2\pi\mathbb Z)^2}.
+\]
+The actual arc cap supplies at most \(CN/\log N\) labels
+in each circular shell of angular width \(1/N\) centered at
+a fixed reference eigenangle. Summing this envelope over
+shells bounds both row and column absolute sums of the
+kernel by \(CN^2/\log N\). Schur's inequality bounds the
+quadratic form for \(g_r\) by \(CN^2\|g_r\|^2/\log N\).
+Summation over \(r\) and division by \(N^2\) prove \eqref{eq:native-soft-selection-3},
+without a decay assumption on the original tent kernel.
+
+\emph{Actual logarithmic stationary bound.}
+The Weyl expansion of \(E_{aa}\) and \eqref{eq:native-soft-selection-5} give exactly
+\begin{equation}
+ e_a=\alpha_N\sum_{u\ne0}\gamma_u
+                      |\langle\psi_a,W_u\psi_a\rangle|^2,
+ \qquad
+ \mathcal E_N=\alpha_N N\sum_{u\ne0}\gamma_u
+     \left(N^{-1}\sum_a|\langle\psi_a,W_u\psi_a\rangle|^2\right).
+ \label{eq:native-soft-selection-6}
+\end{equation}
+For the fixed-proportion ordinary box the two finite geometric
+sums in \eqref{eq:native-soft-selection-5} give, on centered residues and up to the fixed
+symplectic permutation,
+\[
+             \gamma_u\le C_\tau
+                        \prod_{j=1}^2(1+|u_j|)^{-2}.
+\]
+Thus the weighted logarithmic moment
+\(\sum_u\gamma_u(1+\log(2+|u|))\) is bounded uniformly,
+and the tail outside \(|u|_\infty\le N^\delta\) is
+\(O_\tau(N^{-\delta})\).
+
+For some fixed small \(\delta,\eta>0\), the actual diagonal
+second moment obeys
+\begin{equation}
+ N^{-1}\sum_a|\langle\psi_a,W_u\psi_a\rangle|^2
+   \le C\frac{1+\log(2+|u|)}{\log N}+O(N^{-\eta}),
+                   \qquad0<|u|\le N^\delta .              \label{eq:native-soft-selection-7}
+\end{equation}
+To verify uniformity, average the physical Weyl over
+\(J=\lfloor c\log N\rfloor\) true conjugation dates; its
+Floquet diagonal is unchanged. Fixed-order actual finite Weyl
+Egorov and the two-factor product and trace estimates bound
+the squared normalized Hilbert--Schmidt norm of the average
+by the squared area \(L^2\) norm of the corresponding classical
+time average, up to an inverse power. On this growing corridor
+all required fixed derivative norms are bounded by
+\(C_k(1+|u|)^k e^{C_kj}\) along a signed j-step trajectory.
+Choose \(\delta,c\) sufficiently small for their polynomial
+growth to be absorbed in the actual inverse-power symbol
+errors. Diagonal compression is a Hilbert--Schmidt contraction.
+The nonzero character has zero area mean and unit magnitude.
+Actual exponential H\"older mixing bounds its lag-\(j\)
+classical correlation by
+\(\min(1,C(1+|u|)^{C_0}e^{-c_0j})\).
+The sum of this envelope is \(O(1+\log(2+|u|))\), by
+splitting at a fixed multiple of the logarithm. Dividing the
+double correlation sum of the average by \(J^2\) proves \eqref{eq:native-soft-selection-7}.
+Insert it in \eqref{eq:native-soft-selection-6}, use the weighted logarithmic moment, and
+bound all remaining diagonal entries by one. This proves \eqref{eq:native-soft-selection-4}.
+\end{proof}
+
+The exact stationary-excess criterion isolates a quantitative
+missing input. A complete bound on one-time soft unmonitored
+returns, or sharper stationary diagonal moments, is needed;
+a power gap of the consecutively monitored hard aperture
+does not provide either estimate.
+
+
+\subsection{Limits of positive logarithmic spectral filters}
+
+The stationary-excess bound cannot be improved simply by
+optimizing a nonnegative scalar spectral weight within the
+logarithmic correspondence window. In fact the exact optimum
+of this strategy is determined by a strictly positive
+classical spectral density.
+
+\begin{theorem}[Optimal short-time stationary filter]
+\label{thm:native-optimal-soft-short-clock-filter}
+Keep the genuine positive soft channel \(\Phi_N\) and
+\(\alpha_N,\gamma_{N,u}\) from
+Theorem~\ref{thm:native-soft-aperture-stationary-excess},
+with ordinary rectangular side lengths \(\lfloor a_iN\rfloor+O(1)\)
+and fixed small \(a_i>0\).
+For every integer \(L=L_N\to\infty\) with
+\(L\le c_*\log N\), where \(c_*>0\) is sufficiently small,
+\[
+ \inf_{\substack{\deg p\le L\\p(1)=1}}
+ \mathcal F_N(p)
+ =\frac{\alpha_N N}{L+1}\{\rho_{\rm soft}(0)+o(1)\},
+ \qquad
+ \mathcal F_N(p)=\alpha_NN
+ \left(\operatorname{Tr}[\Phi_N p(Q)^*p(Q)]-1\right).
+\]
+Here the infimum is over complex scalar polynomials,
+\(\rho_{\rm soft}\) is a fixed positive continuous classical
+density defined below, and \(\mathcal F_N(p)\ge\mathcal E_N\)
+for each admissible \(p\). The same optimum holds for Laurent
+polynomials supported in any consecutive clock interval of
+length \(L\), and for nonnegative trigonometric polynomials
+of degree at most \(L\) with value at least one at zero.
+\end{theorem}
+
+\begin{proof}
+For every \(\theta\) the exact spectral theorem gives
+\(p(Q)^*p(Q)\succeq P_{\rm stat}\), since the value at the
+stationary eigenphase is one and the remaining spectral
+values are nonnegative. Taking the positive trace pairing
+with \(\Phi_N\) proves \(\mathcal F_N(p)\ge\mathcal E_N\).
+The ordinary Weyl eigenbasis of \(\Phi_N\) gives exactly
+\[
+ \mathcal F_N(p)=\alpha_NN\sum_{u\ne0}
+                  \gamma_{N,u}\|p(Q)W_u\|_{2,N}^{\,2}.
+\]
+In particular, the subtraction of the scalar contribution is exact.
+
+Let \(K\) be the area-preserving classical Koopman operator
+in the sign convention corresponding to \(Q\), and write
+\(a_u(x)=e^{2\pi i u\cdot x}\). For \(u\ne0\) put
+\(c_t(u)=\langle a_u,K^t a_u\rangle_{L^2}\).
+The true nonlinear exponential mixing estimate for these
+characters is
+\[
+ |c_t(u)|\le
+ \min\{1,C(1+|u|)^{C_1}e^{-c_1|t|}\}.
+\]
+Every such sequence is positive definite.
+The fixed-label limiting channel eigenvalue is
+\[
+ \gamma_{\infty,u}=
+ \prod_{j=1}^{2}\left|
+ \frac{\sin(\pi a_j(\mathcal J u)_j)}
+      {\pi a_j(\mathcal J u)_j}\right|^2,
+\]
+with continuous value one for each zero denominator,
+where \(\mathcal J\) is the signed symplectic coordinate
+permutation. The finite centered and infinite weights satisfy
+the uniform bound \(C_\tau\prod_j(1+|u_j|)^{-2}\).
+Define the classical summed correlation coefficients and
+their spectral density by
+\[
+ C_t=\sum_{u\in\mathbb Z^2\setminus0}\gamma_{\infty,u}c_t(u),
+ \qquad
+ \rho_{\rm soft}(\theta)=\sum_{t\in\mathbb Z}C_t e^{-it\theta}.
+\]
+This series is absolutely convergent with exponentially
+decaying coefficients: split the \(u\)-sum at
+\(|u|\le e^{a|t|}\), where \(a>0\) is sufficiently small to
+retain exponential decay in the mixing estimate, and
+use the product Fourier tail \(O_\tau(e^{-a|t|})\) on
+the complement. Thus \(\rho_{\rm soft}\) is continuous
+and bounded. Positivity follows from the positive definite
+correlations. Furthermore, the actual fixed detector
+\(u_0=(1,-2)\) has scalar Schur spectral function
+\(g_\infty(z)=(1-z f_\infty(z))^{-1}\), with
+\(\|f_\infty\|_\infty<1/2\) on the closed disk.
+Consequently its classical density
+\(2\Re g_\infty(e^{-i\theta})-1\) lies between \(1/3\)
+and \(3\). Since \(\gamma_{\infty,u_0}>0\) on the indicated
+small physical box and the other spectral measures are
+nonnegative, \(\rho_{\rm soft}\ge\gamma_{\infty,u_0}/3>0\).
+
+Set
+\(C_{N,t}=\sum_{u\ne0}\gamma_{N,u}
+ \langle W_u,Q^tW_u\rangle_{2,N}\).
+Uniformly for \(|t|\le c_*\log N\),
+\[
+                         |C_{N,t}-C_t|\le C N^{-\eta}
+\]
+for some fixed \(\eta>0\).
+Indeed, retain \(|u|\le N^\delta\), where \(\delta>0\)
+is sufficiently small. Actual finite one-step Weyl
+Egorov, Fourier trace comparison and the derivative envelope
+\(C_k(1+|u|)^k e^{C_k|t|}\) give an inverse-power
+comparison with the classical correlation uniformly there.
+Summation with the finite weights costs a constant; the
+remaining finite and infinite tails are \(O_\tau(N^{-\delta})\).
+For each retained \(u\) the finite geometric sum differs from
+its unit normalized interval integral by
+\(C_\tau(1+|u|)/N\), by a mesh Riemann estimate and bounded
+side rounding. Squaring the averages preserves this
+order. Summing the weight comparison costs
+\(O_\tau(N^{-1+3\delta})\).
+Negative lags follow by conjugation. Choose \(\delta,c_*\)
+sufficiently small in these estimates.
+
+The Toeplitz Gram matrices formed from \(C_{N,t}\) and
+\(C_t\) through lag \(L\) thus differ by \(o(1)\) in
+operator norm. The classical form on the coefficient
+vector of \(p\) is
+\[
+            \int_{-\pi}^{\pi}
+            \rho_{\rm soft}(\theta)|p(e^{i\theta})|^2
+                                     \,\frac{d\theta}{2\pi}.
+\]
+Since the density is bounded away from zero, this form
+and its exact quantum counterpart differ by a relative
+\(o(1)\) uniformly over every coefficient vector, with
+no prior bound on that vector.
+
+For \(\rho=\rho_{\rm soft}\) define the ordinary reproducing
+polynomial \(D_L(\theta)=\sum_{j=0}^L e^{ij\theta}\).
+The equality
+\[
+ p(1)=\int_{-\pi}^{\pi}p(e^{i\theta})
+                 \overline{D_L(\theta)}\,\frac{d\theta}{2\pi}
+\]
+and weighted Cauchy--Schwarz imply
+\[
+ \int\rho|p|^2\,\frac{d\theta}{2\pi}\ge
+ \left(\int\rho^{-1}|D_L|^2\,\frac{d\theta}{2\pi}\right)^{-1}
+ =\frac{\rho(0)+o(1)}{L+1}.
+\]
+The last equality is the Fej\'er approximate-identity
+property applied to the continuous inverse density.
+The explicit choice \(p=D_L/(L+1)\) gives the matching
+upper bound by the same approximate-identity property.
+The relative form comparison proves the stated exact
+quantum optimum. Common Laurent translations preserve
+the quadratic norm because \(Q\) is unitary. Finally,
+the scalar Fej\'er--Riesz theorem factors a nonnegative
+trigonometric polynomial as the squared modulus of an
+ordinary scalar polynomial. Normalizing its value at
+zero reduces the infimum to the case just proved.
+\end{proof}
+
+In particular, the optimal positive filter gives a
+quantity of order \(N/\log N\) at the maximal logarithmic
+clock horizon. This is a lower bound on this particular
+upper-bound procedure, not on the stationary excess:
+nonstationary spectral mass also lies within the filter.
+
+
+\noindent\mbox{BGS-TRACE-1327}.
+\BgsSource{mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md}{Proof and scope}.

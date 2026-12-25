@@ -112,10 +112,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[Complete cyclic itinerary sectors](mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md).** Fine matched and almost-matched cyclic histories in the complete squared trace are controlled, without a random marker. [Exterior marking and absorption](mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) localizes extremely near-unit resonances to actual narrow gaps. The [uniform broad determinant delay and static angular pencil](mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) now give logarithmic inside mixing and a static microscopic gap-count comparison. The unweighted outside density remains open.
 
+**[General analytic hyperbolic resonance law](mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md).** True no-wrap hard quantum compressions converge in weighted trace norm to the classical correlation-resonance determinant. The [simultaneous Gaussian-noise spectral theorem](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) gives complete noisy spectral convergence for sufficiently weak analytic kicked hyperbolic torus maps at and below the logarithmic inverse-dimension regime discussed by Nonnenmacher (2003), with arithmetic threshold obstruction for the broader class. [Exact comparator](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) and [native soft selection](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) delimit what this does and does not imply for the original unmonitored canonical statistics.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1387 registered claims; latest TRACE: BGS-TRACE-1323.**
-Proved at stated scope: 1295; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1391 registered claims; latest TRACE: BGS-TRACE-1327.**
+Proved at stated scope: 1299; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -125,6 +127,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1327](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | Actual stationary soft aperture selection and optimal short-clock filtering obstruction | proved |
+| [BGS-TRACE-1326](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) | Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases | proved |
+| [BGS-TRACE-1325](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold | proved |
+| [BGS-TRACE-1324](mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit | proved |
 | [BGS-TRACE-1323](mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | Actual exterior marking, stationary absorption and microscopic weak-mark localization | proved |
 | [BGS-TRACE-1322](mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) | Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil | proved |
 | [BGS-TRACE-1321](mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | Complete matched and cyclic-near itinerary sectors in the squared canonical statistic | proved |
@@ -137,10 +143,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1314](mathematics/fixed-map/native_relative_scalar_holonomy_and_fixed_Q_mixed_aperture_escape.md) | Relative scalar holonomy on signed apertures and two-sided fixed-map nonlinear escape | proved |
 | [BGS-TRACE-1313](mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) | Superlinear native holonomy centrality and necessity of a supermacro one-design library | proved |
 | [BGS-TRACE-1312](mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md) | Collision-conditioned graph Lyapunov gap and high-order localized physical packets | proved |
-| [BGS-TRACE-1311](mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) | Linear-memory local all-Bloch trace bounds and the full-word compression barrier | proved |
-| [BGS-TRACE-1310](mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words | proved |
-| [BGS-TRACE-1309](mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md) | Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer | proved |
-| [BGS-TRACE-1308](mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) | Uniform all-twist supercritical holonomy and short-path invisibility | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
