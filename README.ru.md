@@ -104,10 +104,12 @@ $$
 
 **[Сверхкритический коридор голономий](mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md).** Квадратичная поправка критической фазы скалярна в нормированной норме Гильберта--Шмидта; режим продолжается на положительную степень. [Гиперболические прямоугольники и дальнее перемешивание](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) дают нецентральное препятствие и его положительную долю в физическом наборе голономий. [Точное давление аддитивных столкновений](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) даёт строго субкубическую оценку ранга при указанных условиях почти инвариантности. Полный канонический предел открыт.
 
+**[Субкубический сингулярный ранг фактического оператора переноса](mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md).** Для полного конечного оператора на длинных временах доказана низкоранговая аппроксимация с произвольной степенной точностью и субкубическая оценка ранга второй степени. [Равномерная теория всех кручений](mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) и [препятствие универсального выделения нулевого кручения](mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) подчёркивают разницу с фиксированной спектральной статистикой. [Локальные оценки и препятствие полной длины слова](mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) контролируют экспоненциально тонкие цилиндры, но не отдельный возврат.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1371 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1307.**
-Доказано в заявленном объёме: 1279; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1375 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1311.**
+Доказано в заявленном объёме: 1283; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -117,6 +119,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1311](mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) | Linear-memory local all-Bloch trace bounds and the full-word compression barrier | proved |
+| [BGS-TRACE-1310](mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words | proved |
+| [BGS-TRACE-1309](mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md) | Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer | proved |
+| [BGS-TRACE-1308](mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) | Uniform all-twist supercritical holonomy and short-path invisibility | proved |
 | [BGS-TRACE-1307](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | Exact signed additive collision pressure and scarcity of coherent near-charge states | proved |
 | [BGS-TRACE-1306](mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | Growing spectral-coordinate support delocalization | proved |
 | [BGS-TRACE-1305](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling | proved |
@@ -129,10 +135,6 @@ $$
 | [BGS-TRACE-1298](mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md) | All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints | proved |
 | [BGS-TRACE-1297](mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | Scale-resolved actual holonomy multiplicativity and noncentral curvature | proved |
 | [BGS-TRACE-1296](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity | proved |
-| [BGS-TRACE-1295](mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md) | Exact algebraic independence of complete trace energies on an explicit lacunary native tower | proved |
-| [BGS-TRACE-1294](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction | proved |
-| [BGS-TRACE-1293](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing | proved |
-| [BGS-TRACE-1292](mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

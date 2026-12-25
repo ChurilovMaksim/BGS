@@ -34940,6 +34940,106 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1308",
+      "title": "Uniform all-twist supercritical holonomy and short-path invisibility",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md",
+      "dependencies": [
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1303",
+        "BGS-TRACE-1304",
+        "BGS-TRACE-1305"
+      ],
+      "dependency_scope": "Independent checks of varying-fibre exact Egorov and coherent shifts, base-independent scalar seam and relative ODE, shifted-grid Gibbs cells, uniform rates, bounded path coherent transport and global h modulus.",
+      "evidence": [
+        "evidence/research/native_all_twist_supercritical_corridor_and_short_path_invisibility/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual polynomial supercritical character approximation and its scalar quadratic phase hold uniformly in every starting physical Bloch fibre, with exact fractional shifts, and bounded stable-unstable base paths have vanishing normalized HS deformation throughout this corridor. No derivative or operator-norm gap claimed.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1309",
+      "title": "Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md",
+      "dependencies": [
+        "BGS-TRACE-1285",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1304",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1308"
+      ],
+      "dependency_scope": "Independent review of low-loss time windows and normalized Gram preconditioning, Jensen exact time covariance, actual physical translation and holonomy from earlier and later sections (no inverse transfer), all-twist adaptive base and frame/Dirichlet localization, common path isometry and positive Bessel trace bound, nonnormal Schur smoothing and singular-product approximation.",
+      "evidence": [
+        "evidence/research/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For actual normalized finite-word predecessor transfer at logarithmic memory, every long power has singular rank at threshold s bounded by C N^(2k-alpha D_k) provided s sqrt(m)/log N tends to infinity, for polynomial long clocks. At degree two the rank is O(N^(3-10^-175)); arbitrary inverse-power low-rank approximation of Heisenberg powers and trace-norm O(N^(3-10^-175)) follow by fixed block product. Same bound for algebraic multiplicity of polynomial-near-unit eigenvalues, independently by Schur and Bessel. This controls the complete finite future transfer, not the distinguished zero twist or full unmarked canonical form factor.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1310",
+      "title": "Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md",
+      "dependencies": [
+        "BGS-TRACE-1285",
+        "BGS-TRACE-1288",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1309"
+      ],
+      "dependency_scope": "Independent review of exact fibre Parseval and scalar twirl, quotient character orthogonality and missing shortest label coset, weighted l1 column norm lower by common sign quadrant, finite primitive cycle monomial selection and actual Parry path weight, Fourier coefficient extraction for nonlocal markers, and localized comparison via exact periodic lattice packing, commuting phase alignment/jitter and canonical weight normalization.",
+      "evidence": [
+        "evidence/research/native_actual_weyl_alias_and_word_marker_readout_obstructions/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual marked Weyl aliases and exact fibre Parseval force exponentially large scalar or local fibre-operator markers if one common multiplier must recover every distinguished-twist probe, and double-exponential weighted Fourier insertion norm. Auxiliary independent edge-phase probes also force exponential nonlocal finite-word marker norm on scalar invariant direction. A nonnative localized-cocycle comparison preserves all bounded periodic marked averages up to o(1), while separating whole canonical V_N values; it is explicitly not the literal physical quantization. Scope universal linear recovery only, not the single unmarked trace or nonlinear reconstruction.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1311",
+      "title": "Linear-memory local all-Bloch trace bounds and the full-word compression barrier",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md",
+      "dependencies": [
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-1309",
+        "BGS-TRACE-1310"
+      ],
+      "dependency_scope": "Independent review of linear-memory uniform finite-word smoothing, adaptive time-window and Bessel proof, exact probability-normalized endpoints/HS sandwich and Perron-Frobenius relative cylinder count with exponentially small geometric boundary cost; actual unitary unforgotten-tail isometry/minmax and exact single periodic prefix path at full memory.",
+      "evidence": [
+        "evidence/research/native_linear_memory_local_cylinder_trace_and_full_word_barrier/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual normalized finite future transfer retains subcubic singular rank for linear memory v up to a fixed fraction of each long clock. Uniform probability-normalized kernel bounds and low-rank sandwiches give corresponding conditional actual all-Bloch moment bounds on exponentially fine symbolic cylinders. Unforgotten future tails yield large near-isometric singular subspaces for shorter-than-memory powers; at full-word resolution the diagonal kernel of any periodic word is a scalar times a unitary and its trace norm is of order N^(2k), so no uniform subcubic nuclear kernel bound extends to the selected word. Signed cancellation for a single fixed twist remains unresolved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

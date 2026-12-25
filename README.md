@@ -104,10 +104,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[Positive-power supercritical holonomy corridor](mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md).** A scalar quadratic correction exhausts the critical holonomy phase in normalized Hilbert--Schmidt norm, and the regime extends by a fixed positive power. [Hyperbolic rectangles and long-clock scrambling](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) give the complementary noncentral obstruction and its actual frame-weight consequence. [Exact additive collision pressure](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) gives an actual subcubic nonlinear aperture rank bound under explicit near-invariance hypotheses. The full unmarked canonical limit is open.
 
+**[Actual finite-transfer subcubic singular rank](mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md).** The whole finite future transfer at long clocks admits inverse-power low-rank approximation and an explicit subcubic rank/count bound at degree two. The [uniform all-twist corridor](mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) and [universal fixed-twist readout obstruction](mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) make the distinction from a selected native spectral statistic explicit. [Linear-memory local bounds and full-word barrier](mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) now control exponentially fine periodic cylinders without asserting an individual return.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1371 registered claims; latest TRACE: BGS-TRACE-1307.**
-Proved at stated scope: 1279; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1375 registered claims; latest TRACE: BGS-TRACE-1311.**
+Proved at stated scope: 1283; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -117,6 +119,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1311](mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) | Linear-memory local all-Bloch trace bounds and the full-word compression barrier | proved |
+| [BGS-TRACE-1310](mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words | proved |
+| [BGS-TRACE-1309](mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md) | Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer | proved |
+| [BGS-TRACE-1308](mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) | Uniform all-twist supercritical holonomy and short-path invisibility | proved |
 | [BGS-TRACE-1307](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | Exact signed additive collision pressure and scarcity of coherent near-charge states | proved |
 | [BGS-TRACE-1306](mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | Growing spectral-coordinate support delocalization | proved |
 | [BGS-TRACE-1305](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling | proved |
@@ -129,10 +135,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1298](mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md) | All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints | proved |
 | [BGS-TRACE-1297](mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | Scale-resolved actual holonomy multiplicativity and noncentral curvature | proved |
 | [BGS-TRACE-1296](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity | proved |
-| [BGS-TRACE-1295](mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md) | Exact algebraic independence of complete trace energies on an explicit lacunary native tower | proved |
-| [BGS-TRACE-1294](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction | proved |
-| [BGS-TRACE-1293](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing | proved |
-| [BGS-TRACE-1292](mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
