@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1415 registered claims: 1323 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1420 registered claims: 1328 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1305 claims)
+### TRACE family (1310 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2541,5 +2541,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1349` | **PROVED** | Independent phase equal-occupation factorial estimate in the actual kick basis |
 | `BGS-TRACE-1350` | **PROVED** | Unrestricted native all-phase Hamiltonian-observation gap and complete kick-basis Markov mixing |
 | `BGS-TRACE-1351` | **PROVED** | Actual critical-rail overlap and classical energy conditional transition compact singular gap |
+| `BGS-TRACE-1352` | **PROVED** | Actual kick-basis irreversibility and complete reversed-cycle cancellation |
+| `BGS-TRACE-1353` | **PROVED** | Complete once-counted cancellation of growing long oriented segment rewirings |
+| `BGS-TRACE-1354` | **PROVED** | Exact two- and three-occupation additive rigidity of the literal 41-power generator |
+| `BGS-TRACE-1355` | **PROVED** | Exact rational-inner coherent return law for the independent-phase comparison |
+| `BGS-TRACE-1356` | **PROVED** | Actual kick-basis spectral arc escape and complete critical dephasing removal |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

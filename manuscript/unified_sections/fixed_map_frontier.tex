@@ -38500,3 +38500,773 @@ This provides a classical singular-gap mechanism for the actual energy kernel, w
 
 \noindent\mbox{BGS-TRACE-1351}.
 \BgsSource{mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md}{Proof and scope}.
+
+
+\subsection{Kick-basis irreversibility and complete reversed-cycle cancellation}
+\label{sec:native-kick-basis-cooperon}
+The fast mixing of the actual stochastic matrix is accompanied by a quantitative lack of reversibility. We can use this to sum and remove the entire reversed cyclic-word relation.
+
+\begin{theorem}[Irreversible transition law and reversed-cycle gap]\label{thm:native-basis-cooperon}
+In the chosen exact kick-generator eigenbasis, with eigenvalues $a_i$ and $P_{ij}=|M'_{ij}|^2$, one has
+\begin{equation}\label{eq:native-kick-irreversibility}
+ \frac1N\sum_{ij}(a_i a_j^2-a_i^2a_j)P_{ij}
+ \longrightarrow\frac9{50000000}>0,
+ \qquad
+ \liminf_N\frac1N\sum_{ij}|P_{ij}-P_{ji}|>0 .
+\end{equation}
+In particular no row or column phase rephasing makes $M'$ symmetric for all sufficiently large $N$, and no antiunitary fixing $A_N$ reverses $M_N$ or $U_N(t)=e^{iNtA_N}M_N$, even up to a scalar, for any real $t$ at those $N$. Define
+\[
+ R_{ij}=\sqrt{P_{ij}P_{ji}},\qquad B_{ij}=M'_{ij}\overline{M'_{ji}}.
+\]
+Then for some fixed $c_*>0$ and sufficiently large $N$,
+\begin{equation}\label{eq:native-kick-cooperon-gap}
+ \|B\|_{2\to2}\le\|R\|_{2\to2}\le1-c_*/\log^2N.
+\end{equation}
+The complete signed subtotal of cyclic reversed-word pairs, disjoint from the ordinary cyclic-rotation relation, is $o(1)$ uniformly for every integer $m\ge C(\log N)^3$ with fixed sufficiently large $C$, at the literal coupling and indeed at any real $t$. Its normalized canonical weighted subtotal tends to zero.
+\end{theorem}
+
+\begin{proof}
+\medskip\noindent\textbf{Exact irreversible moment.}
+Use the ordinary midpoint covariance $M_N\operatorname{Op}(f)M_N^*=\operatorname{Op}(f\circ S)$ with the fixed $S=\left(\begin{smallmatrix}3&4\\2&3\end{smallmatrix}\right)$. Write the actual generator symbol as
+\[
+ \begin{split}
+ r(q)&=(1-\cos14\pi q)(1+\cos2\pi q),\quad b(q)=r(q+1/2),\\
+ a(q)&=\cos14\pi q+r(q)/10+r(q)\sin2\pi q/100-1/10,\\
+ g(q,p)&=a(q)+b(q)[-3\cos2\pi p/5+4\sin2\pi p/5]/100 .
+ \end{split}
+\]
+Let $c_v,d_v$ be Fourier coefficients of $g,g^2$, respectively. Their vertical support has widths one and two, and $c_0=0$. By $S^T(k,l)=(3k+2l,4k+3l)$, the only indices possibly contributing to either
+\[
+ I_{12}=\int g(x)g(Sx)^2\,dx=\sum_v c_{-S^Tv}d_v,\qquad
+ I_{21}=\int g(x)^2g(Sx)\,dx=\sum_v d_{-S^Tv}c_v
+\]
+are $0,\pm(1,-1)$: the vertical conditions are respectively $|l|\le2$, $|4k+3l|\le1$ and $|l|\le1$, $|4k+3l|\le2$. The zero term vanishes.
+
+Here is an exact rational coefficient certificate. The nonzero horizontal Fourier coefficients of $r$ are $r_0=1$, $r_{\pm1}=1/2$, $r_{\pm7}=-1/2$, $r_{\pm6}=r_{\pm8}=-1/4$. Then $b_k=(-1)^kr_k$ and the vertical frequency $-1$ multiplier is $\beta=(-3+4i)/1000$. Consequently
+$c_{1,-1}=c_{-1,-1}=\beta b_1=(3-4i)/2000$ and
+$d_{\pm1,-1}=2\beta(ab)_{\pm1}$.
+The formula
+\[
+ a_k=\tfrac12(\delta_{k,7}+\delta_{k,-7})+r_k/10+
+       (r_{k-1}-r_{k+1})/(200i)-\delta_{k,0}/10
+\]
+gives $(ab)_1=-1/5-3i/1600$. Its only nonzero convolution summands, for $k=-7,-6,-5,1,2,7,8,9$, are respectively
+\[
+ -9/80,\ -1/80+i/800,\ -i/3200,\ 1/20-i/200,\
+ i/800,\ -9/80,\ -1/80+i/800,\ -i/3200.
+\]
+By reality $(ab)_{-1}=\overline{(ab)_1}$, and hence
+\[
+ d_{1,-1}=243/200000-1271i/800000,\qquad
+ d_{-1,-1}=237/200000-1289i/800000 .
+\]
+It follows that
+\[
+ I_{12}=2\Re(c_{-1,-1}d_{1,-1})=-271/10^8,\qquad
+ I_{21}=2\Re(d_{-1,-1}c_{1,-1})=-289/10^8 .
+\]
+The fixed-symbol Weyl product calculus and exact bare covariance show
+$\operatorname{tr}_N(A_NM_NA_N^2M_N^*)=I_{12}+O(N^{-1})$ and
+$\operatorname{tr}_N(A_N^2M_NA_NM_N^*)=I_{21}+O(N^{-1})$.
+Their difference in the kick basis is exactly
+$N^{-1}\sum a_i a_j^2(P_{ij}-P_{ji})$, proving
+\eqref{eq:native-kick-irreversibility}, including the absolute bound by the uniform operator bound on $A_N$. Phase rephasing preserves $P$ so cannot make $M'$ symmetric.
+
+If an antiunitary $\Theta$ fixes $A_N$ and reverses $M_N$ up to scalar, it maps the first real trace above to the second by cyclicity, a contradiction. If instead $\Theta U_N(t)\Theta^{-1}=zU_N(t)^*$, with $|z|=1$, then $\Theta K(t)\Theta^{-1}=K(t)^*$, $K(t)=e^{iNtA_N}$, and $\Theta M_N\Theta^{-1}=z K(t)M_N^*K(t)^*$. The same trace contradiction holds because $K(t)$ commutes with $A_N$. This is generator-preserving symmetry breaking, not a statement excluding arbitrary antiunitaries of an individual matrix in its own eigenbasis.
+
+\medskip\noindent\textbf{Reversed-edge norm.}
+At $\zeta=1$ the all-phase observation gap
+\eqref{eq:native-hamiltonian-observation-log-gap} on centered diagonal matrices, together with the exact compression identity for $Q_N$, gives the real quadratic estimate
+\[
+ \|y\|^2-\Re\langle y,Py\rangle
+ \ge\frac{c^2}{2\log^2N}\|y\|^2,\qquad y\perp\mathbf1 .
+\]
+Indeed twice the left side is the squared unitary defect, while the Hamiltonian commutator is zero. No normality of $P$ is needed.
+
+The real symmetric matrix $R$ is substochastic by row-column Cauchy--Schwarz, so $\|R\|\le1$ and $I-R\succeq0$. For $u=N^{-1/2}\mathbf1$ put
+\[
+ d_0=1-u^TRu=\frac1{2N}\sum_{ij}(\sqrt{P_{ij}}-\sqrt{P_{ji}})^2 .
+\]
+Cauchy--Schwarz applied to $P_{ij}-P_{ji}$ as a difference of squares and $\sum P_{ij}=N$ give $N^{-1}\sum|P_{ij}-P_{ji}|\le 2\sqrt{2d_0}$. Thus \eqref{eq:native-kick-irreversibility} implies $d_0\ge\delta_0>0$ uniformly for large $N$. For any nonnegative real unit $x=\alpha u+y$, $y\perp u$, $\alpha\ge0$, the entrywise inequality $R_{ij}\le(P_{ij}+P_{ji})/2$ yields
+\[
+ 1-x^TRx\ge1-\Re x^TPx\ge c^2\|y\|^2/(2\log^2N).
+\]
+If $\|y\|\ge\eta=\min(1/2,\sqrt{\delta_0}/8)$ this is the required log-square deficit. Otherwise the positive square root of $I-R$ and $\|I-R\|\le2$ yield
+\[
+ \sqrt{1-x^TRx}\ge\alpha\sqrt{\delta_0}-\sqrt2\|y\|
+ \ge\sqrt{1-\eta^2}\sqrt{\delta_0}-\sqrt2\eta
+ \ge\tfrac12\sqrt{\delta_0}.
+\]
+For arbitrary complex $v$, $|v^*Rv|$ and $|v^*Bv|$ are bounded by $|v|^TR|v|$; both matrices are Hermitian. This proves \eqref{eq:native-kick-cooperon-gap} in operator norm.
+
+\medskip\noindent\textbf{Complete reversed cyclic relation.}
+Use cyclic indices $i\bmod m$. For an ordered word $\mathbf j$, write its weight $W_{\mathbf j}=\prod_i M'_{j_i,j_{i+1}}$, least cyclic period $d(\mathbf j)\mid m$, and reversal $\mathbf j_i^{\rm rev}=j_{-i}$. Reversed cyclic partners have identical occupation, hence their common-coupling phases cancel for every real $t$. There are precisely $d(\mathbf j)$ distinct reversed cyclic partners, irrespective of repeated formal shifts. Their full signed sum, including possible overlap with the ordinary cyclic relation, is
+\[
+ \mathcal R_N(m)=\sum_{\mathbf j}d(\mathbf j)
+     W_{\mathbf j}\overline{W_{\mathbf j^{\rm rev}}}
+ =\sum_{\mathbf j}d(\mathbf j)\prod_i B_{j_i,j_{i+1}} .
+\]
+Replacing $d(\mathbf j)$ by $m$ gives $m\operatorname{Tr}B^m$, of modulus at most $mN(1-c_*/\log^2N)^m$. The correction for repetitions uses the uniform kick-basis maximum $\rho_N=\max P_{ij}\to0$ established above. In particular $R_{ij}\le\rho_N$ and $\operatorname{Tr}R^d\le N$. For each proper divisor $d\mid m$ the sum of absolute reversed-products over words of period dividing $d$ is the sum of $d$-word $R$-products to power $m/d$, bounded by $\rho_N^{m-d}\operatorname{Tr}R^d\le N\rho_N^{m/2}$. The total $d$-to-$m$ correction is at most $m^2N\rho_N^{m/2}$.
+
+The overlap with ordinary cyclic pairs occurs exactly for a word invariant under some reflection $j_i=j_{s-i}$ on the cycle. For fixed $s\bmod m$ the invariant vertex labels form a quotient path. In odd length there is one fixed vertex and one midpoint edge; in even length there are either two fixed vertices or two midpoint edges. Each nonfixed edge occurs in an opposite-directed pair along the quotient path, giving $P_{ab}P_{ba}$. There are at least $(m-2)/2$ such pairs. A midpoint edge has its endpoints exchanged by the reflection, so equal labels give a loop factor $P_{aa}\le1$. Bound one factor in each paired edge by $\rho_N$; summing the remaining path product over free quotient labels gives $N$ by row stochasticity. The total overlap, over at most $m$ reflections and $m$ partners per word, is nonnegative and at most $m^2N\rho_N^{(m-2)/2}$.
+
+For all large $N$, $\rho_N\le1/2$. Each of these three error bounds is $o(1)$ uniformly for integers $m\ge C(\log N)^3$ with sufficiently large fixed $C$. Subtracting the overlap proves the distinct reversed-cycle deletion, with no signed-pair overcount. The normalized canonical weighted subtotal is $o(1)$, since the fixed Heisenberg band has $O(N)$ clocks, bounded weights and normalization $N^{-2}$.
+\end{proof}
+
+This direct finite-matrix Cooperon estimate does not assume random independent phases. Its relation to the symmetry-breaking mass in the quantum-graph stationary-phase analysis of Gnutzmann--Altland (2005, Sections IV B--C) is structural. Their metric graphs use directed-bond structure and phase averaging; the all-correlation theorem of Pluha\v{r}--Weidenm\"uller (2014) uses simple connected metric graphs, incommensurate lengths, a finite Perron gap and an exclusion of special bound states. Those hypotheses are not inferred for the present dense odd-dimensional kick-basis matrix or the literal unaveraged phase. In the present exact word expansion the ordinary cyclic diagonal tends to $4$ and the distinct reversed cyclic part tends to zero; the other noncyclic, nonreversed signed terms remain to be evaluated.
+
+
+\noindent\mbox{BGS-TRACE-1352}.
+\BgsSource{mathematics/fixed-map/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation.md}{Proof and scope}.
+
+
+\subsection{Complete cancellation of sparse long oriented-segment rewirings}
+\label{sec:native-kick-basis-long-rewiring}
+Fast mixing can also be combined with exact column orthogonality before summing a growing family of genuine noncyclic equal-occupation pairs. The following argument counts the admitted union without multiplicities.
+
+\begin{theorem}[Long-segment rewiring]\label{thm:native-kick-basis-long-rewiring}
+Fix a band $m\in[aN,bN]$, $0<a<b<\infty$. For sufficiently large fixed $A,B$ put
+\[
+ K=\left\lfloor\sqrt{m/(2B\log^3N)}\right\rfloor,\qquad
+ H=\lceil BK\log^3N\rceil,\qquad L=\lceil AK\log N\rceil .
+\]
+Choose between $3$ and $K$ cuts in an oriented source word, forming consecutive oriented segments of at least $H$ letters each. Reorder these unchanged segments around a target cycle, each used once, with any target root. At each cut ending a segment, require that its old succeeding segment's first label differ from its new succeeding segment's first label. Take the union of all ordered source-target pairs admitting such a description, excluding the cyclic-rotation and cyclic-reversal relations, each actual pair counted once. Its complete signed subtotal is $o(1)$ uniformly on the band and for any real common coupling $t$, including the literal $\tau$. In fact the error is smaller than every fixed inverse power of $N$. The normalized canonical weighted subtotal of this union is therefore zero in the limit.
+\end{theorem}
+
+\begin{proof}
+For large $N$, $K\to\infty$, $H\ge2L$, $L<m/4$, and $KH\le m$. A structural descriptor records the source cut positions, a new cyclic permutation of the segments, and a target root offset. Fix source segment numbering by cut order, with a distinguished first cut, and enumerate target cycles from that distinguished segment before choosing one of the $m$ offsets. The number of descriptors is at most
+$\sum_{k\le K}m^{k+1}k!\le \exp(5K\log N)$ for all sufficiently large $N$. Multiple descriptors may yield the same pair on repeated-label words; uniqueness will be proved on the good-source set below.
+
+\medskip\noindent\textbf{Exact fixed-descriptor cancellation.}
+For segment $a$ let $s_a,e_a$ be its start and end labels, $\ell_a\ge H$ its length in letters, $\sigma,\pi$ the old and new segment successor permutations. Every descriptor is a permutation of the source positions, so preserves occupation exactly: all common-coupling phases cancel in its pair product. Every within-segment edge is shared, giving its squared modulus. Summing unrestricted internal segment labels, the exact signed sum for one descriptor with the required label mismatches is
+\begin{equation}\label{eq:native-kick-rewire-descriptor}
+ D_{\rm desc}=
+ \sum_{\mathbf s,\mathbf e}
+ \prod_{a=1}^k
+ \left[(P^{\ell_a-1})_{s_a,e_a}
+       M'_{e_a,s_{\sigma(a)}}\overline{M'_{e_a,s_{\pi(a)}}}\right]
+ \prod_{a=1}^k{\bf1}_{s_{\sigma(a)}\ne s_{\pi(a)}} .
+\end{equation}
+There are $\ell_a-1$ within-segment edges for $\ell_a$ letters; distinct positions may carry arbitrary labels. The last indicator is a genuine label mismatch, not just changed successor segment number.
+
+Write $m_0=\lceil C_0\log^2N\rceil$ for the actual Markov mixing block. Equation \eqref{eq:native-kick-basis-polylog-mixing} bounds the maximum entrywise deviation of $P^{\ell-1}$ from the constant matrix $N^{-1}\mathbf1\mathbf1^T$ by $2^{-\lfloor(\ell-1)/m_0\rfloor}$. Hence each segment kernel differs from $1/N$ by at most $\delta/N$, where for large $N$ one can take
+\[
+ \delta=2N\exp[-(B\log2/(2(C_0+1)))K\log N]\le N^{-20K}
+\]
+by fixed sufficiently large $B$ (for instance $B\ge 100(C_0+1)$).
+With every segment kernel set to $1/N$ the sum
+\eqref{eq:native-kick-rewire-descriptor} is exactly zero. Indeed fix the start labels; if the mismatch indicators do not vanish, then independently for each end label
+\[
+ \sum_{e_a}M'_{e_a,s_{\sigma(a)}}\overline{M'_{e_a,s_{\pi(a)}}}=0
+\]
+by distinct column orthogonality. The product error in replacing the actual kernels is at most
+$[(1+\delta)^k-1]/N^k\le2k\delta/N^k$. In the remaining boundary factors, each independent end-label sum of absolute products costs at most one by Cauchy--Schwarz of the two unit columns. The $N^k$ start assignments cancel the denominator $N^k$. Thus
+$|D_{\rm desc}|\le2k\delta$ and the entire sum over descriptors is bounded by $2K\delta e^{5K\log N}$, smaller than any inverse power.
+
+\medskip\noindent\textbf{Exceptional source substrings.}
+A source word is good if its $m$ cyclic forward substrings of length $L$ at distinct starts are all different and if none of its forward length-$L$ substrings equals any backward length-$L$ substring, allowing overlapping windows. We estimate discarded words using the exact closed Markov weights $|W_{\mathbf i}|^2=\prod_jP_{i_j,i_{j+1}}$, of total $\operatorname{Tr}P^m\le N$, and the actual uniform maximum $\rho_N=\max P_{ij}\to0$.
+
+For any collection of $f$ forced slots among positions $1,\ldots,m-1$, each with label determined by previous positions, the total closed-word weight is at most $N\rho_N^f$. To see this, omit the closing edge factor $P_{i_{m-1},i_0}\le1$ and use ordinary chronological row transitions, starting at any of $N$ labels. Every forced next label costs at most $\rho_N$, and every free next step sums to one. For equality of two distinct forward windows, rotate the starts to $0,d$ with $1\le d\le m/2$ (swap if necessary). Since $L<m/4$, both windows are unwrapped in this chart. The equality forces exactly $L$ later slots $i_{d+j}=i_j$ for $0\le j<L$, also when they overlap. For a forward/backward coincidence, the comparisons have the form $i_j=i_{s-j}$ on an interval of $L$ positions, with cyclic reflection $j\mapsto s-j$. The reflection has at most two fixed positions, so at least $(L-2)/2$ distinct nontrivial unordered pairs occur, each counted at most twice. They are disjoint. In the ordinary cyclic index chart choose the later member of each pair as forced by the earlier. This gives at least $(L-2)/2$ different forced slots, with no issue at the seam. Union over at most $m^2$ comparisons of each type gives
+\[
+ \sum_{\mathbf i\ {\rm bad}}|W_{\mathbf i}|^2
+ \le2m^2N\rho_N^{(L-2)/2}.
+\]
+A positional descriptor is a bijection of source words. Cauchy--Schwarz bounds its absolute bad-source contribution (even with any additional indicators) by
+\begin{equation}\label{eq:native-kick-rewire-bad-substrings}
+ \sum_{\mathbf i\ {\rm bad}}|W_{\mathbf i}W_{\pi_{\rm pos}\mathbf i}|
+ \le (2m^2N\rho_N^{(L-2)/2})^{1/2}
+        (\operatorname{Tr}P^m)^{1/2}
+ \le\sqrt2\,mN\rho_N^{(L-2)/4}.
+\end{equation}
+For all large $N$, $\rho_N\le1/2$. Thus $A\ge100$ suffices to make the sum of \eqref{eq:native-kick-rewire-bad-substrings} over at most $e^{5K\log N}$ descriptors smaller than every fixed inverse power. The common global $L$ is used across all $k$, rather than a descriptor-dependent threshold.
+
+\medskip\noindent\textbf{Once-counted union on good sources.}
+Fix a good source and an admitted target, temporarily choosing one admissible descriptor. Its target intervals are unchanged oriented segments of length at least $2L$, with genuine next-label mismatch at every right endpoint. Call a target position detectable if it is the final position of a forward match of length at least $2L$ with some source run, continued forward until the first mismatch. Every true segment makes its own right endpoint detectable: the whole unchanged segment matches, and the next labels differ.
+
+Conversely any forward matching run of length at least $2L$ contains a subinterval of $L$ letters wholly inside one true unchanged segment. A length-$2L$ interval crossing one boundary has a piece of length at least $L$; if it crosses more boundaries it contains an intermediate whole segment of length at least $2L$. The argument holds on the cyclic seam by unwrapping the compared interval. The $L$-letter window in that segment agrees with the original source segment's window. Source goodness implies that the tested match must have that source positional alignment, since no two distinct source starts give the same length-$L$ window. It must continue to the segment's right endpoint because all its remaining within-segment letters coincide, and it cannot continue beyond it because the two next labels differ. Hence every detectable endpoint is a true target cut. A full-cycle forward match is also impossible by the same compulsory mismatch.
+
+Thus the detectable set, determined solely by the ordered pair and the common $L$, is exactly the target cut set. Between successive detected cuts the target interval's first $L$ letters identify its unique original source start. Every source cut, positional assignment, successor ordering, and target root offset in the fixed convention are therefore determined. This proves unique description across all possible admissible $k$. The argument needs neither distinct individual labels nor a mismatch of predecessor labels. No good-source descriptor belongs to the cyclic-rotation relation by the absence of a full-cycle forward match. It cannot belong to the cyclic-reversal relation either, since a forward-aligned length-$L$ window of an unchanged segment would then equal a backward source window, excluded by goodness.
+
+The signed good-source descriptor sum is consequently the exact once-counted good-source subtotal of the theorem. For bad sources the once-counted union is always bounded in absolute value by the sum of absolute bad-source descriptor products, because every admitted pair has at least one descriptor and the product is the same for all its descriptions. The difference between all-descriptor and good-source descriptor sums is bounded by the same estimate \eqref{eq:native-kick-rewire-bad-substrings}. Combining these with the fixed-descriptor cancellation proves the claimed exact union estimate.
+\end{proof}
+
+The removed class may have a growing number of reconnections, but each admitted oriented segment is long and each changed successor is genuinely a different label. Arbitrary short and dense reorderings, coincident-next-label cuts, and unequal occupations are outside this theorem. It is a direct cancellation at the common phase, not evaluation of an independent phase ensemble or of the remaining full interference.
+
+
+
+\subsection{Full logarithmic-cubed long-segment union by a protected-suffix selector}
+\label{sec:native-kick-basis-full-long-rewiring}
+The square-root bound on the number of cuts in Theorem~\ref{thm:native-kick-basis-long-rewiring} can be removed without assuming generic words. Independent endpoint orthogonality is multiplicative, and a local selector for repeated-substring ambiguity avoids a global exceptional-word overcount.
+
+\begin{theorem}[Maximum-range long-segment rewiring]\label{thm:native-kick-basis-full-long-rewiring}
+Fix $0<a<b<\infty$ and $D>0$. For sufficiently large fixed $A,B$, put
+\[
+ L=\lceil A\log N\rceil,\qquad H=\lceil B\log^3N\rceil,\qquad
+ K=\lfloor m/H\rfloor,\qquad aN\le m\le bN.
+\]
+Use exactly the once-counted union of Theorem~\ref{thm:native-kick-basis-long-rewiring}, with each unchanged oriented segment of length at least $H$, genuine differing succeeding labels at every cut, and $3\le k\le K$ cuts. Exclude ordinary cyclic-rotation and cyclic-reversal pairs. Then its complete signed subtotal at every real common coupling $t$, including the literal $\tau$, is $O_D(N^{-D})$ uniformly on the band. Here $K$ is the maximum possible number of length-$H$ segments; no absence of repeated labels or substrings is assumed in the union.
+\end{theorem}
+
+\begin{proof}
+Fix a total order on the finite set of structural descriptors of source cuts, changed cyclic order, and target root offset, including all $k$ in range. Each descriptor $p$ defines a positional permutation $\pi_p$. There are at most $m^{k+1}k!\le N^{3k+2}$ descriptors of size $k$, and the target permutation is a bijection on all words, whose squared weights sum to $\operatorname{Tr}P^m\le N$. The phases cancel by exact occupation equality.
+
+\medskip\noindent\textbf{Local substring exceptions.}
+Call a bad comparison any equality of distinct forward $L$-substrings, or of a forward and a backward $L$-substring, including overlaps. There are at most $2m^2$ possible comparisons. For a fixed descriptor $p$, call one of its source segments bad if an actually satisfied bad comparison touches it (one of the two windows intersects the segment). This terminology is internal to the proof; all source words will be included in the final union.
+
+For a specified subset $S$ of $p$'s $k$ segments, we claim
+\begin{equation}\label{eq:native-full-rewire-bad-local}
+ \sum_{\mathbf i:\ \text{all segments in }S\text{ bad}}|W_{\mathbf i}|^2
+ \le N\beta^{|S|},\qquad
+ \beta=(2m^2)\rho_N^{(L-4)/12},\quad \rho_N=\max_{ij}P_{ij}.
+\end{equation}
+On a word in this set, choose one witnessing comparison per segment of $S$, at most $(2m^2)^{|S|}$ choices. Since $H\gg L$, every window meets at most two consecutive segments; a window touching a specified segment has a piece of at least $L/2$ letters in that segment or an immediate neighbor. Thus among the segments containing such large pieces of the chosen windows there are at least $|S|/3$ distinct segments (their own positions and their two neighbors cover $S$). In each select one such piece. A distinct-forward comparison has no fixed paired position, and a forward/backward comparison is a reflection with at most two fixed positions. Hence the equality graph on source positions, generated by all selected comparisons, has at least $|S|(L/2-2)/3$ nonisolated vertices, counted in disjoint segments. Each nontrivial connected component contains at least two vertices, so at least $|S|(L-4)/12$ positions are forced from earlier ones by taking the earliest chronological position of each component as its representative. This count does not assume independent equality constraints.
+
+For $f$ forced slots, the actual closed Markov weight is at most $N\rho_N^f$ as in the previous forced-slot argument: drop the closing factor and use row stochasticity at free steps, the maximum at a forced step. Union over witness choices proves \eqref{eq:native-full-rewire-bad-local}. For $S=\varnothing$ take the bound $N$. Since $\rho_N\to0$, for all large $N$ it is at most $1/2$, and fixed sufficiently large $A$ makes $\beta$ smaller than any prescribed fixed power of $N^{-1}$. The global comparison bound proved earlier also gives
+\begin{equation}\label{eq:native-full-rewire-bad-global}
+ \sum_{\mathbf i:\ \text{any bad comparison}}|W_{\mathbf i}|^2
+ \le 2m^2N\rho_N^{(L-2)/2}.
+\end{equation}
+A forward collision has $L$ forced later positions in a rotated chart, even if overlapping; a reflected collision has at least $(L-2)/2$ disjoint forced pairs, so this bound includes the cyclic seam.
+
+\medskip\noindent\textbf{Protection of a good segment.}
+Fix a source word admitted by $p$, and a valid competing descriptor $q$ giving the same target and obeying the genuine succeeding-label mismatches. Whenever a $q$ target segment overlaps a good $p$ target segment in at least $L$ consecutive letters, their source positional alignments coincide there: the $L$-window within that overlap corresponds to two equal forward source windows, the $p$ one touching a good segment, so their starts must coincide. Both positional maps increase by one along their segment, hence agree throughout the overlap.
+
+There cannot be such an aligned $q$ segment ending strictly inside the $p$ segment, for its next source label and next target label would coincide, violating its mismatch. There cannot be two interior $q$ cuts in the $p$ segment, since the complete $q$ segment between them has length at least $H\ge2L$ and would end in the interior with aligned labels. If exactly one interior cut exists, the overlap portion before it must have length less than $L$ by the same contradiction. The remaining $q$ segment therefore aligns on the rest of the good $p$ segment, of length at least $H-L\ge L$, and must end precisely at the $p$ right endpoint: its next label differs there by the $p$ mismatch. If no interior cut exists, the $q$ segment covering this interval similarly aligns and cuts at the $p$ right endpoint. This reasoning is on each cyclic interval unwrapped along its orientation, so also applies across the seam. Consequently every valid competitor protects the entire suffix of offsets $L,\ldots,\ell_a-1$ of a good $p$ segment: the positional alignment agrees on the suffix, the cut lies at its right endpoint, and no cut lies strictly within that suffix. Predecessor-label coincidence is allowed.
+
+\medskip\noindent\textbf{Canonical selector and its dependency.}
+For a subset $T$ of the $k$ segments of $p$, restrict earlier competing descriptors $q$ to agree with $p$ positionally on each protected suffix outside $T$, have its cut at that suffix's right endpoint, and no strictly interior cut. This restriction is structural, independent of labels. Define $C_T(\mathbf i)$ as the indicator that no such earlier descriptor also gives the same target and obeys the mismatches. The $p$ mismatch is enforced separately. On $p$-admitted words $C_{[k]}$ is the exact once-counting selector.
+
+We verify which source labels must be tested by $C_T$. Target equality on all protected positions is automatic by positional agreement. At every other target position both permutations use unprotected source labels, since the permutations agree bijectively on the protected set. At a protected right endpoint the competitor's old source successor is the same as $p$'s, and after target equality its new successor label is also the same as under $p$. Its mismatch is thus automatic on $p$-admitted words and can be omitted from the definition of the tests. For any other competing cut, its source endpoint is unprotected. Its old source successor is then unprotected or the first protected letter of a suffix. Its new successor, if protected, must be the first protected letter, because otherwise the corresponding target cut would lie strictly inside the protected suffix. Consequently the remaining tests involve only complete labels of segments in $T$ and first $L+1$ letters (offsets $0,\ldots,L$) of segments outside $T$. Define $C_T$ by these reduced tests on all words; on $p$-admitted words it is equivalent to the actual restricted predicate.
+
+If $a\in T$ is a good segment on a $p$-admitted word, the protection lemma forces every valid competitor to protect it automatically. Thus $C_T(\mathbf i)=C_{T\setminus\{a\}}(\mathbf i)$ there. Introduce finite Möbius differences
+\[
+ V_S=\sum_{T\subseteq S}(-1)^{|S|-|T|}C_T,\qquad
+ C_{[k]}=\sum_{S\subseteq[k]}V_S .
+\]
+One has $|V_S|\le2^{|S|}$, and it depends only on full labels of $S$ and first $L+1$ labels elsewhere. On $p$-admitted words $V_S$ vanishes unless every segment in $S$ is bad: if some $a\in S$ is good, terms indexed by $T$ and $T\cup\{a\}$ cancel. This is the purpose of the local bound \eqref{eq:native-full-rewire-bad-local}, rather than an exceptional probability multiplied by all descriptors.
+
+\medskip\noindent\textbf{Independent suffix cancellation.}
+Let $D_{p,S}$ be the signed sum for descriptor $p$ with its true mismatch indicators and factor $V_S$. Condition on full labels in $S$ and first $L+1$ labels of each other segment. All start labels are fixed. For a segment outside $S$, denoting its last fixed prefix label by $t_a$, its as-yet unconditioned internal path sum ending at $e_a$ is $(P^{\ell_a-1-L})_{t_a,e_a}$. Its boundary factors are exactly $M'_{e_a,s_{\sigma(a)}}\overline{M'_{e_a,s_{\pi(a)}}}$. The dependency check makes each such endpoint sum independent at fixed conditioned labels. The true mismatch indicator depends only on start labels. Therefore the flat kernel $J=N^{-1}\mathbf1\mathbf1^T$ in each outside-$S$ endpoint sum contributes zero by distinct-column orthogonality, and we may replace \emph{each} outside-$S$ kernel simultaneously by $P^{\ell_a-1-L}-J$.
+
+Now $\ell_a-1-L\ge(B/2)\log^3N$ for large $N$. The actual power mixing gives every centered kernel entry modulus at most $\delta/N$, with
+\[
+ \delta=2N\exp[-B\log2\,\log N/(2(C_0+1))]
+\]
+for sufficiently large $N$. Fixed large $B$ makes $\delta\le1/2$. The original kernel entries are at least $(1-\delta)/N$, so the centered modulus is at most $2\delta$ times the original entry. Taking absolute values after the exact endpoint cancellations and restoring the original nonnegative internal $P$ sums gives
+\[
+ |D_{p,S}|\le(2\delta)^{k-|S|}
+     \sum_{\mathbf i:\ p\ {\rm mismatch}}
+        |V_S(\mathbf i)|\,|W_{\mathbf i}W_{\pi_p\mathbf i}|
+ \le N(2\delta)^{k-|S|}2^{|S|}\beta^{|S|/2}.
+\]
+The last step uses \eqref{eq:native-full-rewire-bad-local}, the support of $V_S$, and Cauchy--Schwarz with the target-coordinate bijection. Couplings between conditioned prefix labels are allowed; no factorization of the selector is presumed. Summing over $S$ bounds the canonical selected contribution for $p$ by $N(2\delta+2\sqrt\beta)^k$. Choose $A,B$ so that the parenthesis is at most $N^{-(D+10)}$. Now summing over at most $N^{3k+2}$ descriptors per $k$, and all $3\le k\le K$, gives $O_D(N^{-D})$. By the canonical selector exactly one descriptor is counted for every admitted pair, regardless of repeated labels or multiple descriptions.
+
+\medskip\noindent\textbf{Cyclic exclusions.}
+A pair in this union that also belongs to an ordinary rotation or reversal relation must have a globally bad source: if globally good, any full forward alignment must agree with an unchanged segment on a length-$L$ window and cannot pass its genuine right-cut mismatch; a full backward alignment gives a forbidden forward/backward coincidence of such a window. For each source there are at most $2m$ formal cyclic rotation or reversal assignments. Each is a positional bijection on words. By Cauchy--Schwarz, \eqref{eq:native-full-rewire-bad-global} and the total closed-weight bound, the entire absolute overlap is at most
+$2m\left(2m^2N\rho_N^{(L-2)/2}\cdot N\right)^{1/2}
+=O(m^2N\rho_N^{(L-2)/4})$. Enlarging $A$ makes this $O_D(N^{-D})$ and subtracting it completes the proof.
+\end{proof}
+
+In particular the admitted segment lengths need only be of order $\log^3N$, with as many as $m/\log^3N$ reconnections. The proof removes all description ambiguity in that class. It neither controls equal-occupation rewirings with arbitrary short segments or coincident succeeding labels nor sums the remaining full signed word interference.
+
+
+
+\subsection{Exact complete long matching-run union at fixed cyclic alignment}
+\label{sec:native-kick-basis-long-match-union}
+The same kick-basis power mixing controls an exact signed run union, even if the unmatched tails are arbitrary and their occupations are unequal.
+
+\begin{proposition}[Fixed-alignment matching-run subtotal]\label{prop:native-kick-basis-long-match-union}
+Fix $m\in[aN,bN]$, $0<a<b$, and $D>0$. In the ordered word-pair expansion of $|\operatorname{Tr}U_N(t)^m|^2$, select all pairs whose labels in the kick-generator eigenbasis coincide at the same clocks over at least one cyclic uninterrupted run of $H=\lceil C_D\log^3N\rceil$ positions. With fixed sufficiently large $C_D$, their signed subtotal, counted once for the whole union, is $1+O_D(N^{-D})$ uniformly on the band and for every real common coupling $t$. The same holds for any fixed cyclic relative root alignment of the two words. This is not a once-counted union over all distinct relative alignments.
+\end{proposition}
+\begin{proof}
+Let $Q=\operatorname{Ad}U_N(t)$ on the matrix Hilbert space and $D_A$ be its exact projection onto the kick-basis diagonal. The condition that the two labels coincide at a given position is exactly a $D_A$ insertion at that clock in the expansion of $\operatorname{Tr}_{HS}Q^m=|\operatorname{Tr}U_N(t)^m|^2$. For any subset of selected clock positions, impose $D_A$ there and leave all other factors unrestricted. This is the actual signed hard-mask trace.
+
+For Boolean equality indicators $x_j$, cyclic indices $j\bmod m$, put $I_s=\{s,s+1,\ldots,s+H-1\}$. The exact long-run union indicator is
+\begin{equation}\label{eq:native-long-run-union-polynomial}
+ 1-\prod_{s\bmod m}\left(1-\prod_{j\in I_s}x_j\right)
+ =-\sum_{\varnothing\ne T\subset\mathbb Z/m}(-1)^{|T|}
+                   \prod_{j\in\cup_{s\in T}I_s}x_j .
+\end{equation}
+Here repeated Boolean powers reduce to one. Group terms by the covered subset $S=\cup_{s\in T}I_s$; eventually $H<m$. For each proper covered subset, write its $k$ cyclic connected components as linear intervals of lengths $\ell_i\ge H$ separated by uncovered positions. Each covering $H$-interval lies in one component. A component of length $H+d$ has first and last covering starts separated by $d$, with all consecutive start gaps in $\{1,\ldots,H\}$. The alternating coefficient $c_d$ for this component before the overall minus sign has generating series
+\[
+ \sum_{d\ge0}c_d z^d
+ =-\sum_{r\ge0}(-1)^r(z+\cdots+z^H)^r
+ =-\frac{1-z}{1-z^{H+1}} .
+\]
+This counts $r+1$ starts for $r$ positive gaps, including $c_0=-1$. Thus $|c_d|\le1$, and every grouped proper-subset coefficient of \eqref{eq:native-long-run-union-polynomial} has modulus at most one.
+
+For full cyclic coverage, a start set of size $k$ has all $k$ cyclic positive gaps at most $H$, summing to $m$. Count ordered gaps with a distinguished start by multiplying by $m$ and dividing by $k$. Its full-cover alternating coefficient before the overall minus sign is exactly
+\[
+ \sum_{k\ge1}(-1)^k\frac{m}{k}[z^m](z+\cdots+z^H)^k
+ =-m[z^m]\log\frac{1-z^{H+1}}{1-z}
+ =(H+1){\bf1}_{H+1\mid m}-1.
+\]
+Its modulus is at most $H$. This accounts for all cyclic overlaps in the run union, not just disjoint run placements.
+
+Apply these coefficients linearly to the exact hard-mask traces. Every $Q,D_A$ preserves the scalar and traceless subspaces and acts as one on the scalar. The sum of all coefficients on the scalar is the Boolean polynomial \eqref{eq:native-long-run-union-polynomial} at all $x_j=1$, namely one.
+
+On the centered matrix space the compression $D_A QD_A=P$ on diagonal vectors is independent of $t$. By the already proved mixing theorem, $\|P^j|_{\mathbf1^\perp}\|\le2^{-\lfloor j/m_0\rfloor}$ with $m_0=\lceil C_0\log^2N\rceil$. Each proper covered subset with $k$ components contains the corresponding length-$\ell_i$ blocks of $D_A$ projections and $\ell_i-1$ intervening copies of $Q$. Cyclically cut at an uncovered position, and bound the other unrestricted $Q$ factors by one. The centered mask-trace modulus is at most
+$N^2\prod_i 2^{-\lfloor(\ell_i-1)/m_0\rfloor}$.
+There are at most $m^{2k}$ covered proper subsets of $k$ components by their starts and ends. The total grouped proper-mask modulus on the centered part is bounded by
+\[
+ N^2\sum_{k\ge1}
+ \left(m^2\,2^{-\lfloor(H-1)/m_0\rfloor}\right)^k=O_D(N^{-D})
+\]
+for fixed sufficiently large $C_D$. The full-cover mask reduces to $P^m$ on diagonal matrices, and its centered trace including the coefficient costs at most $HN^2\,2^{-\lfloor m/m_0\rfloor}=O_D(N^{-D})$. Adding the scalar contribution proves the result. Rotating only the second rooted word is a permutation of the word set preserving its weight and common-coupling phase, so the same result holds for each fixed shift of relative roots.
+\end{proof}
+For a single alignment the complementary no-long-run subtotal is therefore $|\operatorname{Tr}U_N(t)^m|^2-1+O_D(N^{-D})$. Summing the aligned union indicators over all $m$ relative root shifts gives $m+O_D(N^{1-D})$, with multiplicity across shifts, consistent with the ordinary cyclic diagonal. Intersections between different relative alignments remain distinct signed statistics; this proposition does not estimate their once-counted union.
+
+
+\noindent\mbox{BGS-TRACE-1353}.
+\BgsSource{mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md}{Proof and scope}.
+
+
+\subsection{Exact two-occupation rigidity of the kick spectrum}
+\label{sec:native-kick-two-occupation}
+
+The generator eigenenergies at every \(N=41^n\), \(n\geq1\), satisfy the additive Sidon property
+\[
+ a_i+a_j=a_k+a_l\quad\Longrightarrow\quad
+ \{i,j\}=\{k,l\}\quad\text{as multisets}.
+\]
+Repetitions are permitted. In particular for every homogeneous polynomial \(P\) of degree two on \(\mathbb C^N\),
+\[
+ \lim_{L\to\infty}\frac1L\int_0^L
+ |P(e^{ita_1},\ldots,e^{ita_N})|^2\,dt
+ =\int_{\mathbb T^N}|P(z)|^2\,dz ,
+\]
+where the torus measure is normalized Haar measure. This is obtained by expanding in occupation monomials, and integrating the distinct real frequencies. The theorem does not give noncollision of occupation vectors of degree comparable to \(N\), a scalar-time convergence rate, or an estimate at the literal kick.
+
+\paragraph{Local spectral data.}
+Use the \(41\)-adic place with \(i\equiv9\pmod{41}\), put \(\pi=\zeta_N-1\), \(v(\pi)=1\), \(e=v(41)=40N/41\), and \(\eta=\sum_{j=1}^{40}(-1)^{j+1}\pi^j/j\).
+The common affine normalization \(\theta=(200a-180)/(-49\eta^2)\) preserves equality of pair sums. Recall the open Jacobi tile analysis: the \(41^k\)-site translated tile roots are \(\theta_{k,\beta,b}(u)\), where \(\beta\) is one of 41 base branches, \(0\le b<41^{k-1}\), and \(v(u)\ge R_k\), with \(R_1=40\), \(R_k=41^{k-1}-1\) for \(k\ge2\). The first and second divided differences have the base leading coefficients of \(\beta'(0)\) and \(\beta_2\), respectively, with valuations \(m_\beta\in[8,15]\) and \(-s_\beta\), \(s_\beta\in[0,7]\). Same-base root gaps have valuation
+\[
+v(\theta_{k,\beta,b}-\theta_{k,\beta,c})
+ =41^{1+v_{41}(b-c)}+m_\beta-1\qquad (b\ne c).
+\]
+At a join of length \(Q=41^k\) the exact child parameter is \(u_a=(\zeta_N^{Qa}(1+\eta u)-1)/\eta\); the analytic Schur correction has Tate valuation at least \(3Q-32\), and its first divided difference at least \(2Q-31\).
+
+Two additional finite calculations in the same residue field give:
+\begin{itemize}
+\item All \(861\) unordered pair multisets of the forty-one base eight-jets (coefficients of \(\eta^0,\ldots,\eta^7\)) have distinct sums.
+\item Among distinct base branches of equal derivative order \(m\), the eight-jets of \(\eta^{-m}\beta'(0)\) are pairwise nonproportional over \(\mathbb F_{41}\).
+\end{itemize}
+The exact continuant/Hensel replay extends the base calculation to precision \(38\). Its branch residual valuation is at least \(38\), derivative valuation \(s_\beta\), hence root accuracy at least \(38-s_\beta\). The highest needed numerator derivative coefficient has degree \(s_\beta+m_\beta+7<38-s_\beta\); the denominator and value requirements are smaller. Thus the retained jets are exact. At widths \(1,\ldots,8\) the pair-sum excess counts are \(820,694,501,406,300,195,81,0\); the counts of proportional derivative pairs are \(62,57,15,12,8,5,2,0\). The calculation includes repeated pair labels and uses only \(\mathbb F_{41^2}\) arithmetic.
+
+\paragraph{Derivative separation.}
+For a tile root \(\mu\), the identity
+\[
+\mu'(x)-\mu'(y)=(x-y)\bigl(\mu[x,x,y]+\mu[x,y,y]\bigr)
+\]
+has on the right a parenthesized factor of exact valuation \(-s_\beta\), since the second divided differences share a nonzero leading coefficient and \(2\) is a unit. At a join of length \(Q\), the derivative of the translated child is \(\zeta_N^{Qa}\mu'(u_a)\). Its difference from \(\mu'(0)\) has valuation at least \(Q-1-s_\beta\): \(v(u_a)\ge Q-1\) at zero, the factor \(\zeta_N^{Qa}-1\) costs at least \(Q\), and the join derivative error is at least \(2Q-31>Q-1-s_\beta\). Thus every tile derivative differs from its base derivative by valuation at least \(40-s_\beta>m_\beta+7\).
+
+Moreover, for two different lower tile indices \(r,t\) in the same branch at any level \(k\),
+\[
+v(\theta'_{k,\beta,r}(0)-\theta'_{k,\beta,t}(0))
+ =41^{1+v_{41}(r-t)}-1-s_\beta .
+\]
+Indeed at their first separating join of length \(Q_0=41^{1+v_{41}(r-t)}\) the child parameters differ with exact valuation \(Q_0-1\), so the displayed divided-difference identity supplies the leading term. The child derivative factors differ at valuation \(Q_0\) and their multiplication by a derivative has valuation \(Q_0+m_\beta\); the join correction is also strictly higher. All subsequent join derivative errors and parameter shifts have valuation at least \(Q_{\rm later}-1-s_\beta>Q_0-1-s_\beta\), preserving the leading term.
+
+\paragraph{Macro-digit expansion.}
+Take \(Q=41^k\le N/41\), \(h=Q/41\). Write \(b=r+hA\), \(0\le r<h\), \(0\le A<N/Q\), and \(\mu_r=\theta_{k,\beta,r}\). Put \(\Delta=\zeta_N^Q-1\), \(v(\Delta)=Q\). Composing all higher shifts multiplicatively, the full root equals \(\mu_r(u_A)\) up to error of valuation at least \(3Q-32\), where \(u_A=((1+\Delta)^A-1)/\eta\).
+The full integer \(A\), including every higher digit, satisfies the finite binomial expansion \(u_A=A\Delta/\eta+O_v(2Q-1)\), with \(v(u_A)\ge Q-1\). Here \(O_v(c)\) denotes valuation at least \(c\).
+The exact Taylor identity using the second divided difference now yields
+\[
+ \theta_{n,\beta,r+hA}(0)=
+ \mu_r(0)+(\Delta/\eta)A\mu'_r(0)
+ +(\Delta/\eta)^2 A^2\beta_2+O_v(2Q-1-s_\beta).
+\]
+In fact the linear binomial error has valuation at least \(2Q-1+m_\beta\), the quadratic substitution error at least \(3Q-2-s_\beta\); replacing the second divided difference by \(\beta_2\) costs an extra valuation unit, and \(3Q-32\ge2Q-1-s_\beta\).
+For \(A-C\not\equiv0\pmod{41}\), subtracting two roots with the same lower residue and retaining the first-order term gives
+\[
+ \frac{\theta_{n,\beta,r+hA}-\theta_{n,\beta,r+hC}}{\Delta/\eta}
+ =(A-C)\mu_r'(0)+O_v(Q-1-s_\beta).
+\]
+
+\paragraph{Excluding collisions.}
+An equality of pair sums first forces the same unordered base labels by the base eight-jet check: the translation and join variations begin above valuation 7. This already settles \(n=1\).
+If the two base labels are distinct, \(\beta,\gamma\), rearrange to equality of two same-label differences, one within each branch. A zero difference forces the other to vanish by simplicity. Otherwise equality of gap valuations gives a common differing-digit scale \(Q\) and \(m_\beta=m_\gamma=m\), since distinct powers of 41 cannot differ by a number in \([-7,7]\). Dividing by \(\Delta/\eta\) and applying the preceding difference expansion gives proportional normalized base derivative jets over \(\mathbb F_{41}\): errors have valuation at least \(Q-1-\max(s_\beta,s_\gamma)\ge33>m+7\), and changing any integer digit difference to its residue changes the product only at valuation at least \(e+m\). This contradicts the second exact base check.
+
+Suppose all four roots lie in a single branch \(\beta\). Write their indexed equality as \(\theta_a+\theta_b=\theta_c+\theta_d\) and suppose the two pair multisets differ. Neither difference in any matching can vanish, by simplicity. Match \(a\) to \(c\), \(d\) to \(b\). The gap formula yields a common scale \(Q\) with \(h=Q/41\), so these pairs separately have lower residues \(r,t\bmod h\). Their macro-digit differences \(D_1,D_2\) are units at 41. The difference expansion implies
+\[
+ D_1\mu_r'(0)-D_2\mu_t'(0)=O_v(Q-1-s_\beta).
+\]
+By the shared derivative leading coefficient \(D_1\equiv D_2\pmod{41}\). Since \(e=40N/41\ge40Q\), removing \((D_1-D_2)\mu_t'\) costs only higher valuation. Derivative separation then forces \(r=t\): if they differ, \(41^{1+v_{41}(r-t)}<Q\). This establishes a prefix property for \emph{any} matching of nonzero equal same-base differences: their lower residues at the common differing-digit scale agree.
+
+All four roots now share their lower residue. Their macro-index sums agree modulo 41. In the quadratic expansion the linear sum has valuation at least \(Q-1+m_\beta+e>2Q-2-s_\beta\). Therefore the quadratic sum must vanish at its leading order, which forces the macro-index square sums to agree modulo 41 as well. In \(\mathbb F_{41}\) two-element multisets of equal sums and equal square sums are equal, since their products agree. The two matching digits here are distinct (the original matched differences have nonzero digit differences), so the matching of equal digits is \(a\) to \(d\), \(c\) to \(b\). Rematch: \(\theta_a-\theta_d=\theta_c-\theta_b\). If a difference vanishes the original multisets agree. Otherwise their common differing-digit scale \(Q'\) is at least \(41Q\). The prefix property at \(Q'\) forces equality of lower residues modulo \(Q'/41\); these retain the two previously distinct digits at place \(h\) because \(Q'/41\ge Q=41h\). This contradiction proves the assertion, including repetitions.
+
+The second-order argument cannot on its own establish arbitrary degree: distinct four-digit multisets \(\{0,3,5,6\}\) and \(\{1,2,4,7\}\) agree in cardinality, sum and square sum. At higher order, actual Schur joining corrections and occupation correlations must be analyzed, rather than neglecting them as higher powers of an unjoined eigenvalue.
+
+
+\subsubsection{Cubic coherence generated by the actual Jacobi joins}
+
+In the local normalization of the kick, put \(s=s_\beta\), \(m=m_\beta\) for the base-branch splitting and drift orders. The joining correction, although small in value, is essential at third order in the translation parameter. We derive the leading correction and its persistence; these are properties of the actual open Jacobi matrices.
+
+\paragraph{First join.}
+At length \(Q=41\) write \(\Delta=\zeta_N^Q-1\), \(d=\Delta/\eta\), \(U=u/d\), with \(v(d)=Q-1=40\). On the unit Tate disk in \(U\), the exact child parameter satisfies \(u_a=d(U+a)+O_v(2Q-1)\) coefficientwise. The edge between copy \(a-1\) and copy \(a\) in the normalized Jacobi matrix has expansion
+\[
+ t_a=d^2(U+a)^2+O_v(2Q-1).
+\]
+Indeed \(z=\zeta_N^{Qa}(1+\eta u)\) has \(z-1=\eta d(U+a)+O_v(2Q)\), and \(r(z)=-49(z-1)^2+O((z-1)^3)\) by the trigonometric formula.
+
+For a base branch, the first-coordinate normalized right eigenvector has all coordinates integral and final coordinate a unit by the Jacobi recurrence. Its symmetric pairing norm has valuation \(s\) by the extremal adjugate formula. If \(P_\beta\) is the corresponding base spectral projector at zero, define
+\[
+ \kappa_\beta=P_\beta(0,0)P_\beta(40,40),\qquad v(\kappa_\beta)=-2s.
+\]
+These endpoint factors keep their leading residues under the child translations: the normalized vector recurrence varies by valuation at least 40, using the unit internal edges and integral matrix coefficients, and its pairing norm has valuation \(s<40\). All statements are coefficientwise on the translated Tate disk.
+
+In the direct sum of child eigenbases let \(E\) be the actual joining matrix, and \(d_{a,\beta}=\beta(u_a)\) the unjoined root. In this basis the scalar Schur equation gives the first nonzero correction at root \((a,\beta)\) as
+\[
+ \sum_{j\ne(a,\beta)}
+ \frac{E_{(a,\beta),j}E_{j,(a,\beta)}}{d_{a,\beta}-d_j}
+       +O_v(3E_0-2G),
+\]
+where the entry valuation bound \(E_0=2Q-9=73\), and the maximal gap valuation \(G=Q+14=55\), come from the Jacobi gluing estimates. The inverse Neumann correction has valuation at least \(E_0-2G\); the two outside \(E\)-factors give the displayed error, at least \(109\). Contributions from different base labels in adjacent blocks have gap valuation at most 7 and hence valuation at least \(2E_0-7=139\). The leading terms are precisely the same-label terms from the existing neighbouring blocks. Their numerators are squared joining edges times opposite endpoint spectral-projector diagonals; their denominators have leading values \(+d\beta'(0)\) and \(-d\beta'(0)\) by the exact first divided differences of the child parameters and roots.
+
+Consequently, putting \(K=d^3\kappa_\beta/\beta'(0)\), \(V=v(K)=3Q-3-2s-m\), the true joined root is
+\[
+ \theta_{2,\beta,a}(u)=\beta(u_a)+K\bigl[
+ 1_{a>0}(U+a)^4-1_{a<40}(U+a+1)^4\bigr]+O_v(V+1).
+\]
+Indeed \(V\le105<109\) for every base branch. The indicators are essential at the two open ends, since the absent edge remains absent at nonzero \(U\). All omitted terms satisfy the stated Tate bound. The coefficient of \(U^3\) in the bracket is \(-4\) modulo 41 at every \(a\), including the boundaries (\(+4\cdot40\) for \(a=40\), \(-4\) for \(a=0\)); its fourth-degree coefficient vanishes at interior blocks but need not vanish at the endpoints. Hence the join's third Taylor coefficient in \(u\) has valuation \(-2s-m\), with fixed nonzero leading residue. The quartic term contributes only at strictly higher valuation to a third divided difference on \(v(u)\ge41\).
+
+The inherited unjoined branch term cannot cancel that residue. Write \(\beta(u)=\sum_j\beta_j u^j\). Its integral secular polynomial has spectral derivative of valuation \(s\); the coefficients \(\beta_1,\beta_2\) have valuations \(m,-s\). Comparing the coefficient of \(u^3\) in the secular identity gives \(\chi_\theta\beta_3=-R\), where all terms in \(R\) except possibly those containing \(\beta_2\) are integral, and the latter have valuation at least \(-s\). Thus \(v(\beta_3)\ge-2s\). The general implicit-series bound \(v(\beta_j)\ge(1-2j)s\) for \(j\ge4\) gives
+\[
+ v(\beta_j)+j(Q-1)\ge4(Q-1)-7s>V.
+\]
+Equivalently their contributions to third divided differences at parameters of valuation at least \(Q-1\) have valuation greater than \(-2s-m\). The exact affine child substitution preserves that strict inequality. This proves the asserted third divided difference on the stricter level-two disk \(v(u)\ge41\), with fixed leading residue.
+
+At \(U=0\), the omitted edge terms in the leading bracket vanish modulo 41 at both open ends, so for the full first macro digit the residue polynomial is the ordinary cubic \(a^4-(a+1)^4\). For example, the two distinct macro-digit multisets \(\{0,3,5,6\}\) and \(\{1,2,4,7\}\) have equal cardinality, integer sum and square sum, but their cube sums differ by \(-48\not\equiv0\bmod41\). Their joined sums therefore differ at exact valuation \(V\), by the nonzero cubic coefficient \(-4K\); the inherited base expansion through this precision is quadratic in the digit by the same coefficient bounds and exact binomial expansion. This first-join distinction persists in every larger tower with their higher macro digits zero.
+
+\paragraph{Persistence through higher joins.}
+Take now \(Q=41^k\ge1681\) and \(q=Q/41\). The previous join has conjugated Schur basis correction \(I+F\) with off-diagonal entries of valuation at least \(E_0-G=q-23\), and its inverse has the same correction bound by Neumann expansion. In the original path coordinates, the root's right coefficient at any site outside its localized length-\(q\) child subblock has valuation at least \(q-23\); its left inverse-row coefficient is at least \(q-30\), using the uniform inverse loss at most 7 for the direct sum of child eigenbases. Thus a diagonal spectral-projector entry outside its localized subblock is at least \(2q-53\) in valuation; every boundary diagonal entry is at least \(-7\).
+
+Now join the 41 length-\(Q\) blocks. For corresponding same-label roots in adjacent blocks their internal localized subblock index is the same. At least one of the opposite boundary sites used by their joining edge lies outside that subblock, so the product of those boundary projector diagonals has valuation at least \(2q-60\). The joining edge has valuation at least \(2Q-2\). Their quadratic Schur term consequently has valuation at least
+\[
+ 4Q-4+(2q-60)-(Q+m-1)
+   =3Q-3-m+2q-60>3Q-3-2s-m .
+\]
+For different labels the denominator gap valuation is at most \(q+14\): the internal prefix or base label differs, and the higher-child shift has strictly higher variation. The two boundary projector diagonals cost at most 14 in valuation, so their quadratic correction is at least
+\[
+ 4Q-q-32>3Q-3-2s-m.
+\]
+The remaining Schur terms have Tate valuation at least \(3E_0-2G=4Q-55>3Q-3-2s-m\). All inequalities hold already at \(Q=1681,q=41\) and improve thereafter. The analytic basis, conditioning and gap-leading estimates apply uniformly on the required translated disks, so the suppression is coefficientwise under the actual child substitutions.
+
+Together these estimates give the improved analytic join-error valuation strictly greater than \(3Q-3-2s-m\). Taking third divided differences in the disk coordinate \(v(u)\ge Q-1\) loses at most \(3(Q-1)\); the error therefore has valuation strictly greater than \(-2s-m\). Exact affine child substitution preserves the leading third divided difference of its earlier branch: the arguments have valuation at least \(Q-1\ge1680\), within the stricter level-two disk, and the substitution derivative is a unit congruent to 1. Induction proves the precise third divided-difference valuation and inherited leading residue on every higher disk. In particular the cubic contribution is an actual effect of joining the native blocks that survives all subsequent scales, not an independent arbitrary perturbation.
+
+
+\subsubsection{Three-occupation rigidity by multiscale digit matching}
+
+For every \(N=41^n\), the actual kick eigenenergies satisfy
+\[
+ a_{i_1}+a_{i_2}+a_{i_3}=a_{j_1}+a_{j_2}+a_{j_3}
+ \quad\Longrightarrow\quad
+ \{i_1,i_2,i_3\}=\{j_1,j_2,j_3\}
+\]
+as multisets. All repetitions are permitted. Therefore common scalar Ces\`aro averaging of the squared modulus of any homogeneous phase polynomial of degree three equals its independent Haar-phase average. This follows by integrating the distinct real occupation frequencies. No conclusion for arbitrary occupation degree, finite scalar-time averaging, or the literal kick follows from this theorem.
+
+\paragraph{Local inputs.}
+Continue with the normalized roots \(\theta=(200a-180)/(-49\eta^2)\), valuation \(v=v_\pi\), \(e=v(41)=40N/41\), and base branches \(\beta\) of the open Jacobi tiles. Use \(s=s_\beta\le7\), \(8\le m=m_\beta\le15\). Tile roots are \(\theta_{k,\beta,b}(u)\), \(0\le b<41^{k-1}\), on \(v(u)\ge R_k\), with \(R_1=40\), \(R_k=41^{k-1}-1\) for \(k\ge2\). The first two divided differences have inherited leading values of valuations \(m,-s\), and same-base gap valuations are \(41^{1+v_{41}(b-c)}+m-1\). Translation at a join of length \(Q\) uses the exact affine map
+\[
+ u_a=(\zeta_N^{Qa}(1+\eta u)-1)/\eta.
+\]
+Subsequent shifts compose multiplicatively. All tile derivatives at zero agree with the corresponding base derivative up to valuation at least \(40-s\), and full root values agree with the base values to valuation at least 48.
+
+The finite residue calculation through precision 38, using the same normalized continuants and scaled-root Hensel lifts, has two further consequences: all \(12341\) unordered size-three multisets of base value jets have different sums through width 9, and any three distinct unnormalized base translation-derivative vectors (including leading zeros, through width 20) are linearly independent over \(\mathbb F_{41}\). The second check uses the two \(\mathbb F_{41}\) coordinates of each quadratic-field coefficient; it implies independence of smaller subsets as well. The actual branch accuracy is at least \(38-s\), whereas the highest derivative numerator degree used is \(s+19<38-s\), so the retained jets are exact. A rank calculation and an independent count of disjoint projective spans give the same result.
+
+We also use the actual cubic join analysis. At \(Q=41\) put \(d=(\zeta_N^Q-1)/\eta\), \(U=u/d\), and \(K=d^3\kappa_\beta/\beta_1\), where \(\kappa_\beta\) is the product of the two base endpoint spectral projector diagonals and has valuation \(-2s\). The first joined root satisfies
+\[
+ \theta_{2,\beta,a}(u)=\beta(u_a)+K\bigl[
+ 1_{a>0}(U+a)^4-1_{a<40}(U+a+1)^4\bigr]+O_v(V+1),
+ \quad V=3Q-3-2s-m.
+\]
+Here \(O_v(c)\) denotes valuation at least \(c\); on the rescaled disk this is a Tate coefficientwise statement. The unjoined cubic Taylor coefficient satisfies \(v(\beta_3)\ge-2s\) by the integral secular equation using the actual quadratic coefficient, and higher coefficients satisfy \(v(\beta_j)\ge(1-2j)s\).
+The joined third divided differences have exact valuation \(-2s-m\) and a fixed inherited leading residue on \(v(u)\ge41\) for level two and on the stated disks at all higher levels. At every higher join \(Q\ge1681\) the actual error has Tate valuation strictly greater than \(3Q-3-2s-m\). This last improvement uses suppression of opposite boundary projector products, not a truncation of the Schur correction.
+
+\paragraph{Cubic root and quadratic derivative expansions.}
+Fix \(Q=41^\ell\), \(h=Q/41\), \(\Delta=\zeta_N^Q-1\), \(d=\Delta/\eta\). At any ancestor level admitting this join write the tile index \(b=r+hA\), uniquely with \(0\le r<h\), where the full nonnegative integer \(A\) includes all higher digits. For \(\mu(u)=\theta_{\ell,\beta,r}(u)\) the exact composed child parameter is \(u_A=((1+\Delta)^A-1)/\eta\), and
+\[
+ u_A=d A+d\Delta\binom A2+O_v(3Q-1),\qquad v(u_A)\ge Q-1 .
+\]
+There are coefficients independent of \(A\) giving the full root expansion
+\[
+ \theta_{n,\beta,r+hA}(0)=C_0+C_1A+C_2A^2+C_3A^3+O_v(V_Q+1),
+ \qquad V_Q=3Q-3-2s-m,
+\]
+with
+\[
+ v(C_1)=Q-1+m,\quad v(C_2)=2Q-2-s,\quad v(C_3)=V_Q .
+\]
+These valuations strictly increase.
+
+For \(Q=41\), write \(A=a+41B\), \(0\le a\le40\). The ancestor shift of the first joined root is \(w=(\zeta_N^{41^2B}-1)/\eta\), either zero or of valuation at least 1680. In the first-join self-energy bracket \(U=w/d\) has higher valuation, and the bracket at zero equals \(a^4-(a+1)^4\) in the residue field, even at the open endpoints, because the missing terms vanish there. Replacing \(a\) by \(A\equiv a\bmod41\) costs only higher valuation. The base term through precision \(V_Q+1\) is
+\[
+ \beta(0)+d\beta_1 A
+    +d\Delta\beta_1(A^2-A)/2+d^2\beta_2A^2 .
+\]
+The base cubic contribution has valuation at least \(3(Q-1)-2s>V_Q\), and all terms of degree at least four have valuation at least \(4(Q-1)-7s>V_Q\). Linear and quadratic binomial errors have valuations at least \(3Q-1+m\) and \(3Q-2-s\), respectively. The actual joining contribution is \(K(-4A^3-6A^2-4A-1)\) through this precision, proving the asserted coefficient valuations. Higher ancestor errors begin at \(3\cdot1681-32>V_Q\).
+For \(Q\ge1681\) the improved join error is strictly higher than \(V_Q\), and the third divided-difference Taylor identity on the permitted disk gives, to the same precision,
+\[
+ \mu(0)+d\mu_1 A+d\Delta\mu_1(A^2-A)/2
+       +d^2\mu_2 A^2+d^3\mu_3 A^3 .
+\]
+The third divided difference may be replaced by its Taylor coefficient with one extra valuation unit; the binomial errors are strictly higher as before. Since \(v(\mu_3)=-2s-m\), this proves the cubic expansion at every join.
+
+The derivative at any ancestor tile level \(k\) admitting the join \(Q\) likewise has
+\[
+ \theta'_{k,\beta,r+hA}(0)
+   =L_0+L_1 A+L_2 A^2+O_v(W_Q+1),\qquad
+ W_Q=2Q-2-2s-m,
+\]
+where
+\[
+ v(L_0)=m,\qquad v(L_1)=Q-1-s,\qquad v(L_2)=W_Q.
+\]
+At \(Q=41\) differentiate the first-join formula in \(u=dU\). Its error has derivative valuation at least \(V_Q+1-(Q-1)=W_Q+1\), and higher ancestor derivative errors are larger. The leading bracket derivative at \(U=0\) is
+\[
+ (K/d)4\bigl[A^3-(A+1)^3\bigr]=(K/d)(-12A^2-12A-4)
+\]
+including the open endpoints in the residue field. Exact chained child differentiation supplies the factor \(\zeta_N^{QA}=1+\eta u_A\). The inherited term \((1+\eta u_A)\beta'(u_A)\) at this precision is
+\(\beta_1+d(2\beta_2+\eta\beta_1)A\).
+Its quadratic and higher omitted terms have valuation at least \(2(Q-1)-2s>W_Q\) or \(3(Q-1)-7s>W_Q\); the linear binomial error and the quadratic cross term have valuation at least \(2Q-1-s>W_Q\). Thus the quadratic derivative coefficient has the required valuation, since 12 is a unit.
+For \(Q\ge1681\) the improved join error costs at most \(Q-1\) in differentiation and is still strictly above \(W_Q\). Exact divided-difference identities
+\[
+\begin{split}
+ \mu'(u)-\mu'(0)&=u(\mu[u,u,0]+\mu[u,0,0]),\\
+ \mu[u,u,0]+\mu[u,0,0]-2\mu_2
+   &=u(\mu[u,u,0,0]+2\mu[u,0,0,0])
+\end{split}
+\]
+supply quadratic coefficient \(3\mu_3\) to its leading valuation, as the third divided differences have the same nonzero leading residue. Multiply by \(1+\eta u_A\) and use the exact binomial expansion. The retained derivative polynomial is
+\(\mu_1+d(2\mu_2+\eta\mu_1)A+3d^2\mu_3 A^2\);
+each cross or binomial error has valuation strictly above \(W_Q\). This proves both asserted expansions.
+
+\paragraph{Prefix separation for three pairs.}
+For a single branch \(\beta\), suppose at most three units \(D_j\) modulo 41, with prefixes \(r_j\in[0,Q/41)\), satisfy
+\[
+ \sum_j D_j\theta'_{k,\beta,r_j}(0)=O_v(Q-1-s),\qquad Q=41^k.
+\]
+If their prefixes differ, choose their earliest differing digit, of join scale \(Q_0\le Q/41\), and express them as \(r_j=r_0+(Q_0/41)A_j\), with common lower residue \(r_0\). The derivative expansion just proved yields a polynomial in \(A_j\) with three coefficient valuations \(m,Q_0-1-s,W_{Q_0}\), strictly increasing and all below \(Q-1-s\). Adding \(e\ge40Q\) to any coefficient valuation makes its contribution negligible through \(W_{Q_0}\). Sequential reduction at these valuations thus gives
+\[
+ \sum_j D_j\equiv\sum_j D_j A_j\equiv\sum_j D_j A_j^2\equiv0\pmod{41}.
+\]
+The Vandermonde system over the at most three distinct digits forces each digit group's coefficient sum to vanish. A singleton group is impossible because its coefficient is a unit; but with at most three terms and at least two groups a singleton is unavoidable. Hence all prefixes agree.
+
+\paragraph{Minimal-scale rematching.}
+The distinct base value sums align the unordered base labels of the two three-root sums. Match roots on the left and right respecting these labels, and remove exact matches; if none remain, the result follows. At \(n=1\) base-jet alignment already suffices. For each nonzero matched same-branch difference let \(Q_j=41^{1+v_{41}(b_j-c_j)}\) be its exact differing-digit scale, and set \(Q=\min_j Q_j\). Write \(I\) for the minimal pairs and \(h=Q/41\). Each minimal pair has a lower residue \(r_j\) and macro difference \(D_j=A_j-B_j\) nonzero modulo 41.
+
+Divide the equality of differences by \(d=(\zeta_N^Q-1)/\eta\); all terms of larger scale have valuation at least \(40Q+8\). The first-order root expansion makes each minimal term equal to \(D_j\theta'_{k,\beta_j,r_j}(0)\) up to valuation at least \(Q-1-s_{\beta_j}\ge33\). Through the first twenty \(\eta\)-coefficients the tile derivative can be replaced by the base derivative, and the integers \(D_j\) by their residues. The resulting relation of distinct base derivative vectors gives \(\sum_{j\in I:\beta_j=\beta}D_j=0\) in \(\mathbb F_{41}\) for each base branch, by the finite independence calculation. No branch occurring only once at the minimal scale is possible. With at most three nonzero pairs, all minimal pairs lie in a single branch \(\beta\), with cardinality two or three.
+
+Retain the actual derivatives in the normalized equality. Their sum obeys the prefix-separation hypothesis (the larger-scale contribution is above \(Q-1-s_\beta\)), so all minimal pairs also share the same lower residue \(r\). Apply the cubic root expansion to these pairs. Higher-scale original differences have valuation at least \(41Q+7>V_Q\), and constant terms cancel on the common prefix. Thus
+\[
+ \sum_{p=1}^3 C_p M_p=O_v(V_Q+1),\qquad
+ M_p=\sum_{j\in I}(A_j^p-B_j^p).
+\]
+Since the three coefficient valuations strictly increase, and multiplication by 41 raises each above \(V_Q\), we have \(M_1\equiv M_2\equiv M_3\equiv0\bmod41\). The unordered macro-digit multisets at this scale consequently agree: over \(\mathbb F_{41}\) the first two or three power sums determine the elementary symmetric functions of a multiset of size two or three by Newton identities.
+
+Rematch just these minimal roots by equal digit, preserving their common base label and prefix. Each new pair either coincides exactly or has common residue modulo \(Q\), hence its new differing scale is at least \(41Q\). Other matched pairs are untouched and already have larger scale. Cancel any exact matches. Unless none remain, the new minimal scale has strictly increased. Iterate, noting that at most three pairs are present throughout and that only finitely many scales \(41,41^2,\ldots,N/41\) are available. No nonzero pair can survive. This establishes full degree-three rigidity, including mixed or repeated base labels and repeated root indices.
+
+For occupation degree four or higher this particular prefix argument alone no longer suffices: four minimal differences may distribute over two nonsingleton digit groups. A proof for higher degree requires further analysis of their coupled higher moments.
+
+\noindent\mbox{BGS-TRACE-1354}.
+\BgsSource{mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md}{Proof and scope}.
+
+
+\subsection{Exact coherent first-return coefficients for the independent-phase comparison}
+\label{sec:native-independent-phase-inner-return}
+The following identity concerns an independent-phase comparison of the actual kick-eigenbasis scattering matrix. It is not an identity with the literal common-coupling family.
+
+\begin{theorem}[Rational-inner representation of occupation coefficients]
+\label{thm:independent-phase-coherent-return-inner}
+Let \(M\) be an \(N\)-dimensional unitary such that \(P_{ij}=|M_{ij}|^2\) is irreducible, and let \(D(z)=\operatorname{diag}(z_1,\ldots,z_N)\). Put
+\[
+ {\cal P}(z)=\det(I-D(z)M),\qquad
+ -\log{\cal P}(z)=\sum_{|n|>0}L_n z^n
+               =\sum_{m\ge1}\frac{\operatorname{Tr}(D(z)M)^m}{m}.
+\]
+Here \(n\) runs over nonnegative integer occupation vectors. At the site \(i\), write
+\({\cal P}(z)={\cal P}_{i,0}(z_{\hat i})(1-z_i c_i(z_{\hat i}))\).
+For the rational-inner first-return Schur function \(c_i\), set
+\[
+ c_i(d)^k=\sum_{u\ge0}\gamma_{i,k}(u)d^u,\qquad
+ H_{i,k}(\ell)=\sum_{|u|=\ell}|\gamma_{i,k}(u)|^2,\quad k\ge1.
+\]
+Then \(\sum_\ell H_{i,k}(\ell)=1\) and \(\sum_\ell \ell H_{i,k}(\ell)=k(N-1)\). With independent uniform phases \(z\),
+\[
+ \mathbb E|\operatorname{Tr}(D(z)M)^m|^2
+       =m\sum_{i=1}^N\sum_{k=1}^m \frac{H_{i,k}(m-k)}{k}.
+\]
+The exact mean return degree is therefore \(kN\) including the \(k\) marked-site visits. The identity applies to the actual kick-eigenbasis matrix by its proved irreducible stochastic transition, but the averaging in the statement is over independent phases.
+\end{theorem}
+\begin{proof}
+Multiaffinity and the Schur determinant formula give
+\[
+ c_i(d)=M_{ii}+M_{i,\hat i}(I-D_{\hat i}M_{\hat i,\hat i})^{-1}
+                                   D_{\hat i}M_{\hat i,i}.
+\]
+Inside the polydisk the inverse exists by contractivity. Put
+\(u=M_{\hat i,i}+M_{\hat i,\hat i}x\), \(x=D_{\hat i}u\).
+Unitarity gives \(1+\|x\|^2=|c_i|^2+\|u\|^2\). Thus \(|c_i|\le1\) in the polydisk. On the distinguished boundary where the inverse exists, \(\|x\|=\|u\|\), so \(|c_i|=1\). The inverse fails only on a null torus set, since its determinant is a nonzero polynomial with constant coefficient one. Hence \(c_i\) is rational inner and Hardy Parseval gives \(\sum_\ell H_{i,k}(\ell)=1\).
+
+In fact \({\cal P}\) is irreducible. Otherwise multiaffinity forces nonconstant factors in disjoint nonempty variable sets \(S,S^c\) (all variables occur by the unit full determinant coefficient). Normalize their constants to one. The coefficients of the full \(S\)- and \(S^c\)-monomials in \({\cal P}\) are its signed principal minors. Their product must equal the full coefficient of modulus one. Each principal compression is contractive; its determinant can have modulus one only when the compression is unitary. Thus the off-block entries of the full unitary vanish, contradicting irreducibility of \(P\).
+
+Writing \({\cal P}={\cal P}_{i,0}-z_i{\cal P}_{i,1}\), the two affine coefficients are therefore coprime. Generically for \(d\) on the \((N-1)\)-torus, the polynomials \({\cal P}_{i,0}(wd),{\cal P}_{i,1}(wd)\) in \(w\) remain coprime. Indeed substitution \(d_j\mapsto w d_j\) is an automorphism of the Laurent ring with \(w\) invertible; coprimality persists on localizing at nonzero polynomials in \(d\), and \(w=0\) is excluded as a common root by \({\cal P}_{i,0}(0)=1\). Thus their univariate resultant is nonzero and its torus exceptional set is null. On the complement, the scalar inner function \(c_i(wd)\) has numerator degree \(N-1\) by the full monomial coefficient, denominator degree at most \(N-1\), and no cancellation. The corresponding unitary colligation is obtained by multiplying the internal rows of \(M\) by \(d\). Consequently \(c_i(wd)\) is a finite Blaschke product of degree exactly \(N-1\).
+
+For these \(d\), \(c_i(wd)^k\) is inner of degree \(k(N-1)\). Its one-variable degree-weighted squared coefficient sum equals its boundary winding: for a finite Blaschke function \(F\), \((2\pi i)^{-1}\int_{|w|=1}\overline F\,dF=\sum_{\ell\ge0}\ell|\widehat F(\ell)|^2\). Average over \(d\) and use character orthogonality of the degree-\(\ell\) coefficient \(\sum_{|u|=\ell}\gamma_{i,k}(u)d^u\). Nonnegative summation proves \(\sum_\ell \ell H_{i,k}(\ell)=k(N-1)\).
+
+Finally the logarithmic determinant identity gives, whenever \(n_i=k>0\),
+\[
+        L_n=\gamma_{i,k}(n_{\hat i})/k,
+\]
+since \(-\log{\cal P}_{i,0}\) does not involve \(z_i\).
+Independent phase averaging makes different occupations orthogonal. If \(C_n=mL_n\) at \(|n|=m\), then using \(\sum_i n_i=m\),
+\[
+ \begin{split}
+ m\,\mathbb E|\operatorname{Tr}(D(z)M)^m|^2
+ &=m\sum_{|n|=m}|C_n|^2\\
+ &=\sum_i\sum_{k=1}^m
+        \sum_{\substack{|n|=m\\n_i=k}}k|C_n|^2
+  =m^2\sum_i\sum_{k=1}^m\frac{H_{i,k}(m-k)}{k}.
+ \end{split}
+\]
+This proves the formula.
+\end{proof}
+For \(k=1\), the distribution \(H_{i,1}\) is the squared Fourier coefficient law of coherent first-return paths avoiding \(i\) at internal dates. Its mean total return time \(N\) agrees with the classical stationary Kac mean, but need not identify the full distribution. The Heisenberg-scale shape of these coherent degree laws, and the further common-parameter interference of different occupation vectors, remain distinct open estimates.
+
+
+\noindent\mbox{BGS-TRACE-1355}.
+\BgsSource{mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md}{Proof and scope}.
+
+
+\subsection{Kick-basis spectral-arc escape and the critical conditional dephasing response}
+\label{sec:native-A-dephasing}
+Let \(A_N\psi_i=a_i\psi_i\), \(U_N(t)=e^{iNtA_N}M_N\), and take a fixed small compact real parameter interval \(\mathcal T\) in the connected structural-stability neighborhood of the cat, containing the literal coupling. The classical maps \(F_t=\kappa_tL\) are analytic area-preserving Anosov maps, with homology \(L\) and area-ergodic positive powers.
+
+\begin{theorem}[Regular kick-energy spectral-arc escape]
+\label{thm:native-A-spectral-arc-escape}
+For each compact set \(K\) of regular classical generator energies and each sequence \(\delta_N\downarrow0\),
+\[
+  \sup_{\substack{a_{i,N}\in K,\ t\in\mathcal T\\ |I|\le\delta_N}}
+                     \|\mathbf1_I(U_N(t))\psi_i\|^2\longrightarrow0,
+\]
+where \(I\) runs over circle arcs. For any sequence of positive integers \(H_N\to\infty\) and any consecutive block \(I_N\) of \(H_N\) integer clocks, define
+\[
+ \overline P_N(t,I_N)_{ij}
+        =H_N^{-1}\sum_{m\in I_N}|\langle\psi_i,U_N(t)^m\psi_j\rangle|^2 .
+\]
+This matrix is doubly stochastic, and uniformly in the block start and in \(t\),
+\[
+       \operatorname{Tr}\overline P_N=o(N),\qquad
+                  \|\overline P_N\|_{\rm HS}^2=o(N).
+\]
+These are temporal average assertions, not uniform pointwise high-clock estimates.
+\end{theorem}
+\begin{proof}
+First, any \(F_t\)-invariant probability has only atomic mass on a regular \(a\)-level circle. Indeed its nonatomic part is invariant. If that part gave positive mass to a circle \(C\), recurrence would give an integer \(j>0\) with positive nonatomic mass of \(C\cap F_t^{-j}C\), hence infinitely many intersections. Both are compact embedded analytic circles. Local analytic graph uniqueness at an accumulating intersection, and analytic continuation along the connected circle, would imply \(F_t^jC=C\). If \(C\) is essential, its nonzero integral homology class would have to be preserved up to sign by \(L^j\), impossible for the hyperbolic cat. If \(C\) is contractible, it bounds a disk. The diffeomorphism preserves that disk, rather than its topologically distinct complementary component, contradicting ergodicity of \(F_t^j\) because the disk has area strictly between zero and one.
+
+Suppose arc escape failed. Extract sequences with \(a_{i,N}\to E\in K\), \(t_N\to t_*\in\mathcal T\), and normalized arc projections
+\(\varphi_N=\mathbf1_{I_N}(U_N(t_N))\psi_i/\|\mathbf1_{I_N}(U_N(t_N))\psi_i\|\)
+whose overlaps with \(\psi_i\) stay away from zero. If \(\zeta_N\) is the center phase of the arc, then
+\(\|(U_N(t_N)-\zeta_N)\varphi_N\|=o(1)\).
+Extract coherent semiclassical limits \(\mu_A,\mu_F\) of these vectors. By the exact \(A_N\)-eigenstate equation, fixed-symbol product calculus and fixed-time Egorov, \(\mu_A\) is supported on \(a=E\) and invariant under the Hamiltonian flow of \(a\). That flow has no stationary point on a regular level; hence \(\mu_A\) has no atoms, since an invariant positive atom would yield infinitely many distinct points of equal positive mass. The approximate phase relation for \(\varphi_N\), and fixed-step Egorov uniformly in the fixed compact parameter interval, give \(F_{t_*}\)-invariance of \(\mu_F\).
+
+The regular level consists of finitely many compact analytic circles. The first measure is atomless on them and the second has only atomic mass there by the initial argument. They are therefore mutually singular. Given \(\epsilon>0\), take a compact set of \(\mu_A\)-mass at least \(1-\epsilon\) lying outside a \(\mu_A\)-null set and having zero \(\mu_F\)-mass. Choose a smooth real cutoff \(0\le f\le1\) equal to one near that compact set and supported in a neighborhood of \(\mu_F\)-mass below \(\epsilon\). Split the inner product using the selfadjoint \(\operatorname{Op}_N(f)\). Cauchy--Schwarz and the fixed Weyl product comparison of squared vector norms bound the limsup of its modulus by
+\[
+      \left(\int(1-f)^2d\mu_A\right)^{1/2}
+                   +\left(\int f^2d\mu_F\right)^{1/2}
+      \le2\sqrt\epsilon .
+\]
+This contradicts its positive lower bound; subsequential compactness proves the claimed uniformity.
+
+For the average over clock blocks let \(\sigma_i\) denote the \(U_N(t)\)-spectral probability of \(\psi_i\). In a Floquet eigenbasis the coefficients of the cross spectral amplitude \(\langle\psi_i,U_N(t)^m\psi_j\rangle\) have absolute mass at most one, and in any spectral arc \(J\) their absolute mass is at most \(\sqrt{\sigma_i(J)\sigma_j(J)}\le\sqrt{\sigma_i(J)}\), by Cauchy--Schwarz. Majorize the indicator of any \(H\)-clock block by a fixed multiple of positive Fej\'er triangular weights of order \(C H\), centered at an integer midpoint. The resulting angular kernel divided by \(H\) is bounded in modulus by \(C'(1+H^2d(\theta,\phi)^2)^{-1}\), including its translation phase. Expand the squared amplitude, partition the inner spectral variable about each outer angle into distance shells of width \(1/H\), and use their summable kernel envelope. The result is
+\[
+        \overline P_N(t,I_N)_{ij}
+              \le C\sqrt{\sup_{|J|\le C/H_N}\sigma_i(J)} .
+\]
+By the first conclusion, good rows with \(a_{i,N}\in K\) have uniformly vanishing maximum entry. The kick-energy empirical law converges to the absolutely continuous \(a_*m\), which charges no critical value. Choose \(K\) with arbitrarily small limiting complementary energy mass and null boundary. On each good row the sum of squared entries is at most its maximum, since the row sums to one; on each remaining row it is at most one. Averaging over rows and letting the omitted energy fraction tend to zero proves the Hilbert--Schmidt assertion. The same maximum bound on the good diagonal entries proves the trace assertion, uniformly also in the block start.
+\end{proof}
+\begin{remark}
+The regular-energy restriction suffices for the averaged conclusions and the literal coupling. There is a further full-row result outside at most a countable exceptional set of fixed parameters. On singular generator levels, regular nonclosed analytic arc components carry no Hamiltonian-invariant probability mass, by recurrence along their nonvanishing interval flows. The other regular components are closed circles. The critical vertical circles have atomless generator eigenstate limits by the rescaled rail analysis, and the preceding invariant-circle argument applies to them as well. Potential common atoms of generator and Floquet measures can then occur only at isolated generator critical points periodic under \(F_t\). For each such point \(z\) and each \(j>0\), the analytic equality \(F_t^jz=z\) is not an identity in \(t\): at \(t=0\) its \(p\)-coordinate is \(\alpha_0/(2\pi)\) or that plus \(1/2\), irrational since the corresponding unit scalar \((-3+4i)/5\) is not an algebraic integer, whereas periodic points of the hyperbolic integer cat are rational. The parameter zero set is discrete for each \(z,j\), hence their union is countable. Away from that set the same mutual-singularity proof yields uniform arc escape even over critical generator energies. We do not assert that the literal coupling avoids this countable set; none of the aggregate conclusions needs that assertion.
+\end{remark}
+
+\begin{theorem}[Complete critical kick-basis dephasing removal]
+\label{thm:native-complete-critical-A-dephasing}
+Let \(D_A\) be the exact matrix Hilbert--Schmidt projection onto diagonals in the generator eigenbasis,
+\(Q_N(t)=\operatorname{Ad}U_N(t)\), and \(J_A(t)=D_AQ_N(t)\).
+For bounded nonnegative canonical weights \(w_m\) supported in a fixed positive Heisenberg band define
+\[
+ V_N(t)=N^{-2}\sum_m w_m\operatorname{Tr}Q_N(t)^m,\qquad
+ G_N^A(t,\gamma)=N^{-2}\sum_m w_m
+                      \operatorname{Tr}(Q_N(t)+(\gamma/N)J_A(t))^m.
+\]
+Then
+\[
+                  G_N^A(t,\gamma)=V_N(t)+o(1)
+\]
+uniformly for \(t\in\mathcal T\) and bounded complex \(\gamma\). Every complete nonzero-marker coefficient vanishes at critical strength. This is an exact weak conditional dephasing readout, not an evaluation of the surviving no-marker term.
+\end{theorem}
+\begin{proof}
+Write \(P(h)_{ij}=|\langle\psi_i,U_N(t)^h\psi_j\rangle|^2\). On the diagonal space \(D_AQ_N(t)^hD_A\) is exactly \(P(h)\). A chronological word of \(Q_N(t)\)'s and \(k\ge1\) markers \(J_A(t)\), with successive cyclic distances \(h_1,\ldots,h_k\ge1\) between marker dates summing to \(m\), has ordinary matrix-space trace
+\[
+                         \operatorname{Tr}(P(h_1)\cdots P(h_k)).
+\]
+This follows by cyclicity and exact diagonal restriction. The trace is nonnegative and at most \(N\), since the factors are stochastic contractions on the \(N\)-dimensional diagonal space. Let \(C_{m,k}\) be the sum over all \(\binom mk\) choices of dates. Distinguishing one marker gives \(k\) choices per schedule; equivalently choose its clock label (\(m\) choices) and a positive ordered gap composition. Thus
+\[
+          C_{m,k}=\frac{m}{k}
+            \sum_{\substack{h_1,\ldots,h_k\ge1\\\sum h_i=m}}
+                   \operatorname{Tr}(P(h_1)\cdots P(h_k)).
+\]
+This is exact even for repeated periodic schedules.
+
+Write \(w_m\le W\), \(m\le bN\), \(M=\lfloor bN\rfloor\). By nonnegativity the complete coefficient of \(\gamma^k\) is bounded as
+\[
+ \begin{split}
+ A_{N,k}&=N^{-2-k}\sum_m w_mC_{m,k}\\
+ &\le \frac{Wb}{kN^{k+1}}
+          \sum_{1\le h_1,\ldots,h_k\le M}\operatorname{Tr}(P(h_1)\cdots P(h_k))
+   =\frac{Wb(M/N)^k}{kN}
+                   \operatorname{Tr}\big(\overline P_N(t,[1,M])^k\big).
+ \end{split}
+\]
+The total-gap constraint was dropped only in this complete nonnegative window sum. For \(k=1\) the averaged trace is \(o(N)\) by Theorem~\ref{thm:native-A-spectral-arc-escape}. For every fixed \(k\ge2\), stochastic contraction and Schatten H\"older bound the trace by
+\(\|\overline P_N(t,[1,M])\|_{\rm HS}^2=o(N)\).
+Thus every fixed nonzero coefficient tends uniformly to zero. For all \(k\), independently, the rank-\(N\) stochastic trace bound and \(\binom mk\le(bN)^k/k!\) give \(A_{N,k}\le C_b b^k/k!\). Remove the uniform Poisson tail on any bounded \(\gamma\)-set and pass to the limit in the remaining finitely many coefficients. This proves the statement.
+\end{proof}
+Here the mark is an exact physical conditional dephasing after the true adjoint step. If \(w=(1+\gamma/N)^{-1}\), the map \(wQ+(1-w)J_A\) has the exact compensating factor \((1+\gamma/N)^m\). At full dephasing its trace powers reduce to the mixing kick-basis transition powers, but the bounded critical result does not extrapolate from that regime or evaluate \(V_N(t)\).
+
+
+
+\subsubsection{Slowly growing compensated marker strength}
+
+The preceding conclusion has a quantitative version in terms of the temporal transition average itself. Let $M=\lfloor bN\rfloor$, $\overline P(t)=M^{-1}\sum_{h=1}^M P(h)$ and define
+\[
+ \epsilon_N=\sup_{t\in\mathcal T}N^{-1}
+     \max\{\operatorname{Tr}\overline P(t),\|\overline P(t)\|_{\rm HS}^2\} .
+\]
+The spectral-arc escape theorem gives $\epsilon_N\to0$; stochasticity also gives $\epsilon_N\ge N^{-1}$. In the notation of Theorem~\ref{thm:native-complete-critical-A-dephasing}, put $x=b|\gamma|$. There exists a fixed $C$ such that
+\begin{equation}\label{eq:native-growing-A-marker-bound}
+ |G_N^A(t,\gamma)-V_N(t)|\le C\epsilon_Nxe^x
+\end{equation}
+for every complex $\gamma$, uniformly in $t\in\mathcal T$. In particular, for every fixed $0<\eta<1$, the complete compensated response remains $V_N(t)+o(1)$ uniformly on the growing disks
+\[
+ |\gamma|\le (1-\eta)b^{-1}\log(1/\epsilon_N).
+\]
+This is a growing-strength statement controlled by the actual transition average; it does not assert an explicit rate for $\epsilon_N$, and cannot be used to replace the literal statistic by fully dephased dynamics.
+
+\begin{proof}
+Retain the exact positive cyclic gap composition expression for the coefficients $A_{N,k}$. Its $k=1$ bound is $A_{N,1}\le Wb^2\epsilon_N$. For $k\ge2$ drop the total-gap constraint on the first two gaps only, keeping $h_1,h_2\le M$ and $h_3+\cdots+h_k\le M$ (the empty tuple is allowed when $k=2$). The underlying traces are nonnegative, so extending the sum increases it. For each fixed remaining tuple, sum the first two factors exactly to $M^2\overline P(t)^2$. The remaining product $B=P(h_3)\cdots P(h_k)$ is a stochastic contraction (the identity for $k=2$), and
+\[
+ 0\le \operatorname{Tr}(\overline P(t)^2B)
+ \le\|\overline P(t)^2\|_1\|B\|
+ \le\|\overline P(t)\|_{\rm HS}^2\le N\epsilon_N.
+\]
+There are $\binom{M}{k-2}\le M^{k-2}/(k-2)!$ admissible remaining tuples. Including the same factor $Wb/(kN^{k+1})$ from the cyclic composition bound, we obtain
+\[
+ A_{N,k}\le\frac{Wb M^k\epsilon_N}{kN^k(k-2)!}
+ \le W b^{k+1}\epsilon_N\frac{k-1}{k!}.
+\]
+Thus absolute summation, with the $k=1$ estimate, gives a fixed multiple of $\epsilon_N\sum_{k\ge1} kx^k/k!=\epsilon_N xe^x$, proving~\eqref{eq:native-growing-A-marker-bound}. On the displayed growing disks the right side is $O(\epsilon_N^\eta[1+\log(1/\epsilon_N)])=o(1)$.
+\end{proof}
+
+\noindent\mbox{BGS-TRACE-1356}.
+\BgsSource{mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md}{Proof and scope}.
