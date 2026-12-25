@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1408 registered claims: 1316 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1411 registered claims: 1319 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1298 claims)
+### TRACE family (1301 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2534,5 +2534,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1342` | **PROVED** | Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates |
 | `BGS-TRACE-1343` | **PROVED** | Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark |
 | `BGS-TRACE-1344` | **PROVED** | Complete critical modular innovation mark removal by kick caustics and invariant joining geometry |
+| `BGS-TRACE-1345` | **PROVED** | Sharp finite quantum Schatten threshold and portable Planck codimension collapse |
+| `BGS-TRACE-1346` | **PROVED** | Exact mixed-action caustic classification and independent all-clock thin echo mechanism |
+| `BGS-TRACE-1347` | **PROVED** | Two-way nonnative spectral comparison under vanishing eigenangle perturbations |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

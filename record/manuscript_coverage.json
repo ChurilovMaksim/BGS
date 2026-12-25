@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2549126781815efab625cc232255cb116024932b0ee32fdfc55c0fc696dc7c54",
+  "registry_sha256": "6e7a24212e89b8089143325dcd3e564e652644bd49e4cbc7c97bd92d3eed0eb3",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1408,
-    "claim_sources": 1175,
-    "claims_with_prose_locator": 1262,
-    "claims_with_primary_source_breadcrumb": 502,
+    "claims": 1411,
+    "claim_sources": 1178,
+    "claims_with_prose_locator": 1265,
+    "claims_with_primary_source_breadcrumb": 505,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1408,
+    "claims_with_either_locator": 1411,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1679,
+    "maintained_topic_paths": 1682,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -50679,6 +50679,115 @@
       "formalization": [],
       "registered_boundary": "On the actual fixed map the true kick mixed-action Hessian has rank >=1 everywhere and determinant not identically zero, giving uniform p_max=O(1/N) and polynomial kick IPR gain, hence all two-or-more modular marks disappear at critical strength. The finitely many caustic detunings produce analytic echo graphs with a fixed point and no recurrence under cat conjugacy; invariance of all-clock unitary Husimi joinings excludes their mass. Complete one-marker trace is uniformly o(N) for all integer clocks. Thus the original full canonical statistic equals one compensated critical weak-mark readout plus o(1) unconditionally, uniformly bounded complex strength. The marked readout itself is NOT evaluated and 8/3 remains open. Portable theorem under exact analytic short-kick and conjugate Anosov hypotheses.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1345",
+      "state": "proved",
+      "title": "Sharp finite quantum Schatten threshold and portable Planck codimension collapse",
+      "source": "mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 37632
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 37633
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1027",
+        "BGS-TRACE-1171",
+        "BGS-TRACE-1341",
+        "BGS-TRACE-1343",
+        "BGS-TRACE-1344"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Exact literal quantum zero-innovation marker has Schatten p power order N^((3-p)/2) for 2<=p<3, cubic power order log N, and uniform bounded Schatten p for every p>3. The sharp finite threshold matches the earlier classical threshold, and the known native HS squared order sqrt N is credited. A portable codimension-k Planck WKB lemma gives scale-uniform anisotropic lower under explicit WKB accuracy and phase geometry assumptions. Chronological 2, 3 and >=4 markers have trace bounds sqrt N, log N and O(1). No signed unmarked conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1346",
+      "state": "proved",
+      "title": "Exact mixed-action caustic classification and independent all-clock thin echo mechanism",
+      "source": "mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 37791
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 37792
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1343",
+        "BGS-TRACE-1344",
+        "BGS-TRACE-1345"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal action only the exact invariant vertical lines are positive-dimensional gradient fibers; all borderline kick amplitudes localized to slowly growing vertical frequency strips. Exact all-clock thin echo commutant delocalization supplies an independent first-marker removal route. Uniform per-clock compensated critical trace equivalence and stable approximate-commuting joining argument. No evaluation of the surviving unmarked temporal diagonal mass.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1347",
+      "state": "proved",
+      "title": "Two-way nonnative spectral comparison under vanishing eigenangle perturbations",
+      "source": "mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 37833
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 37834
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-950",
+        "BGS-TRACE-1344"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_two_way_canonical_spectral_jitter_rounding_obstruction/README.md"
+      ],
+      "verifiers": [
+        "computations/maintenance/tests/test_native_caustic_rational_certificate.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Keeping the exact original finite eigenbasis, deterministic simple-spectrum nonnative angle changes O(log N/N) can force the complete canonical weighted value to converge to 8/3; a distinct O(1/N) arithmetic rounding comparison forces liminf above 21 using true Pell clocks. Both preserve fixed-time Egorov and bounded words of total o(N/log N) length. Thus leading short-time structure and even unchanged eigenvectors do not settle the literal full Heisenberg statistic. Neither family replaces the fixed original map.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -54161,6 +54270,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1346"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md",
       "topics": [
         "fixed-map"
@@ -55675,6 +55793,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1345"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md",
       "topics": [
         "fixed-map"
@@ -55996,6 +56123,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1115"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1347"
       ]
     },
     {

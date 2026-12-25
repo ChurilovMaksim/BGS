@@ -132,10 +132,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[Complete critical modular mark removal](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md).** Actual kick concentration and invariant joining recurrence remove every nonzero marker count in the full compensated canonical response. One critical marked readout therefore recovers the unmarked value with vanishing error; that readout remains unevaluated. [Displacement caustics](mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) give the sharp classical Schatten threshold and independent quantum lower barrier.
 
+**[Sharp finite quantum caustic threshold](mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md).** The literal zero-innovation mark has the sharp Schatten transition at p=3; the explicit caustic classification gives an independent complete first-mark deletion mechanism. [Two-way spectral perturbation comparison](mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md) proves that unchanged eigenvectors and fixed-time correspondence do not determine Heisenberg statistics; it is nonnative.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1408 registered claims; latest TRACE: BGS-TRACE-1344.**
-Proved at stated scope: 1316; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1411 registered claims; latest TRACE: BGS-TRACE-1347.**
+Proved at stated scope: 1319; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -145,6 +147,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1347](mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md) | Two-way nonnative spectral comparison under vanishing eigenangle perturbations | proved |
+| [BGS-TRACE-1346](mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md) | Exact mixed-action caustic classification and independent all-clock thin echo mechanism | proved |
+| [BGS-TRACE-1345](mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md) | Sharp finite quantum Schatten threshold and portable Planck codimension collapse | proved |
 | [BGS-TRACE-1344](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | Complete critical modular innovation mark removal by kick caustics and invariant joining geometry | proved |
 | [BGS-TRACE-1343](mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) | Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark | proved |
 | [BGS-TRACE-1342](mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates | proved |
@@ -158,9 +163,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1334](mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md) | Actual large wrapped nonlinear jump deletion in signed and deck-word squared norms | proved |
 | [BGS-TRACE-1333](mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier | proved |
 | [BGS-TRACE-1332](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | Complete matched net-deck itinerary sector and native subcubic bound | proved |
-| [BGS-TRACE-1331](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion | proved |
-| [BGS-TRACE-1330](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | Bare prime-power sharp noise scale and exact same-tower noise-response obstruction | proved |
-| [BGS-TRACE-1329](mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

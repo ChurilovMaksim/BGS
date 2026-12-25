@@ -37503,3 +37503,332 @@ The sharp literal-kick Weyl moments of TRACE-1027 give
 \(\sum_a p_a^2\asymp_\tau N^{-3/2}\), so the exact finite Parseval identity already yields \(\|J_N\|_{\rm HS}^2\asymp_\tau\sqrt N\). The rank-one Hessian and sublevel proof above is an independent, portable route to the weaker power saving; it is not an improvement over that earlier literal purity exponent. For the literal map one may use the sharper \(O(N^{-1/2})\) normalized bound for all contributions with two or more marks. The all-clock first-marker removal by invariant joining geometry is a separate new assertion.\par
 \noindent\mbox{BGS-TRACE-1344}.
 \BgsSource{mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md}{Proof and scope}.
+
+
+\begin{theorem}[Sharp finite quantum Schatten transition]
+\label{thm:native-caustic-sharp-finite-quantum-threshold}
+For the original fixed literal kick and the exact zero-innovation marker,
+\[
+ \|J_N\|_{S_p}^p\asymp_{\tau,p} N^{(3-p)/2}\quad(2\le p<3),
+ \qquad
+ \|J_N\|_{S_3}^3\asymp_\tau\log N,\qquad
+ \sup_N\|J_N\|_{S_p}^p<\infty\quad(p>3).
+\]
+In particular the sharp critical exponent is the same for the actual finite marker and the limiting classical displacement sequence. More precisely, the finite weights have uniform weak cubic bound
+\(\#\{v\bmod N:|k_N(v)|>t\}\le C_\tau t^{-3}\).
+The lower sides for \(p\le3\) were obtained in
+Theorem~\ref{thm:native-caustic-Planck-schatten-lower} and
+Corollary~\ref{cor:native-caustic-quantum-critical-log}. The scalar weight is one.
+\end{theorem}
+\begin{proof}
+Let \(P_N(u)=|b_N(u)|^2\) be the true Weyl coefficient probability of the kick. The sharp squared probability moment of the actual kick, proved above by the mixed-action rail analysis, is \(\sum_uP_N(u)^2\asymp_\tau N^{-3/2}\).
+By the exact finite Fourier identity
+\eqref{eq:native-caustic-Weyl-probability} and finite Parseval,
+\[
+                \sum_v|k_N(v)|^2=N^2\sum_uP_N(u)^2
+                                  \asymp_\tau\sqrt N.
+\]
+We establish the following critical weak probability estimate:
+\begin{equation}
+             \#\{u:P_N(u)>x\}\le C_\tau N^{-1}x^{-3/2},
+                   \qquad x>0.                             \label{eq:native-caustic-weak-probability}
+\end{equation}
+
+\emph{Off-rail contribution.}
+Use the same true sampled mixed-action WKB and checked finite stationary-phase cover as for the squared probability moment. The unimodular changes of local coordinate leave the two Fourier carriers integral. For each primary carrier \(b\), the leading coefficient on such a patch is \(N^{-1/2}I_{b,\ell}\), with
+\[
+ I_{b,\ell}=\int A_b(v)e^{iN\psi_b(v)-2\pi i\ell v}\,dv.
+\]
+The amplitudes have uniformly bounded fixed smooth derivatives. The actual stationary, nonstationary and WKB remainder has total coefficient \(\ell^2=O(N^{-1})\). The determinant transversality off the invariant rails gives joint position-parameter sublevel area \(O_\tau(t)\). Thickening each primary carrier mesh cell in the analytic stationary-root chart therefore gives
+\[
+ \sum_b L_b(t)\le C_\tau N(t+N^{-1}),\qquad
+                 L_b(t)=|\{v:|\psi_b''(v)|\le t\}|.
+\]
+The reduced phase finite-type cover also gives a uniform finite interval count at the small-curvature thresholds. These are the same local inputs as in the preceding sharp Weyl-moment proof, applied at a different moment exponent.
+
+Choose a sufficiently small fixed \(t_0>0\); treat the set \(|\psi_b''|\ge t_0\) as one top shell. Split the remaining coordinate into dyadic shells \(t/2<|\psi_b''|\le t\) for \(t\ge c/N\) and one final small-curvature sublevel \(|\psi_b''|\le C/N\). Each dyadic shell is a difference of good subsets and thus has uniformly bounded interval count. The second derivative estimate gives Fourier sup norm \(O((Nt)^{-1/2})\), and Parseval gives squared \(\ell^2_\ell\) mass \(O(L_b(t))\). The finite local coordinate periodizations have bounded overlap. Hence for \(1<r<2\)
+\[
+ \sum_{b,\ell}|I_{b,\ell}^{\rm shell}|^{2r}
+     \le C_r(Nt)^{-(r-1)}\sum_bL_b(t)
+     \le C_r N^{2-r}t^{2-r}.
+\]
+The top shell satisfies the same bound with fixed \(t_0\), using its second derivative margin and total squared mass \(O(N)\) before the primary stationary factor. For the smallest sublevel, \(\sum_b L_b(C/N)\le C\); its per-\(b\) Fourier sup bound is \(O(L_b(C/N))\) and squared norm \(O(L_b(C/N))\), so its \(2r\)-power sum over both carriers is \(O(1)\). Include \(N^{-1/2}\) in each leading coefficient and apply Minkowski in \(\ell^{2r}\) over the dyadic shells, whose norm bounds have summable factor \(t^{(2-r)/(2r)}\). This gives
+\[
+              \sum_{b,\ell}|b^{\rm off}_{b,\ell}|^{2r}
+                         \le C_{\tau,r}N^{2-2r},\qquad 1<r<2.
+\]
+The exact coefficient remainder contributes at most \(O(N^{-2r})\). At \(r=3/2\) this is the strong probability moment \(O(N^{-1})\), establishing \eqref{eq:native-caustic-weak-probability} for this contribution.
+
+\emph{Rail contribution.}
+On each of the fixed finitely many actual invariant rails, the verified mixed-action reduction gives a factor \(N^{-1/2}\) times the remaining Fourier integral with scale
+\(\Lambda\asymp_\tau1+(k-k_0)^2/N\). The real center \(k_0\) need not be integral. Its uniform simple-fold estimates for the reduced integral are \(O(\Lambda^{-1/2})\) away from the fold charts in the \(O(\Lambda)\) carrier band; \(O(\Lambda^{-1/3})\) in the \(O(\Lambda^{1/3})\) fold-core labels around either fold; \(O(\Lambda^{-1/4}h^{-1/4})\) at distance \(h\ge c\Lambda^{1/3}\) from a fold in the band; and, for every fixed \(M\), \(O_M((1+|\ell|)^{-M})\) outside a sufficiently large fixed multiple of that band. These bounds are uniform over the growing primary carrier range, and all remainders have total coefficient \(\ell^2=O(N^{-1})\).
+
+Only \(0<x\le C/N\) need be considered for the leading rail probability, since its coefficient modulus is bounded by \(C/\sqrt N\). Put \(a=\max(1,C'/(Nx))\) with sufficiently large fixed \(C'\). In a dyadic octave \(\Lambda\asymp L\ge1\) the number of primary carriers is at most \(C_\tau\sqrt{NL}\). The generic and separated fold bounds imply that the number of remaining carriers exceeding threshold \(x\) on this part is at most \(C\min(L,a^2/L)\). In the generic portion it is zero unless \(L\le Ca\); in the separated fold portion solve \(N^{-1}L^{-1/2}h^{-1/2}>cx\), and there are only two fold values. Summing octaves with \(L\le a\) bounds their contribution by a geometric sum of \(C\sqrt N L^{3/2}\), while \(L>a\) gives a geometric sum of \(C\sqrt N a^2 L^{-1/2}\). Together these are \(O(\sqrt N a^{3/2})\).
+
+In the fold cores there are \(O(L^{1/3})\) possible carriers per primary label and exceeding threshold requires \(L\le Ca^{3/2}\); summing octaves gives \(O(\sqrt N a^{5/4})\). In the remote carrier region, the repeated integration estimate implies \(|\ell|\le C_M a^{1/(2M)}\), while being outside the band requires \(L\le C_Ma^{1/(2M)}\). Summing the octaves, each with at most \(C_Ma^{1/(2M)}\) possible remaining carriers, gives \(O_M(\sqrt N a^{3/(4M)})\), smaller still for \(M=2\). All these bounds include bounded \(\Lambda\). Thus each leading rail has threshold count at most \(C\sqrt N a^{3/2}\le C_\tau N^{-1}x^{-3/2}\). A threshold on the squared modulus of a sum of the finitely many stationary contributions and its error forces a constant-factor threshold on at least one of them. For the error alone, squared \(\ell^2=O(N^{-2})\) gives count \(O(N^{-2}/x)\), dominated by \eqref{eq:native-caustic-weak-probability} in its bounded nontrivial range; above that range its count is zero. This proves \eqref{eq:native-caustic-weak-probability} for the full exact probability.
+
+\emph{Exact finite Fourier passage.}
+From \eqref{eq:native-caustic-weak-probability}, layer cake gives
+\[
+ \|P_N{\bf1}_{P_N>\lambda}\|_1\le C N^{-1}\lambda^{-1/2},
+ \qquad
+ \|P_N{\bf1}_{P_N\le\lambda}\|_2^2\le C N^{-1}\lambda^{1/2}
+                   \quad(\lambda>0).
+\]
+The character transform in \eqref{eq:native-caustic-Weyl-probability} has sup norm bounded by the input \(\ell^1\) norm, and its squared \(\ell^2\) norm is exactly \(N^2\) times the input squared \(\ell^2\) norm. Choose \(\lambda=(C_1/(Nt))^2\) for a sufficiently large fixed \(C_1\). The high probability transform has sup norm at most \(t/2\); the low transform has squared \(\ell^2\) norm at most \(C/t\). Chebyshev proves the stated weak cubic bound without any endpoint interpolation loss.
+
+There are only \(N^2\) weights and \(|k_N|\le1\). Integration of \(3t^2\min(N^2,Ct^{-3})\) from zero to one, split at \(N^{-2/3}\), yields the critical upper \(O(\log N)\). For \(p>3\), integration of \(p t^{p-1} C t^{-3}\) gives a finite bound independent of \(N\). For \(2<p<3\), use also the squared moment bound, which yields threshold count at most \(C\sqrt N\,t^{-2}\). Integration of this bound up to \(N^{-1/2}\), and the weak cubic bound from \(N^{-1/2}\) to one, gives \(O_p(N^{(3-p)/2})\). Together with the previously proved lower bounds this proves the sharp transition.
+\end{proof}
+
+These sharper absolute ideal estimates apply at the full quantum scale but do not evaluate a time-ordered signed trace with intervening unitary evolution.
+
+\begin{corollary}[Chronological multiple-marker bounds]
+For any chronological product of native unitary adjacency evolutions and scalar contractions with at least \(k\) occurrences of \(J_N\), the trace norm is \(O_\tau(\sqrt N)\) for \(k=2\), \(O_\tau(\log N)\) for \(k=3\), and \(O_\tau(1)\) for \(k\ge4\), uniformly over all dates. Indeed the two-marker bound follows by Schatten H\"older and \(\|J_N\|_{S_2}^2=O(\sqrt N)\); the three-marker bound by \(\|J_N\|_{S_3}^3=O(\log N)\); the four-marker bound by \(\|J_N\|_{S_4}^4=O(1)\). Extra factors have operator norm at most one. In particular these estimates control all higher coefficients of the exact critical compensated modular-innovation response, leaving the already separately identified no-marker contribution unchanged.
+\end{corollary}
+
+
+
+\begin{theorem}[Quantum anisotropic collapse for a center-phase stationary subtorus]
+\label{thm:general-quantum-anisotropic-caustic}
+Let \(d=2g\), and use the standard finite Weyl torus quantization of dimension \(N^g\). Suppose a unitary \(K_N\) has center-Weyl approximation
+\[
+ K_N=\operatorname{Op}_N(e^{iNS}B_N)+E_N
+\]
+with fixed smooth real periodic phase \(S\), \(\|\nabla S\|_\infty<\pi\), uniformly smooth bounded amplitudes \(B_N\), bounded away from zero on a fixed tubular neighborhood of the coordinate subtorus \(q_1=\cdots=q_k=0\), \(1\le k\le d\). Write \(d_T\) for distance in these transverse coordinates to that subtorus. Assume \(|\partial_iS|\le C d_T^{r_i}\) for each coordinate \(i\), with \(r_i>0\). Define
+\[
+ s_*=\sum_{i=1}^d r_i,\qquad
+ r_*=\max\left(\max_{i\le k}(1+r_i),\ \max_{i>k}r_i\right),
+\]
+with the second maximum omitted if \(k=d\). Let \(s_*>2k\) and
+\(\|E_N\|_{2,N}=o(N^{-k/(2r_*)})\) in normalized matrix Hilbert--Schmidt norm.
+For the exact marker weights \(k_N(v)=\operatorname{tr}_N(V_v^*K_NV_vK_N^*)\),
+\[
+ \sum_{|v_{{\rm dual},i}|\le c_0 s^{r_i}}|k_N(v)|^2
+                 \ge c s^{s_*-2k},\qquad s_0\le s\le N^{1/r_*},
+\]
+where \(s_0\) is fixed and sufficiently large. Consequently, for \(2\le p<s_*/k\)
+\[
+ \sum_{v\bmod N}|k_N(v)|^p\ge c_p N^{(s_*-kp)/r_*},
+ \qquad
+ \sum_{v\bmod N}|k_N(v)|^{s_*/k}\ge c\log N .
+\]
+The conclusions survive deletion of any set of \(O(N^{d\beta})\) Weyl labels whenever \(d\beta<(s_*-2k)/r_*\). More generally if the error only satisfies \(o(N^{-k\vartheta/2})\) with \(0<\vartheta\le1/r_*\), replace the top scale by \(N^\vartheta\) and \(1/r_*\) in the bounds and deletion condition by \(\vartheta\).
+\end{theorem}
+\begin{proof}
+Use the product of \(k\) periodized bandlimited transverse cutoffs \(\chi_s\) as in the preceding scale argument. It has uniformly bounded Fourier \(\ell^1\) norm, support of radius \(s\) in each transverse Fourier coordinate and zero in the others, squared norm \(O(s^{-k})\), and weighted moments at most \(C_m s^{-k-2m}\) with weight \(d_T^{2m}\). Its modulus is bounded below on a substrip of volume \(cs^{-k}\). A first derivative in a transverse direction costs a factor \(s\). Thus the localized oscillatory symbol \(G_{N,s}\) has squared mass at least \(cs^{-k}\), and for each coordinate,
+\[
+ \|\partial_iG_{N,s}\|_2^2
+  \le C s^{-k}(1+s^2{\bf1}_{i\le k}+N^2s^{-2r_i})
+  \le C' s^{-k}N^2s^{-2r_i}.
+\]
+The last inequality follows from \(s^{r_*}\le N\). By Parseval at least \(cs^{-k}\) of its squared Fourier mass lies in the rectangle \(|u_i|\le L N/s^{r_i}\) with fixed sufficiently large \(L\). Transverse convolution support \(s\le N/s^{r_i}\) and Young's inequality transfer this lower bound to the original symbol on the enlarged rectangle with \(L+1\). For sufficiently large \(s_0\) the rectangle lies within the centered Fourier box of radius \(N/4\). Uniform nonstationary integration by parts of noncentral aliases gives per-coefficient \(O_M(N^{-M})\) for every fixed \(M\) by the gradient bound and uniform smoothness; choose \(M\) large against the polynomial label count. The normalized Weyl Hilbert--Schmidt error is \(o(s^{-k/2})\) by hypothesis. Therefore the exact kick coefficient probability \(|b_N(u)|^2\) has mass at least \(cs^{-k}\) on this same rectangle.
+
+Weyl orthogonality gives the exact character projection formula for \(k_N\) in dimension \(d\) just as in \eqref{eq:native-caustic-Weyl-probability}. The positive product Fej\'er kernel of dual widths \(\lfloor c_0s^{r_i}\rfloor\) is bounded below by \(cs^{s_*}\) on probability box differences divided by \(N\), with no label wrap when \(c_0\) is sufficiently small. Thus it proves the squared lower in the statement. The dual box has \(O(s^{s_*})\) labels; H\"older at the top scale proves the \(p<s_*/k\) lower. For the endpoint use dyadic \(s=2^j\), squared shell sums \(A_j\), and normalize by \(a_j=2^{-j(s_*-2k)}A_j\), including the initial box as one shell. The cumulative squared lower has geometric kernel \(2^{-(j-i)(s_*-2k)}\), summable since \(s_*>2k\); summing in \(j\) gives \(\sum_i a_i\ge c\log N\). At \(p=s_*/k>2\), H\"older on an individual shell (cardinality at most \(C2^{is_*}\)) gives endpoint lower \(ca_i^{p/2}\), because the residual dyadic exponent
+\((s_*-2k)p/2-s_*(p/2-1)\) equals zero. Jensen yields the logarithmic lower. A deleted set of cardinality \(O(N^{d\beta})\) costs at most this from any squared sum, since every individual marker weight is bounded by one. The stated strict deletion condition guarantees the top scale and a positive fraction of dyadic scales retain half their lower bound. In the shorter WKB corridor exactly the same proof uses the replaced top exponent.
+\end{proof}
+This is a conditional quantum mechanism for a coordinate subtorus on which the center phase is stationary, not an assertion that all analytic flows have that geometry or approximation accuracy. In the original two-dimensional map, \(k=1\), \(r=(1,2)\), \(r_*=2\); the normalized one-kick WKB error \(O(N^{-1})\) meets the hypothesis. Other fixed maps require their own exact phase-flatness, amplitude and WKB inputs.
+
+
+\noindent\mbox{BGS-TRACE-1345}.
+\BgsSource{mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md}{Proof and scope}.
+
+
+\subsubsection{Explicit gradient-fibre classification and the vertical-frequency caustic strip}
+
+The finite-caustic graph recurrence argument above does not require knowing the individual gradient fibres. For the literal symbol one can further classify them exactly, giving a separate useful localization statement. Let \(S=\Phi_\tau/\tau\) be the normalized actual mixed action and write
+\[
+ g=A(q)+B(q)\cos(2\pi p-\alpha_0),\qquad
+ B(q)=F(q)^2/25,\quad F(q)=\cos(7\pi q)\sin(\pi q).
+\]
+Let \(q_j\) denote the finitely many simple zeros of F. The only positive-dimensional fibres of \(\nabla S\) are the vertical invariant lines \(q=q_j\), each of constant gradient \((A'(q_j),0)\). Moreover for the true centered kick coefficients \(c_{k,l}(K_N)\), where \(l\) is the Fourier frequency dual to p, there are fixed positive \(\eta,\eta'\) such that
+\begin{equation}
+ \sup_{|l|\ge R}|c_{k,l}(K_N)|
+       \le C_\tau N^{-1/2}(R^{-\eta}+N^{-\eta'}),
+                  \qquad 1\ll R\le N/2 .
+ \label{eq:explicit-vertical-caustic-localization}
+\end{equation}
+Thus the borderline \(N^{-1/2}\) kick amplitudes are confined to arbitrarily slowly growing vertical-frequency strips.
+
+\paragraph{Exact action jet and complete fibre classification.}
+The actual mixed Hamilton--Jacobi equation is
+\[
+ \partial_t\Phi_t(q,p)
+       =g(q,p+\partial_q\Phi_t(q,p)/(2\pi)),\quad \Phi_0=0 .
+\]
+On an invariant line \(q=q_j\), \(B=B'=0\); the equation and its first q derivative give exactly \(\Phi_t(q_j,p)=tA(q_j)\), \(\partial_q\Phi_t(q_j,p)=tA'(q_j)\). Its second q derivative on that line satisfies
+\[
+ S_{qq}(q_j,p)=A''(q_j)+B''(q_j)\tau^{-1}
+      \int_0^\tau\cos(2\pi p+tA'(q_j)-\alpha_0)\,dt .
+\]
+All mixed chain-rule terms vanish there since \(g_p,g_{qp},g_{pp}=0\). This function is nonconstant in p, since \(B''(q_j)=2F'(q_j)^2/25>0\) and the short-time complex cosine multiplier is nonzero. It is uniformly bounded away from zero by the literal Hessian certificate on the invariant lines: in the \(x=2\pi q\) coordinate the horizontal part has second derivative of modulus \(>4.30\), whereas the vertical coefficient's second derivative has modulus at most \(1.14\). Thus \(S_{qq}\) remains uniformly nonzero on fixed small collars of these lines.
+
+The two exact initial identities also imply \(S-g\) vanishes to second order in \(q-q_j\) for each p. By the short mixed-action strip estimate \(\|S-g\|_{.17}<10^{-59}\), Cauchy bounds its real mixed derivatives \(\partial_q^2\partial_p^j\), \(j=2,3\), by \(10^{10}10^{-59}\). Divide near each F-zero using Taylor's integral formula and \(|F(q)/(q-q_j)|\ge2\) for \(|q-q_j|\le10^{-4}\). Away from those neighborhoods the elementary sine bounds give \(B^{-1}<10^{15}\). Consequently the quotients \(\partial_p^j(S-g)/B\), \(j=2,3\), extend across the lines and have absolute value \(<10^{-30}\). The corresponding leading quotients are \(-(2\pi)^2\cos(2\pi p-\alpha_0)\) and \((2\pi)^3\sin(2\pi p-\alpha_0)\). Hence \(S_{pp}\) and \(S_{ppp}\) cannot both vanish away from the invariant lines, including arbitrarily close to them.
+
+The actual Hessian has rank at least one everywhere. Locally an accumulating gradient fibre is therefore a smooth analytic curve: one nonstationary component of the gradient is a local analytic coordinate, and the other analytic component, constant on an accumulating subset of its level curve, is constant on that whole local curve. A connected component containing such an arc is a compact embedded one-manifold with no boundary. If it meets an invariant line, the equation \(S_q=A'(q_j)\) and \(S_{qq}\ne0\) identify it locally and hence throughout its connected component with that line. Otherwise it lies strictly in one open strip between invariant lines and its real q-coordinate has a maximum. At that point write the fibre locally as \(q=q(p)\), \(q'=0\). Both first derivatives of \(S(q(p),p)\) as gradient components are constant along the fibre, giving \(S_{qp}=S_{pp}=0\) at this point. A second differentiation of the constant gradient component \(S_p(q(p),p)\) then gives \(S_{ppp}=0\), contradicting the derivative separation off the lines. This proves the classification for the exact action.
+
+\paragraph{Uniform localization of the borderline Fourier amplitudes.}
+In the established mixed WKB the principal continuous coefficient has integral
+\[
+       \int e^{iN\tau S(q,p)-2\pi i(kq+lp)}b(q,p)\,dq\,dp ,
+\]
+with fixed smooth amplitude \(b\), summably superpolynomial noncentral aliases and actual coefficient error \(O_\tau(N^{-1})\). Write \(\Lambda=N\tau\), \(\xi=2\pi k/(N\tau)\), \(\zeta=2\pi l/(N\tau)\); the centered detunings belong to a fixed compact box at the literal pin. On a compact region outside the line collars, the Hessian rank witness permits a finite rotated cover with one pure second derivative uniformly nonzero. Nonstationary regions in that variable give \(O(\Lambda^{-1})\). In enlarged implicit-critical patches, uniform one-dimensional stationary phase in the chosen variable gives a \(\Lambda^{-1/2}\) factor, a smooth reduced amplitude and analytic reduced phase in the second variable. No such reduced phase is constant on an interval for an admitted detuning, since this would be a stationary gradient curve off the lines. Compactness and analyticity give a uniform finite derivative-order witness of positive order on the reduced patches, yielding an additional inverse power by one-dimensional oscillatory estimates. Taking finite parameter and spatial covers of the compact stationary candidates, with enlarged implicit charts and amplitudes smoothly extended by zero, makes this estimate uniform when a stationary point exits a support. Thus the entire contribution away from the collars is \(O_\tau(N^{-1/2-\eta'})\).
+
+Near \(q_j\) put \(\xi_j=A'(q_j)\). For \(\xi\) in a sufficiently small fixed interval about \(\xi_j\), the equation \(S_q(q_*(p,\xi),p)=\xi\) has a unique analytic periodic solution in the enlarged collar by the uniform \(S_{qq}\) bound. Outside this interval a sufficiently small original collar is nonstationary in q. Uniform stationary phase in the collar yields
+\[
+  \Lambda^{-1/2}e^{i\Lambda C_j(\xi)}
+          \int_0^1e^{iT h_\xi(p)-2\pi i lp}b_\xi(p)\,dp
+                            +O_\tau(N^{-1}),\quad
+   C_j(\xi)=A(q_j)-\xi q_j,\quad T=\Lambda(\xi-\xi_j)^2 .
+\]
+Indeed the critical action minus \(C_j(\xi)\) vanishes to second order in \(\xi-\xi_j\); its normalized quotient \(h_\xi\) extends analytically with \(h_{\xi_j}(p)=-1/(2S_{qq}(q_j,p))\), nonconstant by the invariant-line formula. The smooth stationary-phase amplitude \(b_\xi\) has uniform fixed derivatives on the compact collar parameters. Shrink that interval once so the normalized periodic family \(h_\xi\) retains a fixed nonzero Fourier coefficient. By analyticity and periodicity some derivative of order at least two is nonzero at every point, with a uniform finite-order witness by compactness. Hence for \(T\ge1\) the p-integral is \(O(T^{-\eta_0})\), uniformly in the carrier \(l\). For \(|l|\ge R\), if \(T\ge\sqrt R\) this gives \(O(R^{-\eta_0/2})\). Otherwise the derivative of \(Th_\xi(p)-2\pi lp\) is bounded below in modulus by \(c|l|\) for large R, and periodic integration by parts gives \(O(R^{-1})\). The finitely many collars, together with the away-line estimate and exact WKB errors, establish \eqref{eq:explicit-vertical-caustic-localization}.
+
+This is a specific classification for the actual small Hamiltonian-time generating action. It independently supplies the precise vertical geometry behind the borderline amplitudes, rather than inferring their localization merely from a large classical displacement density or from the upper Hessian rank condition.
+
+
+\subsubsection{All-clock exclusion of thin vertical echo subspaces}
+
+The explicit vertical caustic localization admits a separate operator-geometric exclusion proof. Let \(R_N=N^{o(1)}\) be any positive bandwidth (including a fixed bandwidth), and let \(P_R\) be the ordinary centered Weyl label projection onto \(|l|\le R_N\), horizontal Fourier index unrestricted. For the original fixed map,
+\begin{equation}
+ \sup_{\substack{X_N\ {\rm unitary}\\ [X_N,U_N]=0}}
+                    \|P_R(K_N^*X_N)\|_{2,N}^2\longrightarrow0 .
+ \label{eq:thin-vertical-echo-uniform}
+\end{equation}
+In particular this holds at all integer powers \(X_N=U_N^m\), uniformly in \(m\). In the exact one-marker coefficient, the contribution from the entire strip is \(o(1)\) after canonical normalization: the actual kick probability weights satisfy \(p_{k,l}\le C_\tau/N\), so \eqref{eq:thin-vertical-echo-uniform} excludes the potentially large part supported in this strip. Combined with the explicit vertical localization of the preceding proposition, this independently recovers the complete unconditional first-marker deletion. No evaluation of the fixed compensated mark is asserted.
+
+\paragraph{A fixed harmonic separates the two orderings at every fixed power.}
+Use the native state-map convention \(F=\Phi_\tau L\), \(G=L\Phi_\tau=LFL^{-1}\), \(\lambda=3+2\sqrt2\) and the genuine periodic displacements \(D_r\) of the all-fixed-power Fourier theorem:
+\[
+ G^r z=L^r z+\tau L D_r(z),\qquad
+ F^r z=L^r z+\tau D_r(Lz).
+\]
+Its normalized expanding and stable components are
+\[
+ H_r^u=\lambda^{1-r}\ell_u D_r,\qquad
+ H_r^s=\lambda^{r-1}\ell_s D_r,\qquad
+ \ell_{u,s}=(1,\mp\sqrt2).
+\]
+The respective bare comparisons are
+\[
+  \sum_{i<r}\lambda^{-i}\ell_u B_0(L^iz),\qquad
+  \sum_{i<r}\lambda^i\ell_s B_0(L^iz),\qquad
+             B_0=-J\nabla g/(2\pi).
+\]
+The actual \(H_r^{u,s}\) differ from these by less than \(10^{-34}\) in the established anisotropic Fourier \(\ell^1\) norm, uniformly over every finite \(r\). This is the fixed-power supercontraction estimate, not an ordinary long-time derivative expansion. The normalized periodic q-displacements of \(G^r,F^r\), divided by \(\tau\lambda^r\), are respectively
+\[
+ g_r^+=\tfrac12(H_r^u+\lambda^{-2r}H_r^s),\qquad
+ g_r^-=\tfrac12(\lambda^{-1}H_r^u\circ L+
+                              \lambda^{-2r+1}H_r^s\circ L).
+\]
+Put \(c_r^\pm(q)=\int_0^1g_r^\pm(q,p)e^{-2\pi ip}\,dp\).
+
+The real analytic function \(|c_r^+(q)|^2-|c_r^-(q)|^2\) is not identically zero for every \(r\ge1\). To see this, the established Fourier weight \(w(k)=\exp(10^{-3}(\nu_s(k)-\nu_u(k)))\) is bounded below uniformly on \(k=(m,1)\), since \(|\nu_s-\nu_u|\le1/\sqrt2\). At its \(L^{-\mathsf T}\) preimage the difference of adapted absolute coordinates is \(\lambda\nu_s-\lambda^{-1}\nu_u\ge-\lambda^{-1}/\sqrt2\), giving the same uniform lower. Hence the complete fixed-vertical-frequency horizontal Fourier series of each \(c_r^\pm\) differs from its bare comparison in \(\ell^1\) by \(O(10^{-34})\).
+
+The native \(g\) has vertical degree one. At times \(j\ge2\) the second row of \(L^{\mathsf T j}\) has the form \((-a_j,b_j)\), \(b_j\ge17\), \(a_j-b_j\ge7\), as follows from its integer recurrence starting at \(j=2\). No nonzero original index with vertical component in \(\{0,\pm1\}\) can then have transformed vertical component one. At \(j=1\) the sole such index is \((-1,-1)\), mapped to \((-1,1)\); at \(j=0\) the mode \((0,1)\) is present. Thus the bare \(c_r^+\) has a nonzero constant horizontal coefficient of modulus
+\[
+             \tfrac12(1+\lambda^{-2r})|g_{0,1}|\ge 1/400 ,
+\]
+whereas bare \(c_r^-\) has only its horizontal mode \(-1\), of modulus at most
+\[
+   \tfrac1{800}\left[\lambda^{-1}(1+\sqrt2)
+                      +\lambda^{-2r+1}(\sqrt2-1)\right]
+         \le \frac{\sqrt2}{400\lambda}<.00061 .
+\]
+These follow from the exact fundamental coefficients \(|g_{0,1}|=1/200\), \(|g_{-1,-1}|=1/400\), and \(B_{0,k}=-iJk g_k\). Horizontal Parseval and the tiny uniform error prove that the two squared norms in q are strictly different.
+
+Consequently, outside a finite exceptional q-set (the zeros of the nonzero real analytic square-magnitude difference), two points \(x=(q,p)\), \(y=(q,p')\) with equal positions have nonconstant q-output difference under common vertical translations:
+\[
+         q(G^r(x+s e_p))-q(F^r(y+s e_p)).
+\]
+Its bare part is independent of \(s\), and the first vertical character of the periodic part is proportional to \(e(p)c_r^+(q)-e(p')c_r^-(q)\), which cannot vanish. On any compact q-set away from the exceptional points this witness has a positive uniform lower bound. The same is true throughout a sufficiently small fixed neighborhood of equal q coordinates. A finite analytic positive-directional-derivative cover therefore gives a uniform one-dimensional sublevel bound \(O(h^\eta)\), \(\eta>0\), for the fraction of common vertical translations where the actual signed output q difference is within \(h\) of any given circle value. The finite grid version costs \(O((h+C/N)^\eta)\) by Lipschitz cell padding. The constants may depend on the fixed \(r\) and on the chosen compact q-set.
+
+\paragraph{Quantum transfer on dominated position marginals.}
+For any unitary \(X_N\) put \(Y=K_N^*X_N\) and \(\psi=P_RY\). The strip is exactly a projection onto the cyclic shifted position diagonals of a matrix: the label \(l\) specifies its position shift and the unrestricted horizontal Fourier basis spans the entries on that diagonal. Hence both position marginals of its squared matrix entries are bounded by the normalized uniform grid measure, since \(Y\) is unitary. In particular for any positive diagonal multiplier \(f(q)\) the left and right expectations on \(\psi\) are at most \(N^{-1}\operatorname{Tr}f\). This comparison transfers to fixed smooth positive position tests in the true coherent frame by the finite anti-Wick comparison. The frame mass away from a fixed neighborhood of equal q coordinates is also \(o(1)\) by the exact strip projection and a smooth ordinary diagonal chord cutoff.
+
+The mixed pair map in the preceding paragraph is implemented exactly by
+\[
+ T_r=\mathcal L_{K_N^*}Q_N^r\mathcal L_{K_N},
+       \qquad T_rY=(M_NK_N)^rY U_N^{-r},
+\]
+where \(\mathcal L_K\) denotes left multiplication on the matrix Hilbert space. Actual fixed-time tensor Egorov and the coherent anti-Wick comparison apply separately in the \(G^r,F^r\) factors. Fix \(r\ge1\) and omit small neighborhoods of the finitely many exceptional q points, of arbitrarily small total length. The dominated marginal comparison bounds the omitted frame mass by an arbitrarily small prescribed constant plus \(o(1)\), uniformly over all such \(Y\); omitting the fixed off-equal-coordinate region costs another \(o(1)\). The retained sets are invariant under common vertical translations.
+
+On each retained coherent-center translation orbit, the coherent coefficient of \(\psi\) is, up to a common unit phase, a finite trigonometric polynomial with bandwidth \(R_N\), by exact simultaneous Weyl translation covariance of the strip. Its squared value is at most \((2\lfloor R_N\rfloor+1)\) times its squared grid average along that orbit, by finite character Cauchy--Schwarz. Choose a fixed sufficiently small exponent \(a>0\), the smooth true output q-chord multiplier supported at distance \(h_N=N^{-a}\) from zero and equal to one on the actual hard strip. For each retained orbit the classical pullback of this support has grid fraction \(O(N^{-a\eta})\) by the preceding sublevel estimate and padding. Thus its contribution is at most \(O(R_N N^{-a\eta})=o(1)\) of the orbit's squared frame mass. Summing orbits gives a bound by the arbitrarily small omitted mass plus \(o(1)\). The fixed-time tensor Egorov and AW errors have the usual form \(O_r(N^{-c}h_N^{-C_r})\) from fixed derivative seminorms; take \(a\) sufficiently small. Positivity and domination of the output hard strip by the smooth multiplier give
+\[
+                 \|P_RT_r\psi\|_{2,N}\longrightarrow0
+\]
+uniformly over all the unitary matrices \(X_N\), by letting the omitted neighborhood length decrease after the large-dimension limit. The subpolynomial strip assumption suffices here for every fixed \(r\); its admissible polynomial bandwidth at one specified \(r\) need not be uniform in \(r\).
+
+Finally assume \(X_N\) commutes with \(U_N\), and set \(\xi=\mathcal L_{K_N}\psi\), \(b=\|\xi\|^2_{2,N}=\langle X_N,\xi\rangle\). This is its orthogonal projection onto the left-translated strip. For each fixed nonzero \(r\), the above transfer (and the adjoint for negative \(r\)) gives \(\langle \xi,Q_N^r\xi\rangle=o(1)\) uniformly in \(X_N\). Its exact stationarity \(Q_N X_N=X_N\) implies, for every fixed integer \(H\ge1\),
+\[
+ b^2=\left|\left\langle X_N,H^{-1}\sum_{j=0}^{H-1}Q_N^j\xi
+                          \right\rangle\right|^2
+   \le \left\|H^{-1}\sum_{j=0}^{H-1}Q_N^j\xi\right\|^2
+   \le b/H+o(1).
+\]
+Take \(N\to\infty\) and then \(H\to\infty\), proving \eqref{eq:thin-vertical-echo-uniform}. This is an all-clock exclusion using the two actual different orderings and exact position-marginal domination, not a uniform growing-time Egorov statement.
+
+
+\begin{corollary}[Per-clock readout and near-commutant geometry]\label{cor:critical-marker-clock}
+For every fixed $b,\Gamma>0$, the literal map satisfies
+\[
+ \sup_{0\le m\le bN,\ |\gamma|\le\Gamma}
+ N^{-1}\left|\operatorname{Tr}(Q+\gamma J/N)^m-\operatorname{Tr}Q^m\right|
+ \longrightarrow0 .
+\]
+Furthermore, any sequence of unitary matrices $X_N$ with
+$\|\operatorname{Ad}U_N(X_N)-X_N\|_{2,N}\to0$ satisfies
+\[
+ N\sum_a p_a|\operatorname{tr}_N(W_a K_N^*X_N)|^2\longrightarrow0 .
+\]
+The latter holds uniformly over families with uniformly vanishing displayed defects.
+\end{corollary}
+\begin{proof}
+In the exact binomial word expansion divided by N the single-marker term is $\gamma(m/N)\operatorname{Tr}(JQ^{m-1})/N$, uniformly negligible by Theorem~\ref{thm:complete-critical-marker}. Each higher-marker trace is $O(N^{1-\delta})$ by Theorem~\ref{thm:kick-ipr-linear}, and the sum of its absolute combinatorial weights is at most $e^{b\Gamma}$. The $m=0$ term is unchanged. For the second assertion repeat the positive joining compactness proof with the unitary $X_N$ instead of a power. Its tensor vector now has vanishing Hilbert norm invariance defect, so the expectation of any uniformly bounded fixed tensor observable differs by $o(1)$ from its once-evolved expectation (twice the defect times the observable norm suffices). Its reduced states are still exactly $I/N$. Thus every weak limit is an invariant Haar-marginal joining, and the graph-null concentration and final coefficient bound in the preceding theorem apply unchanged. The uniform form follows by contradiction along a sequence.
+\end{proof}
+This makes the limitation of critical-mark evaluation explicit. Every term with one or more marker insertions vanishes at the per-clock trace normalization. The sole surviving term is the original unknown trace, multiplied by the known no-mark probability in the uncompensated response. Estimates restricted to nonempty marker sets cannot evaluate it, and compensation prevents using strongly attenuated traces without a new argument.
+
+There is also a direct geometric distinction at unmarked translations. The established every-displacement, every-fixed-power nonconstant chord theorem for $F$ excludes commutation of any translation $T_d$, $d\ne0$, with any positive power of $F$. The same distinct-analytic-graph recurrence argument used above then shows every invariant Haar-marginal joining has zero mass on $x=y+d$ for each $d\ne0$. Applying the exact Weyl character law to an approximately commuting unitary sequence (now without the short kick) shows every weak limit of its Weyl translation probabilities has no atoms at nonzero translations. The diagonal graph $d=0$ is the genuine exception: it is recurrent under every power, and its zero-label probability for $X_N=U_N^m$ is exactly $|\operatorname{tr}_N U_N^m|^2$. This observation does not bound the diagonal rate at Heisenberg clocks. At arbitrarily long clocks finite-dimensional scalar recurrences prevent an unconditional all-clock diagonal exclusion.
+
+\noindent\mbox{BGS-TRACE-1346}.
+\BgsSource{mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md}{Proof and scope}.
+
+
+\subsection{A two-way canonical spectral perturbation comparison}\label{sec:spectral-jitter-rounding}
+The preceding coherent joining analysis exhibits individual Pell recurrences after rounding the eigenangles of the true map. The following comparison strengthens that obstruction to conflicting values of the entire weighted canonical statistic, without changing any eigenvector. It is a nonnative spectral comparison: neither perturbed unitary is asserted to have the original Hamiltonian generator.
+\begin{proposition}[Two-way Heisenberg-scale perturbation obstruction]\label{prop:spectral-jitter-rounding}
+For any unitary $U_N$ in dimension $N=41^n$, choose an orthonormal eigenbasis. There exist deterministic unitaries $U_N^{\rm jitter},U_N^{\rm round}$ diagonal in that same basis, with simple eigenphase spectra and without nonzero balanced integral angle relations, such that
+\begin{align*}
+ \|U_N^{\rm jitter}-U_N\|&=O((\log N)/N),&
+ \mathcal V_N(U_N^{\rm jitter})&\longrightarrow 8/3,\\
+ \|U_N^{\rm round}-U_N\|&=O(1/N),&
+ \liminf_N\mathcal V_N(U_N^{\rm round})&\ge35648/1681>21.2.
+\end{align*}
+Here $\mathcal V_N(V)=N^{-2}\sum_m w(m/N)|\operatorname{Tr}V^m|^2$ for the original $w(t)=16(1-4|t-3/2|)_+^2$. In particular, for the literal $U_N$ both comparisons preserve its original leading fixed-time Egorov identities and its chosen eigenvectors. More generally, normalized operator-norm differences for words with a total of $o(N/\log N)$ unitary or adjoint factors and arbitrary contractive insertions tend to zero.
+\end{proposition}
+\begin{proof}
+Write the original phases as $\theta_i$ in radians. For jitter choose independent Gaussian shifts $\delta_i$ with variance $\sigma_N^2/N^2$, where $\sigma_N=\sqrt{C\log N}$ with fixed sufficiently large C. Replace each phase by $\theta_i+\delta_i$. The Gaussian tail bound and union bound give $\max_i|\delta_i|\le\sqrt{6C}(\log N)/N$ with probability at least $1-2N^{-2}$, hence the asserted unitary norm bound. Nontrivial balanced integral angle relations modulo $2\pi$ lie in a countable union of affine hyperplanes, Gaussian-null; simple spectrum is a special case.
+
+By independence the exact expected power trace intensity is
+\[
+ \mathbb E|\operatorname{Tr}(U_N^{\delta})^m|^2
+ =N+e^{-\sigma_N^2(m/N)^2}(|\operatorname{Tr}U_N^m|^2-N).
+\]
+The multiplier on the entire original support $5/4\le m/N\le7/4$ is a prescribed inverse power of N if C is sufficiently large. The original trace intensity is at most $N^2$. Thus $\mathbb E\mathcal V_N(U_N^\delta)=N^{-1}\sum_m w(m/N)+o(1)\to\int w=8/3$.
+
+For concentration, discard the deterministic diagonal trace terms and write the residual as $N^{-2}\sum_m w(m/N)\sum_{i\ne j} Z_{ij,m}$ with $Z_{ij,m}=e^{im(\theta_i-\theta_j+\delta_i-\delta_j)}$. Expand its absolute squared fluctuation as the sum of covariances of $Z_{ij,m}$ with $\overline{Z_{kl,n}}$. Disjoint ordered index pairs have zero covariance. Pairs sharing exactly one index have their two unique Gaussian variables with coefficients of magnitudes m and n, so the expectation of their product has modulus at most $e^{-\sigma_N^2(m^2+n^2)/(2N^2)}$; the expectation-product term is smaller. There are $O(N^3)$ such pairs and $O(N^2)$ clock pairs before dividing by $N^4$, giving $o(1)$ by a sufficiently large fixed C. Identical or reversed ordered pairs have Gaussian coefficients of magnitudes $|m-n|$ or $|m+n|$. In both cases the covariance magnitude is bounded by $e^{-\sigma_N^2(m-n)^2/N^2}+O(N^{-A})$, with A large. There are $O(N^2)$ choices and
+\[
+ \sum_{m,n\in[5N/4,7N/4]} e^{-\sigma_N^2(m-n)^2/N^2}
+ \le C N(1+N/\sigma_N)=O(N^2/\sigma_N).
+\]
+After normalization this gives $O(1/\sigma_N)$. Therefore the total variance tends to zero. Chebyshev, the maximum jitter bound, and the probability-one nondegeneracy allow deterministic choices at each large N with all these properties and canonical value tending to $8/3$.
+
+For rounding, use the actual bare Pell period $T=5N/41$. Round every original angle to the nearest $T$-th root angle and add a generic deterministic offset of magnitude at most $N^{-3}$, avoiding the countably many angle-relation hyperplanes. This keeps the eigenvectors unchanged, gives simple spectrum, and changes the unitary by at most $\pi/T+N^{-3}$. At the four fixed upper clocks $m=jT$ for $j=11,12,13,14$, the rounded unitary differs after its power from identity by $O(N^{-2})$. Hence each squared normalized trace is $1-o(1)$. The canonical terms are nonnegative; these four alone give the lower bound
+\[
+ \sum_{j=11}^{14}16(1-4|5j/41-3/2|)^2
+     =\frac{3600+19600+11664+784}{1681}.
+\]
+All remaining clocks are immaterial for this lower bound. Finally the elementary product telescope bounds differences of unitary words by the number of changed unitary factors times the uniform norm error, proving the stated temporal stability range.
+\end{proof}
+The comparison does not yield either result for the original physical generator; it identifies a precision barrier for any argument using only leading semiclassical geometry, unchanged eigenvectors, and clock words confined to the stated pre-Heisenberg range. In particular exact phase nondegeneracy, global Haar convergence of the original phase measures when available, and preservation of that global convergence under the uniformly vanishing angle shifts do not circumvent this barrier.
+
+\noindent\mbox{BGS-TRACE-1347}.
+\BgsSource{mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md}{Proof and scope}.
