@@ -27768,3 +27768,1428 @@ with some fixed \(\gamma'>0\). Therefore \eqref{eq:additive-collision-10} holds 
 
 \noindent\mbox{BGS-TRACE-1307}.
 \BgsSource{mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md}{Proof and scope}.
+
+
+\subsection{Uniform all-twist supercritical holonomy corridor}\label{sec:native-alltwist-supercritical}
+
+\begin{theorem}\label{thm:native-alltwist-supercritical} Let \(E_\theta\) be any actual dual Bloch fibre, \(\theta\in\mathbb T^2\), with literal
+native map and \(N=41^n\). Choose a bounded real lift of \(\theta\), and use the translated Gaussian
+coherent frame obtained by exact fractional Weyl \(T_\theta:E_0\to E_\theta\). Its physical grid
+centers are the ordinary \(N\)-grid translated by \(D\theta/N\), where \(D(b_1,b_2)=(b_2,-b_1)\) in
+the fixed plane convention; the corresponding discrete anti-Wick map is denoted
+\(\mathcal A_N^\theta\). The positive frame and map are independent of the bounded lift, up to the
+exact permutation and scalar identification of their coherent vectors.
+
+There exist fixed \(\epsilon_*,\gamma>0\), the same kind of explicitly positive supercritical
+exponent as in the zero-fibre proof (one may keep \(10^{-12}(H-\chi)/32\)), such that for every
+fixed \(C_0\) \begin{equation}\label{eq:native-alltwist-supercritical-T}
+\sup_{\theta\in\mathbb T^2,\ |l|\le C_0N^{1/2+\epsilon_*}}
+  \|W_l(\theta)-e^{ic_\tau(l/\sqrt N)_u(l/\sqrt N)_s}
+                        \mathcal A_N^\theta(e(l\cdot h))\|_{2,N}
+                   =O_{C_0}(N^{-\gamma}).
+\end{equation} Here \(c_\tau\) is the \textbf{same scalar real quadratic coefficient} as at zero twist, not an
+independently chosen function of \(\theta\). This is a strong uniform fibre statement in normalized
+HS; operator norm convergence, all-twist transfer gap and the canonical BGS limit remain unproved.
+
+\end{theorem}
+
+The all-twist extension is not a long-product comparison of \(U_\theta\) to \(U_0\), which would
+accumulate unacceptable base errors. Instead it repeats the proven estimates directly between the
+actual evolving fibres, with the same periodic physical symbols. We spell out why the constants,
+scalar phases and grid limits are all uniform.
+
+\begin{proof}
+
+\medskip\noindent\textbf{Exact coherent and Weyl calculus in a varying physical fibre.}\par
+
+In the actual fractional Weyl chart, any integer physical Weyl harmonic \(W_a^\theta\) is the
+restriction of the corresponding plane Weyl to \(E_\theta\). For every real lift b, conjugation by
+\(T_b\) between fibres changes this harmonic by its physical translation character
+\(e(a\cdot D b/N)\), in the consistent ordinary midpoint convention. Thus for the translated frame
+\[
+       \psi_z^\theta=T_\theta\psi_w,\qquad
+       z=w+D\theta/N
+\] (where w denotes the ordinary grid physical position), the exact elementary coherent defect is
+centered at z, and the harmonic identity from the oscillator proof reads \begin{equation}\label{eq:native-alltwist-supercritical-1}
+W_a^\theta E_{N,z}^\theta\varphi
+      = e(a\cdot z) E_{N,z}^\theta\,\mathcal W_{a/\sqrt N}\varphi.
+\end{equation} Here \(E_{N,z}^\theta=T_\theta E_{N,w}\). Fractional transport is unitary, so all periodized
+growing-Gaussian norm, derivative and overlap bounds are unchanged. The phase in \eqref{eq:native-alltwist-supercritical-1} is exactly the
+physical shifted center character, not an approximation at the old grid point. This identity follows
+by the plane Weyl commutation and the exact integer oscillator identity; no finite fractional Weyl
+within a single fibre is inferred. If the lift is changed by an integer k, the shifted physical grid
+is permuted by \(Dk/N\), and the fractional Weyl product differs from the corresponding finite Weyl
+permutation by a scalar; the rank-one coherent projectors are therefore unchanged as an unordered
+family.
+
+Normalized HS Weyl orthogonality in each physical fibre still holds for centered representatives.
+Aliased ordinary integer labels acquire scalar phases of absolute value one, possibly depending on
+\(\theta\). Hence the normalized HS residue-class Cauchy estimate of the critical proof and the
+operator-norm absolute Fourier estimates are uniform in \(\theta\). The exact Gaussian
+heat-multiplier comparison for fixed and transported smooth symbols is likewise uniform at the
+actual shifted physical centers: ordinary character phases in \eqref{eq:native-alltwist-supercritical-1} are exact; large aliases use the
+same absolute Fourier sum. The coherent resolution \(N^{-1}\sum_zP_z^\theta=I_{E_\theta}\), analysis
+isometry and positivity/contractivity of the discrete anti-Wick map are unchanged.
+
+\medskip\noindent\textbf{Actual varying-fibre Egorov and coherent transport.}\par
+
+Let \(V^{(j)}_\theta:E_\theta\to E_{B^j\theta}\) denote the actual j-step ordered map, allowing
+negative j via inverse unitary transports. Each bare metaplectic step gives \textbf{exact} Weyl
+covariance between the correct departing and arriving fibres. The finite Fourier kick acts within
+its fibre and obeys the identical sine commutator product formula for periodic physical symbols; all
+scalar representatives cancel or have modulus one. Thus the one-step Duhamel estimate for \[
+        (V^{(j)}_\theta)^*\operatorname{Op}_{B^j\theta}(f)
+                   V^{(j)}_\theta-\operatorname{Op}_\theta(f\circ F^j)
+\] has the same operator-norm and normalized-HS generator error as at zero. Telescope through
+varying unitary fibre maps (HS norm is preserved by unitary maps of equal dimension), not through
+powers on a falsely fixed fibre. Since f and its classical signed-time pullbacks are actual physical
+symbols, their derivative bounds are independent of \(\theta\). In particular the two established
+estimates remain uniform: \[
+ \|E_{j,\theta}\|_{2,N}\le C N^{-2}\Lambda^{3|j|}\quad
+      (|j|\le (11/20)\log_\lambda N),
+ \qquad
+ \|E_{j,\theta}\|_{\rm op}\le C_f N^{-2}e^{200|j|}
+       \quad(|j|\le a\log N)
+\] for fixed smooth f, with the same coefficient-linear/quadratic extension to the finite
+relative-generator symbol family. No base regularity loss or accumulated phase error occurs: the
+comparison uses exact physical fibre Weyl identities on each step.
+
+Use these estimates to propagate the Gaussian reference packet \(\psi_z^\theta\) across actual
+fibres, at classical center \(F^jz\). Its defect \(D_{j,\theta}(z)\) has exactly the same squared
+elementary expectation expression with the operator \(V_\theta^{(j)*}W_e^{B^j\theta}V_\theta^{(j)}\)
+in place of \(U^{-j}W_eU^j\). Thus the normalized-HS Egorov plus Gaussian heat multiplier, and
+coherent frame average identity, give the earlier weighted-tail bound with uniform constants. The
+good-center Gibbs LD and unstable/stable local distortion are properties of the physical area and F
+alone. Every shifted \(N\)-grid has equal-area cells of diameter \(O(N^{-1})\) with the identical
+Hölder transfer bound, so all good fractions and (for the polynomial rate) their inverse-power costs
+are uniform in the shifted grid. No assumption of typicality of a fixed twist is used. The fixed
+short-time coherent propagation estimate also holds uniformly: the elementary Weyl defect
+propagation proof uses only the exact kick sine identities and metaplectic Weyl covariance, which
+hold between these fibres. Equivalently the same bounds follow immediately from the just established
+fixed-date Egorov and initial shift identity (for short dates the O(N\^{}-2) operator error plus
+exact Gaussian expectation gives squared defect O(N\^{}-1)).
+
+\medskip\noindent\textbf{Relative holonomies in the actual cocycle: no change of symbol or central phase.}\par
+
+Use the exact fractional dual-Bloch holonomy construction. At starting fibre \(E_\theta\) and stable
+lift \(u_s=P_s^B l\), the normalized comparison is \[
+ A^s_j=P_j(u_s)^*V^{(j)}_\theta,\qquad
+ P_j(u_s)=T_{-B^j u_s}\ V^{(j)}_{\theta+u_s}\ T_{u_s}.
+\] Both products in this adjoint comparison have the same departing and arriving fibres. The exact
+recursion \(A^s_{j+1}=A^s_j E^s_{j,\theta}\) follows from the same translated-kick identity (the
+bare step takes \(T_b\) exactly to \(T_{Bb}\)). Here \(E^s_{j,\theta}\) is the two relative kicks
+and the reference metaplectic step conjugated back by \(V^{(j)}_\theta\); their physical
+displacement is exactly \(D B^j u_s/N\), as at zero, and their reference and translated Hamiltonians
+are the same fixed ordinary symbols \(g,g_{d_j}\) restricted to the appropriate physical fibre. The
+negative-time unstable comparison appends the same reversed relative product on the right using the
+inverse fibre maps. Thus the exact relative ODE and scalar coherent estimate on the original packet
+have the same physical scalar phases, the same \(\tau|l|\lambda^{-j}(D_{j,\theta}+N^{-1})\) bounds,
+and the same \(C\tau|l|^2\lambda^{-2j}/N\) scalar Taylor errors. The late norm tail is still
+\(C\tau|l|\lambda^{-J_N}\). Apply the uniform weighted estimate in §2 and the right-to-left scalar
+replacement separately to the two comparison products, exactly as at zero. The good grid error and
+exceptional fraction are uniform in \(\theta\).
+
+For the early finite list, expand the relative generator in the actual physical symbols before
+conjugating it back along the reference fibre sequence. By the varying-fibre Egorov of §2, it has
+the same \(b_{1,s,j}\), \(b_{2,s,j}\) symbols (pulled back by the fixed physical F, signed dates,
+reference kick and bare map) and the same operator remainder envelope. They depend on z and
+\(\xi_N=l/\sqrt N\), not the starting twist when evaluated at the \textbf{actual physical coherent
+center z}. The early oscillator Taylor and Duhamel estimates of the supercritical proof now apply
+verbatim with \(E^\theta_{N,z}\), by \eqref{eq:native-alltwist-supercritical-1}. All constants are uniform, including growing displaced
+packet estimates since \(T_\theta\) is unitary. In particular the growing cutoff
+\(J=\lfloor a\log N\rfloor\), with the explicit fixed \(a\) and \(\epsilon_*\) of that proof, gives
+uniform early error \(O(J N^{-1/2+3\epsilon_*}e^{C_4 J})\).
+
+The exact seam is independent of the starting twist. The stable comparison is \(T_{u_s} A^s\),
+unstable comparison is \(T_{u_u} A^u\), \(u_u=-P_u^B l\); \(u_s-u_u=l\in\mathbb Z^2\). Although the
+two endpoint real lifts differ by that integer, both comparisons land in the same physical endpoint
+fibre. The plane product therefore gives exactly \[
+        T_{u_s}^*T_{u_u}=
+           \exp(i\pi\det(u_s,u_u)/N)\,T_{-l}
+\] as an operator on the actual departing fibre \(E_\theta\), in the preceding source convention.
+This is the same real quadratic central phase as at zero. The closing \(T_{-l}\) is the ordinary
+physical harmonic with oscillator displacement \(\xi_N\) and scalar \(e(l\cdot z)\) at the shifted
+physical center by \eqref{eq:native-alltwist-supercritical-1}. There is \textbf{no additional} trace-dependent projective branch attached
+to the twists. Reversing the common convention consistently changes both source phases, not just one
+fibre.
+
+It follows that the exact same finite early functions \(h_J(z)\), \(\Phi_J(z,\xi_N)\), and
+\(\beta_J(z,\xi_N)=2\pi Dh_J(z)^T\xi_N\) occur: \[
+   \langle \psi_z^\theta,W_{l,J}(\theta)\psi_z^\theta\rangle
+      =e(l\cdot h_J(z))e^{i\Phi_J(z,\xi_N)}
+                    G(\beta_J(z,\xi_N))+\text{uniform early error}.
+\] This is an equality of the approximations pulled back to actual physical centers, not an
+extrapolation from nearby twists. The coefficients were constructed solely from the physical Taylor
+symbols, their ordered oscillator commutators, and the exact central seam just verified. In
+particular they are independent of \(\theta\). The late real scalar phases restore the exact
+\(e(l\cdot h(z))\), just as at zero. No separate computation of a limiting twist-dependent quadratic
+is necessary: the zero-fibre critical scalar theorem already determined the real limit
+\(\Phi(z,\xi)=c_\tau \xi_u\xi_s\) as a polynomial for almost every physical z and all real \(\xi\).
+
+\medskip\noindent\textbf{Uniform shifted-grid scalar approximation and consequences.}\par
+
+The actual full-measure set where \(Dh=0\), the real quadratic limit has the stated scalar form, and
+where the entropy good inequalities hold, is independent of the fibre. The supercritical proof's
+quantitative good-area estimate starts at \(j_0=\lfloor b\log N\rfloor\) and gives the uniform
+derivative-tail and quadratic-tail errors on a set whose complement has inverse-power area. The
+smooth finite-J coefficient bounds are unchanged. For each shifted physical grid, use its equal-area
+cells, choose a good area point in every intersecting cell (all but the uniformly small exceptional
+fraction), and transfer the finite smooth coefficient estimates across the cell by their
+\(O(N^{-1})\) distance. The derivative and scalar phase transfer errors are the same inverse powers
+from (18)--(20) of the supercritical proof, uniformly in the lift. Thus the diagonal scalar
+expectation converges at the same rate in squared grid mean. The exact unit real-deficit identity
+and coherent frame HS contraction in each fibre give \eqref{eq:native-alltwist-supercritical-T}, with no dimension loss.
+
+The local flatness and enlarged-neighborhood anti-Wick product argument also use only the physical
+grid shift and area good-cell transfer; the excitation frame and its distance moments are identical.
+Thus the normalized-HS projective multiplication and commutator estimates, with positive
+inverse-power rate, hold uniformly at every base \(\theta\) on the supercritical rectangle.
+Hyperbolic covariance is exact for the actual holonomy family: \[
+ W_{B^j l}(B^j\theta)=V^{(j)}_\theta W_l(\theta) V^{(j)*}_\theta .
+\] It follows by shifting a pair of windings simultaneously to its balanced representative that the
+corresponding hyperbolic rectangle extension is also uniform in \(\theta\). In the balanced
+tensor-adjoint action the common scalar phase cancels exactly, and the all-twist common one-design
+quadratic HS-to-state estimate gives the same fibrewise growing-winding tests whenever the
+appropriate small frame and covariance defects are available. A uniform shifted-grid nonlinear
+pressure aperture trace bound follows identically from its coupling to the area cells.
+
+\end{proof}
+
+\textbf{Scope.} The result gives actual uniform-in-twist supercritical normalized HS control. It
+does not by itself identify any space of sections with a finite-dimensional zero-fibre subspace,
+prove that a nonnormal transfer is mixing at a Heisenberg rate, or bound the high-rank residual.
+Such a rank/evaluation bridge requires separate actual transport estimates.
+
+\begin{theorem}\label{thm:native-short-base-supercritical-invisibility}
+
+This is a direct consequence of the uniform all-starting-twist actual supercritical theorem and the
+exact short relative-holonomy packet comparison. It establishes that not only the coherent
+observable commutators but also the short base-path deformations used in the tangent approach cannot
+provide order-one noncentral variation within this corridor.
+
+Fix any bounded-size finite stable/unstable real path \(\gamma(s)\) in the dual base starting at
+zero, with a bounded real lift and at most a fixed number of stable/unstable pieces. Let
+\(G(s):E_0\to E_{\gamma(s)}\) be the actual partial unitary transports along those pieces. For the
+moving-chart loop matrices \[
+          A_l(s)=G(s)^*W_l(\gamma(s))G(s)
+\] one has, uniformly on all such bounded paths and \(0\le s\le1\), \[
+ \sup_{|l|\le C_0 N^{1/2+\epsilon_*}}
+           \|A_l(s)-W_l(0)\|_{2,N}=O(N^{-\gamma'})
+\] for some fixed \(\gamma'>0\) after decreasing it as needed. Constants depend only on fixed path
+length bound and piece count, not on N or individual s/paths. The same scalar convention as in the
+uniform all-twist theorem is used. In particular its projective counterpart is true regardless of a
+chart scalar choice.
+
+\end{theorem}
+
+\begin{proof} On a bounded real stable or unstable leaf displacement b starting at arbitrary twist
+\(\theta\), write the true transport as the fractional \(T_b\) times its normalized comparison
+product. The exact relative ODE scalar estimate on the original \(\psi_z^\theta\), now at bounded b
+and with no closing integer harmonic, bounds each date-j scalar comparison error by
+\(C |b|\lambda^{-j}(\Lambda^j/\sqrt N+N^{-1})\), using the uniform elementary packet propagation
+along the actual fibres. The operator tail is \(C|b|\lambda^{-J}\), and the summed scalar Taylor
+error costs \(C|b|^2/N\). Choose \(J=\lfloor\log N/(2\log\Lambda)\rfloor\); telescope the scalar
+replacements from right to left, so the residual applies to the original packet at its actual
+physical center without displaced-packet assumptions. This is the earlier fixed-winding coherent
+scalar estimate, now for any bounded real displacement and either signed direction, with identical
+uniform bounds across fibres by the just verified exact varying-fibre identities. It yields, up to a
+scalar of modulus one, norm error \(O(N^{-a_\tau})\), or a smaller fixed positive exponent, in
+acting as the unchanged coherent vector in the normalized chart.
+
+Restoring \(T_b\), the exact fractional Weyl product maps the original coherent vector to the
+coherent vector at the shifted physical center \(z+D b/N\) in the target frame, up to its exact
+scalar phase. Therefore each bounded true leaf transport sends its coherent vector to a phase times
+that shifted coherent vector, with the above uniform inverse-power norm error. Compose along the
+fixed bounded pieces of the path using exact unitary telescope. Restating with the bounded real lift
+of \(\gamma\), \[
+ G(s)\psi_z^0=\omega_{z,s}\psi_{z_s}^{\gamma(s)}
+                    +O(N^{-a_\tau'}),\qquad
+ z_s=z+D\gamma(s)/N,\quad |\omega_{z,s}|=1
+\] uniformly over grid z and path parameter. The actual target grid is exactly the translated grid;
+changing the bounded representative by an integer simply permutes it and changes coherent vectors by
+their scalar phase, which does not affect the bound.
+
+The uniform all-twist supercritical proof gives the stronger coherent-test squared mean estimate,
+not only its final operator HS statement: \[
+ N^{-2}\sum_z
+ \|W_l(\gamma(s))\psi_{z_s}^{\gamma(s)}
+       - c_l e(l\cdot h(z_s))\psi_{z_s}^{\gamma(s)}\|^2
+                  =O(N^{-2\gamma})
+\] uniformly for these l,s, after choice of a smaller positive \(\gamma\), where
+\(c_l=e^{ic_\tau(l/\sqrt N)_u(l/\sqrt N)_s}\) is independent of twist. Combining with the two
+unitary transport comparisons (for the return \(G(s)^*\) apply the same forward-vector comparison
+and unitarity) yields \[
+ N^{-2}\sum_z
+ \|A_l(s)\psi_z^0-c_l e(l\cdot h(z_s))\psi_z^0\|^2=O(N^{-\gamma_0}).
+\] The coherent phase \(\omega_{z,s}\) cancels with its conjugate. By boundedness of the real path
+lift, \[
+        |e(l\cdot h(z_s))-e(l\cdot h(z))|
+              \le C |l| N^{-b_\tau}
+              \le C N^{1/2+\epsilon_*-b_\tau};
+\] the latter exponent is strictly negative by the established parameter choice. The zero-base
+coherent estimate gives the same scalar \(c_l e(l h(z))\) for \(W_l(0)\) on the original vector.
+Subtract these two estimates, and use the exact coherent resolution
+\(\|A_l(s)-W_l(0)\|_{2,N}^2=N^{-2}\sum_z\|(A_l(s)-W_l(0))\psi_z^0\|^2\). This proves the stated
+bound with fixed \(\gamma'>0\).
+
+\end{proof}
+
+Combining with the actual macro tangent-energy theorem: a short closed anchor path has weighted
+projective endpoint variation bounded below by a fixed positive constant on the common polynomial
+library, but \textbf{every winding in the entire positive-power supercritical corridor has vanishing
+normalized-HS variation along every fixed bounded-size SU path}, even before reaching the endpoint.
+Thus order-one path tangent variation can only appear outside this corridor (or in an uncontrolled
+nonuniformly elongated path). This is a real base-deformation scale obstruction to using a tangent
+frame there; it does not upper-bound all derivatives of rapidly oscillating small-amplitude
+variations or imply a full gap.
+
+\noindent\mbox{BGS-TRACE-1308}.
+\BgsSource{mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md}{Proof and scope}.
+
+
+\subsection{Long-power singular rank of the actual finite future transfer}
+\label{sec:native-future-singular-rank}
+
+The positive nonlinear aperture bound can be propagated back
+to the actual finite-cylinder transfer, without assuming
+normality of that transfer or orthogonality of its eigenvectors.
+The proof uses a low-loss central time window for a family
+of singular vectors, common true holonomy transport,
+and the positive aperture Bessel inequality on the original
+orthonormal section family.
+
+\begin{theorem}\label{thm:native-future-singular-rank}
+Fix the literal zero-twist quantum map and its genuine dual
+Bloch bundle, a balanced degree $k$, and the normalized
+finite-cylinder predecessor transfer $\mathcal L_{N,v}$ on
+the word space $\mathcal E_v$ with the true scalar Parry
+probabilities and the unitary representative cocycle $A_v^+$.
+Take $v=\lceil C_v\log N\rceil$ for a sufficiently large
+fixed $C_v$. Write $\alpha$ for the certified
+positive-power winding corridor exponent and $D_k$ for the
+signed-additive collision dimension of the actual geometric
+Gibbs measure, with $\alpha<b_\tau$. For fixed
+$\gamma>0$, $M<\infty$ and positive clocks
+$N^\gamma/C\le m\le C N^M$, let $0<s=s_N\le1$ satisfy
+\[
+                         \frac{s\sqrt m}{\log N}\longrightarrow\infty .
+\]
+Then, with singular values in the scalar Parry $L^2$ norm,
+\begin{equation}\label{eq:native-future-singular-count}
+       \#\{j:\sigma_j(\mathcal L_{N,v}^{\,m})\ge s\}
+                  \le C_k N^{\,2k-\alpha D_k}.
+\end{equation}
+In particular for $m\asymp N$ this applies at $s=N^{-\beta}$
+for each fixed $0\le\beta<1/2$, and also at any fixed
+positive threshold. The singular values here concern the
+finite word transfer space rather than the single physical
+fibre. The same conclusion applies to its invariant
+complementary tensor block.
+\end{theorem}
+
+\begin{proof}
+Let $S$ be the right singular subspace of
+$\mathcal L_{N,v}^m$ above threshold $s$ and write
+$d=\dim S$; the case $d=0$ is immediate. Choose an
+orthonormal basis of $S$ in the stationary Parry $L^2$
+space and write $f_0(x)$ for the matrix of these
+columns. Define $f_t=\mathcal L_{N,v}^t f_0$ columnwise,
+$0\le t\le m$. For a matrix section $F$ define
+$|F(x)|_d=d^{-1/2}\|F(x)\|_{\mathrm F}$ and the corresponding
+integrated norm $\|F\|_{2,d}$. The normalization is in
+the number of columns, not the quantum fibre dimension.
+Since $\mathcal L_{N,v}$ is a contraction and its
+$m$th power has norm at least $s$ on $S$,
+\begin{equation}\label{eq:native-future-singular-global-gram}
+      s^2 I_d\le \int f_t(x)^*f_t(x)\,d\mathbb P(x)\le I_d
+                    \qquad(0\le t\le m).
+\end{equation}
+The exact unitary conditional-expectation identity gives
+\begin{equation}\label{eq:native-future-singular-jensen}
+ \|A_v^+(x)f_t(x)-f_{t+1}(\sigma x)\|_{2,d}^2
+      =\|f_t\|_{2,d}^2-\|f_{t+1}\|_{2,d}^2=:\Delta_t .
+\end{equation}
+Indeed the cross term is
+$\langle\mathcal L_{N,v}f_t,f_{t+1}\rangle
+=\|f_{t+1}\|^2$ in the column direct sum, while the
+two squared norms use unitarity and stationarity.
+In particular $\Delta_t\ge0$ and
+$\sum_{t=0}^{m-1}\Delta_t\le1$.
+
+The uniform representative approximation satisfies
+$\|A_v^+-A^+\|_\infty\le Ce^{-bv}$ for a fixed $b>0$.
+Undo the true future gauge and the almost-everywhere
+one-to-one two-sided coding to obtain genuine physical
+matrix sections $F_t(\xi)$. This is a fixed isometry of
+the section $L^2$ spaces, preserving all Grams, and gives
+the true physical covariance residual
+\begin{equation}\label{eq:native-future-singular-covariance}
+       \|A(\xi)F_t(\xi)-F_{t+1}(B\xi)\|_{2,d}
+                       \le\sqrt{\Delta_t}+Ce^{-bv}.
+\end{equation}
+Here $A(\xi)$ is the actual balanced unitary fibre action.
+
+Put $h_N=\lceil C_h\log N\rceil$, with a fixed constant
+to be chosen sufficiently large. Partition the step indices
+into disjoint full blocks of length $4h_N+4$.
+Since $m\gg h_N$ and the total loss is at most one,
+some block of steps $a,\ldots,a+4h_N+3$ has loss at most
+$C h_N/m$. Choose $t_0=a+2h_N+2$. Every subinterval of
+at most $h_N$ dates within this block then has sum of
+residuals in \eqref{eq:native-future-singular-covariance}
+at most
+\begin{equation}\label{eq:native-future-singular-window}
+         C h_N/\sqrt m+C h_N e^{-bv}
+\end{equation}
+by Cauchy--Schwarz.
+
+We record a small-translation estimate for these physical
+matrix sections. A nonempty length-$(v-1)$ word has
+Parry mass at least $ce^{-Cv}$, by the primitive
+finite-state weights. Since $f_t$ is constant on each
+such word and $\|f_t\|_{2,d}\le1$, its squared
+pointwise normalized Frobenius norm is at most
+$Ce^{Cv}$; the physical unitary charts preserve it.
+If $\xi,\xi+u$ have agreeing centered itineraries
+through $[-J,J]$, $J\ge v$, their word values agree,
+the common fractional chart applies, and the true
+future gauge differs by at most $C\theta^J$ in operator
+norm for a fixed $\theta<1$. Thus the good part of the
+translation squared norm is bounded by $C\theta^{2J}$
+using the global $L^2$ norm. The exceptional
+itinerary-boundary set has area at most
+$C|u|\lambda^J$, by the fixed polygonal Markov boundaries
+and the exact linear iterates. On this set use the
+word-value cap. Hence with the genuine fractional tensor
+transport $T_u^{(k)}$,
+\begin{equation}\label{eq:native-future-singular-translation}
+ \|F_t(\xi+u)-T_u^{(k)}F_t(\xi)\|_{2,d}^2
+       \le C\theta^{2J}+Ce^{Cv}|u|\lambda^J .
+\end{equation}
+For every fixed $A_0$ take $J=C_J\log N\ge v$ with
+large enough constant, then choose $K_{A_0}$ sufficiently
+large. The right side is $O(N^{-2A_0})$ whenever
+$|u|\le N^{-K_{A_0}}$, uniformly in $t,d$.
+
+At the central date set
+$H_0=\int F_{t_0}^*F_{t_0}\,d\xi$ and
+$G(\xi)=F_{t_0}(\xi)H_0^{-1/2}$. By
+\eqref{eq:native-future-singular-global-gram} the
+inverse square root has operator norm at most $s^{-1}$.
+The columns of $G$ are now globally orthonormal
+physical sections, and $\|G\|_{2,d}=1$.
+Use the same fixed right normalization at every time
+of the central window when comparing their
+covariances. Each residual and translation estimate
+costs at most a factor $s^{-1}$ by right composition.
+
+We next compare the actual stable and unstable transports
+of the central section, without an inverse finite transfer.
+For a stable displacement, compare its reference and
+shifted covariances for $h_N$ iterations of the true
+unitary cocycle. The arriving column section is
+$F_{t_0+h_N}H_0^{-1/2}$; the middle contracted
+displacement is $B^{h_N}u$. For an unstable displacement
+use the backward true unitary comparisons, with the
+already existing column section
+$F_{t_0-h_N}H_0^{-1/2}$. The telescopes are bounded
+by \eqref{eq:native-future-singular-window}; the
+contracted-base translation uses
+\eqref{eq:native-future-singular-translation}.
+The exact true stable and unstable holonomy tails
+are absorbed by increasing $C_h$. For any fixed
+polynomial winding range $|l|\le N^K$, the contracted
+displacements have size $O((1+N^K)\lambda^{-h_N})$.
+Choose $C_h$ sufficiently large for the indicated small
+translation and tail errors uniformly in that range.
+The two paths to the same homoclinic endpoint give the
+loop comparison. We obtain, uniformly for bounded real
+stable or unstable displacements $u$, and for the stated
+polynomial winding range,
+\begin{equation}\label{eq:native-future-singular-holonomy}
+ \begin{split}
+  \|H_u^{(k)}(\xi)G(\xi)-G(\xi+u)\|_{2,d}&\le C\eta_N,\\
+  \|(\rho_k(W_l(\xi))-I)G(\xi)\|_{2,d}&\le C\eta_N,\\
+                 \eta_N&=\frac{h_N/\sqrt m+h_Ne^{-bv}+N^{-A_0}}{s}
+                            =o(1).
+ \end{split}
+\end{equation}
+These inequalities concern true physical holonomies, with
+the actual signed unitaries used on both sides of the
+central time. The constants $A_0,C_v$ can be chosen so the
+last two terms are negligible relative to $h_N/\sqrt m$
+throughout the fixed polynomial upper clock range.
+The hypothesis on $s$ then gives the last limit.
+
+We use the uniform all-starting-twist character comparison
+(Theorem~\ref{thm:native-alltwist-supercritical}) and the
+one-design theorem to avoid pointwise evaluation at a
+prescribed base. For a pair $(\xi_0,\xi)$ choose a bounded
+measurable representative of $\xi-\xi_0$ in a fixed
+fundamental square and split it into the two fixed real
+eigendirections. Denote the true stable-then-unstable
+tensor transport by $J_{\xi_0,\xi}$. It is a genuine
+unitary, selected independently of the columns.
+For each fixed displacement $\Delta$ compose the two
+bounded-shift estimates of
+\eqref{eq:native-future-singular-holonomy}. Haar translation
+and integration over the fundamental square give
+\begin{equation}\label{eq:native-future-singular-fubini}
+  \int P(\xi_0)\,d\xi_0\le C\eta_N^2,\qquad
+  P(\xi_0)=\int |G(\xi)-J_{\xi_0,\xi}G(\xi_0)|_d^2\,d\xi.
+\end{equation}
+There is one common polynomial probability frame
+$(p_l,W_l(\xi))$ valid at every departing twist, with
+uniform Choi error $\epsilon_N=o(1)$. Let
+$\mathcal C_N=\{|l|_\infty\le L_N\}$ be a winding square
+in the uniform all-twist character corridor, with
+$L_N\asymp N^\alpha$. Choose the polynomial exponent
+$K$ above to cover both the frame and this square.
+The corresponding two local energies
+\[
+ \begin{split}
+ E_{\rm fr}(\xi_0)&=\sum_l p_l
+     |(\rho_k(W_l(\xi_0))-I)G(\xi_0)|_d^2,\\
+ E_{\rm cor}(\xi_0)&=|\mathcal C_N|^{-1}
+       \sum_{l\in\mathcal C_N}
+     |(\rho_k(W_l(\xi_0))-I)G(\xi_0)|_d^2
+ \end{split}
+\]
+each have integral at most $C\eta_N^2$ by
+\eqref{eq:native-future-singular-holonomy}.
+Together with \eqref{eq:native-future-singular-fubini}
+there exists a base $\xi_0$ satisfying
+$P(\xi_0)+E_{\rm fr}(\xi_0)+E_{\rm cor}(\xi_0)
+\le C'\eta_N^2$. Choose it in the full-measure set on
+which the sections and finite tests are defined.
+No distinguished-base assertion is inferred.
+
+Write $G_0=G(\xi_0)$, with columns $g_i$, and let $J$
+denote the common isometric lift from this fibre to
+physical sections, $(JX)(\xi)=J_{\xi_0,\xi}X$.
+Then \eqref{eq:native-future-singular-fubini} implies
+$\|G-JG_0\|_{2,d}=O(\eta_N)$, and hence
+\[
+                  b_0=d^{-1}\sum_i\|g_i\|^2=1+O(\eta_N).
+\]
+The fibre columns need not be unit or orthogonal. Define
+$u_i=\|g_i\|$ and
+$d_i^2=\sum_l p_l\|(\rho_k(W_l(\xi_0))-I)g_i\|^2$.
+The mean of $d_i^2$ is $O(\eta_N^2)$.
+For any leg of the unnormalized vector $g_i$, its positive
+reduced density $\rho_i^{(\ell)}$ has trace $u_i^2$.
+The actual one-design marginal estimate on the normalized
+vector $g_i/u_i$ (when nonzero) gives
+\[
+       \|\rho_i^{(\ell)}-u_i^2 I/N\|_1
+                   \le 2u_i d_i+\epsilon_Nu_i^2 .
+\]
+The zero vector satisfies the same formula.
+After averaging this deficiency is $O(\eta_N+\epsilon_N)$,
+by Cauchy--Schwarz.
+
+For $l\in\mathcal C_N$, the uniform all-starting-twist
+scalar character comparison identifies $W_l(\xi_0)$ up to
+a unit phase with the single-particle anti-Wick multiplier
+$\mathcal A_N^{\xi_0}(e(l\cdot h))$, with normalized
+Hilbert--Schmidt error $o(1)$ and fixed operator norm caps.
+For their one-leg difference $E_l$,
+\[
+ \frac1d\sum_i\|E_l^{(\ell)}g_i\|^2
+ \le b_0\|E_l\|_{2,N}^2+
+        \|E_l\|^2\frac1d\sum_i
+          \|\rho_i^{(\ell)}-u_i^2 I/N\|_1=o(1)
+\]
+uniformly in the corridor. In the balanced tensor action
+the scalar phase cancels. Telescope the fixed number of
+tensor factors, with other-leg contractions commuting with
+the designated error. Thus the mean squared comparison
+error for the actual tensor loop versus the anti-Wick
+character of the signed conjugacy total tends to zero
+uniformly in the corridor.
+
+The exact real deficit for a unitary acting on $g_i$ is
+$u_i^2-\Re\langle g_i,\rho_k(W_l)g_i\rangle
+=\frac12\|(\rho_k(W_l)-I)g_i\|^2$. Combine the corridor
+energy $E_{\rm cor}(\xi_0)$ with the just established
+comparison by Cauchy--Schwarz to conclude that the
+average over $i$ and $l\in\mathcal C_N$ of
+\[
+        u_i^2-\Re\langle g_i,\mathcal A_N^{\xi_0,\otimes 2k}
+                              (e(l\cdot u))g_i\rangle
+\]
+is $o(1)$, where $u$ is the signed conjugacy total.
+The square product Dirichlet kernel has nonnegative
+real deficit from one, bounded below by a fixed
+positive constant outside $|u|\le C/L_N$.
+The positive coherent frame identity gives the
+nonlinear aperture mass bound
+\[
+              d^{-1}\sum_i\langle g_i,A_{C/L_N}^{\xi_0}g_i\rangle
+                  =b_0-o(1)=1-o(1).
+\]
+The actual graph-pressure trace estimate for the
+shifted physical coherent grids is uniform in the base,
+by the equal-area cell coupling. It gives
+\[
+        0\le A_{C/L_N}^{\xi_0}\le I,\qquad
+        \operatorname{Tr} A_{C/L_N}^{\xi_0}
+                         \le C_k N^{\,2k-\alpha D_k}.
+\]
+
+Finally lift this aperture to physical sections as
+$\mathscr A=J A_{C/L_N}^{\xi_0}J^*$. Since $J$ is an
+isometry, $\mathscr A$ is a positive contraction of
+finite trace equal to the fibre aperture trace. The
+average quadratic difference between the columns of
+$G$ and $JG_0$ satisfies
+\[
+ \begin{split}
+ \frac1d\sum_i\big|\langle G_i,\mathscr A G_i\rangle
+               -\langle Jg_i,\mathscr A Jg_i\rangle\big|
+ &\le(\|G\|_{2,d}+\|JG_0\|_{2,d})
+                    \|G-JG_0\|_{2,d}\\
+ &=O(\eta_N).
+ \end{split}
+\]
+The original columns $G_i$ are globally orthonormal, so
+Bessel's trace inequality gives
+\[
+ d(1-o(1))\le\sum_i\langle G_i,\mathscr A G_i\rangle
+     \le\operatorname{Tr}\mathscr A
+     =\operatorname{Tr} A_{C/L_N}^{\xi_0}.
+\]
+This proves \eqref{eq:native-future-singular-count}
+without loss in $s$ or in the number of columns.
+\end{proof}
+
+\begin{corollary}\label{cor:native-future-algebraic-count}
+For each fixed $c>0$, the algebraic number of eigenvalues
+of the actual finite-cylinder transfer with
+$1-|z|^2\le N^{-c}$ is at most
+$C_cN^{\,2k-\alpha D_k}$.
+\end{corollary}
+
+\begin{proof}
+Let $S_{\rm eig}$ be the invariant generalized eigenspace
+of that band, of dimension $d'$. At
+$m_0=\lfloor N^c\rfloor$ the contraction
+$\mathcal L_{N,v}^{m_0}|_{S_{\rm eig}}$ has eigenvalue
+squared moduli at least $(1-N^{-c})^{m_0}\ge e^{-2}$
+for all large $N$. The squared Frobenius norm of
+its Schur form is at least $e^{-2}d'$ by its diagonal
+entries. All its singular values are at most one,
+so a fixed positive fraction of them have squared
+value at least $e^{-2}/2$. By the singular variational
+principle the corresponding full operator singular
+values are at least as large as those of the restriction.
+Apply Theorem~\ref{thm:native-future-singular-rank} at
+clock $m_0$ with that fixed positive threshold.
+This counts all algebraic multiplicities, including
+generalized eigenvectors, without any condition number
+estimate for an eigenbasis.
+\end{proof}
+
+\begin{corollary}\label{cor:native-future-low-rank-powers}
+For every fixed $A_0>0$ and uniformly on any fixed positive
+Heisenberg band $m\asymp N$, the actual finite-cylinder
+transfer power has an operator-norm $N^{-A_0}$ approximation
+by a matrix of rank $O_{A_0}(N^{\,2k-\alpha D_k})$.
+Moreover
+\begin{equation}\label{eq:native-future-nuclear-norm}
+       \|\mathcal L_{N,v}^m\|_1=O(N^{\,2k-\alpha D_k}),
+\end{equation}
+where $\|\cdot\|_1$ is the ordinary finite word-space
+trace norm.
+\end{corollary}
+
+\begin{proof}
+Fix $0<\beta<1/2$ and take an integer $q$ so large that
+$q\beta>A_0$. Put $m_0=\lfloor m/q\rfloor$.
+This is still in a fixed positive Heisenberg band.
+Theorem~\ref{thm:native-future-singular-rank} gives
+$s_{r_N+1}(\mathcal L^{m_0})\le N^{-\beta}$ for
+$r_N=\lceil C N^{2k-\alpha D_k}\rceil$.
+Use the product inequality
+$s_{i+j-1}(AB)\le s_i(A)s_j(B)$: restrict to the
+good singular subspace of $B$ of codimension $j-1$,
+then additionally require its image to lie in a good
+subspace of $A$ of codimension $i-1$, losing at most
+that many dimensions. The variational principle gives
+the inequality. Iterating over $q$ factors proves
+$s_{q r_N+1}((\mathcal L^{m_0})^q)\le N^{-q\beta}$;
+the remaining power is a contraction. Truncating the
+singular value decomposition proves the first assertion.
+The finite word-space dimension is polynomial in $N$
+since $v=O(\log N)$. Take $A_0$ larger than that dimension
+exponent to make the sum of all remaining singular
+values negligible. The leading singular values are
+bounded by one and their count is $O(r_N)$. This
+proves \eqref{eq:native-future-nuclear-norm}.
+\end{proof}
+
+For degree two, the certified exponent
+$\alpha=1/2+10^{-175}$ and explicit pressure bound
+$2-10^{-244}<D_2<2$ give
+$4-\alpha D_2<3-10^{-175}$. In particular we have a
+subcubic near-unit algebraic count and a subcubic-rank
+approximation of the actual finite future transfer on
+Heisenberg clocks, including arbitrary fixed inverse-power
+operator accuracy.
+
+For the genuine normalized all-periodic-twist tensor moment,
+choose a fixed $0<c<1$ and $v=C_v\log N$ large enough also
+for the earlier exact periodic word-trace approximation.
+The eigenvalues outside the near-unit band in
+Corollary~\ref{cor:native-future-algebraic-count} contribute
+at most $N^{2k}k_0^v (1-N^{-c})^{m/2}=o(1)$ to the
+finite trace, uniformly on a positive Heisenberg band;
+the trace of a finite power always counts eigenvalue powers
+algebraically. The true periodic word replacement error is
+$O(m N^{2k}e^{-bv})=o(1)$, and the fixed Markov
+boundary error is $O(N^{2k}e^{-b'm})$. The exact
+periodic base normalization differs from its exponential
+count by $1+O(\lambda^{-m})$. Thus the same
+$O(N^{2k-\alpha D_k})$ upper bound applies to the true
+all-periodic-twist averaged tensor moment.
+This is not necessarily a sharper scalar moment bound
+than those obtained from lower-degree moments. In
+particular it is not an asymptotic fourth-moment formula.
+
+The nuclear estimate
+\eqref{eq:native-future-nuclear-norm} also bounds
+$|\operatorname{Tr}(M\mathcal L_{N,v}^m)|$ by
+$O(N^{2k-\alpha D_k})$ for every matrix marker $M$
+of operator norm at most one on the finite word space.
+Any identification of a particular physical marked
+observable with such a bounded marker requires a
+separate argument. The transfer results above do not
+apply directly to the hard ordinary Green compression,
+nor do they select or evaluate the distinguished fixed-twist
+unmarked canonical statistic.
+
+
+
+\subsubsection{A direct Schur-basis proof of the algebraic near-peripheral count}
+
+\textbf{Actual finite-transfer theorem.}
+Consider the true physical dual Bloch bundle and its fixed scalar Parry future coding. For fixed balanced tensor degree \(k\), the fibre Hilbert dimension is \(N^{2k}\). Let \(L_{N,v}\) be the normalized predecessor transfer with the unitary length-\(v\) cylinder representative cocycle \(A_v^+\) and the true scalar Parry probabilities, acting on functions depending on the first \(v-1\) future symbols. Fix \(a>0\) and choose \(v=\lceil C_a\log N\rceil\), where \(C_a\) is sufficiently large that the uniform true-cocycle approximation is \(O(N^{-a/2})\). Let \(M_{N,v}(a)\) count the eigenvalues satisfying \(1-|z|^2\le N^{-a}\), with their algebraic multiplicities. The signed-additive collision and supercritical holonomy theorems yield
+\begin{equation}
+ M_{N,v}(a)\le C_{k,a} N^{2k-\alpha D_k},
+ \qquad \alpha=\tfrac12+10^{-175},
+ \qquad
+ D_k=-\frac{2P_{L^{\times(2k-1)}}(\Psi_k)}{\log\lambda}.
+\label{eq:finite-future-algebraic-1}
+\end{equation}
+In particular at \(k=2\), the literal pressure estimate gives
+\begin{equation}
+                 M_{N,v}(a)\le C_a N^{3-10^{-175}}.
+\label{eq:finite-future-algebraic-2}
+\end{equation}
+The result concerns the actual finite normalized future approximants used in the true all-periodic-twist trace formula. It is not a count for the full H\"older-space transfer at fixed \(N\) as \(v\to\infty\), the hard Green compression, or the fixed-twist propagator. The argument requires no normality, resolvent bound, or orthogonality of eigenvectors.
+
+\paragraph{Uniform finite-word smoothing.}
+Use the fixed primitive finite-state scalar Parry Markov chain, with stationary probabilities \(\pi_i>0\). In the chosen future chart,
+\[
+ (L_{N,v}f)(x)=\sum_{\sigma y=x}p(y\mid x) A_v^+(y)f(y).
+\]
+The cocycles \(A_v^+\) are unitary and uniformly H\"older for a fixed weakened symbolic metric. The scalar predecessor probabilities depend only on the initial symbol of \(x\) and the predecessor path. Jensen's inequality and shift invariance imply that \(L_{N,v}\) is an \(L^2\) contraction, where \(L^2\) is with respect to the stationary Parry probability.
+
+For any word function \(f\) depending on at most \(v-1\) symbols and \(t\ge v\), there is a uniform estimate
+\begin{equation}
+ \|L_{N,v}^t f\|_\infty+[L_{N,v}^t f]_\theta\le C\|f\|_2 ,
+ \qquad 0<\theta<1 .
+\label{eq:finite-future-algebraic-3}
+\end{equation}
+Indeed a predecessor prefix \(w\) of length \(t\), conditional on the terminal future \(x\) beginning with symbol \(i=x_0\), has probability
+\[
+     \mathbb P(w\mid i)=\mathbb P(w,i)/\pi_i
+                     \le \mathbb P(w)/\min_i\pi_i.
+\]
+The conditional law has this form by the Markov property, independently of the remainder of the future. The value of \(f\) is determined by \(w\) alone, so its conditional squared average is at most \((\min_i\pi_i)^{-1}\|f\|_2^2\). Cauchy--Schwarz and exact unitarity of the cocycle products yield the sup bound.
+
+If two terminal futures agree in the first \(r\ge1\) symbols, their permissible prefixes and predecessor probabilities coincide. For a common prefix and date \(0\le j<t\), the two sequences agree in their first \(t-j+r\) symbols. The uniform H\"older bound implies that the difference of the date-\(j\) unitary matrices has norm at most \(C\theta^{t-j+r}\). Telescoping the product of these unitaries gives a difference bounded by \(C'\theta^r\) by summation of the geometric series, independently of \(t,v,N\). The values of \(f\) agree exactly; summation with the common predecessor probabilities and conditional Cauchy--Schwarz proves the seminorm bound. For \(r=0\) the sup bound is sufficient. Thus no regularity of the original \(f\) is required.
+
+\paragraph{Orthogonal Schur columns and genuine regularized sections.}
+Let \(E\) be the invariant generalized spectral subspace corresponding to the band in \eqref{eq:finite-future-algebraic-1}; put \(M=\dim E\) and \(\delta_N=N^{-a}\). Choose an orthonormal Schur basis \(q_1,\ldots,q_M\) for the restriction to \(E\) in the stationary \(L^2\) inner product, taken linear in its first entry. If \(z_j\) is the \(j\)-th diagonal value, then \(\langle L_{N,v}q_j,q_j\rangle=z_j\). The full transfer is a contraction. Consequently every column satisfies
+\begin{align}
+ \|L_{N,v}q_j-z_j q_j\|_2^2
+ &=\|L_{N,v}q_j\|_2^2-|z_j|^2\le \delta_N, \label{eq:finite-future-algebraic-4}\\
+ \|A_v^+q_j-z_j q_j\circ\sigma\|_2^2
+ &=1+|z_j|^2-2\Re(\overline z_j\langle L_{N,v}q_j,q_j\rangle)
+ =1-|z_j|^2 . \label{eq:finite-future-algebraic-5}
+\end{align}
+Equation \eqref{eq:finite-future-algebraic-5} is the exact conditional-expectation covariance identity, valid here despite the nonzero Schur off-diagonal entries. No exceptional subset of columns is discarded.
+
+Put \(g_j=z_j^{-v}L_{N,v}^v q_j\). For large \(N\), \(z_j\ne0\) and \(|z_j|^{-v}\le2\), uniformly since \(v=O(\log N)\). Telescoping \eqref{eq:finite-future-algebraic-4} using contraction gives
+\[
+                     \|g_j-q_j\|_2\le 2v\sqrt{\delta_N}=o(1).
+\]
+By \eqref{eq:finite-future-algebraic-3}, the sup norms and H\"older seminorms of \(g_j\) are uniformly bounded. The unit vector \(f_j=g_j/\|g_j\|_2\) retains these bounds, with \(\|f_j-q_j\|_2\le C v\sqrt{\delta_N}\). From \eqref{eq:finite-future-algebraic-5} and the isometry of the shift,
+\[
+ \|A_v^+f_j-z_j f_j\circ\sigma\|_2\le C v\sqrt{\delta_N}.
+\]
+Replacing the cylinder cocycle by the true unitary \(A^+\) costs at most \(Ce^{-bv}\) in \(L^2\), for a fixed \(b>0\). Undo the true future gauge, the almost-everywhere bijective two-sided Parry coding, and the actual fibre charts. This yields a common isometry of future \(L^2\) into true physical sections over Haar base. Write \(Q_j\) for the images of the original \(q_j\), and \(F_j\) for the images of \(f_j\). Thus the \(Q_j\) are orthonormal sections and the \(F_j\) are uniformly regular in the symbolic charts:
+\begin{equation}
+ \|F_j-Q_j\|_2\le C v\sqrt{\delta_N},\qquad
+ \|A(\xi)F_j(\xi)-z_jF_j(B\xi)\|_2
+          \le C(v\sqrt{\delta_N}+e^{-bv})=:\varepsilon_N .
+\label{eq:finite-future-algebraic-6}
+\end{equation}
+The earlier physical short-holonomy regularization applies to the uniform H\"older and sup bounds and the covariance residual \eqref{eq:finite-future-algebraic-6}. Its argument uses these hypotheses, not a genuine eigenvector equation. Specifically, averaging the transport back from nearby fibres gives continuous \(F_{*,j}\) with
+\begin{align}
+ \|F_{*,j}-F_j\|_2 &\le C\varepsilon_N(1+|\log\varepsilon_N|),\\
+ \sup_\xi |\|F_{*,j}(\xi)\|-1|
+ &\le C\sqrt{\varepsilon_N}(1+|\log\varepsilon_N|)^2.
+\end{align}
+The same bound holds for pointwise transport along bounded stable or unstable displacements. Here \(\varepsilon_N=O(N^{-a/2}\log N)\) and the inverse phase factors \(|z_j|^{-m}\) remain bounded for logarithmic comparison times. Actual approximate winding invariance at zero follows uniformly on every fixed polynomial library, with an inverse-power error up to logarithms. In particular the common polynomial one-design is included by taking a sufficiently large constant multiple of \(\log N\) for the comparison length. Consequently the vectors
+\[ X_j=F_{*,j}(0)/\|F_{*,j}(0)\| \]
+are true unit vectors at twist zero with uniform vanishing frame RMS and supercritical corridor loop defects. We do not assert orthogonality of these \(X_j\).
+
+\paragraph{A common isometric lift and the positive aperture trace.}
+For each base \(\xi\) choose a measurable bounded fundamental lift relative to zero, decompose its real displacement into the stable and unstable directions, and use the actual stable-then-unstable physical holonomy transports along this path. Let \(J_\xi\) be the resulting tensor unitary from the distinguished fibre \(\mathcal H_0\) to the fibre at \(\xi\). Set \((JX)(\xi)=J_\xi X\). This is a common linear isometry of \(\mathcal H_0\) into the physical section \(L^2\), since each map is unitary and Haar is a probability measure. Continuity at the boundary of the measurable path choice is unnecessary.
+
+Apply the bounded-path pointwise regularization along the two legs, using unitarity, to obtain
+\[
+ \sup_\xi\|F_{*,j}(\xi)-J_\xi F_{*,j}(0)\|
+              \le C\sqrt{\varepsilon_N}(1+|\log\varepsilon_N|)^2 .
+\]
+Normalize the vector at zero, use the norm estimate for \(F_{*,j}\), and combine with \eqref{eq:finite-future-algebraic-6}. We have
+\begin{equation}
+                       \|Q_j-JX_j\|_2=o(1)
+\label{eq:finite-future-algebraic-7}
+\end{equation}
+uniformly in the entire Schur family, without a dimension factor.
+
+By the actual scalar supercritical holonomy character theorem, the one-design marginal bound and positive Dirichlet localization, these \(X_j\) have
+\[
+ \langle X_j,A_{r_N}X_j\rangle=1-o(1),\qquad
+ r_N=C N^{-\alpha},
+\]
+where \(A_{r_N}\) is the positive anti-Wick aperture for the signed conjugacy total \(|u|\le r_N\) at the distinguished fibre. The scalar quadratic character phase cancels in balanced tensor adjoints. The exact signed-additive collision trace theorem gives
+\begin{equation}
+            0\le A_{r_N}\le I,\qquad
+            \operatorname{Tr}A_{r_N}\le C_k N^{2k-\alpha D_k}.
+\label{eq:finite-future-algebraic-8}
+\end{equation}
+The lifted operator \(J A_{r_N}J^*\) is a positive contraction on the physical section Hilbert space, of finite trace \(\operatorname{Tr}A_{r_N}\) because \(J^*J=I\). Equation \eqref{eq:finite-future-algebraic-7} gives
+\[
+ \langle Q_j,J A_{r_N}J^*Q_j\rangle
+ \ge \langle JX_j,J A_{r_N}J^*JX_j\rangle
+           -2\|Q_j-JX_j\|_2=1-o(1).
+\]
+Summation over the \emph{original} orthonormal \(Q_j\) and the Bessel trace inequality yield
+\[
+ (1-o(1))M
+   \le \sum_{j=1}^{M}\langle Q_j,J A_{r_N}J^*Q_j\rangle
+   \le \operatorname{Tr}A_{r_N}.
+\]
+Together with \eqref{eq:finite-future-algebraic-8}, this proves \eqref{eq:finite-future-algebraic-1}--\eqref{eq:finite-future-algebraic-2}. The common path isometry avoids replacing a section-space orthogonal family by an assumed orthogonal family of point evaluations. The spectral count therefore includes all generalized eigenvectors.
+
+\paragraph{Periodic moment consequence and limitation.}
+For \(0<a<1\), enlarge \(C_a\) so that the approximation error of the finite periodic trace is \(o(1)\) uniformly for \(m\asymp N\). The word space has polynomial dimension at most \(N^{2k}k_0^v\), and each eigenvalue off the indicated band contributes at most \((1-N^{-a})^{m/2}\) in absolute trace. The trace of each finite matrix power is the sum of these powers with algebraic multiplicities, even in the presence of Jordan blocks. The exact periodic word trace formula then gives
+\[
+ D_m^{-1}\sum_{\xi\in\operatorname{Fix}B^m}
+             |\operatorname{Tr}U_{\xi,m}|^{2k}
+ \le C_{k,a} N^{2k-\alpha D_k}
+        +N^{O(1)}e^{-c N^{1-a}}+o(1).
+\]
+This is a consequence, not an improved moment estimate: for \(k=2\), the established second moment and the pointwise bound \(|\operatorname{Tr}U|\le N\) already imply an \(O(N^2)\) fourth-moment upper bound. The new assertion is an algebraic near-unit spectral count independent of trace cancellation, not an asymptotic fourth moment or a transfer gap. No count for the hard Green compression follows from this proof, since its vectors have not been shown to give the uniformly regular dual sections used here.
+
+
+\noindent\mbox{BGS-TRACE-1309}.
+\BgsSource{mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md}{Proof and scope}.
+
+
+\subsubsection{Norm obstructions for universal marked fixed-twist readouts}
+
+The following exact obstructions concern a common linear readout of the distinguished periodic twist for the \emph{whole} family of actual Weyl alias probes, or a linear word-space insertion that is independent of auxiliary edge-phase probes. They do not exclude a specialized identity for the one unmarked quantity, nonlinear reconstruction of the fixed Floquet matrix, or cancellation in a different signed formula.
+
+\paragraph{Actual Weyl aliases and the size of a common local marker.}
+Fix \(N,m\), let \(\Gamma_m=\operatorname{Fix}B^m\), and set
+\(D_m=|\Gamma_m|=|\det(B^m-I)|\asymp\lambda^m\). In the actual Bloch fibre write \(V_{\xi,m}\) for the physical unitary return and \(D_u(\xi)\) for the ordinary integer Weyl endomorphism section. Choose one set \(\mathcal R_N\) of \(N^2\) residue representatives. The exact plane Weyl deck identity is
+\[
+ D_{u+Ny}(\xi)=c(u,y)e(k_y\cdot\xi)D_u(\xi),\qquad
+ k_y=(-y_p,y_q),\qquad |c(u,y)|=1.
+\]
+The label \(y\) runs bijectively through the integer base frequencies via \(k_y\). Put \(a_u(\xi)=\operatorname{Tr}(D_u(\xi)V_{\xi,m})\). Orthonormality of the Weyl basis in normalized Hilbert--Schmidt inner product and unitarity of the return give the exact identity
+\begin{equation}
+                  \sum_{u\in\mathcal R_N}|a_u(\xi)|^2=N^2 .
+\label{eq:readout-obstruction-1}
+\end{equation}
+
+Suppose a common scalar base multiplier \(\varphi\) on \(\Gamma_m\) recovers the marked fixed-twist family up to absolute error \(\eta<1\), in the ordinary unnormalized trace convention:
+\begin{equation}
+ \left|\frac1{D_m}\sum_{\xi\in\Gamma_m}
+ \varphi(\xi)a_{u+Ny}(\xi)\overline{a_u(\xi)}
+       -a_{u+Ny}(0)\overline{a_u(0)}\right|\le\eta
+\label{eq:readout-obstruction-2}
+\end{equation}
+for every residue \(u\) and every quotient character \(k_y\). One integer representative per quotient character suffices. Removing the known scalar \(c(u,y)\), summing over the residues and dividing by \(N^2\), \eqref{eq:readout-obstruction-1} gives
+\begin{equation}
+ \left|\frac1{D_m}\sum_{\xi\in\Gamma_m}
+               \varphi(\xi)e(k\cdot\xi)-1\right|\le\eta
+                    \quad(k\in\widehat\Gamma_m).
+\label{eq:readout-obstruction-3}
+\end{equation}
+Thus the actual marked physical family resolves all characters of the twist group. Fourier inversion and normalized Parseval on that finite group imply
+\begin{equation}
+ |\varphi(0)-D_m|\le D_m\eta,\qquad
+ \|\varphi\|_{L^2(\Gamma_m,d\xi/D_m)}\ge(1-\eta)\sqrt{D_m}.
+\label{eq:readout-obstruction-4}
+\end{equation}
+In particular the sup norm of such a marker is at least \((1-\eta)D_m\). This requires exponentially large local marker size in a positive Heisenberg clock band, independently of the spectral statistics of the actual unitary.
+
+The same obstruction holds for an arbitrary common fibre-local endomorphism marker \(\mathcal M(\xi)\). Define
+\(\mathcal D_{u,v}(X)=D_u X D_v^*\), and replace the left-hand trace in
+\eqref{eq:readout-obstruction-2} by the normalized sum of
+\(\operatorname{Tr}_{\rm End}[\mathcal M(\xi)\mathcal D_{u+Ny,u}(\xi)\operatorname{Ad}V_{\xi,m}]\), keeping the same target at zero with no marker. The finite Weyl twirl is exactly
+\(\sum_u\mathcal D_{u,u}=N^2 P_{\rm scalar}\), where \(P_{\rm scalar}\) is the orthogonal normalized-Hilbert--Schmidt projection on the identity. This scalar subspace is fixed by the true adjoint return. Removing the alias phase and summing the marked tests thus gives \eqref{eq:readout-obstruction-3} with
+\(\varphi(\xi)=\langle\mathcal M(\xi)I,I\rangle_{\rm HS,norm}\).
+Consequently \(\sup_{\xi\in\Gamma_m}\|\mathcal M(\xi)\|\ge(1-\eta)D_m\).
+The marker can depend on the actual physical map and clock; its being common to the probes is the essential requirement.
+
+\paragraph{The stronger obstruction in the anisotropic Fourier insertion norm.}
+The quotient character group is
+\(\widehat\Gamma_m=\mathbb Z^2/(B^m-I)^T\mathbb Z^2\).
+For a sufficiently small fixed \(c>0\), the number of integer labels in
+\(|k|\le c\sqrt{D_m}\) is less than \(D_m\) at large \(m\). At least one character coset is therefore missing all representatives in this ball. This elementary counting argument is invariant under changing the sign of the omitted coset.
+
+Suppose a smooth global periodic scalar multiplier
+\(\varphi(\xi)=\sum_k b_k e(k\cdot\xi)\) realizes
+\eqref{eq:readout-obstruction-2} on \(\Gamma_m\).
+By absolute Fourier convergence and finite-grid orthogonality,
+\eqref{eq:readout-obstruction-3} says that the coefficient sum in every character coset has modulus at least \(1-\eta\).
+The inverse map \(k\mapsto y(k)\) is a fixed quarter-turn of the integer lattice. Since the adapted norm \(|y|_* = |y_u|+|y_s|\) is equivalent to Euclidean norm, the omitted coset gives
+\begin{equation}
+ \sum_k |b_k| e^{\sigma N|y(k)|_*}
+      \ge (1-\eta)\exp(c_1\sigma N\sqrt{D_m}) .
+\label{eq:readout-obstruction-5}
+\end{equation}
+The same conclusion is valid if the weighted sum diverges.
+
+This is also a lower bound, up to an absolute factor, on the operator norm of the actual multiplier in the weighted Fourier space used for the adjoint transfer. Multiplication by \(e(k\cdot\xi)\) shifts global integer Weyl label \(l\) to \(l+Ny(k)\) with an exact unit phase. Distinct \(k\) give distinct output labels. The weighted \(\ell^1\) norm uses
+\[
+ Q(l)=e^{-\sigma(|l_u|-|l_s|)},\qquad
+ \|M_\varphi\|_{Q,\ell^1}
+     =\sup_{l\in\mathbb Z^2}\sum_k |b_k|\frac{Q(l+Ny(k))}{Q(l)} .
+\]
+For any finite set of shifts \(w=Ny(k)\) in the same adapted sign quadrant, choose \(l\) whose unstable component has opposite sign to \(w_u\), and whose stable component has the same sign as \(w_s\), both of sufficiently large modulus. Such integer labels exist by rounding a large interior point of the corresponding open cone. For each selected shift the ratio is then exactly \(e^{\sigma(|w_u|+|w_s|)}\). Split each finite set of shifts into four sign quadrants; one carries at least a quarter of its symmetric weighted mass. Taking the supremum and increasing finite partial sums proves
+\begin{equation}
+ \|M_\varphi\|_{Q,\ell^1}
+ \ge \frac14\sum_k |b_k|e^{\sigma N|y(k)|_*}
+ \ge \frac{1-\eta}{4}\exp(c_1\sigma N\sqrt{D_m}).
+\label{eq:readout-obstruction-6}
+\end{equation}
+If the weighted sum diverges the multiplication operator is unbounded. For a fibre-local operator marker, compression to the scalar identity-deck modes, the integer labels divisible by \(N\), is a norm-one coordinate projection in this space; the compressed operator multiplies by \(\langle\mathcal M(\xi)I,I\rangle_{\rm HS,norm}\). Therefore \eqref{eq:readout-obstruction-6} also lower-bounds its weighted operator norm.
+
+Since \(D_m\asymp\lambda^m\), the norm requirement is at least double exponential in \(N\) at Heisenberg clocks. The previously proved exponential weighted transfer contraction cannot compensate for this universal marked readout cost. This is a bound on the marker norm, not a lower bound on the actual oscillatory marked trace. The conclusion does not preclude the established short-loop Gram reconstruction, which uses only polynomially many Fourier coefficients of a different smooth matrix-valued quantity.
+
+\paragraph{A separate obstruction for nonlocal finite-word insertion matrices.}
+Consider any specified primitive symbolic periodic orbit \(C\) of period \(p\) in the fixed finite Parry coding. Let \(m\) be a multiple of \(p\), and take word memory \(v-1\ge p\). The cyclic length-\((v-1)\) words form \(p\) distinct states, with a simple cycle of \(p\) distinct edges in the word graph; this follows from minimality of the symbolic period. For the zero fixed base one may choose a periodic symbolic preimage in the fixed finite-to-one Markov coding. The argument also applies to every specified periodic code independently of its geometric image.
+
+Let \(\mathcal L(t)\) be the normalized finite word transfer with its true scalar Parry probabilities and the actual unitary representative cocycle \(A_e\) of fibre dimension \(d_f\) on each admitted length-\(v\) edge \(e\), but with each \(A_e\) multiplied by an auxiliary independent scalar probe \(t_e\in S^1\). These are marked transfers of the actual cocycle, not new literal physical maps. They remain contractions in Parry \(L^2\). For any proposed finite word matrix \(M\) independent of the phase probes,
+\(\operatorname{Tr}(M\mathcal L(t)^m)\) is a polynomial in these variables.
+
+Consider the monomial \(P_C(t)=\prod_{e\in C}t_e^{m/p}\).
+Only paths using edges of the selected cycle contribute this coefficient. Along this simple cycle each state has a unique successor and predecessor; since \(p\) divides \(m\), every such length-\(m\) path returns to its starting state, with one path for each of the \(p\) cyclic initial states. Along a closed length-\(m\) path the scalar Parry weight is exactly \(\lambda^{-m}\). In the original Markov state graph this follows from the allowed conditional predecessor factor \(l_i/(\lambda l_j)\) in terms of the positive left Parry eigenvector, whose ratios telescope around a closed path. Passage to word-state stationary orthonormal coordinates leaves the closed product unchanged. Therefore
+\begin{equation}
+ [P_C]\operatorname{Tr}(M\mathcal L(t)^m)
+       =\lambda^{-m}\sum_{i\in C}\operatorname{Tr}(M_{ii}T_i),
+\label{eq:readout-obstruction-7}
+\end{equation}
+where each \(T_i\) is the ordered product of the actual unitary edge matrices and \(\|T_i\|=1\). No off-diagonal block of the insertion contributes to this coefficient, because these particular paths close at the same state. The coefficient modulus is at most \(\lambda^{-m}p d_f\|M\|\), allowing fully nonlocal \(M\).
+
+If the desired universally marked readout is \(P_C(t)A_m\), where \(A_m\) is a selected actual periodic trace or a fixed scalar readout of it, and its approximation error is at most \(\eta\) uniformly in the independent phases, extract this monomial by integrating over all the phase circles. Equation \eqref{eq:readout-obstruction-7} gives
+\begin{equation}
+        \|M\|\ge\frac{\lambda^m}{p\,d_f}(|A_m|-\eta)_+.
+\label{eq:readout-obstruction-8}
+\end{equation}
+On the known one-dimensional invariant scalar direction of the actual balanced cocycle, \(A_m=1\) at every clock. For this invariant scalar word transfer \(d_f=1\), and even uniformly approximating its selected marked return with \(\eta<1\) forces
+\(\|M\|\ge(1-\eta)\lambda^m/p\). Thus, for a common phase-independent marker representing this marked family, polynomially bounded nonlocal insertions do not isolate the selected itinerary either. If the unmarked selected physical trace is very small or zero, \eqref{eq:readout-obstruction-8} by itself supplies no such lower bound for that trace.
+
+These two obstructions identify the norm loss in universal alias- or word-phase-marked readouts from the normalized all-periodic-twist trace. The proven low-rank and nuclear-norm restrictions on actual finite word powers cannot be converted to a fixed-twist theorem by such a universally bounded insertion. Neither obstruction excludes a special, nonuniversal identity for the original unmarked canonical sum.
+
+
+
+\subsubsection{A localized nonnative comparison separating the entire canonical energy}
+
+\textbf{Comparison theorem.}
+For any fixed tensor-degree cap \(k_0\), there are two smooth nonnative modifications of the actual Bloch unitary cocycle, supported in a shrinking base neighborhood of the distinguished fixed twist. Both converge to the actual cocycle in uniform operator norm and in a fixed positive weak H\"older exponent. Their normalized all-periodic-twist marked moments of degrees up to \(k_0\), with any common marker fields of operator norm at most one, differ from the actual averages by \(o(1)\), uniformly in a fixed positive Heisenberg band. Yet the entire fixed-zero-twist canonical energies satisfy
+\begin{equation}
+                   V_N^{\rm hi}\ge16-o(1),\qquad
+                   V_N^{\rm lo}\le8/3+o(1).
+\label{eq:localized-comparison-1}
+\end{equation}
+Neither comparison is claimed to quantize the literal physical map or preserve its exact native holonomy and frame identities. The conclusion distinguishes bounded normalized periodic averages and weak base regularity from an exceptional fixed-twist canonical value.
+
+Choose \(0<c<1/2\), \(p>k_0+1/2\), and \(0<\alpha<c/p\).
+Put \(r=N^{-p}\) and let \(\chi_r\) be a smooth scaled bump, equal to one at zero, supported in the radius-\(r\) ball in a fixed fractional chart about zero, with \(0\le\chi_r\le1\).
+Use the actual fractional transport \(T_\xi\) to identify a Hermitian matrix \(H_N\) at zero with the departing fibre at \(\xi\). Define
+\[
+        V'_\xi=V_\xi T_\xi \exp(i\chi_r(\xi)H_N)T_\xi^*
+\]
+inside the chart and keep the actual map outside the bump. The maps are smooth and exactly unitary. For \(\|H_N\|\le C N^{-c}\), their operator difference from the actual map is \(O(N^{-c})\), and its weak H\"older norm is \(O_\alpha(N^{-c}r^{-\alpha})=o(1)\), by unitary Duhamel, the scaled bump estimate and the actual uniform chart modulus. No higher-derivative or finite-Fourier-generator preservation is asserted.
+
+Choose \(H_N\) diagonal in the eigenbasis of \(U_N\), whose eigenvalues are \(e^{i\theta_j}\). The modified return at zero is \((U_N e^{iH_N})^m\). Let \(m_0\) be the nearest integer to \(3N/2\). For the first comparator choose shifts
+\[
+      h_j=-\operatorname{Arg}(e^{im_0\theta_j})/m_0,
+      \qquad \operatorname{Arg}\in[-\pi,\pi].
+\]
+Then \(\|H_N^{\rm hi}\|\le \pi/m_0\) and the modified \(m_0\)-th power is exactly \(I\). The canonical weight
+\(w(t)=16(1-4|t-3/2|)_+^2\) is nonnegative, whence
+\(V_N^{\rm hi}\ge w(m_0/N)N^2/N^2=16-o(1)\).
+
+For the second comparator choose independent diagonal shifts \(h_j\) uniform on \([-N^{-c},N^{-c}]\). Their characteristic functions give
+\[
+ \mathbb E\left|\sum_j e^{im(\theta_j+h_j)}\right|^2
+       =N+\left(\frac{\sin(mN^{-c})}{mN^{-c}}\right)^2
+                      (|\operatorname{Tr}U_N^m|^2-N).
+\]
+The support of \(w\) has \(m\ge 5N/4\). The squared multiplier is at most
+\(C N^{-2(1-c)}\), there are \(O(N)\) terms of bounded weight, and
+\(|\operatorname{Tr}U_N^m|^2\le N^2\). Hence
+\[
+ \left|\mathbb E V_N^{\rm lo}-N^{-1}\sum_m w(m/N)\right|
+                             \le C N^{2c-1}=o(1).
+\]
+The Riemann sum tends to \(\int w(t)dt=8/3\). Nonnegativity and continuity on the compact phase-shift box give a deterministic choice with
+\(V_N^{\rm lo}\le\mathbb E V_N^{\rm lo}=8/3+o(1)\), retaining
+\(\|H_N^{\rm lo}\|\le N^{-c}\). This proves \eqref{eq:localized-comparison-1} without any distributional assertion about the original phases.
+
+For the periodic averages, \(\Gamma_m=\operatorname{Fix}B^m\) has cardinality \(D_m\asymp\lambda^m\) and minimum torus separation at least \(c_1\lambda^{-m/2}\), by the actual quadratic-irrational eigenframe lattice estimate. Disk packing bounds the number in the bump by
+\(C(1+r\lambda^{m/2})^2\le C'D_m r^2\), uniformly in a positive Heisenberg band. Since \(B\) permutes \(\Gamma_m\), at most \(C m D_m r^2\) periodic starting twists have an orbit entering the bump. All other actual and modified returns coincide exactly. On impacted orbits, the absolute change of a degree-\(k\) marked tensor-adjoint trace, with common insertion of operator norm at most one, is bounded by \(2N^{2k}\). Thus the change in the normalized periodic average is at most
+\[
+                  C m N^{2k}r^2=O(N^{1+2k-2p})=o(1)
+                  \qquad(1\le k\le k_0).
+\]
+The bound is uniform in all such marker fields and in the clock band. A prescribed polynomial growth of marker norms can also be absorbed by taking a larger \(p\) and a smaller fixed H\"older exponent.
+
+This comparison concerns nonnative localized perturbations of the actual Bloch cocycle, not two couplings of the literal map. It preserves neither the native phase generator nor the exact holonomy design and character theorems. It gives no bound on the actual \(V_N\); its role is to isolate the insufficiency of bounded normalized periodic marked averages together with weak H\"older proximity to select the distinguished fixed-twist canonical value.
+
+
+\noindent\mbox{BGS-TRACE-1310}.
+\BgsSource{mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md}{Proof and scope}.
+
+
+\subsection{Linear memory, local cylinder kernels, and the full-word obstruction}
+\label{sec:native-linear-memory-local-cylinder}
+
+The singular-rank argument admits an extension to memory
+length proportional to the clock. At this resolution the
+finite word space may have exponential dimension, so an
+operator error times the word-space dimension is not an
+appropriate trace estimate. Instead, a probability-normalized
+kernel bound and a low-rank middle-power factorization control
+relative local traces. At full-period word resolution there
+is a complementary exact obstruction to that method.
+
+\begin{theorem}\label{thm:native-linear-memory-singular-rank}
+Use the actual finite future transfer $\mathcal L_{N,v}$,
+the fixed degree $k$, the uniform all-twist character
+corridor exponent $\alpha<b_\tau$, and the signed-additive
+collision dimension $D_k$ of
+Theorem~\ref{thm:native-future-singular-rank}.
+For fixed polynomial clock bounds
+$N^\gamma/C\le m\le CN^M$ with $\gamma>0$,
+and any fixed $0<\vartheta<1$, take
+$C_v\log N\le v\le\vartheta m$. If
+\[
+                       \frac{s\sqrt{m-v}}{\log N}\to\infty,
+                    \qquad 0<s\le1 ,
+\]
+then uniformly in the stated memory and clock ranges,
+\[
+       \#\{j:\sigma_j(\mathcal L_{N,v}^{m})\ge s\}
+                       \le C_kN^{2k-\alpha D_k}.
+\]
+This is independent of the possibly exponential word-space
+dimension.
+\end{theorem}
+
+\begin{proof}
+The key replacement in
+Theorem~\ref{thm:native-future-singular-rank}
+is the following uniform finite-word smoothing estimate.
+For a word function $f$ of length $v-1$ and $t\ge v$,
+\begin{equation}\label{eq:native-linear-memory-smoothing}
+       \|\mathcal L_{N,v}^t f\|_\infty
+          +[\mathcal L_{N,v}^t f]_\theta\le C\|f\|_2 ,
+\end{equation}
+where $\theta<1$ is the fixed weakened symbolic metric
+parameter and the constant is independent of memory,
+time and quantum dimension. Indeed the probability of a
+past prefix $w$ of length $t$ given terminal initial
+symbol $i$ is $\mathbb P(w,i)/\pi_i\le
+\mathbb P(w)/\pi_{\min}$ by the stationary scalar Markov
+law. The input $f$ is determined by this prefix.
+Unit norm of all products and Cauchy--Schwarz give the
+supremum bound. If terminal futures agree for $r$ symbols,
+their predecessor lists and weights are the same, and at
+date $j$ a common prefix followed by these futures has
+matching length at least $t-j+r$. The uniform cocycle
+H\"older modulus and exact unitary telescope bound the
+product difference by
+$C\sum_{j<t}\theta^{t-j+r}\le C'\theta^r$.
+The same conditional Cauchy--Schwarz proves the seminorm
+bound. The unitary cylinder representatives have this
+uniform H\"older modulus for every $v$: representatives
+of agreeing $r$-cylinders still agree for $r$ symbols,
+unless they are identical already.
+
+For a right singular family use the exact global Gram,
+Jensen energy budget and true physical section construction
+of Theorem~\ref{thm:native-future-singular-rank}.
+Choose its low-loss central window now among full blocks
+of length $4h_N+4$, $h_N=C_h\log N$, contained in the
+step range after $v$ and before $m$. One such block has
+loss $O(h_N/(m-v))$. Every section in the comparison
+window is at an iterate $t\ge v$. Thus
+\eqref{eq:native-linear-memory-smoothing}, applied to each
+column and summed in normalized Frobenius norm, gives
+uniform sup and symbolic H\"older bounds on those sections.
+The true unitary physical gauge preserves the sup bound
+and its fixed uniform symbolic modulus. In particular the
+physical small-translation estimate is now
+\[
+ \|F_t(\xi+u)-T_u^{(k)}F_t(\xi)\|_{2,d}^2
+                  \le C\theta_1^{2J}+C|u|\lambda^J.
+\]
+On the matching-itinerary set use the uniform smoothed
+H\"older modulus, and on its complement the uniform sup
+bound and the fixed Markov-boundary area estimate.
+There is no exponential word-cylinder cap and no condition
+$J\ge v$. Taking $J=C_J\log N$ gives arbitrarily small
+inverse-power translation error for sufficiently small
+polynomial $u$.
+
+Normalize the central global column Gram as before.
+The forward and backward true unitary telescopes over
+$h_N$ dates use the actual preexisting column sections
+at $t_0+h_N$ and $t_0-h_N$, both after time $v$.
+Their summed covariance error and the small contracted-base
+translation error give, for polynomial windings and bounded
+real displacements, the normalized column $L^2$ holonomy
+defects of order
+\[
+       \frac{O(h_N/\sqrt{m-v}+h_N e^{-bv}+N^{-A_1})}{s}
+                                  =o(1).
+\]
+Choose the fixed comparison constants to absorb the
+inverse-power terms on the stated clock range. The uniform
+all-starting-twist character and common-weight one-design
+estimates then give exactly the same adaptive-base
+Fubini selection, averaged marginal comparison and
+positive aperture Bessel inequality as in
+Theorem~\ref{thm:native-future-singular-rank}.
+These steps depend on the normalized transport errors
+rather than the word-space dimension. Hence the same
+aperture trace bounds the singular count, proving the
+theorem.
+\end{proof}
+
+\begin{theorem}\label{thm:native-linear-memory-local-kernel}
+For every fixed $A_0>0$ there is a fixed $\vartheta_{A_0}>0$
+such that uniformly for $m\asymp N$ and
+$C_v\log N\le v\le\vartheta_{A_0}m$,
+the actual finite future power has a rank
+$O_{A_0}(N^{2k-\alpha D_k})$ approximation in operator
+norm with error $N^{-A_0}$, and its trace norm satisfies
+\[
+                 \|\mathcal L_{N,v}^m\|_1
+                              \le C N^{2k-\alpha D_k}.
+\]
+In addition the probability-normalized word kernel
+defined by
+\[
+                 (Tf)(x)=\sum_{y\in\mathcal W_v}
+                                p_y K_T(x,y) f(y)
+\]
+on admissible words $\mathcal W_v$ of length $v-1$,
+with probabilities $p_y$, satisfies the uniform
+local bound
+\begin{equation}\label{eq:native-linear-memory-local-kernel}
+                \sup_{x,y}\|K_{\mathcal L_{N,v}^{m}}(x,y)\|_1
+                                \le C N^{2k-\alpha D_k}.
+\end{equation}
+The kernel trace norm is on the quantum tensor fibre.
+For any subset $C$ of these word labels, with indicator
+multiplication $M_C$, consequently
+\begin{equation}\label{eq:native-linear-memory-local-marker}
+           |\operatorname{Tr}(M_C\mathcal L_{N,v}^m)|
+                       \le C N^{2k-\alpha D_k}\mathbb P(C).
+\end{equation}
+The factor $\mathbb P(C)$ is included even for
+exponentially small cylinders.
+\end{theorem}
+
+\begin{proof}
+Let $E_x$ denote evaluation at the word $x$.
+Its weighted Hilbert adjoint sends a fibre vector $a$
+to the function $a/p_x$ at $x$ and zero elsewhere.
+Thus $K_T(x,y)=E_x T E_y^*$ exactly.
+
+For $t\ge v$, group the predecessor histories in the
+formula for $\mathcal L^t$ by their input word $y$ of
+length $v-1$. The sum of their conditional probabilities,
+given terminal first symbol $i$, is
+$\mathbb P(y\mid i)\le p_y/\pi_{\min}$.
+Every product is unitary. Hence
+\begin{equation}\label{eq:native-linear-memory-kernel-cap}
+ \sup_{x,y}\|K_{\mathcal L^t}(x,y)\|\le\pi_{\min}^{-1},
+ \qquad
+ \sup_x\|E_x\mathcal L^t\|,\
+ \sup_y\|E_y(\mathcal L^t)^*\|\le\pi_{\min}^{-1}.
+\end{equation}
+The last two bounds follow by probability Cauchy--Schwarz
+for this kernel and its adjoint, with no regularity
+assumption on adjoint word functions. In addition the
+weighted-word orthonormal basis gives
+\begin{equation}\label{eq:native-linear-memory-hs-cap}
+       \|\mathcal L^t\|_{\rm HS}^2
+         =\sum_{x,y}p_xp_y
+                       \|K_{\mathcal L^t}(x,y)\|_{\mathrm F}^2
+                          \le C N^{2k},\qquad t\ge v .
+\end{equation}
+This bound is independent of the number of admissible
+words.
+
+Fix $0<\beta<1/2$ and $q$ sufficiently large that
+$q\beta>A_0+2k+2$. Choose $\vartheta_{A_0}$ smaller
+than $1/(4q+8)$, put $h=v$ and $m_{\rm mid}=m-2h$.
+Split the middle clock into $q$ blocks of length
+$t=\lfloor m_{\rm mid}/q\rfloor$ and a remainder less
+than $q$. Each $t$ is in a fixed positive Heisenberg band
+and $t-v$ is a fixed positive fraction of $N$.
+Theorem~\ref{thm:native-linear-memory-singular-rank} at
+threshold $N^{-\beta}$ bounds their singular ranks by
+$r_N=\lceil C N^{2k-\alpha D_k}\rceil$. The same
+$q$-factor singular product inequality used above gives
+$s_{q r_N+1}(\mathcal L^{m_{\rm mid}})\le N^{-q\beta}$.
+Truncate its SVD to a contraction $M$ of rank at most
+$q r_N$ with error at most $N^{-q\beta}$. Then
+\[
+ \mathcal L^m
+   =\mathcal L^h M\mathcal L^h+
+     \mathcal L^h(\mathcal L^{m_{\rm mid}}-M)\mathcal L^h.
+\]
+The first term is a contraction of rank at most $q r_N$;
+the second has operator norm at most $N^{-q\beta}$ and,
+by \eqref{eq:native-linear-memory-hs-cap}, trace norm
+at most $C N^{2k-q\beta}$. This gives the operator
+and trace approximation without multiplying the error
+by the word dimension.
+
+For the kernel of the first term, use
+$E_x\mathcal L^h M\mathcal L^h E_y^*$. Both endpoint
+operator norms are bounded by
+\eqref{eq:native-linear-memory-kernel-cap}. Its fibre
+rank is at most $q r_N$ and its fibre operator norm
+uniformly bounded. The error kernel has operator norm
+at most $C N^{-q\beta}$ by the same endpoint bounds,
+and trace norm at most $C N^{2k-q\beta}$ by the
+physical fibre dimension. This proves
+\eqref{eq:native-linear-memory-local-kernel}.
+Finally the diagonal weighted-word trace is exactly
+$\sum_{x\in C}p_x\operatorname{Tr}K_{\mathcal L^m}(x,x)$,
+giving \eqref{eq:native-linear-memory-local-marker}.
+\end{proof}
+
+\begin{corollary}\label{cor:native-exponentially-fine-cylinder-moment}
+There is a fixed $\vartheta_0>0$ such that on a fixed
+Heisenberg band with $v=\lfloor\vartheta_0 m\rfloor$,
+for every nonempty admissible length-$(v-1)$ cylinder $C$,
+the actual periodic-twist conditional tensor moment satisfies
+\[
+ \frac1{D_m(C)}
+   \sum_{\xi\in\operatorname{Fix}B^m\ {\rm in}\ C}
+          |\operatorname{Tr}U_{\xi,m}|^{2k}
+                     \le C_k N^{2k-\alpha D_k}+o(1).
+\]
+Here $D_m(C)$ is the actual number of selected periodic
+twists and is comparable to $D_m\mathbb P(C)$ under
+the fixed Markov coding, with any fixed boundary coding
+choice. The estimates are uniform in $C$.
+\end{corollary}
+
+\begin{proof}
+Choose $\vartheta_0$ below the constant in
+Theorem~\ref{thm:native-linear-memory-local-kernel} and
+small enough that the fixed exponential Markov boundary
+error remains negligible relative to $\mathbb P(C)$.
+The exact finite periodic predecessor trace formula with
+diagonal marker $M_C$ is the normalized periodic symbolic
+word sum, now restricted to the prescribed starting word.
+The normalized predecessor factors around a closed path
+telescope to $\lambda^{-m}$; this is the same exact
+periodic trace identity with an indicator at the initial
+word. Equation \eqref{eq:native-linear-memory-local-marker}
+therefore bounds this restricted normalized sum.
+
+For a prescribed starting word $C$ of length $v-1$,
+the remaining periodic path is a bridge of length
+$m-v+O(1)$ between two fixed vertices of the primitive
+finite adjacency matrix. The Perron--Frobenius estimates
+on its large powers give uniformly upper and lower counts
+comparable to $\lambda^{m-v+O(1)}$.
+The stationary Parry probability is comparable to
+$\lambda^{-(v-1)}$, uniformly over admissible words.
+Thus the number of selected periodic paths is comparable
+to $\lambda^m\mathbb P(C)$. Replacing the approximate
+unitary products in their traces by the true cocycle
+costs $O(mN^{2k}e^{-bv})$ per trace by ordinary unitary
+telescoping. With the restricted count, the error
+relative to $\mathbb P(C)$ in the normalized sum is
+still $O(mN^{2k}e^{-bv})=o(1)$.
+
+The established fixed Markov coding's boundary-exception
+correction has absolute normalized count
+$O(e^{-b'm})$ for some fixed $b'>0$.
+Restricting to a word cannot increase this absolute
+count discrepancy. Since the trace cap is $N^{2k}$,
+after division by $\mathbb P(C)$ its contribution is
+at most $C N^{2k} e^{-b'm+v\log\lambda}=o(1)$
+for sufficiently small $\vartheta_0$.
+The same count comparison at tensor degree zero,
+and $D_m/\lambda^m=1+O(\lambda^{-m})$, give
+$D_m(C)\asymp D_m\mathbb P(C)$ and show that boundary
+coding choices affect only the negligible relative
+error. This proves the conditional estimate.
+\end{proof}
+
+The probability of these cylinders is exponentially small,
+of order $\lambda^{-(v-1)}$. A cyclic shift of the periodic
+word allows a centered two-sided itinerary of comparable
+length, because the actual trace of a unitary periodic
+product is invariant under cyclic starting date.
+In the fixed linear Markov base such physical cells have
+diameter $O(\lambda^{-\lfloor(v-1)/2\rfloor})$ by exact
+two-sided lift tracking. This is an exponentially fine
+relative local estimate, but each cell may still contain
+exponentially many periodic twists; it is not a pointwise
+zero-twist estimate.
+
+\subsection{Memory obstruction at full-period resolution}
+\label{sec:native-fullword-memory-obstruction}
+
+The requirement that the clock substantially exceed the
+finite word memory in the preceding proof has a genuine
+opposite singular-value phenomenon for the same actual
+transfer. There is also an exact diagonal-kernel obstruction
+at the period-length word itself.
+
+\begin{theorem}\label{thm:native-fullword-memory-obstruction}
+For $1\le t\le v-1$ put $r=v-1-t$. For the actual
+finite future transfer,
+\begin{equation}\label{eq:native-fullword-memory-survival}
+ \#\{j:\sigma_j(\mathcal L_{N,v}^t)
+                  \ge1-C\theta^{v-t}\}
+          \ge N^{2k}\#\mathcal W_r,
+\end{equation}
+where $\mathcal W_r$ is the finite set of admissible
+length-$r$ words (one empty word for $r=0$) and
+$\theta<1$ is the fixed symbolic H\"older parameter.
+In particular for $v-t\ge C_A\log N$ sufficiently large
+there are at least this many singular values above
+$1-N^{-A}$ for any specified $A>0$.
+
+At $v=m+1$, let $x$ be any admissible periodic word of
+length $m$. The probability-normalized diagonal kernel
+has the exact form
+\begin{equation}\label{eq:native-fullword-memory-kernel}
+ K_{\mathcal L_{N,v}^{m}}(x,x)
+                  =\lambda^{-m}p_x^{-1}P_m(x),\qquad
+ \|K_{\mathcal L_{N,v}^{m}}(x,x)\|_1\asymp N^{2k},
+\end{equation}
+with $P_m(x)$ the unitary balanced cocycle product on
+that closed word. Thus a uniform subcubic diagonal
+kernel trace-norm bound at full-period memory is
+impossible at degree two, even though its ordinary
+signed trace may cancel.
+\end{theorem}
+
+\begin{proof}
+Take an arbitrary vector-valued function $g$ depending
+on the first $r$ future symbols. For every admissible
+word $w$ of length $v-1$ choose a fixed terminal future
+$y^w$ extending it. Denote the actual $t$-step unitary
+representative product by
+$P_t(y)=A_v^+(\sigma^{t-1}y)\cdots A_v^+(y)$, and set
+\[
+              f(y)=P_t(y^w)^*g(\sigma^t y)
+                   \quad(y\hbox{ starting with }w).
+\]
+This is a length-$(v-1)$ word function: all $r$
+symbols on which $g(\sigma^t y)$ depends lie inside
+that word. The map $g\mapsto f$ is a linear exact
+$L^2$ isometry by shift invariance and unitarity.
+At date $j$, $y$ and its representative share at
+least $v-1-j$ leading symbols. The uniform cylinder
+cocycle H\"older modulus and unitary telescope give
+\[
+       \|P_t(y)-P_t(y^w)\|
+           \le C\sum_{j=0}^{t-1}\theta^{v-1-j}
+           \le C'\theta^{v-t}.
+\]
+Therefore $P_t(y)f(y)$ differs from $g(\sigma^t y)$
+by at most $C'\theta^{v-t}\|g(\sigma^t y)\|$.
+Condition on the terminal future: the normalized
+predecessor path probabilities sum to one, so
+\[
+       \|\mathcal L_{N,v}^t f(x)-g(x)\|
+                         \le C'\theta^{v-t}\|g(x)\|
+\]
+pointwise and hence in $L^2$. The variational principle
+on the isometric image of the entire $r$-word space
+proves \eqref{eq:native-fullword-memory-survival}.
+The primitive word count satisfies
+$\#\mathcal W_r\asymp\lambda^r$ for $r\ge1$.
+
+For \eqref{eq:native-fullword-memory-kernel}, the
+word length is exactly $m$. Fixing both input and
+terminal word to the same periodic word $x$ selects
+exactly one predecessor path of length $m$, namely
+the prefix $x$ itself. Its closed Parry probability
+is $\lambda^{-m}$. The representative cocycle
+product is unitary and is determined at every date
+by the concatenated input and terminal words.
+The probability-normalized kernel divides that
+transition by $p_x$. Thus its trace norm is exactly
+$N^{2k}\lambda^{-m}/p_x\asymp N^{2k}$, since the
+stationary Parry word probability is
+$p_x\asymp\lambda^{-m}$. The same unique-path formula
+applies to a longer prefix of an $m$-periodic word,
+with its own probability in the denominator.
+\end{proof}
+
+Thus if $v$ exceeds $m$ by a large logarithmic gap,
+even though the extra repeated prefix can still
+identify the same full-period symbolic word, many
+near-unit singular values survive purely from
+unforgotten memory. At the exact length-$m$ word,
+the diagonal kernel itself has full fibre trace norm.
+Neither observation determines the ordinary trace of
+the particular unitary product on the distinguished
+periodic word; cancellations of its genuine phases
+may still be strong. The local cylinder theorem
+has no implication for that fixed-twist trace without
+a new argument.
+
+
+For a periodic coding word of shortest period $q_0$, the
+same diagonal identity holds at any $t\le v-1$ divisible
+by $q_0$: its unique predecessor is the corresponding
+$t$-prefix. Thus
+$K_{\mathcal L^t}(x,x)=\lambda^{-t}p_x^{-1}P_t(x)$.
+If a long path is forced to revisit this word at each
+of $q$ such blocks, the intermediate kernel contractions
+each carry the factor $p_x$. Their product is exactly
+$\lambda^{-qt}p_x^{-1}P_{qt}(x)$: no nuclear norm gain
+is obtained by dividing a repeated fixed word into
+identical blocks. Cancellation of its ordinary trace
+remains a separate question about the actual periodic
+unitary product.
+
+
+\noindent\mbox{BGS-TRACE-1311}.
+\BgsSource{mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md}{Proof and scope}.

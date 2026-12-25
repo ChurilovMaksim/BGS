@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1642 maintained proof notes; 10 topic views; 1371 core claim IDs.**
+**1646 maintained proof notes; 10 topic views; 1375 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1279 |
+| proved | 1283 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1440 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1444 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -328,6 +328,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal 41-tower character scattering and failure of near oldform intertwining](../mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | `BGS-TRACE-1064` (proved) |
 | [Global exact auxiliary cap rigidity up to a common scalar action, by a three-point homometry argument](../mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | `BGS-TRACE-1241` (proved) |
 | [Sharp fixed-width Abel floor, exact Blaschke deficit, and microscopic clock rigidity](../mathematics/fixed-map/native_abel_blaschke_deficit_and_clock_rigidity.md) | `BGS-TRACE-1138` (proved) |
+| [Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words](../mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | `BGS-TRACE-1310` (proved) |
 | [Actual affine displacement spectral-projector escape, rank-one split eigenbasis mixing and uniform two-time collision factorization](../mathematics/fixed-map/native_affine_spectral_projector_and_eigenbasis_mixing.md) | `BGS-TRACE-1189` (proved) |
 | [Exact parametric transversality at the algebraic physical pin](../mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | `BGS-TRACE-1056` (proved) |
 | [All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints](../mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md) | `BGS-TRACE-1298` (proved) |
@@ -339,6 +340,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
 | [Uniform exponentially decaying native open-plane propagator: all times, exact amplitude](../mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | `BGS-TRACE-1258` (proved) |
 | [Exact quadratic determinant phase and Fourier self-inverse closure on every literal return-twist group](../mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | `BGS-TRACE-1239` (proved) |
+| [Uniform all-twist supercritical holonomy and short-path invisibility](../mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) | `BGS-TRACE-1308` (proved) |
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
 | [Global C¹ cohomology from analytic homoclinic transition rigidity at the native map](../mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | `BGS-TRACE-1245` (proved) |
 | [Analytic local cohomology and full homoclinic transition-germ rigidity from the arithmetic action constraint](../mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | `BGS-TRACE-1244` (proved) |
@@ -398,6 +400,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-block fine alphabet: removal of all sewing charges](../mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | `BGS-TRACE-1037` (proved) |
 | [All-cycle spectral functional and a quantified fixed-block limit](../mathematics/fixed-map/native_fine_block_all_uncharged_spectral_functional.md) | `BGS-TRACE-1046` (proved) |
 | [Finite angular transport at the literal coupling, levels 30 and 31](../mathematics/fixed-map/native_finite_angular_transport.md) | `BGS-TRACE-982` (proved) |
+| [Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer](../mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md) | `BGS-TRACE-1309` (proved) |
 | [A finite signed long-return diagnostic for the 41-dimensional map (BGS-TRACE-992)](../mathematics/fixed-map/native_finite_long_cut_certificates.md) | `BGS-TRACE-992` (proved) |
 | [Finite microscopic phase counts and a positive nonlinear band for the fixed map](../mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md) | `BGS-TRACE-1013` (proved) |
 | [Actual finite nonlinear positive word subtotal at the fixed micro radius 2000/N](../mathematics/fixed-map/native_finite_microscopic_positive_A2000_appendix.md) | Consult proof and full ledger |
@@ -464,6 +467,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native signed lag-two innovation recurrence deletion by an exact one-register lift and power-compact spectral transfer](../mathematics/fixed-map/native_lag_two_innovation_memory_power_compact.md) | `BGS-TRACE-1192` (proved) |
 | [Literal late-Pell obstruction to removing the matched covariance](../mathematics/fixed-map/native_late_pell_connected_covariance_obstruction.md) | `BGS-TRACE-1094` (proved) |
 | [Late-clock covariance and the exact pinned canonical energy](../mathematics/fixed-map/native_late_time_covariance_energy.md) | `BGS-TRACE-975` (proved) |
+| [Linear-memory local all-Bloch trace bounds and the full-word compression barrier](../mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md) | `BGS-TRACE-1311` (proved) |
 | [Literal translated-kick mismatch on every nonzero Pell orbit](../mathematics/fixed-map/native_literal_pell_translated_kick_mismatch.md) | `BGS-TRACE-1079` (proved) |
 | [Logarithmic-clock maximal-comb block flatness](../mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md) | `BGS-TRACE-1121` (proved) |
 | [Logarithmic-clock quantum Weyl-color mixing via analytic leaf contact](../mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md) | `BGS-TRACE-1114` (proved) |
