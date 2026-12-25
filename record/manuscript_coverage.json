@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "e4bcde12e675bcecf40972d44a9d1ed06a545ea29704720079b2fb3c2de6762f",
+  "registry_sha256": "164cd4fe977dfe6a4c7eeeee55ac9cf46290abacdb7e29829e3e49564d119728",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1491,
-    "claim_sources": 1258,
-    "claims_with_prose_locator": 1346,
-    "claims_with_primary_source_breadcrumb": 585,
+    "claims": 1495,
+    "claim_sources": 1262,
+    "claims_with_prose_locator": 1350,
+    "claims_with_primary_source_breadcrumb": 589,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1491,
+    "claims_with_either_locator": 1495,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1762,
+    "maintained_topic_paths": 1766,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -47964,6 +47964,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 16688
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47548
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47627
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47708
         }
       ],
       "primary_source_locators": [
@@ -53761,6 +53773,155 @@
       "formalization": [],
       "registered_boundary": "The phase-torus multiscale volume prefactor improves to exp(C N log(2N)) using scalar adjugate spectral residues and a polynomial-variable lift on the generically simple diagonal-phase family; the deficit admits the stated sharpened power. The normalized radial singular exponent tends to zero simultaneously when log(1/(1-r)) is much larger than log N. This is superpolynomially close to the boundary, not the fixed-radius or Heisenberg occupation regime; the literal unmarked statistic remains open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1428",
+      "state": "proved",
+      "title": "Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation",
+      "source": "mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47455
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47456
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1417",
+        "BGS-TRACE-1423",
+        "BGS-TRACE-1427"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_swapped_bracket_two_step_trace.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "Exact F1009 swapped-energy resultant certificate and native Hamiltonian flow transversality give a polynomial uniform normalized two-step trace cancellation for all generator-commuting diagonal contractions X,Y. The same-sign two-sided diagonal return matrix M times transpose entrywise has operator norm O(N^{-c}) for some fixed c>0 even for arbitrary normalized-HS diagonal inputs, using quantitative symmetric exceptional-energy deletion; this is distinct from the conjugated reverse kernel. The native first two uniform phase harmonics imply subexponential inverse-square determinant moment at every fixed radius r≤3^(-1/3), stronger than the generic r≤1/sqrt(3). All higher uniform harmonics, full radius, and literal unmarked BGS remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1429",
+      "state": "proved",
+      "title": "Exact homoclinic translation quasi-invariance and coherent graph caps",
+      "source": "mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47540
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47541
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1426"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The bare geometric Gibbs law has exact translation quasi-invariance group equal to the homoclinic group, with positive bounded Hölder density on that group and mutual singularity for every other translation. Maximal graph mass of all continuum couplings is common measure overlap; nonzero translations have a strict uniform cap, and corresponding actual coherent joining graph-tube bounds hold for the specified moving and mesh scales, uniformly in the physical unitary. No control of the zero displacement, full Abel or unmarked limit follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1430",
+      "state": "proved",
+      "title": "Actual squeezed stopped packet localization and global positive near-vector support",
+      "source": "mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47700
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47701
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1270",
+        "BGS-TRACE-950",
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1424",
+        "BGS-TRACE-1425"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual squeezed packets in the nonstationary physical chart admit all-order hard-hole localization through adaptive stopped dates, beyond half-Ehrenfest in the fast direction, with exact finite-unitary telescoping. A globally variable squeezed positive frame with uniform upper/lower bounds yields quantitative total escaped-frame mass for arbitrary doubled near-eigenvectors in terms of actual hole norm and near-eigenvector defect. This positive support statement is not by itself a dual restriction operator transfer; rate-balanced/opposing-fast complement and global quantum exterior gap remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1431",
+      "state": "proved",
+      "title": "Actual local dual fractal uncertainty exclusion for rate-separated near-vectors",
+      "source": "mathematics/fixed-map/native_actual_local_dual_fup_rate_separated_nearvector_exclusion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47839
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47840
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1424",
+        "BGS-TRACE-1425",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1270"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_actual_local_dual_fup_rate_separated_nearvector_exclusion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For arbitrary actual doubled near-vectors, common local chart dual FUP and positive stopped frame reconstruction enforce a quantitative uniform lower bound on the two-shore rate-bad mass plus the actual hole and near-eigenvector defects. This excludes simultaneous same-fast rate-separated support for near-peripheral exterior vectors, with no coarse cell-count loss. The positive-operator inequality also reduces the full Planck Poisson trace to the bad-rate and actual-hole detector traces with negligible O(N log³N) remainder; the required detector upper bounds are not known. The near-balanced and opposing-fast complement is not controlled; no full exterior gap or canonical unmarked limit is proved.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -56586,6 +56747,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_actual_local_dual_fup_rate_separated_nearvector_exclusion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1431"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md",
       "topics": [
         "fixed-map"
@@ -57357,6 +57527,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1335"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1429"
       ]
     },
     {
@@ -59513,6 +59692,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1430"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md",
       "topics": [
         "fixed-map"
@@ -59555,6 +59743,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1313"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1428"
       ]
     },
     {

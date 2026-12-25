@@ -47019,3 +47019,822 @@ scales. The independent-phase setting remains essential.
 
 \noindent\mbox{BGS-TRACE-1427}.
 \BgsSource{mathematics/fixed-map/native_scalar_residue_phase_volume_prefactor.md}{Proof and scope}.
+
+
+\section{Swapped-energy bracket separation and uniform two-step phase traces}
+\label{sec:swapped-bracket-two-step-trace}
+
+Let \(a\) be the actual kick-generator symbol, and let
+\(b=a\circ L^{-1}\), \(b'=a\circ L\) for the bare cat \(L\).
+In the Laurent coordinates of
+Section~\ref{sec:native-joint-energy-bracket-separation},
+write
+\(J=(x\partial_x a)(y\partial_y b)-(y\partial_y a)(x\partial_x b)\).
+We prove a generic separation of the bracket values in
+\emph{swapped} energy fibers, distinct from the preceding
+same-fiber bracket separation.
+
+There is a nonzero polynomial \(F(E,E')\) such that,
+outside its zero set, no point of the complex fiber
+\((a,b)=(E,E')\) and point of the fiber \((a,b)=(E',E)\)
+have opposite \(J\)-values.
+In particular for real physical points \(u,v\) with
+\(a(u)=a(v)=E\), \(b(u)=b'(v)=E'\), outside those
+exceptional energy pairs,
+\[
+                    X_a b(u)-X_a b'(v)\ne0 . \tag{1}
+\]
+Indeed \(z=Lv\) belongs to the swapped fiber, and canonical
+covariance gives \(\{a,b'\}(v)=-\{a,b\}(z)\), with a common
+nonzero normalization relating physical brackets to \(J\).
+
+\paragraph{Exact algebraic certificate.}
+Use the first-energy Laurent quadratic \(Dy^2+Cy+Dd=0\)
+and the recurrence from the previous same-fiber theorem.
+For \(g=b-E'\), its polynomial reduction has \(U=27,V=36\)
+and
+\(x^U D^Vg=G_0+G_1y\).
+The raw elimination polynomial is
+\[
+ R_{\rm raw}=DG_0^2-CG_0G_1+DdG_1^2.
+\]
+The proved universal degree bound gives
+\(R_*=R_{\rm raw}/[x^{55}(x-1)^2(x^7+1)^2]\)
+of degree at most \(1296\); the division uses a fixed monic
+factor. On the previously certified open energy set, its
+monic normalization \(R\) has degree \(1296\), is squarefree,
+and has the requisite denominator coprimality, with
+\(y=-G_0/G_1\). The bracket restriction in the quotient is
+\[
+ H=(J_0G_1-J_1G_0)(\mathrm{den}_J G_1)^{-1}\pmod R.
+\]
+Let \(P(E,E';T)\) be the characteristic polynomial of
+multiplication by \(H\) on that quotient over
+\(\mathbb Q(i)(E,E')\). We establish that
+\(\operatorname{Res}_T(P(E,E';T),P(E',E;-T))\ne0\).
+
+Use the exact previous Laurent recurrence over \(\mathbb F_{1009}\)
+with \(i=469\), specializing at the two ordered pairs
+\((7,11),(11,7)\).
+In each case the degrees of
+\(D,C,G_0,G_1,\mathrm{den},R_{\rm raw},R,H\) are
+\((17,18,700,701,639,1367,1296,1295)\).
+The raw polynomial loses exactly \(71\) degrees supported on
+\(xD=0\); \(R\) is squarefree and has all the requisite
+coprimalities. In each quotient form the scalar moments
+\(s_j=[x^0](H^j\bmod R)\), \(0\le j<2592\).
+The Hankel determinants of size \(1296\) are, respectively,
+\[
+ \det(s_{i+j})\equiv143,\quad274\pmod{1009}.
+\]
+Their nonvanishing proves that the first \(1296\) powers
+of \(H\) are linearly independent, by multiplying any relation
+by \(H^j\) and taking constant coefficients.
+The computed scalar Berlekamp--Massey recurrence in both
+cases has degree \(1296\); reversing its coefficient order
+gives a monic polynomial annihilating \(H\), verified by exact
+substitution modulo \(R\).
+Consequently this is the minimal and the characteristic
+polynomial of quotient multiplication.
+The Euclidean algorithm gives
+\[
+             \gcd(P(7,11;T),P(11,7;-T))=1
+                          \quad\text{over }\mathbb F_{1009}.
+\]
+These computations use exact finite-field polynomial arithmetic
+and have a standalone replay.
+
+The generic quotient formulas have denominators that are
+defined at both modular specializations, including the
+monic normalization and the Euclidean inverse.
+The characteristic polynomial of multiplication commutes
+with that reduction. Hence the indicated resultant is a
+nonzero rational function over characteristic zero.
+Exclude its numerator zeros, denominator zeros and the
+same-fiber exceptions in both energy orders.
+Their product is a nonzero polynomial \(F\), proving the
+swapped-fiber assertion and (1).
+
+The exceptional real source locus
+\(F(a(u),b(u))=0\) has area zero: \(J\) is a nonzero Laurent
+polynomial and cannot vanish identically on the real torus,
+by independence of Laurent characters.
+Thus the real joint-energy map has a regular point and its
+image locally contains an open set.
+The composition with the nonzero polynomial \(F\) is not
+identically zero, and the real-analytic zero-set theorem
+applies (use the squared modulus if necessary).
+
+\paragraph{Uniform actual phase traces.}
+Let \(\mathcal D_N=\{X:[A_N,X]=0\}\), the commutant of the
+actual kick generator, and \(Q_A\) its orthogonal projection
+for the normalized Hilbert--Schmidt norm.
+For the actual bare matrix \(M_N\) we have
+\[
+ \sup_{\substack{X\in\mathcal D_N\\\|X\|_{\rm op}\le1}}
+       \|Q_A(M_N X M_N)\|_{2,N}\longrightarrow0. \tag{2}
+\]
+It follows that
+\[
+ \sup_{\substack{X,Y\in\mathcal D_N\\
+                 \|X\|,\|Y\|\le1}}
+       |\operatorname{tr}_N(Y M_N X M_N)|\longrightarrow0,
+ \qquad
+ \sup_{D\ {\rm diagonal\ unitary}}
+       |\operatorname{tr}_N((D M_N)^2)|\longrightarrow0, \tag{3}
+\]
+where the diagonal vectors are in the kick eigenbasis.
+In particular the assertion is uniform in phases rather than
+a statement only in phase average.
+
+To prove (2), take an arbitrary sequence of contractions \(X_N\)
+commuting with \(A_N\).
+Extract a weak limit \(\mu\) of their doubled positive Husimi
+measures. With coherent states normalized by
+\(N\int|\psi_u\rangle\langle\psi_u|\,du=I\), these measures
+are \(N|\langle\psi_u,X_N\psi_v\rangle|^2\,du\,dv\).
+Their total mass is \(\|X_N\|_{2,N}^2\le1\), and both
+marginals are dominated by normalized area, by the operator
+norm bound. Fixed smooth left-right symbol pairings converge
+to the corresponding product-symbol integral against
+\(\mu\), by the established fixed-symbol positive and
+Weyl calculus.
+
+The squared norm equation \([A_N,X_N]=0\) implies
+\(\int(a(u)-a(v))^2\,d\mu=0\), by expanding the three
+left-right products. For fixed smooth tests \(f,g\), trace
+cyclicity and commutation with \(X_N,X_N^*\) give exactly
+\[
+ \operatorname{tr}_N\big(
+ X_N^*[A_N,\operatorname{Op}(f)]X_N\operatorname{Op}(g)
+ +X_N^*\operatorname{Op}(f)X_N[A_N,\operatorname{Op}(g)]
+                    \big)=0 .
+\]
+The scaled commutator limit yields
+\(\int[(X_af)(u)g(v)+f(u)(X_ag)(v)]\,d\mu=0\).
+Finite product tests are dense in smooth tests with their
+first derivatives; applying the identity to smooth
+flowed tests shows that \(\mu\) is invariant under the
+simultaneous Hamiltonian flow of \(a\) on both factors.
+Thus \(\mu\) is supported on equal \(a\)-energies.
+
+The Hilbert--Schmidt unitary \(W_N X=M_N X M_N\) conjugates
+the self-adjoint superoperator \(L_{A_N}-R_{A_N}\) to
+\(T_N=L_{M_N^*A_NM_N}-R_{M_N A_NM_N^*}\).
+Its two one-body symbols are \(b,b'\) in one order by exact
+cat covariance. Exchange factors if the convention reverses
+them. For a fixed continuous nonnegative cutoff
+\(\chi_\epsilon\) with value one at zero and support in
+\([-\epsilon,\epsilon]\), the spectral theorem gives
+\[
+ \|Q_A W_N X_N\|_{2,N}^2
+       \le \langle X_N,\chi_\epsilon(T_N)X_N\rangle_{2,N}.
+\]
+The operators \(T_N\) have uniformly bounded spectrum.
+Uniform polynomial approximation of the fixed cutoff,
+and the fixed smooth left-right calculus, take the right
+side along the extracted limit to
+\(\int\chi_\epsilon(b(u)-b'(v))\,d\mu\).
+
+The exceptional source locus \(F(a(u),b(u))=0\) has
+zero \(\mu\)-mass by area domination of the first marginal.
+At any coincidence \(b(u)=b'(v)\) outside it, the equal-energy
+condition and (1) imply a nonzero time derivative of
+\(b(\kappa_tu)-b'(\kappa_tv)\) at \(t=0\).
+Along any equal-energy trajectory the times at which its
+difference vanishes with nonzero derivative are isolated
+and therefore at most countable on a compact interval.
+Invariance and Tonelli imply zero \(\mu\)-mass of these
+transverse coincidences. Including the exceptional null
+locus, \(\mu\{b(u)=b'(v)\}=0\).
+Letting \(\epsilon\downarrow0\) proves convergence of the
+projection norm to zero along any extracted sequence.
+Compactness and contradiction now give the uniform supremum
+in (2).
+For (3), pair \(W_N X\) with \(Y^*\in\mathcal D_N\), whose
+normalized Hilbert--Schmidt norm is at most one.
+
+\paragraph{Larger actual radial inverse range.}
+For a fixed \(0<r<1\) and integer \(K\ge1\), the
+nonnegative trigonometric polynomial
+\[
+ L_K(t)=\frac{1-r^2}{(1-r^{K+1})^2}
+                     \left|\sum_{j=0}^K r^j e^{ijt}\right|^2
+\]
+majorizes the Poisson kernel \(P_r(t)\), because their
+ratio is \(|1-(re^{it})^{K+1}|^2/(1-r^{K+1})^2\).
+The difference has mean \(a_K=2r^{K+1}/(1-r^{K+1})\).
+For the actual matrix take \(K=2\). The first normalized
+trace harmonic is uniformly \(o(1)\) by the entry cap,
+and the second by (3).
+Thus for the boundary logarithm
+\(u_z(t)=\log|\det(I-e^{it}D(z)M_N)|\), whose mean is zero,
+\(\int L_2(t)u_z(t)\,dt/(2\pi)=o(N)\) uniformly in the
+phase vector, using its first two Fourier pairings.
+Apply the Poisson identity and Jensen with the normalized
+nonnegative kernel \((L_2-P_r)/a_2\), just as in the
+fractional radial theorem, followed by common-phase
+invariance and the annealed squared principal-minor estimate.
+For every fixed \(0<r<1\) and
+\(0<\gamma\le(1-r^3)/(2r^3)\) this yields
+\[
+ \mathbb E_{\rm Haar}|\det(I-rD(z)M_N)|^{-2\gamma}
+       \le \exp(o(N))(1+Z_N(1))=\exp(o(N)).
+\]
+The lower bound one follows from Jensen and the zero mean
+of the logarithm.
+In particular the complete positive bosonic inverse-square
+grand-canonical series is subexponential for the actual
+matrix at every fixed \(r\le3^{-1/3}\).
+This strengthens the generic \(r\le1/\sqrt3\) result by
+a native two-step phase cancellation.
+The uniform higher trace harmonics remain uncontrolled;
+no all-radius inverse-square theorem or unmarked physical
+Heisenberg asymptotic is asserted.
+
+
+
+\paragraph{Polynomial quantitative form.}
+There exist fixed \(C,\eta_0>0\) for the literal generator such that
+\[
+ \sup_{\substack{[X,A_N]=0\\ \|X\|_{\rm op}\le1}}
+ \|Q_A(M_NXM_N)\|_{2,N}\le CN^{-\eta_0}.
+\]
+Indeed, on the real product torus write
+\[
+ g_0=a(u)-a(v),\qquad g_1=b(u)-b'(v),\qquad
+ g_2=X_a b(u)-X_a b'(v).
+\]
+The complex Laurent certificate implies that every simultaneous complex
+torus zero of \(g_0,g_1,g_2\) is a zero of \(F(a(u),b(u))\).
+The Nullstellensatz in the Laurent ring therefore supplies a fixed
+integer \(d\ge1\) and Laurent polynomials \(R_i\) such that
+\[
+ F(a(u),b(u))^d=\sum_{i=0}^2 R_i(u,v)g_i(u,v).
+\]
+All coefficients are bounded on the real compact torus. In particular,
+if \(|F(a(u),b(u))|\ge\delta\) and
+\(|g_0|+|g_1|\le c\delta^d\), then \(|g_2|\ge c'\delta^d\).
+The nonzero analytic function \(|F(a(u),b(u))|^2\) has, on each of
+finitely many coordinate charts, a directional derivative of some
+finite order bounded away from zero. The one-dimensional derivative
+sublevel estimate, followed by slicing, gives
+\[
+ \operatorname{area}\{u:|F(a(u),b(u))|\le\delta\}
+ \le C\delta^\beta
+\]
+with a fixed \(\beta>0\).
+
+Let \(\mu_N\) denote the positive doubled Husimi state of a commuting
+contraction \(X\). The two marginals are bounded by area (a uniform
+constant suffices for an approximate normalized frame). The exact
+commutation equation and the fixed-symbol product and positive
+quantization estimates yield
+\(\int g_0^2\,d\mu_N\le CN^{-1}\).
+Along the simultaneous Hamiltonian flow \((u_t,v_t)\) the function
+\(g_0\) is conserved and \(\partial_t g_1=g_2\), with bounded second
+derivative on \([-1,1]\). For
+\(\epsilon\ll\delta^d\), subdivide that time interval into
+\(O(\delta^{-d})\) intervals of length at most \(c''\delta^d\).
+If one contains a time with
+\(|g_1|\le2\epsilon,\ |F(a(u_t),b(u_t))|\ge\delta\) and
+\(|g_0|\le\epsilon\), its derivative \(g_2\) has constant sign and
+magnitude at least \(c'\delta^d/2\) throughout. Its total such time
+is \(O(\epsilon\delta^{-d})\).
+Consequently, using the marginal bound and area preservation for
+the exceptional times, and Chebyshev for \(g_0\), one obtains
+for any fixed smooth cutoff \(\chi\), equal to one near zero, between
+zero and one and supported in \([-2,2]\),
+\[
+ \frac12\int_{-1}^1\int
+ \chi(g_1(u_t,v_t)/\epsilon)\,d\mu_N\,dt
+ \le C\left(N^{-1}\epsilon^{-2}
+       +\delta^\beta+\epsilon\delta^{-2d}\right).
+\]
+
+For clarity the approximation by quantum expectations remains
+uniform for the shrinking cutoff. On the product torus put
+\[
+ |f|_s=\sum_{\nu\in\mathbb Z^4}(1+|\nu|)^s|\widehat f_\nu|.
+\]
+Exact Weyl multiplication bounds the product remainder by
+\(CN^{-1}|f|_1|g|_1\), and the scaled commutator remainder by
+\(CN^{-2}|f|_3|g|_3\); right multiplication has the opposite
+symplectic sign. Weighted Cauchy--Schwarz gives
+\(|f|_s\le C_s\|f\|_{H^{s+3}}\). The positive coherent smoothing
+multiplier gives a Weyl-to-Husimi norm error
+\(CN^{-1}|f|_2\).
+Duhamel applied to \(e^{isT_N}\) and the Weyl quantization of
+\(e^{isg_1}\) thus gives error \(CN^{-1}(1+|s|)^5\), since
+\(|e^{isg_1}|_1\le C(1+|s|)^4\).
+Integrating this estimate against the scaled Schwartz transform of
+\(\chi\) proves
+\[
+ \chi(T_N/\epsilon)=\operatorname{Op}(\chi(g_1/\epsilon))
+                         +O_{\rm op}(N^{-1}\epsilon^{-5}).
+\]
+The unitary flow generated by the left-right difference of \(A_N\)
+fixes \(X\). Fixed-time Egorov with the scaled commutator error
+transports this cutoff along the simultaneous classical flow, with
+error \(O(N^{-2}\epsilon^{-6})\); the final positive quantization
+error is \(O(N^{-1}\epsilon^{-5})\).
+The fixed-symbol lower-order corrections, if present, obey the
+same conservative bound \(O(N^{-1}\epsilon^{-C_0})\) with one
+fixed finite \(C_0\). These are fixed-time, dimension-four
+Fourier estimates, independent of the contraction \(X\), not
+long-time semiclassical approximations.
+
+Since \(\chi(T_N/\epsilon)\) majorizes the zero projector, the result
+is
+\[
+ \|Q_A(M_NXM_N)\|_{2,N}^2
+ \le C\left(N^{-1}\epsilon^{-2}+\delta^\beta+
+              \epsilon\delta^{-2d}+N^{-1}\epsilon^{-C_0}\right).
+\]
+Choose \(\epsilon=N^{-e}\) with
+\(0<e<1/(2\max(2,C_0))\) and \(\delta=N^{-e/(4d)}\).
+Every term is a fixed positive inverse power, proving the
+assertion. With the earlier polynomial entry cap, the harmonic
+losses in the radial determinant estimate are therefore smaller
+than its quantitative annealed-minor logarithmic upper bound
+\(O(N(\log\log N)^2/\log N)\). Higher harmonics and the physical
+unmarked Heisenberg limit are still outside this conclusion.
+
+
+
+\subsection{Full diagonal-return operator norm}
+\label{subsec:native-same-sign-diagonal-norm}
+
+The swapped-energy certificate also applies to arbitrarily concentrated diagonal Hilbert--Schmidt inputs, by using the native exceptional joint-energy operator-norm deletion instead of marginal area domination.
+
+\begin{theorem}[Same-sign two-sided diagonal return]
+\label{thm:native-same-sign-diagonal-norm}
+In any orthonormal eigenbasis of the actual \(A_N\), write \(M=M_N\),
+\(P_{ij}=|M_{ij}|^2\), and \(C_{ij}=M_{ij}M_{ji}\). Then
+\[
+                         \|C_N\|_{\ell^2\to\ell^2}=o(1).
+\]
+The same holds uniformly with \(D M\) in place of \(M\) for every diagonal unitary \(D\), since its same-sign matrix is \(D C_N D\). Equivalently, the Hilbert--Schmidt unitary \(W(X)=M X M\) compressed to the exact diagonal energy-basis subspace has operator norm \(o(1)\), without an operator-norm restriction on the input \(X\). This is the same-sign matrix \(M\circ M^T\), \emph{not} the conjugated reverse matrix \(M\circ\overline M^T\).
+\end{theorem}
+\begin{proof}
+Let \(F(E,E')\) be the swapped-energy exception polynomial of the preceding result, so that on \(a(u)=a(v)=E,\ b(u)=b'(v)=E'\) with \(F(E,E')\ne0\) the transverse derivative \(X_ab(u)-X_ab'(v)\) is nonzero. Apply the earlier uniform exceptional joint-energy operator-norm deletion theorem, valid for every nonzero polynomial, to the symmetric polynomial
+\(\widetilde F(E,E')=F(E,E')F(E',E)\).
+Given \(\epsilon>0\) this supplies fixed critical and additional exceptional energy bands; remove their rows and columns. All surviving energies lie in a compact regular set \(K\). Also delete the surviving pairs with \(|\widetilde F(E_i,E_j)|\le2\eta\) for sufficiently small fixed \(\eta>0\). The combined deletion error has \(P\)-operator norm \(<\epsilon\). Its predicates are symmetric in the two energies. For any further subset \(B\) of the deleted pairs, the nonnegative restricted matrix \(P_B\) has no larger norm, by entrywise domination. The same-sign restricted matrix satisfies
+\(
+ |C_B|\le (P_B+(P_{B^T})^T)/2
+\)
+entrywise, hence \(\|C_B\|<\epsilon\). This is an operator-norm error, not a dimension count.
+
+Subdivide the bounded energy interval into finitely many disjoint bins with sufficiently small diameter that the oscillation of \(\widetilde F\) on any closed product bin is \(<\eta\). Intersect bins with \(K\), assigning boundaries consistently. Retain a whole such rectangle if it contains any surviving pair with \(|\widetilde F|>2\eta\); its compact closure then has \(|\widetilde F|\ge\eta\). Remove the other rectangles. Since every discarded pair is in the deletion set just described, the same norm error bound holds. The mask is symmetric by using the same subdivision on both shores. It remains to prove norm vanishing on each of the finitely many retained blocks, with input energy set \(J\), output energy set \(I\), and \(F\ne0\) on \(\overline J\times\overline I\).
+
+Choose a fixed positive \(\epsilon_I\) such that \(F\ne0\) on \(\overline J\times \overline I^{\,\epsilon_I}\), the latter factor denoting its closed energy neighborhood. Let \(x_N\) be any unit diagonal coefficient vector supported in \(J\), and \(X_N=\sqrt N\,\mathrm{diag}(x_N)\), so \(\|X_N\|_{2,N}=1\). Extract a doubled semiclassical measure \(\mu\) of its positive Husimi states. No area domination of these marginals is required, only weak compactness of probabilities on the compact product torus. Fixed-symbol product expectations converge to the corresponding left-right tests because the approximation is in operator norm on Hilbert--Schmidt space and \(X_N\) is Hilbert--Schmidt normalized. Exact spectral support on both shores and fixed polynomial functional calculus imply \(a(u),a(v)\in\overline J\) almost surely. The exact commutation \([A_N,X_N]=0\) and its squared norm give \(a(u)=a(v)\). Moreover, the same trace-cyclic scaled-commutator computation as in the preceding swapped trace result gives
+\[
+ \int (X_af(u)g(v)+f(u)X_ag(v))\,d\mu=0
+\]
+for fixed smooth product tests. By product approximation of smooth functions with their derivatives, followed by differentiation of the flowed tests, \(\mu\) is invariant under the simultaneous \(a\)-Hamiltonian flow \((\kappa_tu,\kappa_tv)\).
+
+Let \(Q_I\) be the orthogonal Hilbert--Schmidt projection onto all matrices commuting with \(A_N\) with both generator energies in \(I\); it contains the energy-basis diagonal projection restricted to \(I\), including if there are degeneracies. With \(0\le\chi_I\le1\) continuous, equal one on \(\overline I\) and supported in \(\overline I^{\,\epsilon_I}\), and \(0\le\chi_s\le1\) continuous, equal one at zero and supported in \([-s,s]\), the exact commuting spectral calculus gives
+\[
+ Q_I\preceq \chi_s(L_A-R_A)\chi_I(L_A)\chi_I(R_A).
+\]
+Here \(L_A,R_A\) are left and right multiplication. Unitary conjugation by \(W\) pulls these to \(L_{M^*AM}\) and \(R_{MAM^*}\), whose symbols are \(b,b'\) in the chosen convention. Fixed continuous polynomial approximation on the common bounded spectral interval, followed by fixed-symbol calculus, yields
+\[
+ \limsup_N\|Q_I W X_N\|_{2,N}^2
+ \le \int\chi_s(b(u)-b'(v))\chi_I(b(u))\chi_I(b'(v))\,d\mu.
+\]
+If the convention interchanges the two symbols, exchange the shores.
+
+On the coincidence set \(b(u)=b'(v)\in\overline I^{\,\epsilon_I}\) inside the equal-a-energy support, \(F(a(u),b(u))\ne0\) by the good rectangle. Thus every coincidence has nonzero derivative along the simultaneous Hamiltonian flow. Along each flow orbit, the zero times of \(b(\kappa_tu)-b'(\kappa_tv)\) at which its derivative is nonzero are isolated and have length zero. Flow invariance and Tonelli show that this coincidence set has zero \(\mu\)-mass. Importantly the exceptional locus was ruled out throughout the energy rectangle, rather than by assuming marginal area domination. Let \(s\downarrow0\) in the preceding inequality. Compactness and contradiction show \(\|Q_I W X_N\|_{2,N}\to0\) uniformly over all admitted unit inputs.
+
+The diagonal of \(M X_N M\) restricted to \(I\) is precisely the vector \(\sqrt N C_{I,J}x_N\); its normalized-Hilbert--Schmidt norm is \(\|C_{I,J}x_N\|_{\ell^2}\), bounded by the norm of the \(Q_I\) projection. This proves norm vanishing for each retained block. Sum the finitely many blocks (their count depends on \(\epsilon\), not \(N\)), add the deletion error \(<\epsilon\) and let \(\epsilon\downarrow0\).
+\end{proof}
+The result is qualitative: a polynomial operator-norm rate would require shrinking exceptional-energy bands with quantified deletion, beyond the bounded-marginal polynomial trace estimate. It does not assert higher uniform phase trace harmonics, a bound on the reverse conjugated matrix, or a bound on the positive Planck Abel mass.
+
+\subsection{Polynomial full same-sign norm}
+\label{subsec:native-polynomial-same-sign-norm}
+The same-sign norm in Theorem~\ref{thm:native-same-sign-diagonal-norm} has a fixed inverse-power rate,
+\[
+                         \|C_N\|_{\ell^2\to\ell^2}\le C_*N^{-\beta_*}
+                         \qquad(\beta_*>0).
+\]
+We detail the quantitative deletion, which is needed because normalized-Hilbert--Schmidt inputs need not have area-dominated marginals.
+
+\paragraph{Spectral-band bounds.}
+Write \(\mathcal C\) for the finite physical critical-energy set. The earlier regular Laurent differential-ideal proof bounds the \emph{entire expectation}
+\(\langle\psi_i,\chi((M A_NM^*-E')/\delta)\psi_i\rangle\), with fixed nonnegative smooth \(\chi=1\) on \([-1,1]\). This majorizes the full target spectral band, not just a single \(P_{ij}\).
+With source energy at distance at least \(N^{-e_0}\) from \(\mathcal C\), its finite-type time averaging, growing energy cutoff, Fourier functional calculus and positive quantization give
+\[
+ \sum_{j:|E_j-E'|\le N^{-e}}P_{ij}
+ \le C\{N^{2D e_0-e/J}+N^{-1+C_1(e_0+e)}+N^{-2+C_1e}\}.
+ \tag{a}
+\]
+Here \(D,J,C_1\) are fixed; use the earlier compact real regular finite-type proof on neighborhoods of any extra real complex-critical values which are not physically critical. The same estimate holds transposed. In particular for sufficiently large fixed \(K_1>4DJ\), small fixed \(e_{\max}>0\), and \(K_1e_0<e<e_{\max}\) this is power-small.
+
+For any sufficiently small fixed \(e_0>0\), uniformly all sources, the row and column mass targeting \(\operatorname{dist}(E',\mathcal C)\le N^{-e_0}\) is also power-small. To verify this from the earlier all-critical rail proof, take in (a) a source margin \(N^{-\kappa_0}\) with \(\kappa_0\ll\varepsilon_0\le e_0\) and target cutoff width \(N^{-\varepsilon_0}\). For sources within \(N^{-\kappa_0}\) of a critical value, use exactly the full spectral-cutoff expectation in the all-critical rail proof before its restriction to individual target states, now centered at each critical target energy. Its fixed squared spatial partition kills isolated-critical target symbols by the critical-image certificate, handles compact regular regions by finite type, and nonmatching rails by ellipticity. For the matching rail choose its bounded-scale exponent \(\beta_1\le e_0\) small enough for its ordinary calculus, then \(a_*<\gamma\beta_1/2,\ a_*+\beta_1<1\), with \(\gamma\) the fixed rail sublevel exponent. When \(Nr<N^{a_*}\), its IMS, lattice Fourier point cap and bounded sublevel interval count bound the full expectation by \(O((1+Nr)(N^{-\gamma\beta_1}+N^{-1}))\) plus power-small errors. Next choose its unbounded-scale exponent \(\beta_2\le e_0\), \(\beta_2<\kappa_0/2\), sufficiently small compared to \(a_*\) for its rescaled calculus and AW estimate. When \(Nr\ge N^{a_*}\), the compact rescaled annulus and nonzero p-velocity give the earlier power-small expectation for the p-sublevel cutoff (here \(r=O(N^{-\kappa_0/2})=O(N^{-\beta_2})\)). Every cutoff used is at least as wide as the required target band; none of these arguments sums pointwise entry bounds. Summing the fixed number of pieces and critical centers, for either cat orientation, proves the uniform power-small critical-band mass.
+
+\paragraph{Shrinking exceptional relations.}
+Let \(\widetilde F(E,E')=F(E,E')F(E',E)\) be the symmetric swapped-bracket exception and \(K\ge1\) a degree bound in either variable. Delete critical rows/columns at width \(N^{-e_0}\) by the last band bound and Schur's test. Delete also the finite set \(\mathcal D\) of common real zeros of the univariate coefficient lists of \(\widetilde F\) (in either variable), at width \(N^{-e_1}\), where \(K_1 e_0<e_1<e_{\max}\); (a) supplies the power-small norm error. For surviving source energies, some target-polynomial coefficient is \(\ge c N^{-d e_1}\) in modulus with fixed \(d\ge0\): the polynomial Bezout identity for the gcd of the coefficient list gives this, since its real roots are excluded and its nonreal roots have fixed positive distance. Choose the real or imaginary polynomial part with coefficient of this size. A degree-\(\le K\) real polynomial with coefficient maximum \(\ge A\) has sublevel \(|p|\le\delta\) of measure at most \(C_K(\delta/A)^{1/K}\) on the bounded interval: select \(K+1\) sublevel points separated by at least its measure divided by \(4(K+1)\) and apply Lagrange interpolation to the coefficients. There are at most \(2K+1\) sublevel intervals by the roots of \(p\pm\delta\) (the constant case is empty for sufficiently small \(\delta/A\)). Consequently the remaining pairs \(|\widetilde F|\le4N^{-e_2}\) lie, on each row, in a fixed number of target intervals of length \(CN^{-(e_2-de_1)/K}\). Apply (a) with \(e=(e_2-de_1)/(2K)>K_1e_0\), \(e<e_{\max}\), also in the other orientation. Schur supplies a fixed inverse-power norm bound on the combined symmetric deletion. Entrywise \(|C_B|\le(P_B+(P_{B^T})^T)/2\) gives the same bound on any C restriction of these deleted entries.
+
+\paragraph{Quantitative good rectangles.}
+Subdivide both energy intervals into \(O(N^{e_2})\) bins of width \(c_w N^{-e_2}\) with fixed sufficiently small \(c_w\). Retain each entire surviving rectangle containing an entry with \(|\widetilde F|>4N^{-e_2}\), deleting all others within the preceding error. On fixed-width-multiple enlargements of every retained bin rectangle, \(|F|\ge c N^{-e_2}\) by the fixed Lipschitz and sup bounds. Take smooth energy cutoffs \(\chi_I,\chi_J\) supported in these enlargements, equal one on their output/input bins \(I,J\), between zero and one, with kth derivatives \(O_k(N^{k e_2})\).
+
+For arbitrary unit diagonal input \(x\) in \(J\), use \(X=\sqrt N\,\mathrm{diag}(x)\) and its normalized doubled Husimi probability \(\mu_N\). Exact commutation and fixed-symbol calculus give \(\int g_0^2d\mu_N=O(N^{-1})\), \(g_0=a(u)-a(v)\). Exact source support \(\chi_J(A_N)X=X\) and growing-cutoff functional calculus give
+\[
+                       \int(1-\chi_J(a(u)))d\mu_N
+                                   \le CN^{-1+C_2e_2}.
+\]
+The diagonal output projection in \(I\) is majorized as in the qualitative proof by the three commuting spectral cutoffs of \(g_1=b(u)-b'(v)\), \(b(u)\), \(b'(v)\) (after pulling back by \(W\)). Use coincidence width \(s=N^{-e_3}\), \(e_3>e_2\). The preceding polynomial swapped-behavior proof's product-torus Fourier functional calculus, fixed-time scaled-commutator transport and AW comparison apply also to these products; each cutoff derivative of order k costs at most \(O_k(s^{-k})\). Their operator-norm error is \(CN^{-1}s^{-C_3}\) for one fixed finite exponent \(C_3\). Exact commutation permits averaging over the simultaneous \(a\)-Hamiltonian flow on \([-1,1]\), as before. No operator-norm bound on \(X\) enters.
+
+Along this classical flow \(g_0\) and \(a(u)\) are conserved. The exceptional source mass is bounded by the source-cutoff error, and \(|g_0|>s\) by \(CN^{-1}s^{-2}\). At contributing remaining times with \(\chi_J(a(u)),\chi_I(b(u)),\chi_I(b'(v))>0\) and \(|g_1|\le2s\), the fixed Laurent Nullstellensatz identity from the preceding polynomial trace proof gives \(|X_ag_1|\ge c N^{-M e_2}\) whenever \(s\ll N^{-M e_2}\), for its fixed integer \(M\). Here \(X_a\) is the simultaneous flow derivative. Split the interval into \(O(N^{M e_2})\) subintervals of length \(c' N^{-M e_2}\). In each containing such a time the derivative retains a sign and lower half-margin by the fixed second-time-derivative bound, so the duration of \(|g_1|\le2s\) is \(O(sN^{M e_2})\). Integrate this uniform time bound against the Husimi probability. The output spectral projection bound then yields
+\[
+ \|C_{I,J}\|^2\le C\{N^{-1}s^{-2}+N^{-1+C_2e_2}
+                         +N^{-1}s^{-C_3}+sN^{2M e_2}\}.
+\]
+Choose \(e_3<1/[4(2+C_2+C_3)]\), then \(e_2<\min(e_{\max},e_3/[16(1+M)])\), then \(e_1<\min(e_{\max},e_2/[4(1+d)])\), and \(e_0>0\) so small that \(K_1e_0<\min(e_1,(e_2-de_1)/(2K))\) and the critical-band bound applies. Every block norm is \(O(N^{-e_3/4})\); summing the \(O(N^{2e_2})\) blocks leaves a fixed inverse power. Add the power-small deletion errors. This proves the claimed polynomial full same-sign norm. It supplies no reversed-conjugated estimate, higher uniform phase harmonic, or full unmarked canonical bound.
+
+\noindent\mbox{BGS-TRACE-1428}.
+\BgsSource{mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md}{Proof and scope}.
+
+
+\subsection{Exact homoclinic quasi-invariance and limits of translation atoms}
+\label{subsec:native-homoclinic-quasi-invariance}
+
+The preceding contrast also gives an exact structural dichotomy for translations of the bare Gibbs law. Write \(T_\delta x=x+\delta\) and
+\[
+ {\cal H}=\{\delta\in\mathbb T^2:L^j\delta\to0
+                                  \text{ as }j\to\pm\infty\}.
+\]
+This is the homoclinic group of the bare cat. Use the fixed actual potential \(\psi\), its pressure-zero Gibbs law \(\nu\), and the two nonzero basis-frequency coefficients \(z_k=\nu(e_k)\) from the preceding result.
+
+\begin{theorem}[Exact translation quasi-invariance group]
+\label{thm:native-homoclinic-quasi-invariance}
+For \(\delta\in{\cal H}\),
+\[
+ (T_\delta)_*\nu=R_\delta\nu,\qquad
+ R_\delta(x)=
+ \exp\!\left(\sum_{j\in\mathbb Z}
+             [\psi(L^jx-L^j\delta)-\psi(L^jx)]\right).
+ \tag{*}
+\]
+The density is positive bounded Hölder with positive minimum. For every
+\(\delta\notin{\cal H}\) the measures \((T_\delta)_*\nu\) and \(\nu\) are mutually singular. In particular there is no mixed case.
+\end{theorem}
+\begin{proof}
+Fix \(\epsilon_0>0\) with \((1+\|L\|)\epsilon_0\) less than the shortest nonzero lattice norm. Successive centered lifts in this ball obey the homogeneous recursion. A homoclinic point eventually lies in this ball in each signed tail, so the bounded recursion eliminates the expanding component appropriate to each tail and gives \(d(L^j\delta,0)\le C_\delta\lambda_0^{-|j|}\). The exponent in \((*)\) is uniformly absolutely convergent by Hölder continuity of \(\psi\). If the latter has exponent \(b>0\), the difference of the \(j\)-th summand at points distance \(r\) apart is bounded by \(C_\delta\min(\lambda_0^{-b|j|},\lambda_0^{b|j|}r^b)\); split at \(\log(1/r)/(2\log\lambda_0)\) to get a \(b/2\)-Hölder exponent.
+
+For exact identification we extend the earlier fundamental-homoclinic periodic weight ratio argument. Periodize
+\(\delta_m=\sum_{\ell\in\mathbb Z}L^{\ell m}\delta\) on the torus; the tails are summable, and \(L^m\delta_m=\delta_m\). For \(|j|\le m/2\),
+\(
+ d(L^j\delta_m,L^j\delta)\le C_\delta\lambda_0^{-m+|j|}.
+\)
+The normalized weighted measure on \(\operatorname{Fix}(L^m)\) with weights \(\exp(\sum_{j\in I_m}\psi(L^jx))\), \(I_m\) a centered interval of \(m\) consecutive dates, converges weakly to \(\nu\) by the established periodic Gibbs equidistribution. Translation by \(\delta_m\) permutes this finite set, and its exact density relative to that measure is the finite exponential sum in \((*)\) with \(j\in I_m\) and \(\delta\) replaced by \(\delta_m\). The preceding geometric tail bound and Hölder continuity imply uniform convergence of the density to \(R_\delta\). Since \(\delta_m\to\delta\), weak convergence against continuous tests proves \((*)\). The positive continuous density has a positive minimum.
+
+Conversely if a displacement lies in the \(\epsilon_0\)-ball eventually in one signed time direction, the homogeneous lift recursion forces convergence to zero in that direction. Hence a nonhomoclinic displacement has infinitely many informative dates in at least one signed direction. As in Theorem~\ref{thm:prescribed-log-coherent-tracks}, select one of \(k=e_1,e_2\) and infinitely many sufficiently separated dates \(j_i\) on which
+\[
+ D_j=z_k(1-e_k(L^j\delta)),\qquad \kappa\le |D_j|\le2 .
+\]
+The tests \(Y_q(x)=\Re\sum_{i\le q}\overline{D_{j_i}}e_k(L^{j_i}x)\) have \(\nu\)- and \((T_\delta)_*\nu\)-expectations separated by \(\sum_{i\le q}|D_{j_i}|^2\ge\kappa^2q\). For the second law the same summands merely gain the deterministic factors \(e_k(L^{j_i}\delta)\). The separated-time Gibbs concentration estimate applies to both families: for signed dates sort each finite calendar and translate its initial date by invariance. At the midpoint of the expectations both wrong tails are \(Ce^{-cq}\), summable in \(q\). The event that \(Y_q\) is on the \(\nu\) side of that midpoint for all sufficiently large \(q\) has \(\nu\)-probability one and translated probability zero by Borel--Cantelli.
+\end{proof}
+
+\begin{corollary}[Optimal mass on a prescribed translation graph]
+\label{cor:native-translation-graph-mass}
+For arbitrary probability couplings \(\mu\) of \(\nu\) with itself,
+\[
+ \sup_\mu\mu\{v=u+\delta\}
+  =(\nu\wedge (T_{-\delta})_*\nu)(\mathbb T^2)
+  =1-\|\nu-(T_{-\delta})_*\nu\|_{\rm TV}.
+\]
+Here total variation is the supremum of differences on measurable sets, and the minimum measure has the minimum of the two densities relative to their sum. The supremum is one at zero, strictly positive for homoclinic displacements, and zero for nonhomoclinic displacements. There is a fixed \(c_1>0\) such that for every nonzero displacement the supremum is \(\le1-c_1\).
+\end{corollary}
+\begin{proof}
+The source projection of the graph-restricted coupling is dominated by both measures. Conversely put their common submeasure on the graph and couple the remaining positive submarginals by their product divided by their common mass, omitting this part if the mass is zero. This achieves the upper bound. The equivalence/singularity dichotomy now proves the qualitative assertions. For the uniform gap, every nonzero toral displacement has a signed date \(j\) outside the \(\epsilon_0\)-ball; otherwise the bounded two-sided homogeneous lift recursion forces zero. One basis-frequency expectation then differs by \(|z_k(1-e_k(L^j\delta))|\ge\kappa\). The difference of a modulus-one test is bounded by twice total variation, and the latter is invariant under replacing \(\delta\) by \(L^j\delta\). Take \(c_1=\kappa/2\).
+\end{proof}
+In particular any \(L\times L\)-invariant coupling has a displacement law with no atoms except possibly zero: an atom of an invariant displacement probability has a finite orbit, and a nonzero periodic point is nonhomoclinic. The optimal-coupling formula does not assert a quantum realization of the maximizing coupling.
+
+\subsection{Finite all-clock moving-displacement consequences}
+The track proof with signed dates \(|j|\le a\log N\) is unchanged: sort and translate the initial date for Gibbs concentration, and bound the grid-cell error by \(C\lambda_0^{|j|}N^{-b_h}\).
+
+If \(\delta_*\notin{\cal H}\), \(\delta_N\to\delta_*\), and \(R_N\to0\), then
+\[
+ \sup_V \mu_{V,N}\{d(v-u,\delta_N)\le R_N\}\longrightarrow0.
+ \tag{**}
+\]
+Indeed, for any fixed \(q\) choose \(q\) sufficiently separated informative signed dates of \(\delta_*\). The shrinking-tube relation tracks this fixed offset with no defects at those fixed dates for sufficiently large \(N\); grid-cell errors also vanish there. The previously proved concentration bound is \(Ce^{-cq}\) independently of the retained dates and \(q\). First take \(N\to\infty\), then \(q\to\infty\). Uniformity for centers in any fixed compact subset of \(\mathbb T^2\setminus{\cal H}\) follows as well: each point has any required finite count of informative signed dates at the slightly smaller radius \(\epsilon_0/2\); the corresponding open sets cover the compact set, so finitely many calendars suffice. Work in their common finite interval and use the same frequency selection and thinning.
+
+There is also a strict upper cap uniformly in all nonzero centers on a shrinking polynomial annulus, without homoclinic or torsion-order conditions. Fix a small \(\zeta>0\), choose \(0<\kappa_2<a\log\lambda_0<\min(\zeta,b_h/2)\), and put \(R_N=N^{-\zeta}\). Then
+\[
+ \sup_{V,\ d(\delta,0)\ge N^{-\kappa_2}}
+       \mu_{V,N}\{d(v-u,\delta)\le R_N\}\le1-c_2
+ \tag{***}
+\]
+for some \(c_2>0\) and all sufficiently large \(N\).
+To see this, put \(J=\lfloor a\log N\rfloor\). If all iterates through \([-J,J]\) were in the small ball, the centered lift's stable and unstable components would both be bounded by \(C\lambda_0^{-J}\) from the two endpoints, contradicting \(d(\delta,0)\ge N^{-\kappa_2}\). Thus choose a signed date there and a basis frequency with \(|D_j|\ge\kappa\). For the bounded real difference
+\[
+ Z(u,v)=\Re\frac{\overline{D_j}}{|D_j|}
+                 [e_k(L^jv)-e_k(L^j\delta)e_k(L^ju)]
+\]
+the expectation under any continuum coupling of bare marginals \(\nu\) is \(|D_j|\ge\kappa\), and the exact mesh marginals change this expectation by \(O(\lambda_0^JN^{-b_h})=o(1)\). On the admitted tube its absolute value is \(O(\lambda_0^JR_N)=o(1)\), while globally it is at most two. The positive expectation therefore forces complement mass at least \(\kappa/4\), after increasing \(N\). Fixed radius multipliers cause no change in the argument.
+
+For polynomial \(R_N=N^{-\zeta}\) chosen as in the preceding actual holonomy echo theorem, its tent test differs from the true truncated operator echo by an inverse power uniformly in \(V\). Equations \((**)\) and \((***)\) thus give vanishing operator echoes at a fixed or moving nonhomoclinic offset and a uniform strict upper cap on the stated annulus, in particular for every clock \(V=U_N^m\). The zero displacement remains entirely uncontrolled by these nonzero translation arguments: a scalar unitary realizes a diagonal limiting coherent joining consistent with every estimate here. No bound on the full unmarked trace or on the positive Planck Abel mass follows.
+
+\noindent\mbox{BGS-TRACE-1429}.
+\BgsSource{mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md}{Proof and scope}.
+
+
+\section{Actual squeezed packet localization through adaptive logarithmic times}
+
+The nonstationary analytic saddle chart construction gives a direct quantum support statement beyond ordinary coherent-state propagation. Its exact mixed-axis form permits anisotropic squeezing and arbitrary-order localization through the adaptive logarithmic times used by the separated geometric strata.
+
+Use the actual state-map $F$ and its maintained moving symplectic charts $\kappa_x$ (the nonstationary free collective gate, BGS-TRACE-1270, Sections 1--2). Their uniform analytic seminorms, tangent frames and exact axis multipliers give the local graph
+\[
+ \kappa_{Fx}^{-1}F\kappa_x=D_{\lambda_x}^{\mathrm{cl}}\widetilde H_x,
+ \qquad D_\lambda^{\rm cl}(u,v)=(\lambda u,\lambda^{-1}v),
+ \quad 5<\lambda_x<7,
+\]
+where the nonlinear part is the time-one map of a compactly cut off real Hamiltonian $K_{x,t}(u,v)=(uv)^2 k_{x,t}(u,v)$ with uniformly bounded smooth seminorms. In the fixed physical chart it satisfies
+\[
+ \widetilde U-u=u^2vR_x(u,v),\qquad
+ \widetilde V-v=uv^2 S_x(u,v).
+\]
+Write $\mathcal W_{x,h}$ for the actual modeled plane Hamiltonian unitary and $D_\lambda f(u)=\lambda^{-1/2}f(u/\lambda)$ for the plane dilation. Use the uniformly bounded actual torus chart insertion $J_{x,h}$, microlocally isometric on fixed inner phase cutoffs. Before reducing to the first-moment bound in that source, the fixed-time matched canonical graph quotient gives an order-zero compactly extended pseudodifferential operator $R_{x,h}$, with uniformly bounded full local symbol seminorms, and a unit scalar $\omega_{x,h}$, such that on a fixed inner source cutoff
+\[
+ U_NJ_{x,h}\operatorname{Op}_h(\chi)
+  =\omega_{x,h}J_{Fx,h}D_{\lambda_x}\mathcal W_{x,h}
+                  R_{x,h}\operatorname{Op}_h(\chi)
+                    +O_M(h^M)_{2\to2}.
+ \tag{*}
+\]
+This is exclusively a fixed-time graph FIO quotient, taken to any required order. The uniform local quotient and actual torus residual follow from the cited moving chart source and its fixed quadruple chart/weighted comb parent (local FIO composition, microlocal inversion, summable separated deck errors, and weighted Schwartz control for normalized comb reduction). No logarithmic Egorov theorem is assumed in $(*)$.
+
+\begin{theorem}[True squeezed microlocal support at adaptive stops]
+\label{thm:native-squeezed-stopped-localization}
+Fix $0<a<1$, $0<\kappa<\min(a,1-a,1/4)$, $\mu>0$ and $C_0<\infty$. With chart expansion products $\Lambda_j=\prod_{i=0}^{j-1}\lambda_{F^ix}$ suppose the stop $T\le C_0\log(1/h)$ satisfies
+\[
+ U_j=h^{a-\kappa}\Lambda_j\le h^\mu,\qquad
+ V_j=h^{1-a-\kappa}/\Lambda_j\le h^\mu,\qquad 0\le j\le T.
+\]
+Let $S_j f(u)=U_j^{-1/2}f(u/U_j)$ and $\hbar_*=h/(U_j V_j)=h^{2\kappa}$. For a fixed normalized Schwartz profile $g$, initially inserted in the squeeze $J_{x,h}D_{h^a}g$ and normalized to give $\psi_{x,h}$, the actual evolved state at every date $j\le T$ has a representation
+\[
+ U_N^j\psi_{x,h}=J_{F^jx,h}S_j\operatorname{Op}_{\hbar_*}(\chi_j) f_j
+                        +O_M(h^M)
+\]
+in actual finite Hilbert norm for every $M$, uniformly in the centers and stops. The cutoffs $\chi_j$ have support in a fixed rescaled box, with derivatives of order $k$ bounded by fixed multiples of $(1+T)^k$, and the plane profiles have a uniform polynomial norm bound $\|f_j\|\le Ch^{-C'}$. The same holds for a uniformly bounded Schwartz family, and in backward time with the expanding stable coordinate. Thus true localized propagation in the moving anisotropic physical boxes of semiaxes $O(U_j),O(V_j)$ holds to arbitrary inverse powers in this microlocal sense.
+\end{theorem}
+\begin{proof}
+Put $P_j=\operatorname{diag}(U_j,V_j)$. By definition
+\[
+ P_{j+1}=D_{\lambda_{F^jx}}^{\rm cl}P_j,\qquad
+ D_{\lambda_{F^jx}}S_j=S_{j+1}.
+\]
+Exact Weyl kernel substitution shows that conjugation by $S_j$ changes the symbol argument to $P_j$ and Planck parameter to $\hbar_*$. Hence the rescaled nonlinear chart graph is $P_j^{-1}\widetilde H_{F^jx}P_j$. On any fixed rescaled box it differs from the identity in every fixed derivative norm by $O(U_j V_j)=O(h^{1-2\kappa})$: insert $P_j$ in the mixed-axis formulas and divide their components by $U_j,V_j$. Equivalently the rescaled Hamiltonian at parameter $\hbar_*$ is
+\[
+ K_j^{\rm res}(u,v,t)
+   =\frac{K_{F^jx,t}(P_j(u,v))}{U_j V_j}
+   =h^{1-2\kappa}(uv)^2 k_{F^jx,t}(P_j(u,v)).
+\]
+Its derivatives and flow displacement on a fixed enlarged rescaled box are $O(h^{1-2\kappa})$. The rescaled quotient $S_j^{-1}R_{F^jx,h}S_j$ is a $\hbar_*$-pseudodifferential operator with local symbol $r_{F^jx,h}(P_jz)$ of uniformly bounded seminorms, and globally bounded norm by the fixed compact quotient and unitary dilation.
+
+Choose nested smooth cutoffs $\chi_j$ in fixed rescaled boxes, beginning with a fixed neighborhood of zero, such that each $\chi_{j+1}$ is one on the support of $\chi_j$ and its additional margin $d_0/(1+T)$ for fixed $d_0>0$. Use increments and smoothings of order $(1+T)^{-1}$ inside a fixed enlarged box. Then the derivative bounds in the theorem hold, and the one-step graph displacement is less than half the cutoff margin for small $h$. Write
+\[
+ {\cal L}_j=S_j^{-1}\mathcal W_{F^jx,h}R_{F^jx,h}S_j.
+\]
+Fixed-time semiclassical pseudodifferential/FIO locality at $\hbar_*$ gives
+\[
+ \|(I-\operatorname{Op}_{\hbar_*}(\chi_{j+1}))
+             {\cal L}_j\operatorname{Op}_{\hbar_*}(\chi_j)\|
+                             =O_M(h^M).
+ \tag{**}
+\]
+Indeed the localized graph is contained inside the next plateau with a logarithmic margin. Off-graph nonstationary phase or the disjoint-symbol calculus gives $O_L(\hbar_*^L(1+T)^{C_L})$ for arbitrarily large $L$, uniformly, since the fixed-time graph has bounded derivatives on the enlarged rescaled box. To apply this to the actual rescaled Hamiltonian, first truncate it to that fixed enlarged box; the compactly supported source graph stays strictly inside it. The original scaled Hamiltonian's fixed derivatives outside have at most polynomial growth in $h^{-1}$, being a composition of the fixed physical compact Hamiltonian with $P_j$, divided by $U_jV_j$. The difference from the truncation has disjoint symbol support from the compactly propagated interior cutoffs. Its application to the compact local parametrix is therefore arbitrarily small in powers of $\hbar_*$, also in fixed weighted norms, even after those polynomial factors. Unitary Duhamel against the exact original rescaled evolution transfers this comparison, absorbing $\hbar_*^{-1}$ by increasing the order. The quotient has the same local off-support product estimates. Thus all errors in $(**)$ are arbitrary powers of physical $h$, since $\hbar_*=h^{2\kappa}$ and the derivative losses are logarithmic.
+
+Initially $S_0^{-1}D_{h^a}g=D_{h^\kappa}g$ is ordinary coherent-scale at $\hbar_*$, with complement to the first rescaled cutoff smaller than any power in plane and fixed weighted norms by Schwartz localization. The actual chart norm is $1+O_M(h^M)$ by fixed-inner microlocal isometry. Incorporate the scalar normalization in $f_0$ and recursively define
+\[
+ f_{j+1}=\omega_{F^jx,h}{\cal L}_j\operatorname{Op}_{\hbar_*}(\chi_j) f_j .
+\]
+The masks have uniformly bounded operator norms by the rescaled Calderon--Vaillancourt estimate, in which each cutoff derivative is multiplied by its corresponding power of $\hbar_*^{1/2}$, suppressing logarithmic derivative growth. The quotient is uniformly bounded and $\mathcal W$ is unitary. Thus $\|f_j\|\le C^j\le Ch^{-C'}$, enough for arbitrary-order remainders.
+
+The tiny physical rectangles lie inside the fixed inner source chart for every date. Inserting the fixed source cutoff of $(*)$ on these scaled profiles costs an arbitrary power by the same rescaled disjoint-support calculus. Apply $(*)$, exact dilation cancellation and $(**)$ to compare one actual step from the represented state with the next represented state. Its error is $O_A(h^A)\|f_j\|$ for every $A$. The fixed-time original torus quotient remainders remain arbitrary powers after the plane unitary scalings, and any required weighted comb losses are polynomial and absorbed by the order choice. All chart insertions are uniformly bounded. Increasing $A$ to absorb the profile's polynomial bound gives a uniform arbitrary-order one-step error in the actual finite norm. The exact finite $U_N$ is unitary, so telescoping through at most logarithmically many steps preserves arbitrary-power errors. This proves the displayed representation. Applying the inverse moving chart construction, with the expanding stable coordinate in place of position, proves the backward assertion.
+\end{proof}
+
+For $1/2<a<1$ and sufficiently small $\kappa,\mu$ with $\kappa+\mu<a-1/2$ and $\kappa+\mu<1-a$, this permits expansion up to a factor $h^{-(a-\kappa-\mu)}$ strictly beyond ordinary half-Ehrenfest. The actual stopped geometry with fast expansion $h^{-\sigma}$ is included whenever $a>\sigma+\kappa+\mu$ with fixed strict margins and $\sigma<1$. A slow leg has its own squeeze and corresponding inequalities. The proof in fact requires only the initial bounded local profile to have arbitrary-order complement to the first rescaled cutoff, as its induction makes no further use of the Gaussian or Schwartz form.
+
+A fixed smooth physical observable vanishing in a fixed neighborhood of the moving center annihilates the represented state to every order, by the fixed-time chart composition and separation from the shrinking rescaled supports. Tensoring the construction for finitely many positive or conjugate copies preserves these errors. In particular, if the classical product center enters the physical chord hole at an allowed date with a fixed margin, a smooth physical cutoff dominating the hard survivor aperture and vanishing at the escaped center has arbitrary-order small expectation on the actual evolved squeezed product packet. The hard survival norm is then $O_M(h^M)$ for every $M$, after increasing the order. This is a true adaptive packet escape estimate, not at this point a statement about arbitrary superpositions or the complete exterior transfer.
+
+\section{Variable squeezed frame and near-vector stopped survival support}
+
+The packet estimate can be applied to a global positive, boundedly invertible frame without assuming a fixed invariant foliation orientation. The resulting escaped-mass bound holds on arbitrary doubled vectors, including entangled ones.
+
+Use the uniformly bounded symplectic tangent frames $L_x=D\kappa_x(0)$ from BGS-TRACE-1270, with some fixed positive H\"older exponent $b_v$ in the base. Choose squeeze exponents $a_i$ in the two legs sufficiently close to $1/2$ in $(1/3,2/3)$, reflecting the canonical chart for the conjugate leg. Choose a small $\kappa>0$ and a coarse power $q>0$ such that, with $p_i=\min(a_i,1-a_i)$,
+\[
+ q<p_i,\quad qb_v>|2a_i-1|,\quad
+ 3p_i-1-\kappa>0,\quad \kappa<p_i .
+ \tag{1}
+\]
+Such choices are possible with a strict margin and with the stop margins of Theorem~\ref{thm:native-squeezed-stopped-localization}. Cover physical doubled phase space by coarse product grid cells $C$ of diameter $O(h^q)$, with enlarged boxes $C^{(1)}\subset C^{(2)}\subset C^{(3)}$ at mutual margins comparable to $h^q$, bounded overlap, and $O(h^{-4q})$ cells. Let $\omega_C$ be a nonnegative smooth partition of unity supported in $C^{(1)}$, and choose $0\le\chi_C\le1$ supported in $C^{(3)}$ and equal one on a neighborhood of $C^{(2)}$ with margin comparable to $h^q$.
+
+At each cell center take the two fixed one-body tangent frames $L_{C,i}$. Periodize the plane metaplectic Gaussian with widths $h^{a_i},h^{1-a_i}$ in these fixed symplectic frames to obtain normalized torus reference packets. Translate by the exact finite Weyl displacements to every product physical mesh center $z$ in $C^{(2)}$. Denote the resulting normalized tensor packet by $p_{C,z}$. For fixed $C$, the analogous full mesh family satisfies exactly
+\[
+ N^{-2}\sum_{z\ {\rm full\ mesh}}|p_{C,z}\rangle\langle p_{C,z}|=I
+\]
+by Weyl irreducibility on each leg. Put $E_C=N^{-2}\sum_{z\in C^{(2)}}|p_{C,z}\rangle\langle p_{C,z}|$, so $0\le E_C\le I$.
+
+\begin{theorem}[Actual bounded variable squeezed frame]
+\label{thm:native-variable-squeezed-frame}
+There are constants $c_0,C_0>0$ independent of $N$ such that $c_0I\le\sum_C E_C\le C_0I$.
+\end{theorem}
+\begin{proof}
+Use the ordinary isotropic Gaussian tight frame anti-Wick map $\mathcal A_N$ on doubled phase space. In the plane, the squared overlap of an isotropic coherent packet with any chosen squeezed packet at displaced centers is bounded by $C\exp(-c|w|^2/h^{2p})$, $p=\min_i p_i$, by the Gaussian Wigner overlap: the summed covariance has maximal eigenvalue $O(h^{2p})$ and the normalized overlap prefactor is at most one. This is uniform in the bounded symplectic frames. On the torus the exact comb overlap identity is a sum of plane inner products over integral position/momentum deck translations with unit phases. Summable Gaussian tails give norm $1+O_M(h^M)$ before reference normalization and arbitrary-power overlap decay when the torus centers are separated by a fixed multiple of $h^q$, since $q<p$. Consequently
+\[
+ \|(I-\mathcal A_N(\chi_C))p_{C,z}\|=O_M(h^M)
+ \quad(z\in C^{(2)}),\qquad
+ \|\mathcal A_N(\omega_C)p_{C,z}\|=O_M(h^M)
+ \quad(z\notin C^{(2)}).
+\]
+Indeed the relevant positive AW symbols vanish at a coarse margin from the center. Sum the squared Gaussian overlaps in the AW expectations and use that a positive contraction has squared norm on a vector bounded by its expectation there. Polynomial mesh cardinality is absorbed by arbitrary-power decay.
+
+Using the rank-one estimates and then summing over polynomially many cells gives
+\[
+ \sum_C E_C
+ \le \sum_C\mathcal A_N(\chi_C)E_C\mathcal A_N(\chi_C)+O_M(h^M)
+ \le \sum_C\mathcal A_N(\chi_C)+O_M(h^M)\le C_0 I
+\]
+by unital positivity, bounded overlap and $E_C\le I$. For the other direction let $L_C=\mathcal A_N(\omega_C)^{1/2}$, so $\sum_C L_C^2=I$ exactly. The outside-center tail and the exact per-cell full frame give
+$\|\mathcal A_N(\omega_C)(I-E_C)\|=O_M(h^M)$. It follows from the positive squared norm identity that $\|L_C(I-E_C)\|=O_M(h^M)$ after increasing the order. For any unit $v$,
+\[
+ 1=\sum_C\|L_Cv\|^2
+  \le 2\sum_C\|L_C E_C v\|^2+O_M(h^M)
+  \le 2\sum_C\langle v,E_C v\rangle+O_M(h^M).
+\]
+This proves the lower bound, using no presumed global squeezed tightness.
+\end{proof}
+
+We next verify actual moving-chart localization of every cell packet. For one leg at packet center $x$ in cell $C$, the linear chart is $x+L_{C,i}w$. With $P_0=\operatorname{diag}(h^{a_i-\kappa},h^{1-a_i-\kappa})$, its transition to the actual moving analytic chart in inflated coordinates is
+\[
+ w\longmapsto P_0^{-1}\kappa_x^{-1}(x+L_{C,i}P_0w).
+\]
+The linear difference from the identity is $O(h^{qb_v-|2a_i-1|})=o(1)$ by the H\"older tangent difference and (1). The nonlinear remainder on each fixed rescaled box, with every fixed derivative beyond first, is
+\[
+ O\left(\frac{\max(h^{a_i-\kappa},h^{1-a_i-\kappa})^2}
+               {\min(h^{a_i-\kappa},h^{1-a_i-\kappa})}\right)
+       =O(h^{3p_i-1-\kappa})=o(1)
+\]
+by uniform analytic derivatives. Thus the scaled smooth canonical transition is uniformly close to the identity there. The actual mesh packet is inserted from a metaplectic Gaussian in the linear chart; after inflation its profile is coherent scale at $\hbar_*=h^{2\kappa}$. The local inverse of $J_{x,h}$ and the exact comb intertwining of the linear insertion and Weyl translation identify its initial moving-chart profile microlocally, with arbitrary-order localized errors. In scaled coordinates, apply fixed-time off-graph localization to the uniformly smooth transition of the displayed graph, truncating on a fixed enlarged rescaled box, whose margins are fixed. This yields a bounded moving-chart profile with arbitrary-power complement to the initial rescaled cutoff: the effective parameter is $\hbar_*$, and any fixed weighted comb losses of the polynomial scalings are absorbed by arbitrary orders. This verifies the initial support condition of Theorem~\ref{thm:native-squeezed-stopped-localization} for every cell packet, not necessarily the identical plane Gaussian. It follows that every such packet has true localized propagation for the specified forward stop dates, subject to the two per-leg squeezed expansion bounds. For backward propagation take the mesh squeeze in the expanding stable coordinates at the reference center and use the inverse theorem. In particular if the classical center enters the physical hole with fixed margin at an eligible date, the actual hard survival norm is smaller than any power.
+
+\begin{theorem}[Actual total escaping-frame mass for arbitrary near-eigenvectors]
+\label{thm:native-squeezed-nearvector-stopped-support}
+Let $Q=U_N\otimes\overline U_N$, let $v$ be a unit doubled vector, $\zeta$ a unit complex phase, and put $d=\|(Q-\zeta)v\|$, $d_h=\|(I-P)v\|$ for the physical hard allowed aperture projection $P$ admitting the preceding smooth dominating hole cutoff. Select any subset of cell-center indices such that, for each selected index, there is a date $0\le j\le L=O(\log(1/h))$ satisfying the squeezed expansion bounds of both legs through that date and at which the classical product center has escaped the physical allowed region by the fixed margin. Then for any $M$,
+\[
+ N^{-2}\sum_{(C,z)\ {\rm selected}}
+          |\langle v,p_{C,z}\rangle|^2
+ \le C\big[(1+L)d_h^2+(1+L)^3d^2\big]+O_M(h^M).
+\]
+The analogous inverse-date estimate holds. In particular unit near-eigenvectors in the range of $P$ of its hard compression $PQP$ with residual $o((\log(1/h))^{-3})$ have vanishing frame mass of all such eligible escaping centers.
+\end{theorem}
+\begin{proof}
+Assign each selected index one allowed escaping date. For the group with date $j$, use
+$\langle v,p_{C,z}\rangle=\langle Q^j v,Q^jp_{C,z}\rangle$. Split the packet by $P$ and $I-P$. The first contribution has norm $O_M(h^M)$ by actual localization at the escaped center. The weighted family $Q^jp_{C,z}$ is uniformly Bessel by Theorem~\ref{thm:native-variable-squeezed-frame} and unitarity. Thus the group squared sum is at most $C\|(I-P)Q^jv\|^2+O_M(h^M)$, absorbing the polynomial mesh and cell counts in the error order. The unitary telescope gives $\|(I-P)Q^jv\|\le d_h+jd$ regardless of the common phase. Sum over dates to obtain the bound. The inverse proof is identical. Finally if $v\in P$ and $\|PQPv-\zeta v\|=\delta$, then $d_h=0$ and $d^2\le\delta^2+2\delta$ by unitarity and the squared orthogonal-complement loss.
+\end{proof}
+
+This is a global positive-frame support statement for arbitrary doubled vectors, not just individual packets. It does not yet turn the surviving frame coefficients into dual local normal-coordinate restriction operators, nor dispose of unsuitably separated rate strata. The full broad-exterior norm gap and unmarked trace therefore remain open.
+
+\noindent\mbox{BGS-TRACE-1430}.
+\BgsSource{mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md}{Proof and scope}.
+
+
+\section{Actual collective local dual FUP and unavoidable rate-failure mass}
+
+We now combine the geometric stopped porosity, the squeezed actual frame, and dual Fourier uncertainty at the level of an arbitrary doubled near-vector. This gives a quantitative exclusion of the fully same-fast rate-separated sector. It does not assert that the remaining rate-failure components are small.
+
+Let $Q=U_N\otimes\overline U_N$, $h\asymp N^{-1}$, and let $P$ denote the hard physical allowed aperture outside the diagonal hole, with its usual dominating smooth physical chord cutoff vanishing on $d(x,y)<r_1$. Fix $0<r<r_1$ for the buffered escape test. Use the moving analytic saddle axes of BGS-TRACE-1270, with their exact chart multipliers. The arclength-density affine normal coordinates of Theorem~\ref{thm:native-product-trap-line-exclusion}, renormalized to the chart tangent at the base, have these same multipliers. Indeed such a nonstationary linearization with prescribed derivative is unique in the uniformly local $C^{1+\vartheta}$ class, $\vartheta>0$: iterate two coordinates backwards by $n$ steps, bound their difference by $O(|t/\Lambda_n|^{1+\vartheta})$ in the past chart, and rescale by $\Lambda_n$ to obtain $O(\Lambda_n^{-\vartheta})$. The older density coordinates have the required uniformly local regularity by H\"older summation of their defining products. Thus the analytic axes have the same affine recenter and hole properties, also for inverse stable time.
+
+Fix $c>0$, $n_0\ge1$. Choose a common positive H\"older exponent $b\le1$ for the stable/unstable tangent fields and the chart log multipliers. On each coarse cell designate either leg as the fast leg, with the \emph{same} designation for forward and backward time in that cell, but possibly different between cells. In each direction let $b_n^\pm(z)$ and $a_n^\pm(z)$ be its signed forward/backward expanding products for the designated and other leg. Set $c'=c/2$, $\alpha'_0=1-c'/\log\Lambda_{\max}$ (decreasing $c$ if necessary), and choose $\alpha\in(\alpha'_0,1)$. Fix $\sigma>1/2$ sufficiently close to $1/2$ that $\alpha'_0\sigma<1/2$, and $A=1/2+\varepsilon<\sigma$ with $B=\alpha A<1/2$. The directional test stop is
+\[
+ n_{\rm big}^{\pm}(z)=\min\{n:b_n^\pm(z)\ge K_{\rm big}h^{-\sigma}\}.
+\]
+An index is \emph{rate-good} if $b_n^\pm(z)/a_n^\pm(z)\ge e^{cn}$ for $n_0\le n\le n_{\rm big}^\pm(z)$, and rate-bad otherwise. Here $K_{\rm big}$ will be fixed below.
+
+Use the actual directional squeezed frames of the preceding section, with fast squeeze $a_f>\sigma$ close to $1/2$, other squeeze $a_s=1/2$ or near it, and fixed small margins $\kappa,\mu>0$ satisfying
+\[
+ a_f-\kappa-\mu>\sigma,\quad a_s-\kappa-\mu>\alpha'_0\sigma,\quad
+ a_f-\kappa>A,\quad a_s-\kappa>B,\quad 1-a_i-\kappa>\mu.
+\]
+Choose the common coarse power $q<1/2$ to obey
+\[
+ q(1+b)>A,\quad q<\min(a_i,1-a_i)-\kappa,\quad
+ qb>|2a_i-1|,\quad 3\min(a_i,1-a_i)-1-\kappa>0 .
+\]
+These strict inequalities are compatible by taking $A,\sigma,a_f$ sufficiently close to $1/2$, then $q$ close to $1/2$ from below and the margins small. In a cell use its designated orientation in both directional frames, denoting their normalized packets by $p_{C,z}^\pm$. The uniform frame constants are unchanged by the cellwise permutations of the legs.
+
+\begin{theorem}[Actual same-fast local FUP exclusion]
+\label{thm:native-actual-local-dual-fup-rate-failure}
+Define exact positive frame suboperator quadratic forms
+\[
+ B_\pm(v)=N^{-2}\sum_{(C,z)\ {\rm directional\ rate\mbox{-}bad}}
+                       |\langle v,p_{C,z}^\pm\rangle|^2.
+\]
+For every unit $v$ and $|\zeta|=1$, with $d=\|(Q-\zeta)v\|$ and $d_h=\|(I-P)v\|$, one has uniformly
+\[
+ 1\le C\big[B_+(v)+B_-(v)+(1+L)d_h^2+(1+L)^3d^2\big]+o(1),
+                       \qquad L=C_1\log(1/h).
+\]
+In particular for hard survival compression near-vectors at residual $o((\log(1/h))^{-3})$, their total directional rate-bad frame mass is bounded below by a fixed positive constant, for every assignment of same-fast directions to the coarse cells.
+\end{theorem}
+\begin{proof}
+\textit{Projection onto the central axes.}
+Use Theorem~\ref{thm:native-rate-separated-anisotropic-strata} for the smaller hole $r/2$, reduced rate $c'$, exponent $\alpha$ and geometric threshold $K_{\rm geo}h^{-\sigma}$, with its fixed macroscopic horizon $J_0$. Fix $K_{\rm big}>2\Lambda_{\max}K_{\rm geo}$, enlarging the constants for any fixed normalization factors. At a forward center $z$ in a coarse chart, project each leg along its local stable leaf onto the unstable axis of the common chart centered at $z_C$, to obtain $\widetilde z$. The projection arc has arclength $O(h^q)$ by the narrow cones and local product structure. The stable tangent in the common chart differs from the vertical axis by $O(h^{qb})$ there, so integrating its horizontal component gives a difference $O(h^{q(1+b)})$ between the ordinary chart position coordinate of $z$ and the axis parameter of $\widetilde z$. This uses only H\"older tangent regularity, not transverse smoothness of the foliation. For each leg the projected point remains within $Ch^q\Lambda_{\min}^{-j}$ of the original orbit at forward date $j$. Summing the H\"older log multiplier differences gives $|\log\Lambda_n(\widetilde x)-\log\Lambda_n(x)|\le Ch^{qb}$ uniformly in $n$, and likewise the other leg. Thus projected rate-good ratios are at least $e^{cn-Ch^{qb}}\ge e^{c'n}$ on the original eligible dates.
+
+At its geometric stop the projected fast product is $<\Lambda_{\max}K_{\rm geo}h^{-\sigma}$, so the original fast product there is $<2\Lambda_{\max}K_{\rm geo}h^{-\sigma}<K_{\rm big}h^{-\sigma}$. Thus the projected stop precedes $n_{\rm big}(z)$. If the original rate-good center survives outside hole $r$ through $n_{\rm big}(z)+J_0$, the projected center survives outside $r/2$ through its geometric stop plus $J_0$ by forward contraction. Its axis parameters belong to the stopped geometry set $X_{C,h}$ on the common unstable chart, of the stated reduced rate. The original normal position is within $O(h^{q(1+b)})=o(h^A)$ of this point. In inverse time interchange stable and unstable leaves, and momentum and position, to obtain the stopped stable set $Y_{C,h}$ on the same fast leg. Both coordinate sets are uniformly $\alpha$-anisotropically porous on scales $[h^\sigma,1]$.
+
+For each rate-good center the actual packet expansion conditions of Theorem~\ref{thm:native-squeezed-stopped-localization} hold through $n_{\rm big}+J_0$: the faster product is at most $Ch^{-\sigma}$, and the other at most $Ch^{-\sigma\alpha'_0}$ by the rate bound, adjusting the constant for the finitely early and final dates. The strict squeeze margins ensure both inflated boxes shrink. Theorem~\ref{thm:native-squeezed-nearvector-stopped-support} implies that the coefficient mass of rate-good centers failing survival through this date is at most
+\[
+ C\big[(1+L)d_h^2+(1+L)^3d^2\big]+O_M(h^M),
+\]
+since any failing date has distance $<r<r_1$. Call the other rate-good indices good; all non-good indices in a direction have mass bounded by this expression plus $B_\pm(v)$.
+
+\medskip
+\noindent\textit{Common local reconstruction.}
+Let $A_C=\mathcal A_N(\omega_C)$ be the ordinary positive coarse AW partition, $w_C=A_Cv$. The $A_C$ are positive contractions and $\sum_C A_C=I$. Far-separated coarse supports have $\|A_CA_D\|=O_M(h^M)$, by expanding their AW sums and using Gaussian overlap across a fixed multiple of the $h^q$ cell separation. The polynomial mesh and cell counts are harmless. The number of neighboring cells per cell is bounded. Applying Cauchy--Schwarz to the near pairs consequently gives
+\[
+ 1=\|\sum_C w_C\|^2\le C_2\sum_C\|w_C\|^2+O_M(h^M),
+ \qquad \sum_C\|w_C\|^2\le1.
+\]
+The upper bound uses $A_C^2\le A_C$.
+
+In either directional frame write its cell operator $E_C^\pm=E_C^{\pm,g}+E_C^{\pm,b}$ for the good and other positive suboperators. The exact per-cell full frame and outside-center tail estimates used in Theorem~\ref{thm:native-variable-squeezed-frame} give $\|A_C(I-E_C^\pm)\|=O_M(h^M)$. Since each suboperator is a contraction,
+\[
+ \sum_C\|w_C-A_C E_C^{\pm,g}v\|^2
+ \le C\sum_C\langle v,E_C^{\pm,b}v\rangle+O_M(h^M)
+ \le C[B_\pm(v)+(1+L)d_h^2+(1+L)^3d^2]+O_M(h^M).
+ \tag{2}
+\]
+There is no loss of the cell count in this coefficient estimate.
+
+Use the tensor chart insertion $J_C$ for the common normal chart at $z_C$ and put $f_C=J_C^*w_C$. Its microlocal inverse gives $(I-J_CJ_C^*)A_C=O_M(h^M)$ uniformly: the coarse support lies in its fixed inner chart, with ordinary AW symbols having derivatives $O_k(h^{-qk})$, $q<1/2$. The exact Gaussian AW multiplier converts to the ordinary local Weyl symbol with arbitrary-order off-support errors (finite heat expansion with derivative cost $2q<1$, exponential low-mode multiplier error and arbitrary Fourier tail order). The fixed inner chart cutoff and matched FIO/comb inverse then give the assertion. Seams are handled in the chosen local lifts as in the chart construction. Uniform chart norms and the previous lower bound show $c_3\le\sum_C\|f_C\|^2\le C_3$, and applying $J_C^*$ in (2) costs only a fixed constant.
+
+\medskip
+\noindent\textit{True dual chart supports.}
+At packet center $x$ in cell $C$, write $w_x=\kappa_{z_C}^{-1}(x)$ in one leg. Its fixed-cell linear chart in inflated coordinates $P_0=\operatorname{diag}(h^{a_i-\kappa},h^{1-a_i-\kappa})$ has transition
+\[
+ w\longmapsto P_0^{-1}
+      [\kappa_{z_C}^{-1}(x+L_C P_0w)-w_x].
+\]
+The linear difference from identity is $O(h^{q-|2a_i-1|})$, by uniform smoothness of the common chart over the $h^q$ cell, and the nonlinear remainder in all fixed derivatives is $O(h^{3\min(a_i,1-a_i)-1-\kappa})$. Both tend to zero. The initial linear Gaussian has ordinary coherent scale $h^\kappa$ after inflation, at parameter $\hbar_*=h^{2\kappa}$. Fixed-time FIO locality in this uniformly smooth rescaled chart transition, with the actual local inverse and weighted comb interface of the preceding frame theorem, therefore localizes its plane profile to a fixed inflated box about $w_x$ to arbitrary powers.
+
+This remains valid for $J_C^*A_Cp_{C,z}^{\pm}$. To justify the insertion, the coarse AW symbol conversion and fixed chart composition are in the isotropic exotic class $q<1/2$: each stationary phase order costs at most two derivatives at scale $h^{-q}$ per power $h$, hence gains $h^{1-2q}$, giving arbitrary-order residuals by increasing order. In the inflated profile coordinates, each derivative costs instead a factor at most $h^{\min(a_i,1-a_i)-\kappa}$ from the coordinate change, strictly smaller than the symbol scale $h^q$. Thus rescaled fixed derivatives are uniformly bounded at effective Planck parameter $\hbar_*$, and ordinary off-support calculus localizes the resulting profile inside a fixed enlargement of the inflated box. The fixed weighted comb losses are merely polynomial under the rescaling and absorbed by higher order. Thus the forward packet profile has normal position widths $O(h^{a_f-\kappa}),O(h^{a_s-\kappa})$, with arbitrary-power complement outside fixed enlarged widths. In backward time its semiclassical Fourier transform has the analogous momentum widths. Both profiles are in the same chart.
+
+By the projected geometry, each good center's position parameter is within $o(h^A)$ of $X_{C,h}$ in the fast coordinate and $o(h^B)$ in the other. Its inflated packet widths are likewise smaller powers by the squeeze margins. Write $X^+_{C,h}$ for the thickening of $X_{C,h}$ by a sufficiently large fixed multiple of $[-h^A,h^A]\times[-h^B,h^B]$, in fast/slow order; similarly $Y^+_{C,h}$. The complement of $X^+_{C,h}$ therefore annihilates $J_C^*A_C p^+_{C,z}$ for a forward good center up to arbitrary-order norm errors, and analogously the complement of $Y^+_{C,h}$ annihilates the Fourier transform of $J_C^*A_Cp^-_{C,z}$ for a backward good center. For the good column sums in (2), use Cauchy--Schwarz on the rank-one frame coefficients: their weighted squared sum per cell is at most $\langle v,E_C^\pm v\rangle$, while the weighted packet count is at most $N^2$. Summing cells uses the uniform Bessel bound, and the polynomial factor is absorbed by arbitrary-order column errors. Hence (2) gives
+\[
+ \begin{split}
+ \sum_C\|(I-\mathbf1_{X^+_{C,h}}) f_C\|^2
+   &\le C[B_+(v)+(1+L)d_h^2+(1+L)^3d^2]+O_M(h^M),\\
+ \sum_C\|(I-\mathbf1_{Y^+_{C,h}})\mathcal F_h f_C\|^2
+   &\le C[B_-(v)+(1+L)d_h^2+(1+L)^3d^2]+O_M(h^M).
+ \end{split}
+\]
+Thus the actual arbitrary doubled vector has the required two local support estimates on its good components.
+
+\medskip
+\noindent\textit{Collective uncertainty.}
+Theorem~\ref{thm:separable-nonlinear-anisotropic-fup}, in the flat Fourier case, applies to the finite stopped $X_{C,h},Y_{C,h}$ and their indicated thickenings. The same-fast choice ensures the dual axes agree, and the fixed-multiple thickenings at $h^A,h^B$ are allowed by that proof. Therefore
+$\|\mathbf1_{X^+_{C,h}}\mathcal F_h^{-1}\mathbf1_{Y^+_{C,h}}\|\le Ch^\beta$
+uniformly in the cell and in its designated leg. Splitting $f_C$ and its Fourier transform into these supports and their complements gives
+\[
+ (1-Ch^\beta)\|f_C\|
+ \le\|(I-\mathbf1_{X^+_{C,h}})f_C\|
+    +\|(I-\mathbf1_{Y^+_{C,h}})\mathcal F_hf_C\|.
+\]
+Square and sum, using the uniform lower bound $c_3\le\sum_C\|f_C\|^2$ and the two preceding support estimates. This is the asserted inequality without a cell-count loss. For a unit $v\in P$ with compression residual $\delta$ one has $d_h=0$ and $d^2\le\delta^2+2\delta$; the near-peripheral consequence follows.
+\end{proof}
+
+\begin{corollary}[Positive Planck Abel reduction to rate-failure and hole detectors]
+\label{cor:native-rate-bad-positive-abel-reduction}
+Let $B_{\rm op}^\pm$ be the exact positive rate-bad frame suboperators whose quadratic forms are $B_\pm(v)$. At $r=e^{-c_0/N}$ with fixed $c_0>0$, uniformly $|\zeta|=1$,
+\[
+\begin{aligned}
+ N^{-2}\operatorname{Tr}K_Q(r\bar\zeta)
+ &\le C N^{-2}\operatorname{Tr}
+       \left[(B_{\rm op}^++B_{\rm op}^-+(1+L)(I-P))
+                           K_Q(r\bar\zeta)\right]+o(1),\\
+ K_Q(w)&=2\Re(I-wQ)^{-1}-I .
+\end{aligned}
+\]
+On spectral phase arcs about $\zeta$ of width $o((1+L)^{-3/2})$ the same combined detector has a uniform positive lower quadratic-form bound.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:native-actual-local-dual-fup-rate-failure} holds with uniform remainder for every unit vector, hence after absorbing that remainder gives
+\[
+ I\le C[B_{\rm op}^++B_{\rm op}^-+(1+L)(I-P)
+                  +(1+L)^3(Q-\zeta)^*(Q-\zeta)].
+\]
+Spectral calculus gives the arc statement by absorbing the last term. Take the trace against the positive Poisson operator. No commutation of the detectors with $Q$ is required. The scalar bound on the last trace follows from
+\[
+ |\lambda-\zeta|^2\frac{1-r^2}{|1-r\bar\zeta\lambda|^2}
+ \le\frac{1-r^2}{r}=O(N^{-1}),\qquad |\lambda|=1 .
+\]
+Since the doubled dimension is $N^2$, its contribution is $O((1+L)^3N)=o(N^2)$.
+\end{proof}
+
+At $\zeta=1$ the left side is the complete positive unmarked Planck Abel mass. This is an actual positive operator reduction, not an upper estimate on the selected rate-bad and hole traces themselves. The rate-balanced, oscillating and incompatible-fast-direction components have not been eliminated. The fixed-translation source-area likelihood contrast cannot be substituted for an arbitrary area-marginal quantum joining. No full exterior norm gap or canonical unmarked limit is inferred.
+
+\noindent\mbox{BGS-TRACE-1431}.
+\BgsSource{mathematics/fixed-map/native_actual_local_dual_fup_rate_separated_nearvector_exclusion.md}{Proof and scope}.

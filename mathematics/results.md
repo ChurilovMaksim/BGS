@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1491 registered claims: 1399 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1495 registered claims: 1403 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1381 claims)
+### TRACE family (1385 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2617,5 +2617,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1425` | **PROVED** | Anisotropic uncertainty for smooth separable nonlinear phase transitions |
 | `BGS-TRACE-1426` | **PROVED** | Coherent exclusion of prescribed native displacement tracks and low torsion |
 | `BGS-TRACE-1427` | **PROVED** | Scalar spectral-residue lift and superpolynomial radial phase-volume scales |
+| `BGS-TRACE-1428` | **PROVED** | Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation |
+| `BGS-TRACE-1429` | **PROVED** | Exact homoclinic translation quasi-invariance and coherent graph caps |
+| `BGS-TRACE-1430` | **PROVED** | Actual squeezed stopped packet localization and global positive near-vector support |
+| `BGS-TRACE-1431` | **PROVED** | Actual local dual fractal uncertainty exclusion for rate-separated near-vectors |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
