@@ -1,0 +1,9 @@
+# Independent analytic review: Uniform actual incoherent energy characteristic and microscopic Gaussian local limit
+
+**Claim:** BGS-TRACE-1364.
+
+Independent reciprocal PASS of uniform native mixed-action scalar cap (previous exact Hessian witness and short-kick WKB/alias bounds), two-step twisted matrix loss, uniform spectral Riesz/analytic perturbation, zero mean and variance resolvent identity, Fourier L1 smoothed local limit and positive bandlimited interval tests, open endpoint analytic eigenvectors from l-infinity resolvent, contour remainder and normalization by actual P^ell; uniform absolute boundary contraction for energy-sliced coherent free-tail tests and exact mismatch column cancellation. No variance convergence assumed.
+
+For the literal generator, the full actual incoherent closed-path energy characteristic has a uniformly isolated tilted eigenvalue near zero with Gaussian decay and uniformly bounded positive N-dependent asymptotic variance. The exact scalar short-kick trace cap and uniform P singular gap give exponential high-frequency decay across the entire |lambda|<=tau N band. Standardized Gaussian CLT and smoothed microscopic local Gaussian law, including sharp-order O(N^-3/2) mass in width 1/N and matching wider interval lower bounds, follow for m comparable to N. The analogous arbitrary-endpoint open-bridge law holds uniformly for lengths ell>=C log^3 N through bN, with microscopic width-1/N mass of sharp order 1/(N sqrt ell). Moreover an arbitrary fixed collection of disjoint coherent shared blocks with microscopic energy tests has exact leading product of bridge Gaussian factors times the actual topology loop trace; genuine exit mismatch cancels the leading term. This is the actual incoherent energy distribution, not signed distinct-pair interference or a literal full V evaluation.
+
+Analytic internal proof checks, not external refereeing, not a proof of BGS.

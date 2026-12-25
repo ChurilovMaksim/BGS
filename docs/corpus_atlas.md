@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1698 maintained proof notes; 10 topic views; 1427 core claim IDs.**
+**1706 maintained proof notes; 10 topic views; 1435 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1335 |
+| proved | 1343 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1496 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1504 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -390,6 +390,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Critical-winding coherent holonomy tails beyond half-Ehrenfest time](../mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md) | `BGS-TRACE-1303` (proved) |
 | [Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation](../mathematics/fixed-map/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing.md) | `BGS-TRACE-1362` (proved) |
 | [Cross-hopping logarithmic spectral matrix-element laws](../mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md) | `BGS-TRACE-1117` (proved) |
+| [Coherent cross-parametric marked decoherence at separated couplings](../mathematics/fixed-map/native_cross_parametric_coherent_marked_run_and_near_rotation_decoherence.md) | `BGS-TRACE-1365` (proved) |
 | [Actual cross-tower primitive action compatibility: integer charge resonances, pointwise triple relation and growing-level Haar power coupling](../mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md) | `BGS-TRACE-1227` (proved) |
 | [Exponentially-in-\(p/\log N\) small actual cross-tower matched prefix covariance](../mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md) | `BGS-TRACE-1230` (proved) |
 | [Signed cross-tower mixed primitive amplitude and covariance](../mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md) | `BGS-TRACE-1229` (proved) |
@@ -422,6 +423,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual short-track far cancellation by modular Fourier decoupling](../mathematics/fixed-map/native_far_short_track_fourier_cancellation.md) | `BGS-TRACE-1050` (proved) |
 | [Fixed-block fine alphabet: removal of all sewing charges](../mathematics/fixed-map/native_fine_block_all_cycle_charge_removal.md) | `BGS-TRACE-1037` (proved) |
 | [All-cycle spectral functional and a quantified fixed-block limit](../mathematics/fixed-map/native_fine_block_all_uncharged_spectral_functional.md) | `BGS-TRACE-1046` (proved) |
+| [Exact full symmetric Galois group and projective Floquet torus law at N=1681](../mathematics/fixed-map/native_finite_1681_galois_projective_torus.md) | `BGS-TRACE-1368` (proved) |
 | [Finite angular transport at the literal coupling, levels 30 and 31](../mathematics/fixed-map/native_finite_angular_transport.md) | `BGS-TRACE-982` (proved) |
 | [Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer](../mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md) | `BGS-TRACE-1309` (proved) |
 | [A finite signed long-return diagnostic for the 41-dimensional map (BGS-TRACE-992)](../mathematics/fixed-map/native_finite_long_cut_certificates.md) | `BGS-TRACE-992` (proved) |
@@ -479,9 +481,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Every fixed lag: signed deletion of high arithmetic innovation recurrence via translated all-power FIO and disjoint interval twirls](../mathematics/fixed-map/native_high_fixed_lag_innovation_twirl_deletion.md) | `BGS-TRACE-1193` (proved) |
 | [Native high-hook energy and the microscopic Poisson-square tail](../mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | `BGS-TRACE-1053` (proved) |
 | [Actual high-rank logarithmic free escape gates near a nonpair fixed quadruple](../mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | `BGS-TRACE-1264` (proved) |
+| [Complete growing-order synchronized multiset coherent transfer and dense modular single-cycle cancellation](../mathematics/fixed-map/native_higher_tensor_synchronized_multiset_and_dense_modular_rewiring_union.md) | `BGS-TRACE-1371` (proved) |
 | [Scale-resolved actual holonomy multiplicativity and noncentral curvature](../mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | `BGS-TRACE-1297` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
 | [Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling](../mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | `BGS-TRACE-1305` (proved) |
+| [Uniform actual incoherent energy characteristic and microscopic Gaussian local limit](../mathematics/fixed-map/native_incoherent_closed_path_gaussian_and_microscopic_energy_local_limit.md) | `BGS-TRACE-1364` (proved) |
+| [Actual incoherent uniform occupation Poisson law and exponential occupation mismatch](../mathematics/fixed-map/native_incoherent_closed_path_uniform_Poisson_occupation_and_exponential_mismatch.md) | `BGS-TRACE-1370` (proved) |
 | [Exact rational-inner coherent return law for the independent-phase comparison](../mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md) | `BGS-TRACE-1355` (proved) |
 | [Independent phase equal-occupation factorial estimate in the actual kick basis](../mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) | `BGS-TRACE-1349` (proved) |
 | [Integer multiclock separation and absence of central reflection](../mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md) | `BGS-TRACE-1300` (proved) |
@@ -584,6 +589,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Double-near tensor escape at the product effective scale, with exact swap role exchange](../mathematics/fixed-map/native_relative_tensor_double_near_pair_rescaled_escape.md) | `BGS-TRACE-1263` (proved) |
 | [Mesoscopic near-pair tensor escape by rescaled exact Weyl-chord semiclassics](../mathematics/fixed-map/native_relative_tensor_rescaled_chord_shell_escape.md) | `BGS-TRACE-1262` (proved) |
 | [Native relative tensor translation rigidity, quantitative macro strip escape and log-width Remez](../mathematics/fixed-map/native_relative_tensor_translation_rigidity_and_low_total_macro_escape.md) | `BGS-TRACE-1260` (proved) |
+| [Structural p-adic residue-rank obstruction and conditional global Galois partition lifting](../mathematics/fixed-map/native_residue_rank_obstruction_and_global_galois_partition_lift.md) | `BGS-TRACE-1369` (proved) |
 | [Exact alignment cancellation and bounded cutoff smoothing](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | `BGS-TRACE-1019` (proved) |
 | [Absolute suppression of same-colour microscopic square energy](../mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | `BGS-TRACE-1119` (proved) |
 | [Same-sign sparse winding families: analytic independent-date marked transfer](../mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | `BGS-TRACE-1140` (proved) |
@@ -636,11 +642,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
 | [Actual uncorrected real and full unit-winding homoclinic phase dephasing](../mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | `BGS-TRACE-1252` (proved) |
 | [Undressed native two-hop bound from the signed echo](../mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | `BGS-TRACE-1090` (proved) |
+| [Uniform Abel determinant comparison for arbitrary vanishing conditional dephasing](../mathematics/fixed-map/native_uniform_Abel_conditional_dephasing_determinant_comparison.md) | `BGS-TRACE-1367` (proved) |
 | [Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil](../mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) | `BGS-TRACE-1322` (proved) |
 | [Uniform Wiener holonomy readouts and exact spectral transport to the Bloch section bundle](../mathematics/fixed-map/native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md) | `BGS-TRACE-1256` (proved) |
 | [Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators](../mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md) | `BGS-TRACE-1363` (proved) |
 | [Uniform complete Weyl-coordinate cross Gram of the actual all-Bloch returns](../mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | `BGS-TRACE-1254` (proved) |
 | [Quantitative actual holonomy criteria and obstructions at small winding](../mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md) | `BGS-TRACE-1290` (proved) |
+| [Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation](../mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md) | `BGS-TRACE-1366` (proved) |
 | [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |
 | [Leading trace-norm profile of the actual vertical mark, and its non-Hermitian component](../mathematics/fixed-map/native_vertical_szego_profile.md) | `BGS-TRACE-1039` (proved) |

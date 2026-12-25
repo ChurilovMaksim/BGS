@@ -477,3 +477,7 @@ truth of every mathematical dependency.
 
 - S. Nonnenmacher, *Spectral properties of noisy classical and quantum propagators*, Nonlinearity 16 (2003), 1685–1713. DOI: 10.1088/0951-7715/16/5/309; arXiv:nlin/0301014. Theorem 1 treats fixed positive noise; concluding remarks, p. 1709, explicitly propose the scale epsilon = log(N)/N in the perturbed-cat discussion. The linear condition (26) is distinct. The particular numerical kick amplitude is not assumed to be within our smallness constants.
 - F. Faure and N. Roy, *Ruelle–Pollicott resonances for real analytic hyperbolic maps*, Nonlinearity 19 (2006), 1233–1252. DOI: 10.1088/0951-7715/19/6/002; arXiv:nlin/0601010. Theorem 6 constructs a classical anisotropic trace-class transfer for small analytic 2-torus perturbations. Our proofs identify the Fourier correlation poles directly for their stated Hamiltonian-kick subclass; these two references give historical context, not an imported proof premise. No assertion of priority.
+
+### Finite primitive permutation groups
+
+- G. A. Jones, *Primitive permutation groups containing a cycle*, Bull. Aust. Math. Soc. 89 (2014), 159–165; DOI:10.1017/S000497271300049X; arXiv:1209.5169. Theorem 1.1 records the classical prime-cycle criterion for a primitive group to contain the alternating group. It is used only after the actual finite modular factor-degree witnesses establish primality, primitivity and cycle isolation at dimension 1681; no tower-level assertion follows.
