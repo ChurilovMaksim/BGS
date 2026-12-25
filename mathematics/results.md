@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1444 registered claims: 1352 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1451 registered claims: 1359 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1334 claims)
+### TRACE family (1341 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2570,5 +2570,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1378` | **PROVED** | Deterministic low-support deletion and near-terminal Schur reveal localization |
 | `BGS-TRACE-1379` | **PROVED** | Actual unitary cyclic-path factorization global gauge rigidity |
 | `BGS-TRACE-1380` | **PROVED** | Logarithmic aggregate spectral-arc escape and stronger actual temporal marker corridor |
+| `BGS-TRACE-1381` | **PROVED** | Stable near-diagonal detector frame and exact unweighted Poisson reconstruction |
+| `BGS-TRACE-1382` | **PROVED** | Transverse Hamiltonian flow mixing and exact native mesoscopic energy susceptibility |
+| `BGS-TRACE-1383` | **PROVED** | Gaussian factorized path overlap and unitary tangent gauge metric |
+| `BGS-TRACE-1384` | **PROVED** | Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data |
+| `BGS-TRACE-1385` | **PROVED** | Global equal-occupation logarithmic shared-block deletion with unrestricted remainder |
+| `BGS-TRACE-1386` | **PROVED** | Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence |
+| `BGS-TRACE-1387` | **PROVED** | Exact pair and triple eigenphase nonresonance at the actual algebraic Floquet pin |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
