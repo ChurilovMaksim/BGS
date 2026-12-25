@@ -34067,3 +34067,1047 @@ nonstationary spectral mass also lies within the filter.
 
 \noindent\mbox{BGS-TRACE-1327}.
 \BgsSource{mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md}{Proof and scope}.
+
+
+\subsection{Full noisy Fredholm determinants and quantitative signed trace convergence}
+\label{sec:general-quantitative-noisy-determinant}
+
+\begin{theorem}\label{thm:general-full-noisy-determinant}
+Under the hypotheses of Theorem~\ref{thm:general-analytic-simultaneous-noise}, including every diagonal noise family with the stated fixed-label limit and superpolynomial macroscopic suppression, the full finite nonscalar determinant converges locally uniformly throughout the complex plane:
+\[
+             \det_{I^\perp}(I-zd_NQ_N)
+                  \longrightarrow\det(I-zB_\infty).
+\]
+The scalar contributes the exact factor \(1-z\). The full compact classical Gaussian noisy determinant has the same limit as \(\epsilon\downarrow0\). Thus every fixed derivative of the finite entire determinant and every fixed signed trace power converge to the classical quantities. This is a full analytic noisy limit, not a statement on the unmarked unitary.
+\end{theorem}
+
+\begin{proof}
+Write \(D_N=d_N^{1/2}\), \(S_N=D_NQ_ND_N\) on the nonscalar space, and choose the fixed macroscopic no-wrap aperture \(P=P_{r_0N}\) of Theorem~\ref{thm:general-analytic-monitored-fredholm}. Let \(S_N^h=PS_NP\), zero extended on its exterior. The exact exponential-weighted hard unsmoothed matrix \(B_N=q_{\exp}P Q_NPq_{\exp}^{-1}\), embedded in the infinite lattice, converges in trace norm to \(B_\infty\). The diagonal \(P D_NP\), embedded by zero, is a self-adjoint contraction tending strongly to identity and commuting with the weight. By finite-rank approximation on both sides of a fixed trace-class operator, multiplication by these contractions converges in trace norm. Replacing \(B_N\) by \(B_\infty\) first costs at most \(\|B_N-B_\infty\|_1\). Consequently \((P D_NP)B_N(P D_NP)\to B_\infty\) in trace norm and the exact hard symmetric noisy determinant converges locally uniformly by finite similarity and trace-class determinant continuity.
+
+For the full difference use the polynomial conic weights of Theorem~\ref{thm:general-analytic-simultaneous-noise}, not exponential weights. For any fixed \(p\), put \(\widehat S_N=q_p S_Nq_p^{-1}\), \(\widehat S_N^h=q_p S_N^hq_p^{-1}\). Each block of \(S_N-S_N^h\) has at least one endpoint outside the no-wrap aperture, so the diagonal noise and unitary norm give superpolynomial norm bounds, and the polynomial similarity costs only \(O(N^{2p})\). Finite dimension \(N^{2d}-1\) then gives
+\[
+        \|\widehat S_N-\widehat S_N^h\|_1
+                   =O_{p,K}(N^{-K})\qquad(K>0).
+\]
+For a compact set of complex \(z\) avoiding the limiting Fredholm zeros, the hard symmetric noisy resolvent
+\(\|(I-z\widehat S_N^h)^{-1}\|\) is bounded uniformly, choosing a fixed \(p\) large enough for that compact set. This follows from the same finite low-block Schur argument as the full noisy spectral proof: for \(z\ne0\), use \(\lambda=1/z\), choose the high block well inside the minimum modulus, and use convergence to the invertible limiting finite Schur matrix; near \(z=0\) use the uniform fixed-\(p\) norm and Neumann series. The hard noisy rows and columns have exactly the established fixed-label limits and uniform tails.
+
+The exact determinant identity now gives
+\[
+ \det(I-z S_N)=\det(I-z S_N^h)
+ \det\big(I-z(I-z\widehat S_N^h)^{-1}
+                         (\widehat S_N-\widehat S_N^h)\big).
+\]
+The second factor tends to one uniformly on this compact by \(|\det(I+T)-1|\le e^{\|T\|_1}-1\). This proves convergence away from the limiting zeros. A compact set contains only finitely many such zeros; surround them by disjoint disks with boundaries avoiding zeros and apply the maximum modulus principle to the difference of entire determinants. The convergence extends inside those disks. The identity \(\det(I-z d_NQ_N)=\det(I-z S_N)\) is the exact finite \(AB/BA\) determinant identity, including zero eigenvalues. Derivatives converge by Cauchy; fixed traces follow from the determinant logarithm near zero.
+
+For the ordinary classical symmetric Gaussian operator the exponential weighted counterpart \(D_\epsilon B_\infty D_\epsilon\) converges to \(B_\infty\) in trace norm by the same strong-limit argument. For fixed positive \(\epsilon\), its finite coordinate compressions converge in trace norm in that weight. The unweighted symmetric Gaussian operator has the same property, since the unweighted transfer is unitary and the diagonal \(D_\epsilon\) is Hilbert--Schmidt, so the two-sided Gaussian operator is trace class by the Hilbert--Schmidt product bound. Finite compressions are diagonally similar, hence their Fredholm determinants agree in the limits. The ordinary nonsymmetric Gaussian transfer has the same nonzero algebraic eigenvalues by the \(AB/BA\) generalized-eigenspace argument, and is itself trace class. This proves the same full classical determinant limit.
+\end{proof}
+
+\begin{theorem}\label{thm:general-quantitative-noisy-determinant}
+Under the stronger fixed ordinary unreduced Weyl convention in which the lifted sine generator is \(2Ng_k\sin(\pi\Omega(k,\ell)/N)\) (or a fixed \(N\)-independent sign convention), and the bare label permutation has the same \(N\)-independent phases as its classical limit, let the noise be the actual Gaussian of \eqref{eq:ga-noise-gaussian}. Put \(\delta_N=N^{-2}+\epsilon_N^2\). Then for each compact \(K\subset\mathbb C\),
+\begin{equation}
+ \sup_{z\in K}|\det_{I^\perp}(I-zd_NQ_N)-\det(I-zB_\infty)|
+                                  \le C_K\delta_N .
+\label{eq:ga-quantitative-det}
+\end{equation}
+The classical Gaussian counterpart has rate \(O_K(\epsilon_N^2)\). Each isolated nonzero limiting resonance of algebraic multiplicity \(h\) is approached with that multiplicity at distance \(O(\delta_N^{1/h})\).
+For every fixed \(r>1\) strictly below the reciprocal spectral radius of the nonscalar \(B_\infty\),
+\begin{equation}
+ |\operatorname{Tr}_{I^\perp}(d_NQ_N)^m-\operatorname{Tr}B_\infty^m|
+                  \le C_r m\delta_N r^{-m}\qquad(m\ge1)
+\label{eq:ga-noisy-all-clock-trace}
+\end{equation}
+for all large \(N\), with any fixed finite \(r>1\) allowed if the radius is zero. These rates include the literal midpoint case, where \(\epsilon_N=\log N/N\) gives \(O_K((\log N)^2/N^2)\) in \eqref{eq:ga-quantitative-det}. For only qualitative fixed-label phase convergence one uses the preceding qualitative theorem.
+\end{theorem}
+
+\begin{proof}
+In the adapted norm, set
+\(a_N(k,\ell)=2Ng_k\sin(\pi\Omega(k,\ell)/N)\),
+\(a_\infty(k,\ell)=2\pi g_k\Omega(k,\ell)\), with the common fixed convention scalar. For all lifted integer labels, the ordinary sine Taylor bound gives
+\[
+ |a_N|,|a_\infty|\le M(k,\ell)=C|k|_*|\ell|_*|g_k|,
+ \qquad |a_N-a_\infty|\le C N^{-2}|k|_*^2|\ell|_*^2 M(k,\ell).
+\]
+This is valid even at vanishing coefficients, and does not require small sine argument. For each time-ordered Dyson path of total jump length \(S=\sum_j|k_j|_*\) and initial post-cat radius \(r_*=|A\ell|_*\), telescope the coefficient products without division by any coefficient. Since intermediate radii are at most \(r_*+S\) and \(\sum_j|k_j|_*^2\le S^2\), the absolute product difference is bounded by
+\(C N^{-2}(r_*+S)^2S^2\prod_j M(k_j,\ell_{j-1})\).
+After weighting by \(e^{\sigma S}\), absorb the extra polynomial by \((r_*+S)^2 S^2\le C_\eta(1+r_*)^2 e^{\eta S}\) with fixed analytic exponent slack. The same positive relative Dyson argument at \(\sigma+\eta<b\) gives the exponential input bound \(e^{L_*|\tau|r_*}\). Choose the small fixed kick with strict contraction margin \(L_*|\tau|\,\|A\|_*<c_0/2\), where the bare anisotropic ratio is at most \(e^{-c_0|\ell|_*}\). This yields the summable full lifted weighted column difference
+\[
+                 C N^{-2}(1+|\ell|_*)^2 e^{-c_0|\ell|_*/2}.
+\]
+The bounds can first be proved for finite paths and passed by absolute majorant exhaustion.
+
+In the macroscopic hard aperture \(P=P_{r_0N}\) any finite modular net-deck term absent from the centered infinite compression has total jump length exceeding \(j_0N\). The global Dyson moment gives the exponentially small discarded column sum even after anisotropy and finite dimension cost, as in the first theorem. Moreover the infinite \(B_\infty\) has summable exponential moment in both row and column indices: its lifted endpoint satisfies \(|\ell'|_*\le H|\ell|_*+S\), so a fixed smaller weight \(e^{\eta'|\ell'|_*}\) is absorbed by the strict bare contraction and the slack relative exponential path moment. In particular, with sufficiently small \(\eta'>0\),
+\(\sum_{\ell'}e^{\eta'|\ell'|_*}|(B_\infty)_{\ell'\ell}|\le C e^{-c|\ell|_*}\).
+Thus the classical hard truncation error is exponentially small on both sides. Combining these estimates gives
+\[
+ \|B_N-B_\infty\|_1\le C N^{-2},\qquad
+ \sum_{\ell',\ell}(1+|\ell|_*^2+|\ell'|_*^2)
+                           |(B_\infty)_{\ell'\ell}|<\infty .
+\]
+No estimate of the unweighted full undamped adjoint in trace norm is involved.
+
+The actual periodized Gaussian obeys
+\[
+ 0\le1-\sqrt{d_N(\ell)}\le1-d_N(\ell)
+       \le \epsilon_N^2|\ell|_{\rm Eucl}^2
+                       + C e^{-c(N\epsilon_N)^2}
+\]
+on the centered chart, by retaining its principal term and bounding the denominator, which tends to one. The last term is superpolynomial under the simultaneous assumption. Multiplying the exact hard \(B_N\) by the two noise factors costs \(O(N^{-2})\) to first replace \(B_N\) by \(B_\infty\), then \(O(\epsilon_N^2)\) to remove the noise by the absolute quadratic moments just proved, with exponentially small outside-aperture tail. The classical symmetric Gaussian transfer has the same bound without the \(N^{-2}\) term. The trace-class determinant inequality
+\[
+ |\det(I+X)-\det(I+Y)|
+        \le\|X-Y\|_1\exp(1+\|X\|_1+\|Y\|_1)
+\]
+gives the claimed rates for these hard and classical entire determinants on compact sets. The classical determinant identification is the preceding theorem. To pass to the full finite noisy determinant use its exact polynomial-weighted exterior factor and uniform hard noisy resolvent on compact sets away from limiting zeros, established above: that factor differs from one by every inverse power. The maximum modulus principle on the isolating disks transfers the \(O(\delta_N)\) rate inside them. This proves \eqref{eq:ga-quantitative-det}.
+
+At a limiting reciprocal resonance zero \(z_0\) of order h, the analytic factorization gives a lower bound by \(c|z-z_0|^h\) on small circles. Rouch\'e on a circle of radius \(C\delta_N^{1/h}\) proves multiplicity and displacement, and reciprocation is locally Lipschitz there. Finally on the disk \(|z|\le r\) of the theorem the limiting determinant is nonzero. Its ratio with the quantum determinant is within \(C_r\delta_N\) of one; the analytic logarithm with zero constant is uniformly \(O_r(\delta_N)\). Its coefficient at \(z^m\) is minus the difference of the two exact nonscalar trace powers divided by m. Cauchy's estimate on \(|z|=r\) proves \eqref{eq:ga-noisy-all-clock-trace}. This is an all-clock signed noisy estimate, with no inference to the undamped trace.
+\end{proof}
+
+
+
+
+\subsection{Optimal relaxation across the full simultaneous noise scale
+and Poisson susceptibility}
+
+The polynomial cost of the conic similarity in the noisy
+spectral theorem can be absorbed at the two Gaussian endpoints.
+This yields a matching norm relaxation law throughout the
+simultaneous vanishing-noise regime, not only at the
+almost-Planck scale.
+
+\begin{theorem}[Sharp noise-scale relaxation and susceptibility]
+\label{thm:general-sharp-noise-scale-poisson}
+Under the hypotheses of the simultaneous Gaussian
+spectral theorem, let \(T_N=d_NQ_N\) on the traceless
+matrix space with
+\(\epsilon_N\to0\) and
+\(N\epsilon_N/\sqrt{\log N}\to\infty\).
+For each fixed \(r\) strictly between the classical
+traceless spectral radius and one, there are fixed
+\(p,C_r\) such that
+\[
+                \|T_N^m\|\le
+             \min(1,C_r\epsilon_N^{-2p}r^{m-1}),
+             \qquad m\ge1 .
+\]
+Consequently its norm relaxation time to \(1/2\)
+is \(\Theta(\log(1/\epsilon_N))\) throughout the
+specified simultaneous regime.
+
+For the literal fixed-map detector \(a_N=W_{(1,-2)}\),
+the exact noisy Poisson solution and its residual for
+the \emph{unmarked} coboundary are
+\[
+ B_N=(I-T_N)^{-1}a_N,\qquad
+ R_N=a_N-(I-Q_N)B_N=(I-d_N)Q_NB_N.
+\]
+They satisfy
+\[
+ \|B_N\|_{2,N}\asymp\sqrt{\log(1/\epsilon_N)},\qquad
+ \frac{c}{\sqrt{\log(1/\epsilon_N)}}\le
+                       \|R_N\|_{2,N}\le C .
+\]
+The latter lower bound is on the noisy correction
+residual, not on the true stationary projection.
+\end{theorem}
+
+\begin{proof}
+Write \(D_N=d_N^{1/2}\), \(S_N=D_NQ_ND_N\),
+and let \(q_p\) be the polynomial conic similarity
+in the simultaneous spectral theorem. Its resolvent
+estimate gives
+\(\|\widehat S_N^{\,j}\|\le C_r r^j\), where
+\(\widehat S_N=q_p S_Nq_p^{-1}\).
+Both diagonal weights \(q_p(l)\) and \(q_p(l)^{-1}\)
+are bounded by \(C(1+u_N(l))^p\), with \(u_N\)
+the shortest modular Euclidean label norm.
+On a centered representative \(l\) the actual
+periodized Gaussian obeys
+\[
+ d_N(l)=\frac{\sum_{k\in\mathbb Z^{2d}}
+                         e^{-\epsilon_N^2|l+Nk|^2}}{Z_N}
+                  \le C_d e^{-\epsilon_N^2u_N(l)^2/2}.
+\]
+Indeed extract one half of each exponent at the
+shortest modular distance and sum the remaining
+Gaussian of the centered lattice. This remaining
+sum is uniformly bounded for \(\epsilon_NN\ge1\);
+for sufficiently large \(|k|\), its distance
+is at least \(c_dN|k|\), and the finitely many
+other terms are bounded individually. The normalizing
+denominator satisfies \(Z_N\ge1\).
+Hence multiplication of either polynomial weight
+by \(D_N\) costs at most \(C_p\epsilon_N^{-p}\).
+Use the exact identity
+\[
+ T_N^m=D_Nq_p^{-1}\widehat S_N^{\,m-1}q_pD_N Q_N
+\]
+to prove the power bound. The exact finite modular
+Sobolev lower relaxation estimate established
+for Gaussian noise gives the matching lower time
+\(c\log(1/\epsilon_N)\).
+
+Now work on the literal fixed map. Its fixed
+detector has the uniform true noisy scalar bound
+\(|\langle a_N,T_N^j a_N\rangle|\le C_a r^{j-1}\)
+for \(j\ge1\), with convergence at each fixed
+clock to the corresponding actual classical
+correlation.
+The power bound makes the tail of
+\(B_N=\sum_{j\ge0}T_N^j a_N\) beyond
+\(J=\lceil C'\log(1/\epsilon_N)\rceil\) negligible
+for \(C'\) sufficiently large.
+For any contraction \(T\) introduce its elementary
+isometric dilation
+\[
+ V(x,x_0,x_1,\ldots)=
+              (Tx,(I-T^*T)^{1/2}x,x_0,x_1,\ldots).
+\]
+Its first component on \(V^j(a,0,\ldots)\) is
+\(T^j a\), and the inner product for two such
+vectors at dates \(s,t\) with \(t\ge s\) equals
+\(\langle a,T^{t-s}a\rangle\).
+Consequently
+\[
+ \left\|\sum_{j=0}^J T_N^j a_N\right\|^2
+ \le \left\|\sum_{j=0}^J V_N^j(a_N,0,\ldots)\right\|^2
+ \le (J+1)\left(1+2\sum_{j\ge1}C_a r^{j-1}\right).
+\]
+This proves the required \(\sqrt{\log(1/\epsilon_N)}\)
+upper norm without a stationarity assumption on
+the noisy orbit Gram matrix.
+
+For the reverse bound set
+\(L=\lfloor c_*\log(1/\epsilon_N)\rfloor\) with
+\(c_*>0\) sufficiently small, and form the
+\emph{true unitary} triangular test
+\[
+ h_L=\sum_{|j|\le L}
+        \left(1-\frac{|j|}{L+1}\right)Q_N^j a_N .
+\]
+The actual logarithmic Egorov comparison for the
+fixed detector, through signed lags \(2L+2\),
+bounds its correlation error by an inverse power.
+The Gram of the true vectors over this interval
+therefore has bounded operator norm: the
+classical Gram has row sum bounded by the
+absolutely summable autocorrelations, and the
+finite comparison error has row sum
+\(O(LN^{-\eta})\).
+In particular
+\(\langle a_N,h_L\rangle\to\rho_a(0)>0\),
+the true classical zero-angle density already
+bounded below by \(1/3\) through the detector
+Schur estimate.
+The finite difference of the triangular coefficients
+has size at most \(1/(L+1)\) on \(O(L)\) terms;
+the Gram bound gives
+\(\|(I-Q_N^*)h_L\|\le C/\sqrt L\).
+
+The exact modular finite Sobolev estimate from the
+Gaussian relaxation proof gives, for both clock
+signs,
+\[
+ \|(I-d_N)Q_N^j a_N\|\le
+     C\epsilon_N^2 K^{|j|}+Ce^{-c(N\epsilon_N)^2}.
+\]
+For negative clocks the inverse cat is a fixed
+integer modular permutation and the inverse kick
+uses the same skew-Hermitian commutator with
+reversed sign, so its weighted Gronwall bound is
+unchanged. Choose \(c_*\log K<1\).
+Summing over the triangular coefficients gives
+\(\|(I-d_N)h_L\|=o(L^{-1/2})\) by the genuine
+Gaussian scale condition. As \(T_N^*=Q_N^*d_N\),
+we have \(\|(I-T_N^*)h_L\|\le C/\sqrt L\).
+The exact identity
+\[
+ |\langle h_L,a_N\rangle|
+       =|\langle (I-T_N^*)h_L,B_N\rangle|
+       \le C\|B_N\|/\sqrt L
+\]
+proves the matching lower susceptibility.
+
+Finally the exact noise dissipation identity is
+\[
+ \|(I-d_N^2)^{1/2}Q_NB_N\|^2
+ =\|B_N\|^2-\|B_N-a_N\|^2
+ =2\Re\langle a_N,B_N\rangle-1.
+\]
+Uniform summable noisy correlations and their
+fixed-clock limits show by dominated convergence
+that this expression tends to the actual
+classical density \(\rho_a(0)\ge1/3\).
+It also equals
+\(\langle Q_NB_N,(I+d_N)R_N\rangle\),
+bounded by \(2\|B_N\|\|R_N\|\).
+The sharp upper susceptibility yields the lower
+residual bound. The upper follows from
+\((I-d_N)^2\le I-d_N^2\).
+\end{proof}
+
+In particular the exact finite unmarked stationary
+projection obeys the identity
+\(P_{\rm stat}a_N=P_{\rm stat}R_N\); this identity does
+not identify their projected and full norms.
+Even the sharp noisy Poisson correction at the
+simultaneous near-Planck scale cannot by its
+residual norm alone improve the logarithmic
+stationary-variance bound. This limitation
+complements the positive-filter and low-band
+coboundary obstructions without replacing the
+unmarked dynamics by its noisy approximation.
+
+\paragraph{Uniform unit-circle version.}
+For every \(|\zeta|=1\), define
+\(B_{N,\zeta}=(I-\overline\zeta\,T_N)^{-1}a_N\)
+and
+\(R_{N,\zeta}=a_N-(I-\overline\zeta Q_N)B_{N,\zeta}\).
+The same susceptibility and residual bounds hold with
+constants uniform in \(\zeta\).
+Indeed replace the noisy contraction and true unitary
+in the proof by \(\overline\zeta T_N\) and
+\(\overline\zeta Q_N\); all norm, absolute correlation,
+Gram and finite Sobolev bounds are unchanged.
+Dominated scalar correlation convergence remains uniform
+over the phase, by first truncating the common summable
+tail. The triangular test pairing likewise converges
+uniformly to the corresponding classical detector density
+by absolute correlation summability and uniform
+logarithmic Egorov. The actual zero-free Schur estimate
+gives \(1/3\le\rho_a(\theta)\le3\) over the whole circle.
+Thus both the lower susceptibility and positive
+dissipation argument hold uniformly. This concerns the
+entire unit-circle response of the actual noisy
+resolvent; it does not evaluate the unmarked spectral
+projection at those angles.
+
+
+\noindent\mbox{BGS-TRACE-1328}.
+\BgsSource{mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md}{Proof and scope}.
+
+
+\subsection{Time-dependent analytic kicks and a literal nonzero classical resonance}
+\label{sec:general-analytic-time-dependent-literal-resonance}
+
+\paragraph{Time-dependent analytic Hamiltonian kicks.}
+The preceding monitored Fredholm and simultaneous-noise theorems extend to an actual time-ordered Hamiltonian kick \(V_N'=iN\operatorname{Op}_N(g_t)V_N\), \(V_N(0)=I\), multiplied by the same hyperbolic bare relabel. Suppose the real symbol \(g_t\), \(0\le t\le1\), is measurable in the analytic Fourier norm and
+\[
+ {\cal E}_b=\int_0^1\sum_k |g_{t,k}|e^{b|k|_*}\,dt<\varepsilon_0
+\]
+for a sufficiently small fixed \(\varepsilon_0\) depending only on the preceding hyperbolic and analytic constants, with \(g_{t,-k}=\overline{g_{t,k}}\) almost everywhere. Any fixed coupling is absorbed into \(g_t\); the fixed Weyl covariance and limit convention remain as before. The finite evolution exists as an absolutely continuous unitary, and the classical time-dependent Hamiltonian flow is well-defined and area preserving since the analytic bound supplies integrable spatial derivative norms (equivalently approximate by piecewise constant analytic symbols).
+
+Indeed the positive time-ordered absolute Dyson path sum from a label of norm \(r\) satisfies
+\[
+ \partial_tF_N(\eta,t)\le L_t(\eta)(rF_N+\partial_\eta F_N),\qquad
+ L_t(\eta)=C\sum_k|k|_*|g_{t,k}|e^{\eta|k|_*}.
+\]
+This follows by appending the final-time generator and bounding previous label norms by \(r\) plus total previous jump length. For a fixed interior exponent interval \([\sigma,\sigma+\Delta]\subset(0,b)\), \(L_t^*=\sup_{\eta\in[\sigma,\sigma+\Delta]}L_t(\eta)\) satisfies \(\int_0^1 L_t^*dt\le C{\cal E}_b\). The absolutely continuous characteristic \(\eta(s)=\sigma+\int_s^1 L_t^*dt\) gives \(F_N(\sigma,1)\le\exp(r\int L_t^*)\), first with bounded Fourier support and Dyson order and then by monotone exhaustion. Its positive-order part is bounded by this minus one. The global moment is \(\exp(2N\int_0^1\sum|g_{t,k}|e^{\sigma|k|_*}dt)\). Choosing \(\varepsilon_0\) sufficiently small absorbs both integrated exponents in the fixed no-wrap and far-conic margins of Theorems~\ref{thm:general-analytic-monitored-fredholm} and \ref{thm:general-analytic-simultaneous-noise}. The integrated positive majorants dominate each lifted fixed-path limit. The limiting classical transfer is the time-dependent Poisson evolution and bare pullback, hence unweighted unitary. All subsequent determinant, conic high-block, Schur and correlation arguments are unchanged. For the lower relaxation bound the modular Sobolev commutator estimate uses the integrable bound \(C_s(t)\le C_{s,b}\sum|g_{t,k}|e^{b|k|_*}\), so Gronwall gives the same fixed one-step norm factor. This extends the conclusions to the stated analytic time-dependent isotopies, including finite products of sufficiently small analytic Hamiltonian kicks, without asserting that every nearby symplectic analytic map admits such an isotopy.
+
+\paragraph{A nonzero resonance for the literal physical map.}
+In the exact midpoint convention the literal label map is
+\(A=S^{\mathsf T}=\left(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\right)\), and the lifted kick generator coefficient is
+\(2N g_k\sin(\pi\Omega(k,\ell)/N)\), with \(\Omega(k,\ell)=k_1\ell_2-k_2\ell_1\).
+The unperturbed weighted nonzero-label trace vanishes (no hyperbolic integer fixed label).
+The linear coefficient in the anisotropic classical trace is therefore
+\[
+ 2\pi\sum_{\ell\ne0}g_{(I-A)\ell}\Omega((I-A)\ell,A\ell).
+\]
+The symbol support \(|k_1|\le9,\ |k_2|\le1\) and
+\(k_2=-4\ell_1-2\ell_2\) force \(\ell=(j,-2j)\) and \(k=(2j,0)\), \(1\le|j|\le4\).
+Then \(A\ell=(-j,-2j)\), \(\Omega(k,A\ell)=-4j^2\).
+The real even-frequency coefficients at \(\pm2,\pm4\) vanish, and those at \(\pm6,\pm8\) equal \(-1/40\), from the term
+\(-(\cos(12\pi q)+\cos(16\pi q))/20\) in \(r(q)/10\). The odd sine perturbation has imaginary coefficients canceling between \(j\) and \(-j\); the \(p\)-dependent term has \(k_2\ne0\). Hence the full linear coefficient is
+\[
+ 2\pi[2(-36)(-1/40)+2(-64)(-1/40)]=10\pi .
+\]
+At the literal \(\tau=10^{-80}\) the higher Dyson orders are bounded explicitly by the same verified zero-deck positive relative series. Starting from \(A\ell\), put \(s=|A\ell|_*\le6r\), \(r=|\ell|_*\), \(t=|\tau|\).
+Its majorant at exponent \(0.1\) is \(F(t)=(1-5400t)^{-s/9}\), so the sum from order two onward is at most \(t^2F''(t)/2\), where
+\[
+ F''(t)/2=(5400)^2(s/9)(s/9+1)(1-5400t)^{-s/9-2}/2
+       \le3\cdot10^7(r^2+r)e^{7200tr}.
+\]
+The cat anisotropic ratio is at most \(e^{-0.08r}\). The number of integer labels in \(n\le r<n+1\), \(r=\max(|\ell_1|,|\ell_2|/\sqrt2)\), is at most \(20(n+1)\): either \(|\ell_1|=n\) (two choices at most) or
+\(|\ell_2|\in[\sqrt2n,\sqrt2(n+1))\) (four signed integers at most), and the remaining coordinate lies in the enclosing rectangle. Thus all higher-order diagonal terms have total bound at most
+\[
+ 3\cdot10^7t^2\cdot40\sum_{n\ge0}(n+1)^3 e^{-0.07n}<10^{16}t^2,
+\]
+using \(\sum_{n\ge0}(n+1)^3e^{-\delta n}
+\le4e^\delta(6/\delta^4+1/\delta)\) at \(\delta=0.07\).
+Consequently
+\begin{equation}
+ |\operatorname{Tr}B_\infty-10\pi\tau|<10^{16}\tau^2
+\label{eq:ga-literal-trace-nonzero}
+\end{equation}
+for the unchanged literal map. By the trace-class Fredholm product theorem (equivalently Lidskii's trace theorem), an operator of this class with only zero spectrum has trace zero. The literal classical weighted transfer therefore has at least one isolated nonzero resonance to which the true noisy quantum spectrum converges in the proved Gaussian regime. This does not give its individual location or multiplicity, or evaluate the unmarked canonical statistic.
+
+
+\noindent\mbox{BGS-TRACE-1329}.
+\BgsSource{mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md}{Proof and scope}.
+
+
+\subsubsection{The different sharp noise threshold on a prescribed bare prime-power tower}
+
+The preceding universal-class obstruction along special odd dimensions does not force the same threshold on a prescribed tower. Suppose that an odd prime \(p\) and the fixed hyperbolic symplectic integer label map \(A\) satisfy
+\[
+                 A^s=I+pC,\qquad \det C\not\equiv0\pmod p
+\]
+for some fixed integer \(s\ge1\). For the true \emph{bare} quantum cat (zero kick) on \(N=p^n\), with the finite periodized Gaussian noise of width \(\epsilon_N\), the nonscalar spectral radius obeys
+\begin{equation}
+ r(d_N Q_N|_{\mathbf1^\perp})
+             \le C_0\exp[-c_0(N\epsilon_N)^2]
+                   \qquad(N\epsilon_N\to\infty).
+ \label{eq:prime-tower-noise-radius}
+\end{equation}
+Thus for vanishing widths \(\epsilon_N\to0\), convergence of the entire noisy spectrum away from zero to the bare classical resonances (only the scalar one) occurs along the entire tower if and only if \(N\epsilon_N\to\infty\). If \(N\epsilon_N\to0\), the finite nonscalar spectral radius tends to one.
+
+For the bare linear map of the literal system,
+\[
+ A=\begin{pmatrix}3&2\\4&3\end{pmatrix},\qquad
+ A^5=\begin{pmatrix}3363&2378\\4756&3363\end{pmatrix}
+       =I+41\begin{pmatrix}82&58\\116&82\end{pmatrix},
+\]
+and the determinant of the final matrix is \(37\) modulo \(41\). Thus the hypothesis holds on the prescribed \(41^n\) tower for the bare cat. This sharper threshold does not assert the corresponding statement for the literal nonzero kick.
+
+Every nonzero residue label modulo \(p^n\) is \(p^{n-k}v\) for a primitive label \(v\) modulo \(p^k\), \(1\le k\le n\), and \(A\) preserves this \(k\). For \(k\ge2\), odd-prime binomial lifting gives
+\[
+          A^{s p^{k-2}}\equiv I+p^{k-1}C\pmod {p^k}.
+\]
+Indeed \((I+p^aC_a)^p\equiv I+p^{a+1}C_a\pmod{p^{a+2}}\) for \(a\ge1\), since all binomial terms of order at least two have valuation at least \(a+2\); iterate while preserving \(C_a\equiv C\pmod p\). The orbits of the subgroup generated by this \(A\)-power on primitive labels are precisely
+\[
+               v+p^{k-1}t Cv\pmod {p^k},\qquad 0\le t<p .
+\]
+All \(p\) labels are distinct by invertibility of \(C\) modulo \(p\). These subgroup orbits partition each full \(A\)-orbit. In a physical coordinate \(i\) with \((Cv)_i\not\equiv0\pmod p\), their normalized centered values run through a translated equally spaced mesh of \(p\) points on the circle. At most \((p+1)/2\) can belong to \((-1/4,1/4)\). Thus at least \((p-1)/2\) have absolute centered value at least \(1/4\). In the original label after rescaling by \(p^{n-k}\), their coordinate magnitude is at least \(N/4\). When \(k=1\), every nonzero centered label has some coordinate magnitude at least \(N/p\). Therefore every nonzero full modular orbit has a fixed positive fraction of labels of centered Euclidean norm at least \(c_p N\), uniformly in dimension and orbit period.
+
+Exact metaplectic relabeling makes each such orbit a reducing cyclic weighted shift of the full noisy quantum cat, with all eigenvalues of modulus equal to the geometric mean of the Gaussian weights on that orbit. On the fixed macroscopic fraction the actual periodized Gaussian multiplier is at most \(C_p e^{-c_p'(N\epsilon_N)^2}\) for \(N\epsilon_N\to\infty\); all other weights are at most one. This gives \eqref{eq:prime-tower-noise-radius} uniformly over the entire nonscalar spectrum. The classical weighted bare transfer has Fredholm determinant identically one, hence no nonzero nonscalar eigenvalues. Conversely if \(N\epsilon_N\) stays bounded on a subsequence, the Gaussian ratio on the centered torus has a uniformly positive minimum, using its uniform Poisson limit to one at zero width in the scaled variable. Every nonscalar orbit eigenradius is then bounded below by that minimum, excluding convergence to zero. If the scaled widths tend to zero all weights tend uniformly to one, proving the last assertion.
+
+This arithmetic difference stems from the uniformly positive macroscopic occupation of every modular orbit on the lifted prime-power tower, unlike the specially constructed logarithmic-return orbits on other odd dimensions. It concerns actual bare noisy spectra and imposes no conclusion on the strictly nonzero-kick or unmarked problem.
+
+
+\subsection{Exact Gaussian-noise response and a same-tower obstruction to unmarked extrapolation}
+\label{sec:noise-response-unmarked-obstruction}
+
+The strong simultaneous Gaussian theorem does not in itself determine the noise-free canonical trace. The following exact comparison strengthens this separation even when all fixed noise-response derivatives are retained.
+
+\begin{theorem}\label{thm:noise-same-tower-obstruction}
+For \(N=41^n\) consider the two exact bare finite Weil quantizations of
+\[
+ A=\begin{pmatrix}3&2\\4&3\end{pmatrix},\qquad A'=A^5 .
+\]
+For both their complete true Gaussian-noisy trace powers converge to one, uniformly over all integer clocks \(m\ge1\), to every inverse power of \(N\) whenever \(N\epsilon_N/\sqrt{\log N}\to\infty\).
+This assertion also holds for every fixed derivative of the trace minus one in the noise coordinate \(t=(N\epsilon)^2\), or \(z=e^{-\pi^2/t}\).
+Both nonzero nonscalar limiting classical noisy resonance sets are empty. Nevertheless their complete unmarked canonical statistics with
+\(w_0(x)=16(1-4|x-3/2|)_+^2\) satisfy
+\[
+ \limsup V_{A,N}<23,\qquad \liminf V_{A',N}>50,\qquad
+ V_{B,N}=N^{-2}\sum_{m\ge1}
+        w_0(m/N)|\operatorname{Tr}U_{B,N}^{m}|^2 .
+\]
+These are honest bare cat quantizations on the same tower, not the strictly nonzero native kick.
+\end{theorem}
+
+\begin{proof}
+The bare maps both satisfy the invertible first \(41\)-adic return condition:
+\[
+ A^5=I+41\begin{pmatrix}82&58\\116&82\end{pmatrix}
+\]
+with correction determinant \(-4\not\equiv0\bmod41\).
+The prime-power bare noisy threshold theorem consequently bounds the nonscalar noisy spectral radii by \(C e^{-c t}\) for \(t=(N\epsilon)^2\to\infty\), with common fixed \(C,c>0\). On each genuine finite Weyl orbit the noisy operator is a weighted cyclic shift, so its eigenvalues have common modulus the geometric mean of the noise factors. The scalar eigenvalue is one. The trace of a finite power equals the algebraic eigenvalue-power sum, so
+\[
+ \sup_{m\ge1}|\operatorname{Tr}(d_N Q_{N,B})^m-1|
+               \le (N^2-1)C e^{-ct}
+                    =O_D(N^{-D})
+\]
+for every fixed \(D\) when \(t/\log N\to\infty\). Both classical bare weighted operators have no nontrivial integer cycles, hence their trace-class Fredholm determinant is identically one.
+
+For the unmarked comparison the exact phase-free modular Weyl permutation gives, for \(p=41\),
+\[
+ a_{B,N}(m):=N^{-2}|\operatorname{Tr}U_{B,N}^{m}|^2
+              =p^{-2n}\#\ker(B^m-I\bmod p^n).
+\]
+The order of \(A\) modulo 41 is five, and its distinct reciprocal eigenvalues are both of order five modulo 41 (the discriminant splits, as \(17^2=2\bmod41\)). Thus for \(5\nmid m\), \(a_{A,N}(m)=p^{-2n}\). Odd-prime lifting of the invertible first correction above gives
+\[
+ a_{A,N}(5k)=p^{-2(n-1-v_p(k))_+},\qquad
+ a_{A',N}(k)=p^{-2(n-1-v_p(k))_+}.
+\]
+For A the only full returns in the tent support are \(m=5jN/41\), \(j=11,12,13,14\). Their weights sum to
+\(16(15^2+35^2+27^2+7^2)/41^2=35648/1681<21.21\).
+For non-full returns write \(h=n-1-v_p(k)\ge1\). The number of clocks of a given h in the support is at most \(p^{h+1}/10+1\) by counting all multiples of \(5p^{n-1-h}\) in its length-\(N/2\) interval. Hence their weighted sum is at most
+\[
+ 16\left(\frac{41}{10}\sum_{h\ge1}41^{-h}
+                   +\sum_{h\ge1}41^{-2h}\right)<1.66.
+\]
+Non-five-divisible clocks contribute \(O(N^{-1})\); this proves \(\limsup V_{A,N}<23\).
+For \(A'\) the ten clocks \(m=jN/41,\ 57\le j\le66\) are all exact full returns and have tent weights at least \(16(23/41)^2>5\), so \(\liminf V_{A',N}>50\).
+
+Finally, for \(t\ge1\) write the numerator of the Gaussian multiplier as \(G(t,x)=\sum_k e^{-t|x+k|^2}\), \(x\) centered. With \(a_*=\min_k|x+k|^2\) uniformly bounded, its derivative ratio obeys
+\[
+ |\partial_t^qG|/G\le
+       \sum_k|x+k|^{2q}e^{-(|x+k|^2-a_*)}\le C_q .
+\]
+The same holds for the normalizing denominator at zero. Every fixed logarithmic derivative of the multiplier is thus uniformly bounded. A closing bare path of length m has a positive noise product whose q-th derivative costs at most \(C_q(1+m)^q\) times the same product. Its modulus is at most \((Ce^{-ct})^m\) by the prime-power cycle bound; the phases do not depend on t. There are at most \(N^2-1\) nonscalar closing labels. Absorb the polynomial factor uniformly in m against the geometric decay for sufficiently large t to obtain \(C_qN^2e^{-ct}\) (changing constants if necessary). In the coordinate \(z=e^{-\pi^2/t}\), \(dt/dz=t^2/(\pi^2z)\), so all fixed derivative changes cost only fixed powers of t at \(t\ge1\), absorbed by a reduced positive c. This proves the full asserted fixed-derivative indistinguishability without claiming identical exact responses at finite N.
+\end{proof}
+
+\paragraph{Flat finite variance at zero.}
+In the actual finite periodized noise, write \(t=(N\epsilon)^2\) and \(x=\ell/N\). Gaussian Poisson summation gives the exact normalized multiplier
+\[
+ d(t,x)=
+ \frac{\sum_k e^{-t|x+k|^2}}{\sum_k e^{-t|k|^2}}
+ =\frac{\sum_h e^{-\pi^2|h|^2/t}e^{2\pi i h\cdot x}}
+        {\sum_h e^{-\pi^2|h|^2/t}} .
+\]
+As \(t\downarrow0\), each fixed derivative of \(d(t,x)-1\) is \(O_q(t^{-2q}e^{-c/t})\), uniformly in x: differentiate the nonzero-h Gaussian terms, absorb their polynomial powers into a reduced exponential, and use the denominator's convergence to one. Thus extension by \(d(0,x)=1\) is smooth with all right derivatives of the difference equal to zero. For each fixed finite N and m its noisy trace response is a polynomial in these finitely many multipliers, and its difference from the unmarked trace is also flat. Ordinary variance Taylor coefficients therefore do not encode a continuation across the discrete noise threshold. The reparametrization \(z=e^{-\pi^2/t}\) gives a holomorphic power-series ratio near \(z=0\), but the proved strong-noise range lies at \(z\to1\), \(1-z=o(1/\log N)\). Theorem~\ref{thm:noise-same-tower-obstruction} demonstrates that asymptotic data from this range, even with all fixed derivatives, do not stably determine the unmarked canonical value. Exact finite-response data or additional dynamical information could distinguish the maps; the theorem makes no assertion against that possibility.
+
+\paragraph{Exact true weak-noise coefficients.}
+For the literal fixed kick the analytic z coordinate yields exact small-noise response identities. Let \(\mathcal R_h=\operatorname{Ad}W_{Jh}\) be the genuine finite Weyl conjugation with dual character \(\mathcal R_h W_\ell=e^{2\pi i h\cdot\ell/N}W_\ell\) (the opposite sign convention uses \(-J\), with unchanged symmetric-shell sums). This is a finite Weyl translation, not a homoclinic holonomy. Write \(H_i=\{h\in\mathbb Z^{2d}:|h|^2=i\}\) and \(c_i=|H_i|\) for \(i=1,2\). The Poisson series and its denominator expansion \(1+c_1z+c_2z^2+O(z^3)\) give
+\[
+ \begin{split}
+ d(z)&=I+zL+z^2 M+O(z^3),\\
+ L&=\sum_{h\in H_1}(\mathcal R_h-I),\\
+ M&=\sum_{h\in H_2}\mathcal R_h
+       -c_1\sum_{h\in H_1}\mathcal R_h+(c_1^2-c_2)I .
+ \end{split}
+\]
+For \(Q=\operatorname{Ad}U_N\) of the genuine fixed nonzero kick, let
+\(F_m(z)=\operatorname{Tr}[(d(z)Q)^m]\) on the full Hilbert--Schmidt space. Finite product differentiation and cyclicity give
+\begin{align}
+ F_m'(0)&=m\operatorname{Tr}(LQ^m)
+     =m\sum_{h\in H_1}
+       \bigl(|\operatorname{Tr}(W_{Jh}U_N^m)|^2
+                    -|\operatorname{Tr}U_N^m|^2\bigr),\label{eq:noise-z-first-response}\\
+ F_m''(0)&=2m\operatorname{Tr}(MQ^m)
+         +m\sum_{j=1}^{m-1}\operatorname{Tr}(LQ^j LQ^{m-j}).
+\label{eq:noise-z-second-response}
+\end{align}
+The ordered pair term counts \(m(m-1)\) choices, and \(\operatorname{Tr}(\operatorname{Ad}V)=|\operatorname{Tr}V|^2\) gives the exact signed shifted two-insertion trace interpretation upon expanding \(L\). Scalar removal changes neither derivative, since the scalar is fixed for all z. Thus natural weak noise \(z\asymp N^{-1}\) requires the actual long-clock shifted traces in \eqref{eq:noise-z-first-response}--\eqref{eq:noise-z-second-response}, rather than supplying a scalar attenuation law. No bound on these complete native coefficients at the Heisenberg scale or on the unmarked canonical value follows from the strong-noise theorem alone.
+
+
+\noindent\mbox{BGS-TRACE-1330}.
+\BgsSource{mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md}{Proof and scope}.
+
+
+\subsubsection{Exact signed sparse net-deck deletion on the full centered physical chart}
+
+There is a full-chart decomposition of the literal true fixed-zero adjoint \(Q_N=\operatorname{Ad}U_N\) into its zero \emph{net deck} one-step contribution \(Z_N\) and the wrapped contribution \(H_N=Q_N-Z_N\), with every actual Weyl phase. This uses the whole ordinary centered residue chart, not a hard restriction to small physical labels. In particular a zero-net-deck step may pass outside the chart at intermediate lifted kick paths, as long as its final unreduced endpoint is the chosen centered label. Net wraps are counted by full steps.
+
+\textbf{Theorem.}
+Write the exact marked trace as
+\[
+                 \operatorname{Tr}(Z_N+wH_N)^m
+                              =\sum_{j=0}^m c_{m,j}w^j .
+\]
+Its coefficient \(c_{m,j}\) is the complete signed cyclic contribution with exactly \(j\) nonzero net-deck steps, including all actual histories of each such count. There are fixed \(c,c'>0\) such that, uniformly on positive Heisenberg bands,
+\begin{equation}
+  \sum_{0\le j\le c m/\log N}|c_{m,j}-\mathbf1_{\{j=0\}}|
+                      \le C m N^2 e^{-c'm}.
+ \label{eq:full-chart-deck-sparse-deletion}
+\end{equation}
+Thus the complete sparse-wrap contribution to the original unmarked second trace is only the scalar one up to arbitrary inverse powers, and contributes \(O(N^{-1})\) after canonical averaging. This counts actual quantum net-deck steps, not a Bloch character mask on classical winding displacements, and does not restrict intermediate label radii. The densely wrapping complement remains open.
+
+\paragraph{The exact integral lift and folding phases.}
+In the literal midpoint convention with physical bare label map \(A=S^T\), let \(\mathcal L_N\) be the infinite sine generator on the integer lattice \(\ell^2(\mathbb Z^2)\), with coefficient from \(l\) to \(l+k\)
+\[
+                   2N g_k\sin(\pi\Omega(k,l)/N),
+                  \qquad \Omega(k,l)=k_1l_2-k_2l_1 .
+\]
+It is bounded on both \(\ell^2\) and \(\ell^1\) by \(2N\sum|g_k|\). It is skew-adjoint on \(\ell^2\), since \(g_{-k}=\overline{g_k}\) and \(\Omega(k,l+k)=\Omega(k,l)\). Thus the genuine untruncated lifted step
+\(L_N=e^{\tau\mathcal L_N}\mathcal A\), \(\mathcal A e_l=e_{Al}\), is a unitary on the infinite Hilbert space and bounded on \(\ell^1\), where its Dyson series is absolutely convergent on each column. The label zero is an exact reducing scalar.
+
+Let \(\Lambda_N\) denote the actual centered representatives of \((\mathbb Z/N)^2\). The ordinary finite Weyls \(V_l=W(-Jl/N)\) satisfy the exact midpoint folding rule
+\begin{equation}
+        V_{l'+N\kappa}
+            =(-1)^{N\kappa_1\kappa_2}
+                       e(\Omega(l',\kappa)/2)V_{l'},
+         \qquad l'\in\Lambda_N,\quad e(t)=e^{2\pi it}.
+ \label{eq:full-chart-deck-fold}
+\end{equation}
+Use the linear map \(\mathcal R_N e_l=V_l\) on all integer labels, bounded from \(\ell^1\) to normalized Hilbert--Schmidt norm. The exact ordinary sine identity for unreduced labels gives
+\(\mathcal R_N\mathcal L_N=\mathcal L_N^{\rm fin}\mathcal R_N\) on coordinate vectors, where
+\(\mathcal L_N^{\rm fin}=iN[\operatorname{Op}_N(g),\cdot]\); boundedness extends this identity to \(\ell^1\) and gives its exponential version. The bare intertwining is exact by \(\operatorname{Ad}M_N V_l=V_{Al}\). Therefore \(Q_N V_l=\mathcal R_N L_Ne_l\). Expand the column and apply \eqref{eq:full-chart-deck-fold}:
+\begin{equation}
+      (Q_N)_{l',l}=\sum_{\kappa\in\mathbb Z^2}
+              (-1)^{N\kappa_1\kappa_2}e(\Omega(l',\kappa)/2)
+                                    (L_N)_{l'+N\kappa,l}.
+ \label{eq:full-chart-deck-exact-series}
+\end{equation}
+There is no truncation or independent intermediate phase in this absolutely convergent folding series.
+
+Define \(Z_N=P_{\Lambda_N}L_NP_{\Lambda_N}\), identified with the finite physical Weyl basis. These are exactly the \(\kappa=0\) entries in \eqref{eq:full-chart-deck-exact-series}; their complementary sum is \(H_N\). Since the former is an orthogonal endpoint compression of the true infinite unitary, \(\|Z_N\|\le1\), \(\|H_N\|\le2\). Both \(Q_N\) and \(Z_N\) fix and reduce the scalar, so \(H_N\) vanishes there. In the marked cyclic trace one chooses at each step a zero or nonzero deck entry of \eqref{eq:full-chart-deck-exact-series}; all internal net-endpoint terms of those entries are already the actual lifted coefficients. Absolute column convergence at each fixed \(N\) justifies their multiplication and summation. Hence the coefficients have the asserted complete signed interpretation.
+
+\paragraph{Dyadic zero-net-deck contraction without an aperture restriction.}
+Apply the exact literal zero-deck dyadic estimate on this lifted endpoint compression. In contrast to a finite physical compression, no no-wrap cutoff approximation is needed. Let \(r(l)=\max(|l_u|,|l_s|)>1/4\), \(|l|_*=|l_u|+|l_s|\), in the fixed adapted eigenvector coordinates of \(A\). With \(k(l)=\lfloor\log_2(4r(l))\rfloor\) use the diagonal weight
+\[
+ q(l)=
+ \begin{cases}
+       2^{4(k(l)+1)},&|l_s|\ge|l_u|,\\
+       2^{-4(k(l)+1)},&|l_s|<|l_u|.
+ \end{cases}
+\]
+On the full centered chart its condition number is \(O(N^8)\). The scalar is separate.
+
+For a lifted net kick jump \(u\) the endpoint equality is exactly \(l'=Al+u\). If \(|u|_*\le r(l)/20\), the literal eigenvalues \(5.828<\lambda<5.829\) give the dyadic block offsets: stable to stable in \([-4,-2]\), unstable to unstable in \([2,4]\), stable to unstable in \([-4,4]\), and never unstable to stable. Admit the entire corresponding block pairs, including their entries with larger jumps. There are at most twelve admitted blocks per row and column, and their constant weight ratio is at most \(2^{-8}\). Each entire unweighted block is a compression of the actual lifted unitary and has norm at most one. Block Schur therefore bounds the admitted weighted norm by \(12\cdot2^{-8}\).
+
+On every disallowed pair the jump magnitude \(x=|u|_*\) exceeds both \(r/20\) and \(r'/121\). The exact relative positive Dyson nonzero net jump moment at exponent \(.1\) is bounded by \(\exp(1200\tau |Al|_*)-1\) on each column, and by the corresponding inverse kick estimate on a row with input \(l'\). Both hold on the untruncated infinite kick. The dyadic weight ratio is at most \(384^4(1+r)^8(1+x)^4\), or its counterpart using \(r'\), and \((1+x)^4\le10^8e^{x/20}\). Charge the far jump against the exponential moment and retain \(e^{-r/2420}\) or \(e^{-r'/2420}\). The explicit source constants give weighted absolute sums below \(10^{63}\tau<.01\) in every such row and column. Restricting retained endpoints to \(\Lambda_N\) can only decrease those sums; all estimates are on full lifted blocks or rows, not dependent on a small physical aperture. Ordinary Schur yields
+\begin{equation}
+                 \|q Z_N q^{-1}|_{I^\perp}\|\le1/8 .
+ \label{eq:full-chart-deck-dyadic-norm}
+\end{equation}
+
+\paragraph{Complete signed count.}
+On the complex circle \(|w|=N^{-10}\), the actual bound \(\|H_N\|\le2\) and the polynomial condition of \(q\) give \(\|w qH_Nq^{-1}\|\le C N^{-2}\). Together with \eqref{eq:full-chart-deck-dyadic-norm} this gives weighted nonscalar norm at most \(1/7\). As the scalar is unchanged for every \(w\), finite trace invariance under similarity yields
+\[
+       |\operatorname{Tr}(Z_N+wH_N)^m-1|\le N^2 7^{-m}.
+\]
+Cauchy's coefficient bound for the exact polynomial therefore gives
+\(
+ |c_{m,j}-\mathbf1_{\{j=0\}}|\le N^2 7^{-m}N^{10j}
+\).
+Choose \(10c<\tfrac12\log7\), and sum over \(j\le cm/\log N\) to obtain \eqref{eq:full-chart-deck-sparse-deletion}. No bound on absolute individual word amplitudes or on the complementary deck-dense contribution is assumed. At the literal zero twist the sum of all marked coefficients at \(w=1\) is exactly \(|\operatorname{Tr}U_N^m|^2\); this is a deletion in that actual full signed trace, not an unmarking approximation.
+
+
+\subsubsection{Actual removal of densely wrapping histories with few nonlinear net kick jumps}
+
+In the exact full-chart lift, let a step from the centered label \(l\) have bare input \(Al\), net lifted kick displacement \(u\), and final unreduced label \(Al+u=l'+N\kappa\). A nonzero nonlinear net jump means \(u\ne0\), and a net-deck wrap means \(\kappa\ne0\). They are distinct labels on the actual physical contribution. Net displacement zero includes all elementary Dyson paths with canceling jumps.
+
+Let the exact two-marker matrix \(M_N(w,z)\) multiply each folded contribution by \(w^{\mathbf1_{\kappa\ne0}} z^{\mathbf1_{u\ne0}}\), and set
+\[
+               \operatorname{Tr}M_N(w,z)^m
+                        =\sum_{j,k=0}^m b_{m,j,k}w^jz^k .
+\]
+These are the true signed cyclic coefficients with their actual Weyl phases. There are fixed \(c_0,c_2,c_3>0\) such that for \(m\asymp N\)
+\begin{equation}
+ \sum_{j\le c_0m/\log N}\sum_{k=0}^m
+             |b_{m,j,k}-\mathbf1_{\{j=k=0\}}|
+                  \le C m^2 N^2 e^{-c_3m}.
+ \label{eq:wrap-active-bivariate-deletion}
+\end{equation}
+Furthermore the sum of the absolute \emph{net-history amplitudes}, already grouping elementary Dyson paths of the same full-step net displacement, over
+\begin{equation}
+            j>c_0m/\log N,qquad k\le c_2m/\log N
+ \label{eq:wrap-active-high-wrap-low-kick}
+\end{equation}
+is \(O(N^2 e^{-c_3m})\). Consequently the entire signed set with \(k\le c_2m/\log N\), irrespective of its net-deck count, contributes the scalar one plus an exponentially small error. The second estimate specifically treats a densely wrapping sector. Neither estimate evaluates the genuinely dense-active, dense-wrap remainder.
+
+\paragraph{True diagonal kick amplitudes at macroscopic labels.}
+Write \(K_N=\exp(i\tau N\operatorname{Op}_N(g))\). Its finite ordinary adjoint has diagonal coefficient
+\[
+                  k_N(l)=\operatorname{tr}_N(V_l^*K_N V_l K_N^*).
+\]
+For the macroscopic translation set \(\max_i|\delta_i|_{\mathbb T}\ge1/28\), where \(\delta=-Jl/N\) up to the fixed orientation, there is a fixed \(\gamma>0\) with
+\begin{equation}
+                           |k_N(l)|\le C N^{-\gamma}.
+ \label{eq:wrap-active-diagonal-kick}
+\end{equation}
+This is a uniform estimate for the actual translated relative kicks.
+
+Indeed their underlying classical map is, up to the reversed sign convention, \(G_\delta=T_{-\delta}\Phi T_\delta\Phi^{-1}\), with \(\Phi\) the literal analytic Hamiltonian flow for time \(t_0=\tau/(2\pi)\). Its periodic lifted displacement lies in a fixed small chart and is real analytic in the spatial and translation parameters. None of these relative maps is the identity. Specifically the fixed symbol has a Fourier coefficient at \((1,0)\) with real part \(1/20\) and coefficient at \((0,1)\) of modulus \(1/200\): these follow directly from the real \(r(q)/10\) term and the mixed \(p\)-term, respectively. Hence a nonzero Fourier coefficient of the vector-field difference \(X_g(x+\delta)-X_g(x)\) has modulus bounded below on the stated translation set by a fixed constant, using the coordinate whose circle distance is at least \(1/28\). The actual flow expansion has displacement
+\[
+ G_\delta(x)-x
+       =t_0\bigl(X_g(x+\delta)-X_g(x)\bigr)+O(t_0^2)
+\]
+in its small lift. The uniform explicit field and derivative bounds \(400,3000\) give a remainder at most \(10^{12}t_0^2\), much smaller than the first-order positive bound at the literal \(\tau=10^{-80}\). This proves the absence of a translation symmetry of the time map on that compact set.
+
+We include the uniform sublevel argument because pointwise nonidentity alone is not a trace estimate. At every spatial and translation parameter pair at least one spatial derivative of finite order of one displacement component is nonzero, else analyticity in the spatial variables would make the displacement identically zero for that translation. A nonzero derivative of total order implies a nonzero pure directional derivative of that order, by polynomial polarization. Continuity and compactness give a finite cover of local spatial rectangles and translation neighborhoods with one such derivative bounded away from zero, of order at most a fixed integer \(k_*\); a nonzero derivative of order zero is included. Rectangles can be chosen aligned with the respective fixed direction. On each line segment in a patch with derivative order \(k\ge1\), the sublevel set of absolute component size at most \(s\) has measure \(O(s^{1/k})\). To see this directly, \(k+1\) sublevel points separated by \(h\) would have kth divided difference \(O(sh^{-k})\), contradicting its uniform derivative lower bound if \(h=C s^{1/k}\). A maximal separated set has at most \(k\) points and covers the sublevel set by \(O(h)\)-length intervals. Integrate over the transverse variable and sum the finite cover. Thus, for some fixed \(\eta>0\),
+\begin{equation}
+         \operatorname{Leb}\{x:\operatorname{dist}(G_\delta x,x)\le s\}
+                                  \le C s^\eta
+ \label{eq:wrap-active-relative-sublevel}
+\end{equation}
+uniformly in those macroscopic translations.
+
+The actual fixed-time Weyl Egorov comparison holds uniformly for the translated kicks, since translations are exact and required smooth symbol derivatives are uniformly bounded. Acting on a coherent Gaussian at \(x\), the relative unitary has elementary Weyl defects \(O(N^{-1/2})\) at \(G_\delta x\), by applying this comparison to the two elementary Weyls and the ordinary Gaussian symbol defect bound. The receiving original Gaussian has the same order defects at \(x\). Comparing the corresponding two unitary phases in their inner product bounds its magnitude by \(C N^{-1/2}/s\) whenever the classical displacement is at least \(s\); elsewhere use one. In the exact normalized coherent trace identity the \(N^2\) grid centers carry weight \(N^{-2}\). Coupling them to their equal-area cells of diameter \(O(N^{-1})\) and using uniform Lipschitz continuity, the fraction of near-displacement centers is bounded by \eqref{eq:wrap-active-relative-sublevel} with radius \(s+C/N\). Choose \(s=N^{-1/4}\). The full normalized trace is at most \(C(s+C/N)^\eta+C N^{-1/2}/s\), proving \eqref{eq:wrap-active-diagonal-kick}. Only fixed-time propagation has been used here.
+
+\paragraph{The lifted coefficient and absolute active branching.}
+For any integer kick input \(q\), the zero-net-jump coefficient \((K_N^\infty)_{q,q}\) of the actual lifted sine unitary differs from its finite diagonal coefficient at the reduced label only by folded terms with net shifts \(N\kappa\), \(\kappa\ne0\). The diagonal input and output folding signs cancel for the zero shift. The exact global positive Dyson moment at exponent \(.1\) is \(e^{12\tau N}\) uniformly in input, so the other shifts have total absolute size \(O(e^{-cN})\). Therefore \eqref{eq:wrap-active-diagonal-kick} bounds the lifted zero jump whenever the reduced input is macroscopic, with a harmless smaller exponent.
+
+If a wrapped step has zero net kick, then \(Al=l'+N\kappa\) with \(\kappa\ne0\). Its reduced output has max norm at least \(N/28\): otherwise \(A^{-1}l'\) lies strictly in the centered chart, since \(\|A^{-1}\|_\infty=7\); integral invertibility and centering would force \(l=A^{-1}l'\) and \(\kappa=0\). Its true lifted diagonal kick hence loses a factor \(C N^{-\gamma}\). Every other zero-kick coefficient has modulus at most one, by lifted unitarity.
+
+At an active step, from any lifted kick input \(q\), the absolute sum of all possible net-jump coefficients is at most \(CN\). Indeed within \(|u|_*\le N\) there are \(O(N^2)\) possible output labels and their sum is \(O(N)\) by the unit column squared norm. Outside this region the same global exponential moment gives an exponentially small sum. No cutoff of the original marked trace is needed, and restrictions on output or deck only reduce this upper bound.
+
+\paragraph{Two independent complex marks.}
+Let \(G_0\) denote the finite zero-net-kick matrix: each centered input has the unique modulo-bare output with its actual zero-jump amplitude and central folding sign. It is a weighted permutation contraction. Thus the true finite active-marked step \(Q(z)=zQ+(1-z)G_0\) has norm at most three on \(|z|\le1\). Its zero-net-deck component is the exact lifted compression
+\[
+  Z(z)=P_{\Lambda_N}\bigl[zK_N^\infty
+                +(1-z)\operatorname{diag}K_N^\infty\bigr]
+                                 \mathcal A P_{\Lambda_N},
+\]
+also of norm at most three; the wrapped complement \(H(z)=Q(z)-Z(z)\) has norm at most six. All fix the scalar except the latter, which vanishes there. This is the exact bivariate polynomial \(M_N(w,z)=Z(z)+wH(z)\).
+
+On the literal full-chart dyadic similarity \(q\), the admitted unweighted blocks of \(Z(z)\) now have norm at most three, with the same weight ratio \(2^{-8}\) and degree twelve. A disallowed block contains no zero-jump entry, so its active-marking factor is only \(z\) and its weighted far row/column bound remains \(.01\). Therefore
+\[
+         \|q Z(z)q^{-1}|_{I^\perp}\|
+                          \le3\cdot12\,2^{-8}+.01<1/5.
+\]
+On \(|w|=N^{-10}\), the second contribution has weighted norm \(O(N^{-2})\) by the same condition \(O(N^8)\). Hence the complete nonscalar marked norm is at most \(1/4\) on the two circles for large \(N\). Double Cauchy extraction after exact scalar subtraction gives
+\[
+        |b_{m,j,k}-\mathbf1_{\{j=k=0\}}|
+                           \le N^2 4^{-m}N^{10j}.
+\]
+Choose \(10c_0<\tfrac12\log4\) and sum over the prescribed j range and all k, proving \eqref{eq:wrap-active-bivariate-deletion}. In particular this permits conditioning the sparse-wrap deletion on arbitrary subsets of nonlinear jump counts.
+
+For the wrap-dense set \eqref{eq:wrap-active-high-wrap-low-kick}, fix an initial centered label and a set of k active dates. Each remaining date has a deterministic bare output modulo \(N\). Every path in this set has at least \(c_0m/\log N-k\) zero-kick wrapped dates, each incurring the polynomial attenuation just proved. At each active date the absolute sum of all choices is at most \(CN\). Discard closure for an upper bound, and all other zero-kick amplitudes are at most one. The absolute sum for the fixed initial label and date set is therefore bounded by
+\[
+              (CN)^k(C N^{-\gamma})^{c_0m/\log N-k}
+\]
+with harmless integer floors. This argument first bounds the zero-kick factors along each admissible path, then enlarges the successive sums over active choices; it does not posit independent branches. Sum over at most \(N^2\) initial labels and \(\binom mk\) active date sets. For \(k\le c_2m/\log N\), date entropy is \(o(m)\), active branching logarithm at most \(c_2m+o(m)\), and attenuation logarithm at most \(-\gamma(c_0-c_2)m+o(m)\). Choose \(c_2<\gamma c_0/[4(1+\gamma)]\). After summing over k this is the claimed exponential absolute bound, for a possibly smaller positive \(c_3\).
+
+The two disjoint sectors exhaust sparse nonlinear counts, even at dense net wraps. The dense-active and dense-wrap residual remains distinct, and no conclusion about its full signed interference is claimed.
+
+\noindent\mbox{BGS-TRACE-1331}.
+\BgsSource{mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md}{Proof and scope}.
+
+
+\subsection{Complete matched net-deck itineraries and a strict subcubic bound}
+\label{sec:native-matched-deck-itineraries}
+
+\begin{theorem}\label{thm:native-matched-deck-itineraries}
+Use the literal \(N=41^n,\tau=10^{-80}\) fixed-zero one-copy \(Q=\operatorname{Ad}U_N\) and the exact full centered-chart net-deck decomposition of the preceding lifted sine theorem. Let \(L=e^{\tau\mathcal L_N}\mathcal A\) be the exact infinite lifted one-step unitary, \(\Lambda_N\) the centered integer label chart, and \(H_\kappa=\mathcal U_\kappa P_{\Lambda_N+N\kappa}L P_{\Lambda_N}\), where \(\mathcal U_\kappa\) folds the translated chart into the physical one with the exact midpoint scalar signs. Thus \(\sum_\kappa H_\kappa=Q\) and \(H_0=Z_N\). For a rooted deck word \(\mathbf k=(k_0,\ldots,k_{m-1})\), put
+\[
+            a_{\mathbf k}=\operatorname{Tr}(H_{k_{m-1}}\cdots H_{k_0}).
+\]
+For arbitrary inverse-power accuracy take \(J_N=\lceil240\tau N+C_D\log(2N)\rceil\), with sufficiently large fixed \(C_D\), and let \(R_N\) project onto paired centered labels with \(|\ell-\ell'|_*\le4J_N\), using the \emph{integer} difference, not its residue.
+Uniformly on positive Heisenberg bands \(m\asymp N\),
+\begin{equation}
+ \boxed{\quad
+ \sum_{\mathbf k}|a_{\mathbf k}|^2
+ =\operatorname{Tr}\big[(R_N(Q\otimes\overline Q)R_N)^m\big]
+                +O_D(N^{-D})
+ \le C N^{3-\delta_*},\qquad\delta_*>0.\quad}
+ \label{eq:native-matched-deck-identity}
+\end{equation}
+The established \(\delta_*=10^{-161}\) is admissible. The numerical bound is for the nonnegative left hand side. This is the complete matched-deck pairing sector, with arbitrary labels and nonlinear jumps in each constituent path. Its contribution to the equal-clock part of the squared canonical statistic, with bounded squared weights and normalization \(N^{-4}\), is \(O(N^{-\delta_*})\). It is not the squared coherent sum over unequal words.
+\end{theorem}
+
+\begin{proof}
+Every translated chart \(\Lambda_N+N\kappa\) is folded by a unitary onto the physical coefficient space \(\mathbb C^d\), \(d=N^2\), and the translated charts partition the infinite lattice. Since \(L\) is unitary,
+\(\sum_\kappa H_\kappa^*H_\kappa=I_d\) exactly.
+Equivalently the block-column map \(Vx=(H_\kappa x)_\kappa\) to the direct sum of copies of \(\mathbb C^d\) is an isometry. Its deck-resolved channel
+\(\mathcal E(X)=\sum_\kappa H_\kappa XH_\kappa^*
+=\operatorname{Tr}_{\rm deck}(VXV^*)\)
+is completely positive and trace preserving. In the ordinary auxiliary matrix trace norm it has induced norm at most one: partial trace is trace-norm contractive by duality with \(B\mapsto B\otimes I\). No Hilbert--Schmidt norm claim for the cut channel will be needed.
+
+Cut lifted Dyson paths at elementary total jump length \(J_N\); the actual lifted cutoff \(L^c\) has operator norm error
+\(\delta_N\le e^{12\tau N-J_N/10}\)
+by the exact global moment. Define the cut \(H_\kappa^c\) with precisely the same folding signs. Since the translated outputs are orthogonal before folding, their stacked map \(V^c\) satisfies \(\|V^c-V\|\le\delta_N\). The cut channel
+\(\mathcal E^c(X)=\operatorname{Tr}_{\rm deck}(V^c X(V^c)^*)\)
+therefore has induced trace norm at most \((1+\delta_N)^2\), and its difference from \(\mathcal E\) is bounded by \((2+\delta_N)\delta_N\) in induced trace norm by telescoping its two factors. Telescoping powers and taking the auxiliary superoperator trace in ordinary matrix units (each has trace norm and operator norm one) shows
+\[
+ |\operatorname{Tr}(\mathcal E^m-(\mathcal E^c)^m)|
+ \le d^2m(2+\delta_N)\delta_N(1+\delta_N)^{2m}=O_D(N^{-D}).
+\]
+Moreover the uncut word expansion of this trace is legitimate: \(\sum_{\mathbf k}H_{\mathbf k}^*H_{\mathbf k}=I_d\) by iterated trace preservation; hence
+\(\sum_{\mathbf k}|\operatorname{Tr}H_{\mathbf k}|^2\le d\sum_{\mathbf k}\|H_{\mathbf k}\|_{\rm HS}^2=d^2\).
+The channel trace is precisely \(\sum_{\mathbf k}|a_{\mathbf k}|^2\) by vectorization, and analogously for the cutoff.
+
+In a closed cutoff pair contributing to \(\operatorname{Tr}(\mathcal E^c)^m\) the two deck labels at each step are the same. Its exact unfolded endpoint equations are
+\[
+ \ell_{j+1}=A\ell_j+u_j-N\kappa_j,\qquad
+ \ell'_{j+1}=A\ell'_j+u'_j-N\kappa_j,\qquad
+ |u_j|_*,|u'_j|_*\le J_N.
+\]
+The integer difference \(x_j=\ell_j-\ell'_j\) is periodic and obeys \(x_{j+1}=Ax_j+u_j-u'_j\). Stable past and unstable future geometric sums give
+\[
+ \max_j|x_j|_*
+ \le\frac{\lambda+1}{\lambda-1}\max_j|u_j-u'_j|_*<4J_N ,
+ \qquad \lambda=3+2\sqrt2.
+\]
+Hence \(R_N\) removes no such closed path. Conversely, use arbitrary cutoff deck-label pairs in the complete monitored trace
+\( [R_N(Q^c\otimes\overline{Q^c})R_N]^m\),
+\(Q^c=\sum_\kappa H_\kappa^c\). The exact recurrence
+\[
+        N(\kappa_j-\kappa'_j)=Ax_j+u_j-u'_j-x_{j+1}
+\]
+has right hand side of adapted norm at most \(30J_N\) if all sites are retained, since \(\|A\|_*\le6\). At the fixed literal tiny coupling and large \(N\), \(30J_N<N/\sqrt2\), the minimum norm of a nonzero deck multiplied by \(N\). Thus the deck labels are equal at every date. These two path inclusions preserve every central Weyl scalar, including the conjugate factors. They give the exact cutoff identity
+\[
+ \operatorname{Tr}(\mathcal E^c)^m
+  =\operatorname{Tr}\big[(R_N(Q^c\otimes\overline{Q^c})R_N)^m\big].
+\]
+The true finite cutoff also satisfies \(\|Q-Q^c\|\le\delta_N\) by the same global physical Dyson estimate. Replacing its paired factors by the true pair in this monitored trace costs at most \(d^2m(2+\delta_N)\delta_N(1+\delta_N)^{2m}\) by ordinary unitary/contraction telescoping. This proves the equality of \eqref{eq:native-matched-deck-identity}.
+
+Identify the conjugate Weyl coefficient space linearly with the original by \(\overline X\mapsto X^*\); this intertwines \(\overline Q\) and \(Q\) and sends \(\overline{V_{\ell'}}\) to \(V_{-\ell'}\). Thus the paired matrix is the true balanced four-endpoint tensor, and the signed total label is \(\ell-\ell'\) modulo \(N\). The integer difference restriction \(R_N\) implies inclusion in a true fixed, sufficiently small broad signed-total aperture (its adapted radius is at most \(1000\tau N\) for large \(N\), with only fixed norm-equivalence changes). The restriction to integer difference rather than residue is essential to reverse deck uniqueness. The established strict subcubic monitored nuclear estimate applies to every subprojection of this larger aperture: its Schur or central-preconditioned singular trajectories give the same positive density cap and hard leakage bounds outside the smaller projection, hence outside the larger aperture as well; its remaining marginal uniformization and phase-space count use those weaker bounds. No inclusion of invariant permutations in the subprojection is needed for this upper estimate. Apply the actual nuclear norm \(C N^{3-\delta_*}\) at \(m\asymp N\) to the monitored true pair to get \eqref{eq:native-matched-deck-identity}. Summing \(O(N)\) equal clocks and dividing by \(N^4\) proves the stated contribution. Unequal deck words, different clocks, and cyclic quotient multiplicities are not controlled by this estimate.
+\end{proof}
+
+\paragraph{Macroscopic support of the wrapped transfer.}
+The nonzero-deck component \(H=\sum_{\kappa\ne0}H_\kappa\) is also exponentially localized to macroscopic Weyl labels on both sides. Indeed use a fixed small jump cutoff \(|u|_*\le j_0N\) for which the actual discarded column bound is \(e^{12\tau N-j_0N/10}\). Take \(r_0,j_0>0\) small enough that both \(\|A\|_*r_0+j_0\) and \(\|A^{-1}\|_*(r_0+j_0)\) lie within the centered-chart inradius. If the starting label is in the low aperture \(r_0N\), its unwrapped endpoint is centered, so a retained path cannot wrap. If the ending label is in that low aperture, \(A^{-1}(\ell'-u)\) is itself centered; since the starting integer label equals this vector plus \(NA^{-1}\kappa\), uniqueness of the centered representative again forces \(\kappa=0\). With \(P_{\rm macro}\) the complementary projection this gives \(\|H-P_{\rm macro}HP_{\rm macro}\|=O(e^{-cN})\) by the global absolute column estimate and finite dimension. Thus the remaining dense wrap residual is a genuine macroscopic return problem; this support fact alone supplies no signed cancellation.
+
+
+\noindent\mbox{BGS-TRACE-1332}.
+\BgsSource{mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md}{Proof and scope}.
+
+
+\subsection{A classical invariant distribution and the low-band
+coboundary obstruction}
+
+For the physical detector used above the obstruction to
+logarithmic-time averaging is not specific to scalar
+clock polynomials. It persists even when the corrective
+observable is allowed to be an arbitrary element of the
+whole ordinary low Weyl band.
+
+\begin{theorem}[Sharp low-band coboundary cost]
+\label{thm:native-low-band-coboundary-barrier}
+Let \(A_N=W_{(1,-2)}\) and let \(\mathscr L_{N,\beta}\)
+be the span of the ordinary centered Weyl operators of
+labels \(|v|_\infty\le N^\beta\).
+For a sufficiently small fixed \(\beta_0>0\) and every
+fixed \(0<\beta\le\beta_0\),
+\[
+ \frac{c_\beta}{\sqrt{\log N}}\le
+ \inf_{B_N\in\mathscr L_{N,\beta}}
+            \|A_N-(I-Q)B_N\|_{2,N}
+ \le\frac{C_\beta}{\sqrt{\log N}} .
+\]
+In particular no coefficient or norm bound on \(B_N\)
+is imposed.
+The underlying classical obstruction is a nonzero
+invariant distribution \(D_a\), for the physical
+character \(a(x)=e^{2\pi i(1,-2)\cdot x}\), satisfying
+\[
+ D_a((I-K)b)=0,\qquad D_a(a)>0,\qquad
+ \|P_{\le R}D_a\|_2\asymp\sqrt{\log(2+R)}
+ \quad (R\to\infty).
+\]
+Here \(K\) is the true classical Koopman unitary,
+\(P_{\le R}\) the ordinary Fourier projection, and the
+norm of the projected distribution is the norm of its
+finite coefficient vector. The distribution belongs to
+\(H^{-s}\) for every \(s>0\), but not to \(L^2\).
+\end{theorem}
+
+\begin{proof}
+\emph{The classical invariant distribution.}
+With the inner product linear in the test function,
+define
+\[
+ D_a(b)=\sum_{t\in\mathbb Z}
+                     \langle K^t a,b\rangle_{L^2},
+                    \qquad b\in C^\infty(\mathbb T^2).
+\]
+This series converges absolutely by the actual
+exponential H\"older mixing bound
+\(C e^{-c|t|}\|b\|_{C^\eta}\) for the fixed mean-zero
+character \(a\). Unitarity gives
+\(D_a((I-K)b)=0\) by exact index translation.
+The value \(D_a(a)\) is the actual classical spectral
+density of this character at angle zero, which is
+at least \(1/3\) by the zero-free Schur estimate used
+in Theorem~\ref{thm:native-optimal-soft-short-clock-filter}.
+
+For any projected Fourier band the individual projected
+norms satisfy
+\(\|P_{\le R}K^ta\|_2\le
+ C(1+R)^{C_1}e^{-c_1|t|}\), by mixing with each of the
+\(O(R^2)\) retained characters.
+Choose \(J_R=\lceil C_2\log(2+R)\rceil\) sufficiently
+large that the tail of these bounds over \(|t|>J_R\)
+is uniformly bounded. Absolute summability of the
+fixed character autocorrelations gives
+\[
+ \left\|\sum_{|t|\le J_R}K^ta\right\|_2^2
+ \le (2J_R+1)\sum_{t\in\mathbb Z}
+                                    |\langle a,K^ta\rangle|.
+\]
+Projection cannot increase this norm. Hence
+\(\|P_{\le R}D_a\|_2\le C\sqrt{\log(2+R)}\).
+Dyadic shells then give \(D_a\in H^{-s}\) for every
+\(s>0\), since \(\sum_j(1+j)2^{-2sj}<\infty\).
+
+For the reverse energy bound set
+\(b_J=\sum_{|t|\le J}K^ta\). Exact invariance gives
+\(D_a(b_J)=(2J+1)D_a(a)\) and the same correlation
+estimate gives \(\|b_J\|_2\le C\sqrt{2J+1}\).
+For every fixed \(p>s>0\), the compact smooth
+dynamics has the derivative estimate
+\(\|b_J\|_{H^p}\le C_p(2J+1)e^{C_pJ}\).
+Take \(J=\lfloor c\log R\rfloor\), with \(c>0\)
+sufficiently small for this chosen derivative order.
+Then
+\(\|(I-P_{\le R})b_J\|_{H^s}
+ \le C_p R^{s-p}(2J+1)e^{C_pJ}=o(1)\).
+The high-frequency pairing with \(D_a\) is \(o(1)\);
+the exact full pairing is at least \((2J+1)/3\).
+Finite Fourier duality thus gives
+\(\|P_{\le R}D_a\|_2\ge c'\sqrt{\log R}\).
+This proves the asserted sharp energy and non-\(L^2\)
+property.
+
+\emph{Classical low-frequency residual.}
+Write \(R=N^\beta\), \(R'=N^{\beta'}\), where
+\(\beta<\beta'<1/2\) are fixed.
+For any trigonometric polynomial \(b\) in the smaller
+band with \(\|b\|_2\le C\log N\), set
+\(r=a-(I-K)b\). By the fixed-time chain rule,
+\(\|Kb\|_{H^p}\le C_p R^p\log N\).
+For each fixed \(s>0\) choose \(p\) so large that
+\[
+ \|(I-P_{\le R'})r\|_{H^s}
+            \le C_p(R')^{s-p}R^p\log N=o(1).
+\]
+The distribution pairs with this tail by \(o(1)\).
+Invariance gives \(D_a(r)=D_a(a)\ge 1/3\), and
+the projected distribution norm bound gives
+\(\|P_{\le R'}r\|_2\ge c/\sqrt{\log N}\).
+
+\emph{Automatic quantum coefficient control.}
+Remove the scalar of \(B_N\), which does not affect
+its coboundary. Let \(P_R\) denote the exact nonzero
+ordinary Weyl projection, and \(D_R=P_R Q P_R\)
+on its range. The true dyadic-weight broad power
+bound remains valid after this smaller orthogonal
+label cutoff:
+\[
+ \|D_R^j\|\le
+        \min\{1,C(1+R)^8\,7^{-j}\}.
+\]
+Indeed the smaller band eventually lies inside the
+actual broad aperture, all no-wrap hypotheses
+persist, and the admitted-block and disallowed
+row/column estimates are preserved by compression.
+Thus \(\|(I-D_R)^{-1}\|\le C(1+\log(2+R))\),
+by summation of the powers. If a candidate residual
+has norm at most one, its projected identity is
+\[
+ (I-D_R)B_N=A_N-P_R\{A_N-(I-Q)B_N\}.
+\]
+It follows that \(\|B_N\|_{2,N}\le C\log N\)
+automatically. Candidates with larger residual already
+satisfy the claimed lower bound.
+
+Identify \(B_N\) with its ordinary Fourier symbol
+\(b\); their norms agree exactly in the retained band.
+The actual finite one-step Weyl Egorov estimate
+with a fixed finite derivative order gives
+\[
+ \|Q B_N-\operatorname{Op}_N(Kb)\|_{2,N}
+                    \le C N^{-1} R^{C_3}\log N .
+\]
+Choose \(\beta_0>0\) with \(C_3\beta_0<1/2\).
+Hence the quantum residual is the ordinary
+quantization of \(r\) up to an inverse power.
+The Fourier terms of \(r\) in the larger band \(R'\)
+quantize isometrically, with no aliasing.
+The absolute sum of the remaining Fourier coefficients
+is at most \(C_p (R')^{1-p}R^p\log N\) by
+Cauchy--Schwarz in dimension two and the preceding
+smoothness envelope. This is an inverse power for
+sufficiently large fixed \(p\). Each remaining
+harmonic quantizes to a unitary even if aliased.
+Consequently the actual residual norm is at least
+\(\|P_{\le R'}r\|_2-o(N^{-c})\) for some \(c>0\).
+This proves the lower bound for every candidate.
+
+For the matching upper bound take
+\(J=\lfloor c_\beta\log N\rfloor\) and the classical
+finite solution
+\[
+ b=\sum_{t=0}^{J-2}\left(1-\frac{t+1}{J}\right)K^t a,
+ \qquad
+ a-(I-K)b=\frac1J\sum_{t=0}^{J-1}K^ta .
+\]
+The residual has classical norm \(O(J^{-1/2})\).
+For every fixed derivative order its Sobolev envelope
+is \(C_p J e^{C_p J}\). Thus its truncation to the
+band \(R=N^\beta\) has inverse-power \(L^2\) and
+absolute Fourier tails, for a sufficiently small
+positive \(c_\beta\) and a suitable fixed \(p\).
+The classical residual of the truncated correction
+differs by an inverse power, by the unitary \(K\).
+Its ordinary quantization has the same residual
+norm up to an inverse power by the one-step
+Egorov and high-tail comparison just proved.
+This completes the matching bound.
+\end{proof}
+
+The exact stationary projection annihilates every
+quantum coboundary \((I-Q)B_N\). Since
+\(\gamma_{N,(1,-2)}\) stays bounded below, any
+upper bound for the stationary excess based on
+the sum of squared residuals of such low-band
+corrections is necessarily at least of order
+\(N/\log N\), even if the corrections are optimized
+in the entire indicated physical band. Over the
+unrestricted matrix Hilbert space the infimum
+of the same residual is exactly the stationary
+projection norm and may be much smaller. Neither
+the sharp logarithmic filter cost nor the
+coboundary obstruction is a lower bound on the
+true stationary excess or the unmarked canonical
+statistic. They identify a need for genuine
+high-band or longer-time control rather than
+further optimization of local correspondence.
+
+
+
+
+\paragraph{Sharp stationary absorption at the aperture area.}
+Let \(p_\Omega\) be the ordinary physical area of the
+fixed broad hard aperture \(\Omega\), and let \(\Pi\)
+denote the full \(N\)-dimensional exact stationary
+projection of \(Q\).
+If \(\mu_j\) are the eigenvalues of
+\(\Pi P_G^{(1)}\Pi\) on its range, then
+\[
+ \frac1N\sum_{j=1}^N|\mu_j-p_\Omega|
+       \le C_\tau
+         \left(\frac{\log\log N}{\log N}\right)^{1/6}
+       \longrightarrow0 .
+\]
+Indeed sandwich the exact centered ordinary Weyl
+projection by smooth ordinary multiplier symbols
+\(c_-\le {\bf1}_\Omega\le c_+\) with boundary thickness
+\(r\), values in \([0,1]\), and means \(p_\pm\).
+They can be taken as convolutions of the eroded and
+enlarged apertures with a nonnegative smooth mollifier
+of radius \(r\) and twice that buffer. Thus
+\(p_+-p_-=O_\tau(r)\), their means enclose
+\(p_\Omega\), and \(\|c_\pm\|_{H^k}\le C_k r^{-k}\).
+Their stationary compressions have the exact symbols
+\[
+ \Pi C_\pm\Pi=p_\pm I_N+
+       \sum_{v\ne0}\widehat c_\pm(v)
+                        (|W_{v,ij}^{\rm ord}|^2)_{ij}.
+\]
+The previously established actual spectral-row bound
+\[
+ N^{-1}\sum_{ij}|W_{v,ij}^{\rm ord}|^4
+ \le C(1+\log(1+|v|))\frac{\log\log N}{\log N}
+                         +Ce^{-c\log N/\log\log N}
+\]
+holds in the small polynomial ordinary label corridor.
+Weighted Fourier Cauchy--Schwarz gives
+\(\sum_v|\widehat c_\pm(v)|\sqrt{1+\log(1+|v|)}
+ \le C\|c_\pm\|_{H^2}\le Cr^{-2}\).
+Outside the corridor, the elementary bistochastic
+entrywise-square matrix has normalized
+Hilbert--Schmidt norm at most one, and summation of
+the smooth Fourier tails of any sufficiently high
+fixed order gives an inverse-power error, even with
+the finite aliases.
+It follows that the normalized trace-norm deviation
+of each smooth compression from its mean scalar is
+at most
+\(Cr^{-2}\sqrt{\log\log N/\log N}+O(N^{-\eta})
+ +Cr^{-2}e^{-c\log N/\log\log N}\),
+using the normalized Hilbert--Schmidt bound.
+Minmax sandwiches the ordered hard eigenvalues between
+the corresponding ordered smooth eigenvalues.
+Their mean absolute deviation from \(p_\Omega\)
+is therefore bounded by the sum of these two
+deviations and \(O_\tau(r)\).
+Choose \(r=(\log\log N/\log N)^{1/6}\).
+The invariant scalar line contributes only one
+eigenvalue, equal to one; it can be removed without
+changing this limiting empirical law.
+By the exact stationary absorption identification
+for the weak exterior mark, the same law holds
+for the first-order inward radial velocities of
+the stationary branches, or equivalently the
+compression of \(K_{\rm abs}\) to
+\(\ker H_{\rm eff}\).
+It establishes a density-one stationary radial
+absorption law at the geometric area, not the
+much smaller absolute stationary-excess
+estimate required for the unmarked canonical bias.
+
+
+\noindent\mbox{BGS-TRACE-1333}.
+\BgsSource{mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md}{Proof and scope}.

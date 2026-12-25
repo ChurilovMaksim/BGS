@@ -14,6 +14,16 @@
 
 Цель — строгий ответ именно для **неизменённого детерминированного отображения**, в том числе на масштабе времени Гейзенберга, а не для ансамбля случайных фаз. Гипотеза BGS при фиксированной связи и полное знаковое сравнение следов остаются открытыми. Репозиторий содержит доказательства вспомогательных результатов, точные конечные сертификаты, условные утверждения и контрпримеры к недостаточным стратегиям доказательства.
 
+## Недавняя полная теорема: одновременный квантовый шум и классические резонансы
+
+Для достаточно слабых фиксированных аналитических гамильтоновых возмущений гиперболических симплектических автоморфизмов тора полный шумовой квантовый спектр сходится к классическим корреляционным резонансам при $\epsilon_N\to0$ и $N\epsilon_N/\sqrt{\log N}\to\infty$. В частности, это включает логарифмический масштаб обратной размерности, обсуждавшийся [Нонненмахером в 2003 году](https://arxiv.org/abs/nlin/0301014). Масштаб резок как универсальная гарантия для указанного класса, включая арифметические последовательности линейных карт.
+
+- [Полный спектральный предел и резкий масштаб](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md)
+- [Количественный шумовой детерминант и релаксация](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md)
+- [Секторы настоящих нешумовых переходов и оставшаяся интерференция](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md)
+
+Исходная карта с фиксированной связью явно включена **при добавлении шума**. Её неизменённый нешумовой канонический предел остаётся самостоятельной открытой задачей. Исторический приоритет и универсальность для произвольных больших возмущений не утверждаются.
+
 ## Точная модель и цель
 
 Используется гиперболическая матрица отображения кота и заданный гамильтониан в квантовании Вейля по средней точке:
@@ -114,10 +124,12 @@ $$
 
 **[Общий аналитический резонансный закон](mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md).** Настоящие жёсткие квантовые компрессии сходятся в анизотропной следовой норме к классическому детерминанту корреляционных резонансов. [Одновременный предел гауссова шума](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) устанавливает полный шумовой спектральный предел для достаточно слабых аналитических гиперболических карт на логарифмическом масштабе обратной размерности, предложенном Нонненмахером (2003), и даёт арифметическое препятствие ниже порога для класса. [Точное сравнение](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) и [физическая мягкая селекция](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) отделяют результаты от открытой нешумовой канонической задачи.
 
+**[Полный количественный шумовой детерминант](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md).** Сходимость на всей комплексной плоскости, явная скорость в точной центральной калибровке и полный шумовой след на всех временах дополняют общий спектральный закон. [Резкий порог для линейной башни и препятствие шумовой экстраполяции](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) отделяют шумовой результат от нешумовой статистики. В настоящей карте [маркировка переходов по листам](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) и [совпадающие последовательности переходов](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) исключают целые разреженные и совпадающие секторы. Плотный несовпадающий остаток открыт.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1391 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1327.**
-Доказано в заявленном объёме: 1299; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1397 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1333.**
+Доказано в заявленном объёме: 1305; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -127,6 +139,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1333](mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier | proved |
+| [BGS-TRACE-1332](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | Complete matched net-deck itinerary sector and native subcubic bound | proved |
+| [BGS-TRACE-1331](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion | proved |
+| [BGS-TRACE-1330](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | Bare prime-power sharp noise scale and exact same-tower noise-response obstruction | proved |
+| [BGS-TRACE-1329](mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance | proved |
+| [BGS-TRACE-1328](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md) | Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility | proved |
 | [BGS-TRACE-1327](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | Actual stationary soft aperture selection and optimal short-clock filtering obstruction | proved |
 | [BGS-TRACE-1326](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) | Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases | proved |
 | [BGS-TRACE-1325](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold | proved |
@@ -137,12 +155,6 @@ $$
 | [BGS-TRACE-1320](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | Operator-norm bounded real transport flatness and full polynomial winding access | proved |
 | [BGS-TRACE-1319](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | Complete signed high-inside occupancy deletion for the original canonical second trace | proved |
 | [BGS-TRACE-1318](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | Strictly subcubic true broad Green rank by square-root marginal uniformization | proved |
-| [BGS-TRACE-1317](mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) | Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal | proved |
-| [BGS-TRACE-1316](mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | Sharp native one-copy quantum expander gap and short-word canonical readout | proved |
-| [BGS-TRACE-1315](mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank | proved |
-| [BGS-TRACE-1314](mathematics/fixed-map/native_relative_scalar_holonomy_and_fixed_Q_mixed_aperture_escape.md) | Relative scalar holonomy on signed apertures and two-sided fixed-map nonlinear escape | proved |
-| [BGS-TRACE-1313](mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) | Superlinear native holonomy centrality and necessity of a supermacro one-design library | proved |
-| [BGS-TRACE-1312](mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md) | Collision-conditioned graph Lyapunov gap and high-order localized physical packets | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

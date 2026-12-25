@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1391 registered claims: 1299 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1397 registered claims: 1305 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1281 claims)
+### TRACE family (1287 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2517,5 +2517,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1325` | **PROVED** | Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold |
 | `BGS-TRACE-1326` | **PROVED** | Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases |
 | `BGS-TRACE-1327` | **PROVED** | Actual stationary soft aperture selection and optimal short-clock filtering obstruction |
+| `BGS-TRACE-1328` | **PROVED** | Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility |
+| `BGS-TRACE-1329` | **PROVED** | Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance |
+| `BGS-TRACE-1330` | **PROVED** | Bare prime-power sharp noise scale and exact same-tower noise-response obstruction |
+| `BGS-TRACE-1331` | **PROVED** | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion |
+| `BGS-TRACE-1332` | **PROVED** | Complete matched net-deck itinerary sector and native subcubic bound |
+| `BGS-TRACE-1333` | **PROVED** | Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

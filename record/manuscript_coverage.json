@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "1e20d0b10b314811e4605b92d96846ed08425b29e8f281e9c76682aef9f31594",
+  "registry_sha256": "b513a3086ad3bb10839990b6e78125d3f45c3852eabea415116bb4008c909437",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1391,
-    "claim_sources": 1158,
-    "claims_with_prose_locator": 1245,
-    "claims_with_primary_source_breadcrumb": 485,
+    "claims": 1397,
+    "claim_sources": 1164,
+    "claims_with_prose_locator": 1251,
+    "claims_with_primary_source_breadcrumb": 491,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1391,
+    "claims_with_either_locator": 1397,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1662,
+    "maintained_topic_paths": 1668,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -50060,6 +50060,221 @@
       "formalization": [],
       "registered_boundary": "Actual density-one directed crossing velocity, exact positive soft aperture PSD excess comparison, full nonnegative-clock canonical detection bias bounded by C E_N/log N without angular-tail assumption. Actual E_N=O(N/log N), insufficient for required o(log N). Optimal positive short-clock filtering shows where the present method cannot reach the necessary stationary variance; no lower bound on E_N itself and no full canonical law.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1328",
+      "state": "proved",
+      "title": "Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility",
+      "source": "mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34385
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34386
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1324",
+        "BGS-TRACE-1325",
+        "BGS-TRACE-1327"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Full genuine noisy Fredholm determinant converges locally uniformly on the entire plane; exact centered convention gives O(N^-2+epsilon_N^2) rate and complete signed trace powers m delta r^-m, isolated resonance multiplicity displacement delta^(1/h). Full Gaussian noisy relaxation Theta(log(1/epsilon)) on all sufficient simultaneous scales. Actual detector Poisson susceptibility Theta(sqrt(log(1/epsilon))) and reciprocal residual obstruction uniformly in unit circle phase. No unmarked spectral limit or stationary excess lower.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1329",
+      "state": "proved",
+      "title": "Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance",
+      "source": "mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34444
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34445
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1324",
+        "BGS-TRACE-1325",
+        "BGS-TRACE-1328"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Portable hard Fredholm/noisy convergence and relaxation extend to sufficiently small time-dependent analytic Hamiltonian kicks under integrated Fourier moment, including finite products. For literal τ=10^-80 prescribed map the limiting classical nonscalar transfer has trace 10π τ+O(10^16 τ^2), hence at least one genuine nonzero resonance and actual noisy quantum limits are nonvacuous. No noise-free canonical conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1330",
+      "state": "proved",
+      "title": "Bare prime-power sharp noise scale and exact same-tower noise-response obstruction",
+      "source": "mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34584
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34585
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1325",
+        "BGS-TRACE-1326",
+        "BGS-TRACE-1328"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_general_noisy_cat_arithmetic_scale.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For bare cat with invertible first p-adic return lift, genuine noisy nonscalar spectrum collapses iff N epsilon→infinity on the prime-power tower; literal A^5 at p=41 verified. Honest bare A and A^5 on the same tower have complete noisy trace powers and all fixed derivatives superpolynomially indistinguishable in the proved noise regime yet distinct unmarked canonical bounds <23 and >50. Finite Gaussian variance response flat at zero; analytic small-z response is exact rare Weyl insertion, not controlled by strong noise data. No inference to nonlinear literal map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1331",
+      "state": "proved",
+      "title": "Actual full-chart net-deck marking and complete sparse nonlinear jump deletion",
+      "source": "mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34755
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34756
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-740",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1319",
+        "BGS-TRACE-1322"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual full fixed-zero Q has exact zero-net-deck plus wrapped decomposition on entire centered Weyl chart, zero component uniform dyadic gap. Complete signed histories with sparse net-deck wraps negligible apart from scalar. Complete sparse active nonlinear net-jump histories negligible even in dense-wrap sector by actual macro kick diagonal polynomial trace cap, bivariate marker and absolute counting. The residual is simultaneously dense wraps and dense active nonlinear jumps, not controlled by these theorems.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1332",
+      "state": "proved",
+      "title": "Complete matched net-deck itinerary sector and native subcubic bound",
+      "source": "mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34833
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 34834
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1318",
+        "BGS-TRACE-1321",
+        "BGS-TRACE-1331"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual complete matched net-deck word squared-amplitude sector equals true four-leg monitored paired trace on ordinary integer difference aperture after superpolynomial cutoff error. Exact Kraus isometry and no seam reverse implication; broad subcubic bound gives vanishing equal-clock matched-deck contribution O(N^-delta) to squared canonical. Large unmatched or distinct cyclic alignments and full unmarked limit remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1333",
+      "state": "proved",
+      "title": "Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier",
+      "source": "mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35112
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35113
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1327",
+        "BGS-TRACE-1328"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual classical detector invariant distribution has sharp sqrt(log R) low Fourier energy (not L²), giving sharp c/sqrt(log N) obstruction to arbitrary low polynomial-band ordinary Weyl Galerkin coboundary corrections, with no assumed coefficient bound. The empirical stationary hard-aperture absorption eigenvalues converge in normalized trace norm to physical aperture area, with quantitative logarithmic rate; this is a fixed-size radial slope result, not a microscopic unmarked bound. Positive noisy Poisson and short-time filters similarly do not solve the stationary excess. This is a proof-method barrier, not a lower bound for actual E_N or noise-free canonical conclusion.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -52040,6 +52255,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1328"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/general_prime_tower_full_pair_comb.md",
       "topics": [
         "fixed-map"
@@ -52055,6 +52279,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1248"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1329"
       ]
     },
     {
@@ -53056,6 +53289,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1330"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_bounded_lag_resolvent_tail.md",
       "topics": [
         "fixed-map"
@@ -53128,6 +53370,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1333"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
       "topics": [
         "fixed-map"
@@ -53152,6 +53403,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1274"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1332"
       ]
     },
     {
@@ -53708,6 +53968,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1211"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1331"
       ]
     },
     {
