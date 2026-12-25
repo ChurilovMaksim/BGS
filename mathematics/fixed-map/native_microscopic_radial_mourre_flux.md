@@ -1,0 +1,98 @@
+# Actual microscopic-total radial escape (Mourre-type) flux across all mesoscopic radii
+
+**Registry:** BGS-TRACE-1278.
+
+**Theorem.** Fix any sufficiently small positive σ<1/4. Write \(l=N^\sigma,\ u_+=N^{1-\sigma}\) and let \(P_R\) be the true centered total-label aperture with \(R\le N^a\) for some fixed sufficiently small a>0 depending on σ and the fixed literal map. There are exact nonnegative diagonal relative label cutoffs \(0\le I_N,J_N\le1\) and an exact selfadjoint finite tensor observable \(F_N\), with
+\[
+ \begin{gathered}
+  I_N=1\text{ on }C_1 l\le |v_1|\le u_+/C_1,\qquad
+  \operatorname{supp}I_N\subset[C_2 l,u_+/C_2],\
+  \operatorname{supp}J_N\subset[c_3 l,C_3 l]\ \cup\ [c_3 u_+,C_3 u_+],
+            \qquad \|F_N\|\le C\log N ,
+ \end{gathered}
+\]
+where the fixed positive factors may be chosen in the natural order so the inner interval is nonempty eventually. For the exactly actual bare-conjugated strobe \(\widetilde Q_N=D_AT_K\), every unit \(\psi\in P_R\) (arbitrary relative support) satisfies
+\[
+\begin{split}
+  \langle\psi,(\widetilde Q_N^*F_N\widetilde Q_N-F_N)\psi\rangle
+    \ \ge\ c\langle\psi,I_N\psi\rangle
+          -C\log N\big[\langle\psi,J_N\psi\rangle
+                             +\|(I-P_R)\widetilde Q_N\psi\|²\big]
+          -o(1).                                           \tag{1}
+\end{split}
+\]
+The error is uniform on the entire finite P_R unit sphere. This is a **one-step signed radial flux inequality on the actual microscopic transfer**, allowing all intermediate relative radii from \(N^\sigma\) to \(N^{1-\sigma}\), without assuming persistence in a shell, any relative band at input, or a long-time monitor.
+
+Consequently for a unit pseudoeigenvector of (C_N=P_R\widetilde Q_NP_R) at a unit circle phase z, with residual \(\epsilon=\|(C_N-z)\psi\|\),
+\[
+        \langle\psi,I_N\psi\rangle
+             \le C\log N\,[\langle\psi,J_N\psi\rangle
+                                       +\sqrt\epsilon]+o(1).       \tag{2}
+\]
+The same trace inequality holds for the entire generalized invariant spectral subspace E of (C_N) with eigenvalues of modulus at least (1-\epsilon), after replacing expectations by normalized traces on E. In particular a sequence of eigen/pseudoeigenvectors of boundary residual o(log^-2 N) whose relative labels are supported in the full inner mesoscopic interval is impossible. This does not exclude feeding from the low or high radial boundaries, or arbitrary near-unit subspaces of the broad physical Green aperture. It is an explicit radial *flux* constraint, not an additional selected monitor count.
+
+We use the independently audited exact one-scale rescaled Weyl chord calculus; the polynomial local-density and double-dyadic positive output summation in the independently audited radial slab proof (only its one-step shell-sum parts, which require no full annular input support for compact joint tests); and the actual cotangent limit's invariant covector frame.
+
+## 1. A continuous classical escape function with logarithmic size and uniformly positive radial derivative
+
+Use the physical **state convention** of the cotangent limit of \(\widetilde Q_N\) (the inverse of the pullback-map convention for its action on wavefunctions). Denote its base diffeomorphism by \(\mathscr G\) and covector map (C(x)=(D\mathscr G(x))^{-T}). It is the actual fixed uniformly hyperbolic perturbation in the tangent theorem. In the continuous oriented determinant-one covector frame write (v=Ue_u(x)+Ve_s(x)). The actual map multiplies the two frame coordinates by reciprocal positive factors \(\rho(x)\), \(\rho(x)^{-1}\), with a fixed lower bound \(\rho_0>1\) and upper bound \(\rho_1<\infty\). The frames are uniformly bounded with bounded inverse and are Hölder in base by the standard hyperbolic cone construction.
+
+For nonzero v set
+\[
+ s=\log\sqrt{U²+V²},\qquad t=\frac{U²-V²}{U²+V²}\in[-1,1].
+\]
+Along the continuous arithmetic scaling ((U,V)\mapsto(e^b U,e^{-b}V)), (0\le b\le\log\rho(x)), elementary differentiation gives (s'=t, t'=2(1-t²)). Hence for any positive offset (s-s_0\ge1/2),
+\[
+                       ((s-s_0)t)'=
+                               t²+2(s-s_0)(1-t²)\ge1.      \tag{3}
+\]
+This is uniform even on the two invariant lines; it avoids singular logarithms of either separate component. Put (s_0=\log l-C_0) with a sufficiently large fixed C_0 so (s-s_0\ge1) along all these arithmetic scalings of covectors with (|v|\ge l/C), for any one fixed enlargement factor C required below (frame norms and (
+ho_1) fixed). Thus the real function ((s-s_0)t) has true cotangent one-step increase at least (log\rho_0>0) at every such covector (without radial cutoffs), and magnitude O(log N) on the full prescribed mesoscopic range.
+
+Only smooth observables will be quantized. Approximate both continuous frame fields by smooth periodic convolution at physical scale (d=(\log N)^{-K_0}), for a fixed sufficiently large (K_0) so their uniform approximation is O(log^-3 N), using their fixed positive Hölder exponent. The frame determinant remains uniformly positive; dividing the new vectors by the square root of their determinant if desired preserves this bound and all derivative estimates. Every fixed derivative costs only a fixed power of log N. For fixed nonzero v the resulting two normalized functions t and (s-\log|v|) differ from their invariant-frame values by O(log^-3 N), uniformly in direction: they are smooth functions of the matrix and the unit direction on a compact set of uniformly invertible matrices. On the mesoscopic support the smoothed ((s-s_0)t) thus differs from the genuine function by O(log^-2 N), and its fixed derivatives in x and any *normalized radial* variable (v/r_j) bounded away from zero have polynomial-log bounds. This avoids differentiating the actual invariant distribution.
+
+Choose a real smooth radial cutoff (chi_N(v)), supported on ([l,u_+]) and equal to one on ([2l,u_+/2]), from fixed smooth profiles on the two endpoint scales. Let (G_N(v,x)=\chi_N(v)(s(v,x)-s_0)t(v,x)) with the smoothed frame. Its absolute value is ≤C log N, with the same polynomial-log rescaled derivative bounds on every fixed normalized annulus comparable to (r_jin[c l,C u_+]). A cotangent step changes the covector norm by factors in a fixed compact interval ([C_F^{-1},C_F]). Choose (I_N) supported on ([C_2 l,u_+/C_2]), identically one on ([C_1 l,u_+/C_1]), where (C_2>2C_F) and (C_1>2C_2). On the support of (I_N), both cutoff values for input and output equal one and (3) gives strictly positive gain. Choose (J_N) bounded by one and identically one on the two enlarged radial boundaries ([l/C_F,2C_2l]\cup[u_+/(2C_2),C_Fu_+]), supported in still fixed enlargements of them, so that all possibly negative cutoff effects are covered outside the positive interior. Then pointwise on the continuous actual cotangent variables,
+\[
+  G_N(\mathscr Gx,C(x)v)-G_N(x,v)
+                         \ge c I_N(v)-C\log N J_N(v)-o(1)  \tag{4}
+\]
+on the enlarged support of either term, with zero outside. Choose (I_N,J_N) smooth on the endpoint scales in physical relative directions; all fixed rescaled derivatives uniform. The sign convention in (4) is the forward physical *state* orientation of the actual Egorov relation, not the pullback acting on L² wavefunctions.
+
+## 2. A true finite observable and its one-kick symbol increment
+
+Use exact ordinary two-chord coordinates (u=v_1,w=v_1+v_2) and two conjugate centers (\theta_1,\theta_2); write (b=\theta_1-\theta_2, x=\theta_2). The integral pairing is (u\cdot b+w\cdot x) exactly. Introduce a fixed smooth total cutoff (\zeta(w/|u|)) equal to one near zero, supported in a fixed small normalized neighborhood of zero, and real valued. Define the real symbol in these actual coordinates
+\[
+          \mathcal F_N(u,w,\theta_1,\theta_2)
+                         =G_N(u,x)\zeta(w/|u|),
+\]
+with value zero off its mesoscopic relative support. Here |u| may be a fixed Euclidean norm; the symbol is smooth on its nonzero u support. Periodize the label coordinates in the centered torus with zero outside the small relative/total supports. The literal finite ordinary midpoint quantization (as in the one-scale theorem) of this real symbol, or its selfadjoint part (central conventions agree and any omitted Fourier alias tails are negligible), will be called (F_N).
+
+Precisely, choose a smooth squared dyadic partition (p_j(u)^2) of the enlarged mesoscopic support, with radii (r_j=2^j l) between fixed multiples of l and (u_+). Each term of this symbol localized by (p_j²) has fixed compact supports in ((v_1/r_j,v_2/r_j)) and all fixed derivatives in these normalized labels and centers at most a fixed power of log N. The actual one-scale AW comparison gives op error (O(r_j^{-1/2}\log^K N)), whose sum tends to zero for fixed σ>0. Its absolute value in frame order is bounded by (C\log N\) times AW of (p_j²), since its scalar size is bounded by that product. The latter is a diagonal Gaussian smoothing in u; it is at most the enlarged radial label projector plus (C e^{-c r_j}) by normalized Gaussian tails outside the enlarged support of margin (asymp r_j). These enlarged diagonal projectors have bounded dyadic overlap. Thus summing the positive upper and lower bounds gives (|F_N|\le C\log N) as claimed. This controls the whole actual finite operator, not just P_R.
+
+Apply the actual exact bare Weyl relabeling followed in the Egorov conjugation by the actual one-kick rescaled calculus to each of these finitely many (O(log N)) compact normalized symbols. The centered supports after the bare step remain fixed comparable annuli, and the exact bare linear coordinate/midpoint relabeling has no alias issue on them except the already arbitrary-power Fourier tails. The actual one-kick Egorov error per shell is (O(r_j^{-2}\log^K N)) by the explicit uniform finite-seminorm dependence of the reviewed one-scale proof; tails multiplied by the exact full CN generator remain negligible by a fixed sufficiently high Fourier order. Summation gives the true norm comparison of \(\widetilde Q_N^* F_N\widetilde Q_N-F_N\) with the quantization of the actual classical symbol increment
+\[
+              d_N=\mathcal F_N\circ\mathscr C-\mathcal F_N
+\]
+up to o(1). Here \(\mathscr C\) is the actual pair-product physical state step (kick then bare) in ordinary center and chord coordinates, not merely its cotangent limit. Each composed symbol still has compact normalized label support in a comparable enlarged radial shell: each actual torus diffeomorphism F and its inverse is globally Lipschitz, so the size of a small chord and its inverse image are comparable up to fixed constants. Output small total and comparable relative labels imply the other chord label is comparable and small as well; then its incoming size is too. Thus (d_N) vanishes outside enlarged relative ranges ([c l,C u_+]) and the second chord comparable to the first. This statement also holds if the relative cutoff is viewed as a fixed smooth function of centered labels, since all relevant charts are well inside the centered torus.
+
+One can therefore **repartition the actual increment at input** by a new smooth squared dyadic relative partition (p_j²) of these enlarged source supports, without error at the symbol level. The ordinary midpoint integer formula is linear in the underlying label and center symbol; its use at various normalized r_j just expresses the same ordinary midpoint evaluation, with the same true central convention and negligible tails. Every (p_j² d_N) has the same uniform compact normalized label support and polynomial-log derivative bounds. Consequently a second AW comparison of error (O(r_j^{-1/2}\log^K N)), summed over j, expresses its expectation as the sum of the positive squeezed-frame integrals of (p_j² d_N) up to o(1). Repartitioning after Egorov is important: we have not assumed that quantum amplitudes from different input radial sectors have no coherent cross terms.
+
+## 3. Uniformly small common chord mismatch and center difference for the relevant input integrals
+
+Choose (\kappa>0) small relative to σ, for example σ/20 reduced as needed. On the normalized source shells write (a=u/r_j, c=w/r_j\), with |a| bounded above and away from zero. Call the input point good when (|b|,|c|\le N^{-\kappa}). The actual classical increment (d_N) on every such good point differs by o(1), uniformly, from the cotangent increment in (4). To verify this directly, set b=c=0 first; the two physical endpoint pairs are the opposites at (x\pm\eta Ja/2), (\eta=r_j/N). Their kicked center is (\Phi_\tau(x)+O(\eta²)), and the normalized first chord is (J^{-1}D\Phi_\tau(x)Ja+O(\eta²)) by the ordinary central Taylor difference. In dimension two the symplectic derivative obeys (J^{-1}D\Phi\,J=(D\Phi)^{-T}). The other chord remains its negative, and the bare step acts exactly by the corresponding linear cotangent step. These are precisely the forward-state cotangent map of §1 (also verified in the tangent-limit source). The actual fixed-time rescaled pair map has uniformly bounded Lipschitz norm on compact normalized labels including η=0, as in the one-scale theorem. Perturbing from b=c=0 therefore changes its normalized chord and center outputs by (O(|b|+|c|+\eta²)). Its total output is likewise (O(|b|+|c|)) in normalized labels because it is exactly zero at b=c=0. On these good points both input and output total cutoffs equal one eventually, using the uniform positive lower bound on the relative chord size. The polynomial-log derivatives of (G_N) on comparable normalized annuli then change its values only by (O(\log^K N(N^{-\kappa}+N^{-2\sigma}))=o(1)). This proves the stated comparison and hence (4) for (d_N) at every good point.
+
+We control the omitted bad region by actual positive input integrals on arbitrary micro-P_R states. First their normalized total c-tail has small squeezed Husimi mass: on each relative shell insert a smooth positive total test equal to one outside (|c|\le N^{-\kappa}) and zero inside its concentric half-ball. Its diagonal quantization vanishes on exact P_R if (R\le N^a) with a<σ−κ. The Gaussian comparison, of scale (r_j^{-1/2}) in normalized c, bounds its expectation by (C r_j^{-1/2}N^\kappa); the same holds with the fixed relative test (p_j²) (both are label-only). Sum over j to get (O(N^{-\sigma/2+\kappa})=o(1/\log N)).
+
+For the center b-tail we use the actual polynomial local-density double-dyadic argument of the radial slab theorem §§1–2, but without assuming that ψ is itself slab-supported. Choose B=N^e for a fixed small e>0, ( e+\kappa<\sigma), and use all selected relative scales (r_jin[c l,C u_+]). At each r_j and center dyadic β≥B/r_j, the effective scale (L=r_j\beta\ge B). Take a sufficiently small a so (R\le N^a) obeys all both-near local-density guards (R\le L^{\gamma_*}, L \max(R,R_0)^{-D_*}\gg R) and analogous single-near macro guards at r_j≥c N^σ. The positive input joint tests (p_j²s(b/\beta)) are allowed on **arbitrary exact P_R states**, not only hard annulus inputs, by that theorem. Their positive localized output sums satisfy the exact double-scale upper bound as in radial slab §§1–2: bounded overlap first in Fourier center then by relative label, with the common outside-inverse-bare total mask; all error sums are (O((\log N) B^{-1/4}+l^{-1/4})=O(N^{-c'})) for some positive c'. Thus with \(\ell=\|(I-P_R)\widetilde Q_N\psi\|²\), the sum over j of the exact Fourier sandwiches (p_j S_{\mathrm{high}} p_j), where (S_{\mathrm{high}}) is a smooth highpass in b at physical radius (N^{-\kappa}), is at most (C\ell+O(N^{-c'})). Indeed its support can be chosen outside (N^{-\kappa}/2\gg B/r_j), covered by each shell's corresponding dyadic and macro tests. This conclusion is the pre-commutator sandwich inequality of that proof; **no support restriction on ψ was used in its derivation**, since only the compact joint input tests (p_j²s) and their common output sum were used.
+
+To convert this to the current one-scale AW frame, a smooth test of the form (p_j² S_{\mathrm{high}}(b)) has norm error (O(r_j^{-1/2}N^\kappa)) from its exact sandwich (p_j S_{\mathrm{high}}^\#p_j): expand the low-pass complement at scale (N^{-\kappa}) in ordinary center Fourier harmonics, their first absolute moment is (O(N^\kappa)). Each harmonic shifts the original two chord labels oppositely, i.e. the u coordinate at fixed w; the normalized Gaussian overlap error is (O(|l|/\sqrt{r_j})), the spatial midpoint and sandwich errors smaller as in the earlier tests. Sum the absolute weighted Fourier terms, including the negligible aliases. Thus the total squeezed AW input mass weighted by the radial partition on the bad b tails is at most (C\ell+O(N^{-c''})) for some c''>0, after reducing κ,a,e. Choose the smooth highpass equal to one outside the good b interval and similarly the c-majorizer; all tail statements then include the sharp complements. These bounds are uniform over arbitrary ψ∈P_R.
+
+## 4. Signed positive increment integration and near-unit flux
+
+On the good part of each normalized source shell, (4) and §3 give
+\(p_j² d_N\ge c p_j² I_N-C\log N p_j² J_N-o(1)p_j²\).
+Everywhere else the symbol is bounded in absolute value by (C\log N p_j²); the indicator of bad region is majorized by the two smooth tail tests described above. Integrate this pointwise inequality against that shell's exact positive squeezed frame, sum over j, and use §2's input-repartitioned actual AW norm comparison. The sums of the AW expectations of the label-only tests (p_j²I_N,p_j²J_N) differ by o(1) from the corresponding exact diagonal sums (same Gaussian derivative estimate; they have uniformly bounded rescaled derivatives), and the exact square partition sums to one on their supports. Also the sum of positive AW (p_j²\) has bounded norm as in §2, so the uniform o(1) pointwise comparison error remains o(1) upon integration. The two bad tails from §3 contribute at most (C\log N\ell+o(1)). This proves the exact actual inequality (1).
+
+For the compressed near-unit scalar residual, since \(\psi\in P_R\), \(\|C_N\psi\|\ge1-\epsilon\), so \(\ell\le2\epsilon\), and \(\|\widetilde Q_N\psi-z\psi\|\le\sqrt{2\epsilon}+\epsilon\). The exact bounded selfadjoint (F_N) gives the absolute expectation difference on the left of (1) at most (C\log N\sqrt\epsilon\) (unitarity and the unit phase). This proves (2). On the inner interval, (I_N=1) and (J_N=0) by choosing the interior interval constants with larger margin than the boundary supports; alternatively restrict to a slightly smaller interval still comparable at each end. Thus a unit vector supported there cannot have residual o(log^-2 N).
+
+For an arbitrary generalized invariant spectral subspace E of the true compressed (C_N) with eigenvalues of modulus ≥1−ε, put M=rank E. By the exact Schur/HS argument in the audited free residence spectral obstruction, (|(I-E)\widetilde Q_NE\|_{HS}²\le2\epsilon M). In particular the sum of the individual losses outside P_R over an orthonormal basis is at most 2εM, since E≤P_R. The projection trace-norm comparison (|\widetilde Q_NE\widetilde Q_N^*-E\|_1\le C\sqrt\epsilon M) follows by its rank at most 2M and exact squared HS difference twice that leakage. Thus the normalized trace of the left side of (1) is bounded above by (C\log N\sqrt\epsilon). Sum (1) over that basis and divide by M to obtain the same normalized trace inequality as (2), with all uniform errors unchanged. No normal or diagonalizable compression assumption is required. This is an actual whole-microscopic-band near-unit flux obstruction; controlling the upper/lower boundary pair-channel masses and the broad Green near-unit sector is an additional problem.

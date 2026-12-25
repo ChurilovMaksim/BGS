@@ -1,0 +1,3 @@
+# Reviewed external dependency impact refresh
+
+24 December 2026. Preserve the previous [review](../metadata_cache_refresh_20261224_trace1274/report.md), all primary-source observations, and sealed theorem contracts. Independently audited critical and supercritical coherent pairing union, full radial slab and signed microscopic radial flux use the previously admitted exact Gaussian/toroidal calculus, scalar mixing and finite-sector inputs. The shrinking full-diagonal free bridge uses the previously admitted Nonnenmacher exotic periodic product and norm result. No new external source or changed source observation is claimed. Direct and transitive closure recomputed; metadata identity is not a proof of the new theorems.
