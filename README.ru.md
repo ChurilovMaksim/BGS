@@ -98,10 +98,12 @@ $$
 
 **[Действительная квантовая щель точного стационарного сектора](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md).** Во всём точном двухкопийном стационарном дополнении доказана обратнологарифмическая голономическая щель в квантовой норме. Классическое спаривание близких индивидуальных пар доказано без ограничения числа уровней в кластере. Произвольные близкие к нулевому полному заряду кластеры остаются открытыми.
 
+**[Квантовая щель всех фиксированных степеней и независимые парные часы](mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md).** Точный стационарный квантовый зазор теперь доказан для любой фиксированной тензорной степени; независимые противоположные часы дают строгую нормовую оценку спаривания. [Плотные реальные кластеры близких зарядов](mathematics/fixed-map/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction.md) показывают, почему одной точной щели и равномерных маргиналей недостаточно для полного остатка.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1361 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1297.**
-Доказано в заявленном объёме: 1269; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1363 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1299.**
+Доказано в заявленном объёме: 1271; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -111,6 +113,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1299](mathematics/fixed-map/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction.md) | Dense actual near-zero charge clusters and a microscopic pair-measure dichotomy | proved |
+| [BGS-TRACE-1298](mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md) | All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints | proved |
 | [BGS-TRACE-1297](mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | Scale-resolved actual holonomy multiplicativity and noncentral curvature | proved |
 | [BGS-TRACE-1296](mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity | proved |
 | [BGS-TRACE-1295](mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md) | Exact algebraic independence of complete trace energies on an explicit lacunary native tower | proved |
@@ -125,8 +129,6 @@ $$
 | [BGS-TRACE-1286](mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) | Explicit native nonpair period-four broad trapped pseudospectrum beyond microscopic total bands, and genuine unitary revival comparison | proved |
 | [BGS-TRACE-1285](mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md) | Exact conservative microscopic elimination, native two-transitive Floquet monodromy and quadratic far-memory obstruction | proved |
 | [BGS-TRACE-1284](mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) | Exact complete unmarked fourth-moment and broad signed trace renewal with finite microscopic excursion memory | proved |
-| [BGS-TRACE-1283](mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | Every fixed nonzero classical and actual quantum total bandwidth has uniform finite-block mixing including arbitrary masks | proved |
-| [BGS-TRACE-1282](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ecfae79aebc5a7995ffa4b3d557887e80b9ab96b",
+  "source_blob_sha": "00fb2404ba9919c0e090fcd92ca425c5810b9780",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -43702,6 +43702,63 @@
       "boundary": "Actual loop characters multiply in operator norm at subcritical winding scales; genuine order-one noncentral commutator defect on a positive weight of the larger polynomial frame with one fixed nonzero-mean anchor. Fixed-by-submacro commutators vanish under explicit exponent limit. Even critical leading anti-Wick character products are asymptotically multiplicative in normalized Hilbert–Schmidt norm because the actual conjugacy has pointwise superlinear modulus almost everywhere. The true critical winding quantum correction remains uncontrolled; no gap for arbitrary near-charge clusters or signed statistic.",
       "evidence": [
         "evidence/research/native_holonomy_subcritical_multiplicativity_and_critical_curvature/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1298",
+      "title": "All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual inverse-logarithmic quantum norm gap on the entire exact stationary permutation complement for every fixed tensor degree, by coordinate interchange and complete Casimir. A single independently clocked same-sign pair or singleton is obstructed at uniform positive scale. For an independently clocked opposite-sign pair, collective holonomy defects imply quantitative norm pairing (with spectators); independently clocked subset intersections yield further exact lattice extraction and selected opposite-pair norm pairing. All statements retain explicit independent-clock hypotheses; no deduction of independent partial clocks or general coercivity from an arbitrary near total-charge cluster.",
+      "evidence": [
+        "evidence/research/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1299",
+      "title": "Dense actual near-zero charge clusters and a microscopic pair-measure dichotomy",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal actual spectrum has at least c r N^4 distinct four-endpoint nonzero charges near zero on the stated physical and slightly narrower scales, a transversal of size N−o(N) is necessary, and disjoint matching constructs exact-zero-charge complementary vectors with near-zero phase residual and uniform one-leg marginals up to o(1). Below Heisenberg scale rN²→∞ and Nr→0, a small transversal forces positive microscopic pair-measure divergence; conversely locally bounded pair mass forces a matching covering N−o(N). No small holonomy defect asserted, no weak point-process or canonical signed implication.",
+      "evidence": [
+        "evidence/research/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction/README.md"
       ],
       "verifiers": [],
       "formalization": [],

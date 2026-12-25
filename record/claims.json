@@ -34688,6 +34688,60 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1298",
+      "title": "All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297"
+      ],
+      "dependency_scope": "Independent proof checks of finite sign-spectrum interpolation, root-charge energy, CLR regular-representation gap, dimension-free graph form, Casimir and invariant span; explicit native reflection Fourier witness and torsion components; independent even-winding extraction, odd-character sign removal by quantum Gibbs high moments and rank clipping; finite subset intersections, roots-of-unity spectral filtering and spectator-fibre one-copy bound.",
+      "evidence": [
+        "evidence/research/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual inverse-logarithmic quantum norm gap on the entire exact stationary permutation complement for every fixed tensor degree, by coordinate interchange and complete Casimir. A single independently clocked same-sign pair or singleton is obstructed at uniform positive scale. For an independently clocked opposite-sign pair, collective holonomy defects imply quantitative norm pairing (with spectators); independently clocked subset intersections yield further exact lattice extraction and selected opposite-pair norm pairing. All statements retain explicit independent-clock hypotheses; no deduction of independent partial clocks or general coercivity from an arbitrary near total-charge cluster.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1299",
+      "title": "Dense actual near-zero charge clusters and a microscopic pair-measure dichotomy",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1189",
+        "BGS-TRACE-1292",
+        "BGS-TRACE-1296"
+      ],
+      "dependency_scope": "Independent check of short trace Fejér phase-arc cap, elementary pair-sum binning and Cauchy bound, exact distinct-charge counting, shared-label short-gap estimate, greedy matching and normalized eight-orientation state, and sub-Heisenberg positive pair-measure dichotomy.",
+      "evidence": [
+        "evidence/research/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Literal actual spectrum has at least c r N^4 distinct four-endpoint nonzero charges near zero on the stated physical and slightly narrower scales, a transversal of size N−o(N) is necessary, and disjoint matching constructs exact-zero-charge complementary vectors with near-zero phase residual and uniform one-leg marginals up to o(1). Below Heisenberg scale rN²→∞ and Nr→0, a small transversal forces positive microscopic pair-measure divergence; conversely locally bounded pair mass forces a matching covering N−o(N). No small holonomy defect asserted, no weak point-process or canonical signed implication.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
