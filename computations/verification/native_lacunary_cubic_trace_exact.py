@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact rational raw-symbol cubic trace coefficient replay; no spectral estimate."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions; run Python without -O/-OO.")
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 from fractions import Fraction as Q
 from itertools import product
 from collections import defaultdict
