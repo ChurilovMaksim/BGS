@@ -37599,6 +37599,77 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1416",
+      "title": "Sparse-mask norm control and a near-actual eigenphase cluster obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_structural_gap_near_actual_simple_cluster_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1388",
+        "BGS-TRACE-1411",
+        "BGS-TRACE-1412",
+        "BGS-TRACE-1415"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of sparse-mask centered Eulerian moment bound, random disjoint support row/column variance, rank correction, Schur gap stability, small generic phase perturbation and full canonical center averaging. Root discovered and Fresh independently checked the stronger phase-only construction, arc domination, exact eigenvector persistence and interpolation. No preservation of native exact arithmetic or stronger quantitative Egorov is claimed.",
+      "evidence": [
+        "evidence/research/native_structural_gap_near_actual_simple_cluster_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "A general sparse Bernoulli principal-mask norm estimate holds for polynomially flat unitaries. Two explicitly nonnative comparison perturbations of the actual literal Floquet unitary preserve polynomial flatness, stochastic and Cooperon operator gaps, annealed minor bound and density-one QE yet yield diverging canonical values and simple nonresonant spectra. The sharper eigenphase-only perturbation preserves every actual eigenvector and stays O(r/N) in operator norm for any sqrt(N) much smaller than r=o(N), while its V is at least c r²/N. This disproves sufficiency of qualitative eigenvector and near-unitary information, not BGS itself. The sparse-support comparison also obstructs an exponentially rare-in-N uniform constant-density mask norm failure bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1417",
+      "title": "Fractional inverse determinant moment and the radial annealed bound",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_fractional_inverse_determinant_annealed_radial_bound.md",
+      "dependencies": [
+        "BGS-TRACE-1411",
+        "BGS-TRACE-1412",
+        "BGS-TRACE-1366"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of the Poisson affine secant, first Fourier harmonic cap, global Haar phase Jensen and fractional moment comparison; root independently checked the identities including the Poisson-tilted Hadamard high-positive-moment obstruction. All scope and radius restrictions retained.",
+      "evidence": [
+        "evidence/research/native_fractional_inverse_determinant_annealed_radial_bound/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For any fixed radius r<1, the independent phase inverse determinant fractional moment E|det(I-rDM)|^{-2 gamma} is subexponential if gamma≤(1-r²)/(2r²); the full inverse-square moment is controlled for r≤1/sqrt(3). Fixed radial logarithm deviations have exponential probability bounds. A flat symmetric Hadamard Poisson tilt shows higher positive moments cannot generically remain subexponential. This does not control the all-radius inverse-square or the critical complete occupation coefficient.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1418",
+      "title": "Quantitative relative Poisson corridor at growing weak noise",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_quantitative_weak_gaussian_relative_poisson_corridor.md",
+      "dependencies": [
+        "BGS-TRACE-1414",
+        "BGS-TRACE-1415",
+        "BGS-TRACE-1409"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of short-log QE correlation bound, Fejér row arc estimate, Markov selection, good mean-drift column error and compensated telescope. Quantitative hypotheses are retained; no full unmarked result.",
+      "evidence": [
+        "evidence/research/native_quantitative_weak_gaussian_relative_poisson_corridor/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The good-row logarithmic-time QE estimates yield a quantitative density-one set with bad fraction O(L^{-1/6}) and column mean-drift error O(L^{-1/12}), L proportional to log N. Relative positive Poisson transfer holds for c_N much larger than L^{-1/12}+sL; compensated trace transfer for balanced and good selected pairs reaches gamma up to a fixed subthreshold multiple of log log N at s=gamma/N. This does not meet the strong-noise mixing threshold and does not provide a complete unmarked count.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
