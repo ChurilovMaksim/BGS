@@ -126,10 +126,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[Full quantitative noisy determinant](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md).** Entire-plane determinant convergence, an explicit centered-gauge rate and signed all-clock noisy trace transfer now accompany the general spectral law. [Bare prime-power threshold and exact noise-response obstruction](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) distinguish noisy information from original unmarked statistics. In the actual fixed map [full-chart net-deck marking](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) and [matched net-deck words](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) remove complete sparse and matched sectors. The genuinely dense unmatched residual still needs control.
 
+**[Genuinely large-wrap signed residual](mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md).** Uniform actual macroscopic kick coefficients and fractional dyadic contraction remove sparse large wrapped nonlinear jumps even in the full deck-amplitude squared norm. [Exact unitary deck fibres](mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) give two fixed peripheral modes at fixed dimension and an explicit short-log survival obstruction. [Actual weak-mark radial and angular laws](mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) determine global attenuation and subspacing RMS angular transport. The local unmarked N-normalized statistic remains open.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1397 registered claims; latest TRACE: BGS-TRACE-1333.**
-Proved at stated scope: 1305; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1401 registered claims; latest TRACE: BGS-TRACE-1337.**
+Proved at stated scope: 1309; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -139,6 +141,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1337](mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) | Actual full weak-mark radial attenuation law and subattenuation angular transport | proved |
+| [BGS-TRACE-1336](mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | Actual coherent near-gap compression and weak-mark rank saving | proved |
+| [BGS-TRACE-1335](mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md) | Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction | proved |
+| [BGS-TRACE-1334](mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md) | Actual large wrapped nonlinear jump deletion in signed and deck-word squared norms | proved |
 | [BGS-TRACE-1333](mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier | proved |
 | [BGS-TRACE-1332](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | Complete matched net-deck itinerary sector and native subcubic bound | proved |
 | [BGS-TRACE-1331](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion | proved |
@@ -151,10 +157,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1324](mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit | proved |
 | [BGS-TRACE-1323](mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | Actual exterior marking, stationary absorption and microscopic weak-mark localization | proved |
 | [BGS-TRACE-1322](mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) | Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil | proved |
-| [BGS-TRACE-1321](mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | Complete matched and cyclic-near itinerary sectors in the squared canonical statistic | proved |
-| [BGS-TRACE-1320](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | Operator-norm bounded real transport flatness and full polynomial winding access | proved |
-| [BGS-TRACE-1319](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | Complete signed high-inside occupancy deletion for the original canonical second trace | proved |
-| [BGS-TRACE-1318](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | Strictly subcubic true broad Green rank by square-root marginal uniformization | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

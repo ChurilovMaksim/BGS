@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1397 registered claims: 1305 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1401 registered claims: 1309 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1287 claims)
+### TRACE family (1291 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2523,5 +2523,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1331` | **PROVED** | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion |
 | `BGS-TRACE-1332` | **PROVED** | Complete matched net-deck itinerary sector and native subcubic bound |
 | `BGS-TRACE-1333` | **PROVED** | Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier |
+| `BGS-TRACE-1334` | **PROVED** | Actual large wrapped nonlinear jump deletion in signed and deck-word squared norms |
+| `BGS-TRACE-1335` | **PROVED** | Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction |
+| `BGS-TRACE-1336` | **PROVED** | Actual coherent near-gap compression and weak-mark rank saving |
+| `BGS-TRACE-1337` | **PROVED** | Actual full weak-mark radial attenuation law and subattenuation angular transport |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

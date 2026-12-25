@@ -1,0 +1,47 @@
+# Actual coherent near-gap compression and weak-mark rank saving
+
+**Registry:** BGS-TRACE-1336.
+
+## Coherent near-gap compression and weak-mark rank bounds
+
+The diagonal absorption estimates can be extended to coherent superpositions of nearby directed gap eigenoperators. This gives a genuine exceptional-rank estimate for weak exterior marking, without supposing that each marked eigenvector is close to a single unmarked gap eigenoperator.
+
+::: theorem
+[]{#thm:native-coherent-gap-compression label="thm:native-coherent-gap-compression"} Let $C_N$ be a fixed smooth positive ordinary total multiplier supported in the broad hard aperture, with scalar mean $c_0>0$, and let $\Pi_I$ denote the true $Q$-spectral projection onto a circular gap arc $I$, of rank $M_I$. For fixed $L_0$, uniformly over arcs of radius at most $L_0/N$, $$\|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2
+                         \le C_{L_0}N^2
+                              \frac{\log\log N}{(\log N)^2}.$$ All compressed-space Hilbert--Schmidt norms in this section are unnormalized. For any fixed $\kappa>0$, uniformly for arcs of diameter at most $1/(100H_N)$, where $H_N\to\infty$, $H_N\le c_*\log N$, one has $$\|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2
+               \le\kappa M_I+C_\kappa N^2 e^{-c_\kappa H_N}.
+ \label{eq:native-coherent-gap-1}$$ For $H_N=\lfloor c_*\log N\rfloor$ the error term in [\[eq:native-coherent-gap-1\]](#eq:native-coherent-gap-1){reference-type="eqref" reference="eq:native-coherent-gap-1"} is $C_\kappa N^{2-\delta_\kappa}$ with $\delta_\kappa>0$. If the positive ordinary soft box defining $\mathcal E_N$ has irrational side proportions, sufficiently small as before, the following separate relative bound holds on the same arcs: $$\|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2
+                         \le\kappa M_I+C_\kappa\mathcal E_N^2.
+ \label{eq:native-coherent-gap-2}$$
+:::
+
+::: proof
+*Proof.* Write $C_N=\sum_u\widehat c(u)\rho(W_u)$, where $\rho(W_u)X=W_u XW_u^*$ and all ordinary finite Weyl aliases are included. The smooth coefficient sequence has every weighted logarithmic moment. In the actual Floquet gap basis $E_{ab}$, put $S_I=\{(a,b):\theta_a-\theta_b\in I\}$. For a fixed nonzero $u$, denote by $r_{a,u}(h)$ the maximum row probability $\sum_{\theta_c\in J}|(W_u)_{ac}|^2$ over arcs $J$ of diameter at most $h$. Exact unitarity bounds every such quantity by one. The factorization $$\langle E_{ab},\rho(W_u)E_{cd}\rangle
+                    =(W_u)_{ac}\overline{(W_u)_{bd}}$$ implies, conditioning the squared sum on either endpoint, $$\|\Pi_I\rho(W_u)\Pi_I\|_{\rm HS}^2
+     \le\sum_{(a,b)\in S_I}
+                        \min(r_{a,u}(|I|),r_{b,u}(|I|)).
+ \label{eq:native-coherent-gap-3}$$ In particular only pairs with both endpoints exceptional can violate a given row threshold.
+
+For $H=\lfloor c_*\log N\rfloor$ the established actual spectral-row bound gives, throughout the small polynomial ordinary Weyl corridor, $$N^{-1}\sum_a r_{a,u}((100H)^{-1})
+  \le C(1+\log(2+|u|))\frac{\log(2H)}H
+                                 +Ce^{-c\log N/\log(2H)}.$$ On the indicated microscopic arcs, the true short-clock Fejér phase cap bounds each row degree of $S_I$ by $C_{L_0}N/\log N$. Insert these estimates into [\[eq:native-coherent-gap-3\]](#eq:native-coherent-gap-3){reference-type="eqref" reference="eq:native-coherent-gap-3"}, one endpoint being sufficient for this bound. Sum the resulting compressed operator norms by Hilbert--Schmidt Minkowski using the weighted square-root logarithmic Fourier moment of $c$. Outside the polynomial corridor the compression norm of each exact Weyl unitary is at most $\sqrt{M_I}\le N$; the arbitrary fixed-power smooth Fourier tail thus costs an inverse power. This proves the first assertion.
+
+For the relative bound we use the existing weighted logarithmic moment proof of the row estimate with $H=H_N$. It applies also at moment orders $p=O(H)$ for a fixed Weyl label $u$. Indeed the classical cylinder sub-Gaussian estimate holds at every integer moment order and the quantum product estimate uses only fixed derivative orders. For a product of at most $2p$ of the bounded averaged classical symbols and their conjugates, a fixed derivative order $k$ costs at most $C_k(1+p)^k E^k$, with $E=(1+|u|)e^{C H}$. The finite one-step Egorov errors and Moyal errors accumulate $O(p)$ times with exact contraction factors, with respective orders $N^{-2}(1+p)^2 E^7$ and $N^{-1}(1+p)^3E^6$; trace alias estimates also use only fixed derivatives. Taking $c_*$ sufficiently small gives a uniform inverse-power error even for $p=O(\log N)$. The resulting trace moment bound for $B_\vartheta=H^{-1}\sum_{j<H}e^{-ij\vartheta}Q^jW_u$ is $$\operatorname{tr}_N[(B_\vartheta B_\vartheta^*)^p]
+                    \le (C_u p/H)^p+CN^{-\eta}.$$ The exact positive Fejér diagonals, a grid of $O(H)$ centers, and spectral Jensen as in the row-cap proof give $$N^{-1}\sum_a r_{a,u}((100H)^{-1})^p
+              \le C_1^p H\{(C_u p/H)^p+CN^{-\eta}\}.$$ For any fixed row threshold $b>0$, take $p=\lfloor a_bH\rfloor$ with sufficiently small fixed $a_b>0$. Markov's bound shows that the number of rows with cap greater than $b$ is at most $C_{b,u}N e^{-c_{b,u}H}$; the inverse-power quantum error is absorbed since $H\le c_*\log N$. By [\[eq:native-coherent-gap-3\]](#eq:native-coherent-gap-3){reference-type="eqref" reference="eq:native-coherent-gap-3"} the squared compression has bound $b M_I+C_{b,u}N^2e^{-2c_{b,u}H}$. Truncate the smooth Fourier series to a finite set with tail an appropriately small fixed multiple of $\sqrt\kappa$, choose $b$ small in terms of the finite coefficient sum and $\kappa$, and sum the norms by Minkowski. This proves [\[eq:native-coherent-gap-1\]](#eq:native-coherent-gap-1){reference-type="eqref" reference="eq:native-coherent-gap-1"} uniformly in the arc center.
+
+For [\[eq:native-coherent-gap-2\]](#eq:native-coherent-gap-2){reference-type="eqref" reference="eq:native-coherent-gap-2"}, the irrational physical box proportions give strictly positive limiting dual Fourier weights $\gamma_{\infty,v}$ for every fixed integer $v$. The exact soft stationary excess identity reads $$e_a=\alpha_N\sum_{v\ne0}\gamma_{N,v}
+                  |\langle\psi_a,W_v\psi_a\rangle|^2\ge0,
+ \qquad \sum_a e_a=\mathcal E_N .$$ Every fixed ordinary smooth symbol $b_0$ can be approximated in finite Weyl operator norm by a fixed finite Fourier sum to arbitrary prescribed error $\eta_0>0$, using its absolute Fourier coefficient tail. On this finite sum the dual weights are eventually bounded below, and weighted Cauchy--Schwarz gives $$|\langle\psi_a,\operatorname{Op}_N(b_0)\psi_a\rangle
+                       -\textstyle\int b_0|
+                 \le C_{b_0,\eta_0}\sqrt{e_a}+\eta_0 .$$ For a fixed nonzero ordinary $u$, choose a fixed clock count $J$ sufficiently large that the absolutely summable classical autocorrelations give a Fejér row cap below $b/4$ in arcs of diameter $1/(100J)$. The actual row Fourier moments for these finitely many lags are diagonals of $Q^t W_u W_u^*$ in the matching convention. Actual fixed-time Egorov and product estimates approximate these by the corresponding fixed ordinary classical product symbols. Use the preceding finite Fourier estimate at each lag with small fixed error. The absolute Fejér row bound implies $r_{a,u}\le b$ whenever $e_a\le c_{b,u}$ for a sufficiently small fixed $c_{b,u}>0$. The number of other rows is at most $\mathcal E_N/c_{b,u}$. Equation [\[eq:native-coherent-gap-3\]](#eq:native-coherent-gap-3){reference-type="eqref" reference="eq:native-coherent-gap-3"} therefore gives $bM_I+C_{b,u}\mathcal E_N^2$. The same fixed Fourier truncation and summation prove [\[eq:native-coherent-gap-2\]](#eq:native-coherent-gap-2){reference-type="eqref" reference="eq:native-coherent-gap-2"}. ◻
+:::
+
+#### Near-unit weak-mark rank.
+
+Let $P=P_G-P_{\rm sc}$, $T=(I-sP)Q$ on the traceless space, and $s\asymp N^{-1}$. For any selected generalized invariant subspace $E$ of almost undamped marked eigenvalues with $1-|z|=o(N^{-1})$ and $|\arg z|=o(N^{-1})$, the proved weak-mark Schur lemma gives $\|PE\|_{\rm HS}^2=o(\dim E)$ and $\|(I-\Pi_I)E\|_{\rm HS}^2=o(\dim E)$, for a sufficiently slowly shrinking true arc of radius $\delta_N/N$, $\delta_N\to0$. Because $C_N\le P$ on the traceless space, the trace of $E$ on the spectral subspace of $\Pi_I C_N\Pi_I$ above $c_0/2$ is $o(\dim E)$, by the squared triangle leakage estimate. The low spectral subspace has rank at most $4c_0^{-2}\|\Pi_I C_N\Pi_I-c_0I_{\Pi_I}\|_{\rm HS}^2$. The outside spectral leakage is also $o(\dim E)$. Consequently the complete algebraic rank of these marked roots is $O(N^2\log\log N/(\log N)^2)$ unconditionally. The relative estimates [\[eq:native-coherent-gap-1\]](#eq:native-coherent-gap-1){reference-type="eqref" reference="eq:native-coherent-gap-1"},[\[eq:native-coherent-gap-2\]](#eq:native-coherent-gap-2){reference-type="eqref" reference="eq:native-coherent-gap-2"} replace that bound respectively by $$\kappa\{N+D_N^{\rm nz}(\delta_N/N)\}
+       +C_\kappa N^{2-\delta_\kappa},
+ \qquad
+ \kappa\{N+D_N^{\rm nz}(\delta_N/N)\}
+       +C_\kappa\mathcal E_N^2 ,$$ with any fixed $\kappa>0$ after rescaling constants. In particular the last bound is $o(N)$ if the true shrinking microscopic gap count is $O(N)$ and $\mathcal E_N=o(\sqrt N)$. These are marked-sector statements, not unmarked local pair laws.

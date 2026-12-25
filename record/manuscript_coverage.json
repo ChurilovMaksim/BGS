@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "b513a3086ad3bb10839990b6e78125d3f45c3852eabea415116bb4008c909437",
+  "registry_sha256": "c25591c890b135f82b516176d8cd5594bfe79d99ea36694a7f65ba74898eba4e",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1397,
-    "claim_sources": 1164,
-    "claims_with_prose_locator": 1251,
-    "claims_with_primary_source_breadcrumb": 491,
+    "claims": 1401,
+    "claim_sources": 1168,
+    "claims_with_prose_locator": 1255,
+    "claims_with_primary_source_breadcrumb": 495,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1397,
+    "claims_with_either_locator": 1401,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1668,
+    "maintained_topic_paths": 1672,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -50275,6 +50275,150 @@
       "formalization": [],
       "registered_boundary": "Actual classical detector invariant distribution has sharp sqrt(log R) low Fourier energy (not L²), giving sharp c/sqrt(log N) obstruction to arbitrary low polynomial-band ordinary Weyl Galerkin coboundary corrections, with no assumed coefficient bound. The empirical stationary hard-aperture absorption eigenvalues converge in normalized trace norm to physical aperture area, with quantitative logarithmic rate; this is a fixed-size radial slope result, not a microscopic unmarked bound. Positive noisy Poisson and short-time filters similarly do not solve the stationary excess. This is a proof-method barrier, not a lower bound for actual E_N or noise-free canonical conclusion.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1334",
+      "state": "proved",
+      "title": "Actual large wrapped nonlinear jump deletion in signed and deck-word squared norms",
+      "source": "mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35301
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35302
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1318",
+        "BGS-TRACE-1331",
+        "BGS-TRACE-1332"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "True actual uniform polynomial cap for every macroscopic kick transition, small wrapped jumps have inverse-power operator norm, and fractional positive dyadic similarity gives complete signed deletion of histories with at most c m/log N large wrapped nonlinear jumps (all unwrapped unrestricted). The sparse-large-wrap deck-word amplitude vector itself is exponentially small in l2, compatibly removing it from matched-deck squared bounds and polynomial-degree pairings. Genuinely dense-large-wrap unmatched interference remains open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1335",
+      "state": "proved",
+      "title": "Exact unitary deck fibres, two peripheral modes, and actual classical observation obstruction",
+      "source": "mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35436
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35437
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1313",
+        "BGS-TRACE-1321",
+        "BGS-TRACE-1332",
+        "BGS-TRACE-1334"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual matched-deck CP channel is bistochastic, its Fourier family consists of true unitary centred Bloch fibre adjoints, and for every fixed actual N its only peripheral modes are the exact two fixed scalar/traceless projectors. No dimension-uniform Heisenberg gap. Actual one-step semiclassical deck observation has atomless conditioned classical joinings despite sharing full deck word; many near-preserving singular directions at sufficiently short log times derived from entropy+frame. No near-unit algebraic or full canonical conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1336",
+      "state": "proved",
+      "title": "Actual coherent near-gap compression and weak-mark rank saving",
+      "source": "mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35663
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 35664
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1323",
+        "BGS-TRACE-1327",
+        "BGS-TRACE-1333"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_coherent_near_gap_aperture_compression_weak_mark_rank/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Actual arbitrary microscopic gap-cluster smooth aperture compression has unnormalized coherent squared HS bound O(N^2 loglog N/log^2 N) and stronger relative bounds using variable short-clock moment rare rows. Weak-mark local algebraic rank saving; conditional stronger estimates use true stationary soft excess and true local gap counts. No unconditional local O(N) count or original BGS law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1337",
+      "state": "proved",
+      "title": "Actual full weak-mark radial attenuation law and subattenuation angular transport",
+      "source": "mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 36055
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 36056
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1323",
+        "BGS-TRACE-1327",
+        "BGS-TRACE-1333",
+        "BGS-TRACE-1336"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_weak_mark_radial_area_and_angular_rms_subattenuation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any actual vanishing real weak mark s_N→0, all-root empirical radial attenuation converges to the physical hard-aperture area, with true global phase Haar and exact second-order Schur nonnormality constant. At microscopic marks s~1/N anomaly count has logarithmic saving. For s log^3 N→0, actual global unitary angular RMS coupling improves to o(s), hence o(1/N) at natural scale; local N-normalized counts and complete unmarked canonical remain unresolved.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -53379,6 +53523,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1336"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
       "topics": [
         "fixed-map"
@@ -53655,6 +53808,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1198"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_deck_fibres_peripheral_two_and_classical_observation_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1335"
       ]
     },
     {
@@ -54088,6 +54250,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1337"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md",
       "topics": [
         "fixed-map"
@@ -54394,6 +54565,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1192"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_large_wrapped_jump_complete_signed_and_deck_word_l2_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1334"
       ]
     },
     {
