@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1356 registered claims: 1264 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1359 registered claims: 1267 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1246 claims)
+### TRACE family (1249 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2482,5 +2482,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1290` | **PROVED** | Quantitative actual holonomy criteria and obstructions at small winding |
 | `BGS-TRACE-1291` | **PROVED** | Normalized signed multiset moments and power spreading from translated total bands |
 | `BGS-TRACE-1292` | **PROVED** | Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer |
+| `BGS-TRACE-1293` | **PROVED** | Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing |
+| `BGS-TRACE-1294` | **PROVED** | Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction |
+| `BGS-TRACE-1295` | **PROVED** | Exact algebraic independence of complete trace energies on an explicit lacunary native tower |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

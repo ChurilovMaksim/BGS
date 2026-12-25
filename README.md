@@ -94,10 +94,12 @@ The remaining issue is the distinct signed far-phase contribution of the full un
 
 **Actual gap poles and complete clock transfer.** [Physically filtered gap detectors](mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) now give exact local labelled angular coupling with individual displacement $O(N^{-2})$ and no additive hard-count loss; the signed canonical transfer error is $O(\log N/N^2)$. A sparse actual Weyl panel approximates all bounded Heisenberg-clock weights simultaneously. The angular law itself remains unresolved.
 
+The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) show why even exact fixed-winding constraints do not force pairing: a native classical invariant joining survives. [Centered state fluctuations](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) are Gaussian on random Heisenberg clocks, but the full statistic still depends on deterministic coherent trace-energy tails; weak Gaussian return laws alone cannot determine it.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1356 registered claims; latest TRACE: BGS-TRACE-1292.**
-Proved at stated scope: 1264; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1359 registered claims; latest TRACE: BGS-TRACE-1295.**
+Proved at stated scope: 1267; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -107,6 +109,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1295](mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md) | Exact algebraic independence of complete trace energies on an explicit lacunary native tower | proved |
+| [BGS-TRACE-1294](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction | proved |
+| [BGS-TRACE-1293](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing | proved |
 | [BGS-TRACE-1292](mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer | proved |
 | [BGS-TRACE-1291](mathematics/fixed-map/native_normalized_multiset_translated_total_band_power_spreading.md) | Normalized signed multiset moments and power spreading from translated total bands | proved |
 | [BGS-TRACE-1290](mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md) | Quantitative actual holonomy criteria and obstructions at small winding | proved |
@@ -120,9 +125,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1282](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks | proved |
 | [BGS-TRACE-1281](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap | proved |
 | [BGS-TRACE-1280](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius | proved |
-| [BGS-TRACE-1279](mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md) | Complete actual microscopic total compression subpower near-unit algebraic count and Heisenberg trace | proved |
-| [BGS-TRACE-1278](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) | Actual signed microscopic-total radial flux across all interior mesoscopic scales | proved |
-| [BGS-TRACE-1277](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | Exact monitored critical and logarithmically supercritical coherent pairing union trace two, with genuine conditioning barrier | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
