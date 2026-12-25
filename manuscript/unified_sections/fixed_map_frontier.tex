@@ -43903,3 +43903,652 @@ This last conclusion is not a once-counted union over alignments: a pair may qua
 
 \noindent\mbox{BGS-TRACE-1402}.
 \BgsSource{mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md}{Proof and scope}.
+
+
+\section{Mixed signed successor displacements and an earliest-generation transfer}
+\label{sec:mixed-earliest-generation}
+
+The bounded-forward transfer admits a related construction without a common direction of target arcs. It uses a single coordinate for each pending vertex, generated at its earliest temporal neighbor, rather than a separate coordinate for each incident arc.
+
+Retain the actual bare unitary \(M\) and \(p_*=\max|M_{uv}|^2\leq CN^{-c_0}\). For \(aN\leq m\leq bN\), let \(\pi\) be any target successor \(m\)-cycle on the original cyclic source positions with signed shortest lifts
+\[
+ \pi(r)=r+d_r,\quad d_{r+m}=d_r,\qquad
+ 2\leq |d_r|\leq m/2.
+\]
+In the antipodal case use one fixed sign convention. Thus no target edge agrees, even as an unordered position pair, with a source edge. Define \(h_{\rm abs}=m^{-1}\sum_r|d_r|\). The signed pair sum for the fixed permutation, with genuine changed-next-label tests, is
+\[
+ S_\pi=\sum_{\mathbf i}\prod_{r\bmod m}
+ M_{i_{r+1},i_r}\overline{M_{i_{\pi(r)},i_r}}\,
+                      \mathbf1_{i_{r+1}\ne i_{\pi(r)}}.
+\]
+All target occupations equal their source occupations.
+
+\begin{theorem}[Fully changed mixed-displacement bound]
+\label{thm:mixed-earliest-generation}
+For every such permutation,
+\begin{equation}
+ |S_\pi|\leq 2^m N^{2(1+h_{\rm abs})} p_*^{m/6}.
+ \label{eq:mixed-queue-individual}
+\end{equation}
+For every fixed \(0<\beta<\min(1,c_0/6)\) and \(h_{\rm abs}\leq\overline H\leq N^\beta\), the total sum of the absolute signed fixed-permutation contributions is \(O(e^{-cm\log N})\). The bound allows arbitrary mixtures of forward and backward displacements, with sparse long jumps. It is uniform over the Heisenberg interval and every real physical coupling.
+\end{theorem}
+
+\begin{proof}
+Use the periodic integer lift of the target permutation. Orient its edges temporally from the earlier to the later endpoint, and do the same for source edges, which are naturally forward. The factor on a temporal edge is an entry of \(M\) for a source edge, of \(\overline M\) for a forward target edge, and of \(\overline M^{\mathsf T}=M^*\) for a backward target edge. All are unitary with squared entries at most \(p_*\). The source has one incoming and one outgoing edge per vertex, and the target has undirected degree two. The restriction on displacements excludes a target/source duplicate unordered edge; the single target cycle, for \(m>2\), excludes reciprocal parallel target edges. There are exactly \(2m\) temporal edges per period, at most three outgoing from any date, including its source outgoing edge.
+
+For every integer vertex \(v\) let \(g(v)<v\) be its earliest temporal incoming neighbor. It exists because \(v-1\) is a source neighbor; it is unique by edge uniqueness. That edge is designated to generate the label of \(v\). Before processing date \(r\), keep a pending coordinate for every future or current vertex \(v\) with \(g(v)<r\leq v\). Its label was generated at \(g(v)\) and is consumed at \(v\). At a date \(r\), every outgoing edge to \(v\) either generates a new pending label (if \(g(v)=r\)), or has an already generated pending label at its endpoint (if \(g(v)<r\)). Write \(n_r,o_r\) for these numbers of new and old outgoing edges. There is exactly one generating edge per vertex, and \(2m\) total edges, hence
+\begin{equation}
+ \sum_r n_r=\sum_r o_r=m,\qquad n_r+o_r\leq3.
+ \label{eq:mixed-new-old-count}
+\end{equation}
+The current label \(x=i_r\) is always present. For each fixed value of the other pending labels, multiply the matrix entries on the old edges, a diagonal factor on \(x\) bounded by \(p_*^{o_r/2}\). If at least one new label is generated, copy \(x\) to that many input coordinates and apply the corresponding unitary factors to produce the new labels. This is an isometry. If no new labels are generated and there is no additional memory copy (to be described below), sum \(x\) against its old-edge entries. At least one such entry exists, since there is a source outgoing edge. One of these vectors is a row of a unitary, of norm one; all remaining entries cost at most \(\sqrt{p_*}\). The resulting local operator norm is at most \(p_*^{(o_r-1)/2}\). Creating an additional memory copy of \(x\) instead can only improve this bound, since its copy map is an isometry. Thus the general local norm bound is
+\[
+ p_*^{(o_r-\mathbf1_{n_r=0})/2}.
+\]
+From \eqref{eq:mixed-new-old-count}, at least \(m/3\) dates have \(n_r\geq1\), and so
+\[
+ \sum_r(o_r-\mathbf1_{n_r=0})\geq m/3.
+\]
+The product of local contraction bounds is therefore at most \(p_*^{m/6}\).
+
+We implement every genuine next-label mismatch, including backward comparisons. Expand
+\(\mathbf1_{i_{r+1}\ne i_{\pi(r)}}=1-\mathbf1_{i_{r+1}=i_{\pi(r)}}\),
+giving at most \(2^m\) terms. In each term implement its selected equalities by norm-one maps as follows. For any comparison of dates \(u<v\), if \(g(v)<u\), the later label \(i_v\) is already pending as \(i_u\) is consumed; impose their diagonal equality projection then. Otherwise copy \(i_u\) into an extra memory coordinate at date \(u\), retain it to the generating step \(g(v)\), and just after generating \(i_v\) impose equality and release the memory using the coordinate map
+\[
+ |x,y\rangle\longmapsto\mathbf1_{x=y}|y\rangle.
+\]
+This partial copy adjoint has norm one. It also applies if generation of \(i_v\) and the copy at \(u\) occur in the same step. Several required comparisons are handled by simultaneous isometric copies and successive equality-release maps. No memory coordinate is summed without its prescribed equality when released. Thus every equality term has the same upper bound \(p_*^{m/6}\) for its product of local operator norms.
+
+The periodic coordinate spaces may have varying dimension. At a cut they carry the pending vertex labels and the still-unreleased comparison memories. The chronological product over one period, followed by the periodic identification at the same cyclic cut, has trace equal to the corresponding equality-expansion word sum. In fact every vertex label is generated once and kept identically until consumption; the memory copies and equality masks specify exactly the required tests. The trace makes this assignment periodic, even for arcs or comparisons passing the seam. Conversely every cyclic label word satisfying those equalities defines exactly one consistent assignment of these coordinates. Each physical edge gives its unitary entry once, either on generation or as an old-edge factor. Thus the trace formula has no extra label multiplicity.
+
+Only the dimension at the selected trace cut matters. The total lifetime of the pending vertex labels over a period is
+\(\sum_v(v-g(v))\leq m+\sum_r|d_r|\),
+by bounding each earliest incoming distance by the sum of its temporal incoming distances. Count all possible comparison memories, before selecting an equality-expansion term. Each lives for at most the distance between \(r+1\) and \(\pi(r)\), hence their total lifetime is at most \(m+\sum|d_r|\) as well. There is consequently one cyclic cut at which the number of pending labels and all potential memories is at most \(2(1+h_{\rm abs})\). Choose this cut for every term; the cyclic trace can start there and intermediate dimensions do not enter its trace-norm bound. Taking the trace costs at most \(N^{2(1+h_{\rm abs})}\). Summing the at most \(2^m\) equality terms proves \eqref{eq:mixed-queue-individual}.
+
+Finally the number of signed displacement lists with sum of absolute displacements at most \(m\lfloor\overline H\rfloor\) is at most
+\(2^m{m\lfloor\overline H\rfloor\choose m}\leq(2e\overline H)^m\).
+This overcounts the single-cycle permutations and respects the chosen tie convention. The logarithm of the resulting all-certificate bound is at most
+\[
+ 2(1+\overline H)\log N+m\log2+m\log(2e\overline H)
+                                  +\tfrac m6\log p_*,
+\]
+which is \(-(\tfrac{c_0}{6}-\beta-o(1))m\log N\) in the stated range. This proves the theorem. Each pair preserves occupations, so its physical diagonal phases cancel exactly.
+\end{proof}
+
+The certificate distinction can be removed on the following additional, useful class.
+
+\begin{corollary}[Canonical sparse signed candidate lists]
+\label{cor:mixed-canonical-lists}
+For every cyclic position \(r\), fix a periodic list \(L_r\) of allowed signed shortest-lift successor dates, excluding the offsets \(0,\pm1\), and suppose \(|L_r|\leq D_N=o(\log N)\). Use the fixed antipodal convention in every list. Restrict to the above one-cycle permutations with \(\pi(r)\in L_r\), and require its chosen successor to be the earliest date in \(L_r\) carrying its chosen successor label. Assume the uniform mean-length bounds
+\[
+ (D_N+1)h_{\rm abs}=o(m),\qquad
+ \frac1m\sum_r\sum_{j\in L_r}|j-r|=o(m)
+\]
+on the permitted lists and permutations. Then the signed sum over this once-counted canonical relation is \(O(e^{-cm\log N})\).
+In particular the hypotheses hold for sparse lists in any polynomial signed displacement band \(|j-r|\leq N^\beta\) with \(\beta<1\) fixed, including bounded lists; they also allow sparse much longer individual arcs under the stated mean budget.
+\end{corollary}
+\begin{proof}
+For each chosen successor require \(i_j\ne i_{\pi(r)}\) whenever \(j\in L_r\) precedes \(\pi(r)\) in its lifted date order. Expand these comparisons in identity minus equality together with the original genuine mismatch tests. There are at most \(m(D_N+1)\) comparisons, hence \(\exp(o(m\log N))\) expansion terms. Implement the selected equalities by the same copy and release maps. Because
+\[
+ \sum_r\sum_{j\in L_r}|\pi(r)-j|
+    \leq D_N\sum_r |d_r|
+                  +\sum_r\sum_{j\in L_r}|j-r|=o(m^2),
+\]
+the average potential comparison-memory count, including the original mismatch memories, is \(o(m)\). The pending-label count obeys the same mean bound as before. Choosing one common minimal cyclic cut gives trace dimension \(N^{o(m)}\), and all local \(p_*^{m/6}\) bounds are unchanged. There are at most \(\max(1,D_N)^m\) candidate permutations, also negligible on this exponential scale. Thus their combined absolute signed fixed-permutation bounds are \(O(e^{-cm\log N})\).
+
+For a fixed source, two different retained permutations cannot give the same rooted target word. At the first differing positional traversal step from the common root, their shared preceding position is \(r\); two different successors in \(L_r\) cannot have the same label because both must be the earliest occurrence of that label in the list. Hence their next target labels differ. This proves exact once counting across the canonical permutations, without any substring uniqueness assumption. The restriction need not give a representative for every label-word target of the larger relation, so no unrestricted coverage assertion is made.
+\end{proof}
+
+These estimates handle dense non-involution topology with all \(m\) successors changed, and signed displacement of either orientation, by a local matrix-entry saving rather than long common segments. They do not estimate all dense permutations of large mean displacement, and do not yield convergence of the compensated canonical trace.
+
+\noindent\mbox{BGS-TRACE-1403}.
+\BgsSource{mathematics/fixed-map/native_fully_changed_mixed_signed_earliest_generation_queue.md}{Proof and scope}.
+
+
+\subsection{Arbitrary fully changed nonreverse certificates by a finite scalar network}
+The mixed-direction queue construction admits a further strengthening for individual certificates. Orient edges on a finite chronological line and contract from scalar to scalar, rather than periodically tracing over the pending-coordinate space. There is therefore no maximum displacement or queue-dimension loss.
+
+Retain the actual \(M=M_N\), \(p_*=\max|M_{uv}|^2\le CN^{-c_0}\), and \(m\asymp N\). Let \(\pi\) be any target \(m\)-cycle on the original positions with \(\pi(r)\notin\{r+1,r-1\}\bmod m\) for every \(r\). The source and target thus share no undirected edge. Keep the genuine changed-next-label masks. The signed positional-certificate subtotal is
+\[
+ S_\pi=\sum_i\prod_r
+ M_{i_{r+1},i_r}\overline{M_{i_{\pi(r)},i_r}}\,
+                       {\bf1}_{i_{r+1}\ne i_{\pi(r)}} .
+\]
+Then, without any displacement restriction,
+\[
+                    |S_\pi|\le N\,2^m p_*^{(m+4)/6}
+                                  =O(e^{-cm\log N}).
+ \tag{*}
+\]
+The physical phases cancel because occupations agree. Without the genuine mismatch masks the \(2^m\) factor is unnecessary.
+
+Orient the two cycles' edges forward in the finite chronological order \(0,\ldots,m-1\): the source seam becomes the transpose \(M^T\), other source edges use \(M\); target edges use \(\overline M\) or \(M^*\) as dictated by their direction. Every temporal edge thus carries a unitary entry with squared modulus at most \(p_*\). The underlying simple graph has degree four and \(2m\) edges. Each interior date has an earlier and later neighbor via the source path. Only date zero has no earlier neighbor; only the final date has no later neighbor.
+
+Generate the label at zero as the vector \(\sum_x|x\rangle\), of norm \(\sqrt N\). For every later vertex use the edge from its earliest earlier neighbor to generate its label, retaining its coordinate until consumption at that vertex. At date \(r\), the outgoing edges consist of \(n_r\) new edges generating labels and \(o_r\) old edges whose future labels have already been generated. The total new and old counts are \(m-1\) and \(m+1\), respectively. There are at most four outgoing edges at zero and three at any interior date; consequently the number \(f\) of dates with \(n_r\ge1\) satisfies \(f\ge(m-2)/3\).
+
+Conditioned on all common pending labels the old factors are diagonal entries in the consumed variable \(x=i_r\), each costing at most \(\sqrt{p_*}\) in norm. When at least one label is generated, copy \(x\) to the generating input coordinates and apply their corresponding unitaries. This is an isometry apart from the old-edge factors (additional memory copies are coordinate isometries too). When no label is generated at an interior date and no memory is created, consume \(x\) as the row of the product of old entries. There is at least one such entry; its unitary row has squared norm one, so this local row norm is at most \(p_*^{(o_r-1)/2}\). Creating memory instead can only improve this bound. At the final date consume the last coordinate by the all-ones row, of norm \(\sqrt N\). The total number of saved squared-modulus factors is at least
+\[
+ \sum_r o_r-\#\{r<m-1:n_r=0\}=m+1-(m-f-1)
+                                      =f+2\ge(m+4)/3.
+\]
+All intermediate maps are composed between their appropriate pending-coordinate Hilbert spaces. These may be huge, but their dimensions do not enter an operator-norm estimate of the product from scalar to scalar.
+
+Expand each genuine mismatch as identity minus equality, at most \(2^m\) signed terms. Equality between dates \(a<b\) can be imposed as a diagonal projection if the later label is already pending when \(a\) is consumed. Otherwise keep a coordinate-copy memory of \(i_a\) until the generating step of \(i_b\); release it by the map \(|y,z\rangle\mapsto\delta_{y,z}|z\rangle\), of norm one. If generation occurs at \(a\), copy and release in that step. Multiple comparisons use separate copies and successive releases. All memories are released before the finite end, since every later label is generated before its own consuming date. This scalar network sums the original labels exactly once: each physical label is generated once and retained until consumption; no independent label is introduced by copying; each equality is imposed exactly and each matrix entry occurs once. The source and target seam edges are already among the correctly oriented temporal factors. The operator-norm product for each expanded term is at most \(N p_*^{(m+4)/6}\), proving \((*)\). There is no closing trace dimension factor, even for arbitrarily large queue width.
+
+For a fixed deterministic candidate family of at most \(\exp(o(m\log N))\) such permutations, their total absolute signed certificate bound remains exponential-log small. More generally let each original date have at most \(D_N=o(\log N)\) allowed successor positions, anywhere on the circle excluding itself and both source neighbors, with a fixed order on each list. Require its chosen successor to be earliest in the list carrying its chosen label. These add at most \(mD_N\) inequality tests, implemented by the same finite equality-memory expansion. The factors \(2^{m(D_N+1)}\) and \(D_N^m\) are \(\exp(o(m\log N))\), without any memory-width penalty. The resulting canonical relation is counted once: at the first positional divergence of two permutations from the common root, both successor positions lie in the same ordered candidate list and cannot carry the same label while being the earliest representative. This is actual fully changed nonreverse cancellation with no displacement cutoff and a sparse-list once-counted extension. The factorial unrestricted family and shared/reverse-edge generalizations remain outside \((*)\).
+
+
+\noindent\mbox{BGS-TRACE-1404}.
+\BgsSource{mathematics/fixed-map/native_arbitrary_nonreverse_fully_changed_finite_order_scalar_network_decay.md}{Proof and scope}.
+
+
+\section{Complete physical Hamiltonian-noise trace mixing at shrinking time amplitudes}
+
+For the actual fixed map write $Q=\operatorname{Ad}U_N$ and $L=N\operatorname{ad}A_N$ on normalized Hilbert--Schmidt space. The unrestricted Hamiltonian-observation estimate gives $\|(Q-\zeta)X\|+\|[A_N,X]\|\ge c\|X\|/\log N$ for centered $X$ and $|\zeta|=1$. This estimate is quantitative without a Planck-band restriction. The Gaussian filter $J_\sigma=e^{-\sigma^2 L^2}$ is the exact average of $e^{itL}$ against a real centered Gaussian of variance $2\sigma^2$, and $e^{itL}Q=\operatorname{Ad}(e^{iNt A_N}U_N)$.
+
+\begin{theorem}\label{thm:complete-physical-gaussian-noise-mixing}
+For any chronological sequence $\sigma_j\ge\sigma>0$, there are fixed constants $K,c_1>0$ such that, for all sufficiently large $N$,
+\begin{align*}
+ \|J_{\sigma_m}Q\cdots J_{\sigma_1}Q|_0\|&\le 2^{-\lfloor m/M_N\rfloor},\qquad
+ M_N=\lceil K\log^2N(1+(N\sigma)^{-2})\rceil,\\
+ \big|\operatorname{Tr}(J_{\sigma_m}Q\cdots J_{\sigma_1}Q)-1\big|
+ &\le 2N^2\exp\big[-c_1m/(\log^2N(1+(N\sigma)^{-2}))\big].
+\end{align*}
+In particular the complete trace equals $1+o(1)$, uniformly on compact positive Heisenberg bands, if $N^3\sigma_N^2/(\log N)^3\to\infty$. This permits physical time standard deviations much smaller than $N^{-1}$, for example $N^{-3/2+\epsilon}$ for every fixed $\epsilon>0$.
+\end{theorem}
+\begin{proof}
+For centered $\|x_0\|=1$, let $x_{j+1}=J_{\sigma_{j+1}}Q x_j$, $e_j=Qx_j-x_{j+1}$, $\ell_j=\|x_j\|^2-\|x_{j+1}\|^2$. Positivity gives $\sum\|e_j\|^2\le\sum\ell_j\le1$. The scalar inequality $2u e^{-2u}\le1-e^{-2u}$ for $u\ge0$, applied by the spectral theorem of $L$ and $\sigma_{j+1}\ge\sigma$, gives
+\[
+ \sigma^2\|Lx_{j+1}\|^2\le \tfrac12\ell_j.
+\]
+This is an exact full-spectrum moment bound on each outgoing vector. Put $Z_\zeta=\sum_{j=1}^m\zeta^{-j}x_j$, omitting the arbitrary input. Telescoping gives
+\[
+ (Q-\zeta)Z_\zeta=\sum_{j=1}^{m-1}\zeta^{-j}e_j+\zeta^{-m}Qx_m-x_1.
+\]
+Circle Parseval and contractivity yield $\int\|(Q-\zeta)Z_\zeta\|^2d\zeta\le6$ and
+$\int\|[A_N,Z_\zeta]\|^2d\zeta=N^{-2}\sum_{j=1}^m\|Lx_j\|^2\le(2N^2\sigma^2)^{-1}$. Applying the unrestricted observation estimate, squaring and integrating therefore shows
+\[
+ \frac{c^2}{\log^2N}\sum_{j=1}^m\|x_j\|^2\le 12+(N\sigma)^{-2}.
+\]
+The norms decrease, yielding a contraction by $1/2$ at length $M_N$ for sufficiently large fixed $K$. Contractivity on the remainder gives the first assertion; the scalar is fixed exactly, and the centered dimension is $N^2-1$. This proves the trace bound. Indeed the assumed scale gives
+\[
+ \frac{N}{\log^3N(1+(N\sigma_N)^{-2})}
+ =\left(\frac{\log^3N}{N}+\frac{\log^3N}{N^3\sigma_N^2}\right)^{-1}\longrightarrow\infty,
+\]
+so the exponential beats every fixed inverse power of $N$ on the stated bands.
+\end{proof}
+
+Independence and the identity $\operatorname{Tr}_{\rm HS}\operatorname{Ad}V=|\operatorname{Tr}V|^2$ identify this trace with the exact expectation of $|\operatorname{Tr}[(e^{iNt_m A_N}U_N)\cdots(e^{iNt_1 A_N}U_N)]|^2$, where the $t_j$ are independent centered Gaussians of variances $2\sigma_j^2$. Thus the result concerns a genuinely randomized clock sequence. It is distinct from common-time averaging and from isotropic translation noise; it is not a fixed-time unmarked trace theorem.
+
+\begin{corollary}\label{cor:full-planck-gaussian-o-noise-time}
+For any sequence $\sigma_N\to0$, the full Planck adjacent-phase exclusion implies uniform centered norm convergence to zero for every $m\ge a/\sigma_N^2$, fixed $a>0$, and all chronological sequences of scales at least $\sigma_N$. For constant filters their centered spectral radii $r_N$ satisfy $(1-r_N)/\sigma_N^2\to\infty$.
+\end{corollary}
+\begin{proof}
+Otherwise a sequence of unit trajectories has end norm at least $q>0$. The same $Z_\zeta$ as above satisfies $\int\|Z_\zeta\|^2\ge mq^2$, $\int\|LZ_\zeta\|^2\le(2\sigma_N^2)^{-1}\le m/(2a)$, and $\int\|(Q-\zeta)Z_\zeta\|^2\le6$. Weight circle measure by $\|Z_\zeta\|^2/\int\|Z_\zeta\|^2$. Markov's inequality selects normalized centered $Z_\zeta$ with bounded full $L$-moment and vanishing phase residual, contradicting the full Planck theorem. A bounded subsequential ratio $(1-r_N)/\sigma_N^2$ would leave $r_N^{\lceil a/\sigma_N^2\rceil}$ bounded below, proving the last assertion.
+\end{proof}
+The qualitative corollary alone does not imply a noiseless or noisy trace limit in the weaker corridor, since the centered dimension may diverge. The quantitative theorem supplies the separate complete trace statement above, with its explicit scale condition.
+
+\noindent\mbox{BGS-TRACE-1405}.
+\BgsSource{mathematics/fixed-map/native_gaussian_hamiltonian_noise_complete_trace_microscopic_threshold.md}{Proof and scope}.
+
+
+\section{Microscopic regular-energy counts and the once-counted energy-near rotation relation}
+
+Let $a_i$ be the actual generator eigenvalues in an arbitrary orthonormal eigenbasis, and let $\mathcal C$ be the finite set of physical critical values of its symbol $g$. The critical-set analysis gives two vertical quadratic rails, with nonvanishing transverse coefficients, and finitely many isolated nondegenerate critical points. The actual transition probabilities $P_{ij}=|U_{ij}|^2$ in this basis obey the uniform bound $P_{ij}\le C_0N^{-c_0}$, including critical energies and degeneracies.
+
+\begin{lemma}[Regular Planck counts]\label{lem:regular-planck-energy-count}
+For fixed $D<\infty$ and sufficiently small fixed $\kappa>0$, uniformly over $\operatorname{dist}(E,\mathcal C)\ge\eta=N^{-\kappa}$,
+\[
+              \#\{i:|a_i-E|\le D/N\}\le C_D N^{3\kappa} .
+\]
+The count includes multiplicity.
+\end{lemma}
+\begin{proof}
+The nondegenerate isolated critical points give $|\nabla g(z)|\ge c|z-z_*|$, $|g(z)-g(z_*)|\le C|z-z_*|^2$ in local charts. At a rail $g-E_0=(q-q_0)^2H(q,p)$ with $H$ uniformly nonzero gives $|\partial_qg|\ge c|q-q_0|$ and the same quadratic value bound. Elsewhere the gradient is bounded away from zero. Consequently $\operatorname{dist}(g(z),\mathcal C)\le C|\nabla g(z)|^2$ for every sufficiently small gradient magnitude.
+
+The established short-time mixed graph for $e^{itNA_N}$ gives, uniformly for $|t|\le t_0$ with $t_0>0$ fixed sufficiently small,
+\[
+ \operatorname{Tr}e^{itNA_N}=N\int_{\mathbb T^2}a_t(z)e^{iNS_t(z)}\,dz+O(1),\qquad
+ \partial_tS_t=g(q,p+\partial_qS_t/(2\pi)),\quad S_0=0.
+\]
+Here $a_t,S_t$ are smooth periodic functions with bounded fixed seminorms. Indeed the mixed graph approximates each stripped plane-wave column in normalized lattice norm to $O(N^{-1})$ uniformly in its input momentum; averaging its diagonal elements gives the trace. The discrete double grid differs from the integral by a sum of nonzero Poisson aliases, which is $O_A(N^{-A})$ uniformly since $\nabla S_t$ is uniformly small, each alias has a gradient component at least $cN(1+|k|_\infty)$, and higher derivatives of the phase are $O_j(N)$. Repeated periodic integration by parts proves this summable bound.
+
+The relative gradient estimate near its zeros is essential. The mixed characteristics are $q'=-g_p(q,P)/(2\pi)$, $P'=g_q(q,P)/(2\pi)$, starting at $(q_0,p)$. In the mixed chart $z=(q(t),p)$ the exact identities are $S_q=2\pi(P(t)-p)$ and $S_p=2\pi(q_0-q(t))$: the second follows by differentiating the Hamilton--Jacobi equation in $p$ and integrating $dS_p/dt=g_p(q,P)$ along the characteristic. If $X=(-g_p,g_q)/(2\pi)$, the flow displacement is $tX(q_0,p)+O(t^2|X(q_0,p)|)$ by its fixed Lipschitz norm and Gronwall. The chart point differs from $(q_0,p)$ by $O(|t||\nabla g(q_0,p)|)$, so the gradient magnitudes are comparable at these points. It follows, for sufficiently small fixed $t_0$, that
+\[
+ c|\nabla g(z)|\le|\nabla(S_t/t)(z)|\le C|\nabla g(z)|,\qquad
+ |\partial_tS_t-g(z)|\le C|t||\nabla g(z)|^2.
+\]
+The latter estimate also follows directly from the eikonal equation and the Lipschitz gradient under the momentum shift. The fixed seminorms of $S_t/t$ extend smoothly through $t=0$.
+
+Choose a fixed nonnegative Schwartz function $F\ge1$ on $[-D,D]$ with smooth Fourier transform supported in $(-t_0,t_0)$ (a positive multiple of the squared Fourier transform of a sufficiently narrow smooth even nonnegative bump suffices). The spectral count is bounded by $\operatorname{Tr}F(N(A_N-E))$. Fourier inversion and the mixed graph express this as the integral with phase $N(S_t(z)-tE)$ and amplitude $N\widehat F(t)a_t(z)/(2\pi)$, up to $O(1)$.
+
+Set $r=c_*\sqrt\eta$ with small fixed $c_*>0$. Split by a smooth cutoff $\chi(\nabla g/r)$ equal to one for $|\nabla g|\le r$, zero for $|\nabla g|\ge2r$, with order-$j$ derivative bound $O_j(r^{-j})$. On its support the critical value and eikonal estimates give $\operatorname{dist}(g,\mathcal C)\le\eta/4$, $|\partial_tS_t-g|\le\eta/4$. Hence $|\partial_tS_t-E|\ge\eta/2$. Integrating twice in $t$ costs $O(N^{-1}\eta^{-4})$ including the prefactor $N$; the reciprocal phase derivative and its first two derivatives cost $O(\eta^{-1-j})$.
+
+On the complementary support $|\nabla g|\ge r$. For $|t|\le t_*=N^{-1+3\kappa}$ use the trivial bound $O(Nt_*)$. For larger $|t|$, apply twice the spatial integration-by-parts vector field $\nabla(S_t/t)/|\nabla(S_t/t)|^2$, smoothly cut to zero on $|\nabla g|\le r/2$. Its fixed derivatives of order $j\le2$ cost $O(r^{-1-j})$, and the differentiated amplitude costs $O(r^{-j})$. The two adjoint differentiations thus cost $O(r^{-4})$, giving absolute spatial integral $C(N|t|)^{-2}r^{-4}$. Including the prefactor and integrating yields $O(r^{-4}/(Nt_*))=O(N^{-\kappa})$. For $\kappa<1/4$ the small-gradient bound is also bounded, while $Nt_*=N^{3\kappa}$. This establishes the assertion uniformly in $E$.
+\end{proof}
+
+\begin{theorem}[Once-counted hybrid energy-near alignment]\label{thm:hybrid-planck-near-rotation}
+Fix $C>0$. There exist fixed $\kappa,\varepsilon>0$ such that the following exact ordered rooted pair relation has signed subtotal $m+o(1)$ uniformly on every fixed positive Heisenberg band: there is a cyclic relative alignment with at most $\lfloor\varepsilon m\rfloor$ comparisons failing the rule
+\[
+ i=j\quad\text{or}\quad
+ \operatorname{dist}(a_i,\mathcal C),\operatorname{dist}(a_j,\mathcal C)\ge N^{-\kappa},\qquad |a_i-a_j|\le C/N.
+\]
+Each pair is counted once regardless of qualifying alignments. Its canonical weighted limit is $4$. Removing ordinary cyclic rotations leaves signed subtotal $o(1)$ at each such clock.
+\end{theorem}
+\begin{proof}
+The projector of good comparisons retains all diagonal coordinates, fixes the scalar, and on centered space is supported in the fixed Planck commutator band. The hard chronological attenuation theorem applies to this finer mask uniformly. The same exact violation-date expansion as for the full Planck mask therefore gives subtotal $1+O(N^2(m+1)e^{-cm})$ for each fixed alignment, for all sufficiently small fixed $\varepsilon$. Summing over the $m$ alignments counts with multiplicity, giving $m+o(1)$.
+
+Suppose $x,y$ qualify for two distinct shifts. Matching comparisons through their common target labels shows that $x$ compares to a nonzero shift of itself outside at most $2J$ dates, $J=\lfloor\varepsilon m\rfloor$, with the enlarged relation obtained by replacing $C$ by $2C$. If one comparison is exact and the other unequal, the common label is regular; if both are unequal their energies obey the triangle inequality. If both are exact the labels agree. Thus for any earlier specified label $i$, the admissible enlarged-neighbor set has cardinality at most $D_0=1+C_1N^{3\kappa}$ by Lemma~\ref{lem:regular-planck-energy-count} for a regular center, and exact equality only otherwise. The next Markov transition into this set thus has probability at most $q_N=C_2N^{-c_0+3\kappa}$ uniformly, by the entry cap.
+
+For a fixed nonzero cyclic shift, its undirected constraint graph has maximum degree two and at least $m/2$ distinct edges, allowing duplicated two-cycle edges. After at most $2J$ deletions, orient the remaining edges from earlier to later chronological vertices. At least $m/4-J$ vertices have an earlier neighbor because each has indegree at most two. Fix one incoming edge at each such vertex. In chronological Markov revelation each of these forced slots costs at most $q_N$ conditioned on the preceding labels; no propagation of energy differences along connected components is used. The free initial sum costs at most $N$, the closing transition is bounded by one, and free subsequent slots cost at most one. Summing shifts and deletion subsets bounds the exact total squared path weight of ambiguous sources by
+\[
+ S_{\rm amb}\le mN\,2^m q_N^{m/4-J} .
+\]
+For any specified word in one alignment, at most $D_N=2^m N^J(1+C_1N^{3\kappa})^m$ partners qualify, in either direction: choose the violated slots, allow arbitrary labels there, and use the count or exact equality elsewhere. Cauchy--Schwarz on pairs with ambiguous source in this alignment gives absolute total weight at most $D_N(S_{\rm amb}\operatorname{Tr}P^m)^{1/2}$. With $\operatorname{Tr}P^m\le N$ its logarithm is at most
+\[
+ m\log N\left[3\kappa+\varepsilon-\frac{c_0-3\kappa}{2}(1/4-\varepsilon)\right]+O(m+\log N).
+\]
+First choose $3\kappa<c_0/64$, then small fixed $\varepsilon$ within the fixed-alignment corridor to make the coefficient negative. The error decreases superexponentially even after summing the $m$ shifts. Every multiply counted pair has ambiguous source; its excess multiplicity is bounded by these occurrences. This proves the once-counted subtotal. The full ordinary cyclic relation is included and already has subtotal $m+o(1)$ by Markov mixing and repetition removal; subtraction proves the distinct claim. The canonical weighting gives $\int t w(t)dt=4$.
+\end{proof}
+The regular-energy restriction concerns unequal comparisons only: it does not remove exact-label paths in the critical layer. Neither arbitrary unequal near-critical comparisons nor the dense unmatched coherent sector has been evaluated. The unmarked fixed-time canonical statistic remains open.
+
+\noindent\mbox{BGS-TRACE-1406}.
+\BgsSource{mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md}{Proof and scope}.
+
+
+\section{Arbitrary successor permutations and shared-edge propagation}
+\label{sec:arbitrary-successor-certificates}
+
+We combine finite-order scalar contraction with forward and reverse intact-segment propagation. In this way no displacement restriction is needed for an individual positional certificate. The estimate does not sum over the factorially many arbitrary certificates.
+
+Retain the actual bare unitary \(M=M_N\), with
+\[
+ P=|M|^2,\qquad \|P-J_N\|_{2\to2}\leq\rho<1,\qquad
+ p_*=\max P_{uv}\leq C N^{-c_0}.
+\]
+Also let \(C_{uv}=M_{uv}\overline{M_{vu}}\) be the Cooperon and
+\(R_{\mathrm{rev},uv}=|C_{uv}|\) its nonnegative symmetric majorant. The established irreversibility deficit and centered stochastic gap give a fixed \(r_0<1\) with
+\begin{equation}
+ \|R_{\mathrm{rev}}\|_{2\to2}\leq r_0.
+ \label{eq:all-permutation-reversal-gap}
+\end{equation}
+Indeed \(R_{\mathrm{rev}}\) has row sums at most one, and its quadratic deficit on the constant unit vector \(u=N^{-1/2}\mathbf1\) is bounded below by the irreversibility certificate. For a nonnegative unit vector \(x=\alpha u+y\), the geometric--arithmetic mean inequality and centered \(P\) gap give
+\[
+ 1-x^{\mathsf T}R_{\mathrm{rev}}x
+             \geq (1-\rho)\|y\|^2.
+\]
+When \(y\) is small, the triangle inequality applied to
+\((I-R_{\mathrm{rev}})^{1/2}x\) instead gives a fixed deficit from that of \(u\); here \(\|I-R_{\mathrm{rev}}\|\leq2\). These two cases prove \eqref{eq:all-permutation-reversal-gap}, since the absolute quadratic form is dominated by the corresponding nonnegative-vector quadratic form.
+
+Write \(\sigma(r)=r+1\bmod m\) for the source successor. For a target positional \(m\)-cycle \(\pi\), let \(p\) be the number of shared unordered edges between the two Hamiltonian circles and \(k=m-p\). A target root is some original position, fixed before assigning labels. Its circuit amplitude does not depend on that choice. A genuine changed-successor test, imposed wherever \(\pi(r)\ne\sigma(r)\), is
+\(\mathbf1_{i_{\pi(r)}\ne i_{\sigma(r)}}\).
+Every reordered target has the same occupations, so the physical diagonal kick phases cancel from its pair amplitude.
+
+\begin{theorem}[Finite scalar bound with partial shared edges]
+\label{thm:partial-shared-finite-generation}
+For any target cycle \(\pi\), with the genuine tests or without them, its fixed positional signed subtotal \(Z_\pi\) satisfies
+\begin{equation}
+ |Z_\pi|\leq N2^m p_*^{(m+4-p)/6}.
+ \label{eq:partial-shared-certificate-bound}
+\end{equation}
+The factor \(2^m\) is not needed when there are no inequality tests. In particular, a fixed positive fraction of nonshared unordered edges gives decay \(\exp(-cm\log N)\) uniformly for \(aN\leq m\leq bN\).
+\end{theorem}
+
+\begin{proof}
+Orient both source and target temporal edges from the earlier to the later position in the finite order \(0,\ldots,m-1\); the source seam is thus carried by \(M^{\mathsf T}\). Each original edge factor is an entry of a unitary matrix, transposed or conjugated according to orientation. Merge the two factors at every shared unordered edge. A merged matrix \(B\) is a Hadamard product of two unitaries, so
+\(\|B\|\leq1\) by the coordinate-copy compression of their tensor product. Its entries are bounded by \(p_*\), and its row and column norms by \(\sqrt{p_*}\). An unmerged edge has unitary matrix and maximum entry \(\sqrt{p_*}\).
+
+The simple graph after merging is connected by the source circle and has \(2m-p\) distinct edges. Every vertex except the first has an earlier source neighbor. Generate each later vertex's label once, at its earliest temporal neighbor, and keep it until consumption. As in the finite-order scalar transfer, begin with the free initial vector of norm \(\sqrt N\), and end with the all-ones row vector of norm \(\sqrt N\). At a vertex, outgoing temporal edges either generate new label coordinates or use already generated pending labels. The latter factors multiply diagonally in the consumed label.
+
+Let \(t_{\rm new}\) be the number of merged generating edges, and \(f_{\rm un}\) the number of processing dates with at least one unmerged generating edge. There are \(m-1\) generating edges. Counting shared edges twice as physical factors, the number of old factors is \(m+1-t_{\rm new}\). Each old physical factor gives an entry bound \(\sqrt{p_*}\).
+
+At a date with a new unmerged edge, the columns of its unitary give orthogonal copies of the consumed label. The new-output map therefore has norm bounded by the product of the maximal column norms of the other new edge matrices, gaining \(\sqrt{p_*}\) for each merged new edge. If all new edges are merged, the Gram matrix of the copied-output map is the Schur product of their positive semidefinite column Gram matrices. They are contractions, with diagonals at most \(p_*\); by the positive Schur multiplier bound this gives the same square-root savings except for at most one merged new factor. An additional comparison memory copy only improves this bound by making the columns orthogonal.
+
+At a nonfinal date with no new edges, at least one old outgoing edge exists, because the source has a later neighbor. Consume its label by the row of old entries. One unmerged row has norm one; if only merged rows are present, one has norm at most \(\sqrt{p_*}\). In either case the loss relative to the previous entry bounds is at most one factor \(\sqrt{p_*}\). If \(f\) is the number of dates with a new edge, the total number of such losses, including all-merged new dates, is at most
+\[
+ (m-f-1)+(f-f_{\rm un})=m-1-f_{\rm un}.
+\]
+Thus the gain in units of \(\sqrt{p_*}\) in the complete scalar contraction is at least
+\[
+ m+1-t_{\rm new}+t_{\rm new}-(m-1-f_{\rm un})
+                   = f_{\rm un}+2.
+\]
+There are \(m-1-t_{\rm new}\) unmerged generating edges, with at most three at every interior date and four at the first. Hence
+\(f_{\rm un}+2\geq(m+4-t_{\rm new})/3\geq(m+4-p)/3\).
+The two scalar endpoint norms together cost \(N\); all intermediate operations are rectangular maps and their dimensions introduce no further factors.
+
+For a changed-label inequality expand it as one minus equality. Each equality is enforced by a diagonal projection if both labels are already pending, or by copying the earlier label into an auxiliary memory until the later one is generated, then releasing by the norm-one map \(|x,y\rangle\mapsto\mathbf1_{x=y}|y\rangle\). Such memory creation only improves the stated local norm bounds. This is an exact scalar contraction: every physical label has one generating edge, all old factors are included on consumption of their earlier label, and the equality copies introduce no other choices. The at most \(2^m\) terms give \eqref{eq:partial-shared-certificate-bound}. For a positive fraction of nonshared edges, \(p_*\leq CN^{-c_0}\) yields the claimed exponential-logarithmic decay.
+\end{proof}
+
+\begin{theorem}[Uniform exponential cancellation of nonidentity genuine certificates]
+\label{thm:all-nonidentity-permutation-certificates}
+For every nonidentity positional target cycle \(\pi\ne\sigma\), with genuine changed-next-label tests imposed at all positional changes, the actual signed fixed positional certificate satisfies
+\[
+ |Z_\pi|\leq e^{-cm}
+\]
+uniformly for \(aN\leq m\leq bN\) and all sufficiently large \(N\). If a fixed positive fraction of unordered source edges is nonshared, Theorem~\ref{thm:partial-shared-finite-generation} gives the stronger exponential-logarithmic bound. Moreover the sum of absolute signed certificate contributions over all configurations with \(1\leq k\leq\kappa m/\log m\) missing unordered source edges, and all target roots, is \(O(e^{-cm})\) for sufficiently small fixed \(\kappa>0\). The pure reversed cycle has the same exponential bound.
+\end{theorem}
+
+\begin{proof}
+When \(k=0\), the target is either the source or its pure reversal: these are the two directed Hamiltonian traversals of the given unordered source circle. The former is excluded. The latter is bounded absolutely by \(\operatorname{Tr}R_{\mathrm{rev}}^m\leq N r_0^m\), even before the mismatch restrictions. For \(k>0\), delete the missing unordered source edges. This gives \(k\) consecutive intact path segments, each of length \(\ell_a\geq1\) positions, with sum \(m\). The target must traverse every such path intact in one of its two orientations (a singleton uses the forward convention). Write \(s_a,e_a\) for original first and last labels.
+
+A forward segment has internal kernel \(P^{\ell_a-1}\). Its last label is also its target exit. Its outgoing original edge and outgoing target edge compare the source next start and the next target entrance labels, which differ by the true-mismatch test. No other factor uses this forward exit label, except its internal propagator and these two edges: all other incoming references use the segment's first label. This includes a singleton, with its two formal endpoint variables joined by \(P^0=I\). Consequently expand \(P^{\ell_a-1}=J_N+R_a\), and remove every term having a flat factor by row orthogonality at that outgoing end. Replace all forward kernels simultaneously by \(R_a\), of norm at most \(\rho^{\ell_a-1}\). Their remaining endpoint tensors are
+\[
+ T_a(s,u,v)=\sum_x (R_a)_{x,s}M_{u,x}\overline{M_{v,x}}
+                          \mathbf1_{u\ne v}.
+\]
+All nontrivial flattenings of \(T_a\) have operator norm at most
+\((1+\sqrt{p_*})\rho^{\ell_a-1}\), and its Frobenius norm at most \(\sqrt N\,\rho^{\ell_a-1}\). To see this, the basic three-leg tensor \(M_{u,x}\overline{M_{v,x}}\) is isometric in each one-versus-two flattening, by row and column orthogonality. Its removed diagonal \(\mathbf1_{u=v}P_{u,x}\) has norm at most \(\sqrt{p_*}\) in the singled-output flattenings, by disjoint row supports; the singled-input mismatch tensor is a row restriction of the isometry. Multiply the input leg by \(R_a\).
+
+For a reversed segment, write \(x_0,\ldots,x_{\ell-1}\) for its original labels. Its internal pair weight, including all its interior tests, is
+\[
+ \prod_{r=0}^{\ell-2}C_{x_{r+1},x_r}
+              \prod_{r=1}^{\ell-2}\mathbf1_{x_{r-1}\ne x_{r+1}}.
+\]
+At its first position the target exits the segment, so the boundary test compares \(x_1\) with the next target entrance. At its last position the source exits, so the test compares \(x_{\ell-2}\) with the next source start. Expand just these two boundary tests into one minus equality. In each term retain the indicated neighboring label if its equality was selected, in addition to both endpoint labels. Coincident retained positions at lengths two or three are represented by just one variable. The additional equalities are imposed as explicit exact coordinate identifications with their respective external labels.
+
+Let \(K_a\) be the remaining effective internal reverse tensor on its at most four distinct retained positions. After summing its other internal labels, its absolute entries are bounded by the product of the entries of the nonnegative powers \(R_{\mathrm{rev}}^{d}\) between its successive retained dates. Their total displacement is \(\ell_a-1\). This bound gives
+\[
+ \|K_a\|_{\mathrm{flatten}}\leq r_0^{\ell_a-1}
+ \quad\text{for every nontrivial flattening},\qquad
+ \|K_a\|_F\leq\sqrt N\,r_0^{\ell_a-1}.
+\]
+Here is the elementary path-tensor justification. For a product of entries of nonnegative contraction matrices on an open path, the squared row and column sums of each edge matrix are at most one, giving Frobenius bound \(\sqrt N\) by summing the squared path weights. For an arbitrary flattening, compress each maximal run of labels on one side into its crossing boundary wires. The boundary-indexed rows of this map have disjoint supports and squared row norms at most one by substochastic summation along the run, including a path endpoint with only one fixed crossing label. A singleton is a copy isometry or the identity on its lone wire. The remaining crossing edges form a tensor product of contraction matrices, with coordinate reorderings. Thus the flattening has norm at most one. Entrywise domination in modulus by a nonnegative tensor implies the same flattening norm upper bound. Applying this to the normalized powers in \eqref{eq:all-permutation-reversal-gap} proves the displayed estimates.
+
+We explain the contraction without a dimension factor per segment. Use copy tensors for every repeated appearance of a retained endpoint label. A coordinate copy tensor of degree at least two has every nontrivial flattening of norm one and Frobenius norm \(\sqrt N\). The main vertices form the complete source Hamiltonian path: a forward segment contributes its first-label copy and \(T_a\); a reversed segment contributes its first-label copy, \(K_a\), its last-label copy, and the original outgoing boundary matrix \(M\). Connect these in the original segment order, opening the circle at any first-label copy. The forward tensors include both outgoing edges. For each reversed segment its target outgoing edge is still a matrix tensor, connecting its first-label copy to the distinct next target entrance copy. Insert this matrix in the ordering between its two main endpoints.
+
+Every selected reverse-boundary equality ties its retained neighboring label to an external endpoint copy. If the neighboring label is an existing endpoint, insert an identity matrix between its copy and the other endpoint copy; otherwise introduce one auxiliary copy node attached to \(K_a\), with identity-matrix links to the specified external copies. The coincident internal middle position for a length-three segment uses the same auxiliary copy if both tests are selected. Insert each such auxiliary copy between its internal tensor and one of its external main copies, and insert each identity matrix between its endpoints. These insertions do not change the main ordering. Every intermediate main vertex has an earlier and later neighbor along the original source path; each inserted node has one by its construction. Distinct physical endpoint labels are distinct nodes even when their values happen to coincide. Thus there are no self-loop contractions, and every intermediate vertex is applied via a nontrivial flattening on its earlier-neighbor legs, with identities on the remaining boundary spaces. The first and last main vertices together cost at most \(N\) in their Frobenius factors, retaining the corresponding propagator factors. All other matrices and copies have norm at most one.
+
+Let \(k_f\) be the number of forward segments, and set \(q_0=\max(\rho,r_0)<1\). Each reverse-boundary equality expansion term consequently has modulus at most
+\[
+ N(1+\sqrt{p_*})^{k_f}
+       \rho^{\sum_{a\ {\rm forward}}(\ell_a-1)}
+       r_0^{\sum_{a\ {\rm reversed}}(\ell_a-1)}.
+\]
+At most \(4^k\) terms occur, since only two tests per reversed segment were expanded. Hence the exact descriptor bound is
+\begin{equation}
+ |Z_\pi|\leq N4^k(1+\sqrt{p_*})^k q_0^{m-k}.
+ \label{eq:near-shared-path-network}
+\end{equation}
+For \(1\leq k\leq\delta m\) and fixed sufficiently small \(\delta>0\), this is exponentially small in \(m\). For \(k\geq\delta m\), \eqref{eq:partial-shared-certificate-bound} instead gives exponential-logarithmic decay. This proves the uniform individual bound.
+
+For the sparse aggregate, at most \(\binom{m}{k}k!2^k m\leq(2m)^k m\) descriptors choose the missing unordered source edges, reorder and orient their intact segments, and choose a target root. The logarithm of their combined bound from \eqref{eq:near-shared-path-network} is at most
+\(m\log q_0+k\log m+O(k+\log m)\).
+Choose \(\kappa>0\) sufficiently small and sum \(1\leq k\leq\kappa m/\log m\), proving the aggregate statement. The exact pure reversal bound was given at the outset.
+\end{proof}
+
+The adjective genuine in Theorem~\ref{thm:all-nonidentity-permutation-certificates} is necessary for the forward-exit flat cancellation. All positional permutations are allowed in the individual theorem, but the factorial number of general dense permutations is not paid for by these estimates. The sparse aggregate still counts by positional certificates, not by distinct physical target label words. Neither estimate asserts the complete unmarked canonical limit.
+
+
+\noindent\mbox{BGS-TRACE-1407}.
+\BgsSource{mathematics/fixed-map/native_uniform_all_nonidentity_genuine_permutation_certificate_exponential_decay.md}{Proof and scope}.
+
+
+\section{Exact multiplicity-weighted positional decomposition of occupations}
+\label{sec:weighted-occupation-partition}
+
+A positional certificate need not represent a distinct target label word. Rather than impose a canonical representative in every topology class, one can partition the complete equal-occupation sum by giving every certificate its exact multiplicity weight. We establish that the actual finite-generation estimates survive this weight, and prove a separate exponential suppression of the small positional families.
+
+For a rooted word \(\mathbf i\) put
+\(d_v(\mathbf i)=\#\{r:i_r=v\}\).
+Let \(A(\mathbf i)\) be its bare cyclic amplitude and, for a positional \(m\)-cycle \(\pi\), put
+\(A_\pi(\mathbf i)=\prod_r M_{i_{\pi(r)},i_r}\).
+The amplitude \(A_\pi\) is independent of which of its positions is chosen as root. All rooted pairs having the same occupation have cancelled physical coupling phase, and their complete signed subtotal is
+\[
+ F_{\rm occ}(m)=\sum_{\mathbf i,\mathbf j:\,d(\mathbf i)=d(\mathbf j)}
+                       A(\mathbf i)\overline{A(\mathbf j)}.
+\]
+
+\begin{proposition}[Exact fractional positional partition]
+\label{prop:weighted-occupation-partition}
+One has the exact identity
+\begin{equation}
+ F_{\rm occ}(m)
+       =m\sum_{\pi\ {\rm one\ cycle}}\sum_{\mathbf i}
+          \frac{A(\mathbf i)\overline{A_\pi(\mathbf i)}}
+                    {\prod_v d_v(\mathbf i)!}.
+ \label{eq:weighted-exact-occ-partition}
+\end{equation}
+For a property depending on the positional certificate, one may retain its indicator in the right-hand side, summing the target roots separately if necessary. A partition of the positional certificates then gives an exact signed partition of \(F_{\rm occ}\).
+\end{proposition}
+\begin{proof}
+For a fixed equal-occupation rooted pair, there are exactly \(\prod_v d_v!\) bijections from target positions to source positions preserving all labels: the occurrences of each label can be matched arbitrarily. Each bijection \(f\) determines the target positional successor \(\pi=f\sigma f^{-1}\) and target root \(f(0)\), where \(\sigma\) is the ordinary cyclic position order. Conversely \((\pi,\alpha)\) determines the bijection by \(f(t)=\pi^t(\alpha)\). Thus summing rooted positional certificates counts a fixed rooted label pair exactly \(\prod_vd_v!\) times. Division by that multiplicity is exact, including when either label word is periodic. If the property is root independent, the sum over target roots contributes precisely the factor \(m\) in \eqref{eq:weighted-exact-occ-partition}.
+\end{proof}
+
+For one equal-occupation rooted pair, its weight in a selected fractional subtotal is therefore the fraction of its label-preserving positional bijections belonging to the specified property. This is not in general the indicator of the existence of some such bijection. The distinction becomes significant for highly repeated words.
+
+\begin{lemma}[Contractive realization of the inverse factorial weight]
+\label{lem:volterra-factorial-contraction}
+In the finite-order earliest-generation signed transfer, the insertion of the weight
+\((\prod_vd_v!)^{-1}\) increases the proved scalar network upper bound by at most \(e^{O(N+m)}\), uniformly over positional permutations and any selected finite equality tests. In particular the exponential-logarithmic bounds of Theorem~\ref{thm:partial-shared-finite-generation}, and the forward and mixed queue bounds, remain of the same exponential-logarithmic order when appropriate finite-generation or queue coordinate maps are used.
+\end{lemma}
+
+\begin{proof}
+Fix \(c\in(0,1)\). Give each physical label its own auxiliary count space
+\[
+ {\cal H}=\mathbb C\Omega\ \oplus\
+ \bigoplus_{n=1}^m \{L^2[0,1]\text{ polynomials of degree }\leq n-1\}.
+\]
+The count shift \(V\) sends the vacuum \(\Omega\) to the constant function one, and on the subsequent sectors sends \(f\) to \(t\mapsto\int_0^t f(u)\,du\), shifting to the next sector (and mapping the final sector to zero). These blocks have orthogonal domains and ranges. The Volterra map is a contraction, since its \(L^2\) integral kernel has squared integral \(1/2\). The vacuum map is isometric; hence the entire shift has norm at most one.
+
+Let the final functional on the vacuum be evaluation \(1\), and on count sector \(n\geq1\) be \(c^n\int_0^1 f(t)\,dt\). Its norm is at most \((1-c^2)^{-1/2}\). After \(n\geq1\) shifts of the vacuum the resulting function is \(t^{n-1}/(n-1)!\), so this final functional equals \(c^n/n!\); at \(n=0\) it equals one.
+
+Initialize the auxiliary tensor product of the \(N\) label factors in their vacua. At the consuming step of physical label \(x\), before its local map, apply the shift to label factor \(x\), and identity to all other auxiliary factors, controlled by the input coordinate \(x\). This is a block-diagonal contraction, independent of the other local operations. In the finite scalar network, or in the corresponding consuming queue transfer, it is simply a contraction preceding the original local map tensored with auxiliary identity, so all the proved individual operator bounds survive. In a consuming scalar row this may also be seen directly from Cauchy--Schwarz for \(\sum_x a_xV_x f_x\). Comparison copies and equality releases remain norm-one maps.
+
+For a fixed source word, each auxiliary factor is shifted precisely its occupation number of times. The final auxiliary scalar is therefore
+\(c^m/\prod_vd_v!\), exactly, independent of the target. The total endpoint cost of the auxiliary functional is at most
+\((1-c^2)^{-N/2}\).
+Compensating the factor \(c^m\) costs \(c^{-m}\); for fixed \(c\) their product is \(e^{O(N+m)}\). Taking this auxiliary matrix element, rather than tracing over the auxiliary space, is what preserves the network estimates.
+\end{proof}
+
+For example, for a positional permutation sharing \(p\) unordered source edges, the weighted signed certificate bound obtained from Theorem~\ref{thm:partial-shared-finite-generation} is
+\[
+ c^{-m}(1-c^2)^{-N/2}N\,p_*^{(m+4-p)/6},
+\]
+without genuine changed-label tests. Additional inequality tests may be expanded with their usual powers of two. Thus for a fixed positive fraction of nonshared edges, any subfamily of size \(\exp(o(m\log N))\) has negligible complete fractional contribution. Likewise the low-mean-forward and low-mean-absolute-displacement permutation families in the queue estimates yield exponentially negligible exact fractional subtotals, without canonical successor restrictions or genuine-label mismatch tests. One applies the same consuming-coordinate controlled shift in the queue, retaining the auxiliary factor at the two endpoints and closing only the ordinary periodic label coordinates; the extra norm cost is exactly that of the lemma.
+
+The replacement of a flat stochastic factor by zero using a free last-label row-orthogonality sum is different: an extra count shift depending on that label can invalidate this cancellation. We therefore do not assert preservation of the earlier all-residual propagation arguments by these weights.
+
+\begin{theorem}[Exponential suppression of inverse occupation factorial]
+\label{thm:occupation-factorial-survival}
+Let \(P=|M|^2\) satisfy the actual uniform centered singular gap \(\|P-J_N\|\leq\rho<1\). Under the closed incoherent measure
+\(\mu_m(\mathbf i)=|A(\mathbf i)|^2/Z_m\), \(Z_m=\operatorname{Tr}P^m\), one has
+\begin{equation}
+ \mathbb E_{\mu_m}\frac1{\prod_vd_v!}\leq e^{-cN},
+ \label{eq:inverse-occupation-factorial-decay}
+\end{equation}
+uniformly for \(aN\leq m\leq bN\), with \(0<a<b\) fixed.
+\end{theorem}
+\begin{proof}
+Write \(R=m-\#\{v:d_v>0\}\) for the total repeat count. Since \(d!\geq2^{d-1}\) for \(d\geq1\), the inverse factorial weight is at most \(2^{-R}\).
+
+Work first under the open stationary Markov path of length \(m\). For a fixed label set \(T\) of cardinality at least \(\theta N\), put \(D_{T^c}\) for its coordinate projection. Decomposing a vector supported on \(T^c\) into its scalar and centered parts gives
+\[
+ \|P D_{T^c}\|,\ \|D_{T^c}P\|
+ \leq q_\theta:=\sqrt{1-(1-\rho^2)\theta}<1.
+\]
+The second inequality follows by the same argument for \(P^*\). In a chain of \(l\) further positions, conditioned on any starting label, the probability of at most \(k\) visits to \(T\) is therefore at most
+\[
+ \sqrt N\sum_{j=0}^{k}{l\choose j}q_\theta^{\,l-j}.
+ \tag{1}\label{eq:occupation-avoidance-bound}
+\]
+Indeed, choose \(j\) possible hit dates, impose avoidance at every other date, and leave those \(j\) dates unrestricted. The constrained transition product has norm at most \(q_\theta^{l-j}\); summing its terminal coordinate costs \(\sqrt N\). Summing these bounds gives \eqref{eq:occupation-avoidance-bound}.
+
+Split the source word after \(t=\lfloor m/2\rfloor\) positions. If \(R<\delta N\), their first part has at least \(t-\delta N\) distinct labels, and every later visit to that observed set contributes a repeat. For \(\delta>0\) sufficiently small, its size is at least \(\theta N\) for a fixed \(\theta>0\) depending only on \(a\). Conditional on the first part, apply \eqref{eq:occupation-avoidance-bound} with \(l=m-t\geq aN/3\) and \(k=\lfloor\delta N\rfloor\) to this observed set. The binomial sum has entropy upper bound
+\[
+ \sum_{j\leq k}{l\choose j}\leq
+             \exp\big(l h_{\rm bin}(k/l)\big)
+ \quad (k/l\leq1/2),
+\]
+where \(h_{\rm bin}(x)=-x\log x-(1-x)\log(1-x)\). Choose \(\delta\) smaller if needed so
+\(h_{\rm bin}(k/l)+(1-k/l)\log q_\theta\leq-c_1<0\)
+uniformly in the compact range of \(l/N\). The conditional bound is then exponential in \(-N\). The exact closed incoherent law is bounded by \(N/Z_m\) times the open stationary path law, by dropping the last closing transition factor, and \(Z_m=1+O(N\rho^m)\). Consequently the closed probability of \(R<\delta N\) is exponentially small as well. Splitting the inverse factorial expectation at \(R=\delta N\) proves \eqref{eq:inverse-occupation-factorial-decay}.
+\end{proof}
+
+\begin{corollary}[Small exact fractional parts, including almost shared-edge cycles]
+\label{cor:weighted-small-topologies}
+Every weighted positional certificate in \eqref{eq:weighted-exact-occ-partition} has modulus at most \(e^{-cN}\), with or without further label tests. Consequently any positional family of size at most \(e^{c'N}\), for sufficiently small fixed \(c'>0\), has exponentially negligible complete fractional weight. In particular the complete fractional contribution of permutations with at most \(\kappa N/\log N\) missing unordered source edges is exponentially negligible for sufficiently small fixed \(\kappa>0\), including the positional source cycle and reversal and without any genuine changed-label condition.
+\end{corollary}
+\begin{proof}
+The target positional reordering preserves the occupation count and gives a bijection of the set of source words. Cauchy--Schwarz therefore yields
+\[
+ \left|\sum_{\mathbf i}
+      \frac{A(\mathbf i)\overline{A_\pi(\mathbf i)}}
+                       {\prod_vd_v(\mathbf i)!}
+                              \mathbf1_{\rm tests}\right|
+ \leq \sum_{\mathbf i}\frac{|A(\mathbf i)|^2}{\prod_vd_v(\mathbf i)!}
+      =Z_m\mathbb E_{\mu_m}\frac1{\prod_vd_v!}.
+\]
+Apply \eqref{eq:inverse-occupation-factorial-decay}. For \(k\) missing unordered edges, deleting them splits the source into \(k\) intact unoriented segments, which the target must reorder and orient. Thus the number of positional configurations including roots is at most
+\(m\binom mk k!2^k\leq m(2m)^k\).
+For \(k\leq\kappa N/\log N\), its combined exponential growth can be made smaller than the decay in \eqref{eq:inverse-occupation-factorial-decay}. Zero missing edges require only the source or its reversal. This proves the corollary.
+\end{proof}
+
+These fractional positional estimates do not remove the ordinary physical rooted rotation pair subtotal \(m\operatorname{Tr}P^m\). When a label occurs repeatedly, such a pair has many positional representatives other than the positional source cycle; its weight is spread over that larger family in \eqref{eq:weighted-exact-occ-partition}. The exact weighted partition supplies a mathematically unambiguous way to localize signed topological contributions without assuming uniqueness of short-word alignments. It does not yet bound the factorial family of all positional permutations, or their unequal-occupation counterparts, or evaluate their compensated full canonical statistic.
+
+
+\noindent\mbox{BGS-TRACE-1408}.
+\BgsSource{mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md}{Proof and scope}.
+
+
+\section{Squared Hamiltonian observability on a logarithmic time block}
+
+The finite signed-delay equality relation $\mathcal E=\Delta\cup\mathcal B_{\rm off}=\bigcap_{k\in\mathcal J}\{d_k=0\}$, with $d_k(x,y)=g(F^kx)-g(F^ky)$, consists of the physical diagonal and a finite invariant set of off-diagonal periodic pairs. The clean chord compression and finite-point hyperbolic dispersion used above can be combined in one positive monitor. A positive-contraction union inequality then avoids a logarithmic loss in squared time-domain observation.
+
+\begin{theorem}\label{thm:log-block-squared-energy-observation}
+There exist fixed $K,c>0$ such that, for $L_N=\lceil K\log N\rceil$, all sufficiently large $N$ and centered Hilbert--Schmidt vectors $X$,
+\[
+               \sum_{j=1}^{L_N}\|[A_N,Q^jX]\|^2\ge c\|X\|^2 .
+\]
+The same estimate holds on every consecutive translated signed block of clocks, in particular $\|[A_N,X]\|^2\ge c/L_N$ for every centered unit exact adjoint eigenvector.
+\end{theorem}
+\begin{proof}
+Use the doubled physical quantization $D_N$ of the Hamiltonian-observation proof. Let $c_\Delta(x,y)=\sin^2\theta_\Delta(x-y)$ for a fixed even smooth angle cutoff $\theta_\Delta$ equal to $\pi/2$ near zero and zero outside a sufficiently small chord neighborhood. The operator $C_N=D_N(c_\Delta)$ is exactly a positive Weyl multiplier, preserves the centered space, fixes the scalar, and is supported in the actual clean zero-deck projection $E_N$: $E_N C_N=C_N$. This is possible since its centered radius satisfies $R_N/N\to480\tau>0$.
+
+Let $B_0$ be the finite set of all coordinate projections of $\mathcal B_{\rm off}$. Choose disjoint small fixed chart neighborhoods $O_a$ of $a\in B_0$, with smooth $\theta_a\in[0,\pi/2]$ supported there and equal to $\pi/2$ near $a$. Set $q_a=\sin\theta_a$, $r_a=\cos\theta_a$, $H_a=\operatorname{Op}_N(q_a)^2$. These are positive with norm $1+O(N^{-1})$. Choose the supports and the chord neighborhood so that the different off-diagonal pair boxes are disjoint, the only allowed transition of such a box is to its actual successor under $F\times F$, and neither direction of transition between the chord neighborhood and any of these pair boxes is allowed. This is possible with positive margins by compact diagonal invariance and finite off-diagonal invariance. Define
+\[
+ K_N X=\sum_{(a,b)\in\mathcal B_{\rm off}}H_a X H_b,
+ \qquad j=c_\Delta+\sum_{(a,b)\in\mathcal B_{\rm off}}q_a(x)^2 q_b(y)^2.
+\]
+Each summand is the product of commuting positive left and right operators. The principal symbol $0\le j\le1$ equals one near $\mathcal E$. The fixed Weyl product and positive anti-Wick comparisons give $C_N+K_N=D_N(j)+O(N^{-1})$ and norm at most $1+C'/N$. Moreover $K_N I=O_A(N^{-A})$ for every fixed $A$, since all pairs have $a\ne b$ and their single-copy cutoffs have disjoint supports; selfadjointness gives the same scalar cross-block bounds. With $P_0$ the projection off the scalar, put $J_N=(1+C'/N)^{-1}P_0(C_N+K_N)P_0|_0$, an exact positive contraction.
+
+We claim $\|(J_NQ)^l|_0\|\le1/2$ for $l=\lceil K_1\log N\rceil$ and sufficiently large fixed $K_1$. For the pure chord powers, the exact clean compression on its centered part has truncated weighted norm at most $1/8$, similarity condition number at most $(8R_N)^8$ and true unweighted one-step cutoff error exponentially small in $\tau N$ times any prescribed inverse power of $N$, as established in the clean-aperture proof. The diagonal multiplier $C_N$ commutes with that weight and is contractive. Its first step lands in $E_N$; the remaining run therefore obeys the same weighted contraction. Undoing the weight at the two ends and comparing the true and cut products by norm telescoping gives $\|(C_NQ)^l|_0\|=o(1)$.
+
+For pure $K_N$ powers use the single-body hyperbolic dispersion proof for finite exceptional points above. Complete the active symbols $q_a^2/(1+.05)$ to a smooth fixed quadratic microlocal partition corrected to all orders, with selfadjoint factors $\Pi_a$. Then $H'_a=(1+.05)\Pi_a=H_a+O(N^{-1})$, with norm $1+O(N^{-1})$. Replacing $K_N$ by the sum $K'_N$ of products of these factors costs $O(N^{-1})$ in norm, and $O(l/N)$ in the power since both sums have norm $1+O(N^{-1})$. In its word expansion forbidden successors cost $O_A(N^{-A})$ by all-order fixed-time Egorov; choose $A$ after $K_1$ to discard their total, as the number of words is polynomial. The remaining words have unique successors, so at most $|\mathcal B_{\rm off}|$ occur. Each is the left and right pair of corresponding single-body strings; the norm bound for one string is $C N^{1/2}[(1+.05)(\lambda-\epsilon_*)^{-1/2}]^l$ and the other has norm $1+o(1)$. The finite-torus hyperbolic dispersion estimate yields $o(1)$ at sufficiently large $K_1$, since the bracket is less than $.45$. Thus $\|(K_NQ)^l\|=o(1)$. If the exceptional set is empty, omit this sum.
+
+Cross-neighborhood separation gives $C_NQK_N,K_NQC_N=O_A(N^{-A})$ for every fixed $A$, by all-order fixed doubled symbol calculus. The chord factor is a smooth doubled symbol, not a discontinuous sharp cutoff. Every mixed word contains one such adjacent transition; the at most $2^l$ words are polynomially many, and individual remaining factors have norm $1+O(N^{-1})$. Summing them with sufficiently large $A$ gives $o(1)$. Thus the two pure runs and all mixed words tend to zero on the centered space. The outer centering projections cost only superpolynomial scalar leakage, by a length-$l$ telescope, and normalization only lowers the bound. This proves the claim for $J_NQ$.
+
+Let $r_\Delta=\cos\theta_\Delta(x-y)$. The principal complement is an exact sum of smooth squares:
+\[
+ 1-j=r_\Delta^2\prod_{(a,b)\in\mathcal B_{\rm off}}
+        \big[r_a(x)^2+q_a(x)^2r_b(y)^2\big]=\sum_\nu f_\nu^2 .
+\]
+Indeed the supports are disjoint and $1-q_a^2q_b^2=r_a^2+q_a^2r_b^2$. Each real smooth $f_\nu$ vanishes near the entire equality relation, including its diagonal and each exceptional pair. Fixed product comparison, the monitor normalization and the fixed-symbol division by $\sum_{k\in\mathcal J}d_k^2$ therefore yield
+\begin{align*}
+ \langle Y,(I-J_N)Y\rangle
+ &\le \sum_\nu\|D_N(f_\nu)Y\|^2+C N^{-1}\|Y\|^2\\
+ &\le C\sum_{k\in\mathcal J}\|[A_N,Q^kY]\|^2+C N^{-1}\|Y\|^2 .
+\end{align*}
+For the second bound write $f_\nu=\sum_k h_{\nu,k}d_k$ with smooth fixed $h_{\nu,k}$; quantize in that order and use fixed-time Egorov. This division requires no phase eigenvector condition. In particular it gives a squared estimate rather than an unsquared observation.
+
+For positive contractions $P_j$ and unit $x$, set $x_j=P_jx_{j-1},x_0=x$, $\ell=1-\|x_l\|^2$, $S=\sum_j\|(I-P_j)^{1/2}x\|^2$. Since $I-P_j\le I-P_j^2$, the sum of $\|(I-P_j)^{1/2}x_{j-1}\|^2$ is at most $\ell$. Exact telescoping and Cauchy--Schwarz give
+\[
+ \ell/2\le1-\|x_l\|\le\Re\langle x,x-x_l\rangle
+  =\sum_j\Re\langle (I-P_j)^{1/2}x,(I-P_j)^{1/2}x_{j-1}\rangle
+  \le\sqrt{S\ell}.
+\]
+Hence $\ell\le4S$, without commutation or a length factor. Apply this to $P_j=Q^{-j}J_NQ^j$, whose product is exactly $Q^{-l}(J_NQ)^l$ at the stated length. Its loss for any unit centered $X$ is at least $3/4$, giving $\sum_{j=1}^l\langle Q^jX,(I-J_N)Q^jX\rangle\ge3/16$. The squared observation estimate above bounds this by the sum of commutator squares for dates $j+k$, each occurring at most $|\mathcal J|$ times, plus $O(l/N)=o(1)$. If $k_* =\max_{k\in\mathcal J}|k|$, translate the initial vector by $Q^{k_*}$ to put the observation dates inside $1,\ldots,l+2k_*$. Increase the fixed length coefficient as needed. Homogeneity proves the theorem.
+\end{proof}
+
+\begin{corollary}[Improved complete weak Hamiltonian-noise trace scale]\label{cor:log-two-gaussian-noise-threshold}
+For arbitrary chronological physical Gaussian scales $\sigma_j\ge\sigma_N>0$, the complete noisy trace converges uniformly to one on compact positive Heisenberg bands whenever $N^3\sigma_N^2/(\log N)^2\to\infty$.
+\end{corollary}
+\begin{proof}
+Set $s=N^2\sigma_N^2$, $s_j=N^2\sigma_j^2$, and $J_{s_j}=e^{-s_j(\operatorname{ad}A_N)^2}$. For a unit centered trajectory $y_j=J_{s_j}Qy_{j-1}$ let $\ell=1-\|y_L\|^2$ over a block $L=L_N$. The exact Gaussian moment estimate gives $\sum_{j=1}^L\|[A_N,y_j]\|^2\le\ell/(2s)$. The sum of squared one-step errors is at most $\ell$, so exact unitary telescoping gives $\|Q^j y_0-y_j\|\le\sqrt{j\ell}$. The fixed bound $\|[A_N,Z]\|\le2\|A_N\|_{\rm op}\|Z\|$ and Theorem~\ref{thm:log-block-squared-energy-observation} now yield
+\[
+ c\le2\sum_{j=1}^L\|[A_N,y_j]\|^2+C\sum_{j=1}^L j\ell
+      \le(s^{-1}+C L^2)\ell .
+\]
+Iterating blocks gives centered norm at most $C\exp[-c'm/(L(s^{-1}+L^2))]$, uniformly. At $s\le L^{-2}$ this has exponent at least a constant times $ms/\log N$, and at larger $s$ at least a constant times $m/\log^3N$. Under the stated condition both dominate every fixed multiple of $\log N$ at $m\asymp N$. The scalar is preserved exactly and the centered trace error is at most $N^2$ times this norm. This proves the complete trace statement.
+\end{proof}
+The Gaussian averaging remains independent at every clock, not a change of the common literal coupling. Neither the critical variance $\sigma_N^2\asymp N^{-3}$ nor the unmarked canonical trace is evaluated by this argument.
+
+\noindent\mbox{BGS-TRACE-1409}.
+\BgsSource{mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md}{Proof and scope}.
+
+
+\section{Radial concentration and angular matching for the weak physical noise spectrum}
+
+Write $G=(\operatorname{ad}A_N)^2$, $T_s=e^{-sG}Q$, with weak dimensionless strength $s=N^2\sigma^2$. Work on the full Hilbert--Schmidt space of dimension $D=N^2$ and denote normalized matrix-space Hilbert--Schmidt norm by $\|H\|_{2,D}=D^{-1/2}\|H\|_{\rm HS}$. The corresponding classical observable is $G_{\rm cl}(x,y)=(g(x)-g(y))^2$, of mean $\mu=2\operatorname{Var}_{\rm area}(g)>0$. Both $T_s$ and $Q$ fix the scalar exactly.
+
+\begin{lemma}\label{lem:weak-noise-logarithmic-average}
+Let $L=\lfloor b\log N\rfloor$ for sufficiently small fixed $b>0$, and $\bar G_L=L^{-1}\sum_{j=0}^{L-1}Q^jGQ^{-j}$. Then $\|\bar G_L-\mu I\|_{2,D}\le C L^{-1/2}$. For every fixed $\epsilon>0$ there are $C_\epsilon,\delta_\epsilon>0$ such that
+\[
+             \operatorname{rank}\mathbf1_{\{|\bar G_L-\mu|>\epsilon\}}
+                         \le C_\epsilon D N^{-\delta_\epsilon}.
+\]
+\end{lemma}
+\begin{proof}
+The fixed doubled Weyl product comparison gives $G=D_N(G_{\rm cl})+O(N^{-1})$. Iterating fixed-step Egorov, whose error is bounded by $N^{-1}$ times finitely many fixed Fourier moments, gives
+\[
+ \bar G_L=D_N(\bar g_L)+O(N^{-a}),\qquad
+       \bar g_L=L^{-1}\sum_{j=0}^{L-1}G_{\rm cl}\circ(F\times F)^{-j},
+\]
+for some $a>0$ and small enough $b$: every fixed required derivative of the composed symbol grows at most $e^{Cj}$ by the chain rule. The same bound holds for replacing doubled Weyl by positive Gaussian anti-Wick quantization, by taking $b$ smaller. These are logarithmic-window operator-norm estimates, not longer-time Egorov approximations.
+
+The product map is mixing with product geometric-area Gibbs equilibrium, given by the product primitive Markov coding and summed geometric potential. The fixed Hölder Gibbs pressure and transfer estimates of Parry and Pollicott (Astérisque 187--188, 1990), reviewed earlier, apply to the fixed smooth observable $G_{\rm cl}$ on this product coding. Summing its exponential correlations gives $\|\bar g_L-\mu\|_{L^2}^2=O(1/L)$. The pressure of its centered observable is analytic near zero with derivative zero; the transfer bound on real exponential moments is therefore $C\exp(C't^2L)$ for small $|t|$, giving $\mathrm{area}^2\{|\bar g_L-\mu|>\epsilon\}\le C_\epsilon e^{-c_\epsilon L}$ by the exponential Markov inequality for each fixed $\epsilon>0$. The product positive coherent frame has $N^4$ centers, with anti-Wick operator $N^{-2}\sum_z \bar g_L(z)P_z$ and $\sum_zP_z=N^2 I_D$. Since $\operatorname{Lip}(\bar g_L)\le e^{CL}$, cell variation is $O(N^{-a'})$ after shrinking $b$; squared means on the grid differ from the integral by $O(N^{-a'})$, and grid deviation fractions at fixed threshold are bounded by the area fractions at half that threshold for large $N$.
+
+For each anti-Wick eigenvector, Jensen applied to its positive normalized frame weights bounds the squared centered eigenvalue by its expectation of the squared centered symbol. Sum over the orthonormal basis and divide by $D$ to obtain the grid mean, and include the op error, proving the HS estimate. Likewise apply the two convex functions $(r-\mu-\epsilon/2)_+$ and $(\mu-r-\epsilon/2)_+$ to bound their normalized spectral traces by their grid means, which are bounded by fixed constants times the exponentially small deviation fractions. The $o(1)$ op error and min--max show each retained deviation eigenvalue contributes at least $\epsilon/4$ to the appropriate convex trace. With $L=b\log N+O(1)$ this proves the rank assertion.
+\end{proof}
+
+\begin{lemma}[Near-unitary matching without dimension loss]\label{lem:near-unitary-schur-hw-matching}
+If $A$ is unitary, $B=A+E$ and $\|E\|_{\rm op}\le1/2$, the algebraic eigenvalues, with multiplicities, admit a matching such that $\sum_i|\lambda_i(B)-\lambda_{\pi(i)}(A)|^2\le C\|E\|_{\rm HS}^2$ with absolute $C$.
+\end{lemma}
+\begin{proof}
+Put $H=A^*E$. The convergent log series gives $\log|\det B|=\Re\operatorname{Tr}H+O(\|E\|_{\rm HS}^2)$, using $|\operatorname{Tr}H^k|\le\|H\|_{\rm HS}^2\|H\|_{\rm op}^{k-2}$ for $k\ge2$. Since $r^2\ge1+2\log r$ for $r>0$,
+\[
+ \operatorname{Tr}B^*B-\sum_i|\lambda_i(B)|^2
+ \le D+2\Re\operatorname{Tr}H+\|E\|_{\rm HS}^2-D-2\log|\det B|
+ \le C\|E\|_{\rm HS}^2.
+\]
+The left side is precisely the squared strictly upper triangular norm in a unitary Schur triangularization. Delete that triangular part and conjugate back to obtain a normal $B_{\rm n}$ with the same algebraic eigenvalues and $\|B_{\rm n}-B\|_{\rm HS}\le C\|E\|_{\rm HS}$. For two normal matrices, expansion in their orthonormal eigenbases gives the squared Hilbert--Schmidt distance as the sum of squared eigenvalue distances weighted by a doubly stochastic overlap matrix. Such a matrix is a convex combination of permutation matrices: its positive support has a perfect matching by the row and column sums and Hall's condition; subtract the smallest matched entry, rescale and repeat until the finite support is exhausted. At least one permutation has cost no greater than the weighted cost. This is the normal-matrix eigenvalue matching inequality, and the triangle inequality completes the proof.
+\end{proof}
+
+\begin{theorem}[Whole-spectrum weak-noise radial and angular transfer]\label{thm:weak-noise-bulk-angular-radial-transfer}
+For every sequence $s>0$ with $s\log N\to0$, there is a matching of the algebraic eigenvalues of $T_s$ and $Q$ with
+\[
+ \left(D^{-1}\sum_i|e^{s\mu}\lambda_i(T_s)-\lambda_{\pi(i)}(Q)|^2\right)^{1/2}
+                       \le C(s/\sqrt{\log N}+s^2\log N).
+\]
+The same bound holds separately for the matched angular distances and the logarithmic radial deviations $\log|\lambda_i(T_s)|+s\mu$. Moreover for every fixed $\epsilon>0$ there are fixed positive $C_\epsilon,\delta_\epsilon$ for which
+\[
+ \#\{i:|-s^{-1}\log|\lambda_i(T_s)|-\mu|>\epsilon\}
+                            \le C_\epsilon D N^{-\delta_\epsilon} .
+\]
+These conclusions can also be made on the centered space after omitting the scalar.
+\end{theorem}
+\begin{proof}
+Set $G_j=Q^jGQ^{-j}$ and $B_L=L^{-1}\sum_{j=0}^{L-2}(L-1-j)G_j$. Then $\|B_L\|=O(L)$ and $B_L-QB_LQ^{-1}=G-\bar G_L$ exactly. Writing $B'=QB_LQ^{-1}$, the similarity transform is
+\[
+ e^{sB_L}T_s e^{-sB_L}=e^{sB_L}e^{-sG}e^{-sB'}Q
+                       =e^{-s\bar G_L}Q+O_{\rm op}(s^2L).
+\]
+To see the refined error, first conjugate $e^{-sG}$ by $e^{sB_L}$, replacing the conjugated generator by $G+O(sL)$ via integral commutator expansion, which costs $O(s^2L)$ in the exponential. The derivative of $e^{tB_L}e^{-tB'}$ is $e^{tB_L}(B_L-B')e^{-tB'}$ and differs from $B_L-B'$ by $O(tL)$ for $0\le t\le s$ because $\|B_L-B'\|=O(1)$ and $sL\to0$. Integration gives $I+s(B_L-B')+O(s^2L)$. Multiply these estimates and use the exact difference identity to obtain the claimed error. After scalar multiplication by $e^{s\mu}$ the transformed operator differs from $Q$ in op norm by $O(s)$, and by $O(sL^{-1/2}+s^2L)$ in normalized HS norm through Lemma~\ref{lem:weak-noise-logarithmic-average} and Duhamel. Lemma~\ref{lem:near-unitary-schur-hw-matching} gives the asserted matching with its exact algebraic multiplicities. All $T_s$ eigenvalue radii lie in $[e^{-s\|G\|},1]$ by the inverse and direct op norms. On this annulus after scaling, log radius and circle argument differences are bounded by a fixed multiple of the complex distance, proving their RMS bounds. The invariant scalar can be omitted from all similarity and matching arguments by restriction.
+
+For the stronger exceptional count select any collection of $M$ algebraic $T_s$ eigenvalues in an invariant Schur subspace, of orthogonal projection $E$. Its exact Gram determinant is
+\[
+ \prod_{i\ {\rm selected}}|\lambda_i|^2=\det_E(EQ^*e^{-2sG}QE).
+\]
+The positive compressed matrix on the right differs from $I_E-2sEQ^*GQE$ in op norm by $O(s^2)$. Its logarithm and trace give
+\[
+ M^{-1}\sum_{i\ {\rm selected}}-s^{-1}\log|\lambda_i|
+                  =M^{-1}\operatorname{Tr}(EQ^*GQ)+O(s).
+\]
+The constant is independent of $M$. Invariance under $T_s$ implies $\|(I-E)QE\|\le\|Q-T_s\|\le Cs$. For the rank-$M$ projections $QEQ^*$ and $E$, their squared HS difference equals $2\|(I-E)QE\|_{\rm HS}^2$, and their difference has rank at most $2M$. Hence $\|QEQ^*-E\|_1\le2MCs$. Telescoping over each signed $j$ gives trace distance $O(Ms|j|)$, so the average on the right is $M^{-1}\operatorname{Tr}(E\bar G_L)+O(sL)$. The errors tend uniformly to zero.
+
+Select all eigenvalues of defect below $\mu-\epsilon$. If $0<\epsilon<\mu$, the above average is at most $\mu-3\epsilon/4$ for large $N$. Positivity of $\bar G_L$ and its lower bound $\mu-\epsilon/2$ outside $R_-=\mathbf1_{(-\infty,\mu-\epsilon/2]}(\bar G_L)$ imply $\operatorname{Tr}(ER_-)\ge c_\epsilon M$. Thus the count is at most $c_\epsilon^{-1}\operatorname{rank}R_-$, bounded polynomially by Lemma~\ref{lem:weak-noise-logarithmic-average} at a smaller strict threshold. For $\epsilon\ge\mu$ the lower tail is empty. Select the upper tail of defect above $\mu+\epsilon$ similarly: the average is at least $\mu+3\epsilon/4$ and the fixed bound $\bar G_L\le\|G\| I$ forces $\operatorname{Tr}(ER_+)\ge c_\epsilon M$ with $R_+=\mathbf1_{[\mu+\epsilon/2,\infty)}(\bar G_L)$, unless the tail is empty. The same lemma supplies its polynomial count, yielding the assertion.
+\end{proof}
+The actual weak physical noise spectrum thus has a bulk radial drift $2\operatorname{Var}(g)$, and at $s=\gamma_N/N$ with $\gamma_N=o(\sqrt{\log N})$ an angular RMS matching at error $o(N^{-1})$ across the full adjoint population. These are global estimates over $D=N^2$ eigenvalues. Even $DN^{-\delta}$ exceptional eigenvalues may exceed $N$, and the RMS errors may concentrate in the angular window near zero relevant to the canonical statistic. No local microscopic pair count, unmarked canonical limit, or removal of growing Gaussian noise is inferred.
+
+\noindent\mbox{BGS-TRACE-1410}.
+\BgsSource{mathematics/fixed-map/native_weak_gaussian_bulk_spectral_matching_radial_large_deviation_count.md}{Proof and scope}.

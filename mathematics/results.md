@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1466 registered claims: 1374 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1474 registered claims: 1382 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1356 claims)
+### TRACE family (1364 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2592,5 +2592,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1400` | **PROVED** | Arbitrary permutation short-segment certificate cancellation by a Hamiltonian copy network |
 | `BGS-TRACE-1401` | **PROVED** | Fully changed low-winding successor queue and canonical dense noninvolution cancellation |
 | `BGS-TRACE-1402` | **PROVED** | Full-aperture nonstationary hard and soft Planck energy-difference monitors |
+| `BGS-TRACE-1403` | **PROVED** | Fully changed mixed signed low-mean-displacement temporal queue cancellation |
+| `BGS-TRACE-1404` | **PROVED** | Fully changed arbitrary nonreverse finite temporal scalar network cancellation |
+| `BGS-TRACE-1405` | **PROVED** | Complete microscopic Gaussian Hamiltonian noisy trace and qualitative enhanced mixing |
+| `BGS-TRACE-1406` | **PROVED** | Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union |
+| `BGS-TRACE-1407` | **PROVED** | Uniform exponential cancellation of every genuine nonidentity positional permutation certificate |
+| `BGS-TRACE-1408` | **PROVED** | Exact global occupation positional fractional partition and controlled inverse-factorial cancellation weight |
+| `BGS-TRACE-1409` | **PROVED** | Squared logarithmic block energy observability and sharper microscopic Gaussian trace threshold |
+| `BGS-TRACE-1410` | **PROVED** | Weak Gaussian whole-spectrum angular matching and polynomial radial concentration |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
