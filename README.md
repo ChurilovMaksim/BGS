@@ -92,10 +92,12 @@ The remaining issue is the distinct signed far-phase contribution of the full un
 
 ## Status at a glance
 
+**Actual gap poles and complete clock transfer.** [Physically filtered gap detectors](mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) now give exact local labelled angular coupling with individual displacement $O(N^{-2})$ and no additive hard-count loss; the signed canonical transfer error is $O(\log N/N^2)$. A sparse actual Weyl panel approximates all bounded Heisenberg-clock weights simultaneously. The angular law itself remains unresolved.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1351 registered claims; latest TRACE: BGS-TRACE-1287.**
-Proved at stated scope: 1259; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1356 registered claims; latest TRACE: BGS-TRACE-1292.**
+Proved at stated scope: 1264; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -105,6 +107,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1292](mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer | proved |
+| [BGS-TRACE-1291](mathematics/fixed-map/native_normalized_multiset_translated_total_band_power_spreading.md) | Normalized signed multiset moments and power spreading from translated total bands | proved |
+| [BGS-TRACE-1290](mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md) | Quantitative actual holonomy criteria and obstructions at small winding | proved |
+| [BGS-TRACE-1289](mathematics/fixed-map/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer.md) | Native rank-one gap return: radial pole law and canonical phase transfer | proved |
+| [BGS-TRACE-1288](mathematics/fixed-map/all_fixed_power_micro_mixing_revival_comparator_second_order_freeness.md) | Fixed-power microscopic mixing is compatible with arithmetic revival in an isospectral comparator | proved |
 | [BGS-TRACE-1287](mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md) | Actual every fixed free power spreads translated narrow macro total bands; sparse broad near-unit spectrum delocalizes | proved |
 | [BGS-TRACE-1286](mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) | Explicit native nonpair period-four broad trapped pseudospectrum beyond microscopic total bands, and genuine unitary revival comparison | proved |
 | [BGS-TRACE-1285](mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md) | Exact conservative microscopic elimination, native two-transitive Floquet monodromy and quadratic far-memory obstruction | proved |
@@ -116,11 +123,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1279](mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md) | Complete actual microscopic total compression subpower near-unit algebraic count and Heisenberg trace | proved |
 | [BGS-TRACE-1278](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) | Actual signed microscopic-total radial flux across all interior mesoscopic scales | proved |
 | [BGS-TRACE-1277](mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | Exact monitored critical and logarithmically supercritical coherent pairing union trace two, with genuine conditioning barrier | proved |
-| [BGS-TRACE-1276](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) | Actual polynomial-width radial slab free collective escape and fully monitored gap at polynomial total bandwidth | proved |
-| [BGS-TRACE-1275](mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | Actual full-diagonal localization of critical pairing cross terms and whole hard critical-union near-unit count | proved |
-| [BGS-TRACE-1274](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound | proved |
-| [BGS-TRACE-1273](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth | proved |
-| [BGS-TRACE-1272](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -467,3 +467,5 @@ truth of every mathematical dependency.
 - Ian Melbourne and Matthew Nicol, *A vector-valued almost sure invariance principle for hyperbolic dynamical systems*, [DOI](https://doi.org/10.1214/08-AOP410), Ann. Probab. 37 (2009), 478–505. Primary theorem 1.3 and actual four-dimensional Hölder equilibrium application checked.
 
 - David Ruelle, *A measure associated with Axiom A attractors*, American Journal of Mathematics 98 (1976), 619–654. [Author primary PDF](https://www.ihes.fr/~ruelle/PUBLICATIONS/%5B46%5D.pdf#page=11), Theorem 1.5(f) and Remark 1.6(b′); actual invariant smooth area and connected mixing Anosov hypotheses checked.
+
+- James A. Mingo, Piotr Śniady, Roland Speicher, *Second order freeness and fluctuations of random matrices: II. Unitary random matrices*, Adv. Math. 209 (2007), 212–240, [DOI](https://doi.org/10.1016/j.aim.2006.05.003), [primary arXiv](https://arxiv.org/abs/math/0405258v2). Theorem 3.15 and Definitions 2.5(3), 3.5; nonnative comparator only.
