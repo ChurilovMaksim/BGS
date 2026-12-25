@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "11555ead249b89b96a4dd4aae40acfb96a65cb81",
+  "source_blob_sha": "c2280e30132c9570fa87c0b17d2f06cd48a60971",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -45227,6 +45227,154 @@
       "boundary": "All actual generator eigenbasis transition entries tend to zero uniformly, including critical-source energies, via exact localized IMS and rescaled rail semiclassics plus all-level algebraic finite intersections and isolated critical-image separation. Separately, the classical energy conditional operator for a and a composed with the cat is compact on the energy pushforward L2 and has strict singular gap on the mean-zero subspace, controlling critical and regular energy fibers uniformly. This classical singular gap is not a quantum P one-step singular gap; neither statement computes coherent occupations or literal V_N.",
       "evidence": [
         "evidence/research/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1352",
+      "title": "Actual kick-basis irreversibility and complete reversed-cycle cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At the literal generator the exact classical cubic asymmetric moment tends to 9/50000000, preventing generator-preserving antiunitary reversal for sufficiently large N. The symmetrized reverse transition and complex reversed-edge transfer have norm at most 1-c/log^2 N; after exact removal of rotation overlaps and repeated words the complete signed reversed cyclic relation is o(1) uniformly m>=C log^3 N, all common phases. It contributes zero to canonical V; the distinct nonreversed remainder is not evaluated.",
+      "evidence": [
+        "evidence/research/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/maintenance/tests/test_native_kick_irreversible_moment.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1353",
+      "title": "Complete once-counted cancellation of growing long oriented segment rewirings",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For m comparable to N, the full once-counted union of true noncyclic nonreversed pairs formed by reordering up to the maximum possible K=floor(m/(B log^3 N)) oriented intact segments of length at least ceil(B log^3 N), with a genuine changed successor label at every cut, has signed subtotal O_D(N^-D) uniformly at every common phase. Repeated and ambiguous source words are included. Additionally at any single fixed relative cyclic alignment the complete once-counted union of uninterrupted matching runs of H=ceil(C_D log^3 N) positions has signed subtotal 1+O_D(N^-D), even with arbitrary unmatched tails and unequal occupations. Union over different alignments and arbitrary dense short-segment rearrangements remain open.",
+      "evidence": [
+        "evidence/research/native_long_oriented_segment_rewiring_signed_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1354",
+      "title": "Exact two- and three-occupation additive rigidity of the literal 41-power generator",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every N=41^n, n>=1, sums of any two or three generator eigenenergies agree only for identical unordered multisets including multiplicity. Corresponding degree-two and degree-three scalar-time Cesaro averages equal independent torus Haar averages. No general affine rational independence, growing-degree occupation estimate, finite-time quantitative phase averaging or literal phase conclusion is implied.",
+      "evidence": [
+        "evidence/research/native_generator_all_41_power_two_occupation_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_sidon.py",
+        "computations/verification/replay_native_kick_full_b3.py",
+        "computations/maintenance/tests/test_native_kick_additive_rigidity_certificate.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 3,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1355",
+      "title": "Exact rational-inner coherent return law for the independent-phase comparison",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "In the auxiliary independently phased actual kick-basis unitary, the complete coherent equal-occupation intensity is the exact sum of degree distributions of powers of the rational-inner first-return functions. For irreducible stochastic P each distribution has mass one and exact mean k(N-1), from generic radial Blaschke degree N-1. This is a general finite-unitary identity with no direct common phase, Heisenberg shape, or literal unmarked inference.",
+      "evidence": [
+        "evidence/research/native_independent_phase_coherent_rational_inner_first_return/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1356",
+      "title": "Actual kick-basis spectral arc escape and complete critical dephasing removal",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Uniform shrinking-arc escape for all regular energy rows of the actual generator basis, including the literal map, yields all-start temporal averaged transition trace o(N), squared Frobenius norm o(N). Complete positive cyclic marker gap expansion and uniform factorial tail prove compensated physical A-basis critical dephasing response equals V_N+o(1) uniformly for bounded complex gamma and, quantitatively, all |gamma| up to (1-eta) log(1/epsilon_N)/b, with epsilon_N the normalized temporal trace/Frobenius defect tending to zero. No full-strength extrapolation or original V evaluation.",
+      "evidence": [
+        "evidence/research/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal/README.md"
       ],
       "verifiers": [],
       "formalization": [],

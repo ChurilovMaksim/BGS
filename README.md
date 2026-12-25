@@ -111,14 +111,14 @@ The remaining issue is the distinct signed far-phase contribution of the full un
 
 - **Original kick-generator basis.** [Polynomial transition delocalization](mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md) controls actual bare-cat transition moments and the complete incoherent closed-path diagonal uniformly in time. [Independent-phase equal-occupation averaging](mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) gives a bounded complete weighted intensity in an auxiliary model; coherent distinct-word occupation interference at the literal coupling is not controlled.
 
-- **Complete native kick-basis mixing.** [The all-phase Hamiltonian observation gap](mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md) yields a uniform $O(\log^2 N)$-block norm contraction for the actual kick-basis Markov chain and exponential convergence of its full incoherent Heisenberg trace to one. Its exact cyclic-rotation subtotal has canonical limit 4; the remaining signed contribution would need to tend to $-4/3$. The [classical conditional energy transition](mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md) has strict singular gap. Neither evaluates coherent occupation interference.
+- **Complete native kick-basis mixing.** [The all-phase Hamiltonian observation gap](mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md) yields a uniform $O(\log^2 N)$-block norm contraction for the actual kick-basis Markov chain and exponential convergence of its full incoherent Heisenberg trace to one. Its exact cyclic-rotation subtotal has canonical limit 4; the remaining signed contribution would need to tend to $-4/3$. The [classical conditional energy transition](mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md) has strict singular gap. The [complete reversed-cycle relation](mathematics/fixed-map/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation.md) and [growing long oriented rewirings](mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md) both vanish at the literal phase. The unconstrained signed remainder is still open. [Exact degree-two and degree-three occupation rigidity](mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) holds throughout the 41-power tower, but does not control growing-degree occupations. [Complete critical conditional dephasing removal](mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md) remains valid on growing compensated strength disks, without evaluating the unmarked value.
 
 The full [research chronology](RESEARCH.md), [results index](RESULTS.md), and [claim registry](record/claim_registry.md) retain the earlier scoped results and proofs.
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1415 registered claims; latest TRACE: BGS-TRACE-1351.**
-Proved at stated scope: 1323; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1420 registered claims; latest TRACE: BGS-TRACE-1356.**
+Proved at stated scope: 1328; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1356](mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md) | Actual kick-basis spectral arc escape and complete critical dephasing removal | proved |
+| [BGS-TRACE-1355](mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md) | Exact rational-inner coherent return law for the independent-phase comparison | proved |
+| [BGS-TRACE-1354](mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) | Exact two- and three-occupation additive rigidity of the literal 41-power generator | proved |
+| [BGS-TRACE-1353](mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md) | Complete once-counted cancellation of growing long oriented segment rewirings | proved |
+| [BGS-TRACE-1352](mathematics/fixed-map/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation.md) | Actual kick-basis irreversibility and complete reversed-cycle cancellation | proved |
 | [BGS-TRACE-1351](mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md) | Actual critical-rail overlap and classical energy conditional transition compact singular gap | proved |
 | [BGS-TRACE-1350](mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md) | Unrestricted native all-phase Hamiltonian-observation gap and complete kick-basis Markov mixing | proved |
 | [BGS-TRACE-1349](mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) | Independent phase equal-occupation factorial estimate in the actual kick basis | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1343](mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) | Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark | proved |
 | [BGS-TRACE-1342](mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates | proved |
 | [BGS-TRACE-1341](mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace | proved |
-| [BGS-TRACE-1340](mathematics/fixed-map/native_quantum_seam_diffraction_matched_deck_gate.md) | Actual centered seam diffraction and a quantitative one-step matched-deck singular gate | proved |
-| [BGS-TRACE-1339](mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) | Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses | proved |
-| [BGS-TRACE-1338](mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md) | Matched modular innovation channels: exact mixing and complete cyclic-near pairing | proved |
-| [BGS-TRACE-1337](mathematics/fixed-map/native_full_weak_mark_radial_area_and_angular_rms_subattenuation.md) | Actual full weak-mark radial attenuation law and subattenuation angular transport | proved |
-| [BGS-TRACE-1336](mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | Actual coherent near-gap compression and weak-mark rank saving | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

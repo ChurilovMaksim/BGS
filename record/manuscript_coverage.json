@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "5b6350c361474abb93cedbf1022a0d17bb390df584ed104f95659fef0d76649e",
+  "registry_sha256": "7f492761d055c77543eec6106db3408cd7cbf7686b5d8b63ddf1b902b987240b",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1415,
-    "claim_sources": 1182,
-    "claims_with_prose_locator": 1269,
-    "claims_with_primary_source_breadcrumb": 509,
+    "claims": 1420,
+    "claim_sources": 1187,
+    "claims_with_prose_locator": 1274,
+    "claims_with_primary_source_breadcrumb": 514,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1415,
+    "claims_with_either_locator": 1420,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1686,
+    "maintained_topic_paths": 1691,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -50946,6 +50946,186 @@
       "formalization": [],
       "registered_boundary": "All actual generator eigenbasis transition entries tend to zero uniformly, including critical-source energies, via exact localized IMS and rescaled rail semiclassics plus all-level algebraic finite intersections and isolated critical-image separation. Separately, the classical energy conditional operator for a and a composed with the cat is compact on the energy pushforward L2 and has strict singular gap on the mean-zero subspace, controlling critical and regular energy fibers uniformly. This classical singular gap is not a quantum P one-step singular gap; neither statement computes coherent occupations or literal V_N.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1352",
+      "state": "proved",
+      "title": "Actual kick-basis irreversibility and complete reversed-cycle cancellation",
+      "source": "mathematics/fixed-map/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 38619
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 38620
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1351"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation/README.md"
+      ],
+      "verifiers": [
+        "computations/maintenance/tests/test_native_kick_irreversible_moment.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "At the literal generator the exact classical cubic asymmetric moment tends to 9/50000000, preventing generator-preserving antiunitary reversal for sufficiently large N. The symmetrized reverse transition and complex reversed-edge transfer have norm at most 1-c/log^2 N; after exact removal of rotation overlaps and repeated words the complete signed reversed cyclic relation is o(1) uniformly m>=C log^3 N, all common phases. It contributes zero to canonical V; the distinct nonreversed remainder is not evaluated.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1353",
+      "state": "proved",
+      "title": "Complete once-counted cancellation of growing long oriented segment rewirings",
+      "source": "mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 38820
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 38821
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1352"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_long_oriented_segment_rewiring_signed_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For m comparable to N, the full once-counted union of true noncyclic nonreversed pairs formed by reordering up to the maximum possible K=floor(m/(B log^3 N)) oriented intact segments of length at least ceil(B log^3 N), with a genuine changed successor label at every cut, has signed subtotal O_D(N^-D) uniformly at every common phase. Repeated and ambiguous source words are included. Additionally at any single fixed relative cyclic alignment the complete once-counted union of uninterrupted matching runs of H=ceil(C_D log^3 N) positions has signed subtotal 1+O_D(N^-D), even with arbitrary unmatched tails and unequal occupations. Union over different alignments and arbitrary dense short-segment rearrangements remain open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1354",
+      "state": "proved",
+      "title": "Exact two- and three-occupation additive rigidity of the literal 41-power generator",
+      "source": "mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 39071
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 39072
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1348",
+        "BGS-TRACE-1351"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_generator_all_41_power_two_occupation_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_sidon.py",
+        "computations/verification/replay_native_kick_full_b3.py",
+        "computations/maintenance/tests/test_native_kick_additive_rigidity_certificate.py"
+      ],
+      "formalization": [],
+      "registered_boundary": "For every N=41^n, n>=1, sums of any two or three generator eigenenergies agree only for identical unordered multisets including multiplicity. Corresponding degree-two and degree-three scalar-time Cesaro averages equal independent torus Haar averages. No general affine rational independence, growing-degree occupation estimate, finite-time quantitative phase averaging or literal phase conclusion is implied.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1355",
+      "state": "proved",
+      "title": "Exact rational-inner coherent return law for the independent-phase comparison",
+      "source": "mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 39137
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 39138
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1349",
+        "BGS-TRACE-1350"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_independent_phase_coherent_rational_inner_first_return/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "In the auxiliary independently phased actual kick-basis unitary, the complete coherent equal-occupation intensity is the exact sum of degree distributions of powers of the rational-inner first-return functions. For irreducible stochastic P each distribution has mass one and exact mean k(N-1), from generic radial Blaschke degree N-1. This is a general finite-unitary identity with no direct common phase, Heisenberg shape, or literal unmarked inference.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1356",
+      "state": "proved",
+      "title": "Actual kick-basis spectral arc escape and complete critical dephasing removal",
+      "source": "mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 39271
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 39272
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1348",
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1351"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Uniform shrinking-arc escape for all regular energy rows of the actual generator basis, including the literal map, yields all-start temporal averaged transition trace o(N), squared Frobenius norm o(N). Complete positive cyclic marker gap expansion and uniform factorial tail prove compensated physical A-basis critical dephasing response equals V_N+o(1) uniformly for bounded complex gamma and, quantitatively, all |gamma| up to (1-eta) log(1/epsilon_N)/b, with epsilon_N the normalized temporal trace/Frobenius defect tending to zero. No full-strength extrapolation or original V evaluation.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -54849,6 +55029,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1354"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md",
       "topics": [
         "fixed-map"
@@ -55059,6 +55248,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1355"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md",
       "topics": [
         "fixed-map"
@@ -55119,6 +55317,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1186"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1352"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1356"
       ]
     },
     {
@@ -55254,6 +55470,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1108"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1353"
       ]
     },
     {
