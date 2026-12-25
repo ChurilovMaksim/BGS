@@ -69,10 +69,14 @@ $$
 - [Равномерный мезоскопический кольцевой выход](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) и [полиномиальный принцип локальной плотности](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md): постоянный разрыв на целом относительном кольце для всех разностей центров и полиномиально растущей микроскопической полосы; истории высокой плотности исключаются экспоненциально. Произвольные переходы между кольцами не покрыты. [Полиномиально широкая радиальная область](mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) и [знаковый радиальный поток](mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) контролируют более общие переходы между масштабами с явными пограничными условиями.
 - [Коллективные свободные нестационарные ворота](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) и [глобальный спектральный счёт оператора Грина](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md): положительная мера Гиббса центров выхода, когерентное выбранное подпространство ранга почти $N^3$, безусловная оценка числа почти единичных собственных значений полной жёсткой компрессии. Её знаковый след на гейзенберговских временах $O(N^{3.001})$, пока не порядка единицы.
 
-- **[Полная микроскопическая компрессия, сходимость в норме](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md):** для достаточно малого фиксированного $a>0$ произвольная последовательность точных суммарных проекторов, содержащих нулевую метку и поддержанных в полосе $R\le N^a$, сжимает дополнение двух перестановочных инвариантов как $O(e^{-cm/\log^6N})$. След равен $2+o(1)$ без наблюдений относительных радиусов и спариваний. [Классический разрыв разностного оператора и полный нулевой квантовый канал](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) дают более сильную спектральную границу $1-c/\log^2N$ при нулевой суммарной метке.
+- **[Полная микроскопическая компрессия, сходимость в норме](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md):** для достаточно малого фиксированного $a>0$ произвольная последовательность точных суммарных проекторов, содержащих нулевую метку и поддержанных в полосе $R\le N^a$, сжимает дополнение двух перестановочных инвариантов как $O(e^{-cm/\log^6N})$. След равен $2+o(1)$ без наблюдений относительных радиусов и спариваний. [Классический разрыв разностного оператора и полный нулевой квантовый канал](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) дают собственные классические разрывы и независимое альтернативное доказательство квантовой нулевой полосы (ранее полученный равномерный одношаговый разрыв сильнее).
 - [Положительное мягкое объединение спариваний](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md): для другого точного положительного монитора без обращения почти вырожденного Грама след равен двум вплоть до радиуса $C_0 N^{0.53}$. Это не утверждение о жёстком ортогональном объединении.
 
-Остаётся строго контролировать когерентные переходы, попадание в эти режимы и перемещение между радиальными масштабами либо непосредственно доказать фазовое сокращение остатка. Ни одна из этих теорем с наблюдениями сама по себе не устанавливает исходный предел при нулевом твисте.
+- [Равномерное сжатие любой фиксированной ненулевой полосы](mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md): экспоненциальная оценка дополнения с постоянными, независимыми от размерности, в том числе при произвольно меняющихся масках, содержащих нуль. [Точное возобновление полного четвёртого момента](mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) исключает из всей знаковой ненаблюдаемой суммы чрезмерно длинные завершённые микроскопические посещения посредством аналитической детерминантной оценки.
+- [Консервативное рассеяние и квадратичная дальняя память](mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md): двухтранзитивная монодромия Флоке даёт видимость всех различных четвёрочных фаз; полиномиальное усечение дальнего оператора гейзенберговской степени невозможно в равномерной норме на окружности. [Явные разделённые широкие квазимоды исходного отображения и несущественный для самого исходного предела контрпример](mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) показывают ограниченность одной микроскопической сходимости.
+- [Выход из произвольных сдвинутых макрополос за фиксированное число свободных шагов](mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md): разреженные переходы полиномиально малы, а вся нормированная околопериферическая масса широкого спектра исчезает на любом фиксированном конечном списке узких полос. Не доказана компенсация полного когерентного остатка.
+
+Прямой открытый узел — полная знаковая дальняя фазовая сумма: микроскопическое возобновление контролируется, но истинные фазы и вычеты дальнего оператора на гейзенберговском радиальном масштабе остаются открытыми. Ни одна из этих теорем с наблюдениями сама по себе не устанавливает исходный предел при нулевом твисте.
 
 ## Общие математические механизмы
 
@@ -90,8 +94,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1346 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1282.**
-Доказано в заявленном объёме: 1254; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1351 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1287.**
+Доказано в заявленном объёме: 1259; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -101,6 +105,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1287](mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md) | Actual every fixed free power spreads translated narrow macro total bands; sparse broad near-unit spectrum delocalizes | proved |
+| [BGS-TRACE-1286](mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) | Explicit native nonpair period-four broad trapped pseudospectrum beyond microscopic total bands, and genuine unitary revival comparison | proved |
+| [BGS-TRACE-1285](mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md) | Exact conservative microscopic elimination, native two-transitive Floquet monodromy and quadratic far-memory obstruction | proved |
+| [BGS-TRACE-1284](mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) | Exact complete unmarked fourth-moment and broad signed trace renewal with finite microscopic excursion memory | proved |
+| [BGS-TRACE-1283](mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | Every fixed nonzero classical and actual quantum total bandwidth has uniform finite-block mixing including arbitrary masks | proved |
 | [BGS-TRACE-1282](mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | Complete actual microscopic total-only norm mixing and exact Heisenberg trace two, including nonautonomous masks | proved |
 | [BGS-TRACE-1281](mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | Intrinsic nonlinear classical difference and tangent norm gaps, with complete actual total-zero hard spectral gap | proved |
 | [BGS-TRACE-1280](mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | Exact Gram-free positive pairing-union monitored trace two at polynomially supercritical radius | proved |
@@ -112,11 +121,6 @@ $$
 | [BGS-TRACE-1274](mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | Complete actual Green near-unit algebraic eigenvalue count and Heisenberg trace bound | proved |
 | [BGS-TRACE-1273](mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | Actual complete all-center mesoscopic annulus constant-gap contraction and signed deletion at polynomial total bandwidth | proved |
 | [BGS-TRACE-1272](mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | Actual polynomial low-total bandwidth escape by local analytic jets and finite local-density uncertainty | proved |
-| [BGS-TRACE-1271](mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | Exact native hard critical-pair monitoring and coherent microscopic union trace two | proved |
-| [BGS-TRACE-1270](mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) | Actual nonstationary free Gibbs gates, collective logarithmic contraction and complete Green singular-value count | proved |
-| [BGS-TRACE-1269](mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md) | Actual two-sided free logarithmic uncertainty at a nonpair fixed quadruple | proved |
-| [BGS-TRACE-1268](mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md) | Positive Gibbs-measure trapped-center moving monitored logarithmic escape and classical weighted recurrence | proved |
-| [BGS-TRACE-1267](mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md) | Actual bounded-product cotangent spectrum and sharp logarithmic simultaneous monitor defect | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

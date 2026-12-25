@@ -7,3 +7,5 @@
 This is an independently inspected analytic argument; no new numerical run is asserted.
 
 The canonical proof is [here](../../../mathematics/fixed-map/native_classical_difference_markov_strict_gap.md). No new Lean certification or external peer review is asserted.
+
+**Priority/scope clarification:** Independent alternative total-zero spectral proof; the stronger uniform one-step quantum singular gap at R=0 was already established in TRACE-659. The intrinsic classical Markov and tangent gaps are new here.

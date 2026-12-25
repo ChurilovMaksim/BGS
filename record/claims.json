@@ -34251,14 +34251,15 @@
         "BGS-TRACE-1177",
         "BGS-TRACE-1271",
         "BGS-TRACE-1278",
-        "BGS-TRACE-1279"
+        "BGS-TRACE-1279",
+        "BGS-TRACE-659"
       ],
-      "dependency_scope": "Independent Literature, Pell, Spectral reviews of exact native Fourier derivative group span, compact projective direction-law contradiction, nonconstant equality exclusion, separated inverse kernel and all-scale tangent operator comparison, exact logarithmic cutoff sine/seam commutator, actual finite/classical P0 identity and global boundary Schur contradiction passed.",
+      "dependency_scope": "Independent Literature, Pell, Spectral reviews of exact native Fourier derivative group span, compact projective direction-law contradiction, nonconstant equality exclusion, separated inverse kernel and all-scale tangent operator comparison, exact logarithmic cutoff sine/seam commutator, actual finite/classical P0 identity and global boundary Schur contradiction passed. Prior-credit check: earlier TRACE-659 one-step uniform total-zero quantum gap is strictly stronger.",
       "evidence": [
         "evidence/research/native_classical_difference_markov_strict_gap/README.md"
       ],
       "verifiers": [],
-      "boundary": "Exact actual classical nonlinear difference Markov K has strict one-step mean-zero norm gap, tangent T strict full L2 norm gap via relative derivative SL2. Actual complete total-zero finite unistochastic compression has exactly two near-unit algebraic eigenvalues at threshold 1−c/log²N and full Heisenberg trace 2+O(N^4 exp(−cm/log²N)), no relative monitoring. Classical route does not alone give wider total or unmarked BGS.",
+      "boundary": "Exact actual classical nonlinear difference Markov K has strict one-step mean-zero norm gap, tangent T strict full L2 norm gap via relative derivative SL2. Actual complete total-zero finite unistochastic compression has exactly two near-unit algebraic eigenvalues at threshold 1−c/log²N and full Heisenberg trace 2+O(N^4 exp(−cm/log²N)), no relative monitoring. Classical route does not alone give wider total or unmarked BGS. Independent alternative total-zero spectral proof; the stronger uniform one-step quantum singular gap at R=0 was already established in TRACE-659. The intrinsic classical Markov and tangent gaps are new here.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],
@@ -34285,6 +34286,129 @@
       ],
       "verifiers": [],
       "boundary": "For sufficiently small fixed a>0, arbitrary exact centered total projectors P_t supported within R≤N^a and containing total-zero have true complement product norm O(exp(−cm/log^6 N)), no relative or soft-pair observations. Fixed total-only complete near-unit gap c/log^6 N, exact trace 2+exponential polylog tail and boundary resolvent O(log^6 N). Exact signed coherent high-density microscopic mark sector equals two if all-active count included, complement negligible. No broad physical Green access or full unmarked BGS conclusion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1283",
+      "title": "Every fixed nonzero classical and actual quantum total bandwidth has uniform finite-block mixing including arbitrary masks",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md",
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1281",
+        "BGS-TRACE-1282"
+      ],
+      "dependency_scope": "Independent Annular/Spectral/Literature audits of intrinsic classical projective compactification and finite Fourier measure disintegration, true compact off-coincidence and annular norm approximation, actual finite fixed total Fourier alias tail and slow cutoff pathwise proof, global soft residence and constant block contradiction passed. Alternate slow-scale proof independently audited.",
+      "evidence": [
+        "evidence/research/native_fixed_total_uniform_gap_direct_localization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Intrinsic classical fixed finite common-center band has full tangent and nonscalar actual finite-block norm gap via measure-valued projective Fourier exclusion, all radial scales. Actual fixed-band quantum total-only words have N-uniform block gap and true exponential ordinary norm mixing even for arbitrary time-varying masks containing zero. R=0 one-step gap is an independent proof of existing TRACE-659, not new. No growing R or broad/unmarked conclusion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1284",
+      "title": "Exact complete unmarked fourth-moment and broad signed trace renewal with finite microscopic excursion memory",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md",
+      "dependencies": [
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1283"
+      ],
+      "dependency_scope": "Independent Spectral and Annular audits of exact W-reducing block factorization, Schur inverse as full Neumann resolvent bottom block on e^-1/N disk, analytic log determinant error and Cauchy coefficient, cyclic rooted marked counting incl periodic words passed.",
+      "evidence": [
+        "evidence/research/native_full_trace_micro_excursion_memory_truncation/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For actual full fixed-twist fourth trace |Tr U^m|^4 or complete hard Green trace, exact determinant renewal on the true outside-micro range with K=O(log^7N) microscopic dwell cutoff has arbitrary inverse-power error at m asymp N; fixed R permits K=O(log N). Removes all histories with even one longer completed microscopic run coherently including rare incidence and all-micro nonscalar history. Outside short-switch complement and canonical BGS still open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1285",
+      "title": "Exact conservative microscopic elimination, native two-transitive Floquet monodromy and quadratic far-memory obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1284"
+      ],
+      "dependency_scope": "Independent Annular and Pell audits of exact passive Schur, time-delay signs, positive return budgets and cyclic dimension; Annular and Pell independent checks of connected wall rank reversal, distinct binary characters give ordered pair transitivity, algebraic charge visibility, stable cyclic exterior and determinant winding degree barrier passed.",
+      "evidence": [
+        "evidence/research/native_micro_elimination_exact_wide_scattering_dwell_budget/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Exact wide/full unitary passive scattering Schur defect and time-delay/return energy budgets, opposite detected first-return cyclic dimension law. Actual algebraic two-transitive Floquet monodromy forces all offdiagonal entries of every noncommuting algebraic matrix nonzero; complete distinct-quartet cyclic visibility implies D≥N(N−1)(N−2)(N−3)/4 and mean return to P0 ≥order N². No matrix polynomial degree O(N) approximates true P0 far-return transfer on unit circle with norm error<1. Boundary-uniform not interior/radial, no typical-return or signed BGS result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1286",
+      "title": "Explicit native nonpair period-four broad trapped pseudospectrum beyond microscopic total bands, and genuine unitary revival comparison",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-1072",
+        "BGS-TRACE-1167",
+        "BGS-TRACE-1274",
+        "BGS-TRACE-1282"
+      ],
+      "dependency_scope": "Pell independently checked exact rational/surd recurrence and strict margins, spectral route independently checked unstable packing, actual coherent Gram, hard exclusion and sine windows; Pell and Annular independently audited nonnative unitary phase concentration and exact unique intermediate factorization including unit offdiagonal bare Pell version.",
+      "evidence": [
+        "evidence/research/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual fixed nonzero map explicit four-period separated orbit physical signed total nonzero at every date inside broad aperture. Rank floor(N^(1/16)) subspaces at every unit phase with O(1/log N) defect and inverse-power individual pairing outputs outside any sublinear centered microscopic total. Logarithmic survival, not eigenvalues. Genuine nonnative one-copy diagonal-conjugate metaplectic has total-zero norm mixing O(sqrt(log N/N)) but exact Pell revival, excluding micro mixing alone as proof.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-NONNENMACHER-2010"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1287",
+      "title": "Actual every fixed free power spreads translated narrow macro total bands; sparse broad near-unit spectrum delocalizes",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md",
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1272",
+        "BGS-TRACE-1274",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1285"
+      ],
+      "dependency_scope": "Pell and Literature independently checked literal second-order mode, multiset separation, finite-jet/grid reproduction, actual Egorov and quantitative polynomial sublevel, sparse schedules. Pell and Literature independently PASS exact weighted all-power expansion and unique fifth-mode arithmetic, target-macro nearpair split, Schur/Gram delocalization.",
+      "evidence": [
+        "evidence/research/native_translated_outer_total_band_uniform_escape/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual fixed nonzero map, either center macro-separated, every fixed free power true arbitrary translated narrow transfer squared norm O(N^(-kappa)) for sufficiently small polynomial width, sparse source-target cardinality product guard. Exact nonlinear fifth Fourier mode and uniform normalized iterate expansion; positive spreading/entropy, signed high-incidence deletion for prescribed sparse schedules. Broad near-peripheral generalized spectral trace mass on any fixed finite macro band list tends to zero by free-projection Gram. No growing-power or unrestricted wide-list result.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],
