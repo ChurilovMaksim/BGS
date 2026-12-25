@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1367 registered claims: 1275 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1371 registered claims: 1279 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1257 claims)
+### TRACE family (1261 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2493,5 +2493,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1301` | **PROVED** | Diagonal phase concentration, finite clock certificates, and sparse eigenbasis support delocalization |
 | `BGS-TRACE-1302` | **PROVED** | Operator-Schmidt delocalization for arbitrary common-charge near invariance |
 | `BGS-TRACE-1303` | **PROVED** | Critical-winding coherent holonomy tails beyond half-Ehrenfest time |
+| `BGS-TRACE-1304` | **PROVED** | Scalar critical holonomy and a positive-power supercritical character corridor |
+| `BGS-TRACE-1305` | **PROVED** | Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling |
+| `BGS-TRACE-1306` | **PROVED** | Growing spectral-coordinate support delocalization |
+| `BGS-TRACE-1307` | **PROVED** | Exact signed additive collision pressure and scarcity of coherent near-charge states |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

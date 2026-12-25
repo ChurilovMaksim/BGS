@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1638 maintained proof notes; 10 topic views; 1367 core claim IDs.**
+**1642 maintained proof notes; 10 topic views; 1371 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1275 |
+| proved | 1279 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1436 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1440 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -449,6 +449,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual high-rank logarithmic free escape gates near a nonpair fixed quadruple](../mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | `BGS-TRACE-1264` (proved) |
 | [Scale-resolved actual holonomy multiplicativity and noncentral curvature](../mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | `BGS-TRACE-1297` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
+| [Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling](../mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | `BGS-TRACE-1305` (proved) |
 | [Integer multiclock separation and absence of central reflection](../mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md) | `BGS-TRACE-1300` (proved) |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [Phase-profile spectral disk and a finite echo witness](../mathematics/fixed-map/native_joining_echo_spectral_disk.md) | `BGS-TRACE-1074` (proved) |
@@ -526,6 +527,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact projective phase independence on the native 41-power tower](../mathematics/fixed-map/native_projective_phase_independence.md) | `BGS-TRACE-1005` (proved) |
 | [Punctured positional hard tubes at three original fixed-map levels](../mathematics/fixed-map/native_punctured_hard_positional_tube.md) | `BGS-TRACE-998` (proved) |
 | [Quantitative affine high-input one-step mixing and polynomial-density native innovation deletion](../mathematics/fixed-map/native_quantitative_affine_high_blocks_polynomial_innovation.md) | `BGS-TRACE-1188` (proved) |
+| [Growing spectral-coordinate support delocalization](../mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | `BGS-TRACE-1306` (proved) |
 | [Quantitative every-fixed-lag translated affine mixing and polynomial-density sliding-lag innovation deletion](../mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md) | `BGS-TRACE-1195` (proved) |
 | [Fixed random relative color matching: exact coherent alternating decomposition and two-clock leading covariance](../mathematics/fixed-map/native_random_relative_color_matching_anova.md) | `BGS-TRACE-1127` (proved) |
 | [Exact native rank-one detected gap return: classical outer radial pole law and canonical determinant-phase transfer](../mathematics/fixed-map/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer.md) | `BGS-TRACE-1289` (proved) |
@@ -536,6 +538,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact alignment cancellation and bounded cutoff smoothing](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | `BGS-TRACE-1019` (proved) |
 | [Absolute suppression of same-colour microscopic square energy](../mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | `BGS-TRACE-1119` (proved) |
 | [Same-sign sparse winding families: analytic independent-date marked transfer](../mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | `BGS-TRACE-1140` (proved) |
+| [Scalar critical holonomy and a positive-power supercritical character corridor](../mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md) | `BGS-TRACE-1304` (proved) |
 | [A fixed microscopic core in the scalar far-contact renewal remainder](../mathematics/fixed-map/native_scalar_tiny_far_remainder.md) | `BGS-TRACE-1015` (proved) |
 | [Schatten-sensitive native graph coercivity and Pell-root locking at \(N^{-2}\)](../mathematics/fixed-map/native_schatten_sensitive_commutant_and_pell_lift_lock.md) | `BGS-TRACE-1102` (proved) |
 | [Actual microscopic angular square and the bulk survival resolvent](../mathematics/fixed-map/native_schur_bulk_survival_ward.md) | `BGS-TRACE-1073` (proved) |
@@ -543,6 +546,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact triangular high-clock response of the matched prefix Toeplitz bulk](../mathematics/fixed-map/native_seam_free_matched_prefix_box_and_toeplitz_pairing.md) | `BGS-TRACE-1224` (proved) |
 | [Native secular stability and a zero-free logarithmic collar for the half polynomial](../mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | `BGS-TRACE-1144` (proved) |
 | [Actual once-counted near-affine-rotation union across every time alignment and every spatial offset](../mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md) | `BGS-TRACE-1190` (proved) |
+| [Exact signed additive collision pressure and scarcity of coherent near-charge states](../mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | `BGS-TRACE-1307` (proved) |
 | [Signed color-collision diagrams and completely positive monitored form factors](../mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md) | `BGS-TRACE-1122` (proved) |
 | [Entire signed color hit sector through the Schur logarithm](../mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | `BGS-TRACE-1123` (proved) |
 | [Short signed dephasing and the connected Hamiltonian rectangle](../mathematics/fixed-map/native_signed_short_dephasing_limit.md) | `BGS-TRACE-1054` (proved) |

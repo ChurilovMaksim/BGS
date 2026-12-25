@@ -26009,3 +26009,1762 @@ Replace the stable and unstable vectors separately by \eqref{eq:critical-tail-10
 
 \noindent\mbox{BGS-TRACE-1303}.
 \BgsSource{mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md}{Proof and scope}.
+
+
+\subsubsection{The scalar quadratic phase of the critical winding holonomy}
+
+\textbf{Theorem.} On the literal fixed-coupling zero-twist tower, let \(W_l=W_l(0)\) be the actual homoclinic loop, \(hF=Lh\) its actual near-identity structural conjugacy, and \(\mathcal A_N\) the discrete Gaussian anti-Wick quantization. In any fixed real expanding/contracting eigenbasis for \(B=L^{-T}\), write \(l/\sqrt N=(\xi_u,\xi_s)\). There exists a fixed real constant \(c_\tau\) (not evaluated) such that for every fixed \(C_0\),
+\begin{equation}
+\sup_{|l|\le C_0\sqrt N}
+  \|W_l-e^{i c_\tau \xi_u\xi_s}\mathcal A_N(e(l\cdot h))\|_{2,N}
+                 \longrightarrow0 .
+\label{eq:critical-scalar-T}
+\end{equation}
+This is genuine simultaneous critical-scale convergence in normalized Hilbert--Schmidt norm, \textbf{not operator norm}. It includes two growing windings of order \(\sqrt N\), unlike the earlier operator-norm subcritical multiplicativity. The quadratic phase is scalar; it yields no additional physical endpoint relation in balanced adjoint tensor powers. As corollaries below, the loops commute asymptotically in normalized HS throughout this critical scale, and the nonlinear conjugacy total of vectors with uniform marginal control is localized by critical-width winding tests. None of these assertions settles the supercritical regime or the full canonical Heisenberg limit.
+
+The weighted coherent-tail theorem just proved is the key input. It controls the actual relative products after the finite early dates, with their real scalar linearized tails, at the critical scale. We now calculate the finite early products and use the exact dynamical covariance to determine the nature of the surviving quadratic phase.
+
+\paragraph{A fixed finite displaced-coherent oscillator calculus.}
+
+Use the physical ordinary midpoint convention \(W_v=\operatorname{Op}_N(e(v\cdot z))\), with position shift and modulation on the cyclic grid. In scaled coordinate \(y=x/\sqrt N\), embed Schwartz functions on \(\mathbb R\) by the periodization
+\[
+ (\mathcal E_N\varphi)(x)=N^{-1/4}
+       \sum_{r\in\mathbb Z}\varphi((x+rN)/\sqrt N).
+\]
+Its squared norm converges to \(\|\varphi\|_{L^2(\mathbb R)}^2\), by ordinary Riemann sums and Schwartz tails, uniformly over every compact bounded family of displaced Gaussian Schwartz functions used below. The original reference packet is \(\mathcal E_N\varphi_0\) normalized, where \(\varphi_0(y)=2^{1/4}e^{-\pi y^2}\). For a physical grid center z let \(E_{N,z}\) be this embedding followed by the exact corresponding finite Weyl translation; thus \(\psi_z=E_{N,z}\varphi_0/\|\mathcal E_N\varphi_0\|\).
+
+The oscillator position and momentum are \(\mathsf q=y\), \(\mathsf p=-i(2\pi)^{-1}\partial_y\), so \([\mathsf q,\mathsf p]=i/(2\pi)\). Its ordinary Weyl displacement \(\mathcal W_{\eta}=\exp(2\pi i(\eta_1\mathsf q+\eta_2\mathsf p))\) acts by
+\[
+ (\mathcal W_\eta\varphi)(y)
+ =e^{2\pi i\eta_1(y+\eta_2/2)}\varphi(y+\eta_2).
+\]
+For an integer torus harmonic \(v=(v_1,v_2)\), the finite Weyl formula is the exact periodized version with displacement \(v/\sqrt N\). A period shift rN produces the modulation factor \(e(v_1 r)=1\), so
+\begin{equation}
+W_v E_{N,z}\varphi=e(v\cdot z)E_{N,z}\mathcal W_{v/\sqrt N}\varphi
+\label{eq:critical-scalar-1}
+\end{equation}
+in the same midpoint phase convention. Reversing the consistent global convention reverses the oscillator sign correspondingly and leaves all conclusions unchanged. In particular \eqref{eq:critical-scalar-1} contains the exact integer closing Weyl phase rather than a branch choice of a square root.
+
+For each fixed smooth b and bounded family of displaced Gaussian Schwartz functions (and their finitely many derivatives), harmonic Taylor expansion gives
+\begin{equation}
+\sqrt N(\operatorname{Op}_N(b)-b(z)I) E_{N,z}\varphi
+   =E_{N,z}\{(\partial_q b(z)\mathsf q+
+                         \partial_p b(z)\mathsf p)\varphi\}
+      +O_b(N^{-1/2})
+\label{eq:critical-scalar-2}
+\end{equation}
+in the finite vector norm, uniformly over grid z. To check \eqref{eq:critical-scalar-2}, if \(|v|\le\sqrt N\), Taylor the exact oscillator modulation/translation in \eqref{eq:critical-scalar-1} to first order; the embedded remainder is bounded by \(C|v|^2/N\) by the uniform Schwartz seminorms on displacements of bounded size. If \(|v|>\sqrt N\), the same bound follows using discrete Weyl unitarity and the embedded norm bound of the linear term, since \(1+|v|/\sqrt N\le2|v|^2/N\). Multiply by \(\hat b(v)\) and sum the absolutely finite second Fourier moment. The first derivative is exactly the stated \(\nabla b\) because the character derivative is \(2\pi i v\). With no \(\sqrt N\) outside, \eqref{eq:critical-scalar-2} also gives ordinary \(O(N^{-1/2})\) scalar replacement for a fixed smooth symbol on these packets. No continuum approximation is assumed on arbitrary vectors, only this explicit displaced Gaussian family and its derivatives.
+
+Suppose the Hermitian generator of a fixed time interval in one relative factor has, in operator norm on the finite fibre, the form
+\begin{equation}
+B_{s,N}=\sqrt N\operatorname{Op}_N(b_{1,s})
+                      +\operatorname{Op}_N(b_{2,s})+O(N^{-1/2}),
+\label{eq:critical-scalar-3}
+\end{equation}
+where real smooth \(b_{1,s}\) is linear in \(\xi_N=l_N/\sqrt N\), and real smooth \(b_{2,s}\) is quadratic in \(\xi_N\), with all needed derivatives bounded for compact \(\xi_N\), fixed time interval and fixed relative date. Equation \eqref{eq:critical-scalar-2} shows that on the rescaled packets \eqref{eq:critical-scalar-3} acts as the oscillator generator
+\begin{equation}
+\sqrt N b_{1,s}(z)I+b_{2,s}(z)I+
+        \nabla b_{1,s}(z)\cdot(\mathsf q,\mathsf p)
+\label{eq:critical-scalar-4}
+\end{equation}
+up to \(O(N^{-1/2})\) embedded error. Remove the first large scalar exactly. For a right-generated exact relative ODE \(Y'_s=iY_s B_{s,N}\), use the adjoint left-generated equation \((Y_s^*)'=-iB_{s,N}Y_s^*\) and compare to its oscillator counterpart. The oscillator generator is a real scalar plus linear position/momentum, whose evolution preserves a bounded family of displaced Gaussians. Unitary Duhamel applied to this evolving Gaussian family with residual \eqref{eq:critical-scalar-2} proves \(O(N^{-1/2})\) vector comparison on the fixed time interval, uniformly in z and bounded \(\xi_N\). Taking adjoints gives the corresponding comparison for \(Y_s\) on those packets (apply the adjoint comparison to the inverse-displaced packet and then use unitarity). The same proof treats directly left-generated reversed factors.
+
+Commutators of the real linear oscillator generators are central:
+\[
+ [\beta\cdot(\mathsf q,\mathsf p),
+    \gamma\cdot(\mathsf q,\mathsf p)]
+              =i\,\det(\beta,\gamma)/(2\pi) .
+\]
+Consequently the ordered oscillator evolution after removing the first large scalar is an exact displacement with integrated gradient \(\beta=\int\nabla b_{1,s}(z)ds\), multiplied by a real exponential phase. This follows either by the Weyl product formula over a time subdivision and its convergent Riemann sums, or directly by differentiating the linear-generator exponential with central commutator. The scalar phase is real homogeneous quadratic in \(\xi_N\), with absolute bound
+\begin{equation}
+C\left(\int|b_{2,s}(z)|\,ds+
+                 \left(\int|\nabla b_{1,s}(z)|\,ds\right)^2\right).
+\label{eq:critical-scalar-5}
+\end{equation}
+The intra-factor second term is the signed ordered double integral of the central symplectic pairings. Products of finitely many such oscillator displacements add their vectors and add their pairwise half-commutator phases, with absolute bound by a constant times the product of the displacement magnitudes. All these comparisons are on a bounded displaced Gaussian family for any fixed finite list of factors, so their finite product errors still tend to zero uniformly.
+
+\paragraph{Apply the oscillator calculus to the actual early relative factors and exact seam.}
+
+For each fixed stable date j use the literal relative generator
+\[
+ B_{s,N}=K_s^*N(G-G_{d_{j,N}})K_s,\qquad
+       d_{j,N}=D B^j P_s^B l_N/N
+              =d'_j/\sqrt N,\quad d'_j=D B^jP_s^B \xi_N .
+\]
+Its Taylor expansion on the fixed finite Fourier polynomial g gives
+\[
+ N(G-G_{d_{j,N}})
+  =\sqrt N\operatorname{Op}_N(-d'_j\cdot\nabla g)
+   -\tfrac12\operatorname{Op}_N((d'_j\cdot\nabla)^2g)
+   +O(N^{-1/2})
+\]
+uniformly for compact \(\xi_N\) and fixed j. Fixed-time Egorov for the exact reference kick and the fixed-time conjugation by \(M U^j\) gives \eqref{eq:critical-scalar-3} with \(b_{1,s}, b_{2,s}\) the indicated real functions pulled back by those fixed classical maps. The reversed relative factor of the unstable comparison \(K_{d,\tau}K_\tau^*\) is the exact adjoint relative product conjugated by the fixed reference kick, \(K_\tau(K_d^*K_\tau)^*K_\tau^*\). Thus the negative-date conjugated adjoint ODE gives the same construction with its exact sign and pullback. There is no assumption that \(N\tau\) is small: Taylor is only on the relative generator difference and fixed displacement \(\xi_N/\sqrt N\).
+
+For either direction and \(\xi\) bounded, the quadratic scalar and displacement estimates of the j-th relative factor obey
+\begin{equation}
+\int |b_{2,s}(z)|\,ds\le C\tau |\xi|^2\lambda^{-2|j|},\qquad
+ \int |\nabla b_{1,s}(z)|\,ds
+     \le C\tau|\xi|\lambda^{-|j|}\|D F^j(z)\|.
+\label{eq:critical-scalar-6}
+\end{equation}
+A fixed shift in date and a fixed map at the start are absorbed in C. These use bounded Hessian and first derivative of the fixed generator, the contracted displacement, and the derivative of the actual signed-time map. Unlike a uniform operator-norm critical calculation, their later use is pointwise on actual typical z.
+
+At zero twist the exact loop is \(W_l=(A^s)^*T_{-l}A^u\) times the exact fractional-Weyl central phase, with \(u_s=P_s^B l\), \(u_u=-P_u^B l\). In the source plane product \(\mathcal T_{(u,v)}\mathcal T_{(u',v')}=\exp(i(vu'-uv')/(2h_{\rm sc}))\mathcal T_{(u+u',v+v')}\), \(h_{\rm sc}=(2\pi N)^{-1}\), and \(T_b=\mathcal T_{(b_2,-b_1)/N}\), so
+\begin{equation}
+T_{u_s}^* T_{u_u}
+             =\exp(i\pi\det(u_s,u_u)/N)\,T_{-l}.
+\label{eq:critical-scalar-7}
+\end{equation}
+Its scalar contribution at critical scale is the exact quadratic \(\pi\det(P_s^B\xi_N,-P_u^B\xi_N)\); no discarded \(O(l^2/N)\) error is allowed here. Other consistent signs merely change this actual quadratic according to their exact group law. The closing \(T_{-l}\) is the ordinary harmonic with scalar \(e(l\cdot z)\) and oscillator Weyl displacement \(\xi_N\) by \eqref{eq:critical-scalar-1}.
+
+Let \(W_{l,J}\) be this exact finite early loop with J stable and J unstable comparison dates, retaining the central phase \eqref{eq:critical-scalar-7}. The sum of leading real linearized relative phases is exactly \(l\cdot r_J(z)\) from the actual fixed-winding principal character proof. Write \(h_J(z)=z+r_J(z)/(2\pi)\); it converges uniformly to h by the actual linear phase tails. Since each first scalar term in \eqref{eq:critical-scalar-4} is exactly the same real linearized relative phase multiplied by \(l=\sqrt N\,\xi_N\), their finite product with the closing scalar is \(e(l\cdot h_J(z))\). The total oscillator displacement generator is its scaled derivative
+\(\beta_J(z,\xi_N)=2\pi D h_J(z)^{\mathsf T}\xi_N\): gradients add over exactly the same relative factors (adjoints negate the corresponding phases and gradients), and closing contributes \(2\pi\xi_N\). Its real quadratic scalar \(\Phi_J(z,\xi_N)\) includes \eqref{eq:critical-scalar-7}, the b2 integrals and ordered central pairings described in the oscillator calculation above; the possible sign from the ordering is the one fixed by the actual product and does not affect the estimates. There is no further unknown scalar. The normalizing factor of the reference periodized Gaussian tends to one. We have therefore proved the fixed finite J formula, uniformly in z on the grid and bounded \(\xi_N\),
+\begin{equation}
+\langle\psi_z,W_{l_N,J}\psi_z\rangle
+   =e(l_N\cdot h_J(z)) e^{i\Phi_J(z,\xi_N)}
+       G(\beta_J(z,\xi_N))+o_{N\to\infty;J}(1),\quad
+ G(\beta)=\langle\varphi_0,e^{i\beta\cdot(\mathsf q,\mathsf p)}
+                          \varphi_0\rangle .
+\label{eq:critical-scalar-8}
+\end{equation}
+\(G\) is the continuous unit-capped Gaussian overlap, with \(G(0)=1\). All expressions \(\Phi_J,\beta_J\) are smooth in z at fixed J; \(\Phi_J\) is real quadratic and \(\beta_J\) linear in \(\xi_N\). In particular arbitrary integer rounding \(l_N/\sqrt N\to\xi\) is harmless: the large rapidly varying scalar in \eqref{eq:critical-scalar-8} retains the \textbf{exact integer \(l_N\)}, while the smooth bounded displacement and quadratic coefficients may converge with \(\xi_N\) in fixed J. We never round the large phase to a limiting real winding.
+
+\paragraph{Convergence of quadratic coefficients and vanishing displacement at typical centers.}
+
+The actual area Lyapunov exponent \(\chi<\log\lambda\) and ergodicity imply that at almost every z, for any fixed \(\kappa\in(\chi,\log\lambda)\) there is \(C(z)<\infty\) such that \(\|DF^{\pm j}(z)\|\le C(z)e^{\kappa j}\) for all \(j\ge0\). This follows from the stable/unstable one-dimensional Lyapunov products and bounded angle, or directly from Birkhoff on each signed unstable Jacobian. Thus the displacement envelopes \eqref{eq:critical-scalar-6} are absolutely summable at each such z, for every bounded \(\xi\). The b2 integrals are uniformly summable, the intra-factor scalar pairings are absolutely summable by their squared displacement envelopes, and all ordered inter-factor pairings are absolutely summable by the square of the sum of these envelopes. The central seam is fixed. As J grows the stable adjoint list extends on the left and the unstable list on the right, preserving the relative order of every previous pair. Hence \(\Phi_J(z,\xi)\to\Phi(z,\xi)\), a finite measurable real homogeneous quadratic form in \(\xi\) at almost every z, with entrywise coefficient convergence. No regularity of this limiting quadratic form is assumed.
+
+The derivatives of the linear real relative phases have the same summable envelopes. Moreover \(Dh_J(z)\) converges to the derivative of h at each such typical z. To justify interchange of the derivative and infinite linear phase sum rather than assume it: for typical z the good-center local distortion result of the preceding tail theorem, with a fixed larger constant for the finitely many early dates, gives
+\[
+         d(F^{\pm j}(z+y),F^{\pm j}z)
+           \le C(z)\min(1,e^{\kappa j}|y|)
+\]
+for all small y, all j. Indeed Birkhoff supplies the needed \(S_j\phi_\pm(z)\le\kappa j\) eventually, and the proof of local first-crossing distortion applies to every nearby y; the coarse bound outside its local threshold is absorbed. The j-th linear phase difference quotient is therefore bounded by \(C(z)\tau\lambda^{-j}e^{\kappa j}\), an integrable counting majorant as a function of j. Every finite phase is smooth, so dominated convergence in this series proves differentiability of h at z with derivative the limit of \(Dh_J\).
+
+In fact this derivative is zero: for any fixed \(\kappa'\in(\kappa,\log\lambda)\) choose \(n=\lfloor\log(1/|y|)/\kappa'\rfloor\). The actual physical orbits of z and z+y through all signed dates \(|j|\le n\) remain arbitrarily close by the preceding bound. Since h is uniformly near identity, their linear conjugate orbits remain inside a fixed small lift-tracking radius. Uniqueness of the small representatives and exact linearity then bound \(d(h(z+y),h(z))\le C\lambda^{-n}=O(|y|^{\log\lambda/\kappa'})\), using the expanding component at +n and contracting at -n. The exponent exceeds one. Consequently \(Dh_J(z)\to0\) almost everywhere, and \(\beta_J(z,\xi)\to0,\ G(\beta_J)\to1\).
+
+Insert now the proved critical long-tail result at the fixed early cutoff J. The diagonal expectation \(\langle A^s\psi_z,T_{-l}A^u\psi_z\rangle\) has the two scalar linearized tails separately added to \eqref{eq:critical-scalar-8}, hence replaces \(e(l\cdot h_J(z))\) by the exact \(e(l\cdot h(z))\) with averaged error decreasing exponentially in J. The quadratic and displacement terms remain the fixed early ones; no manipulation of displaced late packets is needed. For any sequence \(l_N/\sqrt N\to\xi\), define the unit-modulus fixed-J symbol
+\[
+                 f_{N,J}(z)=e(l_N\cdot h(z))e^{i\Phi_J(z,\xi_N)} .
+\]
+Then \eqref{eq:critical-scalar-8} and the tail theorem give that the limsup averaged diagonal scalar error, after factoring out \(e(l_N h)\), differs from the corresponding fixed-J \(e^{i\Phi_J}G(\beta_J)\) by \(O(e^{-c_\tau J})\). At each fixed J the remaining smooth factors have ordinary Riemann sums converging to their area integrals as \(\xi_N\to\xi\); as J increases \(G(\beta_J)\to1\) almost everywhere and is bounded. Therefore
+\begin{equation}
+\lim_{J\to\infty}\limsup_N N^{-2}\sum_z
+       \|W_{l_N}\psi_z - f_{N,J}(z)\psi_z\|^2=0 .
+\label{eq:critical-scalar-9}
+\end{equation}
+Here the vector-norm statement follows from the exact real identity for a unitary W and unit scalar f,
+\(\|W\psi-f\psi\|^2=2-2\Re(\bar f\langle\psi,W\psi\rangle)\), not by inferring arbitrary operator matrix elements from a diagonal bound.
+
+Let \(C_N:H_N\to\ell^2(\text{coherent grid})\) be the isometric coherent analysis map with \(C_N^* e_z=N^{-1/2}\psi_z\). For any symbol f,
+\[
+ W-\mathcal A_N(f)=(W C_N^*-C_N^*M_f)C_N,\qquad
+ \|W-\mathcal A_N(f)\|_{2,N}^2
+       \le N^{-2}\sum_z\|W\psi_z-f(z)\psi_z\|^2 .
+\]
+The inequality is the ordinary HS right-composition contraction by the isometry, whose operator norm is one. Thus \eqref{eq:critical-scalar-9} gives the desired intermediate normalized-HS approximation
+\begin{equation}
+\lim_{J\to\infty}\limsup_N
+              \|W_{l_N}-\mathcal A_N(f_{N,J})\|_{2,N}=0 .
+\label{eq:critical-scalar-11}
+\end{equation}
+This step involves no dimension loss. We have not defined \(\Phi\) on the discrete grid by sampling an a.e. measurable function; \eqref{eq:critical-scalar-11} deliberately uses only its fixed smooth approximants.
+
+\paragraph{Local constancy on good coherent neighborhoods and HS covariance.}
+
+We need a sampling-safe comparison for the oscillatory symbols appearing in \eqref{eq:critical-scalar-11}. For any bounded \(|l_N|/\sqrt N\) and fixed smooth multiplier \(c_J(z,\xi_N)\) with \(\xi_N\) in a compact set, put
+\[
+                         g_N(z)=e(l_N\cdot h(z))c_J(z,\xi_N).
+\]
+For every fixed \(R>0\), at a family of grid centers whose fraction tends to one,
+\begin{equation}
+\sup_{d(y,z)\le R/\sqrt N}|g_N(y)-g_N(z)|
+                       \longrightarrow0
+\label{eq:critical-scalar-12}
+\end{equation}
+uniformly over those centers. The same holds with the reference centers \(F^{-1}z\) instead of z. We give the details because global H\"older regularity alone is insufficient for \eqref{eq:critical-scalar-12}.
+
+Use the good-center grid event of the tail theorem with early cutoff \(J_0(N)=\lfloor\log\log N\rfloor\) (enlarge to at least one). Its exceptional fraction tends to zero by the exponential tail of the fixed-observable Gibbs deviation estimates. It also applies at \(F^{-1}z\): compare each grid cell to its image under \(F^{-1}\), which preserves area and has diameter \(O(N^{-1})\); the variation of \(S_j\phi_\pm\) on that image is \(o(1)\), uniformly up to \(J_N\), by the already proved H\"older cell bound. Choose a fixed small \(\eta>0\) with \(\kappa(1/2+\eta)<\frac12\log\lambda\) and \(1/2+\eta<11/20\); possible by the strict entropy gap. Let \(n_N=\lfloor(1/2+\eta)\log N/\log\lambda\rfloor\). Through all signed dates with \(J_0(N)\le|j|\le n_N\), the good-center distortion gives \(d(F^j y,F^j z)\le C e^{\kappa|j|}R/\sqrt N=o(1)\), uniformly for \(d(y,z)\le R/\sqrt N\). Its small initial-distance requirement holds because \(e^{\kappa n_N}/\sqrt N\to0\). The shorter signed dates obey the uniform Lipschitz bound \(C\Lambda^{J_0(N)}R/\sqrt N=o(1)\). Thus all these signed orbit positions remain close; the uniformly near-identity conjugacy and exact linear lift tracking through \(\pm n_N\) give
+\[
+             d(h(y),h(z))\le C\lambda^{-n_N}=o(N^{-1/2}).
+\]
+This proves \eqref{eq:critical-scalar-12} (also for smooth bounded multipliers and their pullbacks by the fixed F). Only fixed-observable LD is used, with variable grid counting justified as above.
+
+For completeness, for any unit state \(\eta_{N,z}\) with elementary Weyl defects \(O(N^{-1/2})\) at position y, its discrete coherent probability \(N^{-1}|\langle\psi_w,\eta_{N,z}\rangle|^2\) has centered distance moment \(O(N^{-1})\) about y. Indeed the squared distance is bounded by a fixed multiple of the sum of squared elementary phase differences. Their expectations equal \(2-2\Re(\overline{e(e_i\cdot y)}\langle\eta,\mathcal A_N(e(e_i\cdot z))\eta\rangle)\), and the exact coherent multiplier of this elementary harmonic differs from its Weyl by \(O(N^{-1})\). The result is the squared given defect plus \(O(N^{-1})\). Both \(\psi_z\) itself (center z) and \(U^*\psi_z\) (center \(F^{-1}z\)) have this defect size by the exact short-time unitary propagation estimate. Hence their coherent mass outside radius \(R/\sqrt N\) is at most \(C/R^2\).
+
+The frame compression and this coherent probability give
+\begin{equation}
+\|(\mathcal A_N(g_N)-g_N(y))\eta_{N,z}\|^2
+       \le N^{-1}\sum_w |g_N(w)-g_N(y)|^2
+                                  |\langle\psi_w,\eta_{N,z}\rangle|^2 .
+\label{eq:critical-scalar-13}
+\end{equation}
+At the good reference centers of \eqref{eq:critical-scalar-12}, split the sum at radius \(R/\sqrt N\): the first part tends uniformly to zero for each fixed R, and the latter is \(O(R^{-2})\) by the uniform sup bound. Include the exceptional fraction using the constant norm cap. Let \(N\to\infty\) and then \(R\to\infty\). Using \eqref{eq:critical-scalar-13} on \(\psi_z\) and \(U^*\psi_z\) and the exact frame trace identity yields
+\begin{equation}
+\|U\mathcal A_N(g_N)U^*-\mathcal A_N(g_N\circ F^{-1})\|_{2,N}
+                  \longrightarrow0 .
+\label{eq:critical-scalar-14}
+\end{equation}
+Indeed on each coherent test both outputs are close in squared mean to \(g_N(F^{-1}z)\psi_z\). This is normalized-HS covariance for the actual critical conjugacy character with a fixed smooth multiplier, not an unjustified long-time exotic Egorov theorem. The same calculation gives
+\begin{equation}
+\|\mathcal A_N(g_N)\|_{2,N}^2
+      -N^{-2}\sum_z |g_N(z)|^2\longrightarrow0
+\label{eq:critical-scalar-15}
+\end{equation}
+by comparing its action on each coherent test to \(g_N(z)\psi_z\). When the multiplier is fixed smooth and converges uniformly as \(\xi_N\to\xi\), the last grid sum is its ordinary squared area norm. This justifies all norms of oscillatory-symbol \emph{differences} needed below without sampling a merely measurable limiting phase.
+
+\paragraph{Exact covariance forces every quadratic coefficient except one scalar to vanish.}
+
+The actual loop covariance is \(W_{B l}=U W_l U^*\) exactly in the physical conventions of the principal character proof. For any real \(\xi\) choose integer \(l_N\) by nearest lattice rounding of \(\sqrt N\,\xi\); then \(\xi_N\to\xi\) and \(B l_N/\sqrt N\to B\xi\). The two intermediate approximations \eqref{eq:critical-scalar-11} apply to these two integer sequences. Apply \eqref{eq:critical-scalar-14} to \(f_{N,J}\) and use exact \(hF^{-1}=L^{-1}h=B^{\mathsf T}h\), in the sense \(l\cdot h(F^{-1}z)=(B l)\cdot h(z)\) modulo integers. Thus subtracting the two covariant approximate operators gives
+\[
+ \lim_{J\to\infty}\limsup_N
+ \|\mathcal A_N(e(B l_N\cdot h)\{
+          e^{i\Phi_J(F^{-1}z,\xi_N)}
+                   -e^{i\Phi_J(z,B\xi_N)}\})\|_{2,N}=0 .
+\]
+For each fixed J use \eqref{eq:critical-scalar-15}, where the difference of two smooth phase factors is a bounded multiplier. Then let \(J\to\infty\) using the a.e. convergence of the finite real quadratic coefficients and dominated convergence. We obtain
+\begin{equation}
+e^{i\Phi(F^{-1}z,\xi)}
+                          =e^{i\Phi(z,B\xi)}\quad\text{a.e. }z .
+\label{eq:critical-scalar-16}
+\end{equation}
+To eliminate any phase ambiguity, first take a countable dense set of real vectors \(\xi\), intersect the full-measure sets for \eqref{eq:critical-scalar-16} and finite coefficient convergence (also at \(F^{-1}z\)), and then use continuity in \(\xi\) of the real quadratic forms. Their difference is everywhere in \(2\pi\mathbb Z\), continuous and zero at \(\xi=0\); hence it is identically zero as a real polynomial. This is exact covariance of the quadratic form, with the central scalar convention already retained in \eqref{eq:critical-scalar-7}.
+
+In the expanding/contracting eigenbasis of B, write \(\Phi(z,\xi)=A(z)\xi_u^2+D(z)\xi_u\xi_s+C(z)\xi_s^2\). Equation \eqref{eq:critical-scalar-16} in real form gives \(A(F^{-1}z)=\lambda^2 A(z)\), \(C(F^{-1}z)=\lambda^{-2} C(z)\), and \(D(F^{-1}z)=D(z)\). The first two coefficients are finite measurable functions; stationarity of their distribution under the area-preserving F forces each to vanish a.e. (for a multiplier \(\lambda^2>1\), the tail probability at \(t\lambda^{2n}\) equals that at t for every \(n\), hence is zero; use inverse covariance for the other multiplier). Ergodicity makes D a constant \(c_\tau\). Thus \(\Phi(z,\xi)=c_\tau \xi_u\xi_s\) a.e., independently of z.
+
+Finally from \eqref{eq:critical-scalar-11}, use the scalar convergence just proved and \eqref{eq:critical-scalar-15} (or simply anti-Wick compression, whose HS norm is bounded by the discrete \(L^2\) symbol norm by the same frame inequality) to replace the smooth phase factor by \(e^{ic_\tau \xi_{N,u}\xi_{N,s}}\). For fixed J its discrete squared difference from this scalar tends to the ordinary squared area difference at \(\xi\); then let \(J\to\infty\). This proves \eqref{eq:critical-scalar-T} for every sequence with bounded convergent \(l_N/\sqrt N\). Compactness gives the uniform supremum in \eqref{eq:critical-scalar-T}: otherwise choose a violating bounded-ratio sequence and extract a convergent subsequence, contradicting the established sequential limit. No rate in N is asserted.
+
+\paragraph{Exact scope and consequences.}
+
+For \(|l|,|k|\le C_0\sqrt N\), local constancy \eqref{eq:critical-scalar-12}--\eqref{eq:critical-scalar-13} and the anti-Wick contraction imply
+\[
+ \|\mathcal A_N(e(l\cdot h))\mathcal A_N(e(k\cdot h))
+             -\mathcal A_N(e((l+k)\cdot h))\|_{2,N}\to0
+\]
+uniformly on this scale. This follows by comparing the three operators on each coherent test to their scalar symbols; the exact trace identity converts the squared mean to HS. Apply \eqref{eq:critical-scalar-T} and unit operator norm caps to the actual loops, which gives their asymptotic projective multiplication with scalar \(e^{ic_\tau(\xi_{l,u}\xi_{l,s}+\xi_{k,u}\xi_{k,s}-(\xi_l+\xi_k)_u(\xi_l+\xi_k)_s)}\). This scalar cocycle is symmetric, and in particular
+\[
+             \sup_{|l|,|k|\le C_0\sqrt N}
+                    \|[W_l,W_k]\|_{2,N}\longrightarrow0 .
+\]
+This is a genuine critical two-growing-winding Hilbert--Schmidt result; the previously established actor operator-norm bounds and macro noncentral curvature theorem are not contradicted.
+
+For unit tensor vectors of any fixed balanced degree \(k\) whose one-leg reduced densities are trace-norm close to \(I/N\), a one-leg operator error E with bounded operator norm has squared action at most \(\|E\|_{2,N}^2+\|E\|^2\|\rho-I/N\|_1\). Thus \eqref{eq:critical-scalar-T} transfers uniformly to their balanced tensor-adjoint action through the critical winding square, with the single-particle scalar \(e^{ic_\tau\xi_u\xi_s}\) cancelling between outgoing and incoming factors. By the exact product coherent expectation and positive total-character Dirichlet test, if these vectors have uniformly small actual winding defects on \(|l|_\infty\le c\sqrt N\), their nonlinear conjugacy signed total has probability tending to one within width \(O(N^{-1/2})\) (use the unitary squared real deficit and the \(o(1)\) approximation, and the averaged Dirichlet suppression outside this width). No such inference is valid from normalized HS alone \textbf{without} marginal control. The result is not a physical ordinary total-label aperture or a general near-charge gap. The surviving quadratic phase is scalar, so this critical order does not add a new nonpair-selecting observable; supercritical effects or a different mechanism remain necessary for the unmarked BGS problem.
+
+
+
+\subsection{A positive-power supercritical holonomy character corridor}\label{sec:native-supercritical-holonomy-corridor}
+
+\begin{theorem}\label{thm:native-supercritical-holonomy-corridor} On the literal fixed-coupling zero-twist tower there exists a fixed \(\epsilon_*>0\)
+(with an explicit choice in terms of the entropy gap below; no numerical onset is asserted) such that for every
+fixed \(C_0<\infty\), \begin{equation}\label{eq:native-supercritical-T}
+\sup_{|l|\le C_0 N^{1/2+\epsilon_*}}
+ \left\|W_l(0)-
+       e^{i c_\tau (l/\sqrt N)_u(l/\sqrt N)_s}
+                        \mathcal A_N(e(l\cdot h))\right\|_{2,N}
+                    \longrightarrow0.
+\end{equation} The constant \(c_\tau\) is exactly the real scalar quadratic coefficient identified in the
+critical normalized-HS theorem \eqref{eq:critical-scalar-T}. Here the coordinates u,s are those of the fixed
+expanding/contracting eigenbasis of B. This extends the actual character-like regime by a strictly
+positive \textbf{supercritical polynomial exponent}. It does not claim an operator norm
+approximation, a polynomial rate of HS convergence, or a complete BGS limit.
+
+\end{theorem}
+
+The proof uses the critical oscillator calculation and its scalar covariance theorem, but must
+justify \textbf{growing} early truncation and \textbf{growing} oscillator displacements, not simply
+exchange the fixed-J limits from the critical proof. We give explicit error envelopes and use the
+known scalar quadratic identity as a real polynomial on a full-measure set, followed by a grid-cell
+argument.
+
+\begin{proof}
+
+\medskip\noindent\textbf{Choice of powers and long-tail extension.}\par
+
+Keep the strict area Lyapunov gap. Fix \(\chi<\kappa'<\kappa<\log\lambda\), set
+\(\delta=\log\lambda-\kappa>0\), and let \(\Lambda=\lambda^{1+10^{-70}}\) be the actual fixed
+uniform adapted derivative bound, for either signed dynamics. Use the critical tail proof's longer
+cutoff \[
+ J_N=\left\lfloor\frac{11}{20}\frac{\log N}{\log\lambda}\right\rfloor.
+\] The early truncation will now be \(J=\lfloor a\log N\rfloor\) for a sufficiently small
+\emph{fixed} \(a>0\). Write \(\xi_N=l/\sqrt N\); in this corridor \(|\xi_N|\le C_0 N^\epsilon\). We
+will choose \(\epsilon>0\) very small compared with \(a\delta\), as well as all other explicitly
+indicated constants below.
+
+The critical good-center weighted-tail estimate \eqref{eq:critical-tail-8} supplies for every \(1\le J\le J_N\) a good grid set
+\(G_{N,J}\) of exceptional fraction at most \(C e^{-cJ}\), and for \(J\le |j|\le J_N\) \begin{equation}\label{eq:native-supercritical-1}
+N^{-2}\sum_{z\in G_{N,J}} D_j(z)^2
+ \le C\{N^{-1}e^{2\kappa|j|}+N^{-2}\Lambda^{3|j|}+N^{-A}\}.
+\end{equation} The final exponent A can be any fixed large number. Its proof (grid cell count, fixed-observable
+Gibbs LD, normalized-HS Egorov and Gaussian heat multiplier) is uniform in this range of J; no
+fixed-J constant occurs in \eqref{eq:native-supercritical-1}. Here \(D_j(z)\) is the pair of adapted elementary Weyl defects of
+the signed-time reference packet at its exact classical center. The exact relative-factor scalar
+replacement on the \textbf{original} packet costs \(C\tau |l|\lambda^{-|j|}(D_j+N^{-1})\); replacing
+its scalar real phase integral by its first-order displacement expansion costs
+\(C\tau |l|^2\lambda^{-2|j|}/N\). These bounds are uniform in l and j by the exact relative-factor
+estimate.
+
+Multiplying \eqref{eq:native-supercritical-1} by the growing weights and taking Minkowski gives, for either signed direction, \begin{equation}\label{eq:native-supercritical-2}
+\begin{split}
+ \sum_{j=J}^{J_N}|l|\lambda^{-j}
+       \left(N^{-2}\sum_{z\in G_{N,J}}D_{\pm j}(z)^2\right)^{1/2}
+ &\le C_{C_0}\{N^\epsilon e^{-\delta J}
+       +N^{-1/2+\epsilon}\sum_{j\le J_N}(\Lambda^{3/2}/\lambda)^j
+       +N^{(1-A)/2+\epsilon}\}.
+ \end{split}
+\end{equation} The middle term tends to zero for \(\epsilon<0.21\), by the exact earlier exponent
+\(-1/2+(11/20)((3/2)\log\Lambda/\log\lambda-1)<-0.22\). The extra \(N^{-1}\) defect term is
+\(O(N^{-1/2+\epsilon})\). Summing the first-order scalar phase Taylor remainders over the omitted
+dates costs \(O(N^{2\epsilon}\lambda^{-2J})\). The exact operator tails after \(J_N\) are
+\(O(|l|\lambda^{-J_N})=O(N^{-1/20+\epsilon})\). Hence all of these errors tend to zero if \begin{equation}\label{eq:native-supercritical-3}
+0<a<\tfrac{11}{20\log\lambda},\qquad
+   \epsilon<a\delta,\quad\epsilon<1/20,\quad \epsilon<a\log\lambda .
+\end{equation} The latter follows from the former since \(\delta<\log\lambda\), but is kept visible for the
+scalar Taylor tail. Choose A large.
+
+For each stable/unstable normalized comparison product the late factors are appended on the right.
+Replace them from right to left by the scalar \textbf{linearized} phases on the original coherent
+test; remaining factors on the left are unitary, exactly as in the critical-scale proof. The
+exceptional good-set fraction has square-root cost \(O(e^{-cJ/2})\) using the norm cap on a
+difference of unit vectors, not the sum of per-date errors there. Combining \eqref{eq:native-supercritical-2}--\eqref{eq:native-supercritical-3} gives \begin{equation}\label{eq:native-supercritical-4}
+\sup_{|l|\le C_0N^{1/2+\epsilon}}
+ \left(N^{-2}\sum_z
+   \|A^{s/u}(l)\psi_z-
+             e^{i\,\mathrm{tail}^{s/u}_J(l,z)}A^{s/u}_{J}(l)\psi_z\|^2
+ \right)^{1/2}=o(1).
+\end{equation} The scalar exponent is the exact convergent \emph{linearized} late real phase sum. In the actual
+diagonal loop inner product \((\text{central phase})\langle A^s\psi_z,T_{-l}A^u\psi_z\rangle\),
+replace these two vectors separately using \eqref{eq:native-supercritical-4}; this is necessary to avoid applying the tail
+estimate on an early displaced packet. The error is \(o(1)\) in normalized grid mean, uniformly in
+all windings in this corridor.
+
+\medskip\noindent\textbf{Growing displaced Gaussian families: uniform embedding and two Taylor bounds.}\par
+
+Use exactly the physical Weyl convention, oscillator coordinates and periodized embedding of the
+critical oscillator proof: \[
+ (\mathcal E_N\varphi)(x)
+  =N^{-1/4}\sum_{r\in\mathbb Z}\varphi((x+rN)/\sqrt N),\quad
+ \mathsf q=y,\ \mathsf p=-i(2\pi)^{-1}\partial_y,\quad
+ \varphi_0(y)=2^{1/4}e^{-\pi y^2}.
+\] Let \(\varphi_\eta=\mathcal W_\eta\varphi_0\), with the ordinary oscillator unitary
+\(\mathcal W_\eta\varphi(y)=e^{2\pi i\eta_1(y+\eta_2/2)}\varphi(y+\eta_2)\). Translations to the
+actual grid center define \(E_{N,z}\) as previously. For integer Fourier harmonics v the exact
+identity \begin{equation}\label{eq:native-supercritical-5}
+W_v E_{N,z}\varphi=e(v\cdot z)E_{N,z}\mathcal W_{v/\sqrt N}\varphi
+\end{equation} holds, also for growing v; each summand of the periodization under modulation acquires only the
+factor \(e(v_1r)=1\). It is crucial that the closing harmonic is the exact integer l, not a rounded
+real approximation.
+
+The following elementary uniform estimates replace the compact-family assumption of the critical
+proof. For all real \(\eta\), the norm of \(\mathcal E_N\varphi_\eta\) is uniformly bounded and
+equals \(1+O(e^{-cN})\), independently of \(\eta\). Indeed its period-diagonal norm is a Gaussian
+Riemann sum \(N^{-1/2}\sum_{x\in\mathbb Z}2^{1/2}e^{-2\pi(x/\sqrt N+\eta_2)^2}\), whose Poisson
+summation error is exponentially small uniformly in the real center. Terms with different periods
+\(r,r'\) have absolute value bounded by the product of two Gaussians separated by \(|r-r'|\sqrt N\);
+complete the square, sum the Gaussian over x, and the normalized cross bound is at most
+\(C\sum_{m\ne0}e^{-c m^2N}\). Modulation phases cannot increase it. The same argument for the
+application to \(\varphi_\eta\) of any product of at most two \(\mathsf q,\mathsf p\) operators
+bounds its embedded norm by \(C(1+|\eta|)^2\) (first order by \(C(1+|\eta|)\)). Indeed
+differentiating/modulating/shifting the Gaussian gives a linear combination of polynomials of degree
+at most two in \(y+\eta_2\), with coefficients bounded by the corresponding polynomial in
+\(\eta_1,\eta_2\), times the same Gaussian and modulation. Gaussian moment Riemann sums are
+uniformly bounded in the real shift; their cross periods are exponentially summable as above. All of
+these bounds also hold after a bounded additional oscillator displacement with only a change of C.
+
+For each smooth torus b put \(M_q(b)=\sum_v(1+|v|)^q|\hat b(v)|\). Taylor the exact oscillator
+displacement in \eqref{eq:native-supercritical-5}. If \(|v|\le\sqrt N\), the integral remainder of
+\(\mathcal W_\theta=\exp(2\pi i\theta\cdot(\mathsf q,\mathsf p))\), \(\theta=v/\sqrt N\), bounds the
+embedded linear Taylor error by \(C |v|^2N^{-1}(1+|\eta|)^2\): throughout the unit-time displacement
+the packet remains a displaced Gaussian with parameter at most \(|\eta|+1\), and the differentiated
+operator is a product of two linear position/momentum generators. For \(|v|>\sqrt N\), use exact
+finite Weyl unitarity on the embedded vector and the embedded linear term bound;
+\(1+|\theta|(1+|\eta|)\le C|\theta|^2(1+|\eta|)^2\). Summing the harmonic errors gives \begin{equation}\label{eq:native-supercritical-6}
+\begin{split}
+ \|(\operatorname{Op}_N(b)-b(z))E_{N,z}\varphi_\eta
+     -N^{-1/2} E_{N,z}(\nabla b(z)\cdot(\mathsf q,\mathsf p)\varphi_\eta)\|
+ &\le C N^{-1}(1+|\eta|)^2 M_2(b),\\
+ \|(\operatorname{Op}_N(b)-b(z))E_{N,z}\varphi_\eta\|
+ &\le C N^{-1/2}(1+|\eta|) M_1(b).
+\end{split}
+\end{equation} The second estimate follows from the same first-order integral difference for \(|\theta|\le1\)
+and the unitary cap \(2\le2|\theta|\) for larger \(\theta\). These estimates do not rely on bounds
+uniform only for compact \(\eta\).
+
+We will use one more uniform comparison of scalar overlaps. For \(|\eta|\le N^\alpha\) with any
+fixed \(\alpha<1/2\), \begin{equation}\label{eq:native-supercritical-7}
+\langle \mathcal E_N\varphi_0,\mathcal E_N\varphi_\eta\rangle
+                   =\langle\varphi_0,\varphi_\eta\rangle+O(e^{-cN}).
+\end{equation} Cross period terms have Gaussian center separation \(|m\sqrt N+\eta_2|\ge (|m|-1/4)\sqrt N\) for
+m nonzero and all sufficiently large N. The period-diagonal sum is the Riemann sum for a Gaussian
+product with modulation \(\eta_1\); Poisson summation has error bounded by the tails
+\(C\sum_{s\ne0}e^{-c|\eta_1-s\sqrt N|^2}\le Ce^{-c'N}\), since \(|\eta_1|\le\sqrt N/4\). This proves
+\eqref{eq:native-supercritical-7}, with constants independent of the allowed displaced packet and z, up to the irrelevant exact
+center modulation.
+
+\medskip\noindent\textbf{Quantitative early oscillator product through \(J=a\log N\).}\par
+
+Let \(d_{j,N}'=D B^{\pm j} P_{s/u}^B \xi_N\), so for either early signed direction
+\(|d'_{j,N}|\le C|\xi_N|\lambda^{-|j|}\). The physical displacement is \(d'_{j,N}/\sqrt N\). In the
+exact right-generated stable relative ODE (and its reference-kick conjugated adjoint for the
+unstable comparison), the Hermitian generator after the reference conjugations has the expansion \begin{equation}\label{eq:native-supercritical-8}
+B_{s,j,N}
+     =\sqrt N\,\operatorname{Op}_N(b_{1,s,j})
+        +\operatorname{Op}_N(b_{2,s,j})+R_{s,j,N}.
+\end{equation} Here \(b_{1,s,j}\), \(b_{2,s,j}\) are exactly the same real first displacement and second
+displacement Taylor symbols as in the critical finite-date proof, linear and quadratic in \(\xi_N\)
+respectively. No new phase convention is introduced. For a fixed constant \(C_1\), independent of
+N,l,j, and the bounded kick-time variable s, uniformly for \(j\le J\) we have \begin{equation}\label{eq:native-supercritical-9}
+\begin{split}
+ M_2(b_{1,s,j})&\le C|d'_{j,N}|\,e^{C_1 j},\\
+ M_1(b_{2,s,j})&\le C|d'_{j,N}|^2e^{C_1 j},\\
+ \|R_{s,j,N}\|_{\rm op}
+  &\le C\{N^{-1/2}|d'_{j,N}|^3
+       +N^{-3/2}|d'_{j,N}| e^{C_1 j}
+       +N^{-2}|d'_{j,N}|^2 e^{C_1 j}\}.
+\end{split}
+\end{equation} Justification: Taylor the finite ordinary Fourier polynomial \(N(g-g_{d'/\sqrt N})\) through the
+second term in operator norm; the third-order remainder is \(O(N^{-1/2}|d'|^3)\) by the finite
+Fourier sum. The existing exact Weyl sine-commutator operator-norm Egorov proof for a fixed smooth
+observable uses an absolute third Fourier moment and a fixed sufficiently large derivative norm. Its
+error per date is \(O(N^{-2})\) times that norm of the propagated symbol. The fixed-order chain-rule
+bounds for the actual map and finite kick interval give \(O(N^{-2}e^{Cj})\) by telescoping for
+\(j\le a\log N\), with fixed C. Since the first initial symbol is linear in the two coefficients of
+\(d'\) and the second is quadratic in them, the same estimates carry factors \(|d'|\) and
+\(|d'|^2\). Multiplication by \(\sqrt N\) for the first gives precisely the latter two terms of \eqref{eq:native-supercritical-9}.
+The reference fixed kick conjugations and metaplectic covariance only change constants and the fixed
+pullback. For the symbol Fourier moments in \eqref{eq:native-supercritical-9}, summation by parts bounds them by sufficiently many
+fixed derivatives, which have exponential growth \(e^{Cj}\) with the same factors by the actual
+derivative chain rule. The reversed relative factor uses the actual adjoint and reference kick
+conjugation from the critical proof; sign and pullback have the same estimates. This argument is
+only for the smooth finite family of symbols, not a growing Fourier cutoff in g.
+
+The oscillator generator corresponding to \eqref{eq:native-supercritical-8} is \[
+ \sqrt N b_{1,s,j}(z)I + b_{2,s,j}(z)I+
+                 \nabla b_{1,s,j}(z)\cdot(\mathsf q,\mathsf p).
+\] For every displaced Gaussian \(\varphi_\eta\), \eqref{eq:native-supercritical-6}--\eqref{eq:native-supercritical-9} bound its embedded generator residual by
+\begin{equation}\label{eq:native-supercritical-10}
+C N^{-1/2}(1+|\eta|+|\xi_N|)^3e^{C_2j}.
+\end{equation} Indeed the first symbol produces \(N^{-1/2}(1+|\eta|)^2 |d'| e^{C_1 j}\), the second
+\(N^{-1/2}(1+|\eta|)|d'|^2e^{C_1j}\); the operator remainder is bounded using the uniform embedding
+norm. All are covered by \eqref{eq:native-supercritical-10}.
+
+For the finite early list, including the actual closing harmonic, the sum of absolute oscillator
+displacement magnitudes is bounded uniformly in z by \begin{equation}\label{eq:native-supercritical-11}
+D_N\le C(1+|\xi_N|)\left(1+\sum_{j<J}
+                  \lambda^{-j}\|DF^{\pm j}\|_\infty\right)
+       \le C(1+|\xi_N|)(1+J)e^{(\log\Lambda-\log\lambda)J}.
+\end{equation} The first inequality is the earlier integrated-gradient estimate for each relative factor, with
+fixed short reference-map bounds, and the closing displacement \(\xi_N\). The second uses the
+uniform adapted derivative bound and both signs. Consequently \(D_N\le C(1+|\xi_N|)e^{C_3 J}\) for
+fixed \(C_3\). This worst-case bound suffices for the approximation; we will use the much finer
+good-center tail only to identify the final scalar phase and displacement.
+
+For each right-generated relative ODE use its adjoint left-generated equation, compare by Duhamel on
+the evolving oscillator displaced Gaussian with residual \eqref{eq:native-supercritical-10}, and recover the original factor
+comparison by applying the adjoint comparison to the inverse-displaced packet, exactly as at fixed
+dates. All these packets, including those at intermediate kick times, have displacement at most a
+fixed multiple of \(D_N\), by the sum in \eqref{eq:native-supercritical-11}. Thus every such comparison costs at most
+\(C N^{-1/2+3\epsilon}e^{C_4J}\) in norm. Finite product telescope (the actual factors remaining on
+the left are unitary; the successive oscillator factors send a Gaussian to a phase times another
+displaced Gaussian) costs at most \(C(1+J)N^{-1/2+3\epsilon}e^{C_4 J}\). The closing harmonic \eqref{eq:native-supercritical-5} is
+exact, including the central fractional Weyl phase. Choose a sufficiently small fixed \(a>0\), then
+sufficiently small \(\epsilon>0\), such that \begin{equation}\label{eq:native-supercritical-12}
+\epsilon+C_3a<1/4,\qquad 3\epsilon+C_4a<1/2 .
+\end{equation} The first ensures all closing overlaps \eqref{eq:native-supercritical-7} are uniform; the second makes the growing product
+error tend to zero since \(J=\lfloor a\log N\rfloor\). These inequalities are in addition to \eqref{eq:native-supercritical-3}.
+All C's here are fixed constants of finite derivative orders, actual dynamics and oscillator
+estimates, not constants depending on J; \eqref{eq:native-supercritical-9}--\eqref{eq:native-supercritical-11} give their explicit exponential/polynomial
+envelopes.
+
+The exact finite oscillator algebra (sum of linear generators, their central ordered pairings, the
+b2 scalar integrals and the central fractional Weyl phase) is unchanged as the number of factors
+grows. Denote its real quadratic coefficient by \(\Phi_J(z,\xi_N)\) and displacement by
+\(\beta_J(z,\xi_N)=2\pi D h_J(z)^T\xi_N\), exactly the finite early quantities from the critical
+theorem. The large scalar phase remains the exact \(e(l\cdot h_J(z))\). Equation \eqref{eq:native-supercritical-7}, normalization
+of the reference packet, and the product error just established prove the
+\textbf{growing-truncation} diagonal formula \begin{equation}\label{eq:native-supercritical-13}
+\langle\psi_z,W_{l,J}\psi_z\rangle
+  =e(l\cdot h_J(z))e^{i\Phi_J(z,\xi_N)}
+       G(\beta_J(z,\xi_N))+o(1)
+\end{equation} uniformly over all grid centers and \(|l|\le C_0N^{1/2+\epsilon}\); here G is the fixed
+oscillator ground-state Weyl overlap (continuous and bounded by one, \(G(0)=1\)). Explicitly the
+principal error envelope is \(C(1+J)N^{-1/2+3\epsilon} e^{C_4J}+O(e^{-cN})\). No use of the fixed-J
+o-error of the critical theorem is made in deriving \eqref{eq:native-supercritical-13}.
+
+\medskip\noindent\textbf{Good-center quadratic and derivative tails, including grid-cell transfer at growing J.}\par
+
+The critical scalar theorem yielded on a common full-measure area set the \textbf{real polynomial
+identities} \(Dh(z)=0\), \(Dh_J(z)\to0\), and \(\Phi(z,\xi)=c_\tau\xi_u\xi_s\) for every real
+\(\xi\), where \(\Phi\) is the limit of the finite quadratic oscillator coefficients. We now
+quantify their truncation tails on a good set, using exactly the summability mechanism of the
+critical proof rather than assuming a rate for that theorem.
+
+Let \(j_0=\max(1,\lfloor\log\log N\rfloor)\). The area good event \(\mathcal G_N\) is the
+intersection of that common full-measure set with the inequalities \(S_j\phi_\pm(z)\le\kappa j\) for
+\textbf{all} signed \(j\ge j_0\). The fixed-observable Gibbs LD estimate and infinite union bound
+give area of its complement at most \(C e^{-c j_0}=o(1)\). At such z the bounded angle and
+one-dimensional stable/unstable splitting give \(\|DF^{\pm j}(z)\|\le C e^{\kappa j}\) for
+\(j\ge j_0\): the expanding product is bounded by the assumed unstable Jacobian sum and the opposite
+bundle contracts. The constant is uniform. At earlier dates use the uniform \(\Lambda^j\). Hence for
+the combined signed gradient envelopes \begin{equation}\label{eq:native-supercritical-14}
+\sum_{j\ge0}\lambda^{-j}\|DF^{\pm j}(z)\|
+          \le C(\log N)^{C_5},\qquad
+ \sum_{j\ge J}\lambda^{-j}\|DF^{\pm j}(z)\|
+          \le Ce^{-\delta J},
+\end{equation} for all sufficiently large N (then \(J>j_0\)); the earlier finite sum is bounded by
+\(Cj_0(\Lambda/\lambda)^{j_0}\), covered by a fixed logarithmic power.
+
+At these points the critical derivative proof justified differentiation of the infinite linear phase
+series; its derivative is zero. The omitted derivative of this series is bounded by the second
+envelope in \eqref{eq:native-supercritical-14}, so \begin{equation}\label{eq:native-supercritical-15}
+|\beta_J(z,\xi_N)|\le C |\xi_N|e^{-\delta J}.
+\end{equation} The b2 scalar tails are uniformly \(O(|\xi_N|^2\lambda^{-2J})\). Intra-factor linear-generator
+pairings at omitted dates have absolute sum bounded by a fixed multiple of \(|\xi_N|^2\) times the
+sum of squares of their gradient envelopes. Inter-factor central pairings involving at least one
+omitted date are bounded by \(|\xi_N|^2\) times the product of the first and second sums in \eqref{eq:native-supercritical-14}.
+Extending the early lists preserves the previous pair order (stable adjoint factors extend on the
+left, unstable factors on the right); the closing central phase stays exactly fixed. Consequently \begin{equation}\label{eq:native-supercritical-16}
+|\Phi_J(z,\xi_N)-c_\tau \xi_{N,u}\xi_{N,s}|
+          \le C|\xi_N|^2 (\log N)^{C_5}e^{-\delta J}.
+\end{equation} This uses the real quadratic identity, not reduction modulo \(2\pi\), and is uniform on
+\(\mathcal G_N\) for growing \(|\xi_N|\): the estimates are homogeneous in the factor magnitudes.
+Choose additionally \begin{equation}\label{eq:native-supercritical-17}
+2\epsilon<a\delta .
+\end{equation} Then \eqref{eq:native-supercritical-15}--\eqref{eq:native-supercritical-16} tend to zero uniformly on the area good set when \(|\xi_N|\le C_0N^\epsilon\).
+
+The limiting scalar quadratic and derivative identities were a.e. statements; we cannot sample them
+directly on discrete grids or infer quantitative convergence by pointwise compactness for growing J.
+Instead use only smooth finite early quantities for grid transfer. From their finite construction
+and the fixed derivative chain rules, \begin{equation}\label{eq:native-supercritical-18}
+\|D_z\beta_J(\cdot,\xi)\|_\infty
+       \le C|\xi|e^{C_6J},\qquad
+ \|D_z\Phi_J(\cdot,\xi)\|_\infty
+       \le C|\xi|^2e^{C_6J}.
+\end{equation} Indeed \(\beta_J\) is the sum of the linear phase gradients and the closing constant gradient, so
+one more derivative brings only fixed second derivatives of the signed maps and the fixed generator,
+with exponential bounds and a fixed finite-order norm. \(\Phi_J\) contains b2 integrals and the
+intra-/inter-factor ordered products of such gradients; differentiating a product once gives the sum
+of two products of the same fixed-order exponential bounds. The pair count \(O(J^2)\) is absorbed
+into a fixed larger exponential. The central seam is independent of z. These are actual bounds on
+the finite coefficients and require no regularity for \(\Phi\).
+
+Partition the torus into equal area grid-centered cells of diameter \(O(N^{-1})\). All but \(o(1)\)
+fraction of cells intersect \(\mathcal G_N\), since a cell not meeting it is contained in the bad
+set. For each retained center z choose a point y of \(\mathcal G_N\) in its cell. By \eqref{eq:native-supercritical-18}, the
+errors in transferring \eqref{eq:native-supercritical-15}--\eqref{eq:native-supercritical-16} from y to z are at most \(C N^{-1+\epsilon+C_6 a}\) and
+\(C N^{-1+2\epsilon+C_6 a}\) respectively. Take \begin{equation}\label{eq:native-supercritical-19}
+2\epsilon+C_6 a<1.
+\end{equation} Both errors tend to zero. Hence on a grid set of fraction \(1-o(1)\), uniformly in the full
+proposed winding range, \begin{equation}\label{eq:native-supercritical-20}
+|\beta_J(z,\xi_N)|+
+  |\Phi_J(z,\xi_N)-c_\tau\xi_{N,u}\xi_{N,s}|\longrightarrow0 .
+\end{equation} This is the required variable-J, growing-parameter phase comparison with no unjustified
+measurable grid sampling.
+
+\medskip\noindent\textbf{Scalar HS conclusion and a strictly supercritical aperture.}\par
+
+All inequalities required so far are compatible with one fixed positive exponent. First take \[
+ a>0 \text{ sufficiently small that }\quad
+ a<11/(20\log\lambda),\quad C_3a<1/8,\quad C_4a<1/4,\quad C_6a<1/2 .
+\] Then choose a fixed \(\epsilon>0\) less than \(a\delta/4,\ 1/40\), and small enough for \eqref{eq:native-supercritical-12} and
+\eqref{eq:native-supercritical-19}. If one of the positive constants is enlarged without loss, shrink a further. Every quantity in
+these choices is fixed by the actual model and fixed derivative orders; \(\delta>0\) is the strict
+entropy gap. This proves the existence of a fixed positive exponent, although its size could be
+extraordinarily small.
+
+Insert \eqref{eq:native-supercritical-4} into the exact loop diagonal expectation and then \eqref{eq:native-supercritical-13}. The linearized late phases
+replace \(e(l\cdot h_J(z))\) by the \textbf{exact} \(e(l\cdot h(z))\) for the integer l; their
+scalar Taylor cost was already included in \eqref{eq:native-supercritical-2}--\eqref{eq:native-supercritical-4}. Equation \eqref{eq:native-supercritical-20} and continuity of G at zero then
+give, using the unit norm cap on the exceptional grid set, \begin{equation}\label{eq:native-supercritical-21}
+\sup_{|l|\le C_0N^{1/2+\epsilon}} N^{-2}\sum_z
+ \left\|W_l\psi_z-
+      e(l\cdot h(z))e^{ic_\tau \xi_{N,u}\xi_{N,s}}\psi_z\right\|^2
+                   \longrightarrow0.
+\end{equation} Here we use the exact real squared deficit identity for a unitary and a unit scalar, just as at
+critical scale; the diagonal approximation error in normalized grid mean suffices. With the coherent
+analysis isometry \(C_N\), the identity \(W-\mathcal A_N(f)=(W C_N^*-C_N^*M_f)C_N\) and ordinary HS
+right-composition contraction give
+\(\|W-\mathcal A_N(f)\|_{2,N}^2\le N^{-2}\sum_z\|W\psi_z-f(z)\psi_z\|^2\). This yields \eqref{eq:native-supercritical-T} with the
+chosen \(\epsilon_*=\epsilon\). Every estimate was uniform in the winding range with any fixed
+\(C_0\); no compactness of the unbounded rescaled windings was used.
+
+The same corridor has asymptotic projective multiplication and commutation in normalized HS. To
+verify the needed local anti-Wick product comparison, shrink epsilon if necessary so that one can
+choose \(\eta>\epsilon\), \(\eta<1/20\) with \(\kappa(1/2+\eta)<\frac12\log\lambda\). Such an eta
+exists since \(\kappa<\log\lambda\). The actual good-center local-flatness proof at the critical
+scale with \(n_N=\lfloor(1/2+\eta)\log N/\log\lambda\rfloor\) gives
+\(d(h(y),h(z))\le C N^{-1/2-\eta}\) for \(d(y,z)\le R/\sqrt N\), on grid fraction \(1-o(1)\) for
+every fixed R. Its proof uses the LD event from \(\log\log N\) to \(J_N\), the uniform orbit
+distortion, and exact lift tracking; these are unchanged. Multiplying by
+\(|l|\le C_0N^{1/2+\epsilon}\) still gives \(o(1)\). The positive coherent contraction and Gaussian
+probability tail therefore compare \(\mathcal A_N(e(l\cdot h))\psi_z\) to \(e(l\cdot h(z))\psi_z\)
+in squared grid mean uniformly at this scale. Applied also to products (using contraction and the
+unit scalar on the original packet), this gives their character-like anti-Wick multiplication in
+normalized HS. Combining three instances of \eqref{eq:native-supercritical-T} for l,k,l+k and the operator norm caps yields
+projective multiplication with the same symmetric scalar quadratic cocycle (now possibly rapidly
+oscillating, but still scalar). Thus \[
+ \sup_{|l|,|k|\le C_0N^{1/2+\epsilon_*}}
+                         \|[W_l,W_k]\|_{2,N}\to0 .
+\] For balanced fixed-degree unit tensor vectors with one-leg marginals trace-norm tending to
+\(I/N\), this HS approximation transfers to their collective loop action by the positive marginal
+bound \(\|E^{(\mathrm{leg})}X\|^2\le\|E\|_{2,N}^2+\|E\|^2\|\rho-I/N\|_1\) and telescoping over the
+fixed number of endpoints; the scalar quadratic phases cancel. Consequently uniformly small actual
+loop defects on this supercritical winding square imply positive Husimi localization of the
+nonlinear signed conjugacy total to width \(O(N^{-1/2-\epsilon_*})\) by the exact positive Dirichlet
+average, as previously. It remains a nonlinear conjugacy-total, not an ordinary physical Weyl total
+compression. The strictly supercritical positive-power range also supplies \textbf{no extra
+nonpair-selecting curvature} at leading order in balanced adjoint dynamics. The result does not
+settle higher winding scales or arbitrary broad/high-Schmidt-rank near-total-charge vectors.
+
+\medskip\noindent\textbf{Explicit coarse scale choice in terms of the actual entropy gap.}\par
+
+The positive exponent can be made explicit relative to the true entropy gap, without a
+hidden unbounded log-derivative constant. Write \(H=\log\lambda\), \(\kappa=(\chi+H)/2\) and
+\(\delta=(H-\chi)/2\). One may take \begin{equation}\label{eq:native-supercritical-22}
+a=10^{-12},\qquad
+                   \epsilon_*=10^{-12}(H-\chi)/32.
+\end{equation} Here are deliberately crude absolute ceilings for the exponential constants in the early
+oscillator argument; all fixed multiplicative prefactors remain arbitrary finite constants and do
+not affect \eqref{eq:native-supercritical-22}.
+
+The actual ordinary midpoint Fourier support and coefficient proof (the cited full-deck Weyl matrix
+source, section 3) give \(|v|_2<10\) and \(\sum_v(|\Re c_v|+|\Im c_v|)|v|^2<52\). Hence the sum of
+absolute nonconstant coefficients is below 52 (the constant does not enter the Hamiltonian vector
+field). Its vector field has all derivatives of orders 0 through 20 bounded by \(10^{41}\) in
+Euclidean multilinear norm: an order-r derivative of the vector field costs at most
+\(52(2\pi\cdot10)^{r+1}\) times the fixed conventional factor, bounded by 10 here. Indeed
+\(64^{21}=2^{126}<10^{38}\). Any constant scaling between the literal kick time and the physical
+Hamiltonian vector field is already bounded by the conservative convention factor or by
+\(|s|\le10\tau\).
+
+For the kick flow \(\Phi_s\), differentiate its ordinary ODE in initial data. While all norms of
+derivatives of orders 1 through 20 are at most two, the partition form of the chain rule bounds the
+norm of the derivative in s of each such derivative by
+\(10^{41}\operatorname{Bell}(20)2^{20}<10^{74}\), using \(\operatorname{Bell}(20)\le20^{20}\). At
+s=0 the first derivative is identity and the higher ones vanish. Over \(|s|\le10\tau=10^{-79}\), the
+deviation is less than \(10^{-5}\), so the bootstrap closes in both time directions. These extremely
+coarse checks also cover the fixed kick conjugations used in a relative ODE. The bare linear cat and
+inverse have Euclidean norm below ten (their entries are 3, ±2, ±4, 3). Thus for all
+\(1\le r\le20\), \(\|D^r F^{\pm1}\|^{1/r}\le20\), regardless of the ordering of the fixed kick and
+the cat.
+
+For a smooth map G put \(D_m^*(G)=\max(1,\max_{1\le r\le m}\|D^r G\|^{1/r})\), \(m\le20\). By the
+partition chain rule the norm of a derivative of \(F^{\pm1}\circ G\) of order r is at most
+\(\operatorname{Bell}(r)20^r D_m^*(G)^r\), since the sum of the input derivative orders in each
+partition is r. Therefore \[
+       D_m^*(F^{\pm j})\le(20m)^j,\qquad
+      \|D^r F^{\pm j}\|\le400^{rj}\le e^{120j}\quad(r\le20).
+\]  Composing with any
+fixed kick-interval map and any fixed derivative of g changes a fixed prefactor, not this exponent:
+again the orders of the \(F^{\pm j}\) factors sum to the total derivative order. In particular the
+absolute Fourier moment \(M_q\) of an observable for \(q\le3\) is bounded by a fixed multiple of its
+\(C^8\) norm, by eight integrations by parts along a largest-coordinate Fourier component and
+summability of \((1+|v|)^{-5}\) in dimension two. These fixed orders suffice for all operator
+Taylor/Egorov and finite coefficient gradient estimates above.
+
+For explicitness the one-step operator-norm sine-commutator error is at most \(C N^{-2}M_3(f)\) for
+a smooth f: only the actual fixed Fourier modes shift the Weyl label, their sine cubic remainder is
+\(O(N^{-2}|v|^3)\), and all finite Weyl monomials have unit op norm (ordinary aliases do not
+increase this absolute triangle estimate). Integrate the Heisenberg interpolation over the fixed
+kick time and use exact metaplectic covariance. Telescope with pullbacks \(f\circ F^{\pm j}\); the
+preceding derivative bound gives the log-time error envelope \(C_f N^{-2}e^{200j}\), valid in either
+direction. For the first/second Taylor symbols of a relative kick their initial derivative norms
+carry factors \(|d'|\), \(|d'|^2\) respectively by the finite source formula and
+linearity/quadraticity, so those factors persist in the error. This proves the exponential claims of
+\eqref{eq:native-supercritical-9} with \(C_1=500\), for example. Equation \eqref{eq:native-supercritical-10} may use \(C_2=500\) too, and the actual uniform
+adapted derivative bound of \eqref{eq:native-supercritical-11} gives \(C_3=2\) by \(1+J\le e^J\) and
+\(\log\Lambda-\log\lambda<1\). The displaced-packet generator error \eqref{eq:native-supercritical-10} and product telescope thus
+permit \(C_4=1000\) in \eqref{eq:native-supercritical-12}. In \eqref{eq:native-supercritical-18} the first displacement derivative uses at most second
+derivatives of the signed maps; products of two gradients and their first derivatives in the
+quadratic scalar are bounded by products of the same fixed-order exponential bounds. The \(O(J^2)\)
+pair count is absorbed into an additional fixed \(e^{2J}\). Thus \(C_6=2000\) is more than
+sufficient. Even replacing all of these ceilings by \(10^6\) leaves ample slack in \eqref{eq:native-supercritical-12} and \eqref{eq:native-supercritical-19}.
+
+Now \eqref{eq:native-supercritical-22} gives \(\epsilon_*=a\delta/16\). Since \(0<\delta<H<2\), all bounds \eqref{eq:native-supercritical-3}, \eqref{eq:native-supercritical-12}, \eqref{eq:native-supercritical-17}, \eqref{eq:native-supercritical-19}
+hold with strict margins at \(a=10^{-12}\). To enlarge the local coherent neighborhood as in section
+6, choose any tiny \(\eta>\epsilon_*\) less than \(\min(1/20,\delta/(4\kappa))\), then choose a
+positive radius exponent r and good-start exponent b satisfying those inequalities. They always
+exist; no rate for the large-deviation constant or numerical onset is needed. Consequently, if an
+independently certified entropy-gap bound gives \(H-\chi\ge10^{-158}\) at the literal pin, \eqref{eq:native-supercritical-22}
+provides \(\epsilon_*\ge 10^{-170}/32>10^{-175}\) (one may simply shrink to \(10^{-175}\) to obtain
+a uniform numerical exponent). The rank/comparison use of this last numerical inequality follows with the separate entropy-gap lower bound.
+
+\end{proof}
+
+
+\subsection{Polynomial corridor error and logarithmic winding generation}
+\label{sec:native-supercritical-logarithmic-winding-generation}
+
+The supercritical comparison admits an unspecified positive
+power of normalized Hilbert--Schmidt convergence. This additional
+rate is useful for passing from fixed winding tests to a full
+growing corridor.
+
+\begin{proposition}\label{prop:native-supercritical-polynomial-rate}
+After decreasing the fixed exponent $\epsilon_*>0$ of
+Theorem~\ref{thm:native-supercritical-holonomy-corridor} if
+necessary, some fixed $\gamma>0$ gives
+\begin{equation}\label{eq:native-supercritical-rate}
+ \sup_{|l|\le C_0N^{1/2+\epsilon_*}}
+ \|W_l-e^{ic_\tau(l/\sqrt N)_u(l/\sqrt N)_s}
+               \mathcal A_N(e(l\cdot h))\|_{2,N}
+       =O_{C_0}(N^{-\gamma}).
+\end{equation}
+The projective multiplication and normalized-HS commutator
+estimates on this corridor also have a fixed inverse-power
+rate. The exponent can still be chosen as
+$\epsilon_*=10^{-12}(H-\chi)/32$ using the explicit constants
+above; no numerical onset is asserted.
+\end{proposition}
+
+\begin{proof}
+In the coefficient-tail and grid transfer argument of the
+preceding proof, replace the good-center starting date
+$\lfloor\log\log N\rfloor$ by
+$j_0=\max(1,\lfloor b\log N\rfloor)$, with fixed $b>0$
+chosen very small so that
+\[
+ b<a,\qquad b(\log\Lambda-\log\lambda)<a\delta/4,\qquad
+ b\log\Lambda<1/4 .
+\]
+The fixed-observable Gibbs large deviation estimate, summed
+over all $j\ge j_0$, gives bad area fraction $O(N^{-cb})$
+for a fixed $c>0$. The total gradient envelope in
+\eqref{eq:native-supercritical-14} is now bounded by
+$C(1+\log N)N^{b(\log\Lambda-\log\lambda)}$, while the
+omitted tail remains $Ce^{-\delta J}$. The quadratic
+coefficient error
+\eqref{eq:native-supercritical-16} is consequently at most
+\[
+ C(1+\log N)
+       N^{2\epsilon_*+b(\log\Lambda-\log\lambda)-a\delta} .
+\]
+This is an inverse power by the explicit choice
+$\epsilon_*=a\delta/16$, after absorbing the logarithm.
+The derivative error \eqref{eq:native-supercritical-15}
+has the same conclusion. The finite smooth cell-transfer
+estimates \eqref{eq:native-supercritical-18}--\eqref{eq:native-supercritical-19}
+already have fixed negative exponents, and the fraction of
+cells failing to meet the good area set is $O(N^{-cb})$.
+All early product and late tail error envelopes in the
+preceding proof have strict negative powers, with a logarithm
+from the number of early factors; the late bad grid event
+in \eqref{eq:native-supercritical-4} costs $O(N^{-ca})$
+in probability. The ground-state coherent overlap is
+Lipschitz near zero by its explicit Gaussian formula.
+Thus the real scalar-deficit error leading to
+\eqref{eq:native-supercritical-21} has a fixed inverse-power
+bound, and the coherent analysis isometry gives
+\eqref{eq:native-supercritical-rate} on taking the square
+root. None of these estimates needs a practical value of
+the extremely small rate.
+
+For the anti-Wick product comparison, choose a fixed
+$\eta>\epsilon_*$ with $\eta<1/20$ and
+$\kappa(1/2+\eta)/\log\lambda<1/2$. Choose $r_0>0$ with
+\[
+ r_0+\kappa(1/2+\eta)/\log\lambda<1/2,\qquad
+ r_0+b\log\Lambda<1/2 .
+\]
+Use coherent neighborhoods of radius $N^{r_0}/\sqrt N$,
+and the signed finite-time good grid event beginning at
+$j_0$ and ending at $J_N$. Its bad fraction is $O(N^{-cb})$
+by the uniform grid-cell large deviation transfer. Through
+the early dates the worst-case uniform orbit difference
+is $O(N^{-1/2+r_0+b\log\Lambda})$; through the later
+dates up to $\lfloor(1/2+\eta)\log N/\log\lambda\rfloor$
+the good-center distortion bounds it by
+$O(N^{-1/2+r_0+\kappa(1/2+\eta)/\log\lambda})$.
+Both exponents are negative, so exact linear lift tracking
+in the conjugacy gives $d(h(y),h(z))\le C N^{-1/2-\eta}$
+throughout that neighborhood. Multiplication by the
+winding length $O(N^{1/2+\epsilon_*})$ bounds the character
+difference by $O(N^{\epsilon_*-\eta})$.
+The coherent probability outside this neighborhood is
+$O(N^{-2r_0})$ by the elementary second moment bound.
+Thus the squared coherent mean scalar approximation
+error is at most
+\[
+ C\big(N^{-cb}+N^{-2(\eta-\epsilon_*)}+N^{-2r_0}\big).
+\]
+The same coherent test/tensor-product comparison as in the
+preceding proof and the operator norm caps yield a positive
+power in the anti-Wick product error. Combining with
+\eqref{eq:native-supercritical-rate}, and decreasing
+$\gamma$ to absorb the finite number of errors, proves
+projective multiplication:
+\begin{equation}\label{eq:native-projective-multiplication-rate}
+ \inf_{|c|=1}\|W_uW_v-cW_{u+v}\|_{2,N}
+               \le C_{C_0}N^{-\gamma}
+ \quad(|u|,|v|\le C_0N^{1/2+\epsilon_*}).
+\end{equation}
+The underlying scalar quadratic cocycle is symmetric, so
+the same rate holds for the normalized-HS commutator.
+\end{proof}
+
+\begin{theorem}\label{thm:native-logarithmic-winding-generation}
+On the actual zero-twist balanced fixed-degree tensor space
+let $X$ be unit and use the common clock $Q$ and collective
+loop action $R_v=\rho(W_v)$.
+For an arbitrary unit phase $\zeta$ suppose
+\[
+ r=\|(Q-\zeta)X\|=O(N^{-c}),\qquad
+ e=\max_{i=1,2}\|(R_{e_i}-I)X\|=O(N^{-c}), \quad c>0.
+\]
+Let $d=o((\log N)^{-1})$ be its common polynomial tight-frame
+RMS loop defect. Then for some fixed $\gamma'>0$,
+\begin{equation}\label{eq:native-full-corridor-defect-from-fixed-tests}
+ \sup_{|l|\le N^{1/2+\epsilon_*}}\|(R_l-I)X\|
+ \le C\log N\big\{N^{-\gamma'}+d+(\log N)r\big\}=o(1).
+\end{equation}
+The two fixed anchors $(7,0),(0,1)$ may replace the
+elementary windings by the same covariance and fixed-word
+comparison as before. This result provides access to the
+whole supercritical corridor from fixed tests; no independent
+uniform growing-winding assumption is needed.
+\end{theorem}
+
+\begin{proof}
+\textit{Logarithmic integer winding digits.}
+Use the fixed real eigenframe of $B$ with expanding and
+contracting projections $P_u,P_s$, and any equivalent
+coordinate norm. Let $R_0\ge2$ and $l\in\mathbb Z^2$ with
+$|l|\le R_0$. Choose $x^u$ by coordinatewise rounding of
+$P_u l$ to an integer vector, and set $x^s=l-x^u$.
+The contracting component of $x^u$ and expanding component
+of $x^s$ are bounded by a fixed rounding constant;
+both vectors have norm $O(R_0)$.
+
+Starting from $x_0=x^u$ set $y_j=B^{-1}x_j$, round $P_s y_j$
+to an integer digit $d_j$, and put $x_{j+1}=y_j-d_j$.
+The contracting component of $x_{j+1}$ is bounded by
+the fixed rounding constant. Its predecessor's contracting
+component was bounded too, hence that of $y_j$ is bounded
+by at most $\lambda$ times that constant. Every $d_j$
+therefore belongs to one fixed finite set, independent
+of $R_0$ and $l$. The expanding coordinate contracts
+up to a bounded rounding error:
+\[
+       |(x_{j+1})_u|\le\lambda^{-1}|(x_j)_u|+C .
+\]
+It follows that $|x_j|\le C(R_0\lambda^{-j}+1)$.
+With $J=\lceil\log_\lambda(R_0+1)\rceil$, $x_J$ belongs
+to a fixed finite set. The exact integer recursion unwinds to
+\begin{equation}\label{eq:native-exact-integer-winding-digits}
+       x^u=B^J x_J+\sum_{j=0}^{J-1}B^{j+1}d_j .
+\end{equation}
+Each term has norm $O(R_0)$ since $\lambda^J=O(R_0)$.
+A partial sum of the displayed series through date $j$
+equals $x^u-B^{j+1}x_{j+1}$, also $O(R_0)$ by the bound
+on $x_{j+1}$. On $x^s$ repeat the construction with $B$
+in place of $B^{-1}$, rounding the expanding projection
+and contracting the stable coordinate; this gives
+\eqref{eq:native-exact-integer-winding-digits} with
+$B^{-1}$ in place of $B$.
+Combining the two lists gives exactly $l$ as a sum of
+$O(\log R_0)$ terms, each a signed power $B^j v$ of
+a digit from one fixed finite set with $|j|=O(\log R_0)$.
+Every term and every successive partial sum has norm
+$O(R_0)$. No approximation of the final integer winding
+has been made.
+
+\textit{Digit transport and balanced projective multiplication.}
+Every bounded digit $v$ has collective defect at most
+$C(e+N^{-\beta})$ for a fixed $\beta>0$, by the finite
+set of fixed-word multiplicativity/inverse comparisons.
+Exact covariance $R_{B^j v}=Q^jR_vQ^{-j}$ and
+$\|(Q^{\pm j}-\zeta^{\pm j})X\|\le |j|r$
+therefore give
+\[
+ \|(R_{B^j v}-I)X\|\le C(e+N^{-\beta})+2|j|r .
+\]
+This is valid also for negative j and every arbitrary common
+phase.
+
+For a one-leg matrix error $E$, the actual common frame
+gives the useful estimate without a square-root loss in d:
+\begin{equation}\label{eq:native-winding-strong-hs-state-transfer}
+ \begin{split}
+ \|E^{(\mathrm{leg})}X\|
+ &\le\left(\sum_l p_l\|E^{(\mathrm{leg})}R_lX\|^2\right)^{1/2}
+                        +\|E\|_{\rm op}d\\
+ &\le\sqrt{1+\epsilon_{\rm frame}}\|E\|_{2,N}
+                        +\|E\|_{\rm op}d .
+ \end{split}
+\end{equation}
+The first step is Minkowski on the weighted direct sum,
+and the second uses the positive one-copy Choi bound for
+$E^*E$ on that leg, outgoing or incoming. Other-leg
+unitaries commute with this test. A one-leg unitary
+conjugation preserves both norms on the right.
+
+Choose an optimizing phase in
+\eqref{eq:native-projective-multiplication-rate}.
+On the balanced collective adjoint its scalar cancels
+exactly. Telescope the difference of the two product
+operators over their fixed number of unitary factors,
+using \eqref{eq:native-winding-strong-hs-state-transfer}
+for each one-leg error of op norm at most two. Hence
+\[
+ \|(R_{u+v}-R_uR_v)X\|\le C_k(N^{-\gamma}+d)
+\]
+whenever the two winding inputs are in the corridor
+with any fixed radius factor. Writing
+$D(v)=\|(R_v-I)X\|$, the unitary product triangle now
+gives
+\[
+        D(u+v)\le D(u)+D(v)+C_k(N^{-\gamma}+d).
+\]
+Take $R_0=N^{1/2+\epsilon_*}$ in the digit
+decomposition. All successive additions have inputs
+within a fixed radius factor of that corridor, so
+this inequality applies to each. There are $O(\log N)$
+terms and joins, and every digit-clock has $|j|=O(\log N)$.
+Summing the transported defect and projective product
+costs proves \eqref{eq:native-full-corridor-defect-from-fixed-tests}
+with $\gamma'=\min(c,\beta,\gamma)$.
+\end{proof}
+
+In conjunction with common-frame one-leg marginal
+uniformization, this supplies the uniformly small growing
+winding tests required for the nonlinear collision-aperture
+cardinality/rank argument for any actual orthonormal family
+with the indicated uniform residual bounds. This is not
+in itself an identification of that family with an evaluated
+nonnormal transfer spectral subspace.
+
+
+\noindent\mbox{BGS-TRACE-1304}.
+\BgsSource{mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md}{Proof and scope}.
+
+
+\subsection{Hyperbolically elongated winding windows and the breakdown of direct symbols}
+\label{sec:native-hyperbolic-supercritical-obstruction}
+
+The positive-power character corridor has an exact dynamical
+extension to hyperbolically elongated winding rectangles.
+The Euclidean size of a winding need not be bounded: an
+integer time shift balances the expanding and contracting
+components. The distinction is the common hyperbolic
+rectangle of a pair of windings. At sufficiently large
+relative stretching actual noncommutativity returns, and
+in fact the entire bounded direct anti-Wick symbol family
+fails to approximate some individually transported loops.
+
+\begin{theorem}\label{thm:native-hyperbolic-supercritical-transport}
+Use the literal fixed coupling and zero-twist tower,
+$B=L^{-{\mathsf T}}$, and the fixed real expanding and contracting
+eigenbasis of $B$. Let $\varepsilon_*>0$ be the fixed
+admissible positive-power exponent of
+Theorem~\ref{thm:native-supercritical-holonomy-corridor}.
+For windings $l,k$, put
+\[
+          A_u=\max(|l_u|,|k_u|),\qquad
+          A_s=\max(|l_s|,|k_s|).
+\]
+For every fixed $C<\infty$, uniformly over all integral winding
+pairs with $A_u A_s\le CN^{1+2\varepsilon_*}$, without any
+Euclidean size bound,
+\begin{equation}\label{eq:native-hyperbolic-supercritical-product}
+ \left\|W_lW_k-
+  e^{ic_\tau(l_ul_s+k_uk_s-(l+k)_u(l+k)_s)/N}W_{l+k}
+                       \right\|_{2,N}\longrightarrow0.
+\end{equation}
+Here $c_\tau$ is the scalar in the critical and positive-power
+normalized Hilbert--Schmidt comparison. In particular
+$\|[W_l,W_k]\|_{2,N}\to0$ uniformly on these pairs.
+
+For every individual winding satisfying
+$|l_ul_s|\le CN^{1+2\varepsilon_*}$ there is an integer $j$,
+possibly unbounded and depending on $l,N$, such that
+$|B^j l|\le C'N^{1/2+\varepsilon_*}$, and
+\begin{equation}\label{eq:native-hyperbolic-supercritical-transport}
+ \left\|W_l-e^{ic_\tau l_ul_s/N}
+       U^{-j}\mathcal A_N(e(B^jl\cdot h))U^j
+                    \right\|_{2,N}\longrightarrow0
+\end{equation}
+uniformly over such $l$ and any chosen $j$ with that
+fixed balanced size bound. This is a transported
+operator comparison; it does not claim a direct
+anti-Wick comparison at an arbitrarily large unbalanced
+winding.
+\end{theorem}
+
+\begin{proof}
+When $A_u,A_s>0$, round the real balancing time
+$\lambda^j A_u=\lambda^{-j}A_s=\sqrt{A_uA_s}$ to
+the nearest integer. This bounds the larger rescaled
+component by $\sqrt{\lambda}\sqrt C N^{1/2+\varepsilon_*}$.
+If one of the two maxima vanishes, choose an integer
+time in the contracting direction to place the nonzero
+maximum at most $N^{1/2+\varepsilon_*}$. Hence
+$B^jl,B^jk$ and their sum are uniformly of fixed
+positive-power corridor size. All winding labels remain
+integral because $B$ and $B^{-1}$ are integral.
+The exact covariance $W_{B^jl}=U^jW_lU^{-j}$ holds for
+every signed integer $j$. Apply the uniform projective
+multiplication theorem of the positive-power character
+corridor to the balanced pair and conjugate back by this
+actual unitary. The normalized Hilbert--Schmidt norm is
+invariant, as is the scalar cocycle, because
+$(B^jl)_u(B^jl)_s=l_ul_s$, and similarly for $k,l+k$.
+This proves \eqref{eq:native-hyperbolic-supercritical-product},
+including its uniformity for unbounded $j$. Interchanging
+$l,k$ leaves the scalar unchanged, proving the commutator
+assertion. Apply the same exact transport to the
+positive-power single-character comparison for an
+individually balanced winding to obtain
+\eqref{eq:native-hyperbolic-supercritical-transport}.
+\end{proof}
+
+\begin{theorem}\label{thm:native-supercritical-direct-symbol-obstruction}
+Fix nonzero windings $v,w$ with principal-character means
+$|m_v|,|m_w|<1$; in particular one may take
+$v=w=(7,0)$. With normalized trace
+$\operatorname{tr}_N=N^{-1}\operatorname{Tr}$,
+\begin{equation}\label{eq:native-supercritical-commutator-mean}
+ \lim_{N\to\infty}\lim_{T\to\infty}
+ \frac1T\sum_{t=0}^{T-1}
+       \|[W_v,W_{B^tw}]\|_{2,N}^2
+       =g,\qquad
+       g=2(1-|m_v|^2)(1-|m_w|^2)>0.
+\end{equation}
+For each sufficiently large fixed $N$, the set of nonnegative
+clocks at which the squared commutator is at least $g/4$
+has lower asymptotic density at least $g/16$.
+The invariant quadratic actions of the two individual
+windings remain fixed throughout these clocks, but there is
+no fixed bound on their common rectangular action.
+
+Moreover let $a_\tau=b_\tau/2>0$ be the fixed-winding
+coherent scalar exponent in the actual mesoscopic character
+estimate. For any prescribed sequence
+$M_N=o(N^{a_\tau})$, there exists $c>0$ such that on
+the stated positive-density set of clocks,
+\begin{equation}\label{eq:native-supercritical-aw-distance}
+  \inf_{\|f\|_\infty\le M_N}
+       \|W_{B^tw}-\mathcal A_N(f)\|_{2,N}\ge c
+\end{equation}
+for all sufficiently large $N$. The infimum is over every
+complex multiplier on the discrete coherent grid, with
+no regularity restriction. Thus the failure of direct
+anti-Wick comparison cannot be remedied merely by replacing
+the critical scalar phase with a different bounded symbol.
+\end{theorem}
+
+\begin{proof}
+Put $V=W_v$, $W=W_w$ in the actual eigenbasis of $U_N$.
+Exact covariance gives $W_{B^tw}=U^tWU^{-t}$.
+By projective eigenphase independence at each fixed $N$,
+the time mean of the normalized trace
+$\operatorname{tr}_N(V U^t W U^{-t} V^* U^t W^* U^{-t})$
+equals its full diagonal torus Haar mean with
+$U^t$ replaced by $D_\varphi=\operatorname{diag}(e^{i\varphi_i})$.
+The trace character polynomial is invariant under the
+common scalar, and this follows directly by geometric
+averaging of all its nonconstant characters.
+Its expansion is
+\[
+ \frac1N\sum_{i,j,k,l}
+    V_{ij}W_{jk}\overline{V_{lk}}\overline{W_{il}}
+                 e^{i(\varphi_j-\varphi_k-\varphi_i+\varphi_l)}.
+\]
+The zero character condition is equality of the multisets
+$\{j,l\}=\{k,i\}$, giving either $j=k,l=i$ or $j=i,l=k$.
+Their intersection has all indices equal. Hence the Haar
+mean is exactly
+\begin{equation}\label{eq:native-supercritical-commutator-closure}
+ \frac1N\left[
+  \sum_{i,j}|V_{ij}|^2W_{jj}\overline{W_{ii}}
+  +\sum_{i,k}V_{ii}\overline{V_{kk}}|W_{ik}|^2
+  -\sum_i|V_{ii}|^2|W_{ii}|^2
+ \right].
+\end{equation}
+By fixed-loop principal-symbol approximation and quantum
+ergodicity, the diagonal entries of $V,W$ converge in
+probability to $m_v,m_w$, respectively, over uniform
+eigenlabel. They are bounded by one, so their mean absolute
+deviations tend to zero. In the first sum of
+\eqref{eq:native-supercritical-commutator-closure},
+\[
+  |W_{jj}\overline{W_{ii}}-|m_w|^2|
+       \le |W_{jj}-m_w|+|W_{ii}-m_w|.
+\]
+The row and column bistochastic sums of $|V_{ij}|^2$
+therefore give a normalized error $o(1)$ in replacing
+this expression by $|m_w|^2$. The first normalized sum
+tends to $|m_w|^2$, and similarly the second tends to
+$|m_v|^2$. The third tends to
+$|m_v|^2|m_w|^2$ by the same diagonal absolute-mean estimate.
+Since for any unitaries $V,A$
+\[
+       \|[V,A]\|_{2,N}^2
+             =2-2\Re\operatorname{tr}_N(V A V^*A^*),
+\]
+the order of limits established above proves
+\eqref{eq:native-supercritical-commutator-mean}.
+For all sufficiently large $N$ the time mean is at least
+$g/2$; the squared norm is at most four.
+The fraction $f_T$ of clocks satisfying the threshold
+$g/4$ obeys
+$\operatorname{mean}_T\le g/4+4f_T$.
+Taking the lower limit gives the asserted lower density.
+Arbitrarily large times can consequently be chosen for
+each $N$. The individual products of expanding and
+contracting components are unchanged by $B^t$,
+whereas the joint rectangle has action at least
+$|v_s w_u|\lambda^t$. Both factors are nonzero for
+the chosen nonzero integral windings of the irrational
+hyperbolic eigendirections.
+
+To establish the direct-symbol obstruction, use the actual
+fixed-winding uniform packet estimate
+\[
+        \sup_z\|(W_v-a_v(z))\psi_z\|
+                    \le C_v N^{-a_\tau},\qquad
+        a_v=e(v\cdot h).
+\]
+By unitarity and $|a_v(z)|=1$ the same estimate holds for
+$W_v^*$ with $\overline{a_v(z)}$. Let $C_N$ be the coherent
+analysis isometry, so that
+$\mathcal A_N(f)=C_N^*M_f C_N$. The exact factorization
+\[
+ W_v\mathcal A_N(f)-\mathcal A_N(a_v f)
+       =(W_v C_N^*-C_N^*M_{a_v})M_f C_N
+\]
+gives a normalized Hilbert--Schmidt bound
+$C_v\|f\|_\infty N^{-a_\tau}$: the first rectangular
+factor's squared Hilbert--Schmidt norm divided by $N$
+is $N^{-2}\sum_z\|(W_v-a_v(z))\psi_z\|^2$,
+and the remaining operator norm is at most $\|f\|_\infty$.
+Apply the same estimate to $W_v^*,\overline f$, take
+adjoints, and subtract. This proves
+\[
+           \|[W_v,\mathcal A_N(f)]\|_{2,N}
+                     \le 2C_v\|f\|_\infty N^{-a_\tau}
+\]
+for arbitrary grid multipliers. Finally the triangle
+inequality for the commutator with the fixed unitary $W_v$
+gives
+\[
+ \|W_{B^tw}-\mathcal A_N(f)\|_{2,N}
+      \ge \tfrac12\|[W_v,W_{B^tw}]\|_{2,N}
+                     - C_v\|f\|_\infty N^{-a_\tau}.
+\]
+For $\|f\|_\infty\le M_N$ the second term is $o(1)$
+uniformly in $t$ and $f$. The positive-density commutator
+lower bound therefore proves
+\eqref{eq:native-supercritical-aw-distance}.
+\end{proof}
+
+\paragraph{A finite-block bound and its scale.}
+Let
+\[
+ \Delta_N=\min_{\substack{i,j,k,l\\\{j,l\}\ne\{k,i\}}}
+  |1-e^{i(\theta_j-\theta_k-\theta_i+\theta_l)}|>0
+\]
+for the actual eigenangles, with multiset comparison.
+This is strictly positive at fixed $N$ by actual projective
+phase independence. For a consecutive clock block of
+length $T$ starting at any integer, the geometric mean
+of any nonzero character in the expansion above has
+modulus at most $2/(T\Delta_N)$. For the unnormalized
+absolute coefficient sum put $A=(|V_{ij}|)$,
+$B'=(|W_{ij}|)$. Then
+\[
+ \begin{split}
+ \sum_{i,j,k,l} A_{ij}B'_{jk}A_{lk}B'_{il}
+ &=\operatorname{Tr}(AB'A^{\mathsf T}{B'}^{\mathsf T})\\
+ &\le\|AB'\|_{\mathrm F}\|B'A\|_{\mathrm F}\le N^2 ,
+ \end{split}
+\]
+because both Frobenius norms of $A,B'$ are $\sqrt N$
+and bound their operator norms. The normalized coefficient
+sum is at most $N$. Consequently the block squared-commutator
+mean differs from its Haar mean by at most
+$4N/(T\Delta_N)$, uniformly in the starting time.
+For all sufficiently large $N$, each block of length
+$T\ge16N/(g\Delta_N)$ has mean at least $g/4$, and a
+fraction at least $g/32$ of its clocks has squared
+commutator at least $g/8$; those clocks also satisfy
+the conclusion of \eqref{eq:native-supercritical-aw-distance}
+with a suitably reduced constant.
+
+The pair sums $\theta_i+\theta_j$, $i<j$, are distinct
+modulo $2\pi$ by the exact phase independence. Circle
+pigeonhole therefore gives $\Delta_N\le C/N^2$.
+This particular sufficient block length is at least of
+order $N^3$ and may be much larger; no useful uniform
+lower metric bound on $\Delta_N$ is supplied. In
+particular this is not a Heisenberg clock bound.
+
+The exact transported character comparison in
+Theorem~\ref{thm:native-hyperbolic-supercritical-transport}
+continues to hold for the noncommuting examples, since
+their individual invariant actions stay fixed. The
+failure concerns the *direct* bounded symbol family
+when there is large relative hyperbolic stretching,
+not the covariance of the transported character.
+The proof uses the clock mean at fixed $N$ first, and
+only then takes $N\to\infty$. It yields neither an
+effective physical onset at clocks of order $\log N$
+nor a uniform estimate on the entire near-charge
+spectral space.
+
+
+
+\paragraph{A lower bound on the physical onset.}
+For the two fixed windings $v,w$, the common rectangular
+action of $v$ and $B^tw$ is at most $C_{v,w}\lambda^{|t|}$.
+Thus Theorem~\ref{thm:native-hyperbolic-supercritical-transport}
+implies, for every fixed real $D$,
+\[
+      \sup_{|t|\le(1+2\varepsilon_*)\log_\lambda N+D}
+           \|[W_v,W_{B^tw}]\|_{2,N}\longrightarrow0.
+\]
+This is strictly beyond the full logarithmic clock
+$\log_\lambda N$, which itself is twice the uniform
+half-Ehrenfest scale. The numerical positive-power margin
+may be extraordinarily small at the literal fixed coupling.
+In contrast,
+Theorem~\ref{thm:native-supercritical-direct-symbol-obstruction}
+ensures that for every sufficiently large fixed $N$ there
+is a positive clock for which the squared commutator exceeds
+the fixed threshold $g/8$. If $t_N^*$ denotes the first such
+clock, then
+\[
+          t_N^*-(1+2\varepsilon_*)\log_\lambda N
+                                      \longrightarrow+\infty .
+\]
+There is no uniform upper horizon here on the Heisenberg
+scale. The finite-block bound above concerns a possibly
+much longer dimension-dependent clock.
+
+\paragraph{Consequence for the actual polynomial holonomy frame.}
+There is also a direct relation to the broadly supported
+one-design library, not requiring any clock search.
+Let $p_l$ denote its actual probability weights and
+fix the same noncentral $V=W_v$.
+The near one-design estimate applied to $V^*$ gives
+\[
+ \sum_l p_l W_lV^*W_l^*
+       =(\operatorname{tr}_N V^*)I+o_{2,N}(1).
+\]
+Taking the normalized trace after multiplication by $V$,
+and using $\operatorname{tr}_N V\to m_v$, yields the
+actual weighted commutator strength
+\[
+       \sum_l p_l\|[W_v,W_l]\|_{2,N}^2
+                           \longrightarrow g_v,
+                  \qquad g_v=2(1-|m_v|^2)>0 .
+\]
+By the common-rectangle theorem the squared commutator
+is uniformly $o(1)$ on the library labels satisfying
+\[
+   \max(|v_u|,|l_u|)\max(|v_s|,|l_s|)
+                           \le CN^{1+2\varepsilon_*}
+\]
+for every fixed $C$. On the complementary labels it is
+bounded by four. Hence their total library weight has
+limit inferior at least $g_v/4$. In addition, for all
+large $N$ a set of weight at least $g_v/16$ has squared
+commutator at least $g_v/4$, by the same threshold bound
+as in the clock-density argument. By the general
+anti-Wick commutator estimate in the proof of
+Theorem~\ref{thm:native-supercritical-direct-symbol-obstruction},
+each of those labels has fixed positive normalized
+Hilbert--Schmidt distance from every direct anti-Wick
+symbol $\mathcal A_N(f)$ with $\|f\|_\infty\le M_N$,
+whenever $M_N=o(N^{a_\tau})$.
+Thus a positive fraction of the actual polynomial library
+weight itself carries this non-symbolic curvature, not
+merely a sequence selected at uncontrolled long clocks.
+This is still a curvature and operator-distance statement:
+it does not provide a collective norm gap or control the
+full broad coherent excursion.
+
+
+\paragraph{Noncentrality in every fixed balanced tensor degree.}
+Take the nonzero-mean anchor $v=(7,0)$, so that
+$|\operatorname{tr}_N V|\to|m_v|>0$.
+For $C_l=W_l V W_l^*$, invariance of the trace implies
+\[
+ |\operatorname{tr}_N V|\,|1-\omega|
+             \le\|C_l-\omega V\|_{2,N}\qquad(|\omega|=1).
+\]
+The triangle inequality then gives
+\[
+ \inf_{|\omega|=1}\|C_l-\omega V\|_{2,N}
+ \ge
+ \frac{|\operatorname{tr}_N V|}
+      {1+|\operatorname{tr}_N V|}\,
+             \|C_l-V\|_{2,N}.
+\]
+Thus the ordinary commutator lower bounds on both the
+long-clock sets and the positive-weight subsets of the
+actual polynomial library imply projective commutator
+lower bounds, with a positive constant depending on the
+fixed coupling. They cannot be accounted for by a scalar
+Weyl cocycle.
+
+More explicitly, for positive integer $k$ use the balanced
+unitary representation
+$\rho_k(A)=A^{\otimes k}\otimes\overline A^{\otimes k}$
+on the $N^{2k}$-dimensional tensor space. Normalize its
+Hilbert--Schmidt norm by $N^{-2k}$ in the squared norm.
+Then
+\[
+ \begin{split}
+ \|\rho_k(C_l)-\rho_k(V)\|_{2,N^{2k}}^2
+    &=2-2|\operatorname{tr}_N(C_lV^*)|^{2k}\\
+    &\ge 2-2|\operatorname{tr}_N(C_lV^*)|\\
+    &=\inf_{|\omega|=1}\|C_l-\omega V\|_{2,N}^2.
+ \end{split}
+\]
+Conjugating $\rho_k(V)$ by $\rho_k(W_l)$ gives precisely
+$\rho_k(C_l)$, so the normalized Hilbert--Schmidt
+commutator of the two balanced representation matrices
+is bounded below by the same positive projective distance.
+This holds for every fixed balanced degree, on the
+stated positive-density or positive-weight subsets.
+There is no conclusion that a positive commutator
+norm on the whole representation implies a uniform
+coercive gap on its noninvariant vectors.
+
+
+
+\subsection{Base deformation and the noncentral log-generator obstruction}\label{sec:native-base-deformation-tangent-strength}
+
+Fix the literal zero-twist fibre and common polynomial one-design of actual loops \(W_l(\xi)\), with common weights \(p_l\), largest winding \(L_N\le C_D N^{K_D}\), and inverse-power frame error. Let \(v\) be the fixed nonzero-mean winding \((7,0)\), whose actual normalized trace limit \(m_v\) satisfies \(0<|m_v|<1\). Here and below the normalized Hilbert--Schmidt norm is \(\|A\|_{2,n}^2=N^{-1}\operatorname{Tr} A^*A\).
+
+\medskip\noindent\textbf{Actual base-path deformation with order-one projective variation.}\par
+
+Take the short stable/unstable loop \(\gamma\) on the actual dual torus from zero: first follow the real unstable displacement \(-P_u^B v\) to its homoclinic endpoint, then reverse the real stable displacement \(P_s^B v\) to zero. Its total chart-lift length is bounded by a fixed constant depending on v. Parameterize each of the two segments with constant speed, and let \(G(s):E_0\to E_{\gamma(s)}\), \(0\le s\le1\), be the actual partial stable/unstable transport along this path. It is continuous, unitary, \(G(0)=I\), and \(G(1)=W_v(0)\) by the exact holonomy definition. Scalars in chart conventions will cancel in all the following projective quantities.
+
+For every library winding l define the physical base-deformed matrices in the parallel chart \[
+ A_l(s)=G(s)^*W_l(\gamma(s))G(s).
+\] Then \(A_l(0)=W_l(0)\) and \(A_l(1)=W_v(0)^*W_l(0)W_v(0)\). The macro noncentral commutator theorem (or directly the one-design Choi bound with \(W_v\) of nonzero normalized trace) gives a fixed \(q>0\) such that for all large N \begin{equation}\label{eq:native-deformation-1}
+\sum_l p_l\,\inf_{|c|=1}\|A_l(1)-cA_l(0)\|_{2,n}^2\ge q.
+\end{equation} Indeed the endpoint projective distance equals \(\inf_c\|W_l W_v W_l^*-c W_v\|_{2,n}\) up to a reversal of c, by unitary left/right multiplication. The nonprojective mean square is \(2(1-|m_v|^2)+o(1)\) from the one-design conjugation channel. Since \(\operatorname{tr}_N W_v\to m_v\ne0\), trace invariance controls the optimizing phase by \(|1-c|\,|\operatorname{tr}_N W_v|\le\|W_l W_v W_l^*-cW_v\|_{2,n}\). This gives \eqref{eq:native-deformation-1} with fixed q. This is genuine actual base variation along a short loop, not variation of a frozen abstract comparator.
+
+\medskip\noindent\textbf{Finite log-generator tangent energy, with actual modulus.}\par
+
+For a short increment inside one segment of \(\gamma\), actual stable/unstable transport differs from the fractional Weyl identification by \(O(\tau|s-s'|)\), by the summable translated-kick tail. In the common real-lift charts the uniform loop modulus proof gives projective loop variation at most \(C(1+|l|)\omega(t)\), \(t=|s-s'|\), \(\omega(t)=t(1+\log(1/t))\) for small t. Combining them by unitary telescope (and splitting once at the path corner) gives \begin{equation}\label{eq:native-deformation-2}
+\inf_{|c|=1}\|A_l(s')-c A_l(s)\|_{\mathrm{op}}
+              \le C_v(1+|l|)\omega(|s-s'|).
+\end{equation} No differentiability along the transverse base direction is presumed.
+
+Choose \(m=\lceil C_k (1+L_N)\log^2(2+L_N)\rceil\) increased by a fixed factor and, if needed, made even to include the corner. Partition the two segments at equal parameter mesh (or simply reparameterize their corner at \(1/2\)). For each l, j choose a phase \(c_{lj}\) such that the incremental matrix \[
+ V_{lj}=c_{lj} A_l((j+1)/m) A_l(j/m)^*
+\] satisfies \(\|V_{lj}-I\|_{\rm op}\le 1/(20k)\) by \eqref{eq:native-deformation-2}. Its principal Hermitian logarithm \(H_{lj}=-i\log V_{lj}\) exists, has norm at most \(1/(10k)\), and \(V_{lj}=e^{iH_{lj}}\). Put \(H^0_{lj}=H_{lj}-\operatorname{tr}_N(H_{lj})I\). The projective distance of \(V_{lj}\) from identity is at most \(\|H^0_{lj}\|_{2,n}\): remove the scalar trace phase and use the spectral inequality \(|e^{iu}-1|\le|u|\). The quotient projective metric is unitary bi-invariant and obeys the triangle inequality (multiply the individual optimizing phases and telescope). Hence \[
+ \inf_c\|A_l(1)-cA_l(0)\|_{2,n}\le
+       \sum_{j=0}^{m-1}\|H^0_{lj}\|_{2,n}.
+\] Cauchy and \eqref{eq:native-deformation-1} prove the positive actual normalized tangent strength \begin{equation}\label{eq:native-deformation-3}
+\boxed{\quad\sum_l p_l\frac1m\sum_{j=0}^{m-1}\|mH^0_{lj}\|_{2,n}^2\ge q.\quad}
+\end{equation} This is finite-difference log-generator energy, not a derivative convergence or a covariance lower bound in every matrix direction.
+
+\medskip\noindent\textbf{Exact collective-generator consequence for a near-invariant section, and its quantitative obstruction.}\par
+
+Suppose a unit complementary value X at zero comes from a near-peripheral section whose normalized values on the fixed path have collective loop defects at most \(\delta\) on this polynomial library and whose transport to \(G(s)X\) differs in norm by at most \(\delta\), uniformly along the path. The following estimate is conditional on these uniform path bounds. Conjugation gives \(\|(\rho(A_l(s))-I)X\|\le3\delta\). Product defects give \(\|(\rho(V_{lj})-I)X\|\le6\delta\); scalar phases disappear from the tensor adjoint. On the balanced tensor space the selfadjoint difference generator is \(J_k(H_{lj})_{\rm out}-J_k(H_{lj})_{\rm in}^T\); its op norm is at most \(2k\|H_{lj}\|\le1/5\). For any real \(|u|\le1/5\), \(|u|\le 2|e^{iu}-1|\). Spectral calculus therefore gives the \textbf{exact} Lie-generator test \[
+ \|[J_k(H^0_{lj}),X]\|\le 12\delta ,
+\] with no linearization remainder. Subtracting the scalar part has no effect on the commutator. For the scaled tangent family of \eqref{eq:native-deformation-3} its mean-square collective generator cost is at most \(144m^2\delta^2\).
+
+There are two distinct missing inputs to use \eqref{eq:native-deformation-3} for full arbitrary near-total-charge coercivity. First this particular proof requires \(m\delta=o(1)\), whereas the actual currently available common polynomial library may have degree \(K_D\) much larger than the exponent in \(\delta=O(N^{-c/4}\log^2N)\) from the earlier near-peripheral comparison. The log-Lipschitz modulus \eqref{eq:native-deformation-2} alone cannot improve that requirement. Second \eqref{eq:native-deformation-3} is a trace/total-strength lower bound, not an isotropic tangent covariance lower bound. A traceless generator family could have all its mass concentrated in a proper Lie subalgebra.
+
+A concrete abstract example verifies the second barrier even when the frames are exact and the short-path projective endpoint variation is order one: take the finite Weyl one-design \(W_{ab}\) on odd N, and a smooth diagonal phase path \(D(s)\) with \(D(0)=I\), \(D(1)=D_*\), where \(D_*\) has a fixed nonconstant phase profile with normalized trace strictly between zero and unit modulus (e.g.~sample a nonconstant continuous phase in a small arc). Set \(A_{ab}(s)=D(s)^*W_{ab}D(s)\). At each s the matrices form an exact one-design by conjugation. The common average projective endpoint difference is bounded below by the same Choi/trace argument as \eqref{eq:native-deformation-1} with \(D_*\). Yet every incremental matrix \(A_{ab}(s')A_{ab}(s)^*\) is diagonal, because every Weyl unitary normalizes the diagonal subalgebra; its small traceless logarithm is diagonal too. Their tangent covariance is zero on every off-diagonal matrix direction even though their total energy is positive. All these matrices are monomial, so the collective tensor commutant can contain extra diagonal/repeated-index invariants. This comparator does not satisfy all actual native dynamics hypotheses; it falsifies inferring a full Lie frame simply from a one-design, base-path continuity and order-one projective endpoint variation.
+
+\textbf{Conclusion.} Actual positive noncentral finite log-generator energy \eqref{eq:native-deformation-3}, exact conversion of collective small-loop defects into Lie-generator tests, and a precise current rate/rank barrier. No quantitative all-direction tangent frame, near-charge cluster gap, or Heisenberg limit inferred.
+
+\noindent\mbox{BGS-TRACE-1305}.
+\BgsSource{mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md}{Proof and scope}.
+
+
+\paragraph{A quantitative enlargement in the polynomial-defect regime.}
+A quantitative refinement is possible using the uniform
+mesoscopic character approximation, rather than restricting
+all auxiliary winding labels to be fixed.
+
+\begin{theorem}\label{thm:native-quantitative-spectral-support}
+Suppose instead that
+\[
+ \|(Q-\zeta_N I)X_N\|+e_1(X_N)+e_2(X_N)=O(N^{-c})
+ \quad(c>0),\qquad d(X_N)=o(1).
+\]
+With the remaining notation of
+Theorem~\ref{thm:native-sparse-spectral-support}, for every
+fixed $0<\beta<1/4$,
+\[
+          \sup_{|S|\le N(\log N)^\beta}\|P_SX_N\|^2
+                      \longrightarrow0 .
+\]
+\end{theorem}
+
+\begin{proof}
+Choose fixed exponents
+\[
+         \beta<d_0<b<a,\qquad 2a+2b<1,
+\]
+and put $H=\lfloor(\log N)^a\rfloor$ and
+$\eta=(\log N)^{-b}$. Let $L=\lfloor(\log N)^A\rfloor$,
+where the fixed $A$ will be chosen below.
+
+We first establish uniform comparison for polylogarithmic
+winding labels. The actual mesoscopic character approximation
+gives
+\[
+ \|W_l-\mathcal A_N(a_l)\|_{\rm op}
+ \le C(1+|l|)N^{1/2-b_\tau}+C|l|^2/N,\quad
+ a_l=e(l\cdot h),\quad b_\tau>1/2 ,
+\]
+with the discrete coherent anti-Wick map $\mathcal A_N$.
+The physical structural conjugacy and its inverse are both
+H\"older continuous, with some common exponent $\alpha>0$.
+Indeed, two sufficiently close points remain close in both
+time directions for a number of dates proportional to
+the logarithm of their inverse distance, by the Lipschitz
+iterate bounds. Uniform continuity of the conjugacy makes
+the corresponding two-sided image orbit segment lie in
+a fixed hyperbolic aperture. The two-ended hyperbolic
+separation bound gives exponential smallness of its
+middle distance in the segment length. Apply this argument
+in both directions, to the actual and linear maps.
+Consequently $\|a_l\|_{C^\alpha}\le C(1+|l|)$.
+
+Smooth $a_l$ by a positive periodic approximate identity
+at scale $\sigma=(\log N)^{-M}$ to obtain $b_l$.
+Then $\|b_l\|_\infty\le1$, $\|b_l\|_{C^\alpha}\le C(1+|l|)$,
+$\|b_l-a_l\|_\infty\le C(1+|l|)\sigma^\alpha$, and
+$\|b_l\|_{C^j}\le C_j\sigma^{-j}$ for fixed integer $j$.
+For a smooth ordinary physical Fourier symbol $g$, coherent
+covariance and the elementary Gaussian Weyl defect yield
+\[
+ \|\mathcal A_N(g)-\operatorname{Op}_N(g)\|
+ \le C N^{-1/2}\sum_v(1+|v|)^2|\widehat g(v)|.
+\]
+In the matched physical convention, anti-Wick quantization
+of a single character is its Weyl operator times the
+conjugate of the reference coherent scalar. The scalar
+differs from one by
+$O(|v|/\sqrt N+|v|^2/N)$ by the elementary Weyl defects
+and central product phase. For labels where this estimate
+is large the trivial bound suffices, also for aliased
+characters. Summing the absolute Fourier series proves
+the displayed comparison. Its right side is bounded by
+$N^{-1/2}$ times a fixed high derivative norm by
+Fourier Cauchy--Schwarz.
+
+For any fixed desired exponent $J$ choose $M$ sufficiently
+large that $L\sigma^\alpha=o((\log N)^{-J})$.
+The mesoscopic estimate, anti-Wick contractivity, and
+smooth comparison give
+\begin{equation}\label{eq:native-quantitative-support-smoothing}
+  \sup_{|l|\le 3L}\|W_l-\operatorname{Op}_N(b_l)\|
+                =o((\log N)^{-J}).
+\end{equation}
+All fixed derivative norms are powers of $\log N$.
+The ordinary Fourier Weyl product estimate
+$O(N^{-1}\operatorname{polylog} N)$ applies to
+these smooth symbols. Furthermore
+$a_l a_{l'}=a_{l+l'}$, so the ordinary product
+$b_l b_{l'}$ differs uniformly from $b_{l+l'}$
+by $O(L\sigma^\alpha)$. The same anti-Wick comparison
+and contractivity convert the latter into an operator
+estimate, since the product has polylogarithmic derivative
+norms as well. Thus for all labels and sums in the
+specified range,
+\begin{equation}\label{eq:native-quantitative-support-product}
+       \|W_lW_{l'}-W_{l+l'}\|=o((\log N)^{-J}).
+\end{equation}
+In a projectively equivalent convention the same estimates
+apply directly to $\rho$, with scalar phases cancelled.
+The elementary winding defects are inverse powers of $N$
+by exact covariance and fixed lattice generation from
+the anchors. Form any $|l|\le L$ by an elementary word
+of length $O(L+1)$ whose intermediate labels stay in the
+specified size range. Equation
+\eqref{eq:native-quantitative-support-product} with
+$J>A+2$ yields
+\begin{equation}\label{eq:native-quantitative-support-loop}
+       \sup_{|l|\le L}\|\rho(W_l)X_N-X_N\|=o(1).
+\end{equation}
+
+Next consider the transfer measures of
+Lemma~\ref{lem:native-fixed-loop-transfer-cap}, now for
+$|k|\le H$ and $|l|\le2L$. By
+\eqref{eq:native-quantitative-support-smoothing}, the
+actual moment operator $W_l^*U_N^kW_lU_N^{-k}$ differs
+from the quantization of
+$c_{l,k}=\overline{b_l}(b_l\circ F^{\pm k})$
+by $o(\eta)$, uniformly. To check the Egorov and product
+remainders, each fixed derivative norm of $c_{l,k}$ is
+bounded by $(\log N)^{C_j}e^{C_j H}=N^{o(1)}$ from
+the derivative chain and product rules. The logarithmically
+short propagation uses the actual Weyl Fourier
+commutator one-step error of order $N^{-2}$ with fixed
+high derivative weights; unitary telescoping and the
+Weyl product error $N^{-1+o(1)}$ give inverse-power
+remainders apart from the $o(\eta)$ smoothing error.
+The classical mean of $c_{l,k}$ also differs from the
+moment limit $C_l(k)=\int\overline{a_l}
+(a_l\circ F^{\pm k})\,dm$ by $o(\eta)$.
+
+A uniform quantitative variance estimate in the eigenbasis is
+\begin{equation}\label{eq:native-quantitative-support-qe}
+ \frac1N\sum_i
+ \left|\langle u_i,\operatorname{Op}_N(c_{l,k})u_i\rangle
+          -\int c_{l,k}\,dm\right|^2
+ \le C\frac{H+\log\log N+1}{\log N}.
+\end{equation}
+For completeness, center $c=c_{l,k}$ and average its
+quantization over $T=\lfloor c_*\log N\rfloor$ consecutive
+actual clocks, preserving all eigenbasis diagonals.
+For sufficiently small fixed $c_*$, the actual log-time
+Egorov and two-factor Weyl product estimates turn its
+normalized squared Hilbert--Schmidt norm into the
+classical squared $L^2$ norm of the centered time average,
+up to an inverse power of $N$. The derivative bounds
+just given are $N^{o(1)}$ before this averaging; all
+additional factors are $e^{CT}$ by fixed higher derivative
+bounds for iteration. The resulting remainders
+$N^{-1+o(1)}e^{CT}$ and $N^{-2+o(1)}e^{CT}$ are
+inverse powers for small $c_*$. The same weighted Fourier
+estimate handles the normalized trace aliases.
+The sum of squared diagonals is at most the squared
+Hilbert--Schmidt norm. Finally the actual exponential
+mixing for the fixed H\"older class bounds the centered
+correlations by the minimum of a fixed constant and
+$C\|c-\int c\|_{C^\alpha}^2e^{-c_0 j}$ at time $j$.
+Since $\|c\|_\infty\le1$ and
+$\|c\|_{C^\alpha}\le C L^2e^{CH}$, the sum of these
+bounds over $j$ is $O(H+\log\log N+1)$, by splitting
+at a sufficiently large fixed multiple of this quantity.
+Divide by $T$ to prove
+\eqref{eq:native-quantitative-support-qe}.
+
+Chebyshev's inequality and a union bound over $|k|<H$
+show that for each label $|l|\le2L$ the fraction of columns
+where any transfer moment differs by more than $2\eta$
+from $C_l(k)$ is at most
+\[
+          C\frac{H(H+\log\log N+1)}{\eta^2\log N}
+                    =o(1),
+\]
+uniformly in $l$. The centered correlations of $a_l$
+are bounded by $\min(2,C(1+L)^2e^{-c_0|k|})$.
+Their contribution to the height-one Fej\'er kernel is
+$O((1+\log L)/H)=o(\eta)$. The preceding fixed-label
+kernel argument therefore bounds every squared entry
+of a good column by $|m_l|^2+3\eta$. The same proof
+for $W_l^*$ gives the row assertion. For a fixed
+number of growing labels the exceptional sets have
+a common union of size $o(N)$.
+
+The H\"older inverse of $h$ gives
+$\nu(B(x,s))\le C s^{2\alpha}$ for $\nu=h_*m$.
+In the Wiener square mean identity used above, pairs
+of torus distance at most $R^{-1/2}$ have product
+measure $O(R^{-\alpha})$. On the complement one of
+the two normalized Dirichlet factors is $O(R^{-1/2})$,
+while the other is bounded by one. Thus the square mean
+is $O(R^{-\kappa})$, $\kappa=\min(\alpha,1/2)>0$.
+Choose $A\kappa>b$. The number of labels in
+$[-2L,2L]^2$ for which $|m_l|^2\ge\eta$ is then
+$O(L^2L^{-\kappa}/\eta)=o(L^2)$. For any fixed $K$
+successively select distinct $l'_1=0,l'_2,\ldots,l'_K$
+in $[-L,L]^2$ with all nonzero differences having
+$|m_{l'_j-l'_i}|^2<\eta$, avoiding the finitely many
+translated bad sets at each choice. These labels may
+vary with $N$, but all the preceding uniform estimates
+apply. Every good row and column of each difference
+loop has squared entries at most $4\eta$.
+
+For a support $|S|\le N(\log N)^\beta$ remove the
+common exceptional set and labels with multiplicity
+above $D_0=\lfloor(\log N)^{d_0}\rfloor$ in any leg.
+Their union has size $o(N)$, because the heavy-label
+union has size at most $4N(\log N)^\beta/D_0$.
+By \eqref{eq:native-sparse-spectral-marginal}, the lost
+squared mass is $o(1)$ uniformly over $S$.
+For the surviving $S'$ the four-factor row and column
+Schur bounds give
+\[
+ \|P_{S'}\rho(W_{l'_j-l'_i})P_{S'}\|
+                   \le 4D_0\eta=o(1).
+\]
+Use the uniform product estimate and the block Gram
+synthesis argument on the $K$ translated projections.
+Their sum has norm at most $1+o(1)$ while
+\eqref{eq:native-quantitative-support-loop} ensures
+each translated projection carries the same squared
+mass in $X_N$ up to $o(1)$. Consequently
+$K\|P_{S'}X_N\|^2\le1+o(1)$ uniformly over supports.
+Restore the removed mass, take the limit superior in
+$N$, and then let $K\to\infty$. This proves the theorem.
+\end{proof}
+
+This explicit enlargement uses polynomial phase and anchor
+defects, but only $d(X_N)=o(1)$. It still leaves open the
+possibility of collective near-invariants spread over the
+much larger full near-charge spectral clusters.
+
+
+\noindent\mbox{BGS-TRACE-1306}.
+\BgsSource{mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md}{Proof and scope}.
+
+
+\subsubsection{Additive collision pressure and the dimension of a nonlinear aperture}
+
+\textbf{Actual general theorem.} Set \(H=\log\lambda\), \(\lambda=3+2\sqrt2\), \(hF=Lh\) the literal map's structural conjugacy, and \(\mu=h_*m_{\rm area}\). Let \(\phi\) be the actual geometric unstable potential on the linear torus in this conjugacy, \(\psi=-\phi\), normalized by \(P_L(\psi)=0\); its actual Gibbs equilibrium is \(\mu\). For \(k\ge1\) fixed put \(m=2k-1\) and define the linear SUM graph on \(m\) free torus coordinates, with \(k\) outgoing and \(k\) incoming signs, by
+\[
+ z_{2k}=\sum_{\nu=1}^{k}z_\nu-\sum_{\nu=k+1}^{2k-1}z_\nu,\quad
+ \Psi_k(z_1,\dots,z_m)=\sum_{\nu=1}^{2k}\psi(z_\nu).
+\]
+Let \(\mathcal P_k=P_{L^{\times m}}(\Psi_k)\) and \(\nu_k=\mu^{*k}\), with convolution on the torus. The balanced sum collision probability has the exact two-sided exponent and, stronger, fixed multiplicative bounds:
+\begin{equation}
+c_k r^{D_k}
+ \ \le\ (\nu_k\times\nu_k)\{|x-y|_{\mathbb T^2}\le r\}
+ \ \le\ C_k r^{D_k},\qquad
+                  D_k=-2\mathcal P_k/H,\quad 0<r<r_{0,k}.
+\label{eq:additive-collision-1}
+\end{equation}
+At the literal pin \(0<D_k<2\). In the analytic coupling family \(\tau\) near zero, with \(k\) fixed, \(\mathcal P_k(\tau)=-H+O_k(\tau^{2k})\). For \(k=2\) the already explicit dimension-six coding/pressure estimates give
+\begin{equation}
+0<\mathcal P_2(\tau)+H<10^{-245},
+ \qquad 2-10^{-244}<D_2<2 \quad (\tau=10^{-80}).
+\label{eq:additive-collision-2}
+\end{equation}
+This determines the positive additive collision law by pressure for the singular actual geometric measure, not a quantum spectral pair law and not an assertion that convolution becomes Haar or even absolutely continuous.
+
+Compared with a uniform inverse-H\"older ball estimate, \eqref{eq:additive-collision-2} controls the four-endpoint nonlinear aperture with quartic, rather than first-order, pressure loss. Its exponent is the actual graph pressure, not a guessed dimension by ordinary stable-coordinate count.
+
+\paragraph{Uniform Gibbs Bowen boxes and exact two-sided pressure counting.}
+
+Use the given actual Gibbs measure \(\mu\) on the linear map \(L\), which is mixing hyperbolic. The standard Gibbs Bowen ball bounds for a H\"older potential \(\psi\) on a mixing Anosov system state that for any fixed sufficiently small radius \(\delta>0\) there are positive constants bounding
+\begin{equation}
+\mu\{y:d(L^j y,L^j z)<\delta,\ -n\le j\le n\}
+ \asymp_\delta \exp(S_{[-n,n]}\psi(z)-(2n+1)P_L(\psi)).
+\label{eq:additive-collision-3}
+\end{equation}
+The same bounds hold at any point for the Gibbs equilibrium of a fixed real H\"older potential on \(L^{\times m}\). This is the usual uniform Gibbs Bowen-ball property, not a pointwise dimension theorem; the actual geometric Gibbs leaves already established the normalized Gibbs cylinder/pressure estimates and their Bowen-ball form. Here no variable Gibbs potential or variable Bowen radius is used. For the graph potential \(\Psi_k\), it is a fixed H\"older function on the mixing product cat, so the same Gibbs property applies to its own equilibrium.
+
+Choose fixed equivalent adapted torus/eigenframe distances and product maximum distance. For small fixed \(\delta\) the two-sided Bowen ball in \eqref{eq:additive-collision-3} contains an ordinary torus ball of radius \(c\delta\lambda^{-n}\) and is contained in an ordinary ball of radius \(C\delta\lambda^{-n}\), with constants independent of n. The lower inclusion follows by applying the uniform linear adapted derivative bound \(\lambda^{|j|}\). For the upper, choose the unique small representative of the difference at each date. If all their norms are below a fixed sufficiently small threshold then \(L\) maps each to the next actual representative by uniqueness of lifts and its fixed operator norm. The expanding component at +n and contracting component at -n each give a bound \(C\delta\lambda^{-n}\) on the initial difference. The same argument holds for the product metric. This accounts for arithmetic wrap at every date; no vector subtraction on the torus is mistaken for a globally single lift.
+
+Let \(\mathcal E_n\) be a maximal \(\delta\)-separated set for the two-sided Bowen metric on the \(m\) free coordinates (strict/open choices can be changed by fixed radii). Its \(\delta\)-balls cover the product and its balls of radius \(\delta/3\) are disjoint. Using the fixed graph Gibbs measure in these covering and disjoint balls, the two Gibbs directions give
+\begin{equation}
+\sum_{z\in\mathcal E_n} e^{S_{[-n,n]}\Psi_k(z)}
+                   \asymp_\delta e^{(2n+1)\mathcal P_k}.
+\label{eq:additive-collision-4}
+\end{equation}
+Indeed time translation by \(-n\) puts each two-sided metric ball into an ordinary forward Gibbs Bowen ball of length \(2n+1\); invariance gives its same measure. Use the lower Gibbs inequality in disjoint small balls for the upper partition sum, and the upper Gibbs inequality in covering balls for its lower bound. This is a uniform multiplicative partition-sum estimate, not merely an exponent limit.
+
+For the upper bound of \eqref{eq:additive-collision-1}, choose \(n=\lfloor H^{-1}\log(\delta_0/r)\rfloor\) with fixed \(\delta_0\) sufficiently small. Then \(\lambda^{-n}\asymp r\) with fixed constants and \(r\lambda^n\le\delta_0\). Cover the \(m\) free coordinates of any balanced-sum tuple by one Bowen ball of \(\mathcal E_n\). Its center determines the exact last coordinate by the signed sum above. A tuple with signed residual within r has its last coordinate at most \(r+C m\delta\lambda^{-n}\) from this determined center (addition of signed torus differences is Lipschitz in the quotient distance). By the lower linear Bowen inclusion, all individual coordinates, including the actual last coordinate, lie in fixed sufficiently small enlarged-radius two-sided Bowen balls about the graph center; choose \(\delta_0,\delta\) small in terms of k and the desired fixed enlarged Gibbs radius. The original \(2k\) samples are independent \(\mu\) variables, so the measure of their product of balls is at most
+\[
+ C\, \exp\left(\sum_{\nu=1}^{2k}S_{[-n,n]}\psi(z_\nu)\right)
+             =C e^{S_{[-n,n]}\Psi_k(z)}
+\]
+by \eqref{eq:additive-collision-3} and \(P_L(\psi)=0\). Summing over the covering graph centers and applying \eqref{eq:additive-collision-4} proves the upper bound.
+
+For the lower bound choose instead \(n=\lceil H^{-1}\log(C_1'/r)\rceil\) for a sufficiently large fixed \(C_1'\). At every graph center take the product of the small fixed \(\delta/3\) Bowen balls in all its \(2k\) individual coordinates. All such tuples have signed residual at most \(2k C\delta\lambda^{-n}\le r\), because the center total is exactly zero. The boxes are pairwise disjoint already on their \(m\) free coordinates, since these factors are the small product Bowen balls of the separated centers. Their independent product Gibbs masses are bounded below by \(C^{-1}e^{S_{[-n,n]}\Psi_k(z)}\). Thus summing and using the lower bound of \eqref{eq:additive-collision-4} proves \eqref{eq:additive-collision-1}. Both choices of n differ from \(H^{-1}\log(1/r)\) by bounded constants, so \(e^{(2n+1)\mathcal P_k}\asymp r^{-2\mathcal P_k/H}\) with the exponent stated.
+
+The equality of the signed balanced collision event and \((\nu_k\times\nu_k)\{|x-y|\le r\}\) follows from independence and grouping the k outgoing and k incoming variables into their two sums. This proof controls the \emph{zero signed-total window}, not an arbitrary translated total whose graph is not invariant under L; the exact zero graph is essential.
+
+\paragraph{All-order pressure cancellation by independent coupling parameters.}
+
+Work in the consistent actual forward linear source \(S=L^{-1}\), \(H=\log\lambda\); the inverse pressure is the same since the product automorphism is invertible and periodic pressure sums simply reverse dates. The actual geometric potential \(\psi_\tau=-\phi_\tau\) in the source conjugacy is holomorphic in a fixed small complex \(\tau\)-disk as established by the explicit physical pressure proof. For real \(\tau\) in that interval the pressure \(P_S(\psi_\tau)=0\) by its geometric normalization, and at zero \(\psi_0=-H\). Allow separate complex parameters \(t_1,\dots,t_{2k}\) in the fixed linear SUM graph, and put
+\[
+ G(t_1,\ldots,t_{2k})
+     =P_{S^{\times m}}\!\left(\sum_{\nu=1}^{2k}\psi_{t_\nu}\circ\pi_\nu\right)+H .
+\]
+Here \(\pi_\nu\) are the graph's fixed linear coordinate projections (the last a signed sum). For fixed k, this has a holomorphic extension to some product polydisk about the origin by analytic pressure for a small complex H\"older perturbation of the mixing reference product cat, as in the preceding analytic pressure construction. The polydisk radius can depend on k; no uniformity as \(k\to\infty\) is used.
+
+For real parameters with any one \(t_i=0\), the i-th potential is the constant \(-H\). The remaining \(m=2k-1\) coordinate projections form an exact integral torus automorphism of the graph free coordinates: if the omitted coordinate is the dependent last, this is identity; otherwise solve the signed-total equation for that omitted coordinate, whose coefficient is \(\pm1\). The inverse therefore has integer coefficients as well. The automorphism commutes with the coordinatewise S action. Hence the pressure of the remaining sum is exactly the pressure of the corresponding independent product potential, namely \(\sum_{\nu\ne i}P_S(\psi_{t_\nu})=0\). Therefore \(G=0\) on every real coordinate hyperplane. Repeated one-variable identity theorems extend this vanishing to the complex coordinate hyperplanes in the polydisk. In the convergent multivariate Taylor expansion every monomial consequently has a positive power of \textbf{each} \(t_\nu\). Thus \(G=t_1\cdots t_{2k}\widetilde G\) with \(\widetilde G\) holomorphic nearby. Taking all parameters equal to \(\tau\) proves \(\mathcal P_k(\tau)+H=O_k(\tau^{2k})\) without any assumption of independence for the perturbed Gibbs process or any unproved differentiability of h in physical coordinates. The exponent comes from the exact linear graph projections and pressure zero on all coordinate hyperplanes.
+
+For \(k=2\) check the explicit existing dimension-six analytic pressure disk. On \(|t_i|\le R=10^{-19}\), the audited source estimate \(\|\phi_{t_i}-H\|_{\alpha}\le3\cdot10^{10}|t_i|\), \(\alpha=1/4\), applies. The fixed three-product two-state Parry coding in the explicit pressure proof pushes to Haar on \((\mathbb T^2)^3\), with coding distance at most \(20\lambda^{-r}\) in each coordinate when agreeing across [-r,r]. The signed dependent coordinate has distance at most \(60\lambda^{-r}\); signs do not affect this bound. The centered graph perturbation
+\(V=\sum_{\nu}(\psi_{t_\nu}+H)\circ\pi_\nu\) therefore has sup norm and centered-window oscillation bound \(K=10^{12} \max_i |t_i|\), with oscillation factor \(\lambda^{-r/4}\) as in the explicit source. Indeed \(4\cdot3\cdot10^{10}\cdot60^{1/4}<10^{12}\); the sup bound is smaller. The fixed one-sided cohomology construction in that proof yields sup plus \(.81^{\text{matching length}}\) Lipschitz norm at most \(100K\le10^{-5}\). This argument is linear in the potential and works on the whole complex polydisk, even with distinct coupling parameters.
+
+The normalized Parry transfer used in the pressure construction has \(\|P\|\le9\), resolvent norm <80 on the radius-.05 contour about 1, and centered iterates bounded by \(8(.81)^n\). Thus the weighted transfer perturbation norm at most \(9(e^{10^{-5}}-1)\) preserves the simple leading eigenvalue in that disk, with analytic logarithm bounded in modulus by .06. This logarithm is precisely \(G\): the Haar-factor moment growth equals the relative topological pressure on the linear product, by the same fixed small Bowen-box estimates used there (uniform Haar Bowen masses \(e^{-3Hn}\)), regardless of whether the explicit coding of the bare system is one-to-one. Consequently \(|G|\le .06\) on this polydisk. In particular on the diagonal disk \(|\tau|\le R\), \(\mathcal P_2(\tau)+H\) has zero Taylor coefficients through order 3. Cauchy's coefficient estimate gives at literal \(\tau=10^{-80}\)
+\[
+ |\mathcal P_2(\tau)+H|
+    \le .06\,\frac{(|\tau|/R)^4}{1-|\tau|/R}<10^{-245}.
+\]
+This proves the explicit absolute pressure loss claimed in \eqref{eq:additive-collision-2}; its strict sign is proved next rather than assumed.
+
+\paragraph{Strict non-Haar correlation dimension, despite arbitrarily small exponent loss.}
+
+The convolution \(\nu_k=\mu^{*k}\) is L-invariant and mixing: it is the factor by coordinate sum of the mixing product dynamics and product Gibbs measure. It is not Haar because its Fourier coefficient at the actual nonzero \((7,0)\) is \(m_{(7,0)}^k\ne0\), by the established actual response. Haar is the unique maximal-entropy invariant measure for the linear hyperbolic cat, hence \(h_{\nu_k}(L)<H\). This strictly distinguishes its collision exponent from 2 without making a smoothness or Rajchman assumption (indeed that Fourier coefficient is constant along its departing dual orbit).
+
+A direct entropy argument bounds the exponent without requiring Gibbs properties for the convolution. Take any finite measurable torus partition of sufficiently small atom diameter, and let \(\mathcal P_n=\bigvee_{j=-n}^n L^{-j}\mathcal P\). All points of one atom have orbit differences in the fixed small lift radius at these dates, hence its diameter is \(O(\lambda^{-n})\) by the same exact lift tracking as §1. Its partition entropy has \(H_{\nu_k}(\mathcal P_n)/(2n+1)\) tending to the measure-theoretic entropy of this finite partition, at most \(h_{\nu_k}(L)\), by stationarity and entropy subadditivity. If atom probabilities are \(p_i\), the collision probability at radius \(C\lambda^{-n}\) is at least \(\sum_i p_i^2\ge \exp(-H_{\nu_k}(\mathcal P_n))\) (Jensen for \(\log\), or the Shannon/R\'enyi order-two inequality). Combining with the upper bound of \eqref{eq:additive-collision-1}, taking logarithms divided by \(n\), yields
+\[
+                        D_k\le 2 h_{\nu_k}(L)/H<2 .
+\]
+Also \(D_k>0\): condition on all but the last variable in the original independent signed sum, and the uniform inverse conjugacy H\"older bound at exponent \(b_->0\) gives \(\mu(B_r(x))\le C r^{2b_-}\) at every x, so the collision probability tends to zero at that power. In combination with the lower bound of \eqref{eq:additive-collision-1} this forces \(D_k\ge2b_->0\). These arguments apply for every fixed k and literal pin, with no white-noise, Hausdorff-density or Fourier decay assertion. In particular \(\mathcal P_k>-H\) strictly. Equation \eqref{eq:additive-collision-2} now follows.
+
+\paragraph{Actual rank bound for near-invariants localized by the holonomies.}
+
+For a grid center z sampled uniformly from the physical N-grid, identify it with the area probability in its nearest grid cell, whose physical distance is \(O(N^{-1})\). The actual conjugacy uniform H\"older exponent \(b_\tau=1/(1+10^{-70})\) implies the corresponding h-grid distribution \(\mu_N\) couples to \(\mu\) with distance at most \(C N^{-b_\tau}\). Thus the signed total of \(2k\) independent grid samples couples to the signed total of \(2k\) independent area samples in conjugacy coordinates with discrepancy at most \(C_k N^{-b_\tau}\). By \eqref{eq:additive-collision-1}, for \(r_N\to0\),
+\begin{equation}
+\frac{\#\{\text{grid tuples}:|u|\le r_N\}}{N^{4k}}
+             \le C_k (r_N+C_kN^{-b_\tau})^{D_k}.
+\label{eq:additive-collision-6}
+\end{equation}
+Define the positive anti-Wick aperture \(A_{r_N}=\mathcal A_N^{\otimes 2k}(1_{|u|\le r_N})\) with conjugate frames on incoming factors. It is a positive contraction. Each tensor coherent projector has trace one, and its frame coefficient is \(N^{-2k}\). Equation \eqref{eq:additive-collision-6} therefore gives
+\begin{equation}
+\operatorname{Tr}A_{r_N}
+       \le C_k N^{2k}(r_N+C_kN^{-b_\tau})^{D_k}.
+\label{eq:additive-collision-7}
+\end{equation}
+This is an actual finite-dimensional trace/rank-scale bound for the nonlinear total aperture, not a physical ordinary Weyl aperture or an operator-norm transfer estimate.
+
+Consider now any orthonormal family of actual unit vectors satisfying uniform small collective winding defects in a corridor \(|l|\le R_N\), and uniform vanishing common frame RMS defects (so their one-leg marginal trace deficiency tends uniformly to zero). Assume the actual scalar holonomy character approximation holds with normalized HS error \(o(1)\) uniformly on the corridor, as proved at critical \(R_N\asymp\sqrt N\) and, whenever available, in an enlarged supercritical corridor. Its scalar phase cancels in balanced tensor adjoints; the HS-to-state estimate with one-leg marginals transfers the comparison uniformly. Positive total-character Dirichlet localization then gives every member mass \(1-o(1)\) within signed total radius \(r_N=C/R_N\) (a fixed C accommodates the choice of norm and square Dirichlet aperture). Thus \(\langle X,A_{r_N}X\rangle=1-o(1)\) uniformly. Sum over the orthonormal family and use \eqref{eq:additive-collision-7}. For \(R_N=N^\alpha\) with \(0<\alpha<b_\tau\), its cardinality is at most
+\begin{equation}
+C_k N^{\,2k-\alpha D_k}.
+\label{eq:additive-collision-8}
+\end{equation}
+This also bounds dimension of any subspace on whose unit sphere these defect/marginal bounds hold uniformly. It does not assume normality or construct an orthonormal basis of generalized near-peripheral eigenvectors of a transfer.
+
+At k=2 and the verified critical \(\alpha=1/2\), \eqref{eq:additive-collision-2} gives the strict explicit aperture-cardinality bound \(O(N^{3+10^{-244}})\), improving the uniform inverse-H\"older exponent by many orders at the actual tiny pin. In a verified supercritical corridor \(\alpha=1/2+\epsilon\) the sharper exact exponent is \(4-(1/2+\epsilon)D_2\). This is strictly below 3 if \(\epsilon>(2-D_2)/(2D_2)\); using \eqref{eq:additive-collision-2}, an explicit sufficient condition is \(\epsilon>10^{-244}\). We do not assume that an abstract unspecified positive supercritical exponent meets this condition; it must be certified from the actual entropy and approximation constants. No near-peripheral transfer gap or full unmarked trace bound follows merely from \eqref{eq:additive-collision-8}.
+
+
+\paragraph{Other primitive signed linear relations.}
+The same two-sided pressure counting applies to any fixed finite number \(d\ge2\) of independent copies of \(\mu\), with a single signed relation \(\sum_{i=1}^d\sigma_i x_i=0\), \(\sigma_i\in\{-1,1\}\), not necessarily balanced. The final coordinate is determined by this equation, and each coordinate-deletion map of the exact relation graph onto its \(d-1\) remaining coordinates is an integral torus automorphism commuting with the product cat. The Bowen covering and disjoint product-box lower bound give the signed small-ball exponent \(-2P_{L^{\times(d-1)}}(\sum_i\psi\circ\pi_i)/H\). The analytic multivariate pressure correction vanishes on every coordinate hyperplane for the same reason, and is consequently \(O_d(\tau^d)\) in the fixed-coupling neighborhood of zero. The explicit pressure-disk numerical constants above concern \(d=4\); no uniformity in the number of factors is asserted. The balanced case has the additional strict entropy interpretation through the convolution collision law.
+
+
+\paragraph{Explicit supercritical rank loss at the literal coupling.}
+The entropy-gap input for the supercritical corridor is certified by the geometric pressure expansion. For \(p_\tau(t)=P_F(-t\varphi_\tau)\), where \(\varphi_\tau\) is the logarithmic unstable Jacobian, the verified quadratic jet gives
+\[
+ p_\tau(t)=(1-t)H+(t^2-t)V\tau^2/2+R(t),
+ \qquad V=\frac{62677248488}{32000000}\pi^2.
+\]
+Uniformly on the complex disk \(|t|\le1.25\), one has \(19331<V<19332\) and \(|R(t)|\le E=.06\,10^{-183}/(1-10^{-61})\). Cauchy's derivative estimate at \(1\) with radius \(1/4\) yields \(|R'(1)|\le4E\). The area Lyapunov exponent is \(\chi=-p_\tau'(1)\); consequently, at the literal pin \(\tau=10^{-80}\),
+\begin{equation}
+ H-\chi=V\tau^2/2+R'(1)>10^{-158}.
+\label{eq:additive-collision-9}
+\end{equation}
+The positive-power supercritical holonomy estimate above has an explicit admissible exponent
+\[
+ \epsilon_*=\frac{10^{-12}}{32}(H-\chi).
+\]
+Indeed the fixed Fourier support obeys \(|v|_2<10\), with weighted absolute coefficient sum below 52, giving vector-field derivative norms through order 20 below \(10^{41}\). The partition chain rule and a bootstrap for kick time \(|s|\le10\tau\) bound the derivatives of the kick through order 20 by 2. Thus \(\|D^q F^{\pm1}\|^{1/q}\le20\), \(1\le q\le20\); repeated composition gives \(\|D^q F^{\pm j}\|\le400^{qj}\). Absolute Fourier moments through order 3 are controlled by \(C^8\) norms. The early operator-Egorov and oscillator error exponential ceilings \(500,500,2,1000,2000\) therefore have ample slack at early time \(J=\lfloor10^{-12}\log N\rfloor\), while the good-center weighted tail uses \(\kappa=(H+\chi)/2\) and \(\delta=H-\kappa=(H-\chi)/2\), with \(\epsilon_*=10^{-12}\delta/16\). These estimates are at fixed coupling and assert no effective finite-size onset.
+
+By \eqref{eq:additive-collision-9}, we may take the smaller numerical exponent \(\epsilon=10^{-175}<\epsilon_*\), and hence \(\alpha=1/2+10^{-175}\) in \eqref{eq:additive-collision-8}. The certified pressure bound \(D_2>2-10^{-244}\) gives \(\alpha D_2>1+10^{-175}\). We conclude the explicit cardinality bound
+\begin{equation}
+ \#\{\text{orthonormal uniform near-invariants}\}
+        \le C N^{3-10^{-175}}.
+\label{eq:additive-collision-10}
+\end{equation}
+Here uniform near-invariants are actual unit vectors satisfying the uniform vanishing common frame and collective holonomy defects specified before \eqref{eq:additive-collision-8}. Their one-leg marginal trace deficiencies vanish uniformly. This is a strict asymptotic saving, not a practically accessible finite-size estimate.
+
+At the same time, for every fixed \(c>0\), the actual nonstationary near-zero-charge cluster of physical phase width \(c/N\) has rank \(\Omega_c(N^3)\). Thus any subspace contained in this cluster on whose entire unit sphere the indicated defects vanish uniformly has dimension a vanishing fraction of the cluster rank. The same cardinality conclusion applies to orthonormal near-families without a subspace hypothesis. The result does not exclude individual near-invariants, establish an eigenvalue bound for a nonnormal transfer, or give the complete unmarked canonical statistic. Its significance is the asymptotic scarcity of a simultaneously near-invariant orthonormal family relative to the physical Heisenberg-width charge cluster.
+
+
+
+The logarithmic winding-word theorem removes the extra uniform-corridor hypothesis for actual common near-phase families. In its notation let \(r=\|(Q-\zeta)X\|\), \(e=e_{(7,0)}+e_{(0,1)}\), and let \(d\) be the common frame RMS defect. Uniformly in the phase \(\zeta\), the proved estimate for the supercritical corridor is
+\[
+ \sup_{|l|\le N^{1/2+\epsilon}}
+    \|\rho(W_l)X-X\|
+ \le C_k\bigl((\log N)^2r+(\log N)e+
+                  (\log N)d+(\log N)N^{-\gamma'}\bigr)
+\]
+with some fixed \(\gamma'>0\). Therefore \eqref{eq:additive-collision-10} holds for any orthonormal family of actual common near-phase vectors with uniform \(r=o((\log N)^{-2})\), \(e,d=o((\log N)^{-1})\), in particular when all these defects are bounded by fixed inverse powers of \(N\). No equality of the members' near-phases is needed. The polynomial normalized-HS product error in the winding-word theorem is essential for this inference; a qualitative uniform HS limit alone would not control a logarithmic number of additions.
+
+
+\noindent\mbox{BGS-TRACE-1307}.
+\BgsSource{mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md}{Proof and scope}.
