@@ -111,14 +111,14 @@ $$
 
 - **Исходный базис гамильтониана.** [Полиномиальная делокализация переходов](mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md) контролирует моменты переходов настоящего cat-оператора и полный некогерентный вклад замкнутых путей равномерно по времени. [Усреднение независимых фаз](mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) ограничивает полную взвешенную интенсивность во вспомогательной модели; интерференция разных путей при исходной фиксированной связи пока не контролируется.
 
-- **Полное смешивание в исходном базисе гамильтониана.** [Квантовая щель наблюдения для всех фаз](mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md) даёт равномерное смешивание настоящей цепи на блоках $O(\log^2 N)$ и экспоненциальное стремление полного некогерентного следа к единице на гейзенберговских временах. Точный циклический вклад стремится к 4, а оставшийся знаковый вклад должен стремиться к $-4/3$. [Классический условный перенос энергии](mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md) имеет строгую сингулярную щель. [Обращённые циклы](mathematics/fixed-map/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation.md) и [перестановки длинных ориентированных сегментов](mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md) дают нулевой предельный вклад при исходной фазе. Полный остаток остаётся открытым. [Точная аддитивная жёсткость пар и троек энергий](mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) доказана на всей башне степеней 41. [Полное удаление критической условной дефазировки](mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md) сохраняется при растущей компенсированной силе; исходное значение не вычислено.
+- **Полное смешивание в исходном базисе гамильтониана.** [Квантовая щель наблюдения для всех фаз](mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md) даёт равномерное смешивание настоящей цепи на блоках $O(\log^2 N)$ и экспоненциальное стремление полного некогерентного следа к единице на гейзенберговских временах. Точный циклический вклад стремится к 4, а оставшийся знаковый вклад должен стремиться к $-4/3$. [Классический условный перенос энергии](mathematics/fixed-map/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md) имеет строгую сингулярную щель. [Обращённые циклы](mathematics/fixed-map/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation.md) и [перестановки длинных ориентированных сегментов](mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md) дают нулевой предельный вклад при исходной фазе. Полный остаток остаётся открытым. [Точная аддитивная жёсткость пар и троек энергий](mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) доказана на всей башне степеней 41. [Полное удаление критической условной дефазировки](mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md) сохраняется при растущей компенсированной силе; исходное значение не вычислено. [Равномерная одноступенчатая сингулярная щель](mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md) усиливает смешивание до логарифмических времён. [Наблюдение двух различных связей](mathematics/fixed-map/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing.md) доказывает исчезновение настоящей некогерентной энергетической характеристики при исходной частоте. [Петлевая иерархия пересечений](mathematics/fixed-map/native_kick_basis_cross_alignment_overlap_rank_loop_hierarchy.md) связывает их с реальными спектральными следами; полный когерентный остаток открыт.
 
 Все более ранние результаты и доказательства сохранены в [хронологии исследований](RESEARCH.md), [указателе результатов](RESULTS.md) и [реестре утверждений](record/claim_registry.md).
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1420 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1356.**
-Доказано в заявленном объёме: 1328; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1427 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1363.**
+Доказано в заявленном объёме: 1335; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1363](mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md) | Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators | proved |
+| [BGS-TRACE-1362](mathematics/fixed-map/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing.md) | Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation | proved |
+| [BGS-TRACE-1361](mathematics/fixed-map/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision.md) | Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision | proved |
+| [BGS-TRACE-1360](mathematics/fixed-map/native_quantitative_kick_arc_escape_growing_dephasing_corridor.md) | Explicit spectral-arc escape and growing conditional dephasing corridor | proved |
+| [BGS-TRACE-1359](mathematics/fixed-map/native_generator_arbitrary_degree_base_histogram_congruences.md) | Arbitrary-degree generator relation congruences and discrete branch phase symmetry | proved |
+| [BGS-TRACE-1358](mathematics/fixed-map/native_kick_basis_cross_alignment_overlap_rank_loop_hierarchy.md) | Cross-alignment rank deletion, disjoint loop hierarchy and exact coarse-exit feedback | proved |
+| [BGS-TRACE-1357](mathematics/fixed-map/native_kick_basis_complete_near_rotation_hamming_union.md) | Complete all-alignment near-rotation Hamming union | proved |
 | [BGS-TRACE-1356](mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md) | Actual kick-basis spectral arc escape and complete critical dephasing removal | proved |
 | [BGS-TRACE-1355](mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md) | Exact rational-inner coherent return law for the independent-phase comparison | proved |
 | [BGS-TRACE-1354](mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) | Exact two- and three-occupation additive rigidity of the literal 41-power generator | proved |
@@ -137,13 +144,6 @@ $$
 | [BGS-TRACE-1350](mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md) | Unrestricted native all-phase Hamiltonian-observation gap and complete kick-basis Markov mixing | proved |
 | [BGS-TRACE-1349](mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) | Independent phase equal-occupation factorial estimate in the actual kick basis | proved |
 | [BGS-TRACE-1348](mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md) | Polynomial transition delocalization in the literal kick-generator eigenbasis | proved |
-| [BGS-TRACE-1347](mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md) | Two-way nonnative spectral comparison under vanishing eigenangle perturbations | proved |
-| [BGS-TRACE-1346](mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md) | Exact mixed-action caustic classification and independent all-clock thin echo mechanism | proved |
-| [BGS-TRACE-1345](mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md) | Sharp finite quantum Schatten threshold and portable Planck codimension collapse | proved |
-| [BGS-TRACE-1344](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | Complete critical modular innovation mark removal by kick caustics and invariant joining geometry | proved |
-| [BGS-TRACE-1343](mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) | Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark | proved |
-| [BGS-TRACE-1342](mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates | proved |
-| [BGS-TRACE-1341](mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

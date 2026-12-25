@@ -1807,7 +1807,7 @@
       "pinned_version": "arXiv v1, 28 April 2010",
       "locator": "Theorem 7(ii), equation (1.9), printed p. 5; Section 5.2(3), equation (5.5), printed p. 39; Section 5.5, pp. 42–43; finite-EUP proof, author CRM notes Propositions 5.3–5.4 and §§3.8–3.9, corresponding arXiv Propositions 40–41",
       "checked_on": "2026-12-25",
-      "mapping": "A KS-entropy lower bound for eigenstate semiclassical measures of quantized Anosov diffeomorphisms on the torus. The exact native zero-character metaplectic matrix satisfies the stated checkerboard condition; a time-one Hamiltonian p=−tau g/(2π) produces precisely the fixed native kick. In dimension two the uniform adapted bounds log Ju≥log5 and λmax≤log6 give a positive entropy floor. Entropy affinity and the topological entropy bound rule out total concentration in shrinking Gaussian phase-space balls. These applications do not control eigenphase spacings, the invariant Boolean sector or the full canonical limit. The finite logarithmic Husimi word argument uses the actual finite Ehrenfest dispersive bound and entropic uncertainty construction in the proof, not limiting entropy as a finite-N rate. Quantum marginal UCP telescope, short word comparison and growing arc predictor are derived in TRACE-1109–1110. TRACE-1350 uses the same fixed small-support finite-torus Proposition 5.4 hyperbolic dispersion result directly in configuration dimension one, for a disjoint finite periodic monitor, with exact odd checkerboard comb, actual derivative margin, unique successor word count and logarithmic block telescope checked. This does not infer a deterministic spectral statistic from entropy.",
+      "mapping": "A KS-entropy lower bound for eigenstate semiclassical measures of quantized Anosov diffeomorphisms on the torus. The exact native zero-character metaplectic matrix satisfies the stated checkerboard condition; a time-one Hamiltonian p=−tau g/(2π) produces precisely the fixed native kick. In dimension two the uniform adapted bounds log Ju≥log5 and λmax≤log6 give a positive entropy floor. Entropy affinity and the topological entropy bound rule out total concentration in shrinking Gaussian phase-space balls. These applications do not control eigenphase spacings, the invariant Boolean sector or the full canonical limit. The finite logarithmic Husimi word argument uses the actual finite Ehrenfest dispersive bound and entropic uncertainty construction in the proof, not limiting entropy as a finite-N rate. Quantum marginal UCP telescope, short word comparison and growing arc predictor are derived in TRACE-1109–1110. TRACE-1350 uses the same fixed small-support finite-torus Proposition 5.4 hyperbolic dispersion result directly in configuration dimension one, for a disjoint finite periodic monitor, with exact odd checkerboard comb, actual derivative margin, unique successor word count and logarithmic block telescope checked. This does not infer a deterministic spectral statistic from entropy. TRACE-1362 applies the same verified one-body finite-torus Proposition 5.4 hyperbolic-dispersion monitor to a fixed distinct actual coupling 2 tau; actual derivative margin, fixed unique successor monitor, normalization and rectangular left/right unitary telescope independently checked.",
       "project_sources": [
         "mathematics/fixed-map/native_wide_eigenword_entropy.md",
         "record/claim_ledger.md",
@@ -1819,7 +1819,8 @@
         "mathematics/fixed-map/finite_log_husimi_entropy_actual_map.md",
         "mathematics/fixed-map/native_growing_arc_row_exclusion.md",
         "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md",
-        "mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md"
+        "mathematics/fixed-map/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing.md",
+        "mathematics/fixed-map/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing.md"
       ],
       "source_url": "https://arxiv.org/abs/1004.4964v1"
     },
@@ -1896,14 +1897,15 @@
       "identifier": "DOI:10.1017/S0143385702000056",
       "pinned_version": "Ergodic Theory and Dynamical Systems 22(1), February 2002, 129–152; published Cambridge abstract",
       "locator": "Publisher abstract, first result: exponential decay of correlations for smooth observables of mixing Anosov C^{1+alpha} diffeomorphisms; theorem numbering not visible in accessible abstract",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-25",
       "dependency_role": "classical exponential mixing input for fixed smooth-observable correlation bounds",
-      "mapping": "The actual smooth area-preserving map is topologically conjugate to a mixing cat map and its smooth volume is the SRB measure. Classical centered C^k correlations decay exponentially. Native polynomial bandwidth/logarithmic Egorov and arbitrary-vector Fourier projection estimates are derived separately in TRACE-1096 and TRACE-1099.",
+      "mapping": "The actual smooth area-preserving map is topologically conjugate to a mixing cat map and its smooth volume is the SRB measure. Classical centered C^k correlations decay exponentially. Native polynomial bandwidth/logarithmic Egorov and arbitrary-vector Fourier projection estimates are derived separately in TRACE-1096 and TRACE-1099. TRACE-1360 uses this same classical centered smooth correlation decay for disk indicators after mollification at a polynomial regularity scale. Derivatives of mollified indicators and boundary errors are explicitly controlled; the smooth volume is the SRB measure of the same topologically mixing analytic Anosov map. All quantum spectral-arc bounds are proved separately.",
       "project_sources": [
         "mathematics/fixed-map/native_polynomial_commutant_gap.md",
         "mathematics/fixed-map/native_centered_weyl_low_band_escape.md",
         "record/claim_ledger.md",
-        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md"
+        "mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md",
+        "mathematics/fixed-map/native_quantitative_kick_arc_escape_growing_dephasing_corridor.md"
       ],
       "source_url": "https://www.cambridge.org/core/journals/ergodic-theory-and-dynamical-systems/article/abs/anosov-diffeomorphisms-and-coupling/52FF208DF1CEF20C566872BE0C466C88",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261223_trace1103.json#EXT-BRESSAUD-LIVERANI-2002-MIXING"
