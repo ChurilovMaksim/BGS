@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1676 maintained proof notes; 10 topic views; 1405 core claim IDs.**
+**1679 maintained proof notes; 10 topic views; 1408 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1313 |
+| proved | 1316 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1474 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1477 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -368,6 +368,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier](../mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | `BGS-TRACE-1333` (proved) |
 | [Actual coherent near-gap compression and weak-mark rank saving](../mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | `BGS-TRACE-1336` (proved) |
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
+| [Complete critical modular innovation mark removal by kick caustics and invariant joining geometry](../mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | `BGS-TRACE-1344` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
 | [Complete native Green compression: near-unit spectral count and Heisenberg trace bound from a two-sided physical trapped tube](../mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | `BGS-TRACE-1274` (proved) |
 | [Complete matched net-deck itinerary sector and native subcubic bound](../mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | `BGS-TRACE-1332` (proved) |
@@ -379,6 +380,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
 | [Corrected analytic orbit determinant captures every native microscopic spacing](../mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md) | `BGS-TRACE-1128` (proved) |
 | [Actual native critical Jackson count-covariance defect recovers near-gap profile, including Pell-resolved signed increments and an explicit canonical divergence test](../mathematics/fixed-map/native_critical_jackson_defect_recovery_bridge.md) | `BGS-TRACE-1182` (proved) |
+| [Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates](../mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | `BGS-TRACE-1342` (proved) |
 | [Exact hard pairing cross transitions are microlocalized at the actual full diagonal](../mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | `BGS-TRACE-1275` (proved) |
 | [Exact monitored critical pairing sectors at native Heisenberg clocks](../mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | `BGS-TRACE-1271` (proved) |
 | [Kinetic stability of the complete native soft Schur correction at the critical logarithmic scale](../mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md) | `BGS-TRACE-1126` (proved) |
@@ -393,6 +395,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete native signed deletion of frequent relative-displacement innovations by compact marked-edge spectral transfer](../mathematics/fixed-map/native_diffuse_arithmetic_edge_innovation_deletion.md) | `BGS-TRACE-1185` (proved) |
 | [Dimension-independent rational primitive phase compatibility: rigidity threshold and approximate determinant countermodel (exact finite closure excluded)](../mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | `BGS-TRACE-1232` (proved) |
 | [Exact noncancellation of the native disjoint-position sector](../mathematics/fixed-map/native_disjoint_position_nonzero.md) | `BGS-TRACE-985` (proved) |
+| [Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark](../mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) | `BGS-TRACE-1343` (proved) |
 | [Drifting-offset product mass and arbitrary-shift native two-hop constraints](../mathematics/fixed-map/native_drifting_clock_joinings_and_twohop_constraints.md) | `BGS-TRACE-1075` (proved) |
 | [Native dual-Bloch unitary holonomies and exact cross-spectral densities: joint multiplicity N²](../mathematics/fixed-map/native_dual_bloch_holonomy_cross_spectral_multiplicity.md) | `BGS-TRACE-1253` (proved) |
 | [A dynamical transport gap for the original long-time Hamiltonian echo](../mathematics/fixed-map/native_dynamical_joining_transport_gap.md) | `BGS-TRACE-1070` (proved) |

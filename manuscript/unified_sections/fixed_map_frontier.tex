@@ -36808,3 +36808,698 @@ This is a conditional evaluation formula involving finitely many actual weak-inn
 
 \noindent\mbox{BGS-TRACE-1341}.
 \BgsSource{mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md}{Proof and scope}.
+
+
+\subsubsection{Critical modular innovation marking: uniform radial law and relative local angular transport}
+
+On the traceless matrix space, retain the true \(Q_N=\operatorname{Ad}U_N\), the exact marker \(J_N\) and its uniform ordinary Schatten \(p\) bound, for fixed \(p>2\). For bounded complex \(\gamma\) let
+\[
+        \widetilde Q_N(\gamma)=Q_N+\gamma J_N/N
+                =(1+\gamma/N)Q_N((1+\gamma/N)^{-1}).
+\]
+Write \(z_i\) for its algebraic eigenvalues, \(\zeta_i=z_i/|z_i|\), and \(\lambda_j\) for the true unitary eigenvalues. Uniformly on bounded parameter sets,
+\begin{equation}
+ \sup_i \operatorname{dist}(z_i,\operatorname{spec}Q_N)=o(N^{-1}),
+        \qquad
+ \sup_i ||z_i|-1|=o(N^{-1}).
+ \label{eq:critical-innovation-uniform-radial}
+\end{equation}
+For real positive fixed \(\gamma\), every eigenvalue of the uncompensated actual mark consequently has modulus \((1+\gamma/N)^{-1}+o(N^{-1})\).
+
+In addition there is a single doubly stochastic true-to-compensated-mark eigenangle coupling \(w_{ji}\) such that for every set \(E\) of marked indices of cardinality \(M\),
+\begin{equation}
+     \sum_{i\in E,j}w_{ji}|\lambda_j-\zeta_i|^2
+                             \le C_\Gamma N^{-2}M^{1-2/p}.
+ \label{eq:critical-innovation-local-coupling}
+\end{equation}
+Let \(M_*\) be the largest number of true gap angles in an arc of radius \(1/N\). For any fixed \(L_0,\delta>0\), both microscopic slack-count comparisons from marked angles to true angles and in the reverse direction, on all arcs of radius \(L_0/N\) with buffer \(\delta/N\), thus hold with the unconditional additive error \(O(M_*^{1-2/p})=o(M_*)\). In particular under \(M_*=O(N)\) the error is \(o(N)\). The uniform radial and relative count conclusions require neither that latter occupancy assumption nor any soft stationary-excess hypothesis.
+
+\paragraph{Compactness and fixed-label spectral atomlessness.}
+The uniform ordinary Weyl coefficient envelope gives the exact finite-center approximation
+\[
+       \|J_N(I-P_{\le R})\|\le C((1+R)^{-\alpha}+N^{-1})
+\]
+for the fixed ordinary label radius \(R\). The image of the retained range is supported on the fixed finite set of labels \(Aq\), \(|q|\le R\), once \(N\) is sufficiently large. Remove its scalar. Every fixed nonzero Weyl vector \(V_v\) has a true \(Q_N\)-spectral probability measure whose fixed signed-clock Fourier moments converge by actual Egorov to the classical correlations of the ordinary character \(e^{2\pi iv\cdot x}\). The true classical mixing theorem gives exponential decay of those correlations; the limiting measure is thus atomless. In particular for any small \(d>0\), the supremal mass of an arc of radius \(d\) has a limit superior tending to zero as \(d\downarrow0\), by weak convergence and a finite arc cover.
+
+Fix \(c>0\), and allow arbitrary complex \(z\) at distance at least \(c/N\) from the true traceless spectrum. The scaled resolvent multiplier \((z-\lambda)^{-1}/N\) has modulus at most \(1/c\). When \(1/2\le|z|\le2\), outside a fixed angular \(d\)-neighborhood of the angle of \(z\) it is \(O_d(N^{-1})\); outside that annulus the same bound is immediate everywhere. The fixed-Weyl spectral mass estimate, first with \(d\) fixed and then decreasing \(d\), proves \(\|(z-Q_N)^{-1}V_v/N\|=o(1)\) uniformly throughout the indicated region. It therefore holds in ordinary operator norm on the fixed finite retained marker range. On the marker tail use the bound \(1/c\) for the scaled resolvent and its arbitrarily small operator norm. Taking \(N\to\infty\) and then \(R\to\infty\) gives
+\[
+       \sup_{\operatorname{dist}(z,\operatorname{spec}Q_N)\ge c/N}
+          \|(z-Q_N)^{-1}J_N/N\|=o(1).
+\]
+The exact factorization
+\[
+       z-\widetilde Q_N(\gamma)
+          =(z-Q_N)\big[I-(\gamma/N)(z-Q_N)^{-1}J_N\big]
+\]
+and the Neumann criterion exclude perturbed eigenvalues from this whole region. Homotopy along \(t\gamma\), \(0\le t\le1\), preserves algebraic counts on any contour in it; in particular the annulus between the two circles of radius \(1\pm c/N\) retains the whole spectrum. Let \(c\downarrow0\) after the large-dimension limit; this proves \eqref{eq:critical-innovation-uniform-radial}. The omitted scalar is exactly \(1+\gamma/N\) before undoing the compensation. Nearest-spectrum inclusion and separated-contour counts do not by themselves bound angular drift within chains of consecutive nearby eigenvalues.
+
+\paragraph{A single coupling from restricted Schur columns.}
+Use one full orthonormal Schur form \(R=V^*\widetilde Q V=Z_{\rm rad}+\mathcal N\), \(Z=\operatorname{diag}(\zeta_i)\), with strict upper triangular part \(\mathcal N\). The inverse-adjoint defect
+\[
+     \widetilde Q^{-1}-\widetilde Q^*
+                         =\widetilde Q^{-1}(I-\widetilde Q\widetilde Q^*)
+\]
+has ordinary Schatten \(p\) norm \(O_\Gamma(N^{-1})\): the inverse is bounded by a Neumann series around the true unitary, and expanding the quadratic defect gives mixed terms bounded by \(|\gamma|\|J_N\|_{\mathfrak S_p}/N\), and a smaller quadratic term. Thus the restricted row and column Hilbert--Schmidt norms of the defect on any rank \(M\) projection are \(O_\Gamma(N^{-1} M^{1/2-1/p})\). In the Schur chart its strict lower triangle is \(-\mathcal N^*\) and its diagonal is \(1/z_i-\bar z_i\). Deleting entries from restricted Frobenius norms bounds \(\|\mathcal N E\|_{\rm HS}\) (use the restricted rows for the adjoint triangle) and the diagonal radial error \(\|(Z_{\rm rad}-Z)E\|_{\rm HS}\) by exactly the same quantity for every index projection \(E\). For the radial error use \(|1/z_i-\bar z_i|=|1-|z_i|^2|/|z_i|\), with moduli bounded above and below. The restricted perturbation \(\gamma V^*J_NV E/N\) also has this bound by Schatten H\"older. Consequently for \(Q'=V^*Q_NV\),
+\[
+                   \|(Q'-Z)E\|_{\rm HS}
+                             \le C_\Gamma N^{-1}M^{1/2-1/p}.
+\]
+The squared overlaps of the orthonormal eigenbasis of this single true unitary with the Schur coordinate basis give a doubly stochastic coupling. Its restricted squared chord cost is exactly the left side squared, proving \eqref{eq:critical-innovation-local-coupling} for every subset simultaneously.
+
+A fixed local marked arc containing \(M\) points sends at most \(CM^{1-2/p}\) mass outside its true enlargement by \(1/N\). Since the enlargement has rank \(O(M_*)\), this gives \(M=O(M_*)\), absorbing its sublinear term for large M. The outgoing slack error for any fixed \(\delta/N\) is then \(O(M_*^{1-2/p})\). For the reverse direction partition marked angles outside an enlarged true arc into rings of width \(\delta/N\), at distance at least \(k\delta/N\), \(k\ge1\), each comprising at most two arcs. Each contains \(O(M_*)\) marked angles; use \eqref{eq:critical-innovation-local-coupling} to bound its incoming mass by \(C M_*^{1-2/p}/k^2\), and sum. This proves both relative count inequalities with the same coupling.
+
+\subsubsection{Scaled-resolvent occupancy control of all finite weak innovation coefficients}
+
+Retain the compensated canonical polynomial response \(G_N(\gamma)\) and its nonnegative coefficients \(a_{N,k}\), \(a_{N,0}=V_N\), from the finite marker interpolation. For each fixed \(k\ge1\) the following sharper bound holds:
+\begin{equation}
+        0\le a_{N,k}\le C_{k,\mathsf w}\,
+                            M_*^{(1-k/p)_+}/N .
+ \label{eq:critical-innovation-coefficient-occupancy}
+\end{equation}
+Consequently if \(M_*^{1-1/p}=o(N)\), and in particular if the unmarked local pair populations are \(O(N)\), then \(G_N(\gamma)=V_N+o(1)\) uniformly on bounded \(\gamma\) sets. Thus the actual compensated result at a single fixed critical positive mark suffices in that conditional situation, without a soft stationary-excess input. The needed occupancy and marked evaluation are not established.
+
+Indeed write \(R(z)=(I-zQ_N)^{-1}\). The exact finite determinant factorization and its local logarithmic expansion in \(\gamma\) yield
+\[
+ -\log\det(I-zQ_N-\gamma zJ_N/N)
+ =-\log\det(I-zQ_N)+\sum_{k\ge1}\frac{\gamma^k}{k}
+                              \operatorname{Tr}[(z/N)R(z)J_N]^k .
+\]
+Coefficient comparison with the power trace series gives
+\[
+ a_{N,k}=N^{-2}\sum_m m\,\mathsf w(m/N)[z^m]\,
+                  \frac1k\operatorname{Tr}[(z/N)R(z)J_N]^k.
+\]
+Take the extraction circle \(|z|=r=e^{-1/N}\). For each fixed \(q>1\) the true unitary spectral theorem and separation into angular rings of width \(1/N\) give
+\[
+         \|R(z)/N\|_{\mathfrak S_q}^q\le
+              C_q M_*\sum_{h\ge0}(1+h)^{-q}\le C'_q M_* .
+\]
+Its op norm is uniformly bounded. For \(1\le k<p\) choose \(q=pk/(p-k)>1\) and use the true \(\|J_N\|_{\mathfrak S_p}=O(1)\) to obtain
+\[
+ |\operatorname{Tr}[(z/N)R(z)J_N]^k|
+                \le\|(z/N)R(z)J_N\|_{\mathfrak S_k}^{\,k}
+                \le C_k M_*^{1-k/p}.
+\]
+For \(k\ge p\) place \(p\) factors in Schatten \(p\) and the others in operator norm to obtain \(O_k(1)\). The coefficient extraction kernel \(\sum_m m\,\mathsf w(m/N)e^{m/N}e^{-im\theta}\) has normalized circle \(L^1\) norm \(O(N)\): its coefficients are the samples of \(N t\,\mathsf w(t)e^t\), with absolute sum \(O(N^2)\) and second difference absolute sum \(O(1)\) by bounded variation of the scaled derivative. Twice summation by parts gives the smaller bound \(CN^2\) or \(C|1-e^{i\theta}|^{-2}\), whose integral is \(O(N)\). Inserting these estimates on the exact contour proves \eqref{eq:critical-innovation-coefficient-occupancy}.
+
+Under the stated occupation condition every retained positive-degree coefficient tends to zero; the already proved finite weak Poisson tail is uniformly negligible. Even without it, for an even \(p\) the borderline coefficient \(k=p/2\) already tends to zero from the actual coarse short-clock cap \(M_*=O(N^2/\log N)\). Neither these conditional canonical statements nor the unconditional relative angular transport determine the entire unmarked angular law.
+
+
+\subsection{Compact innovation markers and the centered Abel obstruction}
+\label{sec:compact-modular-abel}
+Write $Q=\operatorname{Ad}U_N$ and let $J=L_0$ be the exact zero modular innovation weighted permutation. The preceding short-kick estimate gives, for some fixed $\alpha>0$,
+\[
+ |k_N(q)|\le C_\tau(1+|q|)^{-\alpha}+C_\tau N^{-1}.
+\]
+In particular $J$ has uniformly bounded ordinary Schatten $p$ norm for a fixed integer $p>\max(2,2/\alpha)$, and $\|J\|\le1$. The physical coupling remains fixed in these constants. Both $Q$ and $J$ are completely positive trace-preserving, so every chronological word in them has a nonnegative real matrix-space trace.
+
+Retain the original \emph{shifted} canonical weight
+$w(t)=16(1-4|t-3/2|)_+^2$ and the corresponding statistics
+\[
+ V_N=N^{-2}\sum_m w(m/N)\operatorname{Tr}Q^m,\qquad
+ G_N(\gamma)=N^{-2}\sum_m w(m/N)\operatorname{Tr}(Q+\gamma J/N)^m.
+\]
+The second expression is the exact mark at $(1+\gamma/N)^{-1}$ after compensating each clock by $(1+\gamma/N)^m$. For a fixed $\Gamma>0$ choose $c>2\Gamma+2$ and put
+\[
+ r=e^{-c/N},\qquad B=(1-r)(I-rQ)^{-1},\qquad
+ A_N(c)=N^{-1}\operatorname{Tr}|B|^2.
+\]
+All traces and operator ideals below are ordinary unnormalized matrix-space traces and Schatten norms.
+\begin{theorem}[Centered Abel control of all weak marks]\label{thm:compact-modular-abel}
+Uniformly on $|\gamma|\le\Gamma$,
+\begin{equation}\label{eq:compact-modular-abel-bound}
+ |G_N(\gamma)-V_N|\le C_{\Gamma,\tau}
+ \left(N^{-1/p}A_N(c)^{1-1/p}+N^{-2/p}A_N(c)^{1-2/p}\right).
+\end{equation}
+In particular $A_N(c)=o(N^{1/(p-1)})$ suffices for every fixed compensated critical mark to agree with the original canonical statistic up to $o(1)$. This estimate is unconditional, whereas the indicated centered Abel estimate for the original map remains an additional hypothesis.
+\end{theorem}
+\begin{proof}
+Let $C_{m,k}$ be the sum of the traces over all chronological words at clock $m$ with exactly $k$ marked factors. Every summand is nonnegative, by the Kraus trace identity. Exact cyclic invariance gives, for $1\le k\le m$,
+\begin{equation}\label{eq:compact-modular-cyclic-gap}
+ C_{m,k}=\frac{m}{k}
+ \sum_{a_1+\cdots+a_k=m-k,\ a_i\ge0}
+ \operatorname{Tr}(JQ^{a_1}\cdots JQ^{a_k}).
+\end{equation}
+Indeed, distinguish one of the $k$ marks and rotate it to the first position. The ordered gaps and the original position of this distinguished mark describe the word with its distinguished mark bijectively. There are $m$ possible original positions, including when the word is periodic; the count is on distinguished words, not cyclic equivalence classes.
+
+On the canonical support, $m\le 7N/4$ and $w(m/N)\le C_c r^m$. For $k\ge2$, use positivity to extend the bound on the gap sums to all $m\ge k$. The exact geometric series then implies
+\[
+ N^{-2-k}|\gamma|^k\sum_m w(m/N)C_{m,k}
+ \le \frac{C_c}{Nk}
+ \left(\frac{|\gamma|r}{N(1-r)}\right)^k\operatorname{Tr}(JB)^k.
+\]
+The trace on the right is nonnegative by expansion of the resolvent; $\|J\|,\|B\|\le1$ by unitarity of $Q$ and the contraction property of $J$. Thus $|\operatorname{Tr}(JB)^k|\le\|JB\|_{\mathfrak S_2}^2$ for $k\ge2$. The geometric ratio is bounded by $3/4$ for all sufficiently large $N$ with our choice of $c$. Summing yields $C_{\Gamma,c}N^{-1}\|JB\|_{\mathfrak S_2}^2$.
+
+For a single mark, $C_{m,1}=m\operatorname{Tr}(JQ^{m-1})$ exactly, so the differentiated geometric series gives
+\[
+ N^{-3}|\gamma|\sum_m w(m/N)C_{m,1}
+ \le C_c|\gamma|N^{-3}
+     \left|\operatorname{Tr}\bigl(rJ(I-rQ)^{-2}\bigr)\right|
+ \le C_{\Gamma,c}N^{-1}|\operatorname{Tr}(JB^2)|.
+\]
+Consequently
+\[
+ |G_N(\gamma)-V_N|\le \frac{C_{\Gamma,c}}{N}
+     (|\operatorname{Tr}(JB^2)|+\|JB\|_{\mathfrak S_2}^2).
+\]
+These bounds also hold for complex $\gamma$ by applying positivity to the original word coefficients before taking the absolute value.
+
+As $B$ is normal with $\|B\|\le1$, Schatten H\"older gives
+\begin{align*}
+ |\operatorname{Tr}(JB^2)|
+ &\le\|J\|_{\mathfrak S_p}\|B^2\|_{\mathfrak S_{p/(p-1)}}
+ \le C(\operatorname{Tr}|B|^2)^{1-1/p},\\
+ \|JB\|_{\mathfrak S_2}^2
+ &\le\|J\|_{\mathfrak S_p}^2\|B\|_{\mathfrak S_{2p/(p-2)}}^2
+ \le C(\operatorname{Tr}|B|^2)^{1-2/p}.
+\end{align*}
+This proves \eqref{eq:compact-modular-abel-bound}. An elementary alternative avoiding the Schatten interpolation splits $J$ at the true centered labels $|q|\le R$: the first term has rank $O(R^2)$ and unit norm, and the second norm is $e_R\le C_\tau(R^{-\alpha}+N^{-1})$. It gives the weaker bound $C(R^2/N+(e_R+e_R^2)A_N(c))$, hence $C N^{-\alpha/(2+\alpha)}(1+A_N(c))$ on taking $R=\lfloor N^{1/(2+\alpha)}\rfloor$.
+\end{proof}
+
+The Abel mass is an independent centered observable. Indeed the exact unitary spectral identity is
+\begin{equation}\label{eq:compact-modular-abel-exact}
+ A_N(c)=\frac{1-r}{1+r}N^{-1}
+ \left(N^2+2\sum_{m\ge1}r^m|\operatorname{Tr}U_N^m|^2\right).
+\end{equation}
+It is therefore comparable, up to fixed positive constants, to one plus the complete centered Abel clock statistic. A finite centered window also controls it. For integer $L\asymp N$, set
+$K_L(\theta)=\sum_{|m|\le L}(1-|m|/L)_+^2e^{im\theta}$.
+The second-difference Fej\'er decomposition gives exactly
+\[
+ K_L(\theta)=\frac{2\sum_{j=1}^{L-1}\sin^2(j\theta/2)+\sin^2(L\theta/2)}{L^2\sin^2(\theta/2)}.
+\]
+For centered $\theta$ with $|\theta|\ge C/L$, a geometric cosine sum with sufficiently large fixed $C$ leaves numerator at least a fixed multiple of $L$. For $|\theta|\le C/L$, restrict the sum to $j\le L/(2C)$ and use $|\sin(j\theta/2)|\ge c j|\theta|$; summing $j^2$ gives $K_L(\theta)\ge c_C L$, also at zero by continuity. Thus $K_L(\theta)\ge c L/(1+L^2\theta^2)$, whence $A_N(c)\le C_c N^{-2}\operatorname{Tr}K_L(Q)$. The original shifted weight, in contrast, has an oscillatory Fourier kernel and does not give this inequality.
+
+Even global Haar convergence of a simple spectrum cannot substitute for the centered bound. The following comparator is purely spectral, not the literal map. On $N=41^n$ choose fixed $\alpha_0,\beta_0>0$ with $2\alpha_0+\beta_0<1$, take $M=41^{\lfloor\beta_0n\rfloor}$ and $K=N/M$, and assign the $N$ phases
+\[
+ \theta_{r,s}=2\pi r/M+c_0sN^{-1-\alpha_0},
+ \qquad 0\le r<M,\quad 0\le s<K,
+\]
+where $0<c_0<1$ is fixed. They are simple, and their empirical measures converge to Haar because the equally spaced cluster centers tend to dense uniform measure and cluster widths are $O(N^{-\alpha_0}/M)$. The complete trace vanishes unless $M\mid m$, in which case it is $M$ times a geometric sum of $K$ terms. At clocks in the original canonical support the geometric denominator is comparable to $N^{-\alpha_0}$, so the trace is $O(M N^{\alpha_0})$. Counting the $O(N/M)$ possible nonzero clocks gives $V_N=O(N^{\beta_0+2\alpha_0-1})\to0$. Conversely, for the order $N^{\alpha_0}$ positive multiples of $M$ with $m\le c_1 M N^{\alpha_0}$, for small fixed $c_1>0$, all summands lie in a common small arc and the trace has modulus at least $cN$. These clocks are $o(N)$ and their Abel factors tend uniformly to one. Equation \eqref{eq:compact-modular-abel-exact} implies $A_N(c)\ge c' N^{\alpha_0}$. Hence global Haar convergence and a simple spectrum alone yield no comparison of the required centered mass with $1+V_N$. No assertion about the actual fixed-map canonical limit follows from this comparator.
+
+\noindent\mbox{BGS-TRACE-1342}.
+\BgsSource{mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md}{Proof and scope}.
+
+
+\section{Displacement caustics and the zero-innovation marker}
+\label{sec:native-marker-caustic-summability}
+The exact zero-innovation operator is a weighted permutation of the finite Weyl basis. Write its weights as
+\[
+ k_N(v)=\operatorname{tr}_N(V_v^*K_NV_vK_N^*),\qquad
+ K_N=\exp(iN\tau A_N).
+\]
+In particular its unnormalized Schatten norms satisfy
+\(\|J_N\|_{S_p}^p=\sum_{v\bmod N}|k_N(v)|^p\); every weight has modulus at most one. The fixed-label Egorov limit of the weights is, up to the fixed symplectic convention for the labels,
+\[
+ k_\infty(v)=\int_{\mathbb T^2}e^{2\pi i v\cdot D(z)}\,dz,
+ \qquad D(z)=\widetilde\kappa_\tau(z)-z.
+\]
+Here \(\kappa_\tau\) is the classical kick and the small real periodic displacement lift \(D\) lies in a single displacement coordinate chart. Thus the limiting weights are Fourier coefficients of the positive displacement distribution, not arbitrary oscillatory coefficients.
+
+\begin{theorem}[Periodic displacement caustics]
+\label{thm:native-general-displacement-caustic}
+Let \(D:\mathbb T^2\to\mathbb R^2\) be a smooth periodic displacement with image in a displacement chart. Its pushforward of normalized area does not possess an \(L^2\) density. If \(g=\det D'\) is not identically zero, then
+\[
+ \sum_{|v|_\infty\le R}|k_\infty(v)|^2\ge c_D\log R
+\]
+for large \(R\). Consequently fixed-label convergence rules out uniform Hilbert--Schmidt boundedness of the corresponding zero-innovation operators, even after removal of any fixed finite set of labels.
+\end{theorem}
+
+\begin{proof}
+Periodicity and integration by parts give \(\int g=0\). If \(g\equiv0\), Sard's theorem makes the image null. Otherwise \(g\) has both signs. A positive-measure transverse family of line segments joins a fixed positive neighborhood to a fixed negative one. Along each segment a connected positive interval terminates at a zero; the Lipschitz bound implies \(g\le C\) times the distance to this endpoint. Tonelli therefore gives \(\int_{g\ne0}|g|^{-1}=\infty\). The segments can be chosen in a narrow Euclidean strip in the covering plane, with at most fixed finite multiplicity on the torus. If an \(L^2\) pushforward density \(\rho\) existed, the area formula on the noncritical source would give
+\[
+ \int \rho(y)^2dy
+ \ \ge\ \int\left(\sum_{D(z)=y,\ g(z)\ne0}|g(z)|^{-1}\right)^2dy
+ \ \ge\ \int_{g\ne0}|g(z)|^{-1}dz,
+\]
+a contradiction. Any positive mass transported from the critical set is singular and already precludes that density. Fourier uniqueness and Plancherel imply \(k_\infty\notin\ell^2\).
+
+For the quantitative assertion use \(F_R(t)=R^{-1}|\sum_{j=0}^{R-1}e^{2\pi ijt}|^2\), and let \(L_R(y)=F_R(y_1)F_R(y_2)\). Its Fourier coefficients lie in \([0,1]\), with support in the frequency box of radius \(R\). The exact positive identity is
+\[
+ \sum_v\widehat L_R(v)|k_\infty(v)|^2
+       =\iint L_R(D(z)-D(y))\,dz\,dy.
+\]
+The kernel is at least \(cR^2\) in the box of radius \(c_0/R\). If \(\delta=R^{-1/4}\) and \(|g(z)|\ge\delta\), the ellipsoid
+\[
+ h\in D'(z)^{-1}B(0,c_0/(2R))
+\]
+has area \(c/(R^2|g(z)|)\), radius \(O(R^{-1}\delta^{-1})\), and Taylor error \(O(R^{-2}\delta^{-2})=o(R^{-1})\). Hence the double integral is at least \(c\int_{|g|\ge\delta}|g|^{-1}\). Along the same transverse segments, start with \(g\ge c_1>0\) and integrate up to the first level \(\delta\). The bound \(|g'|\le C\) yields
+\[
+ \int_0^{t_\delta}\frac{dt}{g(t)}
+ \ge C^{-1}\int_0^{t_\delta}|(\log g)'|dt
+ \ge C^{-1}\log(c_1/\delta).
+\]
+This proves the logarithmic estimate. Fixed-label convergence and finite-band lower bounds imply divergence of the finite Hilbert--Schmidt norms, and removal of any fixed set leaves the divergent limiting series.
+\end{proof}
+
+The same positive-kernel argument yields a useful anisotropic version.
+
+\begin{proposition}[Anisotropic displacement collapse]
+\label{prop:native-anisotropic-caustic-criterion}
+In dimension \(d\), suppose that for every sufficiently small \(\delta>0\), a source subset of volume at least \(c\delta^k\) is mapped by the displacement into a box of side lengths \(C\delta^{r_i}\), where \(r_i>0\) and \(s=\sum_i r_i>2k\). Then
+\[
+ \sum_{|v_i|\le C_0\delta^{-r_i}}|k_\infty(v)|^2
+                \ge c_0\delta^{2k-s}.
+\]
+In particular \(k_\infty\notin\ell^p\) for \(2\le p\le s/k\); for \(2\le p<s/k\) its \(p\)-power sum on these boxes is at least \(c_p\delta^{kp-s}\).
+\end{proposition}
+\begin{proof}
+Choose product Fej\'er widths \(R_i\asymp\delta^{-r_i}\) with sufficiently small fixed constants. On the product of the two source subsets the positive kernel is at least \(c\delta^{-s}\), proving the lower bound. The frequency box has \(O(\delta^{-s})\) labels. H\"older's inequality proves the \(p\)-power bound. If the coefficients belonged to \(\ell^p\), removal of a fixed finite set followed by H\"older with arbitrarily small \(\ell^p\) tail would instead give an \(o(\delta^{-s(1-2/p)})\) squared sum; this is impossible in the stated range, including the endpoint.
+\end{proof}
+
+\begin{theorem}[Sharp classical summability of the native kick]
+\label{thm:native-caustic-classical-critical-exponent}
+For the original kick at \(\tau=10^{-80}\), the limiting weights satisfy
+\[
+    k_\infty\in\ell^p(\mathbb Z^2)\quad\Longleftrightarrow\quad p>3,
+       \qquad 2\le p<\infty.
+\]
+In particular the true finite zero-innovation operators are not uniformly bounded in \(S_p\) for \(p\le3\). This does not by itself assert a matching finite-\(N\) upper bound for \(p>3\).
+\end{theorem}
+\begin{proof}
+In the ordinary physical convention the generator symbol is
+\[
+ \begin{split}
+ a(q,p)&=A(q)+B(q)\cos(2\pi p-\alpha_0),\\
+ A(q)&=\cos(14\pi q)+\tfrac1{10}r(q)
+        +\tfrac1{100}r(q)\sin(2\pi q)-\tfrac1{10},\\
+ B(q)&=\tfrac1{100}r(q+1/2),\qquad
+ r(q)=(1-\cos(14\pi q))(1+\cos(2\pi q)).
+ \end{split}
+\]
+The Hamiltonian vector field is \(X=(a_p,-a_q)/(2\pi)\). The entire line \(q=0\) is fixed because \(A'(0)=B(0)=B'(0)=0\); there \(DX\) has zero first row and zero second column, and hence square zero. Its variational matrix along the line is exactly \(I+\tau DX\). In a fixed tubular neighborhood the displacement satisfies
+\[
+     |D_q(q,p)|\le C_\tau q^2,\qquad |D_p(q,p)|\le C_\tau|q|.
+\]
+The source strip \(|q|\le bR^{-1/2}\), all \(p\), therefore gives
+\(\sum_{|k|\le R,\ |l|\le\sqrt R}|k_\infty(k,l)|^2
+ \ge c_\tau\sqrt R\).
+This is Proposition~\ref{prop:native-anisotropic-caustic-criterion} with \(k=1\) and exponents \(2,1\), proving the lower side including \(p=3\). Fixed-label Fatou then excludes uniform finite \(S_3\), and all smaller \(p\).
+
+For completeness the logarithmic general estimate has a direct nonzero determinant witness here. At \(q=1/7,\ p=\alpha_0/(2\pi)\), set \(L=14\pi\) and \(c=\cos(2\pi/7)\). The mixed Hessian entry vanishes, \(A''\le-.78L^2\), \(B''=[-L^2(1-c)+2(2\pi)^2c]/100<1\), and \(B=2(1-c)/100\ge16/4900\). Thus \(\det DX>1\). The finite Fourier support of \(a\) lies in \(|k|+|l|\le10\) and has total absolute coefficient sum below 2, so \(\|X\|_{C^2}\le M=10^8\). The variational integral equation gives \(\|D\kappa_\tau-I-\tau DX\|\le 2M^2\tau^2\), hence \(|\det D'-\tau^2\det DX|\le 100M^3\tau^3\). It is nonzero at this point at the literal coupling. The ordinary Weyl sine-commutator Egorov estimate over one fixed kick gives
+\[
+    |k_N(v)-k_\infty(v)|\le C_\tau N^{-2}(1+|v|)^5,
+                       \qquad |v|_\infty\le N/4.
+\]
+Indeed the absolute third Fourier moment of the transported character is bounded by its \(H^5\) norm, and trace aliases cost at most \(C_\tau N^{-2}(1+|v|)^4\). The square-band \(\ell^2\) error is \(O_\tau(N^{-2}R^6)\). In particular the preceding anisotropic lower transfers to \(R=N^\beta\) for every fixed \(\beta<1/3\). The next theorem will strengthen this finite lower at the entire quantum scale.
+
+To prove the upper side write
+\(F(q)=\cos(7\pi q)\sin(\pi q)\), \(B=F^2/25\). Its simple zeros occur at zero and the odd multiples of \(1/14\). Every corresponding vertical line is flow-invariant: \(X_q\) and its \(q\)-derivative vanish there, while \(X_p=-A'(q)/(2\pi)\) is independent of \(p\). Thus near any such \(q_0\), with \(x=q-q_0\), the exact displacement at time \(t\) has the form
+\[
+  (D_t)_q=x^2 f_t(q,p),\qquad (D_t)_p=d_{t,0}+x g_t(q,p),
+  \qquad d_{t,0}=-tA'(q_0)/(2\pi),
+\]
+where the functions are analytic. Its determinant is divisible by \(x^2\), since it equals
+\[
+ x^2\left[(2f_t+x\partial_q f_t)\partial_pg_t
+               -\partial_p f_t(g_t+x\partial_qg_t)\right].
+\]
+The normalized determinant \(\det((D_t/t)')\) is therefore divisible by \(F^2\), including its limit \(\det DX\) at time zero.
+
+This exact divisibility permits a uniform perturbation estimate after division. On the complex strip of width .02 the Fourier bound gives \(\|X\|_\infty\le10^3\) and \(\|DX\|_\infty\le10^6\). The short-time integral equation on the strip of width .01 gives
+\(\|D_\tau/\tau-X\|_\infty\le10^{10}\tau\); both terms have norm at most \(10^3\). Cauchy estimates on the strip of width .005 bound the first derivative difference by \(10^{13}\tau\). Taking determinants there and applying Cauchy once more on the real torus gives
+\[
+ \|\Delta\|_{C^4}\le10^{35}\tau,\qquad
+ \Delta=\det((D_\tau/\tau)')-\det DX.
+\]
+At each zero of \(F\), \(|F'(q_0)|\ge3\) and \(\|F''\|_\infty<10^3\), so \(|F(q)/x|\ge2\) for \(|x|\le10^{-4}\). The divided difference is controlled there by
+\[
+ \frac{\partial_p^j\Delta(q,p)}{x^2}
+ =\int_0^1(1-t)\partial_q^2\partial_p^j
+     \Delta(q_0+t x,p)\,dt,\qquad j\le2.
+\]
+Outside these neighborhoods \(|\sin\pi q|\ge2\cdot10^{-4}\) and \(|\cos7\pi q|\ge14\cdot10^{-4}\), so \(B^{-1}<10^{15}\). These estimates yield the uniform bound
+\begin{equation}
+ \left\|\frac{\det((D_\tau/\tau)')-\det DX}{B}\right\|_{C_p^2}
+      \le10^{51}\tau<10^{-25}.
+ \label{eq:native-caustic-divided-det-perturbation}
+\end{equation}
+Here \(C_p^2\) denotes the sup norm over the torus of derivatives with respect to \(p\) of orders zero through two.
+
+Put \(\varphi=2\pi p-\alpha_0\), \(c=\cos\varphi\). The explicit Hessian gives, also at the zeros by continuation,
+\[
+ -\frac{\det DX}{B}=P(q,c)=a_0(q)+a_1(q)c+a_2(q)c^2,
+\]
+where
+\[
+\begin{aligned}
+ a_0&=\frac{(B')^2}{B}\ge0,\qquad a_1=A'',\\
+ a_2&=B''-\frac{(B')^2}{B}
+       =-\frac{8\pi^2}{100}(49\sin^2\pi q+\cos^27\pi q)\\
+       &\le-c_B,\qquad c_B=.08.
+\end{aligned}
+\]
+The last bound follows by splitting at \(\sin^2\pi q=1/400\); below it the distance to an integer is at most \(1/40\).
+For \(c^2\ge.9\) the identity \(P_{\varphi\varphi}=a_0-P+a_2(2-3c^2)\) implies \(P_{\varphi\varphi}\ge.7c_B-|P|\). For \(c^2\le.9\) and \(|P_\varphi|\le c_B/100\), \(|cP_c|\le\sqrt{10}c_B/100\), hence \(P_{\varphi\varphi}=-cP_c+2a_2\sin^2\varphi\le-.16c_B\). Thus the maximum of the absolute value and its first two \(\varphi\) derivatives is everywhere at least \(c_B/100\). By \eqref{eq:native-caustic-divided-det-perturbation}, the true smooth quotient \(H=-\det D_\tau'/(\tau^2 B)\) retains a strictly positive uniform lower bound on the maximum of its absolute value and its first two physical \(p\)-derivatives. Its third \(p\)-derivative is bounded on the compact torus.
+
+Partition the \(p\)-circle into sufficiently small fixed intervals so that one of those three quantities stays away from zero. If the value is bounded away from zero, a sufficiently small sublevel set is empty. If the derivative is bounded away from zero, monotonicity gives length \(O(u)\) for the \(u\)-sublevel set. If the second derivative is bounded away from zero, split into the portion with derivative smaller than \(\sqrt u\), of length \(O(\sqrt u)\), and at most two remaining monotone portions, whose sublevel length is also \(O(\sqrt u)\). All constants are uniform in \(q\). Layer cake therefore gives
+\[
+ \sup_q\int_0^1 |H(q,p)|^{-s}dp<\infty\quad(0<s<1/2).
+\]
+The simple zeros of \(F\) give \(\int B^{-s}<\infty\); consequently
+\(\int_{\mathbb T^2}|\det D_\tau'|^{-s}<\infty\) for \(0<s<1/2\).
+
+The actual analytic displacement has uniformly bounded regular multiplicity. This uses Bierstone and Milman's real-subanalytic fiber finiteness theorem (\emph{Publ.\ Math.\ IH\'ES} \textbf{67} (1988), Theorem 3.14, p.~21): a subanalytic map from a relatively compact domain has a locally uniform bound on the number of connected components of its fibers. Apply in finitely many relatively compact coordinate charts of the compact analytic torus, restricting the analytic graph to the regular set. Compactness of the image and discreteness of the regular fibers give a uniform finite bound \(M\) on their cardinalities. The reciprocal determinant integrability shows that the critical set has area zero. The area formula therefore gives the absolutely continuous displacement density
+\(\rho(y)=\sum_{D_\tau(z)=y}|\det D_\tau'(z)|^{-1}\) almost everywhere, and
+\[
+ \int|\rho(y)|^rdy
+       \le M^{r-1}\int|\det D_\tau'(z)|^{1-r}dz<\infty,
+                                 \qquad1<r<3/2.
+\]
+Hausdorff--Young proves the upper side for every \(p>3\), completing the classical result.
+\end{proof}
+
+\begin{theorem}[Finite quantum obstruction at the Planck scale]
+\label{thm:native-caustic-Planck-schatten-lower}
+For the original fixed literal kick,
+\[
+ \sum_{v\bmod N}|k_N(v)|^p\ge c_{p,\tau}N^{(3-p)/2},
+                              \qquad 2\le p<3.
+\]
+In particular \(\|J_N\|_{S_2}^2\ge c_\tau\sqrt N\). This last lower bound, with possibly decreased constant, survives deletion of the whole ordinary label ball of radius \(N^\beta\) for every fixed \(\beta<1/4\).
+\end{theorem}
+\begin{proof}
+Expand the unitary kick in the centered finite Weyl basis,
+\[
+ K_N=\sum_{u\bmod N}b_N(u)V_u,\qquad
+ \sum_u |b_N(u)|^2=1 .
+\]
+Orthogonality and the conjugation law give the exact probability identity
+\begin{equation}
+ k_N(v)=\sum_{u\bmod N}|b_N(u)|^2
+                         e^{\pm2\pi i\sigma(u,v)/N}.
+ \label{eq:native-caustic-Weyl-probability}
+\end{equation}
+The symplectic orientation sign is irrelevant to the ensuing positive estimates.
+
+Apply the one-kick ordinary center-Weyl eikonal and amplitude construction. It gives
+\[
+ K_N=\operatorname{Op}_N(f_N)+O_{2,N}(N^{-1}),
+ \qquad f_N=e^{iNS}B_0,
+\]
+where the error is in normalized matrix Hilbert--Schmidt norm, \(S\) is fixed periodic real analytic with \(\|\nabla S\|_\infty<.001\), and \(B_0\) is fixed smooth with \(|B_0|\ge1/2\). Specifically the one-interval amplitude transport starts at 1, and its zeroth-order coefficient is bounded by \(10^{15}\tau\); thus \(\|B_0-1\|_\infty\le10^{40}\tau^2\) by integration along the smooth characteristics. The exact eikonal Hamiltonian is \(h(z,\xi)=a(z+J\xi/(4\pi))\), starting with \(\xi=0\). On the equilibrium line \(q=0\) both derivatives of \(h\) vanish, so the characteristic remains \((z,0)\) and its action increases by the constant \(a(0,p)\). The short-time characteristic inversion therefore gives
+\(S(0,p)=\tau a(0,p)\), \(\nabla S(0,p)=0\).
+Writing \(d(q)=\operatorname{dist}(q,\mathbb Z)\), smooth Taylor estimates, including differentiation in \(p\) of the identities on the fixed line, imply
+\begin{equation}
+      |\partial_q S(q,p)|\le C_\tau d(q),\qquad
+      |\partial_p S(q,p)|\le C_\tau d(q)^2.
+ \label{eq:native-caustic-eikonal-flat-line}
+\end{equation}
+
+Choose a Schwartz function \(\chi\) with \(\widehat\chi\in C_c^\infty([-1,1])\), \(\chi(0)\ne0\), and form
+\(\chi_N(q)=\sum_{j\in\mathbb Z}\chi(\sqrt N(q-j))\).
+Its Fourier coefficients are \(N^{-1/2}\widehat\chi(k/\sqrt N)\), supported in \(|k|\le\sqrt N\); the Fourier \(\ell^1\) norm is bounded uniformly. Schwartz decay gives for fixed nonnegative integers \(m,r\)
+\[
+ \int_0^1 d(q)^{2m}|\partial_q^r\chi_N(q)|^2dq
+       \le C_{m,r}N^{r-m-1/2}.
+\]
+Indeed the pointwise bound is \(C_LN^{r/2}(1+\sqrt N d(q))^{-L}\) for every fixed \(L\). Moreover \(|\chi_N|\) is bounded below in a strip of width \(c/\sqrt N\) about zero.
+
+Set \(g_N=\chi_N f_N\). The lower amplitude bound gives \(\|g_N\|_2^2\ge c_\tau N^{-1/2}\). The derivative estimates \eqref{eq:native-caustic-eikonal-flat-line} and the localization moments give
+\[
+ \|\partial_qg_N\|_2^2\le C_\tau N^{1/2},\qquad
+ \|\partial_pg_N\|_2^2\le C_\tau N^{-1/2}.
+\]
+The phase derivative contributions are bounded respectively by \(N^2\int d(q)^2|\chi_N|^2\) and \(N^2\int d(q)^4|\chi_N|^2\). Hence Parseval places at least \(c_\tau N^{-1/2}/2\) of the squared Fourier mass of \(g_N\) in \(|k|\le L\sqrt N,\ |l|\le L\) for sufficiently large fixed \(L\). Multiplication by \(\chi_N\) convolves only in \(k\), with exact finite Fourier support. Young's inequality therefore yields
+\begin{equation}
+ \sum_{\substack{|k|\le(L+1)\sqrt N\\ |l|\le L}}
+                   |\widehat f_N(k,l)|^2\ge c_\tau N^{-1/2}.
+ \label{eq:native-caustic-localized-Fourier-mass}
+\end{equation}
+This uses bandlimited localization; it does not require favorable interference between stationary contributions elsewhere.
+
+In this box each ordinary centered Weyl coefficient of \(\operatorname{Op}_N(f_N)\) agrees with the ordinary Fourier integral up to aliases of total magnitude \(O_A(N^{-A})\) for each fixed \(A\). For an alias \(w=(k,l)+Nu\), \(u\ne0\), one coordinate of \(w\) has magnitude comparable to \(N|u|_\infty\), whereas \(\|\nabla S\|_\infty<.001\). Repeated nonstationary integration by parts in that coordinate gives \(O_A((N|u|_\infty)^{-A})\); higher phase derivatives are \(O(N)\), and periodicity cancels boundary terms. Any ordinary/raw alias signs have modulus one. The normalized Hilbert--Schmidt WKB error is an \(O(N^{-1})\) coefficient \(\ell^2\) error by exact Weyl orthogonality. Both errors are \(o(N^{-1/4})\) on the displayed box. Therefore the true coefficient probability satisfies, with \({\cal B}_N=\{|k|\le(L+1)\sqrt N,\ |l|\le L\}\),
+\[
+       \sum_{u\in{\cal B}_N}|b_N(u)|^2\ge c_\tau N^{-1/2}.
+\]
+
+Choose \(R=\lfloor c_0\sqrt N\rfloor\) and \(T=\lfloor c_0N\rfloor\), with sufficiently small fixed \(c_0>0\) ensuring both are below \(N/2\). For \(u,u'\in{\cal B}_N\), the product Fej\'er kernel is at least \(cRT\):
+\[
+ F_R((k-k')/N)F_T((l-l')/N)\ge cRT.
+\]
+Use \eqref{eq:native-caustic-Weyl-probability}; the symplectic convention only permutes the dual label coordinates and signs. The exact Fourier identity for this positive kernel implies
+\[
+ \begin{split}
+ \sum_{\substack{|v_{\rm dual,1}|<R\\|v_{\rm dual,2}|<T}}
+         |k_N(v)|^2
+ &\ge\sum_{u,u'} |b_N(u)|^2 |b_N(u')|^2\,
+       F_R((k-k')/N)F_T((l-l')/N)\\
+ &\ge c_\tau RT/N\ \ge\ c_\tau\sqrt N .
+ \end{split}
+\]
+The first inequality uses the Fej\'er Fourier weights in \([0,1]\) and the fact that the frequency support does not wrap. The box has \(O(N^{3/2})\) labels, so H\"older proves the \(p\)-power lower for \(2\le p<3\). Deletion of a ball of radius \(N^\beta\) removes at most \(O(N^{2\beta})=o(\sqrt N)\) from the full squared sum because the individual weights are bounded by one.
+\end{proof}
+
+The limiting classical law thus has a sharp summability threshold, while the finite quantum caustic produces at least a Planck-scale square-root growth of the squared Hilbert--Schmidt norm. Neither this obstruction nor the classical upper summability for \(p>3\) is a lower bound on signed marker traces with intervening dynamics. A quantum upper bound at every \(p>3\) requires independent uniform oscillatory estimates, including macroscopic modular shifts; it is not supplied by pointwise semiclassical convergence.
+
+
+
+\begin{corollary}[Scale-uniform quantum caustic and critical endpoint]
+\label{cor:native-caustic-quantum-critical-log}
+The lower in Theorem~\ref{thm:native-caustic-Planck-schatten-lower} has the scale-uniform refinement
+\[
+  \sum_{\substack{|v_{\rm dual,1}|\le c_0s\\
+                    |v_{\rm dual,2}|\le c_0s^2}}
+                         |k_N(v)|^2\ge c_\tau s,
+                 \qquad s_0\le s\le\sqrt N ,
+\]
+where \(s_0\) is fixed and sufficiently large. Consequently
+\(\|J_N\|_{S_3}^3\ge c_\tau\log N\). This critical lower remains valid after deletion of a whole ordinary label ball of radius \(N^\beta\) for every fixed \(\beta<1/4\).
+\end{corollary}
+\begin{proof}
+Repeat the preceding localization at the intermediate scale
+\(\chi_s(q)=\sum_j\chi(s(q-j))\). Its Fourier support has radius \(s\), and its Fourier \(\ell^1\) norm is uniformly bounded. Its derivative moments are now bounded by \(C_{m,r}s^{2r-2m-1}\), and its modulus is bounded below in a strip of width \(c/s\). With \(g_{N,s}=\chi_s f_N\), equation~\eqref{eq:native-caustic-eikonal-flat-line} gives
+\[
+\begin{aligned}
+ \|g_{N,s}\|_2^2&\ge c_\tau/s,\\
+ \|\partial_qg_{N,s}\|_2^2&\le C_\tau(s+N^2/s^3)\le C'_\tau N^2/s^3,\\
+ \|\partial_pg_{N,s}\|_2^2&\le C_\tau(s^{-1}+N^2/s^5)
+                                      \le C'_\tau N^2/s^5.
+\end{aligned}
+\]
+Parseval captures mass \(c_\tau/s\) in the rectangle \(|k|\le LN/s,\ |l|\le LN/s^2\), and after undoing the convolution the mass lower holds on the enlarged rectangle \(|k|\le(L+1)N/s,\ |l|\le LN/s^2\), since \(s\le N/s\). Choose the fixed \(s_0\) large enough that this rectangle lies wholly in the centered Fourier box of radius \(N/4\). Uniform integration by parts for noncentral aliases costs at most \(O_A(N^{1-A})\) in its coefficient \(\ell^2\) norm; the global WKB error is \(O(N^{-1})\). Both errors are \(o(s^{-1/2})\) uniformly for \(s\le\sqrt N\). Thus the exact coefficient probability retains mass at least \(c_\tau/s\) there. In the positive discrete Fej\'er identity \eqref{eq:native-caustic-Weyl-probability}, use widths \(\lfloor c_0s\rfloor,\lfloor c_0s^2\rfloor\) dual to the two coefficient coordinates. The product kernel is bounded below by \(c s^3\) on differences of this probability box divided by \(N\), proving the scale-uniform bound.
+
+For the endpoint use \(s_j=2^j\), \(j_0\le j\le J=\lfloor\tfrac12\log_2N\rfloor\), with fixed \(j_0\) large enough. Let \(C_j\) be the nested dual boxes in the statement and treat \(C_{j_0}\) as the initial shell. Denote the squared sum on shell \(C_i\setminus C_{i-1}\), or on the initial shell, by \(A_i\), retaining only the labels not deleted, and set \(a_i=2^{-i}A_i\). The cumulative bound just proved states
+\[
+                 \sum_{i=j_0}^j 2^{-(j-i)}a_i\ge c_\tau .
+\]
+In the undeleted case this holds at all the scales. Deleting a ball of radius \(N^\beta\) costs at most \(CN^{2\beta}\) in the squared sum; thus the displayed inequality, with half its constant, still holds for every
+\(j\ge\max(j_0,\lceil\log_2(2CN^{2\beta}/c_\tau)\rceil)\).
+Since \(2\beta<1/2\), there are at least \(c_\beta\log N\) such scales. Sum over them and exchange the finite sums. The geometric series bound implies \(\sum_i a_i\ge c_\beta\log N\). Each shell has at most \(C2^{3i}\) labels, including the initial shell. Its cubic power sum is therefore at least \(A_i^{3/2}/\sqrt{C2^{3i}}\ge c a_i^{3/2}\) by H\"older. With \(O(\log N)\) shells, Jensen yields
+\[
+ \sum_i a_i^{3/2}
+       \ge \frac{(\sum_i a_i)^{3/2}}{\sqrt{J-j_0+1}}
+       \ge c_\beta\log N.
+\]
+This proves the critical lower and its growing-deletion extension.
+\end{proof}
+
+
+\noindent\mbox{BGS-TRACE-1343}.
+\BgsSource{mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md}{Proof and scope}.
+
+
+\subsection{A second-derivative witness for the original kick and its inverse participation}
+\label{sec:kick-hessian-ipr}
+Let $c_a=\operatorname{tr}_N(W_a^*K_N)$ be the ordinary Weyl coefficients of the fixed short kick, $p_a=|c_a|^2$, and $J=L_0$ its exact zero modular innovation weighted permutation after the cat. We prove a stronger form of finite weak-innovation interpolation for the literal coupling and prime-power tower.
+\begin{theorem}[Polynomial participation bound and linear critical response]\label{thm:kick-ipr-linear}
+There is a fixed $\delta>0$ such that
+\begin{equation}\label{eq:kick-ipr-bound}
+ \max_a p_a\le C_\tau N^{-1},\qquad
+ \sum_a p_a^2\le C_\tau N^{-1-\delta},\qquad
+ \|J\|_{\mathfrak S_2}^2\le C_\tau N^{1-\delta}.
+\end{equation}
+Use the original canonical $w(t)=16(1-4|t-3/2|)_+^2$ and write
+\[
+ V_N=N^{-2}\sum_m w(m/N)\operatorname{Tr}Q^m,\quad
+ G_N(\gamma)=N^{-2}\sum_m w(m/N)\operatorname{Tr}(Q+\gamma J/N)^m.
+\]
+Uniformly for bounded complex $\gamma$,
+\begin{equation}\label{eq:kick-linear-response}
+ G_N(\gamma)=V_N+\gamma a_{N,1}+O_\Gamma(N^{-\delta}),\qquad
+ 0\le a_{N,1}\le C_\tau,
+\end{equation}
+where the exact first marker coefficient is
+\begin{equation}\label{eq:kick-first-echo}
+ a_{N,1}=N^{-3}\sum_m m w(m/N)\sum_a p_a
+       |\operatorname{Tr}(W_a K_N^*U_N^m)|^2.
+\end{equation}
+Thus two distinct positive fixed compensated critical mark evaluations suffice to reconstruct $V_N$ and $a_{N,1}$ to $O(N^{-\delta})$. This result does not yet evaluate either weak mark or the unmarked statistic.
+\end{theorem}
+\begin{proof}
+\medskip\noindent\textbf{A uniform second-derivative witness.}\par
+The exact ordinary midpoint symbol in $x=2\pi q$, $y=2\pi p-\alpha_{\rm phase}$ is
+\[
+\begin{aligned}
+ g&=f_0(x)+a(x)\cos y,\qquad r=(1-\cos7x)(1+\cos x),\\
+ f_0&=\cos7x+r/10+r\sin x/100-1/10,\\
+ a&=(1+\cos7x)(1-\cos x)/100 .
+\end{aligned}
+\]
+The previously established short-kick mixed graph action $\Phi$ satisfies the literal normalized analytic bound $\|\Phi/\tau-g\|_{.17}<10^{-59}$, so its real second derivatives differ from those of $g$ by less than $10^{-55}$. Set $c=\cos x$, $s=\sin x$. Direct algebra gives
+\[
+\begin{aligned}
+ a&=(1-c^2)(8c^3-4c^2-4c+1)^2/100,\qquad 100a_x=-sP(c),\\
+ P(c)&=-512c^7+448c^6+672c^5-560c^4\\
+     &\quad-224c^3+168c^2+14c-8,\\
+ 100f_0''&=A(c)+sB(c),\\
+ A(c)&=40960c^8-282240c^7-76160c^6+493920c^5\\
+     &\quad+42560c^4-246960c^3-7000c^2+30860c+140,\\
+ B(c)&=5184c^8+4096c^7-9072c^6-6720c^5\\
+     &\quad+4760c^4+3136c^3-735c^2-368c+13.
+\end{aligned}
+\]
+The following rational certificate isolates all roots of $P$. Each interval has radius $10^{-8}$ about its stated rational center; the middle column gives the exact signs at its two endpoints. The right column is a strict rational lower bound for $|A|-|B|$ at the center, by Horner substitution.
+\[
+\begin{array}{r|c|r}
+\text{center}&\text{signs}&\text{lower bound}\\\hline
+-.90488726 &(+,-)&4843\\
+-.62348980 &(-,+)&4712\\
+-.25300731 &(+,-)&4422\\
+ .22252093 &(-,+)&4232\\
+ .56284416 &(+,-)&3563\\
+ .90096887 &(-,+)&3848\\
+ .97005041 &(+,-)&444
+\end{array}
+\]
+All intervals are disjoint, so degree seven proves exhaustion. At $c=\pm1$ the lower bound is at least 3626. The sum of the absolute derivative coefficients of $A,B$ is 6374362. Within $2\cdot10^{-6}$ of these centers or endpoints it follows that $|A|-|B|>430$, hence $|f_0''|>4.30$. Since $|a''|\le(98+14+2)/100=1.14$, there $|g_{xx}|>3$.
+
+Outside these neighborhoods every root of $P$ is at distance $>10^{-6}$ and $|s|>10^{-3}$. The leading-coefficient product gives $|a_x|>5.12\cdot10^{-45}$. The three roots of the squared cubic factor of $a$ are among the roots of $P$, by the exact factorization
+\[
+ P=-2(8c^3-4c^2-4c+1)(32c^4-12c^3-32c^2+9c+4).
+\]
+Thus $a>6.4\cdot10^{-43}$ outside the neighborhoods. At least one of $|\cos y|,|\sin y|$ is at least $1/\sqrt2$; use $g_{yy}=-a\cos y$ or $g_{xy}=-a_x\sin y$. This proves a real second derivative witness of modulus $>10^{-45}$ everywhere. The actual action perturbation preserves a uniform strictly positive witness, which may be chosen pure directional by polarization. Also the Hessian of the actual action has nonzero determinant somewhere: at $c=0,s=1,y=0$, one has $a=.01$, $a''=.14$, $f_0''=1.53$, mixed derivative zero, and $\det D^2 g=-.0167$. The real analytic determinant of the normalized action is therefore not identically zero.
+
+\medskip\noindent\textbf{Finite coefficients and quantitative participation.}\par
+On each exact Fourier plane wave $e_p(q)=e(Npq)$, $p=j/N$, the stripped kick column $b_N(q,p)$ admits the actual mixed approximation $e^{iN\Phi(q,p)}b(q,p)$ with fixed smooth amplitude and error $C_\tau/N$ in normalized grid $L^2$, uniformly in p. Summing over p gives the same full two-grid error. The midpoint Weyl action $W_{k,\ell}e_p=e(kq+\ell p+k\ell/(2N))e_p$ shows exactly that the kick Weyl coefficients are the discrete two-dimensional Fourier coefficients of $b_N$ up to unit phases. Parseval transfers the normalized graph error to coefficient $\ell^2$ error $O(N^{-1})$.
+
+For the sampled smooth graph the discrete Fourier coefficient is the sum of continuous coefficients at the indices $\nu+N\kappa$, $\kappa\in\mathbb Z^2$. The noncentral aliases have a derivative of the exponent bounded below by $cN(1+|\kappa|_\infty)$ in some coordinate because $\|\nabla\Phi\|\ll1$. Repeated integration by parts gives a summable error of arbitrary inverse power. The principal integral is
+\[
+ \int_{\mathbb T^2}e^{iN\Phi(z)-2\pi i\nu\cdot z}b(z)\,dz .
+\]
+A fixed finite smooth partition with the pure second directional derivative witness and the one-dimensional order-two van der Corput bound on its slices gives $O_\tau(N^{-1/2})$, uniformly in the linear carrier. This also bounds the exact finite coefficients, proving the first part of \eqref{eq:kick-ipr-bound}.
+
+For averaged improvement set $D=\det D^2(\Phi/\tau)$ in torus coordinates. Fixed real analyticity and nontriviality give $\operatorname{area}\{|D|\le t\}\le Ct^\sigma$ for some $\sigma>0$. To see it, use finitely many patches with a positive lower bound on one directional derivative of finite order (at every point one exists, or the analytic function vanishes on an open set). In a positive order j patch the elementary one-dimensional sublevel estimate on lines, $O(t^{1/j})$, follows from the mean-value divided-difference formula at $j+1$ suitably spaced sublevel points. Integrate slices and sum; order zero patches have empty small sublevel.
+
+Split the WKB amplitude by a smooth cutoff of $D/\eta$, zero for $|D|\le\eta$ and one for $|D|\ge2\eta$. For $\eta\ge N^{-1}$ the bad sampled graph has squared normalized grid norm $O(\eta^\sigma)$: each bad grid cell lies in $|D|\le2\eta+C/N$ by the fixed Lipschitz bound. Parseval yields the same total squared coefficient mass.
+
+On the good support the normalized Hessian has least singular value at least $c\eta$. Cover it by $O(\eta^{-2})$ convex coordinate patches of diameter $c'\eta$, with smooth partition derivatives of fixed orders bounded by fixed powers of $\eta^{-1}$. At a good point Hessian variation on its patch is at most half its least singular value, by the bounded third derivatives and sufficiently small $c'$. Hence the normalized phase gradient, with any linear carrier, is bi-Lipschitz from below by $c\eta$ on that patch, using the constant Hessian plus error along each segment. The area where its gradient has modulus at most t is $O((t/\eta)^2)$. Set $\Lambda=N\tau$ and use the gradient cutoff at $\Lambda^{-1/2}$. The near-gradient region contributes $O_\tau(N^{-1}\eta^{-2})$ per patch; in dyadic shells of gradient modulus comparable to $t\ge\Lambda^{-1/2}$ use two integrations by parts with the normalized gradient vector field divided by $i\Lambda$ times its squared norm. The product rule, including derivatives of the amplitude and shell cutoff, bounds the twice-adjoint amplitude by $C_\tau N^{-2}\eta^{-M_1}t^{-4}$ for a fixed finite $M_1$ (larger bounded t is harmless). Multiply by the area bound and sum the geometric shells to get $O_\tau(N^{-1}\eta^{-M_1-2})$ per patch. Summing patches gives
+\[
+ \|c_{\rm good}\|_\infty\le C_\tau N^{-1}\eta^{-M}
+\]
+for a finite fixed M. Noncentral aliases are bounded likewise by repeated integration by parts with fixed polynomial cutoff-derivative losses and summable alias frequencies; enlarge M. This explicit gradient estimate requires no uniform count of critical points.
+
+Take $\eta=N^{-\epsilon}$ for fixed small $\epsilon>0$ with $\epsilon\le1/2$ and $\epsilon M<1/4$. The good coefficient supremum is $O(N^{-3/4})$, with bounded squared mass. The bad supremum is $O(N^{-1/2})$ because it is the difference of the full and good graph coefficients; its squared mass is $O(N^{-\epsilon\sigma})$. The true finite graph error has $\ell^2$ norm $O(N^{-1})$. Using $|z_1+z_2+z_3|^4\le27\sum|z_i|^4$ proves
+\[
+ \sum_a p_a^2\le C_\tau(N^{-3/2}+N^{-1-\epsilon\sigma}+N^{-4}),
+\]
+which is \eqref{eq:kick-ipr-bound} with $\delta=\min(1/2,\epsilon\sigma)>0$.
+
+\medskip\noindent\textbf{Complete linear critical response.}\par
+The diagonal kick coefficients $k_N(q)=\operatorname{tr}_N(W_q^*K_NW_qK_N^*)$ equal the finite symplectic Fourier transform of $p$, up to a unit character sign. The exact weighted permutation structure of $J$ then gives $\|J\|_{\mathfrak S_2}^2=N^2\sum_a p_a^2$. Every chronological word with at least two $J$ factors has absolute trace at most $\|J\|_{\mathfrak S_2}^2$ by using two factors in Schatten 2 norm and all remaining contractions in operator norm. The exact compensation expansion and $\sum_{k\ge2}\binom{m}{k}(|\gamma|/N)^k\le e^{7\Gamma/4}$ give a total higher-marker error $O_\Gamma(N^{-\delta})$ in the canonical normalization.
+
+For one mark, cyclicity gives $C_{m,1}=m\operatorname{Tr}(JQ^{m-1})$. The exact modular Fourier gauge expression $J=N^{-2}\sum_\theta D_\theta QD_{-A^{\mathsf T}\theta}$, $D_\theta=\operatorname{Ad}W_{\mathcal J\theta}$ in the consistent symplectic convention, and cat covariance give the trace as the average of $|\operatorname{Tr}(R_\theta U_N^m)|^2$, with $R_\theta=W_{\mathcal J\theta}K W_{-\mathcal J\theta}K^*$. Expand K in its actual Weyl basis; exact finite character orthogonality then yields
+\[
+ \operatorname{Tr}(JQ^{m-1})=\sum_a p_a|\operatorname{Tr}(W_a K^* U_N^m)|^2.
+\]
+The total unweighted sum of squared traces on the right is $N^2$ by normalized Weyl Parseval. Therefore this trace is nonnegative and at most $C_\tau N$ by the proven coefficient supremum. Substitution proves \eqref{eq:kick-first-echo} and \eqref{eq:kick-linear-response}. The stated two-evaluation rule follows by eliminating the constant and linear coefficients at two distinct fixed parameters.
+\end{proof}
+
+
+\subsection{Elimination of the complete first marker by analytic caustics and invariant joinings}
+\label{sec:caustic-joining-marker}
+The remaining first coefficient in Theorem~\ref{thm:kick-ipr-linear} can be eliminated without an occupancy hypothesis. The mechanism uses the actual short-kick geometry together with exact stationarity of all powers of the original unitary.
+\begin{theorem}[Critical modular marks are asymptotically invisible]\label{thm:complete-critical-marker}
+In the literal fixed-map setting, uniformly over all integer clocks,
+\begin{equation}\label{eq:all-clock-first-marker-delete}
+ \sup_{m\in\mathbb Z}N^{-1}\operatorname{Tr}(JQ^{m-1})\longrightarrow0.
+\end{equation}
+The trace here is real nonnegative. Consequently, uniformly for $\gamma$ in any bounded complex set, the exact compensated critical mark satisfies
+\begin{equation}\label{eq:all-clock-weak-mark-delete}
+ G_N(\gamma)=V_N+o(1).
+\end{equation}
+One arbitrary fixed positive $\gamma$ therefore suffices for an asymptotically exact compensated critical-mark readout of the original canonical statistic. Neither that marked value nor the unmarked limit is evaluated by the theorem.
+\end{theorem}
+\begin{proof}
+\medskip\noindent\textbf{Finite exceptional detunings.}\par
+Use the true normalized analytic mixed short-kick action $\Phi$ established above, whose Hessian has rank at least one everywhere and determinant not identically zero. Put
+\[
+ \mathcal B=\{\xi\in\mathbb R^2:
+   \{z\in\mathbb T^2:(2\pi)^{-1}\nabla\Phi(z)=\xi\}
+   \text{ has an accumulation point}\}.
+\]
+This set is finite. Indeed, at every point choose analytic coordinates $u,v$ with $u$ one gradient component and $v$ an independent original coordinate, using the nonzero gradient-component derivative. Take a coordinate rectangle with compact closure inside a larger analytic rectangle. The remaining gradient component is a function $h(u,v)$; $h_v$ is not identically zero on the larger rectangle, else the actual analytic Hessian determinant vanishes on an open set and hence identically. Choose a fixed $v_0$ such that $h_v(\cdot,v_0)$ is not identically zero on the larger $u$ interval. Its zeros in the compact smaller $u$ interval are finite. Any gradient fibre accumulating in the smaller rectangle has a fixed $u_0$ and an accumulating set of $v$ values; analyticity in $v$ implies $h(u_0,\cdot)$ is constant on the larger interval. Thus $h_v(u_0,v_0)=0$ and each candidate $u_0$ supplies at most one gradient value, namely $(u_0,h(u_0,v_0))$ (with the two coordinates possibly interchanged). Cover the torus by finitely many such smaller rectangles. This proves finiteness, without asserting the absence of additional caustics in the true nonlinear action. Every element of $\mathcal B$ is a gradient value.
+
+We strengthen the uniform exact finite kick coefficient bound $Np_a\le C_\tau$ to
+\begin{equation}\label{eq:kick-caustic-concentration}
+ \lim_{N\to\infty}
+ \sup_{\operatorname{dist}(a/N,\mathcal B)\ge d}Np_a=0
+ \qquad(d>0\text{ fixed}).
+\end{equation}
+The label is centered in this formula. By compactness it is sufficient to prove it along every sequence of centered detunings $a/N\to\xi\notin\mathcal B$. The exact mixed graph approximation reduces the finite coefficient to its continuous principal integral with error $O(N^{-1})$, including summable noncentral aliases. Use finitely many local coordinate rectangles with a uniform pure directional second derivative witness, and choose that direction as the local $x$ coordinate, the other as $y$. At the limiting carrier $\xi$, cover each compact support by patches nonstationary in $x$ and smaller implicit-function patches near its $x$-critical set. The former contribute $O(N^{-1})$ uniformly for nearby carriers. The latter admit a unique analytic stationary solution $x=X(y,\xi'_x)$ on an enlarged rectangle for $\xi'$ near $\xi$. With the support of the smooth partition strictly inside this larger chart, one-dimensional nondegenerate stationary phase in $x$ gives the factor $N^{-1/2}$ times a $y$ integral with uniformly smooth amplitude and analytic reduced phase
+\[
+ \psi(y;\xi')=\Phi(X(y,\xi'_x),y)-2\pi(\xi'_x X(y,\xi'_x)+\xi'_y y),
+\]
+with remainder $O(N^{-1})$ after integration in $y$. The formula remains uniform when the stationary point is outside the amplitude support by smooth extension by zero inside the larger chart.
+
+The limiting reduced phase cannot be constant on an open $y$ interval, since its derivative is $\partial_y\Phi(X,y)-2\pi\xi_y$ and the $x$ equation is $\partial_x\Phi=2\pi\xi_x$; constancy would give a positive-dimensional gradient fibre at $\xi$. At every $y$ in the compact supports there is therefore a nonzero derivative of finite positive order. A finite patch cover gives the corresponding derivative lower bounds, persisting for nearby carriers by continuity. Integration by parts in the order-one case and derivative-form van der Corput otherwise show the remaining integral is $o(1)$ along the sequence. This proves the coefficient is $o(N^{-1/2})$ for every such sequence, hence \eqref{eq:kick-caustic-concentration}. No restriction on the shape of the finite exceptional fibres is used.
+
+\medskip\noindent\textbf{Analytic graphs and their recurrence.}\par
+The exact midpoint Weyl convention associates the translation
+\[
+ t_{k,\ell}=(-\ell/N,k/N)\pmod{\mathbb Z^2}
+\]
+to $W_{k,\ell}$, since its action on the Fourier plane wave is multiplication by $e(kq+\ell p+k\ell/(2N))$. The true short-kick mixed generating phase is $2\pi qp+\Phi(q,p)$, with output $q$ and input $p$; its exact classical map $\kappa$ obeys
+\[
+ q_{\rm in}=q+(2\pi)^{-1}\Phi_p(q,p),\qquad
+ p_{\rm out}=p+(2\pi)^{-1}\Phi_q(q,p).
+\]
+These are the verified short-flow characteristic equations, in the same ordinary midpoint convention. Thus each gradient value $\xi=(2\pi)^{-1}\nabla\Phi$ gives a realized classical kick displacement $t_\xi=(-\xi_2,\xi_1)$.
+
+For $\xi\in\mathcal B$ let $G_\xi(y)=\kappa(y-t_\xi)$. It is analytic and isotopic to the identity. It has a fixed point: if $\kappa(z)=z+t_\xi$, take $y=z+t_\xi$. It is not the identity, as otherwise $\kappa$ would be a translation, contradicting the nonzero Hessian of its periodic mixed action. Let $F$ be the actual analytic Anosov state map quantized by $U_N$, structurally conjugate to its hyperbolic integer cat $L$. No such $G_\xi$ can commute with a positive power of $F$. To prove this, conjugate by the structural homeomorphism to get $H$ commuting with $L^k$, isotopic to the identity and with a fixed point. Lift $H(x)=x+f(x)$ with $f$ bounded periodic. The commutation relation implies
+\[
+ f(L^k x)-L^kf(x)=n\in\mathbb Z^2
+\]
+with $n$ constant by continuity. Subtract $c=(I-L^k)^{-1}n$; then the bounded periodic remainder satisfies $g(L^kx)=L^kg(x)$. Iteration in both directions forces $g=0$ by hyperbolicity. So $H$ is a translation; a translation with a fixed point is the identity on the torus. This contradicts the nonidentity of $G_\xi$.
+
+In particular the analytic maps $F^jG_\xi F^{-j}$, $j\ge0$, are pairwise distinct. Two such graphs meet only on a Haar-null set of second-coordinate base points: two distinct real analytic torus maps cannot coincide on a positive-area set, by applying the analytic zero-set property to a nonzero difference of coordinate circle characters. If $\mu$ is any invariant probability of $F\times F$ with second marginal Haar, these graphs consequently have pairwise $\mu$-null intersections and all carry the same mass. Infinitely many graphs imply
+\begin{equation}\label{eq:caustic-joining-null}
+ \mu\{(x,y):x=\kappa(y-t_\xi)\}=0\qquad(\xi\in\mathcal B).
+\end{equation}
+This holds for every invariant joining, without assuming product structure or ergodicity.
+
+\medskip\noindent\textbf{All-clock stationary joining limit and the echo histogram.}\par
+For any sequence of integers $m_N$, regard $U_N^{m_N}$ as a normalized Hilbert--Schmidt unit vector, equivalently $N^{-1/2}\operatorname{vec}(U_N^{m_N})$ in the physical tensor space with conjugate second representation. It is exactly invariant under $U_N\otimes\overline{U_N}$ and both reduced states are $I/N$. The established positive product coherent Husimi frame therefore gives a probability with both marginals tending to Haar. Every subsequence has a further weak limit $\mu$; fixed-time Egorov and exact invariance give invariance under $F\times F$. Indeed the expectations of fixed tensor symbols are the normalized traces $\operatorname{tr}_N(A^*\operatorname{Op}(f)A\operatorname{Op}(g)^*)$, $A=U_N^{m_N}$, and the fixed-symbol anti-Wick comparison error tends to zero uniformly for unit vectors. The conjugate representation on the second factor gives the same transformed classical coordinate. This argument makes no approximation of the growing power $m_N$.
+
+Write $Z_N=K_N^* U_N^{m_N}$. Fixed short-time Egorov on its first factor gives the weak two-factor measure $(\kappa^{-1}\times\mathrm{id})_*\mu$. The ordinary Weyl coefficients $u_b=\operatorname{tr}_N(W_b^*Z_N)$ have squared moduli summing to one. For every fixed integer character $v$, the exact finite Weyl multiplication law is
+\[
+ \sum_b |u_b|^2e(v\cdot t_b)
+   =\langle Z_N,\operatorname{Ad}W_v Z_N\rangle_{2,N}
+   =\operatorname{tr}_N(Z_N^*W_vZ_NW_v^*).
+\]
+The character sign is fixed by the stated translation, since its symplectic exponent on label $b$ is $\ell_v k_b-k_v\ell_b$. In the semiclassical limit the last expectation is the tensor character $e(v\cdot x)e(-v\cdot y)$. Hence the Weyl translation probability converges to the pushforward of $\mu$ by $\kappa^{-1}(x)-y$. The exact echo coefficient $d_a(m)=\operatorname{tr}_N(W_aK_N^*U_N^m)$ has modulus $|u_{-a}|$, so its probability on the translation $t_a$ instead is pushed forward by $y-\kappa^{-1}(x)$. A mass at $t_\xi$ in the latter measure would be exactly the mass in \eqref{eq:caustic-joining-null}, hence zero.
+
+It follows that
+\begin{equation}\label{eq:all-clock-echo-caustic-null}
+ \lim_{d\downarrow0}\limsup_{N\to\infty}\sup_{m\in\mathbb Z}
+  \sum_{\operatorname{dist}(t_a,t_{\mathcal B})\le d}|d_a(m)|^2=0,
+\end{equation}
+where $t_{\mathcal B}=\{t_\xi:\xi\in\mathcal B\}$ on the torus. Otherwise choose shrinking $d_j$, increasing $N_j$, and integers $m_j$ exhibiting positive mass. Extract the preceding weak probability limit. Portmanteau for every fixed closed neighborhood of the finite set, then continuity from above, forces positive limiting mass on it, contradicting \eqref{eq:caustic-joining-null}.
+
+\medskip\noindent\textbf{Elimination of the remaining marker.}\par
+The exact echo formula yields $\operatorname{Tr}(JQ^{m-1})=N^2\sum_a p_a|d_a(m)|^2$ and $\sum_a|d_a(m)|^2=1$. For fixed $d>0$, use the previously proved uniform $Np_a\le C_\tau$ near the finite set and \eqref{eq:kick-caustic-concentration} off it:
+\[
+ N\sum_a p_a|d_a(m)|^2
+ \le C_\tau\sum_{\operatorname{dist}(t_a,t_{\mathcal B})\le d}|d_a(m)|^2
+     +\sup_{\operatorname{dist}(t_a,t_{\mathcal B})>d}Np_a.
+\]
+All bad action detunings lie well within the centered chart by the fixed short-action slope, so the corresponding torus translation distance and Euclidean local detuning distance agree near this set; no seam ambiguity changes the off-set assertion. Take the supremum over m, limsup N, and then $d\downarrow0$ using \eqref{eq:all-clock-echo-caustic-null}. This proves \eqref{eq:all-clock-first-marker-delete}, hence $a_{N,1}=o(1)$ after the original complete clock sum. The independent polynomial deletion of every higher-marker contribution in Theorem~\ref{thm:kick-ipr-linear} gives \eqref{eq:all-clock-weak-mark-delete}. The first-marker argument is qualitative and does not assert a polynomial rate.
+\end{proof}
+
+The mechanism is not restricted to the precise Fourier polynomial of the literal example. It applies to an analytic short kick on the two-torus with a global real analytic mixed action, nonsingular mixed graph, uniform fixed-time sampled Weyl graph approximation in normalized $L^2$ of order $N^{-1}$, Hessian rank at least one everywhere and determinant not identically zero, with the actual analytic full map structurally conjugate to a hyperbolic toral automorphism. One also needs the ordinary exact finite Weyl modular gauge identity and the fixed-symbol Egorov and positive coherent comparison used above. Under these explicit hypotheses the same proof gives all-clock first-marker $o(N)$ and polynomial higher-marker deletion for any fixed bounded clock weight of support $m=O(N)$, in the $N^{-2}$ normalization and after the exact critical compensation. The explicit Hessian certificate establishes the extra action hypothesis for the literal example. This general statement concerns an innovation mark, not the noisy or hard-aperture spectrum. In particular no extrapolation from strongly attenuated marks at scale $(\log N)/N$, and no evaluation of the original unmarked Heisenberg law, is asserted.
+
+
+\paragraph{Relation to the earlier exact native purity theorem.}
+The sharp literal-kick Weyl moments of TRACE-1027 give
+\(\sum_a p_a^2\asymp_\tau N^{-3/2}\), so the exact finite Parseval identity already yields \(\|J_N\|_{\rm HS}^2\asymp_\tau\sqrt N\). The rank-one Hessian and sublevel proof above is an independent, portable route to the weaker power saving; it is not an improvement over that earlier literal purity exponent. For the literal map one may use the sharper \(O(N^{-1/2})\) normalized bound for all contributions with two or more marks. The all-clock first-marker removal by invariant joining geometry is a separate new assertion.\par
+\noindent\mbox{BGS-TRACE-1344}.
+\BgsSource{mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md}{Proof and scope}.

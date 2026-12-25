@@ -130,10 +130,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[Exact matched modular innovation mixing](mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md).** The native matched channel has two fixed modes and a uniform logarithmic block gap. Cyclic-near innovation pairs and cross-clock primitive repeats have negligible normalized contribution; genuinely distant unmatched interference remains open. [Conditional weak-mark transfer](mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) makes the two missing local count hypotheses explicit.
 
+**[Complete critical modular mark removal](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md).** Actual kick concentration and invariant joining recurrence remove every nonzero marker count in the full compensated canonical response. One critical marked readout therefore recovers the unmarked value with vanishing error; that readout remains unevaluated. [Displacement caustics](mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) give the sharp classical Schatten threshold and independent quantum lower barrier.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1405 registered claims; latest TRACE: BGS-TRACE-1341.**
-Proved at stated scope: 1313; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1408 registered claims; latest TRACE: BGS-TRACE-1344.**
+Proved at stated scope: 1316; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -143,6 +145,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1344](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | Complete critical modular innovation mark removal by kick caustics and invariant joining geometry | proved |
+| [BGS-TRACE-1343](mathematics/fixed-map/native_displacement_caustics_sharp_classical_schatten_threshold.md) | Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark | proved |
+| [BGS-TRACE-1342](mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates | proved |
 | [BGS-TRACE-1341](mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace | proved |
 | [BGS-TRACE-1340](mathematics/fixed-map/native_quantum_seam_diffraction_matched_deck_gate.md) | Actual centered seam diffraction and a quantitative one-step matched-deck singular gate | proved |
 | [BGS-TRACE-1339](mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) | Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses | proved |
@@ -156,9 +161,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1331](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion | proved |
 | [BGS-TRACE-1330](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | Bare prime-power sharp noise scale and exact same-tower noise-response obstruction | proved |
 | [BGS-TRACE-1329](mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance | proved |
-| [BGS-TRACE-1328](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md) | Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility | proved |
-| [BGS-TRACE-1327](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | Actual stationary soft aperture selection and optimal short-clock filtering obstruction | proved |
-| [BGS-TRACE-1326](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) | Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
