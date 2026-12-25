@@ -31273,3 +31273,860 @@ Thus every occurrence of a longer than K consecutive broad nonscalar inside dwel
 
 \noindent\mbox{BGS-TRACE-1317}.
 \BgsSource{mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md}{Proof and scope}.
+
+
+\subsection{Strictly subcubic hard Green algebraic and singular rank via
+square-root marginal
+uniformization}\label{sec:native-hard-green-subcubic}
+
+\begin{theorem}\label{thm:native-hard-green-subcubic} Let
+\(Q_4=(\operatorname{Ad}U_N)^{\otimes2}\) in its genuine balanced
+four-endpoint physical tensor convention, \(N=41^n\), \(\tau=10^{-80}\),
+and \(P=P_G\) the actual hard ordinary physical signed total-residue
+aperture of fixed sufficiently small radius, including the previously specified literal broad
+Green aperture. Put
+\(D=P Q_4 P\) on its retained range. There is a fixed \(\delta_*>0\)
+(one may take \(10^{-161}\) using the already certified entropy and
+collision pressure margins) with the following results.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  For every fixed \(a>0\), the complete algebraic count \(M_N(a)\) of
+  eigenvalues of D with \(|z|\ge1-N^{-a}\) satisfies \begin{equation}
+M_N(a)\le C_a N^{3-\delta_*}.      \label{eq:native-hard-green-subcubic-1}
+\end{equation}
+\item
+  In every fixed positive Heisenberg band \(m\asymp N\), for each fixed
+  \(0\le\beta<1/2\), \begin{equation}
+\#\{i:\sigma_i(D^m)\ge N^{-\beta}\}
+                                 \le C_\beta N^{3-\delta_*}. \label{eq:native-hard-green-subcubic-2}
+\end{equation}
+\item
+  Consequently for any prescribed fixed \(A>0\), \(D^m\) has an actual
+  operator-norm \(O(N^{-A})\) approximation of rank
+  \(O_A(N^{3-\delta_*})\), uniformly in a fixed positive Heisenberg
+  band. Its true nuclear norm, and hence its complete signed monitored
+  trace, are bounded by \(C N^{3-\delta_*}\).
+\end{enumerate}
+\end{theorem}
+
+This is a strict improvement of the actual fixed-map broad hard Green
+compression count below cubic dimension, not the exponentially weighted
+symbolic finite transfer. It uses no effective positivity of the signed
+trace, no random-matrix theorem, and no per-leg factorization of the
+near-unit vectors. The main new input is uniformization of \textbf{each
+one-leg density in trace norm} from only fixed collective holonomy tests
+and collective time invariance, using an ordinary Hilbert--Schmidt
+square root and the actual phase-uniform one-copy gap. This removes the
+prior relative geometric volume obstruction: global area-good points
+alone would not suffice without this density argument. The result
+concerns monitored powers D, not the complete unmonitored canonical
+\(V_N\) and not the assertion of convergence to the two permutation
+channels.
+
+\subsubsection{Positive density formulation and rough physical
+trapping}\label{sec:native-hard-green-subcubic-positive-density-formulation-and-rough-physical-trapping}
+
+Write \(\Gamma\) for any positive density matrix on the physical
+four-leg Hilbert space (dimension \(N^4\)) with \begin{equation}
+\operatorname{Tr}\Gamma=1,\qquad 0\le\Gamma\le M^{-1} I,
+                                                               \label{eq:native-hard-green-subcubic-3}
+\end{equation} where \(M\ge1\). Suppose, for a sufficiently large fixed log-window
+constant C and some fixed \(p>0\), that \begin{equation}
+\|Q_4\Gamma Q_4^*-\Gamma\|_1\le C N^{-p},\qquad
+ \sum_{|j|\le C\log N}
+   \operatorname{Tr}\big((I-P)Q_4^j\Gamma Q_4^{-j}\big)
+                                                \le C N^{-p}. \label{eq:native-hard-green-subcubic-4}
+\end{equation} The precise positive p is unimportant; it may depend on the near-unit
+band or singular threshold. We first prove the rank bound \eqref{eq:native-hard-green-subcubic-1} for every
+density \eqref{eq:native-hard-green-subcubic-3}--\eqref{eq:native-hard-green-subcubic-4}, and then construct these densities from the true
+matrices.
+
+The four-leg ordinary physical coherent grid has \(N^8\) normalized
+product vectors \(\psi_Z\) and exact resolution
+\(N^{-4}\sum_Z|\psi_Z\rangle\langle\psi_Z|=I\), including
+reflected/conjugate incoming factors. Its probability measure associated
+with \(\Gamma\) is \[
+                 \mu_\Gamma(Z)=N^{-4}\langle\psi_Z,\Gamma\psi_Z\rangle .
+\] For any subset of centers such that at an assigned signed date j in
+the log window the packet obeys \(\|P Q_4^j\psi_Z\|^2\le C_B N^{-B}\),
+one has \[
+ \begin{split}
+ \|\sqrt\Gamma\psi_Z\|^2
+ &\le 2 M^{-1}\|P Q_4^j\psi_Z\|^2\\
+ &\quad + 2\|\sqrt\Gamma Q_4^{-j}(I-P)Q_4^j\psi_Z\|^2 .
+ \end{split}
+\] Group the centers by their assigned j in the second term, enlarge
+each subset to the whole frame, and apply its exact resolution. The
+total probability of such centers is at most \begin{equation}
+C N^{4-B}/M+
+    2\sum_{|j|\le C\log N}
+       \operatorname{Tr}((I-P)Q_4^j\Gamma Q_4^{-j}),        \label{eq:native-hard-green-subcubic-5}
+\end{equation} because the last HS square is precisely the latter trace after
+unitary composition. This argument uses positivity and the cap \eqref{eq:native-hard-green-subcubic-3}, not
+invariance of a chosen column frame.
+
+A simple deterministic rough packet window is sufficient for the first
+step. Let \(H=\log\lambda\) and \(\log\Lambda\) be the actual
+near-linear positive expansion ceiling in both signs. Choose, for
+example, \[
+       J_0=\left\lfloor\frac{3\log N}{8\log\Lambda}\right\rfloor .
+\] At every physical center and every \(|j|\le J_0\), each signed
+cumulative positive expanding exponent is at most \((3/8)\log N\). The
+arbitrary-moment local packet theorem and exact physical hard-aperture
+leakage theorem apply to every product center: if its actual classical
+ordinary signed total leaves a fixed buffer around P at any such date,
+\(\|P Q_4^j\psi_Z\|^2=O_B(N^{-B})\) for every prescribed fixed B. Choose
+the buffer sufficiently small for unique linear lift tracking after h,
+and larger than the actual hard aperture and the tiny fixed structural
+displacement. This is exactly the buffer already used in the actual
+adaptive hard Green count. The buffer has a fixed positive margin from
+the support of the smooth ordinary total cutoff used to test hard
+leakage.
+
+Apply \eqref{eq:native-hard-green-subcubic-5}, \eqref{eq:native-hard-green-subcubic-4} and \(B>5\), decreasing exponents as needed. Except for
+\(O(N^{-p_0})\) probability in \(\mu_\Gamma\), the ordinary signed total
+of the four-leg physical center stays within the fixed buffer at all
+signed dates through \(J_0\). Put
+\(u_h(Z)=h(z_1)-h(z_2)+h(z_3)-h(z_4)\), in the consistent endpoint
+convention. Since h is uniformly within \(C_h\tau\) of identity, this
+implies the linear conjugacy total \(L^j u_h\) stays in a fixed small
+unique-lift ball at all these dates. Both eigencomponents of the initial
+lift are bounded by \(C\lambda^{-J_0}\) respectively from the future and
+past endpoints. Thus \begin{equation}
+\mu_\Gamma\{\|u_h(Z)\|>C N^{-\alpha_0}\}=O(N^{-p_0}),
+  \qquad \alpha_0=\frac{3H}{8\log\Lambda}>0.              \label{eq:native-hard-green-subcubic-6}
+\end{equation} The torus lift assertion uses a small ball with radius less than a
+fixed fraction of the lattice injectivity radius divided by the norm of
+L; successive differences then cannot jump to a different integer lift.
+No smoothness of h is required here.
+
+\subsubsection{Fixed collective anchor defects imply polynomial marginal
+flatness}\label{sec:native-hard-green-subcubic-fixed-collective-anchor-defects-imply-polynomial-marginal-flatness}
+
+For either of the two fixed actual loop indices \(v=(7,0),(0,1)\), put
+\(R_v=\rho_2(W_v(0))\), the balanced tensor conjugation by the four
+copies in their physical endpoint ordering. The fixed-winding
+native subcritical scalar character theorem gives in operator norm \[
+           R_v=\operatorname{AW}_N(e(v\cdot u_h))+O(N^{-p_1})
+\] for some fixed \(p_1>0\). This is precisely the positive
+product-coherent quantization of the signed conjugacy total character;
+for fixed v it follows directly from the earlier normalized-Berezin
+operator norm approximation and tensor telescoping. Taking expectation
+in \(\Gamma\) thus uses exactly the probability \(\mu_\Gamma\).
+Unitarity gives the exact real-deficit identity \begin{equation}
+\|(R_v-I)\sqrt\Gamma\|_{\rm HS}^2
+      =2-2\Re\operatorname{Tr}(\Gamma R_v)
+      \le C_v N^{-2\alpha_0}+C N^{-p_0}+C N^{-p_1}
+      =O(N^{-p_2}).                                       \label{eq:native-hard-green-subcubic-7}
+\end{equation} Here the near-zero character bound on \eqref{eq:native-hard-green-subcubic-6} is quadratic, and its
+complement has the norm cap two. In particular, using the
+Hilbert--Schmidt product trace inequality and
+\(\|\sqrt\Gamma\|_{\rm HS}=1\), \begin{equation}
+\|R_v\Gamma R_v^*-\Gamma\|_1
+                       \le 2\|(R_v-I)\sqrt\Gamma\|_{\rm HS}
+                       =O(N^{-p_2/2}).                   \label{eq:native-hard-green-subcubic-8}
+\end{equation} Indeed for \(A=R_v\sqrt\Gamma,B=\sqrt\Gamma\) expand
+\(AA^*-BB^*=(A-B)A^*+B(A^*-B^*)\).
+
+Let \(\rho_i\) be any one-leg reduced density of \(\Gamma\) (ordinary
+partial trace, positive trace one). Partial trace is trace-norm
+contractive on Hermitian differences, and actual collective unitaries
+act tensorwise with the indicated reflected conjugation. From \eqref{eq:native-hard-green-subcubic-4}, \eqref{eq:native-hard-green-subcubic-8},
+each positive leg satisfies \begin{equation}
+\|U_N\rho_i U_N^*-\rho_i\|_1+
+ \sum_{v=(7,0),(0,1)}
+        \|W_v\rho_i W_v^*-\rho_i\|_1 =O(N^{-p_3});
+                                                               \label{eq:native-hard-green-subcubic-9}
+\end{equation} the same holds for negative legs after conjugating their density into
+the positive source convention. There is no assumption of factorization
+of \(\Gamma\).
+
+The crucial dimension-free step is to pass to the positive square root
+\(X_i=\sqrt{\rho_i}\), which has \textbf{ordinary} Hilbert--Schmidt norm
+one. For positive matrices A,B the square-root inequality \begin{equation}
+\|\sqrt A-\sqrt B\|_{\rm HS}^2
+                                     \le\|A-B\|_1          \label{eq:native-hard-green-subcubic-10}
+\end{equation} can be seen directly here. Put \(C=\sqrt A-\sqrt B\),
+\(S=\operatorname{sgn}C\), so \(A-B=C\sqrt A+\sqrt B C\). Cyclicity
+gives \(\operatorname{Tr}S(A-B)=\operatorname{Tr}|C|(\sqrt A+\sqrt B)\).
+In an orthonormal eigenbasis of C, the diagonal expectations of the
+positive sum \(\sqrt A+\sqrt B\) dominate the absolute value of the
+diagonal difference, namely \(|c_i|\). Thus the displayed trace is at
+least \(\operatorname{Tr}|C|^2\); and its absolute value is bounded by
+\(\|A-B\|_1\) since \(\|S\|\le1\). This proves \eqref{eq:native-hard-green-subcubic-10}.
+
+By functional calculus, the square root of a unitarily conjugated
+density is its conjugated square root. Hence \eqref{eq:native-hard-green-subcubic-9}--\eqref{eq:native-hard-green-subcubic-10} give the
+\textbf{Hilbert--Schmidt} one-copy Floquet and two-anchor defects of
+\(X_i\) bounded by \(O(N^{-p_3/2})\), with no dimension factor. Apply
+the actual arbitrary-phase one-copy gap at unit phase to the projection
+of \(X_i\) onto the traceless one-copy HS space. All three operators
+preserve scalar and traceless spaces exactly. The result is \[
+ \|X_i-c_i I/\sqrt N\|_{\rm HS}\le C(\log N)N^{-p_3/2},
+ \quad c_i=\operatorname{Tr}X_i/\sqrt N\ge0 .
+\] As \(1=\|X_i\|_{\rm HS}^2=c_i^2+\|X_i-c_i I/\sqrt N\|_{\rm HS}^2\),
+positivity selects \(c_i\to1\) with the same bound or better. In fact
+\(\|X_i-I/\sqrt N\|_{\rm HS}^2=2(1-c_i)\le 2(1-c_i^2)\). Applying the
+same product trace inequality to \(X_i^2-I/N\) yields \begin{equation}
+\|\rho_i-I/N\|_1
+                                   \le C N^{-p_4}          \label{eq:native-hard-green-subcubic-11}
+\end{equation} for a fixed \(p_4>0\), absorbing the logarithm. This avoids the
+otherwise fatal \(\sqrt N\) loss in going from a Hilbert--Schmidt
+statement on \(\rho_i\) itself to trace norm. It is a one-copy gap on a
+square root, not an assumed collective degree-two gap.
+
+\subsubsection{Ordinary area-good legs now carry essentially all of the
+actual density; enhanced true packet
+trap}\label{sec:native-hard-green-subcubic-ordinary-area-good-legs-now-carry-essentially-all-of-the-actual-density-enhanced-true-packet-trap}
+
+Let the actual physical area Lyapunov exponent be \(\chi<H\), equally
+for the inverse positive line exponent. Use the certified quantitative
+entropy gap \(H-\chi>10^{-158}\). Choose \(\chi<\kappa'<\kappa<H\) with
+\(H-\kappa\ge( H-\chi)/2\), and set \[
+              \eta=10^{-160},\qquad
+          T=\left\lfloor(1/2+\eta)\log N/H\right\rfloor .
+\] Since \(H=\log(3+2\sqrt2)<2\), one has \[
+       \kappa(1/2+\eta)/H
+           \le 1/2 -(H-\chi)/(4H)+\eta <1/2 .
+\] Thus a fixed margin \(\mu_*>0\) can be chosen with this expression
+less than \(1/2-2\mu_*\). For this literal exponent the collision
+dimension margin below will be ample.
+
+Choose a sufficiently small fixed b\textgreater0 so that
+\(b\log\Lambda<1/2-2\mu_*\). By fixed-observable area Gibbs large
+deviations and a union over all signed prefixes from each center of
+length \(b\log N\le j\le T\), all but inverse-power fraction of the
+ordinary area centers have their corresponding signed expanding sums
+bounded by \(\kappa'j\). The actual shifted coherent grids inherit all
+but inverse-power bad fraction at the slightly larger threshold
+\(\kappa\): physical cell distances \(O(N^{-1})\) evolve through T to at
+most \(C\Lambda^T/N=O(N^{-c})\), and the log-length Hölder sums differ
+by \(o(1)\). Shorter prefixes are bounded by \(b\log N\log\Lambda\)
+globally. Thus for every retained ordinary good center, all signed
+prefix expansions through T are at most \((1/2-\mu_*)\log N\).
+
+Normally one could not discard these inverse-power bad fractions inside
+a very rare collision aperture, especially after tilting the adaptive
+survivor measure. Here \eqref{eq:native-hard-green-subcubic-11} makes the discard legitimate for the
+\emph{actual} \(\mu_\Gamma\). Indeed its i-th positive Husimi marginal
+is precisely the coherent probability of \(\rho_i\), since summing the
+product grid over all other legs uses their exact resolutions. For a bad
+set of ordinary grid points on that leg, its probability under
+\(\rho_i\) differs from its ordinary grid fraction (the probability
+under \(I/N\)) by at most \(\|\rho_i-I/N\|_1\): the positive AW
+indicator has operator norm at most one. The conjugate legs obey the
+same statement with their correspondingly reflected centres. Summing
+over the four legs, the probability under \(\mu_\Gamma\) of any bad
+area-good condition is therefore \(O(N^{-p_5})\). No conditioned area
+estimate and no full-frame dimension loss enters this step.
+
+On every remaining good product center, at every signed date
+\(|j|\le T\) the true arbitrary-order packet moment theorem now applies
+with the same fixed margin \(\mu_*\) for every leg. If the ordinary
+signed total at that date is outside the fixed buffer around P, the
+previously proved true hard physical aperture packet leakage is
+\(O_B(N^{-B})\) for any fixed prescribed B. Use \eqref{eq:native-hard-green-subcubic-5} again (now on good
+centers and all dates through T, within the assumed log window). Its
+conclusion and the just controlled marginal bad probability prove that
+all but \(O(N^{-p_6})\) of \(\mu_\Gamma\) are on product centres
+surviving through the entire \textbf{larger fixed signed window}
+\([-T,T]\).
+
+Exactly as in §1, the nonlinear total \(u_h\) of a survivor remains
+lifted small under \(L^j\) on that interval. The two endpoint bounds
+then give \begin{equation}
+\mu_\Gamma\{\|u_h\|\le C\lambda^{-T}\}
+                                      \ge 1-O(N^{-p_6}).
+                                                               \label{eq:native-hard-green-subcubic-12}
+\end{equation} This is the desired genuine beyond-half physical survivor constraint
+for the weighted quantum density, rather than merely an unweighted
+relative grid assertion.
+
+\subsubsection{Strict subcubic bound from the collision
+exponent}\label{sec:native-hard-green-subcubic-strict-subcubic-bound-from-the-collision-exponent}
+
+Put \(\alpha=1/2+\eta\). The actual nonlinear signed-additive collision
+pressure theorem at degree two gives
+\(\mathbb P(\|u_h\|\le r)\asymp r^{D_2}\) for independent physical area
+centres, with the certified \(D_2>2-10^{-244}\). The uniform h Hölder
+exponent satisfies \(b_\tau>\alpha\). Coupling ordinary or shifted
+coherent grid cells to physical area, their signed h-total changes by
+\(O(N^{-b_\tau})=o(N^{-\alpha})\), so the number of grid centres in
+the aperture in \eqref{eq:native-hard-green-subcubic-12} is at most \(C N^8 N^{-\alpha D_2}\). The cap \eqref{eq:native-hard-green-subcubic-3} bounds
+each coherent density expectation by \(1/M\). Hence \[
+       1-O(N^{-p_6})\le C M^{-1}N^{4-\alpha D_2}.
+\] For large N this yields \(M\le C N^{4-\alpha D_2}\). With
+\(\eta=10^{-160}\) and the above D2 bound,
+\(4-\alpha D_2<3-2\eta+(1/2+\eta)10^{-244}<3-\eta\). One may retain the
+smaller fixed saving \(\delta_*=10^{-161}\). This completes the
+positive-density lemma.
+
+\subsubsection{Actual generalized eigenvalue
+count}\label{sec:native-hard-green-subcubic-actual-generalized-eigenvalue-count}
+
+Take the orthogonal projection E onto the full generalized invariant
+spectral subspace of the contraction \(D=P Q_4 P\) for
+\(|z|\ge 1-N^{-a}\); let \(M=\operatorname{rank}E\). If zero, nothing to
+prove; otherwise put \(\Gamma=E/M\). The actual Schur triangular
+restriction to E gives \(\|E Q_4 E\|_{\rm HS}^2\ge(1-N^{-a})^2 M\).
+Consequently \(\|(I-E)Q_4^{\pm1}E\|_{\rm HS}\le\sqrt{2N^{-a}M}\), and
+ordinary unitary telescoping and \(E\le P\) give the signed hard leakage
+\(\|(I-P)Q_4^j E\|_{\rm HS}^2\le C j^2 N^{-a}M\). This supplies the
+summed condition \eqref{eq:native-hard-green-subcubic-4} with a polynomial exponent after division by M.
+
+Also the projection density satisfies the first condition of \eqref{eq:native-hard-green-subcubic-4}. For
+example, compare \(A=Q_4E/\sqrt M\) with \(B=E Q_4 E/\sqrt M\) by the
+product trace inequality. Their difference in HS is at most
+\(\sqrt{2N^{-a}}\) and both norms at most one. Thus their two positive
+products differ in trace norm by at most \(2\sqrt{2N^{-a}}\). The second
+product \(BB^*=E Q_4 E Q_4^*E/M\) is bounded above by \(E/M\) and its
+trace deficit is at most \(2N^{-a}\). It follows
+\(\|Q_4\Gamma Q_4^*-\Gamma\|_1=O(N^{-a/2})\). All conditions of the
+positive-density lemma hold. This proves \eqref{eq:native-hard-green-subcubic-1}, with the full algebraic
+count and no orthogonal eigenbasis assumption.
+
+\subsubsection{Actual long singular powers and polynomial-time averaged
+central
+densities}\label{sec:native-hard-green-subcubic-actual-long-singular-powers-and-polynomial-time-averaged-central-densities}
+
+Fix \(0<\beta<1/2\), \(s=N^{-\beta}\), and a positive fixed Heisenberg
+band \(m\asymp N\). Let J be an isometric column frame of the right
+singular subspace of \(D^m\) at threshold s, dimension M. For
+\(F_t=D^t J,\ G_t=F_t^*F_t\), contraction gives \(s^2I\le G_t\le I\),
+\(G_{t+1}\le G_t\). The exact hard loss identity is \[
+ Q_4 F_t-F_{t+1}=(I-P)Q_4F_t,\quad
+ \|(I-P)Q_4F_t\|_{\rm F}^2=\operatorname{Tr}(G_t-G_{t+1}).
+\] The total loss over m dates is at most M.
+
+Choose now a \textbf{polynomial} time window \[
+ h=\lceil N^\vartheta\rceil,\qquad
+             0<\vartheta<(1-2\beta)/4.
+\] Partition into disjoint blocks of \(2h+2\) steps and take one
+complete block with total loss \(O(Mh/m)\) (there are \(\asymp m/h\)
+such blocks). Its central state date is \(t_0\); all dates \(t_0\pm h\)
+lie in its state window. Precondition the columns of that entire block
+by the same \(H_0^{-1/2}\), \(H_0=G_{t_0}\ge s^2I\), and let
+\(X=F_{t_0}H_0^{-1/2}\). Its columns are exactly orthonormal, \(E=XX^*\)
+is rank M and \(E\le P\). Each positive Gram loss after preconditioning
+increases by a factor at most \(s^{-2}\), so the total preconditioned
+loss is \(O(Mh/(s^2m))\).
+
+For all \(|j|\le h\) use the true unitary forward or backward telescope
+against the preconditioned columns \(F_{t_0+j}H_0^{-1/2}\), which all
+lie in P. In the backward telescope the exact error equation is
+\(Q_4^{-1}\widetilde F_{t+1}-\widetilde F_t=-Q_4^{-1}(I-P)Q_4\widetilde F_t\);
+thus no inverse compressed map is needed. Cauchy over at most
+\(|j|\) terms gives \begin{equation}
+\frac1M\|(I-P)Q_4^j E\|_{\rm HS}^2
+        \le C |j|h/(s^2m) \le C h^2/(s^2m)
+        =O(N^{2\vartheta+2\beta-1}).                      \label{eq:native-hard-green-subcubic-13}
+\end{equation} The right-hand side is a fixed inverse power by our choice of
+\(\vartheta\), in the actual Heisenberg band.
+
+The center projection need not itself be nearly invariant under Q.
+Instead form the positive \textbf{polynomial-clock average density} \[
+ \Gamma=\frac1{(2h_0+1)M}\sum_{|t|\le h_0}
+                 Q_4^t E Q_4^{-t},\qquad h_0=\lfloor h/2\rfloor .
+\] It obeys \eqref{eq:native-hard-green-subcubic-3} exactly, as a convex average of projection densities
+with cap 1/M. Conjugating by Q\_4 shifts the discrete sum by one term,
+so its trace norm defect is at most \(2/(2h_0+1)=O(N^{-\vartheta})\) by
+the two endpoint density trace norms. For every \(|j|\le C\log N\), all
+\(|t+j|\le h\) for sufficiently large N, and \eqref{eq:native-hard-green-subcubic-13} yields \[
+ \operatorname{Tr}((I-P)Q_4^j\Gamma Q_4^{-j})
+                \le C h^2/(s^2m).
+\] Summing over the log window still gives a fixed inverse power, as
+required by \eqref{eq:native-hard-green-subcubic-4}. This construction is why averaging over a mere
+logarithmic number of dates, which would not be adequate for the
+logarithmic one-copy gap, is unnecessary. No collective
+phase-eigenvector assumption has been made.
+
+Our positive-density lemma proves \eqref{eq:native-hard-green-subcubic-2} at the fixed threshold
+\(N^{-\beta}\); threshold s=1 (\(\beta=0\)) is included by monotonicity
+using any admissible fixed positive \(\beta\). The rank saving
+\(\delta_*\) is the same fixed number, independent of \(\beta\); only
+the bad probabilities and constants depend on that threshold.
+
+Finally take any fixed \(0<\beta<1/2\), divide m into q equal blocks of
+length \(\lfloor m/q\rfloor\) plus remainder, where q is a sufficiently
+large fixed positive integer. The singular count just proved bounds each
+equal block's rank above threshold \(N^{-\beta}\) by
+\(R_N=O_{q,\beta}(N^{3-\delta_*})\). The standard \(q\)-factor
+singular-value inequality gives \(\sigma_{qR_N+1}(D^m)\le N^{-q\beta}\),
+the remaining power being a contraction. Taking \(q\beta>A\) gives the
+arbitrary operator-norm low-rank approximation by truncating the actual
+SVD. Taking \(q\beta>5\) also bounds the nuclear sum by
+\(qR_N+N^{4-q\beta}=O(N^{3-\delta_*})\), proving item 3. This proves the
+complete theorem for true monitored powers, without resolvents, spectral
+spacing or generic quantum-to-classical transfer.
+
+\noindent\mbox{BGS-TRACE-1318}.
+\BgsSource{mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md}{Proof and scope}.
+
+
+\paragraph{Complete signed high-inside occupancy deletion.}
+The actual broad one-copy contraction also eliminates an entire occupancy region of the original signed trace, regardless of fragmentation of inside visits. On the traceless space keep the splitting
+\(P'=P_G^{(1)}-P_{\rm sc}\), \(R=I-P_G^{(1)}\) and blocks
+\[
+ Q|_{I^\perp}=\begin{pmatrix}A&B\\ C&D\end{pmatrix}.
+\]
+Introduce a scalar outside-visit marker \(w\), and write the exact polynomial
+\[
+        \operatorname{Tr}\big((P'+wR)Q|_{I^\perp}\big)^m
+                    =\sum_{j=0}^m a_{m,j}w^j .
+\]
+Thus \(a_{m,j}\) is the complete signed sum of cyclic projection histories with exactly \(j\) outside dates. There are fixed \(c_0,c_1>0\) and
+\(T'_N=O((\log N)^2(1+\log\log N)^3)\) such that on every positive Heisenberg band,
+\begin{equation}
+     \sum_{0\le j\le c_0m/T'_N}|a_{m,j}|
+                  \le C N^2 m\,e^{-c_1m/T'_N}.             \label{eq:one-copy-green-occupancy}
+\end{equation}
+This is arbitrary inverse-power small. In particular the entire unmarked canonical second trace can discard all histories with at most \(c_0m/T'_N\) outside dates, not merely an uninterrupted long inside dwell. The reducing scalar is restored exactly, and the remaining outside-dense histories are not evaluated.
+
+For \(|w|<1\) define the actual inside Schur first-return transfer
+\[
+                      F(w)=A+wB(I-wD)^{-1}C .
+\]
+For an inside \(x\) put \(v=(I-wD)^{-1}Cx\). The actual full unitary block equality
+\(Q(x,wv)=(F(w)x,v)\)
+gives
+\[
+ \ell(x):=\|x\|^2-\|F(w)x\|^2=(1-|w|^2)\|v\|^2\ge0 .
+\]
+In particular \(F(w)\) is a contraction. Moreover \(Cx=(I-wD)v\) and \(F(w)x-Ax=wBv\). Orthogonality of the two blocks of \(Qx-F(w)x\) and contraction of all finite blocks imply, uniformly for complex \(|w|\le1/2\),
+\begin{equation}
+ \|Qx-F(w)x\|^2=\|Cx\|^2+\|wBv\|^2
+       \le\big((1+|w|)^2+|w|^2\big)\|v\|^2
+       \le C\ell(x).                                       \label{eq:one-copy-green-colligation}
+\end{equation}
+If \(x_t=F(w)^t x_0\) for a unit inside input, its norms are nonincreasing, it stays entirely inside the physical hard aperture in the traceless space, and the true covariance residuals satisfy
+\[
+                      \sum_{t<m}\|Qx_t-x_{t+1}\|^2\le C
+\]
+by \eqref{eq:one-copy-green-colligation} and telescoping the losses. The phase-integrated hard Green contraction proof above uses exactly these properties: a sequence in the hard aperture, the fixed true-Q residual energy budget, and nonincreasing norms at most one. It does not require the residual vectors to lie outside the aperture. In detail the signed-time true unitary comparison of \(Q^j x_t\) with \(x_{t+j}\) costs squared norm at most \(|j|\) times the residual energy of that interval. Summation over central dates and the same positive cutoff and anchor tests give precisely the bound \eqref{eq:one-copy-green-anchor-sum}, with changed fixed constants. Taking a smooth central time Fourier packet, its phase-averaged Q residual is bounded by a constant from the displayed budget, and the uniform phase anchor gap again implies \(m\le C(\log N)^2(1+\log\log N)^3\) if survival exceeds one half. Therefore for a larger fixed clock constant,
+\begin{equation}
+           \|F(w)^{T_N'}\|\le\tfrac12,\qquad
+           \|F(w)^h\|\le 2^{-\lfloor h/T_N'\rfloor}
+                         \quad (|w|\le1/2).
+\label{eq:one-copy-green-return-gap}
+\end{equation}
+This is uniform in the marked disk, with the true outside resolvent and no assumption of a gap for D.
+
+The exact Schur determinant with visit marker is
+\[
+ \det(I-z(P'+wR)Q|_{I^\perp})
+           =\det(I-zwD)\det(I-zF(zw)).
+\]
+Use the log branch zero at the origin. The second term has Taylor expansion
+\[
+    -\log\det(I-zF(zw))
+           =\sum_{h\ge1}\frac{z^h}{h}\operatorname{Tr}F(zw)^h .
+\]
+In its coefficient of \(z^m w^j\), the factors of \(zw\) force \(h=m-j\). The first (outside-only) determinant contributes exclusively to \(j=m\). The exact trace coefficient identity therefore gives
+\begin{equation}
+              a_{m,j}=\frac{m}{m-j}
+                         [w^j]\operatorname{Tr} F(w)^{m-j},
+                         \qquad 0\le j<m .
+\label{eq:one-copy-green-occupation-coeff}
+\end{equation}
+This identity operates on the full trace polynomial and retains all signs without a path independence assumption.
+
+Cauchy's coefficient estimate at radius \(1/2\), physical dimension at most \(N^2\), and \eqref{eq:one-copy-green-return-gap} imply
+\[
+ |a_{m,j}|\le\frac{m}{m-j}\,2^j N^2
+                             2^{-\lfloor(m-j)/T_N'\rfloor}.
+\]
+Choose \(0<c_0\le1/4\). For \(j\le c_0 m/T_N'\) the exponent
+\(j-(m-j)/T_N'\) is at most \(-m/(2T_N')\) for large \(N\), and the prefactor \(m/(m-j)\) is bounded. Sum at most \(m+1\) coefficients to obtain \eqref{eq:one-copy-green-occupancy}. The canonical sum over \(O(N)\) clocks with bounded weights and \(N^{-2}\) normalization keeps the error smaller than every inverse power. Because the coefficient identity collects every actual projection history at a fixed occupancy, this is a complete signed deletion, even when the inside visits are fragmented. Its overlap with the previous long-dwell deletion must be respected; neither proof licenses double subtraction of overlapping signed sets. The outside-dense complement remains open.
+
+
+\noindent\mbox{BGS-TRACE-1319}.
+\BgsSource{mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md}{Proof and scope}.
+
+
+\subsection{Bounded real transport flatness and full polynomial winding access}
+
+The exact stable and unstable transports along real dual eigendirections
+are denoted \(H_s(\theta,b)\) and \(H_u(\theta,b)\). They map
+\(E_\theta\) to \(E_{\theta+b}\). Let \(A_x:E_0\to E_x\) be the
+stable transport by \(P_s^Bx\) followed by the unstable transport by
+\(P_u^Bx\), using these real lifts throughout.
+
+\begin{theorem}[Full polynomial winding bridge]
+\label{thm:native-full-polynomial-winding-bridge}
+Fix a balanced degree \(k\), a polynomial exponent \(K<\infty\) and a
+constant \(C_0\). Write
+\(\rho_k(V)=V^{\otimes k}\otimes\overline V^{\otimes k}\),
+\(Q_k=\rho_k(U_0)\) and \(R_l=\rho_k(W_l(0))\).
+For any unit vector \(X\) and \(|\zeta|=1\), set
+\[
+ r=\|(Q_k-\zeta I)X\|,\qquad
+ e=\|(R_{(7,0)}-I)X\|+\|(R_{(0,1)}-I)X\|.
+\]
+There are constants \(C_K,\gamma>0\) independent of \(N,X,\zeta\) such
+that
+\begin{equation}
+ \sup_{|l|\le C_0N^K}\|(R_l-I)X\|
+ \le C_K\bigl((1+\log N)e+(1+\log N)^2r
+                         +(1+\log N)N^{-\gamma}\bigr).
+ \label{eq:bounded-transport-1}
+\end{equation}
+The same estimate holds in normalized Frobenius norm for a column
+family with a common unitary phase operator on the right. No
+assumption of scalar one-leg marginals is needed.
+
+For sufficiently small \(e+r+N^{-\gamma'}\) there is also a continuous
+section \(F_X\) of the actual balanced Bloch bundle, with uniform
+local H\"older norm, such that, for some fixed \(\gamma'>0\),
+\begin{equation}
+ \sup_\xi|\|F_X(\xi)\|-1|\le C(e+r+N^{-\gamma'}),\qquad
+ \sup_\xi\|\rho_k(V_\xi)F_X(\xi)-\zeta F_X(B\xi)\|
+                              \le C(e+r+N^{-\gamma'}).
+ \label{eq:bounded-transport-2}
+\end{equation}
+The section can be chosen by a common linear lift independent of
+\(X,\zeta\). Neither conclusion supplies a uniform higher-degree
+spectral gap.
+\end{theorem}
+
+\begin{proof}
+\emph{Operator approximation of bounded real transports.}
+Write \(T_c=\mathcal T_{(c_2,-c_1)/N}\) for the exact fractional
+Weyl chart. For bounded real starting lift \(\theta\) and leaf
+displacement \(b\) on either line \(\sigma=s,u\), normalize the true
+transport as \(H_\sigma(\theta,b)=T_b A_\sigma(\theta,b)\).
+The exact inter-fibre relative products give date-\(j\) translated
+physical kicks with displacement \(d_j/N\), where
+\(d_j=DB^{j}b\) on the contracting stable line or \(d_j=DB^{-j}b\)
+for the reverse-time unstable comparison, up to a fixed date
+shift dictated by convention. The exact operator tail after date
+\(J\) is \(O(\tau |b|\lambda^{-J})\).
+
+For bounded \(d\) the finite Fourier Hamiltonian gives
+\[
+ N(G-G_{d/N})=\operatorname{Op}(-d\cdot\nabla g)
+                                  +O(|d|^2/N).
+\]
+The relative equation is \(Y_s'=iY_s B_{s,N}\), with
+\(B_{s,N}=K_s^*N(G-G_{d/N})K_s\). Fixed-time kick Egorov gives
+a real generator symbol \(b_{s,d}\), linear in \(d\) and
+independent of starting base, with error \(O_R(N^{-1}(|d|+|d|^2))\)
+for bounded \(|d|\le R\). Its scalar solution
+\(y_s=\exp(i\int_0^s b_{t,d}\,dt)\) solves the corresponding
+operator equation after quantization with the same order of
+residual, by the exact Weyl product expansion. Unitary variation
+of constants bounds the operator difference by the integrated
+residual. Reverse relative factors follow by adjoint and the
+fixed short reference conjugation.
+
+Conjugate each such factor by the true signed reference evolution
+of \(j\) dates. Its scalar symbol \(y_j=\exp(i\phi_j)\) now
+contains the actual physical pullback. Each \(\phi_j\) is real,
+linear in the original displacement \(b\), and independent of
+the starting base. The operator error is bounded by
+\(C_R N^{-1}e^{Cj}\) by one-step physical Egorov and
+telescoping: the fixed finite derivative norms of these smooth
+symbols grow at most exponentially by the fixed-order chain
+rule. These comparisons are intrinsic on the physical fibres.
+In particular ordinary Fourier harmonics and the exact kick
+and metaplectic relations apply at every fibre, so no factor
+involving the size of the unwrapped intermediate lift \(B^j\theta\)
+is introduced. At the bounded starting lift \(\theta\), conjugation
+by \(T_\theta\) translates the physical symbols by \(O_R(N^{-1})\),
+again with error \(O_R(N^{-1}e^{Cj})\) in the fixed Fourier
+moment envelope.
+
+Set \(\phi_{\sigma,J}(b,z)=\sum_{j<J}\phi_j(b,z)\).
+For each fixed derivative order \(p\), it satisfies
+\(\|\phi_{\sigma,J}\|_{C^p}\le C_{p,R}e^{C_pJ}\).
+The scalar product of the symbols is \(e^{i\phi_{\sigma,J}}\).
+For smooth torus symbols the exact Weyl product gives
+\[
+ \|\operatorname{Op}(f)\operatorname{Op}(g)
+                    -\operatorname{Op}(fg)\|
+ \le CN^{-1}M_1(f)M_1(g),
+ \qquad
+ M_1(f)=\sum_v(1+|v|)|\widehat f(v)|.
+\]
+The Fourier moments of each partial product are bounded by
+\(C_Re^{CJ}\) by the derivative estimates. The approximate
+individual factor norms are bounded by one plus their errors,
+because the true factors are unitary; their products thus have
+uniformly bounded norm when \(J=\lfloor a_0\log N\rfloor\)
+for sufficiently small fixed \(a_0>0\). The full factor and product
+errors sum to \(O_R(JN^{-1}e^{C'J})\), with fixed \(C'\).
+Choose \(a_0\) small enough for a strict negative exponent in
+these and the following fixed-order Fourier product envelopes.
+Combining with the geometric operator tail yields
+\begin{equation}
+ \inf_{|\omega|=1}
+ \|T_{\theta+b}^*H_\sigma(\theta,b)T_\theta
+        -\omega\operatorname{Op}_{0,N}
+                      (e^{i\phi_{\sigma,J}(b,z)})\|_{\rm op}
+ \le CN^{-\gamma_0}.                                     \label{eq:bounded-transport-3}
+\end{equation}
+Indeed \(T_{\theta+b}^*T_bT_\theta\) is an exact unit scalar by
+the fractional Weyl addition law. This is uniform for any fixed
+bounded set of real lifts and leaf displacements.
+
+\emph{Bounded-path projective flatness.}
+Define
+\[
+ \Phi_J(x,z)=\phi_{s,J}(P_s^Bx,z)+\phi_{u,J}(P_u^Bx,z).
+\]
+It is real and exactly linear in \(x\). Formula \eqref{eq:bounded-transport-3} and the smooth
+product estimate imply that \(T_x^*A_x\) is, up to a unit scalar
+and an operator error \(O(N^{-\gamma_1})\), the quantization of
+\(e^{i\Phi_J(x,z)}\). If \(b\) lies on line \(\sigma\), the exact
+identity
+\(\Phi_J(x+b,z)=\Phi_J(x,z)+\phi_{\sigma,J}(b,z)\)
+and the same product comparison give
+\begin{equation}
+ \inf_{|\omega|=1}
+ \|H_\sigma(x,b)A_x-\omega A_{x+b}\|_{\rm op}
+ \le CN^{-\gamma_1}                                      \label{eq:bounded-transport-4}
+\end{equation}
+for all \(x,b,x+b\) in a fixed bounded set.
+
+There is also a fixed-loop operator comparison. For any fixed
+integer \(d\), the actual stable and unstable displacements of
+\(W_d(\theta)=S_d(\theta)^*U_d(\theta)\) are \(P_sd\)
+and \(-P_ud\); their target real lifts differ by the integer
+\(-d\). The intervening fractional chart product equals the
+ordinary Weyl \(T_{-d}\), up to a unit scalar, and has physical
+symbol \(e(d\cdot z)\). Formula \eqref{eq:bounded-transport-3} consequently compares
+\(T_\theta^*W_d(\theta)T_\theta\) with the scalar-phase symbol
+\[
+ e(d\cdot z)\exp\{i\phi_{u,J}(-P_ud,z)
+                   -i\phi_{s,J}(P_sd,z)\}
+\]
+independent of \(\theta\), with inverse-power operator error.
+This symbol commutes at the scalar level with \(e^{i\Phi_J(x,z)}\).
+Using again the smooth operator product estimate at the chosen
+small cutoff \(a_0\log N\), we obtain
+\begin{equation}
+ \inf_{|\omega|=1}
+       \|A_x^*W_d(x)A_x-\omega W_d(0)\|_{\rm op}
+                              \le CN^{-\gamma_1}.          \label{eq:bounded-transport-5}
+\end{equation}
+This is uniform over bounded real \(x\) and any fixed finite
+set of integer \(d\). Projective scalars in \eqref{eq:bounded-transport-4}--\eqref{eq:bounded-transport-5} cancel
+exactly under \(\rho_k\); tensor telescoping costs only the
+factor \(2k\).
+
+\emph{Exact sorted-digit induction.}
+The primitive identity
+\((1,0)=(7,0)-3B(0,1)+9(0,1)\), exact winding covariance,
+and the fixed-word subcritical operator character multiplication
+give for each fixed bounded digit set \(\mathscr D\)
+\begin{equation}
+ \max_{d\in\mathscr D}\|(R_d-I)X\|
+             \le C_{\mathscr D}(e+r+N^{-\gamma_2}).
+ \label{eq:bounded-transport-6}
+\end{equation}
+Indeed changing a winding \(d\) to \(Bd\) costs at most \(2r\)
+by covariance and the common unit phase, while fixed-winding
+projective products and inverses have inverse-power error in
+the balanced action.
+
+Use the exact integer hyperbolic digit decomposition
+\(l=\sum_{t=1}^{L_0}r_t\), \(r_t=B^{j_t}d_t\),
+\(d_t\in\mathscr D\), with \(L_0\) and \(\max|j_t|\) bounded
+by fixed multiples of \(\log(2+|l|)\) and bounded multiplicity
+per absolute boost. Sort in decreasing \(|j_t|\). Choose the
+small real representative \(b_t=P_s r_t\) for \(j_t\ge0\),
+and \(b_t=-P_u r_t\) for \(j_t<0\). Before digit \(t\)
+put \(\xi_t=\sum_{s<t}b_s\). The geometric bound from the
+sorted order gives
+\begin{equation}
+ |\xi_t|\le C\lambda^{-|j_t|},\qquad
+ |\eta_t|=|B^{-j_t}\xi_t|\le C,\qquad
+ |\xi_t+b_t|\le C.
+ \label{eq:bounded-transport-7}
+\end{equation}
+Exact stable-then-unstable covariance of \(A_x\) gives
+\(V^{[j_t]}_{\eta_t} A_{\eta_t}=A_{\xi_t}U_0^{j_t}\)
+and hence
+\[
+ A_{\xi_t}^*W_{r_t}(\xi_t)A_{\xi_t}
+   =U_0^{j_t}
+     (A_{\eta_t}^*W_{d_t}(\eta_t)A_{\eta_t})U_0^{-j_t}.
+\]
+Apply \eqref{eq:bounded-transport-5} to the bounded \(\eta_t,d_t\), \eqref{eq:bounded-transport-6}, and the exact
+power residual estimate
+\(\|Q_k^{\pm j}X-\zeta^{\pm j}X\|\le |j|r\).
+On the canonical transported vector
+\(X_{\xi_t}=\rho_k(A_{\xi_t})X\) this yields
+\begin{equation}
+ \|(\rho_k(W_{r_t}(\xi_t))-I)X_{\xi_t}\|
+       \le C(e+(1+|j_t|)r+N^{-\gamma_3}).                 \label{eq:bounded-transport-8}
+\end{equation}
+No comparison of long cocycle products is made in this identity.
+
+The bounded one-sided representative transport sends
+\(X_{\xi_t}\) to within \(CN^{-\gamma_1}\) of
+\(X_{\xi_t+b_t}\) by \eqref{eq:bounded-transport-4}. The other, potentially large,
+one-sided transport differs by multiplication by
+\(W_{r_t}(\xi_t)\) or its adjoint. Thus \eqref{eq:bounded-transport-8} bounds the error
+for either transport on the same canonical vector. Along this
+ordered list the true stable transports compose exactly to
+\(S_l(0)\), and the unstable transports exactly to \(U_l(0)\):
+their respective real displacements add on their own line
+and the intermediate physical fibres agree. This intrinsic
+composition uses zero symplectic pairing of same-line shifts
+and exact cancellation of intermediate cocycle products.
+Telescoping the vector errors with the actual intervening
+unitaries and \(W_l=S_l^*U_l\) therefore gives
+\[
+ \|(R_l-I)X\|
+       \le CL_0(e+(1+\max_t|j_t|)r+N^{-\gamma_3}).
+\]
+On the polynomial winding range this is \eqref{eq:bounded-transport-1}. Tensoring with
+a column spectator and using the same norm inequalities
+also proves the stated family version.
+
+\emph{Global approximate covariant section.}
+For bounded integer \(k'\), the path \(A_{k'}\) first uses
+\(P_s k'\) and then the inverse of the unstable comparison
+with displacement \(-P_u k'\). Thus it is intrinsically
+\(U_{k'}(0)^*S_{k'}(0)=W_{k'}(0)^*\). For bounded \(x\),
+apply \eqref{eq:bounded-transport-4} twice to the path from the real lift \(k'\) by
+\(P_s x\) and \(P_u x\). Its physical starting base equals
+zero, so this path is the intrinsic \(A_x\). Consequently
+\(A_{x+k'}=A_xA_{k'}\) projectively up to
+\(O(N^{-\gamma_1})\) in operator norm. In a fixed finite
+chart cover the possible integer differences \(k'\) are
+bounded. By \eqref{eq:bounded-transport-6}, local lifts
+\(\rho_k(A_x)X\) and \(\rho_k(A_{x+k'})X\) in the same
+physical fibre therefore differ by at most
+\(C(e+r+N^{-\gamma'})\).
+
+These local lifts have uniform H\"older norm. Indeed the
+normalized finite comparisons of bounded paths have
+parameter derivative at most \(Ce^{CJ}\): the exact
+fractional-chart one-step matrix is a translated finite
+Fourier kick times the fixed linear matrix, with parameter
+derivative uniformly bounded by Duhamel. Composition
+derivatives bring at most exponential factors from
+\(B^{\pm j}\), and the intervening matrices are unitary.
+The geometric operator tails are \(O(\lambda^{-J})\)
+uniformly on bounded real lifts, so choosing \(J\) proportional
+to the logarithm of reciprocal base distance yields a
+uniform positive H\"older exponent. The fixed tensor
+representation preserves this estimate.
+
+Choose a fixed smooth local partition of unity \(\chi_i\)
+with bounded chart lifts \(x_i(\xi)\), and define
+\[
+ F_X(\xi)=\sum_i\chi_i(\xi)\rho_k(A_{x_i(\xi)})X .
+\]
+This is a continuous physical section with uniform local
+H\"older norm and differs from every active unit local lift
+by \(O(e+r+N^{-\gamma'})\). Exact covariance
+\(V_xA_x=A_{Bx}U_0\) holds in real-lift conventions; \(Bx\)
+stays in a fixed bounded region for these charts. Comparing
+it to any active lift of \(B\xi\) by the bounded-integer
+estimate and using the common-phase residual proves \eqref{eq:bounded-transport-2}.
+The same linear lift works for the entire fixed family.
+\end{proof}
+
+In particular, choose the actual polynomial one-matrix
+holonomy frame of accuracy \(N^{-D}\). Its positive
+depolarizing twirl and partial trace imply for every
+one-leg marginal \(\rho_i\) of \(X\)
+\[
+ \|\rho_i-I/N\|_1
+ \le C\sup_{|l|\le C_DN^{K_D}}\|(R_l-I)X\|+CN^{-D}.
+\]
+Thus the common phase defect \(o((\log N)^{-2})\) and the
+two fixed anchor defects \(o((\log N)^{-1})\) imply scalar
+one-leg marginals without a separate frame hypothesis.
+A complete one-matrix frame is not, in general, a
+higher-degree unitary design. Accordingly neither this
+consequence nor the global approximate section yields a
+uniform higher-degree common-charge gap or an evaluation
+of the unmonitored Heisenberg trace.
+
+
+\paragraph{Application to individual Schur vectors of the hard aperture.}
+For a fixed balanced degree \(k\) satisfying the physical hard cutoff
+separation and nonlinear no-wrap buffer (in particular \(k=1,2\)), let
+\(D_k=P_G^{(k)}Q_kP_G^{(k)}\)
+be the actual broad hard ordinary total-residue compression. Fix
+\(a>0\) and let \(\{x_i\}\) be an orthonormal Schur basis of its
+generalized invariant subspace with diagonal entries
+\(|z_i|\ge 1-N^{-a}\). Put \(\zeta_i=z_i/|z_i|\). Each basis
+vector, regardless of nonnormality of the compression, satisfies
+\begin{equation}
+ \|(Q_k-\zeta_i I)x_i\|^2=2(1-|z_i|)\le2N^{-a}.
+ \label{eq:hard-schur-transport-3}
+\end{equation}
+This uses \(x_i\in\operatorname{ran}P_G^{(k)}\), the exact norm
+of the unitary \(Q_k\), and the diagonal Schur identity
+\(\langle x_i,Q_kx_i\rangle=z_i\).
+
+The separated hard holonomy cutoff and deterministic anchor
+inequality from the hard Green power proof extend to this
+balanced degree under that buffer: the ordinary total-residue harmonics commute
+exactly, the positive coherent product quantization is a
+compression of scalar multiplication, and the subcritical
+operator character comparison is valid in this fixed degree.
+Choose \(J=\lfloor c_0\log N\rfloor\) with sufficiently small
+fixed \(c_0>0\) that the transported Fourier windings of the
+cutoff stay strictly subcritical in operator norm. For such
+dates the real symbol \(b(L^ju_h)\) has a H\"older norm bounded
+by \(N^{C c_0}\); the mollified ordinary Weyl product and
+anti-Wick comparison of its square therefore have a fixed
+inverse-power error after choosing the physical smoothing
+exponent and then \(c_0\) sufficiently small. The positive
+cutoff union and fixed-character Jensen inequality give,
+for every unit tensor \(Y\),
+\begin{equation}
+ \sum_{v=(7,0),(0,1)}
+       \|(\rho_k(W_v)-I)Y\|^2
+ \le C(\lambda^{-2J}+JN^{-\gamma})
+                        +C\sum_{|j|\le J}\|B_{N,j}Y\|^2. \label{eq:hard-schur-transport-4}
+\end{equation}
+Indeed outside the union of the tested total excursions,
+the uniquely lifted nonlinear total is bounded by
+\(C\lambda^{-J}\) by its two signed endpoint bounds; each
+fixed character deficit is then \(O(\lambda^{-J})\) in
+modulus. The squared cutoff comparison bounds the probability
+of the exceptional union in the positive product frame.
+
+For \(Y=x_i\), exact signed unitary telescoping in \eqref{eq:hard-schur-transport-3} gives
+\(\|Q_k^jx_i-\zeta_i^jx_i\|\le C|j|N^{-a/2}\).
+Since \(x_i\) is retained by the physical hard projection,
+\(\|B_Nx_i\|\le CN^{-\gamma_0}\) by the separated cutoff.
+Thus
+\[
+ \|B_{N,j}x_i\|\le CN^{-\gamma_0}+C|j|N^{-a/2}.
+\]
+Substitution in \eqref{eq:hard-schur-transport-4} shows that the two fixed anchor defects
+of every such Schur vector are \(O(N^{-\gamma_a})\) for
+some fixed \(\gamma_a>0\), uniformly in \(i\). The full
+polynomial winding bridge now gives for every fixed \(K\)
+\[
+ \sup_i\sup_{|l|\le N^K}\|(R_l-I)x_i\|
+                         \le C_{a,K}N^{-\gamma_a'}
+\]
+with a possibly smaller positive exponent. The polynomial
+one-matrix frame estimate in turn makes every individual
+one-leg marginal of every \(x_i\) approach \(I/N\) at a
+fixed inverse-power rate.
+
+This application is stronger than uniformization only of the
+normalized projection density on the generalized invariant
+subspace. It does not assert uniform common-phase residual for
+arbitrary linear combinations of the Schur vectors, whose
+phases may differ. In degree two the previously established
+sparse spectral support and operator-Schmidt delocalization
+criteria are consequently applicable to each of these actual
+near-unit Schur vectors without a separate marginal hypothesis.
+No reduction of their multiplicity to the permutation dimension
+is implied.
+
+
+\noindent\mbox{BGS-TRACE-1320}.
+\BgsSource{mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md}{Proof and scope}.

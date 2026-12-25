@@ -108,10 +108,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[Collision-conditioned pointwise physical packet bounds](mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md).** A quartically controlled graph Lyapunov gap and exact positive moving caps give pointwise, arbitrary-order hard-aperture packet control. [Superlinear holonomy centrality](mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) shows a complete actual one-design must place almost all weight past a strictly superlinear winding corridor. [Adaptive actual hard Green count](mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) removes the fixed derivative-margin exponent for the monitored powers. [Sharp native one-copy expander gap](mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) also gives the matching logarithmic mixing order and a constructive fixed-map canonical readout. [Complete one-copy broad Green mixing and canonical second-trace renewal](mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) now eliminate all long consecutive inner dwells from the original signed second trace. The full outside-heavy canonical cancellation remains open.
 
+**[Strictly subcubic actual hard Green rank](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md).** The complete native broad four-leg compression has algebraic and singular rank and nuclear norm bounded at strictly subcubic order. [Complete signed occupancy deletion](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) removes almost-all-inside histories from the original canonical second trace regardless of fragmentation. [Full polynomial winding access](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) follows from the fixed common clock and two fixed anchors, with no prior marginal hypothesis. The remaining outside-heavy contribution is still open.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1381 registered claims; latest TRACE: BGS-TRACE-1317.**
-Proved at stated scope: 1289; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1384 registered claims; latest TRACE: BGS-TRACE-1320.**
+Proved at stated scope: 1292; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -121,6 +123,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1320](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | Operator-norm bounded real transport flatness and full polynomial winding access | proved |
+| [BGS-TRACE-1319](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | Complete signed high-inside occupancy deletion for the original canonical second trace | proved |
+| [BGS-TRACE-1318](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | Strictly subcubic true broad Green rank by square-root marginal uniformization | proved |
 | [BGS-TRACE-1317](mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) | Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal | proved |
 | [BGS-TRACE-1316](mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | Sharp native one-copy quantum expander gap and short-word canonical readout | proved |
 | [BGS-TRACE-1315](mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank | proved |
@@ -134,9 +139,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1307](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | Exact signed additive collision pressure and scarcity of coherent near-charge states | proved |
 | [BGS-TRACE-1306](mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | Growing spectral-coordinate support delocalization | proved |
 | [BGS-TRACE-1305](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling | proved |
-| [BGS-TRACE-1304](mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md) | Scalar critical holonomy and a positive-power supercritical character corridor | proved |
-| [BGS-TRACE-1303](mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md) | Critical-winding coherent holonomy tails beyond half-Ehrenfest time | proved |
-| [BGS-TRACE-1302](mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md) | Operator-Schmidt delocalization for arbitrary common-charge near invariance | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -108,10 +108,12 @@ $$
 
 **[Поточечные оценки физических пакетов при аддитивных столкновениях](mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md).** Графовое давление сохраняет щель показателя Ляпунова; положительные движущиеся срезки дают контроль высших моментов и жёсткой апертуры. [Сверхлинейная центральность голономий](mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) требует от полного физического дизайна почти всю массу за сверхлинейным масштабом. [Адаптивная оценка физического Green-оператора](mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) убирает фиксированную потерю показателя для контролируемых степеней. Полный фиксированный канонический предел открыт.
 
+**[Строго субкубическая оценка настоящего Green-оператора](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md).** Алгебраический и сингулярный ранг полной широкой четырёхфакторной компрессии строго субкубичен. [Полное знаковое исключение внутренней занятости](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) действует на исходный второй след независимо от фрагментации. [Полиномиальный набор намоток](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) извлекается из общего времени и двух фиксированных якорей без гипотезы о маргиналях. Внешне-доминантный остаток открыт.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1381 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1317.**
-Доказано в заявленном объёме: 1289; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1384 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1320.**
+Доказано в заявленном объёме: 1292; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -121,6 +123,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1320](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | Operator-norm bounded real transport flatness and full polynomial winding access | proved |
+| [BGS-TRACE-1319](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | Complete signed high-inside occupancy deletion for the original canonical second trace | proved |
+| [BGS-TRACE-1318](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | Strictly subcubic true broad Green rank by square-root marginal uniformization | proved |
 | [BGS-TRACE-1317](mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) | Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal | proved |
 | [BGS-TRACE-1316](mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | Sharp native one-copy quantum expander gap and short-word canonical readout | proved |
 | [BGS-TRACE-1315](mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank | proved |
@@ -134,9 +139,6 @@ $$
 | [BGS-TRACE-1307](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | Exact signed additive collision pressure and scarcity of coherent near-charge states | proved |
 | [BGS-TRACE-1306](mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | Growing spectral-coordinate support delocalization | proved |
 | [BGS-TRACE-1305](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling | proved |
-| [BGS-TRACE-1304](mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md) | Scalar critical holonomy and a positive-power supercritical character corridor | proved |
-| [BGS-TRACE-1303](mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md) | Critical-winding coherent holonomy tails beyond half-Ehrenfest time | proved |
-| [BGS-TRACE-1302](mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md) | Operator-Schmidt delocalization for arbitrary common-charge near invariance | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
