@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "0e07314f7cf0ab2675b83132cb183fe594237953cca0719e7cd6180ded6dcf76",
+  "registry_sha256": "5e83aadd7be5df66ed9ce4a00ee255d60b76d77585cf553b7143bd0dc86e1b9b",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1482,
-    "claim_sources": 1249,
-    "claims_with_prose_locator": 1336,
-    "claims_with_primary_source_breadcrumb": 576,
+    "claims": 1484,
+    "claim_sources": 1251,
+    "claims_with_prose_locator": 1338,
+    "claims_with_primary_source_breadcrumb": 578,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1482,
+    "claims_with_either_locator": 1484,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1753,
+    "maintained_topic_paths": 1755,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -7614,6 +7614,18 @@
         "manuscript/unified_sections/microscopic_operator_stability.tex"
       ],
       "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45565
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45571
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45579
+        },
         {
           "tex": "unified_sections/microscopic_operator_stability.tex",
           "line": 21
@@ -53397,6 +53409,85 @@
       "formalization": [],
       "registered_boundary": "The good-row logarithmic-time QE estimates yield a quantitative density-one set with bad fraction O(L^{-1/6}) and column mean-drift error O(L^{-1/12}), L proportional to log N. Relative positive Poisson transfer holds for c_N much larger than L^{-1/12}+sL; compensated trace transfer for balanced and good selected pairs reaches gamma up to a fixed subthreshold multiple of log log N at s=gamma/N. This does not meet the strong-noise mixing threshold and does not provide a complete unmarked count.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1419",
+      "state": "proved",
+      "title": "Planck phase stability, microscopic crowding, and spectral perturbation obstructions",
+      "source": "mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45581
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45582
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-115",
+        "BGS-TRACE-116",
+        "BGS-TRACE-1387",
+        "BGS-TRACE-1388",
+        "BGS-TRACE-1410",
+        "BGS-TRACE-1414",
+        "BGS-TRACE-1415",
+        "BGS-TRACE-1416",
+        "BGS-TRACE-1418"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Weighted microscopic occupancy gives deterministic Planck stability for matched phase shifts and near-isometric relative angular transport. Conditional actual parameter stability uses quantitative generator QE; low trace-norm perturbations admit the stated unconditional stability scale. The positive Abel law characterizes average crowding up to fixed constants but the required full noisy Abel upper is open. Phase-only lattice rounding preserves all original eigenvectors yet O(K/N) nonnative perturbations can yield V at least cK; a separate macroscopically uniform comparison with bounded V shows instability even under smooth o(1/N) shifts without local crowding. Neither comparison is the original map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1420",
+      "state": "proved",
+      "title": "Doubled effective phase-cluster response and isolated-cluster transversality",
+      "source": "mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45964
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45965
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1411",
+        "BGS-TRACE-1412",
+        "BGS-TRACE-1416",
+        "BGS-TRACE-1417",
+        "BGS-TRACE-1419"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_quantitative_double_rank_phase_cluster_transversality/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any diagonal phase twist of a flat unitary, a spectral arc projection of rank k much larger than N sqrt(p) has at least (2-o(1))k effective real phase-response singular directions with an explicit singular threshold. For an entire isolated cluster this gives a dimension-uniform nonlinear local Gaussian small-ball estimate and a Haar phase-torus volume estimate under an isolation collar. The arbitrary-subcluster case without collar, full inverse determinant and original unmarked BGS remain open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -56816,6 +56907,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1419"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md",
       "topics": [
         "fixed-map"
@@ -58723,6 +58823,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1380"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1420"
       ]
     },
     {

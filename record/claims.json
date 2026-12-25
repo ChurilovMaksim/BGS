@@ -37670,6 +37670,61 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1419",
+      "title": "Planck phase stability, microscopic crowding, and spectral perturbation obstructions",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md",
+      "dependencies": [
+        "BGS-TRACE-115",
+        "BGS-TRACE-116",
+        "BGS-TRACE-1387",
+        "BGS-TRACE-1388",
+        "BGS-TRACE-1410",
+        "BGS-TRACE-1414",
+        "BGS-TRACE-1415",
+        "BGS-TRACE-1416",
+        "BGS-TRACE-1418"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of Fourier kernel decay and dyadic occupancy, weighted derivative and relative distortion bounds, actual QE velocity conditional estimate, exact phase lattice rounding and smooth cluster counterexample, and positive Abel comparison. Root derived both perturbation constructions; existing earlier microscopic stability results are explicitly retained.",
+      "evidence": [
+        "evidence/research/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Weighted microscopic occupancy gives deterministic Planck stability for matched phase shifts and near-isometric relative angular transport. Conditional actual parameter stability uses quantitative generator QE; low trace-norm perturbations admit the stated unconditional stability scale. The positive Abel law characterizes average crowding up to fixed constants but the required full noisy Abel upper is open. Phase-only lattice rounding preserves all original eigenvectors yet O(K/N) nonnative perturbations can yield V at least cK; a separate macroscopically uniform comparison with bounded V shows instability even under smooth o(1/N) shifts without local crowding. Neither comparison is the original map.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1420",
+      "title": "Doubled effective phase-cluster response and isolated-cluster transversality",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md",
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1411",
+        "BGS-TRACE-1412",
+        "BGS-TRACE-1416",
+        "BGS-TRACE-1417",
+        "BGS-TRACE-1419"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of elementary leverage-normalized Gram truncation, spectral compression bound, effective singular values, dimension-uniform Riesz-frame logarithm derivatives, convex-slice inverse chart and conditional Gaussian small-ball; no external algebraic theorem required. Global isolated-collar Haar smoothing checked separately.",
+      "evidence": [
+        "evidence/research/native_quantitative_double_rank_phase_cluster_transversality/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For any diagonal phase twist of a flat unitary, a spectral arc projection of rank k much larger than N sqrt(p) has at least (2-o(1))k effective real phase-response singular directions with an explicit singular threshold. For an entire isolated cluster this gives a dimension-uniform nonlinear local Gaussian small-ball estimate and a Haar phase-torus volume estimate under an isolation collar. The arbitrary-subcluster case without collar, full inverse determinant and original unmarked BGS remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

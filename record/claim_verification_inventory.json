@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e1f60fa690368514db0c52be5c9521dc9adf0c27",
+  "source_blob_sha": "5c5e81ca2ca46e6517213b7813526ab5931e2e97",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47130,6 +47130,62 @@
       "boundary": "The good-row logarithmic-time QE estimates yield a quantitative density-one set with bad fraction O(L^{-1/6}) and column mean-drift error O(L^{-1/12}), L proportional to log N. Relative positive Poisson transfer holds for c_N much larger than L^{-1/12}+sL; compensated trace transfer for balanced and good selected pairs reaches gamma up to a fixed subthreshold multiple of log log N at s=gamma/N. This does not meet the strong-noise mixing threshold and does not provide a complete unmarked count.",
       "evidence": [
         "evidence/research/native_quantitative_weak_gaussian_relative_poisson_corridor/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1419",
+      "title": "Planck phase stability, microscopic crowding, and spectral perturbation obstructions",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Weighted microscopic occupancy gives deterministic Planck stability for matched phase shifts and near-isometric relative angular transport. Conditional actual parameter stability uses quantitative generator QE; low trace-norm perturbations admit the stated unconditional stability scale. The positive Abel law characterizes average crowding up to fixed constants but the required full noisy Abel upper is open. Phase-only lattice rounding preserves all original eigenvectors yet O(K/N) nonnative perturbations can yield V at least cK; a separate macroscopically uniform comparison with bounded V shows instability even under smooth o(1/N) shifts without local crowding. Neither comparison is the original map.",
+      "evidence": [
+        "evidence/research/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1420",
+      "title": "Doubled effective phase-cluster response and isolated-cluster transversality",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any diagonal phase twist of a flat unitary, a spectral arc projection of rank k much larger than N sqrt(p) has at least (2-o(1))k effective real phase-response singular directions with an explicit singular threshold. For an entire isolated cluster this gives a dimension-uniform nonlinear local Gaussian small-ball estimate and a Haar phase-torus volume estimate under an isolation collar. The arbitrary-subcluster case without collar, full inverse determinant and original unmarked BGS remain open.",
+      "evidence": [
+        "evidence/research/native_quantitative_double_rank_phase_cluster_transversality/README.md"
       ],
       "verifiers": [],
       "formalization": [],
