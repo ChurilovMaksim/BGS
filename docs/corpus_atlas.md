@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1755 maintained proof notes; 10 topic views; 1484 core claim IDs.**
+**1758 maintained proof notes; 10 topic views; 1487 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1392 |
+| proved | 1395 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1553 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1556 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -472,6 +472,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |
 | [Full microscopic-total relative annulus contraction, including all center-difference scales](../mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | `BGS-TRACE-1273` (proved) |
 | [Complete microscopic-total compressed signed trace has subpower size](../mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md) | `BGS-TRACE-1279` (proved) |
+| [Global phase-torus multiscale volume and inverse determinant boundary power](../mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md) | `BGS-TRACE-1423` (proved) |
 | [Full-aperture nonstationary hard and soft Planck energy-difference monitors](../mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md) | `BGS-TRACE-1402` (proved) |
 | [Full quantum-corrected homoclinic phase representation: exponential-window physical bridge and exact Haar law](../mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | `BGS-TRACE-1250` (proved) |
 | [Full radial and sharp pair stability under primitive loop deletion](../mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | `BGS-TRACE-1148` (proved) |
@@ -611,6 +612,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Primitive-action rephasing obstruction preserving the actual matched W6 sector, finite determinant and exact native pressure prefix](../mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md) | `BGS-TRACE-1223` (proved) |
 | [Literal primitive signed mixed hard Fejér contrast: levels 25 through 27](../mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md) | `BGS-TRACE-1001` (proved) |
 | [Principal caustic insertion and rigorous removal of secondary packets](../mathematics/fixed-map/native_principal_caustic_packet_c4_reduction.md) | `BGS-TRACE-1029` (proved) |
+| [Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes](../mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md) | `BGS-TRACE-1421` (proved) |
 | [A finite signed certificate for the projected central sector of the fixed-strength tower (BGS-TRACE-995)](../mathematics/fixed-map/native_projected_central_signed_tower.md) | `BGS-TRACE-995` (proved) |
 | [Exact projective phase independence on the native 41-power tower](../mathematics/fixed-map/native_projective_phase_independence.md) | `BGS-TRACE-1005` (proved) |
 | [Punctured positional hard tubes at three original fixed-map levels](../mathematics/fixed-map/native_punctured_hard_positional_tube.md) | `BGS-TRACE-998` (proved) |
@@ -641,6 +643,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal positive stationary weight inside the microscopic color Schur resolvent](../mathematics/fixed-map/native_schur_positive_stationary_mass.md) | `BGS-TRACE-1125` (proved) |
 | [Exact triangular high-clock response of the matched prefix Toeplitz bulk](../mathematics/fixed-map/native_seam_free_matched_prefix_box_and_toeplitz_pairing.md) | `BGS-TRACE-1224` (proved) |
 | [Native secular stability and a zero-free logarithmic collar for the half polynomial](../mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | `BGS-TRACE-1144` (proved) |
+| [Sharp microscopic crowding criterion for uniform sub-Planck phase stability](../mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md) | `BGS-TRACE-1422` (proved) |
 | [Sharp finite quantum Schatten threshold and portable Planck codimension collapse](../mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md) | `BGS-TRACE-1345` (proved) |
 | [Sharp native one-copy quantum expander gap and short-word canonical readout](../mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | `BGS-TRACE-1316` (proved) |
 | [Actual once-counted near-affine-rotation union across every time alignment and every spatial offset](../mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md) | `BGS-TRACE-1190` (proved) |

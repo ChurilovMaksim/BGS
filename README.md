@@ -104,7 +104,7 @@ The remaining issue is the distinct signed far-phase contribution of the full un
 
 ### Current scientific frontier
 
-- **Original fixed map.** [Critical modular mark removal](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) transfers the compensated marked statistic to the unmarked statistic. [Coherent interference cancellation](mathematics/fixed-map/native_uniform_all_nonidentity_genuine_permutation_certificate_exponential_decay.md) suppresses each genuine nonidentity positional permutation certificate; the [exact occupation partition](mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md) removes positional multiplicity ambiguity. The collective signed contribution of the unrestricted family is still unknown.
+- **Original fixed map.** [Critical modular mark removal](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) transfers the compensated marked statistic to the unmarked statistic. [Coherent interference cancellation](mathematics/fixed-map/native_uniform_all_nonidentity_genuine_permutation_certificate_exponential_decay.md) suppresses each genuine nonidentity positional permutation certificate; the [exact occupation partition](mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md) removes positional multiplicity ambiguity. The collective signed contribution of the unrestricted family is still unknown. [Native product trap geometry](mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md) establishes affine-line exclusion and dynamically adapted holes, but unequal multipliers obstruct Euclidean line porosity; a quantum FUP remains open.
 - **Spectral geometry and weak noise.** [Microscopic generator-window uncertainty](mathematics/fixed-map/native_microscopic_energy_window_quantum_uncertainty.md) and [full-aperture phase exclusion](mathematics/fixed-map/native_full_aperture_planck_commutator_adjacent_phase_exclusion.md) give genuine uncertainty and spectral gap estimates. [Complete noisy trace mixing](mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md) holds when $N^3\sigma^2/\log^2N\to\infty$; [positive Poisson transfer](mathematics/fixed-map/native_weak_gaussian_positive_poisson_relative_good_pair_transport.md) controls localized weak-noise spectra. Neither supplies the complete zero-noise pair count.
 - **Planck-scale phase rigidity.** [Weighted crowding stability](mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md) gives exact conditions for stable canonical statistics. Nonnative comparison spectra preserve all actual eigenvectors while perturbations at the Planck scale can change the statistic. Consequently leading eigenvector laws and approximate correspondence cannot replace quantitative control of the literal phases.
 - **Diagonal-phase ensemble.** The [annealed principal-minor theorem](mathematics/fixed-map/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free.md) controls all principal minors, including rare masks. [Fractional inverse determinant moments](mathematics/fixed-map/native_fractional_inverse_determinant_annealed_radial_bound.md) and [effective doubled-rank phase response](mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md) give partial inverse-determinant control and an isolated-cluster transversality law. These ensemble theorems do not evaluate the fixed physical phase.
@@ -114,8 +114,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1484 registered claims; latest TRACE: BGS-TRACE-1420.**
-Proved at stated scope: 1392; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1487 registered claims; latest TRACE: BGS-TRACE-1423.**
+Proved at stated scope: 1395; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -125,6 +125,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1423](mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md) | Global phase-torus multiscale volume and inverse determinant boundary power | proved |
+| [BGS-TRACE-1422](mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md) | Sharp microscopic crowding criterion for uniform sub-Planck phase stability | proved |
+| [BGS-TRACE-1421](mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md) | Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes | proved |
 | [BGS-TRACE-1420](mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md) | Doubled effective phase-cluster response and isolated-cluster transversality | proved |
 | [BGS-TRACE-1419](mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md) | Planck phase stability, microscopic crowding, and spectral perturbation obstructions | proved |
 | [BGS-TRACE-1418](mathematics/fixed-map/native_quantitative_weak_gaussian_relative_poisson_corridor.md) | Quantitative relative Poisson corridor at growing weak noise | proved |
@@ -138,9 +141,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1410](mathematics/fixed-map/native_weak_gaussian_bulk_spectral_matching_radial_large_deviation_count.md) | Weak Gaussian whole-spectrum angular matching and polynomial radial concentration | proved |
 | [BGS-TRACE-1409](mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md) | Squared logarithmic block energy observability and sharper microscopic Gaussian trace threshold | proved |
 | [BGS-TRACE-1408](mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md) | Exact global occupation positional fractional partition and controlled inverse-factorial cancellation weight | proved |
-| [BGS-TRACE-1407](mathematics/fixed-map/native_uniform_all_nonidentity_genuine_permutation_certificate_exponential_decay.md) | Uniform exponential cancellation of every genuine nonidentity positional permutation certificate | proved |
-| [BGS-TRACE-1406](mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md) | Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union | proved |
-| [BGS-TRACE-1405](mathematics/fixed-map/native_gaussian_hamiltonian_noise_complete_trace_microscopic_threshold.md) | Complete microscopic Gaussian Hamiltonian noisy trace and qualitative enhanced mixing | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

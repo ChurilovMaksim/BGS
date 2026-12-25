@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "5e83aadd7be5df66ed9ce4a00ee255d60b76d77585cf553b7143bd0dc86e1b9b",
+  "registry_sha256": "6914e38f9d06e401e53a3d647dc1d848f0bfe57b7fd6077bad427d75b9a17e47",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1484,
-    "claim_sources": 1251,
-    "claims_with_prose_locator": 1338,
-    "claims_with_primary_source_breadcrumb": 578,
+    "claims": 1487,
+    "claim_sources": 1254,
+    "claims_with_prose_locator": 1342,
+    "claims_with_primary_source_breadcrumb": 581,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1484,
+    "claims_with_either_locator": 1487,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1755,
+    "maintained_topic_paths": 1758,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -1719,6 +1719,10 @@
       ],
       "prose_locators": [
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45974
+        },
+        {
           "tex": "unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
           "line": 34
         }
@@ -1861,6 +1865,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 7
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45974
         }
       ],
       "primary_source_locators": [],
@@ -5055,7 +5063,12 @@
         "manuscript/unified_sections/selected_weighted_coefficient.tex",
         "manuscript/unified_sections/exact_homoclinic_potential.tex"
       ],
-      "prose_locators": [],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45974
+        }
+      ],
       "primary_source_locators": [],
       "editorial_locator": {
         "tex": "unified_sections/selected_weighted_coefficient.tex",
@@ -47192,6 +47205,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 15996
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45974
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46133
         }
       ],
       "primary_source_locators": [
@@ -53488,6 +53509,115 @@
       "formalization": [],
       "registered_boundary": "For any diagonal phase twist of a flat unitary, a spectral arc projection of rank k much larger than N sqrt(p) has at least (2-o(1))k effective real phase-response singular directions with an explicit singular threshold. For an entire isolated cluster this gives a dimension-uniform nonlinear local Gaussian small-ball estimate and a Haar phase-torus volume estimate under an isolation collar. The arbitrary-subcluster case without collar, full inverse determinant and original unmarked BGS remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1421",
+      "state": "proved",
+      "title": "Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes",
+      "source": "mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46159
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46160
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-006",
+        "BGS-TRACE-019",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1270"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the original nonzero-coupling Anosov map, product diagonal-avoidance sets contain no nondegenerate affine straight segment in the appropriate nonstationary stable or unstable normal charts. Dynamically adapted anisotropic rectangles have uniform line holes; literal unequal fixed-point multipliers give cusp graph tangencies that defeat Euclidean multiscale line porosity. Each trapped leafwise translation and its inverse are singular, with reciprocal expansion-ratio drift on their respective typical source sets; the native Gibbs source-area Hellinger estimate gives exponential likelihood contrast uniformly for avoiding displacements. The fixed-translation source law is not a disintegration of product area. This is native classical geometry, not a quantum fractal uncertainty estimate or an unmarked BGS conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1422",
+      "state": "proved",
+      "title": "Sharp microscopic crowding criterion for uniform sub-Planck phase stability",
+      "source": "mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46225
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46226
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1416",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1415"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every angular spectrum, the microscopic average collision cap characterizes uniform boundedness under smooth sub-Planck displacements; bounded original V gives equivalence to additive stability. The minimax lower bound c eta² C_N is realized by smooth near-isometric random-sign perturbations after grid averaging. In particular unbounded crowding permits a diverging comparison statistic with uniform o(1/N) shifts and exact eigenvectors, without asserting a counterexample for the literal fixed map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1423",
+      "state": "proved",
+      "title": "Global phase-torus multiscale volume and inverse determinant boundary power",
+      "source": "mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46536
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46537
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1417",
+        "BGS-TRACE-1420",
+        "BGS-TRACE-1412"
+      ],
+      "external_dependencies": [
+        "EXT-MILNOR-1964-BETTI"
+      ],
+      "evidence": [
+        "evidence/research/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For fixed N, diagonal phase averaging admits simultaneous arbitrarily nested angular-count volume bounds without isolation collars. The boundary inverse determinant grows at most C_{N,M}(1-r)^{-D_N}(1+|log(1-r)|)^N with D_N=O(N p^{1/12}), so the iterated normalized radial singular exponent is o(1) for flat unitary sequences. An explicit ambient Cayley and real-algebraic component bound gives a prefactor exp(C N²) and a simultaneous normalized radial exponent tending to zero when log(1/(1-r)) is much larger than N. This ultra-near-boundary scale is not Heisenberg; no fixed-radius full inverse-square subexponential pressure or original unmarked limit follows.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -57544,6 +57674,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1423"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md",
       "topics": [
         "fixed-map"
@@ -58781,6 +58920,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1421"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_projected_central_signed_tower.md",
       "topics": [
         "fixed-map"
@@ -59048,6 +59196,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1144"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1422"
       ]
     },
     {

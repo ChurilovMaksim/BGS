@@ -1,0 +1,7 @@
+# Milnor's bounded-degree component count: scoped source review
+
+J. Milnor, *On the Betti numbers of real varieties*, Proceedings of the American Mathematical Society 15 (1964), 275–280. [DOI](https://doi.org/10.1090/S0002-9939-1964-0161339-9); [published article PDF](https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Milnor1.pdf). Theorem 2, printed p. 275 (PDF p. 1), bounds the sum of Betti numbers of an affine real algebraic set in terms of the common upper polynomial degree and ambient dimension.
+
+Application in [TRACE-1423](../mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md): strict and weak polynomial inequalities are represented by real slack equations; complex coordinates are split into real and imaginary parts. The auxiliary lift has bounded degree and O(N²) real variables. Connected components of that real algebraic lift project continuously to phase-coordinate fibers, so a component that contains an isolated regular phase preimage cannot contain another phase preimage. This gives the stated exp(O(N²)) count through Milnor's bound. The selected-output Jacobian and angular dyadic volume estimates are derived in the project proof; no external semiclassical theorem or microscopic/Heisenberg limit is inferred.
+
+The original theorem, locator, source identity and application hypotheses were independently reviewed. The historical external-contract baseline is unchanged.

@@ -45963,3 +45963,575 @@ noiseless physical pin.
 
 \noindent\mbox{BGS-TRACE-1420}.
 \BgsSource{mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md}{Proof and scope}.
+
+
+\section{Rigidity and anisotropic line holes of the native product diagonal-avoidance set}
+
+Write the physical Anosov map as $F=hLh^{-1}$, where $L$ is the linear toral cat in the corresponding forward convention and $h$ is the fixed structural conjugacy. Let $\nu=(h^{-1})_*\mathrm{area}$ be the actual mixing geometric Gibbs probability in the bare coordinates. Its Hölder potential is
+\[
+  \phi(v)=-\log\Lambda_u(h(v)),
+\]
+up to a bounded Hölder coboundary, where $\Lambda_u(x)>1$ is the unstable expansion in an adapted smooth metric. The analogous geometric Gibbs statement for $F^{-1}$ uses the inverse stable expansion. These are the fixed-model conjugacy and geometric-pressure inputs (BGS-FM-001, BGS-FM-006 and the weighted periodic equidistribution input to BGS-TRACE-019). We use the native nonzero Fourier coefficients $\widehat\nu(e_1),\widehat\nu(e_2)$ proved by the two-coordinate first-variation calculation in the affine normalizer proof and the rational correspondence rigidity argument, Section 1 (the former is a proof dependency of BGS-TRACE-1249). Since $e_1,e_2$ form an integral basis, the translation stabilizer of $\nu$ is trivial. Finally, the literal four distinct fixed-point multipliers follow from the exact trace certificate (7) in BGS-FM-001. These inputs concern the fixed nonzero coupling, not a linear comparison model.
+
+For fixed $r>0$ define the compact product survivor
+\[
+ K(r)=\{(x,y):d(F^jx,F^jy)\ge r,\ j\in\mathbb Z\}.
+\]
+Let $K_+(r)$ and $K_-(r)$ impose the same condition at only $j\ge0$ and $j\le0$, respectively. Product stable and unstable leaves below are equipped with nonstationary affine normal coordinates, defined in the proof.
+
+\begin{theorem}[Native line exclusion and finite-time dynamical line holes]
+\label{thm:native-product-trap-line-exclusion}
+For every $r>0$, the set $K(r)$ contains no nondegenerate affine line segment in a product unstable or stable normal chart. The same holds for $K_+(r)$ on unstable and $K_-(r)$ on stable product leaves.
+
+Fix a small uniform local chart radius $a_0>0$ and a length $\ell_0\in(0,a_0)$. There are $J_0<\infty$ and $\eta>0$, independent of the base and expansion scale, with the following property. Put
+\[
+ D_n(x,y)=\operatorname{diag}\big(\Lambda_n(x),\Lambda_n(y)\big),
+ \qquad \Lambda_n(x)=\prod_{j=0}^{n-1}\Lambda_u(F^jx).
+\]
+On the rectangle $D_n(x,y)^{-1}[-a_0,a_0]^2$, every affine segment whose image under $D_n(x,y)$ has length $\ell_0$ has a point centered in an ellipse of semiaxes $\eta/\Lambda_n(x)$, $\eta/\Lambda_n(y)$ disjoint from the survivor of dates $0,\ldots,n+J_0$. The ellipse lies in the enlarged dynamical chart. There is an identical inverse-time assertion on stable product leaves. Thus fixed-length affine segments have uniform holes after dynamical, independently varying anisotropic rescaling.
+\end{theorem}
+\begin{proof}
+\textit{Normal charts.} The actual lifted unstable leaves are oriented in fixed narrow cones about the linear irrational eigenvector. On such a leaf use oriented physical arclength $d\ell$ and define
+\[
+ \rho_x(y)=\prod_{k\ge1}
+       \frac{\Lambda_u(F^{-k}x)}{\Lambda_u(F^{-k}y)},\qquad
+ H_x(y)=\int_x^y\rho_x(z)\,d\ell(z).
+\]
+The logarithms of the factors form a convergent sum on each finite leaf arc by Hölder continuity and inverse-time contraction, uniformly on local plaques of fixed bounded arclength. Hence the density is positive and jointly continuous there, bounded above and below uniformly, with $\rho_x(x)=1$. The exact identities are
+\[
+ H_{Fx}(Fy)=\Lambda_u(x)H_x(y),\qquad
+ H_{x'}(z)=\frac{H_x(z)-H_x(x')}{\rho_x(x')}.
+\]
+The first follows from $\rho_{Fx}(Fy)=\Lambda_u(x)\rho_x(y)/\Lambda_u(y)$ and arclength expansion; the second from the quotient of the products. Iteration of the first, using a uniform nonzero local range and uniform expansion, gives the entire real range of $H_x$ along the completed leaf. Its inverse $\psi_x$ depends jointly continuously on the base and local argument and is uniformly comparable to physical arclength on fixed local intervals. In particular affine lines in product normal coordinates remain affine under dynamics and recentering. The inverse-map construction gives stable coordinates.
+
+Long physical unstable arcs are uniformly dense in the torus. Indeed the identity-homotopic structural conjugacy has bounded lift displacement and maps bare linear unstable leaves onto the physical leaves. The oriented cone condition implies that long physical arcs have long net projection along the bare unstable eigenvector. Comparing lifted endpoints by the bounded conjugacy displacement implies that their corresponding bare arcs are long. Every sufficiently long irrational linear segment is dense to any prescribed accuracy, uniformly in its start, and uniform continuity of $h$ transfers this assertion. The same argument applies to stable leaves.
+
+\medskip
+\noindent\textit{Constant bare difference along paths.}
+Uniform continuity of $h$ gives $\epsilon>0$ such that
+\[
+ (x,y)\in K(r)\ \Longrightarrow\
+ \delta=h^{-1}y-h^{-1}x\in
+ D_\epsilon=\{\delta:d(L^j\delta,0)\ge\epsilon,\ j\in\mathbb Z\}.
+\]
+The compact invariant set $D_\epsilon$ contains no nonconstant continuous path. Otherwise take a nonconstant compact subpath in one small bare coordinate chart and lift it to $\mathbb R^2$. Its stable or unstable coordinate projection is a nondegenerate interval. In the unstable case $L^n$ expands that interval to unbounded length and contracts the transverse width to zero. Since every projected unstable coordinate in the interval is attained, the image path approximates a long straight unstable segment with error tending to zero. These segments are uniformly dense on the torus, contradicting the closed invariant set's exclusion of zero. Use $L^{-n}$ if the stable projection is nonconstant instead. Thus along any continuous path in $K(r)$ the bare difference is constant. Such a path lies on the graph of
+\[
+ R_\delta=h\,\mathrm{trans}_\delta\,h^{-1},\qquad \delta\in D_\epsilon.
+\]
+No nondegenerate path in this graph can have one coordinate constant.
+
+\medskip
+\noindent\textit{A line would give uniform affine Jacobian ratios.}
+Suppose a nondegenerate affine unstable segment were in $K(r)$. Recenter to write it as $(\psi_x(t),\psi_y(kt))$, $|t|\le t_0$, with $k\ne0$ by the path assertion. Its fixed bare difference is $\delta\in D_\epsilon$. At forward date $n$ the image remains affine, is contained in $K(r)$, and lies on the graph of $R_{\delta_n}$ with $\delta_n=L^n\delta$. Both arcs expand uniformly. The image of the original central half, $|t|\le t_0/2$, therefore has each coordinate deep inside the respective full image arc: its arclength distance to both endpoints tends uniformly to infinity. Its first-coordinate arc is uniformly dense.
+
+All recentered slopes along these central halves for sufficiently large $n$ have absolute value between fixed $0<c_*<C_*<\infty$. Otherwise take recentered slopes tending to zero or infinity. Both arcs extend beyond fixed local intervals around the centers by the preceding interior property. For a slope tending to zero, a fixed source interval has shrinking target image: compactness of the paired centers and joint chart continuity yield a nondegenerate limit path in the closed $K(r)$ with second coordinate constant. For infinite slope use a fixed target interval instead. Each contradicts constant bare difference on paths.
+
+Let $\Omega=\omega_L(\delta)$ be the compact forward limit set, invariant in both directions and contained in $D_\epsilon$. For any $\delta_*\in\Omega$, take $n_j\to\infty$ with $\delta_{n_j}\to\delta_*$. For any given $x'$ choose central-half first-coordinate points $x_j'\to x'$ by uniform density. Their partners $R_{\delta_{n_j}}x_j'$ tend to $y'=R_{\delta_*}x'$. Recenter both charts and pass to a converging subsequence of slopes $k'_j\to k'$, using the uniform two-sided slope bound. A fixed local interval $|t|\le t_*$ is inside both full arcs for all large $j$, since $|k'_j|\le C_*$ and both centers are deep in the arcs. Passing to the limit gives the exact local affine relation
+\[
+ R_{\delta_*}\psi_{x'}(t)=\psi_{R_{\delta_*}x'}(k't),
+ \qquad |t|\le t_* .
+\]
+Here $|k'|\in[c_*,C_*]$, and uniqueness follows from injectivity of the local chart. It follows for every $\delta_*\in\Omega$ and every $x'$ that $R_{\delta_*}$ is affine along the unstable leaves in the normal charts with derivative in physical arclength bounded between $c_*$ and $C_*$ in absolute value. No transverse differentiability has been assumed.
+
+The exact covariance $F^nR_{\delta_*}=R_{L^n\delta_*}F^n$ may thus be differentiated along the unstable leaf, giving
+\[
+ \Lambda_n(R_{\delta_*}x)|D_uR_{\delta_*}(x)|
+   =|D_uR_{L^n\delta_*}(F^nx)|\Lambda_n(x).
+\]
+All derivatives of $R$ lie in the same uniform bounds because $\Omega$ is invariant. Consequently the Birkhoff sums of $\phi$ at $v$ and $v+\delta_*$ differ by at most a fixed constant, uniformly over starts and lengths of signed time intervals. A fixed bounded coboundary in the Gibbs potential only adds uniformly bounded endpoints.
+
+\medskip
+\noindent\textit{Gibbs domination contradicts the actual translation stabilizer.}
+Take sufficiently small fixed Bowen radius $r_0$ in the bare adapted eigenframe sup norm, with $(1+\lambda)r_0$ less than the shortest nonzero lattice norm and $\lambda>1$ the bare unstable eigenvalue. The two-sided Bowen boxes $B_n(v)$ at dates $[-n,n]$ are exactly squares of radius $r_0\lambda^{-n}$ in the adapted coordinates. Indeed the small successive lifts are consistent by the chosen radius, and both endpoint expansion constraints give the indicated sides. These boxes translate exactly. The usual fixed-radius Gibbs bounds, applied to the just-proved bounded two-sided potential-sum differences, yield
+\[
+ C^{-1}\nu(B_n(v))\le \nu(B_n(v+\delta_*))\le C\nu(B_n(v)).
+\]
+The Gibbs bounds also give $\nu(B_{n-1}(v))/\nu(B_n(v))\le C'$ uniformly, since only two bounded potential terms are added. Comparison therefore holds at all sufficiently small adapted square radii by monotonicity. Adapted square balls in fixed linear local charts form a standard differentiation basis for Radon measures; equivalently one may sum comparable enclosed and enclosing adapted balls over small grid cells using the preceding doubling. Hence $(\mathrm{trans}_{\delta_*})_*\nu=f\nu$ with bounded density $f$ (comparison for the opposite sign follows by changing the center).
+
+For any continuous $a$, mixing and $L^1$ approximation of $f$ give $\int a\circ L^n f\,d\nu\to\int a\,d\nu$. Since $\nu$ is invariant and $L^n\mathrm{trans}_{\delta_*}=\mathrm{trans}_{L^n\delta_*}L^n$, it follows that $(\mathrm{trans}_{L^n\delta_*})_*\nu\rightharpoonup\nu$. Every accumulation point of $L^n\delta_*$ preserves $\nu$ by weak continuity of translations. The native trivial translation stabilizer forces that point to be zero, contrary to $\Omega\subset D_\epsilon$. This proves the full-trap unstable assertion. The identical inverse-time argument uses the same measure and its inverse-map geometric potential and gives the stable assertion.
+
+\medskip
+\noindent\textit{One-sided survivors and anisotropic scales.}
+If a nondegenerate affine segment were in $K_+(r)$, its forward iterates remain affine and at least one coordinate arc grows without bound. Recenter their midpoints, rescale the longer coordinate as the line parameter, and select fixed short affine subsegments. Compactness of centers and unit line directions gives a nondegenerate locally affine limiting segment. The $n$th iterate of an original one-sided surviving segment avoids the hole on every date $j\ge-n$. Thus the limit lies in $K(r)$, a contradiction. The past/stable statement follows by inversion.
+
+For fixed local segment length $\ell_0$ the family of segments in the closed chart square $[-a_0,a_0]^2$ is compact, with the charts defined on $[-2a_0,2a_0]^2$. If arbitrarily long finite survival were possible, a limiting segment would be contained in $K_+(r)$. Hence a single finite horizon $J_0$ suffices uniformly. The minimum distance of paired orbit points over the segment and dates $0,\ldots,J_0$ is continuous in the compact segment family and strictly below $r$ for every segment; its maximum is strictly below $r$. Uniform chart and finite-time continuity now give a fixed $\eta$-ball around an escaping point, wholly in the enlarged chart and disjoint from finite survival. This assertion is macroscopic.
+
+For $\Psi_{(x,y)}(t_1,t_2)=(\psi_x(t_1),\psi_y(t_2))$, exact covariance gives
+\[
+ (F^n\times F^n)\Psi_{(x,y)}(t)
+   =\Psi_{(F^nx,F^ny)}(D_n(x,y)t).
+\]
+If $I$ is an affine segment of the dynamical rectangle in the statement, apply the macroscopic assertion to $D_n(x,y)I$ in the forward chart. Its escaping point $u_*$ and hole $B(u_*,\eta)$ pull back to the center $D_n^{-1}u_*\in I$ and ellipse $D_n^{-1}B(u_*,\eta)$. Every point there enters the hole at some date $n+j$, $0\le j\le J_0$, and is therefore outside the stated finite survivor. The semiaxes and enlarged chart follow directly from the positive diagonal matrix. The stable assertion is again obtained by inversion.
+\end{proof}
+
+\begin{theorem}[Native unequal-multiplier obstruction to Euclidean line porosity]
+\label{thm:native-product-trap-cusp-obstruction}
+For all sufficiently small fixed $r>0$, the full trap $K(r)$ fails uniform Euclidean line porosity on product unstable and stable normal charts at arbitrarily small scales. This is compatible with Theorem~\ref{thm:native-product-trap-line-exclusion}.
+\end{theorem}
+\begin{proof}
+Choose two distinct bare fixed points $v_0,v_1$ and $\delta=v_1-v_0\ne0$. Then $L\delta=\delta$ modulo the torus lattice, and $R_\delta$ commutes with $F$. It has no fixed point, so by compactness
+\[
+ r_\delta=\min_x d(x,R_\delta x)>0.
+\]
+For every $0<r<r_\delta$ its entire graph lies in $K(r)$. At the physical fixed points $x=h(v_0)$, $y=h(v_1)=R_\delta x$, the unstable multipliers $\Lambda_x,\Lambda_y>1$ are unequal by the exact native fixed-point trace certificate. In their corresponding unstable normal charts set $f(t)=H_y(R_\delta\psi_x(t))$. This local continuous homeomorphism fixes zero, and commutation gives the exact relation
+\[
+ f(\Lambda_xt)=\Lambda_yf(t).
+\]
+For small nonzero $t$, choose an iterate $\Lambda_x^jt$ in a fixed compact annulus of nonzero local parameters. By continuity and injectivity $|f|$ is bounded above and below there by positive constants. Iterating the relation yields
+\[
+ |f(t)|\asymp |t|^\alpha,\qquad
+ \alpha=\log\Lambda_y/\log\Lambda_x\ne1.
+\]
+If $\alpha>1$, every point on the horizontal segment $|t|\le l$ of the product chart is within $O(l^\alpha)=o(l)$ of a trapped point $(t,f(t))$. Hence for any fixed $\nu_0>0$, no radius-$\nu_0l$ Euclidean ball centered on that segment avoids the trap when $l$ is sufficiently small. If $\alpha<1$, use the inverse parametrization and vertical segments instead. This proves failure of uniform porosity on lines. The stable counterpart follows from the same argument for the inverse map, whose inverse stable multipliers coincide with the unstable ones by area preservation.
+\end{proof}
+
+The no-line conclusion therefore cannot be substituted for the uniform isotropic line-porosity assumption in Alex Cohen's higher-dimensional fractal uncertainty theorem (\emph{Fractal uncertainty in higher dimensions}, Ann.\ of Math.\ \textbf{202} (2025), arXiv:2305.05022). The anisotropic holes here involve two expansion products depending independently on the base and the date, rather than a single fixed coordinate power law. Existing anisotropic fractal uncertainty estimates for particular fixed rescalings, such as the open-baker constructions of Jin, Zhang and Zhang~\cite{JinZhangZhang2026}, identify a possible direction but are not directly invoked for these variable dynamical rectangles. In particular neither the geometric line exclusion nor the anisotropic holes establishes a quantum broad-exterior norm gap or the complete unmarked canonical statistic.
+
+\begin{theorem}[Singular avoiding displacement maps and divergent leaf expansion ratios]
+\label{thm:native-product-trap-leaf-singularity}
+Let $\delta$ have $\inf_{n\ge0}d(L^n\delta,0)>0$. The map $R_\delta=h\,\mathrm{trans}_\delta\,h^{-1}$ restricts to a singular monotone homeomorphism on each unstable leaf in physical normal coordinates; the inverse leaf homeomorphism is also singular. At each source point $x$ where its finite derivative is zero,
+\[
+  \frac{\Lambda_n(R_\delta x)}{\Lambda_n(x)}\longrightarrow+\infty,
+\]
+and at each partner point where the inverse leaf derivative is zero the reciprocal tends to infinity. These two derivative-zero sets are full measure for their respective source and target arclength laws, not for the same law. The graph is locally rectifiable with tangent in one of the two coordinate-axis directions at arclength-almost every point in the product normal chart. Analogous statements hold for stable leaves with an inverse-time avoiding translation and backward expansion products.
+\end{theorem}
+\begin{proof}
+Uniform continuity of $h^{-1}$ implies that the entire graph of $R_\delta$ lies in $K_+(r)$ for some fixed $r>0$: its bare difference at date $n$ is $L^n\delta$. The translation preserves the bare unstable foliation and hence $R_\delta$ maps physical unstable leaves to unstable leaves. Its restriction is a locally strictly monotone homeomorphism in their real leaf parameters.
+
+At any point $(x,y)$ of this graph, set $f(t)=H_y(R_\delta\psi_x(t))$, $y=R_\delta x$, so that $f(0)=0$. Suppose its finite derivative exists at zero with value $p$. Put $a_n=\Lambda_n(x)$, $b_n=\Lambda_n(y)$, both tending to infinity. By exact covariance the image graph in the recentered forward charts has coordinates $(a_nt,b_nf(t))$. If $p\ne0$, set $t=u/\max(a_n,b_n)$ for fixed sufficiently small $|u|\le u_0$. Differentiability implies these coordinates differ uniformly by $o(1)$ from
+\[
+ \left(\frac{a_n}{\max(a_n,b_n)}u,\
+                  \frac{b_n}{\max(a_n,b_n)}p\,u\right).
+\]
+The paired centers and ratios have convergent subsequences, and the maximum ratio is one. The limiting line segment is nondegenerate because $p\ne0$. By joint chart continuity and the closedness of $K_+(r)$ it lies there, contrary to Theorem~\ref{thm:native-product-trap-line-exclusion}. Thus every finite derivative is zero. A monotone function has a finite derivative almost everywhere, proving singularity.
+
+If $p=0$ but $b_n/a_n$ is bounded along a subsequence, substitute $t=u/a_n$ instead. Then $b_nf(u/a_n)=o(1)$ uniformly on the fixed short interval, and the same limit argument gives a forbidden horizontal segment. Thus $b_n/a_n\to\infty$ at every source derivative-zero point. Exchange the two copies, noting that the inverse graph still lies in $K_+(r)$, to prove both assertions for the inverse homeomorphism.
+
+The Stieltjes measure of a monotone map has its absolutely continuous density equal to the ordinary derivative almost everywhere; hence both leaf maps have singular Stieltjes measures. In particular the pushforward of local source arclength and the target arclength are mutually singular. The locally monotone graph is rectifiable: parameterize by the sum of the two coordinate variations, making the coordinate maps Lipschitz. The variation measures of its two coordinates are mutually singular by the preceding statement, so at almost every parameter at most one of the two derivatives is nonzero. This gives the axis-tangent conclusion without any uniform Euclidean porosity inference. The inverse-time argument is identical.
+\end{proof}
+
+\begin{theorem}[Uniform exponential geometric likelihood contrast]
+\label{thm:native-product-trap-exponential-lyapunov-contrast}
+For each fixed $\epsilon>0$ there are $c,C>0$ such that for every $n\ge1$ and every bare translation $\delta$ satisfying $d(L^j\delta,0)\ge\epsilon$ for $0\le j<n$,
+\[
+ \int_{\mathbb T^2}
+    \left(\frac{\Lambda_n(x)}{\Lambda_n(R_\delta x)}\right)^{1/2}
+       d\mathrm{area}(x)\le C e^{-cn}.
+\]
+In particular the area of $\log(\Lambda_n(R_\delta x)/\Lambda_n(x))\le cn$ is at most $Ce^{-cn/2}$. For every fixed forward avoiding translation the asymptotic lower drift of the log ratio divided by $n$ is strictly positive at area-almost every source point. For the inverse correspondence there is the opposite drift relative to its own source area law, and for backward surviving translations the same theorem holds with stable inverse-time expansions.
+\end{theorem}
+\begin{proof}
+For $k=e_1,e_2$, put $z_k=\int e^{-2\pi i k\cdot v}d\nu(v)\ne0$. Compactness and the integral basis imply that for each allowed date $j$ at least one of
+\[
+ D_{j,k}=z_k(1-e^{2\pi i k\cdot L^j\delta})
+\]
+has absolute value at least a fixed $\kappa>0$. Select one $k$ good on at least $n/2$ dates, and thin them by a sufficiently large fixed spacing $M$, leaving $q\ge c_Mn$ dates for large $n$. Put
+\[
+ Z(v)=\Re\sum_{j\ \mathrm{selected}}\overline{D_{j,k}}\,
+                                 e^{-2\pi i k\cdot L^j v}.
+\]
+Under $\nu$ and $\nu'=(\mathrm{trans}_{-\delta})_*\nu$ the expectation centers differ, in this order, by $\sum_j|D_{j,k}|^2\ge \kappa^2q$. The prior affine-normalizer partner suppression proof, Section 3, supplies the equilibrium separated-time concentration estimate used before its transfer to periodic weights (the same native input to BGS-TRACE-1249): for uniformly bounded Lipschitz real observables at a sufficiently spaced list of times, centered deviations of any fixed positive size times $q$ have probability $O(e^{-c q})$. Its proof approximates the observables in the Hölder symbolic coding by fixed windows, applies relative exponential mixing to products of nonnegative functions of separated windows, and uses bounded-variable exponential moments. Under $\nu'$ the summands pull back to the same uniformly bounded Lipschitz family over $\nu$ with deterministic rotated coefficients. Thus the estimate is uniform here. The halfway event between the two centers has wrong tails exponentially small even after allowing a fixed fraction of the gap for approximation.
+
+Define $d_n(u,v)=\max_{0\le j<n}d(L^ju,L^jv)$ in the bare translation-invariant adapted metric. Choose a sufficiently small fixed radius $r_0$ with $(1+\lambda)r_0$ below the shortest nonzero lattice norm, and small enough that the oscillation of $Z$ over $d_n$-distance $r_0$ is at most $\kappa^2q/8$, by the common Lipschitz bounds. Take a finite maximal $r_0$-separated set in $d_n$, and partition the torus into its nearest-center cells $C_a$ with centers $v_a$, breaking ties measurably by index. Each cell contains the open $r_0/2$ Bowen ball and is contained in the closed $r_0$ Bowen ball at its center. They translate with exactly the same containments at center $v_a+\delta$. Fixed-radius pressure-zero Gibbs estimates (using a slightly larger radius for the outer estimate if needed) therefore give
+\[
+ \nu(C_a)\asymp e^{S_n\phi(v_a)},\qquad
+ \nu'(C_a)=\nu(C_a+\delta)\asymp e^{S_n\phi(v_a+\delta)}
+\]
+with constants independent of $n,\delta,a$. These cells also have uniformly bounded oscillation of either potential sum. Indeed in consistent small bare lifts the forward Bowen balls are rectangles of unstable radius $r_0\lambda^{-(n-1)}$ and stable radius $r_0$. Hence at date $j$ the orbit differences from the center have norm at most $Cr_0(\lambda^{-j}+\lambda^{j-(n-1)})$; summing their Hölder powers gives a uniform bound. The same argument works after any translation.
+
+Take $E$ to be the union of cells whose center lies above the halfway test threshold. The oscillation estimate leaves a fixed fraction of the center separation, so $\nu(E^c)+\nu'(E)\le Ce^{-c_0n}$. Splitting the cell Hellinger sum and using Cauchy--Schwarz gives
+\[
+ \sum_a\sqrt{\nu(C_a)\nu'(C_a)}
+  \le\sqrt{\nu(E)\nu'(E)}
+        +\sqrt{\nu(E^c)\nu'(E^c)}
+  \le C e^{-c_0n/2}.
+\]
+By the Gibbs ratios and within-cell potential-sum oscillation,
+\[
+ \int \exp\!\left(\tfrac12[S_n\phi(v+\delta)-S_n\phi(v)]\right)d\nu(v)
+   \le C\sum_a\sqrt{\nu(C_a)\nu'(C_a)}\le Ce^{-cn}.
+\]
+A fixed bounded coboundary in $\phi$ contributes only a constant endpoint factor. Using $\phi(v)=-\log\Lambda_u(h(v))$ modulo that coboundary and $h_*\nu=\mathrm{area}$ gives the claimed integral. Markov's inequality gives the failure probability, and Borel--Cantelli for each fixed avoiding translation proves the stated almost-sure drift. The inverse correspondence uses $-\delta$ and its own source law; the stable counterpart follows using the inverse map. All constants may depend on the fixed pin and avoidance radius.
+\end{proof}
+
+The exponential geometric contrast improves the leafwise singularity to a quantitative typical expansion separation. It is not an all-point expansion estimate or an uncertainty principle for variable anisotropic rectangles. In particular one cannot identify the two typical sets for the opposite correspondences or transfer the area-law drift to arbitrary entangled quantum states supported near the trap.
+
+\noindent\mbox{BGS-TRACE-1421}.
+\BgsSource{mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md}{Proof and scope}.
+
+
+\section{A minimax characterization of microscopic phase stability}
+\label{sec:minimax-crowding-phase-stability}
+
+The positive Planck stability estimates above have a converse for the entire class of allowed phase perturbations, not merely for the explicit periodic-cluster example. Let
+\(C_N=N^{-1}\sum_k n_k^2\) be the original local bin-collision cap. For every sufficiently large \(N\), every angular multiset \(\boldsymbol\theta\), and every \(0<\eta\leq\eta_0\), there is a smooth orientation-preserving circle diffeomorphism \(g\) with periodic displacement lift such that
+\begin{equation}
+ \sup_x d(g(x),x)\leq\eta/N,\qquad
+ \|g'-1\|_\infty\leq C_*\eta,\qquad
+            V_N(g(\boldsymbol\theta))\geq c_*\eta^2 C_N .
+                                                               \label{eq:minimax-crowding-lower}
+\end{equation}
+Here \(\eta_0,c_*,C_*>0\) depend only on the fixed positive clock band and weight. In the same displacement range the proved weighted matching upper bound is
+\begin{equation}
+ \sup_{\max_i d(\phi_i,\theta_i)\leq\eta/N}
+ V_N(\boldsymbol\phi)
+          \leq\big(\sqrt{V_N(\boldsymbol\theta)}
+                                  +C\eta\sqrt{C_N}\big)^2 .    \label{eq:minimax-crowding-upper}
+\end{equation}
+In particular these bounds identify the scale \(1/(N\sqrt{C_N})\) for uniform perturbation stability of bounded canonical values when the occupancy factor grows.
+
+\paragraph{Construction.}
+Choose a small constant \(h>0\) so that \(b h<1/4\) for the positive clock band \([a,b]\). Partition the circle into \(Q_N=\lceil2\pi N/h\rceil\) equal cells of width \(l_N=2\pi/Q_N\asymp h/N\), with a common offset to be selected. For each cell \(B\) take a nonnegative smooth bump \(\chi_B\leq1\), equal to one on its central half, vanishing near its boundary, and satisfying \(\|\chi_B'\|_\infty\leq C/l_N\). The translated scaled bumps are periodic and have disjoint supports.
+
+There is a choice of offset such that
+\begin{equation}
+            \sum_B\left(\sum_i\chi_B(\theta_i)\right)^2
+                                  \geq c\sum_k n_k^2 .         \label{eq:plateau-pair-offset}
+\end{equation}
+Indeed choose the offset uniformly in one cell width. For any ordered pair of angles at shorter distance \(d\leq l_N/4\), the probability that both fall in the central half of the same cell is at least \((l_N/2-d)/l_N\geq1/4\). Thus the expected left side is at least one quarter the number of such pairs. Subdivide each original bin of width \(2\pi/N\) into at most \(C_h\) pieces of diameter at most \(l_N/4\). Their internal pairs qualify, and Cauchy--Schwarz gives at least \(n_k^2/C_h\) pairs in the pieces of bin \(k\). This proves \eqref{eq:plateau-pair-offset} by choosing an offset attaining the mean lower bound.
+
+At this offset take independent signs \(\varepsilon_B=\pm1\), with equal probabilities, and set
+\[
+              G(x)=x+\frac{\eta}{N}
+                            \sum_B\varepsilon_B\chi_B(x).
+\]
+At most one bump is nonzero at any point. It follows that \(G\) has the displacement and derivative bounds in \eqref{eq:minimax-crowding-lower}, and for sufficiently small \(\eta_0\) it is strictly increasing, giving a smooth orientation-preserving circle map \(g\). For each clock \(m\) its trace satisfies the exact identity
+\[
+ \sum_i e^{imG(\theta_i)}=C_m+i\sum_B\varepsilon_B S_{m,B},
+ \qquad
+ S_{m,B}=\sum_{\theta_i\in B}e^{im\theta_i}
+                     \sin\big(m\eta\chi_B(\theta_i)/N\big),
+\]
+where \(C_m\) is the deterministic sum with cosine factors. The signs' orthogonality therefore gives
+\[
+ \mathbb E_{\varepsilon}\left|\sum_i e^{imG(\theta_i)}\right|^2
+                     =|C_m|^2+\sum_B|S_{m,B}|^2 .
+\]
+For \(aN\leq m\leq bN\), after shrinking \(\eta_0\), every sine factor is nonnegative and at least \(c_a\eta\,\chi_B(\theta_i)\). Within one cell the phases \(m\theta_i\) lie on a common lifted arc of length at most \(ml_N\leq bh<1/4\). Projection along its midpoint direction thus yields
+\[
+                    |S_{m,B}|\geq c\eta\sum_i\chi_B(\theta_i).
+\]
+By \eqref{eq:plateau-pair-offset}, the expected squared trace at each such clock is at least \(c\eta^2 N C_N\). Multiplication by the nonnegative weight, division by \(N^2\), and \(\sum_m w(m/N)\geq c_w N\) for large \(N\) give \(\mathbb E_\varepsilon V_N(g(\boldsymbol\theta))\geq c_*\eta^2 C_N\). Some deterministic sign choice achieves this bound. The upper estimate \eqref{eq:minimax-crowding-upper} is the previously proved weighted matching inequality.
+
+\paragraph{Sharp logical characterization.}
+The clock-kernel bound and the bin comparison give \(0\leq V_N(\boldsymbol\theta)\leq C_w C_N\). Hence \(C_N=O(1)\) implies bounded original canonical values and, by the positive stability theorems, vanishing canonical changes under every matched uniform \(o(1/N)\) displacement sequence or every smooth near-isometry with \(\|g_N'-1\|\to0\). Conversely if \(C_N\) is unbounded, pass to a subsequence with \(C_N\to\infty\) and take \(\eta_N=C_N^{-1/4}\) in \eqref{eq:minimax-crowding-lower}. The resulting deterministic smooth near-isometries have uniform sub-Planck displacement and divergent comparison values at least \(c_*\sqrt{C_N}\). Take the identity on discarded dimensions if needed. Thus bounded microscopic collision cap is equivalent to uniform boundedness over either of these perturbation classes. When the original canonical values are bounded, it is also equivalent to additive stability under every such perturbation sequence; the lower bound proves a divergent difference on the selected subsequence if the crowding cap fails. If the original values are unbounded, the lower estimate makes no assertion about divergence of the difference itself; uniform boundedness has already failed.
+
+More quantitatively, for divergent \(C_N\) the critical displacement amplitude \(\eta_N=C/\sqrt{C_N}\) gives arbitrary fixed lower targets by increasing the fixed constant \(C\) in \eqref{eq:minimax-crowding-lower}. Conditional on original values below a chosen target by a fixed margin, continuity in the amplitude with the chosen deterministic signs interpolates to that target. Conversely \(\eta_N\sqrt{C_N}\to0\) forces stability of bounded original values by \eqref{eq:minimax-crowding-upper}.
+
+For a simple original spectrum, exact integer nonresonance of the comparison may be enforced by an arbitrarily tiny secondary smooth correction. Its distinct output angles admit disjoint smooth bump neighborhoods. Choose individual additional angle changes sufficiently smaller than these widths times \(\eta_N\) and than \(N^{-10}\), avoiding the countable union of integer-relation hyperplanes. The secondary map and its composition with g retain the vanishing derivative discrepancy and the sub-Planck displacement. The canonical change is \(o(1)\) by the trivial trace telescope. Every original eigenvector may be retained in these spectral changes.
+
+In particular, for the actual literal simple-spectrum unitary these comparison phase deformations yield nonnative bare matrices by multiplication on the left with the inverse original kick phase. They preserve all original eigenvectors, the structural stochastic and positive Cooperon gaps, polynomial entry cap, annealed minor bound, and qualitative all-energy angular projector escape as in the lattice-rounding argument. They do not preserve the exact original bare quantization or its full holonomy and arithmetic. Conditional on the original canonical values being bounded, the sharp characterization says that stability against all arbitrarily sub-Planck phase errors is exactly the boundedness of the positive microscopic collision cap. Equivalently, by the previous positive Poisson-kernel comparison, it is the boundedness of full normalized positive noisy Abel mass at the Planck width. The requisite original bound or its failure remains open; no comparison here decides the fixed-map BGS law.
+
+\noindent\mbox{BGS-TRACE-1422}.
+\BgsSource{mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md}{Proof and scope}.
+
+
+\section{Joint phase-torus cluster volume and radial inverse power}
+\label{sec:full-phase-torus-multiscale-bound}
+
+The empty-collar restriction can be removed by an ambient algebraic
+Cayley coordinate and a finite-dimensional area argument.
+Let \(M\) be unitary of dimension \(N\), \(p=\max_{xy}|M_{xy}|^2\),
+and \(U=D(z)M\) with independent Haar diagonal phases.
+At a fixed unit center \(\lambda\), order the chord distances
+from its eigenvalues as \(0\le a_1\le\cdots\le a_N\). Set
+\[
+ D=\lceil C Np^{1/12}\rceil,\qquad
+ r(j)=\max(j,2j-D),\qquad r(0)=0
+\]
+with a sufficiently large numerical \(C\).
+There are absolute constants \(c,C'>0\) such that for
+\(R_*=cN^{-1/24}\), \(L\le N\),
+\(1\le k_1<\cdots<k_L\le N\), and
+\(0<R_1\le\cdots\le R_L\le R_*\),
+\[
+ \mathbb P_{\rm Haar}\{a_{k_j}\le R_j,\ 1\le j\le L\}
+ \le \exp(C'N^2)\prod_{j=1}^L R_j^{\,r(k_j)-r(k_{j-1})},
+ \qquad k_0=0 . \tag{1}
+\]
+Repeated radii are allowed; the event is empty if any
+\(r(k_j)>N\).
+For the positive inverse generating function
+\(B_N(t)=\mathbb E|\det(I-\sqrt t D(z)M)|^{-2}\), this yields
+\[
+ B_N(\rho^2)\le \exp(C'N^2)(1-\rho)^{-D}
+                   (2+|\log(1-\rho)|)^N,\qquad
+ 1-\rho\le R_*,\quad \rho\ge\tfrac12 , \tag{2}
+\]
+after a numerical enlargement of \(C'\).
+In particular if \(p_N\to0\),
+\[
+ \limsup_{N\to\infty}\limsup_{\rho\uparrow1}
+  \frac{\log B_N(\rho^2)}{N|\log(1-\rho)|}=0 . \tag{3}
+\]
+The same normalized quotient tends to zero simultaneously
+when \(|\log(1-\rho_N)|/N\to\infty\).
+This radial regime is exponentially narrower than the inverse
+dimension; it does not yield a Planck-radial bound,
+a uniform fixed-radius inverse estimate, or the noiseless
+physical statistic.
+
+\paragraph{Adaptive cutoffs and differential rank.}
+The elementary doubled effective-rank theorem of
+Section~\ref{sec:double-rank-phase-cluster} gives at least
+\(2m-C_0N(\delta^2+p^{1/12})\) singular directions at threshold
+\(p^{1/12}\) for the real diagonal-compression map on a spectral
+projection \(P\) of rank \(m\) and arc radius \(\delta\).
+There is also a polynomial threshold for \(m\) directions
+without the doubled-rank estimate.
+Indeed let \(d_x=P_{xx}\), restrict to \(I=\{d_x\ge\eta\}\)
+and normalize the Gram by
+\(Q_{xy}=|P_{xy}|^2/\sqrt{d_xd_y}\).
+As before \(\|Q\|\le1\), \(\operatorname{Tr}Q\ge m-N\eta\).
+With \(\eta=t=1/(4N)\), if \(q\) eigenvalues are at least
+\(t\), then
+\(m-1/4\le\operatorname{Tr}Q\le q+1/4\), so \(q\ge m\).
+Congruence and interlacing yield at least \(m\) original
+Gram eigenvalues \(\ge1/(16N^2)\).
+Thus the phase-response map has \(m\) singular values
+\(\ge1/(4N)\); the doubled estimate has at least this
+threshold as well, since \(p\ge1/N\).
+
+For \(R\le R_*\), choose a cutoff among the \(N+1\) distinct
+numbers \(c_\ell=R(1+\ell/(N+2))\), \(1\le\ell\le N+1\),
+avoiding every chord distance. This is always possible.
+On \(a_k\le R\), its spectral projection \(P\) has rank
+\(m\ge k\) with angular radius \(O(R)\).
+Since \(R_*^2=O(p^{1/12})\), there are at least
+\(r(m)\ge r(k)\) compression singular values at least
+\(1/(4N)\) by the two estimates above.
+This also excludes any impossible count \(r(k)>N\).
+
+Use the ambient partial Cayley coordinate, not a choice
+of moving eigenvector frame,
+\[
+       Z=\overline\lambda U P,\qquad
+       H=i(P-Z)(I+Z)^{-1}.
+\]
+It is the relative Hermitian Cayley matrix on
+\(\operatorname{Ran}P\), and zero on the complement.
+Thus \(\|H\|\le CR\) and \(\|H\|_{\rm F}\le C\sqrt m\,R\).
+It is analytic in phase coordinates on the open domain
+where the cutoff avoids the eigenvalues, by local spectral
+projection calculus; no quantitative cutoff gap is needed.
+
+To see the differential lower bound, differentiate
+\(H(I+Z)=i(P-Z)\) and compress on both sides by \(P\).
+Since \(P\,DP\,P=0\), \(U\) commutes with \(P\), and \(H=PHP\),
+all terms with \(DP\) vanish in this compressed equation.
+The compressed derivative of \(Z\) is
+\(i L U_P\overline\lambda\) where
+\(L=P\operatorname{diag}(h)P\) on the selected range and
+\(U_P\) is the restricted unitary.
+The scalar analytic Cayley divided difference therefore
+multiplies \(L_{ab}\) in an eigenbasis on that range by
+\[
+       \frac{2e^{i\theta_b}}
+                    {(1+e^{i\theta_a})(1+e^{i\theta_b})},
+\]
+including the continuous value at equal angles.
+Its modulus is at least \(1/2\).
+The full ambient Frobenius norm dominates the compressed
+norm, so \(DH\) has at least \(r(k)\) singular values at
+least \(1/(8N)\), uniformly at every selected phase point.
+Using an ambient output is essential: it needs no bounds
+on eigenvector-frame derivatives or on shrinking outer gaps.
+
+\paragraph{Joint derivative rows.}
+Apply this construction separately at the thresholds
+\((R_j,k_j)\), obtaining ambient Hermitian Cayley maps \(H_j\).
+Use the bounded rational half-angle phase charts
+\(z_x=\pm(1+ix_x)/(1-ix_x)\), \(|x_x|<1\),
+omitting the measure-zero chart endpoints.
+These \(2^N\) charts have bounded Haar density; their
+angular derivative factors \(2/(1+x_x^2)\) lie in \([1,2]\).
+Thus the differential lower bounds persist in the real
+coordinates \(x\).
+
+Put \(q_j=r(k_j)\), \(q_0=0\). Choose rows of the successive
+differentials in real orthonormal Hermitian coordinates.
+At step \(j\), restrict \(DH_j\) to the orthogonal complement
+of the span of the previously chosen \(q_{j-1}\) rows.
+Its intersection with the \(q_j\)-dimensional good singular
+subspace has dimension at least \(q_j-q_{j-1}\).
+Minmax and exterior Cauchy--Binet select that many new output
+rows whose projected wedge has norm at least
+\[
+ (1/(8N))^{q_j-q_{j-1}}/
+        \sqrt{\binom{N^2}{q_j-q_{j-1}}}.
+\]
+The wedge of the combined rows is the old wedge times this
+projected wedge, since subtracting components along old rows
+does not alter the product.
+A final Cauchy--Binet selection of \(q_L\) input coordinates
+gives a square Jacobian determinant of modulus at least
+\[
+              (1/(8N))^{q_L}N^{-q_L}2^{-N/2}.
+ \tag{4}
+\]
+The row and input choices are from finite lists, and can vary
+with phase without affecting this lower bound.
+There are at most \(N^{2q_L}\) output-row selections and
+\(2^N\) input subsets. Empty increments need no new rows.
+
+\paragraph{An algebraic bound on regular fibers.}
+Fix a chart, cutoffs, ranks, selected input and output
+coordinates. Treat the complementary inputs, radii, center
+and selected output values as fixed parameters.
+The map from the remaining inputs to those outputs is analytic
+on the open domain of strict cutoff separation.
+We require a bound on the number of its regular preimages
+that is uniform in the fixed parameters.
+For that purpose all spectral projections can be lifted
+using a single common ordered eigenbasis: they select initial
+segments of the same chord-distance list.
+
+Introduce an \(N\times N\) complex matrix \(W\) and unit
+eigenvalue variables \(\xi_a\), \(1\le a\le N\).
+Impose \(W^*W=I\), \(|\xi_a|^2=1\), and
+\(UW=W\operatorname{diag}(\xi_a)\).
+For the last equation clear each row's own rational denominator:
+\[
+ \pm(1+ix_x)(MW)_{x,a}
+             =(1-ix_x)W_{x,a}\xi_a.
+\]
+Its real and imaginary parts have degree at most three.
+Write \(d_a=2-2\operatorname{Re}(\overline\lambda\xi_a)\)
+and impose the ordering \(d_1\le\cdots\le d_N\).
+For cutoff \(c_j\) and rank \(m_j\), impose
+\(d_{m_j}<c_j^2<d_{m_j+1}\), omitting the second inequality
+when \(m_j=N\). Strict inequalities exclude ties across
+any cutoff; ties inside clusters are harmless.
+For \(a\le m_{\max}=\max_j m_j\) introduce real variables
+\(t_a\) through
+\[
+       t_a(1+\overline\lambda\xi_a)
+                    =i(1-\overline\lambda\xi_a).
+\]
+These specify the relative half-angle tangents uniquely,
+because the selected eigenvalues lie near \(\lambda\).
+For each of the selected output coordinates of \(H_j\) impose
+its prescribed value in
+\[
+       H_j=\sum_{a\le m_j}t_a W_{\cdot,a}W_{\cdot,a}^* .
+\]
+These output equations have real degree at most three;
+no auxiliary matrix for each cluster is required.
+
+Include the phase chart inequalities \(|x_x|<1\).
+The total number of inequalities is \(O(N+L)\);
+convert a weak inequality \(g\ge0\) to \(g-y^2=0\),
+and a strict inequality \(g>0\) to \(gy^2-1=0\),
+with one new real slack variable each.
+The resulting real affine algebraic set in the selected phase
+coordinates, common eigenbasis, eigenvalues, tangents and
+slack variables has \(O(N^2)\) real variables and bounded
+defining degrees (at most five suffices).
+All parameters are constants in these equations.
+The classical real-algebraic Betti bound
+\cite[Theorem 2]{Milnor1964Betti} gives at most
+\(d(2d-1)^{n-1}\) connected components for a real affine
+algebraic set in \(n\) variables defined by equations of degrees
+at most \(d\). Hence the lift has at most \(\exp(CN^2)\)
+components, independently of coefficient magnitudes or
+the radii.
+
+Its continuous projection onto phase coordinates is the
+entire prescribed-output fiber with the strict cutoff
+constraints: a unitary has an ordered orthonormal eigenbasis,
+and all admissible lifts give the same ambient Cayley outputs
+at a given phase point.
+Although the lift can have positive-dimensional components
+from eigenbasis gauge freedom, every regular phase-fiber
+point is isolated in that fiber by the inverse function theorem
+on the open strict-cutoff domain.
+A connected component of the lift has connected image
+and cannot contain two distinct such isolated points.
+Choosing a lift above every regular phase-fiber point thus
+bounds their number by \(\exp(CN^2)\).
+This uses only component count, not uniqueness of the lifted
+eigenbasis.
+
+\paragraph{Joint area and bin summation.}
+For the fixed selections restrict to the portion of the event
+where the Jacobian determinant has the positive lower bound
+(4). The change-of-variables area estimate in the selected
+phase coordinates bounds its measure by the reciprocal
+Jacobian bound times the regular-preimage count times the
+measure of its image.
+One may partition the regular part into countably many
+measurable pieces lying in local inverse-function neighborhoods
+and sum the ordinary change-of-variables formula; the
+preimage bound controls that sum.
+Of the output coordinates, \(q_j-q_{j-1}\) come from \(H_j\)
+and have modulus at most \(C\sqrt N\,R_j\).
+Their joint image volume is at most
+\((C\sqrt N)^{q_L}\prod_j R_j^{q_j-q_{j-1}}\).
+Integrate the bounded complementary phase coordinates and
+bounded Haar density.
+The cutoff/rank choices number at most \((N+1)^L N^L\);
+the phase charts, output rows, input subsets, reciprocal
+Jacobian lower bound and output-volume prefactor together
+cost \(\exp(O(N\log N))\).
+Combining these with the fiber bound and taking the union
+proves (1) with an \(\exp(C'N^2)\) prefactor uniform in all
+matrix entries, center and radii.
+
+For the complete inverse use the center one and set
+\(\eta=1-\rho\), with \(\rho\ge1/2\), \(\eta\le R_*\).
+The exact identity is
+\[
+ |\det(I-\rho U)|^{-2}
+       =\prod_{i=1}^N(\eta^2+\rho a_i^2)^{-1}.
+\]
+Let \(u_\ell=2^{-\ell}R_*\) and \(J\) be largest with
+\(u_J\ge\eta\).
+Partition the ordered chord distances into bins
+\((u_{\ell+1},u_\ell]\) for \(0\le\ell<J\), the bottom bin
+\([0,u_J]\), and \(a_i>R_*\).
+In a bin pattern let \(K\) be the number of small-bin distances
+and \(v_1\le\cdots\le v_K\) their assigned upper endpoints.
+On that pattern the inverse determinant is bounded by
+\(\exp(O(N\log N))\prod_{i=1}^K v_i^{-2}\):
+nonbottom distances are at least half their upper endpoints,
+\(\eta>u_J/2\), and the outer factors use
+\(R_*=cN^{-1/24}\).
+Its probability is bounded by (1) with \(k_i=i,\ R_i=v_i\);
+repeated endpoints are allowed.
+Empty patterns with impossible \(r(i)>N\) do not contribute.
+The increments \(r(i)-r(i-1)\) are one up to \(D\) and
+two thereafter. Each pattern therefore contributes at most
+\[
+ e^{C N^2}\prod_{i=1}^K v_i^{-(2-r(i)+r(i-1))}
+        \le e^{C N^2}\eta^{-\min(K,D)}
+        \le e^{C N^2}\eta^{-D}.
+\]
+There are at most \((J+2)^N\) patterns; this is bounded by
+\((C(2+|\log\eta|))^N\), proving (2).
+The simultaneous joint-volume estimate is what permits
+summing configurations with arbitrary nested approach rates
+to the angular center, rather than only isolated collapsed
+clusters.
+
+Finally a common Haar phase rotation shows
+\(B_N(\rho^2)\ge4^{-(N-1)}(1-\rho^2)^{-1}\):
+all but one determinant factors have modulus at most two,
+and the single remaining inverse-square factor has exactly
+the indicated circle integral.
+Together with \(B_N(\rho^2)\ge1\), (2) proves (3) and the
+stated simultaneous ultranear-boundary normalized exponent.
+At each fixed \(N\), positivity also bounds the cumulative
+sum of the first \(m\) bosonic coefficients by
+\(C_Nm^D(2+\log m)^N\), evaluating the generating series
+at \(t=1-1/m\).
+
+The prefactor \(\exp(CN^2)\), though dimension-uniform, is
+far too large at a fixed radius or a Planck-radial scale.
+The simultaneous result requires
+\(|\log(1-\rho_N)|\gg N\), and does not evaluate coefficients
+at \(m\asymp N\). This is an independent-phase ensemble
+theorem, not an assertion about the original physical pin.
+
+
+\noindent\mbox{BGS-TRACE-1423}.
+\BgsSource{mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md}{Proof and scope}.

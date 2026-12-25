@@ -37725,6 +37725,79 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1421",
+      "title": "Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-006",
+        "BGS-TRACE-019",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1270"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of exact conjugacy difference path rigidity, normal-chart recentering/density, uniform Jacobian ratio, translated Gibbs mass domination and trivial translation stabilizer, compactness and dynamically adapted holes, native fixed-point cusp multiplier obstruction, exact rescaling proof of singularity and native Fourier-test Gibbs/Hellinger concentration and exponential likelihood contrast. Relevant anisotropic FUP literature is contextual and its fixed-exponent constraints are explicitly not imported.",
+      "evidence": [
+        "evidence/research/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the original nonzero-coupling Anosov map, product diagonal-avoidance sets contain no nondegenerate affine straight segment in the appropriate nonstationary stable or unstable normal charts. Dynamically adapted anisotropic rectangles have uniform line holes; literal unequal fixed-point multipliers give cusp graph tangencies that defeat Euclidean multiscale line porosity. Each trapped leafwise translation and its inverse are singular, with reciprocal expansion-ratio drift on their respective typical source sets; the native Gibbs source-area Hellinger estimate gives exponential likelihood contrast uniformly for avoiding displacements. The fixed-translation source law is not a disintegration of product area. This is native classical geometry, not a quantum fractal uncertainty estimate or an unmarked BGS conclusion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1422",
+      "title": "Sharp microscopic crowding criterion for uniform sub-Planck phase stability",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md",
+      "dependencies": [
+        "BGS-TRACE-1416",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1415"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of periodic grid offset, disjoint bump plateaux and within-cell phase alignment, exact sign expectation, matched upper bound and logical distinction of boundedness versus additive stability; no actual crowding estimate claimed.",
+      "evidence": [
+        "evidence/research/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every angular spectrum, the microscopic average collision cap characterizes uniform boundedness under smooth sub-Planck displacements; bounded original V gives equivalence to additive stability. The minimax lower bound c eta² C_N is realized by smooth near-isometric random-sign perturbations after grid averaging. In particular unbounded crowding permits a diverging comparison statistic with uniform o(1/N) shifts and exact eigenvectors, without asserting a counterexample for the literal fixed map.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1423",
+      "title": "Global phase-torus multiscale volume and inverse determinant boundary power",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md",
+      "dependencies": [
+        "BGS-TRACE-1417",
+        "BGS-TRACE-1420",
+        "BGS-TRACE-1412"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of scaled cutoff, ambient Cayley response, exterior minor selection, real-algebraic lift and explicit regular-fiber component bound, area formula and ordered dyadic integration. Milnor Theorem 2, printed p.275, verified in original article. Both iterated and ultra-near-boundary simultaneous scopes explicit.",
+      "evidence": [
+        "evidence/research/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For fixed N, diagonal phase averaging admits simultaneous arbitrarily nested angular-count volume bounds without isolation collars. The boundary inverse determinant grows at most C_{N,M}(1-r)^{-D_N}(1+|log(1-r)|)^N with D_N=O(N p^{1/12}), so the iterated normalized radial singular exponent is o(1) for flat unitary sequences. An explicit ambient Cayley and real-algebraic component bound gives a prefactor exp(C N²) and a simultaneous normalized radial exponent tending to zero when log(1/(1-r)) is much larger than N. This ultra-near-boundary scale is not Heisenberg; no fixed-radius full inverse-square subexponential pressure or original unmarked limit follows.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-MILNOR-1964-BETTI"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

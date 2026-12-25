@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5c5e81ca2ca46e6517213b7813526ab5931e2e97",
+  "source_blob_sha": "393e97cd19275dafe43e276de9da6dc0f977e588",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47198,6 +47198,91 @@
         "analytic_proof",
         "exact_identity",
         "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1421",
+      "title": "Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the original nonzero-coupling Anosov map, product diagonal-avoidance sets contain no nondegenerate affine straight segment in the appropriate nonstationary stable or unstable normal charts. Dynamically adapted anisotropic rectangles have uniform line holes; literal unequal fixed-point multipliers give cusp graph tangencies that defeat Euclidean multiscale line porosity. Each trapped leafwise translation and its inverse are singular, with reciprocal expansion-ratio drift on their respective typical source sets; the native Gibbs source-area Hellinger estimate gives exponential likelihood contrast uniformly for avoiding displacements. The fixed-translation source law is not a disintegration of product area. This is native classical geometry, not a quantum fractal uncertainty estimate or an unmarked BGS conclusion.",
+      "evidence": [
+        "evidence/research/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1422",
+      "title": "Sharp microscopic crowding criterion for uniform sub-Planck phase stability",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every angular spectrum, the microscopic average collision cap characterizes uniform boundedness under smooth sub-Planck displacements; bounded original V gives equivalence to additive stability. The minimax lower bound c eta² C_N is realized by smooth near-isometric random-sign perturbations after grid averaging. In particular unbounded crowding permits a diverging comparison statistic with uniform o(1/N) shifts and exact eigenvectors, without asserting a counterexample for the literal fixed map.",
+      "evidence": [
+        "evidence/research/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1423",
+      "title": "Global phase-torus multiscale volume and inverse determinant boundary power",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For fixed N, diagonal phase averaging admits simultaneous arbitrarily nested angular-count volume bounds without isolation collars. The boundary inverse determinant grows at most C_{N,M}(1-r)^{-D_N}(1+|log(1-r)|)^N with D_N=O(N p^{1/12}), so the iterated normalized radial singular exponent is o(1) for flat unitary sequences. An explicit ambient Cayley and real-algebraic component bound gives a prefactor exp(C N²) and a simultaneous normalized radial exponent tending to zero when log(1/(1-r)) is much larger than N. This ultra-near-boundary scale is not Heisenberg; no fixed-radius full inverse-square subexponential pressure or original unmarked limit follows.",
+      "evidence": [
+        "evidence/research/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",

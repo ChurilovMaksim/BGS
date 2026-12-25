@@ -104,7 +104,7 @@ $$
 
 ### Текущая математическая граница
 
-- **Исходная фиксированная карта.** [Критическое снятие модульной маркировки](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) переносит компенсированную маркированную статистику на немаркированную. [Когерентная компенсация](mathematics/fixed-map/native_uniform_all_nonidentity_genuine_permutation_certificate_exponential_decay.md) подавляет отдельные подлинно изменённые перестановки, а [точное разбиение занятостей](mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md) устраняет неоднозначность подсчёта. Полная знаковая сумма неограниченного семейства остаётся открытой.
+- **Исходная фиксированная карта.** [Критическое снятие модульной маркировки](mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) переносит компенсированную маркированную статистику на немаркированную. [Когерентная компенсация](mathematics/fixed-map/native_uniform_all_nonidentity_genuine_permutation_certificate_exponential_decay.md) подавляет отдельные подлинно изменённые перестановки, а [точное разбиение занятостей](mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md) устраняет неоднозначность подсчёта. Полная знаковая сумма неограниченного семейства остаётся открытой. [Геометрия произведения исходных карт](mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md) исключает аффинные отрезки и даёт динамические анизотропные отверстия; квантовый принцип неопределённости ещё не доказан.
 - **Спектральная геометрия и слабый шум.** [Микроскопическая неопределённость генератора](mathematics/fixed-map/native_microscopic_energy_window_quantum_uncertainty.md) и [исключение фаз на полной апертуре](mathematics/fixed-map/native_full_aperture_planck_commutator_adjacent_phase_exclusion.md) дают строгие спектральные оценки. [Полное смешивание шумового следа](mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md) доказано при $N^3\sigma^2/\log^2N\to\infty$, а [положительный пуассоновский перенос](mathematics/fixed-map/native_weak_gaussian_positive_poisson_relative_good_pair_transport.md) контролирует локализованные спектры со слабым шумом. Полный немаркированный подсчёт пар не получен.
 - **Фазовая жёсткость на планковском масштабе.** [Устойчивость с учётом локальной плотности](mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md) даёт точные условия переноса. Сравнительные спектры сохраняют все собственные векторы исходной карты, но планковские возмущения могут изменить статистику. Поэтому приближённого соответствия и законов собственных векторов недостаточно для контроля исходных фаз.
 - **Ансамбль диагональных фаз.** [Теорема о главных минорах](mathematics/fixed-map/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free.md) учитывает и редкие маски. [Дробные обратные детерминантные моменты](mathematics/fixed-map/native_fractional_inverse_determinant_annealed_radial_bound.md) и [удвоение эффективного ранга фазового отклика](mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md) дают частичный контроль обратного детерминанта и трансверсальность изолированных кластеров. Эти ансамблевые теоремы не вычисляют фиксированную физическую фазу.
@@ -114,8 +114,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1484 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1420.**
-Доказано в заявленном объёме: 1392; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1487 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1423.**
+Доказано в заявленном объёме: 1395; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -125,6 +125,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1423](mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md) | Global phase-torus multiscale volume and inverse determinant boundary power | proved |
+| [BGS-TRACE-1422](mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md) | Sharp microscopic crowding criterion for uniform sub-Planck phase stability | proved |
+| [BGS-TRACE-1421](mathematics/fixed-map/native_product_diagonal_avoidance_no_affine_lines_but_cusp_porosity_obstruction.md) | Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes | proved |
 | [BGS-TRACE-1420](mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md) | Doubled effective phase-cluster response and isolated-cluster transversality | proved |
 | [BGS-TRACE-1419](mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md) | Planck phase stability, microscopic crowding, and spectral perturbation obstructions | proved |
 | [BGS-TRACE-1418](mathematics/fixed-map/native_quantitative_weak_gaussian_relative_poisson_corridor.md) | Quantitative relative Poisson corridor at growing weak noise | proved |
@@ -138,9 +141,6 @@ $$
 | [BGS-TRACE-1410](mathematics/fixed-map/native_weak_gaussian_bulk_spectral_matching_radial_large_deviation_count.md) | Weak Gaussian whole-spectrum angular matching and polynomial radial concentration | proved |
 | [BGS-TRACE-1409](mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md) | Squared logarithmic block energy observability and sharper microscopic Gaussian trace threshold | proved |
 | [BGS-TRACE-1408](mathematics/fixed-map/native_exact_occupation_positional_weighted_partition_volterra_contraction.md) | Exact global occupation positional fractional partition and controlled inverse-factorial cancellation weight | proved |
-| [BGS-TRACE-1407](mathematics/fixed-map/native_uniform_all_nonidentity_genuine_permutation_certificate_exponential_decay.md) | Uniform exponential cancellation of every genuine nonidentity positional permutation certificate | proved |
-| [BGS-TRACE-1406](mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md) | Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union | proved |
-| [BGS-TRACE-1405](mathematics/fixed-map/native_gaussian_hamiltonian_noise_complete_trace_microscopic_threshold.md) | Complete microscopic Gaussian Hamiltonian noisy trace and qualitative enhanced mixing | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
