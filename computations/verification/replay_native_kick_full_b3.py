@@ -6,6 +6,9 @@ Uses already audited TRACE826 base continuant primitives, via local imports.
 Analytic tile joins and p-adic rematching are proved in manuscript, not inferred
 from this finite check. No floating point arithmetic.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from itertools import combinations_with_replacement
 import json
 from replay_native_kick_distinct_base_degree34 import build, verify

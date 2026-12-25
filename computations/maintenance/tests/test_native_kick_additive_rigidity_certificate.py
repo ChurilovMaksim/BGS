@@ -16,8 +16,17 @@ class NativeKickAdditiveRigidityCertificate(unittest.TestCase):
     def replay(self, filename):
         command = [str(VERIFY / filename), str(ROOT)]
         normal = subprocess.check_output([sys.executable, '-B', *command])
-        optimized = subprocess.check_output([sys.executable, '-B', '-OO', *command])
-        self.assertEqual(normal, optimized)
+        if filename == 'replay_native_kick_full_b3.py':
+            # The conservative import-closure policy protects this entry point.
+            # Its ordinary exact finite replay remains the certificate.
+            optimized = subprocess.run([sys.executable, '-B', '-OO', *command],
+                                       capture_output=True, text=True, check=False)
+            self.assertNotEqual(optimized.returncode, 0)
+            self.assertEqual(optimized.stdout, '')
+            self.assertIn('Verification requires assertions;', optimized.stderr)
+        else:
+            optimized = subprocess.check_output([sys.executable, '-B', '-OO', *command])
+            self.assertEqual(normal, optimized)
         result = json.loads(normal)
         self.assertEqual(result['status'], 'PASS')
         return result
