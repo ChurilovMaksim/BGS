@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -34409,6 +34409,137 @@
       ],
       "verifiers": [],
       "boundary": "Actual fixed nonzero map, either center macro-separated, every fixed free power true arbitrary translated narrow transfer squared norm O(N^(-kappa)) for sufficiently small polynomial width, sparse source-target cardinality product guard. Exact nonlinear fifth Fourier mode and uniform normalized iterate expansion; positive spreading/entropy, signed high-incidence deletion for prescribed sparse schedules. Broad near-peripheral generalized spectral trace mass on any fixed finite macro band list tends to zero by free-projection Gram. No growing-power or unrestricted wide-list result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1288",
+      "title": "Fixed-power microscopic mixing is compatible with arithmetic revival in an isospectral comparator",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/all_fixed_power_micro_mixing_revival_comparator_second_order_freeness.md",
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1286"
+      ],
+      "dependency_scope": "Independent checks of the second-order freeness hypotheses, spoke covariance, finite-block Schatten estimate, generic label exceptions and deterministic diagonal selection.",
+      "evidence": [
+        "evidence/research/all_fixed_power_micro_mixing_revival_comparator_second_order_freeness/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Nonnative Haar-conjugated bare spectrum comparator; all fixed powers and finite total bands mix in operator norm, yet exact Pell revival. Not an assertion about the original map.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-MSS-2007-SECOND-ORDER"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1289",
+      "title": "Native rank-one gap return: radial pole law and canonical phase transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-659",
+        "BGS-TRACE-709",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1189",
+        "BGS-TRACE-1285"
+      ],
+      "dependency_scope": "Independent checks of physical detector visibility, Schur determinant, radial law, zero-free limit, uniform collar, signed transfer and positive counts.",
+      "evidence": [
+        "evidence/research/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Literal actual gap operator on the detected cyclic space: finite radial mass and explicit boundary law, zero-free classical limit and uniform logarithmic collar, angular transfer with vanishing error; positive angular population beyond one mean spacing. The unweighted microscopic angular law and full signed limit remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1290",
+      "title": "Quantitative actual holonomy criteria and obstructions at small winding",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1285"
+      ],
+      "dependency_scope": "Independent checks of finite-cylinder estimates, zero-twist covariance, smooth Weyl commutator upper obstruction, averaged gap criterion, exact Choi normalization and hit projections. Independent review of twice-covariant primitive-loop Weyl commutator, exact marginal channel, stationary repeated-block gap, and approximate pure-state reduced pair covariance with finite averaging.",
+      "evidence": [
+        "evidence/research/native_uniform_near_peripheral_holonomy_bounds_and_obstructions/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual approximate simultaneous holonomy invariance, conditional all-Bloch criteria and smooth-Weyl upper barriers to small-winding gaps; uniform actual gap on exact nonzero-charge spaces and sparse-transversal unions. No quantitative joint gap on all near-charge clusters; no fixed-twist signed comparison. The actual primitive loop has uniform nonmonomiality in the U eigenbasis; uniform gap for the stationary repeated-label block and a lower bound 3/320 on mass outside a chosen repeated same-sign pair in arbitrary approximate joint eigenvectors. Full complementary near-cluster coercivity remains open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1291",
+      "title": "Normalized signed multiset moments and power spreading from translated total bands",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_normalized_multiset_translated_total_band_power_spreading.md",
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1260",
+        "BGS-TRACE-1261",
+        "BGS-TRACE-1262",
+        "BGS-TRACE-1263",
+        "BGS-TRACE-1272",
+        "BGS-TRACE-1273",
+        "BGS-TRACE-1276",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1287"
+      ],
+      "dependency_scope": "Independent checks of signed companion powers including repeated/negative moments; effective normalized charts, actual compact total masks, quantitative sublevel and exact squared-norm decomposition.",
+      "evidence": [
+        "evidence/research/native_normalized_multiset_translated_total_band_power_spreading/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Uniform companion moments and exact effective-size geometry; any polynomially diverging translated source or target center gives true one-step inverse-power escape for sufficiently narrow bands. Sparse lists and fixed macro powers only. No dense coherent all-band estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1292",
+      "title": "Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-109",
+        "BGS-TRACE-113",
+        "BGS-TRACE-1189",
+        "BGS-TRACE-1203",
+        "BGS-TRACE-1285",
+        "BGS-TRACE-1289"
+      ],
+      "dependency_scope": "Independent checks of short-time Gram, arithmetic visibility, log-derivative comparison, exact sine-grid ratio averaging and positive count squeeze. Independent Cholesky, triangular nuclear norm, eigenphase path and Abel derivative proof audit; independent uniform sparse panel and finite sampling audit. Independent fixed charge realization/multiplicity audit and marked TRACE-109 stationary-phase audit. Independently verified exact phase/Haar expectations, Gram cap, phase collision contractions, finite-site fourth moments, normalization, Borel–Cantelli and whole-clock vague equivalence.",
+      "evidence": [
+        "evidence/research/native_zero_phase_log_clock_filtered_gap_radial_defect/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Two distinct physical detectors: fixed-zero-phase logarithmic filter gives O(log^-2 N) radial deficit; near-zero phase-selected Heisenberg-length filter gives O(log N/N²), smooth microscopic count transfer O(1) and signed angular transfer O(log N/N). No evaluation of the angular sum. A distinct phase-separated Heisenberg detector gives exact local labelled gap-pole coupling with O(N^-2) individual displacements, hard count squeeze without additive loss and O(log N/N²) signed transfer for the canonical tent. Sparse actual Weyl panel recovers all bounded Heisenberg weights uniformly with o(1) additive error; does not evaluate the limit. The same mechanism covers every fixed same-clock even moment and arbitrary bounded nonzero-charge weights, with O_k(log N/N²) normalized error and exact stationary subtraction; physical fixed Weyl stationary visibility b_N=1 eventually, with weighted mass at least 1/(4N²). No mixed-clock hierarchy or angular evaluation. For a single typical physical Haar vector or equal-modulus independent ninth-root phase vector, complete recurrence clock measures have exactly the same locally finite vague subsequential limits as the full spectral clock measure plus Lebesgue measure, without assuming tightness. Thus the full two-point CUE clock law is equivalent to a typical-state dynamical recurrence law, but neither side is proved. The almost-sure normalized additive canonical error tends to zero even without a uniform bound on V_N.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],

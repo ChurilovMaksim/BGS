@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1351 registered claims: 1259 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1356 registered claims: 1264 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1241 claims)
+### TRACE family (1246 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2477,5 +2477,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1285` | **PROVED** | Exact conservative microscopic elimination, native two-transitive Floquet monodromy and quadratic far-memory obstruction |
 | `BGS-TRACE-1286` | **PROVED** | Explicit native nonpair period-four broad trapped pseudospectrum beyond microscopic total bands, and genuine unitary revival comparison |
 | `BGS-TRACE-1287` | **PROVED** | Actual every fixed free power spreads translated narrow macro total bands; sparse broad near-unit spectrum delocalizes |
+| `BGS-TRACE-1288` | **PROVED** | Fixed-power microscopic mixing is compatible with arithmetic revival in an isospectral comparator |
+| `BGS-TRACE-1289` | **PROVED** | Native rank-one gap return: radial pole law and canonical phase transfer |
+| `BGS-TRACE-1290` | **PROVED** | Quantitative actual holonomy criteria and obstructions at small winding |
+| `BGS-TRACE-1291` | **PROVED** | Normalized signed multiset moments and power spreading from translated total bands |
+| `BGS-TRACE-1292` | **PROVED** | Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

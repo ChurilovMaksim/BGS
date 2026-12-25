@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -2030,6 +2030,25 @@
       "source_url": "https://www.ihes.fr/~ruelle/PUBLICATIONS/%5B46%5D.pdf",
       "checked_on": "2026-12-24",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261224_trace1274.json#EXT-RUELLE-1976-AXIOM-A-MIXING"
+    },
+    {
+      "id": "EXT-MSS-2007-SECOND-ORDER",
+      "authors": [
+        "James A. Mingo",
+        "Piotr Śniady",
+        "Roland Speicher"
+      ],
+      "title": "Second order freeness and fluctuations of random matrices: II. Unitary random matrices",
+      "identifier": "DOI:10.1016/j.aim.2006.05.003; arXiv:math/0405258",
+      "pinned_version": "arXiv:math/0405258v2; Advances in Mathematics 209 (2007), 212–240",
+      "locator": "Theorem 3.15; Definition 2.5(3); Definition 3.5; printed pp. 26, 8, 13",
+      "checked_on": "2026-12-24",
+      "dependency_role": "Second-order freeness for deterministic families under Haar conjugation; nonnative comparator only",
+      "mapping": "Deterministic Weyl and bare power families with second-order limit distributions; theorem gives reverse spoke covariance of centered cyclic alternating words. The selected band Schatten moment and deterministic sequence are local arguments; no assertion about the native fixed map.",
+      "project_sources": [
+        "mathematics/fixed-map/all_fixed_power_micro_mixing_revival_comparator_second_order_freeness.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261225_trace1292.json#EXT-MSS-2007-SECOND-ORDER"
     }
   ]
 }
