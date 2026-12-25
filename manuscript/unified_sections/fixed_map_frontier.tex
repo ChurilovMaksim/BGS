@@ -43334,3 +43334,572 @@ The enormous compensation is therefore located inside the same exactly controlle
 
 \noindent\mbox{BGS-TRACE-1395}.
 \BgsSource{mathematics/fixed-map/native_global_chord_switch_extensive_long_rewire_compensation.md}{Proof and scope}.
+
+
+\section{Integral chord resummation and dense signed switch cancellation}
+\label{sec:dense-chord-resummation}
+
+Let \(\sigma(v)=v+1\bmod m\) be the orientation on \(m\) positions. Fix any deterministic collection \(\mathcal C\) of \(Q\) disjoint chords, that is, pairs \(c=(a_c,b_c)\) with \(0\leq a_c<b_c<m\), using each position at most once. No lower bound on distances between endpoints is imposed. For a subset \(S\subseteq\mathcal C\), write
+\[
+ \sigma_S=\sigma\circ\prod_{c\in S}(a_c\,b_c).
+\]
+The subset is admissible as a positional switch if \(\sigma_S\) consists of one cycle. In that case it gives a reordered rooted word by traversing this cycle on the original labels, starting at original position zero.
+
+\begin{proposition}[Integral circuit polynomial]
+\label{prop:integral-chord-circuit}
+Define the integer matrix \(H\), indexed by the chords, by \(H_{cc}=0\) and
+\[
+ H_{cd}=\mathbf1_{a_c<a_d<b_c}
+              -\mathbf1_{a_c<b_d<b_c}\qquad(c\ne d).
+\]
+It is skew symmetric, and for every principal subset \(S\), including the empty one,
+\[
+ \det H_S=\mathbf1_{\sigma_S\ {\rm one\ cycle}}.
+\]
+In particular, for arbitrary complex \(z_c\),
+\begin{equation}
+ \det(I+H\operatorname{diag}(z_c))
+       =\sum_{S:\,\sigma_S\ {\rm one\ cycle}}\prod_{c\in S}z_c.
+ \label{eq:integral-chord-circuit-polynomial}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The only nonzero off-diagonal entries occur for interlacing endpoints, and the two orientations give opposite signs, so \(H\) is skew symmetric.
+
+Over any field, take functions \(f\) on the positions that are constant on the cycles of \(\sigma_S\). This is a space of dimension the number of cycles. Write the original-circle jumps as \(j_v=f(v+1)-f(v)\). A jump at an unselected end vanishes. For a selected chord \(c=(a,b)\), the switched equations \(f(a)=f(b+1)\) and \(f(b)=f(a+1)\) give \(j_a=x_c\), \(j_b=-x_c\), where \(x_c=f(b)-f(a)\). Conversely an initial scalar and the assigned pair jumps \(x_c,-x_c\) recover a unique candidate function, since the sum of all jumps is zero. Its difference \(f(b)-f(a)\), computed on the original circle, is
+\[
+ x_c+\sum_{d\in S}H_{cd}x_d.
+\]
+Thus the switched equations hold exactly when \(H_Sx=0\). This proves
+\(\#\operatorname{cycles}(\sigma_S)=1+\operatorname{nullity} H_S\)
+over every field. If \(\sigma_S\) is one cycle, the integer matrix \(H_S\) is invertible over the rationals and over every prime field. Its determinant is consequently an integer of absolute value one. It is nonnegative because it is real skew symmetric, so equals one. Otherwise it is singular over the rationals. The principal-minor expansion gives \eqref{eq:integral-chord-circuit-polynomial}.
+\end{proof}
+
+For a fixed source word \(\mathbf i\), let \(G(\mathbf i)\) be the product of bare matrix factors of its outgoing edges outside the chord ends. Put
+\[
+ U_c=M_{i_{a_c+1},i_{a_c}}M_{i_{b_c+1},i_{b_c}},\qquad
+ V_c=M_{i_{b_c+1},i_{a_c}}M_{i_{a_c+1},i_{b_c}}\,
+             \mathbf1_{i_{a_c+1}\ne i_{b_c+1}} .
+\]
+The optional indicator requires a genuinely different next label at both ends of a selected chord; it will be used below. The source amplitude is \(A(\mathbf i)=G(\mathbf i)\prod_c U_c\). The exact sum of its pair contributions over all one-cycle switch subsets, including the empty subset, and with the stated tests, is
+\begin{equation}
+ |G(\mathbf i)|^2\left(\prod_c U_c\right)
+       \det\big(\operatorname{diag}(\overline{U_c})
+                    +H\operatorname{diag}(\overline{V_c})\big).
+ \label{eq:dense-chord-homogeneous}
+\end{equation}
+Indeed, expand by principal subsets using \eqref{eq:integral-chord-circuit-polynomial}; a selected chord substitutes its two outgoing factors and its indicator. In particular this homogeneous formula is valid even when original entries vanish. When \(A(\mathbf i)\ne0\), it is
+\[
+ |A(\mathbf i)|^2
+             \det(I+H\operatorname{diag}(\overline{V_c/U_c})).
+\]
+All one-cycle target words retain the full global occupations; the physical diagonal phases therefore cancel exactly in each term. Moreover the genuine mismatch tests guarantee distinct rooted target words within this fixed candidate system. Indeed two different retained subsets have different positional traversals from the same original root. At their first disagreement the preceding position \(a\) is shared, and exactly one subset switches the unique possible chord \((a,b)\) there. Their next positions are \(\sigma(a)\) and \(\sigma(b)\), whose labels differ by the selecting subset's mismatch test. Hence the target words already disagree at that step. Comparing with the empty subset in the same way excludes an identical rooted target. Thus with the tests imposed, \eqref{eq:dense-chord-homogeneous} counts its nonempty target union once even for short or repeated substrings. Without those tests, or across different candidate chord systems, this argument does not exclude duplicates.
+
+\begin{theorem}[Dense fixed-chord signed cancellation]
+\label{thm:dense-fixed-chord-signed-cancellation}
+Let \(M=M_N\) be the actual bare step in the kick eigenbasis and \(P=|M|^2\). Retain the bounds
+\[
+ \|P-J_N\|_{2\to2}\leq\rho<1,\qquad p_*=\max P_{ij}\leq C N^{-c_0}
+\]
+with \(0<\rho<1\) fixed. For arbitrary deterministic disjoint chords as above, \(aN\leq m\leq bN\), and any nonempty admissible subset of \(q\) chords, let \(Z_S\) be its signed pair sum over all source words satisfying the genuine changed-next-label tests. Then
+\begin{equation}
+ |Z_S|\leq N(2\sqrt{p_*})^q\rho^{m-2q}.
+ \label{eq:dense-chord-descriptor-bound}
+\end{equation}
+The complete nonempty-subset signed sum satisfies
+\begin{equation}
+ \left|\sum_{S\ne\varnothing:\,\sigma_S\ {\rm one\ cycle}}Z_S\right|
+ \leq N\rho^m\left[
+       \left(1+\frac{2\sqrt{p_*}}{\rho^2}\right)^Q-1\right]
+ \leq e^{-cm}
+ \label{eq:dense-chord-all-subsets}
+\end{equation}
+for sufficiently large \(N\), uniformly over every such chord system, Heisenberg clock, and real physical coupling. Equivalently, the sum of the exact determinant expression \eqref{eq:dense-chord-homogeneous} over source words equals
+\(\operatorname{Tr}P^m+O(e^{-cm})\).
+\end{theorem}
+
+\begin{proof}
+We first prove an operator estimate for the four-index tensor
+\[
+ T_{uv;xy}=M_{u,x}\overline{M_{v,x}}\,
+                   \overline{M_{u,y}}M_{v,y},\qquad
+ T^\ne_{uv;xy}=T_{uv;xy}\mathbf1_{u\ne v}.
+\]
+Every matrix flattening of \(T^\ne\) with a nonempty proper set of legs on each side has operator norm at most \(2\sqrt{p_*}\), and its Frobenius norm is at most \(\sqrt{Np_*}\).
+
+Indeed set \(B_{uv,x}=M_{u,x}\overline{M_{v,x}}\), an isometry from one label to a pair of labels, and let
+\(d_{uv}=\sum_x P_{u,x}P_{v,x}\leq p_*\).
+Since \(\sum_{u,v}d_{uv}=N\), the full Frobenius norm squared of \(T\) is \(\sum d_{uv}^2\leq Np_*\). Removing its diagonal outputs decreases this norm. For the one-versus-three flattening singling out \(x\), the product with its adjoint is, up to transpose, \(B^*\operatorname{diag}(d_{uv})B\), of norm at most \(p_*\). The other one-versus-three cases follow by exchanging inputs and outputs, transposing or conjugating the unitary. For the flattening \((u,v)\mid(x,y)\), the corresponding product is \(G\odot\overline G\) with \(G=BB^*\), an orthogonal projection of maximal diagonal at most \(p_*\). A Schur multiplier by a positive semidefinite Gram matrix has operator bound its maximal diagonal: write it as \(V^*(X\otimes I)V\) with \(V e_j=e_j\otimes g_j\) for the Gram vectors \(g_j\). This gives norm at most \(p_*\) for the product. For a crossed pair flattening, for example \((u,x)\mid(v,y)\), the factors \(M_{u,x}\) and \(M_{v,y}\) are diagonal matrices of norm at most \(\sqrt{p_*}\) on either side of a Kronecker product of unitary matrices, with a coordinate permutation. Its operator norm is therefore at most \(p_*\).
+
+The diagonal-output part removed in \(T^\ne\) is
+\(\mathbf1_{u=v}P_{u,x}P_{u,y}\). Singling out \(u\) or \(v\) gives disjoint row supports with maximal row norm at most \(p_*\). Singling out \(x\) or \(y\) gives a product with its adjoint of the form \(P^{\mathsf T}\operatorname{diag}(\sum_y P_{u,y}^2)P\), of norm at most \(p_*\). The two-output flattening's product on its diagonal support is \((PP^{\mathsf T})\odot(PP^{\mathsf T})\), of norm at most \(p_*\) by the Schur bound. Each crossed pair flattening is a direct sum over \(u=v\) of rank-one blocks of norm at most \(p_*\). The triangle inequality now proves the stated \(2\sqrt{p_*}\) norm for every nontrivial flattening of \(T^\ne\).
+
+Fix a nonempty one-cycle subset of \(q\) chords. Its \(2q\) ends divide the source circle into consecutive segments of lengths \(\ell_a\geq1\) summing to \(m\). Write \(s_a,e_a\) for segment first and last labels. The changed-boundary tensor for a chord joining two segment ends is \(T^\ne\): its inputs are those two last labels, and its outputs are the two original succeeding first labels. The common interiors of the segments contribute the stochastic factors \(P^{\ell_a-1}_{e_a,s_a}\). For \(\ell_a=1\) this is the formal endpoint equality \(P^0_{e,s}=\mathbf1_{e=s}\), which preserves the same representation.
+
+At every changed end expand
+\[
+ P^{\ell_a-1}=J_N+R_a,\qquad
+               \|R_a\|_{2\to2}\leq\rho^{\ell_a-1}.
+\]
+For every term with even one \(J_N\) factor its last-label sum is zero by the row orthogonality identity for the two differing successor labels. For a length-one segment the formal endpoint delta is expanded in the same way; its flat term frees the last label, exactly as required by that sum. Thus all internal factors can be replaced simultaneously by \(R_a\), with no expansion penalty.
+
+Now the tensor at each chord is \(T^\ne\) with its two input legs multiplied by the corresponding \(R_a\)'s. Its operator bound for any nontrivial flattening and its Frobenius bound are multiplied by the product of the two leg norms. This follows by applying the separate leg matrices on the row or column sides of each flattening. The remaining start-label summation is a closed tensor network. Its multigraph is obtained from the circle of the \(2q\) selected ends by identifying the two vertices of each chord; each edge carries just one common label index.
+
+The selected crossing matrix is nonsingular by Proposition~\ref{prop:integral-chord-circuit}, so every chord crosses another selected chord. In particular no chord has consecutive selected endpoints, and the contracted graph has no loops. Removing any one of its vertices leaves a connected graph: deleting its two ends from the original circle gives two arcs, and a crossing chord identifies an endpoint in one arc with an endpoint in the other. Thus for \(q\geq3\) the underlying simple graph is two-vertex-connected, and for \(q=2\) it simply consists of two connected vertices.
+
+We use a vertex order with every intermediate vertex having both a preceding and a subsequent neighbor. For completeness, start with an edge \(s,t\) on a cycle of the two-vertex-connected graph. Order that cycle from \(s\) to \(t\) along the path other than the edge. Every outside connected component has two distinct neighbors in the currently ordered set, as otherwise deleting its sole neighbor would disconnect the graph. Insert the interior of a path through such a component joining two distinct ordered neighbors, in its path order from the earlier neighbor to the later. The previous order is preserved, and every new interior vertex has an earlier and a later neighbor. Repeating covers the graph. For two vertices the assertion is immediate.
+
+Contract the network in this order. The first and last tensors cost their Frobenius norms. At every intermediate vertex all its legs to preceding vertices are contracted, and its legs to subsequent vertices remain open. Since their numbers are between one and three, the Euclidean norm of the open boundary array increases by at most the operator norm of the corresponding flattening; rearrange its coordinates into the shared-leg and remaining-leg factors to see this directly. There are no loop traces, and all edges to preceding vertices are contracted at this step. The final contraction is bounded by Cauchy--Schwarz. Thus the signed subtotal has modulus at most
+\[
+ (Np_*)(2\sqrt{p_*})^{q-2}\prod_a\|R_a\|
+ \leq N(2\sqrt{p_*})^q
+             \rho^{\sum_a(\ell_a-1)}
+ =N(2\sqrt{p_*})^q\rho^{m-2q}.
+\]
+The two-tensor case uses just the first and last Frobenius bounds. This proves \eqref{eq:dense-chord-descriptor-bound}. Summing over all subsets of the fixed \(Q\)-chord system gives the binomial bound in \eqref{eq:dense-chord-all-subsets}. Since \(Q\leq m/2\), \(p_*\to0\), and \(\rho<1\), its exponent is at most \(-cm\) for large \(N\). The empty subset contributes \(\operatorname{Tr}P^m\). All the target paths have equal global occupations to their sources, so the same identities and estimates hold for the actual physical diagonal kick phases.
+\end{proof}
+
+\begin{corollary}[All sparse positional chord systems without spacing]
+\label{cor:dense-chord-small-all}
+For sufficiently small fixed \(\kappa>0\), the complete signed sum of nonempty one-cycle positional chord certificates over \emph{all} disjoint chord configurations with \(q\leq\kappa m/\log m\) chords, subject to the same genuine changed-next-label tests, is \(O(e^{-cm})\). No distance condition on the cut dates is needed.
+\end{corollary}
+\begin{proof}
+There are at most \(\binom{m}{2q}(2q)!/(2^q q!)\leq m^{2q}/(2^q q!)\) positional configurations of \(q\) chords. By \eqref{eq:dense-chord-descriptor-bound}, bounding the count of eligible configurations by all of them, the logarithm of the absolute subtotal at fixed \(q\) is at most
+\[
+ \log N+m\log\rho+2q\log m+q\log(2\sqrt{p_*}/\rho^2).
+\]
+For \(\kappa<-\tfrac14\log\rho\) this is at most \(-cm\), uniformly on the Heisenberg interval, even using \(p_*\leq1\) in the final term. Summing at most \(m\) terms preserves an exponential bound.
+\end{proof}
+
+For a fixed disjoint candidate system, the genuine next-label mismatch tests make the estimate exactly a once-counted union, even for arbitrarily short segments. Across different chord systems, duplicates may remain; the sparse all-systems corollary is therefore a certificate count rather than an adaptive once-counted union. The fixed-system estimate also does not pay for the factorial number of unrestricted dense chord systems. The results establish a dense coherent cancellation mechanism without a spacing hypothesis, but do not yet evaluate the complete unmarked trace.
+
+\noindent\mbox{BGS-TRACE-1396}.
+\BgsSource{mathematics/fixed-map/native_integer_chord_determinant_dense_fixed_system_compensation.md}{Proof and scope}.
+
+
+\paragraph{Exact averaged chord determinant and the sharper logarithmic exponent.}
+For a uniform matching of \(2q\) cyclic endpoints, let \(H\) be its integer signed crossing matrix, whose principal determinant is the one-cycle switch indicator. Then
+\[
+ \mathbb E\det(I+zH)=
+       \sum_{\substack{0\le r\le q\\r\ {\rm even}}}
+                     {q\choose r}\frac{z^r}{r+1},\qquad
+                  \mathbb E\det(I+H)=\frac{2^q}{q+1}.
+ \tag{2}
+\]
+We derive this exactly. For \(n=2r>0\), let \(\sigma\) be the \(n\)-cycle, \(\pi\) a uniform fixed-point-free involution and \(W=\mathbf1^\perp\subset\mathbb C^n\). The one-cycle indicator is \(n^{-1}\det(I-\sigma\pi|_W)\), since extra cycles leave a centered invariant vector and the nontrivial \(n\)-th unit roots give product \(n\). Its exterior-power expansion can be averaged on each \(\wedge^j W\): this space has scalar commutant. Indeed on the natural permutation space \(V\), the commutant on \(\wedge^j V\) for \(1\le j\le n-1\) has dimension at most two. In the signed wedge subset basis an entry between \(I,J\) with \(|I\setminus J|\ge2\) vanishes by transposing two indices of \(I\setminus J\), and the diagonal and one-difference ordered subset pairs each form one orbit with prescribed signs. The invariant orthogonal decomposition \(\wedge^jV=\wedge^jW\oplus(\mathbf1\wedge\wedge^{j-1}W)\) supplies two independent commuting projections, hence each restriction has scalar commutant. The zeroth wedge is trivial. Averaging the exterior action over the matching conjugacy class is therefore scalar, equal to its trace divided by dimension. On \(W\), the full cycle's wedge traces are \((-1)^j\); the matching's wedge trace generating polynomial is \((1+t)^{r-1}(1-t)^r\). Thus
+\[
+ \mathbb P(\sigma\pi\text{ one cycle})
+ =\frac1n\sum_{j=0}^{n-1}
+ \frac{[t^j](1+t)^{r-1}(1-t)^r}{{n-1\choose j}}
+ =\int_0^1(1-2x)^r\,dx,
+\]
+where the last equality uses the elementary integer beta integral
+\(1/{n-1\choose j}=n\int_0^1 x^j(1-x)^{n-1-j}\,dx\).
+This probability is \(1/(r+1)\) for even \(r\) and zero for odd \(r\). The selected \(r\)-chord subset of a uniform \(q\)-matching has a uniform relative pairing, so summing its principal indicators proves (2), including the empty set. At \(z=1\), summing the binomial integral of the even terms gives \(2^q/(q+1)\).
+
+Deletion of \(b\) forbidden chords reduces the count \(Z(H)=\det(I+H)\) by a factor at most \(\sum_{j\le\min(2b,q)}{q\choose j}\). Indeed, from a nonsingular principal subset containing a forbidden vertex \(u\), choose a partner \(v\) whose complementary principal matrix is nonsingular, by the earlier perfect-matching parity argument. Delete both, and repeat until every forbidden vertex is absent. A deterministic choice defines a map to nonsingular retained subsets losing at most \(2b\) vertices; its fibers have at most the indicated cardinality. When \(b=o(q)\) the factor is \(\exp(o(q))\).
+
+Now use the actual block-end comparison and \(q\sim B^2/(2N)\) from the global chord theorem. Conditional on the typical label histogram, uniform relative chord pairing and \(Z(H)\le2^q\) imply
+\[
+ \mathbb P\left(Z(H)\ge2^q/[2(q+1)]\mid q\right)\ge1/[2(q+1)].
+\]
+This polynomial-probability event transfers to the actual end law by its \emph{uniform pointwise} likelihood ratio \(1+o(1)\), rather than by a total-variation estimate alone. Conditional on those endpoints the expected failed successor-test fraction is at most \(2p_*\); thus at most \(\sqrt{2p_*}\,q=o(q)\) chords fail with probability \(1-o(1)\) uniformly. By the deletion inequality the retained count is at least \(\exp((\log2-o(1))q)\). The globally bad-source probability \(\exp[-c(\log N)^2]\) from the logarithmic repeated-substring bound is negligible even relative to the polynomial-probability event just used. Every retained nonempty subset yields a distinct positive same-edge rooted target inside the same controlled long-rewire relation, precisely as above. The polynomial probability cost disappears on the \(N/\log^2 N\) exponent scale, so the improved lower bound along \(m/N\to s\) is
+\[
+ \boxed{\quad
+ \liminf_{N\to\infty}\frac{\log^2N}{N}\log
+       \left(\sum_{\mathcal R_N\cap\mathcal E}
+                     A(i)\overline{A(j)}\right)
+             \ge\frac{s^2\log2}{2C^2}.
+ \quad}
+\]
+The complete signed \(\mathcal R_N\) sum is arbitrarily inverse power, giving the same improved lower exponent in magnitude for its negative differing-edge subtotal. The random matching calculation is solely under the exact incoherent end-label comparison; it is not a random-phase model for the map and says nothing about the unmarked canonical limit.
+
+
+\noindent\mbox{BGS-TRACE-1397}.
+\BgsSource{mathematics/fixed-map/native_exact_averaged_chord_determinant_compensation_rate.md}{Proof and scope}.
+
+
+\subsection{Classical cotangent uncertainty and the subcritical quantum commutator band}
+\label{sec:classical-cotangent-subcritical-uncertainty}
+A direction-space version of the preceding angular argument controls a whole block of the actual adjoint spectral projection. Let \(T\) denote the physical symbol transport of \(\operatorname{Ad}U_N\) (so the inverse convention is used if necessary), \(Kf=f\circ T\) on classical \(L^2\) with area measure, and \(H_g=X_g\cdot\nabla\) the generator of the actual Hamiltonian flow, with its fixed nonzero normalization understood. The centered part is the orthogonal complement of constants.
+
+\begin{theorem}[Classical cotangent spectral uncertainty]
+\label{thm:classical-cotangent-spectral-uncertainty}
+Suppose \(u_n,v_n\) are bounded \(L^2(\mathbb T^2)\) sequences, \(v_n\) is centered, \(\|H_gu_n\|_2\leq C\), and \(\|(K-\zeta_n)v_n\|_2\to0\) for unit phases \(\zeta_n\). Then \(\langle u_n,v_n\rangle\to0\).
+In particular, on all centered \(u\) of norm at most one and bounded Hamiltonian derivative, the Koopman spectral mass on arcs of width \(d\) tends uniformly to zero as \(d\downarrow0\).
+\end{theorem}
+\begin{proof}
+We first recall a direct direction-space calculus on the torus. For smooth \(a(x,\omega)\) on \(\mathbb T^2\times S^1\), define the order-zero operator \(A_a e_k=a(x,\widehat k)e_k\) on Fourier modes \(k\ne0\), choosing its action at zero arbitrarily. Writing the base Fourier expansion \(a=\sum_p a_p(\omega)e_p(x)\), its norm is at most \(\sum_p\sup_\omega|a_p|\). Products and adjoints obey
+\begin{equation}
+             A_aA_b-A_{ab}\text{ compact},\qquad
+                        A_a^*-A_{\bar a}\text{ compact}.
+ \label{eq:cotangent-zero-order-compact-calculus}
+\end{equation}
+For finite base Fourier sums the product error consists of shifts with multiplier
+\((a_p(\widehat{k+q})-a_p(\widehat k))b_q(\widehat k)\to0\)
+as \(|k|\to\infty\), which are compact; the adjoint is checked identically. The absolutely summable base Fourier coefficients extend these rules by norm approximation.
+
+For each bounded weak-null sequence, extraction along a countable smooth dense family and \eqref{eq:cotangent-zero-order-compact-calculus} give a positive finite defect measure \(\nu\) on the cosphere, with the quadratic limit \(\langle f_n,A_a f_n\rangle\to\int a\,d\nu\). Positivity follows by using the smooth square root of \(a+\varepsilon\) for any nonnegative smooth \(a\), then \(\varepsilon\downarrow0\), and the positive Riesz representation. Its mass is the limiting vector squared norm. Also \(\|A_a f_n\|^2\to\int|a|^2\,d\nu\).
+
+For fixed smooth area-preserving \(S\), \(K_S f=f\circ S\), the direction-cotangent covariance is
+\begin{equation}
+ K_S^{-1}A_aK_S=A_{a\circ\Lambda_S^{-1}}+\text{compact},
+ \qquad \Lambda_S(x,\omega)=(Sx,\widehat{DS(x)^{-T}\omega}).
+ \label{eq:fixed-direction-egorov-modulo-compact}
+\end{equation}
+To justify it, extend the direction symbol homogeneously in the covector at large frequencies, smoothly at bounded ones. Poisson summation of its toroidal kernel gives the ordinary local oscillatory kernel modulo smooth kernels (the nonzero period terms off the diagonal are integrated by parts in the covector). The conjugated local phase is
+\((S^{-1}x-S^{-1}y)\cdot\xi=(x-y)\cdot B(x,y)^T\xi\),
+with \(B=\int_0^1DS^{-1}(y+t(x-y))\,dt\) invertible near the diagonal. Changing \(\eta=B^T\xi\), the principal amplitude on the diagonal is \(a(S^{-1}x,\widehat{DS(S^{-1}x)^T\eta})\), since the area determinant is one. Subtract this diagonal amplitude; its factor \(y-x\) is integrated by parts in \(\eta\), giving an amplitude of order minus one. Such local operators with smooth compact base-coordinate supports are compact: truncate bounded \(\eta\) to obtain a smooth kernel, while the high part has norm \(O(R^{-1})\) beyond \(|\eta|>R\) by Fourier transforming the two base variables and applying Schur's bound to the integrable majorant \(C_MR^{-1}(1+|\xi-\eta|+|\eta-\xi'|)^{-M}\), \(M>4\), integrated in \(\eta\). This proves \eqref{eq:fixed-direction-egorov-modulo-compact}.
+
+By mixing, a centered approximate \(K\)-eigenvector sequence is weak-null: any weak limit after convergence of the phases would be a centered Koopman eigenfunction, and mixing excludes it. Subtract a weak limit from \(u_n\); its limiting overlap is unchanged. Its distributional \(H_g\) derivative belongs to \(L^2\) by weak boundedness, and the residual under the generator flow is still bounded by \(C'|s|\) in norm (apply the flow integral to the original sequence, weak lower semicontinuity to its limit, then the triangle inequality). Thus both sequences are weak-null. Take their simultaneous defect measures \(\nu_u,\nu_v\).
+
+For the operator \(R=(1-\Delta)^{-1/2}\), the bounded normalized derivative \(RH_g\) agrees modulo compact with \(A_{iX_g(x)\cdot\omega}\) up to the fixed nonzero convention factor. Indeed for each fixed base coefficient \(p\) its multiplier is \(2\pi i r(k+p)k\cdot\widehat X_g(p)\), tending to \(i\widehat k\cdot\widehat X_g(p)\), with summable smooth-frequency tails. The bounded sequence \(H_g u_n\) is weak-null by distributional testing, so compactness of \(R\) gives \(R H_g u_n\to0\). Consequently \(\nu_u\) is supported on
+\(\Sigma=\{(x,\omega):\omega\cdot X_g(x)=0\}\).
+Equation \eqref{eq:fixed-direction-egorov-modulo-compact} gives invariance of \(\nu_v\) under the projective cotangent lift of \(T\). By hyperbolicity and recurrence it is supported on the two signed hyperbolic covector line graphs \(\mathcal L\) (annihilators of the two hyperbolic tangent lines): all other directions converge towards the expanding covector graph under forward iteration and cannot recur.
+
+For the generator sequence the analogous covariance and its bounded small-time flow residual instead give
+\begin{equation}
+                 \|\nu_u-(\Lambda_{\phi^s})_*\nu_u\|_{\rm TV}
+                                                       \leq C''|s|.
+ \label{eq:classical-cotangent-TV-time}
+\end{equation}
+For the sup-norm test bound, split the two quadratic expectations of \(A_a\) by the vector difference. The limits of the squared norms of \(A_a\), or its adjoint, on these bounded weak-null vectors are the positive defect integrals of \(|a|^2\) by \eqref{eq:cotangent-zero-order-compact-calculus}; these are bounded by the squared sup norm times vector mass. Thus the residual gives the indicated test bound independently of derivatives. Extend by regularity to measure total variation.
+
+We show that \(\nu_u(\mathcal L)=0\). On \(\Sigma\) at a regular base point this intersection means the generator-level tangent agrees with the stable or unstable tangent. Such tangencies are isolated along every regular energy curve of the literal generator. Indeed in the adapted longitudinal coordinate at a tangency compare its analytic level graph \(f(t)\) with the genuine analytic hyperbolic leaf \(l(t)\) through the tangent point. They cannot agree on an arc, by analytic continuation along the complete dense leaf and nonconstancy of \(g\). Their analytic difference has finite order \(k\geq2\) there: \(d(t)=c(t-t_0)^k+O(|t-t_0|^{k+1})\), \(c\ne0\). The actual slope field \(\ell\) is Lipschitz, so the tangent-slope mismatch at the \emph{level point} is
+\[
+ f'(t)-\ell(t,f(t))=d'(t)+\ell(t,l(t))-\ell(t,f(t))
+                                      =d'(t)+O(d(t)),
+\]
+which is nonzero for all sufficiently close \(t\ne t_0\). This works for both foliations, using their analytic leaves and Lipschitz transverse direction fields, already established for the literal map. Thus the tangency times along any regular generator orbit are at most countable. Its cotangent generator flow preserves the characteristic set \(\Sigma\).
+
+At a critical point the base remains fixed in the generator flow. The linearized Hamiltonian projective cotangent flow can fix a physical hyperbolic covector direction only if the corresponding annihilator tangent line is fixed by the linear Hamiltonian tangent flow. The actual Hessian separation of the critical angular theorem (elliptic, saddle with distinct axes, and rank-one shear rails) excludes each such fixed direction. From any starting direction the times of visits to the two physical covector lines are therefore also at most countable (a nonfixed linear projective time orbit has locally isolated visits). Thus at every point of \(\Sigma\), the generator-flow times of visits to \(\mathcal L\) form a Lebesgue null set. Fubini against the finite measure \(\nu_u\) gives \((\Lambda_{\phi^s})_*\nu_u(\mathcal L)=0\) for almost every \(s\). Take such times arbitrarily close to zero in \eqref{eq:classical-cotangent-TV-time}; hence \(\nu_u(\mathcal L)=0\).
+
+The two defect measures are mutually singular. Choose smooth \(0\leq a\leq1\) separating them so that \(\int(1-a)^2\,d\nu_u\) and \(\int a^2\,d\nu_v\) are arbitrarily small. The overlap split \(\langle u_n,A_a v_n\rangle+\langle(I-A_a^*)u_n,v_n\rangle\) tends to zero by the defect norm bounds and Cauchy--Schwarz. The weak limit earlier subtracted does not affect the conclusion. Finally, if a centered generator-derivative-bounded vector had nonvanishing spectral mass in a shrinking Koopman arc, its normalized arc projection would be an approximate eigenvector with overlap bounded below, contradicting the result.
+\end{proof}
+
+\begin{theorem}[Actual subcritical Weyl projector block]
+\label{thm:actual-subcritical-commutator-projector-block}
+On the centered normalized-Hilbert--Schmidt space of the literal map let \(Q_N=\operatorname{Ad}U_N\),
+\(B_{N,C}=\mathbf1_{[-C,C]}(N\operatorname{ad}A_N)|_0\)
+for fixed \(C\). Let \(\chi\) be a real smooth Fourier cutoff equal to one on \(|\xi|\leq1\), zero on \(|\xi|\geq2\), \(0\leq\chi\leq1\), and \(\chi_{R_N}\) its label multiplier on ordinary centered Weyls, with \(1\leq R_N=o(N^{2/3})\). For every \(d_N\downarrow0\),
+\begin{equation}
+       \sup_{|I|\leq d_N}
+          \big\|\mathbf1_I(Q_N)|_0\,\chi_{R_N}B_{N,C}\big\|
+                                             \longrightarrow0 .
+ \label{eq:actual-subcritical-commutator-projector-block}
+\end{equation}
+No localization of the original two spectral ranges in the cutoff is assumed.
+\end{theorem}
+\begin{proof}
+Let \(J_N\) be the isometry from the centered classical Fourier box \(\Pi_NL^2\) to ordinary midpoint normalized-Hilbert--Schmidt Weyl coefficients. Write \(L_N=J_N^{-1}(iN\operatorname{ad}A_N)J_N\), and \(L_g\) its classical signed Hamiltonian derivative. The finite Weyl generator has the exact comparison
+\[
+ \|L_N\Pi_N f-\Pi_N L_g f\|\leq CN^{-2}\|f\|_{H^3}.
+\]
+Indeed for \(|\ell|_\infty\leq N/4\) the fixed finite symbol shifts have no wrap, and the sine multiplier \(2N\sin(\pi\sigma(k,\ell)/N)\) differs from its leading linear term by \(C_kN^{-2}|\ell|^3\). Each fixed shift is isometric. On the remaining input frequencies, the finite generator bound \(O(N)\) times the \(L^2\) tail \(O(N^{-3}\|f\|_{H^3})\) gives the same estimate; the first-order classical derivative on the high input costs \(O(N^{-2}\|f\|_{H^3})\) by its \(H^1\) tail. No Taylor approximation is made at the representative boundary. Fixed-time Duhamel and smooth \(H^3\) composition bounds thus give
+\[
+ \|e^{tL_N}\Pi_N f-\Pi_Ne^{tL_g}f\|\leq C_tN^{-2}\|f\|_{H^3}.
+\]
+For the bare cat the low Fourier-label mapping is exact ordinary Weyl covariance; aliases or omission can occur only on input \(|\ell|\geq cN\) for a fixed \(c>0\) and imply an \(O(N^{-3}\|f\|_{H^3})\) norm tail by the fixed linear map and its inverse. Combining signed fixed kick and cat steps, iterating any fixed number \(h\), gives
+\begin{equation}
+ \|J_N^{-1}Q_N^h J_N\Pi_N f-\Pi_N K^h f\|
+                                      \leq C_hN^{-2}\|f\|_{H^3}.
+ \label{eq:subcritical-fixed-time-sine-transfer}
+\end{equation}
+
+The exact smooth frequency cutoff obeys \(\|[N\operatorname{ad}A_N,\chi_{R_N}]\|\leq C_\chi\) on the full finite space. Each generator shift involves the cutoff difference \(O_k(1/R_N)\), times a sine multiplier \(O_k(R_N+1)\) whenever that difference is nonzero; here both shifted centered labels lie near the sublinear support. At a boundary wrap both cutoff values vanish. The finite sum therefore proves this uniform operator estimate without restricting its input.
+
+For any centered unit \(X_N\in\operatorname{ran}B_{N,C}\) put \(f_N=J_N^{-1}\chi_{R_N}X_N\), with Fourier support in the low cutoff. Its classical derivative norm is bounded: the exact band and cutoff commutator bound give \(\|L_N f_N\|\leq C+C_\chi\); the sine comparison costs \(O((1+R_N)^3/N^2)=o(1)\), and \(L_g f_N\) remains in the Fourier box because the generator has fixed finite frequencies. Thus Theorem~\ref{thm:classical-cotangent-spectral-uncertainty} applies. For each fixed signed \(h\), \eqref{eq:subcritical-fixed-time-sine-transfer} gives
+\[
+ \langle\chi_{R_N}X_N,Q_N^h\chi_{R_N}X_N\rangle_{2,N}
+                            -\langle f_N,K^h f_N\rangle=o(1).
+\]
+The two finite positive spectral measures consequently have matching weak subsequential limits by Fourier approximation. Every classical weak limit is atomless by the uniform classical arc escape: an atom would give, by Portmanteau and a sequence of sufficiently slowly shrinking open neighborhoods, arc mass bounded below. If \eqref{eq:actual-subcritical-commutator-projector-block} failed, take a sequence of input band vectors and shrinking arcs with corresponding quantum spectral mass bounded below. Pass to convergent arc centers and simultaneous weak limits. Portmanteau in every fixed closed neighborhood of the limiting center produces a positive atom in their common limit, a contradiction.
+\end{proof}
+The adjoint block has the same vanishing norm, so significant overlap of the Planck generator-commutator band and a shrinking adjoint spectral arc cannot be read from their subcritical Weyl block. This provides no coverage assertion for the complementary high Weyl labels and is not an evaluation of the unweighted canonical form factor.
+
+\noindent\mbox{BGS-TRACE-1398}.
+\BgsSource{mathematics/fixed-map/native_classical_microlocal_subcritical_quantum_commutator_spectral_uncertainty.md}{Proof and scope}.
+
+
+\subsection{A full-aperture uniform gap in the bounded Planck commutator band}
+\label{sec:full-aperture-planck-commutator-gap}
+The preceding subcritical spectral block result admits a full-aperture strengthening for joint approximate states. The improvement relies on two different angular mechanisms: removal of exceptional critical periodic atoms in doubled physical space, followed, on the diagonal, by an order-zero Weyl direction calculus at every sublinear label scale. It is not necessary to approximate the entire quantum generator in norm at those scales.
+
+\begin{theorem}[Uniform phase exclusion for bounded rescaled generator commutator]
+\label{thm:full-aperture-planck-commutator-gap}
+For the literal \(Q_N=\operatorname{Ad}U_N\), \(A_N=\operatorname{Op}_N(g)\) on normalized Hilbert--Schmidt space, for each fixed \(C<\infty\) there are \(c_C>0,N_C\) such that every centered unit matrix \(X\) and every \(|\zeta|=1\) satisfy
+\begin{equation}
+    \|N[A_N,X]\|_{2,N}\leq C
+       \quad\Longrightarrow\quad
+            \|(Q_N-\zeta)X\|_{2,N}\geq c_C,\qquad N\geq N_C .
+ \label{eq:full-aperture-planck-commutator-gap}
+\end{equation}
+In particular, for fixed \(C\), the operator norm of the product of the centered band projection \(\mathbf1_{[-C,C]}(N\operatorname{ad}A_N)|_0\) and any shrinking centered adjoint phase-arc projection is bounded by a constant \(\rho_C<1\), uniformly in the phase center for all sufficiently large \(N\). This is not an \(o(1)\) bound for that full product.
+\end{theorem}
+\begin{proof}
+Suppose the contrary. Extract centered normalized-Hilbert--Schmidt unit matrices \(X_N\) with \(\|N[A_N,X_N]\|\leq C\), \(\|(Q_N-\zeta_N)X_N\|\to0\). We use the proved exact all-signed Hamiltonian delay relation, whose equality set is the diagonal together with a finite invariant set of off-diagonal periodic pairs. The other ingredients are the critical angular Hessian and rail separation, the short-flow scaled Weyl/anti-Wick estimates, and the cotangent defect calculus of the preceding sections.
+
+\medskip\noindent\emph{1. Removal of off-diagonal critical periodic atoms.}
+Identify normalized Hilbert--Schmidt space isometrically with the doubled physical Hilbert space by ordinary vectorization divided by \(\sqrt N\). The second endpoint has the conjugate symplectic form, so the two physical endpoints are transported by the same map. Extract an ordinary positive doubled Husimi probability \(\mu\). The generator commutator residual implies support in \(g(x)=g(y)\) by fixed-time Weyl calculus, while the adjoint near-eigenrelation implies invariance under the doubled map. Thus the support obeys every signed Hamiltonian delay equality, and lies on the diagonal \(\Delta\) or at finitely many off-diagonal periodic pairs. The exact generator-flow residual inequality
+\[
+ \|e^{isN A_N}X_N e^{-isN A_N}-X_N\|\leq C|s|
+\]
+and the product coherent frame give a total variation bound \(2C|s|\) between its limiting Husimi measure and its simultaneous-generator-flow pushforward, by fixed-time Egorov. Any atom of \(\mu\) not fixed by this continuous flow is impossible: take arbitrarily small \(s\) whose inverse-flow images of the point are not atoms, and apply the variation bound to the point. Consequently a surviving off-diagonal atom would have to be a periodic pair \(z_0=(p,q)\) with both coordinates critical for \(g\).
+
+We exclude such atoms by the positive angular compactification in doubled physical space. The scaled estimates in Theorem~\ref{thm:all-energy-generator-arc-escape} extend to this product by the following fixed-dimensional changes. The product coherent frame has mass normalization \(N^{-2}\), and its reference Gaussian Weyl expectations factor. On a lifted four-dimensional ball of radius \(r\), a uniformly scaled compact symbol has coefficients \(O_K(r^4(1+r|\ell|)^{-K})\), so its Fourier moments remain \(O(r^{-s})\). The doubled sine-bracket and Weyl signs differ only by the conjugate symplectic form and give the same absolute estimates: anti-Wick/product errors \(O(N^{-1}r^{-2})\), and fixed-clock sine Egorov error \(O_h(N^{-2}r^{-3})\). The scaled reference expectation on the Planck-radius chart tends to the convolution with the nondegenerate product Gaussian, by the corresponding four-dimensional Fourier Riemann sum.
+
+If \(z_0\) has common period \(P\), let a reference coherent center approach \(z_0\) within fixed \(R_0/\sqrt N\). A real cutoff at \(R/\sqrt N\), \(R\) fixed for each clock, has complement norm \(O(1/R)\) on this reference in semiclassical limsup. Its squared norm on the reference propagated by the fixed clock \(kP\) is at most
+\(C/R^2+C R\Lambda^{-k}\) in limsup: fixed-clock scaled Egorov and Gaussian expectation test the cutoff under \(D(T\times T)^{kP}(z_0)\), whose largest singular value grows at least \(c\Lambda^k\). Membership in the radius-\(2R\) cutoff constrains the corresponding Gaussian one-dimensional marginal to an interval of length \(O(R\Lambda^{-k})\). Thus fixed-clock autocorrelations are bounded by \(C/R+C\sqrt{R\Lambda^{-k}}\) after taking \(N\to\infty\). Choosing \(R\) separately of order \(\Lambda^{k/3}\) gives exponential decay as a statement about the fixed-clock limits. Averaging over finitely many period clocks with the near-eigenphase and then sending their number to infinity shows that every such coherent center has \(o(1)\) overlap with the sequence \(X_N\), uniformly on each fixed scaled ball. There are \(O_{R_0}(N^2)\) product lattice centers in this ball; the exact frame weight \(N^{-2}\) therefore proves vanishing Husimi mass in every fixed Planck-radius ball at \(z_0\).
+
+Radially compactify the scaled displacement from \(z_0\) in the closed four-dimensional ball, keeping the physical base, and extract a positive augmented weak limit simultaneously at the finitely many candidates. The fiber at \(z_0\) has no mass in its Planck interior by the preceding result. Its escaping angular boundary measure on \(S^3\) is invariant under the direction action of \(D(T\times T)^P(z_0)\), and has total variation continuity of size \(2C|s|\) under the projective action of the simultaneous generator-flow derivative at \(z_0\). Indeed use smooth angular tests with outer radius \(\delta\) and inner cutoff \(R/\sqrt N\) as in the one-body angular theorem. The annular dyadic Fourier bounds in dimension four still sum to \(M_2\leq CN/R^2\), \(M_3\leq CN^{3/2}/R^3\). Thus the anti-Wick error is \(O(R^{-2})\) and the fixed-step Egorov error \(O(N^{-1/2}R^{-3})\). Replacing the inner and angular factors after the fixed map by its derivative costs \(O(\delta)+o_N(1)\), since the map fixes the base point and the inner cutoff can differ only at radius \(O(R/\sqrt N)\). The pullbacks are continuous tests on radial compactification, including its boundary. Take \(N\to\infty\), then outer radius \(\delta\downarrow0\), then \(R\to\infty\). For the period the eigenrelation has vanishing residual; for the simultaneous generator flow the positive Husimi total variation bound supplies exactly the stated modulus. No scale-growing time is used.
+
+The period derivative has expanding and contracting subspaces \(E_u(p)\oplus E_u(q)\) and \(E_s(p)\oplus E_s(q)\). A projective direction with components in both is not recurrent since the contracting to expanding ratio tends to zero. Its invariant angular measure is therefore supported on the union of the two subspaces intersected with \(S^3\). The simultaneous generator flow derivative is block diagonal with the actual two linearized Hamiltonian flows. Neither physical stable nor unstable line at a critical point is fixed by its generator's linearized direction flow: this holds for the definite, distinct saddle, and rank-one shear Hessians as proved above. For any nonzero product vector, the times at which its projective simultaneous-generator orbit belongs to either direct-sum subspace have measure zero. Indeed take a nonzero leg; its membership in the corresponding physical line is a nonidentically zero real analytic linear-flow condition, with discrete zero times. Fubini and the small-time total variation bound eliminate all mass of the angular measure on that union. This leaves no mass in the entire \(z_0\)-fiber, and hence no ordinary atom at the candidate pair.
+
+After the finitely many candidates are treated we conclude that the ordinary doubled Husimi measure of the alleged near-eigenvectors is supported on \(\Delta\).
+
+\medskip\noindent\emph{2. Sublinear Weyl concentration.}
+Identify normalized-Hilbert--Schmidt space with its centered Fourier box using the ordinary midpoint Weyl isometry \(J_N\), writing \(u_N=J_N^{-1}X_N\). Its ordinary doubled diagonal support implies
+\begin{equation}
+       \sum_{|\ell|_\infty>\eta N}|\widehat u_N(\ell)|^2\longrightarrow0
+                                    \quad(\eta>0\text{ fixed}).
+ \label{eq:full-aperture-sublinear-weyl}
+\end{equation}
+Indeed the exact \(\operatorname{Ad}W_k\) multiplier on Weyl label \(\ell\) is the unit character \(e^{2\pi i\sigma(k,\ell)/N}\), whose doubled physical symbol is one on the diagonal. The nonnegative real deficits for two primitive independent \(k\)'s bound the high-fraction mass. This property is preserved uniformly over a compact generator-flow time interval and every fixed number of bare or full Floquet steps: the exact fixed-time doubled Egorov applies to those character tests; the family of their fixed-time pullbacks is compact in the fixed smooth norms and has zero deficit on the invariant diagonal. Finite approximation gives uniform high-fraction concentration. Moreover \(u_N\rightharpoonup0\): test the approximate eigenphase against any fixed smooth ordinary symbol, use its fixed-time quantum-to-classical comparison, and conclude that any weak limit is a centered Koopman eigenfunction, impossible by mixing. The finite generator-flow vectors are weak-null as well, uniformly over compact times when tested against fixed smooth symbols, by their compact family of actual fixed-symbol pullbacks.
+
+\medskip\noindent\emph{3. Order-zero direction covariance over the entire sublinear scale.}
+We establish the needed direction-cotangent covariance of the actual finite adjoint flow at this scale. Unlike a norm comparison of generators, it requires only commutators with order-zero tests. Let \(A_a\) be the torus direction operator of Theorem~\ref{thm:classical-cotangent-spectral-uncertainty}, \(a=\sum_p a_p(\omega)e_p(x)\), and use its centered-box compression. Put \(\chi_\eta(\ell)=\chi(\ell/(\eta N))\) with fixed \(\eta<1/20\) and the smooth cutoff used previously; \(A_a^\eta=\chi_\eta A_a\chi_\eta\). It agrees in quadratic expectation with the ordinary box compression up to \(o_N(1)\) on the sublinear-concentrated finite-flow vectors by \eqref{eq:full-aperture-sublinear-weyl}.
+
+Let \(L_N=J_N^{-1}(iN\operatorname{ad}A_N)J_N\) and let \(L_g\) be its classical Hamiltonian derivative with exact convention scalar. For each fixed generator frequency \(k\) the respective shifts have multipliers \(d_{N,k}(\ell)\) of sine type \(2N\sin(\pi\sigma(k,\ell)/N)\) and its linear leading term \(d_k(\ell)\), with their common coefficient and convention sign. On every input/output entering a base p-component of their commutator with the cutoff test, there is no representative wrap: cutoff ranges and their fixed k-neighborhood are well inside the box. The shift by p of the test has multiplier
+\[
+       m_p(\ell)=\chi_\eta(\ell+p)\chi_\eta(\ell)a_p(\widehat\ell).
+\]
+The commutator coefficient is
+\(d_{N,k}(\ell+p)m_p(\ell)-m_p(\ell+k)d_{N,k}(\ell)\), with the same expression for \(d_k\). Both have a norm bound
+\[
+      C_k[(1+|p|)\|a_p\|_\infty+
+                              \|\partial_\omega a_p\|_\infty]
+\]
+on this p-component, uniformly in N and small fixed \(\eta\). Split off the d-difference across p, bounded by \(C_k|p|\), then the multiplier difference across k times d. The cutoff differences are \(O_k((\eta N)^{-1})\) with input size \(O(\eta N+|k|)\) when contributing; the angular difference is \(O_k(|\ell|^{-1})\|\partial_\omega a_p\|\) except at finitely many small inputs, for which the bounded d-multiplier suffices. The sine is bounded by \(C_k|\ell|\). Thus tails in p are uniformly summable.
+
+For fixed p,k compare the sine to the linear d in this commutator. Its difference \(e_k=d_{N,k}-d_k\) has \(|e_k(\ell)|\leq C_k|\ell|^3/N^2\) and
+\(|e_k(\ell+p)-e_k(\ell)|\leq C_{k,p}(|\ell|+|p|)^2/N^2\).
+The first split term with the e-difference is \(O_{k,p}(\eta^2)+o_N(1)\); the second multiplies e by an angular difference \(O_k(|\ell|^{-1})\) or cutoff difference \(O_k((\eta N)^{-1})\), with the same resulting bound. First truncate finitely many p, then use the uniformly summable Fourier tails. We obtain
+\begin{equation}
+ \lim_{\eta\downarrow0}\limsup_N
+   \|[L_N,A_a^\eta]-\Pi_N[L_g,\chi_\eta A_a\chi_\eta]\Pi_N\|=0 .
+ \label{eq:full-aperture-orderzero-sine-commutator}
+\end{equation}
+This is uniform over each fixed compact smooth test family. The important sine error here is relative quadratic in the low fraction, rather than the cubic absolute generator error.
+
+In the classical calculus the principal symbol of \([L_g,A_a]\) is the infinitesimal direction-cotangent derivative of a, modulo compact. This follows directly from the fixed k,p shift coefficient without cutoff,
+\[
+ d_k(p)a_p(\widehat\ell)+d_k(\ell)
+       [a_p(\widehat\ell)-a_p(\widehat{\ell+k})].
+\]
+At large \(|\ell|\) its symbol is the base derivative and the angular derivative \(-((DX_g)^T\omega)\cdot\partial_\omega a\) on the direction circle with the chosen normalization (and the tangential projection implicit). The remainder is compact by the shift-multiplier limit, summing the same Fourier tails. Terms involving \([L_g,\chi_\eta]\) in the classical cutoff commutator have bounded norm and are supported on the cutoff annulus and its fixed-shift neighborhoods. Their quadratic expectations on the finite-flow vectors tend to zero by \eqref{eq:full-aperture-sublinear-weyl}; the remaining cutoff replacement in the bounded commutator has the same vanishing error. The finite box does not cause a boundary term because the cutoff is interior.
+
+Now over a fixed generator-flow time interval transport a by the classical direction-cotangent equation with sign chosen to cancel the principal expectation derivative. This gives a compact family of smooth tests. Differentiate the cutoff expectation on the actual finite-flow vector; its derivative is the test time derivative and the actual quantum commutator. By \eqref{eq:full-aperture-orderzero-sine-commutator}, the cutoff estimate and the compact principal remainder on the weak-null vectors, its integrated absolute error tends to zero, first \(N\to\infty\) then \(\eta\downarrow0\). Pointwise convergence for compact remainders suffices by bounded convergence on the fixed time interval, and the remaining estimates are uniform there by \eqref{eq:full-aperture-sublinear-weyl} and the compact smooth test family. Removing the cutoff costs the vanishing high-fraction tail. This proves limiting direction covariance under the actual finite generator flow at each fixed time.
+
+For a fixed bare cat step exact ordinary Weyl covariance similarly transports the shifts and angular multipliers to the classical linear cotangent test: for sufficiently small low fraction and fixed p there are no representative aliases after the linear step, and the limiting angular multipliers are the cotangent pullbacks. Truncate the absolutely summable p tails and use \eqref{eq:full-aperture-sublinear-weyl}. Combining the generator and bare steps therefore proves the limiting direction-cotangent covariance for the actual full adjoint \(Q_N\) on these sublinear-concentrated weak-null vectors, not for arbitrary full-macro labels.
+
+\medskip\noindent\emph{4. Final cotangent contradiction.}
+Extract the positive unit defect measure \(\nu\) of the symbol vectors \(u_N\). They have bounded \(L_Nu_N\) by hypothesis, and this sequence is weak-null: pairing against any fixed Fourier mode is pairing against the image of that mode under the skew generator, which has fixed finite support and converges by the sine linearization. Hence \(R L_Nu_N\to0\), with \(R=(1-\Delta)^{-1/2}\) restricted to the Weyl box and its compact extension. The normalized finite sine generator \(RL_N\) is uniformly bounded on the entire box: for any fixed generator shift the centered distance of \(\ell+k\bmod N\) changes by at most the fixed shift size, so \(N r(\ell+k\bmod N)\sin(\pi\sigma(k,\ell)/N)\) is bounded in modulus. On low-fraction labels its difference from \(RL_g\) is \(O(\eta^2)\) after the sine Taylor, and the complementary input tail tends to zero by \eqref{eq:full-aperture-sublinear-weyl} using the uniform normalized bounds. Thus \(RL_g u_N\to0\). Its principal symbol is a fixed imaginary nonzero multiple of \(X_g(x)\cdot\omega\) modulo compact, as in the preceding classical defect argument. This proves support of \(\nu\) on the characteristic set.
+
+The exact limiting order-zero covariance of part 3 and the approximate eigenrelation under \(Q_N\) make \(\nu\) invariant under the physical hyperbolic projective cotangent lift. By recurrence it is supported on the two hyperbolic covector line graphs. The bounded rescaled commutator gives actual vector residual \(\|e^{sL_N}u_N-u_N\|\leq C|s|\). The same limiting cotangent covariance and the sup-norm defect test argument give the classical generator-direction total variation estimate
+\[
+       \|\nu-(\Lambda_{\phi^s})_*\nu\|_{\rm TV}\leq C'|s|.
+\]
+Here compression of a fixed order-zero test introduces no additional norm loss in the limit: its Fourier shifts on the sublinear-concentrated inputs have vanishing tail outside the box, by truncating their absolutely summable fixed base frequencies first; its defect norm bound is therefore the usual one from the compact product/adjoint calculus. We have all the ingredients of the classical separation proof. On regular generator levels the isolated analytic leaf/level tangencies (using the Lipschitz slope difference \(d'+O(d)\)) give at most countably many times of coincidence with a physical hyperbolic direction along the generator flow. At critical points the actual Hessian separation, including the shear rails, excludes a matching projective fixed direction. Thus at every point in the characteristic set the times of visiting the physical hyperbolic covector line graphs have Lebesgue measure zero. Fubini and the small-time TV bound force \(\nu\) to give the union of those graphs zero mass. This contradicts its invariant support and unit mass. We have proved \eqref{eq:full-aperture-planck-commutator-gap} by contradiction.
+
+For the last assertion, if the product norm approached one, choose a unit centered vector in the Planck commutator band whose shrinking adjoint arc projection has norm tending to one. At the arc-center unit phase its near-eigenrelation has norm at most the arc length plus twice its projection-complement norm, which tends to zero. This contradicts the uniform gap.
+\end{proof}
+The theorem applies to bounded rescaled commutator \(N[A_N,X]\) in the full actual Weyl space. It neither gives an \(o(1)\) product norm on that full aperture nor applies to an arbitrarily slowly diverging bound on the rescaled commutator. In particular it does not evaluate the unweighted canonical form factor.
+
+\noindent\mbox{BGS-TRACE-1399}.
+\BgsSource{mathematics/fixed-map/native_full_aperture_planck_commutator_adjacent_phase_exclusion.md}{Proof and scope}.
+
+
+\subsection{General short-segment permutation certificates by a Hamiltonian copy network}
+Keep the actual kick-basis unitary \(M\), stochastic \(P=|M|^2\), centered singular gap \(\rho<1\), and \(p_*=\max P\le CN^{-c_0}\). Choose any \(k\) deterministic cut ends, \(3\le k\le m\), forming intact oriented segments of lengths \(\ell_a\ge1\) with \(\sum\ell_a=m\). Write \(\sigma\) for the original cyclic successor and \(\pi\) for any new \(k\)-cycle with \(\pi(a)\ne\sigma(a)\) for every \(a\). No involution or spacing assumption is imposed. Reorder the segments accordingly with any fixed target root, and retain genuine successor-label mismatch \(s_{\sigma(a)}\ne s_{\pi(a)}\) at each cut. The exact signed fixed-descriptor subtotal satisfies
+\[
+                         |Z_{\sigma,\pi}|
+       \le N(1+\sqrt{p_*})^k\rho^{m-k}.
+ \tag{*}
+\]
+All occupations are preserved so the equality of the physical phases is exact, for any real coupling.
+
+To prove \((*)\), summing the common segment interiors gives
+\[
+ \sum_{\mathbf s,\mathbf e}\prod_a
+   (P^{\ell_a-1})_{e_a,s_a}
+   M_{s_{\sigma(a)},e_a}\overline{M_{s_{\pi(a)},e_a}}\,
+                  {\bf1}_{s_{\sigma(a)}\ne s_{\pi(a)}}.
+\]
+For singleton segments \(P^0=I\) equates the formal start and end variables, so this representation remains exact. Expand all \(P^{\ell_a-1}=J_N+R_a\). Every term with any flat \(J_N\) vanishes by the independent end-label sum at that cut and the exact mismatch, even for singleton segments. Thus replace all kernels simultaneously by \(R_a\), with \(\|R_a\|\le\rho^{\ell_a-1}\), without expansion multiplicity.
+
+Introduce the three-leg tensor \(T_{uv,x}=M_{u,x}\overline{M_{v,x}}\). Its norm is one in every one-versus-two flattening: for singled \(x\), its column Gram consists of squared absolute column inner products of \(M\); for singled \(u\), the row Gram equals
+\(\sum_{v,x} M_{u,x}\overline{M_{u',x}}P_{v,x}=\delta_{u,u'}\),
+and similarly for singled \(v\). The mismatch-restricted tensor \(T^\ne=T{\bf1}_{u\ne v}\) has flatten norm at most one on singled input \(x\) (row restriction), and at most \(1+\sqrt{p_*}\) on the other two singleton splits: the removed tensor \(\delta_{u,v}P_{u,x}\) has disjoint row supports there with squared row norm \(\sum_x P_{u,x}^2\le p_*\). Its Frobenius norm is at most \(\sqrt N\). Multiplying its input leg by \(R_a\) gives
+\[
+ \mathcal T_a(s,u,v)=\sum_x (R_a)_{x,s}
+                           M_{u,x}\overline{M_{v,x}}{\bf1}_{u\ne v},
+\]
+with every nontrivial flatten norm at most \((1+\sqrt{p_*})\|R_a\|\), and Frobenius norm at most \(\sqrt N\|R_a\|\).
+
+The remaining label contraction has one \(\mathcal T_a\) vertex per segment, and a three-leg copy tensor \(C_b=\delta_{x=y=z}\) per start label \(s_b\). Its three legs identify the input of \(\mathcal T_b\), the first output of \(\mathcal T_{\sigma^{-1}(b)}\), and the second output of \(\mathcal T_{\pi^{-1}(b)}\). The neighbors are distinct, because both successors are cycles and differ at every selected cut. The resulting bipartite graph retains the full source Hamiltonian circle
+\[
+ C_a,\ \mathcal T_a,\ C_{\sigma(a)},\
+                \mathcal T_{\sigma(a)},\ \ldots .
+\]
+This order avoids any self-loop or articulation problem that could arise if whole permutation circuits had been collapsed first. Each copy tensor has Frobenius norm \(\sqrt N\) and every nontrivial flatten norm one.
+
+Contract along this Hamiltonian circle opened into a path, first at one copy vertex and last at its preceding \(\mathcal T\) vertex. Every intermediate vertex has at least one earlier and one later neighbor; its action on the current boundary vector is the corresponding flatten tensored with identity, after coordinate permutations. Thus its cost is its flatten norm independently of boundary width; use Frobenius costs only at the first and last vertices. This gives \(N(1+\sqrt{p_*})^{k-1}\prod_a\|R_a\|\), proving \((*)\).
+
+For any fixed \(\epsilon>0\), each individual certificate with \(k\le(1-\epsilon)m\) is therefore exponentially small. In addition, all cut sets and all successor permutations with \(3\le k\le\kappa m/\log m\) (including all target roots) together have total absolute signed-certificate bound \(\exp(-cm)\) for fixed sufficiently small \(\kappa>0\). Indeed their number at order \(k\) is at most \(m^k k!m\), giving logarithmic bound
+\[
+ m\log\rho+2k\log m+O(\log m)
+       +k\log((1+\sqrt{p_*})/\rho).
+\]
+Choose \(\kappa<-\tfrac14\log\rho\). This is a spacing-free arbitrary permutation certificate estimate, not a once-counted statement for unrestricted short repeated words. At \(k=m\) its individual bound is merely \(N e^{o(m)}\); the fully changed case has no remaining stochastic-length factor.
+
+\paragraph{A once-counted fixed-cut subrelation without spacing.}
+For any fixed cut-date set of \(k\) ends, additionally require that the \(k\) source segment start labels be pairwise distinct, and root every target at the same original position. Two different candidate successor cycles then cannot produce the same rooted label word: at the first positional divergence they depart the same cut to different segment starts, whose labels differ. Thus their retained certificate sum is counted exactly once across all candidate permutations on this fixed cut set. More generally it suffices that source labels be distinct on the possible successor-choice set of each cut. The indicator for this property depends only on the segment start labels, so simultaneous \(J_N\)-term cancellation is unchanged. Dropping it after taking absolute values and summing each end with unitary row Cauchy--Schwarz gives the crude bound \(N^k\rho^{m-k}\) for each restricted descriptor; summing over \(k!\) choices is still \(\exp(-cm)\) for \(k\le\kappa m/\log m\) with sufficiently small fixed \(\kappa\). This is an explicit actual once-counted subrelation, not a claim about the unrestricted short-run union. The distinct-start condition need not be typical when the cut count grows densely.
+
+
+\noindent\mbox{BGS-TRACE-1400}.
+\BgsSource{mathematics/fixed-map/native_general_permutation_short_segment_hamiltonian_copy_network_decay.md}{Proof and scope}.
+
+
+\section{Fully changed successor cycles of small mean forward displacement}
+\label{sec:forward-queue-cancellation}
+
+The preceding switch estimates used either involutions or a positive fraction of unchanged source successors. We now consider an explicit non-involution class in which every successor changes and all intact segments are singletons. No interval of unchanged transitions is used.
+
+Retain the actual kick-basis bare unitary \(M\), and write
+\(p_*=\max_{u,v}|M_{uv}|^2\leq CN^{-c_0}\).
+Let \(aN\leq m\leq bN\). A target successor permutation \(\pi\) on the cyclic source positions is a single \(m\)-cycle with positive lifted displacements
+\[
+ \pi(r)=r+d_r\pmod m,\qquad 2\leq d_r\leq m-1.
+\]
+Thus every positional successor changes from the original \(\sigma(r)=r+1\). Lift it periodically to the integers by \(\pi(r)=r+d_r\), with \(d_{r+m}=d_r\). For a source label word \(\mathbf i\), its target is obtained by following \(\pi\) from position zero. These pairs preserve total occupations. Impose the genuine changed-label tests \(i_{r+1}\ne i_{\pi(r)}\). Define the fixed-permutation signed subtotal
+\[
+ S_\pi=\sum_{\mathbf i}
+          \prod_{r\bmod m}
+              M_{i_{r+1},i_r}\overline{M_{i_{\pi(r)},i_r}}\,
+                              \mathbf1_{i_{r+1}\ne i_{\pi(r)}} .
+\]
+
+\begin{theorem}[Forward queue bound and canonical once counting]
+\label{thm:forward-queue-canonical}
+The number
+\(h=m^{-1}\sum_r d_r\) is an integer, and
+\begin{equation}
+ |S_\pi|\leq N^h p_*^{m/2}.
+ \label{eq:forward-queue-individual}
+\end{equation}
+In particular, for any fixed \(0<\beta<\min(1,c_0/2)\) and \(\overline H\leq N^\beta\), summing the absolute values of the signed fixed-permutation contributions over all such positional permutations with \(h\leq\overline H\) gives \(O(e^{-cm\log N})\).
+
+The same exponentially small bound holds for the once-counted restricted relation in which a target successor is required to be canonical: for each source position \(r\), its chosen successor \(\pi(r)\) in the integer lift is the earliest date in \([r+2,r+m-1]\) carrying its particular target successor label. This condition need not provide a retained bijection for every target of the unrestricted mean-forward relation; the theorem concerns the specified canonical subrelation. All estimates hold for the literal physical amplitudes uniformly for every real coupling.
+\end{theorem}
+
+\begin{proof}
+The periodic lift is bijective on \(\mathbb Z\): each target residue has a unique preimage residue, and translation by multiples of \(m\) determines a unique integer preimage. Immediately before processing the integer position \(r\), let
+\[
+ {\cal Q}_r=\{j\geq r:\pi^{-1}(j)<r\}.
+\]
+These are the pending target positions, whose incoming target arcs have already been processed. They lie in \([r,r+m-2]\), with no repeated residues. Both \(r\) and \(r+1\) belong to \({\cal Q}_r\): their lifted predecessors are at most \(r-2\) and \(r-1\), respectively, by the lower displacement bound. The position \(\pi(r)\geq r+2\) does not yet belong to this queue, since its unique predecessor is \(r\). Hence
+\begin{equation}
+ {\cal Q}_{r+1}=({\cal Q}_r\setminus\{r\})\cup\{\pi(r)\}.
+ \label{eq:forward-queue-update}
+\end{equation}
+The cardinal of the queue is constant, say \(h\), and \({\cal Q}_{r+m}={\cal Q}_r+m\). Counting the queue presences of all target arcs over a period gives \(mh=\sum_rd_r\), because the arc from \(r\) to \(r+d_r\) is pending at exactly \(d_r\) processing cuts. This proves the integer assertion.
+
+Give the ordered queue label space its coordinate Hilbert structure, of dimension \(N^h\). At step \(r\), consume the current label \(x=i_r\), retain the other queue labels including \(b=i_{r+1}\), and introduce the new target label \(y=i_{\pi(r)}\). The local transfer between the two queue spaces has weight
+\[
+ M_{b,x}\overline{M_{y,x}}\mathbf1_{b\ne y},
+\]
+with Kronecker identifications on all retained queue coordinates. After reordering these coordinates, for every fixed value of the common labels the block acting from \(x\) to \(y\) is
+\[
+ \operatorname{diag}(\mathbf1_{y\ne b})\,
+         \overline M\,\operatorname{diag}(M_{b,x}).
+\]
+The first factor is an orthogonal projection, the second is unitary, and the third has operator norm at most \(\sqrt{p_*}\). Each local transfer thus has operator norm at most \(\sqrt{p_*}\).
+
+Compose the transfers for one period and identify the final queue with the initial one by translating the positions by \(-m\). The trace of this product is exactly \(S_\pi\). Indeed the Kronecker constraints give a single label value for each position from its unique generating step through its consuming step; the trace makes these values periodic across the cyclic seam. Every cyclic label word conversely supplies a unique consistent assignment of queue coordinates. Its product of local weights is the displayed pair amplitude. In particular there is no unaccounted label summation or auxiliary multiplicity in this exact trace formula. Since the periodic identification is unitary, taking the trace costs at most \(N^h\), proving \eqref{eq:forward-queue-individual}.
+
+The number of positive integer displacement lists whose sum is at most \(m\lfloor\overline H\rfloor\) is at most
+\[
+ {m\lfloor\overline H\rfloor\choose m}
+                    \leq(e\overline H)^m .
+\]
+This elementary composition bound ignores the stronger lower bound on individual displacements and ignores the permutation and cycle constraints, which only reduces the count. If the mean is at most \(\overline H\leq N^\beta\), the logarithm of the combined absolute bound is therefore at most
+\[
+ \overline H\log N+m\log(e\overline H)
+                     +\tfrac m2\log p_*
+ \leq -\left(\tfrac{c_0}{2}-\beta-o(1)\right)m\log N.
+\]
+This proves the asserted certificate estimate; individual displacements may be long.
+
+It remains to justify the canonical restriction and once counting. For a fixed lifted permutation, the added requirement is precisely
+\[
+ i_j\ne i_{\pi(r)}
+       \qquad(r+2\leq j<\pi(r)).
+ \label{eq:forward-canonical-mask}
+\]
+Consider one such comparison. The label at \(\pi(r)\) is generated at step \(r\); the label at \(j\) is generated at step \(\pi^{-1}(j)\leq j-2\). Set \(k=\max(r,\pi^{-1}(j))\). Immediately after processing \(k\), both labels are in the queue: they have been generated, and \(k<j<\pi(r)\), so neither has been consumed. Consequently \eqref{eq:forward-canonical-mask} is an ordinary diagonal orthogonal projection on that queue space. Insert it there. All such projections, including those crossing the period seam, can be inserted periodically, combining those at the same queue stage. Each has norm at most one. Their product with the local transfers has exactly the additional canonical label tests in its trace expansion. The bound \eqref{eq:forward-queue-individual} is unchanged.
+
+Finally, for a fixed source word two distinct retained canonical permutations cannot give the same rooted target labels. Their positional traversals begin at the same original root zero. At the first difference of their traversals, the preceding position \(r\) is shared, and the different succeeding dates both lie in the same full allowed lifted interval \([r+2,r+m-1]\). If their successor labels were equal, both dates could not be the earliest date with that label in this interval, contrary to canonical retention. Thus their rooted target words differ. This proves exact once counting within the stated canonical relation, so its total signed bound follows from the individual bounds just proved. The physical kick phases cancel for each pair by its global occupation equality.
+\end{proof}
+
+In particular the theorem includes all bounded-forward successors \(2\leq d_r\leq\overline H\), but is stronger: only their mean is bounded and sparse very long jumps are allowed. It yields fully changed dense non-involution cancellation without appealing to an unmarked trace estimate or a stochastic long-block replacement. The directional condition need not be preserved under inverse reordering, so pair-transpose symmetry is not assumed. Neither arbitrary mixed-sign displacements nor the unrestricted canonical or equal-occupation trace is evaluated by this theorem.
+
+
+\noindent\mbox{BGS-TRACE-1401}.
+\BgsSource{mathematics/fixed-map/native_fully_changed_forward_low_winding_queue_canonical_cancellation.md}{Proof and scope}.
+
+
+\section{Uniform mixing for chronological Planck-energy monitors}
+
+The full-aperture adjacent-phase exclusion implies a dimension-independent decay estimate for time-dependent restrictions. Write $Q=\operatorname{Ad}U_N$ on normalized Hilbert--Schmidt space and $B=\mathbf1_{[-C,C]}(N\operatorname{ad}A_N)|_0$ on its centered subspace. For fixed $C<\infty$ the preceding exclusion gives $\|(Q-\zeta)x\|\ge c_C\|x\|$ for $x\in\operatorname{ran}B$ and $|\zeta|=1$, uniformly for sufficiently large $N$.
+
+\begin{theorem}[Chronological hard and soft monitors]\label{thm:chronological-planck-monitor}
+Let $J_j$ be arbitrary positive selfadjoint contractions preserving the centered space and commuting with $B$, with $\|J_j|_{\operatorname{ran}(I-B)}\|\le w<1$. Put $\delta=1-w^2$. For a fixed constant $K_C<\infty$,
+\[
+ \|J_mQ\cdots J_1Q|_0\|\le 2^{-\lfloor m/\lceil K_C/\delta\rceil\rfloor}.
+\]
+If the complete operators additionally act as identity on the scalar, the ordinary operator trace equals $1+O(N^2 2^{-\lfloor m/\lceil K_C/\delta\rceil\rfloor})$.
+\end{theorem}
+\begin{proof}
+For a centered unit initial vector $x_0$ set $x_{j+1}=J_{j+1}Qx_j$, $e_j=Qx_j-x_{j+1}$, and $\ell_j=\|x_j\|^2-\|x_{j+1}\|^2\ge0$. The positivity inequality $(I-J)^2\le I-J^2$ gives $\sum_{j<m}\|e_j\|^2\le\sum_{j<m}\ell_j\le1$. By commutation with $B$, the loss is at least $\delta\|(I-B)Qx_j\|^2$, whence $\|(I-B)x_{j+1}\|^2\le w^2\ell_j/\delta$ and $\sum_{j<m}\|(I-B)x_j\|^2\le1+\delta^{-1}$.
+
+Set $Z_\zeta=\sum_{j<m}\zeta^{-j}x_j$. Direct telescoping gives
+\[
+ (Q-\zeta)Z_\zeta=\sum_{j<m}\zeta^{-j}e_j+\zeta(\zeta^{-m}x_m-x_0).
+\]
+Normalized circle Parseval gives $\int\|(Q-\zeta)Z_\zeta\|^2d\zeta\le 6$. Applying the adjacent-phase bound to $BZ_\zeta$, using $\|Q-\zeta\|\le2$, yields
+\begin{align*}
+ c_C^2\sum_{j<m}\|Bx_j\|^2
+ &\le \int\|(Q-\zeta)BZ_\zeta\|^2d\zeta\\
+ &\le2\int\|(Q-\zeta)Z_\zeta\|^2d\zeta+8\int\|(I-B)Z_\zeta\|^2d\zeta\\
+ &\le12+8(1+\delta^{-1}).
+\end{align*}
+Adding the complementary sum shows $\sum_{j<m}\|x_j\|^2\le C_C/\delta$. These norms decrease, so $m\|x_m\|^2\le C_C/\delta$. Hence for sufficiently large fixed $K_C$ the product over any block of length $\lceil K_C/\delta\rceil$ has norm at most $1/2$. Iteration with the remaining contractions gives the bound without a $\delta^{-1}$ prefactor. The trace statement follows from the one-dimensional scalar summand and the centered dimension $N^2-1$.
+\end{proof}
+
+In the exact generator eigenbasis, with energies $a_i$, the full band projection retains precisely the pair coordinate $E_{ij}$ if $|a_i-a_j|\le C/N$. The matrix of $Q$ has entries $U_{ri}\overline{U_{sj}}$ in these coordinates. Thus the complete signed sum of closed path pairs constrained at every clock to this microscopic energy band equals $\operatorname{Tr}(BQ)^m=1+O(N^2e^{-c_C' m})$, where here $B$ includes the scalar. Unequal indices are allowed. Finer chronological positive pair-coordinate filters supported in the band and preserving the scalar obey the same estimate. For Gaussian Hamiltonian randomization the full filter is $J_\sigma=\exp[-\sigma^2(N\operatorname{ad}A_N)^2]$, exactly the average of generator conjugation against a centered Gaussian of variance $2\sigma^2$. Its complement norm for fixed $C>0$ is at most $e^{-\sigma^2 C^2}$. In particular,
+\[
+ |\operatorname{Tr}(J_\sigma Q)^m-1|\le C' N^2\exp[-c_C' m(1-e^{-2\sigma^2 C^2})].
+\]
+For shrinking $\sigma_N$ this converges uniformly to zero on compact positive Heisenberg time bands when $N\sigma_N^2/\log N\to\infty$. This is noise in the physical Hamiltonian alone, not isotropic torus translation noise.
+
+\begin{corollary}[A fixed-alignment near-energy shell]\label{cor:planck-energy-hamming-fixed}
+For sufficiently small fixed $\varepsilon>0$ the complete signed sum of actual closed path pairs whose contemporaneous energies differ by more than $C/N$ at no more than $\varepsilon m$ clocks equals $1+O(N^2(m+1)e^{-cm})$ at a fixed alignment, uniformly on compact positive Heisenberg bands. Summing these fixed-alignment contributions over the $m$ relative cyclic shifts \emph{with multiplicity} gives canonical weighted limit $4$.
+\end{corollary}
+\begin{proof}
+Let $E=I-B$ on the complete space. Each pair determines a unique set of violation dates, giving the exact expansion in $BQ$ and $EQ$. The empty violation set gives the scalar and exponentially small centered error. Every other set kills the scalar. For $j$ violating clocks there are at most $j+1$ consecutive runs of good clocks, of total length $m-j$. The preceding theorem with $w=0$, $M=\lceil K_C\rceil$, bounds the centered product norm by $2^{-(m-j)/M+(j+1)}$. There are at most $(m+1)e^{mH(\varepsilon)}$ such sets for $j\le\varepsilon m$, with binary entropy $H$. Choose $\varepsilon$ so that $H(\varepsilon)+\varepsilon\log 2-(1-\varepsilon)\log 2/M<0$. The trace estimate follows by multiplying the norm bound by $N^2$. Cyclic re-rooting preserves the full physical path weights, so the sum over all $m$ shifts counts $m$ times this subtotal. The canonical normalization $N^{-2}\sum_m w(m/N)$ then yields $\int t w(t)\,dt=4$.
+\end{proof}
+This last conclusion is not a once-counted union over alignments: a pair may qualify under several shifts without having the same labels. Neither these overlapping masks nor the unrestricted unequal-energy sector have been estimated here. The critical noise scale $\sigma_N^2=O(1/N)$ and the unmarked canonical limit remain open.
+
+\noindent\mbox{BGS-TRACE-1402}.
+\BgsSource{mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md}{Proof and scope}.

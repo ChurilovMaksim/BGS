@@ -1,0 +1,23 @@
+# Exact averaged chord determinant and sharpened near-extensive native compensation rate
+
+**Registry:** BGS-TRACE-1397.
+
+#### Exact averaged chord determinant and the sharper logarithmic exponent.
+
+For a uniform matching of $2q$ cyclic endpoints, let $H$ be its integer signed crossing matrix, whose principal determinant is the one-cycle switch indicator. Then $$\mathbb E\det(I+zH)=
+       \sum_{\substack{0\le r\le q\\r\ {\rm even}}}
+                     {q\choose r}\frac{z^r}{r+1},\qquad
+                  \mathbb E\det(I+H)=\frac{2^q}{q+1}.
+ \tag{2}$$ We derive this exactly. For $n=2r>0$, let $\sigma$ be the $n$-cycle, $\pi$ a uniform fixed-point-free involution and $W=\mathbf1^\perp\subset\mathbb C^n$. The one-cycle indicator is $n^{-1}\det(I-\sigma\pi|_W)$, since extra cycles leave a centered invariant vector and the nontrivial $n$-th unit roots give product $n$. Its exterior-power expansion can be averaged on each $\wedge^j W$: this space has scalar commutant. Indeed on the natural permutation space $V$, the commutant on $\wedge^j V$ for $1\le j\le n-1$ has dimension at most two. In the signed wedge subset basis an entry between $I,J$ with $|I\setminus J|\ge2$ vanishes by transposing two indices of $I\setminus J$, and the diagonal and one-difference ordered subset pairs each form one orbit with prescribed signs. The invariant orthogonal decomposition $\wedge^jV=\wedge^jW\oplus(\mathbf1\wedge\wedge^{j-1}W)$ supplies two independent commuting projections, hence each restriction has scalar commutant. The zeroth wedge is trivial. Averaging the exterior action over the matching conjugacy class is therefore scalar, equal to its trace divided by dimension. On $W$, the full cycle's wedge traces are $(-1)^j$; the matching's wedge trace generating polynomial is $(1+t)^{r-1}(1-t)^r$. Thus $$\mathbb P(\sigma\pi\text{ one cycle})
+ =\frac1n\sum_{j=0}^{n-1}
+ \frac{[t^j](1+t)^{r-1}(1-t)^r}{{n-1\choose j}}
+ =\int_0^1(1-2x)^r\,dx,$$ where the last equality uses the elementary integer beta integral $1/{n-1\choose j}=n\int_0^1 x^j(1-x)^{n-1-j}\,dx$. This probability is $1/(r+1)$ for even $r$ and zero for odd $r$. The selected $r$-chord subset of a uniform $q$-matching has a uniform relative pairing, so summing its principal indicators proves (2), including the empty set. At $z=1$, summing the binomial integral of the even terms gives $2^q/(q+1)$.
+
+Deletion of $b$ forbidden chords reduces the count $Z(H)=\det(I+H)$ by a factor at most $\sum_{j\le\min(2b,q)}{q\choose j}$. Indeed, from a nonsingular principal subset containing a forbidden vertex $u$, choose a partner $v$ whose complementary principal matrix is nonsingular, by the earlier perfect-matching parity argument. Delete both, and repeat until every forbidden vertex is absent. A deterministic choice defines a map to nonsingular retained subsets losing at most $2b$ vertices; its fibers have at most the indicated cardinality. When $b=o(q)$ the factor is $\exp(o(q))$.
+
+Now use the actual block-end comparison and $q\sim B^2/(2N)$ from the global chord theorem. Conditional on the typical label histogram, uniform relative chord pairing and $Z(H)\le2^q$ imply $$\mathbb P\left(Z(H)\ge2^q/[2(q+1)]\mid q\right)\ge1/[2(q+1)].$$ This polynomial-probability event transfers to the actual end law by its *uniform pointwise* likelihood ratio $1+o(1)$, rather than by a total-variation estimate alone. Conditional on those endpoints the expected failed successor-test fraction is at most $2p_*$; thus at most $\sqrt{2p_*}\,q=o(q)$ chords fail with probability $1-o(1)$ uniformly. By the deletion inequality the retained count is at least $\exp((\log2-o(1))q)$. The globally bad-source probability $\exp[-c(\log N)^2]$ from the logarithmic repeated-substring bound is negligible even relative to the polynomial-probability event just used. Every retained nonempty subset yields a distinct positive same-edge rooted target inside the same controlled long-rewire relation, precisely as above. The polynomial probability cost disappears on the $N/\log^2 N$ exponent scale, so the improved lower bound along $m/N\to s$ is $$\boxed{\quad
+ \liminf_{N\to\infty}\frac{\log^2N}{N}\log
+       \left(\sum_{\mathcal R_N\cap\mathcal E}
+                     A(i)\overline{A(j)}\right)
+             \ge\frac{s^2\log2}{2C^2}.
+ \quad}$$ The complete signed $\mathcal R_N$ sum is arbitrarily inverse power, giving the same improved lower exponent in magnitude for its negative differing-edge subtotal. The random matching calculation is solely under the exact incoherent end-label comparison; it is not a random-phase model for the map and says nothing about the unmarked canonical limit.
