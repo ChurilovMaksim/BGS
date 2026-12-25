@@ -471,3 +471,9 @@ truth of every mathematical dependency.
 - James A. Mingo, Piotr Śniady, Roland Speicher, *Second order freeness and fluctuations of random matrices: II. Unitary random matrices*, Adv. Math. 209 (2007), 212–240, [DOI](https://doi.org/10.1016/j.aim.2006.05.003), [primary arXiv](https://arxiv.org/abs/math/0405258v2). Theorem 3.15 and Definitions 2.5(3), 3.5; nonnative comparator only.
 
 - Pietro Caputo, Thomas M. Liggett, Thomas Richthammer, *Proof of Aldous’ spectral gap conjecture*, J. Amer. Math. Soc. 23 (2010), 831–851, [DOI](https://doi.org/10.1090/S0894-0347-10-00659-4), [arXiv:0906.1238v4](https://arxiv.org/abs/0906.1238v4). Theorem 1.1, exclusion corollary (4.1); exact weighted stationary antisymmetric block only.
+
+
+## Simultaneous noise and semiclassical resonance convergence (25 December 2026)
+
+- S. Nonnenmacher, *Spectral properties of noisy classical and quantum propagators*, Nonlinearity 16 (2003), 1685–1713. DOI: 10.1088/0951-7715/16/5/309; arXiv:nlin/0301014. Theorem 1 treats fixed positive noise; concluding remarks, p. 1709, explicitly propose the scale epsilon = log(N)/N in the perturbed-cat discussion. The linear condition (26) is distinct. The particular numerical kick amplitude is not assumed to be within our smallness constants.
+- F. Faure and N. Roy, *Ruelle–Pollicott resonances for real analytic hyperbolic maps*, Nonlinearity 19 (2006), 1233–1252. DOI: 10.1088/0951-7715/19/6/002; arXiv:nlin/0601010. Theorem 6 constructs a classical anisotropic trace-class transfer for small analytic 2-torus perturbations. Our proofs identify the Fourier correlation poles directly for their stated Hamiltonian-kick subclass; these two references give historical context, not an imported proof premise. No assertion of priority.

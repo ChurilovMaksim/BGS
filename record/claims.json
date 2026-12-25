@@ -35346,6 +35346,97 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1324",
+      "title": "Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1322"
+      ],
+      "dependency_scope": "Two independent audits of adapted stable/unstable norm, analytic positive Dyson characteristic, exact finite sine aliases/no-wrap global cut, weighted entrywise convergence, trace class and Fredholm determinants, classical Fourier correlation pole interpretation. Historical context from checked primary Faure–Roy and Nonnenmacher references.",
+      "evidence": [
+        "evidence/research/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For any fixed hyperbolic symplectic integer label map in the stated quantization convention and sufficiently small fixed analytic kick, true centered nonscalar hard compressions have a uniform spectral gap and summable signed trace powers O(tau), and after exact anisotropic similarity converge in trace norm to the classical trace-class Fourier transfer. Full Fredholm determinant convergence and all nonzero monitored eigenvalues with multiplicity; intrinsic correlation pole interpretation and true exterior delay convergence. No unmarked spectral law or priority claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1325",
+      "title": "Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md",
+      "dependencies": [
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1324"
+      ],
+      "dependency_scope": "Dual independent analytic audits of polynomial conic block admission, analytic disallowed tails, symmetric diagonal noise, exterior suppression, fixed low rows/columns, finite resolvent Schur and multiplicities, Gaussian positivity, classical comparison and correlation interpretation; weighted resolvent upper/true modular Sobolev lower relaxation, arithmetic periodic-label determinant denominator and noise eigenradius.",
+      "evidence": [
+        "evidence/research/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For sufficiently weak fixed analytic Hamiltonian kicks of hyperbolic symplectic integer torus maps, the complete actual noisy quantum spectrum converges locally away from zero with multiplicities to the classical correlation resonances whenever epsilon_N→0 and N epsilon_N/sqrt(log N)→infinity, including the log N/N scale proposed by Nonnenmacher (2003) for perturbed cat maps. Classical noisy spectrum has the same limit. Uniform physical noisy decay and optimal logarithmic relaxation at almost-Planck scale, all-clock fixed Fourier correlations. Bare hyperbolic odd-period arithmetic subsequences exhibit a nonzero noisy radius at bounded threshold ratio, proving universal-scale sharpness over the class. No unmarked result, no claim of general Anosov/large kick coverage or priority.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1326",
+      "title": "Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md",
+      "dependencies": [
+        "BGS-TRACE-1288",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1323"
+      ],
+      "dependency_scope": "Independent audit of cyclic copies, rank balance, stationary block construction, exact analytic scattering formula, arbitrarily tiny generic phase perturbation with Banach graph correction preserving zero compression and strictly positive convex weights, canonical weight and arc cap; nonnative scope explicit.",
+      "evidence": [
+        "evidence/research/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Two explicit nonnative Ad-unitary comparator families with arbitrary hard projectors have exact zero inside compression, equal aperture rank, identical normalized analytic scattering and weak-mark delay metrics up to unitary identification, simple one-body spectra and distinct nonstationary charge phases after exact graph correction, sharp gap caps and bulk/stationary absorption; nevertheless their complete signed canonical values differ (one tends to zero, other liminf at least 16). Thus these abstract data alone do not determine canonical BGS. Does not replicate native physical Weyl aperture or literal map.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1327",
+      "title": "Actual stationary soft aperture selection and optimal short-clock filtering obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md",
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1323"
+      ],
+      "dependency_scope": "Independent checks of true Floquet product absorption, exact crossing derivative and exception count; positive Weyl Fourier channel, PSD compression, stationary excess and Fejer row/canonical Gram bounds, analytic mixing variance, sharp Christoffel filter lower/upper with scope as a method obstruction.",
+      "evidence": [
+        "evidence/research/native_positive_soft_aperture_stationary_excess_and_filter_barriers/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual density-one directed crossing velocity, exact positive soft aperture PSD excess comparison, full nonnegative-clock canonical detection bias bounded by C E_N/log N without angular-tail assumption. Actual E_N=O(N/log N), insufficient for required o(log N). Optimal positive short-clock filtering shows where the present method cannot reach the necessary stationary variance; no lower bound on E_N itself and no full canonical law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

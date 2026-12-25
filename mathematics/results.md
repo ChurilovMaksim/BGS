@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1387 registered claims: 1295 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1391 registered claims: 1299 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1277 claims)
+### TRACE family (1281 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2513,5 +2513,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1321` | **PROVED** | Complete matched and cyclic-near itinerary sectors in the squared canonical statistic |
 | `BGS-TRACE-1322` | **PROVED** | Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil |
 | `BGS-TRACE-1323` | **PROVED** | Actual exterior marking, stationary absorption and microscopic weak-mark localization |
+| `BGS-TRACE-1324` | **PROVED** | Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit |
+| `BGS-TRACE-1325` | **PROVED** | Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold |
+| `BGS-TRACE-1326` | **PROVED** | Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases |
+| `BGS-TRACE-1327` | **PROVED** | Actual stationary soft aperture selection and optimal short-clock filtering obstruction |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
