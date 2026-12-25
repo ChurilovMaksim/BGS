@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1662 maintained proof notes; 10 topic views; 1391 core claim IDs.**
+**1668 maintained proof notes; 10 topic views; 1397 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1299 |
+| proved | 1305 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1460 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1466 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -249,8 +249,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Analytic hyperbolic torus hard quantum compression: full Fredholm and resonance limit](../mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md) | `BGS-TRACE-1324` (proved) |
 | [Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold](../mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | `BGS-TRACE-1325` (proved) |
 | [A fixed insertion history selects one force bin: uniform screening for cat channels](../mathematics/fixed-map/general_cat_exact_bin_ward_screening.md) | `BGS-TRACE-476` (proved) |
+| [Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility](../mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md) | `BGS-TRACE-1328` (proved) |
 | [Complete clock-scale pair law and arithmetic inverse theorem for symplectic quantizations](../mathematics/fixed-map/general_prime_tower_full_pair_comb.md) | `BGS-TRACE-1157` (proved) |
 | [Portable exact repeated-character triangle rigidity for every prime p≥5](../mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | `BGS-TRACE-1248` (proved) |
+| [Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance](../mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | `BGS-TRACE-1329` (proved) |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
@@ -354,6 +356,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Algebraic auxiliary closure transfer for rational common-action primitive rephasings](../mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | `BGS-TRACE-1242` (proved) |
 | [Exact auxiliary one-dimensional all-twist rigidity of rational primitive phase changes](../mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | `BGS-TRACE-1240` (proved) |
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
+| [Bare prime-power sharp noise scale and exact same-tower noise-response obstruction](../mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | `BGS-TRACE-1330` (proved) |
 | [Signed chronology tails at bounded and growing lag scales (BGS-TRACE-996)](../mathematics/fixed-map/native_bounded_lag_resolvent_tail.md) | `BGS-TRACE-996` (proved) |
 | [Bounded-product near-pair limit, tangent-lift spectrum and growing low-total pseudoeigenspaces](../mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md) | `BGS-TRACE-1267` (proved) |
 | [Operator-norm bounded real transport flatness and full polynomial winding access](../mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | `BGS-TRACE-1320` (proved) |
@@ -362,9 +365,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Principal caustic packet: exact arithmetic and sparse echo exclusions](../mathematics/fixed-map/native_caustic_echo_arithmetic_exclusions.md) | `BGS-TRACE-1030` (proved) |
 | [Native exclusion of exact commutant concentration in a polynomially small centered Weyl ball](../mathematics/fixed-map/native_centered_weyl_low_band_escape.md) | `BGS-TRACE-1099` (proved) |
 | [The actual nonlinear difference Markov operator has a strict L² gap, including all tangent radial scales](../mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | `BGS-TRACE-1281` (proved) |
+| [Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier](../mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | `BGS-TRACE-1333` (proved) |
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
 | [Complete native Green compression: near-unit spectral count and Heisenberg trace bound from a two-sided physical trapped tube](../mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | `BGS-TRACE-1274` (proved) |
+| [Complete matched net-deck itinerary sector and native subcubic bound](../mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | `BGS-TRACE-1332` (proved) |
 | [Complete microscopic-total positive soft pairing residence, without the hard union Gram](../mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | `BGS-TRACE-1282` (proved) |
 | [Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal](../mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) | `BGS-TRACE-1317` (proved) |
 | [Complete signed high-inside occupancy deletion for the original canonical second trace](../mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | `BGS-TRACE-1319` (proved) |
@@ -427,6 +432,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full special-unitary dual homoclinic holonomy and fixed-dimensional all-Bloch trace moments](../mathematics/fixed-map/native_full_SU_dual_holonomy_all_fixed_dimension_moments.md) | `BGS-TRACE-1257` (proved) |
 | [Exact once-counted affine near-rotational neighborhood in the actual split basis](../mathematics/fixed-map/native_full_affine_near_rotational_union.md) | `BGS-TRACE-1184` (proved) |
 | [Full canonical rank-aperture stability and native all-innovation pure-high reduction](../mathematics/fixed-map/native_full_canonical_rank_aperture_pure_high_reduction.md) | `BGS-TRACE-1211` (proved) |
+| [Actual full-chart net-deck marking and complete sparse nonlinear jump deletion](../mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | `BGS-TRACE-1331` (proved) |
 | [Full critical coherent hard pairing union has monitored trace two](../mathematics/fixed-map/native_full_critical_coherent_pairing_union_trace_two.md) | `BGS-TRACE-1277` (proved) |
 | [Full near-diagonal tensor monitor contracts at logarithmic times: exact torus hyperbolic dispersion and entropy counting](../mathematics/fixed-map/native_full_diagonal_monitored_pressure_contraction.md) | `BGS-TRACE-1266` (proved) |
 | [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |

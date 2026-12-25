@@ -14,6 +14,16 @@ The Bohigas–Giannoni–Schmit conjecture relates local spectral statistics of 
 
 The goal is a rigorous answer for the **unchanged deterministic map**, including its Heisenberg-time statistics, not a random-phase surrogate. Fixed-strength microscopic universality and the full signed trace comparison remain open. The repository records supporting proofs, exact finite certificates, conditional statements and counterexamples to insufficient proof strategies.
 
+## Recent complete theorem: simultaneous quantum noise and classical resonances
+
+For sufficiently small fixed analytic Hamiltonian kicks of hyperbolic symplectic integer torus maps, the complete noisy quantum spectrum converges to the intrinsic classical correlation resonances when $\epsilon_N\to0$ and $N\epsilon_N/\sqrt{\log N}\to\infty$. This includes the logarithmic inverse-dimension regime discussed by [Nonnenmacher (2003)](https://arxiv.org/abs/nlin/0301014). The scale is sharp as a universal guarantee over the stated class, including bare arithmetic subsequences.
+
+- [Full spectral limit and sharp universal scale](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md)
+- [Quantitative full noisy determinant and relaxation](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md)
+- [Actual unmarked wrap sector and remaining interference](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md)
+
+The literal fixed map is explicitly covered **with added noise**. The unchanged unmarked canonical limit below is a separate open problem; neither priority over earlier work nor universality for arbitrary large perturbations is asserted.
+
 ## The exact model and target
 
 The maintained family uses the hyperbolic cat matrix and the specified midpoint Weyl-quantized Hamiltonian:
@@ -114,10 +124,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[General analytic hyperbolic resonance law](mathematics/fixed-map/general_analytic_hyperbolic_torus_hard_monitored_fredholm_resonance_limit.md).** True no-wrap hard quantum compressions converge in weighted trace norm to the classical correlation-resonance determinant. The [simultaneous Gaussian-noise spectral theorem](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) gives complete noisy spectral convergence for sufficiently weak analytic kicked hyperbolic torus maps at and below the logarithmic inverse-dimension regime discussed by Nonnenmacher (2003), with arithmetic threshold obstruction for the broader class. [Exact comparator](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) and [native soft selection](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) delimit what this does and does not imply for the original unmonitored canonical statistics.
 
+**[Full quantitative noisy determinant](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md).** Entire-plane determinant convergence, an explicit centered-gauge rate and signed all-clock noisy trace transfer now accompany the general spectral law. [Bare prime-power threshold and exact noise-response obstruction](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) distinguish noisy information from original unmarked statistics. In the actual fixed map [full-chart net-deck marking](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) and [matched net-deck words](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) remove complete sparse and matched sectors. The genuinely dense unmatched residual still needs control.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1391 registered claims; latest TRACE: BGS-TRACE-1327.**
-Proved at stated scope: 1299; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1397 registered claims; latest TRACE: BGS-TRACE-1333.**
+Proved at stated scope: 1305; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -127,6 +139,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1333](mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier | proved |
+| [BGS-TRACE-1332](mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | Complete matched net-deck itinerary sector and native subcubic bound | proved |
+| [BGS-TRACE-1331](mathematics/fixed-map/native_full_chart_net_deck_and_sparse_nonlinear_jump_signed_deletion.md) | Actual full-chart net-deck marking and complete sparse nonlinear jump deletion | proved |
+| [BGS-TRACE-1330](mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | Bare prime-power sharp noise scale and exact same-tower noise-response obstruction | proved |
+| [BGS-TRACE-1329](mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance | proved |
+| [BGS-TRACE-1328](mathematics/fixed-map/general_full_noisy_fredholm_determinant_quantitative_trace_and_poisson_relaxation.md) | Full quantitative noisy dynamical determinant and sharp Gaussian Poisson susceptibility | proved |
 | [BGS-TRACE-1327](mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | Actual stationary soft aperture selection and optimal short-clock filtering obstruction | proved |
 | [BGS-TRACE-1326](mathematics/fixed-map/gap_operator_exact_identical_scattering_delay_metric_nonidentical_canonical_laws.md) | Ad-unitary scattering obstruction with exact identical delay metrics and distinct charge phases | proved |
 | [BGS-TRACE-1325](mathematics/fixed-map/general_analytic_hyperbolic_torus_simultaneous_gaussian_noise_and_sharp_threshold.md) | Simultaneous almost-Planck Gaussian-noise spectral convergence and sharp arithmetic threshold | proved |
@@ -137,12 +155,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1320](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | Operator-norm bounded real transport flatness and full polynomial winding access | proved |
 | [BGS-TRACE-1319](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | Complete signed high-inside occupancy deletion for the original canonical second trace | proved |
 | [BGS-TRACE-1318](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | Strictly subcubic true broad Green rank by square-root marginal uniformization | proved |
-| [BGS-TRACE-1317](mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) | Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal | proved |
-| [BGS-TRACE-1316](mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | Sharp native one-copy quantum expander gap and short-word canonical readout | proved |
-| [BGS-TRACE-1315](mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank | proved |
-| [BGS-TRACE-1314](mathematics/fixed-map/native_relative_scalar_holonomy_and_fixed_Q_mixed_aperture_escape.md) | Relative scalar holonomy on signed apertures and two-sided fixed-map nonlinear escape | proved |
-| [BGS-TRACE-1313](mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) | Superlinear native holonomy centrality and necessity of a supermacro one-design library | proved |
-| [BGS-TRACE-1312](mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md) | Collision-conditioned graph Lyapunov gap and high-order localized physical packets | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
