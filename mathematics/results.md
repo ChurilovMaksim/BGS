@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1363 registered claims: 1271 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1367 registered claims: 1275 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1253 claims)
+### TRACE family (1257 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2489,5 +2489,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1297` | **PROVED** | Scale-resolved actual holonomy multiplicativity and noncentral curvature |
 | `BGS-TRACE-1298` | **PROVED** | All fixed-degree exact stationary quantum gap and rigidity of independently clocked signed endpoints |
 | `BGS-TRACE-1299` | **PROVED** | Dense actual near-zero charge clusters and a microscopic pair-measure dichotomy |
+| `BGS-TRACE-1300` | **PROVED** | Integer multiclock separation and absence of central reflection |
+| `BGS-TRACE-1301` | **PROVED** | Diagonal phase concentration, finite clock certificates, and sparse eigenbasis support delocalization |
+| `BGS-TRACE-1302` | **PROVED** | Operator-Schmidt delocalization for arbitrary common-charge near invariance |
+| `BGS-TRACE-1303` | **PROVED** | Critical-winding coherent holonomy tails beyond half-Ehrenfest time |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

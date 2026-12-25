@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1634 maintained proof notes; 10 topic views; 1363 core claim IDs.**
+**1638 maintained proof notes; 10 topic views; 1367 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1271 |
+| proved | 1275 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1432 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1436 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -343,6 +343,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Global C¹ cohomology from analytic homoclinic transition rigidity at the native map](../mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | `BGS-TRACE-1245` (proved) |
 | [Analytic local cohomology and full homoclinic transition-germ rigidity from the arithmetic action constraint](../mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | `BGS-TRACE-1244` (proved) |
 | [Actual microscopic bulk resolvent escapes critical-size output masks](../mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md) | `BGS-TRACE-1085` (proved) |
+| [Operator-Schmidt delocalization for arbitrary common-charge near invariance](../mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md) | `BGS-TRACE-1302` (proved) |
 | [Finite-shift phase coherence in attainable native semiclassical joinings](../mathematics/fixed-map/native_attainable_joining_graph_masses.md) | `BGS-TRACE-1071` (proved) |
 | [Algebraic auxiliary closure transfer for rational common-action primitive rephasings](../mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | `BGS-TRACE-1242` (proved) |
 | [Exact auxiliary one-dimensional all-twist rigidity of rational primitive phase changes](../mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | `BGS-TRACE-1240` (proved) |
@@ -365,6 +366,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact monitored critical pairing sectors at native Heisenberg clocks](../mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | `BGS-TRACE-1271` (proved) |
 | [Kinetic stability of the complete native soft Schur correction at the critical logarithmic scale](../mathematics/fixed-map/native_critical_soft_schur_kinetic_stability.md) | `BGS-TRACE-1126` (proved) |
 | [Complete near-pair mark at critical sparse return counts](../mathematics/fixed-map/native_critical_sparse_full_switch.md) | `BGS-TRACE-987` (proved) |
+| [Critical-winding coherent holonomy tails beyond half-Ehrenfest time](../mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md) | `BGS-TRACE-1303` (proved) |
 | [Cross-hopping logarithmic spectral matrix-element laws](../mathematics/fixed-map/native_cross_hopping_log_joint_spectral_and_marked_frame.md) | `BGS-TRACE-1117` (proved) |
 | [Actual cross-tower primitive action compatibility: integer charge resonances, pointwise triple relation and growing-level Haar power coupling](../mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md) | `BGS-TRACE-1227` (proved) |
 | [Exponentially-in-\(p/\log N\) small actual cross-tower matched prefix covariance](../mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md) | `BGS-TRACE-1230` (proved) |
@@ -447,6 +449,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual high-rank logarithmic free escape gates near a nonpair fixed quadruple](../mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | `BGS-TRACE-1264` (proved) |
 | [Scale-resolved actual holonomy multiplicativity and noncentral curvature](../mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | `BGS-TRACE-1297` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
+| [Integer multiclock separation and absence of central reflection](../mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md) | `BGS-TRACE-1300` (proved) |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
 | [Phase-profile spectral disk and a finite echo witness](../mathematics/fixed-map/native_joining_echo_spectral_disk.md) | `BGS-TRACE-1074` (proved) |
 | [Native relative-field Floquet phase obstruction and exact joint late-time Haar law](../mathematics/fixed-map/native_joint_floquet_kick_phase_independence.md) | `BGS-TRACE-1163` (proved) |
@@ -556,6 +559,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Time-dependent joint vertex/edge/lag-two recurrence deletion via coarse-block growth](../mathematics/fixed-map/native_time_dependent_joint_lag_two_vertex_edge_recurrence.md) | `BGS-TRACE-1200` (proved) |
 | [Arbitrary time-dependent joint vertex/edge marked growth via high-contact renewal and compact finite bridges](../mathematics/fixed-map/native_time_dependent_joint_vertex_edge_growth.md) | `BGS-TRACE-1199` (proved) |
 | [Time-dependent bounded-degree edge markings: joint operator growth and signed recurrence deletion](../mathematics/fixed-map/native_time_dependent_marked_edge_joint_growth.md) | `BGS-TRACE-1197` (proved) |
+| [Diagonal phase concentration, finite clock certificates, and sparse eigenbasis support delocalization](../mathematics/fixed-map/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization.md) | `BGS-TRACE-1301` (proved) |
 | [Actual translated outer total bands lose a fixed fraction to any prescribed narrow target](../mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md) | `BGS-TRACE-1287` (proved) |
 | [Native triangular ratio: unrestricted triple-or-higher primitive imbalance deletion, with short single/double budget](../mathematics/fixed-map/native_triangular_high_multiplicity_imbalance_deletion.md) | `BGS-TRACE-1214` (proved) |
 | [Signed hard-core replacement of all macroscopic primitive multiplicities in the actual triangular ratio](../mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md) | `BGS-TRACE-1215` (proved) |

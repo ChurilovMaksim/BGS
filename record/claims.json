@@ -34742,6 +34742,107 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1300",
+      "title": "Integer multiclock separation and absence of central reflection",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md",
+      "dependencies": [
+        "BGS-TRACE-1252",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1298"
+      ],
+      "dependency_scope": "Independently checked exact three Fourier response witnesses, reflection-ratio incompatibility, integer matrix-polynomial interpolation, finite torsion ergodic components and root filtering.",
+      "evidence": [
+        "evidence/research/native_integer_multiclock_profile_and_no_reflection/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual geometric measure has neither nontrivial translations nor central reflections. Fixed integer Floquet clock profiles extract independent finite-index winding sublattices on all exponent classes; singleton and same-sign pair classes are impossible for small defects, and opposite-sign pairs obey quantitative norm rigidity. Does not produce the independent clocks from a common near-total charge.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1301",
+      "title": "Diagonal phase concentration, finite clock certificates, and sparse eigenbasis support delocalization",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1299"
+      ],
+      "dependency_scope": "Independent check of Parseval incidence sum, product-torus higher moment tensorization and exact clock formula; conditional two-matrix Golden-Thompson iteration, fixed-time eigenbasis transfer via Fejer and quantum ergodicity, non-atomic Fourier density, four-factor Schur and block Gram bounds and heavy-index removal.",
+      "evidence": [
+        "evidence/research/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual full diagonal torus overlap concentrates, and a set of O(log^3 N) actual integer clocks certifies the collective gap globally; clock positions are ineffective. Any actual common-charge near-invariant with frame and anchor defects tending to zero has vanishing mass uniformly on every spectral-coordinate support of size O(N). Excludes sparse matching candidates; no uniform finite-time discrepancy or full near-charge gap.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-THOMPSON-1965-GT"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1302",
+      "title": "Operator-Schmidt delocalization for arbitrary common-charge near invariance",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md",
+      "dependencies": [
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1300"
+      ],
+      "dependency_scope": "Independent check of reduced density spectral threshold and commutator control, polar compression and fixed-dimensional approximate diagonalization, Hall matching cycles and torsion lattice, frame quadratic marginal bounds, sparse-clock root filters and final arbitrary-phase one-copy coercivity.",
+      "evidence": [
+        "evidence/research/native_arbitrary_common_charge_operator_schmidt_delocalization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual common-charge unit complementary near-invariants with polynomial common-clock and fixed-winding defects and frame defect o(1/log N) have largest reduced Schmidt eigenvalue tending to zero in either paired split for which the corresponding scalar permutation vector is orthogonal. No independent pair clocks or phase-cluster sparsity assumed. Does not exclude high-Schmidt-rank near-invariants.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1303",
+      "title": "Critical-winding coherent holonomy tails beyond half-Ehrenfest time",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md",
+      "dependencies": [
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297"
+      ],
+      "dependency_scope": "Independent check of alias-weighted Fourier Cauchy and exact sine remainder, normalized HS kick Duhamel and Gaussian smoothing, fixed-observable Gibbs pressure deviation and local unstable first-crossing distortion, coherent grid comparison, weighted error exponents and right-appended stable/unstable product insertion.",
+      "evidence": [
+        "evidence/research/native_critical_winding_good_center_holonomy_tail/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual normalized Hilbert-Schmidt Egorov controls a longer-than-half-Ehrenfest corridor. Strict entropy gap, Gibbs large deviations and good-center distortion give summably weighted coherent defects at winding O(sqrt N), controlling the entire late relative-holonomy tail in averaged coherent norm by a vanishing fixed-cutoff error. Finite early displacement phase and full critical symbol still require a separate argument.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
