@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1381 registered claims: 1289 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1384 registered claims: 1292 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1271 claims)
+### TRACE family (1274 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2507,5 +2507,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1315` | **PROVED** | Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank |
 | `BGS-TRACE-1316` | **PROVED** | Sharp native one-copy quantum expander gap and short-word canonical readout |
 | `BGS-TRACE-1317` | **PROVED** | Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal |
+| `BGS-TRACE-1318` | **PROVED** | Strictly subcubic true broad Green rank by square-root marginal uniformization |
+| `BGS-TRACE-1319` | **PROVED** | Complete signed high-inside occupancy deletion for the original canonical second trace |
+| `BGS-TRACE-1320` | **PROVED** | Operator-norm bounded real transport flatness and full polynomial winding access |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
