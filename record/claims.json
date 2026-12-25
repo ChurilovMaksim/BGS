@@ -34843,6 +34843,103 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1304",
+      "title": "Scalar critical holonomy and a positive-power supercritical character corridor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md",
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1303"
+      ],
+      "dependency_scope": "Independently checked periodized oscillator intertwiner, fractional central seam, right-generated relative ODE and exact finite quadratic phase, good-center summability, real polynomial covariance and ergodicity, grid-cell transfer, coherent frame HS contraction, growing-time and growing-displacement uniform Taylor and locality parameters, quantitative large-deviation cutoffs and logarithmic integer digit extraction with one-leg frame error transfer.",
+      "evidence": [
+        "evidence/research/native_scalar_critical_and_supercritical_holonomy_character/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual critical holonomy has scalar quadratic correction in normalized HS, which cancels on balanced tensors. A strictly positive fixed supercritical polynomial exponent extends the character corridor, with projective multiplication and nonlinear conjugacy-total localization under the stated marginal and loop controls. Polynomial normalized HS approximation and logarithmic hyperbolic winding words yield uniform supercritical loop constraints from small common-clock and fixed-anchor defects plus vanishing frame defects at stated rates. No operator-norm or complete near-charge gap claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1305",
+      "title": "Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1304"
+      ],
+      "dependency_scope": "Independent check of simultaneous eigenbasis hyperbolic balancing, invariant scalar phase, exact phase-charge quartic time mean and QE, normalized rectangular coherent analysis factor, projective trace witness, positive frame-weight bound, and conditional geometric tangent energy with explicit diagonal rank obstruction.",
+      "evidence": [
+        "evidence/research/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Exact covariance extends the commuting and projective character regime to all jointly balanceable hyperbolic winding rectangles, delaying the actual holonomy OTOC beyond the bare logarithmic clock. An exact fixed-N infinite-clock Haar average yields positive limiting noncentral commutator, positive actual frame weight outside the commuting/direct bounded-AW regime, and tangent energy with rank and rate barriers. No quantitative upper onset at Heisenberg scale or collective tensor gap.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1306",
+      "title": "Growing spectral-coordinate support delocalization",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md",
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1301"
+      ],
+      "dependency_scope": "Independently checked uniform polylogarithmic loop symbol and product approximation, logarithmic-time QE variance for growing Fourier labels and clocks, quantitative Wiener selection via inverse Holder conjugacy, Fejer row/column caps and uniform growing support Schur estimate.",
+      "evidence": [
+        "evidence/research/native_quantitative_logarithmic_spectral_support_delocalization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual arbitrary common-charge near-invariants with polynomial phase and fixed anchor defects and vanishing frame defects cannot concentrate on any ordered spectral-coordinate support of size N(log N)^beta for any fixed beta<1/4. This is not a complete dense cluster estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1307",
+      "title": "Exact signed additive collision pressure and scarcity of coherent near-charge states",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-113",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1299",
+        "BGS-TRACE-1303",
+        "BGS-TRACE-1304"
+      ],
+      "dependency_scope": "Independent review of two-sided Gibbs Bowen graph centers, disjoint lower boxes, all-coordinate deletion integral automorphism, holomorphic coordinate hyperplane factorization and explicit pressure disk, entropy collision rank comparison, actual entropy quadratic jet and remainder, grid coupling and positive tensor aperture trace.",
+      "evidence": [
+        "evidence/research/native_signed_additive_collision_pressure_and_subcubic_aperture_rank/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual geometric Gibbs signed additive collision law has two-sided r^D_k bounds with exact product-graph pressure exponent 0<D_k<2; analytic independent-coupling pressure cancellation is order 2k. At k=2 the loss is less than 10^-244. For uniform actual supercritical holonomy near-invariant families at degree two, the nonlinear aperture rank bound is strictly subcubic, at most C N^(3-10^-175), using the certified positive exponent and the logarithmic winding word bridge; this is a vanishing fraction of the actual Heisenberg-width near-charge cluster dimension, not a complete gap or signed-statistic proof.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

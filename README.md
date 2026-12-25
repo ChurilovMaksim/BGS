@@ -102,10 +102,12 @@ The [common holonomy frame and leading-symbol analysis](mathematics/fixed-map/na
 
 **[Common-charge delocalization and clock certificates](mathematics/fixed-map/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization.md).** The actual near-invariant candidates cannot concentrate on linear-size spectral supports. The [operator-Schmidt delocalization theorem](mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md) excludes a nonvanishing largest Schmidt coefficient in either complementary paired split under the stated polynomial defects. The complete broad signed contribution remains open.
 
+**[Positive-power supercritical holonomy corridor](mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md).** A scalar quadratic correction exhausts the critical holonomy phase in normalized Hilbert--Schmidt norm, and the regime extends by a fixed positive power. [Hyperbolic rectangles and long-clock scrambling](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) give the complementary noncentral obstruction and its actual frame-weight consequence. [Exact additive collision pressure](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) gives an actual subcubic nonlinear aperture rank bound under explicit near-invariance hypotheses. The full unmarked canonical limit is open.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1367 registered claims; latest TRACE: BGS-TRACE-1303.**
-Proved at stated scope: 1275; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1371 registered claims; latest TRACE: BGS-TRACE-1307.**
+Proved at stated scope: 1279; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -115,6 +117,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1307](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | Exact signed additive collision pressure and scarcity of coherent near-charge states | proved |
+| [BGS-TRACE-1306](mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | Growing spectral-coordinate support delocalization | proved |
+| [BGS-TRACE-1305](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling | proved |
+| [BGS-TRACE-1304](mathematics/fixed-map/native_scalar_critical_and_supercritical_holonomy_character.md) | Scalar critical holonomy and a positive-power supercritical character corridor | proved |
 | [BGS-TRACE-1303](mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md) | Critical-winding coherent holonomy tails beyond half-Ehrenfest time | proved |
 | [BGS-TRACE-1302](mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md) | Operator-Schmidt delocalization for arbitrary common-charge near invariance | proved |
 | [BGS-TRACE-1301](mathematics/fixed-map/native_torus_overlap_clock_certificate_and_sparse_spectral_delocalization.md) | Diagonal phase concentration, finite clock certificates, and sparse eigenbasis support delocalization | proved |
@@ -127,10 +133,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1294](mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction | proved |
 | [BGS-TRACE-1293](mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing | proved |
 | [BGS-TRACE-1292](mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | Physical time filters: labelled microscopic gap-pole coupling and sparse complete clock transfer | proved |
-| [BGS-TRACE-1291](mathematics/fixed-map/native_normalized_multiset_translated_total_band_power_spreading.md) | Normalized signed multiset moments and power spreading from translated total bands | proved |
-| [BGS-TRACE-1290](mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md) | Quantitative actual holonomy criteria and obstructions at small winding | proved |
-| [BGS-TRACE-1289](mathematics/fixed-map/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer.md) | Native rank-one gap return: radial pole law and canonical phase transfer | proved |
-| [BGS-TRACE-1288](mathematics/fixed-map/all_fixed_power_micro_mixing_revival_comparator_second_order_freeness.md) | Fixed-power microscopic mixing is compatible with arithmetic revival in an isospectral comparator | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
