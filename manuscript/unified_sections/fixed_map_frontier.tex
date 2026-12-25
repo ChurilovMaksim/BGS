@@ -32130,3 +32130,1094 @@ is implied.
 
 \noindent\mbox{BGS-TRACE-1320}.
 \BgsSource{mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md}{Proof and scope}.
+
+
+\subsection{Matched-itinerary sectors in the squared canonical
+statistic}\label{sec:native-matched-itinerary-deletion}
+
+\begin{corollary}\label{cor:native-matched-itinerary-deletion} Use the literal \(Q=\operatorname{Ad}U_N\) on its
+normalized-HS matrix Hilbert space and the original second statistic \[
+          V_N=N^{-2}\sum_{m\in\mathcal W_N} w_m\operatorname{Tr}Q^m,
+          \qquad |\mathcal W_N|=O(N),\quad m\asymp N,\quad |w_m|\le C.
+\] Partition the centered physical one-copy Weyl labels into disjoint
+cells with exact orthogonal projections \(P_c\). For an ordered
+itinerary \(\omega=(c_1,\ldots,c_m)\), put
+\(a_{m,\omega}=\operatorname{Tr}(P_{c_m}Q\cdots P_{c_1}Q)\). All these
+are actual signed history amplitudes and
+\(\sum_\omega a_{m,\omega}=\operatorname{Tr}Q^m\) exactly.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  If every cell has diameter small enough that the difference of any two
+  of its centered ordinary Weyl residues belongs to the true broad
+  four-leg hard Green total aperture \(P_4\), then \begin{equation}
+N^{-4}\sum_{m\in\mathcal W_N}|w_m|^2
+                \sum_{\omega}|a_{m,\omega}|^2
+                   =O(N^{-\delta_*})                    \label{eq:native-matched-itinerary-1}
+\end{equation} with the actual subcubic saving \(\delta_*>0\). This is the exact
+  equal-clock, equal-ordered-itinerary sector of the squared
+  \emph{fixed-zero canonical} sum; no physical randomization is
+  involved.
+\item
+  If the cells are chosen still finer, so that all their differences
+  belong to the small \textbf{microscopic} total aperture
+  \(P_{\rm mic}\) of bandwidth \(R\le N^a\), then every clock in the
+  canonical band satisfies \begin{equation}
+\sum_{\omega}|a_{m,\omega}|^2
+                           =2+O(N^4 e^{-c m/\log^6N}).    \label{eq:native-matched-itinerary-2}
+\end{equation} For these fine cells the complete union of equal-clock pairs whose
+  ordered itineraries agree up to arbitrary cyclic rotation contributes
+  at most \(O(N^{-2})\) to the squared canonical statistic. More
+  generally, across \emph{possibly different} clocks \(m,n\) in the
+  band, the complete union in which both itineraries are repetitions of
+  the same primitive cyclic word (with independently chosen roots) has
+  \textbf{sum of absolute paired weights} \(O(N^{-1})\) in the squared
+  statistic. This treats cyclic multiplicity, not only a preselected
+  root alignment.
+\end{enumerate}
+\end{corollary}
+
+These are deletions of specific sectors in the true \(|V_N|^2\)
+expansion and not a bound on \(V_N\) itself. In particular interference
+between unmatched itineraries or noncommensurate cross-clock words
+remains. The coarse-cell subcubic estimate \eqref{eq:native-matched-itinerary-1} alone is not sufficient
+to include all m cyclic shifts; the stronger fine microscopic mixing in
+\eqref{eq:native-matched-itinerary-2} is what pays that extra multiplicity.
+
+\subsubsection{Exact pair projector and squared itinerary coefficient
+identity}\label{sec:native-matched-itinerary-exact-pair-projector-and-squared-itinerary-coefficient-identity}
+
+Work on the pair Hilbert space
+\(\mathcal H_{\rm Weyl}\otimes\overline{\mathcal H_{\rm Weyl}}\), with
+\(Q\otimes\overline Q\). The linear map from the conjugate second HS
+space to the ordinary second HS space given by
+\(\overline A\mapsto A^*\) is unitary and intertwines \(\overline Q\)
+with \(Q\), since adjoint commutes with the unitary conjugation defining
+Q. In this physical four-endpoint convention the pair basis
+\(W_v\otimes\overline{W_{v'}}\) becomes \(W_v\otimes W_{-v'}\) up to its
+fixed exact central scalar. Thus its total Weyl label is the centered
+cyclic difference \(v-v'\). Put \[
+             P_{\rm mat}=\sum_c P_c\otimes\overline{P_c}.
+\] It is an exact orthogonal projector because the cells are disjoint;
+it lies in the broad or microscopic total aperture whenever the cell
+differences do. It contains both exact permutation invariants: the
+identity tensor \(I\otimes\overline I\) belongs to the cell of zero, and
+the normalized swap is the canonical correlation vector
+\(N^{-1}\sum_v W_v\otimes\overline{W_v}\) in the paired identification.
+In particular \(P_{\rm mat}\) fixes their linear span, though it need
+not contain the entire zero-total-plus-band sector beyond its diagonal
+entries.
+
+Tensor expansion and the exact product trace identity give \begin{equation}
+\begin{aligned}
+ \operatorname{Tr}((P_{\rm mat}(Q\otimes\overline Q))^m)
+   &=\sum_{\omega}
+       \operatorname{Tr}(P_{c_m}Q\cdots P_{c_1}Q)
+       \overline{\operatorname{Tr}(P_{c_m}Q\cdots P_{c_1}Q)}\\
+   &=\sum_\omega|a_{m,\omega}|^2 .
+ \end{aligned}                                             \label{eq:native-matched-itinerary-3}
+\end{equation} The same trace equals that of the m-th power of the orthogonal
+compression \(P_{\rm mat}(Q\otimes\overline Q)P_{\rm mat}\), by
+idempotence and cyclicity (or upper/lower block triangularity with zero
+rows outside the retained space). This identity concerns complete matrix
+amplitudes of each itinerary; no sign or magnitude bound on its
+individual underlying Weyl paths is assumed.
+
+\subsubsection{Broad subprojection extension and coarse matched
+deletion}\label{sec:native-matched-itinerary-broad-subprojection-extension-and-coarse-matched-deletion}
+
+The actual strict subcubic hard Green singular/nuclear theorem extends
+uniformly to any orthogonal subprojection \(P'\le P4\). To see this
+without a new spectral argument, recall its positive-density lemma,
+requiring a normalized density cap \(I/M\), polynomial small
+\(Q_4\)-invariance trace defect, and summed logarithmic-window loss
+outside P4. For a near-unit generalized Schur range of \(P'Q_4P'\), the
+ordinary unitary telescopes give the latter loss estimate first outside
+P', which dominates loss outside P4. For the power singular threshold,
+the same polynomial-length central Gram average construction bounds loss
+outside P' and therefore outside P4. The dimension-free square-root
+marginal argument and actual physical packet trapping use only P4 after
+that point. Thus the same exponent \(\delta_*\) and uniform constants
+apply to the nuclear norm of \((P'Q_4P')^m\) in the Heisenberg band,
+independently of the chosen subprojection.
+
+Apply this with the matched projector in \eqref{eq:native-matched-itinerary-3} for coarse cells. The right
+side is nonnegative real by exact equality, and is at most the nuclear
+norm \(CN^{3-\delta_*}\). The O(N) clocks and bounded weights give \eqref{eq:native-matched-itinerary-1}
+after \(N^{-4}\) normalization. Notice a single arbitrary cyclic offset
+at the paired clock has the same bound by cyclicity of the trace, but a
+sum over all m offsets would cost an extra factor N. We do not extend
+the coarse estimate to that whole cyclic union.
+
+\subsubsection{Fine microscopic subprojection mixing, including root
+rotations and
+repetitions}\label{sec:native-matched-itinerary-fine-microscopic-subprojection-mixing-including-root-rotations-and-repetitions}
+
+The verified microscopic nonautonomous chronological norm theorem also
+extends to arbitrary orthogonal projectors \(P_t'\le P_{\rm mic}\)
+containing the two individual permutation vectors, not necessarily whole
+exact total-label blocks, by inspecting its exact trajectory proof. In
+detail: * The actual trajectory \(\psi_{t+1}=P_{t+1}'Q_4\psi_t\) on the
+permutation orthogonal complement has norm loss
+\(\ell_t=\|(I-P_{t+1}')Q_4\psi_t\|^2\) telescoping exactly by
+Pythagoras. Every \(\psi_t\in P_{\rm mic}\) and is orthogonal to W
+because \(P_t'\) fixes W and is self-adjoint. * Whole-sphere soft-pair
+residence on the full \(P_{\rm mic}\) input controls its mass outside H
+by actual loss outside the full \(P_{\rm mic}\), which is bounded by
+\(\ell_t\) from \(P_{t+1}'\le P_{\rm mic}\). No commutation of \(P_t'\)
+with the swap is used in that application. * The subsequent signed
+free-window comparison, total \(\ell_t\) summation, exact F-intertwiner
+algebra, initial external invariant orthogonality estimate, and true
+soft A/B contractions are identical. They contain only the actual
+residual \((I-P_{t+1}')Q_4\psi_t\), the fixed masks of the soft
+comparison, and \(\psi_t\). No subsequent total-label completeness
+assumption is used. Thus the given block contraction and exponential
+norm bound apply to these subprojections with the same bandwidth
+constants. In particular for fixed fine \(P_{\rm mat}\le P_{\rm mic}\),
+\[
+ \|(P_{\rm mat}Q_4P_{\rm mat})^m-P_\pi\|
+                          \le C e^{-c m/\log^6N}
+\] on its actual range, and the invariants have exact eigenvalue one.
+Trace dimension at most N\^{}4 gives \eqref{eq:native-matched-itinerary-2} by \eqref{eq:native-matched-itinerary-3}.
+
+For an equal-clock pair, a rotation of a word produces exactly the same
+trace amplitude by cyclicity of the finite matrix trace. For each
+ordered itinerary there are at most m distinct rotations in its union
+(periodic words have fewer). Consequently the sum of absolute paired
+weights for all ordered pairs \((\omega,\eta)\) with \(\eta\) a cyclic
+rotation of \(\omega\), counting distinct pairs only, is at most
+\(m\sum_\omega|a_{m,\omega}|^2=O(m)\) by \eqref{eq:native-matched-itinerary-2}. Canonical normalization
+and summing O(N) equal clocks gives \(N^{-4}O(N^2)=O(N^{-2})\).
+
+For two arbitrary clock lengths \(m,n\) consider the relation of ordered
+words that are repeats of a common primitive cyclic word of length p
+dividing both m and n, allowing independent cyclic roots. Every nonempty
+finite word has a unique least positive cyclic period dividing its
+length (repeat the primitive root); the primitive cyclic root is then
+uniquely determined up to rotation. Thus for any fixed word at clock m,
+the number of possible related partners at clock n is at most
+\(p\le\min(m,n)\); the same uniform bound holds with m,n reversed. The
+relation matrix on the two word sets has ordinary \(\ell^2\) operator
+norm at most \(\min(m,n)\) by row/column Schur. Applying this to the
+nonnegative amplitude magnitudes and using \eqref{eq:native-matched-itinerary-2} at each clock gives total
+absolute paired sum at most \[
+ \min(m,n)\left(\sum_\omega|a_{m,\omega}|^2\right)^{1/2}
+             \left(\sum_\eta|a_{n,\eta}|^2\right)^{1/2}
+                                      =O(\min(m,n)).
+\] There are \(O(N^2)\) ordered clock pairs in the band, each length
+\(O(N)\). Divide by \(N^4\) and use bounded canonical weights to get
+\(O(N^{-1})\) for this complete commensurate cyclic-repeat union.
+Equal-clock rotations are included in this last union, so the two bounds
+must not be added as independent disjoint sectors.
+
+The complement contains all phase-coherent cross-itinerary and
+noncommensurate return contributions and can carry the entire squared
+canonical value. Neither positivity of \eqref{eq:native-matched-itinerary-3} nor its monitored rank/norm
+theorem bounds that complement.
+
+
+\subsection{Complete signed deletion of cyclic-near paired
+itineraries}\label{sec:native-cyclic-near-itinerary-deletion}
+
+\begin{theorem}\label{thm:native-cyclic-near-itinerary-deletion} Use the literal zero-twist \(Q=\operatorname{Ad}U_N\)
+on normalized-HS one-copy Weyl labels \(v\in(\mathbb Z/N)^2\);
+\(N=41^n\). For each clock \(m\asymp N\) and rooted singleton label
+itinerary \(\omega=(v_0,\ldots,v_{m-1})\), put \[
+ a_\omega=\operatorname{Tr}(P_{v_{m-1}}Q\cdots P_{v_0}Q),\qquad
+ \sum_\omega a_\omega=\operatorname{Tr}Q^m ,
+\] where \(P_v\) projects onto the one actual Weyl basis vector. Let
+\(\rho\) be cyclic rotation of a word and \(d_H\) ordinary Hamming
+distance of two ordered words of length m. There is a fixed large
+constant \(C_L\) such that with \(L=\lceil C_L(\log N)^7\rceil\) and
+\(J_m=\lfloor c_2m/L\rfloor\) for a sufficiently small fixed \(c_2>0\),
+the following holds: \begin{equation}
+ \boxed{\sum_{\omega,\eta:\ \min_{0\le t<m}
+                       d_H(\omega,\rho^t\eta)\le J_m}
+                      a_\omega\overline{a_\eta}
+       = m+1+O_A(N^{-A}) \quad\text{for every fixed }A>0.}  \label{eq:cyclic-near-itinerary-1}
+\end{equation} The same holds with \(J_m=0\). Consequently the complete
+\textbf{signed} sector of cyclic-near but not cyclic-equal paired
+singleton itineraries is \(O_A(N^{-A})\), and the entire near sector in
+the equal-clock part of the squared canonical statistic is \(O(N^{-2})\)
+after its \(N^{-4}\) normalization and O(N) clock sum. Every ordered
+pair in \eqref{eq:cyclic-near-itinerary-1} is counted once, including words with several eligible
+cyclic offsets. This is not a bound on sums of absolute amplitudes of
+near but different words (except the duplicate-offset correction below),
+not a statement about distinct clocks m,n, and not a result for pairs
+with large cyclic Hamming distance. The speed is uniform on fixed
+positive Heisenberg bands.
+\end{theorem}
+
+\subsubsection{Exact Hamming-marked pair transfer and the actual
+microscopic return
+gap}\label{sec:native-cyclic-near-exact-hamming-marked-pair-transfer-and-the-actual-microscopic-return-gap}
+
+In the reflected pair convention \(Q_4=Q\otimes\overline Q\), put
+\(M=\sum_v P_v\otimes\overline{P_v}\); it is exactly the microscopic
+zero-total Weyl projector. Its complement is \(R=I-M\). The true two
+permutation vectors span W; both are fixed by \(Q_4\) and lie in \(M\). In
+particular the actual scalar tensor \(I\otimes\overline I\) lies in W,
+and the uniform pair diagonal vector (the normalized swap under the
+physical adjoint identification) also lies there. Define \[
+        C_m(w)=\operatorname{Tr}(((M+wR)Q_4)^m)
+                         =\sum_{j=0}^m c_{m,j}w^j .
+\] At each date M is the sum of exactly matching pair singleton
+projectors and R the sum of all differently labelled pair singleton
+projectors. Tensor expansion therefore gives the exact signed
+coefficients \begin{equation}
+      c_{m,j}=\sum_{\omega,\eta:\ d_H(\omega,\eta)=j}
+                                  a_\omega\overline{a_\eta}.
+                                                               \label{eq:cyclic-near-itinerary-2}
+\end{equation} The W block contributes the constant two to \(C_m\), and no mismatch
+coefficient. All other terms are the trace coefficients on \(W^\perp\).
+There is no restriction to individual absolute path norms.
+
+On \(W^\perp\) split the actual unitary \(Q_4\) into M and R blocks
+\(A,B,C,D\) and form the genuine Schur first-return matrix on the inside
+range \[
+                         F(w)=A+wB(I-wD)^{-1}C .
+\] For \(|w|\le 1/2\), set \(v=(I-wD)^{-1}Cx\) for any inside vector x.
+The exact colligation identity is \(Q_4(x,wv)=(F(w)x,v)\), hence \begin{equation}
+  \ell(x)=\|x\|^2-\|F(w)x\|^2=(1-|w|^2)\|v\|^2\ge0,\qquad
+  \|Q_4x-F(w)x\|^2\le C\ell(x).                             \label{eq:cyclic-near-itinerary-3}
+\end{equation} The latter follows since the inside residual is \(wBv\), outside
+residual is \(Cx=(I-wD)v\), and the two are orthogonal. Constants are
+uniform on this fixed disk. Thus \(F(w)\) is a contraction. For an
+actual trajectory \(x_{t+1}=F(w)x_t\), starting inside W-perpendicular M
+range with \(\|x_0\|=1\), put \(e_t=Q_4x_t-x_{t+1}\),
+\(\Delta=1-\|x_T\|^2\). We have
+\(\sum_{t<T}\|e_t\|^2\le C\sum\ell(x_t)=C\Delta\). All trajectory
+vectors remain inside M and W-perpendicular.
+
+We justify that the reviewed microscopic chronological contraction proof
+(the constant/nonautonomous proofs of the complete microscopic total
+soft-pair residence theorem, Parts III--IV) applies to these
+\textbf{true residual trajectories} although they are not defined by an
+orthogonal step projection. Its relevant ingredients are:
+
+\begin{itemize}
+\tightlist
+\item
+  The whole-sphere homogeneous soft residence bound on the full
+  microscopic aperture \(P_{\rm mic}\) controls
+  \(\langle x_t,(I-H)x_t\rangle\) by
+  \(C\|(I-P_{\rm mic})Q_4 x_t\|^2+O(N^{-\beta})\|x_t\|^2\). Here
+  \(x_t,x_{t+1}\in M\subset P_{\rm mic}\), so the outside loss is at
+  most \(\|e_t\|^2\le C\ell(x_t)\).
+\item
+  The free cross estimate and exact signed telescope use the
+  \textbf{true residual} \(e_t=Q_4x_t-x_{t+1}\), not the fact that it is
+  orthogonal to the retained range. The norm of a free j-window residual
+  is at most \(\sum_{s=t}^{t+j-1}\|e_s\|\); summing overlapping windows
+  over a chronology of length \(\mathcal B\) bounds the accumulated
+  cross errors by
+  \(C(j_N+1)\sqrt{\mathcal B\Delta}+C\mathcal B N^{-\kappa}\), since
+  each step occurs at most \(j_N\) times and \eqref{eq:cyclic-near-itinerary-3} supplies the same
+  squared loss budget with a fixed constant.
+\item
+  The exact auxiliary F-intertwiner identities of the microscopic proof
+  (write its intertwiners \(\mathcal F,\mathcal E\) to distinguish them
+  from the present return \(F(w)\)) use \(x_{t+1}=Q_4 x_t-e_t\). In
+  particular
+  \(\mathcal F^*x_{t+1}-Z\mathcal F^*x_t=-\mathcal F^* e_t+\mathcal F^*Q_4(I-H)x_t\)
+  remains exact, and all soft cross identities are on \(x_t,Q_4x_t\)
+  alone. Their summed error bound is unchanged up to constants by \eqref{eq:cyclic-near-itinerary-3}.
+\item
+  The external two soft-pair block comparison contracts complementary
+  directions at its original fixed logarithmic-square clock L. The
+  initial \(\mathcal F^*x_0\) has zero first scalar invariant component
+  and \(O(r_{\rm soft}/N)\) possible second component by the same
+  g-times-swap estimate, since \(x_0\perp W\). The final lower bound on
+  \(\|\mathcal F^*x_L\|^2=\langle x_L,H x_L\rangle\) is
+  \(1-C\Delta-O(N^{-\beta})\) by the residence bound and norm loss. Both
+  statements require only the same initial perpendicularity and the
+  upper bound on the actual true residual.
+\end{itemize}
+
+Thus with \(\mathcal B=O(\log^2N)\) and \(j_N=O(\log N)\), the same
+contradiction for \(\Delta<c/[\mathcal B(j_N+1)^2]\) gives
+\(\|F(w)^{\mathcal B}\|\le\sqrt{1-c'/\log^4N}\), uniformly for
+\(|w|\le1/2\), and by complete blocks \begin{equation}
+                   \|F(w)^h\|\le C e^{-c h/\log^6N}.
+                                                               \label{eq:cyclic-near-itinerary-4}
+\end{equation} All comparisons use only the already verified actual soft masks,
+resident sphere input, true unitary telescope and exact external
+invariants; no new auxiliary products at macroscale are assumed. This is
+a four-copy version of the exact dissipative relative-budget extension
+used for the one-copy first-return theorem.
+
+The exact Schur determinant identity
+\(\det(I-z(M+wR)Q_4|_{W^\perp})=\det(I-zwD)\det(I-zF(zw))\) gives by
+coefficient comparison of the analytic log at zero, for \(0\le j<m\), \[
+        c_{m,j}^{\perp}=\frac{m}{m-j}[w^j]
+                                  \operatorname{Tr}F(w)^{m-j}.
+\] This is the true physical signed coefficient, not a path norm bound.
+Cauchy on \(|w|=1/2\) and \eqref{eq:cyclic-near-itinerary-4} yield \[
+    |c_{m,j}^{\perp}|
+       \le C N^4 \frac{m}{m-j} 2^j
+                          e^{-c(m-j)/\log^6N}.
+\] Thus for \(0\le j\le J_m=\lfloor c_2m/L\rfloor\) the sum of these
+absolute coefficients is superpolynomially small, uniformly
+\(m\asymp N\), because \(L\asymp\log^7N\). Restore the fixed W
+contribution: \begin{equation}
+ \sum_{\omega,\eta:\ d_H(\omega,\eta)\le J_m}
+                  a_\omega\overline{a_\eta}
+          =2+O_A(N^{-A}),                                  \label{eq:cyclic-near-itinerary-5}
+\end{equation} and this also holds for \(J_m=0\). The conclusion up to this point
+uses a fixed alignment of roots only.
+
+\subsubsection{Positive Markov loop mass: nontrivial near-periodic
+singleton words are exponentially
+rare}\label{sec:native-cyclic-near-positive-markov-loop-mass-nontrivial-near-periodic-singleton-words-are-exponentially-rare}
+
+Write \(T_{v',v}=|Q_{v',v}|^2\) in the actual orthonormal Weyl basis. It
+is doubly stochastic by Q unitarity. Scalar label zero is exactly
+isolated (Q and Q* fix I), so any word mixing zero and a nonzero label
+has amplitude zero. The all-zero word has amplitude one. On the
+\(d=N^2-1\) other labels, write \(\widetilde T\) for the stochastic
+complement. The exact zero-total paired compression in its diagonal
+basis \(\{W_v\otimes\overline{W_v}\}\) is precisely T, since its
+transition entries are products of conjugate Q entries. Both invariant
+lines become the scalar isolated zero and the uniform nonscalar vector
+(the latter is the exact swap minus its scalar part, with
+normalization). The complete microscopic norm mixing therefore
+gives \[
+   \|\widetilde T^h-d^{-1}{\bf1}{\bf1}^T\|_{\rm op}
+                            \le C e^{-c h/\log^6N}.
+\] Choose \(C_L\) sufficiently large so that for all
+\(h\ge L=\lceil C_L(\log N)^7\rceil\) the error is at most \(d^{-2}\).
+In particular all entries of these long stochastic transitions are at
+most \(2/d\).
+
+On a nonscalar singleton word, the exact squared amplitude is the
+nonnegative stochastic loop weight \[
+                 |a_\omega|^2
+              =\prod_{s\bmod m} \widetilde T_{v_{s+1},v_s}.
+\] Define \(\mathcal P\) as the nonscalar words for which some \(0<t<m\)
+has \(d_H(\omega,\rho^t\omega)\le2J_m\). We claim \begin{equation}
+                      \sum_{\omega\in\mathcal P}|a_\omega|^2
+                            \le e^{-c_1 m\log N/L}.        \label{eq:cyclic-near-itinerary-6}
+\end{equation} To prove it, first obtain a cyclic shift d0 of circular distance at
+least L and at most \(m-L\). If the original shift t already has this
+property use it. Otherwise let \(r=\min(t,m-t)<L\) and
+\(q=\lceil L/r\rceil\le L\); choose the positive or negative q-fold
+original shift \(d_0=qt\bmod m\). Since \(q r\in[L,2L)\ll m\), it has
+the required circular separation. The rotation triangle inequality
+bounds the number of mismatches for shift \(d_0\) by \(2qJ_m\le2LJ_m\);
+for \(c_2<1/8\) this is less than m/2. Thus at least m/2 starting
+positions s satisfy \(v_s=v_{s+d_0}\).
+
+Greedily select \(K=\lfloor m/(20L)\rfloor\) of these equality pairs
+\((s,s+d_0)\) whose entire collection of 2K endpoints are mutually
+spaced at least L in circular time distance. A previously selected pair
+excludes at most \(8L\) candidate start positions, since either endpoint
+of a new pair must avoid an L-neighborhood of either selected endpoint,
+giving four intervals of length at most 2L. Each individual pair also
+has its endpoints separated by construction. With m/2 candidates the
+stated K pairs therefore exist. This proof uses integer circular
+distances throughout.
+
+For one fixed selection of K pairs satisfying this separation, sum the
+Markov loop weights subject to the K equalities. First sum all
+unspecified dates between the sorted 2K endpoints, giving exactly coarse
+stochastic transitions at those gap lengths, including the wraparound
+gap. Each gap is at least L, so each transition entry is at most
+\(2/d\). Because the equality pairs are disjoint, there are at most
+\(d^K\) assignments of common nonscalar labels. Thus the total weight
+satisfying that selection is at most \(d^K(2/d)^{2K}=(4/d)^K\). There
+are at most \(\binom mK\le (em/K)^K\le (C L)^K\) choices of start
+positions for the pair selection at a given shift, irrespective of the
+geometric condition. Union over the at most m shifts gives \[
+      \sum_{\omega\in\mathcal P}|a_\omega|^2
+                    \le m(C L/d)^K
+                    \le e^{-c_1 m\log N/L}
+\] for large N, decreasing the fixed c1. This proves \eqref{eq:cyclic-near-itinerary-6}, including
+short primitive periods and approximate repetitions. It is an
+\textbf{absolute positive} estimate, independent of signs of the
+amplitudes.
+
+\subsubsection{Unique cyclic-near union: duplicate alignments have
+negligible absolute
+contribution}\label{sec:native-cyclic-near-unique-cyclic-near-union-duplicate-alignments-have-negligible-absolute-contribution}
+
+For two nonscalar words let \[
+       k(\omega,\eta)
+          =\#\{t\bmod m:\ d_H(\omega,\rho^t\eta)\le J_m\}.
+\] If \(k\ge2\), the two distinct alignments and the triangle inequality
+imply \(d_H(\eta,\rho^{t_2-t_1}\eta)\le2J_m\); the identical argument
+interchanging roles gives a nonzero rotation of \(\omega\) with at most
+\(2J_m\) mismatches. Thus both words belong to \(\mathcal P\). For a
+fixed nonscalar word, the number of possible cyclic-close partners is at
+most \[
+         \mathfrak D=m\sum_{j=0}^{J_m}\binom mj(d-1)^j
+                      \le m(J_m+1)(md)^{J_m}.
+\] The same bound holds in each row and each column of the relation.
+Hence its restricted matrix on \(\mathcal P\times\mathcal P\), with
+nonnegative entries \(k-1_{\{k>0\}}\), has row/column sums at most
+\(m\mathfrak D\) and ordinary \(\ell^2\) norm bounded by that number by
+Schur. Applying to the absolute amplitude vector and \eqref{eq:cyclic-near-itinerary-6} gives \begin{equation}
+ \left|\sum_{\omega,\eta\;{\rm nonscalar}}
+       (k(\omega,\eta)-1_{\{k(\omega,\eta)>0\}})
+                            a_\omega\overline{a_\eta}\right|
+ \le m\mathfrak D\sum_{\omega\in\mathcal P}|a_\omega|^2
+                            =O_A(N^{-A}).                  \label{eq:cyclic-near-itinerary-7}
+\end{equation} Indeed \(\log(m\mathfrak D)\le C J_m\log N+O(\log N)\), which is
+negligible relative to \(c_1 m\log N/L\) by choosing the fixed \(c_2>0\)
+so small that the exponent \(C J_m\log N\le Cc_2m\log N/L\) is at most
+half the rarity exponent. This proves a negligible \textbf{absolute}
+correction for the signed quotient. It is not a subtraction of
+overlapping signed sectors without accounting.
+
+The scalar all-zero word pairs only with itself in the near relation,
+since a nonscalar word mismatches it at every date and \(J_m<m\); mixed
+scalar/nonzero words already have zero amplitude. The fixed-alignment
+sum restricted to nonscalar words is \(1+O_A(N^{-A})\) from \eqref{eq:cyclic-near-itinerary-5}, after
+removing the scalar pair contribution one (the two fixed Q4 invariants
+account for the two original constants). Cyclicity of the finite matrix
+trace gives \(a_{\rho^t\eta}=a_\eta\), so summing near-match relations
+over all offsets with multiplicity yields exactly m times that nonscalar
+fixed-alignment sum. Apply \eqref{eq:cyclic-near-itinerary-7} to replace the multiplicity by the unique
+relation indicator, and restore the scalar pair only once. This gives
+\(m+1+O_A(N^{-A})\) (the one polynomial factor m is absorbed by
+enlarging the prescribed error exponent in \eqref{eq:cyclic-near-itinerary-5}). The same argument for
+zero mismatch proves the \(J_m=0\) result, including rotation-stabilized
+words. Subtract the exact two nested unique sets to obtain the claimed
+superpolynomial signed deletion of near-but-not-equal cyclic itinerary
+pairs.
+
+This theorem does not estimate word pairs with cyclic Hamming distance
+greater than \(J_m\asymp m/\log^7N\). Such genuinely unmatched
+interference can carry the complete unmarked canonical statistic.
+
+\noindent\mbox{BGS-TRACE-1321}.
+\BgsSource{mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md}{Proof and scope}.
+
+
+\subsection{Closed broad traces and the local angular scattering pencil}
+
+For the literal zero-twist adjoint \(Q=\operatorname{Ad}U_N\), remove its
+reducing scalar and split the remaining space by the broad ordinary
+hard Green aperture \(P=P_G^{\eqref{eq:broad-delay-pencil-1}}-P_{\rm sc}\) and its outside
+complement. Write
+\[
+ Q|_{I^\perp}=\begin{pmatrix}A&B\\ C&D\end{pmatrix},
+ \qquad d=\operatorname{rank}P .
+\]
+The aperture radius is fixed and sufficiently small in the ordinary
+physical label norm (in particular the literal broad radii
+\(C_G\tau N\), \(C_G\le10^6\), with the prescribed adapted-coordinate
+convention). The preceding true broad power bound gives
+\(\|A^n\|\le 2^{-\lfloor n/T\rfloor}\), with
+\(T=O((\log N)^2(1+\log\log N)^3)\).
+
+\begin{theorem}[Uniform determinant delay and a static angular pencil]
+\label{thm:native-broad-delay-static-angular-pencil}
+For every fixed integer \(q\ge0\),
+\begin{equation}
+ \sum_{n\ge1}n^q|\operatorname{Tr}A^n|
+                               \le C_q\tau+o(1).
+ \label{eq:broad-delay-pencil-1}
+\end{equation}
+The error can be taken to be any prescribed inverse power of \(N\).
+In fact the actual algebraic spectral radius of \(A\) is bounded
+by a fixed \(\rho_1<1\) uniformly. This assertion is not a uniform
+physical operator-norm power estimate.
+
+Let
+\[
+ X(z)=(z-A)^{-1}B,\qquad S(z)=D+C(z-A)^{-1}B .
+\]
+On the unit circle, this is the exact unitary exterior scattering
+of the unmarked finite unitary. Its delay trace obeys
+\begin{equation}
+ \operatorname{Tr}(X(e^{it})^*X(e^{it}))
+ =d+2\Re\sum_{n\ge1}e^{-int}\operatorname{Tr}A^n
+ =d+O(\tau)+o(1)                                        \label{eq:broad-delay-pencil-2}
+\end{equation}
+uniformly in \(t\), and every fixed derivative of its nonconstant
+part has the same bound with a derivative-dependent constant.
+
+Fix \(L>0\), and put
+\[
+ \begin{gathered}
+ V(t)=e^{-it}S(e^{it}),\quad S_0=S(1),\quad Y(t)=S_0^*V(t),\\
+ U_c(t)=Y(t)^*,\qquad H(t)=i(I-U_c(t))(I+U_c(t))^{-1}.
+ \end{gathered}
+\]
+The last operator is self-adjoint on
+\(|t|\le(L+1)/N\) for all sufficiently large \(N\).
+Let \(P_+\) project onto the complement of the \(-1\) eigenspace of
+\(S_0\), and define on its range
+\[
+ \begin{split}
+ H_0&=i(I-S_0)(I+S_0)^{-1},\\
+ G_+&=P_+(I+X(1)^*X(1))P_+,\\
+ H_{\rm eff}&=2G_+^{-1/2}H_0G_+^{-1/2},\\
+ K_2&=G_+^{-1/2}P_+H''(0)P_+G_+^{-1/2}.
+ \end{split}
+\]
+The Hermitian quadratic pencil
+\begin{equation}
+                         F_2(t)=H_{\rm eff}-tI-t^2K_2
+ \label{eq:broad-delay-pencil-3}
+\end{equation}
+has, by its real zero crossings counted with multiplicity, the
+complete actual non-scalar gap-angle count on every interval of
+\([-L/N,L/N]\), squeezed with endpoint slack
+\(C_L T^3/N^3\) and no additive count loss. The analogous linear
+pencil has slack \(C_LT^2/N^2\). The one removed scalar angle
+is restored exactly. In particular for every fixed compact
+Lipschitz microscopic test on this window, the normalized gap
+count difference for the quadratic pencil is
+\(O(T^3/(N\log N))=o(1)\).
+This local description does not evaluate the spectrum of the
+static exterior pencil.
+\end{theorem}
+
+\begin{proof}
+\emph{Weighted closed histories.}
+Use the exact lifted zero-deck Weyl estimates with the bare adapted
+label norm \(r(l)=|l_u|+|l_s|\) and weight
+\(q(l)=\exp[-\sigma(|l_u|-|l_s|)]\), \(\sigma=1/10\);
+the inverse convention interchanges the two adapted directions.
+For the bare linear label map \(A_{\rm lin}\),
+\(q(A_{\rm lin}l)/q(l)\le\exp(-0.08r(l))\).
+The exact sine-generator relative Dyson estimate for the kick gives
+the weighted total-jump column bound
+\(\exp(1200\tau |l|_*)\), and the sub-column of nonzero total
+jumps is bounded by \(\exp(1200\tau |l|_*)-1\).
+The latter follows by omitting the zeroth Dyson term.
+Consequently the weighted cat-then-kick nonzero-label column sum
+is bounded by \(e^{-c r(l)}\le\rho<1\) with fixed \(c>0,\rho<1\).
+The weighted nonzero-jump sub-column is bounded by
+\begin{equation}
+ C\tau r(l)e^{-c r(l)}.                                  \label{eq:broad-delay-pencil-4}
+\end{equation}
+These bounds hold upon retaining the absolute entries of the
+truncated lifted kernels and projecting onto the hard aperture.
+They use the exact sine coefficients, including their actual
+finite-coupling dependence.
+
+Choose the cut radius \(J_0\) for total integer kick jumps
+independently of the physical radius \(R_P\le C_G\tau N\):
+\[
+ J_0=\lceil100R_P+240\tau N+C_{D_0}\log(2N)\rceil .
+\]
+The exact full kick tail in ordinary operator norm is at most
+\(\delta_N\le\exp(12\tau N-J_0/10)\). The retained labels and
+cut jumps cannot wrap in the finite residue chart, since
+\(6R_P+J_0\) is strictly below a fixed fraction of \(N\) for the
+literal fixed small radius and all large \(N\). Thus the
+cut lifted matrix is the actual cut finite matrix on these
+retained labels with the prescribed phases. Zero is reducing and
+has been removed.
+
+Let \(A_{\rm cut}\) denote its nonscalar hard block. Similarity
+by \(q(l)\) followed by absolute values produces a positive
+column kernel of norm at most \(\rho\). Its nonzero-jump
+sub-kernel satisfies \eqref{eq:broad-delay-pencil-4}. Every closed retained integer path of
+positive length with nonzero starting label has a nonzero total
+jump at some step: otherwise it would satisfy
+\(A_{\rm lin}^n l=l\) with \(l\ne0\), impossible for a
+hyperbolic integer linear automorphism. The similarity weights
+cancel on a closed path. Mark a nonzero jump (allow all \(n\)
+choices), rotate the cyclic trace to make that jump first,
+and sum the positive absolute weights. Its starting column
+cost is bounded by \eqref{eq:broad-delay-pencil-4}, and each remaining step has column
+norm at most \(\rho\); the return condition cannot enlarge
+the sum. Hence
+\begin{equation}
+ |\operatorname{Tr}A_{\rm cut}^n|
+ \le C\tau n\rho^{n-1}
+       \sum_{l\in\mathbb Z^2\setminus0}r(l)e^{-c r(l)}
+ \le C'\tau n\rho^{n-1}.                                 \label{eq:broad-delay-pencil-5}
+\end{equation}
+No condition-number factor is incurred in this closed trace.
+
+On the actual retained finite aperture the diagonal weight has
+condition ratio at most \(e^{2\sigma R_P}\).
+Cauchy--Schwarz in a column, in dimension at most \(N^2\),
+therefore gives the true-minus-cut weighted absolute column
+norm bound
+\[
+ \epsilon_N\le N e^{2\sigma R_P}\delta_N
+ \le N e^{-9.8R_P-12\tau N}(2N)^{-C_{D_0}/10}.
+\]
+This is an arbitrary inverse power by the fixed cutoff
+coefficient. The weighted true matrix has column norm
+at most \(\rho+\epsilon_N\le\rho_1<1\). Similarity gives the
+uniform algebraic spectral-radius statement, but not a
+uniform unweighted physical power bound.
+Telescoping powers in the weighted column norm and bounding
+the trace by \(d\) times that norm gives
+\[
+ |\operatorname{Tr}A^n-\operatorname{Tr}A_{\rm cut}^n|
+                      \le d n\epsilon_N\rho_1^{n-1}.
+\]
+Together with \eqref{eq:broad-delay-pencil-5} this proves \eqref{eq:broad-delay-pencil-1}.
+
+\emph{Exact delay trace and derivative bounds.}
+The unitary row identity \(AA^*+BB^*=I\) yields for \(|z|=1\),
+with \(R=(I-\bar z A)^{-1}\),
+\[
+ R(I-AA^*)R^*=R+R^*-I.
+\]
+This follows by multiplication by the two inverse factors.
+Since \(X(z)=\bar z R B\), take the trace and use the
+convergent power expansion of \(R\). The resulting exact
+series is \eqref{eq:broad-delay-pencil-2}, and \eqref{eq:broad-delay-pencil-1} controls each fixed angular derivative
+of its nonconstant part. The exact positive scattering delay
+identity
+\[
+ iS(e^{it})^*\partial_t S(e^{it})=X(e^{it})^*X(e^{it})
+\]
+therefore gives a determinant phase derivative of
+\(-d+O(\tau)+o(1)\) uniformly in angle.
+
+For the local operator estimates, also use the exact row
+energy sum
+\(\sum_{n\ge0}A^nBB^*(A^*)^n=I\).
+For any scalar array \(a_n\),
+\[
+ \Big\|\sum_{n<T}a_n A^n B\Big\|^2
+ \le \Big(\sum_{n<T}|a_n|^2\Big)
+       \Big\|\sum_{n<T}A^nBB^*(A^*)^n\Big\|
+ \le\sum_{n<T}|a_n|^2.
+\]
+Split the Fourier resolvent series for \(X(e^{it})\)
+into blocks of length \(T\), and take
+\(a_n=(-i(n+jT+1))^q e^{-i(n+jT+1)t}\) in block \(j\).
+The actual power bound \(\|A^{jT}\|\le2^{-j}\) then gives
+\begin{equation}
+ \|\partial_t^q X(e^{it})\|\le C_qT^{q+1/2}.
+ \label{eq:broad-delay-pencil-6}
+\end{equation}
+Put \(G(t)=I+X(e^{it})^*X(e^{it})\). Thus \(G\ge I\) and
+\(\|G^{(q)}\|\le C_qT^{q+1}\).
+The exact delay identity gives \(V'=-iVG\), hence
+\(Y'=-iYG\) and \(U_c'=iG U_c\).
+Since \(Y(0)=I\), \(\|Y(t)-I\|\le CT|t|\).
+On the claimed window its Cayley denominator is uniformly
+invertible. Differentiation yields
+\begin{equation}
+ H(0)=0,\qquad H'(0)=G(0)/2,\qquad
+ \|H^{(q)}(t)\|\le C_qT^q\quad(q\ge1).                    \label{eq:broad-delay-pencil-7}
+\end{equation}
+Moreover, with \(J_c=U_c^*G U_c\ge I\),
+\begin{equation}
+ H'(t)=2(I+U_c^*)^{-1}J_c(I+U_c)^{-1}\ge I/2.
+ \label{eq:broad-delay-pencil-8}
+\end{equation}
+To verify the sign, write \(H=2i(I+U_c)^{-1}-iI\) and
+differentiate, using \((I+U_c)^{-1}U_c=(I+U_c^*)^{-1}\).
+The lower bound follows from \(\|I+U_c\|\le2\).
+
+\emph{Exact microscopic angle equation.}
+The unmarked Schur determinant shows that \(e^{it}\) is an
+eigenvalue of the original \(Q|_{I^\perp}\) exactly when
+\(V(t)\) has eigenvalue one, with equal kernel dimension:
+the eliminated coordinate is uniquely \(X(e^{it})y\).
+Equivalently the latter equation reads \(S_0y=U_c(t)y\).
+Set \(v=(I+U_c)y\). A solution has
+\(v=(I+S_0)y\in P_+\) and satisfies
+\(H_0v=P_+H(t)P_+v\).
+Conversely, for such \(v\ne0\), set
+\(y=(I+U_c)^{-1}v\). The latter self-adjoint equation gives
+\[
+ P_+y=(I+S_0)^{-1}v
+\]
+on the plus range, by writing each Cayley transform as
+\(2i(I+U)^{-1}-iI\).
+The minus-one range automatically satisfies
+\((I+S_0)y=v\), because both sides vanish there.
+Thus \((I+S_0)y=(I+U_c)y\), proving \(S_0y=U_c y\).
+This also shows the kernel multiplicities coincide.
+The possibly nontrivial minus-one subspace has therefore
+not been silently assumed absent.
+
+The exact Hermitian flow on \(P_+\) is
+\[
+ F(t)=2G_+^{-1/2}(H_0-P_+H(t)P_+)G_+^{-1/2}.
+\]
+By \eqref{eq:broad-delay-pencil-8}, it is strictly decreasing in Loewner order, with
+\(F'(t)\le -cT^{-1}I\), since \(I\le G_+\le CTI\).
+Its continuous ordered eigenvalue curves cross zero at
+precisely the original unmarked eigenangles, including their
+unitary multiplicities. Taylor expansion and \eqref{eq:broad-delay-pencil-7} show
+\[
+ F(t)=F_2(t)+O_{\rm op}(T^3|t|^3).
+\]
+The quadratic model also satisfies
+\(F_2'(t)=-I-2tK_2\le -I/2\) on the enlarged microscopic
+window, by \(\|K_2\|\le CT^2\).
+Omitting the quadratic term instead gives the linear model
+with error \(O(T^2|t|^2)\).
+
+For \(\delta=C_LT^3/N^3\) with a sufficiently large coefficient,
+Weyl's Hermitian eigenvalue inequality bounds the difference
+of each ordered exact and quadratic-model eigenvalue by
+\(\delta/4\) throughout the enlarged window. Both curves are
+strictly decreasing, and the model slope is at most \(-1/2\).
+An exact crossing in the smaller window, or a model crossing
+there, has the unique crossing of the same ordered index in
+the other flow within \(\delta\): the model curve's signs at
+the two offsets bracket the exact curve, and conversely.
+This gives the labelled two-sided count squeeze, counting
+coincident crossings with multiplicity and using strict
+endpoint slack. The linear case has the same proof with
+\(C_LT^2/N^2\).
+Finally the actual short-clock Fej\'er cap bounds the true
+number of directed gap angles in a fixed enlarged
+microscopic window by \(O_L(N^2/\log N)\), including
+stationary multiplicities. The model count is bounded by
+the actual count in a slightly enlarged window using
+the squeeze. A compact Lipschitz test \(g(Nt)\) changes
+by at most \(N\|g\|_{\rm Lip}\delta\) on a labelled pair.
+After normalized pair counting by \(1/N\), the total error
+is \(O_g(T^3/(N\log N))\), proving the local statement.
+\end{proof}
+
+The uniform determinant delay constrains the sum, not the
+individual angular phase velocities of the exterior scattering.
+The effective pencil is assembled from the actual broad
+exterior block and the positive delay operator; determining
+their local spectral distribution remains necessary to
+evaluate the unmarked canonical form factor.
+
+
+\paragraph{Polynomial-weight improvement and complete inside determinant.}
+The earlier exact dyadic weight estimate for zero-deck propagation
+also applies to every orthogonal coordinate cutoff in this retained no-wrap
+integer chart. Its weight is constant on the dyadic stable and
+unstable blocks, equal to \(2^{4(k+1)}\) and \(2^{-4(k+1)}\)
+respectively, where \(k=\lfloor\log_2(4\max(|l_u|,|l_s|))\rfloor\).
+There are at most twelve admitted blocks in each row and column,
+weight ratio at most \(2^{-8}\), and each admitted physical block
+has operator norm at most \(1+\delta_N\) by compression of the
+true unitary kick. The disallowed weighted row and column
+estimates from the exact relative jump moment are both at most
+\(.01\). These bounds persist under projection and the increased
+total jump cutoff. Thus the weighted cut operator norm is less
+than \(1/8\). The polynomial weight condition ratio on the retained
+range is at most \(C(1+R_P)^8\), and hence the true-minus-cut error
+after this similarity is bounded by
+\(C(1+R_P)^8\delta_N=o(1)\). It follows that the actual nonscalar
+compression satisfies
+\[
+ \|A^n\|\le C(1+R_P)^8\,7^{-n}.
+\]
+Together with unweighted contractivity this permits
+\(T=\lceil C_T\log N\rceil\) in the true power bound and
+throughout Theorem~\ref{thm:native-broad-delay-static-angular-pencil}.
+In particular the static linear and quadratic angular slack
+improve to \(O_L((\log N)^2/N^2)\) and
+\(O_L((\log N)^3/N^3)\), respectively.
+
+For any fixed \(r_*>1\) with \(r_*\rho_1<1\), the exponentially
+summable true trace estimate gives, on the analytic branch
+vanishing at \(z=0\),
+\[
+ \sup_{|z|\le r_*}|\log\det(I-zA)|
+ \le\sum_{n\ge1}\frac{r_*^n}{n}|\operatorname{Tr}A^n|
+                         \le C_{r_*}\tau+o(1).
+\]
+Thus the whole nonscalar inside determinant factor is nearly
+constant on a fixed disk extending beyond the unit circle.
+This assertion does not concern the outside determinant.
+
+\paragraph{Improved signed occupancy threshold.}
+Write \(F(w)=A+wB(I-wD)^{-1}C\) for the exact first-return
+operator in the complete signed occupancy identity. It is a
+contraction for \(|w|<1\), and
+\(\|F(w)-A\|\le |w|/(1-|w|)\).
+At radius \(r_N=c_*/T\) with sufficiently small fixed
+\(c_*>0\), telescoping T-th powers gives
+\[
+ \|F(w)^T\|\le\|A^T\|+\frac{T|w|}{1-|w|}
+                         \le3/4\quad (|w|\le r_N).
+\]
+The exact marked determinant coefficient formula
+\(a_{m,j}=\frac{m}{m-j}[w^j]\operatorname{Tr}F(w)^{m-j}\)
+for \(j<m\), with Cauchy's bound on this disk, yields
+\[
+ |a_{m,j}|
+ \le \frac{m}{m-j}N^2(T/c_*)^j
+                         (3/4)^{\lfloor(m-j)/T\rfloor}.
+\]
+For \(j\le c_1m/(T\log(2T))\) with sufficiently small fixed
+\(c_1>0\), summing these complete signed coefficients
+gives \(O(N^2m e^{-c_2m/T})\), uniformly at \(m\asymp N\).
+Since \(T=O(\log N)\), this deletes the entire signed union
+with outside occupancy \(O(m/(\log N\log\log N))\), including
+arbitrary fragmentation of inside visits. The remaining
+outside-dense histories are not controlled by this estimate.
+
+
+\noindent\mbox{BGS-TRACE-1322}.
+\BgsSource{mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md}{Proof and scope}.
+
+
+\subsubsection{Exterior occupation and exact absorption of the stationary modes}
+
+Use the literal zero-twist degree-one adjoint \(Q=\operatorname{Ad}U_N\), reducing the scalar and acting on the traceless matrix Hilbert space \(\mathcal H'\). Write \(P=P_G^{(1)}-P_{\rm sc}\), \(R=I-P_G^{(1)}\) for its inner and outer ordinary hard-aperture projections, respectively. In the actual complex marking
+\[
+ T(w)=(R+wP)Q|_{\mathcal H'},\qquad
+ \operatorname{Tr}T(w)^m=\sum_{j=0}^m b_{m,j}w^j,
+\]
+the coefficient \(b_{m,j}\) is the complete signed contribution of the cyclic histories with precisely \(j\) inner dates.
+
+\textbf{Exterior-rank theorem.}
+There is a fixed \(\delta>0\) such that for any fixed \(0<a<b<1\), uniformly on \(|w|\le1-N^{-a}\), the number of algebraic eigenvalues of \(T(w)\) of modulus at least \(1-N^{-b}\) is \(O(N^{2-\delta})\). For any fixed \(\beta>0\) with \(2\beta+a<1\) and \(m\asymp N\), the number of singular values of \(T(w)^m\) at least \(N^{-\beta}\) has the same bound. Consequently its nuclear norm is \(O(N^{2-\delta})\), and it admits an operator-norm approximation of arbitrary inverse-power accuracy by a matrix of rank \(O(N^{2-\delta})\). There is a sufficiently small \(c>0\) such that the complete exterior-heavy signed union satisfies
+\begin{equation}
+ \left|\sum_{0\le j\le cN^a\log N} b_{m,j}\right|
+                        \le C N^{2-\delta/2},\qquad m\asymp N .
+ \label{eq:exterior-marked-occupation}
+\end{equation}
+This is a polynomial saving from the full trace dimension, not a bound \(o(N)\) per clock. In particular the estimate on its canonical normalized weighted sum is \(O(N^{1-\delta/2})\), not a vanishing bound.
+
+\paragraph{Actual coherent entrance and the exterior survivor count.}
+Choose two nonempty open product-phase-space holes \(\mathcal O_1\Subset\mathcal O_2\), both contained with a fixed buffer in the strict physical interior of the broad aperture. There is a sufficiently small fixed \(c_1>0\) such that for \(h=\lfloor c_1\log N\rfloor\), every fixed \(A>0\), and signed integers \(|j|\le h\), the actual coherent product packet satisfies
+\begin{equation}
+ \|(I-P_G^{(1)})Q^j\psi_Z\|^2\le C_A N^{-A},
+       \qquad F^{\times2,j}Z\in\mathcal O_2.
+ \label{eq:exterior-marked-packet}
+\end{equation}
+This is the complementary application of the arbitrary-moment adaptive cap estimate. Indeed choose \(c_1\log\Lambda<1/4\) for a common derivative bound \(\Lambda\) of both classical time directions. The product of the moving cap Lipschitz factors is at most \((\Lambda+C N^{-\nu})^{|j|}\), and arbitrarily high moments, with \(\nu>0\) sufficiently small after fixing the moment order, bound leakage outside a buffered product neighborhood by any inverse power. A smooth ordinary-total multiplier which equals one outside the aperture and zero on the buffered neighborhood dominates \(I-P_G^{(1)}\) in the exact commuting ordinary Weyl functional calculus. All finite inverse anti-Wick heat corrections vanish on that neighborhood, and the arbitrary inverse-power remainder together with positive tensor Husimi localization gives \eqref{eq:exterior-marked-packet}. This uses only the short uniform logarithmic corridor, not global long-time Egorov.
+
+The area-product Gibbs coding is stationary and has the established uniform relative exponential mixing for separated past and future cylinders. A fixed finite cylinder event of positive probability \(p\) has its whole image in \(\mathcal O_1\): choose a sufficiently small cylinder around an interior point, using continuity, shrinking diameters and full support. Product mixing follows from the relative mixing inequality for rectangles and sums thereof. Sample this event at a fixed spacing \(L\) larger than twice its cylinder radius and a sufficiently large fixed mixing gap. Its conditional probability at the next sample, given all past exclusions, is at least \(p/2\). Thus the classical mass of avoiding \(\mathcal O_1\) through dates \(0,\ldots,h\) is at most \((1-p/2)^{\lfloor h/L\rfloor}\). Coupling coherent grid centers to their equal-area cells changes all these orbit points by at most \(C\Lambda^h/N=o(1)\). The fixed buffer therefore implies that the fraction of grid centers avoiding \(\mathcal O_2\) at all signed dates through \(h\) is \(O(N^{-\delta})\) for some fixed \(\delta>0\).
+
+Let \(E\) be a traceless orthogonal projection of rank \(M\). We claim that
+\begin{equation}
+ \sum_{|j|\le h}\|P Q^jE\|_{\rm HS}^2=o(M)
+                 \quad\Longrightarrow\quad M=O(N^{2-\delta}).
+ \label{eq:exterior-marked-escape-rank}
+\end{equation}
+Here \(\|\cdot\|_{\rm HS}\) is the ordinary unnormalized Hilbert--Schmidt norm. Indeed the exact frame has \(N^4\) centers with individual weight \(N^{-2}\), and \(M=N^{-2}\sum_Z\|E\psi_Z\|^2\). At an entering center select one entrance date and split \(E\psi_Z=E Q^{-j}(P_G^{(1)}+I-P_G^{(1)})Q^j\psi_Z\). After squaring, bound the first sum by extending each positive frame sum at a given date to the full frame; it is at most \(2\sum_{|j|\le h}\|P Q^j E\|_{\rm HS}^2\), since the scalar is invariant and \(E\) is traceless. The second sum is \(O_A(N^{2-A})\) by \eqref{eq:exterior-marked-packet}. Remaining centers contribute at most \(C N^{2-\delta}\) by the survivor fraction and the unit packet norm. Taking \(A>\delta\) proves the claim.
+
+\paragraph{True complex-mark loss and rank estimates.}
+For every traceless \(x\), unitarity and the orthogonal split give
+\begin{align}
+ \ell_w(x)&=\|x\|^2-\|T(w)x\|^2
+                         =(1-|w|^2)\|PQx\|^2,\notag\\
+ \|Qx-T(w)x\|^2&\le\frac{4\ell_w(x)}{1-|w|^2},
+ &\|P T(w)x\|^2&\le\frac{\ell_w(x)}{1-|w|^2}.
+ \label{eq:exterior-marked-loss}
+\end{align}
+These estimates apply to arbitrary phases of \(w\). On the full algebraic spectral subspace of modulus at least \(1-N^{-b}\), of dimension \(M\) with range projection \(E\), the invariant orthonormal Schur basis shows that the summed one-step loss is at most \(2MN^{-b}\). The true one-step leakage under \(Q\) from \(E\) is at most \(8MN^{-b}/(1-|w|^2)\) in squared Hilbert--Schmidt norm by \eqref{eq:exterior-marked-loss}. The backwards leakage has the same norm, by equality of the compressed Hilbert--Schmidt norms of \(Q\) and \(Q^*\). Also \(T_E=T(w)|_{\operatorname{ran}E}\) is a contraction, with positive \(I_E-T_ET_E^*\) of trace at most \(2MN^{-b}\). Thus
+\[
+ \|PE\|_{\rm HS}^2\le\|P T(w)E\|_{\rm HS}^2+2MN^{-b}
+                   \le C MN^{-b}/(1-|w|^2).
+\]
+Successive true unitary telescopes yield
+\[
+ \sum_{|j|\le h}\|P Q^jE\|_{\rm HS}^2
+                    \le C M h^3 N^{-b}/(1-|w|^2)=o(M),
+\]
+because \(b>a\). Apply \eqref{eq:exterior-marked-escape-rank}.
+
+For singular values, let \(J\) be an isometry onto the complete right singular subspace of \(T(w)^m\) of singular values at least \(s=N^{-\beta}\), and let \(M\) be its rank. Then \(F_t=T(w)^tJ\), \(G_t=F_t^*F_t\) obey \(s^2I\le G_t\le I\), and \(G_t\) decreases in Loewner order with total trace loss at most \(M\). Partition the middle-half dates into disjoint blocks of length \(2h+2\); some block has total trace loss at most \(CMh/m\). At its central date \(t_0\), right-precondition every column by \(G_{t_0}^{-1/2}\), so that \(X=F_{t_0}G_{t_0}^{-1/2}\) is an exact isometry. The trace loss and residual energies amplify by at most \(s^{-2}\). Use the signed true \(Q\) telescope to compare \(Q^jX\) and \(F_{t_0+j}G_{t_0}^{-1/2}\); its squared error is at most \(|j|\) times the intervening residual energy. The second bound on \(P T(w)x\) in \eqref{eq:exterior-marked-loss} controls the latter vector's projected mass using the preceding date loss. All these dates belong to the selected block. Summing gives
+\[
+ \sum_{|j|\le h}\|P Q^jX\|_{\rm HS}^2
+       \le \frac{CMh^3}{s^2m(1-|w|^2)}=o(M)
+\]
+when \(2\beta+a<1\). Equation \eqref{eq:exterior-marked-escape-rank} for \(E=XX^*\) proves the singular count. Split a Heisenberg clock into \(q\) comparable blocks for any fixed \(q\). The singular-product inequality \(\sigma_{u+v-1}(AB)\le\sigma_u(A)\sigma_v(B)\) gives at most \(O(q N^{2-\delta})\) singular values above \(N^{-q\beta}\). With \(q\) sufficiently large, the remainder is arbitrarily inverse-power small even in trace norm, proving the claimed nuclear and operator approximations.
+
+\paragraph{The signed sum.}
+On the circle \(r=1-N^{-a}\), the preceding trace norm (or algebraic count with \(b<1\)) gives \(\sup_{|w|=r}|\operatorname{Tr}T(w)^m|\le CN^{2-\delta}\). For \(K=\lfloor cN^a\log N\rfloor\), exact Cauchy extraction is
+\[
+ \sum_{j=0}^{K}b_{m,j}
+ =\frac1{2\pi}\int_0^{2\pi}
+    \operatorname{Tr}T(re^{i\theta})^m
+                  \sum_{j=0}^{K}r^{-j}e^{-ij\theta}\,d\theta .
+\]
+The kernel has \(L^1\) norm \(\le C r^{-K}\log(K+2)\) by Abel summation: the sum of absolute successive weight increments and the last weight is at most \(2r^{-K}\), and ordinary Dirichlet sums of length at most \(K+1\) have \(L^1\) norm \(O(\log(K+2))\) by their elementary \(\min(K+1,C/|\theta|)\) bound on the principal circle. Use \(r^{-K}\le N^{2c}\) and \(0<c<\delta/8\) to obtain \eqref{eq:exterior-marked-occupation}.
+
+\textbf{Exact peripheral theorem.}
+For every \(|w|<1\), the only possible unit-circle eigenvalue of \(T(w)\) is one. Its semisimple multiplicity is
+\begin{equation}
+ M_{\rm per}(N)=\dim\bigl(\ker P_G^{(1)}\cap\ker(Q-I)\bigr)
+                  =O\left(\frac{N\log\log N}{\log N}\right).
+ \label{eq:exterior-marked-peripheral}
+\end{equation}
+The contribution of these exact peripheral eigenvalues to the normalized canonical sum is therefore \(O(\log\log N/\log N)\). At \(w=1\), by contrast, the traceless stationary multiplicity is exactly \(N-1\). All but \(O(N\log\log N/\log N)\) of its first-order inward radial velocities under real marking below one are bounded below by a fixed positive constant. This last perturbation assertion is at fixed \(N\), without a uniform-in-\(N\) neighborhood.
+
+Indeed the unit eigenvector identity \(T(w)x=\lambda x\), \(|\lambda|=1\), makes \eqref{eq:exterior-marked-loss} vanish. Hence \(PQx=0\), \(Qx=\lambda x\) and \(P_G^{(1)}x=0\), with converse immediate. Each nonstationary Floquet gap phase is simple by the exact balanced charge distinction, and every such eigenline has nonzero projection onto the same fixed algebraic noncommuting ordinary Weyl detector by native two-transitive monodromy. This detector lies in the broad aperture for sufficiently large \(N\). Thus no nonstationary eigenline can lie in its kernel. Unit-circle eigenvalues of a contraction are semisimple, since a nontrivial Jordan block would give unbounded powers.
+
+Let \(\Pi\) project onto the full stationary matrix subspace, diagonal in the actual simple Floquet eigenbasis. Choose fixed nonzero smooth \(0\le c(u)\le1\) supported inside the physical aperture and set \(c_0=\int c>0\). Exact commuting Weyl calculus gives \(0\le C_N=c(\hat u)\le P_G^{(1)}\). In the orthonormal diagonal matrix basis the stationary compression is, exactly,
+\begin{equation}
+ K_N=\Pi C_N\Pi=c_0 I_N+\sum_{v\in\mathbb Z^2\setminus\{0\}}
+       \widehat c(v)L_{v,N},\qquad
+ (L_{v,N})_{ij}=|\langle i,W_v^{\rm ord} j\rangle|^2.
+ \label{eq:exterior-marked-stationary}
+\end{equation}
+The ordinary axes may be fixed-reflected in the physical total convention. Every \(L_{v,N}\) is doubly stochastic and has operator norm at most one. The full Fourier series is absolutely convergent, including ordinary Weyl aliases.
+
+For \(0<|v|\le N^{a_*}\) in the established spectral-row corridor, ordinary Weyl harmonics are centered, of operator norm one, and have derivative scale \(1+|v|\). The high-moment spectral-row estimate applied to singleton gap arcs gives
+\[
+ \frac1N\|L_{v,N}\|_{\rm HS}^2
+ \le\frac1N\sum_i\max_j|\langle i,W_v^{\rm ord}j\rangle|^2
+ \le C\frac{(1+\log(1+|v|))\log\log N}{\log N}
+            +Ce^{-c'\log N/\log\log N}.
+\]
+The first inequality is the unit row squared-sum bound. The smooth Fourier coefficients of \(c\) are summable with the weight \((1+\log(1+|v|))^{1/2}\); beyond \(N^{a_*}\) their tail decays at every inverse power and \(\|L_{v,N}\|_{\rm HS}\le\sqrt N\). Triangle in Hilbert--Schmidt norm in \eqref{eq:exterior-marked-stationary} therefore yields
+\begin{equation}
+ \|K_N-c_0 I_N\|_{\rm HS}^2
+                         \le C N\log\log N/\log N.
+ \label{eq:exterior-marked-stationary-hs}
+\end{equation}
+Every kernel vector of \(P_G^{(1)}|_{\operatorname{ran}\Pi}\) is a kernel vector of positive \(K_N\); spectral counting proves \eqref{eq:exterior-marked-peripheral}. It also proves that all but the same order of eigenvalues of \(K_N\) are at least \(c_0/2\).
+
+For the radial statement use the analytic family \(T(1-\varepsilon)=Q-\varepsilon P Q\). At each fixed \(N\), a sufficiently small contour about one encloses precisely its isolated semisimple traceless stationary eigenvalue. The analytic spectral projection identifies the perturbed range with the original stationary range via the nearby projection restriction. The reduced matrix is \(I-\varepsilon\Pi'P\Pi'+O_N(\varepsilon^2)\), \(\Pi'=\Pi-P_{\rm sc}\): derivatives of the moving basis cancel because \(Q\) is identity on that range and reduces its complement. The eigenvalues of the reduced \((I-T)/\varepsilon\) thus converge as a multiset to those of the Hermitian compression \(\Pi'P\Pi'\). On this range the latter dominates the compression of \(C_N\), so \eqref{eq:exterior-marked-stationary-hs} and minmax lower-bound all but the stated number by \(c_0/2\). A branch with slope \(\mu\) satisfies \(|\lambda(1-\varepsilon)|=1-\varepsilon\mu+o_N(\varepsilon)\) for positive real \(\varepsilon\downarrow0\). The fixed-size isolation used here supplies no uniform scale for close nonstationary phases.
+
+These statements concern the polynomial exterior-rank reduction and the exact peripheral sector. Control of the near-unit nonperipheral exterior resonances and the remaining signed occupations at the original canonical scale is still required.
+
+
+\subsubsection{Microscopic localization under weak exterior marking and the static absorption form}
+
+Consider again the literal zero-twist one-copy marked contraction
+\[
+ T(w)=(R+wP)Q|_{\mathcal H'},\qquad
+              w=1-s,\quad 0<s<\tfrac12 ,
+\]
+with real \(w\). Let \(E\) be its full generalized invariant subspace for any selected eigenvalues satisfying \(|z_i|\ge1-\epsilon\), \(0<\epsilon\le s\), and let \(M=\dim E\). Write \(x_i\) for an orthonormal Schur basis of \(E\), \(\zeta_i=z_i/|z_i|\).
+
+\textbf{Weak-mark localization theorem.}
+The exact true-unitary residual and inside mass obey
+\begin{equation}
+ \sum_i\|(Q-\zeta_i)x_i\|^2\le C s\epsilon M,
+              \qquad \|PE\|_{\rm HS}^2\le C(\epsilon/s)M .
+ \label{eq:weak-mark-schur-residual}
+\end{equation}
+Here and below a subspace may also denote its orthogonal range projection, and Hilbert--Schmidt norms are ordinary. Suppose additionally all selected phases satisfy \(|\arg z_i|\le\omega\). For \(0<\xi<1/10\), put
+\[
+ D_N^{\rm nz}(\xi)=\#\{(i,j):i\ne j,                      |\theta_i-\theta_j|_{\mathbb T}\le\xi\},
+\]
+the actual directed nonstationary Floquet gap count. Then
+\begin{equation}
+ M\le D_N^{\rm nz}(\xi)+ C\frac{N\log\log N}{\log N}
+   +CM\left(\frac{\epsilon}{s}
+              +\frac{s\epsilon+\omega^2}{\xi^2}\right).
+ \label{eq:weak-mark-microscopic-count}
+\end{equation}
+In particular if \(s\asymp N^{-1}\), \(\epsilon=o(N^{-1})\), \(\omega=o(N^{-1})\), choose \(\xi=\delta_N/N\) with \(\delta_N\to0\) and \(\delta_N\gg\sqrt{N\epsilon}+N\omega\). This yields
+\begin{equation}
+ M\le(1+o(1))\left(D_N^{\rm nz}(\delta_N/N)
+                    +C N\log\log N/\log N\right).
+ \label{eq:weak-mark-shrinking-window}
+\end{equation}
+It is actual microscopic localization of the nearly undamped exterior resonances, without the usual much larger square-root radial broadening. The remaining nonstationary gap count is not evaluated. If that count is \(o(N)\), the sector in \eqref{eq:weak-mark-shrinking-window} has \(o(N)\) algebraic multiplicity and its normalized canonical weighted trace contribution is \(o(1)\), since all the contraction's eigenvalues have modulus at most one.
+
+\paragraph{A triangular inverse-adjoint bound.}
+The exact real mark has
+\begin{align*}
+ \ell_w(x)&=\|x\|^2-\|T(w)x\|^2=(1-w^2)\|PQx\|^2,\\
+ \|(Q-T(w))x\|^2&=\frac{s}{2-s}\ell_w(x).
+\end{align*}
+In contrast with a full complex marking circle, the second coefficient is \(O(s)\). Moreover the minimum singular value of \(T(w)\), and hence of its invariant invertible restriction \(T_E\), is at least \(w\). In the Schur basis let \(T_E=\Lambda+\mathcal N\), with \(\Lambda=\operatorname{diag}(z_i)\) and \(\mathcal N\) strictly upper triangular. The positive defect \(H_E=I_E-T_E T_E^*\) has \(0\le H_E\le(1-w^2)I_E\) and \(\operatorname{Tr}H_E=M-\|T_E\|_{\rm HS}^2\le2M\epsilon\). By the exact identity
+\[
+                 T_E^{-1}-T_E^*=T_E^{-1}H_E ,
+\]
+its left side has strict lower triangle precisely \(-\mathcal N^*\). Therefore
+\[
+ \|\mathcal N\|_{\rm HS}^2
+     \le w^{-2}\operatorname{Tr}H_E^2
+     \le w^{-2}(1-w^2)\operatorname{Tr}H_E
+     \le C s\epsilon M.
+\]
+The actual squared residual \(Qx_i-T(w)x_i\) summed over the columns is also at most \(C s\epsilon M\) by the real loss identity. Finally \(\sum_i|z_i-\zeta_i|^2\le M\epsilon^2\le Ms\epsilon\). Triangle in the column Hilbert--Schmidt space yields the first estimate of \eqref{eq:weak-mark-schur-residual}. Since \(P T(w)E=w PQE\), right multiplication by \(T_E^{-1}\) on \(E\) also gives
+\[
+ \|PE\|_{\rm HS}^2\le w^{-2}\|P T(w)E\|_{\rm HS}^2
+                            \le 2M\epsilon/(1-w^2).
+\]
+This establishes the second estimate without eigenvector condition numbers or an assumption of normality.
+
+\paragraph{Actual stationary exclusion in a microscopic window.}
+Let \(\Pi_\xi\) be the true unitary spectral projection of \(Q|_{\mathcal H'}\) onto \(|\arg z|\le\xi\). The spectral theorem, comparability of chord and circular phase distances, and \eqref{eq:weak-mark-schur-residual} give
+\[
+ \operatorname{Tr}(E(I-\Pi_\xi))
+   \le C\xi^{-2}\sum_i\|(Q-I)x_i\|^2
+   \le CM(s\epsilon+\omega^2)/\xi^2.
+\]
+The traceless stationary dimension is \(N-1\), and its nonstationary complement in \(\operatorname{ran}\Pi_\xi\) has dimension \(D_N^{\rm nz}(\xi)\).
+
+Use the fixed positive smooth inner ordinary-total multiplier \(C_N\le P_G^{(1)}\) from the exact peripheral theorem. Its full stationary compression satisfies
+\(\|\Pi_{\rm stat}C_N\Pi_{\rm stat}-c_0 I_N\|_{\rm HS}^2
+ \le CN\log\log N/\log N\), with \(c_0>0\).
+Consequently there is a stationary traceless subspace of dimension at least \(N-1-CN\log\log N/\log N\) on which its quadratic form is at least \(c_0/2\). By minmax, compressing to the entire near-gap space \(K_\xi=\Pi_\xi C_N\Pi_\xi\), the spectral projection \(P_{\rm lo}\) for eigenvalues below \(c_0/4\) has rank at most \(D_N^{\rm nz}(\xi)+CN\log\log N/\log N\). Its complementary projection within \(\Pi_\xi\) is \(P_{\rm hi}\). Positivity gives
+\begin{align*}
+ \operatorname{Tr}(E P_{\rm hi})&\le(4/c_0)\operatorname{Tr}(E K_\xi),\\
+ \operatorname{Tr}(E K_\xi)
+   &=\| C_N^{1/2}\Pi_\xi E\|_{\rm HS}^2\\
+   &\le2\|PE\|_{\rm HS}^2+2\|(I-\Pi_\xi)E\|_{\rm HS}^2 .
+\end{align*}
+We used the scalar orthogonality of \(E\) and \(C_N\le P_G^{(1)}\). Add the exact trace decomposition of \(M\) across \(P_{\rm lo},P_{\rm hi},I-\Pi_\xi\). The two preceding bounds give \eqref{eq:weak-mark-microscopic-count}, and the stated choices give \eqref{eq:weak-mark-shrinking-window}. No spectral occupancy assumption is used.
+
+\textbf{Dissipative static microscopic pencil.}
+In the actual unmarked split \(Q|_{\mathcal H'}=(A,B;C,D)\), retain the established broad scattering notation
+\[
+ X(z)=(z-A)^{-1}B,\quad S(z)=D+CX(z),\quad
+ V(t)=e^{-it}S(e^{it}),\quad S_0=S(1),\quad Y(t)=S_0^*V(t).
+\]
+Let \(G_0=I+X(1)^*X(1)\), let \(P_+\) remove the \(-1\) eigenspace of \(S_0\), and let
+\[
+ H_0=i(I-S_0)(I+S_0)^{-1}
+ \quad\text{on }\operatorname{ran}P_+,
+ \qquad G_+=P_+G_0P_+\ge I,\qquad
+ H_{\rm eff}=2G_+^{-1/2}H_0G_+^{-1/2}
+\]
+be the exact unmarked static operators. Write \(T_N\) for the certified true hard contraction time (the dyadic estimate permits \(T_N=O(\log N)\)). Use the equivalent real attenuation \(w=e^{-s}\), \(0\le s\le L/N\), and complex microscopic angle \(|t|\le L/N\), \(z=e^{it}\), with \(L\) fixed.
+
+The actual marked matrix is \((wA,wB;C,D)\). Since the inside resolvent is invertible here, its exact Schur eigenvalue equation for an exterior vector \(y\) is
+\[
+                     S(z/w)y=zy .
+\]
+As \(z/w=e^{i(t-is)}\), this is \(V(t-is)y=w y\). Introduce \(y'=Y(t-is)y\), an invertible near-identity change of exterior coordinates, giving \(S_0 y'=U_w(t)y'\), where \(U_w(t)=e^{-s}Y(t-is)^{-1}\). This change is essential: the two exterior matrices do not need to commute. The Cayley denominator of \(U_w(t)\) is invertible, so the same exact algebra as in the unmarked pencil gives the kernel equation
+\begin{equation}
+ F(t,s)v=0,\qquad
+ F(t,s)=2G_+^{-1/2}
+   \left(H_0-P_+i(I-U_w(t))(I+U_w(t))^{-1}P_+\right)
+                            G_+^{-1/2}.
+ \label{eq:weak-mark-cayley-exact}
+\end{equation}
+Indeed at a root \(v_0=(I+U_w)y'\in P_+\); conversely the compressed Cayley relation reconstructs \(y'\) using the invertible denominator and implies \((I+S_0)y'=v_0\) also on the minus-one subspace, where both sides are zero. Rescale by \(v=G_+^{1/2}v_0\). These are exact kernel isomorphisms, also for complex \(t\). No equality of nonnormal algebraic and geometric multiplicities follows.
+
+\paragraph{Complex derivative estimate and the damping sign.}
+The exact row-energy identity
+\(\sum_{n\ge0}A^nBB^*(A^*)^n=I\) and \(\|A^{kT_N}\|\le2^{-k}\) extend the previously proved resolvent derivative bounds to \(|\operatorname{Im}t|\le2L/N\). In the \(k\)-th \(T_N\)-block the extra coefficient factor is at most \(e^{(k+1)T_N|\operatorname{Im}t|}\); summing against \(2^{-k}\) gives
+\(\|\partial_t^q X(e^{it})\|\le C_qT_N^{q+1/2}\) there. The holomorphic reflection \(X^\sharp(t)=X(e^{i\bar t})^*\), defined by the adjoint series, continues the exact boundary identity to
+\[
+ V'(t)=-iV(t)\bigl(I+X^\sharp(t)X(e^{it})\bigr).
+\]
+Its generator's \(q\)-th derivative is \(O(T_N^{q+1})\). Integrating the equation along a short complex line segment from zero gives \(\|V(t)\|\le e^{CT_N|t|}\), and differentiation yields \(Y^{(q)}(t)=O_{\rm op}(T_N^q)\) for \(q\ge1\). In particular
+\begin{align*}
+ Y(t-is)&=I-i(t-is)G_0+O_{\rm op}(T_N^2(|t|+s)^2),\\
+ U_w(t)&=I+itG_0+s(G_0-I)+O_{\rm op}(T_N^2(|t|+s)^2).
+\end{align*}
+Inserting the Cayley transform of the second expansion in \eqref{eq:weak-mark-cayley-exact}, we obtain
+\begin{equation}
+ \boxed{\;
+ F(t,s)=H_{\rm eff}-tI+i s K_{\rm abs}
+                 +O_{\rm op}(T_N^2(|t|+s)^2),\qquad
+ K_{\rm abs}=I-G_+^{-1},\quad 0\le K_{\rm abs}\le I .\;}
+ \label{eq:weak-mark-static-absorption}
+\end{equation}
+The same estimates give the quadratic two-variable Taylor pencil with cubic remainder \(O_{\rm op}(T_N^3(|t|+s)^3)\). Unlike the self-adjoint unmarked real-angle equation, there is no nonnormal labelled-root squeeze.
+
+If \(t\) is an actual marked root and \(v\) a unit exact null vector, its Rayleigh identity gives
+\[
+ \big|\operatorname{Im}t-s\langle v,K_{\rm abs}v\rangle\big|
+   +\big|\operatorname{Re}t-\langle v,H_{\rm eff}v\rangle\big|
+                             \le C_L T_N^2/N^2 .
+\]
+Here \(\operatorname{Im}t=-\log|z|\ge0\) for a contraction. Since \(K_{\rm abs}^2\le K_{\rm abs}\), at \(s\asymp N^{-1}\) with radial deficit \(\operatorname{Im}t=o(N^{-1})\), absorption expectation tends to zero and \(\|(H_{\rm eff}-\operatorname{Re}t)v\|=o(N^{-1})\) follows from \eqref{eq:weak-mark-static-absorption}. Thus even individual nearly undamped roots are microscopic near-vectors of the genuine static Hermitian operator with vanishing absorption. Algebraic counting instead uses the independent quantitative estimate \eqref{eq:weak-mark-microscopic-count}.
+
+Finally this positive form has an exact stationary meaning. For a stationary traceless \(Q\)-vector \((x,y)\), \(x=X(1)y\), \(S_0y=y\) and \(y\in P_+\). The map to \(v=G_+^{1/2}y\in\ker H_{\rm eff}\) identifies the entire stationary range isometrically with the zero-angle kernel: \(\|v\|^2=\|x\|^2+\|y\|^2\). Its absorption satisfies
+\[
+       \langle v,K_{\rm abs}v\rangle
+              =\langle y,(G_+-I)y\rangle=\|x\|^2 .
+\]
+Hence the compression of \(K_{\rm abs}\) to that kernel is unitarily equivalent to the true stationary compression of \(P\), with the same sublinear exceptional count of low absorption. Neither the positive absorption form nor the sharper microscopic Schur localization evaluates the residual nonstationary density or the complete signed canonical limit.
+
+\noindent\mbox{BGS-TRACE-1323}.
+\BgsSource{mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md}{Proof and scope}.

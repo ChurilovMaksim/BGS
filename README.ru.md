@@ -110,10 +110,12 @@ $$
 
 **[Строго субкубическая оценка настоящего Green-оператора](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md).** Алгебраический и сингулярный ранг полной широкой четырёхфакторной компрессии строго субкубичен. [Полное знаковое исключение внутренней занятости](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) действует на исходный второй след независимо от фрагментации. [Полиномиальный набор намоток](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) извлекается из общего времени и двух фиксированных якорей без гипотезы о маргиналях. Внешне-доминантный остаток открыт.
 
+**[Полные циклические секторы траекторий](mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md).** Точные и почти совпадающие циклические истории контролируются без случайного маркера. [Маркировка и поглощение внешних мод](mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) локализуют крайне близкие к единичной окружности резонансы у настоящих узких щелей. [Равномерная задержка и статический угловой пучок](mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) дают логарифмическое внутреннее перемешивание и статическое сравнение микроскопических подсчётов. Полная внешняя плотность остаётся открытой.
+
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1384 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1320.**
-Доказано в заявленном объёме: 1292; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1387 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1323.**
+Доказано в заявленном объёме: 1295; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -123,6 +125,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1323](mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | Actual exterior marking, stationary absorption and microscopic weak-mark localization | proved |
+| [BGS-TRACE-1322](mathematics/fixed-map/native_uniform_broad_trace_delay_and_static_microscopic_pencil.md) | Uniform actual broad algebraic gap, determinant delay and static microscopic angular pencil | proved |
+| [BGS-TRACE-1321](mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | Complete matched and cyclic-near itinerary sectors in the squared canonical statistic | proved |
 | [BGS-TRACE-1320](mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | Operator-norm bounded real transport flatness and full polynomial winding access | proved |
 | [BGS-TRACE-1319](mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | Complete signed high-inside occupancy deletion for the original canonical second trace | proved |
 | [BGS-TRACE-1318](mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | Strictly subcubic true broad Green rank by square-root marginal uniformization | proved |
@@ -136,9 +141,6 @@ $$
 | [BGS-TRACE-1310](mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words | proved |
 | [BGS-TRACE-1309](mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md) | Subcubic singular rank and algebraic multiplicity of the complete actual finite future transfer | proved |
 | [BGS-TRACE-1308](mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) | Uniform all-twist supercritical holonomy and short-path invisibility | proved |
-| [BGS-TRACE-1307](mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | Exact signed additive collision pressure and scarcity of coherent near-charge states | proved |
-| [BGS-TRACE-1306](mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | Growing spectral-coordinate support delocalization | proved |
-| [BGS-TRACE-1305](mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
