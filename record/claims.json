@@ -37478,6 +37478,127 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1411",
+      "title": "Eulerian graph contractions and common-mask free principal compressions",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors.md",
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1393"
+      ],
+      "dependency_scope": "Independent analytic review PASS; graph tree-pair contraction, partition bounds and common-mask repeated-label moments, concentration, logarithmic truncation and free-Jacobi determinant upper bound. Classical asymptotic liberation and free-Jacobi results are credited as prior art.",
+      "evidence": [
+        "evidence/research/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Connected Eulerian graph contractions yield dimension-free estimates from entry flatness. A common independent Bernoulli coordinate mask has the fixed mixed moment free-projection limit for flat unitaries, with O_q(p) expectation error and concentration. The typical principal-minor entropy upper bound is an asymptotic statement, not an annealed determinant or canonical trace estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1412",
+      "title": "Annealed principal minors and a zero-free Eulerian cluster bound",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free.md",
+      "dependencies": [
+        "BGS-TRACE-1411",
+        "BGS-TRACE-1366"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of connected polymer coefficient bound, elementary two-variable disk contraction, reciprocal zero location, and log series tail. Root checked the proof and attribution to the classical disk contraction principle.",
+      "evidence": [
+        "evidence/research/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For a unitary with maximal squared matrix entry p tending to zero, the sum of squared principal minors is exp(o(N)); for polynomial p the upper bound is exp(O(N (log log N)^2/log N)). The complete annealed fermionic determinant is controlled, including rare masks. The inverse determinant and the unrestricted bosonic occupation sum at Heisenberg scale are not controlled.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1413",
+      "title": "Positional distribution of the physical cyclic rotations",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_physical_rotation_fractional_positional_distribution.md",
+      "dependencies": [
+        "BGS-TRACE-1370",
+        "BGS-TRACE-1406",
+        "BGS-TRACE-1407",
+        "BGS-TRACE-1408"
+      ],
+      "dependency_scope": "Independent analytic PASS of Poisson adjacent-label anchor factorial moments, repeat-edge estimate, second moment and subtraction; underlying physical mask and stationary comparison scopes retained.",
+      "evidence": [
+        "evidence/research/native_physical_rotation_fractional_positional_distribution/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The physically cyclic pair under a uniformly sampled label-preserving positional correspondence has shared unordered positional edge fraction converging in probability and expectation to ((1-exp(-s))/s)^2 at m/N→s>0. Thus physical rotations are distributed over macroscopically changed positional permutations; they cannot be identified with the positional identity. Exact weighted subtraction preserves the stated finite-network bounds. This is a combinatorial law, not the signed remainder.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1414",
+      "title": "Critical weak-noise localized trace transfer on balanced actual Floquet pair relations",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_critical_weak_noise_localized_trace_transfer_balanced_pairs.md",
+      "dependencies": [
+        "BGS-TRACE-1356",
+        "BGS-TRACE-1386",
+        "BGS-TRACE-1399",
+        "BGS-TRACE-1405",
+        "BGS-TRACE-1409",
+        "BGS-TRACE-1410"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of good-row spectral-arc escape, variation of constants, geometric reference damping and all-clock telescoping, rank-N stationary and balanced-relation trace transfer. Localized conclusion does not bound the full spectral statistic.",
+      "evidence": [
+        "evidence/research/native_critical_weak_noise_localized_trace_transfer_balanced_pairs/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Density-one good actual Floquet rows yield rank-N stationary and balanced pair-relation critical Gaussian transfer with relative Hilbert-Schmidt and trace error o(rank); this includes actual cyclic adjacent-angle matching. At any s log N→0 the uncompensated comparison holds for all clocks. The bad-label degree and complete unmarked microscopic pair measure remain uncontrolled; no compensated all-clock statement is made.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1415",
+      "title": "Positive relative Poisson transport at the weak physical noise width",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_weak_gaussian_positive_poisson_relative_good_pair_transport.md",
+      "dependencies": [
+        "BGS-TRACE-1410",
+        "BGS-TRACE-1414",
+        "BGS-TRACE-1409"
+      ],
+      "dependency_scope": "Dual independent analytic PASS of positive resolvent identity, two-sided column bounds, relative good gauged column and quadratic numerator comparison, nonnegative good lower bound and angular-integral control of bad columns. Both scope restrictions retained.",
+      "evidence": [
+        "evidence/research/native_weak_gaussian_positive_poisson_relative_good_pair_transport/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "At radius exp(-cs), for weak physical Gaussian T_s, the positive Poisson kernel of every actual Floquet pair is comparable to the true unmarked pair kernel uniformly in the angle and N. After a logarithmic gauge, good-pair transport is relative with the mean radial drift, uniformly over all centers and nonnegative good-pair weights; the normalized full angular L1 error vanishes. No conclusion at the physical center zero or noiseless canonical limit follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

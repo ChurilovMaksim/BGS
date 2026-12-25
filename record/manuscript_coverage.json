@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "12c3219e69381709679e292c8aef25364bd038e2ffb163ea7c58b18efa8dd7ad",
+  "registry_sha256": "1571b534bdd0281c0248b542d532f04a648f19ebf02df38de8157b879ca625bf",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1474,
-    "claim_sources": 1241,
-    "claims_with_prose_locator": 1328,
-    "claims_with_primary_source_breadcrumb": 568,
+    "claims": 1479,
+    "claim_sources": 1246,
+    "claims_with_prose_locator": 1333,
+    "claims_with_primary_source_breadcrumb": 573,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1474,
+    "claims_with_either_locator": 1479,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1745,
+    "maintained_topic_paths": 1750,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -53109,6 +53109,187 @@
       "formalization": [],
       "registered_boundary": "For actual weak physical Gaussian operator T_s=e^{-s(ad A)^2}Q, s log N→0, deterministic logarithmic cohomological averaging and near-unitary spectral matching yield full algebraic eigenvalue matched RMS error O(s/sqrt(log N)+s² log N) after common radial rescaling by exp(s mu), mu=2var(g). Every fixed relative radial deviation has count O(N^{2−delta}) by actual doubled Gibbs large deviations and invariant-subspace Gram determinant, and angular RMS is o(1/N) at s=gamma_N/N with gamma_N=o(sqrt(log N)). These are global population estimates on N² eigenvalues and do not control the microscopic count near zero, zero-noise transfer, or original canonical statistic.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1411",
+      "state": "proved",
+      "title": "Eulerian graph contractions and common-mask free principal compressions",
+      "source": "mathematics/fixed-map/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 44635
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 44636
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1350",
+        "BGS-TRACE-1393"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Connected Eulerian graph contractions yield dimension-free estimates from entry flatness. A common independent Bernoulli coordinate mask has the fixed mixed moment free-projection limit for flat unitaries, with O_q(p) expectation error and concentration. The typical principal-minor entropy upper bound is an asymptotic statement, not an annealed determinant or canonical trace estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1412",
+      "state": "proved",
+      "title": "Annealed principal minors and a zero-free Eulerian cluster bound",
+      "source": "mathematics/fixed-map/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 44809
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 44810
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1411",
+        "BGS-TRACE-1366"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For a unitary with maximal squared matrix entry p tending to zero, the sum of squared principal minors is exp(o(N)); for polynomial p the upper bound is exp(O(N (log log N)^2/log N)). The complete annealed fermionic determinant is controlled, including rare masks. The inverse determinant and the unrestricted bosonic occupation sum at Heisenberg scale are not controlled.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1413",
+      "state": "proved",
+      "title": "Positional distribution of the physical cyclic rotations",
+      "source": "mathematics/fixed-map/native_physical_rotation_fractional_positional_distribution.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 44948
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 44949
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1370",
+        "BGS-TRACE-1406",
+        "BGS-TRACE-1407",
+        "BGS-TRACE-1408"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_physical_rotation_fractional_positional_distribution/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The physically cyclic pair under a uniformly sampled label-preserving positional correspondence has shared unordered positional edge fraction converging in probability and expectation to ((1-exp(-s))/s)^2 at m/N→s>0. Thus physical rotations are distributed over macroscopically changed positional permutations; they cannot be identified with the positional identity. Exact weighted subtraction preserves the stated finite-network bounds. This is a combinatorial law, not the signed remainder.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1414",
+      "state": "proved",
+      "title": "Critical weak-noise localized trace transfer on balanced actual Floquet pair relations",
+      "source": "mathematics/fixed-map/native_critical_weak_noise_localized_trace_transfer_balanced_pairs.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45003
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45004
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1356",
+        "BGS-TRACE-1386",
+        "BGS-TRACE-1399",
+        "BGS-TRACE-1405",
+        "BGS-TRACE-1409",
+        "BGS-TRACE-1410"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING"
+      ],
+      "evidence": [
+        "evidence/research/native_critical_weak_noise_localized_trace_transfer_balanced_pairs/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Density-one good actual Floquet rows yield rank-N stationary and balanced pair-relation critical Gaussian transfer with relative Hilbert-Schmidt and trace error o(rank); this includes actual cyclic adjacent-angle matching. At any s log N→0 the uncompensated comparison holds for all clocks. The bad-label degree and complete unmarked microscopic pair measure remain uncontrolled; no compensated all-clock statement is made.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1415",
+      "state": "proved",
+      "title": "Positive relative Poisson transport at the weak physical noise width",
+      "source": "mathematics/fixed-map/native_weak_gaussian_positive_poisson_relative_good_pair_transport.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45061
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 45062
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1410",
+        "BGS-TRACE-1414",
+        "BGS-TRACE-1409"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_weak_gaussian_positive_poisson_relative_good_pair_transport/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "At radius exp(-cs), for weak physical Gaussian T_s, the positive Poisson kernel of every actual Floquet pair is comparable to the true unmarked pair kernel uniformly in the angle and N. After a logarithmic gauge, good-pair transport is relative with the mean radial drift, uniformly over all centers and nonnegative good-pair weights; the normalized full angular L1 error vanishes. No conclusion at the physical center zero or noiseless canonical limit follows.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -56123,6 +56304,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1412"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md",
       "topics": [
         "fixed-map"
@@ -56447,6 +56637,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_critical_weak_noise_localized_trace_transfer_balanced_pairs.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1414"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_critical_winding_good_center_holonomy_tail.md",
       "topics": [
         "fixed-map"
@@ -56642,6 +56841,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1391"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1411"
       ]
     },
     {
@@ -58168,6 +58376,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_physical_rotation_fractional_positional_distribution.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1413"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md",
       "topics": [
         "fixed-map"
@@ -59171,6 +59388,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1410"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_weak_gaussian_positive_poisson_relative_good_pair_transport.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1415"
       ]
     },
     {

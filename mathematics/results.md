@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1474 registered claims: 1382 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1479 registered claims: 1387 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1364 claims)
+### TRACE family (1369 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2600,5 +2600,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1408` | **PROVED** | Exact global occupation positional fractional partition and controlled inverse-factorial cancellation weight |
 | `BGS-TRACE-1409` | **PROVED** | Squared logarithmic block energy observability and sharper microscopic Gaussian trace threshold |
 | `BGS-TRACE-1410` | **PROVED** | Weak Gaussian whole-spectrum angular matching and polynomial radial concentration |
+| `BGS-TRACE-1411` | **PROVED** | Eulerian graph contractions and common-mask free principal compressions |
+| `BGS-TRACE-1412` | **PROVED** | Annealed principal minors and a zero-free Eulerian cluster bound |
+| `BGS-TRACE-1413` | **PROVED** | Positional distribution of the physical cyclic rotations |
+| `BGS-TRACE-1414` | **PROVED** | Critical weak-noise localized trace transfer on balanced actual Floquet pair relations |
+| `BGS-TRACE-1415` | **PROVED** | Positive relative Poisson transport at the weak physical noise width |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
