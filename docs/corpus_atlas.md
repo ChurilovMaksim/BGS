@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1766 maintained proof notes; 10 topic views; 1495 core claim IDs.**
+**1769 maintained proof notes; 10 topic views; 1498 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1403 |
+| proved | 1406 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1564 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1567 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -353,6 +353,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform exponentially decaying native open-plane propagator: all times, exact amplitude](../mathematics/fixed-map/native_all_time_open_plane_dispersive_kernel.md) | `BGS-TRACE-1258` (proved) |
 | [Exact quadratic determinant phase and Fourier self-inverse closure on every literal return-twist group](../mathematics/fixed-map/native_all_twist_quadratic_determinant_fourier_closure.md) | `BGS-TRACE-1239` (proved) |
 | [Uniform all-twist supercritical holonomy and short-path invisibility](../mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) | `BGS-TRACE-1308` (proved) |
+| [Native all-unitary squeezed coherent rate balance and moderate aspect budget](../mathematics/fixed-map/native_all_unitary_squeezed_coherent_rate_balance.md) | `BGS-TRACE-1434` (proved) |
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
 | [Global C¹ cohomology from analytic homoclinic transition rigidity at the native map](../mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | `BGS-TRACE-1245` (proved) |
 | [Analytic local cohomology and full homoclinic transition-germ rigidity from the arithmetic action constraint](../mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | `BGS-TRACE-1244` (proved) |
@@ -487,9 +488,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fully changed low-winding successor queue and canonical dense noninvolution cancellation](../mathematics/fixed-map/native_fully_changed_forward_low_winding_queue_canonical_cancellation.md) | `BGS-TRACE-1401` (proved) |
 | [Fully changed mixed signed low-mean-displacement temporal queue cancellation](../mathematics/fixed-map/native_fully_changed_mixed_signed_earliest_generation_queue.md) | `BGS-TRACE-1403` (proved) |
 | [Complete microscopic Gaussian Hamiltonian noisy trace and qualitative enhanced mixing](../mathematics/fixed-map/native_gaussian_hamiltonian_noise_complete_trace_microscopic_threshold.md) | `BGS-TRACE-1405` (proved) |
+| [Asymmetric, bounded and variable-aspect actual collective fractal uncertainty exclusion](../mathematics/fixed-map/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion.md) | `BGS-TRACE-1433` (proved) |
 | [Arbitrary permutation short-segment certificate cancellation by a Hamiltonian copy network](../mathematics/fixed-map/native_general_permutation_short_segment_hamiltonian_copy_network_decay.md) | `BGS-TRACE-1400` (proved) |
 | [Exact two- and three-occupation additive rigidity of the literal 41-power generator](../mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) | `BGS-TRACE-1354` (proved) |
 | [Arbitrary-degree generator relation congruences and discrete branch phase symmetry](../mathematics/fixed-map/native_generator_arbitrary_degree_base_histogram_congruences.md) | `BGS-TRACE-1359` (proved) |
+| [Generic three-cycle energy contact and all-branch certificate](../mathematics/fixed-map/native_generic_three_cycle_energy_contact_all_branch_certificate.md) | `BGS-TRACE-1432` (proved) |
 | [Global chord-switch rank mechanism for near-extensive explicit coherent compensation](../mathematics/fixed-map/native_global_chord_switch_extensive_long_rewire_compensation.md) | `BGS-TRACE-1395` (proved) |
 | [Exact combinatorial coverage boundary of modular tests for global occupations](../mathematics/fixed-map/native_global_occupation_modular_coverage_combinatorial_barrier.md) | `BGS-TRACE-1374` (proved) |
 | [Global equal-occupation logarithmic shared-block deletion with unrestricted remainder](../mathematics/fixed-map/native_global_occupation_shared_block_removal_all_target_offsets.md) | `BGS-TRACE-1385` (proved) |

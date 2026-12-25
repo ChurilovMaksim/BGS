@@ -1,0 +1,3 @@
+# Planar Radon rotational-curvature input review
+
+[Primary published paper](https://ems.press/content/serial-article-files/38016), J.-G. Bak, D. M. Oberlin and A. Seeger, Revista Matemática Iberoamericana 18 (2002), 231–247. Theorem 1.1(i), printed page 232, gives L^{3/2} to L^3 for the type (1,1) compact planar incidence operator. Rotational curvature is the commutator transverse to the two projection-kernel fields, as discussed on pp.231–232. The regular-contact patch of TRACE-1432 satisfies these hypotheses. Lattice wavepacket decomposition, three pair Hölder and the conditional analytic tangency excision are independently derived here. No actual WKB or trace3 result is claimed. Historical dependency contracts unchanged.

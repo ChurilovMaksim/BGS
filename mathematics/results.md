@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1495 registered claims: 1403 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1498 registered claims: 1406 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1385 claims)
+### TRACE family (1388 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2621,5 +2621,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1429` | **PROVED** | Exact homoclinic translation quasi-invariance and coherent graph caps |
 | `BGS-TRACE-1430` | **PROVED** | Actual squeezed stopped packet localization and global positive near-vector support |
 | `BGS-TRACE-1431` | **PROVED** | Actual local dual fractal uncertainty exclusion for rate-separated near-vectors |
+| `BGS-TRACE-1432` | **PROVED** | Generic three-cycle energy contact and all-branch certificate |
+| `BGS-TRACE-1433` | **PROVED** | Asymmetric, bounded and variable-aspect actual collective fractal uncertainty exclusion |
+| `BGS-TRACE-1434` | **PROVED** | Native all-unitary squeezed coherent rate balance and moderate aspect budget |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
