@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c2280e30132c9570fa87c0b17d2f06cd48a60971",
+  "source_blob_sha": "35b57b0232785384ba6373a67ea7bd8e561d854e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -45375,6 +45375,212 @@
       "boundary": "Uniform shrinking-arc escape for all regular energy rows of the actual generator basis, including the literal map, yields all-start temporal averaged transition trace o(N), squared Frobenius norm o(N). Complete positive cyclic marker gap expansion and uniform factorial tail prove compensated physical A-basis critical dephasing response equals V_N+o(1) uniformly for bounded complex gamma and, quantitatively, all |gamma| up to (1-eta) log(1/epsilon_N)/b, with epsilon_N the normalized temporal trace/Frobenius defect tending to zero. No full-strength extrapolation or original V evaluation.",
       "evidence": [
         "evidence/research/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1357",
+      "title": "Complete all-alignment near-rotation Hamming union",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For clocks m comparable to N and a sufficiently small fixed c, the full actual once-counted union of ordered pairs within Hamming distance floor(c m/log^2 N) in some relative cyclic alignment has signed subtotal m plus a superpolynomial error. Removing exact rotations leaves zero asymptotic signed subtotal. This covers any scattered mismatch pattern in that range and every real common phase. Arbitrary dense mismatches remain open.",
+      "evidence": [
+        "evidence/research/native_kick_basis_complete_near_rotation_hamming_union/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1358",
+      "title": "Cross-alignment rank deletion, disjoint loop hierarchy and exact coarse-exit feedback",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact native overlap rank provides signed repeated-position suppression for arbitrary free gaps. All fixed disjoint long matching-block intersections flatten to a product of the actual spectral trace loops of the permutation of source and target cyclic orders; complete fixed-k disjoint marker sums have a positive squared symmetric-polynomial expression and k=2 centered Fejer mass. One-side-disjoint genuine exit-marker intersections vanish at superpolynomial accuracy; the low-rank opposite-order overlap with coarse exit retains the actual shortened-clock squared trace without the immediate-exit correction. These are exact or controlled signed topology formulas, not once-counted unrestricted cross-offset union or a closed phase-specific spectral hierarchy.",
+      "evidence": [
+        "evidence/research/native_kick_basis_cross_alignment_overlap_rank_loop_hierarchy/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1359",
+      "title": "Arbitrary-degree generator relation congruences and discrete branch phase symmetry",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Every exact integral linear relation among literal generator eigenenergies at N=41^n, n>=2, has each base branch coefficient aggregate divisible by 41. The affine assertion also holds at n=1. Consequently exact equal-degree occupation sums up to degree 40 have identical base histograms; at arbitrary degree the scalar-time mean is invariant under independent 41st-root phases on each base branch. This does not establish full affine independence, higher prefix histograms, or a literal fixed coupling spectral average.",
+      "evidence": [
+        "evidence/research/native_generator_arbitrary_degree_base_histogram_congruences/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_base_histogram_rank.py",
+        "computations/maintenance/tests/test_native_kick_histogram_rank_certificate.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1360",
+      "title": "Explicit spectral-arc escape and growing conditional dephasing corridor",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For L=logloglog N and the literal map, except energy row fraction O(exp(-c sqrt L)), Floquet spectral arc probability on |I|<=c/L is O(L^-1/2). Uniform long-clock averaged transition normalized trace and Frobenius squared defect are O(L^-1/4); the compensated actual conditional dephasing equivalence holds for |gamma|<=c log L. No extrapolation to full dephasing nor evaluation of literal V_N.",
+      "evidence": [
+        "evidence/research/native_quantitative_kick_arc_escape_growing_dephasing_corridor/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1361",
+      "title": "Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the actual symbol pair a and b=a composed with the bare cat, the generic complex Laurent fibre has exactly 1296 distinct transverse points with pairwise distinct Poisson bracket values. Exact mod1009 elimination has squarefree degree1296 and determinant143; elementary uniform degree bound lifts this to characteristic zero. In the actual kick-eigenbasis Markov matrix, the physical critical energy rows/columns and all additional algebraic exception sets can be excised in operator norm by uniform conditional mass and Schur estimates, leaving regular transverse bracket-separated cells. No full quantum one-step singular gap is asserted.",
+      "evidence": [
+        "evidence/research/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_joint_energy_bracket_separation.py",
+        "computations/maintenance/tests/test_native_joint_energy_bracket_certificate.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1362",
+      "title": "Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the two actual fixed couplings tau and 2 tau, the full rectangular unitary adjoint Q_s X=U_N(2tau) X U_N(tau)^* has unrestricted all-phase observation gap c_s/log N including the scalar sector. Consequently the twisted actual incoherent energy characteristic Tr(Z_s P)^m is O(N exp(-c_s m/log^2 N)) uniformly Heisenberg bands at the literal frequency s=tau. The actual unique maximum has no cross-coupling partner at date 2, the entire analytic ambiguity relation is finite, and one-body monitor removes it. No uniform s approaching zero, coherent trace, or original V evaluation.",
+      "evidence": [
+        "evidence/research/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1363",
+      "title": "Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal generator and bare cat, in every exact generator eigenbasis the actual stochastic matrix P=|Mprime|^2 has uniform one-step centered singular norm rho<1, with N-independent gap; no WKB assumptions. All incoherent Heisenberg traces are 1+O(N rho^m). Exact conditional dephasing at arbitrary fixed noise has uniform two-step contraction, and the full maximal long-oriented segment rewiring cancellation improves to minimum H=C logN with O(N/logN) genuine cuts; fixed-alignment match and disjoint loop estimates improve accordingly. These are native quantum theorems, not a spectral gap or complete unmarked form factor of U.",
+      "evidence": [
+        "evidence/research/native_uniform_kick_basis_markov_singular_gap_normalized_commutators/README.md"
       ],
       "verifiers": [],
       "formalization": [],

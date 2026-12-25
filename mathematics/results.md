@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1420 registered claims: 1328 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1427 registered claims: 1335 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1310 claims)
+### TRACE family (1317 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2546,5 +2546,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1354` | **PROVED** | Exact two- and three-occupation additive rigidity of the literal 41-power generator |
 | `BGS-TRACE-1355` | **PROVED** | Exact rational-inner coherent return law for the independent-phase comparison |
 | `BGS-TRACE-1356` | **PROVED** | Actual kick-basis spectral arc escape and complete critical dephasing removal |
+| `BGS-TRACE-1357` | **PROVED** | Complete all-alignment near-rotation Hamming union |
+| `BGS-TRACE-1358` | **PROVED** | Cross-alignment rank deletion, disjoint loop hierarchy and exact coarse-exit feedback |
+| `BGS-TRACE-1359` | **PROVED** | Arbitrary-degree generator relation congruences and discrete branch phase symmetry |
+| `BGS-TRACE-1360` | **PROVED** | Explicit spectral-arc escape and growing conditional dephasing corridor |
+| `BGS-TRACE-1361` | **PROVED** | Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision |
+| `BGS-TRACE-1362` | **PROVED** | Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation |
+| `BGS-TRACE-1363` | **PROVED** | Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

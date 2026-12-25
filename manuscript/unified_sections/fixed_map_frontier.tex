@@ -39270,3 +39270,791 @@ Thus absolute summation, with the $k=1$ estimate, gives a fixed multiple of $\ep
 
 \noindent\mbox{BGS-TRACE-1356}.
 \BgsSource{mathematics/fixed-map/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal.md}{Proof and scope}.
+
+
+\subsection{Complete near-rotation Hamming union}
+We can also remove every sufficiently close cyclic alignment without requiring a single uninterrupted long common segment. Write $D$ for the exact kick-basis diagonal projection, $E=I-D$, and $Q_t=\operatorname{Ad}U_N(t)$. On the centered diagonal space the compression $DQ_tD$ is the same actual stochastic matrix $P$ for every real $t$.
+
+\begin{theorem}
+Fix $0<a<b$. There is a fixed $c>0$ such that for every $aN\le m\le bN$, the complete once-counted ordered pair union having at most $J=\lfloor c m/\log^2N\rfloor$ unequal labels in some cyclic relative alignment has signed subtotal $m+O_D(N^{-D})$ for every fixed $D$. Its distinct nonrotation part is therefore negligible. The estimate is uniform in real common coupling $t$ and does not treat arbitrary dense mismatches.
+\end{theorem}
+\begin{proof}
+For one fixed relative alignment the exact polynomial
+\[
+ F_z^m=((D+zE)Q_t)^m=\sum_{j=0}^m z^j C_{m,j}
+\]
+counts via ordinary traces the coherent pairs with exactly $j$ unequal labels. Here equality and inequality are exact matrix-unit diagonal and off-diagonal masks. For $|z|\le1/2$, $F_z$ is contractive. With centered $X_{j+1}=F_zX_j$, orthogonal loss gives
+\[
+ \|X_j\|^2-\|X_{j+1}\|^2=(1-|z|^2)\|EQ_tX_j\|^2.
+\]
+Hence $\sum_{j<h}\|Q_tX_j-X_{j+1}\|^2\le3\|X_0\|^2$ and $\sum_{j<h}\|EX_j\|^2\le(4/3)\|X_0\|^2$, using $EX_j=zEQ_tX_{j-1}$ at positive dates.
+
+The actual all-phase Hamiltonian observation gap at the literal coupling applies to $DY$, which commutes with $A_N$. Since $Q_t$ is unitary and $DQ_tD=P$ independent of $t$, the exact norms $\|(Q_t-\zeta)DY\|$ and $\|(Q_\tau-\zeta)DY\|$ are identical ($|\zeta|=1$). Consequently every centered $Y$ obeys
+\[
+ \frac{c_1}{\log N}\|Y\|\le \|(Q_t-\zeta)Y\|+\left(2+\frac{c_1}{\log N}\right)\|EY\|.
+\]
+Use $Y_\zeta=\sum_{j=0}^{h-1}\zeta^{-j}X_j$. Its phase residual is the sum of the coefficientwise residuals plus $\zeta(\zeta^{-h}X_h-X_0)$. Integration over the unit circle and Parseval, with the preceding loss estimates, yield $\sum_{j<h}\|X_j\|^2\le C\log^2N\|X_0\|^2$. Monotonicity of these norms gives a fixed block length $h_0=\lceil C'\log^2 N\rceil$ at which $\|F_z^{h_0}|_\circ\|\le1/2$ uniformly in $|z|\le1/2$. Cauchy's coefficient bound at radius $1/2$ therefore bounds the centered sum of coefficients $j\le J$ by $2N^2\,2^J2^{-\lfloor m/h_0\rfloor}$, arbitrarily inverse-power small for sufficiently small fixed $c$. The scalar coefficient is exactly 1. Every cyclic relative alignment separately has this subtotal, since a cyclic root change preserves the pair amplitudes.
+
+To count the union once, an ambiguous source word admitting two qualifying alignments with the same target must agree with a nontrivial cyclic shift $d\ne0$ of itself on at least $m-2J$ positions. For each shift and missing set of at most $2J$ equalities, the translation-permutation equality graph has initially $\gcd(m,d)\le m/2$ components; removal of these edges leaves at most $m/2+2J$ components. Thus at least $m/2-2J$ source slots are forced by earlier component representatives. With $\rho_N=\max_{ij}P_{ij}\to0$, dropping the closing factor and using conditional row-stochastic summation gives their total absolute-square source weight at most $N\rho_N^{m/2-2J}$. Union over shifts and missing sets yields
+\[
+ S_{\rm amb}\le mN\left(\sum_{j\le2J}\binom mj\right)\rho_N^{m/2-2J}=O(e^{-c_2m}),
+\]
+using $\rho_N\le1/2$ and $J=o(m)$. For each alignment the Hamming relation has row and column degrees at most $D_N=\sum_{j\le J}\binom mjN^j=e^{o(m)}$, since $J\log N=o(m)$. By Cauchy--Schwarz the absolute pair subtotal from ambiguous sources is at most $D_N(S_{\rm amb}\operatorname{Tr}P^m)^{1/2}$, still exponentially small since $\operatorname{Tr}P^m\le N$. Sum over the $m$ offsets; this bounds the multiplicity correction absolutely. Therefore the once-counted union equals $m+O_D(N^{-D})$.
+
+Finally the ordinary cyclic-rotation subtotal is $\sum_{\mathbf i}d(\mathbf i)|W_{\mathbf i}|^2$, where $d$ denotes least cyclic period. Its difference from $m\operatorname{Tr}P^m$ is at most $m^2N\rho_N^{m/2}$ by the proper-divisor repeated-word bound. The actual centered stochastic power estimate gives $m\operatorname{Tr}P^m=m+O_D(N^{-D})$. Subtract this cyclic relation, contained in the Hamming union, to obtain the asserted distinct sector deletion.
+\end{proof}
+
+\noindent\mbox{BGS-TRACE-1357}.
+\BgsSource{mathematics/fixed-map/native_kick_basis_complete_near_rotation_hamming_union.md}{Proof and scope}.
+
+
+\subsection{Cross-alignment overlaps and actual shortened-clock feedback}
+\label{sec:native-kick-basis-cross-overlap}
+The exact fixed-alignment matching-run theorem does not identify intersections across different root offsets. The following two mechanisms distinguish high repeated-position rank from a particular low-rank overlap that retains the unmarked statistic itself. Throughout this section let $M=M'$ denote the bare-cat matrix in the kick-generator eigenbasis, $P=|M|^2$ entrywise, $Z=\operatorname{diag}(e^{iNt a_i})$, $U=ZM$, and $\rho_N=\max P_{ij}\to0$.
+
+\begin{proposition}[Actual overlap-rank estimate]\label{prop:native-kick-basis-overlap-rank}
+Choose a family of $k$ fixed forward matching markers between cyclic intervals of two length-$m$ words, optionally requiring different immediately succeeding labels in either word at each marker. The bipartite graph of all imposed matched equalities has $s,t'$ observed vertices in the two words and $c$ connected components, each meeting both words. Define $r_s=s-c$, $r_t=t'-c$. Then its signed intersection in the exact squared trace is bounded by
+\[
+ N^{k+1}\rho_N^{(r_s+r_t-2k-2)_+/2}.
+\]
+In particular if two distinct-offset matches overlap on $L$ source positions, $r_t\ge L/2$ (and conversely with the words interchanged). Thus the sum of absolute signed intersections over all placement families with $r_s+r_t\ge A k\log N$, even with varying $k$, is $O_D(N^{-D})$ on the fixed Heisenberg band for sufficiently large fixed $A$.
+\end{proposition}
+\begin{proof}
+Observe all matched vertices and the outgoing vertices involved in inequality tests, and sum unobserved free gaps in each word first, with all actual phases. If consecutive observed vertices in a cyclic word have distance $d\ge1$ edges, the exact gap amplitude excluding their two phases is an entry of the unitary $MU^{d-1}$. Thus the compressed word's squared modulus is an ordinary inhomogeneous closed Markov path weight. Transitions with distance one are exactly $P$. There is no absolute sum over the raw unmatched path expansions.
+
+Assign one label to each equality-graph component, plus any isolated outgoing vertices (at most $u_s,u_t\le k$ in the respective words). Drop the inequality indicators after taking absolute values. Cauchy--Schwarz bounds the sum over these joint labels by
+\[
+ N^{(u_s+u_t)/2}
+ \left(\sum_{\text{components, source isolates}}|W_s^{\rm comp}|^2\right)^{1/2}
+ \left(\sum_{\text{components, target isolates}}|W_t^{\rm comp}|^2\right)^{1/2}.
+\]
+The dimension factors occur only for the variables from which the other amplitude is independent. The component-label assignments inject into the observed sequence in each respective word, since each component has a vertex on both sides. In that word they impose exactly $r_s$ or $r_t$ repeated positions. Choose the earliest occurrence of each component in a chronological lift as its free representative. Among the repeated positions at most $k+1$ per word can be at the initial observed vertex or follow a gap of length larger than one, because the observed-plus-isolate set is a union of at most $k$ cyclic intervals. Thus every other forced repeated slot costs at most $\rho_N$ under $P$. Dropping the closing transition and using stochasticity at unconstrained steps, the source squared sum is $\le N\rho_N^{(r_s-k-1)_+}$ and likewise the target. This proves the asserted bound.
+
+For two distinct offsets, each position in a common source overlap has two distinct target images, creating equality components with at least two target vertices. At least $L$ distinct target vertices (the injective image under one offset) lie in such components; their total repeated-side rank is at least $L/2$. This holds also for short cyclic offset differences and overlapping repeated strings. The number of $k$ placement families is at most $m^{2k}\le N^{4k}$ for large $N$ in the band. With $\rho_N\le1/2$, the high-rank bound beats this count geometrically when $A$ is large. This does not bound low-rank families with redundant or short-overlap comparisons.
+\end{proof}
+
+\begin{proposition}[Opposite-order one-vertex overlap]\label{prop:native-kick-basis-overlap-feedback}
+Take two forward length-$H$ matching blocks, $H=\lceil C_D\log^3N\rceil$, with source order $A,B$ at positions $0,\ldots,H-1$ and $H-1,\ldots,2H-2$, and target order $B,A$ at the same two intervals. Match $A$ to $A$, $B$ to $B$, leaving all other labels arbitrary. Put $n=m-2H+1$, $r=n+1$. Its exact signed intersection without succeeding-label restrictions is
+\begin{equation}\label{eq:native-overlap-feedback-exact}
+ I_{m,H}(t)
+ =\sum_{x,y}(P^{H-1})_{xy}(P^{H-1})_{yx}
+           (U^r)_{xx}\overline{(U^r)_{yy}}
+ =|\operatorname{tr}_N U^r|^2+O_D(N^{-D}) .
+\end{equation}
+If the succeeding labels must differ at both matching markers, put $E_3=P\odot M$ entrywise. Then their actual signed intersection is
+\begin{equation}\label{eq:native-overlap-feedback-mismatch}
+ I_{m,H}^{\ne}(t)
+ =|\operatorname{tr}_N(U^r-ZE_3U^{r-1})|^2+O_D(N^{-D}) .
+\end{equation}
+In particular the last expression equals $|\operatorname{tr}_N U^r|^2+O(\rho_N+N^{-D})$ pointwise. The errors are uniform for $aN\le m\le bN$ and real $t$, for sufficiently large fixed $C_D$.
+\end{proposition}
+\begin{proof}
+The two matches force $A:x\to y$ and $B:y\to x$. The source shared vertex is $y$, the target shared vertex $x$. The source matched union counts $y$ once instead of twice, the target counts $x$ once instead of twice. Its phase ratio is consequently $z_x/z_y$, not one. Within-block edges coincide and sum to $P^{H-1}_{xy}P^{H-1}_{yx}$. The free source suffix has $n$ letters with $n+1$ edges, going from $x$ back to $x$, and amplitude $(MU^n)_{xx}$ excluding the already counted starting phase. The target has $(MU^n)_{yy}$ conjugated. The phase ratio combines these exactly into $(U^r)_{xx}\overline{(U^r)_{yy}}$. This proves the first equality in \eqref{eq:native-overlap-feedback-exact}. The actual Markov mixing bounds each kernel's maximum entrywise error from $1/N$ by $\delta_N/N$, $\delta_N=O_D(N^{-D})$. The two-kernel replacement costs at most $3\delta_N$ by $|(U^r)_{xx}|\le1$, giving the second equality.
+
+Now let $a$ be the first step label of $A$ from $x$, $b$ that of $B$ from $y$. At the end of $B$ the target's next label is $a$ and the source free first label must differ from $a$; at the end of $A$ the source's next label is $b$ and the target free first label must differ from $b$. Define
+\[
+ T_x(a)=z_x\sum_{u\ne a}M_{xu}(U^n)_{ux},\qquad |T_x(a)|\le1
+\]
+by restricted row-column Cauchy--Schwarz, and similarly $T_y(b)$. The exact intersection now is
+\[
+ \sum_{x,y,a,b}P_{xa}(P^{H-2})_{ay}P_{yb}(P^{H-2})_{bx}
+                 T_x(a)\overline{T_y(b)} .
+\]
+Replace both long kernels by $1/N$, at cost $O_D(N^{-D})$ since $\sum_{x,y,a,b}P_{xa}P_{yb}=N^2$. Row stochasticity gives
+$\sum_a P_{xa}T_x(a)=(U^r)_{xx}-(ZE_3U^{r-1})_{xx}$, proving
+\eqref{eq:native-overlap-feedback-mismatch}. Each corrected term is bounded in modulus by $\rho_N\sum_u|M_{xu}(U^{r-1})_{ux}|\le\rho_N$. Also $\|E_3\|\le\sqrt{\rho_N}$ because each row and column absolute sum of $P^{3/2}$ is at most $\sqrt{\rho_N}$. This proves the stated pointwise difference.
+\end{proof}
+
+There are $m^2$ possible ordered source and target root positions for these two opposite-order overlap placements. Independent cyclic rotation gives the same signed intersection at every such placement. Consequently their aggregate with the indicated placement multiplicities has the exact weighted asymptotic
+\[
+ N^{-2}\sum_m w(m/N)m^2 I_{m,H}(t)
+ =N^{-2}\sum_m (m/N)^2w(m/N)|\operatorname{Tr} U^{m-2H+2}|^2+o(1),
+\]
+and the mismatched version similarly has the corrected trace in \eqref{eq:native-overlap-feedback-mismatch}. The inverse-power errors can be summed at this scale, but the pointwise $\rho_N$ correction cannot by itself be discarded over all placements and clocks. Thus a shortest opposite-order overlap can feed back the unmarked trace at a shifted Heisenberg clock; it is not a disjoint-marker contribution that vanishes by column orthogonality. This does not yield a closed renewal equation for the full once-counted union.
+
+\subsection{Disjoint matching-block topology and centered trace moments}
+\label{sec:native-kick-basis-disjoint-loop-moments}
+A controlled finite disjoint subset of the all-alignment expansion admits an exact loop calculation, even with arbitrary unequal occupations in the remaining free tails.
+
+\begin{theorem}[Disjoint matching-block loop formula]\label{thm:native-kick-basis-disjoint-loop}
+Let $\mathcal J_k(m,H;t)$ be the total signed intersection sum over unordered families of $k$ matching markers, each matching $H$ consecutive forward letters, disjoint as vertex intervals within each of the two words. Adjacency is allowed and no next-label mismatch condition is imposed. Let $L=m-kH\ge0$,
+\[
+ \mathcal C_L=\{d=(d_1,\ldots,d_k)\in\mathbb Z_{\ge0}^k:\sum_a d_a=L\},
+\]
+and $\mathfrak C_k$ the set of $k$-cycles on $\{1,\ldots,k\}$. For $\sigma,\pi\in\mathfrak C_k$, put $\theta=\sigma\pi^{-1}$ and, for each cycle $C$ of $\theta$, $r_C=\sum_{a:\pi(a)\in C}(d_a-d'_a)$. Then
+\begin{equation}\label{eq:native-kick-basis-disjoint-loop}
+ \mathcal J_k(m,H;t)=\frac{m^2}{k!N^k}
+ \sum_{\sigma,\pi\in\mathfrak C_k}
+ \sum_{d,d'\in\mathcal C_L}\prod_{C\in\operatorname{cyc}(\theta)}\operatorname{Tr}U^{r_C}
+ +O_D(N^{-D}).
+\end{equation}
+For fixed $k,D$ take $H\ge C_{k,D}\log^3N$; more generally the errors sum to $O_D(N^{-D})$ over $1\le k\le K$ if $KH\le m$ and $H\ge C_D K\log^3N$ with sufficiently large fixed $C_D$. The result is uniform in the fixed positive Heisenberg band and all real $t$.
+\end{theorem}
+\begin{proof}
+For a fixed structural family label the $k$ blocks by $a$, with shared start/end labels $s_a,e_a$. Let $\sigma,\pi$ be the old and new cyclic block orders and $d_a,d'_a$ the free letter counts after block $a$ in the two words. All common-block phases cancel, since each vertex occurs once on each side. Common within-block edges give the kernel $P^{H-1}$. Summing all free gaps exactly, the signed family intersection is
+\[
+ \sum_{\mathbf s,\mathbf e}\prod_{a=1}^k
+ \left[(P^{H-1})_{s_a,e_a}
+    (MU^{d_a})_{e_a,s_{\sigma(a)}}\overline{(MU^{d'_a})_{e_a,s_{\pi(a)}}}\right].
+\]
+For zero free length the corresponding factor is simply $M$; the adjacent block vertices remain distinct positions. With $\delta=N\,2^{-\lfloor(H-1)/m_0\rfloor}$, the actual mixing bounds the segment-kernel deviation from $1/N$ by $\delta/N$ entrywise. The product replacement error is at most $2k\delta/N^k$ when $k\delta\le1$. For fixed starts each remaining end sum of absolute products is at most one by unitary column Cauchy--Schwarz; hence the signed error is $\le2k\delta$. In the flat model each end sum evaluates exactly to
+\[
+ \sum_{e_a}(MU^{d_a})_{e_a,s_{\sigma(a)}}\overline{(MU^{d'_a})_{e_a,s_{\pi(a)}}}
+ =(U^{d_a-d'_a})_{s_{\pi(a)},s_{\sigma(a)}} .
+\]
+Reindexing by $\pi(a)$ gives the successor permutation $\theta$ on the start labels. Each cycle sums to the trace of the product of the corresponding $U$ powers, exactly $\operatorname{Tr}U^{r_C}$.
+
+To enumerate families, choose the two $k$-cycles, each starting position of distinguished block 1 ($m^2$ choices), and the two nonnegative free-gap compositions. These determine the labeled marker placements uniquely, including cyclic seams, zero gaps, and $L=0$; conversely every labeled family has exactly these data. An unordered family has precisely $k!$ labelings, because markers are distinct as position intervals, even if their labels repeat. This gives the combinatorial prefactor. There are at most $m^{2k}\le N^{4k}$ unordered families, and the bound $2k\delta$ beats that count in the stated logarithmic regimes. This proves \eqref{eq:native-kick-basis-disjoint-loop}.
+\end{proof}
+
+The sum over free-gap compositions for any fixed topology is in fact exactly nonnegative. Assign to each cycle $C$ one eigenvalue $\lambda_C$ of $U$, with multiplicity, and let $C(a)$ be the cycle containing $\pi(a)$. Expanding its trace product and summing $d,d'$ gives for this assignment
+\[
+ \sum_{d,d'\in\mathcal C_L}\prod_a\lambda_{C(a)}^{d_a-d'_a}
+   =\left|\sum_{d\in\mathcal C_L}\prod_a\lambda_{C(a)}^{d_a}\right|^2
+   =|h_L(\lambda_{C(1)},\ldots,\lambda_{C(k)})|^2,
+\]
+where $h_L$ is the complete homogeneous symmetric polynomial. Equivalently, with $B(x,y)=(I-xU)^{-1}(I-yU^*)^{-1}$ for $|x|,|y|<1$, the same gap composition sum is
+\[
+ [x^Ly^L]\prod_{C\in\operatorname{cyc}(\theta)}\operatorname{Tr}B(x,y)^{|C|}.
+\]
+This follows by expanding each cycle's $\operatorname{Tr}B^{|C|}$ in its eigenvalues, with one geometric series in each variable per block.
+
+In particular $\mathcal J_1=m^2+O_D(N^{-D})$. For $k=2$ both cycles are the unique transposition, $\theta$ is identity, the free compositions are $(d,L-d),(d',L-d')$, $0\le d,d'\le L=m-2H$. Hence the exact second disjoint moment is the centered triangular trace mass
+\begin{equation}\label{eq:native-kick-basis-second-disjoint-moment}
+ \mathcal J_2(m,H;t)=
+ \frac{m^2}{2}\sum_{|\Delta|\le L}(L+1-|\Delta|)
+                                  |\operatorname{tr}_N U^\Delta|^2
+ +O_D(N^{-D}).
+\end{equation}
+The zero clock contributes $m^2(L+1)/2$. If the marker activity is scaled as $\alpha/m$ and the moment normalized by $m$, the first-order term is $\alpha$ and the nonzero-clock part of the second disjoint term is exactly
+\[
+ \frac{\alpha^2}{2}\sum_{0<|\Delta|\le L}
+            \frac{L+1-|\Delta|}{m}|\operatorname{tr}_N U^\Delta|^2
+\]
+up to the proved error. Even after the zero-clock diagonal is removed this is the actual centered spectral mass, not a quantity evaluated by the Markov mixing theorem. Higher topology moments similarly depend on the actual eigenangles. Finite alternating sums describe the \emph{disjoint} part of inclusion--exclusion, while overlapping families remain separate (including Proposition~\ref{prop:native-kick-basis-overlap-feedback}). There is no signed Bonferroni bound, convergence of an all-family series, or closed evaluation of the original canonical statistic inferred here.
+
+
+
+\subsection{Exit markers with one-sided disjointness and coarse overlap feedback}
+\label{sec:native-kick-basis-one-side-disjoint}
+The overlap rank estimate also handles families disjoint in only one word. In the opposite-order feedback configuration a coarsened exit condition removes the small corrected observable exactly at canonical scale.
+
+\begin{proposition}[One-side-disjoint exit-marker intersections]\label{prop:native-kick-basis-one-side-disjoint}
+On the fixed band let $KH\le m$, $H\ge BK\log^3N$, $L=\lceil AK\log N\rceil\ll H$ with sufficiently large fixed $A,B$. An exit marker requires equality of a specified forward $H$-letter interval in the two words and different immediately succeeding labels. For any family of $1\le k\le K$ such markers whose intervals are pairwise vertex-disjoint in the source (or pairwise disjoint in the target), the signed intersection is negligible, even if the other word's marker intervals overlap arbitrarily. Summed absolutely over all such families the bound is $O_D(N^{-D})$, for appropriate fixed constants. In particular the complete once-counted union of a predetermined list of at most $K$ exit markers with pairwise disjoint source intervals is $O_D(N^{-D})$. This does not cover unrestricted doubly overlapping families of all offsets.
+\end{proposition}
+\begin{proof}
+Consider source-disjoint intervals without loss of generality. There are at most $m^{2k}\le N^{4k}$ marker families of size $k$. If two target intervals overlap in at least $L$ positions, their distinct offsets create at least $L/2$ repeated source rank. Proposition~\ref{prop:native-kick-basis-overlap-rank} bounds the signed intersection by
+\[
+ N^{k+1}\rho_N^{(L/2-k-1)_+/2},
+\]
+which beats the summed placement count over $k\le K$ by any fixed inverse power for large fixed $A$.
+
+Otherwise, if all target intervals are disjoint choose any marked block. If some overlap, their union has length strictly less than $kH\le m$ and therefore leaves an uncovered vertex. Cut at such a vertex and choose the last-starting interval of one overlapping connected component. All lengths equal $H$, and every earlier overlapping interval has overlap less than $L$. As a result its late suffix at offsets $L+1,\ldots,H-1$ is unobserved by every other target marker and every other exit test: an earlier overlapping interval ends before offset $L$, and its succeeding position is at most $L$; all other intervals and succeeding positions are outside the late suffix. The source intervals are disjoint, so another exit test can touch only the first position of this block when immediately adjacent. Thus the chosen matched late suffix, including its right endpoint, is uncontaminated on both sides. Its own exit test involves only the two succeeding labels outside the suffix.
+
+Fix all other observed labels, including the preceding matched label $s$ at offset $L$ and the two succeeding labels $u,v$. Sum unobserved free gaps elsewhere first to the exact unitary entries as in Proposition~\ref{prop:native-kick-basis-overlap-rank}. The common suffix, of $h=H-1-L$ edges ending at $e$, then has internal kernel $P^h_{s,e}$, with common phases canceling. No other equality or inequality test involves these suffix labels. Since both successors are immediately observed, the endpoint factors are exactly $M_{eu}\overline{M_{ev}}$, and all other factors are independent of $e$. Replace the suffix kernel by the flat $1/N$: its sum is zero by distinct-column orthogonality whenever $u\ne v$, while otherwise the marker predicate is zero.
+
+We may therefore replace this kernel by its centered error. Since $h\ge (B/2)K\log^3N$, its entrywise error is at most $\delta/N$, $\delta=N2^{-\lfloor h/m_0\rfloor}$ with $m_0=\lceil C_0\log^2N\rceil$, which is at most $N^{-A'K}$ for fixed arbitrarily large $A'$ by choosing $B$ sufficiently large. The original entry is at least $(1-\delta)/N$, so the centered modulus is at most $2\delta$ times the original nonnegative kernel. After the exact cancellation take absolute values and restore the common suffix path sum. Drop all inequalities and apply the compressed equality-component Cauchy--Schwarz estimate, with its rank factors bounded by one. Every matched component meets both words, and at most $k$ isolated outgoing labels on each side contribute at most $N^k$ in Cauchy--Schwarz. The two compressed squared path sums are at most $N$. Restoring the matched suffix preserves this bound, since each restored common edge contributes exactly its $P$ factor. Thus the small-overlap intersection has bound $2\delta N^{k+1}$, also beating the total placement count. Summation over both cases proves the first assertion. For a predetermined pairwise source-disjoint list all its nonempty subfamilies meet these estimates, so ordinary finite inclusion--exclusion gives the once-counted union.
+\end{proof}
+
+\begin{corollary}[Coarse exit in the opposite-order overlap]\label{cor:native-overlap-coarse-exit}
+In Proposition~\ref{prop:native-kick-basis-overlap-feedback}, replace the two immediate succeeding-label mismatches by the condition at each marker that the next $J=\lceil A_D\log N\rceil$ letters are not all equal between its two compared intervals. For sufficiently large fixed $A_D$, the signed two-marker intersection is
+\[
+ I_{m,H,J}^{\rm coarse}(t)
+   =|\operatorname{tr}_N U^{m-2H+2}|^2+O_D(N^{-D}).
+\]
+Thus its aggregate over the $m^2$ ordered root placements and canonical weights is exactly the shifted observable above with $o(1)$ error, without the observable correction of \eqref{eq:native-overlap-feedback-mismatch}.
+\end{corollary}
+\begin{proof}
+The coarsened exit indicator is the length-$H$ matching indicator minus the length-$(H+J)$ matching indicator at the same source and target start. For the two markers the exact inclusion-exclusion consists of the base intersection minus the two separately extended intersections plus the doubly extended intersection. Here $J<H$ and $2H+J<m$ for large $N$. Extending $A$ in the displayed opposite-order configuration makes its source interval overlap the original $B$ source interval in at least $J+1$ vertices at a different relative offset; extending $B$ makes the analogous overlap on the target side. These are nonwrapping positions in the displayed chart. Proposition~\ref{prop:native-kick-basis-overlap-rank}, which allows unequal matching interval lengths, with $k=2$ gives $O_D(N^{-D})$ for all three extension terms by sufficiently large $A_D$. The base term is \eqref{eq:native-overlap-feedback-exact}, proving the result.
+\end{proof}
+This coarse condition is not identical to immediate exit. A long maximal match run may contain several coarse exit placements. The exact feedback persists, but its once-counted union over arbitrary overlapping orientations and its contribution to the full unmarked spectral statistic remain unresolved.
+
+
+\noindent\mbox{BGS-TRACE-1358}.
+\BgsSource{mathematics/fixed-map/native_kick_basis_cross_alignment_overlap_rank_loop_hierarchy.md}{Proof and scope}.
+
+
+\subsubsection{Base-label congruence for arbitrary occupation degree}
+
+For the literal generator at \(N=41^n\), \(n\ge1\), use the actual base and tile labels \(\beta,b\) of the native Jacobi roots. Every integral affine relation
+\[
+ \sum_{\beta,b}q_{\beta,b}a_{\beta,b}=0,\qquad
+ \sum_{\beta,b}q_{\beta,b}=0
+\]
+obeys the branchwise congruence
+\[
+                  \sum_b q_{\beta,b}\equiv0\pmod{41}
+                  \quad\text{for every }\beta .
+\]
+This theorem imposes no bound on occupation degree. In particular every equality between two equally sized occupation sums of degree at most 40 aligns their base-label histograms exactly. At degree comparable to \(N\) the counts can differ by multiples of 41; individual-index noncollision is not established by this congruence.
+
+\paragraph{Projection modulo the first digit drift.}
+At \(n=1\) full affine independence is already certified by the finite Galois computation. For \(n\ge2\), use the direct uniformizer \(\pi=\zeta_N-1\), with valuation \(v(41)=40N/41\ge1640\), and normalize the roots by
+\(\theta^\pi=(200a-180)/(-49\pi^2)\).
+This is a common unit scaling of the existing normalization. Translate by \(y=1+\pi u\) instead of \(1+\eta u\), changing the derivative coordinate by a common unit; the actual gluing and curvature valuations are unchanged.
+The exact composed translation for base tile index \(b\) is
+\[
+ u_b=\big((1+\pi)^{41b}-1\big)/\pi
+        = b\pi^{40}+O_v(81),
+ \qquad v(u_b)\ge40 .
+\]
+The binomial expansion here is valid in characteristic 41 to the required precision since \(v(41)\ge1640\). Consequently the native joined root satisfies
+\[
+ \theta^\pi_{\beta,b}=\beta^\pi(0)+\pi^{40}b(\beta^\pi)'(0)
+                       +O_v(65).
+\]
+Indeed the base quadratic remainder has valuation at least \(80-s_\beta\ge73\), and the first join error is at least \(3\cdot41-32=91\); subsequent joins are higher. This holds for every full integer \(b\), not merely its lowest digit.
+
+Use two \(\mathbb F_{41}\) coordinates of each coefficient in \(\mathbb F_{41^2}\) and form the vectors
+\[
+ V_\beta=(1,[\beta^\pi(0)]_{0:64}), \qquad
+ D_\beta=(0,[\pi^{40}(\beta^\pi)'(0)]_{0:64}).
+\]
+The exact residue calculation gives rank \(41\) for the value columns, rank \(20\) for the drift columns, and rank \(61\) for their combined matrix. Thus the value columns are linearly independent modulo the entire drift space.
+Here the finite calculation uses direct powers of the unique near-one square root of \(1+\pi\), not a logarithm truncated at degree 40. Inverses are exact formal unit series. For the translation factor \(y=1+\pi u\) the derivatives of \(z^k,z^{-k}\) at zero are \(k\pi z^k,-k\pi z^{-k}\). Scaled cluster Hensel roots are seeded at precision 18 and lifted by formal Newton iteration to residual precision 72. Their spectral derivative valuations \(s_\beta\le7\) guarantee actual root accuracy at least \(72-s_\beta\ge65\). The derivative quotient \(-\chi_u/\chi_\lambda\) requires input degrees only through \(s_\beta+24\le31<72-s_\beta\). The residue arithmetic and ranks have been checked by exact finite field replay.
+
+Writing \(C_\beta=\sum_b q_{\beta,b}\) and \(M_\beta=\sum_b bq_{\beta,b}\), reduce the normalized exact affine equality through degree 64, appending its affine coordinate. The expansion yields
+\[
+ \sum_\beta (C_\beta\bmod41)V_\beta+
+ \sum_\beta (M_\beta\bmod41)D_\beta=0 .
+\]
+By the quotient rank \(61-20=41\), every \(C_\beta\) is zero modulo 41, proving the assertion. For \(n\ge2\), the same congruence holds even for an integral linear relation without the affine condition: all raw energies reduce to the common nonzero residue \(180/200\), so their relation gives \(\sum q\equiv0\pmod{41}\); the normalized sum then has valuation at least \(v(41)-2>65\), allowing the same reduction and appended coordinate.
+
+\paragraph{Exact discrete phase symmetry of scalar-time averages.}
+For each $n\ge2$, write $z_i(t)=e^{ita_i}$ and let $\omega_\beta$ range independently over the 41st roots of unity, assigned to every eigenenergy in base branch $\beta$. Then for every continuous function $F$ on the finite-dimensional torus, the scalar Ces\`aro mean exists and satisfies
+\[
+ \lim_{T\to\infty}\frac1T\int_0^T F((z_i(t))_i)\,dt
+ =\lim_{T\to\infty}\frac1T\int_0^T
+     F((\omega_{\beta(i)}z_i(t))_i)\,dt .
+\]
+To prove this, it suffices first to take a torus character $F(z)=\prod_i z_i^{q_i}$, $q_i\in\mathbb Z$. Its scalar mean is zero unless $\sum_i q_i a_i=0$, in which case every branch sum is divisible by 41 and the multiplier $\prod_\beta\omega_\beta^{\sum_{i:\beta(i)=\beta}q_i}$ is exactly one. Finite trigonometric polynomials follow by linearity and general continuous functions by uniform approximation. Thus independent 41st-root phases on the 41 base branches may be inserted into the scalar-time average at \emph{arbitrary} occupation degree. This discrete symmetry does not turn the scalar mean into independent individual phases and does not change or average the prescribed literal coupling.
+
+\noindent\mbox{BGS-TRACE-1359}.
+\BgsSource{mathematics/fixed-map/native_generator_arbitrary_degree_base_histogram_congruences.md}{Proof and scope}.
+
+
+\subsection{Explicit spectral-arc escape rate and growing compensated dephasing}
+\begin{theorem}[Quantitative arc escape and a growing critical dephasing interval]
+\label{thm:native-A-quantitative-arc-dephasing}
+For the original literal coupling, put \(L_N=\log\log\log N\) for large \(N\). There are fixed positive constants and an omitted fraction \(O(e^{-c\sqrt{L_N}})\) of kick eigenenergy rows such that every remaining row has Floquet spectral probability \(\sigma_i\) satisfying
+\[
+              \sup_{|I|\le c/L_N}\sigma_i(I)\le C L_N^{-1/2}.
+\]
+Consequently every Heisenberg-length consecutive clock block, uniformly in its start, has averaged kick-basis transition
+\[
+ N^{-1}\operatorname{Tr}\overline P_N+
+                  N^{-1}\|\overline P_N\|_{\rm HS}^2\le C L_N^{-1/4}.
+\]
+The complete compensated response of Theorem~\ref{thm:native-complete-critical-A-dephasing} therefore satisfies
+\[
+        G_N^A(\tau,\gamma)=V_N(\tau)+o(1)
+                \qquad (|\gamma|\le c_0\log L_N)
+\]
+for a sufficiently small fixed \(c_0>0\).
+\end{theorem}
+\begin{proof}
+Let \(\mathcal C\) be the real values among the finitely many complex critical energies of \(a\), a finite enlargement of the real critical-point energy set. The Laurent ideal generated by \(x\partial_xa,y\partial_ya\) and the Nullstellensatz, applied to a polynomial vanishing on the complex critical energies, give
+\[
+              |\nabla a|\ge c\eta^D
+                 \quad\text{on }\operatorname{dist}(a,\mathcal C)\ge\eta,
+                           \quad 0<\eta<1 ,
+\]
+for a fixed exponent \(D\), increased as necessary below.
+
+The length of any regular level is at most 20 in the unit torus metric. Indeed almost every \(q\)-line has at most two solutions in \(p\); every \(p\)-line has at most eighteen solutions in \(q\), by the nonzero degree-nine extreme harmonics independent of \(p\). The area formula for the two coordinate projections bounds total length by the sum of the two total coordinate variations. Thus each admitted regular level circle has Hamiltonian period between \(c\eta^D\) and \(C\eta^{-D}\): the speed has uniformly bounded upper bound and lower \(c\eta^D\), and each circle contains a regular coordinate arc of length \(c\eta^D\) by the local gradient/Hessian chart estimate. If such a circle bounds a disk, the disk and its complement both have area at least \(c\eta^{2D}\), from two local opposite pieces of that chart. For an admitted target energy \(E'\), its band \(|a-E'|<\delta_0<\eta/2\) is a finite union of annuli about its regular circles, by the regular energy-gradient flow. Coarea and the length bound give total area at most \(C\delta_0\eta^{-D}\).
+
+\emph{Mismatch of whole circles.}
+There exist fixed constants \(C_0,C_1,c>0\) such that for any admitted source and target energies \(E,E'\), any source level circle \(C_E\), and every
+\(h\ge C_1(1+|\log\eta|)\),
+\[
+                  \max_{z\in C_E}|a(F^h z)-E'|\ge
+                                      \delta_0=c\eta^{C_0}.       \tag{1}\label{eq:native-A-whole-circle-mismatch}
+\]
+Choose \(C_0\) large enough that every such target band has area much smaller than \(\eta^{4D}\). If the entire image circle were inside it, connectedness would place it in one component annulus. For an essential source circle, its bounded nonzero integral homology becomes \(L^h\) times that class; this grows without bound uniformly for the finitely many possible nonzero classes, since none is on the irrational stable line. A simple circle within a single target annulus can have only zero or the primitive target homology up to sign, both bounded, contradiction.
+
+If the source is contractible, let \(D\) denote its disk. Should its image boundary be contractible inside the annulus, the image disk lies in the annulus, of area much smaller than \(m(D)\). Otherwise it separates the two annulus sides. The target circle must then also be contractible, with disk \(D'\), and the symmetric difference \(F^hD\triangle D'\) lies inside the thin annulus. This implies
+\[
+           m(F^hD\cap D')-m(D)m(D')\ge c\eta^{4D}.
+\]
+But classical exponential mixing of the fixed literal map gives a smaller correlation for the indicated \(h\) uniformly over these disks. To apply smooth mixing, mollify their indicators at radius \(\eta^{C_2}\) with fixed \(C_2>4D+1\). The \(L^1\) errors are \(O(\eta^{C_2})\) by the uniform boundary length (cover the boundary by arclength disks); the requisite fixed smooth norms cost polynomial powers of \(\eta^{-1}\). Thus correlation is bounded by \(C\eta^{C_2}+Ce^{-ch}\eta^{-C_3}\), a contradiction for sufficiently large \(C_1\). This proves \eqref{eq:native-A-whole-circle-mismatch}.
+
+\emph{Analytic sublevel along the moving source.}
+Parametrize the source circle by its Hamiltonian flow \(z(s)\), of period \(T\in[c\eta^D,C\eta^{-D}]\). The real analytic function \(a(F^h z(s))-E'\) extends to a strip of radius \(r_h=ce^{-C_4h}\) with fixed sup bound \(M\). Indeed the analytic Hamiltonian vector field gives uniform local complex time continuation from every real trajectory point; small imaginary times move it by \(O(|\Im s|)\). The analytic \(F\) has a fixed Lipschitz bound on a complex neighborhood of the real torus, so an initial complex distance \(O(e^{-C_4h})\) remains within that neighborhood through \(h\) steps. Uniform boundedness and periodicity of the real flow extension follow. All these assertions concern the fixed literal map.
+
+For brevity let \(f_h(s)=a(F^hz(s))-E'\). If its sup on radius \(r_h/8\) at a real center is \(u\), the three-circles theorem with radii \(r_h/8,r_h/4,r_h/2\) bounds the sup on the middle disk by \(M^{1/2}u^{1/2}\). Chain at most \(C(1+T/r_h)\) such disks along one real period to the point of modulus at least \(\delta_0\) supplied by \eqref{eq:native-A-whole-circle-mismatch}. Hence at every center the initial disk sup is at least
+\[
+                 u_0=M(\delta_0/M)^{2^{C(1+T/r_h)}}.
+\]
+Cauchy on radius \(r_h/2\) bounds the Taylor tail beyond \(K\) at radius \(r_h/8\) by \(CM4^{-K}\). Choose a uniform order \(K_h=O(1+\log(M/u_0))\) making that tail at most \(u_0/2\). At each real center some derivative of order at most \(K_h\), possibly order zero, has modulus at least \(d_h=u_0/(2(K_h+1))\); otherwise the truncated Taylor sum would be too small. All derivatives through order \(K_h+1\) are bounded by \(B_h=CM(K_h+1)!(2/r_h)^{K_h+1}\). Divide the real period into intervals of length at most \(d_h/(4B_h)\), selecting a derivative at their midpoints so that half its margin persists. The one-dimensional derivative sublevel estimate, with order \(j\) constants bounded by \(Cj^2\) using divided differences of \(j+1\) separated sublevel points, bounds the normalized time measure of \(|f_h|<\delta\), \(\delta<d_h\), by
+\[
+             C K_h^2(B_h/d_h+\eta^{-D})(\delta/d_h)^{1/K_h}.
+\]
+
+Take \(\eta_N=e^{-\sqrt{L_N}}\), \(\delta_N=N^{-\varepsilon}\) for fixed sufficiently small \(\varepsilon>0\), and \(H_N=\lfloor c_2 L_N\rfloor\) for sufficiently small \(c_2>0\). For \(C_1(1+\sqrt{L_N})\le h\le H_N\) the chain length is bounded by \(C T/r_h\le(\log\log N)^{\theta+o(1)}\) for some fixed \(\theta<1\). Thus \(K_h=(\log N)^{o(1)}\) and \(\log B_h+\log d_h^{-1}=(\log N)^{o(1)}\). The displayed sublevel bound becomes
+\[
+ T^{-1}\int_0^T{\bf1}_{|a(F^h z(s))-E'|<\delta_N}\,ds
+                    \le \exp[-(\log N)^{1-o(1)}].
+ \tag{2}\label{eq:native-A-analytic-sublevel-quant}
+\]
+All these estimates are uniform over source circles and admitted energies. Averaging instead over a fixed common interval of length \(T_{\max}=C\eta_N^{-D}\) exceeding all periods costs at most factor two by periodicity, for any starting phase on the circle.
+
+\emph{Quantum return bound.}
+For a kick eigenstate \(\psi_i\) with energy \(E_i\) at distance at least \(2\eta_N\) from \(\mathcal C\), choose \(0\le F_0\le1\) smooth supported in \([-1,1]\) with \(F_0(0)=1\). The spectral theorem gives
+\[
+ |\langle\psi_i,U_N^h\psi_i\rangle|^2
+       \le\langle\psi_i,U_N^{-h}F_0((A_N-E_i)/\delta_N)U_N^h\psi_i\rangle.
+\]
+Use the ordinary Fourier functional calculus proved in the quantitative eigenbasis theorem to replace the bump by its Weyl symbol, with error \(O(N^{-1}\delta_N^{-4})\). Iterated fixed-step sine-commutator Egorov incurs \(O(N^{-2}\delta_N^{-5}e^{Ch})\), since the requisite fixed-order real derivatives of the iterated classical map grow at most exponentially in \(h\). The expectation is unchanged by generator evolution of \(\psi_i\); average also over Hamiltonian times from zero to \(T_{\max}\). The same Egorov Duhamel estimate for the smooth flow costs at most \(CN^{-2}\delta_N^{-5}e^{C(h+T_{\max})}\). The resulting symbol is the time average of \(F_0((a(F^h\kappa^a_s z)-E_i)/\delta_N)\).
+
+Insert the energy cutoff \(\chi_{\eta_N}(A_N)\), equal to one on this row and vanishing at energies within distance \(\eta_N\) of \(\mathcal C\), on both sides. The same Fourier functional calculus, Weyl products and coherent anti-Wick comparison as in the quantitative eigenbasis proof replace the expectation by the anti-Wick expectation of the cut time-averaged symbol, with additional error conservatively bounded by \(CN^{-1}\eta_N^{-8}\delta_N^{-8}e^{C(h+T_{\max})}+CN^{-2}\delta_N^{-5}e^{C(h+T_{\max})}\). Fixed-order derivatives of the time-averaged symbol cost at most \(\delta_N^{-k}e^{C_k(h+T_{\max})}\); those of the energy cutoff cost a fixed polynomial in \(\eta_N^{-1}\), giving the same Fourier-moment error estimates. Since \(h=O(L_N)\) and \(T_{\max}\le Ce^{D\sqrt{L_N}}\), all these additional factors are \(N^{o(1)}\). Choose fixed sufficiently small \(\varepsilon\); the errors are \(O(N^{-c})\). Positivity of anti-Wick bounds the time-average symbol by its supremum, which is at most twice \eqref{eq:native-A-analytic-sublevel-quant} on the admitted energies. Thus, uniformly over these rows and the indicated clock range,
+\[
+ |\langle\psi_i,U_N^h\psi_i\rangle|^2
+                    \le \exp[-(\log N)^{1-o(1)}]+O(N^{-c}).
+\]
+The negative-clock modulus agrees with the positive-clock modulus.
+
+The normalized positive Fej\'er polynomial of order \(H_N\) is bounded below by a positive constant on arcs of length \(c/H_N\). Its expectation against \(\sigma_i\), with arbitrary center phase, is bounded by the absolute return sum with coefficients \((H_N-|h|)/H_N^2\). Smaller clocks below \(C_1(1+\sqrt{L_N})\) cost \(O(L_N^{-1/2})\), while the above bound handles the rest. This proves the arc cap. The omitted energy fraction is \(O(\eta_N^\alpha+N^{-1}\eta_N^{-4})=O(e^{-c\sqrt{L_N}})\), using the already established analytic energy sublevel and Fourier functional-calculus trace bound for the finitely many exceptional energies. Apply the cross-spectral Fej\'er bound of Theorem~\ref{thm:native-A-spectral-arc-escape} to any Heisenberg-length block. The good-row averaged entry cap is \(O(L_N^{-1/4})\), and the omitted fraction is smaller. Unit row sums prove both asserted averaged estimates.
+
+\emph{Growing compensated response.}
+Let \(M=\lfloor bN\rfloor\), and \(\overline P=M^{-1}\sum_{h=1}^M P(h)\).
+Write \(\epsilon_N=C L_N^{-1/4}\), so \(\operatorname{Tr}\overline P\le N\epsilon_N\) and \(\|\overline P\|_{\rm HS}^2\le N\epsilon_N\). For the exact nonnegative gap-composition coefficients of the preceding dephasing theorem, improve the bound when \(k\ge2\): drop the total-gap constraint only for the first two consecutive gaps, each ranging from 1 through \(M\), and retain \(h_3+\cdots+h_k\le M\). The sum over the first two gaps is
+\[
+ M^2\operatorname{Tr}(\overline P^2P(h_3)\cdots P(h_k))
+                     \le M^2\|\overline P\|_{\rm HS}^2
+\]
+by Schatten H\"older and stochastic contraction; nonnegativity justifies the relaxed sum. There are \(\binom M{k-2}\) choices of the remaining positive gaps with total at most \(M\), including one when \(k=2\). Including the root factor \(m/k\le bN/k\), bounded canonical weights and normalization gives
+\[
+ A_{N,1}\le C_b\epsilon_N,\qquad
+ 0\le A_{N,k}\le C_b\epsilon_N\frac{b^k}{k(k-2)!}\quad(k\ge2).
+\]
+Therefore
+\[
+   |G_N^A(\tau,\gamma)-V_N(\tau)|
+      \le C_b\epsilon_N\bigl(|\gamma|+(b|\gamma|)^2e^{b|\gamma|}\bigr).
+\]
+For \(|\gamma|\le c_0\log L_N\) with \(bc_0<1/8\), this tends to zero. This growing compensated interval does not reach full dephasing and supplies no evaluation of the surviving unmarked statistic.
+\end{proof}
+
+
+\noindent\mbox{BGS-TRACE-1360}.
+\BgsSource{mathematics/fixed-map/native_quantitative_kick_arc_escape_growing_dephasing_corridor.md}{Proof and scope}.
+
+
+\subsection{Separation of classical joint-energy branches and excision of exceptional pairs}
+\label{sec:native-joint-energy-bracket-separation}
+The transition matrix in the kick-Hamiltonian eigenbasis, rather than the Floquet eigenbasis, has a useful algebraic regularity.  Write \(x=e^{2\pi iq}\), \(y=e^{2\pi ip}\), and \(\zeta=(-3+4i)/5\). The original symbol is
+\[
+ c_j=\tfrac12(x^j+x^{-j}),\quad s_1=\tfrac{x-x^{-1}}{2i},
+ \quad r=(1-c_7)(1+c_1),\quad
+ A=c_7+\tfrac{r}{10}+\tfrac{rs_1}{100}-\tfrac1{10},
+ \quad B=\tfrac{(1+c_7)(1-c_1)}{100},
+\]
+\[
+ a(x,y)=A(x)+\tfrac{B(x)}2(y/\zeta+\zeta/y).
+\]
+For the given bare cat \(L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\), put \(b=a\circ L^{-1}\); its monomial exponents are \((u',v')=(3u+2v,4u+3v)\) for those \((u,v)\) of \(a\). Define
+\[
+ J=(x\partial_x a)(y\partial_y b)-(y\partial_y a)(x\partial_x b).
+\]
+On the real torus this is a fixed nonzero scalar multiple of the Poisson bracket.
+
+\begin{theorem}[Generic separation of the joint-energy Poisson brackets]
+\label{thm:native-joint-energy-bracket-separation}
+On a nonempty Zariski-open set of complex energy pairs \((E,E')\), the fibre
+\[
+ \{(x,y)\in(\mathbb C^\times)^2:a(x,y)=E,\ b(x,y)=E'\}
+\]
+consists of exactly \(1296\) transverse points. The value of \(J\) is distinct at every one of these points. In particular its distinct real branches have distinct Poisson brackets outside a proper real algebraic subset of the energy plane.
+\end{theorem}
+
+\begin{proof}
+We give an elementary degree bound and an exact modular certificate for its attainment. Work first over \(K=\mathbb Q(i)(E,E')\). The first equation is
+\[
+ Dy^2+Cy+D d=0,\quad
+ D=x^9B/(2\zeta),\quad C=x^9(A-E),\quad d=\zeta^2.
+\]
+The degrees of \(D,C\) are \(17,18\) and \(D\) is a nonzero constant times \(x(x-1)^2(x^7+1)^2\). In particular \(C(0)\ne0\) and its leading coefficient is independent of \(E\). The support of \(a\) lies in the hexagon with vertices \((\pm9,0),(\pm8,\pm1)\), as follows by expanding the displayed symbol.
+
+For a Laurent polynomial \(g\), set \(U=\max(0,-\min u')\), \(V=\max |v'|\), over its support. On the first equation reduce
+\[
+ x^U D^V g=G_0(x)+G_1(x)y.
+\]
+An explicit polynomial recurrence is obtained by writing
+\(y^v=(R_v+S_vy)/D^{|v|}\), \(R_0=1,S_0=0\):
+\[
+ \begin{array}{ll}
+ R_{v+1}=-DdS_v,&S_{v+1}=DR_v-CS_v\quad(v\ge0),\\
+ R_{v-1}=DS_v-(C/d)R_v,&S_{v-1}=-(D/d)R_v\quad(v\le0).
+ \end{array}
+\]
+Multiply each monomial coefficient by \(x^{u'+U}D^{V-|v'|}\) and sum. These relations use \(y^2=-(C/D)y-d\) and \(y^{-1}=-(y+C/D)/d\).
+
+Apply this to \(g=b-E'\), so \(U=27,V=36\). Eliminating \(y\) gives the polynomial
+\[
+ R_{\rm raw}=DG_0^2-CG_0G_1+DdG_1^2.
+\]
+If \(y_\pm\) are the two quadratic roots, then in the quadratic extension it equals
+\[
+ D x^{2U}D^{2V}
+  (b(x,y_+)-E')(b(x,y_-)-E').
+\]
+At \(x=0\) the two branches have valuations \(+1,-1\), since \(D\) has valuation \(1\), \(C(0)\ne0\), and the root product is \(d\ne0\). On these branches the orders of monomials are respectively \(u'+v'=7u+5v\) and \(u'-v'=-u-v\), bounded below by \(-63,-9\) on the support hexagon. Thus \(R_{\rm raw}\) vanishes to order at least \(1+2(27+36)-63-9=55\) at zero.
+At a nonzero root of \(D\), \(C\) is generically nonzero; the root valuations are \(\pm\operatorname{ord}D\) there. The possible poles in each factor \(b-E'\) have order at most \(36\operatorname{ord}D\), canceled by \(D^{72}\). Therefore the nonzero-root divisor \((x-1)^2(x^7+1)^2\) divides \(R_{\rm raw}\).
+At infinity the branches grow as \(x,x^{-1}\), and the two degrees of the transformed symbol are bounded above by \(63,9\). Hence
+\[
+ \begin{gathered}
+ \deg R_{\rm raw}\le17+2(27+17\cdot36)+63+9=1367,\\
+ R_*=\frac{R_{\rm raw}}{x^{55}(x-1)^2(x^7+1)^2}
+ \in K[x],\quad \deg R_*\le1296.
+ \end{gathered}
+\]
+Since this division uses a fixed monic polynomial, it is a polynomial identity in the energies with denominators units at the prime below. No energy-dependent division is needed for the degree bound.
+
+We now specialize \(E=7,E'=11\) and reduce modulo \(1009\), using \(i=469\), so \(i^2=-1\) in that field. The exact recurrence and Euclidean reductions described above give
+\[
+ \begin{array}{c|rrrrrr}
+ &D&C&G_0&G_1&x^U D^V&R_{\rm raw}\\\hline
+ \deg&17&18&700&701&639&1367.
+ \end{array}
+\]
+Removing from \(R_{\rm raw}\) all factors supported on \(xD=0\) removes degree precisely \(71\) and gives a monic polynomial \(R\) of degree \(1296\). It is squarefree and coprime to \(xD,G_1,x^U D^V\); in particular it is the monic normalization of the reduction of \(R_*\). For the Laurent polynomial \(J\) apply the same recurrence with its own \(U,V\), giving \((J_0+J_1y)/\mathrm{den}_J\). Its restriction to the fibre is represented by
+\[
+ H=(J_0G_1-J_1G_0)(\mathrm{den}_J G_1)^{-1}\pmod R.
+\]
+The inverse exists in the modular quotient by the Euclidean algorithm. The computed \(H\) has degree \(1295\). Let \(s_k=[x^0](H^k\bmod R)\), \(0\le k<2592\). Exact Gaussian elimination modulo \(1009\) gives
+\[
+ \det(s_{i+j})_{0\le i,j<1296}=143\pmod {1009}.
+\]
+This is a completely finite certificate: the recurrences above determine every coefficient, reducing after each arithmetic operation. For independent replay, the polynomial remainder is computed by ordinary monic division (or reversed reciprocal), and the moment matrix is reduced by elementary row operations with each nonzero pivot inverted modulo \(1009\). The scalar sequence also has Berlekamp--Massey degree \(1296\), although the nonsingular determinant is the sufficient certificate. Any linear relation among \(1,H,\ldots,H^{1295}\) would give a null Hankel vector by multiplication by \(H^j\) and evaluation of the constant coefficient. They consequently form a basis. As \(R\) is squarefree, its quotient after extension to a splitting field is a product of \(1296\) fields. The power basis is invertible exactly when the evaluations of \(H\) are pairwise distinct, by the Vandermonde determinant.
+
+The modular calculation proves that over \(K\) the leading coefficient, discriminant and the requisite coprimality resultants of \(R_*\) do not vanish. Monic normalization and inversion defining \(H\) therefore work over \(K\), and the determinant of its powers in the usual monomial basis is a rational function not identically zero: its reduction is nonsingular at the displayed specialization. Exclude the zeros of these numerator and denominator polynomials, and the finite energies \(E=A(x_0)\) at nonzero \(D\)-roots. On the resulting nonempty Zariski-open set, \(R_*\) has exactly \(1296\) simple roots with \(xD G_1\ne0\), each giving one unique \(y=-G_0/G_1\ne0\). Conversely every fibre point has \(D\ne0\), satisfies this formula and occurs among these roots. Locally the two equations are equivalent by nonvanishing denominators and elimination to \(y+G_0/G_1=0,R_*=0\); simple roots give an invertible Jacobian there. The power-basis determinant now gives pairwise distinct \(J\) in characteristic zero. The exceptional complex polynomial cannot vanish identically on an open real rectangle, so its real zero set has Lebesgue measure zero.
+\end{proof}
+
+The preceding result controls algebraic exceptions in the two energy variables. It does not by itself control the quantum eigenvectors whose energies approach those exceptions. The following norm assertion gives the required kind of deletion.
+
+\begin{theorem}[Uniform excision of exceptional energy pairs]
+\label{thm:native-quantum-energy-exceptional-norm-deletion}
+Let \(P_{ij}=|\langle\psi_i,M_N\psi_j\rangle|^2\) in any orthonormal eigenbasis of \(A_N\), with eigenvalues \(E_i\), and let \(F(E,E')\) be any nonzero polynomial. For every \(\epsilon>0\) one may delete all physically critical energy rows and columns within a sufficiently narrow fixed band, then all rows and columns within a sufficiently narrow fixed band about a finite further exceptional set, and then all surviving entries in a sufficiently narrow fixed neighborhood of \(F(E_i,E_j)=0\), at total cost
+\[
+ \limsup_{N\to\infty}\|P_N-P_N^{\mathrm{good}}\|_{\ell^2\to\ell^2}<\epsilon.
+\]
+The band widths are chosen in this order. Taking \(F\) to include the preceding algebraic exceptions leaves compact sets of regular, transverse, Poisson-bracket-separated real joint-energy branches.
+\end{theorem}
+
+\begin{proof}
+Let \(\mathcal C\) be the finite real critical value set of \(a\). Recall the previously established all-energy finite intersections of \(a\) and \(b_\pm=a\circ L^{\pm1}\), the absence of atoms on the critical rails for every eigenstate semiclassical measure, and the exact isolated-critical-image separation: each isolated critical point maps under both \(b_\pm\) to a noncritical energy. Every limit \(\mu\) along a sequence of \(A_N\) eigenstates is supported on its limiting energy level and invariant under the Hamiltonian flow of \(a\). An atom must be critical, since at any noncritical point its orbit contains infinitely many distinct points of equal positive atom mass. Thus in every such limit
+\[
+ (b_\pm)_*\mu(\mathcal C)=0.
+\]
+Indeed the corresponding subset of the source energy level is finite; any atom in it is either on the critical rails, excluded by their non-atomicity theorem, or at an isolated critical point, excluded by its transformed energy.
+
+The row probabilities \(\sum_j P_{ij}\delta_{E_j}\), along this sequence, converge weakly to \((b_-)_*\mu\); the column probabilities converge to \((b_+)_*\mu\). For verification, test first by a polynomial \(f\) in energy, obtaining the expectation of \(M_N f(A_N)M_N^*\) or its inverse-covariant counterpart. Fixed product calculus and exact cat covariance give the symbol \(f\circ b_\pm\); uniform polynomial approximation on the bounded spectral interval gives all continuous tests. Compactness and the preceding zero-mass property imply
+\[
+ \lim_{\delta\downarrow0}\limsup_N\sup_i
+ \sum_{j:\operatorname{dist}(E_j,\mathcal C)\le\delta}P_{ij}=0
+\]
+and the analogous column estimate. Otherwise choose offending widths tending to zero, dimensions tending to infinity, and extract a source semiclassical limit. Every fixed closed neighborhood of \(\mathcal C\) would have limiting pushforward mass bounded below, by the closed-set Portmanteau inequality, a contradiction.
+
+A nonnegative matrix with maximal row and column sums \(r,c\) has norm at most \(\sqrt{rc}\). As \(P_N\) is doubly stochastic, deleting the critical columns costs at most the square root of the preceding uniform row bound, and deleting critical rows costs at most the square root of its column counterpart. Fix a sufficiently small positive band width. The remaining sources and targets lie in a compact regular-energy set. For such sources the same uniform small-band property holds for \emph{any} finite target energy set, because every limiting source measure is atomless and each prescribed joint level intersection is finite.
+
+Write \(F(X,Y)=\sum_q f_q(X)Y^q=\sum_p g_p(Y)X^p\). The sets where all \(f_q\) simultaneously vanish, or all \(g_p\) simultaneously vanish, are finite, since at least one polynomial in each family is nonzero. Remove row and column bands about their union using the just-proved regular-source bounds and Schur's inequality. Now all surviving energies belong to a compact regular set \(K'\) disjoint from the exceptional vertical and horizontal fibres.
+
+For the remaining pair deletion, suppose that for some \(\delta_k\downarrow0,N_k\to\infty\) the row mass at \(|F(E_i,E_j)|\le\delta_k\), \(E_j\in K'\), were uniformly bounded below. Extract regular energies \(E_i\to E\in K'\) and a source semiclassical limit. Uniform continuity of \(F\) and closed-set Portmanteau force positive limiting pushforward mass on \(\{E':F(E,E')=0\}\), a finite set because \(E\) is outside the excluded vertical fibres. Its source intersections are finite and atomless, a contradiction. The same argument for columns uses the horizontal fibres. Both maximal deleted row and column sums therefore tend to zero as the pair band shrinks after the previous fixed deletions. Schur proves the assertion.
+
+On the remaining compact energy sets where the preceding exception polynomial is bounded away from zero, the implicit-function theorem and torus compactness give a finite atlas of sufficiently small energy rectangles with smooth real branches. The number of branches is locally constant and transversality and mutual bracket separation have positive uniform margins on compact subrectangles. This proves the last statement.
+\end{proof}
+
+These results isolate the regular-cell interference problem in operator norm, not just on a set of density-one energies. Distinct Poisson brackets rule out an identically separable branch-relative generating phase on a regular energy rectangle. One possible route to a quantum transition singular gap would use uniform action-lattice quantization and interference estimates, including multiple regular level components and possible quasimode mixtures. The excision result alone does not establish a gap; the direct argument below instead uses normalized commutators and quantum compactness.
+
+
+\noindent\mbox{BGS-TRACE-1361}.
+\BgsSource{mathematics/fixed-map/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision.md}{Proof and scope}.
+
+
+\subsection{Cross-coupling observation gap and twisted kick-basis dephasing}
+\label{sec:native-cross-coupling-hamiltonian-gap}
+The Hamiltonian observation mechanism can distinguish two actual distinct kick times. This yields a deterministic phase-dependent estimate for the incoherent path characteristic function, as opposed to the unweighted stochastic mixing theorem.
+
+\begin{theorem}[Full rectangular phase gap at distinct kick couplings]\label{thm:native-cross-coupling-hamiltonian-gap}
+Let $t_0=\tau=10^{-80}$, $t_1=2\tau$, $s=t_1-t_0$, and
+\[
+ U_N(t)=e^{iNt A_N}M_N,\qquad
+ \mathcal Q_s X=U_N(t_1) X U_N(t_0)^* .
+\]
+There is $c_s>0$ such that for all sufficiently large $N=41^n$, every matrix $X$ and $|\zeta|=1$,
+\begin{equation}\label{eq:native-cross-coupling-hamiltonian-gap}
+ \|(\mathcal Q_s-\zeta)X\|_{2,N}+\|[A_N,X]\|_{2,N}
+ \ge \frac{c_s}{\log N}\|X\|_{2,N}.
+\end{equation}
+No traceless restriction is needed. In an exact $A_N$ eigenbasis, put $Z_s=\operatorname{diag}(e^{iNs a_i})$ and $P_{ij}=|M'_{ij}|^2$. Then for some fixed $C_s,c'_s>0$,
+\begin{equation}\label{eq:native-cross-coupling-markov-power}
+ \|(Z_sP)^m\|\le2^{-\lfloor m/\lceil C_s\log^2N\rceil\rfloor},
+ \qquad
+ \max_{\lambda\in\operatorname{spec}(Z_sP)}|\lambda|
+ \le1-c'_s/\log^2N .
+\end{equation}
+In particular the actual incoherent closed-path energy characteristic
+\[
+ \sum_{\mathbf i}\prod_{j\bmod m}P_{i_j,i_{j+1}}
+                 e^{iNs\sum_j a_{i_j}}
+ =\operatorname{Tr}(Z_sP)^m
+ =O(N e^{-c''_s m/\log^2N})
+\]
+vanishes with the displayed bound in every fixed positive Heisenberg band, at the literal phase frequency $s=\tau$. The proof works for any two distinct fixed couplings in the same sufficiently small near-zero interval, with constants depending on them, not with a uniform claim as $s$ tends to zero with $N$.
+\end{theorem}
+
+\begin{proof}
+\medskip\noindent\textbf{Couplings distinguished by the actual second delay.}
+Use physical state-map conventions in radians, $F_t=\kappa_t L$, $L=S^{-1}=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)$, with $\kappa_t=\Phi_g^{-h}$ the Hamiltonian flow at effective time $-h$, $h=2\pi t$. A consistent opposite sign changes only the sign of the nonzero derivative below. The previously established exact finite observation analysis gives the actual unique global maximum $z_*$ of $g$ with
+\[
+ 6\pi/7<u_*<6\pi/7+.0003,\qquad 2.2142<p_*<2.2144.
+\]
+It verifies the certified bare-date inequalities
+\[
+ (a,b)=Dg(Lz_*),\quad(c,d)=Dg(L^2z_*),\qquad
+ a<-3.5,\ c>4.5,\ |a|,|c|\le7.42,\ |b|,|d|\le .04 .
+\]
+The same calculation gives determinant $>61$ for the derivative rows
+$D(g\circ L)(z_*), D(g\circ L^2)(z_*)$, with change $O(10^{20}|2\pi t|)$ under the tiny kick. In particular the regular two-date determinant stays nonzero for both actual couplings.
+
+Because $g$ is invariant under its own flow, $g(F_tz)=g(Lz)$ at the first date. At the second date,
+\[
+ g(F_t^2z_*)=g(L\Phi_g^{-h}Lz_*).
+\]
+With the radians Hamiltonian field $X_g=(g_p,-g_u)$, its derivative in $h$ at zero is
+\[
+ -Dg(L^2z_*)LX_g(Lz_*)=-4ac-3bc+2bd+3ad>61 .
+\]
+Indeed $-4ac>63$ and the other terms have sum of absolute values less than $1.79$ by the certified bounds. The same fixed symbol estimates
+$\|g\|_{C^3},\|X_g\|_{C^2}\le10^4$, $\|L\|<7$ give the generous second-derivative bound
+\[
+ \|D^2g\|\|L\|^2\|X_g\|^2+
+ \|Dg\|\|L\|\|DX_g\|\|X_g\|\le10^{16}.
+\]
+For $|h|\le4\pi\tau<10^{-78}$ the first derivative consequently remains strictly larger than 60. Thus the two literal values $g(F_{t_1}^2z_*)$ and $g(F_{t_0}^2z_*)$ differ. The strict regular determinant and monotonicity also persist in a fixed sufficiently small real coupling interval about zero.
+
+\medskip\noindent\textbf{The cross equality relation is finite.}
+Consider
+\[
+ \mathcal E_s=\{(x,y):g(F_{t_1}^jx)=g(F_{t_0}^jy)\text{ for every }j\in\mathbb Z\}.
+\]
+It is invariant in both directions under $F_{t_1}\times F_{t_0}$. By the compact analytic stratification argument of the finite-delay theorem, a finite list of signed dates suffices to define it. The all-date critical set of each delay map is likewise finite: their exhibited nonzero two-date determinant gives a proper analytic set of dimension at most one, invariant under its own Anosov dynamics. A nonconstant arc would acquire exponentially increasing length in the invariant finite-length set under forward or backward iteration, a contradiction. Enlarge the finite list $\mathcal J$ to include dates $0,1,2$ and define both individual critical sets $C_1,C_0$. Write
+$H_i(x)=(g(F_{t_i}^jx))_{j\in\mathcal J}$.
+Each has finite fibers, since a positive-dimensional compact analytic fiber contains an arc whose tangent lies in its differential kernel, contrary to finiteness of the critical set.
+
+Set $B=C_1\cup H_1^{-1}(H_0(C_0))$, finite by the fiber property. In the connected punctured source torus $X_0=\mathbb T^2\setminus B$, all equality partners are regular for $H_0$. Locally the relation is contained in the analytic graph obtained by solving two independent components of $H_0(y)=H_1(x)$ for $y$. Any two-dimensional equality germ forces all remaining components to agree identically on that local graph. The subset of $X_0$ possessing such a germ is open and closed there. For closedness, take a convergent source sequence with germs, and extract convergent partners by compactness. The limit partner is regular for $H_0$, so its connected local graph chart contains nearby germs; by analytic identity its residual equations vanish identically. This argument includes equal-position partners.
+
+But $z_*$ has no cross equality partner: date zero forces any partner to equal the unique maximum $z_*$, and the second delays have just been shown different. This point is regular and not in $H_1^{-1}(H_0(C_0))$. Thus $z_*\in X_0$ and there is no two-dimensional germ there; the open-closed subset is empty. Pairs with first coordinate in $B$ are finite by finite fibers. Hence $\mathcal E_s$ is a compact subanalytic set of dimension at most one and finite length. Both maps are Anosov under the actual tiny coupling, so is their product. A nontrivial regular arc in $\mathcal E_s$ has a subarc with nonzero stable or unstable projection; injective backward or forward iterates acquire exponentially large length while remaining in this finite-length set. Thus $\mathcal E_s$ is finite. Its first projection $B_1$ is a finite invariant set permuted by $F_{t_1}$. In contrast to the equal-coupling relation, there is no diagonal sheet.
+
+\medskip\noindent\textbf{Quantum division and finite exceptional monitor.}
+Normalize $\|X\|_{2,N}=1$ and put
+$r=\|(\mathcal Q_s-\zeta)X\|_{2,N}$,
+$e=\|[A_N,X]\|_{2,N}$, $d=r+e+N^{-1}$.
+Under vectorization the rectangular evolution is exactly
+$U_N(t_1)\otimes\overline{U_N(t_0)}$. Fixed-time doubled Egorov and product calculus hold in Hilbert--Schmidt operator norm with physical map $F_{t_1}\times F_{t_0}$, just the two-factor torus quantization with the reflected symplectic form on the right. For fixed signed $j$, set $A_{i,j}=U_N(t_i)^{-j}A_N U_N(t_i)^j$. Exact conjugation of the operator commutator gives
+\[
+ \|(L_{A_{1,j}}-R_{A_{0,j}})X\|_{2,N}
+ =\|[A_N,\mathcal Q_s^jX]\|_{2,N}
+ \le e+2|j|\|A_N\|_{\rm op}r,
+\]
+by the unitary phase telescope. Egorov replaces its operator by the doubled symbol
+$d_j(x,y)=g(F_{t_1}^jx)-g(F_{t_0}^jy)$ at norm error $O_j(N^{-1})$. Every fixed smooth $f$ vanishing on a whole neighborhood of $\mathcal E_s$ has the exact smooth division
+$f=\sum_j f_jd_j$ with $f_j=fd_j/\sum d_j^2$ outside that neighborhood and zero near the common zero locus. Quantizing the products in that order gives
+$\|\operatorname{Op}_{2,N}(f)X\|_{2,N}\le C_f d$.
+
+Choose tiny disjoint neighborhoods $O_a$ of the first exceptional projection $B_1$, each in a small HDE chart, with $F_{t_1}(\overline{O}_a)\cap\overline{O}_{a'}=\varnothing$ unless $a'=F_{t_1}(a)$. Let $0\le b\le1$ be a sum of disjoint smooth cutoffs supported there and one near each central point. If $B_1$ is empty take $b=0$. The exact positive contraction
+$H_N=\operatorname{Op}_N(b)^2/(1+C_b/N)^2$ is $\operatorname{Op}_N(b^2)+O(N^{-1})$. The symbol $1-b(x)^2$ vanishes on a neighborhood of the cross equality relation. Division therefore gives $\|(I-L_{H_N})X\|_{2,N}\le C d$, and with the phase residual,
+\[
+ \|(L_{H_N}\mathcal Q_s-\zeta)X\|_{2,N}\le C'd .
+\]
+
+The single-body finite exceptional monitor estimate in the preceding observation-gap proof applies directly to $U_N(t_1)$ and its own finite invariant set $B_1$. Its ingredients hold at the fixed doubled tiny coupling: embed the disjoint active principal cutoffs $b_a^2/(1+.05)$ into a small-chart all-order real square partition; compare to the positive monitor before expanding words, at $O(\log N/N)$ cost. Every forbidden adjacent pair has arbitrary-power-small norm by fixed full-symbol Egorov and disjoint supports. There are at most $|B_1|$ all-allowed words because each successor is unique. The actual finite-torus $d=1$ hyperbolic dispersion estimate \cite[Proposition 5.4]{Nonnenmacher2010} for the checked metaplectic plus small kick gives $CN^{1/2}(\lambda-.01)^{-K/2}$ per word for $K$ any sufficiently large fixed multiple of $\log N$, $\lambda=3+2\sqrt2$. The active normalization costs $1.05^K$, the resulting bracket is less than $.45$, and the forbidden-word sum is arbitrary-power-small by choosing symbol order after the clock coefficient. Thus the actual positive monitor satisfies
+\[
+ \|(H_N U_N(t_1))^{K_N}\|\le\tfrac12,\qquad K_N=\lceil C_0\log N\rceil
+\]
+for large $N$ (indeed $O(\log N/N)$). If $B_1$ is empty this is immediate. The rectangular monitored operator has exact $k$th power
+$Y\mapsto(H_N U_N(t_1))^kY(U_N(t_0)^*)^k$, so its contraction estimate acts on the entire HS space, not just traceless matrices. The phase telescope consequently gives
+\[
+ \tfrac12\le\|(\zeta^{K_N}-(L_H\mathcal Q_s)^{K_N})X\|_{2,N}
+ \le C'K_N d .
+\]
+Absorb $N^{-1}$ and rearrange to prove \eqref{eq:native-cross-coupling-hamiltonian-gap}.
+
+\medskip\noindent\textbf{Complex Markov transfer.}
+In the chosen exact generator eigenbasis, the orthogonal diagonal compression $D_A\mathcal Q_sD_A$ is precisely $Z_sP$ on diagonal vectors, since its left and right kick phases combine into $e^{iNs a_i}$. It is contractive. For a unit diagonal eigenvector with eigenvalue $\lambda\ne0$, choose $\zeta=\lambda/|\lambda|$. Its commutator with $A_N$ is zero and the exact unitary defect satisfies
+$\|(\mathcal Q_s-\zeta)X\|_{2,N}^2=2(1-|\lambda|)$. Equation
+\eqref{eq:native-cross-coupling-hamiltonian-gap} gives the eigenvalue gap in
+\eqref{eq:native-cross-coupling-markov-power}, here with no scalar exception.
+
+For the power bound take any diagonal $X_0$ and $X_j=(Z_sP)^jX_0$. Orthogonal compression makes $E_j=\mathcal Q_sX_j-X_{j+1}$ an exact orthogonal residual with
+$\sum_{j<m}\|E_j\|_{2,N}^2=\|X_0\|_{2,N}^2-\|X_m\|_{2,N}^2$.
+The diagonal phase packet $Y_\zeta=\sum_{j<m}\zeta^{-j}X_j$ obeys
+\[
+ (\mathcal Q_s-\zeta)Y_\zeta
+ =\sum_{j<m}\zeta^{-j}E_j+\zeta(\zeta^{-m}X_m-X_0).
+\]
+By normalized Haar Parseval the mean square is at most $6\|X_0\|_{2,N}^2$; the commutator of the packet is zero. The phase gap yields
+$\sum_{j<m}\|X_j\|_{2,N}^2\le C\log^2N\|X_0\|_{2,N}^2$.
+The orbit norms decrease, so a block of $\lceil C_s\log^2N\rceil$ steps contracts by one half for fixed sufficiently large $C_s$; iterate and use contractivity of remainders. This proves the power and dimension trace estimate, whose exact path expansion gives the displayed characteristic function.
+\end{proof}
+
+It is the actual difference of two fixed couplings, detected by the second Hamiltonian observation, that removes the diagonal sheet and its quantum scalar obstruction. No stochastic-model assumption or randomization of the physical phase is used. This incoherent occupation-energy characteristic is not the full coherent trace: distinct amplitude pairs and the original unmarked form factor remain separate questions.
+
+
+\noindent\mbox{BGS-TRACE-1362}.
+\BgsSource{mathematics/fixed-map/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing.md}{Proof and scope}.
+
+
+\subsection{A uniform singular gap in the kick eigenbasis}
+\label{sec:uniform-kick-singular-gap}
+The preceding exact joint-energy geometry admits a direct quantum consequence. In particular, the stochastic transition in the generator eigenbasis has a uniform singular gap, without a construction of semiclassical eigenbases. The proof uses a bounded normalization of the quantum commutators before their comparison with classical Hamiltonian derivatives.
+
+\begin{theorem}\label{thm:uniform-kick-singular-gap}
+Let \(A_N=\operatorname{Op}_N(a)\) be the literal generator and \(M_N\) its bare cat propagator. In any orthonormal generator eigenbasis \((\psi_i)_{i=1}^N\), set
+\[
+ P_{ij}=|\langle\psi_i,M_N\psi_j\rangle|^2,\qquad
+ \Pi_{\mathbf 1}=N^{-1}\mathbf 1\mathbf 1^* .
+\]
+There exist \(\rho<1\) and \(N_0\), independent of the choice of eigenbasis, such that
+\[
+ \|P_N|_{\mathbf 1^\perp}\|\le \rho,\qquad
+ \|P_N^h-\Pi_{\mathbf 1}\|\le \rho^h
+ \quad(N\ge N_0,\ h\ge1).
+\]
+Consequently \(|\operatorname{Tr}P_N^m-1|\le N\rho^m\). In particular, uniform entrywise flattening to any prescribed inverse-power accuracy takes \(O(\log N)\) steps.
+\end{theorem}
+
+\begin{proof}
+Set \(B_N=M_N A_N M_N^*\), with classical symbol \(b=a\circ L^{-1}\) in the joint-energy conventions above, and write \(\phi_j=M_N\psi_j\). The eigenvalues of \(A_N\) on \(\psi_i\) and of \(B_N\) on \(\phi_i\) are denoted by \(E_i\). Both \(a\) and \(b\) are fixed trigonometric polynomials. Use ordinary Hilbert--Schmidt norms on matrices throughout this proof.
+
+\paragraph{1. Common invariants.}
+Suppose the claimed uniform gap fails. Along a sequence \(N\to\infty\), with arbitrary choices of eigenbases, take centered unit vectors \(f,g\in\mathbf 1^\perp\) such that \(\langle f,P_Ng\rangle\to1\), choosing the phase of \(f\) to make this real. Define
+\[
+ X=\sum_i f_i|\psi_i\rangle\langle\psi_i|,\qquad
+ Y=\sum_j g_j|\phi_j\rangle\langle\phi_j|.
+\]
+Thus \(X,Y\) have Hilbert--Schmidt norm one and trace zero, and
+\[
+ [A_N,X]=[B_N,Y]=0,\qquad
+ \|X-Y\|_{\rm HS}^2
+ =2-2\operatorname{Re}\langle f,P_Ng\rangle=o(1).
+\]
+In particular \(X\) is invariant under \(\operatorname{Ad}e^{isN A_N}\) and differs from its image under \(\operatorname{Ad}e^{isN B_N}\) by at most \(2\|X-Y\|_{\rm HS}\).
+
+Extract a doubled positive Husimi semiclassical probability \(\mu\) of the vectorized \(X\). Fixed-symbol product calculus and fixed-time Egorov for the two Hamiltonian flows apply to the doubled space \(\mathcal H_N\otimes\overline{\mathcal H_N}\), using the opposite symplectic form on the conjugate leg. In particular,
+\[
+ \operatorname{supp}\mu\subset
+ \{(z,w):a(z)=a(w),\ b(z)=b(w)\}.
+\]
+For the second equation use \(\|[B_N,X]\|_{\rm HS}\le
+2\|B_N\|\|X-Y\|_{\rm HS}=o(1)\). The same calculus and the adjoint invariances show that \(\mu\), and hence its closed support, is invariant under both diagonal Hamiltonian flows, with the same physical flow on the two coordinates. Differentiating the equality of the \(b\)-values along the \(a\)-flow gives \(\{a,b\}(z)=\{a,b\}(w)\) on its support. This is also equality of the logarithmic-coordinate Jacobian \(J\) of the preceding exact branch-separation theorem, since the latter is a fixed nonzero scalar multiple of the physical bracket.
+
+\paragraph{2. Exclusion of exceptional energies.}
+Let \(\nu\) be the first physical marginal of \(\mu\). For every continuous \(G\) on the common bounded spectral square,
+\begin{equation}\label{eq:kick-gap-energy-bilinear}
+ \int G(a(z),b(z))\,d\nu(z)
+  =\lim_N\sum_{i,j}\overline{f_i}g_jP_{ij}G(E_i,E_j).
+\end{equation}
+First, for \(G(E,E')=c(E)d(E')\), fixed spectral functional calculus (by uniform polynomial approximation) and product calculus give the left side as the limit of
+\(\langle X,c(A_N)d(B_N)X\rangle_{\rm HS}\).
+Replace the right \(X\) by \(Y\) at cost \(o(1)\). Expanding in the indicated bases, this pairing equals exactly the sum on the right of \eqref{eq:kick-gap-energy-bilinear}, because
+\(\operatorname{Tr}(|\psi_i\rangle\langle\psi_i|\,|\phi_j\rangle\langle\phi_j|)=P_{ij}\).
+Now approximate any \(G\) uniformly by finite sums of products. The approximation error in the matrix sum is bounded by the uniform error times
+\(\sum_{ij}|f_i||g_j|P_{ij}\le1\), since \(P\) is a stochastic contraction. This proves \eqref{eq:kick-gap-energy-bilinear}.
+
+Choose a nonzero exception polynomial \(F(E,E')\) containing the degeneracies of the exact generic bracket-separation theorem, including its transversality exceptions. For any \(\epsilon>0\), the preceding exceptional joint-energy deletion theorem supplies fixed bands containing a neighborhood of \(F=0\), such that the matrix \(P^{\rm bad}\) retaining the removed entries has \(\limsup_N\|P^{\rm bad}\|<\epsilon\). Take \(0\le G\le1\) continuous, equal to one on \(F=0\) in the bounded energy square and supported in the deleted union. By entrywise domination, the matrix sum in \eqref{eq:kick-gap-energy-bilinear} has absolute value at most \(\|P^{\rm bad}\|\). Hence
+\(\nu\{z:F(a(z),b(z))=0\}\le\epsilon\); let \(\epsilon\downarrow0\).
+In particular \(\nu\) charges no point of the nontransverse set \(\{J=0\}\). On the remaining joint-energy fibres, distinct points have distinct \(J\)-values. Equality of \(a,b,J\) on the doubled support therefore forces \(z=w\) for \(\mu\)-almost every pair. It follows that \(\mu\) is supported on the diagonal, with
+\begin{equation}\label{eq:kick-gap-nu-transverse}
+                         \nu\{J=0\}=0 .
+\end{equation}
+
+\paragraph{3. Macroscopic Weyl frequencies disappear.}
+Use ordinary Weyls \(W_\ell\) indexed by the centered representatives
+\(\mathcal I_N=[-(N-1)/2,(N-1)/2]^2\cap\mathbb Z^2\).
+Write \(X=N^{-1/2}\sum_{\ell\in\mathcal I_N}x_\ell W_\ell\) and identify it isometrically with
+\(u_N(z)=\sum_\ell x_\ell e_\ell(z)\) in \(L^2(\mathbb T^2)\), with the matching physical Fourier convention. Thus \(\|u_N\|_2=1\) and \(\int u_N=0\).
+For every fixed integer \(k\), the exact adjoint Weyl character gives
+\[
+ \langle X,W_kXW_k^*\rangle_{\rm HS}
+     =\sum_\ell |x_\ell|^2 e^{2\pi i\sigma(k,\ell)/N}.
+\]
+By fixed-symbol semiclassical calculus, the left side has limit one, since its doubled symbol is one on the physical diagonal. For the two primitive \(k\)'s, the nonnegative real deficits have a positive lower bound away from the zero centered coordinate. Consequently
+\begin{equation}\label{eq:kick-gap-low-fraction}
+       \sum_{|\ell|\ge\eta N}|x_\ell|^2=o(1)
+       \qquad\text{for each fixed }\eta>0 .
+\end{equation}
+This argument uses an exact finite character, rather than a semiclassical approximation of high-frequency chords.
+
+For fixed smooth \(c\), left multiplication by \(\operatorname{Op}_N(c)\) corresponds asymptotically, in \(L^2\) norm under the Weyl identification, to ordinary multiplication of \(u_N\) by \(c\). Indeed for a fixed monomial \(e_k\), the left Weyl shift has phase \(e^{\pm\pi i\sigma(k,\ell)/N}\), with no representative wrap on \(|\ell|\le\eta N\) for fixed \(\eta<1/4\) and large \(N\). The phase differs from one by \(O_k(\eta)\); the complementary vector has vanishing norm by \eqref{eq:kick-gap-low-fraction}, and both shift operators are isometries. Then let \(\eta\downarrow0\). Smooth \(c\) follows by absolute Fourier summability and the uniform operator norm bound by the Fourier tail. In particular fixed-symbol products give
+\begin{equation}\label{eq:kick-gap-spatial-mass}
+                 \|c\,u_N\|_2^2\longrightarrow
+                       \int |c|^2\,d\nu .
+\end{equation}
+
+\paragraph{4. Bounded normalization of commutators.}
+Put \(R=(1-\Delta)^{-1/2}\), with Fourier multiplier
+\(r(\ell)=(1+4\pi^2|\ell|^2)^{-1/2}\), and let \(R_N\) denote that restriction to the centered Weyl basis. For \(c=a,b\), define
+\[
+ C_{c,N}=N R_N\operatorname{ad}(\operatorname{Op}_N(c)).
+\]
+These are uniformly bounded on matrix Hilbert--Schmidt space. For each fixed Fourier label \(k\) of \(c\), the exact ordinary midpoint Weyl product gives a shift-permutation whose multiplier is, in modulus,
+\[
+ 2N r(k+\ell\bmod N)|\sin(\pi\sigma(k,\ell)/N)|
+ \le C_k.
+\]
+The centered distance of \(k+\ell\bmod N\) to zero differs from that of \(\ell\) by at most \(|k|\), and the sine is at most \(C|k||\ell|/N\). Any representative sign is immaterial for norms. There are only finitely many \(k\)'s. Thus \(C_{a,N}X=0\), and \(C_{b,N}X=C_{b,N}(X-Y)\to0\).
+
+Under the Weyl identification these operators on \(X\) differ by \(o(1)\) from a fixed nonzero scalar multiple of \(R H_c u_N\), where \(H_c\) is the classical Hamiltonian derivative. On \(|\ell|\le\eta N\) this follows from the no-wrap product and the linearization of \(2iN\sin(\pm\pi\sigma(k,\ell)/N)\), whose leading coefficient is proportional to the classical Fourier Poisson coefficient. The Taylor error after \(r(k+\ell)\) is bounded by
+\(C_k N^{-2}|\ell|^3r(k+\ell)\le C'_k\eta^2\).
+Both finite and limiting normalized operators are uniformly bounded, so the high-fraction input contributes \(o(1)\) by \eqref{eq:kick-gap-low-fraction}. Letting \(\eta\downarrow0\) proves
+\begin{equation}\label{eq:kick-gap-normalized-derivative}
+                      R H_a u_N\to0,\qquad R H_b u_N\to0
+                      \quad\text{in } L^2.
+\end{equation}
+
+\paragraph{5. Local compactness and common-flow accessibility.}
+Take a weak \(L^2\) subsequential limit \(u\). Equation \eqref{eq:kick-gap-normalized-derivative} implies \(H_au=H_bu=0\) distributionally. For a smooth divergence-free vector field this implies invariance under its smooth flow: test against pulled-back smooth functions, differentiate their pairings, and use the distributional equation. Hence \(u\) is invariant under both flows. Where \(J\ne0\), the two vector fields span the tangent plane; solving for the coordinate derivatives shows that \(u\) is locally constant. At any point where at least one field is nonzero, its nonconstant small flow orbit must meet \(J\ne0\). Otherwise both Hamiltonian values would remain constant along an entire nonconstant arc, contrary to finiteness of every joint-energy fibre. Pulling back a neighborhood of a transverse point by that flow shows that \(u\) is locally constant around the original point as well. The common critical set is finite: both Hamiltonians have finitely many critical values, and each joint-energy fibre is finite. The torus minus finitely many points is connected, so \(u\) is constant almost everywhere. Its centered integral forces \(u=0\).
+
+Let \(\chi\) be any smooth cutoff supported compactly where \(J\ne0\). Inverting the two-vector coefficient matrix on its support gives smooth \(c_j,d_j\) with
+\(\chi\partial_j=c_jH_a+d_jH_b\) for \(j=1,2\), extending by zero. Hence
+\[
+ R\partial_j(\chi u_N)=
+ (R c_j R^{-1})(R H_a u_N)
+ +(R d_j R^{-1})(R H_b u_N)
+ +R((\partial_j\chi)u_N).
+\]
+For any smooth coefficient \(c\), the operator \(R c R^{-1}\) is bounded: a Fourier shift \(k\) has multiplier \(r(\ell+k)/r(\ell)\le C(1+|k|)\), summable against the smooth Fourier coefficients. The first two terms tend to zero by \eqref{eq:kick-gap-normalized-derivative}, and the last by compactness of \(R\) and weak convergence \(u_N\rightharpoonup0\). Likewise \(R(\chi u_N)\to0\). The exact Fourier identity
+\[
+ \|v\|_2^2=\|Rv\|_2^2+\sum_{j=1}^2\|R\partial_jv\|_2^2
+\]
+gives \(\|\chi u_N\|_2\to0\). By \eqref{eq:kick-gap-nu-transverse}, choose such a \(\chi\) with \(\int|\chi|^2d\nu>1/2\). This contradicts \eqref{eq:kick-gap-spatial-mass}.
+
+The contradiction establishes the uniform singular gap, including uniformity over eigenbasis choices. Since \(P_N\) is doubly stochastic, its centered subspace reduces it, yielding the power and trace claims.
+\end{proof}
+
+The uniform gap concerns the actual incoherent transition matrix, which is unchanged by any real common kick parameter. It does not identify the coherent distinct-path contribution to the unmarked spectral form factor. It uses neither a Bohr--Sommerfeld quantization construction nor a stationary-phase approximation of individual transition entries.
+
+
+
+\subsubsection{Consequences for exact conditional dephasing and long path segments}
+
+Let \(D\) denote kick-basis diagonal projection, \(E=I-D\), and \(Q_t=\operatorname{Ad}U_N(t)\) on the traceless matrix space. For \(|z|\le1\), put \(T_z=(D+zE)Q_t\). The projection is orthogonal and the adjoint step is unitary, so
+\[
+ \|T_z^2X\|^2=\|X\|^2-(1-|z|^2)
+   \left(\|EQ_tX\|^2+\|EQ_t T_zX\|^2\right).
+\]
+The centered compression \(D Q_t D\) is the same \(P\) with uniform singular norm at most \(\rho<1\). Put \(a_0=\|EQ_tX\|\), \(b_0=\|DQ_tX\|\) and \(c_0=\sqrt{1-\rho^2}\). Then \(a_0^2+b_0^2=\|X\|^2\), and since \(DQ_tX\) is centered diagonal,
+\[
+ \|EQ_tT_zX\|\ge (c_0 b_0-a_0)_+ .
+\]
+In fact \(\|EQ_t DQ_tX\|\ge c_0b_0\) by unitarity, and the remaining summand has norm at most \(|z|a_0\le a_0\). If \(a_0\ge c_0\|X\|/4\), the first squared loss is at least \(c_0^2\|X\|^2/16\); otherwise \(b_0\ge\sqrt{1-c_0^2/16}\|X\|\), and the second loss is also at least this amount. Hence with \(c=c_0^2/16>0\),
+\[
+ \|T_z^2|_{\mathbf1^\perp}\|^2\le1-c(1-|z|^2).
+\]
+Here \(\mathbf1^\perp\) abbreviates the traceless matrix space. For every fixed noise fraction \(w\in[0,1)\), this proves a genuine uniform conditional-dephasing gap, with two-step contraction deficit proportional to \(1-w^2\). The bound extends to every fixed complex disk \(|z|\le r<1\). It is not a bound for the unmarked map (\(z=1\)); in particular compensating a strong dephasing trace by \(z^{-m}\) is not licensed by this estimate.
+
+The preceding exact path-cancellation results improve quantitatively. In the complete once-counted long oriented rewiring theorem, the minimum unchanged segment length may be chosen \(H=\lceil B\log N\rceil\), with the protected substring length \(L=\lceil A\log N\rceil\) and \(B\) sufficiently large relative to \(A\). Indeed every centered transition suffix of length at least \(H-L-O(1)\) now has relative flatness error at most \(N\rho^{H-L-O(1)}\), so it is bounded by an arbitrary prescribed inverse power of \(N\) with fixed \(B\). The exact multiplicative endpoint cancellation, Möbius selector and collision bounds in that proof are unchanged. Thus the same complete signed union vanishes for up to \(\lfloor m/H\rfloor\) genuine changed successors, now of order \(N/\log N\). Likewise the fixed-alignment matching-run proof needs only \(H=C_D\log N\): every centered connected mask component contracts by \(\rho^{H-1}\), which can absorb its \(O(m^2)\) choices. In the disjoint loop moment theorem one may take \(H\ge C K\log N\) for a prescribed range \(1\le k\le K\). These improved parameters still exclude arbitrary dense short-block rearrangements and the unrestricted correlated cross-alignment overlap union.
+
+\noindent\mbox{BGS-TRACE-1363}.
+\BgsSource{mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md}{Proof and scope}.
