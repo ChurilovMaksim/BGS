@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1536 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1472.**
-Доказано в заявленном объёме: 1444; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1537 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1473.**
+Доказано в заявленном объёме: 1445; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1473](mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md) | Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families | proved |
 | [BGS-TRACE-1472](mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md) | Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification | proved |
 | [BGS-TRACE-1471](mathematics/fixed-map/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence.md) | An open nonlinear Hamiltonian class with uniform adaptive affine mixing and signed inverse-logarithmic recurrence | proved |
 | [BGS-TRACE-1470](mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md) | Flattened anisotropic vector memory recurrence at inverse-log density for fixed even trace moments | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-1460](mathematics/fixed-map/native_all_date_commutant_mixed_harmonics.md) | Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty | proved |
 | [BGS-TRACE-1459](mathematics/fixed-map/native_polynomial_date_arithmetic_energy_mixing.md) | Polynomial-date arithmetic energy mixing and relative kick-bare phase uncertainty | proved |
 | [BGS-TRACE-1458](mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md) | Joint microscopic phase-stripe uncertainty for the literal static and adjoint dynamics | proved |
-| [BGS-TRACE-1457](mathematics/fixed-map/native_quantitative_literal_kick_harmonic_rate_regular_flow.md) | Quantitative polynomial harmonic rate for the actual literal kick | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -39037,6 +39037,36 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1473",
+      "title": "Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md",
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1178",
+        "BGS-TRACE-1188",
+        "BGS-TRACE-1195",
+        "BGS-TRACE-1204",
+        "BGS-TRACE-1463",
+        "BGS-TRACE-1467",
+        "BGS-TRACE-1468",
+        "BGS-TRACE-1469",
+        "BGS-TRACE-1472"
+      ],
+      "dependency_scope": "Independent analytic audits of effective analytic propagation and approximate cylinder, cohomological jet determinants, common material-coordinate stationary expansion, tuplewise discrete differencing, partition and tower bookkeeping, and growing-memory recurrence costs, including independent adversarial audit requiring pairwise disjoint bin members on full memory. Scope retains fixed family and pattern budgets, not one independently marked family per lag. Root review distinguishes tower majorant from a practically implemented threshold.",
+      "evidence": [
+        "evidence/research/native_explicit_growing_lag_signed_recurrence/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal map, a deliberately conservative elementary iterated-exponential majorant controls translated affine high blocks uniformly for lags at most H=floor(log iterated 200 times N), with norm O(exp(-H^3)) and weighted high restrictions O(exp(-c H^3)). At fixed budget of mark families and conjunction relations, varying positive lags up to H (bin members must be disjoint Boolean events on full memory), pure vertex and mixed complete signed recurrence unions at density H^{-eta}, 0<eta<1, equal scalar membership plus O(exp(-c m H^{-eta})); fixed tensor degree also holds. This is explicit but extremely slow and supplies neither near-Ehrenfest uniformity nor the full canonical statistic.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
