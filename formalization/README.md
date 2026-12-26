@@ -749,3 +749,8 @@ remain outside these formal proofs.
 ### DLR density mixture finite algebra (TRACE-1576–1577)
 
 [DlrDensityMixtureFinite.lean](Bgs/DlrDensityMixtureFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. The KMD theorem, Cotlar convergence, DLR limit, and native density criterion are not formalized by these narrow kernels.
+
+
+### Native bridge and compact-clock finite algebra (TRACE-1578–1583)
+
+[NativeBridgeAndClockFinite.lean](Bgs/NativeBridgeAndClockFinite.lean) certifies finite gauge, projection, and cutoff algebra only. The Markov geometry, analytic cutoff, fixed-action construction, and native primitive shadowing are not formalized by these narrow kernels.

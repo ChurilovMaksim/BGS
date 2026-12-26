@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1619 registered claims; latest TRACE: BGS-TRACE-1577.**
-Proved at stated scope: 1538; verification pending: 14; conditional: 24; open: 42; refuted: 1.
+**1625 registered claims; latest TRACE: BGS-TRACE-1583.**
+Proved at stated scope: 1544; verification pending: 14; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1583](mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | Native exactly balanced adaptive hard area-period masks | proved |
+| [BGS-TRACE-1582](mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md) | Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors | proved |
+| [BGS-TRACE-1581](mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md) | Conditional native compact-clock reduction of circular Gibbs resampling | proved |
+| [BGS-TRACE-1580](mathematics/fixed-map/native_modular_dephasing_short_bridge_separation.md) | Exact modular innovation dephasing and native short bridge separation | proved |
+| [BGS-TRACE-1579](mathematics/fixed-map/native_block_winding_residue_equidistribution.md) | Native block winding residue equidistribution and finite-holonomy obstruction | proved |
+| [BGS-TRACE-1578](mathematics/fixed-map/nonnative_exact_prefix_rare_gap_obstruction.md) | Exact native-prefix preserving nonnative rare-gap obstruction | proved |
 | [BGS-TRACE-1577](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion | proved |
 | [BGS-TRACE-1576](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion | proved |
 | [BGS-TRACE-1575](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Classically expanding non-sine static random-phase unitary ensemble | proved |
@@ -138,12 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1570](mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | Exact circle-smear cutoff equivalence and robust positive radial Bregman pair uniform integrability | proved |
 | [BGS-TRACE-1569](mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality | proved |
 | [BGS-TRACE-1568](mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md) | Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments | proved |
-| [BGS-TRACE-1567](mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md) | Actual two-port algebraic transversality and determinant-weighted slow coupling flow | proved |
-| [BGS-TRACE-1566](mathematics/fixed-map/native_bridge_polylog_nuclear_burnin.md) | Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse | proved |
-| [BGS-TRACE-1565](mathematics/fixed-map/native_high_tensor_short_bridge_obstruction.md) | Native short-loop flatness and polynomially many high-tensor short-bridge slow modes | proved |
-| [BGS-TRACE-1564](mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md) | Clark mean entropy cancellation and pinned deficit obstruction | proved |
-| [BGS-TRACE-1563](mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md) | Exact cyclic opening discriminant identity and actual full logarithmic Krylov energy transfer | proved |
-| [BGS-TRACE-1562](mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md) | Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

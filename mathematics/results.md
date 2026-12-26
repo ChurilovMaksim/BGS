@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1619 registered claims: 1538 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1625 registered claims: 1544 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1509 claims)
+### TRACE family (1515 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2745,5 +2745,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1575` | **PROVED** | Classically expanding non-sine static random-phase unitary ensemble |
 | `BGS-TRACE-1576` | **PROVED** | Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion |
 | `BGS-TRACE-1577` | **PROVED** | Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion |
+| `BGS-TRACE-1578` | **PROVED** | Exact native-prefix preserving nonnative rare-gap obstruction |
+| `BGS-TRACE-1579` | **PROVED** | Native block winding residue equidistribution and finite-holonomy obstruction |
+| `BGS-TRACE-1580` | **PROVED** | Exact modular innovation dephasing and native short bridge separation |
+| `BGS-TRACE-1581` | **PROVED** | Conditional native compact-clock reduction of circular Gibbs resampling |
+| `BGS-TRACE-1582` | **PROVED** | Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors |
+| `BGS-TRACE-1583` | **PROVED** | Native exactly balanced adaptive hard area-period masks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

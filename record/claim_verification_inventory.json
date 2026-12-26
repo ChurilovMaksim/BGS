@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "994229f4750adb93a418eb9c0c005f9938f9132d",
+  "source_blob_sha": "d90b125e3d206f2a7629a6ae5aedd033d79b9180",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -51653,6 +51653,222 @@
       ],
       "formalization": [
         "formalization/Bgs/DlrDensityMixtureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1578",
+      "title": "Exact native-prefix preserving nonnative rare-gap obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Starts from actual simple native spectrum, preserves exact determinant and logarithmic short moments, fixed-width Abel energies additively and weak local laws while nonnative raw discriminant can be arbitrarily large. Does not preserve literal generator or establish native deficit.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1579",
+      "title": "Native block winding residue equidistribution and finite-holonomy obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact rectangular Markov winding panels and quantitative residue availability; selected finite macroscopic holonomy truncations cannot effect bare Weyl twirling. Genuine long quantum tails and high mixing remain open.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1580",
+      "title": "Exact modular innovation dephasing and native short bridge separation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact independent internal physical Weyl gate realization of matched modular dephasing, with quantitative separation from actual short bridge even on zero difference block. No long bridge gap.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1581",
+      "title": "Conditional native compact-clock reduction of circular Gibbs resampling",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Under actual fixed-then-large relative L1 density condition, full bounded circular residual reduced to a compact middle-clock once-primitive kernel with tight relative product. Actual middle-clock residual and density remain open.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1582",
+      "title": "Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Unconditional smooth high-clock cutoff of actual exterior, synthetic fixed actions replacing full native phase labels and retaining actual positive multipliers, plus actual selected pair-marked leading terms. Synthetic feedback is not preserved, not a native counterexample; unmarked Gibbs residual not evaluated.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1583",
+      "title": "Native exactly balanced adaptive hard area-period masks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Two genuine selected unweighted hard adaptive geometric sectors have opposite order-N canonical contributions yet exponential cancellation relative to full pair-marked primitive product. Does not exhaust all pairs or remove unmarked product.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 1,
