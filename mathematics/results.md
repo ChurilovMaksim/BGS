@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1420 registered claims: 1328 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1487 registered claims: 1395 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1310 claims)
+### TRACE family (1377 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2546,5 +2546,72 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1354` | **PROVED** | Exact two- and three-occupation additive rigidity of the literal 41-power generator |
 | `BGS-TRACE-1355` | **PROVED** | Exact rational-inner coherent return law for the independent-phase comparison |
 | `BGS-TRACE-1356` | **PROVED** | Actual kick-basis spectral arc escape and complete critical dephasing removal |
+| `BGS-TRACE-1357` | **PROVED** | Complete all-alignment near-rotation Hamming union |
+| `BGS-TRACE-1358` | **PROVED** | Cross-alignment rank deletion, disjoint loop hierarchy and exact coarse-exit feedback |
+| `BGS-TRACE-1359` | **PROVED** | Arbitrary-degree generator relation congruences and discrete branch phase symmetry |
+| `BGS-TRACE-1360` | **PROVED** | Explicit spectral-arc escape and growing conditional dephasing corridor |
+| `BGS-TRACE-1361` | **PROVED** | Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision |
+| `BGS-TRACE-1362` | **PROVED** | Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation |
+| `BGS-TRACE-1363` | **PROVED** | Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators |
+| `BGS-TRACE-1364` | **PROVED** | Uniform actual incoherent energy characteristic and microscopic Gaussian local limit |
+| `BGS-TRACE-1365` | **PROVED** | Coherent cross-parametric marked decoherence at separated couplings |
+| `BGS-TRACE-1366` | **PROVED** | Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation |
+| `BGS-TRACE-1367` | **PROVED** | Uniform Abel determinant comparison for arbitrary vanishing conditional dephasing |
+| `BGS-TRACE-1368` | **PROVED** | Exact full symmetric Galois group and projective Floquet torus law at N=1681 |
+| `BGS-TRACE-1369` | **PROVED** | Structural p-adic residue-rank obstruction and conditional global Galois partition lifting |
+| `BGS-TRACE-1370` | **PROVED** | Actual incoherent uniform occupation Poisson law and exponential occupation mismatch |
+| `BGS-TRACE-1371` | **PROVED** | Complete growing-order synchronized multiset coherent transfer and dense modular single-cycle cancellation |
+| `BGS-TRACE-1372` | **PROVED** | All-clock arbitrary growing-order staggered dense column rearrangement cancellation and boundary feedback |
+| `BGS-TRACE-1373` | **PROVED** | Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor |
+| `BGS-TRACE-1374` | **PROVED** | Exact combinatorial coverage boundary of modular tests for global occupations |
+| `BGS-TRACE-1375` | **PROVED** | Positive exact-energy projection and microscopic concentration of dephased coherent paths |
+| `BGS-TRACE-1376` | **PROVED** | Full-frequency diagonal Poisson susceptibility comparison and mesoscopic classical density |
+| `BGS-TRACE-1377` | **PROVED** | Exact occupation endpoint derivatives and sharp dephasing information barrier |
+| `BGS-TRACE-1378` | **PROVED** | Deterministic low-support deletion and near-terminal Schur reveal localization |
+| `BGS-TRACE-1379` | **PROVED** | Actual unitary cyclic-path factorization global gauge rigidity |
+| `BGS-TRACE-1380` | **PROVED** | Logarithmic aggregate spectral-arc escape and stronger actual temporal marker corridor |
+| `BGS-TRACE-1381` | **PROVED** | Stable near-diagonal detector frame and exact unweighted Poisson reconstruction |
+| `BGS-TRACE-1382` | **PROVED** | Transverse Hamiltonian flow mixing and exact native mesoscopic energy susceptibility |
+| `BGS-TRACE-1383` | **PROVED** | Gaussian factorized path overlap and unitary tangent gauge metric |
+| `BGS-TRACE-1384` | **PROVED** | Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data |
+| `BGS-TRACE-1385` | **PROVED** | Global equal-occupation logarithmic shared-block deletion with unrestricted remainder |
+| `BGS-TRACE-1386` | **PROVED** | Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence |
+| `BGS-TRACE-1387` | **PROVED** | Exact pair and triple eigenphase nonresonance at the actual algebraic Floquet pin |
+| `BGS-TRACE-1388` | **PROVED** | All-energy angular Husimi spectral escape and portable critical-curve extension |
+| `BGS-TRACE-1389` | **PROVED** | Microscopic generator-window quantum uncertainty at every fixed multiple of inverse dimension |
+| `BGS-TRACE-1390` | **PROVED** | Exact compound-Poisson factorized overlap for microscopic spectral packets |
+| `BGS-TRACE-1391` | **PROVED** | Exponential equal-edge Eulerian rewirings and forced internal coherent compensation |
+| `BGS-TRACE-1392` | **PROVED** | Fixed-order endpoint-contact topology and canonical global-occupation suppression |
+| `BGS-TRACE-1393` | **PROVED** | Growing block-occupation localized Eulerian exponential compensation with fixed endpoints |
+| `BGS-TRACE-1394` | **PROVED** | Constructive exponential compensation inside a negligible once-counted long-block relation |
+| `BGS-TRACE-1395` | **PROVED** | Global chord-switch rank mechanism for near-extensive explicit coherent compensation |
+| `BGS-TRACE-1396` | **PROVED** | Integral chord determinant and dense once-counted fixed-system signed cancellation |
+| `BGS-TRACE-1397` | **PROVED** | Exact averaged chord determinant and sharpened near-extensive native compensation rate |
+| `BGS-TRACE-1398` | **PROVED** | Classical cotangent spectral uncertainty and native subcritical Weyl projection exclusion |
+| `BGS-TRACE-1399` | **PROVED** | Full-aperture uniform adjacent-phase gap for the bounded Planck commutator band |
+| `BGS-TRACE-1400` | **PROVED** | Arbitrary permutation short-segment certificate cancellation by a Hamiltonian copy network |
+| `BGS-TRACE-1401` | **PROVED** | Fully changed low-winding successor queue and canonical dense noninvolution cancellation |
+| `BGS-TRACE-1402` | **PROVED** | Full-aperture nonstationary hard and soft Planck energy-difference monitors |
+| `BGS-TRACE-1403` | **PROVED** | Fully changed mixed signed low-mean-displacement temporal queue cancellation |
+| `BGS-TRACE-1404` | **PROVED** | Fully changed arbitrary nonreverse finite temporal scalar network cancellation |
+| `BGS-TRACE-1405` | **PROVED** | Complete microscopic Gaussian Hamiltonian noisy trace and qualitative enhanced mixing |
+| `BGS-TRACE-1406` | **PROVED** | Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union |
+| `BGS-TRACE-1407` | **PROVED** | Uniform exponential cancellation of every genuine nonidentity positional permutation certificate |
+| `BGS-TRACE-1408` | **PROVED** | Exact global occupation positional fractional partition and controlled inverse-factorial cancellation weight |
+| `BGS-TRACE-1409` | **PROVED** | Squared logarithmic block energy observability and sharper microscopic Gaussian trace threshold |
+| `BGS-TRACE-1410` | **PROVED** | Weak Gaussian whole-spectrum angular matching and polynomial radial concentration |
+| `BGS-TRACE-1411` | **PROVED** | Eulerian graph contractions and common-mask free principal compressions |
+| `BGS-TRACE-1412` | **PROVED** | Annealed principal minors and a zero-free Eulerian cluster bound |
+| `BGS-TRACE-1413` | **PROVED** | Positional distribution of the physical cyclic rotations |
+| `BGS-TRACE-1414` | **PROVED** | Critical weak-noise localized trace transfer on balanced actual Floquet pair relations |
+| `BGS-TRACE-1415` | **PROVED** | Positive relative Poisson transport at the weak physical noise width |
+| `BGS-TRACE-1416` | **PROVED** | Sparse-mask norm control and a near-actual eigenphase cluster obstruction |
+| `BGS-TRACE-1417` | **PROVED** | Fractional inverse determinant moment and the radial annealed bound |
+| `BGS-TRACE-1418` | **PROVED** | Quantitative relative Poisson corridor at growing weak noise |
+| `BGS-TRACE-1419` | **PROVED** | Planck phase stability, microscopic crowding, and spectral perturbation obstructions |
+| `BGS-TRACE-1420` | **PROVED** | Doubled effective phase-cluster response and isolated-cluster transversality |
+| `BGS-TRACE-1421` | **PROVED** | Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes |
+| `BGS-TRACE-1422` | **PROVED** | Sharp microscopic crowding criterion for uniform sub-Planck phase stability |
+| `BGS-TRACE-1423` | **PROVED** | Global phase-torus multiscale volume and inverse determinant boundary power |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

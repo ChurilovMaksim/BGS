@@ -1,0 +1,29 @@
+# Arbitrary permutation short-segment certificate cancellation by a Hamiltonian copy network
+
+**Registry:** BGS-TRACE-1400.
+
+## General short-segment permutation certificates by a Hamiltonian copy network
+
+Keep the actual kick-basis unitary $M$, stochastic $P=|M|^2$, centered singular gap $\rho<1$, and $p_*=\max P\le CN^{-c_0}$. Choose any $k$ deterministic cut ends, $3\le k\le m$, forming intact oriented segments of lengths $\ell_a\ge1$ with $\sum\ell_a=m$. Write $\sigma$ for the original cyclic successor and $\pi$ for any new $k$-cycle with $\pi(a)\ne\sigma(a)$ for every $a$. No involution or spacing assumption is imposed. Reorder the segments accordingly with any fixed target root, and retain genuine successor-label mismatch $s_{\sigma(a)}\ne s_{\pi(a)}$ at each cut. The exact signed fixed-descriptor subtotal satisfies $$|Z_{\sigma,\pi}|
+       \le N(1+\sqrt{p_*})^k\rho^{m-k}.
+ \tag{*}$$ All occupations are preserved so the equality of the physical phases is exact, for any real coupling.
+
+To prove $(*)$, summing the common segment interiors gives $$\sum_{\mathbf s,\mathbf e}\prod_a
+   (P^{\ell_a-1})_{e_a,s_a}
+   M_{s_{\sigma(a)},e_a}\overline{M_{s_{\pi(a)},e_a}}\,
+                  {\bf1}_{s_{\sigma(a)}\ne s_{\pi(a)}}.$$ For singleton segments $P^0=I$ equates the formal start and end variables, so this representation remains exact. Expand all $P^{\ell_a-1}=J_N+R_a$. Every term with any flat $J_N$ vanishes by the independent end-label sum at that cut and the exact mismatch, even for singleton segments. Thus replace all kernels simultaneously by $R_a$, with $\|R_a\|\le\rho^{\ell_a-1}$, without expansion multiplicity.
+
+Introduce the three-leg tensor $T_{uv,x}=M_{u,x}\overline{M_{v,x}}$. Its norm is one in every one-versus-two flattening: for singled $x$, its column Gram consists of squared absolute column inner products of $M$; for singled $u$, the row Gram equals $\sum_{v,x} M_{u,x}\overline{M_{u',x}}P_{v,x}=\delta_{u,u'}$, and similarly for singled $v$. The mismatch-restricted tensor $T^\ne=T{\bf1}_{u\ne v}$ has flatten norm at most one on singled input $x$ (row restriction), and at most $1+\sqrt{p_*}$ on the other two singleton splits: the removed tensor $\delta_{u,v}P_{u,x}$ has disjoint row supports there with squared row norm $\sum_x P_{u,x}^2\le p_*$. Its Frobenius norm is at most $\sqrt N$. Multiplying its input leg by $R_a$ gives $$\mathcal T_a(s,u,v)=\sum_x (R_a)_{x,s}
+                           M_{u,x}\overline{M_{v,x}}{\bf1}_{u\ne v},$$ with every nontrivial flatten norm at most $(1+\sqrt{p_*})\|R_a\|$, and Frobenius norm at most $\sqrt N\|R_a\|$.
+
+The remaining label contraction has one $\mathcal T_a$ vertex per segment, and a three-leg copy tensor $C_b=\delta_{x=y=z}$ per start label $s_b$. Its three legs identify the input of $\mathcal T_b$, the first output of $\mathcal T_{\sigma^{-1}(b)}$, and the second output of $\mathcal T_{\pi^{-1}(b)}$. The neighbors are distinct, because both successors are cycles and differ at every selected cut. The resulting bipartite graph retains the full source Hamiltonian circle $$C_a,\ \mathcal T_a,\ C_{\sigma(a)},\
+                \mathcal T_{\sigma(a)},\ \ldots .$$ This order avoids any self-loop or articulation problem that could arise if whole permutation circuits had been collapsed first. Each copy tensor has Frobenius norm $\sqrt N$ and every nontrivial flatten norm one.
+
+Contract along this Hamiltonian circle opened into a path, first at one copy vertex and last at its preceding $\mathcal T$ vertex. Every intermediate vertex has at least one earlier and one later neighbor; its action on the current boundary vector is the corresponding flatten tensored with identity, after coordinate permutations. Thus its cost is its flatten norm independently of boundary width; use Frobenius costs only at the first and last vertices. This gives $N(1+\sqrt{p_*})^{k-1}\prod_a\|R_a\|$, proving $(*)$.
+
+For any fixed $\epsilon>0$, each individual certificate with $k\le(1-\epsilon)m$ is therefore exponentially small. In addition, all cut sets and all successor permutations with $3\le k\le\kappa m/\log m$ (including all target roots) together have total absolute signed-certificate bound $\exp(-cm)$ for fixed sufficiently small $\kappa>0$. Indeed their number at order $k$ is at most $m^k k!m$, giving logarithmic bound $$m\log\rho+2k\log m+O(\log m)
+       +k\log((1+\sqrt{p_*})/\rho).$$ Choose $\kappa<-\tfrac14\log\rho$. This is a spacing-free arbitrary permutation certificate estimate, not a once-counted statement for unrestricted short repeated words. At $k=m$ its individual bound is merely $N e^{o(m)}$; the fully changed case has no remaining stochastic-length factor.
+
+#### A once-counted fixed-cut subrelation without spacing.
+
+For any fixed cut-date set of $k$ ends, additionally require that the $k$ source segment start labels be pairwise distinct, and root every target at the same original position. Two different candidate successor cycles then cannot produce the same rooted label word: at the first positional divergence they depart the same cut to different segment starts, whose labels differ. Thus their retained certificate sum is counted exactly once across all candidate permutations on this fixed cut set. More generally it suffices that source labels be distinct on the possible successor-choice set of each cut. The indicator for this property depends only on the segment start labels, so simultaneous $J_N$-term cancellation is unchanged. Dropping it after taking absolute values and summing each end with unitary row Cauchy--Schwarz gives the crude bound $N^k\rho^{m-k}$ for each restricted descriptor; summing over $k!$ choices is still $\exp(-cm)$ for $k\le\kappa m/\log m$ with sufficiently small fixed $\kappa$. This is an explicit actual once-counted subrelation, not a claim about the unrestricted short-run union. The distinct-start condition need not be typical when the cut count grows densely.
