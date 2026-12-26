@@ -9,3 +9,5 @@ For the literal map, a specially designed appended smooth coboundary kick admits
 Analytic internal proof checks, not external refereeing, not a proof of BGS.
 
 Exact Lean job 160520574731 for PR #496 (4b2236022b60a52545b2339bbcc97daf83fd4f22) failed scalar coefficient normalization in NativeNormalFormFiniteKernels at line 17. Replaced redundant scalar simp/abel by real-module coefficient normalization after expansion, on exact fast-forward heads #496 300781d7bf1fb4d92c50fad9573297eef2f80cd3 and #497 03aabbd2510c35f03b0ccc036d2152b5b648ca87. Replacement has mathematical/API review but needs successful exact Lean compilation; failed declarations are not counted as formalized.
+
+Exact corrected-head #497 job 160527123805 (03aabbd2510c35f03b0ccc036d2152b5b648ca87) Lean completed successfully: NativeNormalFormFiniteKernels, BalancedSeamTelescope, NativeConditionalProductSums and NativePeriodicConvolutionL1 were built. This certifies the finite declarations, not the full analytic statements; mandatory computation CI is separate.
