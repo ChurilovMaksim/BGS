@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -38172,6 +38172,81 @@
       "external_dependencies": [
         "EXT-COHEN-2025-HIGHER-FUP"
       ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1439",
+      "title": "Uniform native short harmonics and all-clock Planck energy occupancy",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_uniform_third_harmonic_planck_energy_band.md",
+      "dependencies": [
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1428",
+        "BGS-TRACE-1432",
+        "BGS-TRACE-1435"
+      ],
+      "dependency_scope": "Independent proof audit PASS: momentum-circle exact Weyl sampling, global action normal form and Maslov gauge, spectral-cluster polar comparison, exceptional-energy mask excision, h^{1/2} branch stationary phase, trilinear contact estimate, finite partner action offsets and summable Taylor domination, triangular contractive Schur filter, exact band duality, discrete TT* for two cycles and four-date Bessel inequality. All excision constants are fixed before N; only regular compact energy strips are analyzed then discarded rank tends to zero.",
+      "evidence": [
+        "evidence/research/native_uniform_third_harmonic_planck_energy_band/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For exact original zero-boundary generator A_N and cat M_N, the normalized cyclic traces of orders one, two and three for arbitrary contractions with normalized Hilbert--Schmidt commutators O(1/N) vanish uniformly; microscopic energy-band projection of the three-cat product tends to zero in normalized HS. For actual powers U_N^m at every clock, including m of order N, the sum of four consecutive sharp microscopic kick-energy-band squared HS occupancies is at most 1+o(1), so the average is at most 1/4+o(1) on growing windows. No Floquet eigenphase or canonical V_N conclusion follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1440",
+      "title": "Full canonical spectral packet lower criterion and low-Pell information obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-796",
+        "BGS-TRACE-832",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1422"
+      ],
+      "dependency_scope": "Independent audit PASS: twice-discrete-difference kernel decay, Gram/Schur estimates and full-coverage identity, complex Hermite--Genocchi interpolation with discrete sample count, bounded-width packet normalization; exact replicated forty-one phases, canonical weight and rational bounds, real Fourier derivative and uniform inverse contraction for sparse clock matching. The comparator is explicitly nonnative; the actual first-Pell floor is finite.",
+      "evidence": [
+        "evidence/research/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The original weighted full-band V_N admits deterministic isolated-packet lower bounds with explicit background interaction; bounded unfolded packet widths have exponential analytic observability. A separate nonnative replicated spectrum has V_N below 0.066 despite strong first folded returns and can match arbitrary bounded fixed-clock traces exactly. No actual packet existence or physical asymptotic sign follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1441",
+      "title": "Near-full rank logarithmic hard-compression pseudospectrum and subextensive deletion obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_rank_time_hard_exterior_pseudospectrum.md",
+      "dependencies": [
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1274",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1286",
+        "BGS-TRACE-1421"
+      ],
+      "dependency_scope": "Independent audit PASS: reflected doubled chord character convention, exact positive interior multiplier, coherent-effect trace/defect rank, uniform rescaled Egorov, operator-norm disjoint time Gram blocks, sine-window residual and polar projection, parameter m_N with rank dominating arbitrary o(N^d) deletion, and fixed m positive singular-value mass. Requires hard aperture to have interior periodic trap.",
+      "evidence": [
+        "evidence/research/native_rank_time_hard_exterior_pseudospectrum/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the specified actual hard exterior apertures and every unit phase, trial spaces of rank at least c N^d exp(-kappa m) have normalized operator residual O(1/m) for m up to a small multiple of log N. Removing any subextensive-dimensional subspace cannot restore a uniform inverse bound. This is an arbitrary-vector singular-value obstruction, not a unitary-marginal, eigenvalue, or Planck-time estimate.",
+      "state": "proved",
+      "external_dependencies": [],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"

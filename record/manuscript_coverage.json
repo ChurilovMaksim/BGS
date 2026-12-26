@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "8dc075fad3717bda074353902b9dc668780b59a36df2b7a5c07e0a2de3bc21a2",
+  "registry_sha256": "e3ac2a426ad40b3d1abd597ac2b112cb554dd07dbb653bbe7daca0048f742151",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1502,
-    "claim_sources": 1269,
-    "claims_with_prose_locator": 1357,
-    "claims_with_primary_source_breadcrumb": 596,
+    "claims": 1505,
+    "claim_sources": 1272,
+    "claims_with_prose_locator": 1360,
+    "claims_with_primary_source_breadcrumb": 599,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1502,
+    "claims_with_either_locator": 1505,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1773,
+    "maintained_topic_paths": 1776,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -7552,6 +7552,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 11818
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50619
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -30680,6 +30684,10 @@
           "line": 6160
         },
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50493
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 546
         }
@@ -31805,6 +31813,10 @@
       "source": "mathematics/fixed-map/physical_native_41_n33_grouped_first_return.md",
       "declared_manuscript_targets": [],
       "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50552
+        },
         {
           "tex": "unified_sections/december_synthesis.tex",
           "line": 51
@@ -47976,6 +47988,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 47708
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 49621
         }
       ],
       "primary_source_locators": [
@@ -54188,6 +54204,117 @@
       "formalization": [],
       "registered_boundary": "A portable schedule-and-next-digit refinement yields a conditional high-density porosity FUP when schedule entropy is below the ordinary FUP exponent. Fixed-joining measurable transfer gives a good-scale density estimate with no automatic entropy budget. For actual hard near-vectors satisfying bounded frame marginals and small defects, shorter reference histories have positive ordinary Husimi mass on same-center approximate continuum mirror cells, with controlled terminal-window error. Full critical same-center transfer, changing quantum joining classification and unmarked V_N remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1439",
+      "state": "proved",
+      "title": "Uniform native short harmonics and all-clock Planck energy occupancy",
+      "source": "mathematics/fixed-map/native_uniform_third_harmonic_planck_energy_band.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50399
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50400
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1428",
+        "BGS-TRACE-1432",
+        "BGS-TRACE-1435"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_uniform_third_harmonic_planck_energy_band/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For exact original zero-boundary generator A_N and cat M_N, the normalized cyclic traces of orders one, two and three for arbitrary contractions with normalized Hilbert--Schmidt commutators O(1/N) vanish uniformly; microscopic energy-band projection of the three-cat product tends to zero in normalized HS. For actual powers U_N^m at every clock, including m of order N, the sum of four consecutive sharp microscopic kick-energy-band squared HS occupancies is at most 1+o(1), so the average is at most 1/4+o(1) on growing windows. No Floquet eigenphase or canonical V_N conclusion follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1440",
+      "state": "proved",
+      "title": "Full canonical spectral packet lower criterion and low-Pell information obstruction",
+      "source": "mathematics/fixed-map/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50625
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50626
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-796",
+        "BGS-TRACE-832",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1422"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The original weighted full-band V_N admits deterministic isolated-packet lower bounds with explicit background interaction; bounded unfolded packet widths have exponential analytic observability. A separate nonnative replicated spectrum has V_N below 0.066 despite strong first folded returns and can match arbitrary bounded fixed-clock traces exactly. No actual packet existence or physical asymptotic sign follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1441",
+      "state": "proved",
+      "title": "Near-full rank logarithmic hard-compression pseudospectrum and subextensive deletion obstruction",
+      "source": "mathematics/fixed-map/native_rank_time_hard_exterior_pseudospectrum.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50825
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 50826
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1274",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1286",
+        "BGS-TRACE-1421"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_rank_time_hard_exterior_pseudospectrum/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the specified actual hard exterior apertures and every unit phase, trial spaces of rank at least c N^d exp(-kappa m) have normalized operator residual O(1/m) for m up to a small multiple of log N. Removing any subextensive-dimensional subspace cannot restore a uniform inverse bound. This is an arbitrary-vector singular-value obstruction, not a unitary-marginal, eigenvalue, or Planck-time estimate.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -54864,6 +54991,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1440"
+      ]
     },
     {
       "source": "mathematics/fixed-map/canonical_low_rank_word_cancellation.md",
@@ -59697,6 +59833,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_rank_time_hard_exterior_pseudospectrum.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1441"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md",
       "topics": [
         "fixed-map"
@@ -60387,6 +60532,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1366"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_third_harmonic_planck_energy_band.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1439"
       ]
     },
     {

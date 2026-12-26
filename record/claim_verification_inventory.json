@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "b7ea35e97f5ffa8d554492b9ca94485a3a40bb1b",
+  "source_blob_sha": "035d9f65bf1f559946012e70d92e3f438f269c5d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47718,6 +47718,90 @@
         "exact_identity",
         "independent_review",
         "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1439",
+      "title": "Uniform native short harmonics and all-clock Planck energy occupancy",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For exact original zero-boundary generator A_N and cat M_N, the normalized cyclic traces of orders one, two and three for arbitrary contractions with normalized Hilbert--Schmidt commutators O(1/N) vanish uniformly; microscopic energy-band projection of the three-cat product tends to zero in normalized HS. For actual powers U_N^m at every clock, including m of order N, the sum of four consecutive sharp microscopic kick-energy-band squared HS occupancies is at most 1+o(1), so the average is at most 1/4+o(1) on growing windows. No Floquet eigenphase or canonical V_N conclusion follows.",
+      "evidence": [
+        "evidence/research/native_uniform_third_harmonic_planck_energy_band/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1440",
+      "title": "Full canonical spectral packet lower criterion and low-Pell information obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "The original weighted full-band V_N admits deterministic isolated-packet lower bounds with explicit background interaction; bounded unfolded packet widths have exponential analytic observability. A separate nonnative replicated spectrum has V_N below 0.066 despite strong first folded returns and can match arbitrary bounded fixed-clock traces exactly. No actual packet existence or physical asymptotic sign follows.",
+      "evidence": [
+        "evidence/research/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1441",
+      "title": "Near-full rank logarithmic hard-compression pseudospectrum and subextensive deletion obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the specified actual hard exterior apertures and every unit phase, trial spaces of rank at least c N^d exp(-kappa m) have normalized operator residual O(1/m) for m up to a small multiple of log N. Removing any subextensive-dimensional subspace cannot restore a uniform inverse bound. This is an arbitrary-vector singular-value obstruction, not a unitary-marginal, eigenvalue, or Planck-time estimate.",
+      "evidence": [
+        "evidence/research/native_rank_time_hard_exterior_pseudospectrum/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
