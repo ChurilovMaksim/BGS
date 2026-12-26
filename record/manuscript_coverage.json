@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6914e38f9d06e401e53a3d647dc1d848f0bfe57b7fd6077bad427d75b9a17e47",
+  "registry_sha256": "e4bcde12e675bcecf40972d44a9d1ed06a545ea29704720079b2fb3c2de6762f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1487,
-    "claim_sources": 1254,
-    "claims_with_prose_locator": 1342,
-    "claims_with_primary_source_breadcrumb": 581,
+    "claims": 1491,
+    "claim_sources": 1258,
+    "claims_with_prose_locator": 1346,
+    "claims_with_primary_source_breadcrumb": 585,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1487,
+    "claims_with_either_locator": 1491,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1758,
+    "maintained_topic_paths": 1762,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -53618,6 +53618,149 @@
       "formalization": [],
       "registered_boundary": "For fixed N, diagonal phase averaging admits simultaneous arbitrarily nested angular-count volume bounds without isolation collars. The boundary inverse determinant grows at most C_{N,M}(1-r)^{-D_N}(1+|log(1-r)|)^N with D_N=O(N p^{1/12}), so the iterated normalized radial singular exponent is o(1) for flat unitary sequences. An explicit ambient Cayley and real-algebraic component bound gives a prefactor exp(C N²) and a simultaneous normalized radial exponent tending to zero when log(1/(1-r)) is much larger than N. This ultra-near-boundary scale is not Heisenberg; no fixed-radius full inverse-square subexponential pressure or original unmarked limit follows.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1424",
+      "state": "proved",
+      "title": "Fixed-power anisotropic porosity on rate-separated and finite stopped strata",
+      "source": "mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46602
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46603
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1421"
+      ],
+      "external_dependencies": [
+        "EXT-JIN-ZHANG-ZHANG-2026-ANISOTROPIC-FUP"
+      ],
+      "evidence": [
+        "evidence/research/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Native rate-separated product unstable/stable strata have uniform fixed-power anisotropic line holes; the conclusion holds for finite adaptive stopping sets with verified distortion and margin. When both Euclidean shore sets have matching fast Fourier-dual axes, the reviewed anisotropic flat Fourier FUP applies to these restricted strata. Source-area almost-everywhere coverage for a fixed avoiding translation does not cover arbitrary product-area disintegrations or quantum joinings. No native full exterior quantum gap or unmarked limit follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1425",
+      "state": "proved",
+      "title": "Anisotropic uncertainty for smooth separable nonlinear phase transitions",
+      "source": "mathematics/fixed-map/native_separable_nonlinear_anisotropic_fractal_uncertainty.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46679
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46680
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1424"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/native_separable_nonlinear_anisotropic_fractal_uncertainty/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For fixed smooth separable phases with uniformly nonzero mixed derivatives, fixed-power anisotropically porous shores down to h^sigma (sigma>1/2) satisfy an h^beta operator norm bound. The proof extends the flat Fourier mechanism to a class of smooth product canonical transitions; finite-time quantum propagation, physical chart regularity and excluded rate-balanced/opposing-fast strata remain unproved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1426",
+      "state": "proved",
+      "title": "Coherent exclusion of prescribed native displacement tracks and low torsion",
+      "source": "mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46835
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 46836
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-740",
+        "BGS-TRACE-950",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1421"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Exact coherent frame marginals and the native geometric Fourier likelihood contrast give uniform all-clock suppression on prescribed avoiding bare displacement tracks with logarithmic length and a controlled defective budget. All nonzero rational torsion centers of order at most exp(c sqrt(log N)) have collectively vanishing coherent mass; an actual bare-holonomy echo test realizes the stated positive tent estimate. The zero-center and high-order unrestricted displacement union and full positive Abel statistic are not controlled.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1427",
+      "state": "proved",
+      "title": "Scalar spectral-residue lift and superpolynomial radial phase-volume scales",
+      "source": "mathematics/fixed-map/native_scalar_residue_phase_volume_prefactor.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47020
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 47021
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1420",
+        "BGS-TRACE-1423"
+      ],
+      "external_dependencies": [
+        "EXT-MILNOR-1964-BETTI"
+      ],
+      "evidence": [
+        "evidence/research/native_scalar_residue_phase_volume_prefactor/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The phase-torus multiscale volume prefactor improves to exp(C N log(2N)) using scalar adjugate spectral residues and a polynomial-variable lift on the generically simple diagonal-phase family; the deficit admits the stated sharpened power. The normalized radial singular exponent tends to zero simultaneously when log(1/(1-r)) is much larger than log N. This is superpolynomially close to the boundary, not the fixed-radius or Heisenberg occupation regime; the literal unmarked statistic remains open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -58343,6 +58486,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1426"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md",
       "topics": [
         "fixed-map"
@@ -59046,6 +59198,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1424"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md",
       "topics": [
         "fixed-map"
@@ -59145,6 +59306,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_scalar_residue_phase_volume_prefactor.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1427"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_scalar_tiny_far_remainder.md",
       "topics": [
         "fixed-map"
@@ -59196,6 +59366,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1144"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_separable_nonlinear_anisotropic_fractal_uncertainty.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1425"
       ]
     },
     {

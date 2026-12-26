@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1487 registered claims: 1395 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1491 registered claims: 1399 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1377 claims)
+### TRACE family (1381 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2613,5 +2613,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1421` | **PROVED** | Native product diagonal-avoidance geometry: affine-line rigidity and anisotropic holes |
 | `BGS-TRACE-1422` | **PROVED** | Sharp microscopic crowding criterion for uniform sub-Planck phase stability |
 | `BGS-TRACE-1423` | **PROVED** | Global phase-torus multiscale volume and inverse determinant boundary power |
+| `BGS-TRACE-1424` | **PROVED** | Fixed-power anisotropic porosity on rate-separated and finite stopped strata |
+| `BGS-TRACE-1425` | **PROVED** | Anisotropic uncertainty for smooth separable nonlinear phase transitions |
+| `BGS-TRACE-1426` | **PROVED** | Coherent exclusion of prescribed native displacement tracks and low torsion |
+| `BGS-TRACE-1427` | **PROVED** | Scalar spectral-residue lift and superpolynomial radial phase-volume scales |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

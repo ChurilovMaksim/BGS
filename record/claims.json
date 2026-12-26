@@ -37798,6 +37798,101 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1424",
+      "title": "Fixed-power anisotropic porosity on rate-separated and finite stopped strata",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md",
+      "dependencies": [
+        "BGS-TRACE-1421"
+      ],
+      "dependency_scope": "Dual independent PASS of dynamical rectangle rescaling, exact chart recentering, first-fast threshold with finite-stop distortion margins, and direct application of Jin–Zhang–Zhang Definition 4.7 and Theorem 4.13 to restricted fixed-axis Euclidean sets. Distinct from general variable-exponent FUP.",
+      "evidence": [
+        "evidence/research/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Native rate-separated product unstable/stable strata have uniform fixed-power anisotropic line holes; the conclusion holds for finite adaptive stopping sets with verified distortion and margin. When both Euclidean shore sets have matching fast Fourier-dual axes, the reviewed anisotropic flat Fourier FUP applies to these restricted strata. Source-area almost-everywhere coverage for a fixed avoiding translation does not cover arbitrary product-area disintegrations or quantum joinings. No native full exterior quantum gap or unmarked limit follows.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-JIN-ZHANG-ZHANG-2026-ANISOTROPIC-FUP"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1425",
+      "title": "Anisotropic uncertainty for smooth separable nonlinear phase transitions",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_separable_nonlinear_anisotropic_fractal_uncertainty.md",
+      "dependencies": [
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1424"
+      ],
+      "dependency_scope": "Dual independent PASS of projected one-dimensional porosity and rescaled DJN Prop. 2.10, fast phase linearization with Hilbert-Schmidt error, uniformly bounded slow FIO, separable amplitude Fourier expansion and two-shore Cotlar nonstationary estimates. No automatic native quantum transfer.",
+      "evidence": [
+        "evidence/research/native_separable_nonlinear_anisotropic_fractal_uncertainty/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For fixed smooth separable phases with uniformly nonzero mixed derivatives, fixed-power anisotropically porous shores down to h^sigma (sigma>1/2) satisfy an h^beta operator norm bound. The proof extends the flat Fourier mechanism to a class of smooth product canonical transitions; finite-time quantum propagation, physical chart regularity and excluded rate-balanced/opposing-fast strata remain unproved.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1426",
+      "title": "Coherent exclusion of prescribed native displacement tracks and low torsion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md",
+      "dependencies": [
+        "BGS-TRACE-740",
+        "BGS-TRACE-950",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1421"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of exact normalized frame, grid coupling and selected Fourier discriminatory test, logarithmic torsion centered lifts and union count, Jackson/alias-free normalized-HS and AW symbol realization. Uniform over any physical unitary at the stated tracks, not arbitrary aggregate control.",
+      "evidence": [
+        "evidence/research/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Exact coherent frame marginals and the native geometric Fourier likelihood contrast give uniform all-clock suppression on prescribed avoiding bare displacement tracks with logarithmic length and a controlled defective budget. All nonzero rational torsion centers of order at most exp(c sqrt(log N)) have collectively vanishing coherent mass; an actual bare-holonomy echo test realizes the stated positive tent estimate. The zero-center and high-order unrestricted displacement union and full positive Abel statistic are not controlled.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1427",
+      "title": "Scalar spectral-residue lift and superpolynomial radial phase-volume scales",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_scalar_residue_phase_volume_prefactor.md",
+      "dependencies": [
+        "BGS-TRACE-1420",
+        "BGS-TRACE-1423"
+      ],
+      "dependency_scope": "Dual independent PASS of generic simple-spectrum rank-one splitting, exact rational pencil and adjugate residue, scalar Vandermonde inequality with O(N) auxiliary variables and bounded polynomial degree O(N²), Milnor Theorem 2 component count, and simultaneous scale normalization. No uniform Planck-scale bound.",
+      "evidence": [
+        "evidence/research/native_scalar_residue_phase_volume_prefactor/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The phase-torus multiscale volume prefactor improves to exp(C N log(2N)) using scalar adjugate spectral residues and a polynomial-variable lift on the generically simple diagonal-phase family; the deficit admits the stated sharpened power. The normalized radial singular exponent tends to zero simultaneously when log(1/(1-r)) is much larger than log N. This is superpolynomially close to the boundary, not the fixed-radius or Heisenberg occupation regime; the literal unmarked statistic remains open.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-MILNOR-1964-BETTI"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
