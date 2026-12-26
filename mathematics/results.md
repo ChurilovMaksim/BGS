@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1560 registered claims: 1468 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1568 registered claims: 1476 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1450 claims)
+### TRACE family (1458 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2686,5 +2686,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1494` | **PROVED** | Single-source invariant-area deletion for growing long tracks of every relative cycle type |
 | `BGS-TRACE-1495` | **PROVED** | Pinched Gram chart-cycle laws and fixed perfect-matching sign dominance for the literal connector |
 | `BGS-TRACE-1496` | **PROVED** | Full translated-root Weyl sewing, exact fourth-moment collision baseline and quantum excursion equivalence |
+| `BGS-TRACE-1497` | **PROVED** | Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation |
+| `BGS-TRACE-1498` | **PROVED** | Exponential positive mass and forced negative compensation in the same growing true transposition mask |
+| `BGS-TRACE-1499` | **PROVED** | Unit raw quantum-close and aspect-free product coverage by integer area caps |
+| `BGS-TRACE-1500` | **PROVED** | Natural unmasked critical hard-box all-orders negative partner sector |
+| `BGS-TRACE-1501` | **PROVED** | Local signed cyclic Gibbs residual expansion preserving logarithmic-gap cancellations |
+| `BGS-TRACE-1502` | **PROVED** | Exact common-source to single-orbit relinking and localized critical signed compensation |
+| `BGS-TRACE-1503` | **PROVED** | Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization |
+| `BGS-TRACE-1504` | **PROVED** | Relative positive translated root law for arbitrary marked interior products with endpoint logarithmic gaps |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

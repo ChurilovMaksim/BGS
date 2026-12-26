@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1560 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1496.**
-Доказано в заявленном объёме: 1468; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1568 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1504.**
+Доказано в заявленном объёме: 1476; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1504](mathematics/fixed-map/native_relative_translated_root_interior_positive_law.md) | Relative positive translated root law for arbitrary marked interior products with endpoint logarithmic gaps | proved |
+| [BGS-TRACE-1503](mathematics/fixed-map/native_pointwise_planck_root_field.md) | Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization | proved |
+| [BGS-TRACE-1502](mathematics/fixed-map/native_exact_common_source_single_orbit_localized_compensation.md) | Exact common-source to single-orbit relinking and localized critical signed compensation | proved |
+| [BGS-TRACE-1501](mathematics/fixed-map/native_local_signed_cyclic_gibbs_residual_expansion.md) | Local signed cyclic Gibbs residual expansion preserving logarithmic-gap cancellations | proved |
+| [BGS-TRACE-1500](mathematics/fixed-map/native_critical_unmasked_hard_box_negative_all_orders.md) | Natural unmasked critical hard-box all-orders negative partner sector | proved |
+| [BGS-TRACE-1499](mathematics/fixed-map/native_unit_raw_quantum_close_integer_row_area_coverage.md) | Unit raw quantum-close and aspect-free product coverage by integer area caps | proved |
+| [BGS-TRACE-1498](mathematics/fixed-map/native_nested_transposition_exponential_signed_compensation.md) | Exponential positive mass and forced negative compensation in the same growing true transposition mask | proved |
+| [BGS-TRACE-1497](mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md) | Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation | proved |
 | [BGS-TRACE-1496](mathematics/fixed-map/native_full_translated_root_weyl_sewing.md) | Full translated-root Weyl sewing, exact fourth-moment collision baseline and quantum excursion equivalence | proved |
 | [BGS-TRACE-1495](mathematics/fixed-map/native_chart_pinched_gram_cycle_laws.md) | Pinched Gram chart-cycle laws and fixed perfect-matching sign dominance for the literal connector | proved |
 | [BGS-TRACE-1494](mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md) | Single-source invariant-area deletion for growing long tracks of every relative cycle type | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-1491](mathematics/fixed-map/native_critical_primitive_partner_linear_compensation.md) | Positive linear critical primitive partners and compulsory negative compensation in the complete corrected statistic | proved |
 | [BGS-TRACE-1490](mathematics/fixed-map/native_unitary_weighted_nonbacktracking_cell_coefficients.md) | Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices | proved |
 | [BGS-TRACE-1489](mathematics/fixed-map/native_analytic_joint_track_gaussian_sewing.md) | Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops | proved |
-| [BGS-TRACE-1488](mathematics/fixed-map/native_marked_half_density_pressure_interpolation.md) | Exact local pressure interpolation for marked half-density traces and smooth auxiliary root integration | proved |
-| [BGS-TRACE-1487](mathematics/fixed-map/native_balanced_mesoscopic_symplectic_area_deletion.md) | Intrinsic anisotropic balanced cancellation at every polynomial symplectic area | proved |
-| [BGS-TRACE-1486](mathematics/fixed-map/native_balanced_kernel_all_free_durations.md) | Local kernel-cycle cancellation beyond all free-duration entropy of balanced partner pairs | proved |
-| [BGS-TRACE-1485](mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md) | Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths | proved |
-| [BGS-TRACE-1484](mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md) | Local seam factorization and cancellation of growing unbalanced partner families | proved |
-| [BGS-TRACE-1483](mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md) | Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows | proved |
-| [BGS-TRACE-1482](mathematics/fixed-map/native_global_primitive_selftrack_coverage_obstruction.md) | Global unsigned coverage obstruction for macroscopic repeated-source primitive libraries | proved |
-| [BGS-TRACE-1481](mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md) | Smooth coboundary normal forms and enlarged physical spectral matching corridors | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

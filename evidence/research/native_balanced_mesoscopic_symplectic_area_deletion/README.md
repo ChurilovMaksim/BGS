@@ -9,3 +9,5 @@ For arbitrary polynomially bounded stable and unstable root scales a_N,b_N in th
 Analytic internal proof checks, not external refereeing, not a proof of BGS.
 
 Finite exact regression: `python -B computations/verification/replay_native_balanced_area_entropy.py`, repeated with `-OO`. Output matches [the pinned receipt](../native_balanced_kernel_all_free_durations/expected.txt). Scope: 374396 rational cycle exponent cases, 11325 exact schedule counts, all admitted lower cyclic orders k=3..9, exact rational chart-threshold margins. No orbit simulation or analytical/asymptotic proof is claimed.
+
+Exact corrected-head #498 Lean job 160531027445 (ddf5faecf20745017d583a7a2b9b980209a4ba76) completed successfully, including all five FreeDurationEntropy and eight WeightedConvolutionGuard declarations. Ordinary foundational axiom receipts were checked; no analytic theorem or full BGS certification is inferred. #496 corrected exact formalization job 160526840333 also completed successfully. Full computation checks remain separate.

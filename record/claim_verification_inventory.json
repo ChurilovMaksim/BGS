@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f0dc97f91f1e9689cd9e5ef5f1ec06852c52a48b",
+  "source_blob_sha": "37a09ee207f0c6ec9a767cf763f4213554a6f8ab",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -49474,6 +49474,272 @@
       "verifiers": [],
       "formalization": [
         "formalization/Bgs/NativePeriodicConvolutionL1.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1497",
+      "title": "Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every k from 3 to N^(1/3), all free duration compositions and proper cyclic orders/colors in disjoint common-center critical clusters, take each stable-coordinate interval to be one full exact local area phase period at M0=400. The natural endpoints are not tuned to signed zeros. Exact Van Vleck ratio and corrected feedback factorization give signed total O(N^(-1/8)); strong positive and negative masks of the complete period product have opposite nonzero normalized limits, order N each, and their joined signed subtotal O(N^(-1/8))=o(1), absolute mass O(N). This is a true physical corrected once-counted selected pair family, not exhaustive compensation of full V_N.",
+      "evidence": [
+        "evidence/research/native_critical_all_coordinate_periods_paired_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/AllCoordinatePeriodFinite.lean",
+        "formalization/Bgs/FreeDurationEntropy.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1498",
+      "title": "Exponential positive mass and forced negative compensation in the same growing true transposition mask",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Within the already proved signed-o(1) single-source growing transposition aperture, a buffered inner radial mask at delta0²=1/(32kN), k divisible4 near N^(1/3), has pointwise positive corrected phase and normalized signed mass at least exp(c N^(1/3) log N). Every pair in its support has unit weight in the original larger integer cap mask by synchronized exact area-preserving exits and true target expansivity. Their nonnegative mask difference therefore has forced negative subtotal at least the same exponential order. This localizes genuine cancellation inside one actual geometry, without treating it as complete unmarked residual.",
+      "evidence": [
+        "evidence/research/native_nested_transposition_exponential_signed_compensation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedCycleEntropy.lean",
+        "formalization/Bgs/FreeDurationEntropy.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1499",
+      "title": "Unit raw quantum-close and aspect-free product coverage by integer area caps",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For one true primitive source and long-track target relinking, every reduced relative cycle may grow to N^(epsilon/2). At larger invariant exit radius delta²=floor(N^(2epsilon))/N, integrate an integer number of local phase periods independently in each area row, fixed raw unstable coordinates. The complete weighted envelope signed subtotal is o(1) and has unit weight on all specified buffered raw K/sqrt(N) quantum-close relinkings with closed-gap fraction>=4/M, all reduced cycle types. No signed claim for raw inner class by itself, other arbitrary apertures or complete V. The aspect-free extension covers independent cycle centers and arbitrary initial reciprocal aspect, whenever N times closed unstable perimeter times stable span is at most c0 M, with the same closed ratio and cycle-length bounds. Exact synchronized balancing by leaf covariance, reanchor and common last exit preserve the actual target and fit the same unit envelope. No additional signed assertion for the inner part.",
+      "evidence": [
+        "evidence/research/native_unit_raw_quantum_close_integer_row_area_coverage/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/AllCoordinatePeriodFinite.lean",
+        "formalization/Bgs/WeightedConvolutionGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1500",
+      "title": "Natural unmasked critical hard-box all-orders negative partner sector",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At critical cell area M=1/3, all proper color assignments, all admissible lower cycles and all free durations, with Theta(N) disjoint common centers and no phase-sign mask or adjusted endpoints, the actual once-counted corrected balanced family has strictly negative signed subtotal of order N. The leading all-k limit is negative: exact three-cycle modular color histogram (1008,1296,1296), flat center cosine sum -288 and rigorously bounded variance, density and higher k tail. This is a genuine natural negative physical selected sector, not complete compensator or full V sign.",
+      "evidence": [
+        "evidence/research/native_critical_unmasked_hard_box_negative_all_orders/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_critical_hard_box_colors.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalHardBoxColor.lean",
+        "formalization/Bgs/FreeDurationEntropy.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1501",
+      "title": "Local signed cyclic Gibbs residual expansion preserving logarithmic-gap cancellations",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For a positive Gibbs cyclic word with gaps g_i, relative word operators are rank one plus small residual. Exact finite-rank cyclic trace expansion over proper residual subsets and exponentially accurate periodic closure gives normalized atom as sum of local coefficients, each depending on at most twice its residual link count of touched words and bounded by product C q^(g_i). Signed grouped observables factor untouched groups, so logarithmic gaps suffice to retain fixed-power signed gains for k as large as O(N), replacing a global absolute error bottleneck. This is a general signed mixing mechanism, not a proof of short-track self-goodness, mask uniqueness or full BGS.",
+      "evidence": [
+        "evidence/research/native_local_signed_cyclic_gibbs_residual_expansion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedCycleEntropy.lean",
+        "formalization/Bgs/NativeConditionalProductSums.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1502",
+      "title": "Exact common-source to single-orbit relinking and localized critical signed compensation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "True independently closed source-tour partner shadows coincide exactly with relinkings of consecutive genuine upper-source arcs by expansivity; conversely primitive long-track source closures reopen to the same actual pairs under specified goodness. For buffered critical hard positive and unmasked hard negative families, and the natural all-period strong-sign class, exact unit-weight inclusion in the same signed-o(1) raw envelope is proved with 10J actual source goodness and 100J buffers. Fixed-k leading limits and growing tails persist. Respective physical complementary masks inside this very envelope have opposite order-N compensation, independently of any full V cap, and paired period class can be subtracted at o(1). No assertion that this exhausts full residual.",
+      "evidence": [
+        "evidence/research/native_exact_common_source_single_orbit_localized_compensation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/FreeDurationEntropy.lean",
+        "formalization/Bgs/MixedCycleEntropy.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1503",
+      "title": "Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal half-density corrected root field at Planck-area Gaussian smoothing and arbitrary fixed normalized derivatives, exact guiding Weyl orthogonality across rectangular transverse packet radius gaps gives uniform Hilbert-Schmidt O(1), and splitting the Gaussian square into two factors yields trace norm O(1). Actual outer-band powers then give uniform pointwise O(1) signed Gaussian local field, also with weighted history marks. This strengthens prior L² and peak bounds but the spatial integral can still have scalar trace O(N); no full V or four-distinct residual bound follows.",
+      "evidence": [
+        "evidence/research/native_pointwise_planck_root_field/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/WeightedConvolutionGuard.lean",
+        "formalization/Bgs/NativePeriodicConvolutionL1.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1504",
+      "title": "Relative positive translated root law for arbitrary marked interior products with endpoint logarithmic gaps",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For actual translated closure fibres and any positive interior product of up to m date marks with polynomial log-Lipschitz constants, all mark dates in [J,m-J], J at least C log N, translated marked pushforward density is uniformly its exact Haar mean times 1+O(N^-A), for any fixed chosen A after increasing gap constant. No mutual internal separation is needed. Cyclic branch derivative and relative normalized density bounds avoid dividing by exponentially small word mass; one padded interior word and endpoint relative mixing control Fourier modes. This is a true positive relative baseline, not a signed four-distinct closure.",
+      "evidence": [
+        "evidence/research/native_relative_translated_root_interior_positive_law/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalProductSums.lean"
       ],
       "receipt_counts": {
         "evidence": 1,
