@@ -58,12 +58,12 @@ theorem stationary_p0_lower_of_cauchy (n A B : ℝ)
     calc
       n^2*(n-1)/(n+1) = (n^2-n)^2/(n^2-1) := by
         field_simp [hnp.ne', hdA.ne'] <;> ring
-      _ ≤ A := (div_le_iff₀ hdA).2 hA
+      _ ≤ A := (div_le_iff₀ hdA).2 (by nlinarith only [hA])
   have hB' : n^3/(n+1) ≤ B := by
     calc
       n^3/(n+1) = (n^2*(n-1))^2/((n^2-1)*n*(n-1)) := by
         field_simp [hnp.ne', hdA.ne', hn0.ne', hnm.ne'] <;> ring
-      _ ≤ B := (div_le_iff₀ hdB).2 hB
+      _ ≤ B := (div_le_iff₀ hdB).2 (by nlinarith only [hB])
   apply (le_div_iff₀ hn2).2
   calc
     3*n/(n+1)*n^2 =
