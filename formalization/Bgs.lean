@@ -570,3 +570,5 @@ import Bgs.HistoricalQuartic
 import Bgs.NativeStaticPhaseAveragingFinite
 
 import Bgs.NativeBridgeDppFinite
+
+import Bgs.NativeBridgeDlrVoidFinite

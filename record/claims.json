@@ -40840,6 +40840,151 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1554",
+      "title": "Native equal-length bridge comparison by measure-preserving homoclinic translation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_homoclinic_bridge_coupling_without_rare_path_loss.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1305",
+        "BGS-TRACE-1309",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1552"
+      ],
+      "dependency_scope": "Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits.",
+      "evidence": [
+        "evidence/research/native_bridge_dlr_void/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dlr_void_finite.py"
+      ],
+      "boundary": "True native same-endpoint bridge coupling eliminates rare path loss and yields a positive degree-one and degree-two adjoint-isotypic bridge gap at logarithmic clocks; small whole complement gap requires nonstationary leakage on central-date near-zero patches. Complementary higher irreducible bridge gap and pinned return remain open. General converse from long singular contraction to all-start bridge loss.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1555",
+      "title": "Conditional DLR route via discriminant and bounded determinant resampling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md",
+      "dependencies": [
+        "BGS-TRACE-795",
+        "BGS-TRACE-1548",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits.",
+      "evidence": [
+        "evidence/research/native_bridge_dlr_void/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dlr_void_finite.py"
+      ],
+      "boundary": "Conditional on native D_N=O(N) and vanishing bounded circular determinant-resampling residual, finite electric energy and canonical beta=2 DLR uniqueness yield weak Sine-2 convergence. Discriminant cap controls local squared-count logarithmic moment, hence conditional weak Sine convergence implies full V_N→8/3. Neither discriminant cap nor residual proved for the native spectrum; uniqueness uses identified preprint theorem.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-ASSIOTIS-2026",
+        "EXT-LEBLE-SERFATY-2017"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1556",
+      "title": "Deterministic coupling-angle criterion for the positive microscopic pin",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md",
+      "dependencies": [
+        "BGS-TRACE-1549",
+        "BGS-TRACE-1477"
+      ],
+      "dependency_scope": "Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits.",
+      "evidence": [
+        "evidence/research/native_bridge_dlr_void/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dlr_void_finite.py"
+      ],
+      "boundary": "Positive microscopic pin bounded if a two-port weighted dyadic coupling-angle rectangle budget, including relaxed exponent, is bounded. Exact common physical coupling corridor preserves the positive upper bound; does not show native level-set bound or signed limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1557",
+      "title": "Static exterior obstruction with flat eigenvectors and polynomial-clock mixing",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1548",
+        "BGS-TRACE-795",
+        "BGS-TRACE-1511",
+        "BGS-TRACE-1219"
+      ],
+      "dependency_scope": "Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits.",
+      "evidence": [
+        "evidence/research/native_bridge_dlr_void/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dlr_void_finite.py"
+      ],
+      "boundary": "Nonnative simple norm-close clock/cluster pair with identical flat eigenbasis and polynomial-clock stochastic mixing nevertheless has divergent versus vanishing canonical energy, with static determinant deficit; chirp comparator has distinct weaker high-clock scope. Does not preserve all-label Weyl decay or exact native pressure prefix.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1558",
+      "title": "Native marked clock sparsity and exact hard-void Pell harmonic jumps",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md",
+      "dependencies": [
+        "BGS-TRACE-651",
+        "BGS-TRACE-1089",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1550",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits.",
+      "evidence": [
+        "evidence/research/native_bridge_dlr_void/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dlr_void_finite.py"
+      ],
+      "boundary": "Actual native short-clock Bessel bound for arbitrary spectral marks, algebraic linear independence of every nonzero power, nonzero hard-void Pell harmonics and separated folded jumps with exact variation and Cesaro energy. No lower bound at fixed harmonic or persistence; does not evaluate native canonical energy.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

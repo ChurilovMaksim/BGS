@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1595 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1553.**
-Доказано в заявленном объёме: 1514; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1600 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1558.**
+Доказано в заявленном объёме: 1519; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1558](mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md) | Native marked clock sparsity and exact hard-void Pell harmonic jumps | proved |
+| [BGS-TRACE-1557](mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md) | Static exterior obstruction with flat eigenvectors and polynomial-clock mixing | proved |
+| [BGS-TRACE-1556](mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md) | Deterministic coupling-angle criterion for the positive microscopic pin | proved |
+| [BGS-TRACE-1555](mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md) | Conditional DLR route via discriminant and bounded determinant resampling | proved |
+| [BGS-TRACE-1554](mathematics/fixed-map/native_homoclinic_bridge_coupling_without_rare_path_loss.md) | Native equal-length bridge comparison by measure-preserving homoclinic translation | proved |
 | [BGS-TRACE-1553](mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md) | Conditional marked multiplier DPP rigidity and sharp plateau stability | proved |
 | [BGS-TRACE-1552](mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md) | Positive equal-length bridge coercivity for nonnormal compatible transfer | proved |
 | [BGS-TRACE-1551](mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md) | Sharp logarithmic native one-copy joint holonomy gap and multiplicity | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-1523](mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | All legal logarithmic-track translated two-source relinkings including exchanged endpoints | proved |
 | [BGS-TRACE-1522](mathematics/fixed-map/native_full_bloch_holonomy_group_prime_power_monodromy.md) | Full native Bloch holonomy group and fixed-dimension all-moment mixing | proved |
 | [BGS-TRACE-1521](mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | Polynomial native deck-character bound through arbitrary Heisenberg marked words | proved |
-| [BGS-TRACE-1520](mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md) | Actual different-clock scalar sewing and exponential far-residual deletion | proved |
-| [BGS-TRACE-1519](mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md) | Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction | proved |
-| [BGS-TRACE-1518](mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md) | Actual translated four-distinct cross-source swapping cancellation | proved |
-| [BGS-TRACE-1517](mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | Complex deck-character Fourier algebra and exponentially small translated far residual | proved |
-| [BGS-TRACE-1516](mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | Exact cyclotomic generator and Floquet-power nonisospectrality | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
