@@ -58102,3 +58102,325 @@ For the additional vector vertex labels at a fixed positive density, their selec
 
 \noindent\mbox{BGS-TRACE-1470}.
 \BgsSource{mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md}{Proof and scope}.
+
+
+\paragraph{An open class of nonlinear Hamiltonians with the same signed recurrence suppression.}
+\label{par:open-analytic-hamiltonian-recurrence}
+Retain the native cat automorphism and quantization convention,
+\(N=41^n\) and \(\tau=10^{-80}\). For a real trigonometric
+polynomial \(g'\), let \(K'_N=\exp(iN\tau\operatorname{Op}_N(g'))\),
+\(U'_N=K'_NM_N\), and \(Q'_N=\operatorname{Ad}U'_N\).
+Consider the open coefficient set
+\begin{equation}
+ \begin{gathered}
+  g'(z)=\sum_{|j|_1\le10}c_j e(j\cdot z),\quad
+  c_{-j}=\overline{c_j},\qquad \sum_j|c_j|<2,\\
+  |c_{(1,0)}|,\ |c_{(0,1)}|,\ |c_{(1,1)}|>1/500,
+       \qquad \sum_{|j_2|\ge2}|c_j|<10^{-35}.
+ \end{gathered}
+ \label{eq:open-bandlimited-hamiltonian-class}
+\end{equation}
+Openness is in the full finite-dimensional real space of polynomials
+of the displayed bandwidth. It permits independent changes of all
+coefficients (including new vertical modes), and is not just an
+interval of coupling values. The native generator belongs to \eqref{eq:open-bandlimited-hamiltonian-class}:
+its absolute Fourier sum is strictly less than two, its support is
+within this bandwidth and vertical degree one, and the three
+specified coefficient magnitudes are at least \(1/400\).
+
+For every fixed finite lag and pattern family, the adaptive
+translated affine-block estimate TRACE-1467 and the signed
+inverse-logarithmic recurrence deletion of TRACE-1468--1469 hold
+throughout \eqref{eq:open-bandlimited-hamiltonian-class}, with uniform constants and some common positive
+exponents. The same holds for each fixed tensor power, with
+constants allowed to depend on the tensor degree, and for the mixed
+fixed-density vertex addendum. All prescriptions, translations,
+moving affine permutations, bins, and the signed zero-word
+membership convention are exactly those in the corresponding
+native theorems. Neither a growing-lag rate nor any evaluation of
+the diffuse complement or the full canonical statistic is implied.
+
+\begin{proof}
+We verify both geometric and quantum hypotheses of those
+theorems. For uniformity we may work on the compact semialgebraic
+coefficient set obtained by replacing the three strict bounds in
+\eqref{eq:open-bandlimited-hamiltonian-class} by non-strict bounds. In particular this retains the coefficient
+floor, not just a bound on the overall perturbation.
+
+\emph{Uniform every-shift and every-direction regularity.}
+Use the physical convention \(L=\left(\begin{smallmatrix}
+3&-4\\-2&3\end{smallmatrix}\right)\), \(\lambda=3+\sqrt8\),
+\(F=\Phi_\tau L\), \(G=L\Phi_\tau\), with \(\Phi_\tau\) the
+Hamiltonian flow of \(g'\). Write
+\(B_0=-J\nabla g'/(2\pi)\), \(B=(\Phi_\tau-\mathrm{id})/\tau\).
+The classical Fourier weight of TRACE-1177 is
+\(w(j)=\exp(10^{-3}(\nu_s(j)-\nu_u(j)))\),
+where \(j=A(1,-\sqrt2)+B'(1,\sqrt2)\), \(\nu_u=|A|\),
+\(\nu_s=|B'|\).
+The Pell product gives
+\(\nu_s\nu_u=|2j_1^2-j_2^2|/8\ge1/8\) on nonzero integer
+labels. The bare Koopman norm on the zero-mean weighted
+Fourier \(\ell^1\) space therefore obeys
+\[
+ \|T_0^i\|\le
+ \exp[-10^{-3}(\lambda^{i/2}-\lambda^{-i/2})/\sqrt2],
+ \qquad i\ge1.
+\]
+No Fourier coefficient of the Hamiltonian enters this bound.
+
+All the analytic estimates of TRACE-1177, section 1, used only
+\(\sum|c_j|\le2\) and \(|j|_1\le10\). In particular on the
+complex spatial strip of width \(0.002\), the polynomial is bounded
+by \(3\), its Hamiltonian velocity by \(30\), and its velocity
+derivative by \(10^4\). On the strip of width \(0.001\), the
+integral equation of the flow gives
+\(\|L(\Phi_\tau-\mathrm{id})\|\le1000\tau\) and
+\(\|B-B_0\|\le10^6\tau\). The weighted column estimate there,
+using a contour shift and the bare one-step drop
+\(e^{-0.3\cdot10^{-3}|j|_1}\), gives
+\[
+ \|T_G-T_0\|\le10^{14}\tau,\qquad
+ \|B-B_0\|_{\ell^1_w}\le10^{12}\tau,\qquad
+ \|B_0\|_{\ell^1_w}<100
+\]
+(componentwise vector norm). All these bounds are uniform on
+our compact coefficient set. The zero means follow from
+Hamiltonian area preservation and integration of the velocity
+along the flow. Translations are diagonal isometries for this
+weight. Hence the translated nonautonomous products of
+TRACE-1193, section 1, satisfy the identical 16-factor
+estimate \(\|\mathcal T_{16}\|\le4\cdot10^{-65}\)
+for any translations, and the associated uniform envelopes
+satisfy
+\begin{equation}
+ \begin{aligned}
+ \sum_{i\ge0}\lambda^i\sup\|\mathcal T_i\|&\le10^{14},
+ &\sum_{i\ge0}\lambda^i\sup\|\mathcal T_{0,i}\|&\le10^{14},\\
+ \sum_{i\ge1}\lambda^i
+     \sup\|\mathcal T_i-\mathcal T_{0,i}\|&<6\cdot10^{-38}.
+ \end{aligned}
+ \label{eq:open-bandlimited-koopman-sums}
+\end{equation}
+Indeed the bare translated product has the same absolute
+weighted ratios as the bare permutation without translations,
+and telescoping each block and then weighting the block products
+by \(\lambda^i\) is precisely the convergent geometric sum in
+TRACE-1177. These are weighted Koopman estimates, not a
+linearization of long physical trajectories.
+
+Write \(g^\flat\) for the vertical-degree-one truncation of \(g'\),
+and \(B_0^\flat=-J\nabla g^\flat/(2\pi)\). The omitted velocity
+has weighted Fourier \(\ell^1\) norm at most
+\(20\cdot10^{-35}\), since a coefficient is multiplied by
+at most \(10\) and \(w(j)\le e^{0.01}<2\).
+For any translated \(r\)-fold iterate, its nonlinear periodic
+displacement in pre-first-kick coordinates, divided by \(\tau\),
+is
+\[
+ D_r(y)=\sum_{i=0}^{r-1}L^{r-1-i}B(G_{i-1}\cdots G_0 y),
+\]
+where \(G_i\) are translated copies of \(G\) and the \(i=0\)
+term is \(B(y)\). Constant affine translation terms are omitted.
+With left eigenvectors \(\ell_u=(1,-\sqrt2)\),
+\(\ell_s=(1,\sqrt2)\), normalize its two components by
+\(\lambda^{1-r}\) and \(\lambda^{r-1}\), respectively.
+Their sums use weights \(\lambda^{-i}\) and \(\lambda^i\).
+Replacing \(B,\mathcal T_i\) by \(B_0,\mathcal T_{0,i}\)
+costs \(<10^{-34}\) in weighted norm by \eqref{eq:open-bandlimited-koopman-sums}, since
+\(\|\ell_{s,u}\|_1<3\). Replacing \(B_0\) by \(B_0^\flat\)
+in the latter bare sum costs at most
+\(3\cdot10^{14}\cdot20\cdot10^{-35}=6\cdot10^{-20}\).
+The original witness calculation now applies to this truncated
+bare sum: for \(j\in\{(1,0),(0,1),(1,1)\}\) and \(i\ge1\),
+\((L^{-{\mathsf T}})^i j\) has vertical coordinate at least
+three, so this later bare coefficient vanishes, regardless of
+translation phases. Thus the two normalized actual Fourier
+components at each of these three modes differ from
+\((\ell_u\widehat B_0(j),\ell_s\widehat B_0(j))\)
+by less than \(2\cdot10^{-19}\) in each coordinate
+(the weight at these modes is between \(1/2\) and \(2\)).
+The initial two-vector coefficient is exactly
+\(-ic_j(\ell_u Jj,\ell_s Jj)\).
+For any two distinct witness modes \(j,l\), its determinant
+has modulus
+\[
+       2\sqrt2\,|c_j c_l\det(j,l)|
+                   \ge2\sqrt2/500^2>10^{-5}.
+\]
+The component sizes are bounded by \(300\); the stated
+coordinate errors perturb each determinant by less than
+\(10^{-15}\). The invertible real eigenvector normalization
+can be undone, so all three actual displacement Fourier
+vectors are pairwise complex-linearly independent, uniformly
+as a witness statement over every finite \(r\) and all
+translations.
+
+For a nonzero toral displacement, at least two of the three
+multipliers \(e(j\cdot b)-1\) are nonzero. The same holds for
+directional multipliers \(j\cdot e\) at any nonzero real \(e\).
+Accordingly, each translated iterate's endpoint chord
+difference, or its directional limit, has image not contained
+in an affine line. The exact symplectic cylinder argument of
+TRACE-1177, section 3, now proves its Jacobian determinant is
+nonidentically zero. To recall why, conjugate the translation
+by the actual iterate \(F_{\boldsymbol a}\); its periodic
+displacement \(d\) has \(\det Dd=0\) if the chord Jacobian
+vanishes identically. Area preservation in dimension two gives
+\(\operatorname{tr}Dd=0\), whence \(d=c+J\nabla H\) by periodic
+Fourier Hodge decomposition, with real analytic \(H\).
+An analytic real function with \(\det D^2H=0\) in two variables
+has its gradient image in a line: on a rank-one patch the
+gradient is constant on straight level segments; analytic
+continuation extends these to entire straight lines, and
+distinct gradient values force their lines to be parallel.
+Analytic continuation of the fixed kernel direction gives the
+global conclusion. The rank-zero case is immediate.
+This contradicts the Fourier witnesses. For a directional
+limit apply the same divergence-free argument to the pushforward
+of the constant vector field, whose flow is the conjugated
+translation. This verifies every-shift regularity, not merely
+a generic almost-everywhere chord condition.
+
+\emph{Uniform quantitative translated affine blocks.}
+Fix \(r\), and allow all coefficients from the compact set
+and all \(r+1\) translation parameters. The normalized chord
+determinant in incoming center, displacement radius and
+direction (including radius zero by analytic divided differences)
+is jointly real analytic on local compact boxes of these
+finite-dimensional variables. For each permitted displacement,
+direction, coefficient and translation parameter it is not
+identically zero in the center by the preceding proof.
+Analytic identity and compactness therefore give a uniform
+finite collection of nonvanishing center-derivative witnesses.
+The directional slicing proof of TRACE-1188, section 1,
+gives a common polynomial sublevel estimate. Its cutoff is on
+the true incoming center, so the sparse affine-lattice
+bad-cutoff norm estimate therein applies unchanged.
+
+The exact Fourier multiplication, parity lift and finite
+Fourier transport induction of TRACE-1178/1195 are uniform
+on this compact coefficient set: the finite Hamiltonian
+bandwidth is fixed, the one-step mixed graph is uniformly
+invertible by the complex velocity derivative bound, the
+Hamilton--Jacobi characteristics exist on the common
+short-time strip, and all fixed-order transport derivatives
+are uniformly bounded there on smaller strips.
+Composition of a fixed number of such steps and exact
+diagonal translation phases supplies the same full stationary
+equations as TRACE-1195. Their regular macro charts are
+obtained with polynomial inverse determinant losses; their
+near-zero internal center Hessian is uniformly invertible,
+by the compact family of actual final-center diffeomorphisms
+at zero chord. The ordinary stationary expansion and
+near-zero Schur/packing estimate from TRACE-1195, sections
+2--3, therefore have uniform fixed-order constants.
+
+The remaining macro Gram nonquadraticity is exact, not a
+perturbative Hessian assumption. Every doubled map
+\(\mathfrak I=(Z,W)\) satisfies
+\(W\cdot dZ-v\cdot dz=dS\) with periodic primitive in the
+incoming center \(z\): the bare map and center translations
+preserve the one-form exactly and each doubled Hamiltonian
+flow is exact. It has the same homology \(L^r\) and the
+same chord lattice identifications. On a local regular
+stationary branch, two distinct inputs \(v,v'\) with common
+outgoing lift \(W\) cannot have a quadratic critical-value
+difference in \(W\). Otherwise, by differentiating those
+values, their centers differ by \(AW+c\) with symmetric
+\(A\). Pull the shifted graph back by the global analytic
+\(\mathfrak I^{-1}\); its incoming chord equals \(v'\) on
+an open set, hence everywhere by analytic continuation.
+Its incoming center is a degree-one lift by the homology and
+periodicity. On the incoming center torus the one-form periods
+would then be \(v\) and \(v'\); their difference is
+\(d(W\cdot AW/2)\), impossible. For a directional derivative
+in a nonzero input direction \(e\), a quadratic critical
+derivative likewise gives the infinitesimal shift
+\(s(AW+c)\). Pull it back globally and differentiate at
+zero. Analytic continuation forces the input chord derivative
+to be \(e\) everywhere, while center derivative is periodic;
+differentiating the exactness identity then equates the
+nonzero period \(e\) to an exact differential. This is precisely
+the two-part cohomological argument of TRACE-1178, section 4,
+valid for every permitted coefficient and translation parameter,
+and on every regular local branch with common lifted output.
+
+For clarity on uniformity near degenerate charts, apply the
+finite-numerator argument of TRACE-1188, section 3, and
+TRACE-1195, section 4, with the coefficient parameters included
+in the compact real boxes. The critical equations and phase
+derivatives are jointly analytic also in these parameters;
+implicit differentiation makes every required critical-value
+jet rational with denominator a power of the full critical
+Hessian determinant. After clearing denominators the
+numerators are analytic on the compact boxes. Frisch's finite
+ideal generation for germs along compact semianalytic Stein
+compacts gives a finite list. On the compact semianalytic
+stationary variety with the closed coefficient conditions
+\eqref{eq:open-bandlimited-hamiltonian-class} their common-zero inclusion follows from the exact
+nonquadraticity just proved: in the pair case either the
+input difference or one of the two Hessian determinants
+vanishes, and in the directional case the Hessian determinant
+vanishes. The compact subanalytic \L{}ojasiewicz inequality
+then supplies uniform polynomial lower bounds on these jet
+maxima. Thus the quantitative lattice Gram proof and the
+directional Taylor comparison of TRACE-1195 hold with one
+finite jet order and fixed polynomial losses, independent of
+coefficients, translations or \(N\). The coefficient set is
+finite-dimensional; no Noetherian theorem in an
+infinite-dimensional analytic ball is used here.
+The affine-lattice shape and separation depend only on the
+unchanged cat arithmetic. The adaptive cutoffs of TRACE-1467
+therefore give, for any fixed \(0<\beta<1/2\),
+\[
+ \|P_{\rm out}Q'_{\boldsymbol a}P_{{\rm in},\ge R}\|,
+ \quad
+ \|P_{{\rm out},\ge R}Q'_{\boldsymbol a}P_{\rm in}\|
+             \le C_r R^{-\kappa_r},
+     \qquad 2\le R\le N^\beta ,
+\]
+uniformly in the entire class, for each fixed \(r\). Here
+\(Q'_{\boldsymbol a}\) is the actual translated \(r\)-step
+operator, never a power of a squared-amplitude Markov matrix.
+
+\emph{Flattened similarity and recurrence.}
+All remaining physical inputs of TRACE-1468 use only the
+same bandwidth and absolute coefficient bounds, not the
+particular native Fourier coefficients. In detail the
+two-stage exact kick echo has holomorphic relative phase
+bounded by \(10^6\tau|\eta|\) on a fixed complex spatial
+strip, using the small-time analytic characteristic bounds
+and reversibility at \(\eta=0\), uniformly here.
+Finite-order holomorphic transport and exact alias summation
+give its off-cone matrix tail
+\(C_M e^{-c_*(|u|+|v|)}\) with \(c_*=5\cdot10^{-7}\)
+and Frobenius residual \(O_M(N^{1-M})\), exactly as in
+TRACE-1468. The bare escape drop is unchanged, with
+\(\alpha=10^{-10}\); the classical weighted absolute
+matrix perturbation is at most
+\(10^{16}\tau\alpha^{-3}\ll\alpha\).
+The low quantum comparison uses fixed-time Egorov with
+polylogarithmic Fourier labels only; its Frobenius error is
+\(N^{-1}\operatorname{poly}(\log N)e^{8\alpha\sqrt{\log N}}
+=o(1)\), uniformly because the Hamiltonians are bounded in
+all fixed derivatives. Thus the absolute low block retains
+a uniform strict norm bound \(q<1\). The near-cone
+Cauchy multiplier, hard-cross estimate, flattened high
+norm and adaptive translated-mask estimates of TRACE-1468
+and TRACE-1469 follow with the same weights. For a fixed
+finite family choose the smallest of its fixed-lag exponents
+before choosing the inverse-logarithmic density and bin
+exponents. The exact graph character expansions, augmented
+subset memory, low absolute domination and disjoint high
+interval factors of TRACE-1469 now require no further
+Hamiltonian hypotheses. Their signed coefficient extraction,
+once-counted union and exact zero-scalar restoration therefore
+apply unchanged. Tensorization and the fixed-density vertex
+extension use the same uniform bounds for every fixed
+number of copies and every fixed auxiliary block length,
+as proved in the tensor and vertex extensions of these
+theorems. This proves the statement.
+\end{proof}
+
+\noindent\mbox{BGS-TRACE-1471}.
+\BgsSource{mathematics/fixed-map/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence.md}{Proof and scope}.

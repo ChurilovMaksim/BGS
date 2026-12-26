@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1805 maintained proof notes; 10 topic views; 1534 core claim IDs.**
+**1806 maintained proof notes; 10 topic views; 1535 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1442 |
+| proved | 1443 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1603 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1604 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -778,6 +778,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The complete oldform tower and its zero first-order blocks](../mathematics/fixed-map/oldform_tower_compression.md) | Consult proof and full ledger |
 | [Strict one-step contraction of every nonzero actual charge block](../mathematics/fixed-map/onestep_charge_gap.md) | Consult proof and full ledger |
 | [An open analytic kicked-cat class: delay recognition, logarithmic coercivity, and kinetic row escape](../mathematics/fixed-map/open_analytic_cat_observation_entropy_weyl_class.md) | `BGS-TRACE-1111` (proved) |
+| [An open nonlinear Hamiltonian class with uniform adaptive affine mixing and signed inverse-logarithmic recurrence](../mathematics/fixed-map/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence.md) | `BGS-TRACE-1471` (proved) |
 | [Shifted-window energy transfer in an open kicked-cat class](../mathematics/fixed-map/open_kicked_cat_shifted_energy_transfer.md) | `BGS-TRACE-1113` (proved) |
 | [Opposite-sign actual one-impulse pairs with rooted smooth geometric marks](../mathematics/fixed-map/opposite_sign_actual_smooth_homoclinic_mixed_differences.md) | `BGS-TRACE-1142` (proved) |
 | [Optimal compact variance-budget witnesses for an actual normalized trace revival](../mathematics/fixed-map/optimal_bounded_trace_revival_witness.md) | `BGS-TRACE-389` (proved) |

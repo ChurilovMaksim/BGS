@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "21242517f2f4c3d637d39f85e56252d5e6bc86cf",
+  "source_blob_sha": "631acf67aaa0c63e84b3651423852a8e5b4027c9",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48605,6 +48605,34 @@
       "boundary": "For each fixed k the literal tensor adjoint Q_N^{tensor k}, with exact trace |Tr U_N^m|^{2k}, obeys complete signed recurrence deletion at inverse-logarithmic density (log N)^(-eta_k) for every fixed family of prescribed vector GL_k affine positive-lag graphs and connected patterns, including disjoint moving polylogarithmic bins and all low/high colors. Mixed fixed-density bounded-size vector vertex recurrence events also controlled. The exact product flattened weight retains scalar/traceless sectors, high tuple affine bounds and true vector memory with one polynomial dimension cost. No growing k or lag, shrinking vertex, full even-moment limit, or complete BGS/Sine2 result.",
       "evidence": [
         "evidence/research/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1471",
+      "title": "An open nonlinear Hamiltonian class with uniform adaptive affine mixing and signed inverse-logarithmic recurrence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "On the same native cat and N=41^n, fixed tau=10^-80, the open finite-dimensional real Fourier coefficient class with bandwidth |j|_1<=10, total absolute sum<2, three witness coefficients (1,0),(0,1),(1,1)>1/500 in modulus, and sum of all vertical degree>=2 coefficients<10^-35 contains the native generator and independently varying nonlinear Hamiltonians. Uniform adaptive high-affine translated fixed-lag rates and signed inverse-logarithmic recurrence deletion (including low/high polylog bins, fixed tensor degrees and mixed fixed-density vertices) hold across this class for each prechosen finite lag and pattern family. No growing lag/copy exponent, full canonical V_N or full BGS result.",
+      "evidence": [
+        "evidence/research/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence/README.md"
       ],
       "verifiers": [],
       "formalization": [],
