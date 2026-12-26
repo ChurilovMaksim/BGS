@@ -704,3 +704,13 @@ TRACE-1516 uses the same module only for exact rational cubic variance and posit
 [PrimePowerMonodromyFinite.lean](Bgs/PrimePowerMonodromyFinite.lean) contains the additive lattice monodromy identity, determinant and coprime sheet count. [NativeTerminalFinite.lean](Bgs/NativeTerminalFinite.lean) contains exact terminal exponent, rooted shift and finite absolute gain arithmetic. Exact compilation pending. The compact Lie/covering/Hopf classification, holomorphic and Gibbs transfer, and full scalar limit are not in Lean.
 
 TRACE-1525 uses the exact finite sign-cone weight exponent identity in NativeTerminalFinite. The operator multiplier and nuclear norm estimates and gap-transfer argument are not formalized.
+
+## Historical proof review, 26 December
+
+[HistoricalProofKernels](Bgs/HistoricalProofKernels.lean) compiled with
+Lean 4.33.1 and the manifest-pinned Mathlib. The [axiom output](../evidence/executions/20261226/historical/proofs.log)
+covers 15 scoped results. These include the centered-word count,
+the changed-edge rank minor, the Cayley summation, the quadratic
+hyperbolic recurrence and the greedy sign construction. Each declaration
+states its own hypotheses. Analytic reductions and external results
+remain outside these formal proofs.

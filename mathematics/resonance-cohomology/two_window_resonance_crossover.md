@@ -138,3 +138,27 @@ Substitution into (4) bounds this trial vector's Rayleigh quotient by the upper 
 With a single translation time m=1 and epsilon=0, the lower edge has order n^(-2q). When the translation window is at least as long as the lag window, its order is n^(-4q). The difference is not a numerical artifact: the second low-frequency direction is available only when the simultaneous time window is long enough. Setting omega=0 before specifying the time window would miss this distinction.
 
 No claim is made that this classical two-window law is the spectral form factor of a perturbed quantum cat map. A quantum transfer requires control of modular Fourier aliases and of the actual propagated dynamics, neither of which is supplied by covariance positivity alone.
+
+## Explicit lower constant in the reduced form (26 December)
+
+For (3) the lower constant in (1) can be taken to be
+\((q+1)^{-2q}\). Indeed concavity gives
+\(4\sin^2(\pi/(2(L+1)))\ge4/(L+1)^2\ge L^{-2}\).
+Thus the single-direction constants in (5) are both one, and the sole
+loss in the mixed term is \(\min(n+q,m)\le(q+1)a\). In
+[`product_coercivity`](../../formalization/Bgs/HistoricalProofKernels.lean)
+take the scales to be \(n^{-2q},a^{-2q}\), the noise variable to be
+\(\epsilon^2\) and the mass to be the squared norm of the array.
+Conversion back to the original Gram matrix still incurs the positive
+symbol, row-weight and eigen-covector factors in Section 2.
+
+There is no large-lag restriction in the separation step for this alphabet.
+Project a collision onto the expanding coordinate and divide by the nonzero
+coordinate of v. The resulting equality is
+\(\pm\mu^i\pm\mu^j=\pm\mu^s\pm\mu^t\), with \(i<j,s<t\),
+including arbitrary integer translations. If \(j>t\), division by
+\(\lambda^j\) gives \(1\le2/\lambda+1/\lambda^2<1\) since
+\(\lambda\ge(3+\sqrt5)/2\). By symmetry \(j=t\). The leading
+signs agree since \(2>2/\lambda\). Cancelling now forces agreement
+of the remaining signs and exponents. This proves the positive-gap
+label uniqueness needed in Section 2 independently of the general tail.

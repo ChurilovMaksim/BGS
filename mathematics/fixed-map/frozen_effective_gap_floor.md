@@ -208,3 +208,23 @@ No factorization certificate from the separately submitted
 §6 is used here. The proof depends on Roy's published
 inequality in exactly the form (3) and on the **qualitative**
 simple-spectrum witness already maintained as `BGS-FM-008`.
+
+## A sharper geometric conversion (26 December)
+
+In (2) one may replace the prefactor by
+\[
+ \max\left\{\frac{2^{-J/2}}{\pi},\,
+ \frac{\sqrt{12}}{2\pi N^{N/2}\sqrt{N^2-1}}\right\}.
+\]
+Set \(h=(N-1)/2\) and use the Vandermonde matrix with exponents
+\(-h,\ldots,h\). The row phases cancel in absolute value, so the
+squared determinant modulus is the absolute discriminant. Subtract the
+two closest rows. For unit complex numbers the telescoping bound
+\(|z^j-w^j|\le |j||z-w|\) holds also at negative exponents by conjugation.
+The squared norm of the resulting row is at most
+\(\delta_N^2\sum_{j=-h}^h j^2=\delta_N^2 N(N^2-1)/12\).
+Every untouched row has squared norm N. Hadamard and (8) yield the
+second prefactor. The improvement affects only the geometric factor.
+The arithmetic cost in (1) is unchanged. The sum of squares is
+[formalized](../../formalization/Bgs/HistoricalProofKernels.lean)
+as `centered_row`.
