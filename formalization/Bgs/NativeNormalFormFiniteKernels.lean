@@ -13,9 +13,7 @@ theorem realLinearCombinationCommutator
         (c • X + d • Y) * (a • X + b • Y) =
       (a * d - b * c) • (X * Y - Y * X) := by
   simp only [add_mul, mul_add, smul_mul_assoc, mul_smul_comm,
-    smul_smul, smul_sub, sub_smul]
-  simp only [mul_comm c a, mul_comm c b, mul_comm d a, mul_comm d b]
-  abel
+    smul_smul, smul_sub, sub_smul] <;> module
 
 /-- If Z(t) = t X + (t^2/2) C and Z'(t) = X + t C, then their
 commutator is (t^2/2)[X,C].  No derivative or norm theorem is asserted here. -/
