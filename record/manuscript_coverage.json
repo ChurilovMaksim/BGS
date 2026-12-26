@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "0e2522cfde6bc22607ab6bc051045804445c233bb37691bc080478848c4241c2",
+  "registry_sha256": "bb6f3b7b85f02963f2e422e0a4a1708e477dd7bb1a8c4bbb2f1217549c0af831",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1533,
-    "claim_sources": 1300,
-    "claims_with_prose_locator": 1388,
-    "claims_with_primary_source_breadcrumb": 627,
+    "claims": 1534,
+    "claim_sources": 1301,
+    "claims_with_prose_locator": 1389,
+    "claims_with_primary_source_breadcrumb": 628,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1533,
+    "claims_with_either_locator": 1534,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1804,
+    "maintained_topic_paths": 1805,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -45639,6 +45639,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 57924
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58068
         }
       ],
       "primary_source_locators": [
@@ -45675,6 +45679,26 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 15293
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58004
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58010
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58068
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58072
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58074
         }
       ],
       "primary_source_locators": [
@@ -55535,6 +55559,41 @@
       "formalization": [],
       "registered_boundary": "For the actual literal doubled map, every fixed finite family of prescribed disjoint positive-lag affine graph/connected-pattern labels, including small polylogarithmic-size moving bins, has its complete once-counted recurrence union at inverse-logarithmic density epsilon_N=(log N)^(-eta) for sufficiently small fixed eta>0 equal to the exact scalar membership plus O(exp(-c m epsilon_N)). The proof works in exact subset-marginal memory with the same flattened weight, arbitrary-length low/high restricted products and exp-small sector crossing. The joint union with prescribed fixed-density bounded-size vertex events obeys the same bound, with every mixed intersection controlled separately. Pure vertex recurrence at shrinking density, unbounded lags, general nonaffine long-lag graphs, and the full unmarked canonical coherent statistic remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1470",
+      "state": "proved",
+      "title": "Flattened anisotropic vector memory recurrence at inverse-log density for fixed even trace moments",
+      "source": "mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58103
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58104
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1469",
+        "BGS-TRACE-1468",
+        "BGS-TRACE-1205"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For each fixed k the literal tensor adjoint Q_N^{tensor k}, with exact trace |Tr U_N^m|^{2k}, obeys complete signed recurrence deletion at inverse-logarithmic density (log N)^(-eta_k) for every fixed family of prescribed vector GL_k affine positive-lag graphs and connected patterns, including disjoint moving polylogarithmic bins and all low/high colors. Mixed fixed-density bounded-size vector vertex recurrence events also controlled. The exact product flattened weight retains scalar/traceless sectors, high tuple affine bounds and true vector memory with one polynomial dimension cost. No growing k or lag, shrinking vertex, full even-moment limit, or complete BGS/Sine2 result.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -61671,6 +61730,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1428"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1470"
       ]
     },
     {

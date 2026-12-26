@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "8c3be487a8b7506c5aa0bf57d3292ee22873cbca",
+  "source_blob_sha": "21242517f2f4c3d637d39f85e56252d5e6bc86cf",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48577,6 +48577,34 @@
       "boundary": "For the actual literal doubled map, every fixed finite family of prescribed disjoint positive-lag affine graph/connected-pattern labels, including small polylogarithmic-size moving bins, has its complete once-counted recurrence union at inverse-logarithmic density epsilon_N=(log N)^(-eta) for sufficiently small fixed eta>0 equal to the exact scalar membership plus O(exp(-c m epsilon_N)). The proof works in exact subset-marginal memory with the same flattened weight, arbitrary-length low/high restricted products and exp-small sector crossing. The joint union with prescribed fixed-density bounded-size vertex events obeys the same bound, with every mixed intersection controlled separately. Pure vertex recurrence at shrinking density, unbounded lags, general nonaffine long-lag graphs, and the full unmarked canonical coherent statistic remain open.",
       "evidence": [
         "evidence/research/native_flattened_escape_weight_all_fixed_lag_inverse_log/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1470",
+      "title": "Flattened anisotropic vector memory recurrence at inverse-log density for fixed even trace moments",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For each fixed k the literal tensor adjoint Q_N^{tensor k}, with exact trace |Tr U_N^m|^{2k}, obeys complete signed recurrence deletion at inverse-logarithmic density (log N)^(-eta_k) for every fixed family of prescribed vector GL_k affine positive-lag graphs and connected patterns, including disjoint moving polylogarithmic bins and all low/high colors. Mixed fixed-density bounded-size vector vertex recurrence events also controlled. The exact product flattened weight retains scalar/traceless sectors, high tuple affine bounds and true vector memory with one polynomial dimension cost. No growing k or lag, shrinking vertex, full even-moment limit, or complete BGS/Sine2 result.",
+      "evidence": [
+        "evidence/research/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence/README.md"
       ],
       "verifiers": [],
       "formalization": [],
