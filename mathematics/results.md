@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1530 registered claims: 1438 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1532 registered claims: 1440 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1420 claims)
+### TRACE family (1422 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2656,5 +2656,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1464` | **PROVED** | Uniform coherent cancellation on small total-chord cosets for actual fixed physical kicks |
 | `BGS-TRACE-1465` | **PROVED** | Uniform polynomial-harmonic charge dephasing for the actual static exterior |
 | `BGS-TRACE-1466` | **PROVED** | Actual all-clock adaptive column incompressibility and positive second-order Abel observation |
+| `BGS-TRACE-1467` | **PROVED** | Adaptive high-chord quantitative affine mixing and signed fixed-lag moving-bin deletion |
+| `BGS-TRACE-1468` | **PROVED** | Flattened anisotropic escape weights and inverse-logarithmic signed recurrence for all one-step innovation colors |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

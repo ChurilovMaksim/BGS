@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1801 maintained proof notes; 10 topic views; 1530 core claim IDs.**
+**1803 maintained proof notes; 10 topic views; 1532 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1438 |
+| proved | 1440 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1599 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1601 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -342,6 +342,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform polynomial-harmonic charge dephasing for the actual static exterior](../mathematics/fixed-map/native_actual_static_polynomial_harmonic_charge_dephasing.md) | `BGS-TRACE-1465` (proved) |
 | [Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words](../mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | `BGS-TRACE-1310` (proved) |
 | [Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank](../mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | `BGS-TRACE-1315` (proved) |
+| [Adaptive high-chord quantitative affine mixing and signed fixed-lag moving-bin deletion](../mathematics/fixed-map/native_adaptive_threshold_quantitative_affine_and_innovation.md) | `BGS-TRACE-1467` (proved) |
 | [Actual affine displacement spectral-projector escape, rank-one split eigenbasis mixing and uniform two-time collision factorization](../mathematics/fixed-map/native_affine_spectral_projector_and_eigenbasis_mixing.md) | `BGS-TRACE-1189` (proved) |
 | [Exact parametric transversality at the algebraic physical pin](../mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | `BGS-TRACE-1056` (proved) |
 | [All-clock arbitrary growing-order staggered dense column rearrangement cancellation and boundary feedback](../mathematics/fixed-map/native_all_clock_growing_order_staggered_dense_column_union.md) | `BGS-TRACE-1372` (proved) |
@@ -471,6 +472,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Macroscopic loss of fixed-depth Weyl color return](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | `BGS-TRACE-1020` (proved) |
 | [Direct fixed-band uniform gap, including a one-step singular gap at exact total zero](../mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | `BGS-TRACE-1283` (proved) |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |
+| [Flattened anisotropic escape weights and inverse-logarithmic signed recurrence for all one-step innovation colors](../mathematics/fixed-map/native_flattened_escape_weight_all_innovation_loglog_density.md) | `BGS-TRACE-1468` (proved) |
 | [Actual force-delay rigidity, weighted multiday low gates and exceptional-direction removal](../mathematics/fixed-map/native_force_delay_soft_gate_and_exceptional_template_entropy.md) | `BGS-TRACE-1152` (proved) |
 | [Four sewing cycles: reduction to a single spectral insertion](../mathematics/fixed-map/native_foreign_four_cycle_public_reduction.md) | `BGS-TRACE-1022` (proved) |
 | [Cancellation of foreign transitions with at most three sewing cycles](../mathematics/fixed-map/native_foreign_three_cycle_cancellation.md) | `BGS-TRACE-1021` (proved) |
