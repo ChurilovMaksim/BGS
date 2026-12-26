@@ -759,3 +759,8 @@ remain outside these formal proofs.
 ### Circular density selection and dense exclusion finite algebra (TRACE-1584–1590)
 
 [CircularDensitySelectionFinite.lean](Bgs/CircularDensitySelectionFinite.lean) proves finite reciprocal density selection and no-positive-atom algebra; [CompleteDenseSpinGuard.lean](Bgs/CompleteDenseSpinGuard.lean) proves the exact once-counted dense recursion, compensation and scaling algebra. The analytic Jensen/Herglotz, Cotlar, KMD and native Gibbs limits are not fully formalized.
+
+
+### Circular Green phase finite algebra (TRACE-1591–1597)
+
+[CircularGreenPhaseFinite.lean](Bgs/CircularGreenPhaseFinite.lean) certifies finite scalar Green-phase mass, variance, and correction algebra only. Analytic-disc approximation, deterministic process extraction and all limit theorems are not fully formalized.

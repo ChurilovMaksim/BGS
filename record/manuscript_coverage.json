@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "195d8368f18e8173398de609e093f612ec47ae95d4b663bcb09e6f05dd2eb573",
+  "registry_sha256": "a19279e1ab84a3e3f25f70afd48a59d2dd04f7d66343a8a58fc2d4c247d2895e",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1632,
-    "claim_sources": 1391,
-    "claims_with_prose_locator": 1486,
+    "claims": 1639,
+    "claim_sources": 1398,
+    "claims_with_prose_locator": 1493,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1629,
+    "claims_with_either_locator": 1636,
     "claims_without_either_locator": 3,
-    "maintained_topic_paths": 1895,
+    "maintained_topic_paths": 1902,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -24928,6 +24928,10 @@
           "line": 77232
         },
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82768
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 207
         },
@@ -25662,6 +25666,30 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 82237
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82747
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82750
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82837
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83534
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83611
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83881
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -61034,6 +61062,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 80276
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83689
         }
       ],
       "primary_source_locators": [],
@@ -61594,6 +61626,273 @@
         "formalization/Bgs/CompleteDenseSpinGuard.lean"
       ],
       "registered_boundary": "For true bounded-count circular reference, complete dense-deleted relative partition loss has exact logarithmic power and uniform-origin tight remainder; if native band energy diverges, scaled mean and relative coordinates show Gaussian/quartic confinement. Only altered reference, not native divergence or a true residual estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1591",
+      "state": "proved",
+      "title": "Nonnative circular Gibbs sharpness under full native scalar prefix and subquadratic moments",
+      "source": "mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82490
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82497
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1584",
+        "BGS-TRACE-1578",
+        "BGS-TRACE-651"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "registered_boundary": "Constructs simple nonnative deterministic spectra satisfying circular (C), unit limiting intensity, all strictly subquadratic count moments, and actual exact short trace prefix/determinant/eigenbasis, yet nonpure mixture. No literal dynamics or BGS counterexample.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1592",
+      "state": "proved",
+      "title": "Independent-cell reflectionless arc counterfamily for the circular residual",
+      "source": "mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82854
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 82861
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1584"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "registered_boundary": "Separate independent-cell nonnative construction realizing reflectionless conductor density with real circular residual, unit mean and bounded count moments below two. Not the literal map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1593",
+      "state": "proved",
+      "title": "Complete Green characterization and realization of abstract circular Gibbs weak phases",
+      "source": "mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83187
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83194
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1584",
+        "BGS-TRACE-1585",
+        "BGS-TRACE-1591"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py",
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "registered_boundary": "Necessary and sufficient Green-potential domination for ALL abstract deterministic circular residual weak phases, via a self-contained centered analytic-disc approximation and transformed finite CUE plus deterministic selection. Converse nonnative; actual C open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1594",
+      "state": "proved",
+      "title": "Universal nonnative exact native trace-prefix matching for every Green phase",
+      "source": "mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83518
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83525
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1593",
+        "BGS-TRACE-1591",
+        "BGS-TRACE-651"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "registered_boundary": "Every Green-admissible phase can also satisfy the exact actual logarithmic complex trace prefix, determinant and eigenbasis, with O(1/log N) operator perturbation. No count moment preservation claimed for arbitrary phases, no long native dynamics matched.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1595",
+      "state": "proved",
+      "title": "Single void, neighbor-gap and positive Harnack defect selection",
+      "source": "mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83676
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83683
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1584",
+        "BGS-TRACE-1585",
+        "BGS-TRACE-1591"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py",
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "registered_boundary": "One fixed void upper comparison selects pure sine under line mixture; sharp near-gap criteria and weaker circular neighbor-gap little-o quadratic threshold, plus quantitative Harnack defect and necessary critical integrated tail. Actual native selection tests unproved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1596",
+      "state": "proved",
+      "title": "Critical logarithmic Orlicz and weak tail selection of unit Sine law",
+      "source": "mathematics/fixed-map/circular_beta2_critical_orlicz_selection.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83963
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 83969
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1584",
+        "BGS-TRACE-1595",
+        "BGS-TRACE-1592"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "registered_boundary": "Critical logarithmic Orlicz and general weighted integrated-tail criteria select pure sine under circular C and full intensity; sharpness in log scale via nonnative conductor. No native Orlicz bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1597",
+      "state": "proved",
+      "title": "Log-convolution phase criterion, sharp log-density stability and fixed-window TV",
+      "source": "mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 84249
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 84256
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1593",
+        "BGS-TRACE-1594",
+        "BGS-TRACE-1595"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py",
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "registered_boundary": "Exact log-density convolution and positive-definite criterion equivalent to Green; optimal log variance constant π²/6 times vacuum, fixed-window TV comparable to vacuum/void excess, explicit full-intensity admissible Levy semigroup. Abstract phase law only; actual physical residual open.",
       "closure_condition": null
     }
   ],
@@ -62296,12 +62595,48 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1593"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/circular_beta2_critical_orlicz_selection.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1596"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1585"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1597"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1595"
       ]
     },
     {
@@ -69042,12 +69377,39 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1591"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1511"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1592"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1594"
       ]
     },
     {

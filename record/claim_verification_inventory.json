@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "3f641ef10fe52a96d42a96e7916fc0efcc39ba4b",
+  "source_blob_sha": "b9902215b8d55d32723615462de8464b43d9a4dd",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -52127,6 +52127,261 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1591",
+      "title": "Nonnative circular Gibbs sharpness under full native scalar prefix and subquadratic moments",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Constructs simple nonnative deterministic spectra satisfying circular (C), unit limiting intensity, all strictly subquadratic count moments, and actual exact short trace prefix/determinant/eigenbasis, yet nonpure mixture. No literal dynamics or BGS counterexample.",
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1592",
+      "title": "Independent-cell reflectionless arc counterfamily for the circular residual",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Separate independent-cell nonnative construction realizing reflectionless conductor density with real circular residual, unit mean and bounded count moments below two. Not the literal map.",
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1593",
+      "title": "Complete Green characterization and realization of abstract circular Gibbs weak phases",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Necessary and sufficient Green-potential domination for ALL abstract deterministic circular residual weak phases, via a self-contained centered analytic-disc approximation and transformed finite CUE plus deterministic selection. Converse nonnative; actual C open.",
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py",
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1594",
+      "title": "Universal nonnative exact native trace-prefix matching for every Green phase",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Every Green-admissible phase can also satisfy the exact actual logarithmic complex trace prefix, determinant and eigenbasis, with O(1/log N) operator perturbation. No count moment preservation claimed for arbitrary phases, no long native dynamics matched.",
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1595",
+      "title": "Single void, neighbor-gap and positive Harnack defect selection",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "One fixed void upper comparison selects pure sine under line mixture; sharp near-gap criteria and weaker circular neighbor-gap little-o quadratic threshold, plus quantitative Harnack defect and necessary critical integrated tail. Actual native selection tests unproved.",
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py",
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1596",
+      "title": "Critical logarithmic Orlicz and weak tail selection of unit Sine law",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Critical logarithmic Orlicz and general weighted integrated-tail criteria select pure sine under circular C and full intensity; sharpness in log scale via nonnative conductor. No native Orlicz bound.",
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1597",
+      "title": "Log-convolution phase criterion, sharp log-density stability and fixed-window TV",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact log-density convolution and positive-definite criterion equivalent to Green; optimal log variance constant π²/6 times vacuum, fixed-window TV comparable to vacuum/void excess, explicit full-intensity admissible Levy semigroup. Abstract phase law only; actual physical residual open.",
+      "evidence": [
+        "evidence/research/complete_circular_green_phase/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_finite.py",
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [

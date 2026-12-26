@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1632 registered claims; latest TRACE: BGS-TRACE-1590.**
-Proved at stated scope: 1551; verification pending: 14; conditional: 24; open: 42; refuted: 1.
+**1639 registered claims; latest TRACE: BGS-TRACE-1597.**
+Proved at stated scope: 1558; verification pending: 14; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1597](mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md) | Log-convolution phase criterion, sharp log-density stability and fixed-window TV | proved |
+| [BGS-TRACE-1596](mathematics/fixed-map/circular_beta2_critical_orlicz_selection.md) | Critical logarithmic Orlicz and weak tail selection of unit Sine law | proved |
+| [BGS-TRACE-1595](mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md) | Single void, neighbor-gap and positive Harnack defect selection | proved |
+| [BGS-TRACE-1594](mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md) | Universal nonnative exact native trace-prefix matching for every Green phase | proved |
+| [BGS-TRACE-1593](mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md) | Complete Green characterization and realization of abstract circular Gibbs weak phases | proved |
+| [BGS-TRACE-1592](mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md) | Independent-cell reflectionless arc counterfamily for the circular residual | proved |
+| [BGS-TRACE-1591](mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md) | Nonnative circular Gibbs sharpness under full native scalar prefix and subquadratic moments | proved |
 | [BGS-TRACE-1590](mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md) | Actual integrated full dense deletion free energy and quartic confinement | proved |
 | [BGS-TRACE-1589](mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md) | Native W6 unmarked hard-box compensation and endpoint collapse | proved |
 | [BGS-TRACE-1588](mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md) | Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1584](mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md) | Circular beta-two residual implies a density mixture and vacuum/Jensen selection | proved |
 | [BGS-TRACE-1583](mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | Native exactly balanced adaptive hard area-period masks | proved |
 | [BGS-TRACE-1582](mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md) | Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors | proved |
-| [BGS-TRACE-1581](mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md) | Conditional native compact-clock reduction of circular Gibbs resampling | proved |
-| [BGS-TRACE-1580](mathematics/fixed-map/native_modular_dephasing_short_bridge_separation.md) | Exact modular innovation dephasing and native short bridge separation | proved |
-| [BGS-TRACE-1579](mathematics/fixed-map/native_block_winding_residue_equidistribution.md) | Native block winding residue equidistribution and finite-holonomy obstruction | proved |
-| [BGS-TRACE-1578](mathematics/fixed-map/nonnative_exact_prefix_rare_gap_obstruction.md) | Exact native-prefix preserving nonnative rare-gap obstruction | proved |
-| [BGS-TRACE-1577](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion | proved |
-| [BGS-TRACE-1576](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion | proved |
-| [BGS-TRACE-1575](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Classically expanding non-sine static random-phase unitary ensemble | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
