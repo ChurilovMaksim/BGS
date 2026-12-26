@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1575 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1511.**
-Доказано в заявленном объёме: 1483; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1580 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1516.**
+Доказано в заявленном объёме: 1488; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1516](mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | Exact cyclotomic generator and Floquet-power nonisospectrality | proved |
+| [BGS-TRACE-1515](mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md) | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length | proved |
+| [BGS-TRACE-1514](mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md) | Exponential deletion of far translated four-distinct roots by a native analytic contour | proved |
+| [BGS-TRACE-1513](mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md) | Native full-period relative-propagator dephasing and all-clock bare spectral readout | proved |
+| [BGS-TRACE-1512](mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md) | Actual physical logarithmic track cancellation for arbitrary relative cycle lengths | proved |
 | [BGS-TRACE-1511](mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap | proved |
 | [BGS-TRACE-1510](mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | Actual logarithmic primitive track cancellation for all bounded relative cycle types | proved |
 | [BGS-TRACE-1509](mathematics/fixed-map/native_mixed_log_weyl_unmonitored_p0_overlap.md) | Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-1503](mathematics/fixed-map/native_pointwise_planck_root_field.md) | Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization | proved |
 | [BGS-TRACE-1502](mathematics/fixed-map/native_exact_common_source_single_orbit_localized_compensation.md) | Exact common-source to single-orbit relinking and localized critical signed compensation | proved |
 | [BGS-TRACE-1501](mathematics/fixed-map/native_local_signed_cyclic_gibbs_residual_expansion.md) | Local signed cyclic Gibbs residual expansion preserving logarithmic-gap cancellations | proved |
-| [BGS-TRACE-1500](mathematics/fixed-map/native_critical_unmasked_hard_box_negative_all_orders.md) | Natural unmasked critical hard-box all-orders negative partner sector | proved |
-| [BGS-TRACE-1499](mathematics/fixed-map/native_unit_raw_quantum_close_integer_row_area_coverage.md) | Unit raw quantum-close and aspect-free product coverage by integer area caps | proved |
-| [BGS-TRACE-1498](mathematics/fixed-map/native_nested_transposition_exponential_signed_compensation.md) | Exponential positive mass and forced negative compensation in the same growing true transposition mask | proved |
-| [BGS-TRACE-1497](mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md) | Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation | proved |
-| [BGS-TRACE-1496](mathematics/fixed-map/native_full_translated_root_weyl_sewing.md) | Full translated-root Weyl sewing, exact fourth-moment collision baseline and quantum excursion equivalence | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

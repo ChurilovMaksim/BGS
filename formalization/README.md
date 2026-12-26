@@ -685,3 +685,10 @@ Exact #499 initial-head Lean job 160538311329 completed successfully, including 
 [MixedFejerStochasticFinite.lean](Bgs/MixedFejerStochasticFinite.lean) contains finite positive square-cap inequalities, sparse participation arithmetic, exceptional eigenvalue count from supplied squared mass, and duration budget. Exact-head compilation pending. The finite declarations do not formalize either the physical local analytic Gibbs expansion or the mixed Weyl analytic and operator Fejér bounds.
 
 TRACE-1511 uses the same module only for equal-size pair-bin scalar-floor arithmetic; Haar concentration, second-order freeness and monitored contraction are analytic arguments, not Lean declarations.
+
+
+### All-cycle logarithmic raw coverage, bare dephasing and far translated contours (TRACE-1512–1515)
+
+[LogTrackBareFinite.lean](Bgs/LogTrackBareFinite.lean) contains rational row density and entropy margins and a finite scalar subgroup arithmetic inequality. [FarContourFinite.lean](Bgs/FarContourFinite.lean) contains strip and contour exponent margins, nearest alias and weighted alias threshold inequalities. Exact compilation pending. Neither is a formalization of the full physical orbit, spectral, analytic or asymptotic arguments.
+
+TRACE-1516 uses the same module only for exact rational cubic variance and positive-fraction margins. The BigInt replay independently enumerates the coefficients; the algebraic exterior-power proof is not formalized.

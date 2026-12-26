@@ -40183,6 +40183,140 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1512",
+      "title": "Actual physical logarithmic track cancellation for arbitrary relative cycle lengths",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-1501",
+        "BGS-TRACE-1505",
+        "BGS-TRACE-1507",
+        "BGS-TRACE-1508",
+        "BGS-TRACE-1510"
+      ],
+      "dependency_scope": "Dual independent analytic PASS exact area slope and entropy, conditional stable-row independence, local mixed atom expansion, marker-core support and compatible clipping, bounded touched-row loss, bare pulse telescope and exact slot count. Separate finite entropy and duration steps only.",
+      "evidence": [
+        "evidence/research/native_log_track_all_relative_cycle_row_local_physical_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "At the unchanged physical map, arbitrary relative permutation cycle lengths and k up to order N/log N with minimum duration C log N admit a once-counted bounded selected smooth physical mask whose signed canonical subtotal is o(1), with growing unsigned mass at least exp(c N loglogN/log N). Bare product radial pulses and exact smooth integer-area stable-row Fourier zeros, local finite-shadow analytic corrections and conditional row-local physical sampling preserve the signed gains for untouched rows even when the cycle anchor is touched. Only this specified smooth aperture, not all raw hard close relinkings or the unrestricted residual, is controlled.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/LogTrackBareFinite.lean",
+        "formalization/Bgs/MixedFejerStochasticFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1513",
+      "title": "Native full-period relative-propagator dephasing and all-clock bare spectral readout",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md",
+      "dependencies": [
+        "BGS-TRACE-1463",
+        "BGS-TRACE-1506",
+        "BGS-TRACE-1509"
+      ],
+      "dependency_scope": "Dual independent analytic PASS on exact subgroup order and support, metaplectic fixed point count, finite character Parseval, Fejer uniform arcs, stationary actual all-clock readout, canonical clock residue multiplicity and fidelity inequality. No scalar claim.",
+      "evidence": [
+        "evidence/research/native_full_period_relative_propagator_dephasing_bare_readout/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every nonzero logarithmic clock r, full bare conjugation character weights of relative propagator B_r=U^r M^-r are polynomially small at the literal map, via exact commuting prime-power subgroup Weyl support and mixed entry decay. All-clock normalized native/bare readout is O(1/sqrt(log N)) for density-one bare dates; genuine canonical m~N has mean squared relative fidelity O(1/log N) and optimal common-phase normalized HS distance squared tends to 2 on density one. Joint actual/bare phase interval intensities and centered coarse subgroup readout satisfy quantitative bounds, but exceptional scalar bare dates and scalar canonical V remain uncontrolled.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/LogTrackBareFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1514",
+      "title": "Exponential deletion of far translated four-distinct roots by a native analytic contour",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md",
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-1496",
+        "BGS-TRACE-1504"
+      ],
+      "dependency_scope": "Dual independent analytic PASS exact deck lift and periodicity, complex literal-pin Green and vertical rate bounds, corrected amplitude, Fourier alias weighted distance, absolute tuple count and anisotropic strip rational margins; Lean finite margins only, no analytic contour certificate.",
+      "evidence": [
+        "evidence/research/native_far_bare_parallelogram_four_root_contour_deletion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the full translated four-distinct-root grid of the actual literal fixed pin, the signed subtotal of far centered bare parallelogram residuals |d1|>=0.42 or |d2|>=0.30 is O(exp(-c N)) on the canonical band. Universal-cover analytic root branches, exact magnetic connection phase gradient and deck parity establish periodic grouped coefficients; anisotropic complex strip radii 3.5 and 2.5 allow grid Poisson contour decay whose exponent exceeds the full four-root absolute mass. This removes a genuine part of the unmonitored translated residual, not the near-parallelogram complement or the full scalar fourth moment.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FarContourFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1515",
+      "title": "Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md",
+      "dependencies": [
+        "BGS-TRACE-1505",
+        "BGS-TRACE-1508",
+        "BGS-TRACE-1512"
+      ],
+      "dependency_scope": "Dual independent analytic PASS on unit tiny/large cap partition, full bounded-cycle pulse support, pure-unstable anchor weights and large retained rows, exact shifted raw plateau and unit telescoping, stable interval and mixed density margins, local atom expansion and entropy. Finite arithmetic only in Lean.",
+      "evidence": [
+        "evidence/research/native_log_track_unit_raw_all_skew_all_cycle_coverage/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal original map, the smooth physical envelope with minimum duration C log N and arbitrary relative cycle lengths weights every specified buffered globally-good raw K/sqrt(N)-close single-source relinking pair by exactly one, independent of unstable skew. Tiny normalized positive row caps and smoothly partitioned integer periods preserve row-local signed cancellation; bounded small cycles retain two large rows via invariant soft near-minimum anchor weights and the full difference pulse; exact telescoping and once-counted chronological slot geometry ensure the total weight lies in [0,1]. Its signed canonical weighted subtotal is o(1), with growing unsigned mass. This is coverage, not a separate sign bound for the raw inner set, nor all generic pairs or full V.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/LogTrackBareFinite.lean",
+        "formalization/Bgs/MixedFejerStochasticFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1516",
+      "title": "Exact cyclotomic generator and Floquet-power nonisospectrality",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-008",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005"
+      ],
+      "dependency_scope": "Independent audit PASS exact BigInt enumeration and sparse polynomial support, Ramanujan variance and metric margin, algebraic inverse-basis minors and highest exterior frequency, published Lindemann-Weierstrass applicability; independent exact finite arithmetic replay, no all-power metric claim.",
+      "evidence": [
+        "evidence/research/native_prime_power_galois_projective_nonisospectrality/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_galois_cubic_exact.js"
+      ],
+      "boundary": "For every N=41^n and cyclotomic twist t not ±1, the literal raw generator and its twist are exactly nonisospectral, by an exact sparse rational cubic trace invariant and cyclotomic sparsity. For n>=2 a positive fraction of units gives fixed generator HS separation even with arbitrary unitary conjugation. Using algebraic eigenbasis minors and a highest-frequency exterior trace, Lindemann-Weierstrass excludes projective isospectrality of every nonzero power of the actual nonzero algebraic-time Floquet propagator with its Galois twist, including Heisenberg clocks. This is exact nonidentity, not quantitative propagated separation or a statement of all scalar intensity differences or full V.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/LogTrackBareFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

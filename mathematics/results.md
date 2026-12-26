@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1575 registered claims: 1483 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1580 registered claims: 1488 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1465 claims)
+### TRACE family (1470 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2701,5 +2701,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1509` | **PROVED** | Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion |
 | `BGS-TRACE-1510` | **PROVED** | Actual logarithmic primitive track cancellation for all bounded relative cycle types |
 | `BGS-TRACE-1511` | **PROVED** | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap |
+| `BGS-TRACE-1512` | **PROVED** | Actual physical logarithmic track cancellation for arbitrary relative cycle lengths |
+| `BGS-TRACE-1513` | **PROVED** | Native full-period relative-propagator dephasing and all-clock bare spectral readout |
+| `BGS-TRACE-1514` | **PROVED** | Exponential deletion of far translated four-distinct roots by a native analytic contour |
+| `BGS-TRACE-1515` | **PROVED** | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length |
+| `BGS-TRACE-1516` | **PROVED** | Exact cyclotomic generator and Floquet-power nonisospectrality |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

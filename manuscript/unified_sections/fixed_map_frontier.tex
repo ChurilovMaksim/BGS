@@ -64724,3 +64724,685 @@ Heisenberg-scale information beyond these particular estimates.
 
 \noindent\mbox{BGS-TRACE-1511}.
 \BgsSource{mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md}{Proof and scope}.
+
+
+\subsection{Arbitrary relative cycle lengths in a physical logarithmic-track relinking envelope}\label{arbitrary-relative-cycle-lengths-in-a-physical-logarithmic-track-relinking-envelope}
+
+This theorem combines the exact core-marker geometry, localized analytic finite-shadow packets, and local signed cyclic Gibbs residual expansion. The source is one actual primitive orbit and the target relinks its consecutive arcs. Every arc duration may be only \(C_*\log N\), the number of cuts may reach order \(N/\log N\), and every reduced relative permutation is permitted, without a bound on its cycle lengths. The new ingredient is \textbf{row-local signed integration after the cyclic word expansion}, rather than losing all the cancellation of a long cycle whenever one of its marks is touched. The selected smooth aperture below is narrower than arbitrary raw close relinkings. The resulting signed physical corrected subtotal is \(o(1)\), not a full form-factor assertion.
+
+\subsubsection{1. Source geometry and selected smooth cycle apertures}\label{source-geometry-and-selected-smooth-cycle-apertures}
+
+Keep the native literal zero-character \(F=C_\tau L,\tau=10^{-80}\), \(N=41^n\), unchanged canonical squared-tent band \(5N/4\le m\le7N/4\) and \(N^{-2}\) normalization. Take every integer \(3\le k\le m/D_*\), \(D_*=\lceil C_*\log N\rceil\), every composition \(d_1+\cdots+d_k=m,\ d_i\ge D_*\), fixed source order \(\sigma=(1\,2\,\cdots\,k)\) by chronological labeling, target order any \(k\)-cycle \(\pi\), and relative cut permutation \(\gamma=\pi\sigma^{-1}\) with no fixed points. Use the exact conservative core-word marker predicate of the logarithmic-track theorem, with alternating centered cut words and padded core words separated by free gaps. It gives primitive distinct actual targets, one-to-one matching of track occurrences and one common integer slide in each relative cycle between alternate presentations. Its scales and \(D_*\) will be chosen sufficiently large logarithmic multiples. No global self-goodness subtraction is used.
+
+For length-two relative cycles keep the preceding smooth transposition aperture at \(\delta=N^{-1/2}\): the actual unstable radial pulse \(\psi(\lambda_p v/\delta)-\psi(v/\delta)\) and area weight \(\kappa(A/\delta^2)\), where \(\kappa=1_{[-1,1]}*\kappa_0\) for a fixed sufficiently small smooth compactly supported probability density. Its independent signed mean is \(O(N^{-2-\eta_2})\) and absolute mean \(O(N^{-1})\).
+
+For every relative cycle of length \(q\ge3\), anchor at the least current cyclic label \(p\); arrange its marks in reverse cycle order as \((u_i,s_i)\), \(0\le i\le r=q-1\), in the normalized true product chart of that anchor, with \(u_0=s_0=0\). Use fixed scales \[
+             \widetilde\delta=N^{-48/100},\qquad S=N^{-49/100}.
+\] The actual structural conjugacy \(\chi\) with the bare map \(L\) maps the true stable/unstable foliations to the bare stable/unstable foliations in inverse, with the established bi-Hölder exponent \(0.98\) for this near-bare map. Let \(\widetilde u_i\) be the bare unstable coordinate difference from \(\chi^{-1}(p)\) to the bare local stable leaf of \(\chi^{-1}(p_i)\). In the true chart it depends only on \(u_i\). Equivalently evaluate the conjugacy difference on the unstable axis \(s=0\). Consistent local lifts give this bare scalar difference, and synchronized application of \(F\) multiplies the differences of nearby marks by the fixed positive bare unstable eigenvalue \(\lambda\).
+
+Let \(g\) be a fixed smooth nonincreasing function on \([0,\infty)\), equal to one through 1 and zero from 2 onward. The bare radial pulse at a cycle presentation is \[
+     \mathcal P(\widetilde{\mathbf u})=
+        \prod_{i=1}^{r}g(|\widetilde u_i|/\widetilde\delta)
+          -\prod_{i=1}^{r}g(\lambda|\widetilde u_i|/\widetilde\delta)
+                     \ \in[0,1].
+                                                               \tag{1}
+\] It is a difference of two products of pure-unstable one-mark gates, not a jointly evaluated hard max or arbitrary ratio selection. Multiply by smooth local chart cutoffs at every non-anchor mark, valued in \([0,1]\), supported in a fixed small product patch and equal to one on a uniform smaller patch. On the first product's support the actual unstable span is at most \(C\widetilde\delta^{0.98}\le C U\), where \(U=N^{-47/100}\). All exact row caps below have stable width at most \(C_\vartheta S\); hence these chart cutoffs equal one on their intended physical support. They only provide fixed-chart extensions when evaluating local factors elsewhere.
+
+For each non-anchor row \(i\), let \[
+ v_i=|u_i-u_{i-1}|,\qquad
+ A_i=\int_{u_{i-1}}^{u_i}\int_0^{s_i} q_p(v,s)\,ds\,dv,\qquad
+ z_i=NS v_i .
+\] Choose a fixed small \(\vartheta>0\). Let \(\eta(z)\) be a smooth cutoff, zero for \(z\le\vartheta\), one for \(z\ge2\vartheta\), valued in \([0,1]\). For \(z>\vartheta\) choose a smooth nonnegative partition \(w_\ell(z)\) over positive integers \(\ell\ge1\), with sum one and \(w_\ell(z)\ne0\) only when \(\ell\le C_\vartheta z\) and \(|z-\ell|\le C\). Such a partition is obtained by normalized fixed translates of a compact bump positive on \([-1,1]\), including the \(\ell=1\) range near \(\vartheta\). Its derivatives of each fixed order are uniformly bounded on this range. Use the row cap \[
+                  B_i(A_i,z_i)=
+             \eta(z_i)\sum_{\ell\ge1} w_\ell(z_i)
+                                      \kappa(N A_i/\ell).
+                                                               \tag{2}
+\] Each summand has an exact integer phase width. This is a smooth bounded aperture \(0\le B_i\le1\); on its support \(v_i\ge\vartheta/(NS)>0\) and \(|s_i|\le C_\vartheta S\) by the true positive area slope. The complete aperture of a cycle of length \(q\ge3\) is (1) times the product of its \(r\) row caps (2) and the chart cutoffs. The dependence of each row weight is on the anchor and two adjoining cut marks only. The row cap smoothness avoids hard cutoff losses. This selection is not asserted to cover every extremely tiny row gap at logarithmic tracks.
+
+All seam jumps of the resulting target pseudo-word are \(O(U+S)=O(N^{-0.47})\), regardless of \(q\), since for each cycle all marks are in a common shrinking chart at an admitted presentation. The true periodic shadow is primitive and distinct from the source by the exact core-marker argument, independent of how many such cycles there are.
+
+\subsubsection{Geometric bounded weight even when intermediate slides do not share one chart}\label{geometric-bounded-weight-even-when-intermediate-slides-do-not-share-one-chart}
+
+The duplicate marker theorem identifies the same track occurrences, offsets and relative cycles, with a single common integer slide in each relative cycle. For a cycle \(q\ge3\), every pair of its neighboring seam marks stays physically \(O(U+S)\)-close throughout such a slide by the old/new target forecast comparison. Their full local bare conjugacy differences are therefore well-defined and small, evolving by \(L\) at each synchronized advance. Indeed by uniform continuity choose the local chart/tolerance sufficiently small that both the successive local bare lift differences and their images by one bare step are inside the unique short-lift range. Their successive local differences then are exactly related by \(L\), without a lattice ambiguity. At the two admitted endpoint presentations the whole cluster lies in a genuine common chart. The direct bare difference from the chosen anchor to any mark equals the sum of neighboring local differences along the reverse cyclic path in each endpoint chart, since every edge and both endpoints are in that same small chart. Thus those endpoint direct bare differences are related by exactly \(L^\Delta\), for the common slide \(\Delta\), even if the whole cluster does not fit one chart at an intermediate date. Their unstable components scale by \(\lambda^\Delta\).
+
+Fix the cyclic label slot and its anchor. For any collection of admitted presentations of that same pair, their bare pulse values (1) therefore lie on the nonnegative telescoping sequence \(G(\lambda^\ell\widetilde{\mathbf u})-G(\lambda^{\ell+1}\widetilde{\mathbf u})\), whose sum over all integer \(\ell\) is at most one. Every other aperture factor is at most one and can only reduce the sum. The usual transposition radial pulse has the same at-most-one property at its own two-mark slide. Thus the product of cycle weights summed over any admitted simultaneous slides is at most one per cyclic slot. The core-good predicate and duration restrictions only remove presentations. Including the established weight \(1/k\) for the \(k\) cyclic label slots and the \(m^2\) independent rooted rotations gives a bounded mask in \([0,1]\) on the true ordered pair space. This uses no chaining of \(q\) physical distances, and allows \(q\) as large as \(k=O(N/\log N)\).
+
+\subsubsection{2. Exact row-local isolated factors and independent conditional signed gain}\label{exact-row-local-isolated-factors-and-independent-conditional-signed-gain}
+
+For actual mark coordinates in the common normalized chart, the exact isolated relative cycle phase (including direct reference seam-chord polygon holonomy) is \(\pm\sum_{i=1}^r A_i\). Its half-density relative to the product \textbf{physical area} of its cut marks is \[
+          \prod_{i=1}^{r}
+            \sqrt{\frac{q_p(u_{i-1},s_i)}{q_p(u_i,s_i)}} .
+\] Both statements follow from the exact seam ribbon and tangent-ratio identities, with anchor row \(s_0=0\) and axis density one. The corrected feedback leaf-tail telescope supplies factors \[
+         \exp\big([T_{b_\infty}(u_{i-1},s_i)
+                               -T_{b_\infty}(u_i,s_i)]/N\big)
+\] in the same rows, plus a pure-unstable unit-modulus factor for the anchor row. Thus its ideal isolated coefficient multiplied by the aperture splits, after expanding (1) into its two real pulse terms, into local factors:
+
+\begin{itemize}
+\tightlist
+\item
+  one row factor per non-anchor mark, combining the displayed relative half-density, the true phase \(e(\pm NA_i)\), its exact corrected feedback factor and (2);
+\item
+  one bare pure-unstable gate (with its harmless fixed chart cutoff) per non-anchor mark, the same choice of dilation 1 or \(\lambda\) on all of them;
+\item
+  a pure-unstable anchor feedback factor of modulus one.
+\end{itemize}
+
+A row factor involves only its anchor and two adjacent marks; each gate involves only its anchor and one mark. Outside the fixed chart extend each local factor by a smooth chart cutoff when necessary. In the actual intended aperture these cutoffs equal one. When the preceding mark's chart membership is included in a row factor, its cutoff equals one on the preceding mark's own intact stable-area cap; this does not change any good conditional row integral. All these local factors are uniformly bounded and jointly Hölder with polynomial \(N\)-norms and a fixed positive exponent: the true normalized charts and leaf-tail potentials are uniformly Hölder, the bare local inverse conjugacy is uniformly Hölder, and all smooth cap/gate inverse scales are polynomial. The sum in (2) ranges only over polynomially many integers within the local chart; it has uniform local overlap and polynomial derivatives. Its support stays away from zero gap. No global minimum-gap or ratio-anchor function enters these factors.
+
+At fixed anchor \(p\) and all raw unstable labels, consider a row \(i\) whose own and preceding mark lie in their exact gates. Then both \(|u_i|,|u_{i-1}|\le CU\) (the anchor label is zero). The exact row cap restricts \(|s_i|\le C_\vartheta S\). The actual mixed-corner log-density estimate at exponent \(1/2\) yields here \[
+             q_p(u,s)=1+O(U^{1/2}S+US^{1/2}+US)
+                          =1+O(N^{-143/200}).
+\] The row relative feedback exponent is \(O(U^\beta/N)\), a smaller error. In the exact monotone area coordinate the physical mark measure and row half-density give \(v_i^{-1}(1+O(N^{-143/200}))\,dA_i\). For each integer \(\ell\) in (2), \(\int\kappa(NA_i/\ell)e(\varepsilon N A_i)\,dA_i=0\), by the smooth convolution's integer Fourier zero. The \(z_i,w_\ell,\eta\) quantities depend only on the fixed unstable labels. Hence integration of this complete row against its true stable mark variable gives modulus at most \[
+                              C S N^{-143/200}.
+\] Every gate's chart cutoff involving this stable variable is one on its row support, as is the next row's predecessor chart cutoff when that next row is intact. All other exact row factors depend on this mark at most through its pure-unstable label. Thus exact independent conditional integration of every such row is valid, including the feedback. Finally its raw unstable variable ranges over width \(O(U)\) by its exact gate. Its combined stable and unstable cost is at most \[
+                      C US N^{-143/200}
+                             \le C N^{-1-a},\qquad a=13/20 .
+                                                               \tag{3}
+\] This numerical choice is conservative: \(47/100+49/100+143/200=1.675>1+a\). The signs of the raw differences do not enter this bound, because the exact monotone stable inverse uses their modulus. No product of independent \textbf{orbit phases} is assumed here; this is a conditional area integral to be used inside the exact symbolic residual expansion.
+
+\subsubsection{Partial contamination bound}\label{partial-contamination-bound}
+
+It is important that (3) is a per-row gain, not a per-cycle gain lost upon touching one mark. To make this precise, consider a product of the exact local isolated factors with an additional bounded function of some specified cut marks, possibly including all their symbolic words. Some local factors may also be replaced by bounded defects depending on their own finitely many variables. For cycles of length at least three, condition on their anchor marks (free or previously specified) and on all marks touched by such defects or additional functions. Leave both marks of every untouched transposition free until its joint two-mark signed area average is taken. The anchors are base variables: conditioning on the anchor of a cycle does \textbf{not} prevent integrating its other marks against physical area, and the bound (3) is uniform in its value. Declare as bad the rows of touched non-anchor marks and their immediate successors; also declare a row bad if its own Row factor or own gate was replaced, and its successor where necessary for chart membership. This costs at most a fixed number of bad rows per touched non-anchor mark or local factor. A local factor always involves at most the anchor and two adjoining marks; the anchor alone never adds \(q\) bad rows.
+
+Freeze also the physical marks of these newly bad rows. For every remaining good row, its own stable variable appears only in its own exact row factor among the remaining nonconstant factors: its own gate and the next row's predecessor chart cutoff, when present, are identically independent of it on the row support as noted above; its occurrence in the next row phase or density is only through \(u_i\). If its preceding mark was touched, this row would have been declared bad; if that preceding row is bad for another reason but its exact gate is retained, the preceding mark is fixed and its retained gate still ensures \(|u_{i-1}|\le CU\) in any nonzero integrand. Exact chart membership is consequently guaranteed whenever the row can contribute. A factor whose endpoint is outside its fixed local chart is zero; if such a factor was replaced by a defect its involved rows have already been declared bad. Thus all good rows can be integrated first in their independent stable variables at fixed unstable labels, giving the uniform bound preceding (3), and then absolutely in their unstable labels with width \(O(U)\). Their gain (3) is unaffected by any fixed base or touched data. Bad marks can be integrated against their total area mass one (or left fixed in a merged-word group), spending only a fixed bounded factor for each exact local factor made wholly absolute. The identical argument for good transposition groups uses their independent two-mark signed mean; if either mark or its cycle factor is touched, declare that transposition bad and spend its whole independent gain.
+
+For later entropy comparison set reference cost \(B_{\rm row}=N^{-1-a'}\) for each non-anchor row of a \(q\ge3\) cycle, with \(1/2<a'<a\) (for instance \(a'=3/5\)), absorbing its fixed constants for large \(N\). Set reference cost \(B_2=N^{-2-\eta_2'}\) for each transposition, with a reduced \(\eta_2'>0\). The above argument bounds the conditional signed area integral by the product of all reference costs, times a fixed-power loss \(N^{D_0}\) per finitely touched row or bad transposition and fixed factors per cycle or local defect. There is no loss proportional to \(q\) merely from touching its anchor.
+
+\subsubsection{3. Exact finite-shadow corrections remain local}\label{exact-finite-shadow-corrections-remain-local}
+
+Use the analytic localized packet recurrence of the preceding physical logarithmic-track theorem. Its horizontal, cyclic slope and vertical relative equations and exact per-date ribbon/log multiplier/feedback packet identities did not assume a transposition permutation. Here the reference seam's direct chord product is retained exactly in the isolated row formula of Section 2; consequently it cancels in comparing two finite-sewing extensions and introduces no correction norm loss. All actual seam displacements are \(O(U+S)\), as established above.
+
+For precision, the estimates of that theorem with \(N\delta^2=1\) now allow a fixed polynomial factor \(N^{D_1}\) wherever the ribbon phase is multiplied by \(N\): the sup shadow size is \(O(U+S)\), the real and complex near-seam action defect cost is \(O(N(U+S)^2)\), still a fixed power of \(N\). The actual relative Green, slope and vertical contractions and their exponential locality have unchanged rates. At any date their locality difference bound for the ribbon is \(C N(U+S)^2 e^{-c\,\mathrm{dist}}\); log expansion and feedback have smaller polynomial losses. Packet summation is still geometric in the distance from its nearest seam. Taking base window \(R_0=C_0\log N\) sufficiently large and all track gaps at least \(D_*\gg R_0\), the differences between extended logarithmic packets are exponentially small in their relevant cutoff radius even after this fixed polynomial. Their exponentiated \textbf{differences} are small; no complex exponential of the entire \(O(N(U+S)^2)\) action packet is bounded by an absolute constant or used in the correction expansion.
+
+Use the same finite local packet \(L_j^{(0)}\), radius \(R_0\) about seam \(j\), \(n\)-neighbor packet extensions \(L_j^{(n)}\), and their correction functions \(H_{j,n}=e^{L_j^{(n)}-L_j^{(0)}}-e^{L_j^{(n-1)}-L_j^{(0)}}\). The estimates are \(N^{D_1}Ce^{-c R_0}\) for \(n=1\) and \(N^{D_1}Ce^{-c nD_*}\) for \(n\ge2\), with the same analytic localization in \(O(n)\) whole source arc blocks. The actual ideal isolated packet at a seam, \(L_j^{\rm iso}\), is a uniformly Hölder local function of its two cut marks with polynomial norms, by the true bracket/ribbon tail comparison. The additional base correction \[
+                            D_j=e^{L_j^{(0)}-L_j^{\rm iso}}-1
+\] is likewise such a two-mark local function and has sup at most \(N^{D_1}Ce^{-cR_0}\). The reference direct chord holonomy is common to the ideal and finite factors and cancels in these corrections. Thus the actual coefficient is the product of the exact ideal isolated factors of Section 2, the local factors \((1+D_j)\), and \(\prod_j(1+\sum_{n\ge1}H_{j,n})\), with only the same globally exponential periodic determinant corrections as before.
+
+The analytic mixed block-resolution estimates for \(H_{j,n}\) from the short-track theorem apply, on a complex block sup-norm radius chosen to be a sufficiently small fixed multiple of \(U+S\) (or a weaker polynomial radius). Small seam displacements remain in the uniform analytic domain; the exact localized differences above remain small there. Cauchy finite differences in independently padded source arc blocks give product resolution costs, with only polynomial extra inverse radii. Domain compatibility with cutoff supports is as before: every nonzero aperture factor either is evaluated exactly inside its shrinking local chart or has an exponentially precise representative of such an evaluation; all included seam endpoint arc words overlap their cut words in compatible merged blocks. Thus all corresponding actual/replaced endpoint data have the required small seam errors. Correction functions may be clipped to zero outside an enlarged admissible real domain; no nonzero term uses that clip in its mixed analytic difference. The local \(D_j\) uses the Hölder finite-difference estimate with just two marks, retaining a power of its exponentially small base sup as well as a positive power of each nonzero padding precision (take the minimum of these bounds and then their geometric mean). It can be extended by a smooth cutoff, equal to one throughout the enlarged admitted seam region and zero outside a fixed slightly larger radius \(C(U+S)\); the same exponential sup and polynomial Hölder constants then hold globally. All nonzero aperture terms evaluate it where this cutoff is one.
+
+The exact isolated row, gate, anchor and transposition factors have at most three mark arguments (two for transposition). Apply their multilevel cut-word resolution separately, not to an entire growing cycle. Mixed finite differences in at most three mark resolutions are bounded by the minimum of the individual Hölder errors and hence by a product of fixed positive powers of their errors. Each factor's norm is polynomial in \(N\); with sufficiently large fixed padding constants all positive base resolution levels have arbitrary fixed negative-power loss per level. This proves an exact locally supported expansion of the continuous isolated factors, with a fixed arity even when a cycle has length comparable to \(N/\log N\). For a cycle pulse expand its difference into the two products first; each product has only local mark gates as specified above. The number of base factors over the entire construction is \(O(k)\); the at most two pulse choices per cycle cost only a fixed geometric factor.
+
+\subsubsection{4. Local residual expansion with individual-row contamination}\label{local-residual-expansion-with-individual-row-contamination}
+
+For each term from the finite correction and multiresolution expansions, choose word intervals of the used arc and cut levels, merge them with touched initial cut/core words and with every gap shorter than a fixed separating guard \(g=C_g\log N\), as in the actual logarithmic-track theorem. The base initial gaps are at least \(2g\). If a local correction of target neighbor order \(n\) has individually padded source arc levels \(p_a\), it touches at most \(C(n+ \sum_{p_a>0}(1+p_a))\) initial cut blocks. A base local factor of arity at most three with nonzero cut levels similarly touches only \(C\sum(1+p)\) initial cut blocks. This is the same geometric interval count: each padded word intersects \(O(1+p)\) source arcs as their durations are at least \(D_*\), and merging stops at the remaining guards. Stationary core words may all be grouped together despite their nonlocal logical predicate. The touched cut words, merged words and core words are considered fixed in the following atom expansion.
+
+Apply the exact local periodic symbolic Gibbs residual expansion to the resulting separated blocks. For each residual set, the coefficient depends on at most twice as many word indices as its residual choices, and is bounded by the corresponding product \(Cq_0^{g}\) per residual. If a touched word block is a previously merged block its cut marks are already counted; otherwise it is a single untouched cut or core word. Thus residual choices touch at most a fixed number of additional individual cut marks each. Condition on all touched/core/merged word variables. Every other cut word has its independent stationary word mass in that expansion term.
+
+For each of those independent cut words, introduce an independent stationary physical area sample conditional on its word, using the genuine coding. At touched cut positions use the corresponding fixed representatives. Replace each remaining level-zero local base factor evaluated at its cut-word representatives by its exact continuous factor at these mark samples plus the difference. On each word the latter has sup at most \(N^{-B_1}\), for an arbitrarily large fixed \(B_1\) by choosing the initial cut radius sufficiently large; it depends only on that local factor's at most three mark variables and their words. Expanding these differences is a second local finite expansion, not a global approximation of a long growing product. Its defects touch only a bounded number of marks. After conditioning on all such extra touched marks and on anchors of cycles of length at least three, every other unaffected cut sample has the independent physical area marginal: no remaining residual, core, local-resolution or replacement factor depends on its word. This exact use of independent stationary word integration is justified by the local periodic atom identity; no assumption of independence on actual source trajectories is made. Compatible representatives of shared merged source intervals give the same enlarged-small-seam domain for the analytic correction finite differences as in the preceding short-track theorem. Nonzero gates and row masks ensure all involved representative marks lie close in their appropriate cycle chart; any tiny representative substitutions stay inside its enlarged analytic domain.
+
+Now apply the partial contamination bound of Section 2: in each \(q\ge3\) cycle the untouched rows retain their conditional signed stable integrals even if other rows of that same cycle, or its anchor, are touched. This uses the exact continuous local factors, not their potentially stable-dependent word representatives; every such difference has already been expanded as a local defect. The row coordinates remain conditional on a common anchor \(p\), so conditioning its mark causes no loss of neighboring row cancellations. For transpositions use the unchanged exact independent two-mark estimate when untouched. All other factors are bounded absolutely.
+
+Let \(B_{\rm tot}\) be the product of the reference row costs \(B_{\rm row}\) and transposition costs \(B_2\). The preceding estimate gives \(B_{\rm tot}\) times a fixed polynomial loss per touched individual mark, local factor or residual block, fixed constants per base factor, and the corresponding small defect/residual norms. The residual term with globally small relative atom error \(e^{-c K'g}\), where \(K'\) is the resulting number of marked separated blocks, is also harmless: at worst losing all remaining untouched cuts costs at most \(N^{D_2 K'}\) for a fixed \(D_2\), since each untouched cut occupies its own block; previously merged/touched cuts are already paid by their defects. Choose \(g\) sufficiently large logarithmic multiple to absorb this factor. If fewer than two blocks remain, all but at most one cut are already touched and the trivial positive periodic total estimate applies, charging that last possible mark in the same fixed loss. This avoids applying a global approximation error against an exponential unsigned family.
+
+Every extra replacement difference touches only boundedly many marks and costs an arbitrarily high fixed power \(N^{-B_1}\). Every base nonzero resolution level touches \(O(1+p)\) marks with arbitrarily high fixed power per such level. Every analytic seam correction of order \(n\) and arc padding levels \(p_a\) touches \(O(n+\sum_{p_a>0}(1+p_a))\) initial cuts, and its mixed-difference cost is an arbitrarily high fixed power per this score by choosing \(R_0,D_*\) and the resolution constants as in the preceding proof (the extra polynomial ribbon norm is absorbed). The base corrections \(D_j\) cost the same with a fixed two-mark support. The local residual factors can likewise pay their bounded polynomial losses at sufficiently large \(g=C_g\log N\). Thus the exact sums over all choices of local defects, all cylinder levels, correction neighbor orders and residual runs give a bounded factor \(1+o(1)\) after the touched losses, uniformly even for \(k=O(N/\log N)\). For example each local positive-level resolution can be paid by \(N^{-2}\) after its touched losses, each correction neighbor order by \(N^{-2n}\), and every residual by \(N^{-2}\); there are only \(O(k)\) possible originating factors. All sums are absolutely convergent with these bounds. This is a row-level use of the local periodic expansion, not the earlier whole-cycle grouping that would lose \(q\) row gains when one mark is touched.
+
+Consequently the complete leading corrected symbolic signed sum per fixed schedule is bounded by \(C^k B_{\rm tot}\). This includes the arbitrary positive core-good predicate as one group of touched/noninteracting core words; no global self-good exclusion or first-bad subtraction is used.
+
+\subsubsection{5. Duration entropy, actual physical correction and conclusion}\label{duration-entropy-actual-physical-correction-and-conclusion}
+
+For any relative cycle length \(q\ge3\) its contribution to \(B_{\rm tot}\) is \(N^{-(1+a')(q-1)}\), so after the temporal \(N^q\) entropy its power is \(1-a'(q-1)\le-\eta_3 q\) for some fixed \(\eta_3>0\), because \(a'>1/2\). Transpositions have the fixed \(N^{-2-\eta_2'}\) factor. Thus for arbitrary reduced relative cycle lengths their product is bounded by \(N^{-k-\eta k}\) with fixed \(\eta>0\), apart from fixed geometric constants per mark. The exact composition/permutation count is still at most \(m^{k-1}\), and the \(m^2w/(kN^2)\) rooted-slot factor and \(O(N)\) clocks cancel the residual \(N^{-1}\). Hence the full weighted signed subtotal is bounded by \[
+                    C\sum_{k\ge3}\frac{(C'N^{-\eta})^k}{k}
+                                     +O(e^{-c m})=o(1).
+\] The indicated global exponential error is the same physical coding-boundary and exact periodic determinant/vertical correction of the preceding logarithmic-track proof: the actual complete test sup is at most \(C^k\) for true aperture roots, all exact coefficient magnitudes bounded by their positive source weight times fixed seam factors, and the number of schedules has logarithm \(O(k\log m)\le C m/C_*\). The sufficiently large fixed minimum-duration constant makes this error exponentially small after summing all schedules. If coding multiplicity occurs, use the same canonical coding convention and account for the exponentially small boundary weight. There is no use of a global polynomial shadow or cylinder error multiplied by an exponential unsigned count.
+
+The actual transposition-only subfamily of the preceding logarithmic theorem is retained unchanged: its smooth radial /area selection, core-good mask, slot counting and positive source lower all coincide. Its unsigned lower \(\exp(c N\log\log N/\log N)\) therefore persists in this entire selected family, with no different-type duplicate since the marker geometry identifies the actual relative permutation cycles. The complete corrected energy comparison transfers deleting the present weighted mask to literal \(V_N+o(1)\).
+
+This proves a signed physical selected envelope for every relative cycle length at logarithmic minimum track duration, including unbounded cycle sizes and numbers of encounters. It uses exact conditional row cancellation only on the stated smooth bare-gated, integer-area apertures for \(q\ge3\); it is not unit coverage of all arbitrary raw close pairs at these short durations, and not a statement about pairs without the long-track reordering representation. The unrestricted residual, the translated four-distinct-root moment and the full canonical limit remain unresolved.
+\noindent\mbox{BGS-TRACE-1512}.
+\BgsSource{mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md}{Proof and scope}.
+
+
+\subsection{Full bare-period dephasing of relative propagators and long-time arithmetic fidelity}
+
+Let \(U=U_N=e^{iN\tau A_N}M_N\) denote the literal zero-characteristic propagator, \(N=41^n\), and write \(M=M_N\), \(T=5N/41\). Throughout, \(\operatorname{tr}_N=N^{-1}\operatorname{Tr}\), \(\langle X,Y\rangle_N=\operatorname{tr}_N(X^*Y)\), and \(Q=\operatorname{Ad} U\). The periodic raw Weyl operators \(D_u\), \(u\in(\mathbb Z/N\mathbb Z)^2\), are an orthonormal basis for this matrix Hilbert space; \(D_u^*=D_{-u}\) and \(\operatorname{Ad}M(D_u)=D_{Cu}\) with exact arithmetic covariance.
+
+\begin{theorem}
+There are positive constants \(c,d,C\) such that, with \(H_N=\lfloor c\log N\rfloor\) and \(B_r=U^rM^{-r}\), the exact spectral projections \(\Pi_\zeta\) of \(\operatorname{Ad}M\), \(\zeta^T=1\), satisfy
+\[
+ \sup_{\substack{\zeta^T=1\\1\le |r|\le H_N}}
+       \|\Pi_\zeta B_r\|_{2,N}^2\le C N^{-d}.
+\]
+There are sets \(G_N\subset\{0,\ldots,T-1\}\) with
+\[
+  \frac{\# G_N^c}{T}\le C H_N N^{-d/2}
+\]
+such that, simultaneously for every \(l\in G_N\), every integer \(m\), and every angular arc \(I\) of length at most \(H_N^{-1}\),
+\[
+ \left|\operatorname{tr}_N(M^{-l} U^m)\right|
+       \le \frac{C}{\sqrt{\log N}},
+ \qquad
+ \|E_Q(I)M^l\|_{2,N}^2\le\frac{C}{\log N}.
+\]
+Here \(E_Q\) denotes the spectral resolution of \(Q\). In particular, if \(u_i\) is any Floquet eigenbasis with eigenangles \(\theta_i\), and \(P_\eta\) are the distinct bare eigenphase projectors, then
+\[
+ \sup_{|I|\le H_N^{-1}}\frac1N
+    \sum_{\theta_i-\theta_j\in I}\sum_\eta
+             |\langle u_i,P_\eta u_j\rangle|^2
+       \le \frac{C}{\log N}.
+\]
+This estimate concerns the complete positive intensity, including all eigenphase multiplicities.
+\end{theorem}
+
+\begin{proof}
+\emph{Arithmetic subgroup.}
+The integer cat \(C\) has characteristic polynomial \(x^2-6x+1\);
+\(C^5=I+41D_1\) with \(D_1\) invertible modulo \(41\). The established arithmetic lifting law gives \(C^{5j}-I=41^{1+v_{41}(j)}D_j\), \(D_j\) invertible modulo \(41\). Also \(\operatorname{Ad}M^T=I\) exactly on the Weyl basis. By the logarithmic-clock mixed-Weyl estimate, for fixed \(\gamma,c>0\) and \(0<\kappa<1/2\),
+\[
+ |\langle D_u,Q^rD_v\rangle_N|\le C N^{-\gamma}
+ \quad
+ (1\le |r|\le H_N,\ \max(|u|,|v|)\ge N^\kappa),
+\]
+where the label norm is the centered residue length. Ordinary and raw Weyl gauges differ only by unit scalars.
+
+Put \(p=41\), \(d=\min(\gamma/4,1/8)\),
+\(q=p^{\lfloor dn\rfloor}\), \(a=N/q\), \(s=T/q\), and \(R=M^s\).
+For all sufficiently large \(n\), \(q\mid a\), and
+\[
+ C^s=I+aB\pmod N,\qquad
+ C^{st}=I+atB\pmod N,\qquad p\nmid\det B .
+\]
+The second identity follows since \(a^2=0\bmod N\).
+Each \(R^t\) commutes exactly with all \(D_{qv}\). The Weyl commutation relation and its nondegenerate pairing give that the commutant of these operators consists exactly of matrices supported in the Weyl subgroup
+\[
+ \mathcal L=a(\mathbb Z/N\mathbb Z)^2,\qquad \#\mathcal L=q^2.
+\]
+Indeed a label \(u\) pairs to zero modulo \(N\) with all \(qv\) precisely when its two coordinates are divisible by \(a\).
+In particular \(R^t\) has support in \(\mathcal L\) and its Weyl coefficient \(\ell^1\) norm is at most \(q\), since its normalized Hilbert--Schmidt norm equals one. The subgroup \(\mathcal L\) is invariant under \(C^{\pm1}\), and every nonzero centered \(\mathcal L\)-label has length at least \(a\).
+
+For matrices \(X,Y\) supported in \(\mathcal L\), the mixed estimate and Cauchy--Schwarz give
+\begin{equation}\label{eq:bare-relative-sparse-mixing}
+ \left|\langle X,Q^r Y\rangle_N
+   -\overline{\operatorname{tr}_N X}\operatorname{tr}_NY\right|
+ \le Cq^2N^{-\gamma}\|X\|_{2,N}\|Y\|_{2,N},
+ \qquad 1\le |r|\le H_N .
+\end{equation}
+The pair of zero Weyl labels contributes the displayed scalar product exactly. Every other pair has a nonzero label of length at least \(a\ge N^\kappa\); each coefficient sum is bounded by \(q\) times the corresponding normalized Hilbert--Schmidt norm.
+
+\emph{Full relative-propagator character projection.}
+By cyclicity and the support invariance,
+\[
+ \operatorname{tr}_N(B_r^*X^*B_rY)
+ =\operatorname{tr}_N\!\left(U^{-r}X^*U^r
+               \operatorname{Ad}(M^{-r})(Y)\right).
+\]
+Consequently \eqref{eq:bare-relative-sparse-mixing} bounds the difference of this expression from
+\(\overline{\operatorname{tr}_N X}\operatorname{tr}_NY\)
+by the same right side. Taking \(X=Y=R^{-t}\) proves
+\begin{equation}\label{eq:bare-relative-subgroup-echo}
+ \left|\langle B_r,\operatorname{Ad}R^t B_r\rangle_N
+                 -|\operatorname{tr}_NR^t|^2\right|
+          \le Cq^2N^{-\gamma}.
+\end{equation}
+The identity \(\operatorname{Tr}(\operatorname{Ad}V)=|\operatorname{Tr}V|^2\), applied to the exact Weyl permutation, gives
+\[
+ |\operatorname{tr}_NR^t|^2
+   = \left(\frac{\gcd(t,q)}q\right)^2 .
+\]
+In fact \(atBu=0\bmod N\) is equivalent to \(tu=0\bmod q\), because \(B\) is invertible modulo \(q\). In each coordinate there are \(\gcd(t,q)\) solutions modulo \(q\) with \(a\) lifts per solution. Including the zero date,
+\[
+ \frac1q\sum_{t=0}^{q-1}\left(\frac{\gcd(t,q)}q\right)^2
+    =\frac{1+p^{-1}(1-q^{-1})}{q}\le\frac2q .
+\]
+For \(q=p^k\) this follows by counting \(p^{k-j}-p^{k-j-1}\) dates of valuation \(j<k\).
+
+The range of the full bare character projection \(\Pi_\zeta\) is contained in the subgroup character space of \(\operatorname{Ad} R\) with character \(\chi=\zeta^s\). Its exact orthogonal projection is \(q^{-1}\sum_{t=0}^{q-1}\chi^{-t}\operatorname{Ad}R^t\); hence \eqref{eq:bare-relative-subgroup-echo} yields
+\[
+ w_{r,\zeta}:=\|\Pi_\zeta B_r\|_{2,N}^2
+       \le 2q^{-1}+Cq^2N^{-\gamma}\le C N^{-d}.
+\]
+Here the subgroup projection quadratic form is real nonnegative, and the bound uses the triangle inequality. The estimate holds simultaneously over the entire bare period and the full signed nonzero logarithmic clock range.
+
+\emph{Long-time bare readout.}
+Set \(c_l(r)=\langle M^l,Q^r M^l\rangle_N\). Cyclicity gives
+\[
+ c_l(r)=\overline{\langle B_r,\operatorname{Ad}M^l B_r\rangle_N}.
+\]
+Indeed the unconjugated expression is
+\(\operatorname{tr}_N(U^{-r}M^l U^r M^{-l})\), whose conjugate becomes \(c_l(r)\) on cycling. The character expansion has the weights \(w_{r,\zeta}\ge0\), summing to one. Finite Parseval therefore proves
+\[
+ \frac1T\sum_{l=0}^{T-1}|c_l(r)|^2
+      =\sum_{\zeta^T=1} w_{r,\zeta}^2\le C N^{-d}.
+\]
+Let \(G_N\) consist of all \(l\) such that \(|c_l(r)|\le N^{-d/4}\) for all \(1\le r\le H_N\). Markov's inequality and the union bound give the claimed exceptional fraction; negative dates follow by conjugation.
+
+For \(I\) centered at \(\theta\) and of radian length at most \(H_N^{-1}\), the positive normalized Fej\'er multiplier
+\[
+ {\mathcal F}_{H_N,\theta}(Q)=
+ \frac1{H_N^2}\left(\sum_{j=0}^{H_N-1}e^{-ij\theta}Q^j\right)^*
+ \left(\sum_{j=0}^{H_N-1}e^{-ij\theta}Q^j\right)
+\]
+is bounded below on \(I\) by an absolute positive constant.
+For \(l\in G_N\) the zero-date coefficient is \(H_N^{-1}\), and the sum of absolute nonzero coefficients is at most one. Thus
+\[
+ \|E_Q(I)M^l\|_{2,N}^2
+ \le C\langle M^l,{\mathcal F}_{H_N,\theta}(Q) M^l\rangle_N
+ \le C(H_N^{-1}+N^{-d/4}).
+\]
+Every signed power \(U^m\) is in the stationary space of \(Q\), with normalized Hilbert--Schmidt norm one. Cauchy--Schwarz against the projection at phase zero gives the stated all-clock mixed trace bound. Intersecting \(G_N\) with \(-G_N\bmod T\), if needed, gives both choices of sign with at most twice the exceptional proportion.
+
+Averaging the arc bound over the complete bare period and using the trivial bound one on bad dates proves
+\begin{equation}\label{eq:bare-relative-participation}
+ \sup_{|I|\le H_N^{-1}}\frac1T\sum_l
+                   \|E_Q(I)M^l\|_{2,N}^2\le C/\log N .
+\end{equation}
+After removing a common scalar from \(M\), its distinct eigenvalues \(\eta\) satisfy \(\eta^T=1\). Expand the left side in the matrix units of the Floquet eigenbasis, each of normalized Hilbert--Schmidt norm \(N^{-1/2}\). Orthogonality of the bare characters over the full period gives the exact identity
+\[
+ \frac1T\sum_{l=0}^{T-1}\|E_Q(I)M^l\|_{2,N}^2
+  =\frac1N\sum_{\theta_i-\theta_j\in I}
+                     \sum_\eta|\langle u_i,P_\eta u_j\rangle|^2 .
+\]
+No choice of eigenbasis at a multiplicity changes the projection identity. Applying \eqref{eq:bare-relative-participation} completes the proof.
+\end{proof}
+
+\paragraph{Consequences for exact eigenspaces and coarse arithmetic phases.}
+Retaining just \(i=j\) at the stationary phase, the theorem gives
+\[
+ \frac1N\sum_i\sum_\eta \langle u_i,P_\eta u_i\rangle^2
+       \le C/\log N .
+\]
+Another exact Parseval identity, followed by the density-one bound and the trivial bound at exceptional dates, yields
+\[
+ \sum_\eta|\operatorname{tr}_N(P_\eta U^m)|^2
+ =\frac1T\sum_{l=0}^{T-1}
+            |\operatorname{tr}_N(M^l U^m)|^2
+ \le C/\log N
+\]
+uniformly over all integers \(m\). The analogous centered estimate follows by subtracting \(\operatorname{tr}_N(U^m)I\) and applying the same stationary projection.
+
+Let \(P_{\mathcal L}^0\) denote the orthogonal projection onto traceless matrices of Weyl support \(\mathcal L\). Equation \eqref{eq:bare-relative-sparse-mixing} gives
+\(\|P_{\mathcal L}^0 Q^r P_{\mathcal L}^0\|\le Cq^2N^{-\gamma}\)
+at every nonzero logarithmic date. The same positive Fej\'er argument now gives the collective estimate
+\[
+ \sup_{|I|\le H_N^{-1}}\|P_{\mathcal L}^0E_Q(I)P_{\mathcal L}^0\|
+       \le C/\log N .
+\]
+In particular every centered matrix in the abelian \(*\)-closed \(\mathcal L\)-supported Weyl algebra, including every centered function \(X\) of \(M^s\), obeys
+\[
+ \sup_{m\in\mathbb Z}|\operatorname{tr}_N(X^*U^m)|
+       \le C(\log N)^{-1/2}\|X\|_{2,N}.
+\]
+For orthogonal spectral projectors \(A\) of \(U\) and \(B'\) of \(M^s\), set \(a_0=\operatorname{tr}_N A\) and \(b_0=\operatorname{tr}_N B'\). The centered \(A\) is stationary and the centered \(B'\) is \(\mathcal L\)-supported. Thus
+\[
+ |\operatorname{tr}_N(AB')-a_0b_0|
+  \le C(\log N)^{-1/2}
+           \sqrt{a_0(1-a_0)b_0(1-b_0)} .
+\]
+The same variance bound holds for positive contractions in these respective algebras.
+
+\paragraph{Heisenberg-band relative fidelity.}
+Since \(T=5N/41\), each residue class occurs a bounded number of times in the canonical band \(5N/4\le m\le7N/4\). The complete exceptional fraction is therefore \(O(H_NN^{-d/2})\) in that band. If \(m\bmod T\in G_N\), the theorem with the actual clock \(m\) gives
+\[
+ |\operatorname{tr}_N(U^m M^{-m})|\le C/\sqrt{\log N}.
+\]
+Consequently on a density-one set of literal Heisenberg clocks,
+\[
+ \min_{|\zeta|=1}\|U^m-\zeta M^m\|_{2,N}^2
+     =2-2|\operatorname{tr}_N(U^mM^{-m})|
+     =2+O((\log N)^{-1/2}).
+\]
+For every fixed nonnegative bounded clock weight \(w\) supported in the canonical band,
+\[
+ \frac1N\sum_m w(m/N)|\operatorname{tr}_N(U^m M^{-m})|^2
+       \le C_w/\log N .
+\]
+This controls the relative fidelity of the two actual propagators throughout the canonical band in weighted mean, without averaging the physical coupling. At every coarse subgroup date \(l=st\), the centered algebra estimate also gives
+\[
+ \begin{split}
+ \big|\operatorname{tr}_N(M^{-l}U^m)
+     -\overline{\operatorname{tr}_NM^l}\operatorname{tr}_NU^m\big|
+ &\le C(\log N)^{-1/2}\\[-2mm]
+ &\quad{}\cdot
+   \sqrt{(1-|\operatorname{tr}_NM^l|^2)
+                   (1-|\operatorname{tr}_NU^m|^2)} .
+ \end{split}
+\]
+At the exact bare scalar dates, however, \(l=0\bmod T\), the observable is a scalar. Its central correlation has not been bounded by these arguments, and neither the individual scalar revival amplitudes nor the complete canonical form-factor limit follow. The theorem is a quantitative relative-propagator and bare-spectral spreading result, distinct from fixed small-time kick dephasing or split-position mixing.
+
+\noindent\mbox{BGS-TRACE-1513}.
+\BgsSource{mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md}{Proof and scope}.
+
+
+\subsection{Actual exponential cancellation of far bare-parallelogram four-root sectors by translated contour sewing}\label{actual-exponential-cancellation-of-far-bare-parallelogram-four-root-sectors-by-translated-contour-sewing}
+
+Scope: unchanged literal \(F=C_\tau L\), \(\tau=10^{-80}\), \(N=41^n\), zero characteristic, \(5N/4\le m\le7N/4\). Uses exact translated root fields of the full Weyl sewing theorem, including physical corrected feedback and exact geometric denominator. This is a true selected part of the four-distinct-root residual of the complete translated grid. The near-parallelogram complement remains uncontrolled. No full fourth moment or canonical limit is inferred.
+
+\subsubsection{1. Lifted branches and a quantitative complex translation strip}\label{lifted-branches-and-a-quantitative-complex-translation-strip}
+
+Use \(L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\), \(\lambda=3+\sqrt8\), \(H=\log\lambda<1.8\). Fix the actual lift \(\widetilde F=\widetilde C_\tau L=Lx+g_\tau(x)\) with periodic \(g_\tau\). The map \(\widetilde F^m(x)-x\) on \(\mathbb R^2\) is a proper local diffeomorphism: the exact expanding-cone cyclic eigenvalue proof in the translated covering theorem gives its invertible derivative everywhere real, and it differs from \((L^m-I)x\) by a bounded periodic function at each fixed \(m\). A proper local diffeomorphism onto the simply connected plane is a global diffeomorphism. Consequently for every \(\ell\in\mathbb Z^2\) and real displacement \(v\) there is exactly one lifted branch \[
+  \widetilde F^m(x_\ell(v))=x_\ell(v)+v+\ell .
+\] Changing \(\ell\) by \((L^m-I)n\), \(n\in\mathbb Z^2\), changes \(x_\ell\) by \(n\). Thus the finite deck quotient \(\mathcal D_m=\mathbb Z^2/(L^m-I)\mathbb Z^2\), of cardinal \(D_m=|\det(L^m-I)|\le C\lambda^m\), parametrizes exactly all translated roots on each fibre.
+
+Define the bare reference branch and its dates by \[
+ x^0_\ell(v)=(L^m-I)^{-1}(\ell+v),\qquad X_t=L^t x^0_\ell(v),\quad 0\le t\le m.
+\] We need a uniform complex strip in the translated variables, not a long forward complex propagation from a fixed physical point. The two real eigenspace projectors are \[
+ P_u=\begin{pmatrix}1/2&-\sqrt2/2\\-1/(2\sqrt2)&1/2\end{pmatrix},
+ \qquad
+ P_s=\begin{pmatrix}1/2&\sqrt2/2\\1/(2\sqrt2)&1/2\end{pmatrix}.
+\] Consequently \[
+ \partial_v X_t=L^t(L^m-I)^{-1}
+ =\frac{\lambda^tP_u-\lambda^{m-t}P_s}{\lambda^m-1}.
+\] For \(0\le t\le m\) every entry has absolute value at most \((\sqrt2/2)(\lambda^m+1)/(\lambda^m-1)<0.708\) for sufficiently large \(m\). Hence for complex \(v\) with one imaginary coordinate of magnitude at most \(2.55\) and the other at most \(0.01\), every \(X_t\) has imaginary part sup norm less than \(1.813\) (all real parts unrestricted).
+
+The actual translated correction is the periodic array \(z_t\), \(z_m=z_0\), defined by \[
+ z_{t+1}-Lz_t=g_\tau(X_t+z_t).
+\] On cyclic sup-norm arrays the inverse of the bare operator on the left has norm at most \(3\): its stable series is \(\sum_{j\ge0}\lambda^{-j}P_s f_{t-1-j}\) and its unstable series is \(-\sum_{j\ge0}\lambda^{-j-1}P_u f_{t+j}\), indices cyclic, and the sums of projector norms times the geometric factors are below \(3\).
+
+Here are explicit loose margins for the complex contraction. The fixed Hamiltonian has Fourier support \(|k|_1\le10\) and coefficient absolute sum less than \(2\). Its Hamiltonian vector field and first derivative on \(|\operatorname{Im}x|_\infty\le1.9\) are bounded respectively by \(10^4 e^{20\pi\cdot1.9}\) and \(10^6 e^{20\pi\cdot1.9}\), with the fixed physical \(2\pi\) convention absorbed in these generous constants (differentiate the finite Fourier series and use the fixed coordinate norms). Since \(e^{20\pi\cdot1.9}<10^{52}\), the products of these ceilings with \(\tau\) are respectively less than \(10^{-24}\) and \(10^{-22}\). The start of each short kick is \(L(X_t+z_t)=X_{t+1}+Lz_t\); on the ball \(\|z\|_\infty\le10^{-18}\) this start is strictly within the strip of width \(1.9\) by the preceding \(1.813\) bound and \(\|L\|_\infty\le7\). The ordinary complex ODE integral bound and its first variational equation retain this margin during the kick. They give \(|g_\tau|<10^{-23}\) and \(\|Dg_\tau\|<10^{-20}\) on these input domains (the derivative includes the fixed \(L\)). Thus the cyclic Green fixed-point map takes the ball of radius \(10^{-18}\) strictly into itself and contracts with constant less than \(3\cdot10^{-20}\). The fixed point is holomorphic throughout either of the two indicated complex strips in \(v\), by uniform contraction and holomorphic inputs, and \[
+                    \|z_t\|_\infty\le10^{-18}.                \tag{1}
+\] On real inputs the unique real lifted root equals this fixed point, by global uniqueness. This proves an analytic extension of every translated branch and every date uniformly in \(m,\ell\); no forward logarithmic tube is imposed.
+
+The corrected branch amplitude is holomorphic on the same strips. In TRACE765 §§C,D the vertical polynomial field and feedback have the fixed Fourier support of the Hamiltonian, and their coefficient sums and first vertical derivatives on the radius-\(1.5\) polydisc are bounded by \(10^{19}\) (the same loose bound includes the expanding half-rate \(a\)). At the complex physical kick positions just proved, multiplication by the Fourier exponential costs at most \(e^{20\pi\cdot1.9}<10^{52}\). Each kick thus has vertical displacement, variational perturbation, and integrated absolute scalar half-rate or feedback bounded by \(2\cdot10^{-9}\). The bare vertical contraction is at most \(\lambda^{-1}<.172\); the exact complex vertical cyclic recursion is therefore a contraction on the same unit ball, with holomorphic solution. The complex expanding multiplier is the product of its near-bare nonvanishing factors, equivalently \(\Lambda=\lambda^m\exp(2\sum_t\int a)\) in the exact half-rate convention. Use this representation to choose its holomorphic square-root branch. In particular \(|\Lambda|\ge\lambda^m e^{-4\cdot10^{-9}m}\) and the exact geometric factor \((1-\Lambda^{-1})^{-1}\) is holomorphic and bounded. The corrected feedback factor \(\exp(B/N)\) has modulus at most \(\exp(2\cdot10^{-9}m/N)\). Therefore, after removing the unit phase, the complete holomorphic half-density amplitude of each branch satisfies \[
+      |\mathcal A_\ell(v)|\le C
+              \exp[-Hm/2+C_0\,10^{-9} m]                     \tag{2}
+\] with a fixed numerical \(C_0\) (one may take \(10\)). This estimate uses the exact amplitude, not a replacement by the bare determinant. On real inputs it is precisely the translated geometric and corrected-feedback factor of the full Weyl field.
+
+\subsubsection{2. Exact magnetic phase derivative and two gauge compatibilities}\label{exact-magnetic-phase-derivative-and-two-gauge-compatibilities}
+
+Take the symplectic form \(\sigma(x,y)=x\cdot Jy\) in the actual Weyl convention, with the connection primitive \(\alpha=\tfrac12\sigma(x,dx)\) on the cover. The flat-section transition is \[
+ u(x+n)=g_n(x)u(x),\qquad
+ g_n(x)=(-1)^{N n_1n_2}e^{-i\pi N\sigma(n,x)}.
+\] A connection-preserving lift of \(\widetilde F^m\) has prequantum scalar \(\exp(-2\pi iN S_F(x))\) times a common unit calibration, where \(d S_F=(\widetilde F^m)^*\alpha-\alpha\). This sign follows directly from transport of the connection \(d+2\pi iN\alpha\); adopting the opposite consistent convention only conjugates the subsequent balanced phases. The primitive \(S_F\) along a complex branch is analytic by summing the actual one-step primitives along the just-constructed cyclic date array. No holomorphic extension of a forward composition on a fixed-width initial-point strip is needed.
+
+At a branch \(x=x_\ell(v)\) with \(\widetilde F^m x=x+v+\ell\), first use the deck transition from \(x+v+\ell\) to \(x+v\) and then the magnetic translation of the full translated-root theorem. Its pure guiding factor is \(e^{i\pi k\cdot x}=e^{i\pi N\sigma(v,x)}\) at the physical grid \(v=Jk/N\). The resulting phase (extended as a function of \(v\) on the cover) is exactly \[
+ c_\ell^+(v)=C_m\mathcal A_\ell(v)\,
+ (-1)^{N\ell_1\ell_2}
+      e^{-2\pi iN S_\ell(v)},\qquad
+ S_\ell(v)= S_F(x)-\tfrac12\sigma(v+\ell,x)
+                         -\tfrac12\sigma(\ell,v).             \tag{3}
+\] Here \(C_m\) is the common bare calibration independent of the branch. Formula (3) at the grid is precisely the coefficient in the full translated root field with the vertical determinant omitted; we keep its exact geometric denominator and true feedback in \(\mathcal A_\ell\). This omitted vertical determinant is the already-controlled exponentially small graph correction, not part of the definition of the translated coefficient used in the fourth-root residual.
+
+Put \(t=v+\ell\). Along a branch \(d\widetilde F^m x=dx+dv\), so \[
+ dS_F=\tfrac12[
+ \sigma(x,dv)+\sigma(t,dx)+\sigma(t,dv)] .
+\] Differentiating the two correction terms in (3) cancels the \(dx\) terms and the \(\ell\)-dependent \(dv\) term, giving the \textbf{exact} identity \[
+                       d S_\ell=\sigma(x_\ell(v)+v/2,dv).     \tag{4}
+\] It holds also on the complex strips by holomorphic continuation. In particular no derivative is multiplied by an unbounded forward Lyapunov factor.
+
+We need both gauge identities for the continuous branches, not just for their grid restrictions. A simultaneous shift \(x\mapsto x+n\) changes the deck label to \(\ell+(L^m-I)n\). The prequantum scalar equivariance is \[
+ e^{-2\pi iN S_F(x+n)}
+ = e^{-2\pi iN S_F(x)}
+        g_{L^mn}(\widetilde F^m x)/g_n(x).
+\] Insert this into (3), or into its equivalent phase bracket \(e^{-2\pi iN S_F(x)} (-1)^{N\ell_1\ell_2}
+ e^{i\pi N[\sigma(v,x)+\sigma(\ell,x+v)]}\). Since \(L^m\equiv I\pmod2\), the deck-parity changes cancel; the integer terms in the remaining bracket are \(\sigma(\ell,(I+L^m)n)+\sigma(L^mn,n)\), even modulo two. Hence the coefficient changes by precisely \[
+                     e^{-2\pi iN\sigma(n,v)} .               \tag{5}
+\] The amplitude fields are periodic in the base and unchanged. In particular this factor equals one on the physical grid.
+
+Next replace \(v\) by \(v+n\) and \(\ell\) by \(\ell-n\) while keeping the same lifted root \(x\). The prequantum segment is unchanged and the phase bracket changes by \(\sigma(\ell,n)-\sigma(n,v)\). The parity ratio is \((-1)^{N[-\ell_1 n_2-\ell_2 n_1+n_1n_2]}\); the \(\ell\) terms cancel the integer symplectic phase, leaving the common factor \[
+                  (-1)^{N n_1n_2}e^{-i\pi N\sigma(n,v)} .     \tag{6}
+\] This is independent of the branch. Both (5) and (6) are exact for real translations and extend to the complex domains. The coefficient with negative sign in the fourth expansion is extended holomorphically as \(c_\ell^-(v)=\overline{c_\ell^+(\overline v)}\). On real inputs it is the actual conjugate coefficient; the lift and translation factors are reciprocals of (5),(6), and it has the same amplitude bound (2).
+
+\subsubsection{3. Periodic grouping by the centered bare residual}\label{periodic-grouping-by-the-centered-bare-residual}
+
+For an ordered tuple of four distinct deck residues \((\ell_1,\ell_2,\ell_3,\ell_4)\in\mathcal D_m^4\), use signs \(\epsilon=(1,1,-1,-1)\) and define its bare parallelogram residual \[
+ d=\left[(L^m-I)^{-1}
+                  \sum_{j=1}^4\epsilon_j\ell_j\right]_{\rm centered}
+        \in [-1/2,1/2)^2.
+\] This is independent of \(v\). Representatives of the four deck labels can be chosen so the uncentered displayed sum equals exactly \(d\); any integer discrepancy is absorbed by shifting one lifted root and changing its deck label accordingly. If different representatives achieve the same centered \(d\), their signed integer shifts sum to zero. The product of four coefficients is then unchanged by (5), even off the grid. Thus for each such residual class \(d\), the function \[
+ f_d(v)=
+ \sum_{\substack{\ell_1,\ell_2,\ell_3,\ell_4\ {\rm distinct}\\
+                  {\rm centered\ bare\ residual}=d}}
+       c_{\ell_1}^+(v)c_{\ell_2}^+(v)
+       c_{\ell_3}^-(v)c_{\ell_4}^-(v)
+\] is unambiguously defined on the cover. The translation \(v\mapsto v+n\) relabels every deck residue by subtracting \(n\); this is a bijection of the four-distinct ordered tuples, preserves \(d\), and representatives achieving \(d\) remain compatible. The common factors (6) cancel between the two signs. Therefore \(f_d\) is periodic in \(v\) and holomorphic on both strips of Section 1. No hard mask depending on current \(v\) is introduced; only the fixed deck-tuple class is selected. This exact periodicity is necessary for the following Poisson and contour argument.
+
+For a tuple in class \(d\) the four-phase sum \(\Theta(v)=\sum_j\epsilon_j S_{\ell_j}(v)\) obeys by (4) and (1) \[
+      d\Theta=\sigma(d+E(v),dv),\qquad
+             |E(v)|_\infty\le4\cdot10^{-18},                 \tag{7}
+\] because the signed sum of the bare branches is exactly \(d\) and the common \(v/2\) cancels. Equation (7) holds throughout both complex strips. On the real slice \(\Theta\) is real, so integrating (7) along one imaginary coordinate of magnitude \(R=2.5\) controls the full phase growth along that contour by its linear term and an \(O(10^{-17}N)\) error in the exponential.
+
+\subsubsection{4. Exponentially small signed four-root subtotal for far residual}\label{exponentially-small-signed-four-root-subtotal-for-far-residual}
+
+Let \(n\in\mathbb Z^2\). The Fourier coefficient \(\widehat f_d(N n)\) is obtained by integration against \(e^{-2\pi iN n\cdot v}\) over the real torus. By the periodic holomorphic extension, move one coordinate contour to imaginary part \(\pm R\), choosing the coordinate and sign to give decay of the linear phase with gradient \(J^Td+n\) (the overall opposite connection convention changes only its sign). Formula (7), the amplitude bound (2), and the number \(M_d\) of ordered tuples in this class imply \[
+ |\widehat f_d(Nn)|\le C M_d
+    \exp\left[-2Hm+C_1\,10^{-9}m
+                    -2\pi R N\|J^Td+n\|_\infty
+                    +C_2\,10^{-18}N\right].                 \tag{8}
+\] Here the explicit numerical constants from the preceding estimates may be taken \(C_1=40\), \(C_2=100\); no \(m\)-dependent branch derivative is used. Concretely, the combined amplitude is bounded by the product of four (2), and contour integration of the error in (7) costs at most \(2\pi R(4\cdot10^{-18})N\) in the exponential. The overall sign choice leaves all estimates unchanged.
+
+The residue grid \(v=Jk/N\) is exactly the entire uniform torus grid. Discrete Fourier orthogonality for periodic \(f_d\), justified by its analytic coefficient decay, yields \[
+ N^{-2}\sum_{k\in(\mathbb Z/N)^2} f_d(Jk/N)
+                 =\sum_{n\in\mathbb Z^2}\widehat f_d(Nn).
+\] Since \(d\) is centered, the distance of \(J^Td\) to the integer lattice in sup norm equals \(\|d\|_\infty\). The nearest bounded collection of \(n\) terms and the remaining geometric lattice tail give a uniform bound \[
+ \sum_n e^{-2\pi RN\|J^Td+n\|_\infty}
+                \le C e^{-2\pi RN\|d\|_\infty}.
+\] Sum only classes with \(\|d\|_\infty\ge0.45\). Their total number of tuples is bounded by \(D_m^4\le C\lambda^{4m}\); one must not multiply by another residual-class count. Combining this count with (8) gives the \textbf{actual selected four-distinct-root subtotal} \[
+ \begin{aligned}
+&\left|
+   N^{-2}\sum_{k\bmod N}
+          \sum_{\substack{\text{four distinct translated roots}\\
+                    \|d\|_\infty\ge0.45}}
+       c_1 c_2\overline{c_3c_4}
+     \right|
+ \\
+&\le C\exp\!\left[
+    2Hm+C_1\,10^{-9}m
+       -2\pi(2.5)(0.45)N+C_2\,10^{-18}N\right]
+ \\
+&\le C e^{-cN}.\end{aligned}                                                \tag{9}
+\] Indeed \(2Hm\le3.5HN<6.3N\), whereas \(2\pi(2.5)(0.45)N=2.25\pi N>7.06N\). The positive absolute fourth half-density mass exponent is \textbf{\(2Hm\)}, not \(Hm\); it is fully paid by this contour margin. Formula (9) holds uniformly over the complete canonical clock window, so its contribution after any bounded canonical clock averaging is negligible.
+
+The result removes a fixed macroscopic nonparallelogram portion of the signed four-distinct translated-root residual by an actual exponential estimate, despite its exponential unsigned mass. It is not a statement about individual quantum excursion paths. The full translated-grid fourth-moment correspondence continues to identify the aggregate distinct-root residual with the unmonitored quantum excess only at its previously proved relative precision. The residual classes with \(\|d\|_\infty<0.45\) and their dense near-parallelogram interference remain entirely open; the present argument does not prove a bound for the complete fourth moment or the canonical \(V_N\).
+
+Dependencies: exact corrected prequantum lift and finite polynomial vertical feedback (TRACE765 §§C,D,G), full translated-root Weyl sewing including actual full-grid metric and exact branch factors, literal \(L\) and finite Fourier support/coefficient ceiling, exact cyclic Green construction. Independent analytic checks include explicit complex field ceilings, phase gradient and both deck identities, periodic grouping, Poisson normalization and contour mass balance.
+
+\subsubsection{5. Anisotropic enlargement of the same deleted sector}\label{anisotropic-enlargement-of-the-same-deleted-sector}
+
+The preceding complex-strip proof allows a larger imaginary displacement in the first physical coordinate, with no change of the analytic field ceilings. Indeed the first column of \(L^t(L^m-I)^{-1}\) has entries bounded by \(\tfrac12(\lambda^m+1)/(\lambda^m-1)<0.501\) for large \(m\); the second-column bound is \(0.708\). Thus the first complex strip may instead have \(|\operatorname{Im}v_1|\le3.55\), \(|\operatorname{Im}v_2|\le0.01\): the corresponding bare imaginary sup is less than \(0.501\cdot3.55+0.708\cdot0.01<1.813\), the same margin used in Section 1. The second strip remains \(|\operatorname{Im}v_2|\le2.55\), \(|\operatorname{Im}v_1|\le0.01\). All Green, vertical, phase and periodic arguments are unchanged.
+
+Use contour distances \(R_1=3.5\) in the first coordinate and \(R_2=2.5\) in the second. In (8) replace \(R\|J^Td+n\|_\infty\) by \[
+       \max\{R_1|(J^Td+n)_1|,\ R_2|(J^Td+n)_2|\}.
+\] The phase error constant \(100\cdot10^{-18}N\) still suffices since \(2\pi\cdot3.5\cdot4<100\). For centered \(d\), the minimum of this weighted maximum over integer \(n\) is \(\max\{3.5|d_2|,2.5|d_1|\}\). The finite nearest aliases and geometric tail give the same coefficient sum bound with this weighted distance. Thus \textbf{the exponentially deleted sector can be enlarged to} \[
+  \{\,d: |d_1|\ge0.42\ \text{or}\ |d_2|\ge0.30\,\}.
+\] On it the weighted minimum is at least \(1.05\), so the exponential margin is now \(2\pi\cdot1.05 N>6.59N\) against \(2Hm<6.3N\), still leaving a fixed positive exponent after the tiny amplitude and phase errors. This single enlarged sector (a union imposed only by the fixed deck residual) has the same signed \(O(e^{-cN})\) full-grid deletion. There is no new contour for any mixed imaginary direction beyond the two verified strips. The complement of this enlarged rectangle remains open.
+\noindent\mbox{BGS-TRACE-1514}.
+\BgsSource{mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md}{Proof and scope}.
+
+
+\subsection{Unit raw arbitrary-skew coverage at logarithmic track lengths, every relative cycle length}\label{unit-raw-arbitrary-skew-coverage-at-logarithmic-track-lengths-every-relative-cycle-length}
+
+This strengthens the row-local physical logarithmic-track theorem, combining its bare-conjugacy product radial pulse with a positive tiny-row aperture and sharp-enough integer-period gains on all other rows. A finite collection of soft, conjugacy-invariant anchor weights deals with the few small relative cycle types where two retained large rows are essential. The resulting signed physical envelope has weight one on every buffered, globally-good raw quantum-close relinking presentation, with \textbf{arbitrary unstable skew and arbitrary relative cycle lengths}. It does not assert a signed estimate of that unweighted raw inner class by itself or of generic pairs outside its long-track representation.
+
+\subsubsection{1. New cycle apertures and exact invariant anchor weights}\label{new-cycle-apertures-and-exact-invariant-anchor-weights}
+
+Use the same literal fixed map, canonical band, actual corrected coefficients and actual single-source long-track marker-core geometry. In particular every \(d_i\ge D_*=\lceil C_*\log N\rceil\), every composition is taken, \(3\le k\le m/D_*\), and all relative cycle lengths \(2\le q\le k\) without redundant singletons are allowed. The binary core-good predicate remains an arbitrary positive core group separated from the cut words. The real globally-good condition used below is only a sufficient condition for raw unit coverage; the entire signed envelope needs just the conservative core predicate.
+
+For transpositions choose a polynomial mesoscopic radius \(\delta_2=\sqrt{\lfloor N^{2\epsilon_2}\rfloor/N}\), where \(0<\epsilon_2<\min(1/100,\beta/[8(2+\beta)])\) and \(\beta>0\) is the uniform corrected feedback Hölder exponent. Retain the smooth true radial pulse at scale \(\delta_2\) and the smooth integer-area cap \(\kappa(A/\delta_2^2)\), with \(\kappa=1_{[-1,1]}*\kappa_0\) as in the logarithmic-track theorem. Its entire relative cycle factor has signed independent mean \(O(N^{-2-\eta_2})\) for some fixed \(\eta_2>0\) by the exact anchor-swap flux: both endpoint powers \(N^2\delta_2^{4+2\alpha}\) and \(N\delta_2^{2+\beta}\) decay, \(\alpha=1/2\). Its smooth radial masks and area plateau are chosen nonzero on the usual interior. The anchor for this cycle is the least current cyclic label.
+
+For every other cycle use the same bare-conjugacy product radial pulse as in the row-local theorem: \[
+  \widetilde\delta=N^{-48/100},\qquad S=N^{-49/100},\qquad
+  {\cal P}(\widetilde{\mathbf u})
+      =\prod_i g(|\widetilde u_i|/\widetilde\delta)
+          -\prod_i g(\lambda|\widetilde u_i|/\widetilde\delta)\in[0,1].
+                                                               \tag{1}
+\] Here \(g\) is fixed smooth nonincreasing, equal to one through 1 and zero from 2 onward; \(\widetilde u_i\) is the local lifted bare unstable coordinate of each mark relative to the chosen anchor. Bare linear unstable multiplier is \(\lambda>1\), and \(\chi,\chi^{-1}\) both have the established uniform Hölder exponent \(0.98\). In the true normalized chart about that anchor the gate gives all unstable labels \(|u_i|\le C U\), \(U=N^{-47/100}\). Its constituent factors are local and pure-unstable, with harmless chart membership cutoffs equal to one on the intended small support.
+
+At a row put \(v_i=|u_i-u_{i-1}|>0\) and \(z_i=NS v_i\). Use a new decreasing tiny threshold \[
+                               \theta_N=N^{-1/100}.
+\] Take smooth \(\eta_N(z)=\eta(z/\theta_N)\), where fixed \(0\le\eta\le1\) vanishes through 1 and equals one from 2 onward. For \(\ell\ge1\) use the same smooth nonnegative partition \(w_\ell(z)\) of the row scale over \(z\ge\theta_N\), with sum one, \(\ell\asymp\max(1,z)\), and a uniformly bounded overlap of supports; it can be chosen by translates of a fixed compact bump positive near the origin and positive integers, so only polynomial derivative constants occur. The exact row aperture is now \[
+ (1-\eta_N(z_i))\,
+          \kappa_{\rm tiny}\left(\frac{A_i}{S v_i}\right)
+   +\eta_N(z_i)\sum_{\ell\ge1}w_\ell(z_i)
+                                      \kappa(N A_i/\ell).
+                                                               \tag{2}
+\] Here \(\kappa_{\rm tiny}\in[0,1]\) is a fixed smooth even function, one near zero and supported on \([-1,1]\). The tiny argument is interpreted using the continuous normalized area \[
+ \left|\int_0^1\int_0^{s_i}
+            q_p(u_{i-1}+t(u_i-u_{i-1}),s)\,ds\,dt\right|/S ,
+\] which equals \(|A_i|/(S v_i)\) and is valid even at a zero raw gap. True distinct periodic marks cannot have zero local unstable gap. Thus this definition causes no precision singularity. For the large branch \(z_i\ge\theta_N\) gives a polynomial gap lower bound. Throughout (2), stable widths are at most \(C S/\theta_N=C N^{-48/100}\), and tiny rows alone have stable width at most \(C S\). Both the tiny and large sums form a nonnegative weight bounded by one; the smooth partition gives exactly one whenever the normalized areas lie sufficiently far inside their plateaus. Each large summand uses its own exact integer-area cap, so conditional Fourier cancellation is exact there, with no derivative of its coefficients in the stable variable. No rounding approximation replaces the actual area.
+
+For sufficiently large relative cycle lengths choose the least current cyclic label as the anchor, as before. Let \(Q_0\) be a sufficiently large \textbf{fixed} constant (chosen below from the tiny-row exponent), and for \(3\le q<Q_0\) use instead the following invariant Hölder selection of possible anchors. In their common chart compute all \textbf{closed} bare unstable edge lengths \(\widetilde v_j=|\widetilde u_j-\widetilde u_{\gamma(j)}|\) and their fractions \(f_j=\widetilde v_j/(\sum\widetilde v)\). A candidate anchor is the tail \(j\) of the omitted closing edge in its reverse-cycle row order. For a fixed sufficiently small \(c_*>0\) (depending only on \(Q_0\) and the uniform chart/conjugacy constants), let \[
+ w_j^{\rm anc}=
+    \frac{\omega((f_j-\min_l f_l)/c_*)}
+         {\sum_i\omega((f_i-\min_l f_l)/c_*)},
+                                                               \tag{3}
+\] where \(\omega\in[0,1]\) is smooth, one near zero and zero from one onward. Its denominator is at least one; these weights sum exactly one and are supported on edges with bare fraction within \(c_*\) of the minimum. They depend only on the raw unstable coordinates in a normalized chart, since the inverse conjugacy unstable label is constant on true stable leaves, and the fractions are invariant under synchronized advance and independent of the anchor choice. All marks are primitive distinct on the actual orbit, so the closed bare perimeter is nonzero. For smooth global extension in evaluating a base observable, the denominator \(\sum\widetilde v\) can be bounded below by \(c\widetilde\delta\) with a smooth cutoff below that value: at any nonzero bare pulse its true closed perimeter is at least \(\widetilde\delta/\lambda\). This extension is immaterial on the pulse support. It gives a uniform polynomial Hölder norm in the at most \(Q_0\) involved marks, including exact ties of the minimum. The invariant normalized weights above, not a cutoff-altered value outside the aperture, determine the actual presentation weighting.
+
+At a fixed small cycle sum its candidate-anchor aperture (1)--(2) times the weights (3). At a large cycle use its one fixed anchor and the same aperture. This is the new complete selected weight before the source core predicate and cyclic slot weighting.
+
+\subsubsection{2. Bounded actual pair weights, and unit raw arbitrary-skew coverage}\label{bounded-actual-pair-weights-and-unit-raw-arbitrary-skew-coverage}
+
+The duplicate track geometry is that of the established short-track marker matching theorem: each true ordered pair has the same matching of source and target occurrences in either description, with a single common integer shift in each relative cycle. During any common slide each pair of neighboring cycle marks remains physically \(O(U+S/\theta_N)=o(1)\)-close, by comparing the older/newer actual target forecasts across the shifted joins. Thus the local full bare differences of every adjacent edge evolve under the exact linear map \(L\) along the shift, with unique consistent nearby lifts at each intermediate date (choose the fixed tolerance small enough). At either admitted endpoint presentation all marks lie in the same small product chart. Cumulative sums of these short edge differences around the relative cycle give exactly their true endpoint bare coordinates relative to any anchor. Consequently those endpoint coordinate vectors are related by exactly \(\lambda^\Delta\) in the unstable component, even if the whole collection does not stay in one common chart at all intermediate dates. Their closed bare fractions, and hence the soft-anchor weights (3), are invariant. This proves pulse and weight invariance for all cycle sizes independently of chart chaining.
+
+For a fixed anchor and cyclic label slot, (1) telescopes as the difference \(G(\lambda^\ell\widetilde{\mathbf u})-G(\lambda^{\ell+1}\widetilde{\mathbf u})\) on the integer slide parameter. All these differences are nonnegative, and their sum over any subset of integer slides is at most one. Every actual row weight (2) and every chart cutoff is at most one, whether or not its own true area cap remains invariant. For a small cycle, multiply the pulse-sum bound for each anchor by its invariant coefficient \(w_j^{\rm anc}\), then sum anchors, giving at most one. For a transposition use its unchanged true radial pulse telescoping; its outgoing/incoming two-mark chart is valid throughout the close slide. Choices of slides in the distinct cycles can be multiplied for an upper bound even when a subset of simultaneous choices is excluded by durations or core-goodness. Exact track matching identifies the same cycles and \(k\) slots. Thus the complete weight \(W^{\mathrm{unit}}_N\) per geometric ordered pair, with \(1/k\) cyclic-slot weight and all \(m^2\) rooted rotations, lies in \([0,1]\). This is an upper bound on the actual sum of presentations, not a normalization by an analytic integral or by an unverified multiplicity.
+
+Now take a raw \(K/\sqrt N\)-close relinking presentation, for fixed \(K<\infty\), with \textbf{any} relative cycle lengths \(2\le q\le k\), no unstable gap ratio condition, source globally good at length \(J\) and the larger tolerance sufficient for the conservative core predicate, and all durations \(d_i\ge D_*+2J+C\). In each cycle all marks are assumed mutually this close in a true local product chart (any fixed equivalent small adapted metric suffices). Reanchor as desired; raw stable and unstable labels are uniformly \(O(K/\sqrt N)\), and bare unstable labels \(O_K(N^{-49/100})=o(\widetilde\delta)\). Thus every anchor has bare radial product \(G=1\) initially.
+
+Synchronously advance the marks of each anchor until its pure-bare product has passed from one to zero. This crossing occurs within \(J\) dates: as long as it is not complete, at least all its relevant bare span up to the last support date is at most \(2\lambda\widetilde\delta\); the actual unstable labels consequently have span \(O(U)\) by the conjugacy modulus and local covariance, while the actual stable coordinates only contract. All marks therefore remain in a small common true chart during this forward sliding up to and just beyond the support, independent of \(q\). If the crossing had not occurred within \(J\), this would give forbidden close tracking of two distinct source offsets for \(J\) dates, contrary to global-goodness. Bare covariance at successive local steps is exact. The same argument applies to the actual transposition radial pulse at scale \(\delta_2\), which is polynomially larger than \(K/\sqrt N\). In each case all shifted cut dates differ from their raw values by less than \(J\), so the duration buffer suffices and the same true target is retained by the old/new close-forecast and expansivity argument. Global source-goodness implies the conservative core predicate in every shifted schedule.
+
+At every bare pulse date after the raw presentation, each actual area \(A_i\) is invariant under the synchronized slide, while each \(v_i\) grows by the true unstable multiplier. Initially \(|A_i|\le C_K v_i^{\rm raw}/\sqrt N\); hence along these forward slides \[
+                 |A_i|/v_i\le C_K/\sqrt N=o(S).
+\] Thus every tiny normalized area weight in (2) is identically one on its plateau. Every large integer summand also has area in its central plateau, since \(\ell/N\gtrsim S v_i\), with a fixed constant for all nonzero partition terms. The tiny/large mixture and integer partition weights sum exactly one, so the complete row cap equals one, regardless of its gap size or transition position. In a transposition the invariant area is \(O(K^2/N)=o(\delta_2^2)\), in the central smooth area plateau as well. Chart cutoffs are one throughout the physical pulse support. All these area assertions are about the actual reanchored areas at the raw presentation and their subsequent invariance under the same slide.
+
+For a large cycle its single anchor therefore has pulse sum exactly one over these valid buffered slides; for a small cycle every candidate anchor has pulse sum one and coefficients (3) summing exactly one. No early crossing was omitted because the bare product was initially one. Independent cycle choices stay within the duration buffer and preserve the true source/target pair. Repeating in every cyclic label slot gives full weight one on the stated raw class. This is an exact partition-of-unity coverage, not just inclusion with possible excess multiplicity. There is no unstable gap-ratio floor or upper bound on relative cycle length beyond the actual \(k\) and duration composition.
+
+\subsubsection{3. Two large retained rows for small cycles, without differentiating conjugacy weights}\label{two-large-retained-rows-for-small-cycles-without-differentiating-conjugacy-weights}
+
+For \(3\le q<Q_0\) we show that a nonzero branch/anchor selection has at least two retained rows genuinely in the large (integer-area) branch. The nonzero bare pulse implies bare span at least \(\widetilde\delta/\lambda\); by the uniform Hölder modulus of the inverse conjugacy the true unstable span has lower bound \(c\widetilde\delta^{1/0.98}\), a power \(N^{-0.48/0.98}\). In the fixed finite cycle, the closed true unstable perimeter is at least this span. Call a closed edge certainly large if \(NS\,v>2\theta_N\), so its tiny branch is identically zero. The sum of lengths of all non-certain-large edges is at most \(2Q_0\theta_N/(NS)=O(N^{-0.52})\), negligible relative to the span lower bound. There must be at least two certainly large edges by the closed signed balance. If there are precisely two, their magnitudes are comparable to the true span and they have opposite signs; there is at least one remaining tiny edge since \(q\ge3\).
+
+As in the conjugacy-minimum omitted-edge argument, synchronize an analytic geometric comparison of the whole cluster forward until its true unstable span reaches a fixed sufficiently small radius, with stable spans only shrinking. True gap ratios and bare conjugacy gap fractions are invariant during this comparison. At the amplified physical chart the two dominant edges then have positive lengths bounded below by a uniform fixed constant (uniform over the finite \(q<Q_0\)), while all other edge lengths tend to zero relative to that span. By uniform continuity of the conjugacy and its inverse along a horizontal leaf, the dominant bare gaps are bounded below and some tiny bare gap tends to zero; total bare perimeter is bounded above by a fixed constant depending on \(Q_0\). Thus the dominant bare fractions differ from the minimum by a fixed positive margin, uniformly for large \(N\) and all marks in this case. Choose \(c_*\) in (3) smaller than half this margin. Both dominant edges then have zero anchor weight. Therefore they are both retained in the nonzero-anchor cycle rows. If there are at least three certainly large edges, omitting any one leaves at least two. This proves the claimed fact in every nonzero small-cycle branch, without differentiating the conjugacy or assuming that its local exponent is close to one for this dominance comparison.
+
+\subsubsection{4. Row gain and all cycle entropy}\label{row-gain-and-all-cycle-entropy}
+
+The ideal isolated base cycle factor is exactly the same \(q\)-row relative area/half-density/feedback factorization as in the all-\(q\) logarithmic-track row-local theorem; the reference polygon chord holonomy is included exactly, not omitted. Fixed true raw unstable labels and the chosen anchor make the stable row weights independent conditional variables. For a large row the uniform mixed-corner log-density deviation on the whole cap, with \(|u|\le C U\), \(|s|\le C S/\theta_N\), is \[
+         O(U^{1/2}S/\theta_N+U(S/\theta_N)^{1/2}
+                          +US/\theta_N)=O(N^{-71/100}).
+\] The true row feedback difference \(O(U^\beta/N)\) is smaller. Each integer large-row cap therefore has conditional stable integral bounded in modulus by \(C(S/\theta_N)N^{-71/100}\), using the exact flat integer-period zero and its actual row density. Integrating a large raw gap over length \(O(U)\) gives a combined cost at most \(C N^{-1.66}\). For a tiny row the conditional positive stable volume is at most \(CS\), and its raw gap interval has width \(O(\theta_N/(NS))\), since the tiny branch is zero for \(z\ge2\theta_N\). Thus its combined absolute cost is at most \(C\theta_N/N=C N^{-1.01}\). Tiny rows are not assigned false oscillatory cancellation.
+
+To multiply these gains, condition on the anchor, all unstable variables and the pure-unstable gate/anchor weights, and integrate the stable rows first. For bounded cycles keep the full difference pulse as one pure-unstable factor until its support gives the two retained large rows; the two product terms must not be separated before this support estimate. The exact stable integrals factor; split the smooth tiny/large mixtures into their two branches. After those conditional bounds, integrate the raw sign gaps \(u_i-u_{i-1}\): this triangular linear change has determinant one, and each tiny row retains its own small gap interval even if the remaining unstable restrictions are dropped. Thus for a cycle of size \(q\), \(r=q-1\), each branch of \(l\) large and \(t=r-l\) tiny rows costs at most \[
+                     (C N^{-1.66})^l(C N^{-1.01})^t ,
+\] with fixed geometric constants. There are at most \(2^r\) branch choices and a fixed or \(q\)-bounded anchor count (only small cycles have more than one anchor). The pulse difference costs at most two terms.
+
+For the bounded \(3\le q<Q_0\) cycles, \(l\ge2\) for every nonzero anchor/branch by Section 3, so multiplying by \(N^q\) pays the independent free-center factor \(N\) with a fixed negative power, uniformly over these finitely many lengths. Their independent signed area mean is therefore bounded by \(C N^{-q-\eta_0}\) with a fixed \(\eta_0>0\). Their absolute masses need not be bounded below uniformly. For \(q\ge Q_0\) every row has gain at least \(N^{-1-\eta_t}\) after fixed constants, with a fixed \(0<\eta_t<1/100\), e.g.~\(1/200\). Take \(Q_0\) fixed sufficiently large that \(1-\eta_t(q-1)\le-\eta_t q/2\) for all \(q\ge Q_0\). Then even a cycle of only tiny retained rows pays its free-center factor by its many small unstable gap widths. This avoids any assumption of a large-row density in the unbounded-cycle case. The transpositions retain the fixed local signed power \(N^{-2-\eta_2}\). All independent area estimates remain conditional on untouched physical variables and use actual corrected feedback.
+
+\subsubsection{5. Physical local corrections at logarithmic lengths}\label{physical-local-corrections-at-logarithmic-lengths}
+
+The exact analytic finite-shadow packets, localized \(n\)-neighbor correction expansion and mixed Cauchy cylinder resolution of the preceding logarithmic-track theorems use only the small size of physical seam jumps, not the cycle topology or its arity. These jumps are now \(O(U+S/\theta_N+\delta_2)=o(1)\), and the factor \(N\) times their squared size is polynomial. Hence the same analytic local packet bounds give polynomial constants times \(e^{-cR_0}\) for the base difference and \(e^{-c nD_*}\) for further localized corrections, with the same independent arc-padding products. Their exponents are small after taking the fixed logarithmic \(R_0,D_*\) constants sufficiently large, so no exponentially large complex norm of the entire phase has been used. Ideal isolated phase, exact reference polygon chord holonomy, and the corrected leaf-tail feedback are already the base cycle/row factors; add the small finite base correction at each seam as a two-mark local defect as in the all-relative-cycle row-local theorem.
+
+For the \(q\ge Q_0\) cycles all ideal factors have at most three mark arguments (anchor plus adjacent marks) as before, and the smooth tiny normalized area has no inverse tiny-gap singularity. The large partition weights and \(\theta_N\)-transition have only polynomial \(N\)-norms. Thus each local factor is bounded and jointly Hölder with polynomial constant, and separates into row factors after anchor/gates. For the finitely many small-cycle lengths \(q<Q_0\), the full aperture summed over the anchor choices (3) can be treated as one bounded-arity base cycle observable: its pure-unstable weight is uniformly Hölder with polynomial constant on the pulse support, using the lower bound on its closed bare perimeter. Smooth extension off that support avoids zero denominators. A fixed number of variables \(Q_0\) allows exactly the earlier mixed Hölder finite-difference and touched-cycle estimate with a fixed positive exponent. Transposition factors are likewise bounded-arity.
+
+Use the same exact multiresolution cylinder expansions and arc-block mixed Cauchy differences. At logarithmic gaps, core goodness is one arbitrary positive group on the separated core words. For the large cycles the local periodic residual expansion is applied atomwise rather than losing all row gains upon touching one of its marks. As in the all-relative-cycle logarithmic theorem, after conditioning on touched/merged word variables, introduce independent physical area samples for the remaining cut-word variables. Replace their level-zero local factor representatives by the exact continuous local factors plus local differences; each difference touches only its at most three mark arguments and is arbitrarily polynomially small by the choice of cut radius. Condition all newly touched marks and anchors of cycles of length at least three, and integrate good stable rows independently at fixed unstable labels. Leave both marks of every untouched transposition free until its previously proved joint two-mark signed area integral. A touched non-anchor mark can contaminate at most its own row and the neighboring row requiring its valid chart label; an anchor is a conditioning variable, not a loss of every row. Exact bare/chart gates provide the \(U\) bounds for all good adjoining variables. Stable chart cutoffs are one on each good row's cap, so the next row's predecessor chart membership does not spoil its conditional integration.
+
+After these good stable integrals, replace their remaining \(u_i\)'s by raw consecutive gap differences along each good open-row segment, with determinant one. Each segment has a fixed preceding \(u\) (the anchor or a conditioned bad mark); drop other unstable restrictions only \textbf{after} the conditional row bounds. Thus the tiny-row unstable width \(O(\theta_N/(NS))\) is still gained, even if other rows of the same large cycle are touched. Its large rows use gap width \(O(U)\). For fixed touched marks, any exact gate required by a good row either ensures its predecessor chart label is valid and within \(U\), or makes the integrand zero; if that gate factor itself was touched, mark the corresponding row bad. This is the same local-contamination argument but with the raw-gap change on good segments, instead of integrating every remaining unstable coordinate only over \(U\).
+
+For each large-cycle unaffected row use reference cost \(B_{\rm row}=N^{-1-\eta_t}\), absorbing all fixed per-row constants; a touched row costs at most a fixed inverse power. For a small-cycle base group use the reference signed cost \(B_C=N^{-q-\eta'}\) for sufficiently small fixed \(\eta'>0\), losing the whole cycle only when touched, a fixed loss since \(q<Q_0\). Use the transposition reference signed cost as before. The merged-interval defect count and local residual run support control touched marks as in the all-relative-cycle theorem, while these fixed losses per affected row or bounded small-cycle group are now paid by increasing the initial padding, guard gap and minimum duration constants. The total additional exact resolution, finite-seam and cyclic residual expansions therefore have bounded cost \(1+o(1)\) after the selected independent signed reference gains. Coding-boundary and exact periodic determinant conversion errors remain globally exponentially small, and the total duration/permutation entropy can be made smaller than their exponent by choosing \(C_*\) sufficiently large in \(D_*=C_*\log N\).
+
+For a large cycle \(q\ge Q_0\), the product of its \(q-1\) row gains is \(N^{-(1+\eta_t)(q-1)}\); choose \(Q_0\) sufficiently large that after the temporal \(N^q\) factor this gains a uniform negative power per cycle mark. For smaller cycles Section 3 and the fixed transposition gain give the same with a possibly smaller exponent per mark, since \(Q_0\) is fixed. With all relative types included, \(k\le m/D_*\), the exact full composition/permutation count \(\le m^{k-1}\), \(m^2w/(kN^2)\) slot/root factor and \(O(N)\) clocks now give a total signed bound \(O(\sum_{k\ge3}(C N^{-c})^k/k)=o(1)\) for fixed \(c>0\). The complete corrected energy comparison therefore transfers deleting this actual weighted envelope to \(V_N+o(1)\).
+
+This theorem establishes unit coverage of all buffered globally-good raw quantum-close relinking pairs of every reduced relative type, without unstable ratio or relative cycle-length restrictions, with logarithmic individual track durations. It relies on the core-good conservative predicate for the signed envelope; the raw inner weight-one statement uses the sufficient global-goodness condition so that every shifted schedule passes that predicate. It does not imply the raw inner subset has vanishing signed subtotal, or cover pairs without the long-track reordering representation. Their unexplained generic signed residual remains open.
+\noindent\mbox{BGS-TRACE-1515}.
+\BgsSource{mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md}{Proof and scope}.
+
+
+\subsection{Cyclotomic twists of the literal generator and Floquet powers}
+
+Let \(N=41^n\), \(n\geq1\), and retain the original raw Weyl quantization \(A_N\) and metaplectic matrix \(M_N\). Set \(\zeta=e^{2\pi i/N}\), \(h=2^{-1}\pmod N\), and \(q=\zeta^h\). For \(t\in(\mathbb Z/N\mathbb Z)^\times\), let \(\sigma_t\) be the cyclotomic automorphism \(\zeta\mapsto\zeta^t\) fixing \(i\), extended to the finite algebraic field containing the entries of \(A_N,M_N\). Define
+\[
+ A_{N,t}=\sigma_t(A_N),\quad M_{N,t}=\sigma_t(M_N),\qquad
+ U_{N,t}(s)=e^{isA_{N,t}}M_{N,t}.
+\]
+This construction twists the algebraic data, not the transcendental entries of \(U_N(s)\) by a presumed automorphism. We use \(\operatorname{tr}_N=N^{-1}\operatorname{Tr}\) and \(\|B\|_{2,N}^2=N^{-1}\operatorname{Tr}(B^*B)\).
+
+\paragraph{Theorem.}
+For every \(t\not\equiv\pm1\pmod N\), the Hermitian matrices \(A_{N,t}\) and \(A_N\) are not isospectral. For every nonzero real algebraic \(s\) and every nonzero integer \(m\), the unitary matrices \(U_{N,t}(s)^m\) and \(U_N(s)^m\) are not projectively isospectral, that is, their eigenvalue multisets do not agree after multiplication by any unit scalar. In particular this holds at the literal \(s=N10^{-80}\), including all Heisenberg clocks. Moreover, for \(n\geq2\), more than \(4.9\%\) of the cyclotomic units satisfy
+\[
+ \inf_{V\in {\rm U}(N)}
+       \|V A_{N,t} V^*-A_N\|_{2,N}\ \geq\ \frac{10^{-4}}{12}.
+\]
+This quantitative assertion concerns the generators only.
+
+\paragraph{Proof.}
+Write \(A_N=\sum_{v}c_vT_N(v)\), with \(v=(a,b)\). Let \(r_b\) denote the Fourier coefficients of \(r(x)=(1-\cos 14\pi x)(1+\cos 2\pi x)\). Explicitly
+\[
+ r_0=1,\quad r_{\pm1}=1/2,\quad r_{\pm7}=-1/2,\quad
+ r_{\pm6}=r_{\pm8}=-1/4,
+\]
+with other coefficients zero. The nonzero raw Weyl coefficients of the centered generator are
+\[
+ \begin{split}
+ c_{0,b}
+   &=\tfrac12\mathbf1_{\{|b|=7\}}+\tfrac1{10}r_b
+          -\tfrac1{10}\mathbf1_{\{b=0\}}
+          +\frac{r_{b-1}-r_{b+1}}{200i},\\
+ c_{a,b}&=\frac{r_b e^{-ia\alpha}}{200}\qquad(a=\pm1),
+ \qquad e^{i\alpha}=\frac{-3+4i}{5}.
+ \end{split}
+\]
+Their support \(S\) has \(32\) elements, lies in \(\{|a|\leq1,\ |b|\leq9\}\), contains the two basis labels, and has minimum nonzero coefficient modulus \(1/800\). The sum of coefficient moduli is less than \(2\). The automorphism \(\sigma_t\) preserves the coefficients and changes \(T_N(a,b)\) to \(T_N(a,tb)\). Thus \(A_{N,t}\) is Hermitian and both generator operator norms are less than \(2\).
+
+Since \(N\geq41\), the sum of three labels in \(S\) is zero modulo \(N\) only if it is zero as an integer pair. The exact Weyl trace and cocycle give
+\[
+ \operatorname{tr}_N A_N^3
+   =\sum_{\substack{u,v,w\in S\\u+v+w=0}}
+          c_uc_vc_w q^{\det(u,v)}
+   =P(q).
+\]
+Here the rational Laurent polynomial is
+\[
+ P(X)=\frac{-10920+9(X+X^{-1})+3(X^6+X^{-6})
+                    -81(X^7+X^{-7})+3(X^8+X^{-8})}{800000}.
+ \tag{1}
+\]
+For completeness, every nonzero cocycle exponent comes from shift coordinates \((1,-1,0)\), in some order. For \(k\neq0\), its coefficient is
+\[
+ [X^k]P=\frac6{40000}\operatorname{Re}(c_{0,k})
+                           \sum_b r_b r_{k-b}.
+\]
+Indeed the two opposite shift coefficients have cancelling \(\alpha\)-phases, and the six orders of the three labels split into the two cocycle signs, three each. The two diagonal-leg signs combine conjugate coefficients to give the displayed real part. The zero exponent is obtained from the same triple sum including the purely diagonal triples. Direct substitution yields (1); all coefficients can also be checked by the finite integer triple sum after multiplying each \(c_v\) by \(4000\).
+
+It follows that \(\operatorname{tr}_N A_{N,t}^3=P(q^t)\). Suppose these cubic traces are equal. Reduce \(P(X^t)-P(X)\) modulo \(X^N-1\) to a rational polynomial \(f\) of degree less than \(N\). Its support contains at most \(18\) monomials. The primitive root \(q\) has minimal polynomial
+\[
+ \Phi_{41^n}(X)=\sum_{j=0}^{40}X^{jL},\qquad L=41^{n-1}.
+\]
+If a nonzero polynomial of degree less than \(N\) is divisible by \(\Phi_{41^n}\), its quotient has degree less than \(L\). The monomials of that quotient produce disjoint \(41\)-term copies under multiplication by \(\Phi_{41^n}\), so the resulting polynomial has at least \(41\) nonzero terms. Since \(f(q)=0\), the support bound therefore forces \(f=0\). The coefficient \(-81/800000\) in \(P\) occurs only at exponents \(7,-7\). Multiplication by the unit \(t\) must preserve these two residue labels, whence \(7t\equiv\pm7\pmod N\), and \(t\equiv\pm1\pmod N\). This contradicts the hypothesis. Thus the cubic traces distinguish the generator spectra.
+
+We next show that this exact distinction survives in the full Floquet power spectra at algebraic time. The algebraic spectral simplicity and nonvanishing-minor theorem for the literal model states that \(A_N\) has simple spectrum and that every square minor of \(M_N\) in an \(A_N\)-eigenbasis is nonzero (for odd \(N\) with \(7\nmid N\)). Choose an invertible algebraic eigenvector matrix \(E\) of \(A_N\). Extend \(\sigma_t\) to its finite splitting field. Since
+\[
+ \sigma_t(E^{-1}M_NE)
+       =\sigma_t(E)^{-1}M_{N,t}\sigma_t(E),
+\]
+all these minors remain nonzero in the conjugated eigenbasis. This argument uses inverse coordinates, not commutation of an arbitrary field embedding with complex conjugation on the splitting field. The latter is unnecessary. The matrix \(A_{N,t}\) is Hermitian with simple real eigenvalues, so normalizing its distinct eigenvectors, or reordering them, preserves the nonvanishing-minor property. The metaplectic matrix \(M_{N,t}\) is unitary since conjugation changes its root phases by the unit \(t\) and its algebraic normalization by at most a sign.
+
+Order the generator eigenvalues separately as
+\[
+ \lambda_1>\cdots>\lambda_N,\qquad
+ \mu_1>\cdots>\mu_N.
+\]
+Their multisets differ, so for some \(1\leq j<N\),
+\(\Lambda_j=\sum_{a=1}^j\lambda_a\neq\sum_{a=1}^j\mu_a=\mathcal M_j\).
+Both traces are zero, ensuring that the differing index need not be \(N\).
+
+For every positive integer \(m\), the exterior trace
+\[
+ F_{j,m}(s)=\operatorname{Tr}\big[(\wedge^j U_N(s))^m\big]
+\]
+is an algebraic exponential polynomial in \(s\). In the generator eigenbasis its frequencies are sums of the \(j\)-subset eigenvalue sums at the \(m\) successive dates. The largest real frequency is \(m\Lambda_j\), uniquely obtained by using the top \(j\)-subset at every date. Its coefficient is the \(m\)-th power of the corresponding principal \(j\)-minor of the represented \(M_N\), and hence is nonzero. Likewise the twisted trace has uniquely attained largest frequency \(m\mathcal M_j\) with nonzero coefficient. Since these largest frequencies differ, no nonzero algebraic scalar multiple can make the two exponential polynomials equal at a nonzero real algebraic \(s\), by the Lindemann--Weierstrass theorem applied to their collected, distinct algebraic exponents.
+
+If the spectra of \(U_N(s)^m\) and \(U_{N,t}(s)^m\) differed only by a unit scalar \(c\), their determinants would imply \(c^N\) algebraic: the generators are centered, so \(\det U_N(s)=\det M_N\) and \(\det U_{N,t}(s)=\det M_{N,t}\). In particular \(c\) is algebraic. Their exterior traces would then be equal up to \(c^j\), a contradiction. Negative powers follow by inversion. At \(m=1\), even the scalar traces differ up to any nonzero algebraic rephase, since the unmatched individual generator frequency already has a nonzero diagonal entry of the represented metaplectic matrix as coefficient. The exact kick spectra also differ: equality of two individual phases with distinct real algebraic generator eigenvalues at nonzero algebraic \(s\) would contradict the transcendence of \(\pi\).
+
+Finally, suppose \(n\geq2\) and average over the units \(t\). Every nonzero harmonic with \(|k|\leq16\) has unit average \(\mathbb E_t q^{kt}=0\), by subtracting the geometric sum over multiples of \(41\) from the sum over all residues. Indeed such \(k\) is not divisible by \(L=41^{n-1}\). Thus the mean of \(P(q^t)\) is its constant coefficient and its variance is
+\[
+ \frac{2(9^2+3^2+81^2+3^2)}{800000^2}
+       =\frac{13320}{800000^2}.
+\]
+The mean square of \(P(q^t)-P(q)\) is at least this variance, and its maximum modulus is at most \(384/800000\). It follows that the fraction of units with \(|P(q^t)-P(q)|\geq 80/800000=10^{-4}\) is at least
+\[
+ \frac{13320-80^2}{384^2-80^2}
+        =\frac{6920}{141056}>0.049.
+\]
+For every unitary \(V\), putting \(B=VA_{N,t}V^*\), the cube difference telescopes and normalized Hilbert--Schmidt Cauchy--Schwarz gives
+\[
+ \big|\operatorname{tr}_N(A_N^3-B^3)\big|
+          \leq12\|A_N-B\|_{2,N},
+\]
+using both operator norm bounds \(2\). This proves the claimed quantitative generator separation.
+
+\paragraph{Restricted Weyl-gauge separation.}
+For \(N\geq1681\) there is also a uniform estimate for every \(t\not\equiv\pm1\) in the restricted class of Clifford gauges. If such a unitary gauge \(V\) acts on labels by \(C\in{\rm SL}_2(\mathbb Z/N\mathbb Z)\), up to label-dependent scalar phases, exact agreement of the two Fourier supports would imply that \(C\,{\rm diag}(1,t)\) permutes \(S\). Its two columns lift to bounded integer vectors in \(S\), since the basis labels are in \(S\). All products of this lifted matrix with vectors of \(S\) have coordinate moduli at most \(90\); subtraction of their designated images has moduli at most \(99\), so the modular permutation is an exact integer permutation of \(S\). The inverse matrix is integral as well, because the two basis labels have integer preimages. The determinant is therefore \(\pm1\), contradicting \(t\not\equiv\pm1\). There is at least one missing support label in each direction, and normalized Weyl Parseval gives
+\[
+     \|V A_{N,t}V^*-A_N\|_{2,N}\geq\frac{\sqrt2}{800}.
+\]
+Scalar shifts or overall unit rephasing cannot remove this support obstruction.
+
+\paragraph{Scope.}
+Cyclotomic averaging genuinely changes the algebraic generator spectra and the projective spectra of the actual nonzero-clock Floquet powers. It cannot be transferred by an exact unitary similarity or common phase of those powers. The generator norm separation does not imply a corresponding metric separation of exponentiated phase spectra; exact nonidentity also supplies no lower bound for their distance at Heisenberg times. In particular neither the scalar intensity of every twisted power nor the original noiseless canonical limit is estimated by this theorem.
+\noindent\mbox{BGS-TRACE-1516}.
+\BgsSource{mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md}{Proof and scope}.
