@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1846 maintained proof notes; 10 topic views; 1575 core claim IDs.**
+**1851 maintained proof notes; 10 topic views; 1580 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1483 |
+| proved | 1488 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1644 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1649 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -465,6 +465,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data](../mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md) | `BGS-TRACE-1384` (proved) |
 | [Gaussian factorized path overlap and unitary tangent gauge metric](../mathematics/fixed-map/native_factorized_path_overlap_gaussian_tangent_gauge_metric.md) | `BGS-TRACE-1383` (proved) |
 | [Additive grade-offset entropy cancellation in true far dictionaries](../mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | `BGS-TRACE-1052` (proved) |
+| [Exponential deletion of far translated four-distinct roots by a native analytic contour](../mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md) | `BGS-TRACE-1514` (proved) |
 | [A lower bound for the far-contact renewal remainder of the canonical form factor](../mathematics/fixed-map/native_far_contact_multireturn.md) | `BGS-TRACE-1012` (proved) |
 | [Exact relative-area cancellation in a genuinely far physical Weyl family](../mathematics/fixed-map/native_far_equal_displacement_area_cancellation.md) | `BGS-TRACE-1047` (proved) |
 | [Fixed-mask partial backbone cancellation with genuinely free arcs](../mathematics/fixed-map/native_far_fixed_partial_backbone_robust_true_sector.md) | `BGS-TRACE-1058` (proved) |
@@ -508,6 +509,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An all-order near-biased positive-real inverse for the literal hard chronology](../mathematics/fixed-map/native_full_hard_chronology_fejer_near_model.md) | `BGS-TRACE-1000` (proved) |
 | [Full microscopic-total relative annulus contraction, including all center-difference scales](../mathematics/fixed-map/native_full_microscopic_annulus_all_center_contraction.md) | `BGS-TRACE-1273` (proved) |
 | [Complete microscopic-total compressed signed trace has subpower size](../mathematics/fixed-map/native_full_microscopic_total_subpower_nearunit_trace.md) | `BGS-TRACE-1279` (proved) |
+| [Native full-period relative-propagator dephasing and all-clock bare spectral readout](../mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md) | `BGS-TRACE-1513` (proved) |
 | [Global phase-torus multiscale volume and inverse determinant boundary power](../mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md) | `BGS-TRACE-1423` (proved) |
 | [Full-aperture nonstationary hard and soft Planck energy-difference monitors](../mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md) | `BGS-TRACE-1402` (proved) |
 | [Full quantum-corrected homoclinic phase representation: exponential-window physical bridge and exact Haar law](../mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | `BGS-TRACE-1250` (proved) |
@@ -597,8 +599,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Local signed cyclic Gibbs residual expansion preserving logarithmic-gap cancellations](../mathematics/fixed-map/native_local_signed_cyclic_gibbs_residual_expansion.md) | `BGS-TRACE-1501` (proved) |
 | [Logarithmic-clock maximal-comb block flatness](../mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md) | `BGS-TRACE-1121` (proved) |
 | [Logarithmic-clock quantum Weyl-color mixing via analytic leaf contact](../mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md) | `BGS-TRACE-1114` (proved) |
+| [Actual physical logarithmic track cancellation for arbitrary relative cycle lengths](../mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md) | `BGS-TRACE-1512` (proved) |
 | [Actual logarithmic primitive track cancellation for all bounded relative cycle types](../mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | `BGS-TRACE-1510` (proved) |
 | [Signed physical cancellation for logarithmic primitive transposition tracks](../mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md) | `BGS-TRACE-1508` (proved) |
+| [Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length](../mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md) | `BGS-TRACE-1515` (proved) |
 | [Squared logarithmic block energy observability and sharper microscopic Gaussian trace threshold](../mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md) | `BGS-TRACE-1409` (proved) |
 | [Coherent exclusion of prescribed native displacement tracks and low torsion](../mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md) | `BGS-TRACE-1426` (proved) |
 | [Logarithmic hard-core deletion of the inverse determinant while preserving native self-inverse numerator](../mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | `BGS-TRACE-1236` (proved) |
@@ -672,6 +676,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Forced compensation of positive two-single prefix sectors and exact distinct-eigenlabel seam identity](../mathematics/fixed-map/native_prefix_forced_compensation_and_spectral_seam.md) | `BGS-TRACE-1225` (proved) |
 | [Pressure-normalized half-clock seam and uniform prefix operator convergence](../mathematics/fixed-map/native_pressure_normalized_half_seam_and_prefix_operator_convergence.md) | `BGS-TRACE-1226` (proved) |
 | [Native pressure-zero action dephasing and exponentially small signed half-period repeats](../mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md) | `BGS-TRACE-1132` (proved) |
+| [Exact cyclotomic generator and Floquet-power nonisospectrality](../mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | `BGS-TRACE-1516` (proved) |
 | [Corrected native primitive-orbit contractions and full-band factorial product](../mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md) | `BGS-TRACE-1134` (proved) |
 | [Primitive-action rephasing obstruction preserving the actual matched W6 sector, finite determinant and exact native pressure prefix](../mathematics/fixed-map/native_primitive_rephasing_exact_matched_zero_canonical_obstruction.md) | `BGS-TRACE-1223` (proved) |
 | [Literal primitive signed mixed hard Fejér contrast: levels 25 through 27](../mathematics/fixed-map/native_primitive_signed_hard_fejer_n25_n27.md) | `BGS-TRACE-1001` (proved) |

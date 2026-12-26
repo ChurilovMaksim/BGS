@@ -552,3 +552,7 @@ import Bgs.CriticalHardBoxColor
 import Bgs.MaxRadialStationaryFinite
 
 import Bgs.MixedFejerStochasticFinite
+
+import Bgs.FarContourFinite
+
+import Bgs.LogTrackBareFinite
