@@ -59,9 +59,9 @@ theorem native_sixth_power_margin (a : ℚ) (ha : a < 1/6) :
 theorem native_fourier_character_pair_bound {ι : Type*}
     (s : Finset ι) (a f : ι → ℝ) (M : ℝ)
     (h : ∀ i ∈ s, |f i| ≤ M) :
-    (∑ i ∈ s, |a i|*|f i|) ≤ M*(∑ i ∈ s, |a i|) := by
+    (∑ i ∈ s, |a i| * |f i|) ≤ M*(∑ i ∈ s, |a i|) := by
   calc
-    (∑ i ∈ s, |a i|*|f i|) ≤ ∑ i ∈ s, M*|a i| := by
+    (∑ i ∈ s, |a i| * |f i|) ≤ ∑ i ∈ s, M * |a i| := by
       apply Finset.sum_le_sum
       intro i hi
       have hh := mul_le_mul_of_nonneg_right (h i hi) (abs_nonneg (a i))
