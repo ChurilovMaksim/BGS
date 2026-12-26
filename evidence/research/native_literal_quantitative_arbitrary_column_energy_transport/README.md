@@ -1,0 +1,9 @@
+# Independent analytic review: Literal logarithmic-grid transport and arbitrary-column microscopic energy redistribution
+
+**Claim:** BGS-TRACE-1443.
+
+Independent audit PASS: fixed-time joint weak law, actual analytic energy finite-type scalar sublevel, smooth overlapping bins, uniform polylog functional calculus and logarithmic Egorov, actual Gibbs exponential correlation with summed bin cost for the alternative sparse bound; uniform dynamical finite-type sublevel from dense analytic unstable leaves, exact inverse dilation and bounded Anosov holonomy disintegration, all consecutive logarithmic-grid Bessel and arbitrary-center left-right contractive triangular filter. TRACE1360 response substitution exact; rank determinant, accretive inverse normalized by its real part, Poisson trace norm and Fourier L1 coefficient extraction independently verified. The earlier robust arbitrary-phase fixed-order theorem is distinct.
+
+For the literal chronology and arbitrary real energy center per input column, uniform average mass in arbitrary column windows of width C N^(-e) is O(1/log N+1/T) for a fixed sufficiently small e>0 and clock-window length T. This yields a bound on mean column maxima and normalized squared HS/trace of the averaged transition matrix, and extends the existing conditional dephasing corridor to gamma of order log log N. A rank determinant and accretive resolvent argument give a negative-real compensated difference O(min(|gamma|/log N,1)) for the whole negative range, so hard rank-N dephasing changes canonical energy by O(1); for any unitary Q of dimension N^2, arbitrary positive contraction damping of rank k changes the smooth weighted trace by O(k/N), uniformly in strength and profile. No improvement of the canonical V_N upper bound or individual microscopic Floquet phase law is claimed.
+
+Analytic internal proof checks, not external refereeing, not a proof of BGS.

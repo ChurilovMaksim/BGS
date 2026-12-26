@@ -50824,3 +50824,1331 @@ In the fourfold application the exact permutation invariants in total zero remai
 
 \noindent\mbox{BGS-TRACE-1441}.
 \BgsSource{mathematics/fixed-map/native_rank_time_hard_exterior_pseudospectrum.md}{Proof and scope}.
+
+
+\section{Hard-avoiding invariant area joinings and their unitary realization}
+\label{sec:native-hard-avoiding-joining-realization}
+
+Exact one-body area marginals and qualitative near-invariance do not by themselves eliminate the hard exterior. We prove this in two steps. First, the literal classical map admits an invariant self-joining of physical area supported on a fixed full diagonal-avoidance trap. Second, every invariant area self-joining is attainable as a coherent-state limit of actual finite unitaries with vanishing normalized Hilbert--Schmidt commutator with the literal quantum map. The realization does not impose a rate of vanishing and does not identify these unitaries with powers of the map.
+
+\subsection{A hard-avoiding joining of the actual classical dynamics}
+
+Let \(F\) be the literal mixing area-preserving map and \(m_0\) normalized physical area on the torus. A self-joining is a probability measure on the product torus invariant under \(F\times F\) whose two marginals are \(m_0\). We use the genuine sufficiently fine two-sided Markov coding
+\(\pi:\Sigma_A\to\mathbb T^2\), with \(\pi\sigma=F\pi\), and its stationary Gibbs probability \(\mu\) for the negative geometric unstable potential at pressure zero, so \(\pi_*\mu=m_0\). The actual geometric and Gibbs estimates used in the earlier two-encounter bound give a fixed small \(\rho>0\), a uniform \(C_B>0\), and
+\begin{equation}
+ m_0(B_L(x,\rho))\le C_B e^{-S_L\phi(x)}
+                       \le C_B5^{-L},
+ \label{eq:joining-native-bowen-ball}
+\end{equation}
+where \(B_L(x,\rho)\) denotes the closed physical Bowen ball at forward dates \(0,\ldots,L-1\) and \(\phi\ge \log5\) is the adapted unstable log multiplier. A sufficiently fine genuine Markov partition may be chosen with diameter \(\delta<\rho/10\). Each projected symbol belongs to the corresponding closed rectangle. No uniqueness of coding on partition boundaries is needed.
+
+\paragraph{Claim.}
+There exists a fixed \(r_*>0\) and a self-joining \(J\) satisfying
+\begin{equation}
+ J\{(x,y):d(F^j x,F^j y)\ge r_*
+                  \text{ for every }j\in\mathbb Z\}=1.
+ \label{eq:joining-hard-full-trap}
+\end{equation}
+In particular, no universal statement asserting the impossibility of invariant full-area-marginal joinings outside every sufficiently small fixed diagonal hole can hold for the actual physical map.
+
+\subsubsection{Uniform conditional block domination}
+
+For any admissible finite history \(u\) of positive Gibbs cylinder mass, any word \(w\), and a fixed \(C_G\ge1\),
+\begin{equation}
+       \frac{\mu([uw])}{\mu([u])}\le C_G\mu([w]).
+ \label{eq:joining-conditional-Gibbs}
+\end{equation}
+This bound is uniform in both word lengths and all histories. For inadmissible concatenations the numerator is zero. Otherwise choose a common two-sided extension of the concatenated word and apply the upper Gibbs cylinder inequality to \([uw]\) and the lower inequalities to \([u]\) and \([w]\), using the shifted extension for the last word. The potential sum splits exactly at the joining date; the product of the three fixed Gibbs constants gives \(C_G\). The empty history is immediate. Thus the sequential construction below does not incur any growing constant by conditioning on longer finite histories.
+
+\subsubsection{Matching words with robust separation}
+
+Put \(r=\rho/4\). For a fixed block length \(L\), choose any two-sided extension of each admissible \(L\)-word \(w\), and denote its projected physical point by \(x_w\). Declare a pair of words \(w,v\) forbidden if
+\begin{equation}
+             d(F^j x_w,F^j x_v)\le r+2\delta
+                        \quad(0\le j<L).
+ \label{eq:joining-forbidden-words}
+\end{equation}
+This is a symmetric finite relation. For any fixed \(w\), the union of cylinders of \(v\) forbidden with \(w\) projects inside \(B_L(x_w,\rho)\). Indeed every physical extension of \(v\) stays within \(\delta\) of the chosen representative orbit at each block date, so its distance from the orbit of \(x_w\) is at most \(r+3\delta<\rho\). By \eqref{eq:joining-native-bowen-ball} and \eqref{eq:joining-conditional-Gibbs}, the forbidden set has mass at most \(C_G C_B5^{-L}\) under any next-block distribution conditioned on a finite history, for either shore. Choose one fixed integer \(L\) with
+\begin{equation}
+                       C_G C_B5^{-L}<\tfrac12.
+ \label{eq:joining-block-choice}
+\end{equation}
+
+Given arbitrary two such conditional block distributions \(p,q\), their finite transport can be coupled entirely on the allowed relation. Here is the weighted Hall verification. For a nonempty subset \(S\) of rows with \(p(S)\le1/2\), the union of its allowed neighbors has \(q\)-mass greater than \(1/2\), by the forbidden bound for any one of its rows. If \(p(S)>1/2\), every column has an allowed neighbor in \(S\), since its forbidden row mass is less than \(1/2\). In that case its allowed-neighbor mass is one. The empty subset is trivial. These are the weighted Hall inequalities \(q(N(S))\ge p(S)\); the finite capacitated max-flow/min-cut theorem, with source-row capacities \(p(w)\), allowed row-column edges of capacity one, and column-sink capacities \(q(v)\), yields a transport of mass one. Zero-probability words cause no difficulty.
+
+For every allowed pair there is a block date at which the representative distance is strictly greater than \(r+2\delta\). For \emph{every} pair of two-sided extensions of those words, the distance at that date is strictly greater than \(r\) by the two individual rectangle diameter bounds. This is the crucial robust safety property: it is independent of the choice of representatives, past extensions, and any boundary coding ambiguity.
+
+\subsubsection{Exact marginals, stationarization and the full trap}
+
+Construct two one-sided sequences jointly in consecutive \(L\)-blocks. Couple their first blocks by the preceding finite transport. Given their pair of finite histories at a later block boundary, use for each shore its Gibbs next-block law conditioned only on its own history, and apply the same transport. There are only finitely many possible histories at each stage, so there is no measurable selection problem; choose any of the finite transports for each pair of positive-probability histories. The resulting consistent finite cylinder laws define a joint probability on one-sided sequences. By induction each one-sided marginal is exactly the one-sided restriction of \(\mu\): its conditional next-block law is the prescribed own-history law for every partner history. All concatenations are admissible, and the allowed-word condition holds almost surely in every nonnegative block, by countable intersection.
+
+Extend each one-sided sequence to a two-sided one by its conditional Gibbs past given its own entire future, independently between the shores conditional on their pair of futures. Regular conditional laws exist on these compact metrizable symbolic spaces. This restores the two exact full Gibbs marginals. No conditional domination on the infinite past was used. All block safety properties are unchanged for every such extension. Push forward by \(\pi\times\pi\) to obtain a probability \(J_0\) with both marginals exactly \(m_0\).
+
+Let \(\Lambda_0\ge1\) be a fixed common Lipschitz bound for \(F,F^{-1}\) in the physical metric. At each nonnegative date \(t\) the block containing \(t\) has a date \(s\) with separation greater than \(r\), and \(|s-t|\le L-1\). Thus separation at \(t\) is greater than \(r\Lambda_0^{-(L-1)}\). Set
+\begin{equation}
+                       r_*=r\Lambda_0^{-L}>0.
+ \label{eq:joining-hard-radius}
+\end{equation}
+Average the forward product translates of \(J_0\),
+\[
+       J_T=\frac1T\sum_{q=0}^{T-1}(F\times F)^q_*J_0,
+\]
+and take a weak limit along a subsequence as \(T\to\infty\). Compactness supplies a limit \(J\); the translate difference telescopes to two probability terms divided by \(T\), so \(J\) is invariant. Projection preserves both marginals \(m_0\). For each fixed integer \(K\ge0\), the closed set
+\[
+      \{(x,y):d(F^j x,F^j y)\ge r_*
+                                  \text{ for all } |j|\le K\}
+\]
+has \(J_T\)-mass at least \(1-K/T\) because every translate with \(q\ge K\) uses only nonnegative original dates. The closed-set Portmanteau inequality gives \(J\)-mass one. Intersecting over \(K\) proves \eqref{eq:joining-hard-full-trap}. Ergodicity of \(m_0\) also allows an ergodic component of \(J\) to be chosen with both marginals still \(m_0\): the projected invariant component measures average to the ergodic measure, so almost every projected component equals it on both shores. The full trap has mass one on almost every component as well.
+
+The radius \eqref{eq:joining-hard-radius} is fixed in terms of actual Gibbs and geometric constants, independently of \(N\). It is not asserted numerically larger than every previously chosen aperture radius. The result is consistent with singularity of nonhomoclinic translation graphs and with the positive displacement entropy constraint for invariant area-marginal trapped joinings. Those results exclude certain individual displacement correspondences; the construction above does not use such a fixed graph. Nor does it establish a bounded relative expansion cocycle or an opposing-aspect mirror relation.
+
+\subsection{Characterization of attainable invariant joinings}
+
+Let \(U_N\) be the literal quantum map along \(N=41^n\). Use the actual normalized torus Gaussian coherent frame \(\{\psi_x\}\) on the \(N^{-1}\)-mesh and its exact resolution of the identity, and put
+\begin{equation}
+ \operatorname{AW}_N(f)=\frac1N\sum_x f(x)
+                  |\psi_x\rangle\langle\psi_x|,
+ \qquad
+ \mu_{V,N}(x,y)=\frac1{N^3}
+                  |\langle\psi_y,V_N\psi_x\rangle|^2
+ \label{eq:joining-coherent-definition}
+\end{equation}
+for an exact unitary \(V_N\). Here
+\(\sum_x|\psi_x\rangle\langle\psi_x|=NI\).
+The first coordinate of a joining is the source and the second is the target. Both marginals of \(\mu_{V,N}\) are exactly the uniform physical mesh, and its integral against a product test is
+\begin{equation}
+ \int f(x)g(y)\,d\mu_{V,N}
+  =\operatorname{tr}_N\!\left(
+       \operatorname{AW}_N(g)V_N\operatorname{AW}_N(f)V_N^*
+                         \right),
+ \label{eq:joining-coherent-product-test}
+\end{equation}
+where \(\operatorname{tr}_N=N^{-1}\operatorname{Tr}\).
+
+\paragraph{Claim.}
+A probability \(J\) on the physical product torus is a weak limit along the literal tower of \(\mu_{V,N}\) for exact unitaries \(V_N\) satisfying
+\begin{equation}
+        \|U_NV_N-V_NU_N\|_{2,N}\longrightarrow0,
+ \qquad \|T\|_{2,N}^2=\operatorname{tr}_N(T^*T),
+ \label{eq:joining-qualitative-commutator}
+\end{equation}
+if and only if \(J\) is an invariant self-joining of area. The statement concerns arbitrary exact finite unitaries, not powers of \(U_N\), and requires no specified rate in \eqref{eq:joining-qualitative-commutator}.
+
+\subsubsection{Necessity}
+
+The marginals follow from the frame identity. The product test \eqref{eq:joining-coherent-product-test} changes by at most
+\(2\|f\|_\infty\|g\|_\infty\|[U_N,V_N]\|_{2,N}\)
+when \(V_N\) is replaced by \(U_NV_NU_N^*\), by normalized Hilbert--Schmidt Cauchy--Schwarz, unitarity and the contractivity of anti-Wick quantization. Fixed-time actual Egorov in the state orientation of \(F\), together with the fixed-symbol Weyl--anti-Wick comparison, identifies the new smooth product test with the test in which both symbols have been composed with the same signed \(F\), up to \(o(1)\) in operator norm. The weak limit is therefore invariant under \(F\times F\). Finite linear combinations of smooth product tests are uniformly dense in the continuous functions on the compact product torus. This proves the necessary condition.
+
+\subsubsection{Finite compact towers}
+
+For sufficiency, fix a stage with integer height \(H\ge2\), uncovered mass \(\epsilon>0\), transport slack \(0<\eta<1\), and maximal physical cell diameter \(\delta_1>0\). Before taking \(N\) large, construct a measurable disjoint \(H\)-tower with total area greater than \(1-\epsilon/2\). Here is an elementary construction. Choose a positive-area measurable set \(A\) of area less than \(\epsilon/(2H)\). Ergodicity and recurrence imply almost every point visits it in both signed directions. Partition \(A\) into first-return sets \(A_n\) of return time \(n\). Their levels \(F^j A_n\), \(0\le j<n\), cover almost everywhere and are disjoint modulo null sets by the last-visit decomposition. Cut each return tower into consecutive \(H\)-level segments, leaving fewer than \(H\) levels at its top. Their total leftover area is less than \(H m_0(A)<\epsilon/2\). The union of the first levels of the \(H\)-segments is a base \(B\) with the required tower. Remove from \(B\) the finitely many inverse images of null pairwise level intersections, so its levels are literally disjoint.
+
+Let \(\Lambda\ge1\) be a common Lipschitz bound of the actual signed map. Partition \(B\) into finitely many measurable base cells of diameter less than \(\delta_1/(4\Lambda^H)\); omit zero-area pieces. By inner regularity choose compact subsets \(B_a\), \(1\le a\le A_0\), from the cells, of positive areas \(b_a=m_0(B_a)\), discarding total base area less than \(\epsilon/(2H)\). Their compact level cells
+\[
+     B_{a,i}=F^iB_a,\quad 0\le i<H,\qquad
+     T=\bigcup_{a,i}B_{a,i}
+\]
+are pairwise disjoint, have diameter less than \(\delta_1/4\), and
+\begin{equation}
+                  m_0(T)>1-\epsilon,\qquad
+                  \sum_a b_a\le 1/H.
+ \label{eq:joining-tower-area}
+\end{equation}
+The finite disjoint compact family has positive pairwise separation. Choose pairwise disjoint open neighborhoods \(O_{a,i}\) of these compact cells with diameter at most \(\delta_1\). Choose a sufficiently small open neighborhood \(O_a\) of \(B_a\) whose closure is contained in \(\bigcap_i F^{-i}(O_{a,i})\). Fix a smooth \(0\le\chi_a\le1\), equal to one on \(B_a\), supported in \(O_a\). For every \((a,i)\), choose a smooth \(0\le a_{a,i}\le1\) supported in \(O_{a,i}\) and equal to one on the compact set \(F^i(\operatorname{supp}\chi_a)\). In particular
+\begin{equation}
+                       a_{a,i}\circ F^i\ge\chi_a.
+ \label{eq:joining-level-mask-domination}
+\end{equation}
+All choices in this finite stage remain fixed as \(N\to\infty\).
+
+\subsubsection{Simultaneous quantum level subspaces}
+
+For the positive contraction \(B_{a,N}=\operatorname{AW}_N(\chi_a)\) and every fixed integer \(p\ge1\), the fixed-symbol trace moment satisfies
+\begin{equation}
+       \operatorname{tr}_N(B_{a,N}^p)\longrightarrow
+                 \int\chi_a^p\,dm_0\ge b_a.
+ \label{eq:joining-AW-moments}
+\end{equation}
+This follows directly from fixed-symbol Weyl--anti-Wick comparison and the finite Weyl product. Indeed the operator norm comparison and a fixed-length telescoping product reduce the assertion to the Weyl trace moment. Approximate the fixed smooth symbol by a finite trigonometric polynomial in absolutely summable Fourier norm; the corresponding operator norm error is bounded by that Fourier norm because the exact Weyl characters are unitary. For that fixed polynomial, each finite ordinary Weyl product phase tends to one and the normalized trace vanishes unless the summed mode is zero modulo \(N\); for large \(N\) this is precisely equality to zero as an integer vector. The limit is the classical Fourier constant coefficient of the \(p\)-th power. Approximation proves \eqref{eq:joining-AW-moments}. No growing-\(p\) trace estimate is assumed.
+
+For fixed \(0<\gamma<1\), the contribution to the trace of \(B_{a,N}^p\) from eigenvalues below \(1-\gamma\) is at most \(N(1-\gamma)^p\). Each of the remaining eigenvalues contributes at most one. Its high spectral subspace therefore has dimension at least
+\(N[b_a-(1-\gamma)^p-o(1)]\).
+For each fixed \(\gamma\), choose one fixed \(p\) with
+\((1-\gamma)^p<\eta b_a/8\) for all the finitely many positive \(b_a\), and then take \(N\) sufficiently large. A diagonal choice of \(\gamma=\gamma_N\to0\) along the actual tower now gives high spectral subspaces of ranks at least \(\lfloor(1-\eta/2)Nb_a\rfloor\). Choose a subspace \(E_{a,N}\) of exactly that rank inside each, so for every unit \(v\in E_{a,N}\),
+\begin{equation}
+             \langle v,\operatorname{AW}_N(\chi_a)v\rangle
+                                \ge1-\gamma_N.
+ \label{eq:joining-initial-rank-localization}
+\end{equation}
+This uses fixed-\(p\) limits at each diagonal stage and supplies no quantitative growing-height estimate.
+
+By \eqref{eq:joining-level-mask-domination}, fixed-time actual Egorov and positivity of anti-Wick quantization, every unit vector in \(U_N^i E_{a,N}\) has expectation at least \(1-o(1)\) in \(A_{a,i,N}=\operatorname{AW}_N(a_{a,i})\). The statement uses the physical state orientation of \(U_N\); if written in the inverse state convention, the argument uses \(F^{-1}\) throughout, with the same invariant joinings. The disjoint supports of the masks give
+\(A_{a,i,N}+A_{b,j,N}\le I\) for distinct labels. Inserting one positive effect and its complement in the inner product of any two corresponding unit vectors gives \(o(1)\) by Cauchy--Schwarz, \(A^2\le A\), and \((I-A)^2\le I-A\). As in the preceding hard-compression rank argument, this is an operator-norm bound on the entire off-diagonal Gram block.
+
+Let \(\mathcal S_N\) be synthesis of \(U_N^i|_{E_{a,N}}\) from the external orthogonal direct sum of copies of those spaces at each level. Its Gram diagonal blocks are identity, and all off-diagonal block norms are \(o(1)\). The number of blocks \(H A_0\) is fixed at this stage, so block Schur gives
+\(\|\mathcal S_N^*\mathcal S_N-I\|=o(1)\).
+Polar normalization yields an exact isometry
+\[
+        \mathcal T_N=\mathcal S_N
+                     (\mathcal S_N^*\mathcal S_N)^{-1/2}.
+\]
+Write \(T_{a,i}:E_{a,N}\to\mathbb C^N\) for its restrictions to the respective external summands. Their image spaces are exactly pairwise orthogonal, and
+\begin{align}
+ \|T_{a,i}-U_N^i|_{E_{a,N}}\|&=o(1), \nonumber\\
+ \|U_NT_{a,i}-T_{a,i+1}\|&=o(1)\quad(0\le i<H-1).
+ \label{eq:joining-quantum-level-shift}
+\end{align}
+They retain the uniform \(1-o(1)\) expectation in their respective local masks. No error is summed over the rank of any level subspace.
+
+\subsubsection{Integer transport on diagonal routes}
+
+For each pair of base labels \(a,b\) and each integer offset \(d\) with \(-H+1\le d\le H-1\), let
+\[
+ I_d=\{i:0\le i<H,\ 0\le i+d<H\},
+       \qquad J_d=I_d+d.
+\]
+They are finite integer intervals. For the given invariant joining \(J\), define
+\[
+                 w_{ab,d}=J(B_{a,i}\times B_{b,i+d}),
+                         \quad i\in I_d .
+\]
+It is independent of \(i\) because simultaneous shifts send one such rectangle exactly to the next along the interval. Disjointness of the target cells and the marginal property give
+\[
+       \sum_{b,d:i\in I_d}w_{ab,d}\le b_a
+                   \quad\text{for each }(a,i),
+\]
+and similarly \(\sum_{a,d:k\in J_d}w_{ab,d}\le b_b\) for each target label and level \((b,k)\). Set the integer route rank
+\begin{equation}
+              r_{ab,d}=\lfloor(1-\eta)Nw_{ab,d}\rfloor .
+ \label{eq:joining-route-ranks}
+\end{equation}
+At each source level the sum of the demanded ranks is at most
+\(\lfloor(1-\eta)N b_a\rfloor\le\dim E_{a,N}\), and likewise on the target side.
+
+The same allocated basis colors must persist along an entire route. For a fixed source label \(a\), take the multiset of intervals \(I_d\) indexed by \((b,d)\) with multiplicity \(r_{ab,d}\). Color them with \(\dim E_{a,N}\) colors so overlapping intervals receive distinct colors. This follows directly by sorting intervals by increasing left endpoint and assigning each an available color not used by earlier intervals overlapping that endpoint; the total number containing that date does not exceed the maximum load just established. Release a color only after its right endpoint, and treat repeated intervals as separate copies. Use a fixed orthonormal basis of \(E_{a,N}\) indexed by these colors. Independently for each target label \(b\), apply the same construction to the intervals \(J_d\) indexed by \((a,d)\), using an orthonormal basis of \(E_{b,N}\). The source and target allocations may differ.
+
+For every route choose a bijection between its allocated source and target colors. For each paired color and each \(i\in I_d\), send the source basis vector \(T_{a,i}e_{\mathrm{src}}\) to \(T_{b,i+d}e_{\mathrm{tgt}}\). The constant route colors and the interval coloring ensure that no source vector and no target vector is used twice, including at interval endpoints. Exact orthogonality of the quantum level spaces makes this map a partial isometry. Complete it arbitrarily to an exact unitary \(V_N\) by identifying the orthogonal complements of its domain and range, which have equal dimension.
+
+The number \(K_N\) of assigned basis vectors has the exact limiting count
+\begin{align}
+ \frac{K_N}{N}
+   &=\frac1N\sum_{a,b,d}r_{ab,d}|I_d| \nonumber\\
+   &\longrightarrow (1-\eta)\sum_{a,b,d}w_{ab,d}|I_d|
+            =(1-\eta)J(T\times T)
+            \ge (1-\eta)(1-2\epsilon).
+ \label{eq:joining-assigned-rank}
+\end{align}
+Indeed all the level rectangles partition \(T\times T\); the number of route labels is fixed, so integer rounding contributes \(o(1)\). The unassigned fraction thus has limsup at most \(\eta+2\epsilon\).
+
+\subsubsection{The commutator and the two endpoint counts}
+
+For an assigned source vector at a nonterminal route date, \eqref{eq:joining-quantum-level-shift} and the persistence of the paired colors imply that the two vectors \(V_NU_N T_{a,i}e_{\mathrm{src}}\) and \(U_NV_N T_{a,i}e_{\mathrm{src}}\) are both within \(o(1)\) of \(T_{b,i+d+1}e_{\mathrm{tgt}}\). The errors are uniform over basis colors by the operator-norm shift comparison.
+
+A route terminal vector has either source level \(i=H-1\) or target level \(i+d=H-1\), or both. Because each used source and target vector is distinct, the total number of terminal domain vectors is at most
+\[
+    \sum_a\dim E_{a,N}+\sum_b\dim E_{b,N}
+                    \le2N\sum_a b_a\le2N/H.
+\]
+Thus both endpoint types are accounted for, independently of the number of routes or their offsets. For unassigned and terminal basis vectors the commutator norm is at most two. Complete the assigned domain vectors to a full orthonormal basis, sum squared commutator norms, and use \eqref{eq:joining-assigned-rank}. We obtain
+\begin{equation}
+       \limsup_N\|[U_N,V_N]\|_{2,N}^2
+                        \le4(\eta+2\epsilon+2/H).
+ \label{eq:joining-stage-commutator}
+\end{equation}
+
+\subsubsection{Recovery of the target joining}
+
+Fix representative points \(x_{a,i}\in B_{a,i}\). The coherent analysis map
+\[
+             v\longmapsto\big(N^{-1/2}
+                         \langle\psi_x,v\rangle\big)_x
+\]
+is an isometry, and anti-Wick quantization is its compression of diagonal multiplication by the symbol. For a continuous, possibly complex, test \(f\), and a unit vector \(v\) in the exact quantum level space for \((a,i)\), this implies
+\begin{align}
+ &\|(\operatorname{AW}_N(f)-f(x_{a,i}))v\|^2 \nonumber\\
+ &\qquad\le\frac1N\sum_x |f(x)-f(x_{a,i})|^2
+                                  |\langle\psi_x,v\rangle|^2 \nonumber\\
+ &\qquad\le \omega_f(\delta_1)^2
+                                +4\|f\|_\infty^2 o(1),
+ \label{eq:joining-test-on-level}
+\end{align}
+where \(\omega_f\) is the uniform modulus of continuity. The last inequality follows from \(1-o(1)\) expectation in the local level effect, supported in the diameter-\(\delta_1\) neighborhood \(O_{a,i}\); coherent mass outside that neighborhood is at most one minus the effect expectation. The estimate is uniform over the entire level subspace, not just chosen basis vectors.
+
+For a source vector \(v\) assigned from \((a,i)\) to \((b,k)\), its image \(V_Nv\) is exactly the designated target vector. Apply \eqref{eq:joining-test-on-level} to the source and target in the normalized trace \eqref{eq:joining-coherent-product-test}, written in the assigned domain basis and its arbitrary completion. Each assigned summand differs from \(f(x_{a,i})g(x_{b,k})\) by at most
+\[
+   \|g\|_\infty\omega_f(\delta_1)
+       +\|f\|_\infty\omega_g(\delta_1)+o(1).
+\]
+The unassigned fraction contributes at most
+\((1-K_N/N)\|f\|_\infty\|g\|_\infty\).
+The exact route weights \eqref{eq:joining-route-ranks}, and continuity on each level rectangle, now compare the representative sum to the integral against \(J\). The integer rounding error is \(o(1)\); the scale factor \(1-\eta\) and the mass outside \(T\times T\) cost at most a constant times \((\eta+\epsilon)\|f\|_\infty\|g\|_\infty\). Therefore
+\begin{align}
+ &\left|\int f(x)g(y)\,d\mu_{V,N}
+                   -\int f(x)g(y)\,dJ\right| \nonumber\\
+ &\quad\le
+ C\big(\|g\|_\infty\omega_f(\delta_1)
+        +\|f\|_\infty\omega_g(\delta_1)
+        +(\eta+\epsilon)\|f\|_\infty\|g\|_\infty\big)+o(1)
+ \label{eq:joining-stage-product-convergence}
+\end{align}
+at this fixed stage. This proof uses the exact trace pairing and coherent-frame analysis rather than any assumption of independent Husimi contributions.
+
+Finally select stages \(H\to\infty\), \(\epsilon\to0\), \(\eta\to0\), and \(\delta_1\to0\). All the choices of each stage are fixed before \(N\) grows. Take strictly increasing integer thresholds \(n_l\to\infty\) along the literal tower, so for every \(N=41^n\) with \(n\ge n_l\) the stage-\(l\) ranks, localization errors, and shift operator errors satisfy the construction and tend to zero up to an additional error \(1/l\). This is possible by the fixed-stage results; the uniform mask localization supplies \eqref{eq:joining-stage-product-convergence} for every fixed continuous product test via its modulus. At \(n\) use the most recent stage with \(n_l\le n\), completing arbitrarily over finitely many initial dimensions. Equations \eqref{eq:joining-stage-commutator} and \eqref{eq:joining-stage-product-convergence} give the exact unitary sequence along the entire tower, with residual tending to zero and weak convergence to \(J\). The latter follows first on continuous product tests and then, by their uniform density and total mass one, on all continuous product-space tests. This proves the claimed characterization.
+
+\subsection{Native hard-exterior consequences and scope}
+
+Take the actual hard-avoiding joining of \eqref{eq:joining-hard-full-trap}, choose any smaller fixed aperture hole radius \(r_1<r_*\), and let \(P_N\) be the actual hard doubled difference aperture outside that hole. Choose a smooth fixed function \(p\) of physical difference, taking values in \([0,1]\), equal to one for distances at least \(r_*\), and supported strictly at distances greater than \(r_1\). Its exact Weyl quantization \(M_N\) is the commuting chord multiplier satisfying \(0\le M_N\le P_N\). To check the convention, \(W_\ell\otimes\overline{W_\ell}\) acts by conjugation by \(W_\ell\), and on \(\operatorname{vec}(W_k)/\sqrt N\) it acts with eigenphase \(\exp(\pm2\pi i\Omega(\ell,k)/N)\), the full symplectic character. The signed relabeling of the chord grid and the reflection of the second leg therefore represent the character of the physical difference, not a physical sum. The fixed-symbol doubled Weyl--anti-Wick comparison gives \(\|M_N-\operatorname{AW}_{N,2}(p)\|=o(1)\), where the latter is the actual doubled coherent quantization.
+
+Put \(v_N=\operatorname{vec}(V_N)/\sqrt N\) for the sequence just constructed. Its doubled coherent probability, with output/input leg ordering and the second reflection included, is exactly \(\mu_{V,N}\): the product coherent overlap is \(N^{-1/2}\langle\psi_y,V_N\psi_x\rangle\) and the product frame weight is \(N^{-2}\). Hence \(\langle v_N,\operatorname{AW}_{N,2}(p)v_N\rangle\to1\) by weak convergence to the hard-avoiding joining. Multiplier domination and the fixed-symbol comparison give
+\begin{equation}
+          \|(I-P_N)v_N\|\longrightarrow0,\qquad
+          \|(Q_N-I)v_N\|
+             =\|U_NV_N-V_NU_N\|_{2,N}\longrightarrow0,
+ \label{eq:joining-hard-unitary-near-vectors}
+\end{equation}
+where \(Q_N=U_N\otimes\overline{U_N}\). The vectors have norm one and exact vectorized-unitary marginals. Projection and renormalization inside \(\operatorname{ran}P_N\) would preserve qualitative residual convergence, though the projected vector need not remain a vectorized unitary.
+
+This is a genuine obstruction for general unitary-marginal near-vectors of the actual doubled map. It excludes any proposed uniform hard-exterior inverse theorem based solely on a qualitative \(o(1)\) residual, exact unitary marginals, fixed-time Egorov and invariant hard classical survival. It does not refute a theorem requiring a much smaller residual, such as \(o((\log N)^{-3})\) or a Planck-scale residual. The stage choice above supplies no rate of convergence, and the constructed unitaries are not shown to be actual clock powers, exact centralizers or spectral functions of \(U_N\). Neither the full canonical positive Planck Abel trace nor the noiseless BGS limit follows from this construction.
+
+
+\subsection{A joint restriction on simultaneous exact clock powers}
+\label{subsec:joining-simultaneous-composition}
+
+The preceding characterization realizes each invariant area joining separately by an asymptotically commuting-with-\(U_N\) unitary. It does not imply that different such realizing sequences commute mutually. Exact clock powers have an additional joint restriction when a deterministic graph occurs in a limit.
+
+Suppose along a common subsequence that two sequences of exact unitaries \(V_N,W_N\) have coherent couplings
+\[
+             \mu_{V,N}\longrightarrow(\operatorname{id},R)_*m_0,
+             \qquad
+             \mu_{W,N}\longrightarrow J ,
+\]
+where \(R\) is an invertible measurable area-preserving transformation, defined modulo null sets, and \(J\) is any area self-coupling. No regularity of \(R\) is required. Then
+\begin{equation}
+ \begin{split}
+ \mu_{VW,N}&\longrightarrow(\operatorname{id},R)_*J,\\
+ \mu_{WV,N}&\longrightarrow(R^{-1},\operatorname{id})_*J .
+ \end{split}
+ \label{eq:joining-graph-composition}
+\end{equation}
+Here the maps on the right are measurable pushforwards; the correct area marginals ensure that their values are independent of null-set representatives.
+
+To prove \eqref{eq:joining-graph-composition}, expand the normalized squared Hilbert--Schmidt norm for fixed smooth \(f,g\) and use the exact coherent product-test formula \eqref{eq:joining-coherent-product-test}. The diagonal squared norms tend to the corresponding area integrals by the fixed-symbol Weyl--anti-Wick comparison and trace product limit. The cross term tends to \(\int f(x)\overline{g(Rx)}\,dm_0(x)\). Consequently
+\begin{equation}
+ \lim_N\|V_N\operatorname{AW}_N(f)V_N^*
+                   -\operatorname{AW}_N(g)\|_{2,N}^2
+             =\|f\circ R^{-1}-g\|_{L^2(m_0)}^2.
+ \label{eq:joining-graph-HS-transfer}
+\end{equation}
+The coherent coupling of \(V_N^*\) is exactly the swap of that of \(V_N\), giving the same formula with \(R\) and \(R^{-1}\) interchanged.
+
+For the first product in \eqref{eq:joining-graph-composition}, fix smooth \(f,g\), and choose a smooth \(g_\varepsilon\) approximating \(g\circ R\) in \(L^2(m_0)\) to error at most \(\varepsilon\). Write its coherent product trace, by cyclicity, as
+\[
+ \operatorname{tr}_N\!\left(
+     V_N^*\operatorname{AW}_N(g)V_N\,
+     W_N\operatorname{AW}_N(f)W_N^*\right).
+\]
+By \eqref{eq:joining-graph-HS-transfer} for \(V_N^*\), replacing the first factor by \(\operatorname{AW}_N(g_\varepsilon)\) costs at most
+\((\varepsilon+o(1))\|f\|_\infty\), by Hilbert--Schmidt Cauchy--Schwarz, anti-Wick contractivity and unitarity. The resulting trace tends to \(\int f(x)g_\varepsilon(y)\,dJ\). Replacing this proxy by \(g\circ R\) costs at most \(\|f\|_\infty\varepsilon\), since the second marginal of \(J\) is \(m_0\). Letting \(\varepsilon\to0\) proves the first product formula. For the second product choose a smooth proxy approximating \(f\circ R^{-1}\) in the same way, inserting it in place of \(V_N\operatorname{AW}_N(f)V_N^*\) in the trace for \(W_NV_N\). This yields \(\int f(R^{-1}x)g(y)\,dJ\). Uniform density of the smooth product tests proves \eqref{eq:joining-graph-composition}. The argument never samples a discontinuous measurable transformation on the finite quantum mesh.
+
+If additionally \(\|V_NW_N-W_NV_N\|_{2,N}\to0\), the two product coherent limits must coincide: for any fixed product test the difference of the trace couplings is bounded by twice the normalized Hilbert--Schmidt difference times \(\|f\|_\infty\|g\|_\infty\), by telescoping the unitary factors. Applying \(R\) to the first coordinate of their equality gives
+\begin{equation}
+                            (R,R)_*J=J .
+ \label{eq:joining-simultaneous-invariance}
+\end{equation}
+In particular this holds for simultaneous powers of the literal \(U_N\), which commute exactly. If \(J=(\operatorname{id},S)_*m_0\) is another deterministic graph, \eqref{eq:joining-simultaneous-invariance} implies \(RS=SR\) modulo \(m_0\); equivalently the two graph compositions are those of \(RS\) and \(SR\). Every additional deterministic graph limit of actual powers therefore constrains all other simultaneous clock joinings by its simultaneous action on both shores. This is an extra restriction beyond separate dynamical invariance whenever additional graph limits are available. No existence of such additional nontrivial graph limits, no statement about limits on different subsequences, and no estimate of the diffuse non-graph component or full Abel trace is inferred.
+
+\noindent\mbox{BGS-TRACE-1442}.
+\BgsSource{mathematics/fixed-map/native_hard_avoiding_joinings_unitary_realization.md}{Proof and scope}.
+
+
+\section{Uniform logarithmic-grid energy transport and accretive rank stability}
+
+\paragraph{Literal logarithmic-grid transport in arbitrary
+column energy windows.}
+\label{sec:native-literal-column-energy-transport}
+The unrestricted literal chronology admits a further
+conclusion, separate from the arbitrary-phase short
+harmonic theorem. Use \(U_N=\exp(iN\tau A_N)M_N\)
+at the original fixed \(\tau\), \(h=N^{-1}\), and
+any exact \(A_N\) eigenbasis with energies \(E_i\).
+For a sufficiently small fixed exponent \(e>0\) chosen
+below, put \(\Delta_N=N^{-e}\). For an arbitrary list of
+real column centers
+\(b=(b_j)_{j=1}^N\), let \(Q_{b,C}\) be the
+Hilbert--Schmidt orthogonal coordinate projection
+onto \(|E_i-b_j|\leq C\Delta_N\).
+The list \(b\) need not be independent of the
+desired clock window or of the chosen eigenbasis.
+For \(b_j=E_j\) this is the equal-energy
+projection \(Q_{C\Delta_N}\).
+
+For each fixed \(C\geq0\) and integer \(L\geq1\),
+uniformly over all such \(b\) and contractions \(V\),
+\begin{equation}
+ \sum_{j=0}^{L-1}\|Q_{b,C}(U_N^jV)\|_{2,N}^2
+          \leq\|V\|_{2,N}^2+o(1).
+ \label{eq:native-literal-column-fixed-grid}
+\end{equation}
+There is also a constant \(C_*>0\) such that for
+every integer \(T\geq1\), every \(m_0\geq0\) and
+every contraction \(V\), uniformly in the column
+centers,
+\begin{equation}
+ \frac1T\sum_{m=m_0}^{m_0+T-1}
+                 \|Q_{b,C}(U_N^m V)\|_{2,N}^2
+ \leq C_*\left(\frac1{\log N}+\frac1T\right)
+ \label{eq:native-literal-column-growing-grid}
+\end{equation}
+for all sufficiently large \(N\).
+In particular the mean occupancy tends to zero
+on every growing clock interval, by
+\eqref{eq:native-literal-column-fixed-grid} and
+subdivision into fixed \(L\)-blocks followed by
+\(L\to\infty\), even if the second bound is trivial
+for a very short interval.
+This assertion uses the fixed literal map
+throughout; it is not a replacement of the
+adversarial phase-family theorem by an assertion
+for all higher phase harmonics.
+
+\paragraph{Fixed and logarithmic literal transition masses.}
+For each integer \(d\) put
+\(p_d(i,j)=|\langle\psi_i,U_N^d\psi_j\rangle|^2\)
+in the chosen exact kick basis. Its normalized
+total mass is one as \(U_N^d\) is unitary.
+For fixed \(d\) and continuous \(f,g\) on the
+bounded energy range, the exact joint trace gives
+\[
+ \frac1N\sum_{i,j}p_d(i,j)f(E_i)g(E_j)
+   =\operatorname{tr}_N(f(A_N)U_N^d g(A_N)U_N^{-d})
+   \longrightarrow \int_{\mathbb T^2}
+                   f(a(z))g(a(G^d z))\,dz .
+\]
+Here the sign of \(d\) in \(G^d\) may be reversed
+under the alternative fixed Egorov convention;
+all following bounds are unchanged by area
+invariance. For polynomials this is the
+fixed-symbol trace, product and fixed-time
+literal Egorov calculus. Uniform polynomial
+approximation extends it to the displayed
+continuous tests, and finite sums of products
+are dense among continuous tests on the
+energy square. This is therefore weak
+convergence of the joint-energy measure.
+For each fixed nonzero \(d\), the real
+analytic function \(a-a\circ G^d\) is not
+identically zero: otherwise its invariance
+at all multiples of \(d\) would contradict
+the established exponential mixing of the
+literal classical area measure, since \(a\)
+is nonconstant and has positive variance.
+Its zero set consequently has area zero.
+Taking a continuous upper cutoff of a fixed
+small diagonal-energy neighborhood and then
+shrinking that neighborhood gives, for every
+fixed \(R>0\),
+\begin{equation}
+  \|Q_{2R\Delta_N}(U_N^d)\|_{2,N}^2
+      =\frac1N\sum_{|E_i-E_j|\leq2R\Delta_N}p_d(i,j)
+                  \longrightarrow0\qquad(d\ne0\ {\rm fixed}).
+ \label{eq:native-literal-fixed-joint-mass}
+\end{equation}
+
+We need a quantitative version of
+\eqref{eq:native-literal-fixed-joint-mass}
+on selected logarithmic dates. We use the
+ordinary Fourier functional calculus for scaled
+energy bumps established in the native kick
+eigenbasis transition theorem, the logarithmic
+sine-commutator Egorov estimates as used in
+TRACE-1360, and the established exponential
+mixing of the literal classical dynamics
+for fixed-order smooth norms.
+There are fixed positive constants
+\(\beta,B,D_0,D_1,\lambda\) such that for
+\(2R\Delta_N\leq\delta<1\) and
+\(0\leq d\leq c_0\log N\), with \(c_0>0\)
+sufficiently small,
+\begin{equation}
+ \|Q_{2R\Delta_N}(U_N^d)\|_{2,N}^2
+ \leq C\big(\delta^\beta+\delta^{-B}e^{-\lambda d}
+                          +h\delta^{-D_0}e^{D_1d}\big).
+ \label{eq:native-literal-log-joint-mass}
+\end{equation}
+We spell out the precise trace and scale
+estimates, since averaging over the quantum
+initial state is important here. It suffices
+throughout to treat the nontrivial range where
+\(h\delta^{-D_0}e^{D_1d}\leq1\); otherwise
+the total joint mass itself is at most one.
+
+First,
+\[
+ \sup_{E\in\mathbb R}\operatorname{area}
+              \{|a-E|\leq\delta\}\leq C\delta^\beta .
+\]
+At every real point some positive-order
+directional derivative of \(a\) is nonzero
+by analyticity and nonconstancy. A finite
+cover of the compact torus selects finitely
+many directional orders and fixed lower
+bounds on small chart neighborhoods.
+Apply the one-dimensional derivative
+sublevel estimate on slices of these
+charts, using the maximum selected order
+to choose \(\beta>0\).
+This is uniform in \(E\), since its
+subtraction does not modify any
+positive-order derivative; in particular
+no regular-energy restriction is needed.
+
+Cover the bounded energy range by
+\(O(\delta^{-1})\) centers \(l\delta\).
+Let \(\chi_l(E)=\chi((E-l\delta)/\delta)\),
+where \(0\leq\chi\leq1\) is a fixed smooth
+function equal to one on \([-2,2]\)
+and supported in \([-3,3]\).
+Use sufficiently many centers at endpoints
+as well. If \(|E-E'|\leq2R\Delta_N\leq\delta\),
+both energies are in a common interval
+on which some \(\chi_l\) equals one.
+Thus the sharp joint energy band is
+majorized exactly by
+\(\sum_l\chi_l(E)\chi_l(E')\), and
+its normalized transition mass is
+bounded by
+\[
+          \sum_l\operatorname{tr}_N
+                    (\chi_l(A_N)U_N^d\chi_l(A_N)U_N^{-d}).
+\]
+Each term is nonnegative, being a trace
+of a product of two positive operators.
+
+The ordinary Fourier functional calculus
+gives uniformly in \(l\)
+\[
+ \chi_l(A_N)=\operatorname{Op}_N(\chi_l(a))
+                                 +O_{\rm op}(h\delta^{-4}).
+\]
+For this bump estimate the previously
+established proof compares the true
+\(e^{isA_N}\) with
+\(\operatorname{Op}_N(e^{isa})\) by
+unitary Duhamel and the ordinary Weyl
+product residual, bounded by
+\(Ch(1+|s|)^4\); integrate the fixed
+Fourier transform of \(\chi\) at scale
+\(s=t/\delta\). The center contributes
+only a unit scalar. After replacing
+both cutoffs, the logarithmic Egorov
+estimate for the propagated bump
+costs \(O(h^2\delta^{-5}e^{D d})\):
+fixed-order symbol derivatives of the
+analytic literal iterates grow at most
+exponentially in \(d\). On the polylogarithmic
+scales used below the resulting
+operator errors are power small and
+the quantized factors have bounded norm
+by comparison to the original positive
+contractions. The ordinary Weyl product
+error for the two symbols is bounded
+by \(Ch\) times the product of their
+first absolute Fourier moments.
+In dimension two these are bounded by
+a fixed multiple of their \(H^3\)
+norms; for the cutoffs and flowed
+cutoffs this gives
+\(O(h\delta^{-6}e^{D'd})\).
+Finally the normalized trace of the
+product symbol differs from its
+classical integral only by aliases at
+nonzero \(N\)-multiples. Fourth
+derivatives and the summability
+of the fourth power in dimension two
+give \(O(h^4\delta^{-4}e^{D''d})\).
+All signs of the exact ordinary Weyl
+alias convention have modulus one.
+Enlarging fixed exponents conservatively,
+the resulting per-bin comparison is
+\[
+ \operatorname{tr}_N(\chi_l(A_N)U_N^d
+                           \chi_l(A_N)U_N^{-d})
+ =\int\chi_l(a)\chi_l(a\circ G^d)
+                   +O(h\delta^{-D}e^{D_1d}),
+\]
+with \(D\geq8\) fixed. Summing the
+\(O(\delta^{-1})\) bins is absorbed
+into \(D_0=D+1\).
+The estimates use only the fixed finite
+symbol seminorms of the stated bumps;
+they make no growing-time Egorov
+claim beyond \(c_0\log N\).
+
+For the classical sum set
+\(\mu_l=\int\chi_l(a)\).
+Bounded overlap gives
+\(\sum_l\mu_l\leq C\), and the
+uniform energy sublevel estimate gives
+\(\max_l\mu_l\leq C\delta^\beta\).
+Therefore \(\sum_l\mu_l^2\leq C\delta^\beta\).
+For a fixed sufficiently high smooth
+order \(r\), exponential mixing
+bounds each correlation by
+\[
+ \int\chi_l(a)\chi_l(a\circ G^d)
+       \leq\mu_l^2+C\delta^{-2r}e^{-\lambda d}.
+\]
+Sum again to obtain the first two
+terms of \eqref{eq:native-literal-log-joint-mass},
+with \(B=2r+1\), completing its proof.
+
+Choose a fixed \(A>24/\beta\),
+\(\delta=(\log N)^{-A}\), and
+\[
+ d_0=\lceil K\log\log N\rceil,\qquad
+ K>(24+AB)/\lambda .
+\]
+Choose \(c_0>0\) small enough that
+\(c_0D_1<1/4\) and all the preceding
+logarithmic Egorov estimates hold.
+Then \eqref{eq:native-literal-log-joint-mass}
+gives, for every fixed \(R\),
+\begin{equation}
+     \|Q_{2R\Delta_N}(U_N^d)\|_{2,N}
+        \leq C_R(\log N)^{-12}
+       \quad (d_0\leq d\leq c_0\log N).
+ \label{eq:native-literal-sparse-joint-mass}
+\end{equation}
+Indeed the first two positive terms are
+\(O((\log N)^{-24})\), and the last
+is \(O(N^{-3/4}(\log N)^{AD_0})\).
+This controls an aggregate joint mass
+of all kick energies, not individual
+quantum source rows. Averaging over
+the full source trace allows the use
+of classical mixing at this larger
+logarithmic scale.
+
+
+\paragraph{Uniform unstable-leaf finite type at every
+fixed or growing date.}
+\label{sec:native-literal-uniform-leaf-sublevel}
+For the actual map, the preceding sparse-date argument
+can be strengthened to all positive logarithmic dates.
+The key new input is a uniform classical sublevel
+estimate, valid for every integer \(d\geq1\):
+\begin{equation}
+     \operatorname{area}
+       \{|a(x)-a(G^d x)|\leq\delta\}
+                          \leq C\delta^{\beta_0},
+       \qquad 0<\delta<1 ,
+ \label{eq:native-literal-uniform-leaf-sublevel}
+\end{equation}
+with a fixed \(\beta_0>0\), independent of \(d\).
+Here it is essential that the second point is the
+actual iterate of the first point.
+
+Use the actual analytic unstable-leaf coordinates
+\(\gamma_x(t)\) of TRACE-1270, Section 1.
+They are uniformly analytic on a common small complex
+disc, with uniformly bounded fixed derivatives on
+inner discs and continuous dependence on \(x\) with
+those derivatives (by the uniform graph transform,
+inverse-product construction and Cauchy estimates).
+Their normalization gives the exact local relation
+\[
+             G\gamma_x(t)=\gamma_{Gx}(a_x t),
+                     \qquad 5<a_x<7,
+\]
+wherever the indicated points lie in their local
+charts. Write \(\Lambda_d^-=\prod_{j=1}^d a_{G^{-j}x}\).
+Inverse iteration stays in the charts on a common
+small real interval, because its normalized coordinate
+shrinks by at least a factor five at every step.
+Thus there is the exact identity
+\[
+ G^{-d}\gamma_x(t)=
+       \gamma_{G^{-d}x}(t/\Lambda_d^-),
+                         \qquad \Lambda_d^-\geq5^d .
+\]
+
+Every full unstable leaf of the actual map is dense:
+structural conjugacy with the hyperbolic bare toral
+automorphism maps full unstable leaves onto full
+unstable leaves, since these are characterized by
+convergence of backward orbits and the conjugacy
+and its inverse are uniformly continuous.
+The bare full leaves are dense irrational lines.
+At any \(x\), therefore, the analytic function
+\(t\mapsto a(\gamma_x(t))\) has some nonzero
+positive-order derivative at zero.
+Otherwise analytic uniqueness makes it locally
+constant and continuation through overlapping
+analytic plaques makes \(a\) constant on the
+connected full leaf; density would make \(a\)
+constant everywhere.
+By continuity of each fixed derivative in \(x\)
+and compactness, finitely many derivative orders
+suffice. There exist \(K\geq1\) and \(c_*>0\)
+such that at each \(x\) some \(1\leq j(x)\leq K\)
+has derivative magnitude at least \(2c_*\) at
+zero. The uniform derivative bounds up to
+\(K+1\) then ensure magnitude at least \(c_*\)
+for the same chosen derivative throughout a
+common smaller real interval \(|t|\leq r_0\).
+No transverse differentiability of the unstable
+parametrizations is assumed.
+
+By invariance of area, prove
+\eqref{eq:native-literal-uniform-leaf-sublevel}
+with \(g_d(y)=a(y)-a(G^{-d}y)\).
+On \(y=\gamma_x(t)\) the \(j\)-th derivative of
+the second term equals
+\((\Lambda_d^-)^{-j}\) times the corresponding
+derivative of \(a\circ\gamma_{G^{-d}x}\) at
+\(t/\Lambda_d^-\). Its magnitude is therefore
+at most \(C_j5^{-dj}\), uniformly in \(x\).
+For all \(d\) above a fixed \(d_*\) and the
+chosen derivative \(j(x)\) of the first term,
+the derivative of \(g_d\circ\gamma_x\) has
+magnitude at least \(c_*/2\) on \(|t|\leq r_0\).
+The ordinary one-dimensional finite-type
+sublevel estimate bounds the length of
+\(|g_d\circ\gamma_x|\leq\delta\) on this
+plaque by \(C\delta^{1/K}\), uniformly in
+\(x\) and \(d\geq d_*\).
+
+Pass from plaque lengths to area in a finite
+cover of local unstable foliation boxes.
+The plaques lie in the common normalized
+coordinate charts, with parameter length
+uniformly comparable to arclength by the
+fixed derivative and tangent bounds.
+The classical absolute-continuity theorem
+for unstable foliations of a \(C^2\) Anosov
+diffeomorphism gives locally bounded
+holonomy Jacobians between transverse
+smooth sections with uniform transverse angle.
+See Brin and Stuck~\cite{BrinStuck2002},
+Theorem 6.2.5 and Proposition 6.2.2
+(pp.\ 145--150).
+In a small coordinate box the unstable
+plaques are graphs over a fixed coordinate
+with bounded slope. By the bounded
+Jacobian comparison of parallel transversals
+with the central one, ordinary Fubini bounds
+area by a fixed multiple of the integral
+of plaque lengths against its central
+transverse coordinate measure. This uses
+absolute continuity of the actual Anosov
+foliation, not absolute continuity of the
+topological conjugacy. Thus the finitely
+many boxes give the same
+\(O(\delta^{1/K})\) area bound.
+
+For the finite remaining dates
+\(1\leq d<d_*\), each analytic function
+\(a-a\circ G^d\) is nonzero by mixing,
+as shown above. It cannot be a nonzero
+constant because its invariant integral
+is zero. Compact finite positive-order
+derivative covers and the ordinary
+one-dimensional sublevel estimate on
+spatial chart slices give a positive
+exponent for each fixed date.
+Take the minimum of these finitely
+many exponents and \(1/K\), proving
+\eqref{eq:native-literal-uniform-leaf-sublevel}.
+
+\paragraph{Power-small joint mass on the entire
+logarithmic corridor.}
+Keep exactly the preceding energy-bin
+trace majorization, but now choose
+\(\delta=\max(1,2R)\Delta_N\) with \(e>0\) small.
+Besides the lower majorization of the
+sharp energy band, bounded overlap of
+the bins gives the pointwise upper bound
+\[
+ \sum_l\chi_l(a(x))\chi_l(a(G^d x))
+       \leq C\,{\bf1}_{|a(x)-a(G^d x)|\leq6\delta}.
+\]
+By \eqref{eq:native-literal-uniform-leaf-sublevel}
+the classical sum of joint traces is
+\(O(\delta^{\beta_0})\) uniformly
+in every positive \(d\).
+The per-bin quantum errors just proved
+have only fixed polynomial losses in
+\(\delta^{-1}\); their sum is
+\(O(h\delta^{-D_0}e^{D_1d})\),
+valid in the same logarithmic Egorov
+corridor. Choose
+\(0<e<\min(1,1/(4D_0))\) and
+\(c_0D_1<1/4\), below the previously
+admitted Egorov corridor constant.
+For every fixed \(R\) the required
+\(2R\Delta_N\leq\delta\) holds by construction.
+Uniformly \(1\leq d\leq c_0\log N\),
+the last error is \(O(N^{-1/2})\)
+and the first is \(O(N^{-e\beta_0})\).
+In particular there exists \(\eta>0\)
+such that the full sharp band satisfies
+\begin{equation}
+             \|Q_{2R\Delta_N}(U_N^d)\|_{2,N}\leq C_R N^{-\eta}
+                 \qquad(1\leq d\leq c_0\log N).
+ \label{eq:native-literal-all-log-joint-mass}
+\end{equation}
+This proof, like the sparse-date estimate,
+bounds the full aggregate transition mass,
+not each individual quantum row.
+
+\paragraph{Rectangular filtering and consecutive-grid Bessel.}
+Let \(B_N\) be the selfadjoint diagonal matrix
+with diagonal entries \(b_j\) in the chosen
+exact energy basis. The triangular function
+\(f(x)=(1-|x|)_+\) is as above the
+characteristic function of a probability
+\(\nu\). For fixed \(R>C\) define
+\[
+ \mathcal F_{R,b}(X)=
+      \int e^{it A_N/(R\Delta_N)}X e^{-it B_N/(R\Delta_N)}\,d\nu(t).
+\]
+Even though \(B_N\) need not be a function
+of the energy eigenvalue, this is still
+operator-norm contractive by the probability
+average of two separately unitary actions.
+Its exact coordinate multiplier is
+\(f((E_i-b_j)/(R\Delta_N))\in[0,1]\).
+It is consequently a positive selfadjoint
+Hilbert--Schmidt contraction with range
+supported in \(|E_i-b_j|\leq R\Delta_N\).
+For any filtered contractions \(Y,Y'\),
+the product \(YY'^*\) is supported in the
+\emph{equal}-energy band of width \(2R\Delta_N\):
+a nonzero summand in its \((i,i')\)-entry
+has the same intermediate column \(k\),
+so both output energies lie within \(R\Delta_N\)
+of the same \(b_k\).
+This observation is uniform in the
+arbitrary list of centers.
+
+For increasing dates \(d_j\), put
+\(Y_j=\mathcal F_{R,b}(U_N^{d_j}V)\)
+and \(Z=\sum_j U_N^{-d_j}Y_j\).
+Let \(s=\sum_j\|Y_j\|_{2,N}^2\).
+For \(i<j\), the conjugate cross
+inner product of the summands of \(Z\)
+is \(\operatorname{tr}_N(Y_j^*
+U_N^{d_j-d_i}Y_i)\).
+By trace cyclicity and the band support
+of \(Y_iY_j^*\), its absolute value
+is at most
+\(\|Q_{2R\Delta_N}(U_N^{d_j-d_i})\|_{2,N}\),
+since the filter is contractive and
+\(\|Y_iY_j^*\|_{2,N}\leq1\).
+As before
+\[
+ \langle V,Z\rangle_{2,N}
+   =\sum_j\langle U_N^{d_j}V,
+            \mathcal F_{R,b}(U_N^{d_j}V)\rangle_{2,N}
+   \geq s ,
+\]
+because \(f^2\leq f\). If the sum of
+cross bounds is \(e_N\), then
+\[
+       s^2\leq\|V\|_{2,N}^2(s+e_N).
+\]
+For the fixed dates \(0,\ldots,L-1\),
+\eqref{eq:native-literal-fixed-joint-mass}
+makes \(e_N=o(1)\).
+On the sharp rectangular band of
+width \(Ch\) the filter is at least
+\(1-C/R\), so take \(N\to\infty\)
+for fixed \(R\), then \(R\to\infty\).
+This proves \eqref{eq:native-literal-column-fixed-grid}
+uniformly over the independently chosen
+centers and all contractions.
+
+For the quantitative estimate take the consecutive
+dates \(d_j=j\),
+\(0\leq j<J=1+\lfloor c_0\log N\rfloor\).
+All nonzero differences lie in the
+range of \eqref{eq:native-literal-all-log-joint-mass}.
+The sum of cross bounds is
+\(O(J^2N^{-\eta})=o(1)\), so
+\(s\leq\|V\|_{2,N}^2+o(1)\).
+The same applies to any initial segment
+of at most \(J\) dates. Choose
+\(R=2\max(C,1)\), giving
+\((1-C/R)^{-2}\leq4\).
+Hence the total sharp-band occupancy
+of \(J\), or fewer, consecutive dates
+is bounded by a fixed constant,
+uniformly over any start (absorb
+\(U_N^{m_0}\) into \(V\)).
+Partition any contiguous window of length
+\(T\) into consecutive \(J\)-blocks
+and at most one shorter remainder.
+Their cumulative occupancy is bounded
+by \(C(T/J+1)\), proving
+\eqref{eq:native-literal-column-growing-grid}.
+Without the unstable-leaf improvement,
+the sparse dates \(jd_0\) and estimate
+\eqref{eq:native-literal-sparse-joint-mass}
+would already give
+\(C(\log\log N/\log N+\log\log N/T)\)
+by subdividing into residues modulo \(d_0\).
+All constants are independent of the
+choice of the centers, including choices
+made after the clock block is known.
+
+\paragraph{Averaged transition matrix and enlarged
+compensated response.}
+For a consecutive clock block of length \(T\)
+let \(\overline P=T^{-1}\sum_m P(m)\) with
+\(P(m)_{ij}=|(U_N^m)_{ij}|^2\).
+It is doubly stochastic.
+For each column \(j\) take a maximizing
+row \(i(j)\), and choose \(b_j=E_{i(j)}\).
+The sharp column-center band contains that
+entry (including arbitrary energy
+multiplicities). Since
+\eqref{eq:native-literal-column-growing-grid}
+is uniform in the chosen centers, it implies
+\begin{equation}
+ \frac1N\sum_j\max_i\overline P_{ij}
+       \leq C\left(\frac1{\log N}+\frac1T\right).
+ \label{eq:native-literal-column-max-mean}
+\end{equation}
+Both \(N^{-1}\operatorname{Tr}\overline P\)
+and \(N^{-1}\|\overline P\|_{\rm HS}^2\)
+are bounded by this same quantity,
+using the column sums one for the
+squared Hilbert--Schmidt norm.
+For \(T\asymp N\) this improves the
+earlier TRACE-1360 rate, uniformly
+over the starting clock, to
+\(O(1/\log N)\).
+
+Finally retain exactly the compensated
+dephasing observable of TRACE-1360,
+\(G_N^A(\tau,\gamma)\), and its
+previously established gap-composition
+bound, not a replacement dynamical map.
+For canonical weights supported
+in \(0<m\leq bN\), that result proves
+\[
+ |G_N^A(\tau,\gamma)-V_N(\tau)|
+ \leq C_b\epsilon_N
+       (|\gamma|+(b|\gamma|)^2 e^{b|\gamma|})
+\]
+whenever the average over
+\(1\leq m\leq \lfloor bN\rfloor\) satisfies
+\(\max(N^{-1}\operatorname{Tr}\overline P,
+       N^{-1}\|\overline P\|_{\rm HS}^2)
+       \leq\epsilon_N\).
+By \eqref{eq:native-literal-column-max-mean}
+take \(\epsilon_N=C_b/\log N\).
+Consequently for each fixed \(c>0\)
+with \(bc<1\),
+\[
+    \sup_{|\gamma|\leq c\log\log N}
+             |G_N^A(\tau,\gamma)-V_N(\tau)|
+               \longrightarrow0 ,
+\]
+since the upper bound is
+\(O((\log\log N)^2(\log N)^{bc-1})\).
+More sharply, for any fixed \(\varepsilon>0\) the window
+\[
+ |\gamma|\leq b^{-1}\big(\log\log N
+                     -(2+\varepsilon)\log\log\log N\big)
+\]
+gives \(O((\log\log N)^{-\varepsilon})+o(1)\)
+by the same estimate.
+This gives an enlarged compensated
+dephasing corridor for the literal
+dynamics, not the value of the
+surviving canonical unmarked statistic.
+It does not establish complete dephasing,
+positive Floquet Abel control or
+Floquet microscopic eigenangle bounds.
+
+
+\paragraph{Accretive comparison over the entire
+negative real dephasing range.}
+\label{sec:native-negative-real-accretive-dephasing}
+For the fixed literal map the improved mean diagonal
+transport also gives a nonperturbative estimate in
+the negative real direction:
+\begin{equation}
+ \left|G_N^A(\tau,\gamma)-V_N(\tau)\right|
+       \leq C\min\left(\frac{|\gamma|}{\log N},1\right),
+                      \qquad -N\leq\gamma\leq0 .
+ \label{eq:native-negative-real-accretive-dephasing}
+\end{equation}
+In particular a negative real corridor
+\(|\gamma|=o(\log N)\) preserves the statistic
+additively to \(o(1)\); the full uncompensated
+diagonal removal \(\gamma=-N\) has a bounded
+additive cost. This last comparison alone does
+not establish a bound on the removed-diagonal
+dynamics or a limit for its trace.
+
+Use the notation of the prior compensated
+dephasing theorem: \(Q=\operatorname{Ad}U_N\)
+on the \(N^2\)-dimensional matrix Hilbert space,
+and \(D=D_A\) the orthogonal projection onto
+diagonals in the chosen exact energy basis,
+of rank \(N\). Put
+\(\alpha=-\gamma/N\in[0,1]\) and
+\(Q_\alpha=(I-\alpha D)Q\), which is a
+contraction. This is the exact compensated
+operator \(Q+(\gamma/N)D Q\);
+there is no change to the literal
+underlying \(U_N\).
+
+Fix \(a_0>0\), \(r=e^{-a_0/N}\), and let
+\(z=r e^{it}\).
+On the range of \(D\) define
+\[
+ R(z)=D(I-zQ)^{-1}D,\qquad
+ T(z)=(1-\alpha)I_D+\alpha R(z).
+\]
+Since \(Q\) is unitary and \(|z|<1\),
+\(\Re(I-zQ)^{-1}\geq\tfrac12 I\).
+Thus \(\Re T(z)\geq (1-\alpha/2)I_D
+\geq\tfrac12 I_D\); in particular it
+is invertible.
+The finite-dimensional determinant lemma
+applied to
+\(I-zQ_\alpha=(I-zQ)+\alpha z D Q\)
+gives
+\[
+ \frac{\det(I-zQ_\alpha)}{\det(I-zQ)}
+ =\det_D\big(I_D+\alpha zD Q(I-zQ)^{-1}D\big)
+ =\det_D T(z).
+\]
+All three determinants are nonzero on
+the open disk and equal one at \(z=0\).
+Logarithmic differentiation and the
+convergent power-series expansion yield
+exactly
+\begin{equation}
+ \sum_{m\geq1}z^m
+          \big(\operatorname{Tr}Q_\alpha^m-\operatorname{Tr}Q^m\big)
+         =-\alpha\operatorname{Tr}_D(T^{-1}zR').
+ \label{eq:native-negative-real-determinant-identity}
+\end{equation}
+No positivity assumption on the traces
+of \(Q_\alpha\) is made.
+
+Set
+\[
+ H=2\Re(I-zQ)^{-1}-I
+       =(1-r^2)(I-zQ)^{-*}(I-zQ)^{-1}\geq0,
+                   \qquad H_D=DHD .
+\]
+On the rank-\(N\) space write
+\(C_D=\Re T=(1-\alpha/2)I_D+\alpha H_D/2\).
+Then
+\(T=C_D^{1/2}(I_D+iS)C_D^{1/2}\)
+with selfadjoint \(S=C_D^{-1/2}(\Im T)C_D^{-1/2}\),
+so \(\|(I_D+iS)^{-1}\|\leq1\).
+Cyclic trace pairing gives
+\[
+ |\operatorname{Tr}_D(T^{-1}zR')|
+       \leq \|C_D^{-1/2}zR'C_D^{-1/2}\|_1 ,
+\]
+where the norm here and below is the ordinary
+unnormalized trace norm.
+
+By unitary spectral calculus,
+\(Z_0=zQ(I-zQ)^{-2}\) has modulus
+\(|Z_0|=rH/(1-r^2)\).
+Its polar factor \(W\) is unitary and
+commutes with \(H\).
+Consequently
+\[
+ C_D^{-1/2}zR'C_D^{-1/2}
+  =\frac r{1-r^2}
+          (C_D^{-1/2}DW H^{1/2})
+                        (H^{1/2}DC_D^{-1/2}).
+\]
+The two factors have identical squared
+Hilbert--Schmidt norm
+\(\operatorname{Tr}_D(C_D^{-1}H_D)\):
+for the first factor use \(WHW^*=H\).
+Schatten H\"older and the commuting
+positive operators \(C_D,H_D\) give,
+for \(\alpha>0\),
+\begin{equation}
+ |\operatorname{Tr}_D(T^{-1}zR')|
+ \leq\frac r{1-r^2}\operatorname{Tr}_D(C_D^{-1}H_D)
+ \leq\frac r{1-r^2}
+       \min\big(2\operatorname{Tr}_D H_D,2N/\alpha\big).
+ \label{eq:native-negative-real-accretive-trace-bound}
+\end{equation}
+The first alternative follows from
+\(C_D\geq I_D/2\), and the second from
+\(C_D\geq\alpha H_D/2\), using the
+common eigenbasis. The case \(\alpha=0\)
+is already trivial. This accretive estimate
+is the reason no exponentially growing
+coefficient bound is needed on the
+negative real side.
+
+The compressed positive Poisson trace obeys
+\[
+ \operatorname{Tr}_D H_D
+   =N+2\Re\sum_{m\geq1}z^m\operatorname{Tr}_D(DQ^mD)
+   \leq N+2\sum_{m\geq1}r^m\operatorname{Tr}P(m),
+\]
+because the diagonal entries of \(DQ^m D\)
+in the diagonal kick basis are exactly
+\(|(U_N^m)_{ii}|^2\).
+By \eqref{eq:native-literal-column-max-mean},
+on every consecutive length-\(N\) block,
+uniformly over its start, the normalized
+average of \(\operatorname{Tr}P(m)\)
+is \(O(1/\log N)\) after division by \(N\).
+Summing such blocks with the geometric weights
+\(e^{-a_0 k}\) therefore gives
+\(\operatorname{Tr}_D H_D\leq C_{a_0}N^2/\log N\),
+including the initial \(N\) term.
+Since \(r/(1-r^2)=O_{a_0}(N)\),
+\eqref{eq:native-negative-real-determinant-identity}
+and \eqref{eq:native-negative-real-accretive-trace-bound}
+imply, uniformly in \(t\),
+\[
+ \frac1{N^2}\left|\sum_{m\geq1}(re^{it})^m
+       (\operatorname{Tr}Q_\alpha^m-\operatorname{Tr}Q^m)
+       \right|
+ \leq C_{a_0}\min\left(\frac{\alpha N}{\log N},1\right).
+\]
+
+To extract the exact canonical statistic,
+use the Fourier polynomial
+\[
+ W_N(t)=\sum_{m\geq1} w(m/N)r^{-m}e^{-imt}.
+\]
+For the canonical squared-tent weight
+\(w(t)=16(1-4|t-3/2|)_+^2\),
+the compact function \(g(s)=w(s)e^{a_0s}\)
+is continuous with first derivative of
+bounded variation. The sum of absolute
+second differences of its samples
+\(g(m/N)\) is \(O(1/N)\): write a
+second difference as the convolution
+of its finite distributional second
+derivative with the triangular kernel
+of width \(2/N\), and sum the bounded
+overlaps of these kernels.
+Thus \(|W_N(t)|\leq C N\) trivially
+and \(|W_N(t)|\leq C/(N|1-e^{-it}|^2)\)
+by two discrete summations by parts.
+Splitting the normalized circular integral
+at \(|t|=1/N\) gives a uniform \(L^1\) bound.
+The normalized weighted trace difference
+is exactly the integral against \(W_N\)
+of the previous normalized generating
+difference, by Fourier orthogonality
+(convergence is absolute since \(r<1\)
+and both propagators are contractions).
+This proves
+\eqref{eq:native-negative-real-accretive-dephasing}.
+
+At \(\alpha=1\) the operator is
+\((I-D_A)\operatorname{Ad}U_N\).
+The \(O(1)\) additive comparison means that
+boundedness of its canonical weighted trace
+in absolute value is equivalent to
+boundedness of the original \(V_N\);
+divergence in modulus is likewise
+unchanged. It does not bound either
+quantity, select the limiting sign of the
+different-path contribution, or show that
+the two limits coincide.
+
+
+\paragraph{Portable low-rank positive damping.}
+\label{sec:native-portable-low-rank-damping}
+The bounded-cost branch of
+\eqref{eq:native-negative-real-accretive-dephasing}
+uses no property of the literal transport beyond
+the rank of the damping.
+More generally, let \(Q\) be any unitary on a
+space of dimension \(N^2\), let \(B\) be any
+positive contraction of rank \(k_N\), and
+put \(Q_B=(I-B)Q\).
+For the same fixed canonical weight one has
+\begin{equation}
+ \left|\frac1{N^2}\sum_m w(m/N)
+                 \big(\operatorname{Tr}Q_B^m-\operatorname{Tr}Q^m\big)
+             \right|\leq C_w k_N/N.
+ \label{eq:native-portable-low-rank-damping}
+\end{equation}
+No commutation of \(B\) with \(Q\) is assumed.
+
+Indeed, on the range of \(B\) the same
+determinant lemma now uses
+\[
+ T_B=I-B+B^{1/2}(I-zQ)^{-1}B^{1/2},
+ \qquad C_B=\Re T_B=I-B/2+H_B/2,\quad
+ H_B=B^{1/2}H B^{1/2}.
+\]
+Here \(C_B\geq I/2\) and \(C_B\geq H_B/2\).
+The derivative of \(T_B\) is the corresponding
+compression of the resolvent derivative by
+\(B^{1/2}\).
+Normalize by \(C_B^{-1/2}\) on both sides
+as before: the inverse of
+\(C_B^{-1/2}T_BC_B^{-1/2}=I+iS_B\) has
+norm at most one, since \(S_B\) is selfadjoint.
+The two Schatten factors
+\(C_B^{-1/2}B^{1/2}WH^{1/2}\) and
+\(H^{1/2}B^{1/2}C_B^{-1/2}\) have squared
+Hilbert--Schmidt norm
+\(\operatorname{Tr}(C_B^{-1}H_B)\leq2k_N\),
+the last inequality following from
+\(C_B^{-1/2}H_BC_B^{-1/2}\leq2I\).
+It does not require \(C_B\) and \(H_B\)
+to commute. Hence the normalized logarithmic
+derivative of the determinant ratio is
+bounded by \(2k_N r/(N^2(1-r^2))=O(k_N/N)\),
+uniformly on \(|z|=e^{-a_0/N}\).
+The identical uniformly bounded \(L^1\)
+canonical Fourier kernel gives
+\eqref{eq:native-portable-low-rank-damping}.
+In particular removing any projection
+of rank \(o(N)\), even fully, costs \(o(1)\)
+in this normalized canonical weighted trace.
+This portable comparison is for positive
+damping, not arbitrary additive rank
+perturbations, and supplies no value
+of the original trace.
+
+\noindent\mbox{BGS-TRACE-1443}.
+\BgsSource{mathematics/fixed-map/native_literal_quantitative_arbitrary_column_energy_transport.md}{Proof and scope}.
+
+
+\subsection{The scalar charge in a growing clock window and physical diagonal mass}
+\label{subsec:native-growing-charge-physical-hole}
+
+Let \(U=U_N\) be the literal quantization, \(h=N^{-1}\), and use normalized matrix traces and Hilbert--Schmidt norms. Let \(B_{r,N}\) denote the actual hard projection onto physical Weyl chords of distance less than a fixed \(r>0\) from zero. With the reflected second-copy convention of the doubled quantization, its classical hole is the physical difference \(x-y\) of length less than \(r\). Nothing below depends on the convention at its boundary.
+
+We use two earlier estimates: the uniform positive-clock trace bound
+\(\lvert\operatorname{Tr}U^j\rvert\leq C a^j\) with fixed \(a>1\), valid for all integers \(j\geq1\) and all sufficiently large admitted dimensions, and the logarithmic product dephasing estimate. In the latter, if \(A,B\) are the quantizations of two fixed smooth observables and \(\Pi_U\) is the normalized Hilbert--Schmidt orthogonal projection onto the exact \(U\)-commutant, then for \(|j|\leq c\log N\),
+\[
+ \left\|\Pi_U\left(O_j-\operatorname{tr}_N(O_j)I\right)\right\|_{2,N}
+ \leq \frac{C_{A,B}}{\sqrt{\log N}},
+ \qquad O_j=B U^j A U^{-j},
+\]
+and likewise with the two factors reversed. The constants are uniform over that clock interval. Replacement of fixed Weyl quantizations by their positive anti-Wick quantizations changes this estimate by \(O(N^{-1})\). We retain the exact same logarithmic Egorov orientation.
+
+\begin{theorem}[Growing scalar charge block in the physical hole]
+\label{thm:native-growing-charge-hole}
+For every integer sequence \(H_N\geq1\) with \(H_N=o(\log N)\), there is a fixed constant \(C_r\) such that, uniformly over all contractions \(V\) commuting exactly with \(U_N\),
+\[
+ \sum_{|j|\leq H_N}\left|\operatorname{tr}_N(U_N^j V)\right|^2
+ \leq C_r \left\|B_{r,N}\frac{\operatorname{vec}(V)}{\sqrt N}\right\|^2
+      +o(1).
+\]
+The error is bounded by \(O_r(\sqrt{(2H_N+1)/\log N})\) plus an inverse-power error for this range of \(H_N\). In particular, if some sequence of actual signed clock powers \(U_N^{m_N}\) has vanishing physical diagonal hole mass, then its entire scalar charge block at the clocks \(m_N-H_N,\ldots,m_N+H_N\) tends to zero in squared Euclidean norm. There is no assumption on the growth of \(|m_N|\).
+\end{theorem}
+
+\begin{proof}
+Choose a fixed smooth \(0\leq f\leq1\) supported in a ball of diameter less than \(r/2\) about an actual classical fixed point \(x_*\), with \(f(x_*)>0\). Such a point exists by the established topological conjugacy. Choose a smooth function \(0\leq p\leq1\) of the physical difference, supported strictly inside the radius-\(r\) hole and equal to one on the difference of \(\operatorname{supp}f\) with itself. Thus \(f(x)f(y)\leq p(x-y)\).
+
+Put \(A=\mathcal A_N(f)\), a positive anti-Wick contraction, and define the positive form
+\[
+ \mathcal H_f(X)=\operatorname{tr}_N(A X A X^*)\geq0.
+\]
+The exact normalized coherent frame identifies this form with the doubled anti-Wick expectation of \(f(x)f(y)\) on \(\operatorname{vec}(X)/\sqrt N\). Its quantization is dominated by that of \(p(x-y)\) by positivity. In the doubled chord convention the ordinary Weyl quantization of a smooth physical-difference function is the diagonal character multiplier on the normalized Weyl basis. Since \(p\) is supported strictly in the hole, this exact multiplier lies between zero and \(B_{r,N}\). The fixed-symbol Weyl--anti-Wick norm comparison consequently gives
+\[
+ \mathcal H_f(V)
+ \leq \left\|B_{r,N}\frac{\operatorname{vec}(V)}{\sqrt N}\right\|^2
+       +O_r(N^{-1})\|V\|_{2,N}^2.                         \tag{1}
+\]
+This comparison uses a lower interior multiplier for the hole, rather than a purported norm comparison of discontinuous indicator symbols.
+
+For any signed integer \(j\), the classical graph integral
+\(c_j=\int f(x)f(F^j x)\,dm_0(x)\) is positive. For a fixed \(j\), a neighborhood of \(x_*\) has both factors positive, and as \(|j|\to\infty\) classical mixing gives \(c_j\to(\int f\,dm_0)^2>0\). Hence \(c_*=\inf_{j\in\mathbb Z} c_j>0\).
+The established logarithmic Egorov and fixed-symbol trace calculus give, uniformly for \(|j|\leq H_N\),
+\[
+ \operatorname{tr}_N(A U^{-j} A U^j)=c_j+o(1)\geq c_*/2.
+                                                               \tag{2}
+\]
+The opposite orientation of the Egorov map makes no difference, since \(c_{-j}=c_j\).
+
+Write \(K_N=2H_N+1\). The short powers \(\{U^{-j}:|j|\leq H_N\}\) have normalized Hilbert--Schmidt Gram matrix \(G_N=I+E_N\), where
+\[
+ \|E_N\|\leq C K_N a^{2H_N}/N=N^{-1+o(1)}
+\]
+by the uniform short trace bound, negative-clock conjugation and row/column Schur. Orthogonally project onto their span,
+\[
+ V=\sum_{|j|\leq H_N}z_j U^{-j}+Z .
+\]
+The projection equations give \(\operatorname{tr}_N(U^j Z)=0\) for every admitted \(j\), \(\|Z\|_{2,N}\leq\|V\|_{2,N}\leq1\), and \(\sum_j|z_j|^2\leq1+o(1)\), hence \(\sum_j|z_j|\leq (1+o(1))\sqrt{K_N}\). In terms of \(b_j=\operatorname{tr}_N(U^jV)\), these same equations express \(b\) as \(G_N z\), with a transpose if using the opposite inner-product convention. Thus
+\[
+ \left|\sum_j|b_j|^2-\sum_j|z_j|^2\right|\leq N^{-1+o(1)}.
+                                                               \tag{3}
+\]
+The residual \(Z\) commutes exactly with \(U\); its operator norm need not be uniformly bounded, and will not be used.
+
+For the mixed retained terms of \(\mathcal H_f(V)\), cyclicity gives
+\[
+ \operatorname{tr}_N(A U^{-j} A U^k)
+ =\operatorname{tr}_N(O_j U^{k-j}),
+ \qquad O_j=(U^j A U^{-j})A .
+\]
+Set \(O_j^0=O_j-\operatorname{tr}_N(O_j)I\). For fixed \(j\), the powers \(\{U^{k-j}:|k|\leq H_N\}\) also have Gram operator \(I+O(N^{-1+o(1)})\), by the same difference calculation. They commute with \(U\), so the Bessel bound and the logarithmic dephasing estimate show
+\[
+ \sum_{|k|\leq H_N}
+   \left|\operatorname{tr}_N(O_j^0 U^{k-j})\right|^2
+ \leq (1+o(1))\|\Pi_U O_j^0\|_{2,N}^2
+ \leq C_r/\log N .
+\]
+The matrix of these terms, restricted to \(k\ne j\), has Frobenius norm \(O_r(\sqrt{K_N/\log N})\), by summing the squared row norms. Its operator norm is bounded by its Frobenius norm, so the full quadratic contribution with the vector \(z\) has the same \(o(1)\) bound. The omitted scalar off-diagonal terms \(\operatorname{tr}_N(O_j)\operatorname{tr}_N U^{k-j}\) have operator norm \(O(K_N a^{2H_N}/N)\) by Schur. This second Bessel summation permits the full range \(H_N=o(\log N)\), without a count of absolute mixed terms.
+
+For every retained-residual cross term, cyclicity and commutation similarly give
+\[
+ \operatorname{tr}_N(A U^{-j} A Z^*)
+ =\operatorname{tr}_N(O_j Z^* U^{-j}).
+\]
+The last matrix factor is an exact commuting matrix of normalized Hilbert--Schmidt norm at most one and trace zero by the projection equation. The dephasing estimate bounds each such term by \(C_r/\sqrt{\log N}\). Summing with the coefficients \(z_j\) costs \(O_r(\sqrt{K_N/\log N})\), and the conjugate cross term obeys the same bound. Finally \(\mathcal H_f(Z)\geq0\) for any matrix \(Z\), without any additional assumption. Equations (2)--(3) therefore yield
+\[
+ \mathcal H_f(V)\geq
+   \frac{c_*}{2}\sum_j |z_j|^2+\mathcal H_f(Z)-o(1)
+ \geq \frac{c_*}{2}\sum_j|b_j|^2-o(1).
+\]
+Combining with (1) proves the result.
+\end{proof}
+
+The result is a quantitative connection between physical chord localization and scalar traces of the actual powers at arbitrary clock positions. It neither shows that those powers eventually lie in the hard exterior nor gives the \(N^{-1}\)-scale accuracy required to sum the canonical \(N\)-clock window. The hard-avoiding joinings realized by merely asymptotically commuting unitaries need not meet the exact commutation assumption here. This estimate is compatible with their existence and with the unresolved complete positive Abel problem.
+
+\begin{corollary}[Quantitative approximate commutation]
+\label{cor:native-growing-charge-approx}
+The conclusion of Theorem~\ref{thm:native-growing-charge-hole} remains valid for contractions \(V_N\) not assumed to commute exactly with \(U_N\), provided
+\[
+ d_N\log N\sqrt{2H_N+1}\longrightarrow0,\qquad
+ d_N=\|[U_N,V_N]\|_{2,N},\qquad H_N=o(\log N).
+\]
+The additional error is \(O_r(d_N\log N\sqrt{2H_N+1})\).
+In particular, the defect condition \(d_N=o((\log N)^{-3/2})\)
+used in the logarithmic stopped-frame argument is sufficient.
+\end{corollary}
+
+\begin{proof}
+The short-power projection continues to give a residual \(Z\) of Hilbert--Schmidt norm at most one, exactly orthogonal to every short power, and its commutator with \(U_N\) has normalized Hilbert--Schmidt norm \(d_N\). The mixed retained terms are unchanged. For a retained-residual cross term the traceless matrix \(X=Z^*U^{-j}\) has \(\|X\|_{2,N}\leq1\) and \(\|[U,X]\|_{2,N}=d_N\), since the adjacent short power commutes with \(U\) and \(U\) is unitary.
+
+Use the stronger form of the logarithmic dephasing argument: before the projection onto the commutant, the centered product \(O_j^0\) averaged under its first \(L=\lfloor c\log N\rfloor\) unitary conjugates has Hilbert--Schmidt norm \(O_r((\log N)^{-1/2})\), uniformly in the present \(j\)-range. By telescoping,
+\[
+ \|U^\ell X U^{-\ell}-X\|_{2,N}\leq \ell d_N.
+\]
+The difference between the original pairing \(\operatorname{tr}_N(O_j^0 X)\) and its conjugate-average pairing is consequently \(O_r(Ld_N)\) by Hilbert--Schmidt Cauchy--Schwarz. The first pairing is therefore bounded by \(O_r((\log N)^{-1/2}+d_N\log N)\). Since the coefficients of the short projection have sum of absolute values at most \((1+o(1))\sqrt{2H_N+1}\), the stated additional error follows. Positivity of the residual test does not require commutation, so the rest of the proof is unchanged.
+\end{proof}
+
+A qualitative sequence of asymptotically commuting unitaries obtained by finite-height tower transport need not satisfy this sharper rate. In that construction the available normalized squared commutator bound includes the tower endpoint fraction \(O(H^{-1})\) at height \(H\), in addition to the uncovered and approximation terms. Even a logarithmic-height version of that estimate alone would not establish the \(o((\log N)^{-3})\) squared defect required here. This is a limitation of the available estimate, not a lower bound on the best achievable defect or a claim that improved tower constructions are impossible.
+
+\noindent\mbox{BGS-TRACE-1444}.
+\BgsSource{mathematics/fixed-map/native_growing_charge_block_hard_aperture.md}{Proof and scope}.

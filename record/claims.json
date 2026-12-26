@@ -38251,6 +38251,83 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1442",
+      "title": "Hard-avoiding invariant joinings and their realization by asymptotically commuting unitaries",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_hard_avoiding_joinings_unitary_realization.md",
+      "dependencies": [
+        "BGS-TRACE-593",
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1286",
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1441"
+      ],
+      "dependency_scope": "Independent double audit PASS: uniform Gibbs cylinder ratio, finite weighted Hall coupling, sequential exact marginals, stationary signed-date trap; explicit first-return tower and compact cells, positive coherent trace moments and microlocal ranks, operator Gram polar, interval-coloring route capacities, endpoint bound and exact unitary completion, coherent product tests and necessity via Egorov; independent graph-composition proof via HS identity and smooth L2 proxies. No log-rate or Heisenberg claim.",
+      "evidence": [
+        "evidence/research/native_hard_avoiding_joinings_unitary_realization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The literal classical map admits invariant area self-joinings supported outside a sufficiently small fixed diagonal hole. The weak coherent limits of exact unitaries asymptotically commuting with U_N in normalized HS are precisely invariant area self-joinings. Thus arbitrary qualitative near-unitaries with exact marginals can stay entirely in the hard exterior. A simultaneous deterministic graph limit of commuting exact powers imposes invariant pushforward on any companion joining; graph-graph limits commute. The qualitative realization itself is not a rate or actual power U_N^m construction.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1443",
+      "title": "Literal logarithmic-grid transport and arbitrary-column microscopic energy redistribution",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_literal_quantitative_arbitrary_column_energy_transport.md",
+      "dependencies": [
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1360",
+        "BGS-TRACE-1428",
+        "BGS-TRACE-1439"
+      ],
+      "dependency_scope": "Independent audit PASS: fixed-time joint weak law, actual analytic energy finite-type scalar sublevel, smooth overlapping bins, uniform polylog functional calculus and logarithmic Egorov, actual Gibbs exponential correlation with summed bin cost for the alternative sparse bound; uniform dynamical finite-type sublevel from dense analytic unstable leaves, exact inverse dilation and bounded Anosov holonomy disintegration, all consecutive logarithmic-grid Bessel and arbitrary-center left-right contractive triangular filter. TRACE1360 response substitution exact; rank determinant, accretive inverse normalized by its real part, Poisson trace norm and Fourier L1 coefficient extraction independently verified. The earlier robust arbitrary-phase fixed-order theorem is distinct.",
+      "evidence": [
+        "evidence/research/native_literal_quantitative_arbitrary_column_energy_transport/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal chronology and arbitrary real energy center per input column, uniform average mass in arbitrary column windows of width C N^(-e) is O(1/log N+1/T) for a fixed sufficiently small e>0 and clock-window length T. This yields a bound on mean column maxima and normalized squared HS/trace of the averaged transition matrix, and extends the existing conditional dephasing corridor to gamma of order log log N. A rank determinant and accretive resolvent argument give a negative-real compensated difference O(min(|gamma|/log N,1)) for the whole negative range, so hard rank-N dephasing changes canonical energy by O(1); for any unitary Q of dimension N^2, arbitrary positive contraction damping of rank k changes the smooth weighted trace by O(k/N), uniformly in strength and profile. No improvement of the canonical V_N upper bound or individual microscopic Floquet phase law is claimed.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-BRESSAUD-LIVERANI-2002-MIXING",
+        "EXT-BRIN-STUCK-2002-AC"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1444",
+      "title": "Growing short-shift scalar graph-charge block controlled by the physical hard aperture",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_growing_charge_block_hard_aperture.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1071",
+        "BGS-TRACE-1075",
+        "BGS-TRACE-1270",
+        "BGS-TRACE-1442"
+      ],
+      "dependency_scope": "Independent audit PASS: common fixed point and mixing give uniform positive graph tests; exact chord lower hole comparison, near-orthogonality of short-power Gram, centered product dephasing and row Bessel/Frobenius control sharpen the window to o(log N); residual positive product contribution and uniform cross estimates; quantitative approximate-commutant corollary by preprojection logarithmic conjugate average and telescoping. No quantum log-rate on quasi-commuting realization or original BGS limit.",
+      "evidence": [
+        "evidence/research/native_growing_charge_block_hard_aperture/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For any exact U-centralizer contraction V, uniformly over signed shifts |h|≤H=o(log N), sum of squared normalized scalar return traces is bounded by C_r times the physical diagonal-hole coherent mass plus o(1). In particular physical hard-exterior exact powers suppress an aggregate growing scalar clock block. The same estimate extends to quasi-commuting contractions with normalized HS commutator d_N satisfying d_N log N sqrt(2H_N+1)→0. This does not control total hole mass or the original full Abel statistic.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
