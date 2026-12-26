@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1632 registered nodes; 5168 direct prerequisite edges.**
+**1639 registered nodes; 5187 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -730,7 +730,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-648](../mathematics/fixed-map/physical_native_weak_kick_antipodal_quartic.md) | proved | `BGS-TRACE-643`, `BGS-TRACE-647` | None registered | 1 |
 | [BGS-TRACE-649](../mathematics/fixed-map/physical_native_dense_phase_exact_matching.md) | proved | `BGS-TRACE-629`, `BGS-TRACE-637`, `BGS-TRACE-640`, `BGS-TRACE-645`, `BGS-TRACE-646` | None registered | 1 |
 | [BGS-TRACE-650](../mathematics/fixed-map/physical_native_dense_phase_all_run_fugacity.md) | proved | `BGS-TRACE-644`, `BGS-TRACE-649` | None registered | 1 |
-| [BGS-TRACE-651](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | proved | `BGS-FM-006`, `BGS-TRACE-018` | `EXT-LECLERC-2026-FOURIER` | 13 |
+| [BGS-TRACE-651](../mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md) | proved | `BGS-FM-006`, `BGS-TRACE-018` | `EXT-LECLERC-2026-FOURIER` | 15 |
 | [BGS-TRACE-652](../mathematics/fixed-map/physical_native_raw_synchronized_diagonal.md) | proved | `BGS-TRACE-625` | None registered | 3 |
 | [BGS-TRACE-653](../mathematics/fixed-map/physical_native_factorial_natural_break_law.md) | proved | `BGS-TRACE-650` | None registered | 1 |
 | [BGS-TRACE-654](../mathematics/fixed-map/physical_native_weak_kick_star_cycle_orientation.md) | proved | `BGS-TRACE-647`, `BGS-TRACE-648` | None registered | 0 |
@@ -1633,16 +1633,23 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-1575](../mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | proved | `BGS-TRACE-1549`, `BGS-TRACE-1574` | None registered | 0 |
 | [BGS-TRACE-1576](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | proved | `BGS-TRACE-1555`, `BGS-TRACE-1569`, `BGS-TRACE-1570`, `BGS-TRACE-1571` | `EXT-COTLAR-COMEZ-2006`, `EXT-KUIJLAARS-MINA-DIAZ-2019` | 5 |
 | [BGS-TRACE-1577](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | proved | `BGS-TRACE-1558`, `BGS-TRACE-1569`, `BGS-TRACE-1576`, `BGS-TRACE-651`, `BGS-TRACE-795` | None registered | 1 |
-| [BGS-TRACE-1578](../mathematics/fixed-map/nonnative_exact_prefix_rare_gap_obstruction.md) | proved | `BGS-TRACE-1558`, `BGS-TRACE-1569`, `BGS-TRACE-1576`, `BGS-TRACE-651` | None registered | 0 |
+| [BGS-TRACE-1578](../mathematics/fixed-map/nonnative_exact_prefix_rare_gap_obstruction.md) | proved | `BGS-TRACE-1558`, `BGS-TRACE-1569`, `BGS-TRACE-1576`, `BGS-TRACE-651` | None registered | 1 |
 | [BGS-TRACE-1579](../mathematics/fixed-map/native_block_winding_residue_equidistribution.md) | proved | `BGS-TRACE-1249`, `BGS-TRACE-1290`, `BGS-TRACE-1522`, `BGS-TRACE-1565` | `EXT-SIEMASZKO-WOJTKOWSKI-2011` | 1 |
 | [BGS-TRACE-1580](../mathematics/fixed-map/native_modular_dephasing_short_bridge_separation.md) | proved | `BGS-TRACE-1290`, `BGS-TRACE-1338`, `BGS-TRACE-1565`, `BGS-TRACE-1579` | None registered | 0 |
 | [BGS-TRACE-1581](../mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md) | proved | `BGS-TRACE-1128`, `BGS-TRACE-1134`, `BGS-TRACE-1571`, `BGS-TRACE-1572`, `BGS-TRACE-1576` | None registered | 1 |
 | [BGS-TRACE-1582](../mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md) | proved | `BGS-TRACE-1128`, `BGS-TRACE-1134`, `BGS-TRACE-1491`, `BGS-TRACE-1572`, `BGS-TRACE-1581` | None registered | 2 |
 | [BGS-TRACE-1583](../mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | proved | `BGS-TRACE-1491`, `BGS-TRACE-1582` | None registered | 1 |
-| [BGS-TRACE-1584](../mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md) | proved | `BGS-TRACE-1571`, `BGS-TRACE-1576`, `BGS-TRACE-1577` | `EXT-COTLAR-COMEZ-2006`, `EXT-KUIJLAARS-MINA-DIAZ-2019` | 1 |
-| [BGS-TRACE-1585](../mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md) | proved | `BGS-TRACE-1584` | None registered | 0 |
+| [BGS-TRACE-1584](../mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md) | proved | `BGS-TRACE-1571`, `BGS-TRACE-1576`, `BGS-TRACE-1577` | `EXT-COTLAR-COMEZ-2006`, `EXT-KUIJLAARS-MINA-DIAZ-2019` | 6 |
+| [BGS-TRACE-1585](../mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md) | proved | `BGS-TRACE-1584` | None registered | 2 |
 | [BGS-TRACE-1586](../mathematics/fixed-map/native_growing_exterior_sine_resampling.md) | proved | `BGS-TRACE-1576`, `BGS-TRACE-651` | `EXT-KUIJLAARS-MINA-DIAZ-2019` | 1 |
 | [BGS-TRACE-1587](../mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md) | proved | `BGS-TRACE-1555`, `BGS-TRACE-1586` | None registered | 0 |
 | [BGS-TRACE-1588](../mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md) | proved | `BGS-TRACE-1128`, `BGS-TRACE-1134`, `BGS-TRACE-1572`, `BGS-TRACE-1582` | None registered | 2 |
 | [BGS-TRACE-1589](../mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md) | proved | `BGS-TRACE-1227`, `BGS-TRACE-1237`, `BGS-TRACE-1500`, `BGS-TRACE-1583`, `BGS-TRACE-1588` | None registered | 1 |
 | [BGS-TRACE-1590](../mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md) | proved | `BGS-TRACE-1588`, `BGS-TRACE-1589`, `BGS-TRACE-651` | None registered | 0 |
+| [BGS-TRACE-1591](../mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md) | proved | `BGS-TRACE-1578`, `BGS-TRACE-1584`, `BGS-TRACE-651` | None registered | 3 |
+| [BGS-TRACE-1592](../mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md) | proved | `BGS-TRACE-1584` | None registered | 1 |
+| [BGS-TRACE-1593](../mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md) | proved | `BGS-TRACE-1584`, `BGS-TRACE-1585`, `BGS-TRACE-1591` | None registered | 2 |
+| [BGS-TRACE-1594](../mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md) | proved | `BGS-TRACE-1591`, `BGS-TRACE-1593`, `BGS-TRACE-651` | None registered | 1 |
+| [BGS-TRACE-1595](../mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md) | proved | `BGS-TRACE-1584`, `BGS-TRACE-1585`, `BGS-TRACE-1591` | None registered | 2 |
+| [BGS-TRACE-1596](../mathematics/fixed-map/circular_beta2_critical_orlicz_selection.md) | proved | `BGS-TRACE-1584`, `BGS-TRACE-1592`, `BGS-TRACE-1595` | None registered | 0 |
+| [BGS-TRACE-1597](../mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md) | proved | `BGS-TRACE-1593`, `BGS-TRACE-1594`, `BGS-TRACE-1595` | None registered | 0 |

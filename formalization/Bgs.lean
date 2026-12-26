@@ -583,3 +583,4 @@ import Bgs.DlrDensityMixtureFinite
 import Bgs.NativeBridgeAndClockFinite
 import Bgs.CompleteDenseSpinGuard
 import Bgs.CircularDensitySelectionFinite
+import Bgs.CircularGreenPhaseFinite

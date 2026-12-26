@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1632 registered claims: 1551 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1639 registered claims: 1558 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1522 claims)
+### TRACE family (1529 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2758,5 +2758,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1588` | **PROVED** | Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification |
 | `BGS-TRACE-1589` | **PROVED** | Native W6 unmarked hard-box compensation and endpoint collapse |
 | `BGS-TRACE-1590` | **PROVED** | Actual integrated full dense deletion free energy and quartic confinement |
+| `BGS-TRACE-1591` | **PROVED** | Nonnative circular Gibbs sharpness under full native scalar prefix and subquadratic moments |
+| `BGS-TRACE-1592` | **PROVED** | Independent-cell reflectionless arc counterfamily for the circular residual |
+| `BGS-TRACE-1593` | **PROVED** | Complete Green characterization and realization of abstract circular Gibbs weak phases |
+| `BGS-TRACE-1594` | **PROVED** | Universal nonnative exact native trace-prefix matching for every Green phase |
+| `BGS-TRACE-1595` | **PROVED** | Single void, neighbor-gap and positive Harnack defect selection |
+| `BGS-TRACE-1596` | **PROVED** | Critical logarithmic Orlicz and weak tail selection of unit Sine law |
+| `BGS-TRACE-1597` | **PROVED** | Log-convolution phase criterion, sharp log-density stability and fixed-window TV |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
