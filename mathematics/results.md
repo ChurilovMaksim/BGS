@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1639 registered claims: 1558 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1655 registered claims: 1574 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1529 claims)
+### TRACE family (1545 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2765,5 +2765,21 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1595` | **PROVED** | Single void, neighbor-gap and positive Harnack defect selection |
 | `BGS-TRACE-1596` | **PROVED** | Critical logarithmic Orlicz and weak tail selection of unit Sine law |
 | `BGS-TRACE-1597` | **PROVED** | Log-convolution phase criterion, sharp log-density stability and fixed-window TV |
+| `BGS-TRACE-1598` | **PROVED** | Complete rational Hankel hierarchy for abstract Green phase admissibility |
+| `BGS-TRACE-1599` | **PROVED** | Native flat Clark first-return density equivalence and physical-coordinate monitor transfer |
+| `BGS-TRACE-1600` | **PROVED** | Literal N=41^33 Cartan transport and upper Palm tails |
+| `BGS-TRACE-1601` | **PROVED** | Native rank-one phase delay and true time-Krylov vacuum noncollapse |
+| `BGS-TRACE-1602` | **PROVED** | Physical growing weak-bond surgery for circular Gibbs and void stability |
+| `BGS-TRACE-1603` | **PROVED** | Native hard-Green all-singular-value sandwich for true future words |
+| `BGS-TRACE-1604` | **PROVED** | Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity |
+| `BGS-TRACE-1605` | **PROVED** | Optimal-cardinality logarithmic digit Lie frame and simultaneous all-degree gap |
+| `BGS-TRACE-1606` | **PROVED** | Actual logarithmic-clock exclusion of every exact lossless high survivor |
+| `BGS-TRACE-1607` | **PROVED** | Actual exact one-step lossless high multiplicity for broad apertures |
+| `BGS-TRACE-1608` | **PROVED** | Actual near-double-Ehrenfest stretched-exponential high singular rank |
+| `BGS-TRACE-1609` | **PROVED** | Actual coherent magnetic deck factor and finite resonant floor |
+| `BGS-TRACE-1610` | **PROVED** | Strict literal scalar magnetic decay and uniform compact mesoscopic escape |
+| `BGS-TRACE-1611` | **PROVED** | Sharp finite native neutral one-step deficit and primary-axis observations |
+| `BGS-TRACE-1612` | **PROVED** | Positive physical dark-cluster monitored escape and short-Palm selection |
+| `BGS-TRACE-1613` | **PROVED** | Uniform true Heisenberg conditional energy at every individual native deck |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

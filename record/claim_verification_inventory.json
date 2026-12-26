@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "b9902215b8d55d32723615462de8464b43d9a4dd",
+  "source_blob_sha": "c96a4448ef10a9cc935283e994d8c4fde0ae01d9",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -52378,6 +52378,588 @@
       ],
       "formalization": [
         "formalization/Bgs/CircularGreenPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1598",
+      "title": "Complete rational Hankel hierarchy for abstract Green phase admissibility",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "All rational finite Hankel positivity tests characterize the abstract Green class, with rational reference moments, sharpened drift-variance budget and a finite higher-order witness. Full completeness is analytic; positive-measure Hankel algebra formally verified.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GreenHankelCertificate.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1599",
+      "title": "Native flat Clark first-return density equivalence and physical-coordinate monitor transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact finite log-free Herglotz/Clark probability equivalence for mesoscopic density, positive physical-coordinate monitor and seed transfer at arbitrary horizons; actual unconditional log-clock bound only. No native scaled early return bound.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_dark_escape_krylov.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1600",
+      "title": "Literal N=41^33 Cartan transport and upper Palm tails",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "True finite N=41^33 upper void and Palm second-moment transport using independent J100 common-seam matching; no extrapolation in n.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_n33_cartan_upper_palm.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1601",
+      "title": "Native rank-one phase delay and true time-Krylov vacuum noncollapse",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact V noncollapse equivalences for physical Haar probe and temporal Gram, finite native layer and one-level estimates; actual infinite-tower condition remains open.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_n33_cartan_upper_palm.py",
+        "computations/verification/verify_native_dark_escape_krylov.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1602",
+      "title": "Physical growing weak-bond surgery for circular Gibbs and void stability",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Physical Jacobi weak-bond growing surgery preserves bounded circular resampling and V in stated transport scales; no inferred native Gibbs invariance or absence of vacuum.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1603",
+      "title": "Native hard-Green all-singular-value sandwich for true future words",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact within inverse-power tolerance all singular values of actual future-word transfer and pinned hard-Green compression with logarithmic shift. No long high gap.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_moving_deck_first_exit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1604",
+      "title": "Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Deterministic polylog arithmetic two-copy Lie observations, neutral graph coercivity and no assumed holonomy extraction.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1605",
+      "title": "Optimal-cardinality logarithmic digit Lie frame and simultaneous all-degree gap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Explicit logarithmic degree-two frame and deterministic simultaneous all-degree panel of size O(r^3 log N) with absolute gap for additive collective Lie tests, not actual kick exposure. Both constructions retained.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_all_degree_lie_frame.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1606",
+      "title": "Actual logarithmic-clock exclusion of every exact lossless high survivor",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual hard-Green has strictly no unit high singular after logarithmic time at every nonzero algebraic phase; no usable large-N positive lower deficit follows from rank.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_deck_first_exit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1607",
+      "title": "Actual exact one-step lossless high multiplicity for broad apertures",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact native one-step lossless high multiplicity order tau^2 N^2 on broad aperture, and fixed-degree generalization, not long-clock persistence.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1608",
+      "title": "Actual near-double-Ehrenfest stretched-exponential high singular rank",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual stretched-exponential closeness to unit singular value on polynomially many high modes nearly twice observable-frequency Ehrenfest time, not eigenvalues or Heisenberg mixing.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1609",
+      "title": "Actual coherent magnetic deck factor and finite resonant floor",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact actual conditional magnetic deck mean factor and finite n32/33 coherent floor, compatible not pinned; no asymptotic fourth-moment estimate.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coherent_magnetic_deck.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1610",
+      "title": "Strict literal scalar magnetic decay and uniform compact mesoscopic escape",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Strict finite literal coherent scalar radius less than one for nonzero algebraic beta and uniform compact mesoscopic escape, with small-beta FGR asymptotics. Not full compatible a2 upper.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_magnetic_scalar_strict_decay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1611",
+      "title": "Sharp finite native neutral one-step deficit and primary-axis observations",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual finite n≤47 neutral aperture one-step deficit of matching tau-square scale, quantitative primary-axis Lie control, not an infinite-tower or pair-statistic bound.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_neutral_one_step_axis.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1612",
+      "title": "Positive physical dark-cluster monitored escape and short-Palm selection",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Positive dark cluster survivor correlation gives unsigned physical rank-r and one-port small-gap selection sufficient under C, including sub-Heisenberg rank-growing diagnostic. Required actual survival bounds unproved.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_dark_escape_krylov.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1613",
+      "title": "Uniform true Heisenberg conditional energy at every individual native deck",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed-strength growing beta: every individual compatible deck has conditional unnormalized trace-square energy 1+inverse-power error for polylog-to-polynomial clocks. True physical moving one-copy apertures and exact lifted trace. Not pinned zero twist or conditional fourth-moment/design law.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_deck_first_exit.py",
+        "computations/verification/verify_native_coherent_magnetic_deck.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 1,

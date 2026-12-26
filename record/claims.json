@@ -42098,6 +42098,452 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1598",
+      "title": "Complete rational Hankel hierarchy for abstract Green phase admissibility",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/circular_beta2_green_phase_hankel_hierarchy.md",
+      "dependencies": [
+        "BGS-TRACE-1597"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_green_phase_stability.py"
+      ],
+      "boundary": "All rational finite Hankel positivity tests characterize the abstract Green class, with rational reference moments, sharpened drift-variance budget and a finite higher-order witness. Full completeness is analytic; positive-measure Hankel algebra formally verified.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/GreenHankelCertificate.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1599",
+      "title": "Native flat Clark first-return density equivalence and physical-coordinate monitor transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_flat_clark_first_return_survival.md",
+      "dependencies": [
+        "BGS-TRACE-651",
+        "BGS-TRACE-1062",
+        "BGS-TRACE-1563",
+        "BGS-TRACE-1576"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_dark_escape_krylov.py"
+      ],
+      "boundary": "Exact finite log-free Herglotz/Clark probability equivalence for mesoscopic density, positive physical-coordinate monitor and seed transfer at arbitrary horizons; actual unconditional log-clock bound only. No native scaled early return bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1600",
+      "title": "Literal N=41^33 Cartan transport and upper Palm tails",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md",
+      "dependencies": [
+        "BGS-TRACE-813",
+        "BGS-TRACE-825",
+        "BGS-TRACE-834",
+        "BGS-TRACE-1131"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_n33_cartan_upper_palm.py"
+      ],
+      "boundary": "True finite N=41^33 upper void and Palm second-moment transport using independent J100 common-seam matching; no extrapolation in n.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1601",
+      "title": "Native rank-one phase delay and true time-Krylov vacuum noncollapse",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md",
+      "dependencies": [
+        "BGS-TRACE-1599",
+        "BGS-TRACE-1600",
+        "BGS-TRACE-1584",
+        "BGS-TRACE-651"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_n33_cartan_upper_palm.py",
+        "computations/verification/verify_native_dark_escape_krylov.py"
+      ],
+      "boundary": "Exact V noncollapse equivalences for physical Haar probe and temporal Gram, finite native layer and one-level estimates; actual infinite-tower condition remains open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1602",
+      "title": "Physical growing weak-bond surgery for circular Gibbs and void stability",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_weak_bond_void_resampling_stability.md",
+      "dependencies": [
+        "BGS-TRACE-755",
+        "BGS-TRACE-1601",
+        "BGS-TRACE-1584"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "boundary": "Physical Jacobi weak-bond growing surgery preserves bounded circular resampling and V in stated transport scales; no inferred native Gibbs invariance or absence of vacuum.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1603",
+      "title": "Native hard-Green all-singular-value sandwich for true future words",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_hard_green_word_singular_sandwich.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1256",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1309",
+        "BGS-TRACE-1579"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_moving_deck_first_exit.py"
+      ],
+      "boundary": "Exact within inverse-power tolerance all singular values of actual future-word transfer and pinned hard-Green compression with logarithmic shift. No long high gap.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1604",
+      "title": "Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_polylog_short_clock_lie_frame.md",
+      "dependencies": [
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1565"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "boundary": "Deterministic polylog arithmetic two-copy Lie observations, neutral graph coercivity and no assumed holonomy extraction.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1605",
+      "title": "Optimal-cardinality logarithmic digit Lie frame and simultaneous all-degree gap",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_degree_logarithmic_digit_lie_frame.md",
+      "dependencies": [
+        "BGS-TRACE-1604",
+        "BGS-TRACE-1301"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_all_degree_lie_frame.py"
+      ],
+      "boundary": "Explicit logarithmic degree-two frame and deterministic simultaneous all-degree panel of size O(r^3 log N) with absolute gap for additive collective Lie tests, not actual kick exposure. Both constructions retained.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1606",
+      "title": "Actual logarithmic-clock exclusion of every exact lossless high survivor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md",
+      "dependencies": [
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1604",
+        "BGS-TRACE-536"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_deck_first_exit.py"
+      ],
+      "boundary": "Actual hard-Green has strictly no unit high singular after logarithmic time at every nonzero algebraic phase; no usable large-N positive lower deficit follows from rank.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1607",
+      "title": "Actual exact one-step lossless high multiplicity for broad apertures",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_actual_one_step_lossless_high_multiplicity.md",
+      "dependencies": [
+        "BGS-TRACE-1606",
+        "BGS-TRACE-540"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "boundary": "Exact native one-step lossless high multiplicity order tau^2 N^2 on broad aperture, and fixed-degree generalization, not long-clock persistence.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1608",
+      "title": "Actual near-double-Ehrenfest stretched-exponential high singular rank",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_actual_double_ehrenfest_high_singular_rank.md",
+      "dependencies": [
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1606",
+        "BGS-TRACE-1607",
+        "BGS-TRACE-1565"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py"
+      ],
+      "boundary": "Actual stretched-exponential closeness to unit singular value on polynomially many high modes nearly twice observable-frequency Ehrenfest time, not eigenvalues or Heisenberg mixing.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1609",
+      "title": "Actual coherent magnetic deck factor and finite resonant floor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1256",
+        "BGS-TRACE-813"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coherent_magnetic_deck.py"
+      ],
+      "boundary": "Exact actual conditional magnetic deck mean factor and finite n32/33 coherent floor, compatible not pinned; no asymptotic fourth-moment estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1610",
+      "title": "Strict literal scalar magnetic decay and uniform compact mesoscopic escape",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_magnetic_scalar_strict_mesoscopic_decay.md",
+      "dependencies": [
+        "BGS-TRACE-1609",
+        "BGS-TRACE-536",
+        "BGS-TRACE-1426"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_magnetic_scalar_strict_decay.py"
+      ],
+      "boundary": "Strict finite literal coherent scalar radius less than one for nonzero algebraic beta and uniform compact mesoscopic escape, with small-beta FGR asymptotics. Not full compatible a2 upper.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1611",
+      "title": "Sharp finite native neutral one-step deficit and primary-axis observations",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md",
+      "dependencies": [
+        "BGS-TRACE-1606",
+        "BGS-TRACE-1604",
+        "BGS-TRACE-1605"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_neutral_one_step_axis.py"
+      ],
+      "boundary": "Actual finite n≤47 neutral aperture one-step deficit of matching tau-square scale, quantitative primary-axis Lie control, not an infinite-tower or pair-statistic bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1612",
+      "title": "Positive physical dark-cluster monitored escape and short-Palm selection",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_dark_cluster_escape_short_palm_selection.md",
+      "dependencies": [
+        "BGS-TRACE-1584",
+        "BGS-TRACE-1595",
+        "BGS-TRACE-1599",
+        "BGS-TRACE-1601",
+        "BGS-TRACE-1064"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_green_optimal_lie.py",
+        "computations/verification/verify_native_dark_escape_krylov.py"
+      ],
+      "boundary": "Positive dark cluster survivor correlation gives unsigned physical rank-r and one-port small-gap selection sufficient under C, including sub-Heisenberg rank-growing diagnostic. Required actual survival bounds unproved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1613",
+      "title": "Uniform true Heisenberg conditional energy at every individual native deck",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+      "dependencies": [
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1426",
+        "BGS-TRACE-522",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1609"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_green_observability_and_delay/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_deck_first_exit.py",
+        "computations/verification/verify_native_coherent_magnetic_deck.py"
+      ],
+      "boundary": "Literal fixed-strength growing beta: every individual compatible deck has conditional unnormalized trace-square energy 1+inverse-power error for polylog-to-polynomial clocks. True physical moving one-copy apertures and exact lifted trace. Not pinned zero twist or conditional fourth-moment/design law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
