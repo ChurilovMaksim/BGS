@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1797 maintained proof notes; 10 topic views; 1526 core claim IDs.**
+**1799 maintained proof notes; 10 topic views; 1528 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1434 |
+| proved | 1436 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1595 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1597 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -645,6 +645,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative affine high-input one-step mixing and polynomial-density native innovation deletion](../mathematics/fixed-map/native_quantitative_affine_high_blocks_polynomial_innovation.md) | `BGS-TRACE-1188` (proved) |
 | [Logarithmic aggregate spectral-arc escape and stronger actual temporal marker corridor](../mathematics/fixed-map/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate.md) | `BGS-TRACE-1380` (proved) |
 | [Doubled effective phase-cluster response and isolated-cluster transversality](../mathematics/fixed-map/native_quantitative_double_rank_phase_cluster_transversality.md) | `BGS-TRACE-1420` (proved) |
+| [Quantitative full-period bare spectral-charge dephasing of actual small-time kick tensors](../mathematics/fixed-map/native_quantitative_full_bare_charge_kick_dephasing.md) | `BGS-TRACE-1463` (proved) |
 | [Explicit spectral-arc escape and growing conditional dephasing corridor](../mathematics/fixed-map/native_quantitative_kick_arc_escape_growing_dephasing_corridor.md) | `BGS-TRACE-1360` (proved) |
 | [Quantitative polynomial harmonic rate for the actual literal kick](../mathematics/fixed-map/native_quantitative_literal_kick_harmonic_rate_regular_flow.md) | `BGS-TRACE-1457` (proved) |
 | [Growing spectral-coordinate support delocalization](../mathematics/fixed-map/native_quantitative_logarithmic_spectral_support_delocalization.md) | `BGS-TRACE-1306` (proved) |
@@ -734,6 +735,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform complete Weyl-coordinate cross Gram of the actual all-Bloch returns](../mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md) | `BGS-TRACE-1254` (proved) |
 | [Quantitative actual holonomy criteria and obstructions at small winding](../mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md) | `BGS-TRACE-1290` (proved) |
 | [Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation](../mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md) | `BGS-TRACE-1366` (proved) |
+| [Uniform coherent cancellation on small total-chord cosets for actual fixed physical kicks](../mathematics/fixed-map/native_uniform_small_total_chord_coset_cancellation.md) | `BGS-TRACE-1464` (proved) |
 | [Uniform native short harmonics and all-clock Planck energy occupancy](../mathematics/fixed-map/native_uniform_third_harmonic_planck_energy_band.md) | `BGS-TRACE-1439` (proved) |
 | [Uniform weak exterior damping and rank-sensitive positive resolvent comparison](../mathematics/fixed-map/native_uniform_weak_exterior_damping_rank_resolvent_stability.md) | `BGS-TRACE-1448` (proved) |
 | [Actual unitary cyclic-path factorization global gauge rigidity](../mathematics/fixed-map/native_unitary_path_amplitude_factorization_global_gauge_rigidity.md) | `BGS-TRACE-1379` (proved) |
