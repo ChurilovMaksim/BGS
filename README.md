@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1589 registered claims; latest TRACE: BGS-TRACE-1525.**
-Proved at stated scope: 1497; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1596 registered claims; latest TRACE: BGS-TRACE-1532.**
+Proved at stated scope: 1504; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1532](mathematics/fixed-map/native_zero_bare_residual_physical_defect_small_ball_count.md) | Uniform unweighted small-ball count for actual double parallelograms | proved |
+| [BGS-TRACE-1531](mathematics/fixed-map/native_full_physical_parallelogram_near_planck_contour.md) | Full physical near-Planck localization of the translated four-distinct residual | proved |
+| [BGS-TRACE-1530](mathematics/fixed-map/native_topological_double_parallelogram_nonpair_obstruction.md) | General topological nonpair obstruction for simultaneous structural and physical parallelograms | proved |
+| [BGS-TRACE-1529](mathematics/fixed-map/native_subcritical_holonomy_full_tensor_gap_obstruction.md) | Native subcritical coherent obstruction and high-winding necessity for tensor holonomy gap | proved |
+| [BGS-TRACE-1528](mathematics/fixed-map/native_temporal_defect_translated_quartet_envelope.md) | Physical temporal-defect translated quartet cancellation beyond exact track matching | proved |
+| [BGS-TRACE-1527](mathematics/fixed-map/native_affine_bloch_translated_deck_polynomial_character.md) | Affine-compatible real translated deck-character bounds on the full displacement torus | proved |
+| [BGS-TRACE-1526](mathematics/fixed-map/native_zero_bare_residual_physical_defect_contour.md) | Shrinking actual physical-defect contour at the exact zero bare residual | proved |
 | [BGS-TRACE-1525](mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md) | Sharp polynomial nuclear norm and exact compatible Bloch gap readout | proved |
 | [BGS-TRACE-1524](mathematics/fixed-map/native_full_macro_translated_terminal_mark_field.md) | Native infinite terminal mark density and entire translated field on ordinary periodic support | proved |
 | [BGS-TRACE-1523](mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | All legal logarithmic-track translated two-source relinkings including exchanged endpoints | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1519](mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md) | Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction | proved |
 | [BGS-TRACE-1518](mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md) | Actual translated four-distinct cross-source swapping cancellation | proved |
 | [BGS-TRACE-1517](mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | Complex deck-character Fourier algebra and exponentially small translated far residual | proved |
-| [BGS-TRACE-1516](mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | Exact cyclotomic generator and Floquet-power nonisospectrality | proved |
-| [BGS-TRACE-1515](mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md) | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length | proved |
-| [BGS-TRACE-1514](mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md) | Exponential deletion of far translated four-distinct roots by a native analytic contour | proved |
-| [BGS-TRACE-1513](mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md) | Native full-period relative-propagator dephasing and all-clock bare spectral readout | proved |
-| [BGS-TRACE-1512](mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md) | Actual physical logarithmic track cancellation for arbitrary relative cycle lengths | proved |
-| [BGS-TRACE-1511](mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap | proved |
-| [BGS-TRACE-1510](mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | Actual logarithmic primitive track cancellation for all bounded relative cycle types | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

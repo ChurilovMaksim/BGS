@@ -704,3 +704,10 @@ TRACE-1516 uses the same module only for exact rational cubic variance and posit
 [PrimePowerMonodromyFinite.lean](Bgs/PrimePowerMonodromyFinite.lean) contains the additive lattice monodromy identity, determinant and coprime sheet count. [NativeTerminalFinite.lean](Bgs/NativeTerminalFinite.lean) contains exact terminal exponent, rooted shift and finite absolute gain arithmetic. Exact compilation pending. The compact Lie/covering/Hopf classification, holomorphic and Gibbs transfer, and full scalar limit are not in Lean.
 
 TRACE-1525 uses the exact finite sign-cone weight exponent identity in NativeTerminalFinite. The operator multiplier and nuclear norm estimates and gap-transfer argument are not formalized.
+
+
+### Shrinking physical defect, affine characters and temporal connectors (TRACE-1526–1530)
+
+[NativeCentralTemporalFinite.lean](Bgs/NativeCentralTemporalFinite.lean) contains the exact signed duration balance, finite weighted-window return accumulation, bounded connector entropy and shrinking exponent inequalities. Exact compilation pending. Earlier finite guards supply only their named constituent identities; no genuine geometric or operator holonomy estimate, invariance-of-domain result or full canonical limit is formalized here.
+
+TRACE-1531 uses the same module only for the finite character pair norm and oriented exponent inequalities. The exact all-residual aliasing, holomorphic Gaussian contours and near-Planck localization are analytic arguments. TRACE-1532 is a geometric small-ball proof not formalized.

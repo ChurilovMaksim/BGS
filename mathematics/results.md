@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1589 registered claims: 1497 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1596 registered claims: 1504 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1479 claims)
+### TRACE family (1486 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2715,5 +2715,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1523` | **PROVED** | All legal logarithmic-track translated two-source relinkings including exchanged endpoints |
 | `BGS-TRACE-1524` | **PROVED** | Native infinite terminal mark density and entire translated field on ordinary periodic support |
 | `BGS-TRACE-1525` | **PROVED** | Sharp polynomial nuclear norm and exact compatible Bloch gap readout |
+| `BGS-TRACE-1526` | **PROVED** | Shrinking actual physical-defect contour at the exact zero bare residual |
+| `BGS-TRACE-1527` | **PROVED** | Affine-compatible real translated deck-character bounds on the full displacement torus |
+| `BGS-TRACE-1528` | **PROVED** | Physical temporal-defect translated quartet cancellation beyond exact track matching |
+| `BGS-TRACE-1529` | **PROVED** | Native subcritical coherent obstruction and high-winding necessity for tensor holonomy gap |
+| `BGS-TRACE-1530` | **PROVED** | General topological nonpair obstruction for simultaneous structural and physical parallelograms |
+| `BGS-TRACE-1531` | **PROVED** | Full physical near-Planck localization of the translated four-distinct residual |
+| `BGS-TRACE-1532` | **PROVED** | Uniform unweighted small-ball count for actual double parallelograms |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
