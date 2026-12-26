@@ -41543,6 +41543,176 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1578",
+      "title": "Exact native-prefix preserving nonnative rare-gap obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/nonnative_exact_prefix_rare_gap_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-651",
+        "BGS-TRACE-1558",
+        "BGS-TRACE-1569",
+        "BGS-TRACE-1576"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "boundary": "Starts from actual simple native spectrum, preserves exact determinant and logarithmic short moments, fixed-width Abel energies additively and weak local laws while nonnative raw discriminant can be arbitrarily large. Does not preserve literal generator or establish native deficit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1579",
+      "title": "Native block winding residue equidistribution and finite-holonomy obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_block_winding_residue_equidistribution.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1565"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "boundary": "Exact rectangular Markov winding panels and quantitative residue availability; selected finite macroscopic holonomy truncations cannot effect bare Weyl twirling. Genuine long quantum tails and high mixing remain open.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SIEMASZKO-WOJTKOWSKI-2011"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1580",
+      "title": "Exact modular innovation dephasing and native short bridge separation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_modular_dephasing_short_bridge_separation.md",
+      "dependencies": [
+        "BGS-TRACE-1338",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1565",
+        "BGS-TRACE-1579"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "boundary": "Exact independent internal physical Weyl gate realization of matched modular dephasing, with quantitative separation from actual short bridge even on zero difference block. No long bridge gap.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1581",
+      "title": "Conditional native compact-clock reduction of circular Gibbs resampling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md",
+      "dependencies": [
+        "BGS-TRACE-1128",
+        "BGS-TRACE-1134",
+        "BGS-TRACE-1571",
+        "BGS-TRACE-1572",
+        "BGS-TRACE-1576"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "boundary": "Under actual fixed-then-large relative L1 density condition, full bounded circular residual reduced to a compact middle-clock once-primitive kernel with tight relative product. Actual middle-clock residual and density remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1582",
+      "title": "Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md",
+      "dependencies": [
+        "BGS-TRACE-1128",
+        "BGS-TRACE-1134",
+        "BGS-TRACE-1491",
+        "BGS-TRACE-1572",
+        "BGS-TRACE-1581"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "boundary": "Unconditional smooth high-clock cutoff of actual exterior, synthetic fixed actions replacing full native phase labels and retaining actual positive multipliers, plus actual selected pair-marked leading terms. Synthetic feedback is not preserved, not a native counterexample; unmarked Gibbs residual not evaluated.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1583",
+      "title": "Native exactly balanced adaptive hard area-period masks",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-1491",
+        "BGS-TRACE-1582"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_bridge_clock_finite/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bridge_clock_finite.py"
+      ],
+      "boundary": "Two genuine selected unweighted hard adaptive geometric sectors have opposite order-N canonical contributions yet exponential cancellation relative to full pair-marked primitive product. Does not exhaust all pairs or remove unmarked product.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -580,3 +580,4 @@ import Bgs.NativeLogEnergyShortBridgePortFinite
 import Bgs.RobustAbelDlrPhaseFinite
 
 import Bgs.DlrDensityMixtureFinite
+import Bgs.NativeBridgeAndClockFinite
