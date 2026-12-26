@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "67ec29223be8ded82099f27fbb1c1c9e7bff1bde15fe98e83b01708b1ddc1f32",
+  "registry_sha256": "bfca9c06c639b28a6d9145ca2806585ae018a0c32a61677e2154159971fd86d7",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1516,
-    "claim_sources": 1283,
-    "claims_with_prose_locator": 1371,
-    "claims_with_primary_source_breadcrumb": 610,
+    "claims": 1518,
+    "claim_sources": 1285,
+    "claims_with_prose_locator": 1373,
+    "claims_with_primary_source_breadcrumb": 612,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1516,
+    "claims_with_either_locator": 1518,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1787,
+    "maintained_topic_paths": 1789,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -7310,6 +7310,10 @@
         "manuscript/unified_sections/physical_kick_decay.tex"
       ],
       "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54793
+        },
         {
           "tex": "unified_sections/physical_kick_decay.tex",
           "line": 4
@@ -24367,6 +24371,14 @@
       ],
       "prose_locators": [
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54793
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54981
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 75
         }
@@ -24497,6 +24509,10 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54793
+        },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 89
@@ -35727,6 +35743,34 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 6804
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54912
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54928
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54950
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55047
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55072
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55108
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55207
         }
       ],
       "primary_source_locators": [],
@@ -37780,6 +37824,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 7589
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54793
         }
       ],
       "primary_source_locators": [
@@ -51444,6 +51492,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 39904
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54793
         }
       ],
       "primary_source_locators": [
@@ -54277,6 +54329,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 50399
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54865
         }
       ],
       "primary_source_locators": [
@@ -54685,6 +54741,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 54513
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54878
         }
       ],
       "primary_source_locators": [
@@ -54725,6 +54785,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 54588
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54878
         }
       ],
       "primary_source_locators": [
@@ -54762,6 +54826,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 54777
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54878
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54885
         }
       ],
       "primary_source_locators": [
@@ -54788,6 +54860,79 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "The exact native static exterior unitary and the fixed-memory polar model have squared-entry transition matrices within O(sqrt(Pmax)) in operator norm of the exterior compression of P tensor P, uniformly in physical phase parameter. The polar correction is controlled by the exact finite-dimensional defect supports. The actual centered singular gap and collective compactness follow, with the trace of classical transition powers tending to 1 at any logarithmic time with positive coefficient. At the literal fixed tau every fixed nonzero occupation-phase harmonic of the squared-amplitude exterior closed-path measure tends to zero uniformly for m at least a log N, for every fixed a>0. At Heisenberg times exponential cancellation remains after conditioning on partial left and right occupation histograms of a sufficiently small fixed positive fraction of generator labels, in total variation summed over those classes. These are incoherent probabilities only, not the signed static trace or coherent |S0^m|^2.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1453",
+      "state": "proved",
+      "title": "Native nonpolynomial action branches and uniform polynomial kick-phase harmonics",
+      "source": "mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54902
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54903
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-993",
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1435",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1452"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "Every classical regular action energy of the literal generator is nonpolynomial, by decay of all complex hyperelliptic periods at large energy. The actual spectral kick at fixed tau then has normalized trace powers tending uniformly to zero for all nonzero integer harmonics of magnitude at most N^A, for each fixed A>0. Hence literal squared-amplitude static exterior occupation phase has polynomial-scale Haar discrepancy on Heisenberg windows, even for conditioned partial histograms as in TRACE1452. No phase averaging of the physical coupling occurs. This is not a full coherent Floquet spectral count or canonical trace estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1454",
+      "state": "proved",
+      "title": "Uniform cyclic ground amplitude regularity and long-clock stationary alias expansion",
+      "source": "mathematics/fixed-map/native_cyclic_ground_uniform_winding_stationary_alias_expansion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55282
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55283
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-629",
+        "BGS-TRACE-938"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_cyclic_ground_uniform_winding_stationary_alias_expansion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The actual cyclic Gaussian ground amplitude admits a relative holomorphic local interpolation with all fixed derivatives uniformly bounded in long winding charts, including m of order N, via exact cyclic Green and normalized graph contraction in time-summed norm. On the stipulated fixed-density regular winding-square family the complete stationary Poisson alias expansion has total per-displacement error O(N^-D) for arbitrary fixed D; a polynomial number of displacements is permissible by increasing order. This does not control hard masks, transverse W6 contribution, degenerate alias loci or the exponential full displacement sum; no global signed trace cancellation follows.",
       "closure_condition": null
     }
   ],
@@ -58271,6 +58416,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_cyclic_ground_uniform_winding_stationary_alias_expansion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1454"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md",
       "topics": [
         "fixed-map"
@@ -59971,6 +60125,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1135"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1453"
       ]
     },
     {

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "8a2fe8bede783254728cc89521886337ee276d76",
+  "source_blob_sha": "6f5f38910ede5756930be52c93e889484c484cce",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48099,6 +48099,62 @@
       "boundary": "The exact native static exterior unitary and the fixed-memory polar model have squared-entry transition matrices within O(sqrt(Pmax)) in operator norm of the exterior compression of P tensor P, uniformly in physical phase parameter. The polar correction is controlled by the exact finite-dimensional defect supports. The actual centered singular gap and collective compactness follow, with the trace of classical transition powers tending to 1 at any logarithmic time with positive coefficient. At the literal fixed tau every fixed nonzero occupation-phase harmonic of the squared-amplitude exterior closed-path measure tends to zero uniformly for m at least a log N, for every fixed a>0. At Heisenberg times exponential cancellation remains after conditioning on partial left and right occupation histograms of a sufficiently small fixed positive fraction of generator labels, in total variation summed over those classes. These are incoherent probabilities only, not the signed static trace or coherent |S0^m|^2.",
       "evidence": [
         "evidence/research/native_static_exterior_unistochastic_mixing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1453",
+      "title": "Native nonpolynomial action branches and uniform polynomial kick-phase harmonics",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Every classical regular action energy of the literal generator is nonpolynomial, by decay of all complex hyperelliptic periods at large energy. The actual spectral kick at fixed tau then has normalized trace powers tending uniformly to zero for all nonzero integer harmonics of magnitude at most N^A, for each fixed A>0. Hence literal squared-amplitude static exterior occupation phase has polynomial-scale Haar discrepancy on Heisenberg windows, even for conditioned partial histograms as in TRACE1452. No phase averaging of the physical coupling occurs. This is not a full coherent Floquet spectral count or canonical trace estimate.",
+      "evidence": [
+        "evidence/research/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1454",
+      "title": "Uniform cyclic ground amplitude regularity and long-clock stationary alias expansion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "The actual cyclic Gaussian ground amplitude admits a relative holomorphic local interpolation with all fixed derivatives uniformly bounded in long winding charts, including m of order N, via exact cyclic Green and normalized graph contraction in time-summed norm. On the stipulated fixed-density regular winding-square family the complete stationary Poisson alias expansion has total per-displacement error O(N^-D) for arbitrary fixed D; a polynomial number of displacements is permissible by increasing order. This does not control hard masks, transverse W6 contribution, degenerate alias loci or the exponential full displacement sum; no global signed trace cancellation follows.",
+      "evidence": [
+        "evidence/research/native_cyclic_ground_uniform_winding_stationary_alias_expansion/README.md"
       ],
       "verifiers": [],
       "formalization": [],

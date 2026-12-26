@@ -38533,6 +38533,55 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1453",
+      "title": "Native nonpolynomial action branches and uniform polynomial kick-phase harmonics",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-993",
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1435",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1452"
+      ],
+      "dependency_scope": "Independent audit PASS: paired small/large branch root asymptotics, embedded tree cycle generation and all-period O(log E/E), analytic continuation contradicting algebraic inverse derivative for any polynomial action; exact regular eigenlattice polar isometry with arbitrarily accurate errors at polynomial clock, uniform fixed-order higher derivative van der Corput induction and density exhaustion. Two-step marked twist uniform over polynomial harmonics, nonnegative measures and summed Erdős–Turán discrepancy exact. No full coherent implication.",
+      "evidence": [
+        "evidence/research/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Every classical regular action energy of the literal generator is nonpolynomial, by decay of all complex hyperelliptic periods at large energy. The actual spectral kick at fixed tau then has normalized trace powers tending uniformly to zero for all nonzero integer harmonics of magnitude at most N^A, for each fixed A>0. Hence literal squared-amplitude static exterior occupation phase has polynomial-scale Haar discrepancy on Heisenberg windows, even for conditioned partial histograms as in TRACE1452. No phase averaging of the physical coupling occurs. This is not a full coherent Floquet spectral count or canonical trace estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1454",
+      "title": "Uniform cyclic ground amplitude regularity and long-clock stationary alias expansion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_cyclic_ground_uniform_winding_stationary_alias_expansion.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-629",
+        "BGS-TRACE-938"
+      ],
+      "dependency_scope": "Independent audit PASS: native analytic kernel strip, uniform cyclic Green ℓ1 bounds, unique periodic rank-one graph and exact integer winding amplitude, logarithmic relative factors near one, exact winding lattice density and scaled chart normalization, uniform Hessian/nondegenerate stationary phase and summable far aliases, nearest integer root comparison and Cauchy weight sum. Echo multiplier determinant derivative controlled with cyclic inverse. Scope per displacement and regular ground sector only.",
+      "evidence": [
+        "evidence/research/native_cyclic_ground_uniform_winding_stationary_alias_expansion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The actual cyclic Gaussian ground amplitude admits a relative holomorphic local interpolation with all fixed derivatives uniformly bounded in long winding charts, including m of order N, via exact cyclic Green and normalized graph contraction in time-summed norm. On the stipulated fixed-density regular winding-square family the complete stationary Poisson alias expansion has total per-displacement error O(N^-D) for arbitrary fixed D; a polynomial number of displacements is permissible by increasing order. This does not control hard masks, transverse W6 contribution, degenerate alias loci or the exponential full displacement sum; no global signed trace cancellation follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
