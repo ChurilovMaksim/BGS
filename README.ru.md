@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1549 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1485.**
-Доказано в заявленном объёме: 1457; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1553 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1489.**
+Доказано в заявленном объёме: 1461; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1489](mathematics/fixed-map/native_analytic_joint_track_gaussian_sewing.md) | Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops | proved |
+| [BGS-TRACE-1488](mathematics/fixed-map/native_marked_half_density_pressure_interpolation.md) | Exact local pressure interpolation for marked half-density traces and smooth auxiliary root integration | proved |
+| [BGS-TRACE-1487](mathematics/fixed-map/native_balanced_mesoscopic_symplectic_area_deletion.md) | Intrinsic anisotropic balanced cancellation at every polynomial symplectic area | proved |
+| [BGS-TRACE-1486](mathematics/fixed-map/native_balanced_kernel_all_free_durations.md) | Local kernel-cycle cancellation beyond all free-duration entropy of balanced partner pairs | proved |
 | [BGS-TRACE-1485](mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md) | Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths | proved |
 | [BGS-TRACE-1484](mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md) | Local seam factorization and cancellation of growing unbalanced partner families | proved |
 | [BGS-TRACE-1483](mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md) | Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1476](mathematics/fixed-map/native_binomial_observation_pressure_zero_near_extensive_primitive_library.md) | Compressed analytic observations and a near-extensive primitive insertion library at pressure zero | proved |
 | [BGS-TRACE-1475](mathematics/fixed-map/native_joint_phase_independence_coupling_robustness_and_nonuniformity.md) | Coupling-robust joint projective independence and quantitative nonuniformity of the late plateau | proved |
 | [BGS-TRACE-1474](mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md) | Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower | proved |
-| [BGS-TRACE-1473](mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md) | Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families | proved |
-| [BGS-TRACE-1472](mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md) | Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification | proved |
-| [BGS-TRACE-1471](mathematics/fixed-map/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence.md) | An open nonlinear Hamiltonian class with uniform adaptive affine mixing and signed inverse-logarithmic recurrence | proved |
-| [BGS-TRACE-1470](mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md) | Flattened anisotropic vector memory recurrence at inverse-log density for fixed even trace moments | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

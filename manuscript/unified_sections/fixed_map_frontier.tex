@@ -60921,3 +60921,558 @@ For unsigned scale put \(\ell=m-kd_0\in[0,k-1]\) and fix offsets \(c_i\in\{0,1\}
 The scope is still a genuine selected balanced source-block permutation family with separated predecessor/successor boxes. It does not encompass arbitrary period compositions whose entropy is \(N^k\), shared adjacency classes requiring different cut recovery, microscopic seam stationary sets, or the full generic native residual. The exact all-variable telescope is the gain over the independent-set bound and retains the actual corrected feedback.
 \noindent\mbox{BGS-TRACE-1485}.
 \BgsSource{mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md}{Proof and scope}.
+
+
+\subsection{Local kernel cycle reduction beats all free-duration entropy of separated balanced partner pairs}\label{bgs-native-kernel-local-kernel-cycle-reduction-beats-all-free-duration-entropy-of-separated-balanced-partner-pairs}
+
+\textbf{Scope.} The literal zero-character \(F=C_\tau L,\tau=10^{-80},N=41^n\), unchanged canonical squared-tent weight. We retain the exact corrected TRACE-765 coefficients and its complete normalized energy comparison. This strengthens the independently audited balanced no-self-track permutation theorem and exact isolated-defect telescope in \emph{Complete balanced seam-variable factorization and a growing variable-length permutation family}. The new result uses \textbf{hard} separated source boxes, every allowed pair of cyclic orders with no common directed edge, and unrestricted positive duration compositions subject only to a minimum source length. It is an exact selected ordered pair contribution, not an assertion that all generic native partner pairs admit the representation.
+
+\paragraph{1. Complete theorem and new scope}\label{bgs-native-kernel-complete-theorem-and-new-scope}
+
+For every integer canonical clock \(m\), take all integers \(3\le k\le\lfloor N^{1/3}\rfloor\) and \textbf{all} integer positive length vectors \[
+  \sum_{i=1}^k d_i=m,\qquad d_i\ge d_*=\lceil N^{2/3}/4\rceil .
+\] Thus all source periods are much larger than \(\sqrt N\), but individual source periods may range from \(d_*\) to a fixed fraction of m and need not be near equal. With k common rooted true primitive sources \(x_i\) of periods \(d_i\), the upper order is \(\sigma=(1\,2\,\ldots\,k)\) and lower order is any k-cycle \(\tau\) with \(\tau(i)\ne\sigma(i)\) for every i. Allow independent u- and s-colors: choose five u-intervals \(I_j\) and five s-intervals \(J_j\) in the same tiny common chart, centered at \(j\delta\), half-width \(\delta/100\), \(j=0,\ldots,4\). A root box is now any of the 25 rectangles \(I_{c_u}\times J_{c_s}\). Require different u-colors for the pair of successor labels \(\sigma(i),\tau(i)\) and different s-colors for the pair of predecessor labels \(\sigma^{-1}(i),\tau^{-1}(i)\). Each constraint graph has degree at most two, and in particular admits a five-coloring; use every valid assignment, each with disjoint box labels. There are at most \(25^k\) color assignments, invariant as a collection under cyclic relabeling. Require all sources self/cross-good at \(J=\lceil N^{1/2}\rceil\) as in that theorem. The two targets are the actual cyclic shadows of the two orders, one complete rooted tour of each source per shore. They are true primitive targets without long within-target self-tracks. Choose every ordered pair of their m rooted rotations, with the exact quotient by k cyclic labeling choices established below.
+
+\textbf{Claim.} The signed corrected canonical subtotal of this full selected union of all indicated duration vectors and block counts is \(o(1)\), with a negative-power bound when bounded k are included. Its subunion with \(k\ge\lceil\log N\rceil\) has bound \(O(e^{-c(\log N)^2})\). Its unsigned absolute counterpart is at least \(\exp(c' N^{1/3}\log N)\). The key new estimate is a bound \(C^kN^{-(1+\epsilon_*)k}\), \(\epsilon_*>0\) fixed, for the full local product-area integral of each balanced permutation pair. This power beats the true all-free-duration entropy \(N^{k-1}\) and all lower permutations. No alternating determinant signs are used. Additive deletion of this selected signed pair family transfers to native \(V_N+o(1)\), not its full value.
+
+\paragraph{2. Exact local kernel amplitude and feedback, including physical area Jacobians}\label{bgs-native-kernel-exact-local-kernel-amplitude-and-feedback-including-physical-area-jacobians}
+
+Work in the uniform common product chart \(\Psi_p(u,s)\) of the audited proof, with density \(q(u,s)>0\) and horizontal unstable, vertical stable leaves. We use its established \(C^{1,3/4}\) chart bound (TRACE-1141 Section 2; the fixed small chart tangent/regularity machinery of TRACE-599/772), so \(q\) has bounded \(C^{3/4}\) norm and is bounded above and away from zero. All source roots are contained with margin in its smaller rectangle. Write the actual symplectic frame \(e^u,e^s\), oriented and normalized as in TRACE-599 Section 2, and \[
+ \partial_u\Psi_p=A(u,s)e^u,\qquad
+ \partial_s\Psi_p=B(u,s)e^s,\qquad q(u,s)=A(u,s)B(u,s).
+\] Here \(A,B\) are continuous positive functions bounded away from zero and infinity, and the frame derivative satisfies \(DF^t e^u=r_t e^u\), \(DF^t e^s=r_t^{-1}e^s\), \(r_t=e^{S_t\phi}\) with \(\phi=\log\lambda_x\).
+
+For every Hölder f the exact isolated-seam telescope of the preceding theorem uses \[
+\begin{aligned}
+ U_f(u,s)&=\sum_{t<0}[f(F^t\Psi_p(u,s))-f(F^t\Psi_p(0,s))],\\
+ S_f(u,s)&=\sum_{t\ge0}[f(F^t\Psi_p(u,s))-f(F^t\Psi_p(u,0))],\\
+ T_f&=U_f+S_f .
+\end{aligned}
+\] Both series converge uniformly with a fixed positive Hölder exponent by the same unstable/stable contraction and interpolation; \(T_\phi\) is real and \(T_{b_\infty}\) purely imaginary for the exact corrected base feedback \(b_\infty\). For any cyclic order the sum of isolated f-defects is exactly \[
+ \sum_i E_f(x_i,x_{\sigma(i)})
+    =\sum_i[T_f(u_{\sigma(i)},s_i)-T_f(u_i,s_i)] .
+\] The following more precise identity for the real amplitude potential is important: \[
+ e^{T_\phi(u,s)}=\frac{A(u,0)B(0,s)}{q(u,s)}.                    \tag{1}
+\] To verify signs and ratios, let \(x=\Psi_p(u,s)\) and \(x_0=\Psi_p(u,0)\), a stable pair. For large positive t their forward images lie in one outgoing product chart with common unstable label. The outgoing unstable label of the local iterate depends only on the incoming unstable label, not the coordinate along a stable leaf. Differentiating that label in the two incoming unstable directions gives \[
+ \frac{A(x)r_t(x)}{A_{\rm out}(F^t x)}
+   =\frac{A(x_0)r_t(x_0)}{A_{\rm out}(F^t x_0)} .
+\] Because the two outgoing points approach one another and the chart coefficients have uniform Hölder bounds (and positive lower bound), their outgoing coefficient ratio tends to one. Hence \(e^{S_\phi(u,s)}=A(u,0)/A(u,s)\). For the unstable pair \(x,\Psi_p(0,s)=x_1\) use the backward iterate; its stable direction multiplier is \(r_t(F^{-t}x)\). The separated outgoing stable label gives \[
+ \frac{B(x)r_t(F^{-t}x)}{B_{\rm out}(F^{-t}x)}
+   =\frac{B(x_1)r_t(F^{-t}x_1)}{B_{\rm out}(F^{-t}x_1)} .
+\] Taking \(t\to\infty\) gives \(e^{U_\phi(u,s)}=B(0,s)/B(u,s)\). These are precisely the individual stable/backward tangent-ratio arguments in TRACE-599 Section 2 (7); only local overlap charts/tubes for each t are needed, not a uniform global return chart. Multiplication proves (1).
+
+In the balanced pair, all source phases and exact source feedbacks cancel because each rooted source occurs once per shore. Its complete local amplitude, after transferring to physical product area \(\prod_iq(u_i,s_i)\,du_i ds_i\), is \[
+ \prod_i q(u_i,s_i)e^{T_\phi(u_i,s_i)}
+           e^{-T_\phi(u_{\sigma(i)},s_i)/2}
+           e^{-T_\phi(u_{\tau(i)},s_i)/2}.
+\] Using (1), the factors \(A(u_i,0)\) and \(B(0,s_i)\) cancel \textbf{exactly} across the two permutations: each u coordinate appears once in each permutation, and each s coordinate once on each shore. The remaining positive amplitude is \(\prod_i\sqrt{q(u_{\sigma(i)},s_i)q(u_{\tau(i)},s_i)}\).
+
+The exact corrected feedback factor is \(\prod_i\exp\{[T_{b_\infty}(u_{\sigma(i)},s_i)-T_{b_\infty}(u_{\tau(i)},s_i)]/N\}\). In the common chart gauge the total connector phase has already been proved to be, up to a fixed orientation sign, the difference \(\sum_i[Q(u_{\tau(i)},s_i)-Q(u_{\sigma(i)},s_i)]\), where \[
+ Q(u,s)=\int_0^u\int_0^s q(v,t)\,dt\,dv.
+\] Gauge endpoint phases telescope on each source cycle. Define the actual local kernel, with the fixed sign \(\varepsilon=\pm1\) matching that orientation, by \[
+ K_N(u,s)=\sqrt{q(u,s)}\,
+           \exp(T_{b_\infty}(u,s)/N)
+           e^{-2\pi i\varepsilon N Q(u,s)}.                    \tag{2}
+\] The exact product-area integrand for a labeled balanced pair is consequently \[
+           \prod_{i=1}^k K_N(u_{\sigma(i)},s_i)
+                              \overline{K_N(u_{\tau(i)},s_i)}. \tag{3}
+\] Each coordinate \(u_j,s_j\) is restricted to its own hard box interval. No determinant/permutation sign has been introduced. The factorization includes all local feedback; in the analytic estimates below it is merely part of a bounded small difference of kernels, not discarded from the actual pair.
+
+\paragraph{3. Low and high kernel decomposition at a quantitative mollifier scale}\label{bgs-native-kernel-low-and-high-kernel-decomposition-at-a-quantitative-mollifier-scale}
+
+Fix \(\alpha=3/4\) and \(L=N^{.98}\). The function Q has \(C^{1,\alpha}\) regularity because both first partial derivatives are single integrals of the positive \(C^\alpha\) density q. Convolve Q with a nonnegative smooth even compactly supported mollifier of radius \(L^{-1}\), in an enlarged rectangle contained in the common chart, to obtain \(Q_L\), and put \(q_L=\partial_u\partial_sQ_L\). Mixed differentiation commutes with convolution, so \(q_L\) is exactly the corresponding convolution of q. It retains a uniform strict positive lower bound on the boxes and their convex hull. Zero first moments of the mollifier and the \(C^{1,\alpha}\) bound on Q give \[
+ \|Q-Q_L\|_\infty\le C L^{-1-\alpha},\quad
+ \|q-q_L\|_\infty\le C L^{-\alpha},\quad
+ \|\nabla q_L\|_\infty\le C L^{1-\alpha}.
+\] All derivatives of order j of \(q_L\) have bound \(C_j L^j\), with the sharper first-derivative estimate just stated. Derivatives of \(\sqrt{q_L}\) have the same types of bounds by its positive lower bound. Let \[
+ K_0(u,s)=\sqrt{q_L(u,s)}e^{-2\pi i\varepsilon NQ_L(u,s)},
+ \qquad K_1=K_N-K_0 .
+\] Since \(T_{b_\infty}\) is uniformly bounded, the supremum of \(K_1\) is \[
+ O(L^{-\alpha}+NL^{-1-\alpha}+N^{-1})=O(N^{-.715})
+ \le C N^{-.70}.                                               \tag{4}
+\] Here the correction exponential is kept in \(K_1\) exactly. Restrict either kernel to an arbitrary chosen product of a u-box interval and an s-box interval of the fixed family. Its Hilbert--Schmidt norm is bounded by the sup norm times a fixed interval-volume factor. Therefore the restricted high kernel has both operator and Hilbert--Schmidt norm \(\le CN^{-.70}\).
+
+For the restricted low kernel the Hilbert--Schmidt norm is \(O(1)\), and we show the uniform stronger operator norm \(\le CN^{-.36}\). Its \(K_0K_0^*\) kernel is an integral over the s-interval with phase \(\pm[Q_L(u,s)-Q_L(v,s)]\). For \(u\ne v\) its derivative in s has constant sign and modulus at least \(c|u-v|\), since it equals \(\pm\int_v^u q_L(t,s)\,dt\). Its second s derivative is bounded by \(C|u-v|L^{1-\alpha}\). The amplitude \(\sqrt{q_L(u,s)q_L(v,s)}\) has bounded sup and first s derivative \(O(L^{1-\alpha})\). One integration by parts on the hard interval (including its two endpoints) and the trivial bound give \[
+ |(K_0K_0^*)(u,v)|
+ \le C\min\left(1,\frac{L^{1-\alpha}}{N|u-v|}\right).
+\] Integrating the right side over either u or v on a bounded interval gives \(C L^{1-\alpha}N^{-1}\log N\). Schur and the square root yield operator norm \(O(N^{-.3775}\sqrt{\log N})\le CN^{-.36}\). Transposes and adjoints have the same bounds. Thus with \(a_0=.36,c_0=.70\) we have \[
+ \|K_0\|_{\rm op}\le CN^{-a_0},\quad \|K_0\|_2\le C,\qquad
+ \|K_1\|_{\rm op},\|K_1\|_2\le CN^{-c_0},\quad a_0+c_0=1.06.     \tag{5}
+\] The phase estimate used the actual mixed q derivatives of the mollified phase; no unjustified unregularized high-order derivatives of the chart are invoked.
+
+\paragraph{4. Hard-interval collapse and second nonstationary boundary integration}\label{bgs-native-kernel-hard-interval-collapse-and-second-nonstationary-boundary-integration}
+
+Each vertex in the bipartite graph of (3) corresponds to one variable \(u_j\) or \(s_i\), with exactly two incident kernel edges, one from each shore. If a vertex has two low kernels, its opposite endpoints are in two \textbf{different} boxes: at \(s_i\) these endpoints are the two successors, at \(u_j\) they are the two predecessors. Thus their appropriate coordinate separation is bounded below by the fixed color separation.
+
+Integrate that vertex on its hard box interval \([A,B]\). The collapsed kernel, on its two remaining neighboring variables \(v,w\), has phase \(\varphi=\pm(Q_L(v,s)-Q_L(w,s))\) for an s integration, or the analogous u difference. Its derivative in the integrated variable has modulus bounded below by a fixed positive constant; all higher derivatives of order \(j+1\) are \(O(C_jL^j)\) by the mixed derivative \(q_L\) bound. The amplitude is the product of two \(\sqrt{q_L}\)'s, with derivatives of order j bounded by \(C_j L^j\). The integration-by-parts operator on amplitudes is \(-\partial(a/\varphi')\) times \(1/(2\pi iN)\); by induction on j its j-th iterate before the N factor is bounded by \(C_j L^j\) (differentiate \(1/\varphi'\) using its fixed nonzero denominator and the phase derivative bounds).
+
+Repeat this integration by parts a sufficiently large \textbf{fixed} p, e.g.~\(p>100\). The result is the sum of two leading endpoint kernels and a remainder: \[
+ \int_A^B e^{2\pi iN\varphi(t)} a(t)\,dt
+   = \left[\frac{e^{2\pi i N\varphi(t)}a(t)}
+                  {2\pi iN\varphi'(t)}\right]_A^B
+           +\mathcal R_N(v,w),\qquad
+ \|\mathcal R_N\|_\infty\le C N^{-1-\nu},\quad \nu=.02 .        \tag{6}
+\] Indeed each higher boundary term of order \(j\ge1\) has bound \(C_jN^{-1}(L/N)^j\le C_jN^{-1-.02}\); the final integral remainder has \(C_p(L/N)^p\), also smaller than \(N^{-1-.02}\). The endpoints in the bracket are kept separately, with their actual signs. Each leading endpoint kernel is \(N^{-1} e^{2\pi iN\varphi(t_*)}\) times a bounded smooth amplitude \(a(t_*)/(2\pi i\varphi'(t_*))\) and the appropriate orientation sign. As a function of either remaining endpoint variable, after extracting its displayed phase, this amplitude has first derivative \(O(L^{1-\alpha})=O(L^{.25})\): the numerator derivatives have that bound, and differentiating \(\varphi'(t_*)=\pm\int_w^v q_L(\cdot,t_*)\) in an endpoint simply yields \(q_L\) there, which is bounded. The denominator is bounded below. All estimates are uniform for every permitted color box, and (6) gives the same sup bound as Hilbert--Schmidt or operator norm for the remainder on the fixed-size endpoint intervals.
+
+There is a useful second integration when two leading endpoint kernels meet at one remaining vertex. If the first collapse integrated s-vertices, at a remaining \(u_j\) the two endpoint phases are associated with the two predecessors \(\sigma^{-1}(j),\tau^{-1}(j)\). Those endpoints lie in different s-boxes; hence the derivative in \(u_j\) of their combined phase is the difference of the two \(\partial_u Q_L\)'s, an integral of \(q_L\) over a separated s-interval, of modulus bounded below. If the first collapse integrated u-vertices, the corresponding assertion at s uses the two distinct successor u-colors. In either case the second phase derivative is \(O(L^{.25})\), from the mixed kernel derivative bound. Conditional on the fixed neighboring variables, integrate the remaining variable on its hard interval, after extracting the already present \(N^{-1}\) factors of the two leading kernels. One integration by parts including endpoints and the above amplitude derivative bound gives the \textbf{extra} gain \[
+ C N^{-1}L^{.25}\le C N^{-.70}.                                \tag{7}
+\] No derivative of a remainder or high kernel is taken. This second gain is why hard rather than smooth box selections suffice.
+
+\paragraph{5. Cycle trace factorization and power saving beyond one per root}\label{bgs-native-kernel-cycle-trace-factorization-and-power-saving-beyond-one-per-root}
+
+For a fixed lower cycle and valid coloring, the bipartite graph of (3) has vertices \(u_j,s_i\) and one edge for each upper and lower permutation incidence. Every vertex has degree two, one from each shore. The components are even alternating cycles of length \(2\ell\). Since the two cycles share no directed adjacency, there are no double-edge two-vertex components, so \(\ell\ge2\).
+
+Regard each restricted kernel as an integral operator from its s-interval \(L^2\) space to its u-interval \(L^2\) space, and the conjugate kernel as the reverse adjoint. The integral on a bipartite cycle is exactly the trace of the appropriately ordered product of its kernel operators. This identity follows by composing kernels and integrating the closed cycle, with Fubini valid on the fixed compact boxes; the trace is defined since at least two factors are Hilbert--Schmidt. Products which arise after partial collapses have the same closed-cycle interpretation with an effective kernel between the two remaining neighboring variables; orientation is handled by transposing or conjugating as necessary, preserving norms. For any closed product, two factors can be put in Hilbert--Schmidt norm and all others in operator norm by trace cyclicity and the Hilbert--Schmidt Cauchy inequality. In particular every estimate below is on the actual product integral, not on a determinant with imagined alternating permutation signs.
+
+Expand the \(2\ell\) edges into low/high kernels as in (4). For a configuration with h high edges we prove a bound \(C^{2\ell}N^{-(1+\epsilon_*)\ell}\), with fixed \(\epsilon_*>0\), after the allowed collapse endpoint expansion. Two cases.
+
+\emph{If \(h\ge\ell\):} put two high factors in Hilbert--Schmidt norm (possible since \(\ell\ge2\)), and use (5) for every other factor in operator norm. The exponent is \[
+ a_0(2\ell-h)+c_0 h
+   =2a_0\ell+(c_0-a_0)h\ge(a_0+c_0)\ell=1.06\ell.
+\] This covers all cycles with many high edges.
+
+\emph{If \(h<\ell\):} at most \(2h\) vertices touch a high edge, so at least \(2\ell-2h\) touch none. In at least one of the two bipartitions there are \(\ge\ell-h\) such unincident vertices. Choose exactly \(t=\ell-h\) of these in that one bipartition and collapse them using (6). They are not adjacent, so their two-edge products are disjoint and can be integrated first. All h high factors remain, exactly h original low factors remain (there were \(2\ell-h\) low and \(2t\) are consumed), and t effective collapsed edges remain. The resulting graph is still a closed cycle on the remaining variables, allowing parallel effective edges. For \(\ell=2,t=2\) there are two remaining vertices and two parallel effective factors, for which the trace of two Hilbert--Schmidt operators is the same integral. Expand each collapsed edge as its two leading endpoint kernels and one remainder; let j be the number of collapsed remainders in a term.
+
+If \(h+j\ge\ell/10\), use the cycle trace bound. Among the high and collapsed factors there are \(h+t=\ell\ge2\) factors, so assign the two Hilbert--Schmidt norms there, retaining all h low factors in operator norm. The power exponent is \[
+ c_0h+a_0h+t+\nu j
+     =\ell+.06h+.02j\ \ge\ 1.002\ell .                          \tag{8}
+\]
+
+If \(h+j<\ell/10\), consider instead the opposite bipartition, none of whose \(\ell\) vertices have yet been integrated. Each vertex has both of its incident effective edges leading endpoint kernels except possibly those incident to an old same-side vertex not collapsed into a leading kernel. The latter vertices number \(h+j\) (h uncollapsed, j collapsed remainders), each spoils at most two opposite vertices. Thus more than \(0.8\ell\) opposite vertices are incident to two leading endpoint kernels. Their adjacency graph in the remaining cycle has maximum degree two. Choose an independent set of at least \(\ell/4\) such vertices (greedy cardinality at least one third of the good set). This is valid also for \(\ell=2\): the degree-one adjacency with two parallel edges permits one selected vertex. Each chosen opposite vertex can now be integrated by (7), conditional on the neighbors; its two leading incident factors are disjoint from those of other chosen vertices. Extract all the leading endpoint \(N^{-1}\) scales first. The additional factor from these chosen integrations is at most \(C^\ell N^{-.70\ell/4}\). Bound the remaining factors in sup norm and integrate the remaining variables over their bounded intervals; this retains \(N^{-c_0h-t-\nu j}\) from the high and collapsed factors without needing any more trace estimates. The resulting power exponent is at least \[
+ c_0h+t+\nu j+.70\ell/4
+     = \ell-.30h+.02j+.175\ell
+     > 1.145\ell .                                             \tag{9}
+\] The phase condition in (7) holds exactly at these vertices: both incident leading-edge endpoint phases have been evaluated in boxes of the two distinct predecessors (if first collapse was s) or successors (if first collapse was u), with opposite signs in the remaining variable. The separation is supplied by the fixed coloring.
+
+Combining both cases gives a uniform per-cycle exponent \((1+\epsilon_*)\ell\), e.g.~\(\epsilon_*=.001\). There are at most \(2^{2\ell}\) low/high terms and \(3^\ell\) collapsed endpoint/remainder terms, absorbed in \(C^{2\ell}\). Different cycles involve disjoint integration variables and hence the area integral factors across them. Multiplying the per-cycle bounds gives, since the total number of u-vertices is k, \[
+ \boxed{\quad |I_{\sigma,\tau}|\le C^k N^{-(1+\epsilon_*)k}\quad} \tag{10}
+\] uniformly over all lower cycles and proper colorings, with \textbf{hard} box intervals. Unlike individual Hölder nonstationarity or the previous conditional independent-set estimate, this power exceeds one per source root. The key is that rough/high edges have cost \(N^{-.70}\), smooth/low edges have Hilbert-space norm \(N^{-.36}\), and every low-low vertex can be collapsed with the actual endpoint phases rather than losing all smooth cancellation at a hard cutoff. The distinct-color predecessor/successor rule supplies a second nonstationarity exactly at neighboring leading endpoints.
+
+\paragraph{6. True schedules, area transfer, and all free duration entropy}\label{bgs-native-kernel-true-schedules-area-transfer-and-all-free-duration-entropy}
+
+The exact threshold run geometry of the audited variable-length balanced theorem applies without a near-equal-length restriction. Here \(\min_i d_i\ge N^{2/3}/4\), \(J=\lceil N^{1/2}\rceil=o(\min_i d_i)\). The isolated pairs at each aligned block's incoming and outgoing seams compare different predecessor s-colors and successor u-colors respectively, while the actual interior matches their common source. The metric argument uses precisely these separate-axis separations, not equality of the two colors of a root. The same 0.98/1.02 product-chart distortion and 5-fold axis contraction give an isolated seam separation above \(0.96\delta\) and a one-step interior separation below \(0.855\delta\); the common actual threshold is \(0.90\delta\). The same uniform metric inequalities (.98/.1.02 in the chart, 5-fold contraction, and threshold .90\(\delta\)) show that exact maximal long cross-match runs are the \(d_i-1\) interior dates of that source. This depends only on the minimum length of the adjacent blocks; all finite-to-isolated errors remain \(O(e^{-c d_*})\). Any false long run would split into boundedly many wrong-source or nonzero-offset pieces on a \(5J\) subinterval, forbidden by goodness. Thus the observed pair cuts recover every individual \(d_i\) and the cross-block correspondence. Each true source occurs once on each shore, so the same no-within-target self-track argument proves primitivity for both parities of m. The cyclic labeling choices are exactly k, because the upper starting seam determines all labels, the matched lower start, the recovered lengths, and both coordinate colors. The restriction \(\sum d_i=m,\ d_i\ge d_*\) is invariant under cyclic relabeling, so no multiplicity is lost by allowing all lengths. Distinct permutations/durations/colorings cannot secretly count the same geometric pair beyond these k cyclic labels.
+
+As in the audited theorem, the good-source self/cross exclusions cost \(O(e^{-c\sqrt N+Ck})\) in product inverse-unstable weights, with J=o(min period). The exact local multi-seam shadow/action/amplitude/feedback approximation cost is \(O(e^{-c d_*+Ck})\), since the minimum source period controls the exponential central-collar comparison and the total dates is m. Transfer the resulting approximant to product physical area using actual weighted-periodic equidistribution (T): each conditional marker has bounded Hölder norm at most a fixed power of N times \(C^k\) away from the hard box collar; smooth only for this transfer at width \(e^{-b d_*}\). The \(\rho_{d_i}\) collar bound and inverse-determinant comparison are uniform, and telescoping the k replacements costs \(O(e^{-c'd_*+Ck})\). This allows evaluating the \textbf{hard} product area integral (3); the smoothing is not a weighted modification of the selected geometric pairs. All source phases cancel exactly before transfer because each source occurs once each shore. These are precisely the previously audited error arguments, with the now sufficient bound on the minimum period. All errors are exponentially small even after the duration entropy below.
+
+There are at most \(\binom{m-1}{k-1}\) duration vectors, \((k-1)!\) lower cycles, \(25^k\) independent coordinate colorings, and \(O(N)\) canonical clocks. Crucially the exact two combinatorial counts satisfy \[
+ \binom{m-1}{k-1}(k-1)!\le m^{k-1},
+\] so the apparent extra factorial entropy of permutations is not paid twice. Each labeled term receives \(m^2/(kN^2)\,w(m/N)\) as the exact geometric normalization. Thus for fixed k, summing (10) with this \textbf{entire free composition and permutation entropy} gives \[
+ C\,\frac Nk (CN)^{k-1}25^k C^k N^{-(1+\epsilon_*)k}
+ \le C_4^k N^{-\epsilon_*k}.
+\] Summing over \(3\le k\le\lfloor N^{1/3}\rfloor\) is \(O(N^{-c_1})\) for some \(c_1>0\), since \(C_4N^{-\epsilon_*}\to0\); restricting to \(k\ge\lceil\log N\rceil\) gives \(O(e^{-c_3(\log N)^2})\). All aggregate errors remain exponentially small: across the largest k the logarithm of the number of schedules is \(O(N^{1/3}\log N)=o(\sqrt N)\), while the bad-source, geometric and periodic-law errors are \(e^{-c\sqrt N+Ck}\) or smaller because \(d_*\gg\sqrt N\). This is the signed bound for the complete selected union, including differing k whose distinct number of maximal runs is recovered from the actual pair geometry.
+
+For unsigned mass, choose an even \(k\asymp N^{1/3}\), for example the largest even integer below \(N^{1/3}\). Already one allowed lower cycle (reversal) and one valid coordinate coloring suffice. Each source box has fixed positive area and weighted periodic source mass uniformly bounded below, and every seam amplitude has fixed positive modulus lower bound. The absolute labeled pair mass is therefore at least \(e^{-Ck}\), after the exponentially small errors. Write \(d_i=d_*+\ell_i\), with nonnegative integers \(\ell_i\) summing to \(R=m-kd_*\ge cN\); the number of duration vectors \(\binom{R+k-1}{k-1}\) is at least \((cN/k)^{k-1}\). On a fixed interior subband there are \(\asymp N\) clocks, with weights bounded below and \(m/N\asymp1\). After the exact k-label quotient, the unsigned selected subtotal is at least \[
+ c\,\frac Nk(cN/k)^{k-1}e^{-Ck}
+ \ge \exp(c_2 N^{1/3}\log N)
+\] for a fixed \(c_2>0\). This is a genuine large hard-box balanced no-within-target-self-track pair family, now with polynomially growing block count and every composition above the indicated sub-Heisenberg minimum source length.
+
+The existing full corrected trace comparison transfers subtracting this entire selected signed pair subtotal to physical \(V_N+o(1)\). This result does not cover permutations with common adjacency, microscopic near-stationary endpoint boxes, arbitrary partner pairs not admitting common source-block cycles, or the entire generic BGS limit. No permutation determinant sign is presumed and no selected target shore is removed against unrelated partners.
+\noindent\mbox{BGS-TRACE-1486}.
+\BgsSource{mathematics/fixed-map/native_balanced_kernel_all_free_durations.md}{Proof and scope}.
+
+
+\subsection{Intrinsic anisotropic balanced cancellation at every polynomial symplectic area}\label{bgs-native-all-area-intrinsic-anisotropic-balanced-cancellation-at-every-polynomial-symplectic-area}
+
+This strengthens the hard-box kernel-cycle theorem \emph{Local kernel cycle reduction beats all free-duration entropy of separated balanced partner pairs}. It keeps the literal map, the corrected coefficients of the complete trace comparison, all free duration compositions, and exact ordered-pair geometry. It permits shrinking and strongly unequal symplectic coordinate scales. Sections 1--5 establish strong signed cancellation for a diverging area parameter \(N a_N b_N\), including a diverging unsigned mass. Sections 6--7 treat the sub-Planck and critical area regimes and combine the three estimates. The result concerns a selected common-source family, not the complete generic remaining native pair sum.
+
+\paragraph{1. Scaled intrinsic selections}\label{bgs-native-all-area-scaled-intrinsic-selections}
+
+Take any two positive scales \(a_N,b_N\), each bounded above by a sufficiently small fixed chart allowance and bounded below by \(N^{-C_0}\) for some fixed \(C_0\), with \[
+ M_N=N a_N b_N\longrightarrow\infty .
+\] For Sections 1--5 this frequency diverges. In Sections 6--7 we remove that assumption and use exactly the same selections and geometry. No assumption on the aspect ratio is needed. In a common small product chart \(\Psi_p(u,s)\) choose the five u intervals centered at \(j a_N\) of half-width \(a_N/100\), and the five s intervals centered at \(j b_N\) of half-width \(b_N/100\), \(j=0,\ldots,4\). Use all 25 product-box types with independently assigned u/s colors. As in the previous theorem, every pair of successor labels has distinct u-colors and every pair of predecessor labels has distinct s-colors; take all proper assignments. These labels now mean near or far separation in the \emph{intrinsic normalized product coordinates}, not the ambient metric.
+
+Use every integer canonical clock m, all integers \(\lceil\log N\rceil\le k\le\lfloor N^{1/3}\rfloor\) and all positive integer duration compositions \(\sum_i d_i=m,\ d_i\ge\lceil N^{2/3}/4\rceil\). Use one true distinct rooted source of length \(d_i\) at each label, once per shore, upper cyclic order and every lower cycle with no common directed adjacency. Require the same pairwise self/cross-good sources at length \(J=\lceil N^{1/2}\rceil\). Each target is the actual periodic shadow of its concatenation of source tours. Both targets primitive and without long within-target self-tracks by the same different-source/nonzero-offset comparison; all local mismatches lie within the original fixed shadowing tolerance because both scales are bounded by the fixed small allowance.
+
+We may use a family of such common chart centers p, all with the SAME scales \(a_N,b_N\), provided the physical outer chart rectangles containing their 25 boxes are pairwise disjoint. The number of such centers is polynomial in N (in fact at most \(C/(a_Nb_N)\) by the uniform area-density bound). A single center is allowed. Keeping the same scales is needed for the common pair-track decoding criterion below; no claim about overlapping centers or independent scales within a single union is made.
+
+\paragraph{2. Intrinsic exact threshold runs even for unequal aspect ratios}\label{bgs-native-all-area-intrinsic-exact-threshold-runs-even-for-unequal-aspect-ratios}
+
+For sufficiently nearby x,y let \((u_x(y),s_x(y))=\Psi_x^{-1}(y)\) in the true normalized local product chart centered at x. Define the actual comparison relation \[
+ \max\bigl(|u_x(y)|/a_N,\ |s_x(y)|/b_N\bigr)<0.90.                \tag{1}
+\] If y is outside that small chart, declare the relation false. This relation is consistently oriented from the upper target point x to the lower target point y. It is not ambient anisotropic coordinate subtraction: the chart's stable/unstable leaves are the actual invariant ones. The chart and inverse have uniform joint Hölder regularity in base/point dependence as in the fixed half-density action chart; on a fixed sufficiently small chart their local derivatives are within 0.02 of the adapted identity. Transitions between product charts preserve separated coordinate labels on overlaps. In particular along a pure stable or unstable leaf the normalized coordinate difference between any two allowed charts changes by at most the factor \(1.02/0.98\), and at least its reciprocal. This follows from the uniform two-sided chart Lipschitz bound on that single leaf; no mixing of axes occurs because both charts represent the same true invariant leaves.
+
+For corresponding blocks of the same source \(x_i\) on both shores, at the incoming seam the two isolated splice points share the source's u coordinate and have predecessor s-coordinate difference between \(0.98 b_N\) and \(4.02 b_N\), from their distinct s-colors. They lie on the exact same stable leaf, so in the chart centered at the first splice their relative u is zero and their normalized stable separation is at least \((0.98/1.02)0.98>0.94\). At the outgoing seam the same statement applies to the actual unstable leaf and successor u-coordinate separation, now normalized by \(a_N\). At any interior date t of the first half of the source block, compare the two trajectories with the incoming isolated splice trajectories. Convert the stable difference to the chart centered at the source, propagate by exact stable-axis covariance (contraction at least \(5^{-t}\)), and convert to the first splice's chart centered at its image. At every \(t\ge1\) this gives normalized separation at most \[
+ (1.02/0.98)^2\,4.02/5 <0.872 .
+\] The relative unstable coordinate is exactly zero for the two isolated trajectories. The same argument backwards from the outgoing seam covers the second half for all \(t\le d_i-1\). These comparisons use normalized coordinate contraction on a pure leaf, not a bound in an artificially anisotropic ambient metric.
+
+The actual finite-shadow differences from the corresponding isolated trajectories on these half blocks are uniformly \(O(e^{-c d_*})\), \(d_*=\min_i d_i\), by the same two-ended cone estimate as before. By the uniform joint Hölder chart dependence the actual pair's intrinsic relative coordinates change by \(O(e^{-c'd_*})\); after division by either scale this is still \(o(1)\), since both scales are polynomially bounded below. Thus the aligned corresponding block satisfies (1) at exactly the \(d_i-1\) interior dates, and fails it at both bounding seams, with fixed positive normalized margins.
+
+For any other source-forecast comparison, relation (1) implies ordinary physical closeness at most \(C(a_N+b_N)\) in the small chart. Choose the fixed upper allowance small enough that this closeness together with the two reference-shadow errors is within the original goodness tolerance. Hence the previous false-run argument applies: any run of at least \(5J\) with no aligned reference forecast would contain a forbidden source comparison piece of length \(\ge J\), after splitting at the forecast boundaries (all source periods are much larger than \(5J\)). If a long run has an aligned source date, it is exactly its interior \(d_i-1\) run by the seam failures just proved. Thus the actual oriented pair geometry, under the same intrinsic criterion (1), recovers all matched cuts and individual periods uniquely, even if an alternative admitted representation had a different k.
+
+The primitive/no-within-target-self-track argument is unchanged: each source occurs once per shore and any nonzero shift has mismatching source labels or different offsets in the same source; some piece of a \(5J\) comparison forces forbidden tracking. A pair admits exactly k cyclic relabelings when its upper seam is chosen as label 1 and its corresponding matched lower seam as lower start. Source roots for given cuts are unique by full-period expansivity. Their independent coordinate-color labels are unique within the boxes and the collection of proper assignments is cyclically invariant. The disjoint common rectangles at different centers prevent any additional counting after roots/cuts are recovered by the shared-scale comparison (1). Thus all selected ordered distinct primitive pairs are counted exactly once with the geometric factor \(m^2/k\) in the labeled sum.
+
+\paragraph{3. Rescaled exact local kernel and hard-cycle estimate}\label{bgs-native-all-area-rescaled-exact-local-kernel-and-hard-cycle-estimate}
+
+Retain the complete isolated seam telescope and tangent-ratio amplitude identity of the hard-kernel theorem. The common source phases and exact feedback cancel, and after product physical-area transfer the local integrand is exactly \[
+ \prod_i K_N(u_{\sigma(i)},s_i)\,
+                   \overline{K_N(u_{\tau(i)},s_i)},
+\]
+\[
+\begin{aligned}
+ K_N(u,s)&=\sqrt{q(u,s)}
+              e^{T_{b_\infty}(u,s)/N}
+              e^{-2\pi i\varepsilon NQ(u,s)},\\
+ Q(u,s)&=\int_0^u\int_0^s q(v,t)\,dt\,dv.
+\end{aligned}
+\] No derivative in a moving anisotropic chart enters that identity. Rescale \(u=a_N U,s=b_N S\) and put \[
+ \widetilde q(U,S)=q(a_NU,b_NS),\quad
+ \widetilde Q(U,S)=Q(a_NU,b_NS)/(a_Nb_N).
+\] Then \(\partial_U\partial_S\widetilde Q=\widetilde q\). The rescaled coordinates and five intervals are fixed, independent of the scales. Since the scales are bounded above by the fixed allowance, the uniform \(C^{3/4}\) bound, positivity and upper bound for q give the same uniform bounds for \(\widetilde q\) and the \(C^{1,3/4}\) bound for \(\widetilde Q\). The corrected feedback factor is still \(e^{T_{b_\infty}(a_NU,b_NS)/N}=1+O(1/N)=1+O(1/M_N)\) uniformly; it is retained exactly in the actual kernel. Thus (with sign convention \(\varepsilon\) as before) the rescaled kernel is \[
+ \widetilde K(U,S)=\sqrt{\widetilde q(U,S)}
+       e^{T_{b_\infty}(a_NU,b_NS)/N}
+       e^{-2\pi i\varepsilon M_N\widetilde Q(U,S)}.
+\] All estimates of the hard-box cycle proof apply with \(N\) there replaced by the real positive parameter \(M_N\). In detail its mollification at \(L=M_N^{.98}\) gives high kernel sup/HS/op \(O(M_N^{-.70})\), low TT* Schur norm \(O(M_N^{-.36})\) and low HS \(O(1)\). These use uniform q regularity and its positive lower bound; the feedback high error \(O(1/N)\) is no larger than \(O(1/M_N)\). At a low-low collapse, distinct color intervals in U or S are separated by a fixed positive amount, so the exact hard-endpoint expansion has two leading \(M_N^{-1}\) kernels and residual \(O(M_N^{-1-.02})\). The second low-boundary collapse at a remaining opposite vertex also has the same fixed separated color derivative and gains \(M_N^{-.70}\). The previous even-cycle cases and Schatten estimates are unchanged, giving a uniform rescaled product integral bound \(C^k M_N^{-(1+\epsilon_*)k}\) with fixed \(\epsilon_*>0\) (use the audited .001). No integer property of the frequency was used in those real oscillatory estimates.
+
+The physical change of variables contributes exactly \((a_N b_N)^k\) to the product integral. Hence its bound in the original coordinates is \[
+ C^k(a_N b_N)^k M_N^{-(1+\epsilon_*)k}
+       = C^k N^{-k} M_N^{-\epsilon_*k}.                         \tag{2}
+\] In particular the entire N-per-root duration entropy is paid by the volume and oscillatory factors together, leaving a gain in the actual local symplectic-area parameter.
+
+\paragraph{4. True selected union, entropy and error}\label{bgs-native-all-area-true-selected-union-entropy-and-error}
+
+All source goodness exclusions, exact corrected shadowing and seam factorization errors, and product weighted periodic equidistribution transfers are as in the hard-box proof, uniformly over p and scales. In particular d\_* is unchanged, and the same absolute inverse-unstable positive weight controls the geometry/mark replacement errors. The shrunken boxes have uniformly bounded tubular area (their boundaries are restrictions of uniformly controlled chart curves); collar cutoffs at \(e^{-b d_*}\) still work. Any extra conditional Hölder norm from the scaled coordinates is at most polynomial in \(N\), by the lower scale bounds and local chart Hölder estimates. Thus the bad-source, geometry and periodic-law errors have bound \(e^{-c\sqrt N+Ck}\) after polynomial prefactors are absorbed, as before. The total number of duration/permutation schedules has logarithm \(O(N^{1/3}\log N)=o(\sqrt N)\), and a polynomial number of centers does not affect the exponential error budget.
+
+There are at most \(\binom{m-1}{k-1}(k-1)!\le m^{k-1}\) composition/permutation labels, at most \(25^k\) independent coordinate colorings, and the same exact \(m^2/k\) rooted-pair factor. Summing (2) against \(N^{-2}w(m/N)\) over m and all k in the displayed range, and over the polynomial center family, gives an upper bound \[
+ N^{C_1}\sum_{k\ge\lceil\log N\rceil}
+           (C_2 M_N^{-\epsilon_*})^k+O(e^{-c'\sqrt N}).
+\] Since \(M_N\to\infty\), this tends to zero faster than any fixed negative power of N (for each such exponent, eventually \(\epsilon_*\log M_N-\log C_2\) is larger than its sum with \(C_1\)). If \(M_N\ge N^\eta\) for fixed \(\eta>0\), the bound is \(O(e^{-c_\eta(\log N)^2})\). The common-scale disjoint-center condition makes this the actual union, not an overlapping sum of magnitudes.
+
+\paragraph{5. Genuine unsigned mass and exact scope}\label{bgs-native-all-area-genuine-unsigned-mass-and-exact-scope}
+
+Already at one center the positive product mass per labeled source choice is bounded below by \(c^k(a_Nb_N)^k\), with the local corrected amplitude bounded away from zero uniformly. Indeed source boxes have areas comparable to \(a_Nb_N\), and weighted periodic equidistribution transfers their hard-box weight with exponential error negligible relative to the polynomially small area. The total bad-source and coefficient errors are exponentially small even compared to this product (whose logarithm in magnitude is at most \(O(k\log N)\)). Choose even \(k\asymp N^{1/3}\). As in the previous theorem there are at least \((cN/k)^{k-1}\) duration compositions at each m. There are also at least \(((k/2-2)!)^2\) lower cycles with no upper common edge (list odds first, evens second, fixing the two crossings to avoid forbidden neighbors), and each admits at least one valid coordinate coloring. A fixed interior subband has \(\asymp N\) clocks, and the normalization is \(m^2/(kN^2)\). By elementary factorial bounds the unsigned selected subtotal at that one center is therefore bounded below by \[
+ \frac Nk(cN/k)^{k-1}((k/2-2)!)^2\, c^k(a_Nb_N)^k
+ \ \ge\ k^{-C}(c' M_N)^k ,
+\] for fixed \(c',C>0\), which diverges and is at least \(\exp(c'' k\log M_N)\) after sufficiently large N. This is genuine signed cancellation of a large true family, not deletion by absolute negligible mass.
+
+The corrected-to-literal complete trace comparison transfers subtracting this entire selected signed pair family to native \(V_N+o(1)\). Diverging symplectic area \(N a_N b_N\), including unequal polynomial scales, ensures that this deletion removes genuinely large unsigned mass.
+
+\paragraph{6. Sub-Planck-area absolute deletion}\label{bgs-native-all-area-sub-planck-area-absolute-deletion}
+
+Keep all geometric selections, but now let \(M_N=N a_N b_N\to0\), retaining both polynomial lower scale bounds. No oscillation is needed. The uniformly bounded exact kernel on the fixed scaled boxes gives \[
+  \int\left|\prod_i K_N(u_{\sigma(i)},s_i)
+                   \overline{K_N(u_{\tau(i)},s_i)}\right|
+                   \prod_i du_i\,ds_i
+       \le (C a_N b_N)^k=C^k N^{-k}M_N^k .
+\] The complete weighted transfer of the absolute integrand is justified by the same uniform product Hölder law, hard-box collars, goodness estimates and coefficient geometry errors in Section 4. In particular it incurs the same exponentially small aggregate error. Summing all clocks, all allowed durations, lower permutations, coordinate color assignments, and the same polynomial number of disjoint common chart centers gives a bound \[
+ N^{C_1}\sum_{k\ge\lceil\log N\rceil}(C_2M_N)^k
+       +O(e^{-c\sqrt N}) .
+\] As \(M_N\to0\), this tends to zero faster than any fixed negative power of \(N\). This part is an absolute deletion, in contrast to the genuinely oscillatory signed deletion of the diverging-area regime.
+
+\paragraph{7. Critical-area signed deletion and the all-scale consequence}\label{bgs-native-all-area-critical-area-signed-deletion-and-the-all-scale-consequence}
+
+Assume now \(0<M_-\le M_N\le M_+<\infty\), for arbitrary fixed bounds. Recall the exact normalization of the half-density product chart: \[
+                q(u,0)=q(0,s)=1 .
+\] In every admitted chart these identities and uniform \(\tfrac34\)-Hölder regularity are exact. Since \(\min(a_N,b_N)\le\sqrt{M_+/N}\), the rescaled density satisfies \[
+ \sup_{U,S}|\widetilde q(U,S)-1|
+     \le C\min(a_N,b_N)^{3/4}=O_{M_+}(N^{-3/8})
+\] on the fixed scaled rectangle containing the boxes and the origin. Consequently \(\widetilde Q(U,S)=US+O_{M_+}(N^{-3/8})\) uniformly there. The exact corrected feedback factor is \(1+O(N^{-1})\) on this rectangle. Thus, for the exact kernel in Section 3 and the correct action sign, one has \[
+ \widetilde K(U,S)=e^{-2\pi i\varepsilon M_N US}+o(1)
+\] uniformly over all boxes and centers. The error is uniform for \(M_N\) in the indicated compact interval. This is a one-kernel comparison, not a replacement of the full growing product with a cumulative uncontrolled error.
+
+Let \(\ell=1/50\) be the length of each scaled interval and \(g=49/50\) the minimum gap between distinct successor \(U\)-color intervals (and also between predecessor \(S\)-color intervals). Condition on all the \(U_i\). In the \(i\)-th conditional \(S_i\) integral the two incident factors differ uniformly by \(o(1)\) from the product of the flat Fourier kernels at \(U_{\sigma(i)}\) and \(U_{\tau(i)}\). These two \(U\) values are in distinct color intervals by construction; hence their difference has modulus \(\ge g\). For any scaled \(S\)-interval \(I\) of length \(\ell\), direct integration of the exponential gives \[
+ \begin{split}
+ M_N\left|\int_I
+    \widetilde K(U_{\sigma(i)},S)
+       \overline{\widetilde K(U_{\tau(i)},S)}\,dS\right|
+ &\le \frac{1}{\pi g}+o(1)\\
+ &<\frac{17}{50}
+ \end{split}
+\] for all sufficiently large \(N\), since \(1/(\pi g)<17/50\). The error bound is independent of \(i,k\), because the kernel error is uniform and \(M_N\) is bounded above. Each \(S_i\) occurs only in its two incident kernels. Exact conditional Fubini, followed by absolute integration of the \(U_i\) variables each in an interval of length \(1/50\), therefore yields the original scaled product integral bound \[
+ \begin{split}
+ \left|\int\prod_i K_N(u_{\sigma(i)},s_i)
+                   \overline{K_N(u_{\tau(i)},s_i)}
+                    \prod_i du_i\,ds_i\right|
+ &\le (a_N b_N)^k
+       \left(\frac{17}{2500M_N}\right)^k\\
+ &=\left(\frac{17}{2500N}\right)^k .
+ \end{split}                                                     \tag{3}
+\] In particular no smallness requirement on the critical limiting area was imposed.
+
+For the exact entropy estimate use the canonical window \(5N/4\le m\le7N/4\) and \(w(t)=16(1-4|t-3/2|)_+^2\). The composition/permutation count is at most \(m^{k-1}\), not separate powers of \(N\) and \(k!\). The color count is at most \(25^k\). The normalized geometric factor is \(m^2 w(m/N)/(k N^2)\); its \(w\) factor is at most 16. Thus summing (3) at fixed \(k,m,p\) gives \[
+ \frac{16}{kN}\frac{m}{N}
+       \left(\frac{m}{N}\,\frac{25\cdot17}{2500}\right)^k
+       \le \frac{28}{kN}\left(\frac{119}{400}\right)^k .
+\] Summing the \(O(N)\) clocks costs no extra power of \(N\). Disjoint chart centers of common scales number at most \(C/(a_Nb_N)= C N/M_N = O_{M_-}(N)\). By the same exact once-counting and exponentially small geometry/periodic-law errors already proved, the complete selected signed canonical subtotal is bounded by \[
+ C N \sum_{k\ge\lceil\log N\rceil}
+          \frac1k\left(\frac{119}{400}\right)^k
+     +O(e^{-c\sqrt N})
+  =O(N^{-1/5}),
+\] where \(1+\log(119/400)<-1/5\). The estimate is uniform for every fixed compact positive area range. This cancellation is of the actual selected signed pair surplus, with no spectral comparison or random-matrix substitution.
+
+Finally, an all-scale statement follows without requiring \(M_N\) itself to converge. Constants in the hard-cycle estimate (2) are uniform once \(M_N\) is sufficiently large, and the number of disjoint centers is always at most \(C N/M_N\). Writing \(r_N=25(7/4)C M_N^{-\epsilon_*}\), the exact entropy calculation just performed bounds that large-area union by \[
+ \frac{C N}{M_N}\sum_{k\ge\lceil\log N\rceil}\frac{r_N^k}{k}
+   +O(e^{-c\sqrt N}).
+\] Choose a fixed sufficiently large upper threshold so that \(r_N\le119/400\) above it. Likewise the absolute bound in Section 6, with the same exact clock count, has ratio \(25(7/4)C M_N\); choose a fixed positive lower threshold so that this ratio is at most \((119/400)M_N\) divided by that threshold for all smaller \(M_N\). The factor \(1/M_N\) in the number of centers is then absorbed by one factor of the geometric series, since \(k\ge\lceil\log N\rceil\ge1\). The intervening fixed compact interval is covered directly by (3). The three ranges together give a signed \(O(N^{-1/5})\) bound for the full selected common-scale construction for arbitrary polynomially bounded \(a_N,b_N\), with no asymptotic assumption on \(M_N\). The sharper superpolynomial bounds of the two divergent regimes remain valid. The large unsigned lower bound in Section 5 is only asserted in the diverging-area regime; there is no corresponding mass assertion throughout the compact area range.
+
+The geometric distinctness and exact coefficients throughout are unchanged. Overlapping centers or different scales within one union, different partner geometries, and the complete unmarked canonical limit are not evaluated.
+\noindent\mbox{BGS-TRACE-1487}.
+\BgsSource{mathematics/fixed-map/native_balanced_mesoscopic_symplectic_area_deletion.md}{Proof and scope}.
+
+
+\subsection{Local half-density interpolation and joint-track sewing}
+\label{subsec:half-density-analytic-sewing}
+
+We continue with the literal map, the corrected holonomy, and the adapted packet norm of Subsection~\ref{subsec:conjugacy-digit-pressure-zero}. The inverse unstable weight is \(\rho_d=\Lambda_d^{-1}\), \(H=\log\lambda\), and \(|\log\Lambda_d-dH|\leq\delta_\tau d\), \(\delta_\tau<10^{-6}\). The corrected phases are \(a_{d,x}(N)\exp(B_{d,x}/N)\). All long clocks below are in fixed positive proportional corridors to \(N\), unless stated otherwise.
+
+\subsubsection{Exact interpolation of the local scalar rate}
+
+In the exact auxiliary corrected transfer at level \(\ell=|q|N\), retain \(\sigma\in[0,1]\) times the scalar half-rate \(a\) and its bare normalization \(\lambda^{\sigma/2}\). For the corrected harmonic use \(c=q^2\), so \(c/\ell\leq1\) if \(1\leq |q|\leq N\). For the principal harmonic take \(c=0\). The original vertical Riccati--feedback map and the tensor-power connection are unchanged. The uniform Gaussian/radius/trace-class estimates apply also to the bounded multiple \(\sigma a\): in the adapted norm the perturbation from the bare product before renorming is \(\leq10^{46}\tau\), while the guiding factor is exactly unitary and the bare transverse--vertical norm is \(\leq1.001\). Thus the true operator \({\cal T}_{\sigma,\ell,c}\) satisfies
+\[
+ \|{\cal T}_{\sigma,\ell,c}\|_*\leq
+       \lambda^{-(1-\sigma)/2}e^{0.002},
+ \qquad
+ \|{\cal T}_{\sigma,\ell,c}\|_{1,*}\leq C\ell .
+\]
+The graph trace identifies the product of those very half-rates with \(\sqrt{\Lambda_d}\), so retaining \(\sigma\) multiplies the exact numerator by \(\Lambda_d^{\sigma/2}\), not an approximate long-product potential. Define
+\[
+ W_{\sigma,d}(x)=\Lambda_d(x)^{-1+\sigma/2},\qquad
+ Z_{\sigma,q}(f)=
+ \sum_{F^d x=x}W_{\sigma,d}(x)a_{d,x}(N)^q
+             \exp(qB_{d,x}/N)f(x).
+\]
+The principal case omits the scalar feedback; negative charges conjugate the phase. The exact marked graph weight differs by relative \(O(0.2^d+5^{-d})\), from the vertical contraction and
+\(\lvert\det(I-DF^d)\rvert=\Lambda_d(1-\Lambda_d^{-1})^2\).
+At \(\sigma=1\) the extra denominator \(1-\Lambda_d^{-1}\) similarly gives only an exponentially small relative error.
+
+Write \(\phi\) for the logarithmic unstable multiplier per step in the fixed symplectic frame, and \(P_\sigma=P(-(1-\sigma/2)\phi)\). Area preservation, conjugacy and pressure convexity give
+\[
+ P_0=0,\qquad P(0)=H,\qquad
+ \sigma H/2-\delta_\tau\leq P_\sigma\leq\sigma H/2,\qquad P_\sigma\geq0 .
+\]
+For fixed \(\sigma\) the positive periodic sum of \(W_{\sigma,d}\) is \(\leq C_\sigma e^{P_\sigma d}\). Indeed, distinct \(d\)-periodic roots are \((d,\epsilon)\)-separated at a fixed expansivity scale: closeness throughout one period would imply closeness for all times. Smaller Bowen balls are disjoint, and the Gibbs property for the H\"older potential \(-(1-\sigma/2)\phi\) gives each such ball mass at least \(C^{-1}e^{S_d\psi-dP_\sigma}\). Summing proves the assertion.
+
+For \(hF=Lh\), a nonzero integer charge and \(\lvert k\rvert\leq e^{Hd/2}\), use the exact bounded-digit and periodized Green identities of the preceding subsection. The mark costs \(e^{o(d)+O(\tau d)}\) uniformly, also for the interpolated norm. One trace norm and \(d-1\) operator norms give, after conversion from the graph weight (whose error is \(O(e^{(P_\sigma-\log 5)d})\)),
+\[
+ |Z_{\sigma,q}(e(k\cdot h))|\leq
+   C|q|N e^{[-(1-\sigma)H/2+0.01]d}.
+\]
+Here and below \(e(t)=\exp(2\pi i t)\). For \(0<\alpha\leq1\) set \(a_\alpha=0.98\alpha\). A product Jackson polynomial for \(f\circ h^{-1}\) of degree \(O(M)\) has uniform error \(CM^{-a_\alpha}\|f\|_{C^\alpha}\), and coefficient sum at most \(CM^{1-a_\alpha}\|f\|_{C^\alpha}\) by the dyadic Parseval argument above. Choose \(M\) a fixed small multiple of \(e^{\kappa_\sigma d}\), where
+\[
+ \kappa_\sigma=P_\sigma+(1-\sigma)H/2-0.01\in(0,H/2).
+\]
+The retained and omitted contributions have the same exponent. We obtain the actual estimate
+\begin{equation}
+ \label{eq:marked-interpolated-half-density}
+ |Z_{\sigma,q}(f)|\leq C_{\sigma,\alpha}|q|N
+     \|f\|_{C^\alpha}e^{E_\sigma d},
+ \qquad
+ E_\sigma=P_\sigma-a_\alpha
+        [P_\sigma+(1-\sigma)H/2-0.01].
+\end{equation}
+It holds for the stated corrected charge range and for arbitrary nonzero principal charge with the displayed prefactor. At \(\sigma=1\), \(E_1=(1-a_\alpha)P_1+0.01a_\alpha<P_1\).
+
+Removal of imprimitive roots preserves \eqref{eq:marked-interpolated-half-density}. For proper period \(b\mid d\), \(b\leq d/2\), use the bounded sum of \(\Lambda_b^{-1}\) and the extra factor \(\Lambda_b^{-[(1-\sigma/2)d/b-1]}\). Summation over all \(b\leq d/2\) costs at most \(C e^{-(H-\delta_\tau)(1-\sigma)d/2}\|f\|_\infty\), whose exponent is smaller than \(E_\sigma\), by the pressure bounds and \(a_\alpha\leq0.98\). At the half-density endpoint this is \(O(1)\). The exact primitive half-density denominator costs \(O(e^{(P_1-\log 5)d})\|f\|_\infty\).
+
+There is an exact spectral obstruction to extending the inverse-weight norm decay to this endpoint. At \(\sigma=1,q=1\) the operator is the original corrected transfer, whose isolated rank-\(N\) band is similar to \(B_N\) with \(\|B_N-U_N\|=O(N^{-2})\). For each eigenvector of \(B_N\), the lower norm bound for this near-unitary matrix gives eigenvalue modulus at least \(1-O(N^{-2})\). Thus the full transfer has \(d\)-th power norm at least \((1-O(N^{-2}))^d\), independently of equivalent renorming. No dimension-uniform exponential power decay can hold there. Estimate \eqref{eq:marked-interpolated-half-density} is a marked improvement over absolute pressure, not an improvement over the known unmarked outer-band trace bound \(O(N)\). Angular cancellation within the outer band remains necessary.
+
+\subsubsection{Smooth auxiliary partner integration}
+
+Use a fixed smooth aperture multiplier \(\chi_z(x)\) in normalized local product coordinates, supported strictly inside the last-exit aperture and equal to one on a smaller region of positive area. Write
+\[
+ x=\Psi_z(u,s),\quad y_*=\Psi_z(u/\Lambda_\eta,s),\quad
+ F^r y_*=\Psi_z(u,s/\Lambda_\eta),\quad
+ y_s=\Psi_z(0,s),\quad y_u=\Psi_z(u,0)
+\]
+for a primitive auxiliary loop \(\eta\) of period \(r\) rooted at \(z\). The established local graph transform gives \(C^{1,3/4}\) charts (the bound \(6^{1+3/4}<25\) permits this exponent). In a fixed product patch with coordinate tangents \(A e^u,B e^s\) and area density \(\rho=AB\), the normalized inverse coordinates are
+\[
+ u_z(x)=B(z)^{-1}\int_{U_z}^{U_x}\rho(v,V_z)\,dv,\qquad
+ s_z(x)=A(z)^{-1}\int_{V_z}^{V_x}\rho(U_z,v)\,dv.
+\]
+They are jointly \(C^{3/4}\), as are the normalized densities, by the Lipschitz fixed-patch inverse and the \(C^{3/4}\) densities and tangent scales. The mixed corners \(y_s,y_u\) are jointly Lipschitz. The exact insertion amplitude \(G_\eta\) and ribbon \(\Delta_\eta\) converge uniformly to the normalized density factor \(G_\infty=q_z(u,s)^{-1/2}\) and the full oriented rectangle area \(\Delta_\infty\), with errors \(O(\Lambda_\eta^{-3/4})\) and \(O(\Lambda_\eta^{-1})\), respectively. These retain joint \(C^{3/4}\) and Lipschitz bounds, respectively, in a finite patch cover.
+
+The feedback observable \(b_\infty\) of the invariant vertical section \(\zeta(x)=R_{F^{-1}x}(\zeta(F^{-1}x))\) also has unstable derivative uniformly \(C^{3/4}\). To see this, differentiate the finite-past graph iterates along the unstable direction. In the adapted frame the derivative recursion contracts by \(0.2/5=0.04\); all coefficient fields are uniformly \(C^{3/4}\), since for \(\alpha>3/4\) sufficiently close to \(3/4\) the fibre sections have uniform \(C^\alpha\) norm from \(0.2\,6^\alpha<1\). Their uniform convergence therefore implies \(C^{3/4}\) convergence. The derivative recursion has H\"older factor \(0.04\,6^{3/4}<1\); its uniform convergence and its H\"older bound give the claimed leaf derivative by integration along leaf arcs. Apply the chain rule to the analytic scalar step on the limiting section. In the local coordinates \(B_z(u,s)=b_\infty(\Psi_z(u,s))\), this proves
+\[
+ |B_z(u,s)-B_z(0,s)-B_z(u,0)+B_z(0,0)|
+       \leq C|u|\,|s|^{3/4}.
+\]
+At loop date \(j\), the normalized coordinates are
+\(u_j=(\Lambda_j/\Lambda_\eta)u,\ s_j=s/\Lambda_j\).
+Replace the middle feedback difference by the stable-only and unstable-only differences, with summed mixed error
+\(C\sum_j5^{-(r-j)}5^{-3j/4}=O(5^{-3r/4})\).
+The omitted infinite tails have the same bound. The adjacent source tails compare \(y_*\) with \(y_s\) backwards on one unstable leaf, and \(F^r y_*\) with \(y_u\) forwards on one stable leaf; distances are \(O(5^{-r-j})\). Thus the exact localized defect \(D_\eta(x)\) has limit \(D_\infty(x,z)\) with error \(O(5^{-3r/4})\), where \(D_\infty\) is the sum of
+\[
+ \begin{split}
+ &\sum_{j\geq1}[b_\infty(F^{-j}y_s)-b_\infty(F^{-j}x)]
+ +\sum_{j\geq0}[b_\infty(F^{j}y_s)-b_\infty(F^j z)]\\
+ &+\sum_{j\geq1}[b_\infty(F^{-j}y_u)-b_\infty(F^{-j}z)]
+ +\sum_{j\geq0}[b_\infty(F^{j}y_u)-b_\infty(F^j x)] .
+ \end{split}
+\]
+Each summand has supremum \(O(5^{-3j/4})\) and joint \(C^{3/4}\) norm \(O(6^{3j/4})\), so interpolation to \(1/4\) gives summable bounds \((6^{1/4}/5^{1/2})^j\). This proves joint \(C^{1/4}\) regularity.
+
+The common limiting local marker
+\(\chi_z(x)G_\infty(x,z)e(N\Delta_\infty(x,z))\exp(D_\infty(x,z)/N)\)
+has joint \(C^{1/4}\) norm \(O(1+N)\), with fixed patch cutoffs. The error replacing the exact finite-loop weighted marker is \(O({\rm poly}(N)5^{-3r/4})\), negligible against the positive half-density pressure because \(3\log5/4>P_1\). For the actual rooted primitive partner sum \(A_r(x)\), with corrected auxiliary holonomy and this smooth local seam, \eqref{eq:marked-interpolated-half-density} consequently gives
+\[
+ \sup_x|A_r(x)|\leq CN(1+N)
+               e^{(0.755P_1+0.00245)r}.
+\]
+This is a fixed-source integration saving. Multiplying it by an independent source-dephasing exponent would be unjustified: a simultaneous source H\"older norm is needed. The joint-track argument below addresses this issue differently.
+
+\noindent\mbox{BGS-TRACE-1488}.
+\BgsSource{mathematics/fixed-map/native_marked_half_density_pressure_interpolation.md}{Proof and scope}.
+
+
+\subsection{Analytic joint-track sewing and hard-aperture primitive cancellation}
+\label{subsec:analytic-joint-track-sewing}
+
+\subsubsection{Geometry of an added weighted primitive shore}
+
+For odd canonical clocks \(m\), take all odd \(m/15<r\leq m/8\), set \(d=(m-r)/2\) and \(J=\lfloor0.17d\rfloor\). For each rooted primitive \(r\)-loop at \(z\), take good \(d\)-periodic source roots \(x\) in the same fixed small last-exit aperture. The primitive target is the actual cyclic shadow of two source copies followed by one auxiliary loop. Here \(r/d\leq2/7\) and \(d\geq7m/16\). The source self-track argument extends with strict margins: a proper period \(b\mid m\) has \(b\leq m/3\), hence \(d-b\geq(d-r)/3\geq5d/21>J\), contradicting goodness if the target is imprimitive. At fixed \(r\), the alternative \(d\)-track intersects the wrong strip in at most two connected pieces shorter than \(J\); the remaining strips have total length \(2r\). Thus the start-shift representative has \(|v|\leq2(J+r)+O(1)<0.912d\). After interchanging descriptions if necessary the full \(d\)-copy fits in the original two copies, so expansivity identifies the shifted source. The original last-exit cone argument forces \(\min(v,r)\) below its fixed constant; the overlapping and wrapped loop portions identify the shifted loop, and strict last exit excludes a positive shift.
+
+For \(r\ne r'\leq m/8\) put \(d'=(m-r')/2\). The old removed loop interval and its shift by \(-d'\) are disjoint. The two complementary arcs have lengths \(d'-r\) and \(m-d'-r\), each intersecting the alternative \(d'\)-track in at most one connected piece (the sums of lengths are less than \(m\)). A surviving piece therefore has length at least \((d'-2r)/2-O(1)\geq3m/32-O(1)>J\); its original source offsets differ by \(d'\) or \(d'-m\equiv d'-r\bmod d\), both nonzero. This contradicts goodness and also separates the earlier hard shore \(r\leq m/15\), with its smaller threshold \(d/10\). Hence there is exact once-counting of geometric primitive targets, each with \(m\) root rotations.
+
+Choose a fixed ordinary displacement \(e_*\) near the negative bare unstable axis, strictly interior to all apertures, using the uniformly near-bare frames and \(C^{1,3/4}\) charts. The aperture scale can be made arbitrarily small, fixed independently of \(N\). For the small lifted displacement \(e=z-x\), give the selected coefficient weight
+\[
+ {\cal W}_N(e)=
+ \frac{\sum_{n\in\mathbb Z^2}\exp(-KN|e-e_*-n|^2)}
+      {\sum_{n\in\mathbb Z^2}\exp(-KN|n|^2)}
+ \leq1 .
+\]
+The inequality follows from the positive Fourier coefficients of the centered periodized Gaussian. The constant \(K\) will be fixed sufficiently large. This is a genuine weighted removal, not a hard weight-one removal at these larger durations.
+
+\subsubsection{An analytic cyclic sewing multiplier}
+
+Introduce formally independent torus coordinates \(X_j\) for the \(d\) source dates and \(Z_j\) for the \(r\) loop dates. The reference coordinate \(X(t)\) follows the two source copies and then the loop. Use the algebra \({\cal A}\) of absolutely summable track Fourier series with product weight over dates
+\[
+ w_N(0)=1,\qquad
+ w_N(k)=10^{14}\exp(C_w|k|_1/\sqrt N)\quad(k\ne0).
+\]
+The weight is submultiplicative. Identifying the two copies cannot increase this norm. For all real Fourier multipliers, the adapted packet norm is at most \(w_N(k)\) on either auxiliary level, by exact packet covariance and the equivalence constant \(10^{14}\). The identity norm is exactly one. A small analytic function on a fixed complex strip has small one-date weighted Fourier norm by contour shift. In particular the literal \(g_\tau=\widetilde F-Lx\) and its fixed-order derivatives have norm \(O(10^{35}\tau)\) (its strip supremum is bounded by \(10^6\tau\)). Expanding in Fourier modes gives the same small Lipschitz bound for substitution \(g_\tau(X+v)\) as long as \(\|v\|_{\cal A}\) is a sufficiently small fixed fraction of that strip, using \(\|\exp(2\pi i k\cdot v)\|_{\cal A}\leq\exp(2\pi|k|_1\|v\|_{\cal A})\).
+
+For independent complex \(e\) near zero put \(e_t=e\) at the source-to-loop seam, \(e_t=-e\) at the opposite seam, and zero otherwise. Solve the exact algebraic cyclic equation
+\[
+ v_{t+1}-Lv_t=g_\tau(X(t)+v_t)-g_\tau(X(t))-e_t,\qquad v_m=v_0.
+\]
+The hyperbolic cyclic Green inverse on both \(\ell^\infty({\cal A})\) and \(\ell^1({\cal A})\) has uniform norm, by stable and unstable geometric sums with denominator \(1-\lambda^{-m}\). The small analytic kick makes this a strict contraction on \(\sup_t\|v_t\|_{\cal A}\leq C|e|\); summing the same inequality gives \(\sum_t\|v_t\|_{\cal A}\leq C|e|\). Uniform analytic iteration yields holomorphic dependence on \(e\). On actual nearby source/loop data with the lifted displacement \(z-x\), this is exactly the periodic shadow equation, not an approximate model. Periodicity of \(g_\tau\) accounts for the deck choices. At arbitrary independent coordinates it is merely an analytic extension.
+
+For the exact connection ribbon let
+\[
+ b_t(s)=\widetilde F(X(t)+sv_t)-\widetilde F(X(t)),\qquad
+ A_t=\frac12\int_0^1\omega(b_t(s),\partial_s b_t(s))\,ds
+                  +\frac12\omega(v_{t+1},e_t).
+\]
+Since \(b_t(1)=e_t+v_{t+1}\), this is the signed area of the image of the input chord, reverse output chord and reverse seam chord. For the actual data, connection preservation conjugates the target step to the reference step with exactly this loop; input/output chord transports telescope at all dates. The two reference seams are inverse straight transports, so the reference phase is the product of the two source holonomies and one auxiliary holonomy. Common calibrated date phases cancel since \(m=2d+r\). Small chords stay in local charts and introduce no extra deck. The sign of \(\Delta=\sum_t A_t\) is fixed by the actual connection curvature. The bare part of \(b_t(s)=sLv_t+g_\tau(X(t)+sv_t)-g_\tau(X(t))\) has vanishing wedge with its derivative, hence
+\[
+ \|A_t\|_{\cal A}\leq C\tau\|v_t\|_{\cal A}^2+
+                        C|e_t|\|v_{t+1}\|_{\cal A},
+ \qquad \|\Delta\|_{\cal A}\leq C|e|^2.
+\]
+
+For the multiplier ratio, write the near-bare derivative in the adapted frame as entries \(a,b,c,d_0\). The projective slope map \(S_X(s)=(c+d_0s)/(a+bs)\) is analytic by a convergent Neumann series and contracts in \({\cal A}\) by \(<0.05\), since \(a=\lambda+O(\tau),\,d_0=\lambda^{-1}+O(\tau),\,b,c=O(\tau)\) in this algebra. Solve its small cyclic fixed sections on the separate source and loop tracks and on the shifted target track. The concatenated reference recurrence differs at ordinary dates by \(O(\tau\|v_t\|_{\cal A})\), with only two additional \(O(\tau)\) jumps. The \(\ell^1\) contraction bounds the sum of slope differences by \(O(\tau(1+|e|))\). The analytic logarithmic expansion \(\log(a+bs)\) differs by \(C\tau\) times the base/slope differences. Its target minus reference sum has bounded norm uniformly in \(m,r\). On real actual cycles these products are exactly the positive unstable multipliers by telescoping the vector \((1,s)\). Exponentiating gives the analytic ratio \((\Lambda_x^2\Lambda_z/\Lambda_Y)^{1/2}\) with bounded algebra norm.
+
+The true vertical cycle map \(R_X\) and scalar step \(b_{\rm step}(X,\xi)\) have the same algebraic substitution property. In fixed bare coordinates \(R_X\) has bare diagonal contraction norm \(<0.172\). The finite polynomial vector fields of the actual construction and their derivative bounds \(<10^{19}\) on radius \(1.5\), finite Fourier support and tiny time give holomorphic deviations and scalar step supremum \(O(10^{25}\tau)\) on a smaller fixed base strip and vertical radius one. Cauchy coefficients, the one-date Fourier weight and the geometric coefficient sums at vertical radius \(1/4\) (31 variables) still give the loose ceiling \(10^{55}\tau\). If a base argument includes the bare \(L\) step, first shrink this fixed strip accordingly. Thus the vertical substitution contraction is \(<0.2\) also in \({\cal A}\), not merely on real data. The separate cyclic sections and target cyclic section differ in \(\ell^1\) by \(O(1)\), using \(\sum_t\|v_t\|_{\cal A}=O(|e|)\) and the two bounded seam jumps. Summing the analytic scalar step differences gives a bounded analytic defect \(D=B_Y-2B_x-B_z\), exact on real orbit data.
+
+Together the analytic multiplier
+\[
+ {\cal H}(X,e)=
+      (\Lambda_x^2\Lambda_z/\Lambda_Y)^{1/2}
+                   e(N\Delta(X,e))\exp(D(X,e)/N)
+\]
+has uniform norm \(\|{\cal H}(X,e)\|_{\cal A}\leq C\exp(CN|e|^2)\) on a fixed sufficiently small complex parameter domain. On actual nearby roots it is exactly the leading target coefficient relative to the inverse-weight source charge two and the leading half-density auxiliary charge one, including both exact feedback phases. The remaining exact primitive denominator \((1-\Lambda_Y^{-1})^{-1}\) contributes relative \(O(5^{-m})\).
+
+\subsubsection{Periodized Gaussian Taylor localization}
+
+Shrink the aperture scale so that a fixed complex polydisc \(|e-e_*|_\infty\leq R\) has \(\|{\cal H}\|_{\cal A}\leq C e^{0.001N}\), and its real half-box lies strictly within all apertures. Expand \({\cal H}(X,e)=\sum_\alpha H_\alpha(X)(e-e_*)^\alpha\), giving
+\(\|H_\alpha\|_{\cal A}\leq C e^{0.001N}R^{-|\alpha|}\).
+Truncate at \(|\alpha|\leq M=\lceil10N\rceil\). Inside the half-box the error is \(O({\rm poly}(M)e^{0.001N}2^{-M})\).
+For these multiindices use the periodic functions
+\[
+ g_{\alpha,N}(v)=
+ \sum_{n\in\mathbb Z^2}(v-e_*-n)^\alpha
+                     \exp(-KN|v-e_*-n|^2).
+\]
+Substitution \(v=z-x\) gives opposite Fourier frequencies on the two root variables, with product weight bounded by \(10^{28}\exp(2C_w|k|_1/\sqrt N)\) on \(k\ne0\). The Fourier coefficient is a Gaussian moment integral on \(\mathbb R^2\) times a unit shift factor. Shift each integration contour by \(-ib\,{\rm sgn}(k_j)/\sqrt N\), with \(2\pi b>2C_w+1\). The absolute integral after extracting Fourier decay is bounded by
+\[
+ C e^{2Kb^2}(KN)^{-1}
+   [C\sqrt{(|\alpha|+1)/(KN)}+Cb/\sqrt N]^{|\alpha|}.
+\]
+The radial Gaussian moment formula proves this estimate. The lattice sum of the remaining Fourier decay is \(O(N)\), cancelling \(N^{-1}\). Choose fixed \(K\) so large that the bracket is at most \(R/2\) for \(|\alpha|\leq10N+1\) and all large \(N\). The coefficient norm is then \(\leq C_{K,b}(R/2)^{|\alpha|}\).
+
+Consequently the finite Taylor sum of absolutely convergent track Fourier series
+\[
+ {\cal H}_N^G(X)=
+ \frac{\sum_{|\alpha|\leq M}H_\alpha(X)g_{\alpha,N}(z-x)}
+      {\sum_{n\in\mathbb Z^2}e^{-KN|n|^2}}
+\quad\text{satisfies}\quad
+ \|{\cal H}_N^G\|_{\cal A}\leq Ce^{0.001N}.
+\]
+It uniformly approximates the required Gaussian-weighted accepted marker (zero on rejected pairs) to \(O(e^{-3N})\). On the inner box use the Taylor remainder and the true small lift; all other lifts, and all points outside the half-box, satisfy \(|v-e_*-n|_\infty\geq R/2\). For \(u\) in this latter domain,
+\[
+ e^{-KN|u|^2}\sum_{a\leq M}(a+1)(|u|_\infty/R)^a
+            \leq{\rm poly}(M)e^{-(K/2)N|u|^2},
+\]
+by \(\log_+(t)\leq t^2\) and a sufficiently large fixed \(K\).
+The remaining deck sum is exponentially small, with rate made \(>3\) even after \(e^{0.001N}\). The actual Gaussian has the same tail bound. Real amplitude ratios are uniformly bounded and the phases are unit modulus. In particular \(\sup|{\cal H}_N^G|=O(1)\) on all real orbit pairs, including bad and imprimitive ones.
+
+\subsubsection{Signed deletion in the complete canonical energy}
+
+Each Fourier monomial of \({\cal H}_N^G\) factorizes over the source and auxiliary periodic-root sums, after combining repeated source date labels (the norm does not increase). Use their exact marked graph traces, one trace norm \(O(N)\) per factor and all remaining adapted operator norms. The pressure-zero charge-two norm is at most \(e^{-H/2+0.002}\), the half-density charge-one norm at most \(e^{0.002}\). The actual shifted multiplier norms are already included in \(w_N\). Thus the full factorized graph-trace sum is bounded by
+\[
+ CN^2e^{-(H/2-0.002)d+0.002r}\|{\cal H}_N^G\|_{\cal A}
+       \leq CN^2 e^{-(H/2-0.002)d+0.002r+0.001N}.
+\]
+It is exponentially small. Convert graph weights by using the bounded pointwise assembled marker, not its algebra norm: the relative error \(O(0.2^d+5^{-d}+0.2^r+5^{-r})\) multiplies positive source weight \(O(1)\) times positive auxiliary weight at most \(C e^{(H+\delta_\tau)r/2}\). This explicit near-bare estimate also follows immediately from \(\Lambda_r\) and the periodic root count. The exact primitive denominator and marker errors are exponentially small under that same absolute weight.
+
+Auxiliary imprimitive roots cannot simply be dropped by their \(O(1)\) absolute weight. Subtract them termwise in the Fourier expansion: each auxiliary marked imprimitive leading half-density character sum has absolute value \(O(1)\) by the proper-divisor estimate, while the actual source marked graph contraction still gives \(CN e^{-(H/2-0.002)d}\) with its multiplier weights. The source graph correction per monomial is \(O(5^{-d}+0.2^d)\), harmless after multiplication by the algebra norm. Source imprimitive roots belong to the bad self-tracks. Remove the entire bad source set using the positive packing estimate with \(J=0.17d\), namely \({\rm poly}(d)e^{-(0.98(0.17)\log5-\delta_\tau)d}\). Its decay rate exceeds \(0.268d\), larger than the auxiliary weight exponent \((H+\delta_\tau)r/2<0.252d\). The assembled marker supremum is bounded. All errors are therefore exponential, and the signed Gaussian-weighted selected root coefficient sum remains exponential after summing the durations.
+
+The geometric once-counting gives \(m\) root rotations, and normalization by \(N\) changes the bound by only a fixed factor. Subtracting these weighted coefficients changes the complete canonical energy by \(o(1)\), including every cross term by Cauchy--Schwarz against the established \(O(N/\log N)\) energy bound. The corrected-to-literal entire trace comparison gives the same additive \(o(1)\) for the physical statistic. The earlier disjoint hard library may be removed simultaneously.
+
+This is not a family of negligible absolute mass. For each auxiliary root, a physical ball of radius \(c/\sqrt{KN}\) about \(z-e_*\) has Gaussian weight bounded below, with the exact real amplitude ratio bounded above and below. A smooth smaller-ball minorant has area \(c_K/N\) and polynomial H\"older norm. Positive weighted periodic equidistribution gives source mass \(\gtrsim 1/N\) there, uniformly in the root, while the bad mass is exponentially smaller. The primitive auxiliary half-density absolute weight is exponentially large in \(r\), by the exact root count and near-bare unstable multipliers. The sum of squares of individual selected rooted amplitudes is at most \(C5^{-d}\) times the bounded auxiliary inverse-weight sum per duration. The positive interior odd-clock weight, \(m^2\) ordered root choices and \(N^{-2}\) normalization therefore give a weighted different-geometric-target absolute subtotal at least \(N e^{cN}\) for some \(c>0\). Its complete signed contribution, including interaction with the complementary trace, has just been deleted. This result is for the stated weighted primitive shore; neither the full unmatched residual nor the literal canonical limit is inferred.
+
+\subsubsection{Hard aperture by two structural arrays}
+\label{subsec:analytic-hard-aperture}
+
+The analytic extension allows removal with hard weight one on the same added duration range. Only the aperture labels require joint regularity; the entire phase and amplitude are handled by the analytic track functional.
+
+Use slightly enlarged fixed product patches covering all sufficiently small accepted pairs. In their \(C^{1,3/4}\) coordinates the normalized inverse labels were computed above by the axis-density integrals. These are jointly \(C^{3/4}\) in \(x,z\), with uniform constants, and the local multiplier \(\lambda_z\) has at least this regularity. Thus all defining aperture inequalities
+\[
+  \delta_0/\lambda_z<|u_z(x)|\leq\delta_0,
+            \qquad |s_z(x)|\leq\zeta |u_z(x)|
+\]
+change by \(O(\delta^{3/4})\) when the physical pair changes by \(\delta\). For fixed \(z\), the finitely many Lipschitz sides in these coordinates imply that a change of acceptance within tolerance \(a\) lies in a physical \(Ca\)-collar of that fixed aperture boundary, including the equality endpoints. This uses no transposed collar in the loop-root variable.
+
+Choose the common aperture scale sufficiently small that all accepted small lifted displacements \(e=z-x\) satisfy \(|e|_\infty\leq R/2\), for a complex parameter polydisc \(|e|_\infty\leq R\) centered at zero with \(\|{\cal H}\|_{\cal A}\leq C e^{0.001N}\). The original hard library remains valid with this same smaller fixed aperture. On any real independent reference tracks and real \(|e|_\infty\leq R/2\), the pointwise modulus of \({\cal H}\) is bounded and its \(e\)-Lipschitz constant is \(C(1+N)\). Indeed the analytic logarithmic amplitude, feedback and action-defect functions have uniform Cauchy derivative bounds on the smaller polydisc; their defining recurrences preserve reality, and the action phase is real, including for a nearby real test parameter that is not the true seam. Hence differentiation of its exponential costs only \(O(N)\) there. No exponential Cauchy bound for the full phase exponential is used on the real slice.
+
+Put \(S=1.35r\). On both structural root tori \(h(x),h(z)\), choose square grid cells with side between \(e^{-S}\) and \(2e^{-S}\). For each joint cell \(\omega\) use the pair of physical witnesses obtained by applying \(h^{-1}\) to the two cell centers (they need not be periodic roots). Test exactly the hard aperture for these witnesses. On acceptance record their small lifted displacement \(e_\omega\); otherwise the cell is marked zero. Expand at zero \({\cal H}(X,e)=\sum_\alpha H_\alpha(X)e^\alpha\), truncating \(|\alpha|\leq M_0=\lceil10N\rceil\). For each coefficient use the joint structural step array
+\[
+ C_\alpha(h(x),h(z))={\bf1}_{\{\omega\ {\rm accepted}\}}e_\omega^\alpha,
+ \qquad \|C_\alpha\|_\infty\leq(R/2)^{|\alpha|}.
+\]
+Smooth by product compact nonnegative mollifiers of radius \(h_0=e^{-S}\) on the two tori, and truncate each structural Fourier index to max norm at most \(M=\lfloor e^{1.4r}\rfloor\).
+
+At each actual pair, the witnesses participating in mollification have physical pair distance \(O(e^{-0.98S})\) by H\"older continuity of \(h^{-1}\). Outside the true per-\(z\) boundary collar of width \(Ce^{-0.98(3/4)S}\), all participating witnesses have the same acceptance status as the pair. If accepted, all their displacements differ from the actual \(e\) by \(O(e^{-0.98S})\), with the same small lift. Before Fourier truncation the \emph{whole} Taylor sum is a convex average of the corresponding \({\cal H}_{M_0}(X,e_\omega)\), with the actual track variables held fixed. The real Lipschitz bound and Taylor remainder prove approximation of the true hard accepted marker with error \(O(Ne^{-0.98 S}+e^{-3N})\) outside the collar; on rejection it is zero. Inside the collar the same convex average is uniformly bounded because every accepted witness uses real \(|e_\omega|_\infty\leq R/2\). There is no sum of errors over structural grid boundaries: only the physical aperture boundary matters.
+
+The per-\(z\) weighted packing estimate with \(\beta=0.98\) bounds this collar mass by
+\[
+ C e^{\delta_\tau d}
+   (e^{-\beta^2(3/4)S}+\lambda^{-d/2})^{\,2-1/\beta}
+ \leq C e^{\delta_\tau d-0.95256r}.
+\]
+Indeed \(\beta^2(3/4)S<0.279d<Hd/2\) in this corridor, and
+\((2\beta-1)\beta(3/4)(1.35)=0.95256\).
+Since \(d\leq7r\) and \(0.95256> (H+\delta_\tau)/2\), multiplication by the full positive auxiliary half-density mass still leaves exponential error. The interior real derivative error likewise beats that weight.
+
+For Fourier truncation at \(M\), the mollifier multipliers decay to arbitrary fixed order at scale \(h_0\). Summing the four-dimensional Fourier tail outside the two cutoffs costs at most
+\[
+ C_A(R/2)^{|\alpha|}\exp(4S-0.05Ar)
+\]
+for each fixed \(A\), increasing the smooth decay exponent by four to absorb the tail count. With \(A=200\) this is \(C(R/2)^{|\alpha|}e^{-4.6r}\), negligible after multiplication by the Cauchy coefficient norm \(Ce^{0.001N}R^{-|\alpha|}\), summing the geometric factors, and paying the entire positive auxiliary weight. Thus the assembled Fourier approximation has uniformly bounded real-track supremum. For retained modes Parseval and Cauchy over \(O(M^4)\) possibilities give
+\[
+ \sum_{k,l}|\widehat C_\alpha(k,l)|
+              \leq C M^2(R/2)^{|\alpha|}
+              \leq C e^{2.8r}(R/2)^{|\alpha|}.
+\]
+Combined with the physical-track Fourier series of \(H_\alpha\), the total coefficient cost, including their algebra weights, is \(Ce^{0.001N+2.8r}\). No separability of the aperture or coefficient arrays was used.
+
+For each retained root mode \(e(k\cdot h(x))e(l\cdot h(z))\), use the exact structural digit and periodized Green identities on the two cycles separately. Here the source frequency exponent is at most \(1.4r/d\leq0.4\), the auxiliary exponent at most \(1.4\). The direct character estimate of the digit argument works at every fixed exponent \(\leq2\): the digit span is \(O(d)\) or \(O(r)\), the periodized residue multiplicities are uniformly bounded, and the total analytic Green coefficient size is \(O(d+r)\); the per-date bounded Weyl displacements tend uniformly to zero. There is no Jackson shell count in this direct test. Multiply each such structural marker by the physical-track Fourier character of \(H_\alpha\) at each date. These base multipliers commute exactly; the norm is bounded by the physical character weight times the near-unit digit cost \(e^{o(d+r)+O(\tau(d+r))}\). The source charge-two pressure-zero and auxiliary charge-one half-density graph traces therefore give \(CN^2 e^{-(H/2-0.01)d+0.01r}\) times the physical monomial weight, by the same adapted norm. Summation over the joint structural array and all Taylor coefficients yields
+\[
+ CN^2 \exp\big\{-(H/2-0.01)d+(2.8+0.01)r+0.001N\big\}.
+\]
+This is at most \(CN^2e^{-0.06d}\): \(r/d\leq2/7\) and \(d\geq7m/16\geq(35/64)N\).
+
+The conversions are the same as for the Gaussian marker. In particular use the assembled bounded pointwise supremum for graph-to-leading-weight errors, rather than paying the \(e^{2.8r}\) coefficient bound on the auxiliary graph correction. For auxiliary imprimitive subtraction use the source hybrid digit/physical monomial dephasing with the \(O(1)\) auxiliary imprimitive character bound term by term. The source graph correction per monomial is harmless even with the whole array/algebra norm, since \(2.8r\leq0.8d<d\log5\). Remove all bad source roots by the previous \(0.268d\) versus \(0.252d\) margin. The hard mask approximation against full positive weight was already established, as was the exact primitive denominator correction. The geometry and exact once-counting are unchanged.
+
+We conclude that the complete corrected hard shore for every odd \(m/15<r\leq m/8\) is exponentially small in signed root coefficient. Together with the earlier hard shore it gives the exact once-counted union of odd \(r_0\leq r\leq m/8\), with a common sufficiently small fixed aperture and the respective goodness thresholds. Its complete canonical signed effect, including every interaction with the complementary trace, is \(o(1)\) under the corrected-to-literal entire trace comparison. The unweighted different-geometric-target absolute subtotal remains at least \(N e^{cN}\) by the positive fixed-aperture argument. This is a hard, full-shore deletion in the stated macroscopic range, not a phase-averaged or Gaussian-weighted surrogate. It does not evaluate arbitrary diffuse partner families or zero-charge source configurations.
+\noindent\mbox{BGS-TRACE-1489}.
+\BgsSource{mathematics/fixed-map/native_analytic_joint_track_gaussian_sewing.md}{Proof and scope}.

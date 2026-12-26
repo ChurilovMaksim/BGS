@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1820 maintained proof notes; 10 topic views; 1549 core claim IDs.**
+**1824 maintained proof notes; 10 topic views; 1553 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1457 |
+| proved | 1461 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1618 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1622 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -362,6 +362,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform all-twist supercritical holonomy and short-path invisibility](../mathematics/fixed-map/native_all_twist_supercritical_corridor_and_short_path_invisibility.md) | `BGS-TRACE-1308` (proved) |
 | [Native all-unitary squeezed coherent rate balance and moderate aspect budget](../mathematics/fixed-map/native_all_unitary_squeezed_coherent_rate_balance.md) | `BGS-TRACE-1434` (proved) |
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
+| [Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops](../mathematics/fixed-map/native_analytic_joint_track_gaussian_sewing.md) | `BGS-TRACE-1489` (proved) |
 | [Global C¹ cohomology from analytic homoclinic transition rigidity at the native map](../mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | `BGS-TRACE-1245` (proved) |
 | [Analytic local cohomology and full homoclinic transition-germ rigidity from the arithmetic action constraint](../mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | `BGS-TRACE-1244` (proved) |
 | [Actual microscopic bulk resolvent escapes critical-size output masks](../mathematics/fixed-map/native_angular_bulk_critical_mask_suppression.md) | `BGS-TRACE-1085` (proved) |
@@ -373,6 +374,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Algebraic auxiliary closure transfer for rational common-action primitive rephasings](../mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | `BGS-TRACE-1242` (proved) |
 | [Exact auxiliary one-dimensional all-twist rigidity of rational primitive phase changes](../mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | `BGS-TRACE-1240` (proved) |
 | [Full-period arithmetic cancellation of a balanced alternating actual-kick sector](../mathematics/fixed-map/native_balanced_actual_kick_alternating_cancellation.md) | `BGS-TRACE-1462` (proved) |
+| [Local kernel-cycle cancellation beyond all free-duration entropy of balanced partner pairs](../mathematics/fixed-map/native_balanced_kernel_all_free_durations.md) | `BGS-TRACE-1486` (proved) |
+| [Intrinsic anisotropic balanced cancellation at every polynomial symplectic area](../mathematics/fixed-map/native_balanced_mesoscopic_symplectic_area_deletion.md) | `BGS-TRACE-1487` (proved) |
 | [Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths](../mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md) | `BGS-TRACE-1485` (proved) |
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
 | [Bare prime-power sharp noise scale and exact same-tower noise-response obstruction](../mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | `BGS-TRACE-1330` (proved) |
@@ -592,6 +595,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Deterministic low-support deletion and near-terminal Schur reveal localization](../mathematics/fixed-map/native_low_support_deterministic_deletion_near_terminal_Schur_localization.md) | `BGS-TRACE-1378` (proved) |
 | [Native low-total tensor aperture has logarithmically long non-invariant survival](../mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | `BGS-TRACE-1259` (proved) |
 | [Native macro compression: bilinear finite type four and protected-rail cubic contact](../mathematics/fixed-map/native_macro_bilinear_type_four_and_rail_cubic_contact.md) | `BGS-TRACE-1149` (proved) |
+| [Exact local pressure interpolation for marked half-density traces and smooth auxiliary root integration](../mathematics/fixed-map/native_marked_half_density_pressure_interpolation.md) | `BGS-TRACE-1488` (proved) |
 | [Marked pressure-zero action equidistribution for the actual corrected and principal phases](../mathematics/fixed-map/native_marked_pressure_zero_action_equidistribution.md) | `BGS-TRACE-1133` (proved) |
 | [Matched literal defect deck: quantitative commutant compression and marked rare-trace recovery](../mathematics/fixed-map/native_matched_defect_deck_commutant.md) | `BGS-TRACE-1087` (proved) |
 | [Exponential cancellation of macroscopic shared-loop primitive pairs](../mathematics/fixed-map/native_matched_macroscopic_loop_unbalanced_pair_deletion.md) | `BGS-TRACE-1479` (proved) |

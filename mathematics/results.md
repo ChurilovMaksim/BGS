@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1549 registered claims: 1457 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1553 registered claims: 1461 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1439 claims)
+### TRACE family (1443 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2675,5 +2675,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1483` | **PROVED** | Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows |
 | `BGS-TRACE-1484` | **PROVED** | Local seam factorization and cancellation of growing unbalanced partner families |
 | `BGS-TRACE-1485` | **PROVED** | Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths |
+| `BGS-TRACE-1486` | **PROVED** | Local kernel-cycle cancellation beyond all free-duration entropy of balanced partner pairs |
+| `BGS-TRACE-1487` | **PROVED** | Intrinsic anisotropic balanced cancellation at every polynomial symplectic area |
+| `BGS-TRACE-1488` | **PROVED** | Exact local pressure interpolation for marked half-density traces and smooth auxiliary root integration |
+| `BGS-TRACE-1489` | **PROVED** | Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
