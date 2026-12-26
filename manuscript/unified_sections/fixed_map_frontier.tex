@@ -59862,3 +59862,501 @@ The previously established physical transport of macroscopic powers (TRACE1044) 
 
 \noindent\mbox{BGS-TRACE-1477}.
 \BgsSource{mathematics/fixed-map/native_higher_moment_parameter_flow_pointwise_transfer.md}{Proof and scope}.
+
+
+This strengthens TRACE-1476 from a near-extensive to a linear auxiliary primitive library. The new input is a uniform annular functional calculus, followed by separate small-fraction geometry checks. The full canonical limit remains open.
+
+\paragraph{Uniform annular functional calculus for actual one-mode base multipliers.}
+
+Use the exact base Fourier multiplication split and real packet weight of TRACE-765 B,D, and the same verified auxiliary-level split of TRACE-1132. On the fixed real packet Hilbert space, the exact base multiplication operators \(E_q=M_{e^{2\pi i q}}\) and \(E_p=M_{e^{2\pi i p}}\) are bounded and invertible, with inverse the multiplication by the corresponding inverse Fourier mode. Indeed the split is a guiding unitary times a real Weyl displacement of transverse size \(O(N^{-1/2})\); covariance of the coherent transform is an exact center translation in modulus. The globally Lipschitz logarithm of the packet weight gives, with a fixed \(c_0>0\), the precise bounds \[
+ \|E_q\|,\|E_q^{-1}\|,\|E_p\|,\|E_p^{-1}\|
+       \le R=e^{c_0/\sqrt N}.
+\] There is no prefactor independent of \(N\) in these four bounds: directly comparing weighted packet integrals under a center shift multiplies the weight ratio by at most \(e^{C|a|_1}\), while the guiding unitary and unchanged vertical variable have norm one. The identity of each inverse on the completed space follows from the exact inverse multiplication on the dense realization and the two bounded extensions. Nonnormality causes no issue.
+
+Use the uniform annular spectral-set theorem of Badea--Beckermann--Crouzeix \cite[Theorem 1.2]{BadeaBeckermannCrouzeix2009Annulus}, also following from their Theorem 1.1. If \(n\) closed disks of the Riemann sphere are spectral sets for a bounded Hilbert-space operator, their intersection is a complete \(K\)-spectral set with \(K\le n+n(n-1)/\sqrt3\). In the case of two disks this applies to an annulus: by von Neumann's inequality \(|z|\le R\) is a spectral set for any \(E\) with \(\|E\|\le R\); similarly \(|z|\ge R^{-1}\), as a disk of the sphere including infinity, is a spectral set when \(\|E^{-1}\|\le R\). For the latter apply von Neumann to \(E^{-1}/R\) and substitute \(z\mapsto z^{-1}\) in rational functions. Invertibility and the two bounds also put the spectrum in the closed annulus. Consequently for either \(E_q\) or \(E_p\) and any Laurent polynomial \(p\), \begin{equation}
+ \|p(E)\|\le (2+2/\sqrt3)
+              \max_{R^{-1}\le |z|\le R}|p(z)|.                  \label{eq:linear-annular-A}
+\end{equation} The bound does not deteriorate when the two radii approach one. This exact uniform annular functional calculus replaces the Fourier \(\ell^1\) multiplier sum in the previous theorem.
+
+\paragraph{Fixed coarse labels and fixed-cost analytic observations.}
+
+Fix the same four sine/cosine channels \(h_j\) and probabilities \(f_{j,\pm}=(1\pm h_j)/2\) as in the audited coding. Partition the interval \([-1,1]\) into a fixed finite collection of disjoint bins \(I_1,\ldots,I_B\) of diameter at most \(\epsilon\), with an assigned representative \(a_b\in I_b\). For each channel and date perform \(K\) independent signs as before, but retain only the bin of the empirical mean. Its analytic probability is the Laurent polynomial \[
+ P_{j,b}(x)=\sum_{0\le k\le K:\,2k/K-1\in I_b}
+             \binom Kk f_{j,+}(x)^k f_{j,-}(x)^{K-k}.
+\] These functions are nonnegative on the real torus, at most one, and their sum over \(b\) is exactly one. They depend on only one physical circle coordinate. There are now only \(B^4\) labels \(\mathbf b\) at each date, with product probability \(P_{\mathbf b}=\prod_jP_{j,b_j}\), independent of \(K\).
+
+Each univariate Laurent polynomial \(P_{j,b}\) can be evaluated at the corresponding \(E_q\) or \(E_p\) in \eqref{eq:linear-annular-A}. On the annulus \(R^{-1}\le|z|\le R\), represent \(z=e^{2\pi i(x+iy)}\) with \(|y|\le c_0/(2\pi\sqrt N)\). For either sine or cosine channel, \(f_{j,+}\) and \(f_{j,-}\) are cosine/sine squared of a half angle with a real phase shift. Thus \[
+ |f_{j,+}|+|f_{j,-}|=\cosh(2\pi y)
+ \le \exp(C/N).
+\] The absolute sum of any subset of the binomial summands is bounded by the full binomial sum, so \[
+ \max_{\text{annulus}}|P_{j,b}|\le e^{CK/N}.
+\] Using \eqref{eq:linear-annular-A} channel by channel, and then the operator norm product inequality (the base multiplications also commute exactly), gives \begin{equation}
+ \|M_{P_{\mathbf b}}\|\le C_1 e^{C_2K/N}                       \label{eq:linear-annular-B}
+\end{equation} with fixed constants. There is no \(N\)-dependent date cost except the displayed exponential. No joint functional calculus for nonnormal pairs is assumed.
+
+Good observation words now have \(|a_{b_{t,j}}-h_j(F^t x)|\le2\epsilon\) at all dates/channels. The previous Hoeffding argument shows probability of failure at most \(8(2L+1)e^{-K\epsilon^2/2}\), since if the empirical mean is within \(\epsilon\) of the true mean, its bin representative differs from the empirical mean by at most \(\epsilon\). Choose witnesses satisfying the same \(2\epsilon\) inequalities, and make \(\epsilon\) sufficiently small (the two consistent points can differ by at most \(4\epsilon\) per coordinate). The uniform Bowen diameter, witness coefficients \(c_\omega\) of modulus at most \(\|f\|_\infty\), complete partition of unity, and approximation bound \eqref{eq:binomial-observation-1} of the previous coding all persist.
+
+\paragraph{Exponential pressure-zero dephasing with exact corrected source action.}
+
+Take \(d\) in a fixed proportional interval \(c_-N\le d\le c_+N\) and \(L=K=\lfloor aN\rfloor\) with a fixed sufficiently small \(a>0\) satisfying \(2a<c_-\). Thus cyclic dates are distinct. With \(Z_{N,d}(f)\) defined exactly as in the previous theorem, the graph trace for one word uses the identical \(2L+1\) positive gaps, one trace-norm gap and the other operator-norm gaps. Aggregate over at most \(B^{4(2L+1)}\) coarse words and use \eqref{eq:linear-annular-B}, plus \(|c_\omega|\le\|f\|_\infty\). The graph bound is \[
+ CN\|f\|_\infty
+ \exp\{-\gamma_0d+(2L+1)(C_3+4\log B+C_2K/N)\},
+ \qquad \gamma_0=-\log(0.6)>0.
+\] The positive exponent is \(O(aN+a^2N)\) with fixed constants. Choose \(a\) so small that it is at most \(\gamma_0 c_-N/2\) for all sufficiently large \(N\). The exact graph corrections sum over the partition of unity just as in the independently audited proof, to \(O((0.2^d+5^{-d})\|f\|_\infty)\). The uniformly positive pressure-zero source weight still totals \(O(1)\). The witness approximation error is exponentially small in \(L,K\asymp N\), with the polynomial prefactor \(2L+1\) absorbed by decreasing the exponent. Therefore for any fixed \(0<\alpha\le1\), \begin{equation}
+ |Z_{N,d}(f)|
+     \le C_\alpha(\|f\|_\infty+[f]_\alpha)e^{-c_\alpha N},        \label{eq:linear-annular-C}
+\end{equation} uniformly over Hölder \(f\) and all actual source periods in the indicated corridor. This is a genuine exponential-in-\(N\) estimate with exact tensor-square holonomy and exact corrected feedback \(e^{2B_{d,x}/N}\). Its scope is the full inverse-unstable weighted sum, not the generic primitive half-density sum.
+
+For the sharp local marker in the previous theorem, choose cutoff collar \(h=e^{-b_1N}\) with \(b_1>0\) less than half the exponent in \eqref{eq:linear-annular-C} and less than half the exponent in weighted-periodic equidistribution on the proportional corridor. The global uniform corrected marker norm is still \(O(1+N)\), and after cutoff at most \(C(1+N)/h\). The positive collar mass is \(O(h+e^{-cd}/h+5^{-d})\). Thus the exact sharp-aperture signed source sum is bounded by \(Ce^{-c_4N}\), uniformly in any rooted loop whose geometric coefficients retain the same prior uniform bounds.
+
+\paragraph{Explicit small-fraction geometry for linear \(J_N,r\).}
+
+We now check rather than assume the extension of TRACE-1141's geometry from \(r+J=o(d)\) to sufficiently small fixed fractions. Choose constants \(b>0,\varepsilon_1>0\) below; put \(J_N=\lceil bN\rceil\), \(R_N=\lfloor\varepsilon_1N\rfloor\). For odd canonical \(m\in[5N/4,7N/4]\) and odd \(r\le R_N\), \(d=(m-r)/2\). Choose first an upper allowance \(\varepsilon_1<1/20\), so \(d\ge0.6N\), \(d\le0.875N\). The proportional corridor in \eqref{eq:linear-annular-C} can be fixed independently of the subsequent smallness choices.
+
+\emph{Good-source mass.} A self-track of length \(J_N\) gives midpoint closeness \(O(5^{-J_N/2})\) by the same two-ended cone estimate. In shorter cyclic order the midpoint lag is \(\le d/2\). The one intervening symbolic word padded by \(C_{\rm pad}(J_N+\log N)\) on both sides resolves the midpoint positions to \(O(5^{-J_N/2})\), for a fixed \(C_{\rm pad}\) of the original coding. Choose \(b<0.6/(16 C_{\rm pad})\). Then for large \(N\) the padded span is at most \(3d/4\), leaving a free gap proportional to \(d\). The same uniform relative one-block bound TRACE-594 and displacement density TRACE-112, plus boundary exclusion, give bad mass \(C(d^2 5^{-J_N}+e^{-cd})=O(e^{-c_5N})\). This checks the needed free-gap inequality explicitly.
+
+\emph{Primitivity.} Every proper divisor \(e\mid m\) of the odd target is \(\le m/3\), so \(d-e\ge m/6-r/2\ge (5/24-\varepsilon_1/2)N>0.18N\) under the allowance. Choose \(b<0.05\). The first d source clocks would then contain a nonzero-offset self-track of length \(>J_N\), contradicting goodness.
+
+\emph{Fixed-r injectivity.} In the original proof (TRACE-1141 Section 1), the d-self-track interval is the initial d dates. On the wrong interval of dates \([d+r,2d-1]\) no connected run of at least \(J_N\) can be shared by an alternative d-self-track, because it compares distinct source offsets separated by r modulo d.~The two other strips have total length \(2r\). An alternative length-d cyclic interval has at most two intersection components with the wrong interval, each \(<J_N\). Its difference from the original interval therefore has at most \(2J_N+2r+O(1)\) dates. As each interval has length \(d<m/2\), the starting offset has a representative \(v\) with \(|v|\le2J_N+2r+O(1)\). Impose \(2(b+\varepsilon_1)<0.3\), so \(|v|<d\) for large \(N\). For \(v\ge0\), the alternative first copy of length \(d\) fits into the original two long source copies, giving equality \(x'=F^v x\) by full-period expansivity. Negative \(v\) reduces by swapping descriptions. For \(v>0\), its source continuation tracks the old auxiliary loop on the first \(\min(v,r)\) loop dates. The original source/loop aperture displacement lies in the broad unstable cone with fixed nonzero projection \(\ge c\delta_0\); it grows at least by five while the forecasts remain close, so \(\min(v,r)\le C_*\) for a fixed geometric constant independent of all lengths. The original choice \(r_0>C_*\) forces \(v<r\). The remainder of the old auxiliary loop comparison, together with the cyclicly wrapped first v dates (as in TRACE-1141), identifies \(z'=F^v z\) by full-period expansivity. Exact axis covariance makes its unstable coordinate already leave the last-exit aperture at the first positive step, contradicting the second aperture. Hence \(v=0\) and then \(x'=x,z'=z\). Every label gives a distinct rooted description of one geometric primitive target just as before.
+
+\emph{Cross-duration disjointness.} An alternative duration \(r'\ne r\) gives a self-track at shift \(d'=(m-r')/2\) for d' consecutive dates. In the first reference exclude dates whose point or shifted point is in its r-loop, at most \(2r\) dates, and split the remainder at the circular seams of the two indices. There are at most a fixed number \(M_*\) of pieces (one may use the conservative value 12; each excluded cyclic interval has at most two ordinary pieces and each index wrap splits at most once). At least one piece has length \((d'-2r)/M_*-O(1)\ge(0.6-2\varepsilon_1)N/M_*-O(1)\). Choose \(b<(0.6-2/20)/(2M_*)\). This length exceeds \(J_N\). Its two source offsets differ modulo d by either \(d'\) or \(d'-m\equiv d'-r\pmod d\). Both are nonzero: \(d'=d+(r-r')/2\ne d\) with \(|(r-r')/2|<d\), and \(d'-r=d-(r+r')/2\in(0,d)\). This contradicts goodness. The original once-counting across durations and rooted loops is preserved.
+
+\emph{Local corrected formula.} All exact product chart multipliers along the auxiliary segment are partial factors at most one in their corresponding expanding or contracting normalized directions, independently of r. Hence the isolated splice stays in the uniform charts, the exact ribbon and amplitude telescopes in TRACE-1141 Section 2 remain valid, and \(G_\eta,\Delta_\eta,D_\eta\) retain precisely their prior uniform norms. For clarity, the finite-to-isolated shadow comparison only needs long source collars, not a sublinear loop. In the reference interval \([-d,r+d]\), the two true tracks are uniformly close. On \([-\lfloor d/2\rfloor,r+\lfloor d/2\rfloor]\) the two-ended cone estimate bounds their difference by \(C5^{-d/2}\); on the two outer half-source collars both individually follow the original reference exponentially well since their distance from each nonzero seam is at least \(d/2-O(1)\). All one-step ribbon/feedback/amplitude comparisons have fixed derivative or Hölder bounds, and the total number of dates is \(m=2d+r=O(d)\). Therefore the central error is \(O(m5^{-c d})=O(e^{-c'd})\), including after multiplication of the action by N, and the separate isolated tails are exponentially summable as in the prior geometric proof. The corrected feedback relation \(B_{m,Y}=2B_{d,x}+B_{r,z}+D_\eta(x)+O(e^{-c d})\) has the same proof: its two tails sum geometrically, intermediate partial-coordinate factors are at most one and distances are \(C(5^{-j}+5^{-(r-j)})\), and finite-to-isolated comparison uses the same long source collars. Nothing here grows as \(e^{Cr}\), since all comparisons were at successive dates, the local isolated telescope is exact and the tail estimates are uniform.
+
+Fix \(b\) satisfying all preceding strict inequalities using the upper allowance \(\varepsilon_1<1/20\), before choosing final \(\varepsilon_1\) small below. All geometric constants are fixed. Thus with \eqref{eq:linear-annular-C}, sharp cutoff and bad mass bound, the signed corrected scalar per rooted auxiliary loop, summed over its genuine good d-source points, has bound \[
+ C\Lambda_\eta^{-1/2} e^{-c_6N}.
+\] The source weight is again \(\rho_d\) of total O(1); action and feedback calibration factors common to the loop or clock have unit modulus. This uses precisely the corrected root coefficient formula, not a literal W6 identity.
+
+\paragraph{Full-energy conclusion and scientific scope.}
+
+The same exact classical root count gives \(c(\lambda/\sqrt6)^{R_N-2}\le W_{R_N}\le C 3^{R_N}\). After all previously fixed rates and \(b\) have been chosen, choose final \(\varepsilon_1>0\) small enough to preserve the strict geometry allowances and \(\varepsilon_1\log3<c_6/2\). Then \(R_N=\lfloor\varepsilon_1 N\rfloor\), and the sum of all selected corrected geometric-target coefficients per clock is \(O(e^{-c_6N/2})\); multiplying by \(m\) rooted rotations and dividing by \(N\) changes it by \(O(1)\). The selected energy is \(O(Ne^{-c_6N})\); all interference with its complement in the full corrected energy \(O(N/\log N)\) is \(o(1)\) by Cauchy--Schwarz. The complete corrected-to-literal trace comparison adds \(o(1)\), so the reduced corrected statistic agrees with original physical \(V_N+o(1)\).
+
+The positive same-shore different-geometric-target unsigned subtotal is comparable to \(N W_{R_N}^2\ge N e^{c_7N}\); the exact target root diagonal subtraction is exponentially small by per-loop \(\Lambda_\eta^{-1}5^{-d}\) pointwise control times the bounded source mass, then \(\sum_\eta\Lambda_\eta^{-1}=O(R_N)\). True primitive target lengths are \(m\asymp N\), auxiliary lengths may be a fixed positive fraction of \(N\). This is an exponential unsigned family removed from the complete signed canonical statistic. The generic complementary primitive half-density sum and hence the actual \(8/3\) limit or its violation remain unresolved. The new external operator-theoretic dependency is explicitly cited; the calculus and the small-fraction geometric checks were independently audited.
+\noindent\mbox{BGS-TRACE-1478}.
+\BgsSource{mathematics/fixed-map/native_annular_calculus_linear_primitive_library.md}{Proof and scope}.
+
+
+\paragraph{Scope and theorem.}
+
+On the literal fixed map \(F=C_\tau L,\ \tau=10^{-80}\), zero characteristic at \(N=41^n\), consider the original weight \(w(m/N)\) at odd canonical clocks \(m\). Use the actual corrected TRACE-765 orbit coefficients, and its complete normalized energy comparison with physical \(V_N\). This result concerns a once-counted set of ordered distinct-geometric primitive \textbf{pairs}, not a deletion of either entire shore against all arbitrary partners.
+
+For each odd \(m\) in the canonical support and integer \(d\) with \[
+ 7m/20\le d\le 2m/5,\qquad r=m-2d,
+\] we have \(r\) odd and \(m/5\le r\le3m/10<d\), so the shared auxiliary loop is a large fixed fraction of the full period, not the previously small \(\varepsilon N\) entire-shore library. Take true rooted primitive sources \(x,y\) of period \(d\) and a true rooted primitive source \(z\) of period \(r\), with \(x,y\) both in the fixed last-exit aperture \(B_z\) of TRACE-1141 Section 1. Restrict to a good triple, as defined below. Let the two actual cyclic shadows be \[
+ Y_x=\operatorname{shadow}(x\,x\,z),\qquad
+ Y_y=\operatorname{shadow}(y\,y\,z),
+\] where each letter denotes a complete rooted tour of the corresponding true source period. Use every ordered pair of their \(m\) rooted rotations. Then the complete selected signed corrected contribution to the canonical energy is \(O(e^{-cN})\) for some fixed \(c>0\), while the same selected subtotal with all signs replaced by moduli is \(\asymp N^2\).
+
+The method uses the exponential pressure-zero Hölder-mark theorem established via annular calculus in TRACE-1478; the independently audited \(N/\log N\) dephasing would already give \(o(1)\) with weaker error precision. This is a new block factorization: the long shared loop occurs once in each shore, and its phase cancels exactly, leaving the full inverse-unstable positive weight rather than an exponentially growing half-density library cost.
+
+\paragraph{Good triples and positive bad-mass estimate.}
+
+Let \(J=\lceil bN\rceil\) with a small fixed \(b>0\) to be chosen. A source orbit is good if distinct cyclic offsets do not track one another for \(J\) consecutive dates at the fixed small tolerance of TRACE-1141. A triple is good if all three sources are good and no two different sources track one another for \(J\) consecutive dates at any cyclic offsets. Thus no two source labels represent the same geometric orbit. Goodness implies primitivity individually, with the usual repeated-offset argument.
+
+Write \(\rho_s(u)=\Lambda_s(u)^{-1}\). The total positive mass of triples with product weight \(\rho_d(x)\rho_d(y)\rho_r(z)\) is \(O(1)\). The excluded self-track mass is exponentially small for each source by the actual bad-root bound \(C(s^2 5^{-J}+e^{-cs})\) of TRACE-1148 Section 1, provided the padded symbolic word has a macroscopic free gap. Here all \(d,r\asymp N\), with \(r\ge N/4\). Choose \(b\) sufficiently small relative to the fixed padding constant so that the shorter lag \(\le s/2\) plus the \(O(J)\) padding at both sides is at most \(3s/4\). This is the same explicit small-fraction condition verified in the independently audited linear-library proof.
+
+For cross-source tracks of length \(J\), the native two-ended cone estimate gives separation at the two midpoint dates at most \(\delta=C5^{-J/2}\). For every fixed center \(v\), period \(s=d\) or \(r\), the positive periodic mass of a \(\delta\)-ball about \(v\) is at most \[
+ C\delta^2+C e^{-c s}\delta^{-1}+C5^{-s}.
+\] Indeed majorize the ball by a cutoff supported in the doubled ball, bounded by one, of Lipschitz norm \(C/\delta\), and apply weighted periodic equidistribution (T) plus conversion from inverse determinant to \(\rho_s\). This is uniform in the center. For any two cyclic offsets, shift invariance of the respective positive periodic weight and fixing the other root give this same bound times its total weight \(O(1)\). Sum over at most \(O(N^2)\) pairs of offsets and the three pairs of sources. Decreasing \(b\) if necessary ensures \(e^{-cs}\delta^{-1}\) is exponential in \(N\). Thus the total product weight of all bad triples, including the self-track exclusions, is \(O(e^{-c_1N})\). No independence of nearby dates on one source is assumed; cross-source ball estimate is under the product positive law.
+
+\paragraph{True primitive targets and once-counted geometry at large shared-loop fraction.}
+
+The same fixed small aperture \(B_z\) as TRACE-1141 gives a uniformly small seam mismatch at each of the two nonzero seams, and the same exact shadowing produces the genuine period-\(m\) targets. By choosing the underlying aperture tolerance sufficiently small, close reference tracks implied by a pair of overlapping descriptions lie within the goodness tolerance, as in TRACE-1141. The target coefficient geometry is rechecked below for \(r<d\) proportional rather than \(r=o(d)\).
+
+\textbf{Primitivity.} If the shadow had proper period \(e\mid m\), odd \(m\) gives \(e\le m/3\). Since \(d-e\ge m/60\), its first d clocks force a self-track of the source at nonzero shift \(e\) for at least \(d-e>J\) consecutive dates, forbidden for sufficiently small \(b\).
+
+\textbf{Same duration injectivity.} Work with \(Y_x\) rooted at the first x-copy, dates \(0,\ldots,m-1\). Its exact reference at date \(j\in[0,2d)\) is \(F^{j\bmod d}x\), and at date \(j\in[2d,m)\) is \(F^{j-2d}z\). The shift \(d\) tracks itself on the first d dates. Outside this interval: * on \([d,d+r)\), the comparison is x versus z; * on \([d+r,2d)\), it is x versus x at nonzero source offset \(r\); * on \([2d,m)\), it is z versus x. The good cross-/self-track conditions prohibit a connected run of \(\ge J\) within any of these three pieces. Thus if another description of the same duration is rooted at offset \(v\), its d-long self-track interval can differ from the original first-copy interval in at most \(6J+O(1)\) dates (each of the three pieces has at most two intersection components with a cyclic interval). Since both intervals have length \(d<m/2\), their starting offset has a representative \(|v|\le6J+O(1)\). Take \(b\) so small that this is \(<r,d\).
+
+For \(v\ge0\), compare the complete first copy of the shifted description with the old two source copies, since \(v+d\le2d\); full-period expansivity gives \(x'=F^v x\). Negative \(v\) reduces by swapping descriptions. If \(v>0\), on old loop dates \(2d+t\), \(0\le t<v\), the shifted source predicts \(F^t x\), so \(F^t z\) tracks it. On the common loop dates \(v\le t<r\), the old \(F^t z\) tracks \(F^{t-v}z'\). On the missing old dates \(0\le t<v\), the new loop tail \(F^{r-v+t}z'\) at cyclic date \(m+t\) tracks the same \(F^t x\) from the old first copy. Full-period expansivity, with a fixed sufficiently small tolerance, gives \(z'=F^v z\). Up to date \(v\) the two source points \(F^t x,F^t z\) are close; the endpoint also satisfies the new aperture. By exact normalized chart axis covariance, the original unstable coordinate in the last-exit aperture has already grown strictly past \(\delta_0\) after its first step and keeps expanding while they stay close. This contradicts the new upper aperture bound. Thus \(v=0\) and \(x',z'\) equal \(x,z\). This is the original no-slide argument, now with the required small starting discrepancy obtained from cross-track goodness across the large auxiliary loop, rather than from \(r=o(d)\).
+
+\textbf{Different durations.} Suppose a second description of the same geometric target uses \(d'\ne d\) in the same interval. Its own d'-shift self-tracks for \(d'\) consecutive dates. Split this interval at all seams and circular wraps of the old source forecasts and of their shifted forecasts (a fixed bounded number of pieces). Both forecasts cannot lie in the sole z-loop: that segment has length \(r<d'\) and \(r<m-d'\). In an x/x piece their source offsets differ modulo d by \(d'\) if the shifted cyclic index does not wrap, and by \(d'-m\equiv d'-r\bmod d\) otherwise. Both are nonzero: \(d'\ne d\) with \(d'\in[0.35m,0.4m]\), and \(0.05m\le d'-r\le0.2m<d\). A cross x/z piece is prohibited by cross-track goodness. Some piece has length at least \(d'/M_*-O(1)\) for a fixed \(M_*\), larger than \(J\) for small \(b\), contradicting goodness. Thus different durations give different geometric targets. The same proof applies to \(Y_y\); equality \(Y_x=Y_y\) would give \(x=y\), forbidden by cross-source goodness. Hence an ordered geometric pair uniquely determines \((d,r,x,y,z)\), and each has exactly \(m^2\) ordered root choices.
+
+\paragraph{Uniform corrected local coefficient at a macroscopic shared loop.}
+
+Use the exact isolated splice formulae in TRACE-1141 Sections 2 and 5. Their coefficient derivation applies uniformly for the present r,d because \(m=2d+r\le3d\), the exact normalized partial loop multipliers stay at most one in their corresponding stable/unstable directions, and all finite-to-isolated comparisons use the long source collars of length d/2. More explicitly, on the true interval \([-d,r+d]\) the finite and isolated tracks are close. On \([-\lfloor d/2\rfloor,r+\lfloor d/2\rfloor]\) their difference is at most \(C5^{-d/2}\) by the two-ended cone estimate; on the remaining outer half-source collars both individually track the reference exponentially well because their distances from both nonzero seams are at least \(d/2-O(1)\). The isolated loop amplitude ratio telescopes exactly, the local action ribbon is given by the same uniform chart rectangle, and the exact corrected feedback defect has uniform \(C^{1/4}\) norm by the two-tail estimate in TRACE-1141 Section 5 with intermediate loop partial factors at most one. These arguments give the same coefficient errors \(O(e^{-cd})\), after absorbing polynomial factors in \(m,N\), independently of r here. In particular no error proportional to an exponentially amplified long loop is introduced: each comparison is one-step and the relative amplitude product telescopes.
+
+Let \(\eta\) denote the rooted source z of length r, and retain the same local \(G_\eta,\Delta_\eta,D_\eta\) and globalized marker \[
+ g_\eta(u)=G_\eta(u)e^{2\pi iN\Delta_\eta(u)}e^{D_\eta(u)/N}.
+\] It has \(\|g_\eta\|_\infty\le C\) and uniform \(C^{1/4}\) norm \(O(1+N)\). Define the exact source phase \(\xi_s(u)=a^{\mathrm{pq}}_{s,u}(N)e^{B_{s,u}/N}\), of modulus one. Up to the consistent common guiding scalar of the corrected coefficient (whose product cancels between two targets of period m), the corrected root coefficient of \(Y_x\) is \[
+ \beta(Y_x)=\Lambda_\eta^{-1/2}\rho_d(x)\,
+      \xi_d(x)^2\,\xi_r(z)\,g_\eta(x)
+      +O(\Lambda_\eta^{-1/2}\rho_d(x)e^{-cd}).
+\] The same formula holds for \(Y_y\). The exact tensor-square auxiliary source phase is \(\xi_d(u)^2=a^{\mathrm{pq}}_{d,u}(2N)e^{2B_{d,u}/N}\) up to its common scalar, whose modulus is one and cancels in the pair. Thus \[
+ \beta(Y_x)\overline{\beta(Y_y)}
+ =\rho_r(z)\rho_d(x)\rho_d(y)
+       \xi_d(x)^2\overline{\xi_d(y)^2}
+       g_\eta(x)\overline{g_\eta(y)}
+ +O\!\left(\rho_r(z)\rho_d(x)\rho_d(y)e^{-cd}\right).
+\] This is the key full inverse-unstable normalization of the shared macroscopic loop; its half-density factors multiply to \(\rho_r(z)\) and its full action and feedback cancel exactly. No uncontrolled half-density amount of choices of shared z is paid.
+
+\paragraph{Signed factorization and total pair contribution.}
+
+For fixed m,d, sum the displayed pair formula over good triples with x,y in \(B_z\). The aggregate formula error is exponential since the product weight totals \(O(1)\). Remove all goodness exclusions \textbf{in the approximant} by the absolute product-weight bad-mass estimate; define its local marker formula for every r-periodic z (or keep only the primitive-good z, which does not affect the argument). Uniform boundedness of the marker makes this cost \(O(e^{-c_1N})\). The complete approximant factorizes, for each fixed z, as \[
+ \rho_r(z)\left| Z_{N,d}(\mathbf1_{B_z}g_\eta)\right|^2
+\] where \(Z_{N,d}\) is the exact pressure-zero auxiliary corrected weighted signed sum of the annular-calculus theorem. The latter is \(O(e^{-c_2N})\) uniformly in z by its sharp aperture estimate with all corrected feedback retained; d here lies in a fixed positive proportional corridor. Since \(\sum_z\rho_r(z)=O(1)\), the selected distinct-geometric corrected pair sum per m,d is \(O(e^{-c_3N})\).
+
+For absolute size, the integral \(I_z=\int_{B_z}G_\eta(x)\,dx\) is bounded above and bounded away from zero uniformly from the fixed aperture volume and positive local amplitude. Weighted periodic equidistribution, the uniform Hölder amplitude bounds and collar smoothing give \(\sum_{F^d x=x}\rho_d(x)\mathbf1_{B_z}G_\eta(x)=I_z+o(1)\) uniformly. Similarly the total r-weight tends to one; excluding bad triples costs exponential absolute mass. Thus the sum of absolute pair products per m,d is bounded above and bounded away from zero for all sufficiently large N. There is no diagonal target in the good triple set. Rotating both targets supplies exactly m² copies.
+
+The selected canonical sum is \(N^{-2}\sum_{m\ {\rm odd}}w(m/N)m^2\sum_d\sum_{\rm good\ triples}\beta(Y_x)\overline{\beta(Y_y)}\). It has \(O(N^2)\) choices of m,d and exponentially small signed sum per choice, hence is \(O(e^{-cN})\) after reducing c.~Its unsigned version is \(\asymp N^2\), since a fixed interior odd-m subband has \(O(N)\) clocks, the allowed d-interval has length m/20 and hence \(O(N)\) choices, and both w and \(m/N\) are bounded below there. The complete corrected energy comparison transfers additive deletion of these actual signed corrected pair terms to original \(V_N+o(1)\). This does \textbf{not} justify deleting either target shore with all its unrelated interactions, nor estimating the generic complementary pair sum. No individual literal W6 identity is asserted.
+
+\paragraph{Stronger sector: independent roots on the same long geometric loop.}
+
+The same result extends by allowing \(Y_x=\operatorname{shadow}(x\,x\,z)\) and \(Y_y=\operatorname{shadow}(y\,y\,z')\), where \(z,z'\) are independent rooted positions on the \textbf{same geometric} primitive r-loop \(\eta\). Require \(x\in B_z\), \(y\in B_{z'}\), both d-periodic. Goodness means self-good source orbits and cross-goodness between \(x,y,\eta\) as geometric source orbits; it does not exclude matching \(z,z'\) to one another, because they deliberately represent the same source. The cross-track tests depend on all cyclic offsets, so they are unchanged by rotating the root of \(\eta\).
+
+The once-counting on each shore in Section 2 identifies its own root \(z\) or \(z'\) uniquely, including within a geometric loop, and identifies the same duration. Thus the enlarged ordered-pair description is unique. If its two targets were the same geometric orbit, the same uniqueness would force \(x=y,z=z'\); the good cross-source condition excludes this. Every chosen target pair therefore still occurs with exactly \(m^2\) independent root rotations.
+
+All local coefficient estimates of Section 3 apply at \(z'\) separately. The modulus, prequantum holonomy and exact cyclic feedback of an r-loop are independent of its root: the monodromy is conjugate at a shifted root, line-circle holonomy around the cycle is unchanged under cyclic change of basepoint (its scalar group is abelian), and the unique cyclic lifted fibre and integrated feedback are the same lifted periodic trajectory, with shifted root. Consequently the two exact r-loop phase factors still cancel and their two half densities multiply to \(\rho_r(\eta)=\Lambda_\eta^{-1}\), independent of root choices.
+
+The bad-mass estimate of Section 1 on product weight now costs at most an extra factor r: for each rooted \(z\) there are exactly r choices of \(z'\), and all goodness tests concern the three geometric sources, hence are invariant under these root changes. The coefficient approximation error also costs at most this factor on summation. Both remain exponential. Once the goodness exclusions are removed in the approximant, the signed sum factorizes for each geometric \(\eta\) as \[
+ \rho_r(\eta)
+       \left|\sum_{z\in\eta}Z_{N,d}(\mathbf1_{B_z}g_{\eta,z})\right|^2 ,
+\] where \(g_{\eta,z}\) is the local marker at that rooted loop and each pressure-zero source sum has the same uniform exponential bound. Since \[
+ \sum_{\eta:\,|\eta|=r}\rho_r(\eta)
+   ={1\over r}\sum_{\substack{F^rz=z\\\operatorname{least}(z)=r}}\rho_r(z)
+   =O(1/r),
+\] the signed contribution per m,d is still \(O(r e^{-cN})\), hence exponentially small.
+
+The positive primitive weighted rooted sum in the last formula tends to one: the full weight tends to one by (T), while a proper divisor \(e\le r/2\) contributes at most \(5^{-(r-e)}\sum_{F^e z=z}\rho_e(z)\); the sum of all such contributions is \(O(r5^{-r/2})\). For any fixed root \(z\), the absolute source marker sum tends uniformly to \(I_z=\int_{B_z}G_{\eta,z}\,dx\), bounded strictly above zero and below a fixed finite constant. Thus the enlarged absolute pair scalar per m,d is bounded above and below by fixed positive constant multiples of \[
+ \sum_{\eta:\,|\eta|=r}\rho_r(\eta)
+                  \left(\sum_{z\in\eta} I_z\right)^2\asymp r .
+\] The exponentially small excluded weight, even multiplied by r, does not alter this order. Including all root choices and summing the same m,d choices as in Section 4, with \(r\asymp N\), proves the stronger unsigned selected canonical subtotal \(\Theta(N^3)\), whereas its signed subtotal is still exponentially small. This is a genuine enlarged ordered distinct-primitive pair sector, not a division or artificial multiplicity of the previously counted one. Scope remains corrected pairwise removal only.
+\noindent\mbox{BGS-TRACE-1479}.
+\BgsSource{mathematics/fixed-map/native_matched_macroscopic_loop_unbalanced_pair_deletion.md}{Proof and scope}.
+
+
+The complete unmarked statistic at fixed \(\tau=10^{-80}\), \(N=41^n\), zero character is not estimated here. No changed coupling or ensemble is used.
+
+\paragraph{Four exact unitary pairs and quantitative input.}
+
+Write \(K=e^{iN\tau A_N}\), \(M=M_N\), \(U=KM\). Write \(D_A\) for the projection onto generator-diagonal matrices in a chosen exact eigenbasis, \(P=D_A-P_{\rm sc}\), \(R=I-D_A\), \(d=N-1\), \(D=N(N-1)=\dim R\). Use one normalized trace \({\rm tr}_e=e^{-1}{\rm Tr}\) in each displayed matrix dimension \(e\), and \(\langle X,Y\rangle_e={\rm tr}_e(X^*Y)\).
+
+The notation \((L,B,S=LB)\) below means any of these exact pairs: 1. \((K,M,U)\) on dimension \(N\). 2. \(({\rm Ad}K,{\rm Ad}M,Q={\rm Ad}U)\) on dimension \(N^2\). 3. \((K_R,S_{0,b},S_0)\) on \(R\), where \(K_R=({\rm Ad}K)|_R\) and \(S_{0,b}=D_b+C_b(I-A_b)^{-1}B_b\) are the exact bare static reduction. 4. \((K_R,\widehat S_b,\widehat S)\) on \(R\), using the exact unitary fixed-memory polar version.
+
+The factorization in cases 3 and 4 is TRACE-1450, TRACE-1451. Extending a bare static matrix by identity on \(D_A\), its difference from \({\rm Ad}M\) has rank at most \(2d\): with respect to the centered splitting \(P\oplus R\), the difference has top image in \(P\), bottom image in \({\rm ran}C_b\), and no scalar component. The extension of \(K_R\) is exactly \({\rm Ad}K\).
+
+A fixed-memory bare prepolar \(T_b\) differs from \(S_{0,b}\) by rank at most \(d\) since the difference factors through \(P\). If it is invertible, \(T_b^*T_b-I=T_b^*(T_b-S_{0,b})+(T_b^*-S_{0,b}^*)S_{0,b}\) has rank at most \(2d\). Spectral calculus shows that its inverse square-root correction from identity has at most the same rank. This gives rank at most \(3d\) for \(\widehat S_b-S_{0,b}\), enough here; TRACE-1463 records a sharper total bound. All actual bare matrices after polarization are unitary. For a word of length \(\ell\), telescope over successive unitary substitutions, using \(|{\rm Tr}Z|\le {\rm rank}(Z)\|Z\|\), to obtain \(O(\ell/N)\) normalized trace change on the full comparison space. Taking the exterior introduces an additional \(O(1/N)\), since the extended word is identity on \(D_A\). On the full adjoint, the exact identity is \({\rm tr}_{N^2}({\rm Ad}\,w(K,M))=|{\rm tr}_N w(K,M)|^2\).
+
+Let \(F_2=\langle l,b\rangle\) be the free group, size meaning reduced letter count, and \(s=lb\). Write \(W_w=w(L,B)\). The prior FM-029 explicit growing-word proof, Q1, Q3, Q4 and Q15, implies, for \[
+H_N=\left\lfloor\frac{\log\log\log N}{4\log 8}\right\rfloor,\qquad
+\epsilon_N=2e^{-\sqrt{\log N}}+C(H_N+1)/N ,
+\] that \(|{\rm tr}_e W_w|\le\epsilon_N\) for every nonidentity word with length at most \(H_N\), in all four cases, eventually. To extract the indicated rate, Q4 bounds the one-body trace by \(C_0e^{K^3}(N^{-1/(16K)}+N^{-1/2})\); with \(K=(\log N)^{o(1)}\) from Q15, each exponent after including the prefactor is eventually below \(-\sqrt{\log N}\). This is an application of an existing quantitative word theorem, not a new Egorov or growing-word theorem. For fixed words, use also TRACE-993. TRACE-1465 already concerns the single harmonic family \(K_R^a\), with much larger exponents and no rate; it is not the mixed-word collective assertion below.
+
+\paragraph{A collective marked bound, uniform over every long clock.}
+
+Let \(J=\lfloor H_N/8\rfloor\), \(R_N^{\rm len}=\lfloor H_N/4\rfloor\). Choose any list \(\mathscr W\) of distinct words of length \(\le R_N^{\rm len}\), whose free product normal form in the Nielsen basis \((s,b)\) starts with a nonzero \(b\)-block. Consequently \(|\mathscr W|\le 2(3^{R_N^{\rm len}}-1)\) and \(|\mathscr W|\epsilon_N=o(J^{-1})\). The basis assertion is algebraic: the inverse substitution is \(l=s b^{-1}\).
+
+For \(u,v\in\mathscr W\), \(\operatorname{Ad}(S)^j W_u\) and \(\operatorname{Ad}(S)^k W_v\) have normalized HS inner product \(\delta_{uv}\delta_{jk}+O(\epsilon_N)\), uniformly \(0\le j,k<J\), with the diagonal exactly one. Indeed cyclicity identifies the moment with the word \(u^{-1}s^{k-j} v s^{j-k}\) of length at most \(2R_N^{\rm len}+4(J-1)\le H_N\). If \(k\ne j\), \(s^{k-j} v s^{j-k}\) begins with a nonzero \(s\)-block: its left \(s\)-block cannot cancel across the initial \(b\)-block of \(v\), and cancellation at the right cannot remove that initial \(b\)-block. Thus the group equality to \(u\) is impossible. When \(k=j\), equality is exactly \(u=v\).
+
+Let \(E_S\) denote the exact normalized-HS orthogonal projection onto the \textbf{whole} commutant of \(S\), not just its polynomial subalgebra, and \(P_\theta\) the spectral projection of the true superoperator \({\rm Ad}(S)\) on the arc \(|\phi-\theta|_{\mathbb S^1}\le1/J\). Then \[
+\begin{aligned}
+ \left\|E_S\sum_{w\in\mathscr W} c_w W_w\right\|_{2,e}^2
+  &\le (J^{-1}+|\mathscr W|\epsilon_N)\sum_w|c_w|^2,\\
+ \left\|P_\theta\sum_{w\in\mathscr W} c_w W_w\right\|_{2,e}^2
+  &\le (\cos1)^{-2}(J^{-1}+|\mathscr W|\epsilon_N)\sum_w|c_w|^2.
+\end{aligned}
+\] To prove both, set \(A_\theta=J^{-1}\sum_{j=0}^{J-1}e^{-ij\theta}\operatorname{Ad}(S)^j\). The Gram of the averaged family has diagonal principal contribution \(J^{-1}I\) and each error entry bounded by \(\epsilon_N\), since the \(J^2\) terms have weights of magnitude \(J^{-2}\). For a coefficient vector, the total Gram error is bounded by \(\epsilon_N(\sum |c_w|)^2\le |\mathscr W|\epsilon_N\sum|c_w|^2\). Now \(E_S A_0=E_S\). On the chosen arc, all exponent phases \(j(\phi-\theta)\) have magnitude at most 1, so the real part of the spectral multiplier of \(A_\theta\) is at least \(\cos1>0\). This proves the claimed projection bound. Any smaller arc, in particular any fixed Planck arc, is allowed.
+
+By duality, every normalized HS test \(Y\) commuting with \(S\) satisfies \(\sum_{w\in\mathscr W}|\langle Y,W_w\rangle_e|^2\le J^{-1}+o(J^{-1})\). In particular \[
+\sup_{m\in\mathbb Z}\ \sum_{w\in\mathscr W}|{\rm tr}_e(S^m W_w)|^2
+ \le J^{-1}+o(J^{-1}).
+\] The dual test for the last statement is \(Y=S^{-m}\). This theorem controls a growing bank of actual marked Heisenberg products collectively; the \(m\)-uniform proof does not invoke error accumulation over \(m\) iterations. The bound is extremely slow and is not an absolute sum over all physical \(m\).
+
+For just one word outside \(\langle s\rangle\), no preferred orientation of its normal form is needed. Write \(w=s^a v s^{a'}\) where \(v\) starts and ends with a nonzero \(b\)-block. Then \(w^{-1}s^h w=s^{-a'}v^{-1}s^hvs^{a'}\) contains a \(b\)-block for every \(h\ne0\), hence is not \(s^h\). The same proof gives the one-word bound with the same \(J\) and length cap. The exact commutant component of a fixed Laurent polynomial is consequently the sum of its power-of-\(s\) terms, with \(O(J^{-1/2})\) normalized HS error depending on its fixed scalar coefficients.
+
+\textbf{Pinned mark explicitly.} For an integer \(r\ne0\), let \(D_r=B^r L B^{-r}L^{-1}\). In the \(s,b\) basis its word is \(b^r s b^{-r}s^{-1}\), so all \(0<|r|\le (R_N^{\rm len}-2)/2\) form a subbank. In \(S^m\) replace the kick \(L\) at any one slot \(j\), \(0\le j\le m-1\), by \(B^r L B^{-r}\), retaining the bare factor \(B\) there. The exact word is \(X_{j,r}=S^jD_rS^{m-j}\). Its trace is independent of \(j\) and equals \({\rm tr}_e(S^m D_r)\). Thus the collective bound applies to these \textbf{true one-replacement traces} at every \(m\), simultaneously over the stated range of nonzero relative shifts; it does not apply to \(r=0\).
+
+\paragraph{Strong separation even after changing just one local date.}
+
+For fixed local date lists, including arbitrary common long chronology, there is a complementary obstruction to transferring date averaging back to the true chronology by matrix closeness. The exact interaction-picture expansion is \(S^m=L_0\cdots L_{m-1}B^m\), \(L_a=B^a L B^{-a}\). Replace the selected consecutive bounded local block by either of two fixed distinct lists of positive kicks, with dates relative to the center of that block. Adjacent equal-date kicks may be combined into powers, so the same positive list means the same combined word. A date-\(a\) prefix acts by common \(B^a\) conjugation on the local words. If the two full matrices are \(X=A W R'\), \(X'=A W' R'\), the relative unitary is exactly \[
+ X^*X'=(R')^*W^*W'R'.
+\] Here \(A,R'\) are the actual identical outside products, which may have unbounded lengths.
+
+Distinct positive local lists give distinct formal words: after grouping adjacent equal dates \(j_i\) into exponents \(c_i\ge1\) their reduced form is \(b^{j_1}l^{c_1}b^{j_2-j_1}\cdots l^{c_k}b^{-j_k}\) with every interior \(b\) exponent nonzero, and this determines the original list. Thus the relative word is nontrivial. The one-factor case \(L_a\) versus \(L_{a+r}\) gives relative word \(l^{-1}b^r l b^{-r}\) up to conjugacy. All nonzero fixed moments of the relative unitary tend to zero by TRACE-993 and the rank comparison in Section 1. Asymptotic Haar eigenphases therefore follow from approximation of continuous functions by trigonometric polynomials. Exactly the same conclusion applies to the actual paired and static products; the common exterior context does not affect the spectrum for any \(m\) or any absolute slot.
+
+For any \(p>0\), \[
+ \frac{\|X-X'\|_{S_p}^p}{e}\ \longrightarrow\
+ \frac1{2\pi}\int_0^{2\pi}|1-e^{i\theta}|^p\,d\theta .
+\] In particular normalized nuclear norm tends to \(4/\pi\), normalized HS squared norm to 2, and operator norm to 2. All are uniform in the unchanged context and absolute slot. The same holds after optimizing over a unit scalar phase, by compactness of the phase circle and uniform continuity of the integrand, or the exact HS formula. For a rank-\(k\) correction \(J'\), let \(P'\) project onto its kernel. Then \[
+ \|X-X'-J'\|_1 \ge \|(X-X')P'\|_1
+ \ge \|X-X'\|_1-2k .
+\] The first inequality uses the trace norm ideal property and \(J'P'=0\); the second uses \({\rm rank}(I-P')\le k\), \(\|X-X'\|\le2\). Thus every \(o(e)\)-rank correction leaves the positive limiting nuclear-norm lower bound, even though only one local timestamp may have moved. No trace-specific cancellation is precluded.
+
+\paragraph{Optional quantitative date-average on the actual static exterior.}
+
+Distinguish a free replacement date \(a\) from a physical slot \(j\). In cases 3 and 4, for \(Z=K_R\), let \(H=\lfloor N^{1-\gamma}\rfloor\), with \(\gamma=\min(c_2,1/4)>0\) in the tensor (one ordinary plus one conjugate factor) estimate of TRACE-1463. Uniformly over all initial integers \(u\) and tests \(\|Y\|_{2,D}\le1\), \[
+ \frac1H\sum_{a=u}^{u+H-1}|\langle Y,B^a Z B^{-a}\rangle_D|^2\le C N^{-\gamma}.
+\] Absorb \(u\) into \(Y\) by bare-static unitary conjugation. Extend \(Y\) by zero and \(Z\) by identity, and adjust the trace normalization by \(N^2/D\). The difference from the corresponding full bare-cat term at \(\ell=a-u\) is at most \(C\sqrt{\ell/N}\) by the exact static bare rank comparison, unitary telescoping, rank bound, and HS Cauchy. The mean square of those errors is \(O(H/N)\). The exact full-period bare-certification bound for the frozen test is \(O(N^{-2c_2})\) from orthogonality of its bare-adjoint character projections of the actual \(Z\). Since the true bare period is \(T=5N/41\), restriction of the nonnegative square sum to the first \(H<T\) multiplies the bound by at most \(T/H\). Both losses are \(O(N^{-\gamma})\). This large-window averaged theorem refers to altered single-insertion traces with common exact static chronology, not the physical static diagonal date. It does not claim that the static bare factor itself has period \(T\).
+
+\paragraph{Exact boundary.}
+
+The new results concern actual marked trace readouts and the failure of comparison by local-edit norm/rank stability. No change of coupling or input map occurs. The short mixed-word bank, even extended to all short nonidentity words of length at most \(R_N^{\rm len}\), cannot synthesize the unmarked identity in normalized HS, with \textbf{any coefficients}. Indeed its unaveraged Gram is \(I+E\), \(\|E\|\le|\mathscr W|\epsilon_N=o(1)\), and its inner products with the identity have squared sum at most \(|\mathscr W|\epsilon_N^2=o(1)\). Hence the squared projection norm of \(I\) onto the entire span is at most \(|\mathscr W|\epsilon_N^2/(1-|\mathscr W|\epsilon_N)=o(1)\). The identity at \(r=0\) is stationary for this conjugation, and no spectral redistribution of that matrix is inferred. The exact missing information remains the true unmarked center at scale \(1/N\), as needed for \(N^{-2}{\rm Tr}K_Q(e^{-s/N})=O(1)\) or signed canonical nonstationary cancellation.
+\noindent\mbox{BGS-TRACE-1480}.
+\BgsSource{mathematics/fixed-map/native_collective_marked_word_dephasing_local_edit_obstruction.md}{Proof and scope}.
+
+
+\begin{theorem}[Smooth physical coboundary normal forms and spectral matching]
+Let \(U=U_N=e^{iN\tau A_N}M_N\) be the original zero-boundary propagator at \(\tau=10^{-80}\), \(N=41^n\). Let \(a\) be any fixed real smooth torus symbol. In the ordinary Weyl convention of the model, write
+\[
+ F=S\circ\Phi_g^{\tau/(2\pi)},\qquad
+ b=a\circ F,\qquad h=-\frac{\{a,b\}}{2\pi},\qquad c=a-b ,
+\]
+where \(\{a,b\}=a_qb_p-a_pb_q\) and \(\Phi_g\) is the original Hamiltonian flow. All these are fixed symbols, independent of \(N\). Consider two families of additional physical kicks appended to \(U\):
+\[
+ V_N(t)=e^{it\operatorname{Op}_N(c)}U,\qquad
+ V_N^{\mathrm{corr}}(t)=
+   \exp\left(i\left[t\operatorname{Op}_N(c)
+                       -\frac{t^2}{2N}\operatorname{Op}_N(h)\right]\right)U .
+\]
+Equivalently the physical appended Hamiltonian symbols are
+\(\epsilon c\) and \(\epsilon c-\epsilon^2h/2\), with \(\epsilon=t/N\).
+These are not changes of the original single kick coefficient.
+
+For every fixed \(p\geq1\), the eigenangles of \(V_N(t)\) and \(U\) can be matched with shortest unfolded displacements \(d_i\) satisfying
+\begin{equation}
+ \left(\frac1N\sum_i|d_i|^p\right)^{1/p}
+ \leq C_p\left(
+       \frac{t^2}{\sqrt{\log N}}+
+       \frac{|t|^4\log N}{N}+\frac{|t|^3+|t|}{N}\right)
+ \label{eq:native-smooth-coboundary-cost}
+\end{equation}
+uniformly in particular for \(|t|=o((\log N)^{1/4})\). Thus every fixed matching moment vanishes uniformly on any such symmetric parameter window.
+
+For the corrected family there is a stronger maximum-displacement matching:
+\begin{equation}
+ \max_i |d_i^{\mathrm{corr}}|
+ \leq C\,\frac{|t|+t^2+|t|^3}{N}
+ \label{eq:native-corrected-coboundary-max-cost}
+\end{equation}
+uniformly on \(|t|\leq T_N=o(N^{1/3})\). In terms of the physical parameter this permits \(|\epsilon|=o(N^{-2/3})\).
+
+The two respective matching conclusions imply uniform comparison of bounded continuous weak local point-field functionals with the original field (and between any two parameters in the respective windows), under a uniform unfolded origin. In the first family, an evaluated averaged canonical statistic on the window transfers to every parameter if its averaged local count has a bounded fixed moment of order \(q>2\). In the corrected family a bounded averaged second count moment is sufficient. No averaged canonical evaluation is asserted here.
+\end{theorem}
+
+\begin{proof}
+\emph{Actual fixed-symbol Weyl estimates.}
+In the ordinary convention of the model, the Fourier label \(u=(k,l)\) has action
+\[
+ (W_u f)(x)=e^{2\pi i k(x+l/(2N))}f(x+l/N).
+\]
+For \(v=(k',l')\), direct multiplication gives the exact identity
+\(W_uW_v=e^{\pi i(k'l-kl')/N}W_{u+v}\), including the exact phases under any aliases. The Fourier coefficient of the Poisson bracket from this pair has factor \(4\pi^2(k'l-kl')\). Therefore the sine expansion of the commutator gives, for fixed smooth \(a,b\),
+\begin{equation}
+ [\operatorname{Op}_N(a),\operatorname{Op}_N(b)]
+   =\frac{i}{2\pi N}\operatorname{Op}_N(\{a,b\})
+     +O_{\mathrm{op}}(N^{-3}).
+ \label{eq:native-smooth-coboundary-weyl-commutator}
+\end{equation}
+Indeed, every \(W_{u+v}\) is unitary, so the error is bounded by the absolute Fourier sum
+\[
+ C N^{-3}\sum_{u,v}|\widehat a(u)|\,|\widehat b(v)|\,|u|^3|v|^3 ,
+\]
+which is finite for fixed smooth symbols. This argument uses ordinary Weyl labels directly and does not replace them by a truncated classical product.
+
+With \(X_g=(g_p,-g_q)\), the same expansion gives
+\[
+ iN[A_N,\operatorname{Op}_N(f)]
+   =\operatorname{Op}_N(X_gf/(2\pi))+O_{\mathrm{op}}(N^{-2}).
+\]
+For \(f_s=f\circ\Phi_g^{s/(2\pi)}\) the requisite weighted Fourier norms are bounded uniformly for \(s\) in a fixed bounded time interval. Comparing the derivative of \(\operatorname{Op}_N(f_s)\) to the exact conjugation derivative with unitary Duhamel gives fixed-time Egorov with \(O_{\mathrm{op}}(N^{-2})\) error. The exact metaplectic ordinary Weyl pullback for this checkerboard matrix is \(f\mapsto f\circ S\): the raw and ordinary gauges are compatible since \(S\equiv I\bmod2\). As fixed by the model convention, conjugation by \(U\) therefore pulls back by \(F=S\circ\Phi_g^{\tau/(2\pi)}\), with the same operator-norm error.
+
+Set
+\[
+ G=\operatorname{Op}_N(a),\quad B=UGU^*,\quad D=G-B,\quad
+ C=[G,B],\quad H=iNC .
+\]
+The preceding estimates imply
+\begin{equation}
+ \begin{split}
+ B&=\operatorname{Op}_N(b)+O_{\mathrm{op}}(N^{-2}),\\
+ H&=\operatorname{Op}_N(h)+O_{\mathrm{op}}(N^{-1}),\\
+ \|C\|&=O(N^{-1}),\qquad
+ \|[G,C]\|+\|[D,C]\|=O(N^{-2}).
+ \end{split}
+ \label{eq:native-smooth-coboundary-nested-bounds}
+\end{equation}
+To see the last estimate, insert the leading smooth bracket in \(C\) from \eqref{eq:native-smooth-coboundary-weyl-commutator}; its commutator with either leading smooth symbol costs another factor \(N^{-1}\), and commuting the \(O_{\mathrm{op}}(N^{-2})\) remainder with bounded operators costs \(O(N^{-2})\). The real symbol \(h\) has zero area mean by integration by parts on the torus. Thus the original physical sign of \(b\) and the sign of the principal bracket \(h\) are both fixed, not arbitrary conventions.
+
+\emph{First-order finite gauge and higher moments.}
+First use the exact finite coboundary kick \(V^{\mathrm{ex}}(t)=e^{itD}U\). Following the finite gauge of FLOW001, its conjugate is
+\[
+ Q(t)=e^{-itG}V^{\mathrm{ex}}(t)e^{itG}=W(t)U,\qquad
+ W(t)=e^{-itG}e^{itD}e^{itB}.
+\]
+It has the same complete spectrum. Direct differentiation, using \([D,B]=C\), gives
+\[
+ \begin{split}
+ W'(t)W(t)^*
+    &=-iG+i\operatorname{Ad}_{e^{-itG}}D
+      +i\operatorname{Ad}_{e^{-itG}e^{itD}}B\\
+    &=i\operatorname{Ad}_{e^{-itG}}
+                    \bigl(\operatorname{Ad}_{e^{itD}}B-B\bigr)
+      =-\int_0^t\operatorname{Ad}_{e^{-itG}e^{iuD}}C\,du .
+ \end{split}
+\]
+The formula holds with signed integration also for \(t<0\). Write \(Q'=(i/N)K_tQ\) with \(K_t\) selfadjoint. Telescoping the two unitary conjugations in the last integral yields
+\begin{equation}
+ \begin{split}
+ \|K_t-tH\|&\leq Nt^2\left(\|[G,C]\|
+                                  +\tfrac12\|[D,C]\|\right)
+                       =O(t^2/N),\\
+ \|Q(t)-U\|&\leq \tfrac12 t^2\|C\|=O(t^2/N).
+ \end{split}
+ \label{eq:native-smooth-coboundary-gauge}
+\end{equation}
+The second bound follows by integrating the norm of the exact logarithmic derivative, so no exponentially growing norm factor is introduced.
+
+Fix \(p\geq1\), take a fixed even \(2r\geq p\), and let \(J=\lfloor c_r\log N\rfloor\) with \(c_r>0\) sufficiently small. Apply the centered Gibbs moment and logarithmic Weyl estimates of the higher-moment physical spectral-flow theorem to \(H=\operatorname{Op}_N(h)+O_{\mathrm{op}}(N^{-1})\). In particular the normalized Schatten \(p\)-norm of its \(J\)-date conjugation average under \(U\) is \(O_p((\log N)^{-1/2})\). The fixed \(O_{\mathrm{op}}(N^{-1})\) symbol error is negligible. By a date-by-date unitary telescope and \eqref{eq:native-smooth-coboundary-gauge}, the corresponding average under \(Q(t)\) differs in operator norm by
+\[
+          O\bigl(J\|Q(t)-U\|\bigr)=O(Jt^2/N).
+\]
+In each orthonormal eigenbasis \(\psi_i(t)\) of \(Q(t)\), such averaging leaves the diagonal of \(H\) unchanged. Scalar spectral Jensen and the norm triangle therefore give
+\[
+ \left(\frac1N\sum_i
+    |\langle\psi_i(t),H\psi_i(t)\rangle|^p\right)^{1/p}
+    \leq C_p(\log N)^{-1/2}+C Jt^2/N .
+\]
+Together with \(K_t=tH+O_{\mathrm{op}}(t^2/N)\) this bounds the diagonal \(p\)-norm of \(K_t\) by
+\[
+ C_p |t|(\log N)^{-1/2}+C J|t|^3/N+C t^2/N .
+\]
+Follow continuous eigenphase branches from \(0\) to \(t\), using local Hermitian logarithms of the analytic unitary path and the compressed derivative formula at multiplicities. Their unfolded velocities are \(\langle\psi_i(s),K_s\psi_i(s)\rangle/(2\pi)\). Shortest circular displacement is bounded by absolute integrated velocity. Minkowski's inequality in the normalized finite \(\ell^p\) space and integration along the path therefore yield
+\[
+ \left(\frac1N\sum_i|d_i^{\mathrm{ex}}|^p\right)^{1/p}
+       \leq C_p\left(\frac{t^2}{\sqrt{\log N}}
+                        +\frac{|t|^4\log N+|t|^3}{N}\right).
+\]
+These estimates establish the requisite semiclassical inputs of the finite FLOW001 gauge for the actual smooth physical system and extend its second-moment argument to every fixed matching moment.
+
+Since \(D=\operatorname{Op}_N(c)+O_{\mathrm{op}}(N^{-2})\), exponential Duhamel gives \(\|V_N(t)-V^{\mathrm{ex}}(t)\|=O(|t|/N^2)\). For two nearby unitaries \(V,W\), the principal Hermitian logarithm \(J_0=-i\log(VW^*)\) has norm at most a fixed multiple of \(\|V-W\|\). Following the unitary geodesic \(e^{isJ_0}W\) matches the eigenangles with maximum circular displacement at most \(\|J_0\|\), by the instantaneous compressed derivative bound. Thus the fixed-symbol replacement costs an additional \(O(|t|/N)\) maximum unfolded displacement. This proves \eqref{eq:native-smooth-coboundary-cost} on the stated window, without a gap or density assumption.
+
+\emph{Second-order corrected finite normal form.}
+There is a separate deterministic correction that needs no central moment estimate. The matrix
+\[
+ P(t)U=e^{itG}Ue^{-itG},\qquad P(t)=e^{itG}e^{-itB}
+\]
+is an exact conjugate of the original. Set \(X=iD\) and \(Z(t)=tX+\tfrac12 t^2 C\), both constructed from skew-Hermitian generators. Direct differentiation and one further conjugation derivative show
+\[
+ P'P^*=iG-i\operatorname{Ad}_{e^{itG}}B
+       =X+tC+O_{\mathrm{op}}\bigl(t^2\|[G,C]\|\bigr).
+\]
+For \(R(t)=e^{Z(t)}\), the exact exponential differentiation formula gives
+\[
+ R'R^*=\int_0^1\operatorname{Ad}_{e^{sZ(t)}} Z'(t)\,ds,
+ \qquad [Z(t),Z'(t)]=\tfrac12t^2[X,C].
+\]
+The integral differs from \(Z'(t)=X+tC\) by at most
+\(\tfrac12\|[Z(t),Z'(t)]\|=O(t^2/N^2)\), since all conjugating exponentials are unitary and \(\|[D,C]\|=O(N^{-2})\). Thus the logarithmic derivatives of \(P\) and \(R\) differ by \(O(t^2/N^2)\). Integrating the exact unitary comparison with \(P(0)=R(0)=I\) proves
+\[
+                 \|P(t)-e^{Z(t)}\|\leq C |t|^3/N^2 .
+\]
+This holds with both signs of \(t\); no convergence of a large-norm Baker--Campbell--Hausdorff series is needed.
+
+Now \(C=-iH/N\), hence \(Z(t)=i[tD-t^2H/(2N)]\). By \eqref{eq:native-smooth-coboundary-nested-bounds}, replacement in this skew-Hermitian exponent by \(i[t\operatorname{Op}_N(c)-t^2\operatorname{Op}_N(h)/(2N)]\) costs \(O((|t|+t^2)/N^2)\). Exponential Duhamel incurs the same norm error. It follows that
+\[
+ \|V_N^{\mathrm{corr}}(t)-e^{itG}Ue^{-itG}\|
+          \leq C\frac{|t|+t^2+|t|^3}{N^2}.
+\]
+The unitary-geodesic matching above now gives \eqref{eq:native-corrected-coboundary-max-cost}, uniformly on \(|t|\leq T_N=o(N^{1/3})\). In physical coefficients the corrected symbol is \(\epsilon(a-b)+\epsilon^2\{a,b\}/(4\pi)\), as \(\epsilon=t/N\). This is an explicitly designed smooth approximate conjugacy family, not a generic coefficient perturbation theorem.
+
+\emph{Weak and signed transfer.}
+The costs between any two parameters in a window follow by composing their bijections through the original phase multiset and using the circular triangle inequality, in \(\ell^p\) for the first family and in maximum norm for the corrected family. For bounded continuous local point-field functionals, comparison under a uniform common origin follows from the same translation estimate as in the higher-moment spectral-flow theorem: for a compact smooth counting test \(f\), the expected absolute discrepancy is at most \(\|f'\|_{L^1}N^{-1}\sum_i|d_i|\). Uniform intensity gives tight local laws and hence the indicated weak-functional comparison. It does not assert existence of a weak limit.
+
+If the averaged reference parameter field in the first family has a bounded \(q\)-moment with \(q>2\), the one-sided packing and signed kernel transfer of the higher-moment physical spectral-flow theorem apply verbatim, because all fixed matching costs vanish. In the corrected family the stronger maximum bound permits the endpoint \(q=2\) by a direct kernel estimate. For reference field \(B\), write \(x_i\) for its unfolded angles and
+\[
+ C_N(B)=\frac1N\sum_{j=0}^{N-1} n_j(B)^2
+\]
+for the fixed unit-bin collision cap. Let \(e_N=o(1)\) be the uniform maximum unfolded displacement to a target field \(A\). With the period-\(N\) canonical kernel
+\(k_N(x)=N^{-1}\sum_m w(m/N)e^{2\pi i mx/N}\), two discrete summations by parts give \(|k_N'(x)|\leq C(1+|x|)^{-2}\) on the shortest circular interval. Interpolate each pair gap along the matching; its distance remains comparable to the original gap on the scale \(1+|x|\) since \(e_N=o(1)\). Hence the one-line additive estimate is
+\[
+ \big|V_N(A)-V_N(B)\big|
+   \leq \frac{C e_N}{N}\sum_{i,j}
+           (1+d_{\mathrm{cyc}}(x_i,x_j))^{-2}
+   \leq C' e_N C_N(B).
+\]
+The last inequality follows by the fixed-bin offset convolution or dyadic shell count of TRACE1419. The averaged second origin-window count controls \(\mathbb E C_N(B)\): each same-bin ordered pair contributes to the count squared in a radius-one moving origin window for an origin set of length at least one, and that count moment is bounded by a fixed covering from the unit-window moment. Integrating the displayed estimate over the reference parameter gives a vanishing uniform signed difference, without any moment assumption at the target. Thus any limit of such an evaluated averaged canonical statistic equals the pointwise one on the corrected window.
+\end{proof}
+
+FLOW001 already contains the finite coboundary gauge identity and the underlying second-order commutator structure. The additional content here is its verification for the actual fixed smooth ordinary Weyl dynamics, the all-fixed-moment first-order spectral matching and the two-term fixed-symbol corrected appended kick with the stated polynomial maximum-matching corridor. These are comparison statements for specially chosen appended physical families. They neither evaluate an average in those families nor replace the original fixed single-generator, zero-boundary problem.
+
+\noindent\mbox{BGS-TRACE-1481}.
+\BgsSource{mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md}{Proof and scope}.
+
+
+The actual corrected primitive orbit family is used, not a phase proxy. This is an unsigned coverage limitation, not a lower or upper bound on the signed complementary trace.
+
+\paragraph{Statement.}
+
+Use the actual fixed small analytic kick, \(\tau=10^{-80}\), and its classical map \(F\) (either actual orientation convention). Put \[
+ S=\begin{pmatrix}3&4\\2&3\end{pmatrix},\qquad \lambda=3+2\sqrt2,\qquad
+ \rho=1/16 .
+\] For \(x\) of primitive period \(m\), say that \(x\) has a repeated track of length \(L\) if there exist initial date \(i\) modulo \(m\) and a nonzero offset \(h\) modulo \(m\) such that \[
+ d_{\mathbb T^2}(F^{i+t}x,F^{i+h+t}x)\le \rho\quad(0\le t<L).
+\] Here distances are Euclidean shortest torus displacements. Let \(\mathscr R_{m,L}\) be the entire union of primitive roots admitting such a track, with no restriction on the other dates, auxiliary loops or geometric presentations. Let \(\mathscr P_m\) be all primitive roots.
+
+Let \(a_{N,m}(x)\) denote the actual explicit \textbf{corrected} Gutzwiller root term of TRACE-765, including its true prequantum phase and order-\(1/N\) feedback. Then, without any phase or coupling average, \begin{equation}
+ \frac{\sum_{x\in\mathscr R_{m,L}} |a_{N,m}(x)|}
+      {\sum_{x\in\mathscr P_m}|a_{N,m}(x)|}
+ \le C m^2 e^{2\sqrt2\,\delta m}
+            \bigl(\lambda^{-L}+\lambda^{-m/2}\bigr),
+ \qquad 1\le L\le m,                                      \label{eq:selftrack-coverage-1}
+\end{equation} for all sufficiently large \(m\), all odd \(N\) in the corrected formula, with the actual variational constant \(\delta<10^{-8}\) from FM-001. In particular with \(L\ge m/10^6\) the fraction is \(O(e^{-10^{-6}m})\) as \(m\to\infty\).
+
+Thus an arbitrary union of doubly traversed (or multiply traversed) source/primitive insertions which necessarily includes such a long self-track is exponentially small in \textbf{relative total unsigned primitive amplitude}. This applies to the recent linear \(r\le\varepsilon N\) true corrected \(\gamma\gamma\eta\) library, even if its absolute amplitude or unsigned pair subtotal is exponentially large. It does not say the library is absolutely small, or that its complement has a positive signed sum.
+
+\paragraph{Convert the entire native track to a bare track, then use its midpoint.}
+
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/fixed_model_symmetry_theorem.md}{FM-001 §3.1} supplies a homeomorphism \(h_\kappa\) with \(h_\kappa S=G_\kappa h_\kappa\), \(\|h_\kappa-\mathrm{id}\|_\infty\le8400t_\kappa\), where \(t_\kappa=|\tau|/(2\pi)\); in the opposite physical convention \(F=G_\kappa^{-1}\), hence conjugate to \(S^{-1}\). The inverse homeomorphism has exactly the same distance bound from identity, by surjectivity. No derivative regularity of this conjugacy is used.
+
+Set \(A=S\) or \(S^{-1}\) according to orientation; both Euclidean operator norms are \(<7\). If a native track of the prescribed length and tolerance occurs, write \(z=h_\kappa^{-1}x\). The bare pairs \((A^{i+t}z,A^{i+h+t}z)\) stay within \(\rho'=1/16+16800t_\kappa<1/8\) for the \emph{entire} interval of \(L\) dates. Their difference lifts \(v_t\in\mathbb R^2\) of length at most \(\rho'\) satisfy \(v_{t+1}-A v_t\in\mathbb Z^2\), with norm at most \((1+\|A\|)\rho'<1\), hence \(v_{t+1}=A v_t\) exactly on the whole interval. Let \(u=\lfloor(L-1)/2\rfloor\). The stable component at date \(u\) is at most \(C\rho'\lambda^{-u}\) using the initial endpoint. The unstable component is at most \(C\rho'\lambda^{-(L-1-u)}\) using the final endpoint. This uses the fixed eigenbasis in FM-001; it gives \begin{equation}
+ d_{\mathbb T^2}\big((A^h-I)A^{i+u}z,0\big)
+           \le C\lambda^{-L/2}.                             \label{eq:selftrack-coverage-2}
+\end{equation} The bound does not follow from a mere uniform positional conjugacy error at one midpoint; conversion at every date is essential.
+
+If an established repeated-source splice used a slightly larger small local cone tolerance, still within its own native no-wrap cone chart, its entire contiguous self-track can be shortened by a fixed number \(b_0\) of dates at each end to achieve tolerance \(1/16\). Indeed the same two-ended expanding-cone argument for the actual map bounds distance at a point at least \(b_0\) from both endpoints by \(C5^{-b_0}\). This is sufficient to apply (2) to that shorter track.
+
+\paragraph{Exact bare subgroup and uniform small balls via lattice packing.}
+
+Put \(G_m=\{z\in\mathbb T^2:A^m z=z\}\). It is a finite abelian torus subgroup of order \[
+ |G_m|=|\det(A^m-I)|=\lambda^m+\lambda^{-m}-2 .
+\] Indeed \(A^m-I\) is an invertible integral matrix and \(G_m\) is its inverse image of the integer lattice modulo that lattice; the quotient order is the integer lattice index. For \(h\not\equiv0\pmod m\), the map \(z\mapsto(A^h-I)z\) on \(G_m\) has kernel \(G_g\) with \(g=\gcd(m,h)\). Both inclusions follow from divisibility and Bezout: \(A^m z=A^h z=z\) implies \(A^g z=z\), since \(A\) and its inverse preserve the lattice and the orbit is a group action. The pushforward of uniform roots on \(G_m\) is therefore uniform on \begin{equation}
+ H=(A^h-I)G_m,\qquad |H|=|G_m|/|G_g|\ge c\lambda^{m/2},      \label{eq:selftrack-coverage-3}
+\end{equation} using \(g\le m/2\). The torus group \(H\) is exactly invariant under \(S\) and \(S^{-1}\).
+
+Here is a useful shape estimate for \textbf{every} finite \(S\)-invariant subgroup \(H\), applicable uniformly to (3). Its full lattice lift \(L_H\subset\mathbb R^2\) contains \(\mathbb Z^2\), has rational coordinates, covolume \(1/|H|\), and is invariant under \(S\). Let \(v\ne0\) be its shortest vector. The vectors \(v,Sv\) are independent over \(\mathbb R\): an eigenvector with rational coordinates would give a rational eigenvalue of the actual integral \(S\), whereas its two eigenvalues \(3\pm2\sqrt2\) are irrational. Thus \(|\det(v,Sv)|\) is the covolume of a rank-two sublattice of \(L_H\) and is at least \(1/|H|\). But \(|\det(v,Sv)|\le \|S\|\|v\|^2<7\|v\|^2\). Consequently all distinct points of \(L_H\) have separation at least \(1/\sqrt{7|H|}\).
+
+For a torus ball of shortest-distance radius \(r<1/2\) about zero, choose one short Euclidean lift for each member of \(H\) in the ball. The lifts lie in the same lattice, and their disjoint disks of radius \(1/(2\sqrt{7|H|})\) fit in an enlarged Euclidean ball. Area comparison gives at most \(C(1+r\sqrt{|H|})^2\) such members. Enlarging \(C\) also handles arbitrary \(r\). Dividing by \(|H|\), the uniform root probability of this displacement ball is at most \begin{equation}
+ C(r^2+|H|^{-1}).                                          \label{eq:selftrack-coverage-4}
+\end{equation} No unproved uniform torus equidistribution or random orbit independence is assumed.
+
+Shifting a uniform root by \(A^{i+u}\) is a permutation of \(G_m\). Combine (2)--(4) for each pair \((i,h)\), and union bound over at most \(m^2\) pairs. The fraction of \textbf{all} actual \(m\)-fixed roots (primitive or not) satisfying a repeated track is at most \begin{equation}
+ C m^2\bigl(\lambda^{-L}+\lambda^{-m/2}\bigr).               \label{eq:selftrack-coverage-5}
+\end{equation} The actual primitive-period set has fraction \(1-O(m\lambda^{-m/2})\) among all fixed roots: the imprimitive roots belong to \(\bigcup_{d\mid m,\ d<m}G_d\) under the exact conjugacy, with each \(d\le m/2\). Thus (5), with a changed fixed constant, bounds the unweighted fraction among actual primitive roots.
+
+\paragraph{Corrected half-density comparison at the literal coupling.}
+
+The same FM-001 §3.1 gives \(\delta=\sqrt2(e^{Lt_\kappa}-1)<10^{-8}\) for the perturbative derivative in bare eigenvector coordinates. There \(DG=DB\), \(D=\operatorname{diag}(\lambda,\lambda^{-1})\), \(\|B-I\|\le\delta\). On the invariant expanding line in the cone \(|y|\le|x|\), the horizontal step factor is exactly \(\lambda(B_{11}+B_{12}y/x)\), and lies in \([\lambda(1-\sqrt2\delta),\lambda(1+\sqrt2\delta)]\). The product of horizontal ratios around a periodic orbit gives its positive unstable multiplier, because the line slope returns to itself. For the inverse orientation the positive unstable multiplier is the same at the periodic orbit by determinant-one reciprocity. Therefore \[
+ |\log\Lambda_{m,x}-m\log\lambda|\le2\sqrt2\delta m .
+\] Here \(|\log(1\pm u)|\le2u\) for \(0\le u\le1/2\), and the actual cone also gives \(\Lambda_{m,x}\ge5^m\).
+
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/physical_native_corrected_prequantum_bridge.md}{TRACE-765 §§G,J} gives the corrected root term \[
+ |a_{N,m}(x)|=|\det(I-DF^m(x))|^{-1/2}
+ =\frac{\Lambda_{m,x}^{-1/2}}{1-\Lambda_{m,x}^{-1}} .
+\] Both true phase factors have modulus one, including the actual finite-lift feedback. (The vertical graph determinant, if retained instead of the corrected Gutzwiller term, differs by \(1+O(e^{-cm})\) uniformly; it does not change the estimate.) The weights lie between \[
+ \lambda^{-m/2}e^{-\sqrt2\delta m}
+ \quad\text{and}\quad
+ 2\lambda^{-m/2}e^{\sqrt2\delta m}.
+\] Multiply the unweighted primitive fraction (5) by the ratio of these uniform bounds to obtain \eqref{eq:selftrack-coverage-1}. For \(L\ge m/10^6\), \(\lambda>5\), \(\log5>1.6\), and \(2\sqrt2\delta<3\cdot10^{-8}\) give an exponential decay rate at least \(1.57\cdot10^{-6}m\) before the \(m^2\) factor. Absorb that polynomial into the displayed rate \(10^{-6}\).
+
+All weights above are on rooted orbit points. Each primitive orbit has exactly \(m\) roots, and the same weight modulus on its cyclically conjugate roots. Dividing by \(m\) on both sides gives the identical ratio for the distinct geometric primitive orbit family. The conclusion also implies that the relative unsigned ordered pair mass having either shore in \(\mathscr R_{m,L}\) is exponentially small, by a union bound under the product of the normalized positive half-density weights. This remains a statement about unsigned geometric-target weights, not the physical signed pair correlation.
+
+\paragraph{Relation to the newest library and exact remaining gap.}
+
+The new linear corrected library in TRACE-1478 uses \(m=2d+r\), \(r\le\varepsilon_1N\), \(d\asymp N\), with \(d\) vs \(m\) bounded below. Its true target has the two long source copies in the stipulated local cone self-track, at offset \(d\) modulo \(m\); the root's Section 4 identifies its initial length-\(d\) self-track. By the fixed endpoint loss in Section 2 above, these are within the union \(\mathscr R_{m,L}\) for \(L\ge m/10^6\) (take \(L=\lceil m/10^6\rceil\)). The same is true of any multiple-source repetition or additional primitive library with such a long self-track, regardless of how its selected loop lengths or durations are distributed. Even complete deletion of the union would leave almost all absolute primitive half-density weight on each shore.
+
+Prior-check: TRACE-1148, \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md}{native\_full\_radial\_primitive\_shore\_pair\_stability.md}, already proves a source goodness estimate \(O(d^2 5^{-J}+e^{-cd})\) with inverse-unstable \textbf{source} weights and a padded symbolic word, and full radial/sharp pair stability for its logarithmic primitive library. TRACE-1141 and the new linear library remove genuine selected shores, including their cross terms. None of those claims states the explicit bare \(S\)-invariant subgroup packing (3)--(5) or this entire \textbf{target} half-density relative coverage limitation, which does not use a symbolic weight comparison or the selected insertion amplitudes.
+
+This is why even the stronger annular Hölder coding does not furnish a global resolution of the original primitive trace by such libraries alone. The ability to cancel exponentially large unsigned selected shores is entirely consistent with their being an exponentially tiny proportion of the complete unsigned absolute mass. Full signed cancellation of the generic complement may still hold; (1) neither proves nor disproves any actual limiting \(V_N\). An annular determinant incorporating these selected cancellations alone cannot infer additional control of the remaining zeros. The broad static/unmarked positive Abel cap and signed canonical target stay open.
+
+Elementary Lean targets (not already formalized here): Bezout proof of the common fixed subgroup identity; finite homomorphism kernel/image cardinality; independent rational vectors imply irrational eigenvalue contradiction; covolume index and determinant inequality; union bound and positive weight ratio (minimum and maximum weight bounds). All depend only on the stated earlier exact classical inputs and determinant modulus.
+\noindent\mbox{BGS-TRACE-1482}.
+\BgsSource{mathematics/fixed-map/native_global_primitive_selftrack_coverage_obstruction.md}{Proof and scope}.

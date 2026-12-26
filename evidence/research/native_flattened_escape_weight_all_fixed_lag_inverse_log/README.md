@@ -9,3 +9,5 @@ For the actual literal doubled map, every fixed finite family of prescribed disj
 Analytic internal proof checks, not external refereeing, not a proof of BGS.
 
 Formalization supplement: NativeRecurrenceUnionCombinatorics.lean establishes the finite label budgets and signed truncated inclusion–exclusion with explicit hypotheses, not the entire analytical estimate. Exact-head Lean CI must complete before merge.
+
+Exact-head Lean CI for PR #494, commit 4de943fffbb369a12fea85954e0734a41ece07ae, job https://github.com/ChurilovMaksim/BGS/actions/runs/51913727276/job/160504904709, completed successfully. The three modules NativeTowerValuationSeparation, SlidingWeightStability, and NativeRecurrenceUnionCombinatorics built and printed eleven theorem axiom declarations; no sorryAx was reported for these lemmas. They remain partial finite proof kernels, not full formalizations.
