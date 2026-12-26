@@ -47838,3 +47838,658 @@ At $\zeta=1$ the left side is the complete positive unmarked Planck Abel mass. T
 
 \noindent\mbox{BGS-TRACE-1431}.
 \BgsSource{mathematics/fixed-map/native_actual_local_dual_fup_rate_separated_nearvector_exclusion.md}{Proof and scope}.
+
+
+\paragraph{An actual three-cycle contact criterion.}
+Let \(a,b=a\circ L^{-1}\) and \(J=\{a,b\}_{\log}\) denote the
+literal Laurent symbols and logarithmic-coordinate Poisson bracket
+used in the preceding joint-energy and swapped-fibre arguments.
+For energies \(x,y,z\) let \(w=J(x,y),u=J(y,z),v=J(z,x)\)
+be arbitrary local branches of the bracket in the corresponding
+ordered joint-energy fibres. There is a nonzero polynomial of the
+three energies, outside whose zero set all these branches satisfy
+\[
+ {\cal K}:=u w_y-v w_x+w(v_x-u_y)+v u_z-u v_z\ne0 .
+ \tag{*}
+\]
+In particular all three bracket values are nonzero there.
+
+To give the geometric interpretation, let \(S(E,E')\) be a local
+generating action for the consistently oriented bare-cat graph on a
+regular real joint-energy branch, expressed in energy coordinates.
+Its mixed second derivative is a common nonzero constant times \(1/J\).
+Indeed the derivatives of the generating action are the canonical
+angles multiplied by the respective action-energy derivatives. When
+differentiating a source angle at fixed source energy with respect
+to the other energy, the energy frequency divided by the physical
+Poisson bracket appears; the action-energy derivative cancels this
+frequency. The canonical and physical conventions account for a
+single common constant.
+
+For the cyclic phase
+\(\Phi=S(x,y)+S(y,z)+S(z,x)\) write
+\(A=\Phi_{xy},B=\Phi_{yz},C=\Phi_{zx}\).
+The projections
+\((x,\Phi_x),(y,\Phi_y),(z,\Phi_z)\) have kernel directions
+\[
+ (0,C,-A),\qquad (B,0,-A),\qquad (B,-C,0).
+\]
+These span a plane rather than three independent directions.
+Its annihilator is
+\(\alpha=dx/B+dy/C+dz/A\).
+As \(A,B,C\) are proportional to \(1/w,1/u,1/v\) with the
+same constant, the coefficient of \(\alpha\wedge d\alpha\) is a
+nonzero constant times \({\cal K}\).
+Thus (*) certifies the contact property on every generic actual
+cyclic branch triple. It is invariant under changes from
+regular energy to local action coordinates.
+
+\paragraph{Exact all-branch certificate.}
+Use the degree-1296 pair-fibre quotient and the quadratic Laurent
+reduction established above. In that quotient put \(H=J\),
+\[
+ H_1=J_E=\frac{\{J,b\}_{\log}}{J},\qquad
+ H_2=J_{E'}=\frac{\{a,J\}_{\log}}{J}.
+\]
+This is simply inverse differentiation of the two-dimensional
+energy map. The two Laurent numerators are reduced by the same
+quadratic recurrence as \(J\), followed by multiplication by
+the modular inverse of \(H\).
+We use the exact specialization in \(\mathbb F_{1009}\) with
+\(i=469\) and the ordered energy pairs
+\((7,11),(11,13),(13,7)\). In each case the monic quotient
+polynomial \(R\) is squarefree of degree 1296, with exactly
+the known 71 degrees of fixed denominator factors removed.
+The requisite denominator and \(H\) inverses exist.
+
+The exact distinct-degree factorization of \(R\) gives the following
+lists. Each displayed pair consists of the common irreducible
+degree \(d\) and total degree of its squarefree factor group \(R_d\):
+\[
+\begin{array}{c|l}
+(7,11)&(1,1),(2,2),(25,25),(215,215),(1053,1053)\\
+(11,13)&(1,2),(2,4),(14,14),(29,29),(45,45),(119,119),
+                     (440,440),(643,643)\\
+(13,7)&(1,1),(2,2),(6,6),(7,7),(37,37),(48,48),(1195,1195).
+\end{array}
+\]
+For clarity the computation is the standard exact iteration:
+at step \(d\), after removing all smaller degrees, take the gcd
+of the remaining squarefree polynomial with \(T^{1009^d}-T\),
+using iterated modular Frobenius. This extracts precisely the
+irreducible factors of degree \(d\), since the irreducible factors
+of the latter polynomial have degrees dividing \(d\).
+Once the remaining degree is less than twice the next possible
+factor degree, a nonconstant remainder is a single irreducible.
+The factor groups reconstruct \(R\) exactly.
+
+A triple of groups has respective irreducible degrees \(d_i\).
+Set \(g_i=\gcd(d_i,\operatorname{lcm}_{j\ne i}d_j)\).
+For any root of a constituent irreducible in group \(i\), its
+finite field \(\mathbb F_{p^{d_i}}\) intersects the compositum of
+the other two root fields in precisely \(\mathbb F_{p^{g_i}}\).
+The two extensions are linearly disjoint over that intersection.
+When \(d_i/g_i\ge4\), compute the relative Moore determinant
+\[
+ \det\bigl(\xi_j^{p^{k g_i}}\bigr)_{0\le k,j\le3},
+ \qquad (\xi_0,\xi_1,\xi_2,\xi_3)=(1,H,H_1,H_2)
+\]
+modulo \(R_{d_i}\). Coprimality of this determinant with \(R_{d_i}\)
+verifies linear independence of these four elements over the
+intersection field at every constituent root. Indeed a linear
+dependence makes the determinant vanish; conversely a singular
+Moore matrix would give a nonzero linearized polynomial of
+ordinary degree at most \(p^{3g_i}\) vanishing on an independent
+four-dimensional span, which has \(p^{4g_i}\) elements.
+Independence remains valid over the compositum of the other fields.
+Grouping \({\cal K}\) as a linear combination of the four values
+from the \(i\)-th fibre gives coefficients in that compositum;
+in particular the coefficients of the two derivatives are
+nonzero bracket values with signs. It cannot vanish.
+
+Selecting a factor of largest relative degree, every required
+Moore determinant gcd test succeeds. This covers every triple
+of factor groups with some \(d_i/g_i\ge4\).
+There are exactly thirteen remaining triples:
+\[
+\begin{gathered}
+(1,1,1),(1,1,2),(1,2,1),(1,2,2),(1,2,6),(1,14,7),\\
+(2,1,1),(2,1,2),(2,1,6),(2,2,1),(2,2,2),(2,2,6),(2,14,7).
+\end{gathered}
+\]
+For one of these, use the monomial bases of the three full
+factor-group quotient algebras. Their tensor dimension is at
+most 196. Denote multiplication by the computed residue
+triples respectively by
+\((w,w_x,w_y),(u,u_y,u_z),(v,v_z,v_x)\).
+Multiplication by \({\cal K}\) on the tensor algebra is then
+the exact matrix
+\[
+\begin{aligned}
+ &w_y\otimes u\otimes I-w_x\otimes I\otimes v
+ +w\otimes I\otimes v_x-w\otimes u_y\otimes I\\
+ &\quad+I\otimes u_z\otimes v-I\otimes u\otimes v_z .
+\end{aligned}
+\]
+Exact modular elimination gives a nonsingular matrix in every
+one of the thirteen cases. All \(5\cdot8\cdot7=280\) triples of
+groups have therefore been certified, without enumerating the
+billions of individual algebraic root triples.
+
+To lift the certificate, take the full tensor product of the
+three generic pair-fibre quotient algebras over
+\(\mathbb Q(i)(x,y,z)\).
+The determinant of multiplication by \({\cal K}\) is a rational
+function of the three energies. Its specialization to \((7,11,13)\)
+modulo 1009 is well-defined by the preceding denominator checks.
+The computation proves that the specialized element is a unit:
+after passage to the algebraic closure every scalar root-triple
+evaluation is nonzero. Hence the generic determinant of multiplication
+is a nonzero rational function. Clearing denominators and including
+the three previous pair-fibre exceptional polynomials proves (*)
+for every complex branch triple over the complementary generic
+energy region.
+
+This is a classical nonintegrability statement for the common plane
+field of the cyclic energy phase. It does not by itself bound the
+third diagonal-phase trace harmonic. Such an implication would
+require uniform actual action-lattice WKB kernels, control of
+exact multi-component spectral clusters, and exclusion of
+concentration on the contact-zero energy strata. In particular
+no enlargement of the inverse determinant radius or unmarked
+Heisenberg-scale conclusion is inferred here.
+
+
+\paragraph{Discrete oscillatory gain on a contact patch.}
+Here is a portable analytic consequence of the preceding contact
+criterion. Let \(\Phi\) be a smooth real phase on an open subset
+of \(\mathbb R^3\), and let \(a_0\) be a fixed smooth compactly
+supported amplitude. Assume that \(A=\Phi_{xy},B=\Phi_{yz},
+C=\Phi_{zx}\) are nonzero and that
+\(\alpha=dx/B+dy/C+dz/A\) is contact on a neighborhood of the
+support. Put \(h=N^{-1}\).
+On three equally spaced action lattices \(x_i=h(i+\zeta_1)\),
+\(y_j=h(j+\zeta_2)\), \(z_l=h(l+\zeta_3)\) with arbitrary
+real shifts, for arbitrary finitely supported sequences one has
+\[
+ \left|h^3\sum_{i,j,l} a_0(x_i,y_j,z_l)e^{i\Phi(x_i,y_j,z_l)/h}
+                  f_i g_j k_l\right|
+ \le C h^{7/12}\|f\|_{\ell^2_h}\|g\|_{\ell^2_h}\|k\|_{\ell^2_h},
+ \qquad
+ \|f\|_{\ell^2_h}^2=h\sum_i|f_i|^2 .
+ \tag{C1}
+\]
+Fixed nonzero spacing factors can be absorbed in the variables.
+For a cyclic phase of three pair generating actions this is
+stronger than the borderline \(h^{1/2}\) phase-average scale:
+three model kernels of the form \(h^{1/2}a_{ij}e^{iS_{ij}/h}\)
+with a smooth contact-patch energy-triple cutoff and bounded
+one-variable multipliers thus have normalized cyclic trace
+\(O(h^{1/12})\).
+
+Write \(\pi_i=(x_i,\partial_i\Phi)\), now with \(x_i\) denoting
+the \(i\)-th real coordinate. Each pair of these projections gives
+a rank-three immersion into two dual-angle planes, and hence
+locally a smooth hypersurface incidence relation. Both projections
+are submersions. Their distinct kernel lines span \(\ker\alpha\),
+and the bracket of nonvanishing spanning vector fields leaves
+this plane since
+\(\alpha([V_i,V_j])=-d\alpha(V_i,V_j)\ne0\).
+This is exactly the nonvanishing rotational curvature criterion
+for the planar generalized Radon transform. Theorem~1.1(i) of
+Bak, Oberlin and Seeger \cite{BakOberlinSeeger2002Radon}, with
+left and right degrees \(m=n=2\), gives the local
+\(L^{3/2}\to L^3\) estimate for a smooth compact incidence density.
+A finite cover of the compact patch therefore gives for each pair,
+with nonnegative functions and any fixed compact \(K\) inside it,
+\[
+ \int_K F_i(\pi_i(s))F_j(\pi_j(s))\,ds
+             \le C\|F_i\|_{3/2}\|F_j\|_{3/2}.
+\]
+Hölder with the three factors
+\((F_i^{3/2}F_j^{3/2})^{1/3}\) implies
+\[
+ \int_K \prod_{i=1}^3 F_i(\pi_i(s))\,ds
+                  \le C\prod_{i=1}^3\|F_i\|_{9/4}.             \tag{C2}
+\]
+
+Normalize the three discrete norms in (C1) to one.
+Put \(L=\lfloor\sqrt N\rfloor\), \(\delta=hL\asymp\sqrt h\),
+and \(P=8L\). On each index line use a fixed smooth partition
+of unity into overlapping blocks centered at \(bL\), supported
+in \(|j-bL|\le2L\); all derivatives in the scaled block coordinate
+are bounded. On the centered interval of \(P\) consecutive indices
+take the exact length-\(P\) Fourier coefficients \(c_{b,s}\)
+of the localized sequence, extended by zero within that interval:
+\[
+ c_{b,s}=\frac1P\sum_{j\ {\rm in\ interval}}
+ f_j\chi((j-bL)/L)e^{-2\pi i s(j-bL)/P},\qquad 0\le s<P.
+\]
+Discrete Parseval and bounded block overlap give
+\(\sum_{b,s}|c_{b,s}|^2\le CP^{-1}\sum_j|f_j|^2\le C\sqrt N\).
+Put \(d_{b,s}=N^{-1/4}|c_{b,s}|\), and similarly for the
+other two sequences; the three ordinary \(\ell^2\) norms are
+bounded.
+
+On a triple of blocks insert additional fixed smooth scaled
+cutoffs equal to one on the localized sequence supports and
+compactly supported inside their Fourier periods. Expand the
+localized sequences by the exact inverse discrete Fourier
+transforms. If \(s_0\) is the center of the physical action
+triple, the phase residual after subtraction of the constant
+and linear terms is
+\[
+ h^{-1}(\Phi(s)-\Phi(s_0)-d\Phi(s_0)(s-s_0)).
+\]
+Its scaled derivatives of every fixed order are uniformly bounded,
+since \(\delta^2/h=O(1)\); the same holds for the residual
+exponential times amplitude and cutoffs. Discrete summation by
+parts in the three index directions consequently bounds the
+normalized length-\(P^3\) kernel coefficient by
+\[
+ C_M\prod_{\ell=1}^3
+ \left(1+\operatorname{dist}_{\mathbb R/P\mathbb Z}
+       (s_\ell,-P\,\partial_\ell\Phi(s_0)/(2\pi))\right)^{-M}.
+ \tag{C3}
+\]
+Indeed each difference of the residual amplitude costs \(C/L\);
+the linear phase denominator has modulus bounded below by a
+constant times circular distance divided by \(P\).
+Use the trivial bound at circular distance below one.
+Compact support eliminates the boundary terms even when the
+central frequency is not an integer. Mixed difference bounds
+permit successively applying these estimates in all three
+directions. Since \(h^3P^3=O(N^{-3/2})\) and each coefficient
+\(c\) has been normalized by \(N^{1/4}\), it remains to bound
+the triple-block sum of weighted \(d\)-products in (C3), with
+overall prefactor \(CN^{-3/4}\).
+
+For each leg form on its action and dual-angle plane the
+nonnegative function
+\[
+ F_i(X,\theta)=\sum_{b,s}d_{b,s}\,
+ {\bf1}_{|X-x_b|\le C_0\delta}
+ \left(1+\delta^{-1}\operatorname{dist}_{2\pi}
+                 (\theta,-2\pi s/P)\right)^{-M}.
+\]
+Take \(C_0\) fixed sufficiently large and \(M>2\).
+The angle is circular, respecting the exact lattice aliasing;
+finitely many angle lifts suffice on the bounded range of
+the phase gradients. Bounded overlap in action and Young's
+discrete convolution inequality with the summable circular
+frequency sequence \((1+|s|)^{-M}\) yield
+\[
+ \|F_i\|_{9/4}
+     \le C\delta^{8/9}\|d\|_{\ell^{9/4}}
+     \le C\delta^{8/9}\|d\|_{\ell^2}.
+\]
+Here each action/angle cell has measure \(O(\delta^2)\);
+frequency cell width \(2\pi/P\asymp\delta\).
+In the central action cube of side \(\delta\) about each block
+triple, the phase gradients differ from their center values by
+\(O(\delta)\), by the fixed Lipschitz bound. The weights in
+(C3) are thus comparable to the corresponding summands in the
+three \(F_i\)'s throughout that cube. The central cubes
+have disjoint interiors; those meeting the amplitude support
+lie within a fixed enlarged compact contact region for small h.
+The entire remaining triple-block sum is at most
+\[
+ C\delta^{-3}\int_K\prod_i F_i(\pi_i(s))\,ds
+       \le C\delta^{-3}\delta^{8/3}
+       =C\delta^{-1/3}=O(N^{1/6})
+\]
+by (C2). Multiplying by \(N^{-3/4}\) proves (C1).
+
+\paragraph{Excision of contact-degenerate surfaces.}
+A useful conditional extension concerns bounded sequences
+\(|f_i|,|g_j|,|k_l|\le1\). Assume now the phase is real analytic
+on a neighborhood of the compact amplitude support,
+the three mixed derivatives are nonzero there, and the
+analytic contact coefficient is not identically zero
+on any connected open patch. Suppose its zero set contains
+no open two-dimensional analytic integral surface of
+\(\ker\alpha\). Then the normalized sum in (C1) is
+\(o(h^{1/2})\), uniformly in the bounded sequences.
+This additional geometric hypothesis is not an implication
+of the generic contact criterion alone.
+
+The preceding block coefficient analysis applies even on
+degenerate contact patches, with no use of a Radon estimate
+there. In the bounded sequence case it gives additionally, for
+any action interval \(I\) of length \(r\),
+\[
+ \sum_{b:x_b\in I}\sum_s d_{b,s}^2\le C(r+\delta);
+ \tag{C4}
+\]
+each block has mass \(O(\delta)\) by Parseval, and there
+are \(O(1+r/\delta)\) blocks. Convolve each frequency row with
+the summable decay sequence in (C3), obtaining nonnegative
+arrays \(D_i\); ordinary \(\ell^2\) bounds and (C4) persist.
+Choose the nearest dual-angle cell for each source block center.
+After this convolution the bound for any selected set of
+block cubes is \(C\delta^{3/2}\) times the sum of three
+associated \(D_i\)-products. Fixed additional smooth amplitude
+cutoffs, bounded by one, incur no derivative-dependent factor
+in the limiting estimates for any prescribed finite list,
+because every positive-order cutoff derivative is multiplied
+by the corresponding power of \(\delta\) in the rescaled
+kernel.
+
+Every pair \((\pi_i,\pi_j)\) is an immersion on the compact
+regular patch, since the two kernel lines are distinct.
+In fixed finitely many local image-coordinate neighborhoods its
+inverse is Lipschitz uniformly. Hence any two prescribed dual
+target cells have uniformly boundedly many primal block centers
+mapping into them. The single projection \(\pi_i\) is a
+submersion. On a physical ball of radius \(r\) it has at most
+\(C(1+r/\delta)\) block centers over a target cell, using local
+submersion coordinates \((\pi_i,t)\). Both counts follow by
+packing disjoint small balls in those coordinates.
+
+For a smooth cutoff supported in a ball of radius \(r\),
+Cauchy--Schwarz, with two of the arrays grouped together
+and the third separate, gives
+\[
+ \begin{split}
+ \sum_{\rm blocks}D_1D_2D_3
+ &\le\left(\sum_{\rm blocks}D_1^2D_2^2\right)^{1/2}
+       \left(\sum_{\rm blocks}D_3^2\right)^{1/2}\\
+ &\le C(r+\delta)\big[(1+r/\delta)(r+\delta)\big]^{1/2}
+       \le C(r+\delta)^2\delta^{-1/2},
+ \end{split}
+\]
+using (C4) and the pair and single projection counts.
+The phase subtotal is at most \(C\delta(r+\delta)^2\).
+Thus any compact set of zero two-dimensional Hausdorff
+measure costs arbitrarily little after normalization by
+\(\delta^{-1}\): cover it by finitely many open balls of
+arbitrarily small quadratic radius sum (compactness permits
+a finite subcover), and use a smooth subordinate partition
+of unity.
+
+For a compact smooth surface patch transverse to one of the
+projection kernels, say \(\ker d\pi_i\), take fixed
+tubular coordinates \((\pi_i,t)\), with \(t=0\) on the surface
+and bounded inverse derivative. In an \(\epsilon\)-tube
+the number of source block centers over one \(\pi_i\)-cell
+is \(O(1+\epsilon/\delta)\). Grouping the other two arrays
+and applying Cauchy--Schwarz as above, now using their
+global bounded \(\ell^2\) norms, gives a tube subtotal bounded
+by \(C\delta\sqrt{\epsilon+\delta}\).
+Its normalized limsup cost is \(C\sqrt\epsilon\).
+
+For the assumed real-analytic phase, the contact-zero set
+and the tangency loci of the analytic strata are locally
+subanalytic on the compact patch. Use the real-analytic
+subanalytic stratification on a compact neighborhood.
+The contact-zero set has dimension at most two; its
+two-dimensional strata have lower-dimensional frontiers.
+On such a stratum the simultaneous tangency of all three
+kernel lines is the analytic condition that their common
+two-plane equals the tangent plane of the stratum.
+The absence hypothesis precludes an open subset with that
+condition. Its locus consequently has dimension at most one
+on each connected analytic stratum. The union of its closure,
+lower strata and frontiers is a compact lower-dimensional
+subanalytic subset, of zero two-dimensional Hausdorff measure.
+Delete a small open neighborhood with the preceding ball-cover
+bound. The remaining compact portion of the contact-zero set
+lies on smooth surface patches each transverse to some
+projection kernel; cover by finitely many with strict local
+transversality margins and remove thin tubes with the
+second bound. Use a smooth finite partition subordinate
+to these neighborhoods and their complement; the complement
+is compact inside the nonzero-contact region and obeys (C1).
+Choosing the ball radius-square sum and then the tube
+thicknesses small before taking \(h\to0\) proves the uniform
+\(o(h^{1/2})\) assertion.
+
+This argument identifies the needed handling of contact exceptions.
+It has not assumed a global WKB description of the native
+kick-eigenbasis bare-cat matrix. In particular these discrete
+analytic estimates alone do not prove uniform cancellation
+of its full third diagonal-phase trace harmonic.
+
+
+\noindent\mbox{BGS-TRACE-1432}.
+\BgsSource{mathematics/fixed-map/native_generic_three_cycle_energy_contact_all_branch_certificate.md}{Proof and scope}.
+
+
+\section{Asymmetric dual resolution budgets and bounded-aspect strata}
+
+The two-shore uncertainty budget can be asymmetric: it is the sum of the two primary resolution exponents which must exceed one, and the sum of the transverse exponents which must lie below one. This allows one shore to have a narrower rather than wider transverse hole relative to its primary scale. There is also a genuinely distinct isotropic exclusion for two uniformly bounded-aspect histories.
+
+\begin{theorem}[Asymmetric separable nonlinear FIO uncertainty]
+\label{thm:native-asymmetric-separable-fup}
+Let $X_h,Y_h$ be bounded sets in the paired Euclidean coordinate planes, having uniform anisotropic line holes along the same primary coordinate on scales $[h^{\sigma_+},1]$ and $[h^{\sigma_-},1]$, with respective exponents $\alpha_+,\alpha_->0$. Thus every primary segment of length $l$ admits a point centered in a missing rectangle of fixed half-width fractions of $l,l^{\alpha_\pm}$. Neither exponent need be below one. Choose primary resolutions $A_\pm$ and transverse resolutions $B_\pm=\alpha_\pm A_\pm$, with primary cell exponents $\theta_\pm$, such that
+\[
+ \begin{gathered}
+ 0<A_\pm<\sigma_\pm,\quad A_++A_->1,\quad B_++B_-<1,\\
+ 0<\theta_\pm<A_\pm,\quad \theta_++A_-<1,\quad
+ \theta_-+A_+<1,\quad \theta_++\theta_-<1,\\
+ \tfrac32(\theta_++\theta_-)+\min(\theta_+,\theta_-)>\tfrac32 .
+ \end{gathered}
+\]
+For the fixed smooth separable phase FIO of Theorem~\ref{thm:separable-nonlinear-anisotropic-fup} there are uniform $C,\beta>0$ such that
+\[
+ \|\mathbf1_{X_h^+}\mathcal B_h\mathbf1_{Y_h^+}\|\le Ch^\beta
+\]
+for arbitrary fixed-multiple thickenings on the respective scales $h^{A_\pm},h^{B_\pm}$.
+\end{theorem}
+\begin{proof}
+Use the absolute Fourier amplitude decomposition into uniformly bounded one-dimensional phase operators as in Theorem~\ref{thm:separable-nonlinear-anisotropic-fup}. Smooth enlarged masks on their respective scales $h^{A_\pm},h^{B_\pm}$. Partition on the output side into primary cells $h^{\theta_+}$ and transverse strips $h^{B_+}$, and input side into primary cells $h^{\theta_-}$ and transverse strips $h^{B_-}$. The projection of either fixed transverse strip's masked support onto the primary axis is porous on scales $[C h^{A_\pm},1]$: the transverse hole width $\gtrsim l^{\alpha_\pm}$ dominates the strip size when $l\ge Ch^{A_\pm}$, and the primary hole absorbs its own thickening. This remains true for $\alpha_\pm>1$.
+
+On a primary cell pair subtract the separated phase terms about the cell centers. The bilinear leading coefficient $d$ is bounded away from zero, and the mixed Taylor remainder has size $O(h^{\theta_++\theta_-+\min(\theta_+,\theta_-)})$, by integrating the mixed derivative difference. The restricted Hilbert--Schmidt kernel error is therefore
+\[
+ O\!\left(h^{\frac32(\theta_++\theta_-)+\min(\theta_+,\theta_-)-3/2}\right)=o(1).
+\]
+Rescale the two primary cells separately; the bilinear Fourier parameter becomes $h'=h^{1-\theta_+-\theta_-}/|d|$. The available porosity exponents
+\[
+ q_\pm^*=\frac{A_\pm-\theta_\pm}{1-\theta_+-\theta_-}
+\]
+lie in $(0,1)$ by the crossed inequalities and have sum greater than one. Choose $q_\pm<q_\pm^*$ with $q_++q_->1$. The relaxed-scale one-dimensional porous FUP of Dyatlov, Jin and Nonnenmacher (\emph{Control of eigenfunctions on surfaces of variable curvature}, arXiv:1906.08923, Proposition 2.10) applies on scales $[(h')^{q_\pm},1]$ with overlap exponent $q_++q_--1>0$. Thus each tensor block is bounded by a uniform positive power, including the Taylor error and bounded transverse factor.
+
+For the Cotlar products of blocks, disjoint outer cells on the common shore give zero. Otherwise large primary input-index separation $D$ gives coordinate separation at least $cD h^{\theta_-}$; integration by parts in the output primary variable costs $h^{-A_+}$ per mask derivative. Mixed nondegeneracy and Schur integration, as in the symmetric proof, bound the kernel by $C_M h^{-2}(h^{1-\theta_--A_+}/D)^M$. Transverse separation analogously gives $C_M h^{-2}(h^{1-B_--B_+}/D)^M$. The opposite products exchange shores, giving primary gain $h^{1-\theta_+-A_-}$ and the same transverse gain. All exponents are positive. Choose high orders to absorb the initial prefactor and make far square-root sums arbitrarily small on the four-index lattice. Nearby products use the uniform small block norms. Cotlar--Stein finishes the estimate. The proof tolerates the fixed thickenings because the strip projection argument uses sufficiently large fixed scale multiples.
+\end{proof}
+
+\begin{lemma}[Upper relative rate gives stopped holes at arbitrary powers]
+\label{lem:native-arbitrary-upper-rate-stops}
+Use the stopped geometry of Theorem~\ref{thm:native-rate-separated-anisotropic-strata}, now designating a primary leg of product $b_n$ and other leg of product $a_n$, and replacing fast separation by $a_n\le C_*b_n^{r_*}$ through all eligible dates, for any fixed $r_*>0$. For any $\alpha>r_*$ its local coordinate set is uniformly anisotropically porous along the primary axis with exponents $1,\alpha$ on scales $[h^\sigma,1]$ for any fixed $\sigma>0$, when stopped at primary product $K h^{-\sigma}$ with the stated fixed extra horizon. This applies also for $\alpha>1$ and a slower primary leg.
+\end{lemma}
+\begin{proof}
+Use the same recentering and first-primary-threshold argument as the preceding geometric theorem. For a segment of primary length $l$, choose $n$ with $b_nc_fl\asymp\ell_0$. A transverse midpoint displacement $O(l^\alpha)$ rescales to $O(a_nl^\alpha)=O(l^{\alpha-r_*})$, fitting the macroscopic chart. The pulled-back transverse hole width is $\gtrsim l^{r_*}\ge l^\alpha$, and the primary width is $\gtrsim l$. The variable-stop issue is identical: at date $n$ points of the ellipse stay within bounded arclength of the recentering center, so backward contraction and H\"older distortion bound their own primary products by a fixed multiple of $h^{-\sigma}$; choose $K$ exceeding that multiple. They must survive through the macroscopic hole date if in the stratum, a contradiction. No step required $\alpha<1$ or $\sigma>1/2$.
+\end{proof}
+
+\begin{theorem}[Native unequal-primary-stop near-vector exclusion]
+\label{thm:native-asymmetric-nearvector-exclusion}
+Designate a common primary coordinate per coarse cell in the two signed directions, and fixed upper relative exponents $r_\pm>0$. Stop each direction when its own primary product reaches $K^\pm_{\rm big}h^{-\sigma_\pm}$. Call an index rate-bad if $a_n^\pm>(b_n^\pm)^{r_\pm}$ for some eligible date $n_0\le n$ up to this stop. Choose $\alpha_\pm>r_\pm$ satisfying the exponent budget of Theorem~\ref{thm:native-asymmetric-separable-fup}, and choose directional squeeze exponents $s_{i,\pm}\in(1/3,2/3)$ and small positive $\kappa,\mu$ with
+\[
+ \begin{gathered}
+ s_{1,\pm}-\kappa-\mu>\sigma_\pm,\quad
+ s_{2,\pm}-\kappa-\mu>r_\pm\sigma_\pm,\\
+ s_{1,\pm}-\kappa>A_\pm,\quad s_{2,\pm}-\kappa>B_\pm,\quad
+ 1-s_{i,\pm}-\kappa>\mu .
+ \end{gathered}
+\]
+Assume there is a common coarse power $q>0$ with
+\[
+\begin{gathered}
+ q<p_{i,\pm}-\kappa,\qquad qb>|2s_{i,\pm}-1|,\qquad
+ 3p_{i,\pm}-1-\kappa>0,\\
+ q(1+b)>\max(A_+,A_-,B_+,B_-),\qquad
+ p_{i,\pm}=\min(s_{i,\pm},1-s_{i,\pm}),
+\end{gathered}
+\]
+where $b>0$ is the native H\"older frame and log expansion exponent. Use the corresponding actual directional frames and let $B_\pm(v)$ be their rate-bad masses. Then on unit doubled vectors with the same defections $d,d_h$ as Theorem~\ref{thm:native-actual-local-dual-fup-rate-failure},
+\[
+    1\le C[B_+(v)+B_-(v)+(1+L)d_h^2+(1+L)^3d^2]+o(1),
+    \qquad L=O(\log(1/h)).
+\]
+\end{theorem}
+\begin{proof}
+We give the complete substitutions in the audited actual local reconstruction proof. The primary label is common between the two directions but need not be faster. Projection along the contracting leaves changes each product by $e^{O(h^{qb})}$ by H\"older distortion; hence the projected relative upper power condition holds with $r_\pm'$ for any $r_\pm<r_\pm'<\alpha_\pm$, for all sufficiently small $h$. By choosing physical primary stop thresholds larger than twice the upper multiplier times the projected thresholds, the projected stop precedes the physical one. Contraction preserves survival outside the smaller buffered hole through the projected stop and fixed extra horizon. The projected geometry is therefore that of Lemma~\ref{lem:native-arbitrary-upper-rate-stops}. The coordinate drift to the common expanding axes is $O(h^{q(1+b)})$, smaller than both directional thickness scales by the common coarse margins.
+
+Every rate-good physical center has primary expansion $\le Ch^{-\sigma_\pm}$ and other expansion $\le Ch^{-r_\pm\sigma_\pm}$ through its stop plus the fixed horizon (fixed early/late dates cost only constants). The stated squeeze margins ensure the two inflated rectangles shrink. Thus actual stopped packet escape yields the same directional coefficient bound $C[(1+L)d_h^2+(1+L)^3d^2]+O_M(h^M)$ for rate-good nonsurvivors. The common coarse partition and the two directional positive frames have unchanged uniform Bessel and reconstruction bounds, since the frame parameter constraints are explicit. Within the common chart each reconstructed good forward column has its position widths $O(h^{s_{1,+}-\kappa}),O(h^{s_{2,+}-\kappa})$, and backward Fourier column the corresponding negative widths, as proved by the local chart insertion and rescaled coarse AW estimates in Theorem~\ref{thm:native-actual-local-dual-fup-rate-failure}. The widths and the axis projection drift are strictly smaller than the corresponding $h^{A_\pm},h^{B_\pm}$ thickenings. The total two projected support complement estimates of that theorem therefore hold with these unequal scales and the current bad masses, by the exact rank-one coefficient Cauchy--Schwarz and per-cell reconstruction. The common local chart norm sum is still uniformly positive. Apply Theorem~\ref{thm:native-asymmetric-separable-fup} in its flat Fourier case to the two thickened domains, then square and sum the same local support inequality. No cell-count loss is introduced. This proves the assertion.
+\end{proof}
+
+For example if $r_+<1<r_-$ but $r_++r_-<2$, take fixed slightly larger $\alpha_\pm$ still of sum below 2 and both $A_\pm$ just above $1/2$. Thus one direction may be nearly balanced or mildly slower-primary. For opposing primary speeds with $r_\pm$ near one, choose $A_+=1/2+t,\ A_-=1/2-t+u$, where $t>(r_++r_--2)_+/[2(r_--r_+)]$ is small enough for the frame margins and then $u>0$ and the increases to $\alpha_\pm$ sufficiently small. These choices give the required sum inequalities. In particular the reciprocal-exponent case $r_-=1/r_+$ near one is admissible, with the threshold for $t$ of order $1-r_+$. The explicit frame constraints matter; this is not a generic opposing-fast assertion. The positive Abel detector reduction of Corollary~\ref{cor:native-rate-bad-positive-abel-reduction} follows identically for these unequal-rate detectors by the unitary spectral residual bound.
+
+\begin{theorem}[Uniformly bounded aspect ratios and isotropic collective exclusion]
+\label{thm:native-bounded-aspect-isotropic-fup}
+Fix $M_0\ge1$ and an integer $n_0$. In each direction use a primary stop at threshold $K h^{-\sigma}$ with $\sigma>1/2$ sufficiently close to one half. A center is aspect-good if $M_0^{-1}\le a_n/b_n\le M_0$ for every $n_0\le n$ through that stop, and satisfies the stopped geometric survival condition through the fixed additional horizon. Its chart coordinate set is uniformly Euclidean line-porous in all directions on scales $[h^\sigma,1]$. In the corresponding actual directional squeezed frames let $C_\pm(v)$ be the masses of aspect-failure indices (without requiring survival in their definition). For $d,d_h$ as in the preceding near-vector theorem,
+\[
+       1\le C[C_+(v)+C_-(v)+(1+L)d_h^2+(1+L)^3d^2]+o(1).
+\]
+\end{theorem}
+\begin{proof}
+\textit{All-line stopped holes.}
+For an arbitrary affine segment in a compact normal chart of sufficiently small length $l\ge h^\sigma$, either a fixed-fraction midpoint ball avoids the set or recenter at a selected aspect-good point in the ball. The affine two-coordinate recentering slopes are uniformly bounded above and below. Choose $n$ by the primary product first reaching a fixed short macroscopic length times $1/l$, with sufficiently large fixed multiplier accounting for the recentering and aspect bounds. The bounded overshoot and upper/lower ratio bounds make the rescaled segment length at least $4\ell_0$ and at most a fixed multiple thereof in every direction. Its midpoint displacement is $O(\gamma_0\ell_0)$. The short central segment of length $\ell_0$ thus fits the fixed chart for small fixed $\gamma_0$, and Theorem~\ref{thm:native-product-trap-line-exclusion} gives a macroscopic ball hole in that direction. Both pulled-back ellipse semiaxes are comparable to $l$, so inscribe a fixed-fraction Euclidean ball. Every nearby point's own primary product at $n$ is bounded by $C h^{-\sigma}$ by the same backward contraction and H\"older distortion argument; choose $K>C$ so that its own stop exceeds $n$. As it enters the hole by the fixed extra horizon, the hole misses the entire stopped set. Choosing uniformly small $l$ also ensures $n\ge n_0$, and larger $l$ use a short central subsegment. Chart edges are handled by the fixed enlarged charts as before. The same proof works in stable inverse time. Line porosity gives ball porosity by a central segment in each test ball.
+
+\medskip
+\noindent\textit{Finite-scale isotropic FUP.}
+For two bounded sets having respectively uniform ball and line porosity on scales $[h^\sigma,1]$, thicken at any fixed multiple of $h^A$ with $1/2<A<\sigma$. Choose $1/2<\widetilde A<A$; the thickened sets keep fixed fractions of their porosity on scales $[h^{\widetilde A},1]$ since their holes dominate the thickening. Dilate both coordinate planes by $h^{-(1-\widetilde A)}$ to obtain the flat Fourier parameter $H=h^{2\widetilde A-1}$, with porosity now from $H$ to 1, and larger upper scales. Their supports may grow, so use the following elementary removal of the box restriction in Cohen's primary theorem~\cite{Cohen2025HigherFUP}, Theorem 1.1; see his explicit almost-orthogonality remark after the theorem.
+
+Smooth the rescaled indicators at a sufficiently small fixed fraction of $H$, preserving their porosity on $[H,1]$ with decreased constant. The derivative costs are $O_k(H^{-k})$. Partition both shores into smooth overlapping fixed-size unit cells, obtaining blocks $T_{jl}$. After translating the cells, inserting unitary modulations and converting the frequency variable to ordinary frequency $y/H$, each block has the bounded-box porosity conditions of Cohen's theorem: physical ball porosity scales $[H,1]$, ordinary frequency line porosity scales $[1,H^{-1}]$. Fixed Fourier normalization and endpoint factors are absorbed by using cells of fixed smaller size and taking central subsegments of comparable length. Restriction to a cell cannot worsen porosity. Hence each block norm is $O(H^{\beta_0})$. For $T_{jl}^*T_{j'l'}$ output cell disjointness gives zero, otherwise a far input separation $D$ yields kernel norm at most $C_M H^{-2}D^{-M}$ by integrating the linear phase against the output multiplier, whose derivatives cost $H^{-1}$. Schur on the unit support gives the same bound; the other product is symmetric. Split index pairs at distance $H^{-\delta}$ with $0<\delta<\beta_0/8$. Near square-root norm sums are $O(H^{\beta_0-4\delta})$ by the four-index count, and far ones are $O_M(H^{-1+\delta(M/2-4)})$ by the preceding decay. Choose $M$ large and apply Cotlar--Stein. Undo the unitary dilation to obtain a bound $O(h^\beta)$, $\beta>0$, for the original finite-scale thickened Fourier restriction, uniformly over the support sizes.
+
+\medskip
+\noindent\textit{Actual doubled vectors.}
+Choose both initial directional squeeze exponents $a>\sigma$ sufficiently close to $1/2$, with strict margins $a-\kappa-\mu>\sigma$, $1-a-\kappa>\mu$, $a-\kappa>A$. Choose a common coarse power $q<1-a-\kappa$ near $1/2$ with $q(1+b)>A$, $qb>|2a-1|$, and $3(1-a)-1-\kappa>0$. This meets the frame/local chart inequalities. Project each center along its contracting leaf to the common axis as in Theorem~\ref{thm:native-actual-local-dual-fup-rate-failure}, preserving the aspect condition with bound $2M_0$ by the summable log distortion. Use the same primary stop leg and the strict physical/geometric threshold margin, so projected survival outside the smaller hole extends through its geometric stop plus the macroscopic horizon. Both projected domains now have isotropic all-line porosity by the geometric argument. For each original aspect-good center, both expansion products are $\le Ch^{-\sigma}$ through its physical stop plus the fixed extra horizon, so true squeezed localization gives the same arbitrary-power packet leakage at any buffered hole entry, and the same aggregate stopped escape estimate. The common frame and coarse-filter reconstruction, local profile localization and axis drift proof of Theorem~\ref{thm:native-actual-local-dual-fup-rate-failure} apply unchanged, with both position and momentum support thicknesses $O(h^A)$ and the two aspect-failure coefficient masses. The uniform positive summed chart norm and the isotropic Fourier estimate just proved, applied to the two projected domains (one may use either as the ball-porous shore), give the asserted inequality after the usual support-complement inequality squared and summed.
+
+The same positive Planck Abel reduction holds with these aspect-failure detectors by homogeneity and the exact residual spectral estimate. This theorem treats uniformly bounded aspect ratios over the entire relevant finite intervals. Merely equal Lyapunov exponents or sublinear but unbounded logarithmic aspect fluctuations do not imply this condition.
+\end{proof}
+
+\section{Variable reference product-aspect uncertainty at subpower scales}
+
+A further mechanism avoids any fixed exponent gap. The relevant condition is divergence of the product of the two reference aspects, even if both individual ratios are subpowers and one tends to zero. The partial Fourier estimate below is quantitative in this product, with no inverse-power $h$ loss.
+
+Fix $R_+(h),R_-(h)>0$ with $|\log R_\pm(h)|=o(\log(1/h))$ and $\mathcal R=R_+R_-\to\infty$. Designate one paired primary coordinate, let $b_n$ be its expanding product and $a_n$ the other product in the respective direction. Its reference date is $n_*=\min\{n:b_n\ge h^{-1/2}\}$, and the directional aspect-good condition is $b_{n_*}/a_{n_*}\ge R_\nu$, $\nu=+,-$. A fixed constant lower-threshold factor is immaterial. Put
+\[
+ l_*=\sqrt h\,\mathcal R^{-\gamma},\qquad
+ w_\nu=\sqrt h\, R_\nu\mathcal R^{-D_*\gamma}
+\]
+with sufficiently large fixed $D_*>1$ depending only on the multiplier bounds, and sufficiently small fixed $\gamma>0$ with $1-2D_*\gamma>0$. Use the geometric stop first reaching primary product $K h^{-1/2}\mathcal R^\gamma$ and require survival outside the fixed physical hole through that stop plus $J_0$.
+
+\begin{lemma}[Actual projected-strip holes at variable aspects]
+\label{lem:native-variable-aspect-strip-porosity}
+The aspect-good stopped set in either directional product normal chart has the following uniform property. For every fixed-multiple transverse strip of width $w_\nu$, its primary-coordinate projection is porous on scales $[C_l l_*,1]$ with fixed constants. This also holds after any fixed-multiple thickening at scales $l_*,w_\nu$. No relative rate condition before or after the single reference date is assumed.
+\end{lemma}
+\begin{proof}
+Fix a primary-axis segment of length $l\ge l_*$, taking a short central subsegment for large $l$ or to retain the removed subinterval inside it. If a midpoint rectangle of primary halfwidth $\gamma_0l$ and transverse halfwidth $C_3w_\nu$ misses the set, use that rectangle; choose $C_3$ enough to cover the strip and thickening. Otherwise recenter at a set point in the rectangle, by the exact affine chart changes. Choose $n$ first with $b_n c_fl\ge4\ell_0$, with $c_f$ the bounded primary recenter slope and $\ell_0$ the short macroscopic hole length. This is no later than the analogous $n(l_*)$ for the same point. By bounded overshoot,
+\[
+ b_{n(l_*)}\asymp h^{-1/2}\mathcal R^\gamma,\quad
+ |n(l_*)-n_*|\le C_4+\gamma\log\mathcal R/\log\Lambda_{\min}.
+\]
+One-step aspect changes are bounded above and below by fixed ratios of the multiplier bounds. The reference test consequently gives
+\[
+ a_{n(l_*)}^{-1}\ge c\sqrt h R_\nu\mathcal R^{-(1+C_5)\gamma}.
+\]
+Choose $D_*>1+C_5$. Then $a_{n(l_*)}^{-1}/w_\nu\to\infty$, and, critically, the monotonicity of the transverse product gives the same lower bound for the earlier date $n$ of \emph{every larger segment length}, regardless of its earlier aspect. The rescaled central segment of length $\ell_0$ thus has transverse midpoint displacement $O(a_nw_\nu)=o(1)$ and bounded small primary midpoint displacement. It lies in the common macroscopic chart by the usual choice of constants. Pulling the uniform line hole back gives primary halfwidth $\gtrsim l$ and transverse halfwidth $\gtrsim a_n^{-1}\gg w_\nu$, sufficient to cover the strip and its thickening. Trimming the primary hole by $O(l_*)$ still leaves a fixed-fraction subinterval for $l\ge C_l l_*$.
+
+Every nearby pulled-back point is within fixed local leaf arclength of the recentering center at date $n$; bounded backward log distortion gives its own primary product $\le C h^{-1/2}\mathcal R^\gamma$. Choose $K>C$, so its own stop exceeds $n$. Entry into the hole by $n+J_0$ excludes it from the stopped set. Thus the hole avoids the entire variable-stop domain. The fixed enlarged charts handle boundary margins as before. This proves the claim uniformly.
+\end{proof}
+
+\begin{theorem}[Subpower product-aspect flat Fourier uncertainty]
+\label{thm:native-variable-product-aspect-fup}
+For bounded sets $X_h,Y_h$ in paired coordinate planes having the projected-strip property of Lemma~\ref{lem:native-variable-aspect-strip-porosity} at widths $w_+,w_-$ respectively, including fixed-multiple thickenings at $l_*,w_\pm$, there are uniform $C,\beta>0$ with
+\[
+     \|\mathbf1_{X_h^+}\mathcal F_h\mathbf1_{Y_h^+}\|
+                        \le C\mathcal R^{-\beta}.
+\]
+\end{theorem}
+\begin{proof}
+Smooth the thickened indicators at their respective $l_*,w_\pm$ scales and partition only the transverse variables into smooth strips of respective widths $O(w_+),O(w_-)$, as above. Put $T_{jk}=m^X_j\mathcal F_hm^Y_k$ for the strip masks. The block norm is bounded by the one-dimensional primary Fourier restriction between the two projected porous sets (times the unitary transverse factor). Dilate both primary coordinates by $s=c h/l_*$, with sufficiently small fixed $c>0$, obtaining effective parameter $H=h/s^2=c^{-2}\mathcal R^{-2\gamma}$. The scaled set porosity lower endpoint $C_l l_*/s$ is at most $H$ by choosing $c$ small, and the upper scales cover 1. Thus the uniformly unbounded one-dimensional porous FUP (Dyatlov--Jin--Nonnenmacher, arXiv:1906.08923, Proposition 2.9) gives block norm $O(H^\beta)=O(\mathcal R^{-\beta_0})$ with fixed positive exponent.
+
+To avoid a spurious inverse power of $h$ in Cotlar, consider $T_{jk}^*T_{j'k'}$. Disjoint output slow strips give zero. For overlapping strips the intermediate multiplier $b(x)=\overline{m^X_j}(x)m^X_{j'}(x)$ is supported in a slow interval of width $O(w_+)$ and satisfies slow derivatives $O_m(w_+^{-m})$ uniformly over the entire primary coordinate. Bound the exterior input masks by contractions supported in their respective slow strips. Then pass to the partial primary Fourier transform; these slow strip projections commute with that transform, so $\mathcal F_h^*b\mathcal F_h$ acts fibrewise as a one-dimensional slow Fourier multiplier with kernel bounded uniformly in primary frequency by
+\[
+          C_M(w_+/h)(1+w_+|y_2-y'_2|/h)^{-M}.
+\]
+This follows by ordinary 1D Fourier integration by parts in the slow multiplier. For slow strips separated by $D$ indices beyond the fixed overlap count, Schur over the width $O(w_-)$ gives product norm at most
+\[
+             C_M S(1+cDS)^{-M},
+       \qquad S=w_+w_-/h=\mathcal R^{1-2D_*\gamma}\longrightarrow\infty .
+\]
+There is no $h^{-2}$ prefactor. The opposite products $T_{jk}T_{j'k'}^*$ exchange the shores with the same $S$. The far square-root sums are arbitrarily small powers of $S$ by choosing $M$ large, since the common-shore index difference has bounded multiplicity and only one transverse separation remains to sum. Nearby products have bounded count and square-root norm $O(\mathcal R^{-\beta_0})$. Cotlar--Stein proves the bound for arbitrarily slow divergence of $\mathcal R$. Smooth masks dominate the indicated thickened sets, giving the stated restriction.
+\end{proof}
+
+\begin{theorem}[Actual sublinear product-aspect near-vector exclusion]
+\label{thm:native-variable-product-aspect-nearvector-exclusion}
+In the actual doubled near-vector setting, choose a common primary coordinate in both signed directions of each coarse cell and thresholds $R_\pm(h)$ as above. They may vary by cell provided $\inf_C\mathcal R_C\to\infty$ and $\sup_C|\log R_\pm|=o(\log(1/h))$. Take both legs' initial directional squeeze exponents equal to a fixed $a>1/2$ close to one half and use the common coarse frame, with strict margins $a-\kappa-\mu>1/2$, $1-a-\kappa>\mu$, $q(1+b)>1/2$, $qb>|2a-1|$, $q<1-a-\kappa$, $3(1-a)-1-\kappa>0$. The actual primary stops first reach $K_{\rm big}h^{-1/2}\mathcal R_C^\gamma$. Let $D_\pm(v)$ be the directional frame coefficient masses of indices failing the aspect-good test at the reference date $n_*$. Then
+\[
+  1\le C[D_+(v)+D_-(v)+(1+L)d_h^2+(1+L)^3d^2]+o(1)
+\]
+uniformly in unit doubled vectors and such cell assignments and rate thresholds, for $L=O(\log(1/h))$.
+\end{theorem}
+\begin{proof}
+We verify the substitutions in the exact local dual reconstruction theorem. For any aspect-good physical center the primary expansion through its stop plus the fixed extra horizon is $\le C h^{-1/2}\mathcal R_C^\gamma=h^{-1/2-o(1)}$. By the same reference-date comparison and per-step ratio bound as in Lemma~\ref{lem:native-variable-aspect-strip-porosity}, the other product is $\le C h^{-1/2}R_\nu^{-1}\mathcal R_C^{(1+C_5)\gamma}=h^{-1/2-o(1)}$ there, and both products increase with time. The fixed squeeze margins therefore imply true localized propagation through all such dates. Consequently aspect-good centers failing buffered physical survival through their stop plus horizon have the same total exact escaping-frame coefficient estimate $C[(1+L)d_h^2+(1+L)^3d^2]+O_M(h^M)$. The remaining aspect-good survivors form the good frame subfamilies.
+
+Project forward centers along their local stable leaves to the common unstable axes and inverse centers along unstable leaves to the common stable axes. The chart coordinate drift is $O(h^{q(1+b)})=o(l_*),o(w_\nu)$ uniformly, by the strict polynomial exponent margin and subpower aspect assumption. Moving contraction and H\"older summation change each log expansion product by $O(h^{qb})$ uniformly at all dates. Hence the projected reference primary threshold date differs by at most one from the original (bounded lower expansion and multiplicative distortion tending to one), and its aspect ratio there is at least $cR_\nu$ with a fixed $c>0$. The strip lemma allows this constant-factor reduction. At projected geometric stop the original primary product is still less than $2\Lambda_{\max}K_{\rm geo}h^{-1/2}\mathcal R_C^\gamma$; choose $K_{\rm big}$ larger, so actual survival implies projected survival outside the smaller buffered hole through its own stop plus $J_0$. This supplies the two projected sets of Lemma~\ref{lem:native-variable-aspect-strip-porosity}, with the same scales up to fixed constants.
+
+Use the common coarse AW reconstruction, frame Bessel sums and fixed chart local profile estimates of Theorem~\ref{thm:native-actual-local-dual-fup-rate-failure} with these good index sets. The initial inflated widths in the expanding chart coordinates are $h^{a-\kappa}$, smaller than both directional scales $l_*,w_\nu=h^{1/2+o(1)}$ by a fixed polynomial margin. The local coarse AW profile and projection estimates thus imply arbitrary-order column complements outside the indicated position and momentum thickenings: the fixed-power rescaled packet cutoff already lies in these neighborhoods, so no symbol estimate with derivatives at a vanishing exponent margin is needed. The summed bad-coefficient reconstruction bounds are identical, with $D_\pm(v)$ replacing the rate-bad masses; the uniform lower summed common chart norm is unchanged. Apply Theorem~\ref{thm:native-variable-product-aspect-fup} to each pair of local domains. Its norm tends uniformly to zero because the minimum cell product tends to infinity. Square and sum the two support-complement inequalities, yielding the theorem without a cell-count loss.
+\end{proof}
+
+The same positive Planck Abel reduction follows with the present reference-aspect failure suboperators by the exact spectral calculation of Corollary~\ref{cor:native-rate-bad-positive-abel-reduction}. In particular this method admits arbitrarily slowly diverging sublinear product aspect, and some opposing individual directions if their chosen product still diverges. It does not handle the opposing-cancellation case where individual aspect ratios have large reciprocal magnitudes but their product remains bounded, or general bounded reference product with prior unbounded excursions. The primary and thresholds are common choices per coarse cell, not chosen separately for each packet pair to force its good condition. The complement and full canonical unmarked statistic remain open.
+
+\noindent\mbox{BGS-TRACE-1433}.
+\BgsSource{mathematics/fixed-map/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion.md}{Proof and scope}.
+
+
+\subsection{Rate balance of the actual all-unitary coherent kernels}
+\label{subsec:native-all-unitary-squeezed-rate-balance}
+
+The linearly rate-separated FUP excludes a genuine sector of general hard-aperture near-vectors. For the special doubled vectors of unitary matrices, however, this sector has quantitatively small frame mass, by the exact marginal constraints. We also obtain a subpower upper budget on the aspect ratios over the full actual squeezed stops.
+
+Use the preceding actual variable squeezed frames in either signed direction. Take the coarse product cells to be products of the fixed-type one-body coarse cells, with bounded overlap also on their enlargements. Each leg in a product cell uses one of two prescribed squeeze exponents and the tangent chart of its corresponding one-body cell. For a fixed squeeze type the one-body version of the positive coarse frame upper bound gives
+\[
+ \left\|N^{-1}\sum_{(I,x)\ \text{in that one-body frame}}
+       |p_{I,x}\rangle\langle p_{I,x}|\right\|\le C.
+\]
+This is exactly the earlier Gaussian packet-tail and positive anti-Wick upper proof in dimension two, using the full Weyl mesh tight frame in each cell; it holds for subfamilies and the union of the two squeeze types, with a fixed constant.
+
+For a physical unitary \(V\), put \(v_V=N^{-1/2}\operatorname{vec}(V)\) in Euclidean Hilbert--Schmidt convention. Then with the consistent second-shore conjugate packet,
+\[
+       |\langle v_V,p_{I,x}\otimes\overline{p_{J,y}}\rangle|^2
+                    =N^{-1}|\langle p_{I,x},V p_{J,y}\rangle|^2.
+\]
+The product frame weight is \(N^{-2}\). Fix a first-leg cell, mesh center and squeeze type; the admitted second-leg packets for the actual product-cell assignments form a subfamily of the union of the two one-body squeeze frames. Hence their total weighted coefficient mass is at most
+\[
+ N^{-3}\sum_{(J,y,\mathrm{type})}|\langle V^*p_{I,x},p_{J,y}\rangle|^2
+                        \le C N^{-2}
+\]
+by unitarity and the one-body Bessel bound. The other shore is identical. Every physical mesh center belongs to only a bounded number of enlarged cells and the two types. Thus each marginal on mesh centers is dominated by a fixed multiple of the uniform mesh, for every unitary \(V\) and every assignment of the designated legs. Total product-frame mass is bounded above and below by the previous frame theorem.
+
+\begin{theorem}[All-clock linear rate balance]
+\label{thm:native-all-unitary-linear-rate-balance}
+For a fixed strict positive separation rate \(c\), the frame mass of same-fast directional rate-good indices through their stopped intervals in the earlier fixed-rate FUP theorem is \(O(N^{-\gamma})\) for some fixed \(\gamma>0\), uniformly over all unitary \(V\) and all coarse-cell assignments. In particular the same holds at every actual clock \(V=U_N^m\).
+\end{theorem}
+\begin{proof}
+Choose a fixed small \(a>0\) so \(n=\lfloor a\log N\rfloor\) is below every primary stop and above the fixed minimum date for large \(N\). Rate-good entails \(\log b_n-\log a_n\ge cn\). Both one-body log expansion sums in a given signed direction have the same physical area Lyapunov average \(n\chi\); use the established Gibbs large deviation for the Hölder log multiplier (a fixed bounded endpoint normalization coboundary does not affect it). Each probability of deviation by at least \(cn/3\) from its common mean is at most \(Ce^{-c_1n}\). The mesh version follows by equal-area nearest-cell coupling: with Hölder exponent \(b>0\) and uniform derivative rate \(\Lambda\), choose also \(a\log\Lambda<1/2\); the difference of the sums under the coupling is then \(O(nN^{-b/2})\). Apply the continuum large deviation at half the threshold. If both sums lie within \(cn/3\) of their mean, neither possible choice of fast leg has the required difference. Thus the rate-good frame indices belong to a union of two marginal exceptional sets, bounded by the exact marginal domination above. Restricting further to surviving indices only decreases the mass.
+\end{proof}
+
+\begin{theorem}[Moderate aspect budget through the full stops]
+\label{thm:native-all-unitary-moderate-aspect}
+Fix \(p>0\). For the actual squeezed primary stops with exponents \(\sigma_\pm<2/3\), or the subpower-modified stops subsequently used, there is a constant \(C_p\) such that outside total frame mass \(O_p((\log N)^{-p})\) every signed product center satisfies, for its full actual stop interval,
+\[
+ \exp[-C_p\sqrt{\log N\log\log(3N)}]
+      \ \le\ a_n^\pm/b_n^\pm\ \le\
+ \exp[C_p\sqrt{\log N\log\log(3N)}].
+\]
+The bound is uniform for every unitary \(V\) and all admitted frame assignments. Fixed additional endpoint horizons are allowed.
+\end{theorem}
+\begin{proof}
+The chart multipliers satisfy \(5<\lambda_x<7\), with uniform frame changes. Therefore the signed primary stop with exponent \(\sigma\), plus the fixed horizon, is at most \(L\le(\sigma/\log5)\log N+O(1)\), and physical Lipschitz constants through that interval are at most \(C7^L\). Since \((2/3)\log7/\log5<1\), the mesh-area log-multiplier sum error is uniformly \(o(1)\) through the entire interval. For a subpower-modified threshold, use the same bound with any fixed slightly increased \(\sigma<2/3\) for all sufficiently large \(N\). Take a common \(L=O(\log N)\) for both directions.
+
+For the fixed centered Hölder log multiplier \(f\), the usual bounded-distortion Gibbs Bowen-ball summation for the tilted potential and analytic pressure give uniformly for \(|t|\le t_0\)
+\[
+ \int e^{t S_nf}\,d\mathrm{area}
+ \le C\exp(n[P(\psi+t f)-P(\psi)])
+ \le C\exp(C_1nt^2).
+\]
+Use the respective signed observable; centering makes the pressure derivative zero. The first bound is the same Gibbs partition-sum estimate used in the Lyapunov large-deviation proof, with constants uniform on a fixed compact tilt interval. Chernoff with both signs and \(t\) of size \(\min(t_0/2,u/(2C_1n))\) yields
+\(\Pr(|S_nf|>u)\le C\exp[-c\min(u^2/n,u)]\).
+Take \(u=C_p'\sqrt{L\log(2+L)}\), sum over \(1\le n\le L\), and choose \(C_p'\) sufficiently large. The probability is \(O_p(L^{-p})\). The mesh coupling error \(o(1)\) preserves the estimate at a fixed increased threshold. Apply the bounded frame marginal domination for the two legs and two signed directions, and subtract their log expansions, obtaining the stated ratio bounds.
+\end{proof}
+
+These statements explain why fixed positive linear rate separation has negligible mass on actual vectorized unitary powers, despite being useful for general near-vectors of hard compressions. The fixed-translation source-area Lyapunov contrast concerns a different law with a translated second marginal, and hence does not conflict with this result. The moderate bound supplies an actual subpower aspect budget, not a fixed aspect bound or a lower bound on the fluctuations. It does not settle the reference product-aspect cancellation sector or the scalar diagonal return, and neither statement bounds the full positive Planck Abel mass.
+
+\noindent\mbox{BGS-TRACE-1434}.
+\BgsSource{mathematics/fixed-map/native_all_unitary_squeezed_coherent_rate_balance.md}{Proof and scope}.

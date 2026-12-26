@@ -1,0 +1,13 @@
+# Independent analytic review: Generic three-cycle energy contact and all-branch certificate
+
+**Claim:** BGS-TRACE-1432.
+
+Independent reciprocal PASS of contact coefficient and exact inverse-energy branch derivatives, finite-field factor intersection and Moore independence, residual direct tensor multiplication determinants, generic specialization lift, and complete default/optimized replay with fail-closed expected receipt. Classical scope only. Independent PASS of portable contact-patch lattice wavepacket/DFT estimate and primary planar rotational-curvature Radon L^{3/2} to L³ bound (Bak--Oberlin--Seeger Theorem 1.1); analytic tangency-locus scope explicit.
+
+The actual three-cycle joint-energy branch system has a generically nonintegrable contact plane field. Exact characteristic-pair specialization at energies 7,11,13 over F1009 certifies all 280 degree groups (13 residual direct tensors of dimension at most 196) by relative Moore ranks and tensor multiplication determinants. The classical branch contact-zero set is proper. A portable discrete cyclic trilinear estimate on compact contact patches yields O(N^{-7/12}) normalized gain for arbitrary one-variable L² masks; conditional bad-contact excision requires no tangent two-dimensional analytic surface. No actual regular action-lattice WKB kernel or full native trace3 is yet established.
+
+Analytic internal proof checks, not external refereeing, not a proof of BGS.
+
+Exact default replay: python -B computations/verification/replay_native_three_cycle_energy_contact.py. Full output and all factor/hash, Moore and direct-group data are pinned in expected_stdout.txt and expected.json; internal explicit require verifies the entire receipt under optimization. Independent optimized replay is recorded before integration. The semiclassical trace3 problem remains open.
+
+Replay the certificate with `python -B computations/verification/replay_native_three_cycle_energy_contact.py` or `python -B -OO computations/verification/replay_native_three_cycle_energy_contact.py`, with no positional arguments. The ordinary and root optimized receipts are byte-identical to `expected_stdout.txt`; `expected.json` records the same complete factor hashes, Moore cases and direct residual groups. The verifier itself fail-closes on the entire pinned receipt, so the complete workspace replay checks the exact computation; the accompanying lightweight test verifies receipt integrity and the explicit guard without duplicating this heavy computation. The analytic passage to generic contact geometry is a separate independently reviewed proof, not a proof of a quantum trace law.
