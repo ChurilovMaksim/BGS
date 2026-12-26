@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1600 registered claims: 1519 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1604 registered claims: 1523 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1490 claims)
+### TRACE family (1494 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2726,5 +2726,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1556` | **PROVED** | Deterministic coupling-angle criterion for the positive microscopic pin |
 | `BGS-TRACE-1557` | **PROVED** | Static exterior obstruction with flat eigenvectors and polynomial-clock mixing |
 | `BGS-TRACE-1558` | **PROVED** | Native marked clock sparsity and exact hard-void Pell harmonic jumps |
+| `BGS-TRACE-1559` | **PROVED** | Exact native same-endpoint two-color winding panel and high-frame criterion |
+| `BGS-TRACE-1560` | **PROVED** | Native unconditional logarithmic improvement of the joint-return budget |
+| `BGS-TRACE-1561` | **PROVED** | Sharp logarithmic-clock nonnative comparator with all finite physical directional moments |
+| `BGS-TRACE-1562` | **PROVED** | Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

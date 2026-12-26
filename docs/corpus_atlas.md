@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1870 maintained proof notes; 10 topic views; 1600 core claim IDs.**
+**1873 maintained proof notes; 10 topic views; 1604 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1519 |
+| proved | 1523 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1668 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1671 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -621,6 +621,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coherent exclusion of prescribed native displacement tracks and low torsion](../mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md) | `BGS-TRACE-1426` (proved) |
 | [Logarithmic hard-core deletion of the inverse determinant while preserving native self-inverse numerator](../mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | `BGS-TRACE-1236` (proved) |
 | [Inverse-logarithmic native Weyl escape and Hamiltonian commutant coercivity](../mathematics/fixed-map/native_logarithmic_hamiltonian_commutant_gap.md) | `BGS-TRACE-1108` (proved) |
+| [Native logarithmic joint-return budget and a sharp nonnative logical obstruction](../mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | `BGS-TRACE-1560` (proved); `BGS-TRACE-1561` (proved) |
 | [Complete once-counted cancellation of growing long oriented segment rewirings](../mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md) | `BGS-TRACE-1353` (proved) |
 | [Deterministic low-support deletion and near-terminal Schur reveal localization](../mathematics/fixed-map/native_low_support_deterministic_deletion_near_terminal_Schur_localization.md) | `BGS-TRACE-1378` (proved) |
 | [Native low-total tensor aperture has logarithmically long non-invariant survival](../mathematics/fixed-map/native_low_total_tensor_logarithmic_singular_obstruction.md) | `BGS-TRACE-1259` (proved) |
@@ -780,6 +781,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native triangular W6 ratio: unrestricted double and higher unequal multiplicities; only short single-imbalance budget](../mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md) | `BGS-TRACE-1217` (proved) |
 | [Linear near-rotation neighborhoods in the true no-common dictionaries](../mathematics/fixed-map/native_true_no_common_near_rotation.md) | `BGS-TRACE-1041` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |
+| [Exact same-endpoint two-color winding panels and the high-tensor bridge frame potential](../mathematics/fixed-map/native_two_color_winding_panel_high_frame.md) | `BGS-TRACE-1559` (proved) |
 | [Actual two-translation defect at typical long separations](../mathematics/fixed-map/native_two_defect_temporal_factorization.md) | `BGS-TRACE-1088` (proved) |
 | [Actual two-kick word: all 784 fold/cusp charts and nuclear charge gain](../mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md) | `BGS-TRACE-1035` (proved) |
 | [Exact cutoff comparison for the signed Weyl-word complement](../mathematics/fixed-map/native_two_mark_true_complement_cutoff_comparison.md) | `BGS-TRACE-1028` (proved) |
@@ -828,6 +830,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physically filtered native gap detector: global quadratic-log radial defect and full signed angular transfer](../mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | `BGS-TRACE-1292` (proved) |
 | [Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction](../mathematics/fixed-map/noncommuting_parity_algebraic_revive_rigidity.md) | `BGS-TRACE-1164` (proved) |
 | [Pressure growth of nonlinear brackets in the fixed frozen model](../mathematics/fixed-map/nonlinear_bracket_pressure.md) | `BGS-FM-006` (proved) |
+| [A fixed-generator, algebraic phase-independent obstruction to the circular determinant-resampling test](../mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md) | `BGS-TRACE-1562` (proved) |
 | [Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap](../mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | `BGS-TRACE-1511` (proved) |
 | [Exact invariant-character criterion for odd-base even Weyl covers](../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md) | Consult proof and full ledger |
 | [Every odd modulus lies above \(3/4\) or below \(5/7\)](../mathematics/fixed-map/odd_modulus_abel.md) | `BGS-TRACE-124` (proved) |

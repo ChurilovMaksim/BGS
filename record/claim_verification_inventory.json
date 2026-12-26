@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "bf5f24d27d262827e5bbea983ebeb16199d0408f",
+  "source_blob_sha": "6944a2a4ae71810611adbd3652ef035071638183",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -50969,6 +50969,150 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1559",
+      "title": "Exact native same-endpoint two-color winding panel and high-frame criterion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "True native same-endpoint whole bridge relative panel is uniformly approximated by actual integer holonomies at a common reference fibre. Positive high representation frame excess uses fourth-minus-second character; sufficient native bound remains unproved. Necessary panel size for strong trace criterion, and nonnative parity-Weyl rare gates prove one-design, one-color flatness and exact SU(N) generation are insufficient.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1560",
+      "title": "Native unconditional logarithmic improvement of the joint-return budget",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For native short kick-diagonal return input TRACE-1380, actual two-port weighted joint level-set budget O(N/log N), improved over O(N); same loss floor for both ports and deepest joint cell exclusion. Order-one bound, tightness, and signed evaluation remain open.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1561",
+      "title": "Sharp logarithmic-clock nonnative comparator with all finite physical directional moments",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Nonnative logarithmic-clock clustered construction matches coarse spectral escape, one-copy stochastic mixing, exact bounded common native kick generator and empirical sub-Gaussian flow upper bounds in every prescribed fixed finite family of physical directions; joint budget sharp O(N/log N). No actual metaplectic middle or quantitative native bound.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1562",
+      "title": "Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Nonnative family retains actual generator and exact determinant, all nonzero minors, full qualitative projective arithmetic and all-power linear independence, strong short mixing, vanishing normalized discriminant and near-clock flow throughout actual critical corridor. Explicit bounded circular determinant resampling residual stays positive. Not a literal BGS counterexample or an Egorov/pin trace theorem.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 1,
