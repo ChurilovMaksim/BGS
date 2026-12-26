@@ -549,6 +549,14 @@
           ],
           "mapping": "Sine Fourier projection is translation invariant and falls in the Hermitian locally trace-class convolution class; Theorem 7 gives mixing. The conditioned exact offset theorem and finite Palm alias tests are internal proofs, not a literal fixed-map limit.",
           "checked_on": "2026-12-26"
+        },
+        {
+          "role": "existence and uniqueness for the positive-contraction locally trace-class kernel",
+          "project_sources": [
+            "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md"
+          ],
+          "mapping": "The finite-mark translation-invariant Fourier multiplier has exactly the positive-contraction and local trace-class hypotheses of Theorem 3. All conditional rigidity and countermodel steps are derived internally; native multiplier-DPP structure is unproved.",
+          "checked_on": "2026-12-26"
         }
       ]
     },
@@ -2314,6 +2322,41 @@
       "project_sources": [
         "mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md",
         "literature/graf_vaghi_2006_minimal_port_20261226.md"
+      ]
+    },
+    {
+      "id": "EXT-BISCIO-LAVANCIER-2016",
+      "title": "Quantifying repulsiveness of determinantal point processes",
+      "authors": [
+        "C. A. N. Biscio",
+        "F. Lavancier"
+      ],
+      "identifier": "DOI:10.3150/15-BEJ718; arXiv:1406.2796",
+      "pinned_version": "Bernoulli 22 (2016), 2001–2028; author preprint",
+      "locator": "Definition 2.2, Proposition 3.2 and Corollary 3.3, proof Section 6.1",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/1406.2796",
+      "dependency_role": "Prior scalar DPP repulsion extremizer",
+      "mapping": "Their real symmetric scalar Fourier multiplier setting and curvature extremizer identify the scalar sine interval optimizer; the internal marked purification and bounded two-hit test reduce to the scalar extremization and prove the sharp stability separately. No actual pin DPP property imported.",
+      "project_sources": [
+        "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md"
+      ]
+    },
+    {
+      "id": "EXT-GABRIELLI-2004",
+      "title": "Point processes and stochastic displacement fields",
+      "authors": [
+        "Andrea Gabrielli"
+      ],
+      "identifier": "DOI:10.1103/PhysRevE.70.066131; arXiv:cond-mat/0409594",
+      "pinned_version": "Physical Review E 70 (2004), 066131; author preprint",
+      "locator": "Eq. (23), independent-displacement power spectrum",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/cond-mat/0409594",
+      "dependency_role": "Prior independent displacement formula",
+      "mapping": "Bernoulli independent shifts {0,d} of sine points multiply covariance correction by the squared characteristic function cos²(πdt); the matrix multiplier example and finite deterministic periodization are internal constructions. No native law imported.",
+      "project_sources": [
+        "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md"
       ]
     }
   ]

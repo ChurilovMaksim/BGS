@@ -568,3 +568,5 @@ import Bgs.HistoricalWitnessBounds
 import Bgs.HistoricalQuartic
 
 import Bgs.NativeStaticPhaseAveragingFinite
+
+import Bgs.NativeBridgeDppFinite

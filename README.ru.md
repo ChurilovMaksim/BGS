@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1592 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1550.**
-Доказано в заявленном объёме: 1511; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1595 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1553.**
+Доказано в заявленном объёме: 1514; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1553](mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md) | Conditional marked multiplier DPP rigidity and sharp plateau stability | proved |
+| [BGS-TRACE-1552](mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md) | Positive equal-length bridge coercivity for nonnormal compatible transfer | proved |
+| [BGS-TRACE-1551](mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md) | Sharp logarithmic native one-copy joint holonomy gap and multiplicity | proved |
 | [BGS-TRACE-1550](mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md) | Deterministic phase-lattice conditioning and nonlinear marked spectral aliases | proved |
 | [BGS-TRACE-1549](mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md) | Minimal-port angular averaging and a coherent all-pair obstruction | proved |
 | [BGS-TRACE-1548](mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md) | Quantitative static exterior transfer at every carrier and clock scale | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-1518](mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md) | Actual translated four-distinct cross-source swapping cancellation | proved |
 | [BGS-TRACE-1517](mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | Complex deck-character Fourier algebra and exponentially small translated far residual | proved |
 | [BGS-TRACE-1516](mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | Exact cyclotomic generator and Floquet-power nonisospectrality | proved |
-| [BGS-TRACE-1515](mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md) | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length | proved |
-| [BGS-TRACE-1514](mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md) | Exponential deletion of far translated four-distinct roots by a native analytic contour | proved |
-| [BGS-TRACE-1513](mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md) | Native full-period relative-propagator dephasing and all-clock bare spectral readout | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

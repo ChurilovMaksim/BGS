@@ -719,3 +719,8 @@ remain outside these formal proofs.
 ### Static carrier determinant, finite two-port and phase-lattice algebra (TRACE-1548–1550)
 
 [NativeStaticPhaseAveragingFinite.lean](Bgs/NativeStaticPhaseAveragingFinite.lean) checks only the scalar Schur numerator and unit-circle positivity identity, two-port discriminant and correlated distance identities, and rational void-fraction/cubic arithmetic. It does not formalize the analytic spectral transfers, angular integral inequalities, Paley asymptotic family, point-process compactness/mixing, or BGS.
+
+
+### Bridge Gram and DPP finite algebra (TRACE-1551–1553)
+
+[NativeBridgeDppFinite.lean](Bgs/NativeBridgeDppFinite.lean) checks only the scalar weighted minorization inequality, Fejer square sum, integer-count domination and sharp polynomial strip/plateau identities. The actual holonomy and transfer estimates, Fredholm/DPP arguments, and BGS remain unformalized by these narrow kernels.
