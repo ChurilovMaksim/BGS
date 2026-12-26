@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1865 maintained proof notes; 10 topic views; 1595 core claim IDs.**
+**1870 maintained proof notes; 10 topic views; 1600 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1514 |
+| proved | 1519 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1663 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1668 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -413,6 +413,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete translated trace-window concentration at every diverging scale](../mathematics/fixed-map/native_complete_translated_all_scale_exponential_concentration.md) | `BGS-TRACE-1238` (proved) |
 | [Complex deck-character Fourier algebra and exponentially small translated far residual](../mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | `BGS-TRACE-1517` (proved) |
 | [Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification](../mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md) | `BGS-TRACE-1472` (proved) |
+| [Conditional DLR route from the native discriminant and a bounded determinant-resampling test](../mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md) | `BGS-TRACE-1555` (proved) |
 | [Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses](../mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) | `BGS-TRACE-1339` (proved) |
 | [Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows](../mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md) | `BGS-TRACE-1483` (proved) |
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
@@ -441,6 +442,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Dense actual near-zero charge clusters and a microscopic pair-measure dichotomy](../mathematics/fixed-map/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction.md) | `BGS-TRACE-1299` (proved) |
 | [Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor](../mathematics/fixed-map/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit.md) | `BGS-TRACE-1373` (proved) |
 | [Positive exact-energy projection and microscopic concentration of dephased coherent paths](../mathematics/fixed-map/native_dephased_exact_energy_coherent_positive_frequency_projection.md) | `BGS-TRACE-1375` (proved) |
+| [Deterministic coupling-angle criterion for the positive microscopic pin](../mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md) | `BGS-TRACE-1556` (proved) |
 | [Actual different-clock scalar sewing and exponential far-residual deletion](../mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md) | `BGS-TRACE-1520` (proved) |
 | [Complete native signed deletion of frequent relative-displacement innovations by compact marked-edge spectral transfer](../mathematics/fixed-map/native_diffuse_arithmetic_edge_innovation_deletion.md) | `BGS-TRACE-1185` (proved) |
 | [Dimension-independent rational primitive phase compatibility: rigidity threshold and approximate determinant countermodel (exact finite closure excluded)](../mathematics/fixed-map/native_dimension_compatible_rational_rephase_zero_free_obstruction.md) | `BGS-TRACE-1232` (proved) |
@@ -574,6 +576,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [High-moment native spectral-flow rigidity and finite-q pointwise removal of narrow parameter averaging](../mathematics/fixed-map/native_higher_moment_parameter_flow_pointwise_transfer.md) | `BGS-TRACE-1477` (proved) |
 | [Complete growing-order synchronized multiset coherent transfer and dense modular single-cycle cancellation](../mathematics/fixed-map/native_higher_tensor_synchronized_multiset_and_dense_modular_rewiring_union.md) | `BGS-TRACE-1371` (proved) |
 | [Scale-resolved actual holonomy multiplicativity and noncentral curvature](../mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | `BGS-TRACE-1297` (proved) |
+| [Native equal-length bridge comparison by measure-preserving homoclinic translation](../mathematics/fixed-map/native_homoclinic_bridge_coupling_without_rare_path_loss.md) | `BGS-TRACE-1554` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
 | [Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling](../mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | `BGS-TRACE-1305` (proved) |
 | [Hyperelliptic monodromy and exclusion of integral contact-degeneracy surfaces](../mathematics/fixed-map/native_hyperelliptic_monodromy_contact_surface_exclusion.md) | `BGS-TRACE-1435` (proved) |
@@ -666,6 +669,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual exterior marking, stationary absorption and microscopic weak-mark localization](../mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | `BGS-TRACE-1323` (proved) |
 | [Native p-adic porous cross-polarization transfer and quantitative signed deletion](../mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | `BGS-TRACE-1246` (proved) |
 | [Paired alphabet gap, even-clock sewing, and a derivative odd-clock decomposition](../mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | `BGS-TRACE-1036` (proved) |
+| [Native marked clock sparsity and exact hard-void Pell harmonic jumps](../mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md) | `BGS-TRACE-1558` (proved) |
 | [Positional distribution of the physical cyclic rotations](../mathematics/fixed-map/native_physical_rotation_fractional_positional_distribution.md) | `BGS-TRACE-1413` (proved) |
 | [Physical ordinary-coordinate and coherent-aperture uncertainty for the actual nonlinear quantum map](../mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md) | `BGS-TRACE-1251` (proved) |
 | [Planck-area marked primitive root frame, nonlinear independent-cycle sewing and coarse spatial correspondence](../mathematics/fixed-map/native_planck_area_root_frame_independent_cycle_sewing.md) | `BGS-TRACE-1493` (proved) |
@@ -1673,6 +1677,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Split primes: universal rare-cluster divergence of all local factorial moments at exact logarithmic exponent](../mathematics/fixed-map/split_prime_universal_factorial_divergence.md) | `BGS-TRACE-1176` (proved) |
 | [Split rare clusters force full low-to-Heisenberg and power-wide high-clock trace-energy divergence](../mathematics/fixed-map/split_rare_clusters_power_wide_clock_divergence.md) | `BGS-TRACE-1179` (proved) |
 | [Square-free products of at least three primes](../mathematics/fixed-map/squarefree_product_abel.md) | `BGS-TRACE-123` (proved) |
+| [A static-exterior information obstruction with flat eigenvectors and polynomial-clock mixing](../mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md) | `BGS-TRACE-1557` (proved) |
 | [A once-counted stationary-label residual on the pair normalization](../mathematics/fixed-map/stationary_cyclic_residual.md) | Consult proof and full ledger |
 | [Level-rooted crowding from capped window counts and return moments](../mathematics/fixed-map/successor_crowding_20261129.md) | Consult proof and full ledger |
 | [Half-radius obstruction even with reverse-kernel decay](../mathematics/fixed-map/symplectic_half_radius_obstruction.md) | Consult proof and full ledger |

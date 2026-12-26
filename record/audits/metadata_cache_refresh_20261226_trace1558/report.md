@@ -1,0 +1,61 @@
+# Explicit reviewed metadata-cache update for TRACE-1554–1558
+
+Prior immutable cache: `evidence/source_metadata/registry_metadata_20261226_trace1553.json`. The new record(s) and changed existing-source use were read against the identified primary source and independently reviewed; the other source identities/locators and previous review provenance are retained. The mathematical hypotheses and boundaries are stated in the linked proof files and evidence notes. The offline mutation guard is not weakened.
+
+- EXT-ASSIOTIS-2026 new prior-source record
+- EXT-LEBLE-SERFATY-2017 new prior-source record
+
+Exact dependency additions/removals from the revised registry (reviewed as graph coverage, not new source theorem claims):
+
+- EXT-CK-2006: direct +[] −[], transitive +['BGS-TRACE-1555', 'BGS-TRACE-1557'] −[]
+- EXT-EV-2015: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-PESIN-1977: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-RUELLE-1978: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-PP-1990: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-POPESCU-2023: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-FORRESTER-1996: direct +[] −[], transitive +['BGS-TRACE-1556'] −[]
+- EXT-DE-2001: direct +[] −[], transitive +['BGS-TRACE-1554'] −[]
+- EXT-KLZF-2022: direct +[] −[], transitive +['BGS-TRACE-1556'] −[]
+- EXT-SOSH-2000: direct +[] −[], transitive +['BGS-TRACE-1558'] −[]
+- EXT-MANE-1981: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-PITTEL-2016: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-CS-2006: direct +[] −[], transitive +['BGS-TRACE-1555', 'BGS-TRACE-1557'] −[]
+- EXT-STANLEY-1981: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-BR-1975: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-DYDA-2012: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-DLMF-BESSEL-TAIL: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-BJORKLUND-BYLEHN-2026: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-COELHO-PARRY-1990: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-KACHKOVSKIY-SAFAROV-2015: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-CHOI-2000-SELBERG-WINDOW: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-MELBOURNE-NICOL-2006: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-KALININ-2011: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-BROOKS-1941-COLORING: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-BONA-FLYNN-2009-HULTMAN: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-LECLERC-2026-FOURIER: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-FORD-2002-EXPLICIT-VMVT: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557', 'BGS-TRACE-1558'] −[]
+- EXT-NONNENMACHER-2010: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-MECKES-2019-HAAR-CONCENTRATION: direct +[] −[], transitive +['BGS-TRACE-1557'] −[]
+- EXT-BIERSTONE-MILMAN-1988-STRATIFICATION: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-BRESSAUD-LIVERANI-2002-MIXING: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-SIU-1969-FRISCH-NOETHERIAN: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-DYATLOV-2019-REAL-FUP: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-RUELLE-1976-AXIOM-A-MIXING: direct +[] −[], transitive +['BGS-TRACE-1554', 'BGS-TRACE-1555', 'BGS-TRACE-1556', 'BGS-TRACE-1557'] −[]
+- EXT-MSS-2007-SECOND-ORDER: direct +[] −[], transitive +['BGS-TRACE-1557'] −[]
+- EXT-MILNOR-1964-BETTI: direct +[] −[], transitive +['BGS-TRACE-1555', 'BGS-TRACE-1557'] −[]
+- EXT-BAK-OBERLIN-SEEGER-2002-RADON: direct +[] −[], transitive +['BGS-TRACE-1555', 'BGS-TRACE-1557'] −[]
+- EXT-BRIN-STUCK-2002-AC: direct +[] −[], transitive +['BGS-TRACE-1555', 'BGS-TRACE-1557'] −[]
+- EXT-KATZ-1970-MONODROMY: direct +[] −[], transitive +['BGS-TRACE-1557'] −[]
+- EXT-NAZAROV-1993-EXPONENTIAL-REMEZ: direct +[] −[], transitive +['BGS-TRACE-1557'] −[]
+- EXT-BADEA-BECKERMANN-CROUZEIX-2009-ANNULUS: direct +[] −[], transitive +['BGS-TRACE-1557'] −[]
+- EXT-ERDOS-TURAN-1948-DISCREPANCY: direct +[] −[], transitive +['BGS-TRACE-1557'] −[]
+- EXT-GRAF-VAGHI-2006: direct +[] −[], transitive +['BGS-TRACE-1556'] −[]
+- EXT-ASSIOTIS-2026: direct +['BGS-TRACE-1555'] −[], transitive +[] −[]
+- EXT-LEBLE-SERFATY-2017: direct +['BGS-TRACE-1555'] −[], transitive +[] −[]
+
+No primary PDFs are committed. This is internal bibliographic and application-scope review, not external refereeing.

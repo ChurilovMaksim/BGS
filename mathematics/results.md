@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1595 registered claims: 1514 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1600 registered claims: 1519 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1485 claims)
+### TRACE family (1490 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2721,5 +2721,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1551` | **PROVED** | Sharp logarithmic native one-copy joint holonomy gap and multiplicity |
 | `BGS-TRACE-1552` | **PROVED** | Positive equal-length bridge coercivity for nonnormal compatible transfer |
 | `BGS-TRACE-1553` | **PROVED** | Conditional marked multiplier DPP rigidity and sharp plateau stability |
+| `BGS-TRACE-1554` | **PROVED** | Native equal-length bridge comparison by measure-preserving homoclinic translation |
+| `BGS-TRACE-1555` | **PROVED** | Conditional DLR route via discriminant and bounded determinant resampling |
+| `BGS-TRACE-1556` | **PROVED** | Deterministic coupling-angle criterion for the positive microscopic pin |
+| `BGS-TRACE-1557` | **PROVED** | Static exterior obstruction with flat eigenvectors and polynomial-clock mixing |
+| `BGS-TRACE-1558` | **PROVED** | Native marked clock sparsity and exact hard-void Pell harmonic jumps |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

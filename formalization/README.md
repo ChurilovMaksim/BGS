@@ -724,3 +724,8 @@ remain outside these formal proofs.
 ### Bridge Gram and DPP finite algebra (TRACE-1551–1553)
 
 [NativeBridgeDppFinite.lean](Bgs/NativeBridgeDppFinite.lean) checks only the scalar weighted minorization inequality, Fejer square sum, integer-count domination and sharp polynomial strip/plateau identities. The actual holonomy and transfer estimates, Fredholm/DPP arguments, and BGS remain unformalized by these narrow kernels.
+
+
+### Bridge, DLR and marked-clock finite safeguards (TRACE-1554–1558)
+
+[NativeBridgeDlrVoidFinite.lean](Bgs/NativeBridgeDlrVoidFinite.lean) certifies only scalar variance, positive quadratic count, dyadic exponent and hard-void jump algebra. No dynamical cocycle, infinite-energy limit, DLR uniqueness, algebraic transcendence or native BGS proof is formalized by these narrow kernels.
