@@ -1067,3 +1067,8 @@ The complete UNMASKED separated and convex insertion hierarchy is now closed by 
 ## Quantitative carrier and conditioning readout (26 December)
 
 [TRACE-1548](fixed-map/native_quantitative_static_exterior_all_scales.md) gives unconditional quantitative static transfer, exact count interlacing and signed comparison. The actual static exterior discriminant or nonstationary trace, not just comparison error, must still be estimated. [TRACE-1549](fixed-map/minimal_port_angular_averaging_paley_obstruction.md) proves the minimal auxiliary phase plus angular average and shows why independent refreshed port bounds cannot imply the literal pinned pair count (even with one-step mixing and simple spectra). [TRACE-1550](fixed-map/weak_sine_phase_lattice_palm_aliases.md) supplies a bounded phase-lattice/Palm diagnostic, but an actual asymptotic marked defect or the full native weak law is still missing.
+
+
+## Equal-endpoint bridge criterion and conditional law rigidity (26 December)
+
+[TRACE-1551–1552](fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md) pinpoints the sharp logarithmic one-copy phase+1 gap and gives a positive finite-word Gram certificate: it remains to evaluate the higher-degree native bridge minimum. [TRACE-1553](fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md) identifies the full Sine2 law in the stated class from a bounded near-hit criterion, or complete scalar plateau; it remains open whether subsequential literal processes have the multiplier-DPP representation. No finite band or marked pure-projection assumption alone identifies Sine.

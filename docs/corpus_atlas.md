@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1863 maintained proof notes; 10 topic views; 1592 core claim IDs.**
+**1865 maintained proof notes; 10 topic views; 1595 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1511 |
+| proved | 1514 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1661 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1663 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -117,6 +117,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete critical-clock signed profile of the literal fixed-map trace](../mathematics/fixed-map/complete_critical_clock_profile.md) | `BGS-TRACE-1158` (proved) |
 | [A complete six-digit winding cover for every periodic displacement](../mathematics/fixed-map/complete_six_digit_winding_coverage_20261202.md) | Consult proof and full ledger |
 | [A one-spacing void gap for dimensions with distinct prime factors](../mathematics/fixed-map/composite_one_spacing_void_20261130.md) | Consult proof and full ledger |
+| [Conditional microscopic Sine-2 rigidity from a marked multiplier DPP](../mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md) | `BGS-TRACE-1553` (proved) |
 | [Short-orbit conditioned determinant cancellation](../mathematics/fixed-map/conditioned_pseudoorbit_cutoff_20261130.md) | Consult proof and full ledger |
 | [A fixed-width moving window recovers the local spectral radius and the adelic height](../mathematics/fixed-map/consecutive_form_factor_heights.md) | `BGS-TRACE-385` (proved) |
 | [BGS-TRACE-029: convex weak-noise stability and unsigned deconvolution barrier](../mathematics/fixed-map/convex_pinch_weak_noise_and_deconvolution.md) | `BGS-TRACE-029` (proved) |
@@ -734,6 +735,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native secular stability and a zero-free logarithmic collar for the half polynomial](../mathematics/fixed-map/native_secular_relative_stability_and_mesoscopic_half_zero_free.md) | `BGS-TRACE-1144` (proved) |
 | [Anisotropic uncertainty for smooth separable nonlinear phase transitions](../mathematics/fixed-map/native_separable_nonlinear_anisotropic_fractal_uncertainty.md) | `BGS-TRACE-1425` (proved) |
 | [Sharp microscopic crowding criterion for uniform sub-Planck phase stability](../mathematics/fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md) | `BGS-TRACE-1422` (proved) |
+| [Sharp logarithmic native one-copy joint holonomy gap and a positive bridge criterion for compatible moments](../mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md) | `BGS-TRACE-1551` (proved); `BGS-TRACE-1552` (proved) |
 | [Sharp finite quantum Schatten threshold and portable Planck codimension collapse](../mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md) | `BGS-TRACE-1345` (proved) |
 | [Sharp native one-copy quantum expander gap and short-word canonical readout](../mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | `BGS-TRACE-1316` (proved) |
 | [Actual once-counted near-affine-rotation union across every time alignment and every spatial offset](../mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md) | `BGS-TRACE-1190` (proved) |

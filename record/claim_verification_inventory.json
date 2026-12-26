@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c694e099726c40de31ee8ead37df7458641b30a6",
+  "source_blob_sha": "ce2f4c802f9195e8ce3cfceaa046213fcd2a2cf2",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -50694,6 +50694,114 @@
         "exact_identity",
         "independent_review",
         "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1551",
+      "title": "Sharp logarithmic native one-copy joint holonomy gap and multiplicity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At literal N=41^n, phase-uniform one-copy joint gap with the two anchors and all unwrapped windings up to any N^alpha, alpha<b_tau, is Theta(1/log N), including at phase +1. Positive Fejer and sine-taper family gives at least c N^kappa/log N modes below C/log²N in weighted traceless positive pencil; if anchors have fixed positive weights all modes are above c/log²N. Not the transfer spectral radius and no higher-degree or pinned law.",
+      "evidence": [
+        "evidence/research/native_bridge_dpp_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dpp_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDppFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1552",
+      "title": "Positive equal-length bridge coercivity for nonnormal compatible transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any finite stationary Markov chain with unitary edge maps on complementary fibers, equal-endpoint equal-length conditional unitary bridge means define positive H_s; backward minorization gives squared nonnormal transfer norm <=1−c times mean minimum bridge eigenvalue. Exact monotone amplification and operator approximation stability; on the preselected native finite-word representative transfer, N hbar/( (t+v) log N )→∞ suffices for compatible all-Bloch Heisenberg moments. The native quantitative hypothesis, higher tensor spectral gap and distinguished twist transfer remain open.",
+      "evidence": [
+        "evidence/research/native_bridge_dpp_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dpp_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDppFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1553",
+      "title": "Conditional marked multiplier DPP rigidity and sharp plateau stability",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For translation-invariant matrix Fourier-multiplier DPP of intensity one, bounded two-hit coefficient <=pi²/36 forces Sine2 via rank-one purification and sharp variance. Scalar entire post-Heisenberg plateau forces Sine2 with sharp L1<=sqrt(8J); marked pure projection without microscopic repulsion can match all plateau bands but have non-Sine weak law, also realized by deterministic finite arrays. No native multiplier-DPP structure or literal limit established; scalar curvature and displacement precedents explicitly credited.",
+      "evidence": [
+        "evidence/research/native_bridge_dpp_rigidity/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_bridge_dpp_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBridgeDppFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",

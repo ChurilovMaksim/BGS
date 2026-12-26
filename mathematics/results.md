@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1592 registered claims: 1511 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1595 registered claims: 1514 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1482 claims)
+### TRACE family (1485 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2718,5 +2718,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1548` | **PROVED** | Quantitative static exterior transfer at every carrier and clock scale |
 | `BGS-TRACE-1549` | **PROVED** | Minimal-port angular averaging and a coherent all-pair obstruction |
 | `BGS-TRACE-1550` | **PROVED** | Deterministic phase-lattice conditioning and nonlinear marked spectral aliases |
+| `BGS-TRACE-1551` | **PROVED** | Sharp logarithmic native one-copy joint holonomy gap and multiplicity |
+| `BGS-TRACE-1552` | **PROVED** | Positive equal-length bridge coercivity for nonnormal compatible transfer |
+| `BGS-TRACE-1553` | **PROVED** | Conditional marked multiplier DPP rigidity and sharp plateau stability |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
