@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "d90b125e3d206f2a7629a6ae5aedd033d79b9180",
+  "source_blob_sha": "3f641ef10fe52a96d42a96e7916fc0efcc39ba4b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -51869,6 +51869,260 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeBridgeAndClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1584",
+      "title": "Circular beta-two residual implies a density mixture and vacuum/Jensen selection",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "General circular bounded DLR residual C alone gives a stationary scaled Sine2 mixture via retained electric tilt, exclusion on positive material, and analytic shielding. No-vacuum or bounded microscopic square selects pure Sine2, not canonical unbounded statistic. Actual native C and selection hypothesis open.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1585",
+      "title": "Green-potential domination of the circular Gibbs density mixture",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact Green-potential domination constrains positive-density law under circular residual; in particular no atoms at positive density other than one and quantitative log concentration. Does not claim sufficient conditions for realization or prove native C.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1586",
+      "title": "Uniform native growing exterior Gibbs resampling Sine bulk and separated windows",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual true exterior/count mesoscopic circular beta-two reference with R_N grows faster than N/log N with R_N/N tending to zero has uniform central Sine2 and independent separated local windows by rigorous triangular-array KMD comparison. The actual unresampled law or growing residual not proved.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py",
+        "computations/verification/verify_growing_native_exterior_sine.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1587",
+      "title": "Growing reference local total variation, quantization barrier and sparse-refresh derivative",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Reference local TV and separated fixed-window joint TV; true deterministic common-origin law has a non-polynomial-rate lower bound in the specified full local Wasserstein metric, not each fixed Laplace test. Sparse commuting finite-rank refresh has an evaluated volume-normalized derivative. No actual invariance under surgery.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py",
+        "computations/verification/verify_growing_native_exterior_sine.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1588",
+      "title": "Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual complete dense equal-clock opposite-charge exclusion resums exactly; positive fugacity coefficient hierarchy separates diffuse energy and macroscopic spikes and gives a two-fugacity equivalent criterion. Actual response and V limit not determined.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CompleteDenseSpinGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1589",
+      "title": "Native W6 unmarked hard-box compensation and endpoint collapse",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal W6 selected hard-box partner graph exact once-counted exclusion with extensive compensation and endpoint concentration of the explicitly modified small-width Gibbs reference, not the original law; exhaustive same-clock opposite-charge graph subextensive in its stated domains.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CompleteDenseSpinGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1590",
+      "title": "Actual integrated full dense deletion free energy and quartic confinement",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For true bounded-count circular reference, complete dense-deleted relative partition loss has exact logarithmic power and uniform-origin tight remainder; if native band energy diverges, scaled mean and relative coordinates show Gaussian/quartic confinement. Only altered reference, not native divergence or a true residual estimate.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CompleteDenseSpinGuard.lean"
       ],
       "receipt_counts": {
         "evidence": 1,

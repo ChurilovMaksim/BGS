@@ -41713,6 +41713,201 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1584",
+      "title": "Circular beta-two residual implies a density mixture and vacuum/Jensen selection",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+      "dependencies": [
+        "BGS-TRACE-1576",
+        "BGS-TRACE-1577",
+        "BGS-TRACE-1571"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "boundary": "General circular bounded DLR residual C alone gives a stationary scaled Sine2 mixture via retained electric tilt, exclusion on positive material, and analytic shielding. No-vacuum or bounded microscopic square selects pure Sine2, not canonical unbounded statistic. Actual native C and selection hypothesis open.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-KUIJLAARS-MINA-DIAZ-2019",
+        "EXT-COTLAR-COMEZ-2006"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1585",
+      "title": "Green-potential domination of the circular Gibbs density mixture",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md",
+      "dependencies": [
+        "BGS-TRACE-1584"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "boundary": "Exact Green-potential domination constrains positive-density law under circular residual; in particular no atoms at positive density other than one and quantitative log concentration. Does not claim sufficient conditions for realization or prove native C.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1586",
+      "title": "Uniform native growing exterior Gibbs resampling Sine bulk and separated windows",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_growing_exterior_sine_resampling.md",
+      "dependencies": [
+        "BGS-TRACE-651",
+        "BGS-TRACE-1576"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py",
+        "computations/verification/verify_growing_native_exterior_sine.py"
+      ],
+      "boundary": "Actual true exterior/count mesoscopic circular beta-two reference with R_N grows faster than N/log N with R_N/N tending to zero has uniform central Sine2 and independent separated local windows by rigorous triangular-array KMD comparison. The actual unresampled law or growing residual not proved.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-KUIJLAARS-MINA-DIAZ-2019"
+      ],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1587",
+      "title": "Growing reference local total variation, quantization barrier and sparse-refresh derivative",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md",
+      "dependencies": [
+        "BGS-TRACE-1586",
+        "BGS-TRACE-1555"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py",
+        "computations/verification/verify_growing_native_exterior_sine.py"
+      ],
+      "boundary": "Reference local TV and separated fixed-window joint TV; true deterministic common-origin law has a non-polynomial-rate lower bound in the specified full local Wasserstein metric, not each fixed Laplace test. Sparse commuting finite-rank refresh has an evaluated volume-normalized derivative. No actual invariance under surgery.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CircularDensitySelectionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1588",
+      "title": "Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md",
+      "dependencies": [
+        "BGS-TRACE-1134",
+        "BGS-TRACE-1128",
+        "BGS-TRACE-1572",
+        "BGS-TRACE-1582"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "boundary": "Actual complete dense equal-clock opposite-charge exclusion resums exactly; positive fugacity coefficient hierarchy separates diffuse energy and macroscopic spikes and gives a two-fugacity equivalent criterion. Actual response and V limit not determined.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CompleteDenseSpinGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1589",
+      "title": "Native W6 unmarked hard-box compensation and endpoint collapse",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md",
+      "dependencies": [
+        "BGS-TRACE-1500",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1237",
+        "BGS-TRACE-1583",
+        "BGS-TRACE-1588"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "boundary": "Literal W6 selected hard-box partner graph exact once-counted exclusion with extensive compensation and endpoint concentration of the explicitly modified small-width Gibbs reference, not the original law; exhaustive same-clock opposite-charge graph subextensive in its stated domains.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CompleteDenseSpinGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1590",
+      "title": "Actual integrated full dense deletion free energy and quartic confinement",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md",
+      "dependencies": [
+        "BGS-TRACE-1588",
+        "BGS-TRACE-1589",
+        "BGS-TRACE-651"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/circular_density_and_dense_native/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_circular_density_dense_finite.py"
+      ],
+      "boundary": "For true bounded-count circular reference, complete dense-deleted relative partition loss has exact logarithmic power and uniform-origin tight remainder; if native band energy diverges, scaled mean and relative coordinates show Gaussian/quartic confinement. Only altered reference, not native divergence or a true residual estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CompleteDenseSpinGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

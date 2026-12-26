@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1625 registered claims: 1544 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1632 registered claims: 1551 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1515 claims)
+### TRACE family (1522 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2751,5 +2751,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1581` | **PROVED** | Conditional native compact-clock reduction of circular Gibbs resampling |
 | `BGS-TRACE-1582` | **PROVED** | Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors |
 | `BGS-TRACE-1583` | **PROVED** | Native exactly balanced adaptive hard area-period masks |
+| `BGS-TRACE-1584` | **PROVED** | Circular beta-two residual implies a density mixture and vacuum/Jensen selection |
+| `BGS-TRACE-1585` | **PROVED** | Green-potential domination of the circular Gibbs density mixture |
+| `BGS-TRACE-1586` | **PROVED** | Uniform native growing exterior Gibbs resampling Sine bulk and separated windows |
+| `BGS-TRACE-1587` | **PROVED** | Growing reference local total variation, quantization barrier and sparse-refresh derivative |
+| `BGS-TRACE-1588` | **PROVED** | Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification |
+| `BGS-TRACE-1589` | **PROVED** | Native W6 unmarked hard-box compensation and endpoint collapse |
+| `BGS-TRACE-1590` | **PROVED** | Actual integrated full dense deletion free energy and quartic confinement |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

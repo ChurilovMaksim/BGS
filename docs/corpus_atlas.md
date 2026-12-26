@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1888 maintained proof notes; 10 topic views; 1625 core claim IDs.**
+**1895 maintained proof notes; 10 topic views; 1632 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1544 |
+| proved | 1551 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1686 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1693 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -97,6 +97,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Full canonical spectral packet lower criterion and low-Pell information obstruction](../mathematics/fixed-map/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction.md) | `BGS-TRACE-1440` (proved) |
 | [Cancellation bound for the complete low-rank equality projection](../mathematics/fixed-map/canonical_low_rank_word_cancellation.md) | Consult proof and full ledger |
 | [Capped spectral transport and the limiting dyadic lattice](../mathematics/fixed-map/capped_window_count_transfer_20261130.md) | Consult proof and full ledger |
+| [Green-potential domination for the circular Gibbs density mixture](../mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md) | `BGS-TRACE-1585` (proved) |
+| [Selection by the finite circular Gibbs residual: random electric tilt, vacuum, and Jensen rigidity](../mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md) | `BGS-TRACE-1584` (proved) |
 | [Circular Dyson relaxation from the actual frozen initial spectrum](../mathematics/fixed-map/circular_dyson_actual_start.md) | `BGS-FLOW-014` (proved) |
 | [Classical axial Fourier bounds for a signed interval of small kicks](../mathematics/fixed-map/classical_axial_translation_bound.md) | Consult proof and full ledger |
 | [Exact clock structure factor and the scale of spectral noise removal](../mathematics/fixed-map/clock_structure_and_noise_scale.md) | `BGS-FLOW-018` (proved) |
@@ -408,6 +410,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Complete critical modular innovation mark removal by kick caustics and invariant joining geometry](../mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | `BGS-TRACE-1344` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
+| [Complete equal-clock opposite-charge exclusion: exact positive hierarchy, form-factor witness, and dust/spike classification](../mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md) | `BGS-TRACE-1588` (proved) |
 | [Complete native Green compression: near-unit spectral count and Heisenberg trace bound from a two-sided physical trapped tube](../mathematics/fixed-map/native_complete_green_nearunit_count_trapped_tube_egorov.md) | `BGS-TRACE-1274` (proved) |
 | [Complete matched net-deck itinerary sector and native subcubic bound](../mathematics/fixed-map/native_complete_matched_net_deck_itinerary_identity_and_subcubic_bound.md) | `BGS-TRACE-1332` (proved) |
 | [Complete microscopic-total positive soft pairing residence, without the hard union Gram](../mathematics/fixed-map/native_complete_micro_total_soft_pairing_residence.md) | `BGS-TRACE-1282` (proved) |
@@ -443,6 +446,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform cyclic ground amplitude regularity and long-clock stationary alias expansion](../mathematics/fixed-map/native_cyclic_ground_uniform_winding_stationary_alias_expansion.md) | `BGS-TRACE-1454` (proved) |
 | [Exact dense free consecutive native kicks and order-sensitive spectral statistics](../mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md) | `BGS-TRACE-1162` (proved) |
 | [Dense actual near-zero charge clusters and a microscopic pair-measure dichotomy](../mathematics/fixed-map/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction.md) | `BGS-TRACE-1299` (proved) |
+| [Actual integrated dense deletion: logarithmic free energy, Gaussian centre and quartic traceless confinement](../mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md) | `BGS-TRACE-1590` (proved) |
 | [Mesoscopic density removes the low and high clocks of the actual primitive Gibbs reference](../mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md) | `BGS-TRACE-1581` (proved) |
 | [Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor](../mathematics/fixed-map/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit.md) | `BGS-TRACE-1373` (proved) |
 | [Positive exact-energy projection and microscopic concentration of dephased coherent paths](../mathematics/fixed-map/native_dephased_exact_energy_coherent_positive_frequency_projection.md) | `BGS-TRACE-1375` (proved) |
@@ -557,6 +561,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Growing block-occupation localized Eulerian exponential compensation with fixed endpoints](../mathematics/fixed-map/native_growing_block_occupation_localized_eulerian_cancellation.md) | `BGS-TRACE-1393` (proved) |
 | [Growing short-shift scalar graph-charge block controlled by the physical hard aperture](../mathematics/fixed-map/native_growing_charge_block_hard_aperture.md) | `BGS-TRACE-1444` (proved) |
 | [Explicit growing corridor for relative L² split displacement flatness](../mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md) | `BGS-TRACE-1203` (proved) |
+| [Sine bulk law for mesoscopic circular Gibbs resampling against the exact exterior of the pinned quantum map](../mathematics/fixed-map/native_growing_exterior_sine_resampling.md) | `BGS-TRACE-1586` (proved) |
+| [Total variation of the growing Gibbs reference, observable resolution for a deterministic spectrum, and sparse refresh](../mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md) | `BGS-TRACE-1587` (proved) |
 | [Growing-order Haar moments for a widened Weyl aperture](../mathematics/fixed-map/native_growing_haar_aperture.md) | `BGS-TRACE-973` (proved) |
 | [Local seam factorization and cancellation of growing unbalanced partner families](../mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md) | `BGS-TRACE-1484` (proved) |
 | [Native growing-rank comb flatness at the four-ninths threshold](../mathematics/fixed-map/native_growing_rank_comb_flatness_four_ninths.md) | `BGS-TRACE-1120` (proved) |
@@ -819,6 +825,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual unitary cyclic-path factorization global gauge rigidity](../mathematics/fixed-map/native_unitary_path_amplitude_factorization_global_gauge_rigidity.md) | `BGS-TRACE-1379` (proved) |
 | [Actual native unitary virial and rank-excess weighted crowding pressure](../mathematics/fixed-map/native_unitary_virial_rank_pressure.md) | `BGS-TRACE-1573` (proved) |
 | [Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices](../mathematics/fixed-map/native_unitary_weighted_nonbacktracking_cell_coefficients.md) | `BGS-TRACE-1490` (proved) |
+| [Unmarked hard-box free energy, exact native W6 compensation, and endpoint collapse of the deleted circular heat bath](../mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md) | `BGS-TRACE-1589` (proved) |
 | [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
 | [Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence](../mathematics/fixed-map/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric.md) | `BGS-TRACE-1386` (proved) |
 | [Actual vertical caustic forces a lower bound on Weyl purity](../mathematics/fixed-map/native_vertical_caustic_weyl_moments.md) | `BGS-TRACE-1027` (proved) |

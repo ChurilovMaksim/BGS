@@ -754,3 +754,8 @@ remain outside these formal proofs.
 ### Native bridge and compact-clock finite algebra (TRACE-1578–1583)
 
 [NativeBridgeAndClockFinite.lean](Bgs/NativeBridgeAndClockFinite.lean) certifies finite gauge, projection, and cutoff algebra only. The Markov geometry, analytic cutoff, fixed-action construction, and native primitive shadowing are not formalized by these narrow kernels.
+
+
+### Circular density selection and dense exclusion finite algebra (TRACE-1584–1590)
+
+[CircularDensitySelectionFinite.lean](Bgs/CircularDensitySelectionFinite.lean) proves finite reciprocal density selection and no-positive-atom algebra; [CompleteDenseSpinGuard.lean](Bgs/CompleteDenseSpinGuard.lean) proves the exact once-counted dense recursion, compensation and scaling algebra. The analytic Jensen/Herglotz, Cotlar, KMD and native Gibbs limits are not fully formalized.
