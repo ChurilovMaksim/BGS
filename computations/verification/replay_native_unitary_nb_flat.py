@@ -9,9 +9,14 @@ from fractions import Fraction as Q
 from itertools import product
 
 
+def check(condition, detail):
+    if not condition:
+        raise AssertionError(detail)
+
+
 def flat_bass(D, l):
     """Z_l = -l[t^l] log P_D(t), closed coefficient recurrence."""
-    assert D >= 2 and l >= 1
+    check(D >= 2 and l >= 1, (D, l))
     a = 1 - Q(2, D)
     b = (1 - Q(1, D)) ** 2
     v1 = -a
@@ -36,14 +41,17 @@ def direct_prime(D, l):
             counts[sum(x * y for x, y in zip(diffs, b)) % D] += 1
     # In the tested prime cases the nonzero phase counts coincide, proving
     # directly that sum_j counts[j]*zeta_D^j = counts[0]-counts[1].
-    assert len(set(counts[1:])) == 1, (D, l, counts)
+    check(len(set(counts[1:])) == 1, (D, l, counts))
     return Q(counts[0] - counts[1], D ** l)
 
 
 if __name__ == "__main__":
+    records = []
     for D in (2, 3, 5):
         for l in range(1, 6):
             expected, direct = flat_bass(D, l), direct_prime(D, l)
-            assert expected == direct, (D, l, expected, direct)
-            print(D, l, direct)
+            check(expected == direct, (D, l, expected, direct))
+            records.append((D, l, direct))
+    for record in records:
+        print(*record)
     print("exact rational agreement: 15/15")
