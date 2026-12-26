@@ -1,12 +1,12 @@
 {
   "status": "PASS",
-  "started_utc": "2026-12-26T18:05:02.245040+00:00",
+  "started_utc": "2026-12-26T18:16:23.041791+00:00",
   "scope": "One Tectonic compile (internal reruns until auxiliary files are stable), no horizontal overflow or unresolved references/citations, immutable TeX inputs. Mathematical truth and page-image inspection are separate.",
   "engine_kind": "tectonic",
   "engine": "Tectonic 0.17.0",
   "source_sha256": {
     "manuscript/BGS_unified.tex": "0ddb6b5f092ae7a4b895848457940a2d0d3baf283ed625caf0fde81430a3545c",
-    "manuscript/appendix_a_claim_index.tex": "5f421c23e0a1dad301484a8291fcf3d42bc7c4591cd8561c1492c0b81cf482be",
+    "manuscript/appendix_a_claim_index.tex": "e4ab0816ff584ad926f4380a12d7a36a4a7ec08bef52b6ea854ae906112217f8",
     "manuscript/appendix_c_scope_concordance.tex": "19869d7cbe89cd50a9379c23868effc6f45460ef6c4bbc36f68b6dff3dca3b78",
     "manuscript/ch01_introduction.tex": "009cd77bfce8119e43015a26759d3cd42ae09707122759202c0d097550cc7a11",
     "manuscript/compensated_times.tex": "3983f3f79d3f433e6e06c8b06cbe06846f5aeb7b4db775690a328bc4f14d6f70",
@@ -141,21 +141,21 @@
         "--keep-logs",
         "--keep-intermediates",
         "--outdir",
-        "./build/unified-tectonic-fourth2",
+        "./build/unified-tectonic-fourth-fix",
         "BGS_unified.tex"
       ],
       "returncode": 0,
       "log": "pass-1.log",
-      "sha256": "66b25a4890661e05bf62cce140766985b8fdb299639930dd0fb082c0eb95c55e"
+      "sha256": "e3bbe11e196f42dbbe9ab3463388744a2476865e7fd19d70205fd0a2d3a9aa38"
     }
   ],
   "edition_date": "2026-12-26",
   "sources_unchanged": true,
   "forbidden_warnings": [],
-  "runtime_seconds": 31.140839570000026,
+  "runtime_seconds": 30.55616644299971,
   "page_count": 2132,
-  "pdf_sha256": "799dee71e9711c8ccf118192c7f7e5364aa52076ebe3fe14f3710b34b411b3e7",
-  "pdf_bytes": 11547549,
+  "pdf_sha256": "80f4fb55fd8659c029dafe460702b1d00a4291a489f89685729f6b36c7d2784e",
+  "pdf_bytes": 11547538,
   "latex_log_sha256": "e57cd0f8597bc505ac5f1adce15d641ac4d7333e842f0ccf67d1c750b68efebf",
-  "original_manifest_sha256": "fe834e5b0168d8cf74187de260edc1a736e918033b10da37b2f49ab0b74147f9"
+  "original_manifest_sha256": "07904d311ddfb8c79e0a405d7763675769a2843cbc83e81579a3c30f2494300c"
 }
