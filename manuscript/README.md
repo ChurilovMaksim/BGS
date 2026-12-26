@@ -9,11 +9,11 @@ Two editions serve different purposes:
 
 ## Checked-in PDF
 
-**1948 pages**; verified typesetting build on 2026-12-26 with Tectonic 0.17.0.
+**1961 pages**; verified typesetting build on 2026-12-26 with Tectonic 0.17.0.
 
-SHA-256: `516ead872395390eb6787e844eede32baf29a8579072dc595c6660f97b5ed8d2`.
+SHA-256: `7b7b62ba71e4b8d41871480a8fa368a4eeda0d213137034f1d802db364dc2f8a`.
 
-The recorded TeX input hashes match the checked-in source.
+**The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.
 
 [Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.
 

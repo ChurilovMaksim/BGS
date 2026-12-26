@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1842 maintained proof notes; 10 topic views; 1571 core claim IDs.**
+**1846 maintained proof notes; 10 topic views; 1575 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1479 |
+| proved | 1483 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1640 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1644 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -597,6 +597,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Local signed cyclic Gibbs residual expansion preserving logarithmic-gap cancellations](../mathematics/fixed-map/native_local_signed_cyclic_gibbs_residual_expansion.md) | `BGS-TRACE-1501` (proved) |
 | [Logarithmic-clock maximal-comb block flatness](../mathematics/fixed-map/native_log_clock_maximal_comb_flatness.md) | `BGS-TRACE-1121` (proved) |
 | [Logarithmic-clock quantum Weyl-color mixing via analytic leaf contact](../mathematics/fixed-map/native_log_clock_torsion_color_analytic_leaf_contact.md) | `BGS-TRACE-1114` (proved) |
+| [Actual logarithmic primitive track cancellation for all bounded relative cycle types](../mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | `BGS-TRACE-1510` (proved) |
+| [Signed physical cancellation for logarithmic primitive transposition tracks](../mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md) | `BGS-TRACE-1508` (proved) |
 | [Squared logarithmic block energy observability and sharper microscopic Gaussian trace threshold](../mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md) | `BGS-TRACE-1409` (proved) |
 | [Coherent exclusion of prescribed native displacement tracks and low torsion](../mathematics/fixed-map/native_logarithmic_coherent_translation_track_exclusion_and_displacement_entropy.md) | `BGS-TRACE-1426` (proved) |
 | [Logarithmic hard-core deletion of the inverse determinant while preserving native self-inverse numerator](../mathematics/fixed-map/native_logarithmic_denominator_only_hardcore_deletion.md) | `BGS-TRACE-1236` (proved) |
@@ -621,6 +623,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Certified nonrail folds/cusps for the literal mixed kick phase](../mathematics/fixed-map/native_mixed_fold_cusp_geometry.md) | `BGS-TRACE-1032` (proved) |
 | [Quantitative mixed growing-conductor Weyl decorrelation and adaptive row transport](../mathematics/fixed-map/native_mixed_growing_conductor_adaptive_budget.md) | `BGS-TRACE-1076` (proved) |
 | [Native mixed kicks exclude commuting arithmetic cocycles and admit exact projectively free words](../mathematics/fixed-map/native_mixed_kick_polarization_half_pell_free_words.md) | `BGS-TRACE-1161` (proved) |
+| [Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion](../mathematics/fixed-map/native_mixed_log_weyl_unmonitored_p0_overlap.md) | `BGS-TRACE-1509` (proved) |
 | [Finite mixed nuclear gain and removal of finite simple-fold charts](../mathematics/fixed-map/native_mixed_nuclear_chart_theorem.md) | Consult proof and full ledger |
 | [Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace](../mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | `BGS-TRACE-1341` (proved) |
 | [Matched modular innovation channels: exact mixing and complete cyclic-near pairing](../mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md) | `BGS-TRACE-1338` (proved) |
@@ -803,6 +806,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Physically filtered native gap detector: global quadratic-log radial defect and full signed angular transfer](../mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | `BGS-TRACE-1292` (proved) |
 | [Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction](../mathematics/fixed-map/noncommuting_parity_algebraic_revive_rigidity.md) | `BGS-TRACE-1164` (proved) |
 | [Pressure growth of nonlinear brackets in the fixed frozen model](../mathematics/fixed-map/nonlinear_bracket_pressure.md) | `BGS-FM-006` (proved) |
+| [Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap](../mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | `BGS-TRACE-1511` (proved) |
 | [Exact invariant-character criterion for odd-base even Weyl covers](../mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md) | Consult proof and full ledger |
 | [Every odd modulus lies above \(3/4\) or below \(5/7\)](../mathematics/fixed-map/odd_modulus_abel.md) | `BGS-TRACE-124` (proved) |
 | [Odd-depth newest-sector first-order splitting](../mathematics/fixed-map/odd_newest_sector_first_jet.md) | Consult proof and full ledger |

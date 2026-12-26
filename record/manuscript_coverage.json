@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2507f96f4934fcad4be8ef2436ee7a779e4ed0526142d3468861c712f221c51a",
+  "registry_sha256": "74c57d35dcd10bc038d063d1e4c395b92329e957d5109feafdc4104f3dfcdb7e",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1571,
-    "claim_sources": 1338,
-    "claims_with_prose_locator": 1427,
-    "claims_with_primary_source_breadcrumb": 665,
+    "claims": 1575,
+    "claim_sources": 1342,
+    "claims_with_prose_locator": 1431,
+    "claims_with_primary_source_breadcrumb": 669,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1571,
+    "claims_with_either_locator": 1575,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1842,
+    "maintained_topic_paths": 1846,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -57734,6 +57734,164 @@
       ],
       "registered_boundary": "For relinking tracks of a single actual primitive source with minimum durations sufficiently large C log N, a conservative marker-goodness condition on the interior core words only replaces global forbidden self-track tests. Long marker intersections force unique mutual track correspondence and equal cycle-wise cut slides, giving primitive/distinct and once-counted geometry under the stipulated local exit conditions. All core words form one arbitrary positive group separated from cut words by logarithmic gaps, so local signed cyclic Gibbs residual expansion retains untouched cycle cancellation and gives the exact cylindrical symbolic signed estimate. Physical finite-shadow errors and continuous observable/cutoff corrections at logarithmic track durations are not controlled by this result, and no physical o(1) short-track sum or full residual is inferred.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1508",
+      "state": "proved",
+      "title": "Signed physical cancellation for logarithmic primitive transposition tracks",
+      "source": "mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64271
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64272
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-1494",
+        "BGS-TRACE-1505",
+        "BGS-TRACE-1507"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_log_track_transposition_local_analytic_gibbs_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean",
+        "formalization/Bgs/MixedCycleEntropy.lean",
+        "formalization/Bgs/NativeConditionalProductSums.lean"
+      ],
+      "registered_boundary": "For actual primitive distinct source and target orbits linked by reduced relative transpositions, minimum track length only C log N permits k of order N/log N cuts. Smooth invariant radial and exact integer-area pulses give a bounded once-counted true pair weight with signed canonical subtotal O(N^-c)=o(1) even when unsigned mass grows at least exp(c N loglogN/logN). Exact physical finite-shadow coefficients are localized by the analytic short-track ribbon connection and local Green expansion, mixed cylinder differences absorb clipped corrections while preserving signed cancellation of untouched groups. This extends symbolic marker matching to actual physical orbits and does not control nontransposition cycles, all hard raw subsets or the full canonical energy.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1509",
+      "state": "proved",
+      "title": "Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion",
+      "source": "mathematics/fixed-map/native_mixed_log_weyl_unmonitored_p0_overlap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64362
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64363
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1496",
+        "BGS-TRACE-1504",
+        "BGS-TRACE-1506"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_mixed_log_weyl_unmonitored_p0_overlap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean",
+        "formalization/Bgs/MaxRadialStationaryFinite.lean"
+      ],
+      "registered_boundary": "Actual mixed high Weyl entries for logarithmic times decay polynomially uniformly without aspect restriction; arbitrary sparse high coordinate projectors have microscopic spectral compression O(1/log N). For full rank N² total-zero P0, unmonitored B_r= P0 Q_tensor^r P0 has stochastic entries |Q^r_ab|². Fejer smoothing differs from P0/T by O(N^(1-gamma)) in Hilbert-Schmidt norm, with T~log N; microscopic arc compression has squared Hilbert-Schmidt norm O(N²/log² N) and only a polynomial minority of directions above C/log N. The full trace can still scale as N²/log N; no Heisenberg-time damping nor full V estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1510",
+      "state": "proved",
+      "title": "Actual logarithmic primitive track cancellation for all bounded relative cycle types",
+      "source": "mathematics/fixed-map/native_log_track_bounded_relative_cycles.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64432
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64433
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1505",
+        "BGS-TRACE-1507",
+        "BGS-TRACE-1508"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_log_track_bounded_relative_cycles/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean",
+        "formalization/Bgs/MixedCycleEntropy.lean"
+      ],
+      "registered_boundary": "For any fixed maximum cycle length q0, all reduced relative permutations of actual primitive single-source relinked tracks with minimum duration C log N and k as large as order N/log N admit a smooth bounded physical weight with signed canonical subtotal o(1) and exponentially growing unsigned subfamily. Exact polygon prequantum holonomy belongs to the base phase and cancels in the localized finite/base correction; independent signed stable rows and fixed bounded cycle mixed differences retain the product gain after localized shadow corrections. The result is not unrestricted growing cycle types, hard subsets, or a full unmarked limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1511",
+      "state": "proved",
+      "title": "Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap",
+      "source": "mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64725
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64726
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1086",
+        "BGS-TRACE-1288",
+        "BGS-TRACE-1506",
+        "BGS-TRACE-1509"
+      ],
+      "external_dependencies": [
+        "EXT-MECKES-2019-HAAR-CONCENTRATION",
+        "EXT-MSS-2007-SECOND-ORDER"
+      ],
+      "evidence": [
+        "evidence/research/nonnative_log_row_sharp_weighted_micro_charge_comparison/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean"
+      ],
+      "registered_boundary": "A deterministic nonnative unitary sequence with exact projective independence can have polynomially small all nonzero mixed Weyl entries for logarithmic times, exact stochastic Gram and high-dimensional logarithmic Fejer overlap, and constant monitored complementary contraction, yet weighted microscopic doubled-adjoint charge mass Theta(N²/log N) and canonical energy Theta(N/log N). Clustered eigenphases near log-many roots yield true recurrence pulses; Haar concentration and second-order free Gaussian small balls give a basis with the simultaneous short-time and monitored properties. It neither satisfies actual original map geometry nor gives a BGS counterexample.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -62909,6 +63067,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_log_track_bounded_relative_cycles.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1510"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1508"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md",
       "topics": [
         "fixed-map"
@@ -63122,6 +63298,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1161"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_mixed_log_weyl_unmonitored_p0_overlap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1509"
       ]
     },
     {
@@ -64750,6 +64935,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-FM-006"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1511"
       ]
     },
     {

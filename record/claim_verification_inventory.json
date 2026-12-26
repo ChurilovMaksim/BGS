@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "9b4266dfa221761a26776d0a7f302b8a576fd014",
+  "source_blob_sha": "d3ae6e23782bc590b378645e104ed94d10d2bacd",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -49850,6 +49850,139 @@
         "analytic_proof",
         "exact_identity",
         "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1508",
+      "title": "Signed physical cancellation for logarithmic primitive transposition tracks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For actual primitive distinct source and target orbits linked by reduced relative transpositions, minimum track length only C log N permits k of order N/log N cuts. Smooth invariant radial and exact integer-area pulses give a bounded once-counted true pair weight with signed canonical subtotal O(N^-c)=o(1) even when unsigned mass grows at least exp(c N loglogN/logN). Exact physical finite-shadow coefficients are localized by the analytic short-track ribbon connection and local Green expansion, mixed cylinder differences absorb clipped corrections while preserving signed cancellation of untouched groups. This extends symbolic marker matching to actual physical orbits and does not control nontransposition cycles, all hard raw subsets or the full canonical energy.",
+      "evidence": [
+        "evidence/research/native_log_track_transposition_local_analytic_gibbs_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean",
+        "formalization/Bgs/MixedCycleEntropy.lean",
+        "formalization/Bgs/NativeConditionalProductSums.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1509",
+      "title": "Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual mixed high Weyl entries for logarithmic times decay polynomially uniformly without aspect restriction; arbitrary sparse high coordinate projectors have microscopic spectral compression O(1/log N). For full rank N² total-zero P0, unmonitored B_r= P0 Q_tensor^r P0 has stochastic entries |Q^r_ab|². Fejer smoothing differs from P0/T by O(N^(1-gamma)) in Hilbert-Schmidt norm, with T~log N; microscopic arc compression has squared Hilbert-Schmidt norm O(N²/log² N) and only a polynomial minority of directions above C/log N. The full trace can still scale as N²/log N; no Heisenberg-time damping nor full V estimate.",
+      "evidence": [
+        "evidence/research/native_mixed_log_weyl_unmonitored_p0_overlap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean",
+        "formalization/Bgs/MaxRadialStationaryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1510",
+      "title": "Actual logarithmic primitive track cancellation for all bounded relative cycle types",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any fixed maximum cycle length q0, all reduced relative permutations of actual primitive single-source relinked tracks with minimum duration C log N and k as large as order N/log N admit a smooth bounded physical weight with signed canonical subtotal o(1) and exponentially growing unsigned subfamily. Exact polygon prequantum holonomy belongs to the base phase and cancels in the localized finite/base correction; independent signed stable rows and fixed bounded cycle mixed differences retain the product gain after localized shadow corrections. The result is not unrestricted growing cycle types, hard subsets, or a full unmarked limit.",
+      "evidence": [
+        "evidence/research/native_log_track_bounded_relative_cycles/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean",
+        "formalization/Bgs/MixedCycleEntropy.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1511",
+      "title": "Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "A deterministic nonnative unitary sequence with exact projective independence can have polynomially small all nonzero mixed Weyl entries for logarithmic times, exact stochastic Gram and high-dimensional logarithmic Fejer overlap, and constant monitored complementary contraction, yet weighted microscopic doubled-adjoint charge mass Theta(N²/log N) and canonical energy Theta(N/log N). Clustered eigenphases near log-many roots yield true recurrence pulses; Haar concentration and second-order free Gaussian small balls give a basis with the simultaneous short-time and monitored properties. It neither satisfies actual original map geometry nor gives a BGS counterexample.",
+      "evidence": [
+        "evidence/research/nonnative_log_row_sharp_weighted_micro_charge_comparison/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedFejerStochasticFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
         "lean_formalization"
       ],
       "unevidenced": false,
