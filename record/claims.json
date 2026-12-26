@@ -37893,6 +37893,107 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1428",
+      "title": "Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md",
+      "dependencies": [
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1417",
+        "BGS-TRACE-1423",
+        "BGS-TRACE-1427"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of swapped bracket finite-field specialization, full scalar Hankel rank, recurrence and annihilation, negative-swapped gcd, generic transversality and semiclassical marginal domination, and exact finite Poisson majorant/Jensen, quantitative Laurent Nullstellensatz and small-scale Egorov, and symmetric exception deletion with compact good rectangles for arbitrary diagonal HS inputs. Root replayed exact default and optimized code and checked receipt; no missing CLI argument. Independent reciprocal PASS of quantitative shrinking critical/exceptional spectral-band deletion, coefficient Bezout interval estimates, polynomial regular-rectangle time averaging and hierarchy paying the block count.",
+      "evidence": [
+        "evidence/research/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_swapped_bracket_two_step_trace.py"
+      ],
+      "boundary": "Exact F1009 swapped-energy resultant certificate and native Hamiltonian flow transversality give a polynomial uniform normalized two-step trace cancellation for all generator-commuting diagonal contractions X,Y. The same-sign two-sided diagonal return matrix M times transpose entrywise has operator norm O(N^{-c}) for some fixed c>0 even for arbitrary normalized-HS diagonal inputs, using quantitative symmetric exceptional-energy deletion; this is distinct from the conjugated reverse kernel. The native first two uniform phase harmonics imply subexponential inverse-square determinant moment at every fixed radius r≤3^(-1/3), stronger than the generic r≤1/sqrt(3). All higher uniform harmonics, full radius, and literal unmarked BGS remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1429",
+      "title": "Exact homoclinic translation quasi-invariance and coherent graph caps",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md",
+      "dependencies": [
+        "BGS-TRACE-1247",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1426"
+      ],
+      "dependency_scope": "Dual independent PASS of two-sided exponentially decaying homoclinic shifts and periodized Gibbs densities, sparse signed Fourier discrimination with Borel--Cantelli, overlap maximal-coupling identity, invariant displacement atomlessness and exact coherent frame/grid translation estimates.",
+      "evidence": [
+        "evidence/research/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The bare geometric Gibbs law has exact translation quasi-invariance group equal to the homoclinic group, with positive bounded Hölder density on that group and mutual singularity for every other translation. Maximal graph mass of all continuum couplings is common measure overlap; nonzero translations have a strict uniform cap, and corresponding actual coherent joining graph-tube bounds hold for the specified moving and mesh scales, uniformly in the physical unitary. No control of the zero displacement, full Abel or unmarked limit follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1430",
+      "title": "Actual squeezed stopped packet localization and global positive near-vector support",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md",
+      "dependencies": [
+        "BGS-TRACE-1270",
+        "BGS-TRACE-950",
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1424",
+        "BGS-TRACE-1425"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of true fixed-time graph FIO quotient and rescaled effective h, nested cutoff margins and unitarity, positive coarse anti-Wick exact partition with per-cell tight frames and Gaussian tails, tangent/chart scaling and grouped-date Bessel/near-vector bounds. Scope retains localized and adaptive conditions.",
+      "evidence": [
+        "evidence/research/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Actual squeezed packets in the nonstationary physical chart admit all-order hard-hole localization through adaptive stopped dates, beyond half-Ehrenfest in the fast direction, with exact finite-unitary telescoping. A globally variable squeezed positive frame with uniform upper/lower bounds yields quantitative total escaped-frame mass for arbitrary doubled near-eigenvectors in terms of actual hole norm and near-eigenvector defect. This positive support statement is not by itself a dual restriction operator transfer; rate-balanced/opposing-fast complement and global quantum exterior gap remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1431",
+      "title": "Actual local dual fractal uncertainty exclusion for rate-separated near-vectors",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_actual_local_dual_fup_rate_separated_nearvector_exclusion.md",
+      "dependencies": [
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1424",
+        "BGS-TRACE-1425",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1270"
+      ],
+      "dependency_scope": "Dual independent PASS of coarse anti-Wick reconstruction and no multiplicity loss, stable holonomy projection and tangent regularity with adaptive stopped margin, local squeezed profile/Fourier support and fixed-power thickening, summed local dual FUP bound on arbitrary entangled near-vectors and positive Planck Poisson trace corollary.",
+      "evidence": [
+        "evidence/research/native_actual_local_dual_fup_rate_separated_nearvector_exclusion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For arbitrary actual doubled near-vectors, common local chart dual FUP and positive stopped frame reconstruction enforce a quantitative uniform lower bound on the two-shore rate-bad mass plus the actual hole and near-eigenvector defects. This excludes simultaneous same-fast rate-separated support for near-peripheral exterior vectors, with no coarse cell-count loss. The positive-operator inequality also reduces the full Planck Poisson trace to the bad-rate and actual-hole detector traces with negligible O(N log³N) remainder; the required detector upper bounds are not known. The near-balanced and opposing-fast complement is not controlled; no full exterior gap or canonical unmarked limit is proved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "8c3035379b79142b0b4f0ae928a79758390ba681",
+  "source_blob_sha": "f4d9d7bda3e066f8bb962a0cc198b5e6d8de317f",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47398,6 +47398,121 @@
         "exact_identity",
         "independent_review",
         "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1428",
+      "title": "Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact F1009 swapped-energy resultant certificate and native Hamiltonian flow transversality give a polynomial uniform normalized two-step trace cancellation for all generator-commuting diagonal contractions X,Y. The same-sign two-sided diagonal return matrix M times transpose entrywise has operator norm O(N^{-c}) for some fixed c>0 even for arbitrary normalized-HS diagonal inputs, using quantitative symmetric exceptional-energy deletion; this is distinct from the conjugated reverse kernel. The native first two uniform phase harmonics imply subexponential inverse-square determinant moment at every fixed radius r≤3^(-1/3), stronger than the generic r≤1/sqrt(3). All higher uniform harmonics, full radius, and literal unmarked BGS remain open.",
+      "evidence": [
+        "evidence/research/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_swapped_bracket_two_step_trace.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1429",
+      "title": "Exact homoclinic translation quasi-invariance and coherent graph caps",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "The bare geometric Gibbs law has exact translation quasi-invariance group equal to the homoclinic group, with positive bounded Hölder density on that group and mutual singularity for every other translation. Maximal graph mass of all continuum couplings is common measure overlap; nonzero translations have a strict uniform cap, and corresponding actual coherent joining graph-tube bounds hold for the specified moving and mesh scales, uniformly in the physical unitary. No control of the zero displacement, full Abel or unmarked limit follows.",
+      "evidence": [
+        "evidence/research/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1430",
+      "title": "Actual squeezed stopped packet localization and global positive near-vector support",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual squeezed packets in the nonstationary physical chart admit all-order hard-hole localization through adaptive stopped dates, beyond half-Ehrenfest in the fast direction, with exact finite-unitary telescoping. A globally variable squeezed positive frame with uniform upper/lower bounds yields quantitative total escaped-frame mass for arbitrary doubled near-eigenvectors in terms of actual hole norm and near-eigenvector defect. This positive support statement is not by itself a dual restriction operator transfer; rate-balanced/opposing-fast complement and global quantum exterior gap remain open.",
+      "evidence": [
+        "evidence/research/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1431",
+      "title": "Actual local dual fractal uncertainty exclusion for rate-separated near-vectors",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For arbitrary actual doubled near-vectors, common local chart dual FUP and positive stopped frame reconstruction enforce a quantitative uniform lower bound on the two-shore rate-bad mass plus the actual hole and near-eigenvector defects. This excludes simultaneous same-fast rate-separated support for near-peripheral exterior vectors, with no coarse cell-count loss. The positive-operator inequality also reduces the full Planck Poisson trace to the bad-rate and actual-hole detector traces with negligible O(N log³N) remainder; the required detector upper bounds are not known. The near-balanced and opposing-fast complement is not controlled; no full exterior gap or canonical unmarked limit is proved.",
+      "evidence": [
+        "evidence/research/native_actual_local_dual_fup_rate_separated_nearvector_exclusion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
