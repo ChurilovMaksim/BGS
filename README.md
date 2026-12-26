@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1568 registered claims; latest TRACE: BGS-TRACE-1504.**
-Proved at stated scope: 1476; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1571 registered claims; latest TRACE: BGS-TRACE-1507.**
+Proved at stated scope: 1479; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1507](mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking | proved |
+| [BGS-TRACE-1506](mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md) | Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row | proved |
+| [BGS-TRACE-1505](mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md) | Ratio-free unit raw coverage for all long-track relative cycle lengths | proved |
 | [BGS-TRACE-1504](mathematics/fixed-map/native_relative_translated_root_interior_positive_law.md) | Relative positive translated root law for arbitrary marked interior products with endpoint logarithmic gaps | proved |
 | [BGS-TRACE-1503](mathematics/fixed-map/native_pointwise_planck_root_field.md) | Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization | proved |
 | [BGS-TRACE-1502](mathematics/fixed-map/native_exact_common_source_single_orbit_localized_compensation.md) | Exact common-source to single-orbit relinking and localized critical signed compensation | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1494](mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md) | Single-source invariant-area deletion for growing long tracks of every relative cycle type | proved |
 | [BGS-TRACE-1493](mathematics/fixed-map/native_planck_area_root_frame_independent_cycle_sewing.md) | Planck-area marked primitive root frame, nonlinear independent-cycle sewing and coarse spatial correspondence | proved |
 | [BGS-TRACE-1492](mathematics/fixed-map/native_balanced_independent_encounter_centers_long_cycles.md) | Independent mesoscopic encounter centers for long balanced permutation cycles | proved |
-| [BGS-TRACE-1491](mathematics/fixed-map/native_critical_primitive_partner_linear_compensation.md) | Positive linear critical primitive partners and compulsory negative compensation in the complete corrected statistic | proved |
-| [BGS-TRACE-1490](mathematics/fixed-map/native_unitary_weighted_nonbacktracking_cell_coefficients.md) | Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices | proved |
-| [BGS-TRACE-1489](mathematics/fixed-map/native_analytic_joint_track_gaussian_sewing.md) | Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

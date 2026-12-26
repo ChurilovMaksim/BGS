@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1839 maintained proof notes; 10 topic views; 1568 core claim IDs.**
+**1842 maintained proof notes; 10 topic views; 1571 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1476 |
+| proved | 1479 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1637 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1640 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -411,6 +411,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses](../mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) | `BGS-TRACE-1339` (proved) |
 | [Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows](../mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md) | `BGS-TRACE-1483` (proved) |
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
+| [Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking](../mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | `BGS-TRACE-1507` (proved) |
 | [Corrected analytic orbit determinant captures every native microscopic spacing](../mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md) | `BGS-TRACE-1128` (proved) |
 | [Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation](../mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md) | `BGS-TRACE-1497` (proved) |
 | [Actual native critical Jackson count-covariance defect recovers near-gap profile, including Pell-resolved signed increments and an explicit canonical divergence test](../mathematics/fixed-map/native_critical_jackson_defect_recovery_bridge.md) | `BGS-TRACE-1182` (proved) |
@@ -691,6 +692,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact native rank-one detected gap return: classical outer radial pole law and canonical determinant-phase transfer](../mathematics/fixed-map/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer.md) | `BGS-TRACE-1289` (proved) |
 | [Near-full rank logarithmic hard-compression pseudospectrum and subextensive deletion obstruction](../mathematics/fixed-map/native_rank_time_hard_exterior_pseudospectrum.md) | `BGS-TRACE-1441` (proved) |
 | [Fixed-power anisotropic porosity on rate-separated and finite stopped strata](../mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md) | `BGS-TRACE-1424` (proved) |
+| [Ratio-free unit raw coverage for all long-track relative cycle lengths](../mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md) | `BGS-TRACE-1505` (proved) |
 | [Exact fixed-joining reference cancellation coboundary criterion](../mathematics/fixed-map/native_reference_product_aspect_cancellation_coboundary_criterion.md) | `BGS-TRACE-1436` (proved) |
 | [Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union](../mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md) | `BGS-TRACE-1406` (proved) |
 | [Relative analytic leaf contact and logarithmic mixed clocks at polynomial resolution](../mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md) | `BGS-TRACE-1116` (proved) |
@@ -731,6 +733,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual squeezed stopped packet localization and global positive near-vector support](../mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md) | `BGS-TRACE-1430` (proved) |
 | [Stable near-diagonal detector frame and exact unweighted Poisson reconstruction](../mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md) | `BGS-TRACE-1381` (proved) |
 | [Actual static exterior unistochastic uniform mixing and collective compactness](../mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md) | `BGS-TRACE-1452` (proved) |
+| [Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row](../mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md) | `BGS-TRACE-1506` (proved) |
 | [Strictly subcubic true broad Green rank by square-root marginal uniformization](../mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | `BGS-TRACE-1318` (proved) |
 | [Sparse-mask norm control and a near-actual eigenphase cluster obstruction](../mathematics/fixed-map/native_structural_gap_near_actual_simple_cluster_obstruction.md) | `BGS-TRACE-1416` (proved) |
 | [Literal subcoherent Weyl annular escape by a deterministic symbol–Koopman bridge](../mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md) | `BGS-TRACE-1105` (proved) |

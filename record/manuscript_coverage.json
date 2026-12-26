@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "7b0d61fc4263d2523e4a1ebaeeb50bef44d339a0d5301df08c3644134fa4dda0",
+  "registry_sha256": "2507f96f4934fcad4be8ef2436ee7a779e4ed0526142d3468861c712f221c51a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1568,
-    "claim_sources": 1335,
-    "claims_with_prose_locator": 1424,
-    "claims_with_primary_source_breadcrumb": 662,
+    "claims": 1571,
+    "claim_sources": 1338,
+    "claims_with_prose_locator": 1427,
+    "claims_with_primary_source_breadcrumb": 665,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1568,
+    "claims_with_either_locator": 1571,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1839,
+    "maintained_topic_paths": 1842,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -57607,6 +57607,133 @@
       ],
       "registered_boundary": "For actual translated closure fibres and any positive interior product of up to m date marks with polynomial log-Lipschitz constants, all mark dates in [J,m-J], J at least C log N, translated marked pushforward density is uniformly its exact Haar mean times 1+O(N^-A), for any fixed chosen A after increasing gap constant. No mutual internal separation is needed. Cyclic branch derivative and relative normalized density bounds avoid dividing by exponentially small word mass; one padded interior word and endpoint relative mixing control Fourier modes. This is a true positive relative baseline, not a signed four-distinct closure.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1505",
+      "state": "proved",
+      "title": "Ratio-free unit raw coverage for all long-track relative cycle lengths",
+      "source": "mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 63726
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 63727
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-599",
+        "BGS-TRACE-765",
+        "BGS-TRACE-773",
+        "BGS-TRACE-794",
+        "BGS-TRACE-1494",
+        "BGS-TRACE-1499",
+        "BGS-TRACE-1502"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_ratio_free_all_cycle_raw_coverage/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MaxRadialStationaryFinite.lean",
+        "formalization/Bgs/AllCoordinatePeriodFinite.lean",
+        "formalization/Bgs/FreeDurationEntropy.lean"
+      ],
+      "registered_boundary": "A true single-source long-track weighted envelope with exact integer phase areas has vanishing signed subtotal and unit coverage of all specified buffered raw K/sqrt(N)-close relinkings for every reduced relative cycle length 2<=q<=k<=N^(1/3), with no lower bound on unstable gap ratios. Pure-unstable bare-conjugacy minimum gap selects the omitted anchor invariantly; maximum retained radial gap exit replaces summed perimeter so actual chart span is O(q delta)=o(1), with exact duplicate shift recovery by pairwise covariance. Tiny rows use normalized natural fractional caps and geometric entropy; large rows use ceiling integer periods and signed mixed-density gain, with short-cycle at least two retained large edges and long-cycle entropy absorbing independent center count. The raw subset alone need not cancel, nor is arbitrary non-close geometry or full V covered.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1506",
+      "state": "proved",
+      "title": "Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row",
+      "source": "mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64061
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64062
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-1099",
+        "BGS-TRACE-1114",
+        "BGS-TRACE-1163",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1473",
+        "BGS-TRACE-1496",
+        "BGS-TRACE-1504"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_static_spectral_pair_gram_all_label_log_atom_exclusion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MaxRadialStationaryFinite.lean",
+        "formalization/Bgs/NativeMarkedWordGramGuard.lean"
+      ],
+      "registered_boundary": "The literal Floquet pair-phase Gram of total-zero Weyl return is exactly PSD, entrywise nonnegative and doubly stochastic, with scalar rank-one contribution |Tr U^m|⁴/N². Native exact projective independence gives fixed-N late stationary mass S_N>=3N/(N+1), universal sharp upper 2N-1. Prior iterated-log atom exclusion is upgraded to uniform full logarithmic Weyl spectral-row arc mass O(1/log N) for every nonzero label by actual scaled diagonal analytic leaf contact and near-identity echo Weyl WKB through logarithmic clocks, together with low-mode Egorov and macro trace partition. Consequently centered static Gram norm O(1/log N), actual late S_N=O(N/log N), and full microscopic weighted charge mass cap O(N²/log N). The unmonitored far return at Heisenberg m~N, scalar rank-one and complete V are not bounded by this static result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1507",
+      "state": "proved",
+      "title": "Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking",
+      "source": "mathematics/fixed-map/native_core_good_logarithmic_track_matching.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64122
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 64123
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-594",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1494",
+        "BGS-TRACE-1501",
+        "BGS-TRACE-1502",
+        "BGS-TRACE-1505"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_core_good_logarithmic_track_matching/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/MixedCycleEntropy.lean",
+        "formalization/Bgs/NativeConditionalProductSums.lean"
+      ],
+      "registered_boundary": "For relinking tracks of a single actual primitive source with minimum durations sufficiently large C log N, a conservative marker-goodness condition on the interior core words only replaces global forbidden self-track tests. Long marker intersections force unique mutual track correspondence and equal cycle-wise cut slides, giving primitive/distinct and once-counted geometry under the stipulated local exit conditions. All core words form one arbitrary positive group separated from cut words by logarithmic gaps, so local signed cyclic Gibbs residual expansion retains untouched cycle cancellation and gives the exact cylindrical symbolic signed estimate. Physical finite-shadow errors and continuous observable/cutoff corrections at logarithmic track durations are not controlled by this result, and no physical o(1) short-track sum or full residual is inferred.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -61116,6 +61243,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_core_good_logarithmic_track_matching.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1507"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md",
       "topics": [
         "fixed-map"
@@ -63620,6 +63756,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1505"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_reference_product_aspect_cancellation_coboundary_criterion.md",
       "topics": [
         "fixed-map"
@@ -63977,6 +64122,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1452"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1506"
       ]
     },
     {

@@ -39982,6 +39982,97 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1505",
+      "title": "Ratio-free unit raw coverage for all long-track relative cycle lengths",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md",
+      "dependencies": [
+        "BGS-TRACE-599",
+        "BGS-TRACE-765",
+        "BGS-TRACE-773",
+        "BGS-TRACE-794",
+        "BGS-TRACE-1494",
+        "BGS-TRACE-1499",
+        "BGS-TRACE-1502"
+      ],
+      "dependency_scope": "Double independent PASS ratio-free anchor minimum pure unstable variable, uniform fixed-radius amplification for dominant edges, tiny A/v precision/tie collars, integer ceiling phase row, exact slot unit inclusion. Double PASS maximum radial extension, pairwise edgewise covariance avoids q²δ accumulation, correct small/large q split and independent center entropy. Partial finite entropy/threshold arithmetic only.",
+      "evidence": [
+        "evidence/research/native_ratio_free_all_cycle_raw_coverage/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "A true single-source long-track weighted envelope with exact integer phase areas has vanishing signed subtotal and unit coverage of all specified buffered raw K/sqrt(N)-close relinkings for every reduced relative cycle length 2<=q<=k<=N^(1/3), with no lower bound on unstable gap ratios. Pure-unstable bare-conjugacy minimum gap selects the omitted anchor invariantly; maximum retained radial gap exit replaces summed perimeter so actual chart span is O(q delta)=o(1), with exact duplicate shift recovery by pairwise covariance. Tiny rows use normalized natural fractional caps and geometric entropy; large rows use ceiling integer periods and signed mixed-density gain, with short-cycle at least two retained large edges and long-cycle entropy absorbing independent center count. The raw subset alone need not cancel, nor is arbitrary non-close geometry or full V covered.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MaxRadialStationaryFinite.lean",
+        "formalization/Bgs/AllCoordinatePeriodFinite.lean",
+        "formalization/Bgs/FreeDurationEntropy.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1506",
+      "title": "Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md",
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-1099",
+        "BGS-TRACE-1114",
+        "BGS-TRACE-1163",
+        "BGS-TRACE-1282",
+        "BGS-TRACE-1473",
+        "BGS-TRACE-1496",
+        "BGS-TRACE-1504"
+      ],
+      "dependency_scope": "Independent audit PASS exact spectral Gram positivity/stochasticity, Weyl Parseval stationary diagonal and fourth overlap identities, finite lower/upper arithmetic, fixed-N projective phase late formula. Dual PASS uniform low subcritical logarithmic row bound; dual PASS all-label scaled analytic graph transform contact including infinitesimal directions, periodic plane interaction/Bloch and actual Weyl WKB, scaled remainder and full-band splice. Finite Lean entropy/Gram arithmetic only, no claim analytic proof formalized.",
+      "evidence": [
+        "evidence/research/native_static_spectral_pair_gram_all_label_log_atom_exclusion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The literal Floquet pair-phase Gram of total-zero Weyl return is exactly PSD, entrywise nonnegative and doubly stochastic, with scalar rank-one contribution |Tr U^m|⁴/N². Native exact projective independence gives fixed-N late stationary mass S_N>=3N/(N+1), universal sharp upper 2N-1. Prior iterated-log atom exclusion is upgraded to uniform full logarithmic Weyl spectral-row arc mass O(1/log N) for every nonzero label by actual scaled diagonal analytic leaf contact and near-identity echo Weyl WKB through logarithmic clocks, together with low-mode Egorov and macro trace partition. Consequently centered static Gram norm O(1/log N), actual late S_N=O(N/log N), and full microscopic weighted charge mass cap O(N²/log N). The unmonitored far return at Heisenberg m~N, scalar rank-one and complete V are not bounded by this static result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MaxRadialStationaryFinite.lean",
+        "formalization/Bgs/NativeMarkedWordGramGuard.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1507",
+      "title": "Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_core_good_logarithmic_track_matching.md",
+      "dependencies": [
+        "BGS-TRACE-594",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1494",
+        "BGS-TRACE-1501",
+        "BGS-TRACE-1502",
+        "BGS-TRACE-1505"
+      ],
+      "dependency_scope": "Independent PASS padded cut/core gaps and conservative marker predicate, bidirectional unique correspondence via marker overlap and exclusion length, cyclic order/offset/slide compatibility, primitive output, positive core grouping in exact symbolic signed residual expansion and logarithmic gap budget. Physical finite-shadow summable local expansion is outstanding.",
+      "evidence": [
+        "evidence/research/native_core_good_logarithmic_track_matching/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For relinking tracks of a single actual primitive source with minimum durations sufficiently large C log N, a conservative marker-goodness condition on the interior core words only replaces global forbidden self-track tests. Long marker intersections force unique mutual track correspondence and equal cycle-wise cut slides, giving primitive/distinct and once-counted geometry under the stipulated local exit conditions. All core words form one arbitrary positive group separated from cut words by logarithmic gaps, so local signed cyclic Gibbs residual expansion retains untouched cycle cancellation and gives the exact cylindrical symbolic signed estimate. Physical finite-shadow errors and continuous observable/cutoff corrections at logarithmic track durations are not controlled by this result, and no physical o(1) short-track sum or full residual is inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MixedCycleEntropy.lean",
+        "formalization/Bgs/NativeConditionalProductSums.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
