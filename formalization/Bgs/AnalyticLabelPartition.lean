@@ -11,7 +11,7 @@ open scoped BigOperators
 
 namespace Bgs.AnalyticLabelPartition
 
-theorem word_mass {I B : Type*} [Fintype I] [Fintype B]
+theorem word_mass {I B : Type*} [Fintype I] [Fintype B] [DecidableEq I]
     (f : I → B → ℝ) (h : ∀ i, (∑ b, f i b) = 1) :
     (∑ w : I → B, ∏ i, f i (w i)) = 1 := by
   classical
@@ -40,7 +40,7 @@ theorem weighted_cost_bound {I : Type*} [Fintype I]
       by_cases h : bad i <;> simp [h] <;> ring
     _ ≤ ε + B * δ := by
       rw [hmass, mul_one]
-      exact add_le_add_left (mul_le_mul_of_nonneg_left hbad hB) ε
+      exact add_le_add (le_refl ε) (mul_le_mul_of_nonneg_left hbad hB)
 
 #print axioms word_mass
 #print axioms weighted_cost_bound
