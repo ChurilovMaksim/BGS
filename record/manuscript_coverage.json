@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "03ba5a8346fb49b06f1643dc9a4fafb46bfc992dd50554db5fd8966ba18d59ba",
+  "registry_sha256": "c5d50daa12f4aec114a07c80b986651b6dadb5998af8636c86762988a3d6d640",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1508,
-    "claim_sources": 1275,
-    "claims_with_prose_locator": 1363,
-    "claims_with_primary_source_breadcrumb": 602,
+    "claims": 1510,
+    "claim_sources": 1277,
+    "claims_with_prose_locator": 1365,
+    "claims_with_primary_source_breadcrumb": 604,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1508,
+    "claims_with_either_locator": 1510,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1779,
+    "maintained_topic_paths": 1781,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -1975,6 +1975,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 9787
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52598
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -49749,6 +49753,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 31274
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52348
         }
       ],
       "primary_source_locators": [
@@ -49935,6 +49943,22 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 32957
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52352
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52387
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52462
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52541
         }
       ],
       "primary_source_locators": [
@@ -54444,6 +54468,79 @@
       "formalization": [],
       "registered_boundary": "For any exact U-centralizer contraction V, uniformly over signed shifts |h|≤H=o(log N), sum of squared normalized scalar return traces is bounded by C_r times the physical diagonal-hole coherent mass plus o(1). In particular physical hard-exterior exact powers suppress an aggregate growing scalar clock block. The same estimate extends to quasi-commuting contractions with normalized HS commutator d_N satisfying d_N log N sqrt(2H_N+1)→0. This does not control total hole mass or the original full Abel statistic.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1445",
+      "state": "proved",
+      "title": "Exact positive Abel reduction to the physical microscopic coherent detector",
+      "source": "mathematics/fixed-map/native_positive_abel_microscopic_coherent_detector.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52342
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52343
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-788",
+        "BGS-TRACE-965",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1443"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_positive_abel_microscopic_coherent_detector/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The full positive Abel trace S of the literal adjoint is bounded by a constant times the fixed physical diagonal-hole trace and, exactly, by N times its Gaussian chord detector trace. At Planck radial scale, chord radius O(sqrt(N log N)) suffices. The nonscalar detector is necessarily Omega(N), and its O(N) upper bound is sufficient for S=O(N^2), but not necessary for that total bound. A separate explicitly nonnative cyclic-block quantization shows that the strongest logarithmic arbitrary-column energy transport, even with the exact A_N energies, does not imply this detector upper. No upper on the actual microscopic detector or canonical limit follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1446",
+      "state": "proved",
+      "title": "Actual broad Green controllability and microscopic outgoing-density Abel reduction",
+      "source": "mathematics/fixed-map/native_broad_controllability_and_micro_injection_abel_reduction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52600
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52601
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-965",
+        "BGS-TRACE-1445",
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_broad_controllability_and_micro_injection_abel_reduction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "In the actual broad Green split off the scalar, contraction by time T=O(log N) gives exterior leakage at least (||v||-2T d)_+^2/(4T+1) for residual d and corresponding exact spectral trace comparison. More strongly, the centered microscopic Gaussian Abel detector is equivalent at scale O(N) to an explicit outgoing density L_z=C H G H* C* on the actual exterior; its trace is N+O(log^2 N), norm O(log N), and the detector square-root error is O(log N) with a logarithmic-squared memory truncation. A single static injection L_1 with trace N-1+O(tau)+o(1) suffices in the full fixed microscopic angular window, with square-root detector difference O(log^(3/2) N); checking zero angle suffices by Poisson comparison. The same static transfer for a fixed physical hole gives an exact equivalence between entire positive Planck trace O(N^2) and the exterior static nonstationary injection response O(N^2); the scalar and centered stationary sector contribute O(N^2) automatically by an exact stationary identity. No upper on the actual nonstationary static injection or full signed canonical V_N follows.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -57584,6 +57681,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_broad_controllability_and_micro_injection_abel_reduction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1446"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
       "topics": [
         "fixed-map"
@@ -59770,6 +59876,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-983"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_positive_abel_microscopic_coherent_detector.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1445"
       ]
     },
     {
