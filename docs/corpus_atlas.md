@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1807 maintained proof notes; 10 topic views; 1536 core claim IDs.**
+**1808 maintained proof notes; 10 topic views; 1537 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1444 |
+| proved | 1445 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1605 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1606 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -444,6 +444,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity](../mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | `BGS-TRACE-1296` (proved) |
 | [Exact native W6 primitive determinant product and evaluated all-degree matched ratio kernel](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | `BGS-TRACE-1208` (proved) |
 | [Exact mixed-action caustic classification and independent all-clock thin echo mechanism](../mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md) | `BGS-TRACE-1346` (proved) |
+| [Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families](../mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md) | `BGS-TRACE-1473` (proved) |
 | [Constructive exponential compensation inside a negligible once-counted long-block relation](../mathematics/fixed-map/native_explicit_local_endpoint_product_eulerian_compensation.md) | `BGS-TRACE-1394` (proved) |
 | [Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data](../mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md) | `BGS-TRACE-1384` (proved) |
 | [Gaussian factorized path overlap and unitary tangent gauge metric](../mathematics/fixed-map/native_factorized_path_overlap_gaussian_tangent_gauge_metric.md) | `BGS-TRACE-1383` (proved) |
