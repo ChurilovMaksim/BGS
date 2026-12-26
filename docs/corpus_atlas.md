@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1796 maintained proof notes; 10 topic views; 1525 core claim IDs.**
+**1797 maintained proof notes; 10 topic views; 1526 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1433 |
+| proved | 1434 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1594 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1595 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -367,6 +367,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Finite-shift phase coherence in attainable native semiclassical joinings](../mathematics/fixed-map/native_attainable_joining_graph_masses.md) | `BGS-TRACE-1071` (proved) |
 | [Algebraic auxiliary closure transfer for rational common-action primitive rephasings](../mathematics/fixed-map/native_auxiliary_algebraic_frequency_and_cyclotomic_conductor.md) | `BGS-TRACE-1242` (proved) |
 | [Exact auxiliary one-dimensional all-twist rigidity of rational primitive phase changes](../mathematics/fixed-map/native_auxiliary_one_dimensional_all_twist_rational_phase_rigidity.md) | `BGS-TRACE-1240` (proved) |
+| [Full-period arithmetic cancellation of a balanced alternating actual-kick sector](../mathematics/fixed-map/native_balanced_actual_kick_alternating_cancellation.md) | `BGS-TRACE-1462` (proved) |
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
 | [Bare prime-power sharp noise scale and exact same-tower noise-response obstruction](../mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | `BGS-TRACE-1330` (proved) |
 | [Signed chronology tails at bounded and growing lag scales (BGS-TRACE-996)](../mathematics/fixed-map/native_bounded_lag_resolvent_tail.md) | `BGS-TRACE-996` (proved) |
