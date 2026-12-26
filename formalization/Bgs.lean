@@ -545,3 +545,6 @@ import Bgs.WeightedConvolutionGuard
 
 import Bgs.UnitaryNbScalarCoeff
 import Bgs.MixedCycleEntropy
+
+import Bgs.AllCoordinatePeriodFinite
+import Bgs.CriticalHardBoxColor
