@@ -744,3 +744,8 @@ remain outside these formal proofs.
 ### Robust Abel/DLR and phase dynamics finite algebra (TRACE-1569–1575)
 
 [RobustAbelDlrPhaseFinite.lean](Bgs/RobustAbelDlrPhaseFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. The analytic Gibbs limit, determinantal projection response, native dynamics and Cauchy resolvent argument are not formalized by these narrow kernels.
+
+
+### DLR density mixture finite algebra (TRACE-1576–1577)
+
+[DlrDensityMixtureFinite.lean](Bgs/DlrDensityMixtureFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. The KMD theorem, Cotlar convergence, DLR limit, and native density criterion are not formalized by these narrow kernels.

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1617 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1575.**
-Доказано в заявленном объёме: 1536; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1619 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1577.**
+Доказано в заявленном объёме: 1538; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1577](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion | proved |
+| [BGS-TRACE-1576](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion | proved |
 | [BGS-TRACE-1575](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Classically expanding non-sine static random-phase unitary ensemble | proved |
 | [BGS-TRACE-1574](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Rank-one phase-loop void obstruction and universal independent-phase factorial bounds | proved |
 | [BGS-TRACE-1573](mathematics/fixed-map/native_unitary_virial_rank_pressure.md) | Native unitary virial and vanishing rank-excess weighted crowding pressure | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-1564](mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md) | Clark mean entropy cancellation and pinned deficit obstruction | proved |
 | [BGS-TRACE-1563](mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md) | Exact cyclic opening discriminant identity and actual full logarithmic Krylov energy transfer | proved |
 | [BGS-TRACE-1562](mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md) | Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling | proved |
-| [BGS-TRACE-1561](mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | Sharp logarithmic-clock nonnative comparator with all finite physical directional moments | proved |
-| [BGS-TRACE-1560](mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | Native unconditional logarithmic improvement of the joint-return budget | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

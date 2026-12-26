@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "ca44640960dc92d3c31cde84688d6f7a8c59c7320e82dc4be0d0c5ec186143a6",
+  "registry_sha256": "b3cfebfd561e1fc8c95b745d415ca00483d041319b672eee81bdbe3b71671285",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1617,
-    "claim_sources": 1377,
-    "claims_with_prose_locator": 1471,
+    "claims": 1619,
+    "claim_sources": 1378,
+    "claims_with_prose_locator": 1473,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1614,
+    "claims_with_either_locator": 1616,
     "claims_without_either_locator": 3,
-    "maintained_topic_paths": 1881,
+    "maintained_topic_paths": 1882,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -24908,6 +24908,10 @@
       ],
       "prose_locators": [
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76933
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 207
         },
@@ -25594,6 +25598,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 75796
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76892
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76918
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -31154,6 +31166,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 74830
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 77004
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -47163,6 +47179,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 70093
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76906
         }
       ],
       "primary_source_locators": [
@@ -59684,6 +59704,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 74687
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76459
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76716
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76988
         }
       ],
       "primary_source_locators": [],
@@ -59833,6 +59865,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 74849
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76894
         }
       ],
       "primary_source_locators": [],
@@ -60552,6 +60588,88 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "registered_boundary": "For a bounded-degree expander scattering Cayley matrix and independent uniform diagonal phases, uniform unistochastic singular gap does not enforce sine-2: Cauchy Hermitian pencil and depleted resolvent/trial-pair argument give a fixed small-window double-hit lower bound of order length² versus sine length⁴. Nonnative, not a counterexample to extra quantum-graph geometric assumptions.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1576",
+      "state": "proved",
+      "title": "Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion",
+      "source": "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76426
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76432
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1555",
+        "BGS-TRACE-1569",
+        "BGS-TRACE-1570",
+        "BGS-TRACE-1571"
+      ],
+      "external_dependencies": [
+        "EXT-KUIJLAARS-MINA-DIAZ-2019",
+        "EXT-COTLAR-COMEZ-2006"
+      ],
+      "evidence": [
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dlr_density_mixture_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DlrDensityMixtureFinite.lean"
+      ],
+      "registered_boundary": "Literature-based general consequence: finite-intensity stationary canonical beta=2 DLR laws are mixtures of scaled Sine2 at their invariant densities, using KMD deterministic conditional OPE universality and Cotlar ergodic Hilbert transform. For deterministic periodic spectra, line residual alone yields such mixtures; circular residual plus fixed-then-large-window L1 density one yields pure Sine2 without log-Abel or full discriminant assumptions. No actual native residual/density estimate and no priority over prior beta=2 uniqueness claimed.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1577",
+      "state": "proved",
+      "title": "Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion",
+      "source": "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76426
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 76433
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-795",
+        "BGS-TRACE-651",
+        "BGS-TRACE-1558",
+        "BGS-TRACE-1569",
+        "BGS-TRACE-1576"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dlr_density_mixture_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DlrDensityMixtureFinite.lean"
+      ],
+      "registered_boundary": "Under separate pair UI and recovered intensity one, exact canonical mixture limit integral w(t) E[min(M,t)] dt is at most 8/3, equality iff M≤5/4 almost surely. Nonnative strictness comparators separate density-only from logarithmic Abel and actual native short prefix; no actual native density or pair UI asserted.",
       "closure_condition": null
     }
   ],
@@ -75088,6 +75206,16 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1557"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1576",
+        "BGS-TRACE-1577"
       ]
     },
     {

@@ -41483,6 +41483,66 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1576",
+      "title": "Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-1555",
+        "BGS-TRACE-1569",
+        "BGS-TRACE-1570",
+        "BGS-TRACE-1571"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dlr_density_mixture_finite.py"
+      ],
+      "boundary": "Literature-based general consequence: finite-intensity stationary canonical beta=2 DLR laws are mixtures of scaled Sine2 at their invariant densities, using KMD deterministic conditional OPE universality and Cotlar ergodic Hilbert transform. For deterministic periodic spectra, line residual alone yields such mixtures; circular residual plus fixed-then-large-window L1 density one yields pure Sine2 without log-Abel or full discriminant assumptions. No actual native residual/density estimate and no priority over prior beta=2 uniqueness claimed.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-KUIJLAARS-MINA-DIAZ-2019",
+        "EXT-COTLAR-COMEZ-2006"
+      ],
+      "formalization": [
+        "formalization/Bgs/DlrDensityMixtureFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1577",
+      "title": "Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-795",
+        "BGS-TRACE-651",
+        "BGS-TRACE-1558",
+        "BGS-TRACE-1569",
+        "BGS-TRACE-1576"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dlr_density_mixture_finite.py"
+      ],
+      "boundary": "Under separate pair UI and recovered intensity one, exact canonical mixture limit integral w(t) E[min(M,t)] dt is at most 8/3, equality iff M≤5/4 almost surely. Nonnative strictness comparators separate density-only from logarithmic Abel and actual native short prefix; no actual native density or pair UI asserted.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/DlrDensityMixtureFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
