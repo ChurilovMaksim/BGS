@@ -729,3 +729,8 @@ remain outside these formal proofs.
 ### Bridge, DLR and marked-clock finite safeguards (TRACE-1554–1558)
 
 [NativeBridgeDlrVoidFinite.lean](Bgs/NativeBridgeDlrVoidFinite.lean) certifies only scalar variance, positive quadratic count, dyadic exponent and hard-void jump algebra. No dynamical cocycle, infinite-energy limit, DLR uniqueness, algebraic transcendence or native BGS proof is formalized by these narrow kernels.
+
+
+### Two-color and logarithmic pin finite algebra (TRACE-1559–1562)
+
+[NativeTwoColorLogBudgetFinite.lean](Bgs/NativeTwoColorLogBudgetFinite.lean) certifies only character subtraction, elementary positive finite panel/mixture inequalities, and scalar finite guard identities. No native higher-copy bridge gap, all-direction concentration proof, secular monodromy or DLR theorem formalized by these narrow kernels.

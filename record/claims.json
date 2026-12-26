@@ -40985,6 +40985,129 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1559",
+      "title": "Exact native same-endpoint two-color winding panel and high-frame criterion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_two_color_winding_panel_high_frame.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1552",
+        "BGS-TRACE-1554"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "boundary": "True native same-endpoint whole bridge relative panel is uniformly approximated by actual integer holonomies at a common reference fibre. Positive high representation frame excess uses fourth-minus-second character; sufficient native bound remains unproved. Necessary panel size for strong trace criterion, and nonnative parity-Weyl rare gates prove one-design, one-color flatness and exact SU(N) generation are insufficient.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1560",
+      "title": "Native unconditional logarithmic improvement of the joint-return budget",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md",
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-1549",
+        "BGS-TRACE-1556"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "boundary": "For native short kick-diagonal return input TRACE-1380, actual two-port weighted joint level-set budget O(N/log N), improved over O(N); same loss floor for both ports and deepest joint cell exclusion. Order-one bound, tightness, and signed evaluation remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1561",
+      "title": "Sharp logarithmic-clock nonnative comparator with all finite physical directional moments",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md",
+      "dependencies": [
+        "BGS-TRACE-1056",
+        "BGS-TRACE-1380",
+        "BGS-TRACE-1477",
+        "BGS-TRACE-1549",
+        "BGS-TRACE-1556",
+        "BGS-TRACE-1560",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "boundary": "Nonnative logarithmic-clock clustered construction matches coarse spectral escape, one-copy stochastic mixing, exact bounded common native kick generator and empirical sub-Gaussian flow upper bounds in every prescribed fixed finite family of physical directions; joint budget sharp O(N/log N). No actual metaplectic middle or quantitative native bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1562",
+      "title": "Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-428",
+        "BGS-TRACE-795",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1089",
+        "BGS-TRACE-1477",
+        "BGS-TRACE-1555",
+        "BGS-TRACE-1557",
+        "BGS-TRACE-1558",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_two_color_log_budget/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_two_color_log_budget_finite.py"
+      ],
+      "boundary": "Nonnative family retains actual generator and exact determinant, all nonzero minors, full qualitative projective arithmetic and all-power linear independence, strong short mixing, vanishing normalized discriminant and near-clock flow throughout actual critical corridor. Explicit bounded circular determinant resampling residual stays positive. Not a literal BGS counterexample or an Egorov/pin trace theorem.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1600 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1558.**
-Доказано в заявленном объёме: 1519; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1604 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1562.**
+Доказано в заявленном объёме: 1523; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1562](mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md) | Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling | proved |
+| [BGS-TRACE-1561](mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | Sharp logarithmic-clock nonnative comparator with all finite physical directional moments | proved |
+| [BGS-TRACE-1560](mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | Native unconditional logarithmic improvement of the joint-return budget | proved |
+| [BGS-TRACE-1559](mathematics/fixed-map/native_two_color_winding_panel_high_frame.md) | Exact native same-endpoint two-color winding panel and high-frame criterion | proved |
 | [BGS-TRACE-1558](mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md) | Native marked clock sparsity and exact hard-void Pell harmonic jumps | proved |
 | [BGS-TRACE-1557](mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md) | Static exterior obstruction with flat eigenvectors and polynomial-clock mixing | proved |
 | [BGS-TRACE-1556](mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md) | Deterministic coupling-angle criterion for the positive microscopic pin | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1549](mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md) | Minimal-port angular averaging and a coherent all-pair obstruction | proved |
 | [BGS-TRACE-1548](mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md) | Quantitative static exterior transfer at every carrier and clock scale | proved |
 | [BGS-TRACE-1525](mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md) | Sharp polynomial nuclear norm and exact compatible Bloch gap readout | proved |
-| [BGS-TRACE-1524](mathematics/fixed-map/native_full_macro_translated_terminal_mark_field.md) | Native infinite terminal mark density and entire translated field on ordinary periodic support | proved |
-| [BGS-TRACE-1523](mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | All legal logarithmic-track translated two-source relinkings including exchanged endpoints | proved |
-| [BGS-TRACE-1522](mathematics/fixed-map/native_full_bloch_holonomy_group_prime_power_monodromy.md) | Full native Bloch holonomy group and fixed-dimension all-moment mixing | proved |
-| [BGS-TRACE-1521](mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | Polynomial native deck-character bound through arbitrary Heisenberg marked words | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
