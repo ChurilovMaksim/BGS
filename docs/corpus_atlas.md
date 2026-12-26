@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1769 maintained proof notes; 10 topic views; 1498 core claim IDs.**
+**1773 maintained proof notes; 10 topic views; 1502 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1406 |
+| proved | 1410 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1567 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1571 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -515,6 +515,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite-horizon response and transverse spectral tests for paired hard openings](../mathematics/fixed-map/native_hard_transverse_response.md) | `BGS-TRACE-989` (proved) |
 | [Complete centered Heisenberg state fluctuations and deterministic coherent-energy obstruction](../mathematics/fixed-map/native_heisenberg_centered_state_fluctuation_and_coherent_obstruction.md) | `BGS-TRACE-1294` (proved) |
 | [Suppression of growing arithmetic layers at fixed coupling](../mathematics/fixed-map/native_heisenberg_low_conductor_suppression.md) | `BGS-TRACE-1003` (proved) |
+| [High-density line porosity and actual shortened-core same-center mirror support](../mathematics/fixed-map/native_high_density_line_porosity_and_same_center_short_core_mirror.md) | `BGS-TRACE-1438` (proved) |
 | [Every fixed lag: signed deletion of high arithmetic innovation recurrence via translated all-power FIO and disjoint interval twirls](../mathematics/fixed-map/native_high_fixed_lag_innovation_twirl_deletion.md) | `BGS-TRACE-1193` (proved) |
 | [Native high-hook energy and the microscopic Poisson-square tail](../mathematics/fixed-map/native_high_hook_poisson_tail_inequality.md) | `BGS-TRACE-1053` (proved) |
 | [Actual high-rank logarithmic free escape gates near a nonpair fixed quadruple](../mathematics/fixed-map/native_high_rank_fixed_quadruple_logarithmic_moser_escape.md) | `BGS-TRACE-1264` (proved) |
@@ -522,6 +523,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Scale-resolved actual holonomy multiplicativity and noncentral curvature](../mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md) | `BGS-TRACE-1297` (proved) |
 | [No measurable multiplicative gauge for the actual homoclinic action, with quantitative native nonalignment](../mathematics/fixed-map/native_homoclinic_multiplicative_gauge_and_spectral_type.md) | `BGS-TRACE-1247` (proved) |
 | [Hyperbolic rectangular holonomy transport and delayed but genuinely noncentral long-clock scrambling](../mathematics/fixed-map/native_hyperbolic_rectangle_and_long_clock_noncentral_holonomy.md) | `BGS-TRACE-1305` (proved) |
+| [Hyperelliptic monodromy and exclusion of integral contact-degeneracy surfaces](../mathematics/fixed-map/native_hyperelliptic_monodromy_contact_surface_exclusion.md) | `BGS-TRACE-1435` (proved) |
 | [Uniform actual incoherent energy characteristic and microscopic Gaussian local limit](../mathematics/fixed-map/native_incoherent_closed_path_gaussian_and_microscopic_energy_local_limit.md) | `BGS-TRACE-1364` (proved) |
 | [Actual incoherent uniform occupation Poisson law and exponential occupation mismatch](../mathematics/fixed-map/native_incoherent_closed_path_uniform_Poisson_occupation_and_exponential_mismatch.md) | `BGS-TRACE-1370` (proved) |
 | [Exact rational-inner coherent return law for the independent-phase comparison](../mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md) | `BGS-TRACE-1355` (proved) |
@@ -576,6 +578,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Finite mixed nuclear gain and removal of finite simple-fold charts](../mathematics/fixed-map/native_mixed_nuclear_chart_theorem.md) | Consult proof and full ledger |
 | [Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace](../mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | `BGS-TRACE-1341` (proved) |
 | [Matched modular innovation channels: exact mixing and complete cyclic-near pairing](../mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md) | `BGS-TRACE-1338` (proved) |
+| [Coherent aspect-bin overlap and multi-reference absolute mirror constraints](../mathematics/fixed-map/native_multi_reference_aspect_overlap_mirror_constraint.md) | `BGS-TRACE-1437` (proved) |
 | [Actual two-tower per-primitive principal-charge-neutral canonical sector factorizes at leading order](../mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | `BGS-TRACE-1234` (proved) |
 | [Three finite angular transport certificates on the original 41-power tower](../mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md) | `BGS-TRACE-997` (proved) |
 | [An independent geometric proof of a finite fixed-map separation at \(N=41^{33}\)](../mathematics/fixed-map/native_n33_independent_geometric_sign.md) | Consult proof and full ledger |
@@ -633,6 +636,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed random relative color matching: exact coherent alternating decomposition and two-clock leading covariance](../mathematics/fixed-map/native_random_relative_color_matching_anova.md) | `BGS-TRACE-1127` (proved) |
 | [Exact native rank-one detected gap return: classical outer radial pole law and canonical determinant-phase transfer](../mathematics/fixed-map/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer.md) | `BGS-TRACE-1289` (proved) |
 | [Fixed-power anisotropic porosity on rate-separated and finite stopped strata](../mathematics/fixed-map/native_rate_separated_finite_stop_geometry_and_flat_anisotropic_fup.md) | `BGS-TRACE-1424` (proved) |
+| [Exact fixed-joining reference cancellation coboundary criterion](../mathematics/fixed-map/native_reference_product_aspect_cancellation_coboundary_criterion.md) | `BGS-TRACE-1436` (proved) |
 | [Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union](../mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md) | `BGS-TRACE-1406` (proved) |
 | [Relative analytic leaf contact and logarithmic mixed clocks at polynomial resolution](../mathematics/fixed-map/native_relative_leaf_contact_growing_conductor.md) | `BGS-TRACE-1116` (proved) |
 | [Relative scalar holonomy on signed apertures and two-sided fixed-map nonlinear escape](../mathematics/fixed-map/native_relative_scalar_holonomy_and_fixed_Q_mixed_aperture_escape.md) | `BGS-TRACE-1314` (proved) |
