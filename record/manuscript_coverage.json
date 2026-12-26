@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c5d50daa12f4aec114a07c80b986651b6dadb5998af8636c86762988a3d6d640",
+  "registry_sha256": "c35f33103a95e8f673aa8586242f60281428402b428da550a97a0bc53106ac13",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1510,
-    "claim_sources": 1277,
-    "claims_with_prose_locator": 1365,
-    "claims_with_primary_source_breadcrumb": 604,
+    "claims": 1512,
+    "claim_sources": 1279,
+    "claims_with_prose_locator": 1367,
+    "claims_with_primary_source_breadcrumb": 606,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1510,
+    "claims_with_either_locator": 1512,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1781,
+    "maintained_topic_paths": 1783,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -49834,6 +49834,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 31744
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53667
         }
       ],
       "primary_source_locators": [
@@ -49959,6 +49963,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 52541
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53667
         }
       ],
       "primary_source_locators": [
@@ -49997,6 +50005,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 33222
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53667
         }
       ],
       "primary_source_locators": [
@@ -51386,6 +51398,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 39770
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 52647
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53128
         }
       ],
       "primary_source_locators": [
@@ -54540,6 +54560,80 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "In the actual broad Green split off the scalar, contraction by time T=O(log N) gives exterior leakage at least (||v||-2T d)_+^2/(4T+1) for residual d and corresponding exact spectral trace comparison. More strongly, the centered microscopic Gaussian Abel detector is equivalent at scale O(N) to an explicit outgoing density L_z=C H G H* C* on the actual exterior; its trace is N+O(log^2 N), norm O(log N), and the detector square-root error is O(log N) with a logarithmic-squared memory truncation. A single static injection L_1 with trace N-1+O(tau)+o(1) suffices in the full fixed microscopic angular window, with square-root detector difference O(log^(3/2) N); checking zero angle suffices by Poisson comparison. The same static transfer for a fixed physical hole gives an exact equivalence between entire positive Planck trace O(N^2) and the exterior static nonstationary injection response O(N^2); the scalar and centered stationary sector contribute O(N^2) automatically by an exact stationary identity. No upper on the actual nonstationary static injection or full signed canonical V_N follows.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1447",
+      "state": "proved",
+      "title": "Collective compactness of native kick-energy transitions and regular-slab spectral diffusion",
+      "source": "mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53621
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53622
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1428",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1443"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_collective_compactness_regular_energy_transitions/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The actual one-step energy transition matrices P_N are uniformly approximable in operator norm by fixed finite ranks at every fixed accuracy, for arbitrary exact generator eigenbasis; combined with the prior centered singular gap, Tr P_N^ell tends to 1 uniformly ell≥c log N for every fixed c>0. For every fixed nonzero actual iterate on compact regular energy slabs excluding a finite frequency-dependent exceptional set, collective compactness also holds. Slow finite exclusions give a varying kick-diagonal subspace of codimension o(N) with microscopic Q spectral projection compressions tending to zero in norm uniformly over centers. This is a diagonal-subspace statement, not a full Q arc count, Markov representation of U^ell, or V_N estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1448",
+      "state": "proved",
+      "title": "Uniform weak exterior damping and rank-sensitive positive resolvent comparison",
+      "source": "mathematics/fixed-map/native_uniform_weak_exterior_damping_rank_resolvent_stability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53884
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53885
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1183",
+        "BGS-TRACE-1319",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1443",
+        "BGS-TRACE-1446"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_uniform_weak_exterior_damping_rank_resolvent_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "In the actual centered broad split with T=O(log N), W=(P+wR)Q for any complex |w|≤1 satisfies norm-squared contraction after T+1 steps by at least (1−|w|²)/64. The positive Herglotz trace of arbitrary unitary/contraction rank-d modification differs by at most 4d/(1−r); rank O(N) perturbation at Planck r therefore costs O(N²). Conversely, a rank-d damped hole cannot force uniform operator-norm decay before time at least (N²−1)/d by exact dimension intersection. For the shrinking chord aperture R=N^alpha, including alpha=1/2, a logarithmic no-return horizon and fixed marking disk give exponentially small signed subtotal of histories with at most a fixed positive fraction of exterior visits. At rank-O(N) small hole the ordinary static exterior colligation unitary S_0 is rank-O(N) close to Q after identity extension, so the full positive Planck Abel O(N^2) bound is equivalent to its ordinary local spectral count, without angular-delay correction. The S_0 count itself remains unproved; no marked Poisson upper or complete signed canonical BGS result follows.",
       "closure_condition": null
     }
   ],
@@ -57762,6 +57856,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1447"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
       "topics": [
         "fixed-map"
@@ -60812,6 +60915,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1439"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_weak_exterior_damping_rank_resolvent_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1448"
       ]
     },
     {
