@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1580 registered claims: 1488 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1585 registered claims: 1493 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1470 claims)
+### TRACE family (1475 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2706,5 +2706,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1514` | **PROVED** | Exponential deletion of far translated four-distinct roots by a native analytic contour |
 | `BGS-TRACE-1515` | **PROVED** | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length |
 | `BGS-TRACE-1516` | **PROVED** | Exact cyclotomic generator and Floquet-power nonisospectrality |
+| `BGS-TRACE-1517` | **PROVED** | Complex deck-character Fourier algebra and exponentially small translated far residual |
+| `BGS-TRACE-1518` | **PROVED** | Actual translated four-distinct cross-source swapping cancellation |
+| `BGS-TRACE-1519` | **PROVED** | Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction |
+| `BGS-TRACE-1520` | **PROVED** | Actual different-clock scalar sewing and exponential far-residual deletion |
+| `BGS-TRACE-1521` | **PROVED** | Polynomial native deck-character bound through arbitrary Heisenberg marked words |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

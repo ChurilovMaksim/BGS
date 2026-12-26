@@ -692,3 +692,8 @@ TRACE-1511 uses the same module only for equal-size pair-bin scalar-floor arithm
 [LogTrackBareFinite.lean](Bgs/LogTrackBareFinite.lean) contains rational row density and entropy margins and a finite scalar subgroup arithmetic inequality. [FarContourFinite.lean](Bgs/FarContourFinite.lean) contains strip and contour exponent margins, nearest alias and weighted alias threshold inequalities. Exact compilation pending. Neither is a formalization of the full physical orbit, spectral, analytic or asymptotic arguments.
 
 TRACE-1516 uses the same module only for exact rational cubic variance and positive-fraction margins. The BigInt replay independently enumerates the coefficients; the algebraic exterior-power proof is not formalized.
+
+
+### Complex deck contour, native scalar sewing and marked-word return (TRACE-1517–1521)
+
+[NativeContourDiameterFinite.lean](Bgs/NativeContourDiameterFinite.lean) contains rational character mass and contour margins, scalar smooth-near area bound, Galois block and diameter guards, and finite two-/three-step noncommutative connected-return identities. Exact-head compilation pending. It does not formalize complex lifted dynamics, the semiclassical transfer Taylor bounds, long-word estimates or the BGS limit.

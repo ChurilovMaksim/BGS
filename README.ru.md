@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1580 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1516.**
-Доказано в заявленном объёме: 1488; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1585 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1521.**
+Доказано в заявленном объёме: 1493; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1521](mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | Polynomial native deck-character bound through arbitrary Heisenberg marked words | proved |
+| [BGS-TRACE-1520](mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md) | Actual different-clock scalar sewing and exponential far-residual deletion | proved |
+| [BGS-TRACE-1519](mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md) | Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction | proved |
+| [BGS-TRACE-1518](mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md) | Actual translated four-distinct cross-source swapping cancellation | proved |
+| [BGS-TRACE-1517](mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | Complex deck-character Fourier algebra and exponentially small translated far residual | proved |
 | [BGS-TRACE-1516](mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | Exact cyclotomic generator and Floquet-power nonisospectrality | proved |
 | [BGS-TRACE-1515](mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md) | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length | proved |
 | [BGS-TRACE-1514](mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md) | Exponential deletion of far translated four-distinct roots by a native analytic contour | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-1508](mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md) | Signed physical cancellation for logarithmic primitive transposition tracks | proved |
 | [BGS-TRACE-1507](mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking | proved |
 | [BGS-TRACE-1506](mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md) | Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row | proved |
-| [BGS-TRACE-1505](mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md) | Ratio-free unit raw coverage for all long-track relative cycle lengths | proved |
-| [BGS-TRACE-1504](mathematics/fixed-map/native_relative_translated_root_interior_positive_law.md) | Relative positive translated root law for arbitrary marked interior products with endpoint logarithmic gaps | proved |
-| [BGS-TRACE-1503](mathematics/fixed-map/native_pointwise_planck_root_field.md) | Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization | proved |
-| [BGS-TRACE-1502](mathematics/fixed-map/native_exact_common_source_single_orbit_localized_compensation.md) | Exact common-source to single-orbit relinking and localized critical signed compensation | proved |
-| [BGS-TRACE-1501](mathematics/fixed-map/native_local_signed_cyclic_gibbs_residual_expansion.md) | Local signed cyclic Gibbs residual expansion preserving logarithmic-gap cancellations | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

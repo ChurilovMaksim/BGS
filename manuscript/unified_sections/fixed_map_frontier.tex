@@ -65406,3 +65406,612 @@ Scalar shifts or overall unit rephasing cannot remove this support obstruction.
 Cyclotomic averaging genuinely changes the algebraic generator spectra and the projective spectra of the actual nonzero-clock Floquet powers. It cannot be transferred by an exact unitary similarity or common phase of those powers. The generator norm separation does not imply a corresponding metric separation of exponentiated phase spectra; exact nonidentity also supplies no lower bound for their distance at Heisenberg times. In particular neither the scalar intensity of every twisted power nor the original noiseless canonical limit is estimated by this theorem.
 \noindent\mbox{BGS-TRACE-1516}.
 \BgsSource{mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md}{Proof and scope}.
+
+
+\subsection{Actual improved four-root contour deletion by complex deck normalization and real marked Fourier algebra}\label{actual-improved-four-root-contour-deletion-by-complex-deck-normalization-and-real-marked-fourier-algebra}
+
+For the literal \(F=C_\tau L,\ \tau=10^{-80},\ N=41^n,\ 5N/4\le m\le7N/4,\ L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\), zero character, use the exact corrected translated root coefficients, gradient and periodic centered residual groups of the far bare-parallelogram contour theorem. Improves its far rectangle to the complement of \(|d_1|,|d_2|<.16\). No change of coupling or complex evolution on a real packet space is invoked.
+
+\subsubsection{1. Multivariate real-mark Fourier algebra}\label{multivariate-real-mark-fourier-algebra}
+
+Write \(e(t)=\exp(2\pi i t)\), \(H=\log(3+\sqrt8)<1.8\). Use one independent formal torus variable \(X_t\in\mathbb T^2\) at each date \(t\in\mathbb Z/m\). The algebra \(\mathfrak A_m\) consists of Fourier series with norm \[
+ \|f\|_{\mathfrak A}=\sum_{\mathbf k}|f_{\mathbf k}|
+ C_*^{\,|\{t:k_t\ne0\}|}\exp(\rho\sum_t|k_t|_1),
+ \qquad C_*=10^{15},\quad \rho=.01.
+\] It is unital and submultiplicative: the support size of the datewise sum is at most the sum of support sizes, and the same holds for the sum of absolute mode sizes. For arrays of vectors or matrices use the ordinary max-coordinate norm for vectors, induced row-sum norm for matrices, and the sup over dates. All Green/contraction estimates below hold in these Banach norms with the same explicit matrix norm bounds as on numeric arrays. Evaluation on all real orbit variables is a norm contraction. Holomorphic dependence on complex parameters is given by norm-convergent expansions or uniform contraction.
+
+On the exact real packet space \(H_0\) of TRACE765, use the adapted equivalent norm \(G_*=I+\sum_{j\ge1}1.001^{-2j}(D_0^j)^*D_0^j\) of the audited conjugacy-digit pressure-zero theorem, where \(D_0\) denotes the transverse and vertical bare contraction. Then \(I\le G_*\le10^{28}I\) and \(\|D_0\|_*\le1.001\). For the actual half-density corrected transfer \(E_N\) (not the inverse-unstable version), TRACE765 §§D--F gives the same bare transfer \(U_N\otimes D_0\) up to the norm-small error \(10^{46}\tau\), or the expansion there with the same conservative bound after the exact guiding kick is removed. Thus \(\|E_N\|_*\le1.001+10^{60}\tau\), \(\|E_N\|_{1,*}\le C N\). This conclusion follows directly from the real kick estimate and bare norm gain used for the pressure-zero renorm, restoring the bare scalar \(\sqrt\lambda\) and the bounded half-rate \(a\); it does not use a spectral bound deduced solely from eigenvalues.
+
+A multiplier \(e(k\cdot x)\) splits exactly into a guiding unitary and real transverse displacement of size \(O(|k|/\sqrt N)\), so in this norm its operator norm is at most \(10^{14}\exp(C|k|_1/\sqrt N)\), with \(k=0\) exactly the identity; any fixed bounded set of modes instead has norm \(1+o(1)\), by the compact renorm argument in the conjugacy-digit theorem. Consequently for all sufficiently large \(N\) arbitrary extra Fourier words cost at most their \(\mathfrak A\) weight, and a bounded digit at each date costs \(1+o(1)\) uniformly over all its possible coefficients. All operators used in this argument are the original real marked transfer and real Fourier multipliers.
+
+\subsubsection{2. Deck characters on actual periodic roots, with bounded local marks}\label{deck-characters-on-actual-periodic-roots-with-bounded-local-marks}
+
+Let \(A=L^m-I,\ B=L^T\). The deck group \(\mathcal D_m=\mathbb Z^2/A\mathbb Z^2\) has order \(D_m\asymp e^{Hm}\). For each character choose \(w\in (B^m-I)^{-1}\mathbb Z^2/\mathbb Z^2\) represented in the centered cell, and put \(w_j=\operatorname{center}(B^jw)\) cyclically. The integers \(d_j=B w_j-w_{j+1}\) have uniformly bounded max norm at most 4. Telescoping gives \[
+ (B^m-I)w=\sum_{j=0}^{m-1}B^{m-1-j}d_j.
+\] For \(x^0_{\ell,t}(0)=L^t A^{-1}\ell\), the character \(\chi_w(\ell)=e(w\cdot\ell)\) therefore equals \(\prod_t e(d_{m-1-t}\cdot x^0_{\ell,t}(0))\) exactly.
+
+At the actual periodic root put \(X_t=x_{\ell,t}(0)\) when evaluating real variables (modulo integers). Its error \(X_t-x^0_{\ell,t}(0)\) is the periodic array given by the exact bare cyclic Green inverse applied to \(g_\tau(X_t)=\widetilde F(X_t)-LX_t\). The Green inverse has induced sup and sum-of-dates norm at most 3. Thus the product of character digits is exactly \(\prod_t e(d_{m-1-t}\cdot X_t)e(c_t\cdot g_\tau(X_t))\), for bounded real coefficient vectors \(|c_t|\le10^4\), with the sign included in \(c_t\). The tiny second multiplier has adapted norm \(\le1+10^{35}\tau\), by the fixed-strip physical Fourier estimate of the conjugacy-digit theorem. Each date's combined character mark therefore costs \(1+o(1)\) uniformly in every deck character and all dates. No exponentially large Fourier mode or long conjugacy composition is used.
+
+For any \(R\in\mathfrak A_m\), the real marked graph trace at periodic roots gives the bound \[
+ \left|\sum_\ell c_\ell^+(0)\chi(\ell)R(X_\ell)\right|
+ \le CN e^{.01m}\|R\|_{\mathfrak A}.                         \tag{1}
+\] Indeed first expand a finite Fourier word, combine its mark with the digit mark at each date, and estimate the actual marked trace with one trace-norm and \(m-1\) operator-norm factors from Section 1. For the graph-to-exact corrected coefficient conversion, the omitted vertical determinant changes the coefficient by relative \(O(.2^m)\) uniformly at roots (TRACE765 graph trace). The positive absolute half-density mass is at most \(C e^{(H/2+10^{-6})m}\), by the real cone multiplier bound and the deck count; hence its conversion error is exponentially small, uniformly for unit-modulus extra word and digit marks. This is also bounded by the right side of (1). Sum absolute Fourier coefficients with their weights; absolute convergence on all real root evaluations and operator norms justifies passage to the whole algebra. Formula (1) holds equally with \(c_\ell^-(0)=\overline{c_\ell^+(0)}\) by conjugating the Fourier coefficients and all characters, which preserves the algebra norm.
+
+\subsubsection{3. Complex translated corrections represented by analytic real-orbit marks}\label{complex-translated-corrections-represented-by-analytic-real-orbit-marks}
+
+Use either complex rectangle \(|\operatorname{Im}v_i|\le1.8,\ |\operatorname{Im}v_{3-i}|\le.01\), real parts arbitrary bounded on a fundamental cover cell, or any intermediate \(sv,\ 0\le s\le1\). Set \[
+ \delta_t(v)=L^t A^{-1}v,\qquad 0\le t\le m .
+\] The projector formula of the far contour theorem gives all entries of \(L^t A^{-1}\) bounded by .708 for large \(m\), hence \(|\operatorname{Im}\delta_t|_\infty<1.282\). Also \(L\delta_t=\delta_{t+1}\), \(\delta_m=\delta_0+v\).
+
+Construct a periodic array of algebra elements \(r_t(v)\) solving \[
+ r_{t+1}-Lr_t=g_\tau(X_t+\delta_t+r_t)-g_\tau(X_t),\quad r_m=r_0.      \tag{2}
+\] Here \(g_\tau\) is interpreted by its exact short Hamiltonian ODE starting at \(LX_t+\delta_{t+1}+Lr_t\), with the linear input removed. This definition makes sense for the independent variables in the Banach algebra; no physical trajectory consistency is needed to solve (2). The Fourier basis factors \(e(k\cdot LX_t)\) have norm \(C_*e^{\rho|L^Tk|_1}\le3\cdot10^{15}\) for nonzero \(|k|_1\le10\). The constant shift factor costs at most \(e^{20\pi\cdot1.35}<10^{37}\) on the indicated rectangles even with a small complex algebra increment, and the further factor \(e(k\cdot h)\) is bounded by \(\exp(2\pi |k|_1\|h\|)\). The horizontal Hamiltonian field and its first derivative (including the fixed \(L\) in the input derivative) have unweighted coefficient sums bounded by \(10^4,10^6\), respectively. Thus on a ball of algebra increments \(10^{-6}\) the complex-shifted kick is obtained by the ordinary Banach-space Picard ODE with displacement at most \(10^{-22}\) and Lipschitz bound at most \(10^{-20}\), using \(\tau\cdot3\cdot10^{15}\cdot10^{37}\cdot10^6<3\cdot10^{-22}\). These ceilings leave large room for the unshifted kick and differentiation with respect to the input embedding \(Lr\). The exact cyclic Green inverse then gives (2) by strict contraction on \(\sup_t\|r_t\|\le10^{-18}\). Its holomorphic dependence on \(v\) follows from the uniform iteration. At each real periodic root evaluation the array \(X_t+\delta_t+r_t\) solves the true translated endpoint relation, and by the far contour theorem's uniqueness and analytic continuation equals \(x_{\ell,t}(v)\).
+
+The old bare-relative correction \(z_t(0)=X_t-x^0_{\ell,t}(0)\) on these roots is represented by applying the Green inverse directly to \(g_\tau(X_t)\), with the same algebra ceiling \(10^{-18}\). Consequently \(z_0(v)=x_{\ell,0}(v)-x^0_{\ell,0}(v)\) is represented by \(z_0(0)+r_0(v)\), with norm \(\le2\cdot10^{-18}\), uniformly in \(m\) and the complex rectangles. This is not a complex perturbation of a transfer-operator norm.
+
+To control the actual corrected half-density amplitudes, construct the old and new vertical cyclic arrays in the same Fourier algebra by the exact 31-coordinate polynomial ODE of TRACE765 §§C,D; the bare push is the fixed diagonal contraction bounded by \(\lambda^{-1}<.172\). The coefficients of the complete vertical fields, their first vertical derivatives, and scalar rates \(a,b\) have unweighted polynomial coefficient sums on radius \(1.5\) bounded by \(10^{19}\), with Fourier support \(|k|_1\le10\) and no additional \(g_k\) factor (the rate coefficients already contain it). Throughout each kick the physical base is \(LX_t\) plus the constant \(\delta_{t+1}\) and an algebra increment of norm \(<10^{-6}\), as just constructed. Therefore their integrated norms and derivative perturbations are bounded by \(10^{-7}\), since \[
+ \tau\,10^{19}\,(3\cdot10^{15})\,10^{37}<3\cdot10^{-9}
+\] with room for the small algebra increments, the first variational equation and the fixed coordinate norm ceilings from TRACE765. In particular both old and new vertical cyclic arrays lie in the \(10^{-6}\) ball by the same strict cyclic contraction, now in \(\mathfrak A_m\). The integrated rates at every date have norm at most \(10^{-7}\), both before and after the shift. Evaluation gives the genuine vertical fixed trajectory of the original or translated root, by uniqueness. For the full half-density amplitude \(\mathcal A=\Lambda^{-1/2}(1-\Lambda^{-1})^{-1}e^{B/N}\), use the exact representation \(\Lambda=\lambda^m e^{2\sum a}\), \(B=\sum b\) in the fixed-rate convention of the translated theorem. Exponentiating in the algebra and inverting \(1-\lambda^{-m}\exp(-2\sum a)\) by its absolutely convergent Neumann series gives an algebra representation of the ratio \[
+ \mathcal A_\ell(v)/\mathcal A_\ell(0),\qquad
+ \|\mathcal A(v)/\mathcal A(0)\|_{\mathfrak A}
+ \le4\exp(10^{-6}m).                                         \tag{3}
+\] This deliberately uses the sum of absolute old and new rate bounds, not a stronger derivative cancellation: the half-rate difference costs at most \(2\cdot10^{-7}m\), the feedback difference at most \(2\cdot10^{-7}m/N\), and geometric factors are uniformly at most 4. All constants are numerical and uniform at the literal coupling. The exponentially small vertical graph determinant is not included in \(\mathcal A\), consistently with the original translated coefficient definition.
+
+\subsubsection{4. Remove the bare linear phase and bound complex characters}\label{remove-the-bare-linear-phase-and-bound-complex-characters}
+
+The exact magnetic derivative is \(dS_\ell=\sigma(x_{\ell,0}(v)+v/2,dv)\) (far theorem §2). Define the common real quadratic polynomial on the cover \[
+ Q(v)=\int_0^1 \sigma(sA^{-1}v+sv/2,v)\,ds,
+\] which is independent of \(\ell\). Integrating that exact derivative on the straight segment from 0 to \(v\) gives \[
+ S_\ell(v)-S_\ell(0)=\sigma(x^0_{\ell,0}(0),v)+Q(v)
+                         +\int_0^1\sigma(z_0(sv),v)\,ds .
+\] The last integral has algebra norm at most \(10^{-16}\) on the contour cells (use \(|v_i|\le3\), the preceding \(2\cdot10^{-18}\) bound, and the fixed symplectic matrix \(J\)). Thus, writing \[
+ b_\ell^+(v)= e^{2\pi iN[\sigma(x^0_{\ell,0}(0),v)+Q(v)]}c_\ell^+(v),
+ \qquad b_\ell^-(v)=\overline{b_\ell^+(\bar v)},
+\] one has \(b_\ell^\pm(v)=c_\ell^\pm(0)\,R_\ell^\pm(v)\), where the \(R^\pm\) are the evaluations of a single common algebra element per sign, formed by (3) and exponentiating the last phase integral with its appropriate sign. In particular \[
+ \|R^\pm(v)\|_{\mathfrak A}\le4\exp(10^{-6}m+10^{-14}N).
+\] The negative sign is obtained by conjugating coefficients and parameters, preserving the algebra norm because Fourier weights are symmetric. The \(b_\ell^\pm\) are invariant under the deck representative change: the added bare phase cancels exactly the gauge factor \(e^{\mp2\pi iN\sigma(n,v)}\) from the far theorem.
+
+Applying (1) to these algebra elements controls every complex normalized character sum uniformly: \[
+ \sup_{\chi\in\widehat{\mathcal D_m}}
+ \left|\sum_\ell b_\ell^\pm(v)\chi(\ell)\right|
+ \le C N e^{.011m+10^{-14}N}.                                 \tag{4}
+\] Moreover the individual normalized branch masses obey the numerical, not Fourier-weighted, bound \[
+ \sup_\ell |b_\ell^\pm(v)|\le C e^{-Hm/2+10^{-6}m+10^{-14}N}.
+                                                               \tag{5}
+\] For (5), use the real original amplitude and the above ratio; the real determinant exponent error from the near-bare cone is far smaller than \(10^{-6}\) (already in the far theorem). One may replace \(10^{-6}m\) by \(10^{-5}m\) in (5) with no effect on later constants. Formula (4) is the central new estimate: a complex parameter is represented by analytic marks on real original periodic roots, so it avoids any use of bounded complex-time real packet transfer.
+
+\subsubsection{5. Fourier convolution of the exact distinct tuples and improved contour}\label{fourier-convolution-of-the-exact-distinct-tuples-and-improved-contour}
+
+Define the ordered four-distinct residual groups \(f_d(v)\) exactly as in the far theorem; these are periodic holomorphic, with centered \(d\) indexed by \(A^{-1}\mathbb Z^2/\mathbb Z^2\). The normalized residual field \[
+ F_d(v)=e^{2\pi iN\sigma(d,v)}f_d(v)
+\] is the convolution of the four normalized deck fields \(b^\pm_\ell\) restricted to distinct labels and group sum \(\ell_1+\ell_2-\ell_3-\ell_4=A d\) in \(\mathcal D_m\). Indeed choose representative lifts achieving the centered sum \(d\) and use deck invariance just proved; all four common quadratic phases cancel. No artificial sign factor enters.
+
+In the finite Fourier transform on the deck group (unnormalized forward transform), the unrestricted convolution factors as the four sums in (4), with negative signs accounted for by inverse characters. Exact distinctness is enforced by finite partition-lattice inclusion-exclusion on the four labels. A collision block of size \(q\ge2\) contributes one Fourier sum of the product of \(q\) fields at a single label with the character raised to the total block sign. Its modulus is bounded absolutely by \(D_m\sup|b^\pm|^q\le C e^{4\cdot10^{-5}m+4\cdot10^{-14}N}\), by (5) and \(D_m\asymp e^{Hm}\). Singleton blocks use (4). There are finitely many partitions, fixed integer coefficients. Thus \[
+ \sup_\chi |\widehat F(\chi,v)|\le CN^4 e^{.045m+10^{-12}N}.
+\] Parseval with the finite group probability on characters and Cauchy therefore give \[
+ \sum_d |F_d(v)|\le C\sqrt{D_m}N^4 e^{.045m+10^{-12}N}
+                      \le CN^4 e^{1.657 N},                    \tag{6}
+\] since \(H<1.8\), \(m\le1.75N\), and \((.9+.045)1.75=1.65375<1.657\). Unlike an absolute sum over all four-tuples, the leading geometric exponent here is \(Hm/2\), not \(2Hm\).
+
+For each Fourier coefficient \(\widehat f_d(Nn)\), \(n\in\mathbb Z^2\), shift one coordinate contour by \(\pm iR\), \(R=1.8\), choosing a largest coordinate of \(J^Td+n\) and the decaying sign. Periodicity of \(f_d\) ensures no vertical-side terms, exactly as in the far theorem. The normalization gives the exponential factor \[
+ \exp[-2\pi N R\, |J^Td+n|_\infty].
+\] The choice is one of four contours; group all \(d\) with the same choice at fixed \(n\) and apply (6) on each, also integrating over the real torus. For all centered \(d\) outside \(|d_1|,|d_2|<.16\), every integer alias has \(|J^Td+n|_\infty\ge.16\). For \(|n|_\infty\ge2\), also \(|J^Td+n|_\infty\ge|n|_\infty-1/2\). Hence the finite low aliases and the exponentially summable remaining aliases give \[
+ \sum_{\max|d_i|\ge.16}\sum_{n\in\mathbb Z^2}
+                      |\widehat f_d(Nn)|\le C e^{-cN},
+\] because \(2\pi\cdot1.8\cdot.16>1.80>1.657\); polynomial \(N^4\) absorbed. Exact grid Poisson then proves the selected far four-distinct-root subtotal is exponentially small uniformly in canonical \(m\). All original canonical normalizing factors and weights are polynomial, so this deletion also gives \(o(1)\) after the full clock band.
+
+This is a genuine enlargement of the previous deleted region, with a different cancellation mechanism: a finite character bound using real packet marks after algebraic complex deformation, followed by convolution and square-root deck count. The central box \(\max|d_i|<.16\) (including exact bare parallelograms) is not controlled by this estimate. Nothing here signs the full canonical energy or the complete four-root residual.
+
+\subsubsection{6. Sharpening: no support penalty, full anisotropic contour rectangle}\label{sharpening-no-support-penalty-full-anisotropic-contour-rectangle}
+
+The date-support penalty in Section 1 is unnecessary, and the proof thereby works on the previous full-width anisotropic rectangles. Keep \(\rho=.01\), but use the smaller algebra norm \[
+           \|f\|_{\mathfrak A'}=\sum_{\mathbf k}|f_{\mathbf k}|
+                     \exp(.01\sum_t|k_t|_1).
+\] For all sufficiently large \(N\) this still dominates the exact real extra Fourier multiplier word norms in (1). In fact fix an integer \(K_0>200\log(10^{14})\). Once \(C/\sqrt N<.005\), the crude adapted multiplier bound is at most \(\exp(.01|k|_1)\) for \(|k|_1\ge K_0\). For the finite set of remaining nonzero modes use the uniform \(1+o(1)\) bound and the fixed strictly positive margin \(e^{.01}-1\); the zero mode is exactly identity. Thus the same inequality holds for every integer mode simultaneously. The character digit marks remain \(1+o(1)\), and the rest of (1) is unchanged. No coefficient depending on a large mode or its date is hidden in this sharpening.
+
+For exact source anchors concerning the actual, non-pressure-zero half-density operator, TRACE765 \(\texttt{physical\_native\_corrected\_prequantum\_bridge.md}\), §C includes the terms \(g_da_d+\varepsilon^2\widehat b_d\) in the real residual generator (line 64 in the relevant checkout). §D, at the end of the paragraph preceding its domain check (line 89), explicitly bounds the actual and zero-model kicks' difference from identity after the bare gain by \(10^{44}\tau\), using the generator norm \(10^{38}\) on fixed gaps and the gap-energy estimate. The original half-density real operator therefore already satisfies the conservative \(10^{46}\tau\) perturbation estimate of Section 1, without invoking the auxiliary inverse-unstable operator or restoring its scalar weights. The trace-class factorization giving trace norm \(O(N)\) is at the end of §D (line 97). Also §D line 87 bounds the sum of absolute joint field/feedback polynomial Fourier coefficients weighted at radius 2 by \(10^{18}\), not merely their pointwise sup; the derivative coefficient bound at \(1.5\) follows directly by bounding \(k(1.5)^{k-1}/2^k\) uniformly for monomials of degree \(k\). Hence \(10^{19}\) is also a valid majorant for the Banach algebra polynomial evaluations and derivatives used in Section 3 (the finite half-rate \(a\) has the much smaller separate coefficient bound given on that same line). No conversion of a pointwise analytic supremum into a potentially dimension-dependent absolute Fourier sum is made.
+
+Now choose either rectangle \(|\Im v_1|\le3.5,\ |\Im v_2|\le.01\), or \(|\Im v_2|\le2.5,\ |\Im v_1|\le.01\). The precise column bounds of the preceding far theorem are .501 and .708, respectively, in every entry for the first and second columns of \(L^tA^{-1}\). Thus throughout these rectangles the bare shift's imaginary max norm is less than \(1.813\). Use margin \(1.9\) and \(e^{20\pi\cdot1.9}<10^{52}\). In \(\mathfrak A'\) the mode \(e(k\cdot LX_t)\) costs only \(e^{.01|L^Tk|_1}<3\). All horizontal and vertical coefficient bounds of Section 3 now remain exactly valid, because the previous factor \(10^{15}\cdot10^{37}\) is replaced by \(10^{52}\), with the same final numerical product. The common quadratic subtraction, amplitude ratio, and all normalized Fourier character estimates therefore hold on the larger rectangles. For the residual phase integral, \(|v_i|<4\) on the contour cells still makes the same \(10^{-16}\) norm ceiling valid. In particular (6) continues to hold with exponent \(1.657N\).
+
+In Section 5 choose the coordinate and sign giving the greatest weighted alias distance \[
+       \max(3.5|(J^Td+n)_1|,\ 2.5|(J^Td+n)_2|).
+\] Group by the same four contour choices as before. Because the centered residual components have absolute value at most \(1/2\), integer aliasing cannot decrease either absolute component. In the actual symplectic convention the two components of \(J^Td\) are the interchanged components of \(d\) up to sign. Thus on \(\{|d_1|\ge .11\}\cup\{|d_2|\ge .08\}\), the weighted alias distance is at least \(\min(2.5\cdot.11,\ 3.5\cdot.08)=.275\). The contour exponent \(2\pi\cdot.275>1.727\) exceeds \(1.657\), with a fixed strictly positive margin. Large alias tails are exponentially summable as in Section 5, so the exact full translated grid subtotal for this enlarged selected four-distinct-root class is \(O(e^{-cN})\), uniformly in canonical \(m\).
+
+This is the final sharpened deletion: the still-uncontrolled central bare-parallelogram rectangle is \(|d_1|<.11,\ |d_2|<.08\), rather than the square in Sections 1--5. The proof uses only original real marked transfer estimates, analytic Banach algebra evaluations on their original real periodic roots, and exact finite convolution. No claim is made for the central rectangle itself.
+
+\subsubsection{7. Exact central class: same-side repeats exponentially negligible}\label{exact-central-class-same-side-repeats-exponentially-negligible}
+
+The same complex character estimate has a separate use at individual residual classes, including \(d=0\). Consider the same-side equality of the two positive slots, say \(\ell_1=\ell_2=a\); leave the negative labels \(b,c\) unrestricted. In the normalized group field its subtotal at \(A d\) is \[
+  \sum_{2a-b-c=A d}(b_a^+)^2 b_b^- b_c^-
+  =D_m^{-1}\sum_\chi \overline{\chi(A d)}\,
+        \widehat{(b^+)^2}(\chi^2)\,\widehat b^-(\chi^{-1})^2,       \tag{7}
+\] where the transform is the unnormalized sum against the indicated character. The identity follows by inserting exact finite character orthogonality. Since the deck group is generated by two elements, its dual has at most four elements killed by squaring (use its finite abelian invariant factors). Consequently Parseval yields \[
+ D_m^{-1}\sum_\chi|\widehat{(b^+)^2}(\chi^2)|^2
+       \le4\sum_a |b_a^+|^4 .
+\] For the other two factors, by (4) and Parseval, \[
+ D_m^{-1}\sum_\chi |\widehat b^-(\chi^{-1})|^4
+      \le \big(\sup_\chi|\widehat b^-(\chi)|^2\big)\sum_a|b_a^-|^2 .
+\] The individual bound (5) with its conservative \(10^{-5}m\) allowance, \(D_m\asymp e^{Hm}\), and (4) now bound the absolute value of (7) by \(C N\exp[-Hm/2+.012m+10^{-12}N]\). This is \(O(e^{-c m})\) uniformly on the full complex strip, because \(m\ge5N/4\) and \(H>1.7\). The negative-side equality is identical with the signs interchanged. The simultaneous same-side repeats impose \(2(a-b)=A d\), with at most four possible \(b\) for each \(a\); (5) bounds their absolute subtotal by \(O(e^{-c m})\). Intersections of a same-side equality with an opposite-side equality force one triple label, with the fourth determined by the residual group equation: at most \(D_m\) possible choices and the same exponential bound. Thus the same exponential estimate holds for same-side repeated tuples \emph{excluding} any opposite-side repetitions, at every individual \(d\). There is no claim summing this bound across exponentially many residual classes.
+
+In particular, at \textbf{exact} \(d=0\) and real \(v\), the normalized \(F_0=f_0\) four-distinct subtotal has a useful exact characterization up to an exponential error. Put \(S_2(v)=\sum_\ell|c_\ell^+(v)|^2=\sum_\ell|b_\ell^+(v)|^2\); the latter equality is because the phase normalization has real exponent on the real slice. The normalized unrestricted group convolution at zero equals \[
+        D_m^{-1}\sum_\chi |\widehat b^+(\chi,v)|^4,
+\] by character orthogonality and \(b^-=\overline{b^+}\) there. The union of opposite-side equalities at zero group sum is exactly the union of the two pairings \((\ell_1,\ell_2)=(\ell_3,\ell_4)\) or \((\ell_1,\ell_2)=(\ell_4,\ell_3)\). Their intersection is the all-equal case. Their exact subtotal is \[
+                     2 S_2(v)^2-\sum_\ell|b_\ell^+(v)|^4.
+\] The last fourth-power sum is exponentially small by (5); all remaining excluded repeats are exponentially small by (7). The actual positive translated density theorem gives \(S_2(v)=1+O(e^{-c m})\), since the coefficient squared modulus is precisely the inverse geometric determinant and the true corrected feedback is unit modulus. Therefore \[
+       f_0(v)=D_m^{-1}\sum_\chi|\widehat b^+(\chi,v)|^4
+                      -2+O(e^{-c m}).                          \tag{8}
+\] Every constant is uniform in real \(v\) and the canonical band; the formula includes \(v=0\) and the actual grid. In particular Parseval and Jensen give \(D_m^{-1}\sum_\chi|\widehat b^+|^4\ge S_2^2\), so \[
+                         f_0(v)\ge-1-O(e^{-c m}).
+\] Here the exact zero-residual class is real, since conjugating the ordered product swaps the two signed pairs without changing \(d=0\). This genuine central reduction identifies the missing fourth deck-character moment for the actual corrected coefficients; it does not prove its value \(2\), and it does not assert equality with the previous exact physical Bloch fourth moment of the older sector coefficients without a separate uniform comparison. The neighboring \(d\ne0\) signed classes and the full central rectangle remain open.
+\noindent\mbox{BGS-TRACE-1517}.
+\BgsSource{mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md}{Proof and scope}.
+
+
+\subsection{Actual translated four-distinct cross-source swap cancellation on the full displacement grid}\label{actual-translated-four-distinct-cross-source-swap-cancellation-on-the-full-displacement-grid}
+
+Use the literal unchanged map and its exact corrected translated-closing root coefficients at the physical shifts \(v=J_0 k/N\), \(k\in(\mathbb Z/N\mathbb Z)^2\); \(J_0\) denotes the fixed symplectic quarter-turn in the Weyl displacement convention. This result deletes a genuine four-distinct-root selected family from the actual full-grid fourth moment. It does not evaluate the generic four-distinct remainder.
+
+At each fixed \(m\asymp N\) in the canonical corridor, take two true translated roots \(X_1,X_2\) of the \textbf{same} physical \(v\), swap long equal-duration middle arcs, and obtain two genuine translated target roots \(Y_1,Y_2\) of that same \(v\). The two exchanged pairs of seams use independent invariant-area transposition apertures. The exact quartet mask is in \([0,1]\), and all four roots are distinct. Its full-grid normalized signed subtotal is \(o(1)\), uniformly in \(m\), whereas its unsigned subtotal is at least \(cN\). No summation over \(m\) is used for this statement.
+
+\subsubsection{1. Uniform signed two-interior-mark weak law}\label{uniform-signed-two-interior-mark-weak-law}
+
+For clarity first establish the weak law needed for the signed aperture, rather than infer it from the positive soft-pattern theorem. Write \[
+  \rho_{m,v}(x)=|\det(DF^m(x)-I)|^{-1},\qquad \Xi_m(x)=F^m(x)-x=v
+\] on the genuine translated root covering. Fix two integer dates \(a,b\) with \(a,b-a,m-b\ge c_0 m\), for some fixed \(c_0>0\). For any complex \(C^\alpha\) function \(G\) of two physical marks, \(0<\alpha\le1\), one has fixed constants \(c,C>0\) such that \[
+ \sup_{v\in\mathbb T^2}
+ \left|\sum_{\Xi_m(x)=v}\rho_{m,v}(x)G(F^a x,F^b x)
+                      -\int G(p,q)\,dp\,dq\right|
+                            \le C e^{-cm}\|G\|_{C^\alpha}.
+                                                               \tag{1}
+\] To see this, use the actual translated branch derivative estimates: along a local inverse branch \(x(v)\), every \(F^j x(v)\) is Lipschitz with uniform constant (indeed their derivative sum is bounded), and the branch inverse determinant has relative derivative uniformly bounded. The unmarked translated density is bounded. Summing nearby branch comparisons, with local branch labels permitted to permute, shows the density on the left before mean subtraction has global \(C^\alpha\) norm at most \(C\|G\|_{C^\alpha}\), uniformly in \(m,a,b\).
+
+Its \(\ell\)-th Fourier coefficient is exactly \[
+        \int G(F^a x,F^b x)e(\ell\cdot x)e(-\ell\cdot F^m x)\,dx .
+\] Use the genuine stationary two-sided symbolic coding of area. Take four centered word windows at dates \(0,a,b,m\), all padded by \(R=c_1 m\) dates, with fixed small \(c_1>0\) so their free gaps remain a positive fraction of \(m\). Approximate \(G\) on the two interior word representatives with absolute error \(O(e^{-c'R})\|G\|_{C^\alpha}\). For frequencies \(|\ell|\le K=e^{c_2 m}\), with \(c_2\) sufficiently small, the endpoint Fourier representatives have exponentially small absolute error as well. The stationary joint word mass is the product of the four stationary word masses times \(1+O(e^{-c''m})\) uniformly in every atom, by the relative Markov word-gap law. Summing these errors costs no inverse word probability. The independent physical area mean of \(G\) is its two-mark integral, to the stated precision, while both exact endpoint Fourier means vanish for \(\ell\ne0\). Thus the constant Fourier coefficient has error \(O(e^{-c'''m})\|G\|\) from the product area mean, and every retained nonconstant coefficient has the same bound. The product Jackson approximation of the \(C^\alpha\) translated density has uniform error \(C K^{-\alpha}\|G\|\). Summing the \(O(K^2)\) retained coefficient bounds, with \(c_2\) chosen small enough, proves (1).
+
+In particular for any jointly Hölder four-mark test of the two independent translated root paths, with both paths having these three macroscopic gaps, apply (1) sequentially to their two marks. The other path's marks held fixed give the same uniform Hölder bound, and integrating such a family under area preserves that bound. The two positive fibre densities have uniformly bounded total mass. Hence their weighted joint four-mark sum equals its independent four-area integral with additive exponential accuracy times the test Hölder norm. This is a linear test law for these \emph{positive inverse determinant source weights}; it makes no independence assertion about half-density phases.
+
+\subsubsection{2. Two-source middle-arc swap and common translated seam}\label{two-source-middle-arc-swap-and-common-translated-seam}
+
+Fix \(m\) in the indicated corridor and a physical shift \(v\). Let \(X_i\), \(i=1,2\), be whole rooted translated trajectories \(X_i(t)=F^t x_i\) for \(0\le t\le m\), \(X_i(m)=X_i(0)+v\) on the torus. Choose integer schedules \[
+        m/4\le a_1,a_2\le m/3,\qquad
+        m/5\le d\le m/4,\qquad b_i=a_i+d .
+\] Thus all three lengths \(a_i,d,m-b_i\) are macroscopic, and there are \(\asymp N^3\) such triples at each fixed \(m\). At the two join pairs write \[
+ p_i=X_i(a_i),\qquad q_i=X_i(b_i).
+\] Use the exact invariant-area transposition aperture at both \((p_1,p_2)\) and \((q_1,q_2)\), with the first source mark as anchor. At scale \(\delta=N^{-1/2}\) choose the smooth radial last-exit pulse \(P_\delta(p,v_u)=\psi(\lambda_p v_u/\delta)-\psi(v_u/\delta)\), with \(\psi\) zero through 1 and one from 2 onward, and the smooth integer-area cap \(\kappa(A/\delta^2)\), with \(\kappa=1_{[-1,1]}*\kappa_0\) as in the actual invariant-area cancellation (a fixed smooth compactly supported probability kernel \(\kappa_0\)). The support has true unstable gap \(\delta/6\le v_u\le2\delta\) and stable separation \(O(\delta)\); both weights are in \([0,1]\). The signed area is the actual rectangle area in the normalized chart, not an affine approximation. The symbol \(v_u\) denotes this local positive radial coordinate and not the physical boundary translation.
+
+The first new target forecast consists of \(X_1[0,a_1)\), \(X_2[a_2,b_2)\), \(X_1[b_1,m)\); the second is the opposite swap. Each has the same total length \(m\), begins on its original reference source and ends on that source at \(x_i+v\). All seam errors are \(O(\delta)\) at the two interior joins. At the distinguished terminal magnetic translation the reference closing displacement is the same \(v\) as before, so the relative mismatch there is zero. The actual translated shadow is obtained by the ordinary cyclic Green relative equation in the presence of the prescribed seam: the relative correction satisfies \(z_m=z_0\), since both desired target and reference closing displacements equal \(v\). The near-linear contraction gives a unique small solution for each forecast; it is an actual root of \(\Xi_m(y_i)=v\). Denote its true translated trajectory by \(Y_i\). The shadowing error is \(O(\delta)\), with exponentially localized deviations away from the two interior seams.
+
+Use self- and cross-goodness of the two source paths on the interior date interval \([m/10,9m/10]\), at \(J=\lceil C_J\log N\rceil\) and a fixed small tracking tolerance: distinct source-time offsets within one path cannot track for \(J\) dates there, nor can a pair of interior tracks from different sources. The required \(J\)-windows are all within this interval. In particular the two original roots are distinct. We quantify its uniform positive exclusion cost below.
+
+\subsubsection{3. Exact quartet geometry, bounded presentation weight}\label{exact-quartet-geometry-bounded-presentation-weight}
+
+All four roots \(x_1,x_2,y_1,y_2\) of the same translated fibre are distinct for good source paths. If \(Y_1=X_1\), their comparison on the exchanged middle interval gives a forbidden cross-track from \(X_2\) to \(X_1\); if \(Y_1=X_2\), compare a left exterior interval in \([m/10,m/5]\), where its forecast is \(X_1\). These comparisons lie in the interior goodness corridor, including the forecast dates. The same arguments apply to \(Y_2\). If \(Y_1=Y_2\), their left exterior forecasts \(X_1,X_2\) give a forbidden cross-track. No time-periodic rotation argument is needed: the four actual \textbf{rooted translated} paths are distinct.
+
+Fix any resulting ordered quartet of rooted paths \(X_1,X_2,Y_1,Y_2\). Compare two admitted schedules for it. In \(Y_1\) the two middle-swapped intervals overlap in a macroscopic interval, since their possible starts differ by at most \(m/12\) and each length is at least \(m/5\). If either pair of endpoints differed by at least \(J\), the interval between those endpoints would compare a middle \(X_2\) forecast and an exterior \(X_1\) forecast for \(J\) dates, contradicting cross-goodness. All these forecast dates lie in the fixed interior corridor. Thus both start shifts and both end shifts have magnitude less than \(J\). On the common middle interval of length \(\gg J\), the two \(X_2\) forecast offsets coincide by its self-goodness, giving equality of the two start shifts \(a'_1-a_1=a'_2-a_2\). The end shifts are also common, \(b'_1-b_1=b'_2-b_2\), by the equal durations within each schedule.
+
+During the common start slide, the older/newer forecasts on the interval between their starts compare the simultaneous source marks \(p_1,p_2\), remaining \(O(\delta)\)-close throughout. Their true local chart area is invariant and the positive unstable gap evolves by the exact unstable cocycle at its anchored first source mark. The same holds for the two end marks over the end slide (interchange incoming/outgoing roles, with the same anchored coordinates). Hence the positive smooth radial pulses sum to at most one over each actual common slide, by telescoping the \(\psi\)'s; the other area weight is at most one and invariant along its slide. More explicitly the set of admitted start shifts lies in an integer interval of close mark comparisons containing all its points, since every two possible representations supply such an intervening comparison. The same holds for end shifts. The sum of the product of their two pulse weights over any admitted schedules is at most the product of these two separate sums, hence at most one. Equal durations, prescribed bands and goodness only restrict it further.
+
+Thus the product of two fixed-anchor aperture weights defines an actual mask \(W_{m,v}\in[0,1]\) on ordered \textbf{four-distinct-root} tuples of the same translated fibre, counting all qualifying schedules with that weight. A fixed schedule and source labels determines the two target roots uniquely by the translated relative shadowing argument. There is no cyclic slot or geometric rotation multiplicity, since the four rooted paths in the full translated field already carry the distinguished time-zero and common boundary shift. The argument applies also to \(v=0\) on its ordered rooted tuple space; it never identifies different rooted tuples by rotation. Symmetrize with the ordered conjugate if a real weighted subtotal is wanted.
+
+\subsubsection{4. Actual common-seam phase and amplitude factorization}\label{actual-common-seam-phase-and-amplitude-factorization}
+
+Write \(c_{m,v,z}\) for the actual corrected translated root coefficient from the full magnetic-translation graph trace; its squared modulus is exactly \(\rho_{m,v}(z)\) and its scalar feedback is unit modulus. All common arc action and phase factors cancel in the ordered product \[
+             c_{m,v,x_1} c_{m,v,x_2}
+                \overline{c_{m,v,y_1}c_{m,v,y_2}} .
+\] For explicit verification, reference relinked words carry each true source step exactly once across the two forecasts. The terminal reference transport of each is the same original physical Weyl translation on the same original source terminal/initial pair. Choose local fibre trivializations at the actual cuts: the scalar source-arc holonomies may be reordered between the two target forecasts, and the two straight reference join chords at each transposition are inverses, so they cancel in their common product. The exact comparison with the two true translated shadows uses the local prequantum ribbon at every date. At the terminal step the closing magnetic translation is the actual connection-preserving map: it transports the comparison chord at \(X_i(m)\) to the corresponding chord at \(X_i(0)\), since the target relative correction is cyclic and both boundary displacements are \(v\). Thus those endpoint transports telescope exactly; there is no uncanceled terminal action at the common magnetic seam. The two isolated interior transposition ribbons have precisely their true rectangle areas, with the fixed action signs (which may be conjugated by choosing the opposite quartet ordering). This is an actual magnetic holonomy argument, not an approximation of the closing shift.
+
+For amplitudes, the actual translated cyclic unstable slope and corrected vertical graph need not be the same as the infinite-time invariant slope/graph at the endpoint of a translated segment. Along its interior, however, they approach the true invariant graph exponentially in forward distance from that distinguished seam by their uniform contractions. In the relinked reference array take the source's cyclic slope/fibre values on each copied arc. Their recurrence jumps occur only at the two interior swaps: the terminal copies belong to the same original translated source, whose own cyclic return is exact there under the identical physical translation. The target-reference relative recurrences are therefore the same localized cyclic Green, projective slope and vertical graph comparisons as for ordinary periodic seams: differences decay exponentially from the two interior joins. At the terminal seam all such differences are exponentially small (the joins are macroscopic distance away). Inside the join neighborhoods the source cyclic values are exponentially close to the ordinary true invariant graphs. Thus the exact isolated tangent-ratio and corrected feedback identities apply to each pair of swapped marks, and the finite-to-isolated action/expanding multiplier/vertical errors are \(O(Nm e^{-c m})\) by the minimum macroscopic track gaps. The precise translated geometric factors \(1-\Lambda^{-1}\) and vertical graph determinant corrections are exponentially small in this comparison.
+
+Consequently uniformly in every physical \(v\) and accepted schedule, with an exponential relative error after absorbing the polynomial prefactors, the quartet product is \[
+    \rho_{m,v}(x_1)\rho_{m,v}(x_2)
+                      G_N(p_1,p_2)G_N(q_1,q_2)
+                            (1+O(e^{-c m})),
+\] where each isolated transposition factor \(G_N\) is exactly its ordinary true local area/half-density/feedback factor (or its consistent conjugate), multiplied by its own smooth aperture when taking the masked product. These local area factors are joint Hölder functions of their two marks with polynomial norms, and uniformly bounded in modulus; the aperture can be extended by zero off its fixed chart as its support is shrinking within it. Their two-mark physical area signed integrals are \(O(N^{-2-\eta})\) for some fixed \(\eta>0\), and their absolute area integrals are comparable to \(N^{-1}\), by the exact smooth invariant-area transposition theorem at \(\delta^2=1/N\). In particular no loss is taken on one transposition's signed gain while comparing the other.
+
+\subsubsection{5. Uniform source-goodness exclusion and complete selected sum}\label{uniform-source-goodness-exclusion-and-complete-selected-sum}
+
+Use the positive translated source weights \(\rho_{m,v}\) for excluding bad tracks. Any tracking comparison of length \(J\) within the goodness corridor forces midpoint separation \(O(5^{-J/2})\) by the true two-ended cone estimate. Put \(r=C5^{-J/2}\), a polynomially small scale because \(J=C_J\log N\). For two fixed distinct dates within the same source, their positive close mass on the translated fibre is \(O(r^2)\), uniformly in \(v\). One way to verify this from the relative translated interior positive law is to cover the torus by \(O(r^{-2})\) grid centers \(z\) and use strict positive smooth periodized Gaussian masks \(h_z\) at scale \(r\). Pointwise \[
+ 1_{\operatorname{dist}(p,q)\le r}\le C\sum_z h_z(p)h_z(q)
+             \le C' e^{-c'\operatorname{dist}(p,q)^2/r^2}.
+\] The first inequality chooses a common nearby grid center; the second is Gaussian completion of squares and the uniformly bounded grid Gaussian sum. Their log-gradients are polynomially bounded in \(N\) (at most \(C r^{-2}\)). The relative translated interior law transfers each positive product \(h_z(F^a x)h_z(F^b x)\) to its \textbf{joint} physical area mean, uniformly with no separation needed between \(a,b\) and no tiny-mass loss. Sum these positive comparisons, and use area invariance and the uniform nonzero-lag displacement density to bound the Gaussian upper integral by \(Cr^2\). This handles overlapping source tracking windows. For a cross-source pair use the independent positive fibre weights, the same soft ball comparison and the uniform one-mark conditional area law; the joint close mass is again \(O(r^2)\). A polynomial union over offset windows thus gives self/cross-bad source positive product mass \(O(N^{-B})\) for any prescribed fixed \(B\) by choosing \(C_J\) large. This is a positive bound, permitted here because only a polynomial number \(O(N^3)\) of quartet schedules will be summed. It does not assume independence of close dates on one translated source.
+
+Apply the signed weak product law (1) sequentially to the two good-source-mark tests, first with the other source's two marks fixed, then to that source. Their times have all prescribed macroscopic separations. Before good-source removal, the independent four-area integral of the product \(G_N(p_1,p_2)G_N(q_1,q_2)\) factors exactly into its two local transposition integrals; the same holds for their absolute test. The uniform error is polynomial in \(N\) times \(e^{-c m}\), since the masks have polynomial Hölder norms. Removing the bad roots costs \(O(N^{-B})\) by the bounded actual marker amplitude. The finite shadow-to-isolated and translated coefficient conversion errors are also exponentially small after the bounded total positive source weights \(D_m(v)=1+O(e^{-cm})\). Thus at every fixed \(m,v\) the exact masked quartet sum per schedule is \(O(N^{-4-2\eta})+O(N^{-B})\), \(B\) as large as needed. Its unsigned mass is bounded above and below by fixed positive constant multiples of \(N^{-2}\). The lower survives the same errors, since the independent area aperture mass is \(\asymp N^{-2}\).
+
+At fixed \(m\), summing every schedule and every one of the \(N^2\) actual physical displacements, with normalization \(N^{-2}\), gives \[
+ \begin{split}
+ \left|\frac{1}{N^2}\sum_{k\in(\mathbb Z/N\mathbb Z)^2}
+       \sum_{\text{four distinct roots on }v=J_0k/N}
+           W_{m,v}\,c_{x_1}c_{x_2}\overline{c_{y_1}c_{y_2}}\right|
+       &\le C N^3(N^{-4-2\eta}+N^{-B})=o(1),\\
+ \frac{1}{N^2}\sum_{k\in(\mathbb Z/N\mathbb Z)^2}
+       \sum_{\text{same selected quartets}}
+                      W_{m,v}|c_{x_1}c_{x_2}c_{y_1}c_{y_2}|
+       &\ge cN .
+ \end{split}
+\] The exact at-most-one mask of Section 3 guarantees this is the deletion of a true subset with weights in \([0,1]\) of the actual four-distinct residual, not an overcounted schedule cancellation. The constants are uniform on the canonical corridor; the same deletion is \(o(1)\) after a bounded normalized canonical clock average. One obtains a genuine growing unsigned translated four-distinct interference family with vanishing signed normalized contribution, on the full displacement grid and at the literal fixed map.
+
+The result controls this common-interior-track cross-source exchange family only. It gives no bound on arbitrary far four-distinct translated roots or on the full unmonitored total-zero quantum excursion. The complete canonical statistic \(V_N\) and its conjectured value remain open.
+\noindent\mbox{BGS-TRACE-1518}.
+\BgsSource{mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md}{Proof and scope}.
+
+
+\subsection{A uniform generator diameter gap and exact all-clock intensity distinction}
+
+Let \(N=41^n\), \(n\geq3\), and use the literal algebraic generator and metaplectic matrix, together with the cyclotomic twists \(A_{N,t},M_{N,t},U_{N,t}(s)\) defined above. Let
+\[
+ {\cal T}_N=\{t\in(\mathbb Z/N\mathbb Z)^\times:
+                 N/3 < (7t\bmod N) < 2N/3\},
+\]
+where the residue is chosen in \(\{0,\ldots,N-1\}\). Multiplication by \(7\) permutes the units. Counting all residues and subtracting the multiples of \(41\) shows
+\[
+ \frac{|{\cal T}_N|}{\varphi(N)}=\frac13+O(N^{-1})>0.33
+ \qquad(n\geq3).
+ \tag{1}
+\]
+For the last inequality, each of the two interval counts differs from its length by less than two, so the absolute error in the count is less than four, whereas \(\varphi(N)\geq40\cdot41^2\).
+
+\paragraph{Theorem.}
+Writing \(\operatorname{diam} B=\lambda_{\max}(B)-\lambda_{\min}(B)\) for a Hermitian matrix, one has
+\[
+      \operatorname{diam}A_N>2.030,\qquad
+      \operatorname{diam}A_{N,t}<2.009 \quad(t\in{\cal T}_N).
+ \tag{2}
+\]
+In particular the generator diameter gap is strictly greater than \(0.021\), uniformly on this positive-fraction twist family throughout the tower from \(n=3\).
+
+For every \(t\in{\cal T}_N\), every nonzero real algebraic \(s\), and every nonzero integer \(m\),
+\[
+             \big|\operatorname{Tr}U_N(s)^m\big|^2
+             \ne
+             \big|\operatorname{Tr}U_{N,t}(s)^m\big|^2 .
+ \tag{3}
+\]
+More generally, any nonzero finitely supported nonnegative algebraic clock weights on positive integers yield distinct weighted squared-trace sums for these two operators at the same \(s\). In particular this holds for the full canonical window, including its normalization, at \(s=N10^{-80}\).
+
+\paragraph{Proof.}
+Use the exact raw Jacobi entries. Put \(c(x)=\cos(14\pi x)\) and
+\[
+ d(x)=c(x)-\tfrac1{10}
+               +(1-c(x))(1+\cos2\pi x)
+                       \left(\tfrac1{10}+\tfrac{\sin2\pi x}{100}\right).
+\]
+Then the diagonal of \(A_N\) is \(d(x/N)\), and its upper cyclic nearest-neighbor bond is
+\[
+ (A_N)_{x,x+1}=\frac{-3-4i}{1000}\,r((x+h)/N),
+ \qquad h=(N+1)/2.
+\]
+The lower bond is its adjoint. Under \(\sigma_t\) the diagonals become \(d(tx/N)\) and the upper bonds use \(r(t(x+h)/N)\), with the same complex coefficient. Since \(0\leq r\leq4\), every bond has modulus at most \(0.02\), and the hopping matrix has operator norm at most \(0.04\) by its row and column sums. The diagonal has the pointwise bounds
+\[
+ c(x)-0.1\ \leq\ d(x)\ \leq\ 0.78c(x)+0.12,\qquad
+ -1.1\leq d(x)\leq0.9 .
+ \tag{4}
+\]
+
+First fix \(t\in{\cal T}_N\). The consecutive site phases of
+\(c(tx/N)\) differ modulo \(2\pi\) by \(14\pi t/N\), a phase in the open interval \((2\pi/3,4\pi/3)\). Thus no two adjacent cyclic sites both have \(c(tx/N)>1/2\): such two phases would both lie in the same open arc of length \(2\pi/3\) about zero. Similarly no two adjacent sites both have \(c(tx/N)<-1/2\).
+
+Let \(P_+\) be the orthogonal position projector onto the first set of sites and \(Q_+=I-P_+\). The \(P_+\)-block of \(A_{N,t}\) is diagonal and at most \(0.9 I\). Its complementary block is at most \(0.55 I\), since the diagonal there is at most \(0.51\) by (4), and the hopping norm is at most \(0.04\). The off-block operator norm is at most \(0.04\). For any unit vector decomposed into its two block components, with component norms \(a,b\), the quadratic form is therefore bounded above by
+\[
+     0.9 a^2+2(0.04)ab+0.55b^2.
+\]
+The symmetric two-by-two comparison matrix has largest eigenvalue less than \(0.905\): subtracting it from \(0.905 I\) gives positive diagonal entries and determinant
+\[
+          0.005\cdot0.355-0.04^2>0.
+\]
+This proves \(\lambda_{\max}(A_{N,t})<0.905\).
+
+For the projector \(P_-\) onto the sites with \(c(tx/N)<-1/2\), the corresponding diagonal block is at least \(-1.1 I\), and the complementary block is at least \(-0.64 I\) by (4) and the hopping bound. The off-block norm is again at most \(0.04\). The lower form comparison matrix with off-diagonal entries \(-0.04\) and diagonals \(-1.1,-0.64\) is strictly above \(-1.104 I\), since
+\[
+          0.004\cdot0.464-0.04^2>0 .
+\]
+Thus \(\lambda_{\min}(A_{N,t})>-1.104\), proving the twisted upper bound in (2). All decimal inequalities here and below are rational finite inequalities.
+
+For the literal generator we exhibit a deterministic position packet. The derivative estimates
+\[
+          \|r'\|_\infty<102,\quad
+          \|d'\|_\infty<56,\quad
+          \|d''\|_\infty<2500
+ \tag{5}
+\]
+follow by differentiating the displayed trigonometric expressions and using \(2\pi<7,\ 14\pi<44\). In detail,
+\(\|r''\|_\infty<2\cdot44^2+2\cdot44\cdot7+2\cdot7^2=4586\);
+the product rule then gives
+\(\|d''\|_\infty<44^2+0.11\cdot4586+2(0.07)\cdot102+4(0.01)\cdot7^2<2500\).
+Take \(L=\lfloor\sqrt N\rfloor\) consecutive positions centered as closely as possible at \(x/N=3/7\), and on them a unit vector of constant modulus \(L^{-1/2}\) with consecutive phase ratio \((-3+4i)/5\). It vanishes elsewhere. This phase ratio makes every internal hopping contribution positive. Since \(N\geq41^3=68921\), one has \(L\geq262\), and all packet positions satisfy
+\[
+        \left|\frac{x}{N}-\frac37\right|
+               \leq\frac1{2\sqrt N}+\frac1N<0.002 .
+\]
+At \(3/7\), \(d(3/7)=0.9\) and \(d'(3/7)=0\), so Taylor's inequality and (5) give
+\[
+                       d(x/N)>0.895 .
+\]
+The modular midpoint on each internal bond is within \(0.00201\) of \(3/7+1/2\) on the circle. At that reference midpoint,
+\[
+ r(3/7+1/2)=2(1+\cos(\pi/7))>3.798,
+\]
+using \(\cos(\pi/7)\geq1-\tfrac12(\pi/7)^2>0.899\). Its nearby bond values therefore exceed \(3.798-0.206=3.592\) by (5). The Rayleigh quotient of the chosen packet proves
+\[
+ \lambda_{\max}(A_N)
+   >0.895+\frac{3.592}{100}\frac{261}{262}
+   >0.93078 .
+\]
+For the lower extreme choose the single position site nearest to \(1/2\). Since \(d(1/2)=-1.1\), its diagonal value is less than \(-1.1+56/(2N)<-1.09959\) by (5). Hence
+\[
+                 \lambda_{\min}(A_N)<-1.09959 .
+\]
+The literal diameter is thus greater than \(2.030\), completing (2).
+
+To pass from the quantitative generator statement to the exact scalar clock distinction, fix a positive integer \(m\). The previously established algebraic spectral simplicity and nonvanishing-minor theorem supplies a simple real eigenvalue list of \(A_N\), and nonzero diagonal entries of \(M_N\) in its algebraic eigenbasis. The same holds for the Galois-twisted pair by applying the automorphism to the inverse-basis identities, as established above. Expanding the physical complex trace in the generator eigenbasis gives an algebraic exponential polynomial
+\[
+     p_m(s)=\operatorname{Tr}[(e^{isA_N}M_N)^m].
+\]
+Its largest real frequency is \(m\lambda_{\max}(A_N)\), uniquely attained by using the top eigenlabel at every date. Its smallest is \(m\lambda_{\min}(A_N)\), uniquely attained by using the bottom eigenlabel at every date. Both coefficients are nonzero powers of the corresponding diagonal entries of the represented \(M_N\).
+
+For real \(s\), the squared trace intensity \(p_m(s)\overline{p_m(s)}\) is also an algebraic exponential polynomial. Its largest real frequency is exactly \(m\operatorname{diam}A_N\), and its coefficient is the nonzero product of the top coefficient of \(p_m\) with the conjugated bottom coefficient of \(p_m\). It is uniquely attained before collecting different frequencies. The twisted squared trace has maximal real frequency \(m\operatorname{diam}A_{N,t}\), strictly smaller by (2). Consequently the difference of these two exponential polynomials has a nonzero highest-frequency term. The Lindemann--Weierstrass theorem implies that their values cannot coincide at a nonzero real algebraic \(s\): after equal frequencies have been collected, their exponents \(is\nu\) are distinct algebraic numbers and their coefficients algebraic. This proves (3). Negative clocks have the same intensities as their positives by unitarity.
+
+For a nonzero finite set of nonnegative algebraic weights on positive clocks, let \(m_*\) be the largest clock with positive weight. Since both diameters are positive (both generators have simple spectra), the largest frequency of each weighted sum comes uniquely from the term at \(m_*\). The literal highest frequency still strictly exceeds the twisted one, with nonzero coefficient. Apply the same Lindemann--Weierstrass argument. The sampled canonical tent weights are rational, have compact support on positive clocks, and include positive values for these dimensions. This gives the claimed exact distinction of the entire canonical weighted squared trace.
+
+\paragraph{Scope.}
+The diameter gap is a genuine uniform Archimedean estimate on the generators; the resulting frequency gap grows at least as \(0.021m\). Its conversion to distinct physical intensities uses an exact transcendence theorem, not a quantitative bound on an exponential polynomial at the literal argument. We make no claim of a uniform positive intensity difference, nor of a limiting difference in the two canonical statistics. The original fixed-map, unmarked limit is not evaluated.
+
+\paragraph{Finite algebraic nonrecovery corollary.}
+Fix a finite nonzero system of nonnegative algebraic literal clock weights \(w_m\) on positive integers, with \(m_*\) the largest supported date. At any nonzero real algebraic \(s\) there is no equality
+\[
+  \sum_m w_m\,|\operatorname{Tr}U_N(s)^m|^2
+       =a_0+\sum_{\ell=1}^{J}a_\ell
+                    |\operatorname{Tr}U_{N,t_\ell}(s)^{r_\ell}|^2,
+ \tag{6}
+\]
+where \(J<\infty\), all \(a_\ell\) and \(a_0\) are algebraic (arbitrary signs or complex values are allowed), \(t_\ell\in{\cal T}_N\), and \(1\leq |r_\ell|\leq m_*\). Indeed every term on the right, with a negative clock replaced by its positive counterpart, has maximal real frequency at most \(2.009m_*\). The literal left side has a uniquely maximal frequency greater than \(2.030m_*\), with nonzero coefficient by the preceding argument. Thus its highest frequency survives in the difference of the two algebraic exponential polynomials, and Lindemann--Weierstrass excludes (6). In particular no such finite algebraically weighted arithmetic average exactly recovers the original canonical weighted squared trace. The coefficients in (6) may depend on \(N\) and on the chosen finite system; the assertion is exact at each admitted dimension, not a quantitative approximation bound.
+\noindent\mbox{BGS-TRACE-1519}.
+\BgsSource{mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md}{Proof and scope}.
+
+
+\subsection{Actual different-clock scalar sewing: exponential far residual removal}\label{actual-different-clock-scalar-sewing-exponential-far-residual-removal}
+
+\subsubsection{1. Literal full scalar sewing and uniform complex branch data}\label{literal-full-scalar-sewing-and-uniform-complex-branch-data}
+
+Use the original \(\tau=10^{-80}\), \(N=41^n\), zero characteristic, and \(L=\left(\begin{smallmatrix}3&-4\\-2&3\end{smallmatrix}\right)\), \(\lambda=3+\sqrt8\), \(H=\log\lambda<1.8\). For each canonical clock \(5N/4\le m\le7N/4\), set \(r=\lfloor N/100\rfloor\) and \(d=m+r\). Both \(d,r\) grow proportionally to \(N\), and \(d<2N\).
+
+The audited full translated corrected root fields \(Z_j(k)\), \(j=d,r\), satisfy \[
+ \sum_{k\in(\mathbb Z/N)^2}
+       |Z_j(k)-\operatorname{Tr}(W_k U_N^j)|^2=O(1).
+\] Here \(v=Jk/N\) is the common terminal translation of the actual graph root fields, all roots included and the true geometric denominator and corrected feedback retained. Exact Weyl Parseval for two matrices and Cauchy--Schwarz give the genuine scalar difference-clock sewing \[
+ \operatorname{Tr}(U_N^m)
+       =\frac1N\sum_{k\bmod N}Z_d(k)\overline{Z_r(k)}+O(1).
+                                                               \tag{1}
+\] Indeed the quantum version of the sum is \(\operatorname{Tr}(U_N^d(U_N^r)^*)\), and each quantum Weyl coefficient vector has norm \(N\). This differs from a fourth moment or a selected pair statistic.
+
+Use the previously audited complex branch and magnetic gauge calculations of the far bare-parallelogram contour theorem, §§1--2,5. They apply to each period \(j=d,r\) without change, since the bounds require only \(j\) sufficiently large and are independent of its length. Explicitly put \(A_j=L^j-I\) and \[
+ \mathcal D_j=\mathbb Z^2/A_j\mathbb Z^2,\quad
+ x^0_{j,\ell}(v)=A_j^{-1}(\ell+v),\quad
+ x_{j,\ell}(v)=x^0_{j,\ell}(v)+z_{j,\ell}(v).
+\] The lifted actual root is the unique solution of \(\widetilde F^j x=x+v+\ell\), and \(|z_{j,\ell}|_\infty\le10^{-18}\) on each of the two complex strips \[
+ |\operatorname{Im}v_1|\le3.55,\quad |\operatorname{Im}v_2|\le0.01;
+ \qquad
+ |\operatorname{Im}v_2|\le2.55,\quad |\operatorname{Im}v_1|\le0.01.
+\] In fact the cyclic Green inverse has norm at most three; the bare date positions have complex imaginary parts less than 1.813 in sup norm; on strip 1.9 the Fourier Hamiltonian and vertical polynomial ceilings of TRACE765, multiplied by \(\tau\), are respectively tiny enough for horizontal and vertical contraction as proved there. The corrected coefficient \(c_{j,\ell}^+(v)=C_j\mathcal A_{j,\ell}(v)e^{-2\pi iN S_{j,\ell}(v)}\) includes the constant deck parity in its unit phase. It obeys \[
+ |\mathcal A_{j,\ell}(v)|\le C e^{-Hj/2+10\cdot10^{-9}j},
+ \qquad d_v S_{j,\ell}=\sigma(x_{j,\ell}(v)+v/2,dv).
+\] On real inputs the action differential has exactly the physical magnetic convention; conjugating that entire convention would only reverse the phase sign. Define \(c_{j,\ell}^-(v)=\overline{c_{j,\ell}^+(\bar v)}\), holomorphically.
+
+We recall the two exact gauge identities, necessary also off the physical grid. Changing \(x\) by an integer \(a\), thus changing \(\ell\) by \(A_j a\), multiplies \(c_{j,\ell}^+(v)\) by \(e^{-2\pi iN\sigma(a,v)}\). Changing \(v\) by \(a\) and \(\ell\) by \(-a\) while retaining the same lifted root multiplies it by the common factor \((-1)^{Na_1a_2}e^{-i\pi N\sigma(a,v)}\). Negative coefficients receive reciprocal factors. These identities follow from the exact flat-section deck law and \(L^j=I\bmod2\); their parity and unit calibrations were checked in the earlier contour proof, and the holomorphic continuation preserves them. All coefficient amplitudes are independent of integer lift choices.
+
+For a fixed ordered pair \((\ell,h)\in\mathcal D_d\times\mathcal D_r\), define its uncentered bare residual \[
+ b_{\ell,h}(v)=x^0_{d,\ell}(v)-x^0_{r,h}(v).
+\] The residual modulo \(\mathbb Z^2\) is unambiguous. Although the periods differ, the derivative of this residual is exponentially small. Indeed \[
+ A_j^{-1}=\frac{P_u-\lambda^jP_s}{\lambda^j-1},\qquad
+ \|A_d^{-1}-A_r^{-1}\|\le C\lambda^{-r}.                     \tag{2}
+\] Here \(P_u,P_s\) are the fixed real spectral projectors of \(L\). The complete balanced pair phase has exact derivative \[
+ d_v(S_{d,\ell}-S_{r,h})
+    =\sigma(b_{\ell,h}(v)+e_{\ell,h}(v),dv),
+ \qquad \|e_{\ell,h}\|_\infty\le 2\cdot10^{-18},             \tag{3}
+\] including the complex domains. Notice that the common \(v/2\) terms cancel. This is why the difference-clock, opposite-conjugate sewing is used; a same-sign opposite-displacement sewing would have a quadratic residual term.
+
+\subsubsection{2. Holomorphic periodic Gaussian selection of residuals at unequal periods}\label{holomorphic-periodic-gaussian-selection-of-residuals-at-unequal-periods}
+
+Let \(K=10^6\), and fix \(u\in[-1/2,1/2)^2\). Introduce the periodized Gaussian \[
+ g_{N,u}(b)=\frac{KN}{\pi}
+          \sum_{a\in\mathbb Z^2}e^{-KN|b+a-u|^2}
+\] on real residuals modulo the integer lattice. Its integral in the center \(u\) over the fundamental square is one for every real residual \(b\). For a real residual selection on the literal grid, define the signed masked scalar correlation \[
+ S_{N,m}(u)=\frac1N\sum_{k\bmod N}
+       \sum_{\ell\in\mathcal D_d,\ h\in\mathcal D_r}
+ c_{d,\ell}^+(Jk/N)c_{r,h}^-(Jk/N)
+                 g_{N,u}(b_{\ell,h}(Jk/N)).                  \tag{4}
+\] We need an exactly periodic holomorphic extension, not an informal analytic continuation of a centered residual with hard branch cuts. At unequal periods, \(b_{\ell,h}\) is not precisely constant as a function of \(v\), and a single centered class need not be invariant under relabeling \(v\mapsto v+n\). The following lift-summed extension corrects this issue: \[
+ f_u(v)=\frac{KN}{\pi}
+  \sum_{\ell,h}\sum_{a\in\mathbb Z^2}
+    c_{d,\ell}^+(v)c_{r,h}^-(v)
+ e^{-2\pi iN\sigma(a,v)}
+       \exp\left(-KN\sum_{j=1}^2
+               (b_{\ell,h,j}(v)+a_j-u_j)^2\right).          \tag{5}
+\] The squares in the complex formula are holomorphic squares, not absolute squares. Each term corresponds to changing the signed lift difference by \(a\). Equation (5) is holomorphic on both strips: the deck sums at fixed dimensions are finite, and the Gaussian lattice sum converges absolutely locally uniformly (its quadratic negative growth dominates the linear growth of the extra magnetic factor).
+
+Independence of representatives is exact: changing the signed lift difference by \(a_0\in\mathbb Z^2\) changes \(b\) to \(b+a_0\) and the coefficient product by \(e^{-2\pi iN\sigma(a_0,v)}\); reindex \(a\) to \(a+a_0\). Under \(v\mapsto v+n\), the two deck label sets are each relabeled by subtracting \(n\), which keeps both actual and bare lifted roots the same. Their common translation factors cancel between the conjugate signs. The additional factor \(e^{-2\pi iN\sigma(a,n)}=1\) for integer \(a,n\). Consequently \(f_u\) is exactly periodic in \(v\) with period lattice \(\mathbb Z^2\), including on the complex strips. On the physical grid \(v=Jk/N\) the extra magnetic factors equal one, so \[
+ S_{N,m}(u)=N^{-1}\sum_{k\bmod N} f_u(Jk/N).                \tag{6}
+\]
+
+\subsubsection{3. Complete contour and alias estimate for the actual scalar correlation}\label{complete-contour-and-alias-estimate-for-the-actual-scalar-correlation}
+
+Let \(R_1=3.5,R_2=2.5,R_{\max}=3.5\). For a Fourier coefficient \(\widehat f_u(Nn)\), \(n\in\mathbb Z^2\), shift the single coordinate of greatest weighted gradient with the sign giving decay, i.e.~maximizing \(R_i |(J^Tu+n)_i|\). The earlier exact phase derivative and the lift factor show that the total phase gradient of the summand in (5), including the Fourier kernel, has leading vector \(J^T(b_{\ell,h}(v)+a)+n\), with an error bounded by \(2\cdot10^{-18}\) in sup norm. By (2), along such an imaginary segment the real part of \(b_{\ell,h}\) is exactly its real input value, and its imaginary part is \(O(\lambda^{-r})\). Thus the modulus of the exponential phase is bounded by \[
+ \exp\left(-2\pi N\max_i R_i |(J^Tu+n)_i|
+ +2\pi R_{\max}N|b_{\ell,h}(v)+a-u|
+ +C10^{-18}N\right)
+\] where the residual norm in the middle term is evaluated at the real input. This follows by integration of (3) along the imaginary segment, using the reality of the phase on the real slice. The Gaussian factor has modulus \[
+ \exp\{-KN|b_{\ell,h}(v)+a-u|^2+O(KN\lambda^{-2r})\}.
+\] Absorb the linear error by completing a square: \[
+ -K|x|^2+2\pi R_{\max}|x|
+       \le -\tfrac12 K|x|^2+
+                 \frac{2\pi^2 R_{\max}^2}{K}.
+\] The remaining half-Gaussian lattice sum is uniformly bounded in its real center, so the contour integral and amplitude bounds give \[
+ \begin{aligned}
+|\widehat f_u(Nn)|&\le C N\#\mathcal D_d\#\mathcal D_r\,
+\exp\bigl[-\tfrac H2(d+r)\\
+ &\qquad+10\cdot10^{-9}(d+r)
+       -2\pi N\max_iR_i|(J^Tu+n)_i|\\
+ &\qquad+\frac{2\pi^2R_{\max}^2}{K}N+C10^{-18}N
+       +O(KN\lambda^{-2r})\bigr].
+\end{aligned}
+\tag{7}
+\] In particular the amplitude count here is that of \emph{two} unequal period roots, not four. The derivative estimate is independent of the forward orbit Lyapunov factor.
+
+Exact sampling of periodic analytic functions gives \[
+ \frac1{N^2}\sum_{k\bmod N}f_u(Jk/N)
+     =\sum_{n\in\mathbb Z^2}\widehat f_u(Nn).
+\] For centered \(u\), put \(D(u)=\max\{2.5|u_1|,3.5|u_2|\}\). The minimum of \(\max_iR_i|(J^Tu+n)_i|\) over all \(n\in\mathbb Z^2\) equals \(D(u)\), since \(J\) only permutes and negates coordinates. The bounded set of nearest aliases and the remaining geometric lattice tail yield the uniform sum bound \(C e^{-2\pi N D(u)}\). Since \(\#\mathcal D_j=|\det(L^j-I)|\le C e^{Hj}\), (6)--(7) prove \[
+ \begin{aligned}
+|S_{N,m}(u)|&\le C N^2\exp\bigl[\tfrac H2(d+r)-2\pi N D(u)\\
+ &\qquad+10\cdot10^{-9}(d+r)
+    +\frac{2\pi^2R_{\max}^2}{K}N\\
+ &\qquad+C10^{-18}N+O(KN\lambda^{-2r})\bigr].
+\end{aligned}
+\tag{8}
+\] The factor \(N^2\) includes one \(N\) from the Gaussian normalization and one \(N\) from the scalar \(1/N\) grid sewing, which is essential.
+
+In particular, on \[
+ E=\{u\in[-1/2,1/2)^2: D(u)\ge0.27\}
+\] we have \(|S_{N,m}(u)|\le C e^{-0.08N}\) for all sufficiently large \(N\), uniformly every canonical clock and every \(u\in E\). Indeed \(d+r\le1.77N\), \(\tfrac H2(d+r)<1.593N\), \(2\pi D(u)N\ge0.54\pi N>1.696 N\), the square-completion loss is less than \(0.00025N\), and the other exponential errors are negligible at this margin. No absolute root cancellation has been assumed: the entire exponential unsigned half-density pair count has been explicitly paid.
+
+\subsubsection{4. A single smooth complement containing the entire actual scalar}\label{a-single-smooth-complement-containing-the-entire-actual-scalar}
+
+Integrate the normalized Gaussian masks in their centers. Define \[
+ g_{N,E}(b)=\int_E g_{N,u}(b)\,du,\qquad
+ g_{N,E^c}(b)=\int_{E^c}g_{N,u}(b)\,du .
+\] They are smooth periodic nonnegative functions of the real residual, \(g_{N,E}+g_{N,E^c}=1\) exactly. Tonelli for finite deck sums and the absolute lattice Gaussians, then (8), give the complete signed far subtotal \[
+ \left|\frac1N\sum_{k\bmod N}\sum_{\ell,h}
+ c_{d,\ell}^+(Jk/N)c_{r,h}^-(Jk/N)
+                         g_{N,E}(b_{\ell,h}(Jk/N))\right|
+       \le Ce^{-0.08N}.                                    \tag{9}
+\] Thus (1) becomes an actual scalar sewing supported in this one smooth near-residual complement, with \(O(1)\) physical matrix approximation error and the exponentially small deleted subtotal. It holds for every clock in the original canonical band, not just an arithmetic subsequence. It uses no modification or averaging of the physical parameter. When substituting this near sewing into the prescribed canonical energy, the \(O(1)\) per unnormalized trace discrepancy costs \(O(1/N)\) in squared weighted difference; the cross term tends to zero by the already established \(O(N/\log N)\) full canonical bound and Cauchy--Schwarz. Hence the complete weighted canonical energy equals the one computed from the single near complement up to additive \(o(1)\). This is an actual scalar residual deletion, though not yet a bound on the retained complement.
+
+For clarity, the geometric size statement can be made without a probabilistic or weighted-mass assumption. For any fixed \(h,v\) the bare centers \(A_d^{-1}\ell\bmod\mathbb Z^2\) are a uniform finite subgroup, and displacing them by the other bare root and \(v\)-offset only translates it. Its dual annihilator is \(A_d^{\mathsf T}\mathbb Z^2\). Every nonzero vector in that annihilator has Euclidean norm at least \(c\lambda^{d/2}\): in a fixed dual eigenframe, the product of the expanding and contracting coordinates of a nonzero integer vector has magnitude bounded below, because it is a nonzero constant multiple of an integral anisotropic quadratic form of nonsquare discriminant. Applying \(A_d^{\mathsf T}\) multiplies the product by \(|(\lambda^d-1)(\lambda^{-d}-1)|\ge c\lambda^d\), so the lower bound follows. This is the same quadratic norm argument as the exact structural lattice packing estimates.
+
+The Fourier coefficients of \(g_{N,E}\) are those of \(1_E\) times \(e^{-\pi^2|k|^2/(KN)}\). They have modulus at most that Gaussian. Averaging over the finite bare subgroup therefore gives \(\operatorname{area}(E)+o(1)\) uniformly over all translations, since all the retained nonzero dual labels have norm at least \(c\lambda^{d/2}\) and their total Gaussian tail tends to zero superexponentially. This controls the \emph{unweighted} pair count with the smooth mask exactly through averaging over the larger-period root label. No claim about its fraction of the exponentially weighted absolute half-density mass is needed for (9). In particular \[
+ E^c=\{|u_1|<0.27/2.5,\quad |u_2|<0.27/3.5\},
+ \qquad \operatorname{area}(E^c)=\frac{4(0.27)^2}{(2.5)(3.5)}
+       <0.034.
+\] The smooth selected mask therefore covers a limiting fraction greater than \(96.6\%\) of the bare ordered pair labels for every translated fibre, in the unweighted count. The retained root pairs have exponentially many labels and substantial unsigned mass; their signed total is still unestimated. The Gaussian smoothing is part of the exact theorem; replacing it by a discontinuous hard mask is not asserted. The result uses the actual full scalar two-clock sewing and genuine complex phase/gauge, not a fourth-moment proxy.
+\noindent\mbox{BGS-TRACE-1520}.
+\BgsSource{mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md}{Proof and scope}.
+
+
+\subsection{Actual polynomial character bound for arbitrarily marked real transfers}\label{actual-polynomial-character-bound-for-arbitrarily-marked-real-transfers}
+
+\subsubsection{1. Statement and precise operator input}\label{statement-and-precise-operator-input}
+
+For the literal corrected half-density packet transfer \(E_N\) of TRACE765, write \(h=N^{-1}\), \(\epsilon=\sqrt h\), \(P=JC\) for the bare vacuum projection, \(Q_0=I-P\), and \(D_0\) for the tensor bare transverse and vertical contraction acting independently of the guiding factor. This \(Q_0\) is not \(\operatorname{Ad} U_N\). The guiding factor is the actual \(N\)-dimensional physical space. All estimates below apply to the real marked transfer and then to Fourier expansions of analytic orbit observations; no complex evolution is asserted bounded on the real packet norm.
+
+Let \(\mathcal F\) be any fixed uniformly analytic family on a positive complex torus strip, of functions \(f\) with \(|f|=1\) on the real slice. Uniform analyticity here means a common bound on a common strip, hence uniform Fourier exponential moments on a smaller strip. For arbitrary choices \(f_1,\ldots,f_m\in\mathcal F\), and arbitrary integer modes \(k_1,\ldots,k_m\), set \(M_f\) to be exact multiplication by \(f\) on the prequantum line, acting as the identity on the vertical coordinates. The theorem is: for each fixed \(\rho>0\) and fixed \(B>0\), for all sufficiently large \(N\) uniformly over \(0\le m\le BN\), \[
+ \begin{aligned}
+\left\|\prod_{t=m}^{1}M_{e(k_t\cdot x)f_t}E_N\right\|
+ &\le C_{\rho,B,\mathcal F}\exp(\rho\sum_t|k_t|_1),\\
+\left|\operatorname{Tr}\prod_{t=m}^{1}M_{e(k_t\cdot x)f_t}E_N\right|
+ &\le C_{\rho,B,\mathcal F}N\exp(\rho\sum_t|k_t|_1).
+\end{aligned}
+\tag{1}
+\] (the trace assertion for \(m\ge1\)). The operator norm can be taken in either the original or the fixed equivalent packet Hilbert norm defined below. In particular removing all extra modes gives an \(O(N)\) trace bound for words of arbitrary chronological modulus-one analytic bounded-frequency marks at each and every Heisenberg date, not just for a fixed number of mark insertions or an exponential-in-\(m\) bound.
+
+The operator inputs from TRACE765 are as follows. Its §D proves \[
+ E_N=E_0+\epsilon E_1+O(\epsilon^2)
+\] uniformly after a bare radius gain, and with fixed positive remaining gain. This is the first-order truncation of the displayed order-three expansion: choose fewer positive-order insertions and retain, for example, the output radius .001 from the sequence of radii in §D ending at .002. Both coefficient operators and the remainder have this gain. The actual transfer is trace class with norm \(O(N)\). The coefficient operators depend on the exact guiding matrices at this \(N\); these matrices are not differentiated with respect to the formal \(\epsilon\). The coefficient-zero transfer satisfies \[
+ \|E_0-U_N\otimes D_0\|\le10^{46}\tau
+\] by the small real kick estimate of §D (the actual and zero-model kicks differ from identity after the bare gain by \(10^{44}\tau\); the displayed bound is a loose ceiling). The underlying bare powers obey \(\|D_0^j-P\|\le10^{12}\lambda^{-j}\) for \(j\ge1\), and \(\|P\|\le10^6\) by their uniform gain and norm bound at the limiting vacuum. Here and below tensoring with the central factor is implicit. Importantly, the coefficient-zero dynamics are even under the transverse parity \(z\mapsto-z\); the coefficient \(E_1\) is odd. This follows directly from §C's exact residual generator: \(S_d\) is odd, the coefficient of order \(j\) in \(F_{\epsilon,d}\) has parity \(j\), the extended vertical fields act independently of the real transverse variable \(z\), and the bare step is even. The first coefficient in the time solution has exactly one odd insertion. The packet norm and the vacuum projection preserve this parity.
+
+The exact finite-word scalar vacuum polarization identity of TRACE765 §E will be used in a stronger chronological form at order zero: \[
+ P(Y_s\otimes I)E_0\cdots(Y_1\otimes I)E_0P
+   =J(Y_sU_N\cdots Y_1U_N)C                         \tag{2}
+\] for arbitrary finite guiding matrices \(Y_1,\ldots,Y_s\) of bounded norm. The right side uses the physical ordering of the steps. To justify (2), recall the coefficient-zero absolutely convergent scalar and matrix word expansion in §E for each finite \(s\). For any fixed nonempty chronological word of Fourier control labels, polarization of the independent ordered scalar controls gives zero vacuum coefficient, because the order-zero scalar-control solution of §C stays \(R_y\delta_y\delta_P\) with vacuum equal to one. Inserting a guiding matrix at any step boundary changes only the central noncommuting matrix word, not this scalar coefficient. The cancellation is thus preserved separately for every nonempty word; the empty words give the right side of (2). Absolute convergence for each finite length follows from the same scalar and matrix hierarchy estimates in §E with these finitely many bounded insertions, as already used for pure guiding marked band comparisons. This is an exact identity for each finite length, not an appeal to uniform Dyson estimates as length grows. The uniform estimates for growing products below are separate.
+
+\subsubsection{2. A fixed rapidly contracting inner norm}\label{a-fixed-rapidly-contracting-inner-norm}
+
+Use the following Hilbert norm, equivalent to the original real packet norm: \[
+  \|x\|_*^2=\|Px\|_{H_0}^2
+       +\sum_{j=0}^\infty 3^{2j}\|D_0^j Q_0x\|_{H_0}^2 .
+\] The two subspaces \(P,Q_0\) are now orthogonal, all guiding unitaries act isometrically, and the same is true of parity. The series converges by the bound on \(D_0^j-P\), since \(3/\lambda<1\). The \(j=0\) term and the \(P\) term give \(\|x\|_{H_0}\le\sqrt2\|x\|_*\); the source bounds on \(P\) and the geometric series give \(\|x\|_*\le3\cdot10^{12}\|x\|_{H_0}\) as a conservative ceiling. Thus the original \(10^{46}\tau\) error remains \(<10^{-20}\) in this norm. On \(Q_0\) the bare operator has norm at most \(1/3\), directly by shifting the index of the defining series. \(E_0\) therefore obeys \[
+ \|Q_0E_0Q_0\|_* \le 1/3+10^{-20}.
+\] It also has a fixed uniform full norm. On \(P\), the norm is the guiding Euclidean norm times the fixed vacuum vector's norm, so multiplying by a central matrix has exactly its physical norm.
+
+\subsubsection{3. Small bounded Fourier-mark blocks: excursion removal to second order}\label{small-bounded-fourier-mark-blocks-excursion-removal-to-second-order}
+
+First restrict the extra labels to \(|k_t|_1\le L\), with \(L\) any fixed constant. Combine the two functions into \(F_t=e(k_t\cdot x)f_t\). The family \(F_t\) has uniform analytic bounds for fixed \(L\) and is modulus one on the real slice.
+
+Set \(A_t=M_{F_t}E_N\). The exact split multiplier is \[
+  M_{F_t}=\sum_u \widehat F_t(u)\, W_u\otimes e^{\epsilon S_u},
+\] with the full ordinary-Weyl gauge, including aliases. The real transverse displacement bound and its first two Taylor remainders across a positive gap (TRACE765 §D) have constants bounded by a fixed polynomial in \(|u|\) times \(e^{C\epsilon|u|}\). Uniform Fourier exponential moments for \(F_t\) permit summation of these Taylor expansions after the fixed \(E_N\) radius gain. Thus \[
+ A_t=A_t^0+\epsilon A_t^1+O_L(\epsilon^2),\quad
+ A_t^0=(Y_t\otimes I)E_0,\quad Y_t=\operatorname{Op}_N(F_t),
+\] uniformly in operator norm also in \(\|\cdot\|_*\). The coefficient \(A_t^1\) is odd under parity (its two terms are the odd displacement derivative composed with the even \(E_0\), and the even leading multiplier composed with the odd \(E_1\)). This is an ordinary norm Taylor statement for the \emph{composed} operator, not a claim that the real displacement is norm-continuous on the same packet radius by itself. Explicitly one can choose two small gaps below the output gain of \(E_N\) to absorb both first derivatives and the quadratic remainder.
+
+The guiding matrix is nearly unitary uniformly for fixed \(L\). The exact Weyl product law gives \[
+ \|Y_t^*Y_t-I\|
+   \le \frac C N \left(\sum_u |u|\,|\widehat F_t(u)|\right)^2
+   \le C_L/N ,
+\] using \(|e^{i\pi\Omega(u,v)/N}-1|\le C|u||v|/N\) and \(|F_t|^2=1\). Hence \(\|Y_t\|\le1+C_L\epsilon^2\). The bound retains all actual alias phases, and no changing-\(N\) functional calculus is needed.
+
+By taking \(N\) sufficiently large depending on \(L,\mathcal F\), all the \(A_t,A_t^0\) have a fixed uniform full norm \(C_0\) independent of \(L\), and both inner blocks \(Q_0A_t Q_0\) and \(Q_0A_t^0 Q_0\) have norm at most \(\rho_0=.4\), independent of \(L\). These claims follow because \(A_t^0=(Y_t\otimes I)E_0\), the central multiplier commutes with \(P,Q_0\), and the Taylor difference tends uniformly to zero. The first-order odd correction has zero vacuum-to-vacuum block. By (2) at length one, \[
+ \|PA_tP\|_*\le 1+C_L\epsilon^2.                            \tag{3}
+\]
+
+Consider a connected return from the vacuum at date \(i-1\) to the vacuum at date \(j\), \(j>i\), with every intermediate date in \(Q_0\): \[
+ R_{j,i}=PA_jQ_0 A_{j-1}Q_0\cdots Q_0 A_iP .
+\] There are \(\ell=j-i-1\ge0\) entirely inner factors; the two endpoint factors are bounded. The coefficient-zero connected return is exactly zero for any choices \(Y_t\). To see this, expand (2) for the subword \(j,\ldots,i\) by inserting \(P+Q_0\) at each cut. The all-vacuum term is already the right side of (2), since each individual vacuum block is \(Y_tU_N\). By induction in subword length every term with a proper connected inner return vanishes, and the only remaining term is the full connected inner return, hence zero. This argument requires neither orthogonal decomposition in the original norm nor a time-independent guiding factor.
+
+The first variation in that return is also zero, since there is exactly one odd insertion \(A_t^1\) and all the other factors and \(P,Q_0\) preserve parity. Combining these exact cancellations with a twice-telescoped finite product estimate yields \[
+ \|R_{j,i}\|_*\le C_L\epsilon^2(\ell+2)^2
+                           \rho_0^{\max(\ell-2,0)} .         \tag{4}
+\] For explicit verification, expand the product once around the zero factors. The exact residuals after subtracting the first variations have norm \(O_L(\epsilon^2)\); each insertion removes at most one inner contraction factor. The remaining telescoping error has two differences \(A_t-A_t^0=O_L(\epsilon)\) with intermediate factors chosen actual or zero, all inner contractions bounded by \(\rho_0\); each pair removes at most two of the inner contraction factors. There are at most \((\ell+2)^2\) such terms, and the untouched endpoints have the fixed uniform norm. This is an exact finite-product remainder identity and avoids assuming convergence of a long-operator Taylor series. Summation over the return length in (4) gives \(C_L\epsilon^2\), uniformly in the clocks and the digit sequence.
+
+If \(p_j=P A_j\cdots A_1x\) and \(q_j=Q_0 A_j\cdots A_1x\), solve the inner recursion and substitute into the outer: \[
+ p_j=PA_jP p_{j-1}
+    +\sum_{i=1}^{j-1}R_{j,i}p_{i-1}
+    +PA_jQ_0 (Q_0A_{j-1}Q_0)\cdots(Q_0A_1Q_0)q_0 .
+\] The forcing from the initial inner direction has norm at most \(C_0\rho_0^{j-1}\|q_0\|_*\). With \(M_j=\max_{t\le j}\|p_t\|_*\), (3)--(4) imply \[
+  M_j\le (1+C_L\epsilon^2)M_{j-1}
+                    +C_0\rho_0^{j-1}\|q_0\|_* .
+\] Iteration gives \(M_j\le C_1 e^{C_L j/N}(\|p_0\|_*+\|q_0\|_*)\). The inner recursion in turn gives \[
+ \|q_j\|_*\le \rho_0^j\|q_0\|_*
+             +C_0\sum_{i=1}^j\rho_0^{j-i}\|p_{i-1}\|_* .
+\] Consequently every bounded-label chronological block satisfies \[
+ \|A_j\cdots A_1\|_*\le C_{\mathrm{b}} e^{C_L j/N},           \tag{5}
+\] with a prefactor \(C_{\mathrm{b}}\) depending only on the fixed uniform full norm bound, the inner contraction and the norm equivalence, \textbf{not on the Fourier cutoff \(L\)} once \(N\) exceeds its threshold. The constant in the exponent can depend on \(L,\mathcal F\), which is harmless for \(j\le BN\). The prefactor independence is important in the next step.
+
+\subsubsection{4. Arbitrary extra Fourier words}\label{arbitrary-extra-fourier-words}
+
+For any integer \(k\), the exact modulation \(M_{e(kx)}=W_k\otimes e^{\epsilon S_k}\) has original and equivalent norm at most \(C_2 e^{C_3\epsilon |k|_1}\) by real packet translation covariance (fixed equivalence constants). Similarly \(M_{f_t}\) for the original family has bounded norm by its uniform analytic Fourier sum. Since \(M_{e(kx)f_t}=M_{e(kx)}M_{f_t}\) as actual real multipliers, every full marked step has \[
+ \|M_{e(kx)f_t}E_N\|_*\le C_4 e^{C_3\epsilon |k|_1},
+ \qquad
+ \|M_{e(kx)f_t}E_N\|_{1,*}
+                       \le C_4 N e^{C_3\epsilon |k|_1}.
+\] This uses trace class of \(E_N\), not trace class of a freestanding modulation.
+
+Fix \(\rho>0\) and choose once and for all \(L\) large enough that \(\log(C_{\mathrm b}C_4)\le \rho L/2\). This is possible by the prefactor independence in (5). For all sufficiently large \(N\), \(C_3\epsilon\le\rho/2\), and the preceding bounded-label block proof applies at this \(L\). Split an arbitrary word into its contiguous small-label blocks and its individual large-label steps, where large means \(|k_t|_1>L\). The number of small blocks is at most one plus the number of large steps. Multiply the estimates: all small blocks' exponential factors have combined exponent at most \(C_L m/N\); the prefactors \(C_{\mathrm b}C_4\) and the factors \(e^{C_3\epsilon |k_t|_1}\) at large steps are jointly absorbed by \(e^{\rho |k_t|_1}\). The remaining constant is bounded for \(m\le BN\). For the trace norm, extract one step as a trace-class factor (using its displayed trace norm), and apply the product estimate to the other contiguous word. If the extracted label is large, its own exponential is absorbed by its Fourier weight; if it is small, its trace norm is \(O(N)\). This yields (1), with a fixed extra prefactor allowed. No application of the small-step Taylor bound to unbounded labels is made.
+
+\subsubsection{5. All native deck characters and analytic observations: no entropy loss}\label{all-native-deck-characters-and-analytic-observations-no-entropy-loss}
+
+On the exact periodic root group \(\mathcal D_j=\mathbb Z^2/(L^j-I)\mathbb Z^2\), each character \(\chi\) can be expressed on the true root variables by the exact bounded-digit identity (complex-deck-character contour theorem §§1--2, or the exact conjugacy-digit theorem): \[
+ \chi(\ell)=\prod_t e(d_t\cdot X_t+c_t\cdot g_\tau(X_t)),
+\] uniform bounded integer digits \(d_t\), uniformly bounded real \(c_t\), \(X_t\) the actual orbit, and \(g_\tau(X)=\widetilde F(X)-LX\) the fixed real analytic kick displacement. These per-date functions form a single uniformly analytic family of modulus one on the real torus. This identity is exact; no approximation of the exponential character or coupling averaging is used.
+
+For any Fourier series in independent date variables \(R(X_t)\) with \[
+ \|R\|_{\rho}=\sum_{\mathbf k}|R_{\mathbf k}|
+                                  e^{\rho\sum_t|k_t|_1}<\infty,
+\] the exact real graph trace of the marked word, applied to each Fourier term and estimated by (1), gives \[
+ \left|\sum_{\ell\in\mathcal D_j} c_\ell^+(0)\chi(\ell)
+                         R(X_\ell)\right|
+       \le C_{\rho,B} N\|R\|_\rho,
+   \qquad cN\le j\le BN.                                  \tag{6}
+\] Here \(c_\ell^+(0)\) is the original corrected half-density root coefficient, omitting only the exponentially contracting vertical determinant. Its replacement error in the graph trace is exponentially small, uniformly for the modulus-one character and extra real Fourier words, since the total absolute half-density mass is at most \(Ce^{(H/2+10^{-6})j}\) and the vertical correction error is \(O(.2^j)\) relative per root. Thus the replacement is bounded by the same right side. Absolute convergence and operator estimates justify summing the full marker series. Conjugation of the character and the Fourier series gives the analogous negative-sign estimate.
+
+The crucial special case \(R=1\) is a uniform \(O(N)\) bound for \emph{every} deck character of the literal marked half-density trace at every fixed proportional Heisenberg clock. The previous \(N e^{.011j}\) majorant used one-step norm inflation; (6) removes that exponential entropy loss by the exact ordered vacuum return cancellation and parity, rather than by a pressure or spectral-radius argument.
+
+The proof also strengthens directly the preceding complex normalized deck Fourier algebra theorem. Its real marked estimate is precisely replaced by (6) with \(\rho=.01\). The holomorphic residual ratio there has \(\mathfrak A'\)-norm bounded by \(4e^{10^{-6}j+10^{-14}N}\) on the full verified anisotropic strips. Consequently all its complex normalized character sums obey \[
+ \sup_{\chi\in\widehat{\mathcal D_j}}
+ \left|\sum_\ell b_\ell^\pm(v)\chi(\ell)\right|
+       \le C N e^{10^{-6}j+10^{-14}N}.                       \tag{7}
+\] This gains the full prior \(e^{.011j}\) factor without asserting a uniform complex transfer operator norm. The remaining tiny exponential is the actual analytic seam ratio bound, not a hidden uniform-in-\(N\) perturbative assumption.
+
+The theorem supplies no scalar trace cancellation below \(O(N)\) at the trivial character. It is an actual all-deck-character and arbitrary marked-word uniformity result; subsequent convolution and contour estimates can use the stronger envelope independently. In particular no Heisenberg plateau or microscopic pair limit follows from (1)--(7) alone.
+\noindent\mbox{BGS-TRACE-1521}.
+\BgsSource{mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md}{Proof and scope}.
