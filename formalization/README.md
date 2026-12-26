@@ -734,3 +734,8 @@ remain outside these formal proofs.
 ### Two-color and logarithmic pin finite algebra (TRACE-1559–1562)
 
 [NativeTwoColorLogBudgetFinite.lean](Bgs/NativeTwoColorLogBudgetFinite.lean) certifies only character subtraction, elementary positive finite panel/mixture inequalities, and scalar finite guard identities. No native higher-copy bridge gap, all-direction concentration proof, secular monodromy or DLR theorem formalized by these narrow kernels.
+
+
+### All-clock logarithmic energy, short bridge and port-flow finite algebra (TRACE-1563–1568)
+
+[NativeLogEnergyShortBridgePortFinite.lean](Bgs/NativeLogEnergyShortBridgePortFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. Native analytic transfer, holonomy, transcendence, coarea and BGS are not formalized by these narrow kernels.

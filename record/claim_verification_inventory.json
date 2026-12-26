@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6944a2a4ae71810611adbd3652ef035071638183",
+  "source_blob_sha": "bbe4797b7642656c2c0fec881b6c8abbc0f80f18",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -51113,6 +51113,222 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1563",
+      "title": "Exact cyclic opening discriminant identity and actual full logarithmic Krylov energy transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact cyclic rank-one resultant, coordinate and flat Floquet seed all-clock logarithmic energy transfer after logarithmic Krylov deletion; absolute negative Gram residual normalization plus o(1), no presumed bounded energy. Entropy-free flat spectral seed has critical-point opening, not coordinate geometry. Exact finite native n=33 lower deficit D/N>10.1 from TRACE832; no assertion of asymptotic upper bound.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1564",
+      "title": "Clark mean entropy cancellation and pinned deficit obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact rank-one phase mean identity, cross/mutual-information cancellation and deep companion entropy removal. Nonnative Clark comparator with exact zero short moments and negligible mean but arbitrarily large pin; no transfer of mean to actual pin.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1565",
+      "title": "Native short-loop flatness and polynomially many high-tensor short-bridge slow modes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "True native bounded real-leaf base variation and rectangle curvature estimates, common reference across all terminal words, polynomially many high-sector bridge modes o(N^-1) on sufficiently short free logarithmic segments. Not a larger-clock gap obstruction or Heisenberg spectral asymptotic.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1566",
+      "title": "Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact necessary strong-frame clock and quantitative conditional extension of TRACE1309 singular-rank proof to polylogarithmic blocks, Schatten nuclear bound and bridge/frame/trace converse. Rank cannot force an actual high gap and original positive-power alternative retained.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1567",
+      "title": "Actual two-port algebraic transversality and determinant-weighted slow coupling flow",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact native joint phase Jacobian nonvanishing at algebraic carrier and positive algebraic radial scale, finite vertical angular degree and weighted slow-flow moment inequalities; bad joint determinant-weighted velocity mass o(N/logN). No dimension-free Jacobian lower bound, no full two-dimensional multiplicity estimate, and no order-one actual budget.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1568",
+      "title": "Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Nonnative extension of sharp logarithmic clustered comparator matches all-label Weyl diagonal short-clock escape, ordinary trace-prefix suppression, full Fejer time-average matrix moments and actual generator with prescribed finite directions while relaxed budget diverges. Does not preserve exact metaplectic geometry, chronology, or native Egorov.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 1,

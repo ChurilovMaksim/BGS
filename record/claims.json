@@ -41108,6 +41108,184 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1563",
+      "title": "Exact cyclic opening discriminant identity and actual full logarithmic Krylov energy transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+      "dependencies": [
+        "BGS-TRACE-1062",
+        "BGS-TRACE-1115",
+        "BGS-TRACE-651",
+        "BGS-TRACE-795",
+        "BGS-TRACE-832",
+        "BGS-TRACE-1548",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "boundary": "Exact cyclic rank-one resultant, coordinate and flat Floquet seed all-clock logarithmic energy transfer after logarithmic Krylov deletion; absolute negative Gram residual normalization plus o(1), no presumed bounded energy. Entropy-free flat spectral seed has critical-point opening, not coordinate geometry. Exact finite native n=33 lower deficit D/N>10.1 from TRACE832; no assertion of asymptotic upper bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1564",
+      "title": "Clark mean entropy cancellation and pinned deficit obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+      "dependencies": [
+        "BGS-TRACE-1062",
+        "BGS-TRACE-651",
+        "BGS-TRACE-795",
+        "BGS-TRACE-1563"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "boundary": "Exact rank-one phase mean identity, cross/mutual-information cancellation and deep companion entropy removal. Nonnative Clark comparator with exact zero short moments and negligible mean but arbitrarily large pin; no transfer of mean to actual pin.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1565",
+      "title": "Native short-loop flatness and polynomially many high-tensor short-bridge slow modes",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_high_tensor_short_bridge_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1298",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1554",
+        "BGS-TRACE-1559"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "boundary": "True native bounded real-leaf base variation and rectangle curvature estimates, common reference across all terminal words, polynomially many high-sector bridge modes o(N^-1) on sufficiently short free logarithmic segments. Not a larger-clock gap obstruction or Heisenberg spectral asymptotic.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1566",
+      "title": "Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_bridge_polylog_nuclear_burnin.md",
+      "dependencies": [
+        "BGS-TRACE-1309",
+        "BGS-TRACE-1552",
+        "BGS-TRACE-1554",
+        "BGS-TRACE-1559"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "boundary": "Exact necessary strong-frame clock and quantitative conditional extension of TRACE1309 singular-rank proof to polylogarithmic blocks, Schatten nuclear bound and bridge/frame/trace converse. Rank cannot force an actual high gap and original positive-power alternative retained.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1567",
+      "title": "Actual two-port algebraic transversality and determinant-weighted slow coupling flow",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md",
+      "dependencies": [
+        "BGS-TRACE-1056",
+        "BGS-TRACE-1380",
+        "BGS-TRACE-1477",
+        "BGS-TRACE-1549",
+        "BGS-TRACE-1556",
+        "BGS-TRACE-1560",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "boundary": "Exact native joint phase Jacobian nonvanishing at algebraic carrier and positive algebraic radial scale, finite vertical angular degree and weighted slow-flow moment inequalities; bad joint determinant-weighted velocity mass o(N/logN). No dimension-free Jacobian lower bound, no full two-dimensional multiplicity estimate, and no order-one actual budget.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1568",
+      "title": "Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md",
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-1477",
+        "BGS-TRACE-1549",
+        "BGS-TRACE-1560",
+        "BGS-TRACE-1561",
+        "BGS-TRACE-1567"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
+      ],
+      "boundary": "Nonnative extension of sharp logarithmic clustered comparator matches all-label Weyl diagonal short-clock escape, ordinary trace-prefix suppression, full Fejer time-average matrix moments and actual generator with prescribed finite directions while relaxed budget diverges. Does not preserve exact metaplectic geometry, chronology, or native Egorov.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1604 registered claims: 1523 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1610 registered claims: 1529 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1494 claims)
+### TRACE family (1500 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2730,5 +2730,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1560` | **PROVED** | Native unconditional logarithmic improvement of the joint-return budget |
 | `BGS-TRACE-1561` | **PROVED** | Sharp logarithmic-clock nonnative comparator with all finite physical directional moments |
 | `BGS-TRACE-1562` | **PROVED** | Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling |
+| `BGS-TRACE-1563` | **PROVED** | Exact cyclic opening discriminant identity and actual full logarithmic Krylov energy transfer |
+| `BGS-TRACE-1564` | **PROVED** | Clark mean entropy cancellation and pinned deficit obstruction |
+| `BGS-TRACE-1565` | **PROVED** | Native short-loop flatness and polynomially many high-tensor short-bridge slow modes |
+| `BGS-TRACE-1566` | **PROVED** | Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse |
+| `BGS-TRACE-1567` | **PROVED** | Actual two-port algebraic transversality and determinant-weighted slow coupling flow |
+| `BGS-TRACE-1568` | **PROVED** | Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
