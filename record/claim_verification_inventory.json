@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6f5f38910ede5756930be52c93e889484c484cce",
+  "source_blob_sha": "0616c395a3b9dee6498f6f9e04eb14e3c80ea19a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48155,6 +48155,204 @@
       "boundary": "The actual cyclic Gaussian ground amplitude admits a relative holomorphic local interpolation with all fixed derivatives uniformly bounded in long winding charts, including m of order N, via exact cyclic Green and normalized graph contraction in time-summed norm. On the stipulated fixed-density regular winding-square family the complete stationary Poisson alias expansion has total per-displacement error O(N^-D) for arbitrary fixed D; a polynomial number of displacements is permissible by increasing order. This does not control hard masks, transverse W6 contribution, degenerate alias loci or the exponential full displacement sum; no global signed trace cancellation follows.",
       "evidence": [
         "evidence/research/native_cyclic_ground_uniform_winding_stationary_alias_expansion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1455",
+      "title": "Coherent polynomial kick harmonic sandwiches and all-length phase-conditioned boundary budget",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For fixed positive exponents eta,A, all four actual coherent sandwiches M^(±1) K^k M^(±1) have uniform o(1) matrix entries on arbitrarily high-density regular endpoint energy slabs for N^eta≤|k|≤N^A. The diagonal return probability traces/normalized HS summaries vanish; exact boundary spectral measures of K_R have mass o(N) on polynomial angular arcs. Phase-conditioned B f(K_R) C has trace norm o(N), and the all-length coherent B f(K_R) D^m C energy budget sums HS squares o(N), by exact colligation. These are polynomial kick phases and conditioned boundary channels, not spectral arcs of S0 or U^m and not the full signed first-return determinant sum.",
+      "evidence": [
+        "evidence/research/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1456",
+      "title": "Coherent finite high-harmonic word cancellation in the subcritical product regime",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every fixed number r of intermediate actual kick factors, bare orientations M^(±1), min |k_s|→∞ and product product over s of |k_s|=o(N), the genuinely coherent word has vanishing normalized transition trace and normalized squared transition HS in the exact generator basis. Regular WKB blocks have stretched action phase variables and uniform anisotropic Poisson alias bounds; global normalized HS deletion is sequential. No growing r uniformity, no unmasked max-entry statement and no physical U^m at Heisenberg time.",
+      "evidence": [
+        "evidence/research/native_coherent_fixed_word_subcritical_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1457",
+      "title": "Quantitative polynomial harmonic rate for the actual literal kick",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the actual fixed nonzero kick, there are fixed positive exponents b,c such that normalized Tr K_N^k is O(N^-c) uniformly for 1≤|k|≤N^b. This quantitative refinement uses polynomial regular-energy flow derivatives, finite-type period derivatives with regular-singular algebraic period expansion, an invariant regular-energy cutoff and exact positive-square quantum trace localization. It gives polynomial shrinking-angle mass and eigenvalue-count caps for the kick and its pair-phase difference operator K_R, not the physical Floquet operator U or the static scattering spectrum.",
+      "evidence": [
+        "evidence/research/native_quantitative_literal_kick_harmonic_rate_regular_flow/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1458",
+      "title": "Joint microscopic phase-stripe uncertainty for the literal static and adjoint dynamics",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At any fixed 0<beta<1/2, the joint kick-adjoint stripe of chord radius O(N^-beta) and an arbitrary bare-adjoint microscopic stripe of radius O(1/N) have ordinary projection overlap o(N). The static bare lift transfers the same bound to the stationary microscopic exterior scattering stripe; matched actual S0 micro subspaces and arbitrary matched actual Q phase stripes have dimension o(N). This excludes simultaneous phase localization, not arbitrary microscopic clusters or the complete canonical statistic.",
+      "evidence": [
+        "evidence/research/native_joint_kick_bare_phase_stripe_uncertainty/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1459",
+      "title": "Polynomial-date arithmetic energy mixing and relative kick-bare phase uncertainty",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact low-degree joint energy factorization holds on density-one polynomial bare dates. Uniform commutant mixed traces obey O(N^-1/360) outside O(N^1/2) dates up to N^(2/3); weighted mixed harmonics and quantitative kick phase bounds yield relative joint K/M phase independence for logarithmic arc sizes with exponent below 1/540. Near-Floquet subspaces simultaneously concentrated in a kick phase stripe of width w have dimension O(N w^2). No claim about growing powers (KM)^ell, unconditional near-Floquet count, or canonical V_N.",
+      "evidence": [
+        "evidence/research/native_polynomial_date_arithmetic_energy_mixing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1460",
+      "title": "Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At all bare dates outside the explicit 41-adic lattice of spacing comparable to N^(5/6), uniform mixed commutant traces are O(N^-1/2472), in particular at every nonzero |ell|<=N^(2/3). Full-period exact energy/bare block S4 overlap and arbitrary-eigenbasis fourth-power participation decay polynomially, including degeneracy. Uniform offset energy difference stripes of width N^-1/12 have mass O(N^-1/1248), giving O(N^-1/2496) mixed commutant traces and corresponding full-period participation and polynomial-resolution joint phase law for every fixed signed tensor generator and compatible bare tensor. No assumption of arbitrary physical Floquet phase localization, no growing tensor order or physical (KM)^ell trace bound.",
+      "evidence": [
+        "evidence/research/native_all_date_commutant_mixed_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1461",
+      "title": "Quantitative anti-concentration of actual noncommuting moving-date quantum generator sums",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any fixed number r of distinct actual bare dates of diameter at most N^(2/3) and bounded real signed coefficients separated from zero, the actual self-adjoint sum H_N of conjugated generators has normalized eigenvalue mass in any interval of radius eps bounded by C_r N^(-1/(12r))+C/|log eps|, uniformly in center. Exact multiplicity is O(N^(1-1/(12r))). The proof retains all noncommutative Weyl phases via a finite-character causal triangular compression; it is not a classical symbol law or a replacement of a physical product of exponential kicks by an exponential of the sum. A uniform minimum-order formula replaces the fixed-date cutoff: for Q=floor((L_min/(C r^2))^(1/(2r)))>40 the exact multiplicity fraction is O(1/Q), and polynomial-width mass tends to zero for r=o(log N) with arithmetic separation, including density-one full Heisenberg date tuples. Local logarithmic date spans also permit r=O(log N). This still concerns generator sums, not the physical product.",
+      "evidence": [
+        "evidence/research/native_quantitative_moving_date_quantum_generator_sum_anticoncentration/README.md"
       ],
       "verifiers": [],
       "formalization": [],
