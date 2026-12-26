@@ -739,3 +739,8 @@ remain outside these formal proofs.
 ### All-clock logarithmic energy, short bridge and port-flow finite algebra (TRACE-1563–1568)
 
 [NativeLogEnergyShortBridgePortFinite.lean](Bgs/NativeLogEnergyShortBridgePortFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. Native analytic transfer, holonomy, transcendence, coarea and BGS are not formalized by these narrow kernels.
+
+
+### Robust Abel/DLR and phase dynamics finite algebra (TRACE-1569–1575)
+
+[RobustAbelDlrPhaseFinite.lean](Bgs/RobustAbelDlrPhaseFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. The analytic Gibbs limit, determinantal projection response, native dynamics and Cauchy resolvent argument are not formalized by these narrow kernels.

@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1610 registered claims; latest TRACE: BGS-TRACE-1568.**
-Proved at stated scope: 1529; verification pending: 14; conditional: 24; open: 42; refuted: 1.
+**1617 registered claims; latest TRACE: BGS-TRACE-1575.**
+Proved at stated scope: 1536; verification pending: 14; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1575](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Classically expanding non-sine static random-phase unitary ensemble | proved |
+| [BGS-TRACE-1574](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Rank-one phase-loop void obstruction and universal independent-phase factorial bounds | proved |
+| [BGS-TRACE-1573](mathematics/fixed-map/native_unitary_virial_rank_pressure.md) | Native unitary virial and vanishing rank-excess weighted crowding pressure | proved |
+| [BGS-TRACE-1572](mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md) | Actual corrected primitive-orbit Gibbs reference purification and exact distinct-product decomposition | proved |
+| [BGS-TRACE-1571](mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md) | Square-root mean-displacement stability of bounded circular Gibbs resampling residual | proved |
+| [BGS-TRACE-1570](mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | Exact circle-smear cutoff equivalence and robust positive radial Bregman pair uniform integrability | proved |
+| [BGS-TRACE-1569](mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality | proved |
 | [BGS-TRACE-1568](mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md) | Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments | proved |
 | [BGS-TRACE-1567](mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md) | Actual two-port algebraic transversality and determinant-weighted slow coupling flow | proved |
 | [BGS-TRACE-1566](mathematics/fixed-map/native_bridge_polylog_nuclear_burnin.md) | Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1562](mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md) | Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling | proved |
 | [BGS-TRACE-1561](mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | Sharp logarithmic-clock nonnative comparator with all finite physical directional moments | proved |
 | [BGS-TRACE-1560](mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md) | Native unconditional logarithmic improvement of the joint-return budget | proved |
-| [BGS-TRACE-1559](mathematics/fixed-map/native_two_color_winding_panel_high_frame.md) | Exact native same-endpoint two-color winding panel and high-frame criterion | proved |
-| [BGS-TRACE-1558](mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md) | Native marked clock sparsity and exact hard-void Pell harmonic jumps | proved |
-| [BGS-TRACE-1557](mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md) | Static exterior obstruction with flat eigenvectors and polynomial-clock mixing | proved |
-| [BGS-TRACE-1556](mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md) | Deterministic coupling-angle criterion for the positive microscopic pin | proved |
-| [BGS-TRACE-1555](mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md) | Conditional DLR route via discriminant and bounded determinant resampling | proved |
-| [BGS-TRACE-1554](mathematics/fixed-map/native_homoclinic_bridge_coupling_without_rare_path_loss.md) | Native equal-length bridge comparison by measure-preserving homoclinic translation | proved |
-| [BGS-TRACE-1553](mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md) | Conditional marked multiplier DPP rigidity and sharp plateau stability | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

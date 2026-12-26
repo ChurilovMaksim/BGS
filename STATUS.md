@@ -14,16 +14,16 @@ and scope is [`record/claim_ledger.md`](record/claim_ledger.md).
 ## Registered claims
 
 Registry schema `bgs-claims-v1`; registry updated
-**2026-12-26**. **1610 registered claims.**
+**2026-12-26**. **1617 registered claims.**
 
 | Registered state | Claims |
 |---|---:|
-| proved | 1529 |
+| proved | 1536 |
 | verification-pending | 14 |
 | conditional | 24 |
 | open | 42 |
 | refuted | 1 |
-| **Total** | **1610** |
+| **Total** | **1617** |
 
 “Proved” reports the project registry at its stated scope, not
 external refereeing. The complete per-claim surface is the generated
@@ -44,8 +44,8 @@ external refereeing. The complete per-claim surface is the generated
 | LOOP | 0 | 0 | 1 | 0 | 0 | 1 |
 | RES | 22 | 0 | 0 | 1 | 0 | 23 |
 | RET | 3 | 0 | 1 | 0 | 0 | 4 |
-| TRACE | 1427 | 14 | 20 | 38 | 1 | 1500 |
-| **Total** | 1529 | 14 | 24 | 42 | 1 | **1610** |
+| TRACE | 1434 | 14 | 20 | 38 | 1 | 1507 |
+| **Total** | 1536 | 14 | 24 | 42 | 1 | **1617** |
 
 ## Open programme obligations
 
