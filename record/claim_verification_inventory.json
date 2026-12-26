@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f29f0a9310834302aaf1e8f355bb26dade48e9be",
+  "source_blob_sha": "8e75ef325a252e250a1d9c1706d3c9badf4f8044",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -50453,6 +50453,227 @@
       "other_weaknesses": [
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1526",
+      "title": "Shrinking actual physical-defect contour at the exact zero bare residual",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "In the exact zero structural bare-residual class, an actual Gaussian smooth partition of the normalized physical terminal defect and the complex translated deck polynomial character estimate delete the signed far component exponentially at literal fixed coupling. Variable-label chronological marked-word accumulation yields a uniform CN exp(rho_N sum|k|) bound for rho_N much greater than N^-1/2 without the previous inverse-rho exponential factor. For every fixed 0<a<1/4, the selected smooth physical outside-defect contribution at scale S N^-a, S=C tau fixed, is O(exp(-c_a S N^(1-2a))). Exact single-class Fourier inversion incurs no square-root deck entropy. The retained physical near-defect and nonzero structural residual classes are not evaluated.",
+      "evidence": [
+        "evidence/research/native_zero_bare_residual_physical_defect_contour/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeCentralTemporalFinite.lean",
+        "formalization/Bgs/NativeContourDiameterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1527",
+      "title": "Affine-compatible real translated deck-character bounds on the full displacement torus",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For arbitrary real displacement v, every normalized translated-root deck character sum is an exact affine-compatible characteristic-fibre graph trace with pure guiding translation. The characteristic equation (B^m-I)xi=NJv and exact deck reduction identify each character; the shifted Zak split retains identical transverse variables and weights, and arbitrary successive guiding matrices preserve chronological vacuum and parity cancellations. Under arbitrary analytic real marks, the polynomial bound CN with Fourier word weights and rho_N much greater than N^-1/2 is uniform at every real displacement and fixed proportional clock. This is not a twist average identity for the pinned scalar or a complex transfer norm.",
+      "evidence": [
+        "evidence/research/native_affine_bloch_translated_deck_polynomial_character/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeCentralTemporalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1528",
+      "title": "Physical temporal-defect translated quartet cancellation beyond exact track matching",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For actual rooted translated quartets with long matched tracks and short unmatched connector intervals of logarithmic length, intrinsic nonzero relative-cycle time syndrome permits exact local cylindrical once-count normalization; a sufficiently sparse defective subset retains the signed row-local gain and has selected full-grid signed subtotal o(1) with raw unit coverage. Genuine nonzero-syndrome configurations have unsigned mass at least c_s N^(s-2)/log^4N for arbitrarily large fixed s. If unmatched connector durations are fixed bounded, deterministic continuation removes word entropy and exact nonzero-syndrome short cycles have independent area mass O(N^-q), while arbitrary cycles are bounded by positive heat kernel Schatten trace costs. This extends signed deletion to any fixed positive good-mark fraction, not all-defective, zero-syndrome gapped, macroscopic unmatched or full generic residual.",
+      "evidence": [
+        "evidence/research/native_temporal_defect_translated_quartet_envelope/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeCentralTemporalFinite.lean",
+        "formalization/Bgs/NativeTerminalFinite.lean",
+        "formalization/Bgs/LogTrackBareFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1529",
+      "title": "Native subcritical coherent obstruction and high-winding necessity for tensor holonomy gap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For fixed balanced tensor degree r>=2, any probability-weighted native loop library has full Haar-complement gap upper bound C_r N^{-2(b_tau/2-alpha)}+4 probability(|l|>N^alpha) for every fixed alpha<b_tau/2. Actual coherent tensor at an exact structural signed sum with distinct centers has polynomially small low-loop defect, and its Haar invariant projection has vanishing normalized Gram mass; subtracting it retains the obstruction. Thus subcritical-only libraries cannot provide a polylogarithmic uniform full tensor gap; high windings are necessary. No joint Q near-eigencondition, scalar limit or actual high-wind gap is inferred.",
+      "evidence": [
+        "evidence/research/native_subcritical_holonomy_full_tensor_gap_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeContourDiameterFinite.lean",
+        "formalization/Bgs/PrimePowerMonodromyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1530",
+      "title": "General topological nonpair obstruction for simultaneous structural and physical parallelograms",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any continuous degree-one torus map, at each structural sum s there are four distinct structural points with equal paired structural sums and equal lifted physical displacement sums; if the map is a homeomorphism their physical images are also distinct. The quotient by the interchange of a and s-a is a pillowcase, and injectivity of the continuous displacement-sum function off its four branch points contradicts invariance of domain and compact image boundary. The actual continuous terminal mark homeomorphism H_v composed with h^-1 meets these hypotheses, so exact double parallelogram constraints do not themselves force pairings at any bounded macro displacement. No finite periodic-support or signed mass claim.",
+      "evidence": [
+        "evidence/research/native_topological_double_parallelogram_nonpair_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1531",
+      "title": "Full physical near-Planck localization of the translated four-distinct residual",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every literal translated displacement and every ordered distinct quadruple across ALL structural bare residual classes, an exact positive smooth Gaussian far mask outside physical wrapped defect scale Delta=S(log N)^2/sqrt N (fixed S=C tau) can be deleted from the complete signed full-grid normalized subtotal with error O(exp(-c S(log N)^4)), uniformly canonical m. Real affine compatible rebase controls every complex-corrected character with only log-squared Fourier overhead; smooth finite deck restriction duality (normalized character l1 bounded by ordinary torus C^3) eliminates the square-root deck cardinality entropy. Local lift and smooth contour orientation preserve exact Poisson sampling and weighted alias/center bounds. This concerns the full physical far region, not merely d=0. The near physical coherent complement and full noiseless scalar V are open; it is not an unweighted-hard-cut result and asymptotic onset for tiny S can be enormous.",
+      "evidence": [
+        "evidence/research/native_full_physical_parallelogram_near_planck_contour/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeCentralTemporalFinite.lean",
+        "formalization/Bgs/FarContourFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1532",
+      "title": "Uniform unweighted small-ball count for actual double parallelograms",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Within the exact zero structural bare-residual class, uniform true terminal homeomorphism and analytic unstable slope finite-type estimates yield a polynomial small-ball bound Cdelta^alpha for the unweighted measure of physical parallelogram defect at tolerance delta in the Haar structural triple law. Exponential dual lattice minimum and polynomial Jackson approximation transfer the estimate to actual finite bare groups and translated rooted continuation for polynomially shrinking tolerances, including near-Planck; the soft near-mask unweighted average obeys the corresponding power bound plus Gaussian tail. This is only an unweighted count/geometry estimate: it cannot pay the exponential absolute halfdensity entropy, does not exclude nonpair exact zeros or bound the signed near residual.",
+      "evidence": [
+        "evidence/research/native_zero_bare_residual_physical_defect_small_ball_count/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }

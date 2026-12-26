@@ -562,3 +562,5 @@ import Bgs.NativeContourDiameterFinite
 import Bgs.PrimePowerMonodromyFinite
 
 import Bgs.NativeTerminalFinite
+
+import Bgs.NativeCentralTemporalFinite
