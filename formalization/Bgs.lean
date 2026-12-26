@@ -556,3 +556,5 @@ import Bgs.MixedFejerStochasticFinite
 import Bgs.FarContourFinite
 
 import Bgs.LogTrackBareFinite
+
+import Bgs.NativeContourDiameterFinite
