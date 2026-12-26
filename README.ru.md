@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1602 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1538.**
-Доказано в заявленном объёме: 1510; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1611 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1547.**
+Доказано в заявленном объёме: 1519; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1547](mathematics/fixed-map/native_actual_full_bloch_fourth_moment_incompressibility.md) | Actual full-Bloch fourth moment by chronological fibre incompressibility | proved |
+| [BGS-TRACE-1546](mathematics/fixed-map/native_all_long_blank_central_charge_energy_positive_wiener_mask.md) | Entire logarithmic winding-blank central charge energy by a positive Wiener union | proved |
+| [BGS-TRACE-1545](mathematics/fixed-map/native_all_nonzero_time_cycles_independent_edge_pulse_signed_bands.md) | Arbitrary nonzero-time relative cycles by independent edge pulses and signed stable-area bands | proved |
+| [BGS-TRACE-1544](mathematics/fixed-map/native_zero_syndrome_neutral_connector_exact_reduction.md) | Exact neutral bounded time-cycle normalization to zero-gap relinking | proved |
+| [BGS-TRACE-1543](mathematics/fixed-map/native_higher_corrected_full_low_support_near_physical_mask_cancellation.md) | Higher-corrected physical near mask: all translated low-support and small-entropy high-support charge libraries | proved |
+| [BGS-TRACE-1542](mathematics/fixed-map/native_short_clock_scalar_exact_matching_stationary_reproduction.md) | Exact stationary matching phase reproduction and exponential separately coherent saddle mass | proved |
+| [BGS-TRACE-1541](mathematics/fixed-map/native_full_scalar_near_planck_arbitrary_short_clock_contour.md) | Full physical scalar near-Planck localization at arbitrarily short diverging clocks | proved |
+| [BGS-TRACE-1540](mathematics/fixed-map/native_exact_corrected_short_clock_supertrace.md) | Exact corrected short-clock determinant-cancelled supertrace | proved |
+| [BGS-TRACE-1539](mathematics/fixed-map/native_higher_corrected_full_jet_affine_lift_and_low_support_deletion.md) | Finite full-marginal jet with sixth-order corrected literal trace representation | proved |
 | [BGS-TRACE-1538](mathematics/fixed-map/native_actual_planck_opposite_pair_mask_near_total_bound.md) | Actual physical Planck opposite-pair Gaussian test of the near-quartet residual | proved |
 | [BGS-TRACE-1537](mathematics/fixed-map/native_full_physical_translated_winding_blank_and_central_charge_library.md) | Exact translated winding-blank contraction and central charge-library deletion | proved |
 | [BGS-TRACE-1536](mathematics/fixed-map/native_all_bloch_chronological_collective_weyl_comparison.md) | Chronological all-Bloch collective Weyl trace comparison | proved |
@@ -135,15 +144,6 @@ $$
 | [BGS-TRACE-1534](mathematics/fixed-map/native_signed_bounded_time_syndrome_relative_cycles.md) | Signed bounded nonzero-time relative cycles and near-physical mask compatibility | proved |
 | [BGS-TRACE-1533](mathematics/fixed-map/native_full_scalar_near_planck_physical_matching_contour.md) | Full actual unequal-clock scalar near-Planck physical matching | proved |
 | [BGS-TRACE-1532](mathematics/fixed-map/native_zero_bare_residual_physical_defect_small_ball_count.md) | Uniform unweighted small-ball count for actual double parallelograms | proved |
-| [BGS-TRACE-1531](mathematics/fixed-map/native_full_physical_parallelogram_near_planck_contour.md) | Full physical near-Planck localization of the translated four-distinct residual | proved |
-| [BGS-TRACE-1530](mathematics/fixed-map/native_topological_double_parallelogram_nonpair_obstruction.md) | General topological nonpair obstruction for simultaneous structural and physical parallelograms | proved |
-| [BGS-TRACE-1529](mathematics/fixed-map/native_subcritical_holonomy_full_tensor_gap_obstruction.md) | Native subcritical coherent obstruction and high-winding necessity for tensor holonomy gap | proved |
-| [BGS-TRACE-1528](mathematics/fixed-map/native_temporal_defect_translated_quartet_envelope.md) | Physical temporal-defect translated quartet cancellation beyond exact track matching | proved |
-| [BGS-TRACE-1527](mathematics/fixed-map/native_affine_bloch_translated_deck_polynomial_character.md) | Affine-compatible real translated deck-character bounds on the full displacement torus | proved |
-| [BGS-TRACE-1526](mathematics/fixed-map/native_zero_bare_residual_physical_defect_contour.md) | Shrinking actual physical-defect contour at the exact zero bare residual | proved |
-| [BGS-TRACE-1525](mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md) | Sharp polynomial nuclear norm and exact compatible Bloch gap readout | proved |
-| [BGS-TRACE-1524](mathematics/fixed-map/native_full_macro_translated_terminal_mark_field.md) | Native infinite terminal mark density and entire translated field on ordinary periodic support | proved |
-| [BGS-TRACE-1523](mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | All legal logarithmic-track translated two-source relinkings including exchanged endpoints | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

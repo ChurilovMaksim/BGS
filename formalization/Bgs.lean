@@ -566,3 +566,5 @@ import Bgs.NativeTerminalFinite
 import Bgs.NativeCentralTemporalFinite
 
 import Bgs.NativeUnequalChronologicalFinite
+
+import Bgs.NativeShortClockSupertraceFinite
