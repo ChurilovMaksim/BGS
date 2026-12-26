@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1803 maintained proof notes; 10 topic views; 1532 core claim IDs.**
+**1804 maintained proof notes; 10 topic views; 1533 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1440 |
+| proved | 1441 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1601 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1602 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -472,6 +472,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Macroscopic loss of fixed-depth Weyl color return](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | `BGS-TRACE-1020` (proved) |
 | [Direct fixed-band uniform gap, including a one-step singular gap at exact total zero](../mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | `BGS-TRACE-1283` (proved) |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |
+| [Flattened anisotropic memory transfer and inverse-logarithmic signed recurrence at all fixed positive lags](../mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md) | `BGS-TRACE-1469` (proved) |
 | [Flattened anisotropic escape weights and inverse-logarithmic signed recurrence for all one-step innovation colors](../mathematics/fixed-map/native_flattened_escape_weight_all_innovation_loglog_density.md) | `BGS-TRACE-1468` (proved) |
 | [Actual force-delay rigidity, weighted multiday low gates and exceptional-direction removal](../mathematics/fixed-map/native_force_delay_soft_gate_and_exceptional_template_entropy.md) | `BGS-TRACE-1152` (proved) |
 | [Four sewing cycles: reduction to a single spectral insertion](../mathematics/fixed-map/native_foreign_four_cycle_public_reduction.md) | `BGS-TRACE-1022` (proved) |

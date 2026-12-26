@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2877ac17ebae06f0f9e88f041985c2802165928d",
+  "source_blob_sha": "8c3be487a8b7506c5aa0bf57d3292ee22873cbca",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48549,6 +48549,34 @@
       "boundary": "For the literal one-step native doubled map at fixed tau, any fixed finite family of prescribed date-dependent disjoint graph partitions of displacement edges of degree at most (log N)^delta for a sufficiently small fixed positive delta has its complete once-counted signed recurrence union at explicit density epsilon_N=(log N)^(-eta) for sufficiently small fixed eta>0 depending on the adaptive exponent and the finite family count, equal to exact scalar membership plus O(exp(-c m epsilon_N)) on m~N. All low and high genuine one-step arithmetic innovations and prescribed disjoint moving polylogarithmic-size bins included, no exceptional low colors. The proof constructs a finite flattened anisotropic similarity, uniform marked norm <=1+o(epsilon_N), and exact signed Cauchy inclusion-exclusion. No shrinking-threshold vertex events or higher lags, no growing memory, and no full noiseless canonical limit follows.",
       "evidence": [
         "evidence/research/native_flattened_escape_weight_all_innovation_loglog_density/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1469",
+      "title": "Flattened anisotropic memory transfer and inverse-logarithmic signed recurrence at all fixed positive lags",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the actual literal doubled map, every fixed finite family of prescribed disjoint positive-lag affine graph/connected-pattern labels, including small polylogarithmic-size moving bins, has its complete once-counted recurrence union at inverse-logarithmic density epsilon_N=(log N)^(-eta) for sufficiently small fixed eta>0 equal to the exact scalar membership plus O(exp(-c m epsilon_N)). The proof works in exact subset-marginal memory with the same flattened weight, arbitrary-length low/high restricted products and exp-small sector crossing. The joint union with prescribed fixed-density bounded-size vertex events obeys the same bound, with every mixed intersection controlled separately. Pure vertex recurrence at shrinking density, unbounded lags, general nonaffine long-lag graphs, and the full unmarked canonical coherent statistic remain open.",
+      "evidence": [
+        "evidence/research/native_flattened_escape_weight_all_fixed_lag_inverse_log/README.md"
       ],
       "verifiers": [],
       "formalization": [],

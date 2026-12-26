@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "9c079081216c36b52cce972209eb081c1740a11c3313005321e5d2f4c10140ca",
+  "registry_sha256": "0e2522cfde6bc22607ab6bc051045804445c233bb37691bc080478848c4241c2",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1532,
-    "claim_sources": 1299,
-    "claims_with_prose_locator": 1387,
-    "claims_with_primary_source_breadcrumb": 626,
+    "claims": 1533,
+    "claim_sources": 1300,
+    "claims_with_prose_locator": 1388,
+    "claims_with_primary_source_breadcrumb": 627,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1532,
+    "claims_with_either_locator": 1533,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1803,
+    "maintained_topic_paths": 1804,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -45619,6 +45619,26 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 57677
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 57878
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 57902
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 57904
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 57912
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 57924
         }
       ],
       "primary_source_locators": [
@@ -55479,6 +55499,42 @@
       "formalization": [],
       "registered_boundary": "For the literal one-step native doubled map at fixed tau, any fixed finite family of prescribed date-dependent disjoint graph partitions of displacement edges of degree at most (log N)^delta for a sufficiently small fixed positive delta has its complete once-counted signed recurrence union at explicit density epsilon_N=(log N)^(-eta) for sufficiently small fixed eta>0 depending on the adaptive exponent and the finite family count, equal to exact scalar membership plus O(exp(-c m epsilon_N)) on m~N. All low and high genuine one-step arithmetic innovations and prescribed disjoint moving polylogarithmic-size bins included, no exceptional low colors. The proof constructs a finite flattened anisotropic similarity, uniform marked norm <=1+o(epsilon_N), and exact signed Cauchy inclusion-exclusion. No shrinking-threshold vertex events or higher lags, no growing memory, and no full noiseless canonical limit follows.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1469",
+      "state": "proved",
+      "title": "Flattened anisotropic memory transfer and inverse-logarithmic signed recurrence at all fixed positive lags",
+      "source": "mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 57988
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 57989
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1467",
+        "BGS-TRACE-1468",
+        "BGS-TRACE-1195",
+        "BGS-TRACE-1204"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_flattened_escape_weight_all_fixed_lag_inverse_log/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the actual literal doubled map, every fixed finite family of prescribed disjoint positive-lag affine graph/connected-pattern labels, including small polylogarithmic-size moving bins, has its complete once-counted recurrence union at inverse-logarithmic density epsilon_N=(log N)^(-eta) for sufficiently small fixed eta>0 equal to the exact scalar membership plus O(exp(-c m epsilon_N)). The proof works in exact subset-marginal memory with the same flattened weight, arbitrary-length low/high restricted products and exp-small sector crossing. The joint union with prescribed fixed-density bounded-size vertex events obeys the same bound, with every mixed intersection controlled separately. Pure vertex recurrence at shrinking density, unbounded lags, general nonaffine long-lag graphs, and the full unmarked canonical coherent statistic remain open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -59532,6 +59588,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-993"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1469"
       ]
     },
     {
