@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1779 maintained proof notes; 10 topic views; 1508 core claim IDs.**
+**1781 maintained proof notes; 10 topic views; 1510 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1416 |
+| proved | 1418 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1577 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1579 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -370,6 +370,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed chronology tails at bounded and growing lag scales (BGS-TRACE-996)](../mathematics/fixed-map/native_bounded_lag_resolvent_tail.md) | `BGS-TRACE-996` (proved) |
 | [Bounded-product near-pair limit, tangent-lift spectrum and growing low-total pseudoeigenspaces](../mathematics/fixed-map/native_bounded_product_tangent_lift_and_low_total_near_invariants.md) | `BGS-TRACE-1267` (proved) |
 | [Operator-norm bounded real transport flatness and full polynomial winding access](../mathematics/fixed-map/native_bounded_real_transport_op_flatness_full_polynomial_winding_bridge.md) | `BGS-TRACE-1320` (proved) |
+| [Actual broad Green controllability and microscopic outgoing-density Abel reduction](../mathematics/fixed-map/native_broad_controllability_and_micro_injection_abel_reduction.md) | `BGS-TRACE-1446` (proved) |
 | [Explicit nonpair period-four trapped orbit and polynomial-rank broad Green quasimodes outside the microscopic channel](../mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) | `BGS-TRACE-1286` (proved) |
 | [The native canonical kick tangent is nonzero at nonzero algebraic coupling](../mathematics/fixed-map/native_canonical_kick_tangent.md) | `BGS-TRACE-969` (proved) |
 | [Principal caustic packet: exact arithmetic and sparse echo exclusions](../mathematics/fixed-map/native_caustic_echo_arithmetic_exclusions.md) | `BGS-TRACE-1030` (proved) |
@@ -615,6 +616,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native signed deletion of time-varying polynomial temporal templates at positive density](../mathematics/fixed-map/native_polynomial_temporal_template_recurrence_deletion.md) | `BGS-TRACE-1201` (proved) |
 | [Polynomial total-band macro escape by analytic jets and finite local-density uncertainty](../mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | `BGS-TRACE-1272` (proved) |
 | [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |
+| [Exact positive Abel reduction to the physical microscopic coherent detector](../mathematics/fixed-map/native_positive_abel_microscopic_coherent_detector.md) | `BGS-TRACE-1445` (proved) |
 | [Positive first half-clock seam coefficient in the literal two-single feedback and raw prefix Gram](../mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md) | `BGS-TRACE-1222` (proved) |
 | [Actual stationary soft aperture selection and optimal short-clock filtering obstruction](../mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | `BGS-TRACE-1327` (proved) |
 | [A positive-measure family of actual moving trapped-center logarithmic contraction gates](../mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md) | `BGS-TRACE-1268` (proved) |

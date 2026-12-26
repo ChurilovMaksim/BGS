@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1508 registered claims: 1416 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1510 registered claims: 1418 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1398 claims)
+### TRACE family (1400 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2634,5 +2634,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1442` | **PROVED** | Hard-avoiding invariant joinings and their realization by asymptotically commuting unitaries |
 | `BGS-TRACE-1443` | **PROVED** | Literal logarithmic-grid transport and arbitrary-column microscopic energy redistribution |
 | `BGS-TRACE-1444` | **PROVED** | Growing short-shift scalar graph-charge block controlled by the physical hard aperture |
+| `BGS-TRACE-1445` | **PROVED** | Exact positive Abel reduction to the physical microscopic coherent detector |
+| `BGS-TRACE-1446` | **PROVED** | Actual broad Green controllability and microscopic outgoing-density Abel reduction |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

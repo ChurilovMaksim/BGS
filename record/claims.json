@@ -38328,6 +38328,55 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1445",
+      "title": "Exact positive Abel reduction to the physical microscopic coherent detector",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_positive_abel_microscopic_coherent_detector.md",
+      "dependencies": [
+        "BGS-TRACE-788",
+        "BGS-TRACE-965",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1443"
+      ],
+      "dependency_scope": "Independent audit PASS: positive Poisson phase-label kernel, finite partition Cauchy and exact chord aperture domination; exact simultaneous Weyl twirl and coherent resolution Cauchy; Gaussian tail normalization, scalar subtraction and adjacent gap lower. Independent comparator audit verifies simple uniform eigenphases, cyclic transport exact Bessel, Planck detector asymptotic N^2/log N, V_N=0 and optional exact sorted-generator-energy variant; not a native counterexample.",
+      "evidence": [
+        "evidence/research/native_positive_abel_microscopic_coherent_detector/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The full positive Abel trace S of the literal adjoint is bounded by a constant times the fixed physical diagonal-hole trace and, exactly, by N times its Gaussian chord detector trace. At Planck radial scale, chord radius O(sqrt(N log N)) suffices. The nonscalar detector is necessarily Omega(N), and its O(N) upper bound is sufficient for S=O(N^2), but not necessary for that total bound. A separate explicitly nonnative cyclic-block quantization shows that the strongest logarithmic arbitrary-column energy transport, even with the exact A_N energies, does not imply this detector upper. No upper on the actual microscopic detector or canonical limit follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1446",
+      "title": "Actual broad Green controllability and microscopic outgoing-density Abel reduction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_broad_controllability_and_micro_injection_abel_reduction.md",
+      "dependencies": [
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-965",
+        "BGS-TRACE-1445",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent audit PASS: exact nonscalar compression decay TRACE1322, column and row controllability Grams, centered eigenvector and residual estimates; exact resolvent block identity, reverse Hilbert--Schmidt triangle, weighted closed-history absolute path bound valid under diagonal Gaussian insertion, scalar/outside Gaussian tail, outgoing trace identity, operator norm by block Gram and finite memory error. The static-injection corollary uses the same column-energy identity for derivative bounds, Schatten norm comparison and microscopic Poisson denominators. Fixed-hole corollary proved by the same exact transfer, physical lattice rank and Q* stationary identity. The target is the actual exterior injection, not an altered map.",
+      "evidence": [
+        "evidence/research/native_broad_controllability_and_micro_injection_abel_reduction/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "In the actual broad Green split off the scalar, contraction by time T=O(log N) gives exterior leakage at least (||v||-2T d)_+^2/(4T+1) for residual d and corresponding exact spectral trace comparison. More strongly, the centered microscopic Gaussian Abel detector is equivalent at scale O(N) to an explicit outgoing density L_z=C H G H* C* on the actual exterior; its trace is N+O(log^2 N), norm O(log N), and the detector square-root error is O(log N) with a logarithmic-squared memory truncation. A single static injection L_1 with trace N-1+O(tau)+o(1) suffices in the full fixed microscopic angular window, with square-root detector difference O(log^(3/2) N); checking zero angle suffices by Poisson comparison. The same static transfer for a fixed physical hole gives an exact equivalence between entire positive Planck trace O(N^2) and the exterior static nonstationary injection response O(N^2); the scalar and centered stationary sector contribute O(N^2) automatically by an exact stationary identity. No upper on the actual nonstationary static injection or full signed canonical V_N follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
