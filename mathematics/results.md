@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1610 registered claims: 1529 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1617 registered claims: 1536 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1500 claims)
+### TRACE family (1507 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2736,5 +2736,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1566` | **PROVED** | Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse |
 | `BGS-TRACE-1567` | **PROVED** | Actual two-port algebraic transversality and determinant-weighted slow coupling flow |
 | `BGS-TRACE-1568` | **PROVED** | Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments |
+| `BGS-TRACE-1569` | **PROVED** | Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality |
+| `BGS-TRACE-1570` | **PROVED** | Exact circle-smear cutoff equivalence and robust positive radial Bregman pair uniform integrability |
+| `BGS-TRACE-1571` | **PROVED** | Square-root mean-displacement stability of bounded circular Gibbs resampling residual |
+| `BGS-TRACE-1572` | **PROVED** | Actual corrected primitive-orbit Gibbs reference purification and exact distinct-product decomposition |
+| `BGS-TRACE-1573` | **PROVED** | Native unitary virial and vanishing rank-excess weighted crowding pressure |
+| `BGS-TRACE-1574` | **PROVED** | Rank-one phase-loop void obstruction and universal independent-phase factorial bounds |
+| `BGS-TRACE-1575` | **PROVED** | Classically expanding non-sine static random-phase unitary ensemble |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1877 maintained proof notes; 10 topic views; 1610 core claim IDs.**
+**1881 maintained proof notes; 10 topic views; 1617 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1529 |
+| proved | 1536 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1675 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1679 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -395,6 +395,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Principal caustic packet: exact arithmetic and sparse echo exclusions](../mathematics/fixed-map/native_caustic_echo_arithmetic_exclusions.md) | `BGS-TRACE-1030` (proved) |
 | [Native exclusion of exact commutant concentration in a polynomially small centered Weyl ball](../mathematics/fixed-map/native_centered_weyl_low_band_escape.md) | `BGS-TRACE-1099` (proved) |
 | [Pinched Gram chart-cycle laws and fixed perfect-matching sign dominance for the literal connector](../mathematics/fixed-map/native_chart_pinched_gram_cycle_laws.md) | `BGS-TRACE-1495` (proved) |
+| [Uniform weak circular-resampling stability along the actual critical parameter flow](../mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md) | `BGS-TRACE-1571` (proved); `BGS-TRACE-1572` (proved) |
 | [The actual nonlinear difference Markov operator has a strict L² gap, including all tangent radial scales](../mathematics/fixed-map/native_classical_difference_markov_strict_gap.md) | `BGS-TRACE-1281` (proved) |
 | [Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier](../mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | `BGS-TRACE-1333` (proved) |
 | [Classical cotangent spectral uncertainty and native subcritical Weyl projection exclusion](../mathematics/fixed-map/native_classical_microlocal_subcritical_quantum_commutator_spectral_uncertainty.md) | `BGS-TRACE-1398` (proved) |
@@ -811,6 +812,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform weak exterior damping and rank-sensitive positive resolvent comparison](../mathematics/fixed-map/native_uniform_weak_exterior_damping_rank_resolvent_stability.md) | `BGS-TRACE-1448` (proved) |
 | [Unit raw quantum-close and aspect-free product coverage by integer area caps](../mathematics/fixed-map/native_unit_raw_quantum_close_integer_row_area_coverage.md) | `BGS-TRACE-1499` (proved) |
 | [Actual unitary cyclic-path factorization global gauge rigidity](../mathematics/fixed-map/native_unitary_path_amplitude_factorization_global_gauge_rigidity.md) | `BGS-TRACE-1379` (proved) |
+| [Actual native unitary virial and rank-excess weighted crowding pressure](../mathematics/fixed-map/native_unitary_virial_rank_pressure.md) | `BGS-TRACE-1573` (proved) |
 | [Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices](../mathematics/fixed-map/native_unitary_weighted_nonbacktracking_cell_coefficients.md) | `BGS-TRACE-1490` (proved) |
 | [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
 | [Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence](../mathematics/fixed-map/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric.md) | `BGS-TRACE-1386` (proved) |
@@ -1651,6 +1653,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Chain-trace closure at the first seven-primary level, including ramification at 5](../mathematics/fixed-map/ramified_first_seven_commutant.md) | Consult proof and full ledger |
 | [A q-divided-power lattice reduction for the remaining ramified higher-seven family](../mathematics/fixed-map/ramified_higher_seven_commutant.md) | Consult proof and full ledger |
 | [Random-phase cat map: exact encounter classification and the τ² coefficient (Line C)](../mathematics/fixed-map/random_phase_encounter_pairs.md) | `BGS-TRACE-143` (proved); `BGS-TRACE-144` (proved); `BGS-TRACE-145` (proved); `BGS-TRACE-146` (proved); `BGS-TRACE-147` (proved); `BGS-TRACE-148` (open) |
+| [Random-port phase loops, universal factorial bounds, and a classically expanding non-sine comparator](../mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | `BGS-TRACE-1574` (proved); `BGS-TRACE-1575` (proved) |
 | [Finite-cover rigidity removes every fixed rational normalizer correspondence](../mathematics/fixed-map/rational_correspondence_rigidity_20261202.md) | Consult proof and full ledger |
 | [Low-order raw reconnection coverage and the size of signed cancellations](../mathematics/fixed-map/raw_reconnection_coverage_and_signed_compensation.md) | Consult proof and full ledger |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
@@ -1662,6 +1665,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Reversed-coordinate-path decay at the fixed physical coupling](../mathematics/fixed-map/reversed_path_decay.md) | `BGS-FM-022` (proved) |
 | [Twisted closure formula and the revival law at the scalar return (diagonal kick)](../mathematics/fixed-map/revival_closure_law.md) | `BGS-TRACE-133` (proved); `BGS-TRACE-134` (proved); `BGS-TRACE-135` (proved); `BGS-TRACE-136` (open); `BGS-TRACE-137` (open) |
 | [BGS-TRACE-028: actual right frame and complete unmasked pinch hierarchy](../mathematics/fixed-map/right_frame_unmasked_pinch_hierarchy.md) | `BGS-TRACE-028` (proved) |
+| [Single fixed-width logarithmic Abel quota plus canonical DLR forces finite process energy](../mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | `BGS-TRACE-1569` (proved); `BGS-TRACE-1570` (proved) |
 | [An actual high-dimensional LOCAL first-loop resummation](../mathematics/fixed-map/rotated_local_first_loop.md) | Consult proof and full ledger |
 | [The new charge gap survives microscopic spectral rounding](../mathematics/fixed-map/rounding_gap_obstruction.md) | Consult proof and full ledger |
 | [Rounded and simple-spectrum endpoint barriers](../mathematics/fixed-map/rounding_simple_spectrum_endpoint_barriers.md) | `BGS-TRACE-025` (proved) |

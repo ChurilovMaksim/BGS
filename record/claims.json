@@ -41286,6 +41286,203 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1569",
+      "title": "Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/robust_single_width_abel_dlr_universality.md",
+      "dependencies": [
+        "BGS-TRACE-1555",
+        "BGS-TRACE-795",
+        "BGS-TRACE-1558",
+        "BGS-TRACE-651"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_robust_abel_dlr_phase_finite.py"
+      ],
+      "boundary": "General deterministic periodic spectra: a single fixed log-weighted Abel cap plus bounded canonical line or circular resampling invariance forces finite divergence-compatible process energy, stationary Sine-2 and whole canonical V_N→8/3 through local squared-count logarithmic uniform integrability. This is strictly weaker than full discriminant control; neither actual Abel cap nor residual proved. External Assiotis uniqueness as scoped in TRACE1555.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1570",
+      "title": "Exact circle-smear cutoff equivalence and robust positive radial Bregman pair uniform integrability",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/robust_single_width_abel_dlr_universality.md",
+      "dependencies": [
+        "BGS-TRACE-1555",
+        "BGS-TRACE-795",
+        "BGS-TRACE-1563"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_robust_abel_dlr_phase_finite.py"
+      ],
+      "boundary": "Exact circle-smear Fourier multiplier and mass-one Gamma domination yield equivalence of the stronger iterated Abel cutoff quota with smeared energy bound; one fixed width gives linear discrepancy and positive radial Bregman rank cost, hence local k² log(2+k) uniform integrability independent of near gaps. Simple rare-gap clock comparator separates full raw deficit. No native cap established.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1571",
+      "title": "Square-root mean-displacement stability of bounded circular Gibbs resampling residual",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md",
+      "dependencies": [
+        "BGS-TRACE-428",
+        "BGS-TRACE-1128",
+        "BGS-TRACE-1555",
+        "BGS-TRACE-1569"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_robust_abel_dlr_phase_finite.py"
+      ],
+      "boundary": "General finite beta=2 circular determinant-resampling residual Hölder 1/2 under mean unfolded spectral displacement, via uniform count-independent projection DPP commutator variance; elementary 1/3 fallback, separate harmonic weak-tail bound. Actual critical coupling and original corrected determinant residual transfer; higher order #508 results explicitly conditional on unmerged inputs. Does not evaluate residual.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1572",
+      "title": "Actual corrected primitive-orbit Gibbs reference purification and exact distinct-product decomposition",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md",
+      "dependencies": [
+        "BGS-TRACE-651",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1128",
+        "BGS-TRACE-1134",
+        "BGS-TRACE-1496",
+        "BGS-TRACE-1555",
+        "BGS-TRACE-1571"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_robust_abel_dlr_phase_finite.py"
+      ],
+      "boundary": "Original first-corrected native primitive-orbit determinant reference: all repetitions, stable-denominator tails and pressure prefix removed from bounded reference Gibbs kernel with controlled error; same-orbit factorial covariance product exact and explicit. Remaining conditioned fully distinct product ratio unevaluated. Higher B4 version conditional on open #508, no unproved inherited claim promoted.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1573",
+      "title": "Native unitary virial and vanishing rank-excess weighted crowding pressure",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_unitary_virial_rank_pressure.md",
+      "dependencies": [
+        "BGS-TRACE-428",
+        "BGS-TRACE-651",
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1477",
+        "BGS-TRACE-1567",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_robust_abel_dlr_phase_finite.py"
+      ],
+      "boundary": "For literal dimensionless wide common-coupling interval, exact eigenphase acceleration and positive collision cusp yield averaged generator-weighted microscopic cyclic-rank-excess pressure o(N) with explicit logarithmic rate. No unweighted microscopic count, pin transport, or O(1) bound.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1574",
+      "title": "Rank-one phase-loop void obstruction and universal independent-phase factorial bounds",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md",
+      "dependencies": [
+        "BGS-TRACE-850",
+        "BGS-TRACE-1549",
+        "BGS-TRACE-1556"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_robust_abel_dlr_phase_finite.py"
+      ],
+      "boundary": "Exact rank-one unitary full phase-loop monodromy and void lower bound, including inactive eigenspaces; independent static row phases give all order factorial count upper bounds, partial aperture conditional extension. Full-phase common-shift pathwise rigidity cannot create nonclock Sine law. No native random ensemble substituted.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1575",
+      "title": "Classically expanding non-sine static random-phase unitary ensemble",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md",
+      "dependencies": [
+        "BGS-TRACE-1549",
+        "BGS-TRACE-1574"
+      ],
+      "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels.",
+      "evidence": [
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_robust_abel_dlr_phase_finite.py"
+      ],
+      "boundary": "For a bounded-degree expander scattering Cayley matrix and independent uniform diagonal phases, uniform unistochastic singular gap does not enforce sine-2: Cauchy Hermitian pencil and depleted resolvent/trial-pair argument give a fixed small-window double-hit lower bound of order length² versus sine length⁴. Nonnative, not a counterexample to extra quantum-graph geometric assumptions.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
