@@ -16,6 +16,29 @@ can refute weak Sine₂ under the hypotheses of the
 a positive excess alone does not establish the opposite implication.
 The two-point test is not the full factorial hierarchy.
 
+<a id="december-26-static-exterior-frontier"></a>
+
+## 26 December: the static exterior problem
+
+The original fixed-map target has a new *equivalent* formulation. Remove the scalar from the doubled unitary $Q_N=\operatorname{Ad}U_N$, and split it into centered kick-diagonal and exterior spaces, with colligation blocks $A,B,C,D$. The exact static exterior unitary is
+$$
+ S_{0,N}(\tau)=D+C(I-A)^{-1}B.
+$$
+The [unconditional signed and positive static transfer](fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md), TRACE-1450, proves that the normalized canonical signed trace and the positive Planck-scale Abel trace of the literal map are preserved to additive $o(1)$, without assuming a microscopic counting bound. The stationary eigenvalue is preserved with centered multiplicity $N-1$; together with the removed scalar its contribution to the canonical statistic tends to $8/3$. Consequently the original canonical target is equivalent to
+$$
+ \frac{1}{N^2}\sum_{m\ge1}w(m/N)
+ \operatorname{Tr}\!\left(S_{0,N}(\tau)^m
+                   (I-E_{S_{0,N},1})\right)\longrightarrow0.
+$$
+The phase factorization $S_{0,N}(\tau)=K_R(\tau)S_{0,N}(0)$ is exact in the generator eigenbasis. The [fixed finite-memory polar approximation](fixed-map/native_fixed_memory_static_polar_transfer.md), TRACE-1451, preserves the signed and normalized positive statistics to additive $o(1)$ with a fixed number of internal Green steps independent of $N$. This is a bona fide reduced unitary problem, not a replacement of the original map by a noise ensemble.
+
+The two remaining quantitative questions should not be conflated:
+
+1. **Positive tightness.** For each fixed $a>0$, bound the full positive Poisson trace of $Q_N$ at radius $e^{-a/N}$ by $O(N^2)$. This is equivalent to a microscopic pair count $O(N)$ ([TRACE-1419](fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md) and [TRACE-1422](fixed-map/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability.md)), and also to the static exterior positive trace bound. The [fixed physical hole and exact static injection criterion](fixed-map/native_broad_controllability_and_micro_injection_abel_reduction.md), TRACE-1446, identifies one equivalent nonstationary weighted response; the stationary part has the required order automatically. The Gaussian detector O(N) criterion is sufficient but not necessary. No sharp actual nonstationary estimate is known.
+2. **Signed canonical limit.** Even positive tightness is not the desired value $8/3$. The nonstationary signed trace displayed above must vanish. [Uniform incoherent exterior mixing and conditioned occupation-phase cancellation](fixed-map/native_static_exterior_unistochastic_mixing.md), TRACE-1452, prove that fixed nonzero literal phase harmonics vanish for squared path weights, with exponential cancellation at Heisenberg time even after conditioning on partial occupancy histograms of a fixed positive fraction of generator labels. This does not control the complex amplitude sum of distinct ordered paths within a charge class. The outstanding proof needs a genuinely coherent estimate, not another positive or ensemble replacement.
+
+The [rank-N Heisenberg observation-frame criterion](fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md), TRACE-1449, supplies a sufficient direct counting mechanism. Its exact arithmetic frame is for the bare map only; construction for the literal nonlinear kick is open. The [rank/time obstruction](fixed-map/native_uniform_weak_exterior_damping_rank_resolvent_stability.md), TRACE-1448, rules out replacing it with a logarithmic-time norm-decay argument for a rank-O(N) hole. A static Markov mixing gap cannot stand in for a bound on coherent amplitudes.
+
 <a id="december-24-current-fixed-twist-frontier"></a>
 
 ## 24 December: from the true Bloch ensemble to the distinguished twist
