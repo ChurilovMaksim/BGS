@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "dbb65986e1dce6c9b90f91a03a485aefccdd15e3f87cf127b3adf770a5ee8681",
+  "registry_sha256": "56e78e480527924f8597e94cab0e9e3528939527b77f6cb17b0100eb966ad79e",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1523,
-    "claim_sources": 1290,
-    "claims_with_prose_locator": 1378,
-    "claims_with_primary_source_breadcrumb": 617,
+    "claims": 1525,
+    "claim_sources": 1292,
+    "claims_with_prose_locator": 1380,
+    "claims_with_primary_source_breadcrumb": 619,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1523,
+    "claims_with_either_locator": 1525,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1794,
+    "maintained_topic_paths": 1796,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -55122,6 +55122,79 @@
       "formalization": [],
       "registered_boundary": "Exact low-degree joint energy factorization holds on density-one polynomial bare dates. Uniform commutant mixed traces obey O(N^-1/360) outside O(N^1/2) dates up to N^(2/3); weighted mixed harmonics and quantitative kick phase bounds yield relative joint K/M phase independence for logarithmic arc sizes with exponent below 1/540. Near-Floquet subspaces simultaneously concentrated in a kick phase stripe of width w have dimension O(N w^2). No claim about growing powers (KM)^ell, unconditional near-Floquet count, or canonical V_N.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1460",
+      "state": "proved",
+      "title": "Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty",
+      "source": "mathematics/fixed-map/native_all_date_commutant_mixed_harmonics.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56357
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56358
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-1157",
+        "BGS-TRACE-1457",
+        "BGS-TRACE-1459"
+      ],
+      "external_dependencies": [
+        "EXT-NAZAROV-1993-EXPONENTIAL-REMEZ"
+      ],
+      "evidence": [
+        "evidence/research/native_all_date_commutant_mixed_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "At all bare dates outside the explicit 41-adic lattice of spacing comparable to N^(5/6), uniform mixed commutant traces are O(N^-1/2472), in particular at every nonzero |ell|<=N^(2/3). Full-period exact energy/bare block S4 overlap and arbitrary-eigenbasis fourth-power participation decay polynomially, including degeneracy. Uniform offset energy difference stripes of width N^-1/12 have mass O(N^-1/1248), giving O(N^-1/2496) mixed commutant traces and corresponding full-period participation and polynomial-resolution joint phase law for every fixed signed tensor generator and compatible bare tensor. No assumption of arbitrary physical Floquet phase localization, no growing tensor order or physical (KM)^ell trace bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1461",
+      "state": "proved",
+      "title": "Quantitative anti-concentration of actual noncommuting moving-date quantum generator sums",
+      "source": "mathematics/fixed-map/native_quantitative_moving_date_quantum_generator_sum_anticoncentration.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56495
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56496
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-1459",
+        "BGS-TRACE-1460"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_quantitative_moving_date_quantum_generator_sum_anticoncentration/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For any fixed number r of distinct actual bare dates of diameter at most N^(2/3) and bounded real signed coefficients separated from zero, the actual self-adjoint sum H_N of conjugated generators has normalized eigenvalue mass in any interval of radius eps bounded by C_r N^(-1/(12r))+C/|log eps|, uniformly in center. Exact multiplicity is O(N^(1-1/(12r))). The proof retains all noncommutative Weyl phases via a finite-character causal triangular compression; it is not a classical symbol law or a replacement of a physical product of exponential kicks by an exponential of the sum. A uniform minimum-order formula replaces the fixed-date cutoff: for Q=floor((L_min/(C r^2))^(1/(2r)))>40 the exact multiplicity fraction is O(1/Q), and polynomial-width mass tends to zero for r=o(log N) with arithmetic separation, including density-one full Heisenberg date tuples. Local logarithmic date spans also permit r=O(log N). This still concerns generator sums, not the physical product.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -58019,6 +58092,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_date_commutant_mixed_harmonics.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1460"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_all_energy_critical_angular_husimi_blowup_spectral_arc_escape.md",
       "topics": [
         "fixed-map"
@@ -60727,6 +60809,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1306"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_quantitative_moving_date_quantum_generator_sum_anticoncentration.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1461"
       ]
     },
     {

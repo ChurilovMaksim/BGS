@@ -115,7 +115,8 @@ def check_external_epoch(root, epoch):
              'EXT-COHEN-2025-HIGHER-FUP',
              'EXT-BAK-OBERLIN-SEEGER-2002-RADON',
              'EXT-BRIN-STUCK-2002-AC',
-             'EXT-KATZ-1970-MONODROMY'}
+             'EXT-KATZ-1970-MONODROMY',
+             'EXT-NAZAROV-1993-EXPONENTIAL-REMEZ'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

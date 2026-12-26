@@ -55542,7 +55542,7 @@ gives
 \[
  W_F=F_0K_N^{k_1}F_1\cdots K_N^{k_r}F_r,\qquad
  \limsup_{N\to\infty}\|W-W_F\|_{2,N}\leq\delta,
- \tag{1}\label{eq:fixed-word-masked-hs}
+ \label{eq:fixed-word-masked-hs}
 \]
 uniformly in the harmonic vector. This procedure avoids any
 assumption of a cutoff-independent Schur multiplier norm.
@@ -55586,7 +55586,7 @@ negligible remainders, to bound a sum
  \qquad
  \Phi(\mathbf{I};h)=
     \tau\sum_{s=1}^r k_s e_s(I_s;h)+\psi(\mathbf{I};h).
- \tag{2}\label{eq:fixed-word-action-sum}
+ \label{eq:fixed-word-action-sum}
 \]
 The lattice in each action variable has spacing \(h\) and may
 have a shift. The amplitude \(a\) is compactly supported in an
@@ -55616,7 +55616,7 @@ sufficiently large \(N\), with \(c>0\) fixed per chart.
 Thus \(G=\nabla\phi\) is injective there, and
 \[
  |G(y)-G(y')|\geq c\tau |y-y'|.
- \tag{3}\label{eq:fixed-word-gradient-bilip}
+ \label{eq:fixed-word-gradient-bilip}
 \]
 Indeed, integrate the Hessian along the segment between the
 two points and pair \(J_0(G(y)-G(y'))\) with \(y-y'\).
@@ -55629,7 +55629,7 @@ We claim that for every fixed \(L>0\),
  \left|\int a(I;h)e^{2\pi iN(\Phi(I;h)-\ell\cdot I)}\,dI\right|
  \leq C_L(\det D)^{-1/2}N^{-r/2}
  \bigl(1+\sqrt N\,\operatorname{dist}(b,G(\operatorname{supp}A))\bigr)^{-L}.
- \tag{4}\label{eq:fixed-word-alias-bound}
+ \label{eq:fixed-word-alias-bound}
 \]
 If the support is empty the integral is zero. Otherwise use
 a smooth dyadic partition of the scaled integral according to
@@ -55684,7 +55684,7 @@ Combining these observations with the prefactor in
  C N^{-(r+1)/2}N^r N^{-r/2}
        (\det D)^{-1/2}\prod_s(1+d_s)
  \leq C'\sqrt{\frac{\prod_s d_s}{N}}\longrightarrow0.
- \tag{5}\label{eq:fixed-word-product-bound}
+ \label{eq:fixed-word-product-bound}
 \]
 All constants here may depend on the fixed masks, chart
 rectangles and \(r\). The bound is uniform in the permitted
@@ -55732,7 +55732,7 @@ supply a growing-length bound.
 For the literal \(K_N=\exp(i\tau N A_N)\) there exist fixed \(b,c,C>0\) such that
 \begin{equation}
       \sup_{1\le |k|\le N^b}|\operatorname{tr}_N K_N^k|
-                    \le C N^{-c}.                         \tag{19}
+                    \le C N^{-c}.                         \label{eq:native-quant-kick-trace}
 \end{equation}
 Consequently, writing \(s=\min(b,c)>0\), the single-kick eigenphase count in every arc of radius \(O(N^{-b})\) is \(O(N^{1-s})\), and the corresponding exterior difference-multiplier \(K_R\) count is \(O(N^{2-s})\), uniformly in the arc center. The constants may depend on the fixed physical \(\tau\). These are quantitative counts for the kick and its phase-difference multiplier, not for the Floquet map \(U_N\), its adjoint, or the static scattering unitary.
 
@@ -55757,7 +55757,7 @@ Let \(X\) be the actual Hamiltonian vector field and \(\phi_t\) its flow. On the
 \]
 The linearized flow equation, after cancellation of the common last term, gives \(u_t'X=(DX)Y-(DY)X\) at \(\phi_t\). This is tangent to the level, and \(|u_t'|\le C\delta^{-C}\). Since \(u_0=0\) we obtain \(\|D\phi_t\|\le C\delta^{-C}(1+|t|)\). For higher derivatives, differentiate the flow ODE repeatedly. At each order the highest derivative satisfies the same linearized homogeneous equation forced by a finite sum of products of lower derivatives with globally bounded fixed derivatives of \(X\). Its Duhamel fundamental matrix \(D\phi_{t-u}(\phi_u)\) obeys the same retained-energy bound, since energy is fixed. Induction gives, for each fixed \(j\),
 \[
-       \|D^j\phi_t\|\le C_j\delta^{-C_j}(1+|t|)^{C_j}.      \tag{20}
+       \|D^j\phi_t\|\le C_j\delta^{-C_j}(1+|t|)^{C_j}.      \label{eq:native-quant-kick-flow-derivatives}
 \]
 No growing-time estimate on the removed critical-energy region is asserted.
 
@@ -55771,7 +55771,7 @@ On each branch split at \(\mathcal E_*\), the derivative of \(\omega\) has fixed
  \operatorname{area}\{d(a(z),\mathcal E_*)\ge\delta,\
                      d(\phi_tz,z)\le C_2\epsilon\}
           \le C_\tau\epsilon\delta^{-C_3},
- \qquad \epsilon\le c_1\delta^{C_1}.                     \tag{21}
+ \qquad \epsilon\le c_1\delta^{C_1}.                     \label{eq:native-quant-kick-near-return}
 \end{equation}
 This accounts for any number of global turns of a regular level circle rather than requiring a short-time displacement bound.
 
@@ -55783,12 +55783,12 @@ Take a smooth \(g_\delta\) of the energy, valued in \([0,1]\), equal to one with
 \[
  |\mu(\psi^2)|\le C\delta^{\gamma_0}+CN^{-2}\delta^{-C}.
 \]
-Here \(Q_N(\psi)^2\) is positive and \(E_N(t)\) unitary. For the fixed two physical characters \(b_1=e^{2\pi iq}, b_2=e^{2\pi ip}\), define \(d_j=\chi(b_j-b_j\circ\phi_t)\). Since \(\chi\) is conserved by the classical flow, \((\chi b_j)\circ\phi_u=\chi(b_j\circ\phi_u)\); all its fixed global derivatives are bounded by \(C\delta^{-C}(1+|u|)^C\) by (20). On the deleted energy region the cutoff vanishes identically, so no derivative of the unrestricted long critical flow enters these bounds. Exact commutator Duhamel yields
+Here \(Q_N(\psi)^2\) is positive and \(E_N(t)\) unitary. For the fixed two physical characters \(b_1=e^{2\pi iq}, b_2=e^{2\pi ip}\), define \(d_j=\chi(b_j-b_j\circ\phi_t)\). Since \(\chi\) is conserved by the classical flow, \((\chi b_j)\circ\phi_u=\chi(b_j\circ\phi_u)\); all its fixed global derivatives are bounded by \(C\delta^{-C}(1+|u|)^C\) by \eqref{eq:native-quant-kick-flow-derivatives}. On the deleted energy region the cutoff vanishes identically, so no derivative of the unrestricted long critical flow enters these bounds. Exact commutator Duhamel yields
 \[
  E_N(t)Q_N(\chi b_j)E_N(t)^*
     =Q_N(\chi(b_j\circ\phi_t))+O(N^{-2}\delta^{-C}(1+t)^C).
 \]
-Let \(v_t=\sum_j |b_j-b_j\circ\phi_t|^2\), let \(\rho_0\) be a fixed smooth cutoff equal to one on \([0,1]\) and zero on \([2,\infty)\), valued in \([0,1]\), and set \(\eta=\rho_0(v_t/\epsilon^2)\). The product \(\chi\eta\) has global fixed derivative bounds \(C\epsilon^{-C}\delta^{-C}(1+t)^C\): wherever the cutoff or its derivatives are nonzero the retained-energy bounds apply, and elsewhere the product is identically zero. Its support satisfies the near-return condition in (21), detected by the two characters. The same positive-square estimate now gives
+Let \(v_t=\sum_j |b_j-b_j\circ\phi_t|^2\), let \(\rho_0\) be a fixed smooth cutoff equal to one on \([0,1]\) and zero on \([2,\infty)\), valued in \([0,1]\), and set \(\eta=\rho_0(v_t/\epsilon^2)\). The product \(\chi\eta\) has global fixed derivative bounds \(C\epsilon^{-C}\delta^{-C}(1+t)^C\): wherever the cutoff or its derivatives are nonzero the retained-energy bounds apply, and elsewhere the product is identically zero. Its support satisfies the near-return condition in \eqref{eq:native-quant-kick-near-return}, detected by the two characters. The same positive-square estimate now gives
 \[
  |\mu((\chi\eta)^2)|\le C\epsilon\delta^{-C}
               +CN^{-2}\epsilon^{-C}\delta^{-C}(1+t)^C.
@@ -55820,9 +55820,9 @@ Choose a fixed \(C\ge\max(C_0,C_4,C_1,1)\) sufficiently large, let
  d_0=\frac{g}{2(C+1)},\qquad b=g,\qquad
  \delta=N^{-d_0},\quad \epsilon=N^{-g}.
 \]
-Then \(\epsilon\le c_1\delta^{C_1}\) eventually, the second error is \(O(N^{-g/2})\), and for \(\tau\le t\le \tau N^b\) the last error is \(O(N^{-1+C_4(g+d_0+b)})=O(N^{-1/2})\). Taking \(c=\min(d_0\gamma_0,g/2,1/2)>0\) proves (19) at \(t=k\tau\) for positive \(k\), and negative \(k\) follow by conjugation.
+Then \(\epsilon\le c_1\delta^{C_1}\) eventually, the second error is \(O(N^{-g/2})\), and for \(\tau\le t\le \tau N^b\) the last error is \(O(N^{-1+C_4(g+d_0+b)})=O(N^{-1/2})\). Taking \(c=\min(d_0\gamma_0,g/2,1/2)>0\) proves \eqref{eq:native-quant-kick-trace} at \(t=k\tau\) for positive \(k\), and negative \(k\) follow by conjugation.
 
-Finally let \(H\asymp N^b\) within the controlled harmonic range. The normalized kick phase probability convolved with the positive Fej\'er kernel of degree \(H-1\) is uniformly at most \(1+CHN^{-c}\) by (19), while the kernel has peak at least a fixed multiple of \(H\) on arcs of radius a fixed small multiple of \(H^{-1}\). Adjust \(H\) by a fixed constant for other fixed arc-radius prefactors. Therefore the probability of every such arc is \(O(H^{-1}+N^{-c})\). For the full ordered-pair difference multiplier, fix the second phase label and apply this count to the shifted arc of first labels, then sum the \(N\) possibilities. Removing the exact diagonal labels to form \(K_R\) only decreases the count. This proves both polynomial arc bounds with \(s=\min(b,c)>0\). There is no asserted comparison of \(s\) to the native maximum-entry exponent, no uniform small norm for a static phase-band compression, and no Floquet spectral count or direct canonical \(V_N\) conclusion.
+Finally let \(H\asymp N^b\) within the controlled harmonic range. The normalized kick phase probability convolved with the positive Fej\'er kernel of degree \(H-1\) is uniformly at most \(1+CHN^{-c}\) by \eqref{eq:native-quant-kick-trace}, while the kernel has peak at least a fixed multiple of \(H\) on arcs of radius a fixed small multiple of \(H^{-1}\). Adjust \(H\) by a fixed constant for other fixed arc-radius prefactors. Therefore the probability of every such arc is \(O(H^{-1}+N^{-c})\). For the full ordered-pair difference multiplier, fix the second phase label and apply this count to the shifted arc of first labels, then sum the \(N\) possibilities. Removing the exact diagonal labels to form \(K_R\) only decreases the count. This proves both polynomial arc bounds with \(s=\min(b,c)>0\). There is no asserted comparison of \(s\) to the native maximum-entry exponent, no uniform small norm for a static phase-band compression, and no Floquet spectral count or direct canonical \(V_N\) conclusion.
 \noindent\mbox{BGS-TRACE-1457}.
 \BgsSource{mathematics/fixed-map/native_quantitative_literal_kick_harmonic_rate_regular_flow.md}{Proof and scope}.
 
@@ -56151,3 +56151,346 @@ Here the HS norm is unnormalized and \(C_0\) is a fixed sufficiently large const
 The first term uses the Floquet spectral arc, and the last two use the kick phase bound inside its arc and the factor two on its complement. On the complement of the bare arc \(J\) centered at \(\zeta e^{-i\phi}\) of radius \(C_3w\), the eigenvalue chord distance is at least a fixed multiple of \(C_3w\); thus for a sufficiently large fixed \(C_3\), \(\|(I-P_M(J))P_{\mathcal L}\|_{\rm HS}\le\sqrt r/4\). The triangle inequality now bounds \(\|P_M(J)P_K(I)P_{\mathcal L}\|_{\rm HS}\) below by \((1-w-1/4)\sqrt r\), whereas its square is bounded above by \(\operatorname{Tr}(P_K(I)P_M(J))\). Equation \eqref{eq:bare-kick-joint-phase-relative} proves \(r\le C Nw^2\). This improves the single-kick-arc rank bound \(O(Nw)\) for such concentrated subspaces. Arbitrary near-Floquet clusters need not be concentrated in any one kick phase sector, and no unconditional Floquet cluster count, signed trace asymptotic, or full BGS conclusion follows.
 \noindent\mbox{BGS-TRACE-1459}.
 \BgsSource{mathematics/fixed-map/native_polynomial_date_arithmetic_energy_mixing.md}{Proof and scope}.
+
+
+\paragraph{Uniform arithmetic mixed harmonics through low-alias torus cosets.}
+\label{par:all-date-commutant-mixing}
+Keep the actual literal bounded self-adjoint \(A_N=\operatorname{Op}_N(a)\), \(K_N=e^{i\tau N A_N}\), zero-twist bare cat \(M_N\), and \(N=41^n\). There is a fixed \(\sigma=1/2472>0\) for which, uniformly over all nonzero dates \(1\le|\ell|\le N^{2/3}\),
+\begin{equation}
+ \sup_{[X,A_N]=0,\ \|X\|_{2,N}\le1}
+ \left|\operatorname{tr}_N(X M_N^\ell)\right|
+ \le C N^{-\sigma}.                                      \label{eq:all-date-commutant-harmonic}
+\end{equation}
+Here \(\operatorname{tr}_N=N^{-1}\operatorname{Tr}\) and \(\|X\|_{2,N}^2=\operatorname{tr}_N(X^*X)\). In fact the bound holds for arbitrary integer \(\ell\) outside one explicit arithmetic lattice of dates, of spacing \(\asymp N^{5/6}\), defined below. Thus for each fixed \(A_*>0\),
+\begin{equation}
+ \sum_{1\le|\ell|\le N^{A_*}}
+ \frac{|\operatorname{tr}_N(X M_N^\ell)|}{|\ell|}
+ \le C_{A_*}\|X\|_{2,N}
+          (N^{-\sigma}+N^{-5/6})\log(2N).                 \label{eq:all-date-weighted-harmonics}
+\end{equation}
+In particular the preceding logarithmic relative joint kick--bare phase arc law improves to a fixed polynomial shrinking scale. These are actual mixed harmonics with a single factor commuting with the generator, not estimates of high powers of \(K_NM_N\).
+
+\emph{A uniform finite-character small-value estimate.}
+On any connected compact torus with normalized Haar measure, suppose \(f=\sum_{j=1}^m c_j\chi_j\) is a complex trigonometric polynomial with distinct characters, and some coefficient has magnitude \(\ge c>0\). There are constants \(C_m,\gamma_m>0\), independent of the torus dimension, character frequencies and other coefficient magnitudes, such that
+\[
+    \operatorname{Haar}\{|f|\le\epsilon\}
+       \le C_m(\epsilon/c)^{\gamma_m}.
+\]
+For \(m=1\) this is immediate with \(\gamma_1=1\). For the induction retain an index \(j\) of coefficient magnitude at least \(c\) and, if another nonzero term exists, choose a distinct index \(k\) to cancel. Write
+\[
+ f_h(x)=f(x+h)-\chi_k(h)f(x),\qquad
+ E=\{x:|f(x)|\le\epsilon\},\quad \mu=\operatorname{Haar}(E).
+\]
+The coefficient of \(\chi_j\) in \(f_h\) has magnitude at least \(\eta c\) unless \(|\chi_j(h)-\chi_k(h)|<\eta\). The Haar measure of those shifts is \(O(\eta)\) for \(0<\eta\le1\), since the nontrivial character ratio maps a connected torus onto the circle and pushes Haar measure to uniform measure. On \(E\cap(E-h)\) one has \(|f_h|\le2\epsilon\). Since \(\int\operatorname{Haar}(E\cap(E-h))\,dh=\mu^2\), the induction hypothesis for at most \(m-1\) terms gives
+\[
+ \mu^2\le C\eta+C_{m-1}(2\epsilon/(\eta c))^{\gamma_{m-1}}.
+\]
+For \(\epsilon/c\le1\) choose \(\eta=(\epsilon/c)^{\gamma_{m-1}/(1+\gamma_{m-1})}\); larger \(\epsilon/c\) uses the trivial upper bound one. Thus one may take the decreasing exponents \(\gamma_m=\gamma_{m-1}/[2(1+\gamma_{m-1})]\), or explicitly \(1/(3\cdot2^{m-1}-2)\). Vanishing other coefficients only decreases the number of terms. Translation of a connected torus coset multiplies its character coefficients by unit phases and does not affect the estimate.
+
+The exponent can be made explicit using the Tur\'an--Nazarov inequality \cite[Theorem I, p.~5; Eq.~(1.1), p.~7]{Nazarov1993ExponentialPolynomials}. For \(m\ge2\) terms of purely imaginary exponential frequency on \([0,1]\), it bounds the supremum on the interval by \((C/|E|)^{m-1}\) times the supremum on a measurable subset \(E\) of positive measure. Choose an integral one-parameter direction of the connected torus avoiding the finitely many hyperplanes on which two distinct characters have the same frequency. For each basepoint the restrictions to this one-parameter subgroup have distinct integer frequencies, and integration of their squared modulus over one period shows that their supremum is at least the selected coefficient magnitude \(c\). Applying the inequality on the one-dimensional sublevel set and averaging the resulting bound over basepoints using Haar invariance gives \(\gamma_m=1/(m-1)\). The one-term case is immediate. The literal generator has at most 52 nonzero support modes (18 with \(p\)-frequency zero and 34 with \(p\)-frequency \(\pm1\)), so the doubled support has at most 104 and we may fix \(\gamma=1/103\). The elementary induction above suffices for a positive power without invoking this sharper external inequality.
+
+
+\emph{Exact low-alias Haar coset.}
+Use the ordinary Weyl operators \(W_u\) with integer labels \(u\in\mathbb Z^2\), and let \(\widetilde W_v=M_N^\ell W_v M_N^{-\ell}\). Each family has the same exact Weyl product cocycle \(e^{\pm i\pi\Omega(u,u')/N}\) (one consistent sign convention suffices), and covariance sends the second family's residue label to \(C^\ell v\bmod N\), where \(C=\left(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\right)\). Write \(q(v)=v_2^2-2v_1^2\), preserved by \(C\), and \(\Omega\) for the oriented area form, also preserved. The normalized trace of \(W_u\widetilde W_v\) vanishes unless \(u+C^\ell v=0\bmod N\); in that case the matrix is a scalar of modulus one. All actual wrap phases are retained here.
+
+Choose an integer \(R\) with \(R\ll\sqrt N\), and let \(\mathcal L\subset\mathbb Z^4\) be the lattice generated by \emph{all} pairs \((u,v)\) of labels in \(|u|_\infty,|v|_\infty\le R\) satisfying \(u+C^\ell v=0\bmod N\). Two such generators have exact equalities
+\[
+ q(u,u')=q(v,v'),\qquad \Omega(u,u')=\Omega(v,v'),
+\]
+where \(q(\cdot,\cdot)\) denotes the polarized integral bilinear form. Indeed these equalities hold modulo \(N\) by covariance and invariance, and their integer differences are \(O(R^2)<N\) for large \(N\). They therefore extend to all elements of the rational span \(W=\operatorname{span}_{\mathbb Q}\mathcal L\). Both coordinate projections of \(W\) are injective: a pure-coordinate vector would satisfy \(q(v)=0\) or \(q(u)=0\) over \(\mathbb Q\), which implies the corresponding vector vanishes by irrationality of \(\sqrt2\). In particular \(\dim_{\mathbb Q}W\le2\).
+
+Every element of \(\mathcal L\) obeys the original modular alias relation. Write \(W_u\widetilde W_v=\sigma(u,v)I\) there, with \(|\sigma|=1\). This is a group character of the additive lattice. To check multiplicativity including ordinary-Weyl seam phases, use \(\widetilde W_v=\sigma(u,v)W_{-u}\), and the same relation for \((u',v')\). Multiplying the two relations, the product phases for \(v,v'\) and for \(-u,-u'\) are identical because their symplectic pairings agree as integers on \(\mathcal L\). The remaining scalars give \(\sigma(u+u',v+v')=\sigma(u,v)\sigma(u',v')\).
+
+By Smith normal form the character extends to evaluation at a point \(z_0\in\mathbb T^4\). Let \(\nu\) be the normalized Haar measure on the coset \(z_0+\mathcal L^\perp\), with \(\mathcal L^\perp=\{z:e^{2\pi i l\cdot z}=1,\ l\in\mathcal L\}\). Its Fourier moments are exactly \(\sigma(u,v)\) on \(\mathcal L\) and zero elsewhere. In the selected low box, membership in the modular alias set is equivalent to membership in \(\mathcal L\): the forward implication uses the generating definition, and the reverse uses the modular relation on all lattice elements. Hence for any finite Fourier polynomial \(f(x,y)=\sum f_{u,v}e^{2\pi i(u\cdot x+v\cdot y)}\) supported in this box,
+\begin{equation}
+   \operatorname{tr}_N\mathcal Q_\ell(f)=\int f\,d\nu,
+   \qquad \mathcal Q_\ell(f)=\sum f_{u,v}W_u\widetilde W_v .
+                                                        \label{eq:low-alias-coset-trace}
+\end{equation}
+The identity component of \(\mathcal L^\perp\) has annihilator the saturation \(\mathcal L_{\mathrm{sat}}=W\cap\mathbb Z^4\), again by Smith normal form. In particular two distinct ambient Fourier characters coincide on its identity component precisely when their difference belongs to \(W\). The coset can have many components; none are discarded.
+
+\emph{Unmatched generator coefficient on every component.}
+Let \(\mathcal S\subset\mathbb Z^2\setminus\{0\}\) be the finite nonzero Fourier support of the literal symbol \(a\), and let \(c_*=\min_{u\in\mathcal S}|\widehat a(u)|>0\). This support spans \(\mathbb Q^2\): the \(q\)-only degree-nine term from \(r(q)\sin(2\pi q)/100\) has nonzero coefficient, while the \(p\)-dependent term \(r(q+1/2)\cos(2\pi p-\alpha_0)/100\) has a nonzero \(p\)-frequency with \(q\)-frequency zero, since \(r\) has mean one. Set \(g(x,y)=a(x)-a(y)\). Its distinct \(x\)-leg modes remain distinct on any connected component, and similarly for its \(y\)-leg modes, because \(W\) contains no nonzero pure-coordinate vector. A mode \(e^{2\pi i u\cdot x}\) can collide with a \(y\)-leg mode only if \((u,-v)\in W\) for some \(v\in\mathcal S\).
+
+If \(\dim W<2\), some \(u\in\mathcal S\) is unmatched since the first coordinate projection of \(W\) cannot contain the whole spanning support. If \(\dim W=2\), write \(W=\{(-Jv,v):v\in\mathbb Q^2\}\) for the rational linear isomorphism \(J\). The above pairing equalities imply that \(J\) preserves \(q\) and has determinant \(+1\). If every \(x\)-leg mode were matched, then \(\mathcal S\subset J\mathcal S\); by finiteness and invertibility this is equality. Some power of \(J\) then fixes each member of the spanning set, so \(J\) has finite order. The real determinant-one isometries of the split form \(q\) are diagonal in its two real null directions: an isometry exchanging the two null lines has determinant \(-1\), whereas one fixing both has eigenvalues \(\lambda,\lambda^{-1}\) with \(\lambda\in\mathbb R\setminus\{0\}\). Finite order consequently forces \(J=I\) or \(J=-I\).
+
+The latter case is impossible for a nonzero low alias generator \((u,v)\): it would imply \(u=v\) and \(C^\ell v=-v\bmod N\). Divide by the common coordinate \(41\)-valuation of \(v\), which is \(<n\) since \(0<|v|_\infty\le R<N\), and reduce modulo \(41\). The matrix \(C^\ell+I\) is invertible modulo \(41\) for every integer \(\ell\), because both eigenvalues of \(C\bmod41\) have odd order five (the roots of \(2\) modulo \(41\) are \(\pm17\)). This contradicts the resulting nonzero vector. In the case \(J=I\), a nonzero low alias generator instead has \(C^\ell v=v\bmod N\). The exact orbit period of a nonzero residue \(v\) of common valuation \(j<n\) is \(5\cdot41^{n-j-1}\). For completeness, \(C^5=I+41 B\) with \(B\bmod41\) invertible, and the binomial expansion gives \(C^{5s}-I=41^{1+v_{41}(s)}B_s\), \(B_s\bmod41\) invertible, for nonzero positive integers \(s\); the same period test for negative dates follows by inversion. For dates not divisible by five, \(C^\ell-I\) is invertible modulo \(41\). This proves the period formula.
+
+With \(J_R=\lfloor\log_{41}R\rfloor<n\), every such low period is divisible by
+\[
+             L_R=5\cdot41^{n-J_R-1}.
+\]
+It follows that \(J=I\) cannot arise at any date \(\ell\notin L_R\mathbb Z\). On all these dates the preceding discussion proves that at least one \(x\)-leg mode survives with magnitude \(\ge c_*\) on every connected component of the Haar coset, independent of its translation phase. Indeed the selected mode has no collision with any other \(x\)- or \(y\)-leg term modulo the saturation, and cannot coincide with the constant. Apply the finite-character small-value estimate with \(m\le2|\mathcal S|\) on each component and average their probability measures. For fixed \(\gamma=1/103\) this gives
+\begin{equation}
+     \nu\{|g|\le\epsilon\}\le C\epsilon^\gamma ,
+      \qquad 0<\epsilon\le1,\quad \ell\notin L_R\mathbb Z.  \label{eq:all-date-coset-sublevel}
+\end{equation}
+Unlike a derivative estimate along a coordinate direction, the constant has no loss with the potentially large frequencies or number of components of the coset.
+
+\emph{Polynomial test without large Fourier-coefficient losses.}
+Let \(A_\ell=M_N^\ell A_N M_N^{-\ell}\) and on normalized Hilbert--Schmidt space put \(\mathcal T=L_{A_N}-R_{A_\ell}\), where \(L\) and \(R\) are left and right multiplication. With a fixed \(L_0>2\max(\sup_N\|A_N\|,\|a\|_\infty)\) define \(\mathcal B=I-\mathcal T^2/L_0^2\) and \(b(x,y)=1-g(x,y)^2/L_0^2\). Both are positive contractions in their respective senses. Their joint-energy probability \(\mu_{N,\ell}\) is defined in the preceding mixed-date result, or directly by
+\[
+ \mu_{N,\ell}=\frac1N\sum_{i,j}
+ |\langle\psi_i,M_N^\ell\psi_j\rangle|^2\delta_{(E_i,E_j)}
+\]
+in a generator eigenbasis. The normalized identity-vector test is exact:
+\[
+ \langle I,\mathcal B^j I\rangle_{2,N}
+ =\int (1-(x-y)^2/L_0^2)^j\,d\mu_{N,\ell}(x,y).
+\]
+Here \(x,y\) in this probability integral denote real energies, rather than torus positions. The identity follows by diagonalizing the commuting self-adjoint left/right multiplication operators on the matrix units formed from the two generator eigenbases.
+
+For a finite Fourier polynomial \(f\) on \(\mathbb T^4\), apply the ordinary Weyl product estimate separately to the two sides of \(\mathcal Q_\ell(f)\). For example the left multiplication of \(W_u\widetilde W_v\) by \(W_s\) carries phase \(e^{\pm i\pi\Omega(s,u)/N}\), and the right multiplication by \(\widetilde W_s\) carries the corresponding phase for \(v,s\). Their deviations from one are bounded by \(C(|u|+|v|)/N\) times the fixed support bound on \(s\). There is no exponentially large \(C^\ell s\) in either estimate, since the second family is conjugated as a whole. The triangle inequality and
+\(\sum_{u,v}(1+|u|+|v|)|f_{u,v}|\le C\|f\|_{H^4(\mathbb T^4)}\), by Cauchy--Schwarz in four dimensions, give
+\[
+ \|\mathcal T\mathcal Q_\ell(f)-\mathcal Q_\ell(gf)\|_{2,N}
+       \le C N^{-1}\|f\|_{H^4}.
+\]
+The same estimate twice, with \(\|\mathcal T\|\le2\sup\|A_N\|\) and bounded smooth multiplier \(g\), proves
+\[
+ \|\mathcal B\mathcal Q_\ell(f)-\mathcal Q_\ell(bf)\|_{2,N}
+       \le C N^{-1}\|f\|_{H^4}.
+\]
+Since \(0\le b\le1\), the fixed-symbol Leibniz rule gives
+\(\|b^j\|_{H^4}\le C(1+j)^4\). Starting from \(\mathcal Q_\ell(1)=I\), iteration with the exact contraction \(\mathcal B\) therefore yields
+\[
+ \|\mathcal B^j I-\mathcal Q_\ell(b^j)\|_{2,N}
+          \le C N^{-1}(1+j)^5 .
+\]
+Take \(j_N=\lfloor N^{1/6}\rfloor\) and \(R=\lceil C_a(1+j_N)\rceil\), with a fixed \(C_a\) large enough to contain the Fourier support of \(b^{j_N}\) in the box above. Then \(R\asymp N^{1/6}\), \(R^2\ll N\), \(L_R\asymp N^{5/6}\). Equation \eqref{eq:low-alias-coset-trace} applies exactly to \(b^{j_N}\). Since \(b(x,y)^{j_N}\le\exp(-j_N g(x,y)^2/L_0^2)\), integration of \eqref{eq:all-date-coset-sublevel} gives \(\int b^{j_N}d\nu\le Cj_N^{-\gamma/2}\). The test polynomial equals one on the equal-energy diagonal and lies in \([0,1]\) elsewhere. For \(\ell\notin L_R\mathbb Z\) we obtain
+\[
+   \mu_{N,\ell}\{x=y\}
+     \le C(j_N^{-\gamma/2}+N^{-1}(1+j_N)^5)
+     \le C(N^{-\gamma/12}+N^{-1/6}).
+\]
+The exact normalized Hilbert--Schmidt projection of \(M_N^\ell\) onto the commutant of \(A_N\) has squared norm equal to this equality mass, including possible energy multiplicities. Applying Hilbert--Schmidt Cauchy--Schwarz to \(X^*\) in that commutant proves \eqref{eq:all-date-commutant-harmonic} with \(\sigma=\gamma/24=1/2472\), as \(L_R>N^{2/3}\) eventually. On the omitted nonzero dates \(\ell=sL_R\), use the trivial bound \(\|X\|_{2,N}\) and sum their reciprocal weights, at most \(C_{A_*}L_R^{-1}\log(2N)\). The other dates use the just-proved power decay. This establishes \eqref{eq:all-date-weighted-harmonics}.
+
+\emph{Polynomial-resolution joint phase law and its precise Floquet limitation.}
+Let \(\lambda(I)\) denote normalized circular arc length and \(P_K(I),P_M(J)\) spectral projections. For any positive contraction \(X\) commuting with \(A_N\), \(p=\operatorname{tr}_N X\), the positive weighted bare phase measure \(\operatorname{tr}_N(X\,dP_M)\) has Fourier coefficients \(\operatorname{tr}_N(XM_N^\ell)\) and mass \(p\). The same Fej\'er enlarged/shrunken arc estimate proved in the preceding mixed-date calculation, with harmonic cutoff \(H=\lfloor N^{2/3}\rfloor\), yields
+\[
+ |\operatorname{tr}_N(XP_M(J))-p\lambda(J)|
+ \le C\bigl[pH^{-1/2}+\sqrt p\,N^{-\sigma}\log(2N)\bigr],
+\]
+since \(\|X\|_{2,N}\le\sqrt p\). Taking \(X=P_K(I)\) is legitimate by functional calculus. The actual preceding quantitative kick harmonic rate provides constants \(b_0,c_0>0\) with \(|\operatorname{tr}_N K_N^h|\le CN^{-c_0}\) for \(1\le|h|\le N^{b_0}\). The same positive Fej\'er arc estimate with cutoff \(\lfloor N^{b_0}\rfloor\) gives
+\[
+ |p-\lambda(I)|\le C(N^{-b_0/2}+N^{-c_0}\log(2N)).
+\]
+Choose any fixed \(0<\kappa<\min(\sigma/2,b_0/4,c_0/2,1/6)\). Uniformly over arcs with \(\min(\lambda(I),\lambda(J))\ge N^{-\kappa}\), the displayed errors are \(o(\lambda(I)\lambda(J))\) after multiplying the kick mass error by \(\lambda(J)\). Consequently
+\begin{equation}
+ \operatorname{tr}_N(P_K(I)P_M(J))
+        =(1+o(1))\,\lambda(I)\lambda(J).
+                                                        \label{eq:all-date-poly-relative-joint}
+\end{equation}
+For the conditional Floquet-cluster dimension conclusion of the preceding mixed-date section this replaces the logarithmic lower resolution by \(w\ge C N^{-\kappa}\), yielding \(r\le C N w^2\) under the same kick-concentration and Floquet-arc assumptions there. Indeed the only joint-arc input of that argument was the relative estimate for arcs of comparable length \(w\). The theorem does not imply that an arbitrary Floquet cluster is concentrated in a kick-phase arc. In particular neither the full positive Planck Abel bound nor the signed canonical limit is established.
+
+
+\paragraph{Full-period microscopic participation in the two exact spectral resolutions.}
+\label{par:all-date-full-period-participation}
+The all-date estimate also gives a basis-independent microscopic uncertainty statement, without a shrinking-arc approximation or a simplicity assumption. Let \(P_\alpha^A\) and \(P_\lambda^M\) be the exact energy and bare Floquet spectral projections, respectively. Write \(Q_A X=\sum_\alpha P_\alpha^A X P_\alpha^A\) for the normalized-Hilbert--Schmidt commutant projection, including every degenerate energy block. The exact bare period is \(T=5N/41\): the label calculation above gives \(C^T=I\bmod N\). On the zero-twist ordinary Weyl basis the wrap phase is also trivial, since \(C=I\bmod2\) and \(N\) is odd, so the quotient \((C^T-I)/N\) has even integer entries. Thus bare covariance makes \(M_N^T\) commute with the entire Weyl algebra, and \(M_N^T\) is scalar. Equivalently the same conclusion follows using the periodic residue Weyl basis. Distinct bare eigenvalues have nontrivial \(T\)-th-root ratios.
+
+Finite Fourier orthogonality in that period gives the exact identity
+\[
+ \frac1T\sum_{\ell=0}^{T-1}\|Q_A M_N^\ell\|_{2,N}^2
+ =\sum_{\lambda}\|Q_A P_\lambda^M\|_{2,N}^2
+ =\frac1N\sum_{\alpha,\lambda}
+                     \|P_\alpha^A P_\lambda^M\|_{S_4}^4 .
+\]
+Indeed \(Q_A M_N^\ell=\sum_\lambda \lambda^\ell Q_A P_\lambda^M\), and the cross terms vanish after summing the geometric progression of distinct eigenvalue ratios. The last equality follows by Hilbert--Schmidt orthogonality of the exact energy blocks and \(\|P_\alpha^A P_\lambda^M\|_{S_4}^4=\operatorname{Tr}[(P_\alpha^A P_\lambda^M P_\alpha^A)^2]\), where \(S_4\) denotes the unnormalized Schatten norm.
+
+The all-date estimate bounds \(\|Q_A M_N^\ell\|_{2,N}\le C N^{-\sigma}\) at every date outside the lattice \(L_R\mathbb Z\), with \(R\asymp N^{1/6}\) and \(L_R=5\cdot41^{n-\lfloor\log_{41}R\rfloor-1}\asymp N^{5/6}\). Here the norm version follows either directly from its proof or by choosing the normalized adjoint of the projected power as the commuting test. The lattice spacing divides \(T\). Exactly \(T/L_R\) dates in \(0\le\ell<T\), including zero, are excluded, and there one simply uses the contraction bound \(\|Q_A M_N^\ell\|_{2,N}\le1\). Therefore
+\begin{equation}
+ \frac1N\sum_{\alpha,\lambda}
+             \|P_\alpha^A P_\lambda^M\|_{S_4}^4
+       \le C\bigl(N^{-2\sigma}+N^{-5/6}\bigr).           \label{eq:all-date-full-period-block-overlap}
+\end{equation}
+In particular let \(\psi_i\) be any orthonormal generator eigenbasis and \(\chi_j\) any orthonormal bare Floquet eigenbasis, with arbitrary choices inside every multiplicity block. The block overlap dominates the diagonal entries in each energy block, so
+\[
+ \frac1N\sum_{i,\lambda}
+           \langle\psi_i,P_\lambda^M\psi_i\rangle^2
+ \le \frac1N\sum_{\alpha,\lambda}
+             \|P_\alpha^A P_\lambda^M\|_{S_4}^4 .
+\]
+Each diagonal bare weight is the sum of the nonnegative numbers \(|\langle\psi_i,\chi_j\rangle|^2\) over that bare eigenvalue, hence its square dominates their squared sum. Consequently
+\begin{equation}
+ \frac1N\sum_{i,j}|\langle\psi_i,\chi_j\rangle|^4
+       \le C\bigl(N^{-2\sigma}+N^{-5/6}\bigr).           \label{eq:all-date-eigenbasis-participation}
+\end{equation}
+With the finite-character Remez refinement one may take \(\sigma=1/2472\). This is a polynomial averaged participation bound in the exact spectral bases at the full arithmetic period, not merely a comparison of macroscopic spectral measures. It does not bound every individual overlap, the operator norm of arbitrary large phase-cell compressions, or the near-zero charge count of the product \(K_NM_N\).
+
+\paragraph{Uniform energy-difference stripes and fixed tensor hierarchies.}
+\label{par:all-date-energy-stripes-tensor}
+In the all-date coset argument one can replace \(g(x,y)=a(x)-a(y)\) by \(g_E(x,y)=a(x)-a(y)-E\), uniformly for \(E\) in any fixed bounded real interval. The added constant cannot cancel the unmatched nonzero \(x\)-leg character on any connected component, and the new Fourier support is contained in the old support together with the constant. On a connected coset restrict to an integer one-parameter direction separating all the distinct characters. The Tur\'an--Nazarov bound applies directly with at most \(2|\mathcal S|+1\le105\) terms, giving the uniform exponent \(\gamma_{\rm off}=1/104\) for the offset case (the unshifted result keeps \(\gamma=1/103\)). Orthogonality on the integer-direction unit interval ensures that the selected nonconstant coefficient bounds its supremum from below, uniformly in \(E\) and the coset translation.
+
+Enlarge \(L_0\) by a fixed amount if necessary so that both \(1-g_E^2/L_0^2\) and the Hermitian Hilbert--Schmidt contraction \(I-(\mathcal T-EI)^2/L_0^2\) are positive contractions. The separated two-family Fourier product estimate, the \(O(N^{-1}(1+j)^5)\) iteration, the low alias lattice, and the unmatched coefficient argument are unchanged. Use the sharpened choice \(J=\lfloor N^{1/6}\rfloor\) and the same low box \(R\asymp J\). Uniformly for every nonomitted date \(\ell\notin L_R\mathbb Z\), the integral of the offset positive polynomial is bounded by \(CJ^{-\gamma_{\rm off}/2}+CN^{-1}(1+J)^5\). It is bounded below by a fixed positive constant on \(|x-y-E|\le J^{-1/2}\), since \((1-u/J)^J\) stays bounded away from zero for bounded \(0\le u<1\). Therefore
+\begin{equation}
+ \sup_{E\ \mathrm{bounded}}\mu_{N,\ell}\{
+      |x-y-E|\le J^{-1/2}\}
+ \le C N^{-1/1248},
+ \qquad \ell\notin L_R\mathbb Z.                         \label{eq:all-date-energy-stripe}
+\end{equation}
+The exponent \(1/1248=\gamma_{\rm off}/12\) explicitly includes the possible extra constant Fourier term. In particular, any normalized-Hilbert--Schmidt test matrix supported on that stripe in the generator eigenbasis pairs with \(M_N^\ell\) in trace with an extra factor \(O(N^{-1/2496})\), by Hilbert--Schmidt Cauchy--Schwarz (reverse matrix indices in the trace, or take the adjoint projection with the opposite offset).
+
+Fix an integer \(r\ge1\). For each tensor factor choose the original or conjugate space, write \(A^{(j)}=A_N\) or \(\overline{A_N}\) and \(M^{(j)}=M_N\) or \(\overline{M_N}\) consistently with that choice. With arbitrary fixed signs \(\varepsilon_j\in\{-1,1\}\), put
+\[
+ B=\sum_{j=1}^r\varepsilon_j A^{(j)}
+ \quad\hbox{(each summand acting on its own factor)},\qquad
+ Q_b=\bigotimes_{j=1}^r M^{(j)},\qquad D_r=N^r.
+\]
+Use normalized trace and Hilbert--Schmidt norm in dimension \(D_r\). In the product generator eigenbasis, the energy eigenvalues of \(B\) are \(\sum_j\varepsilon_j E_{i_j}\), with every multiplicity retained. The joint energy probability of \(B,Q_b^\ell BQ_b^{-\ell}\), defined by the squared eigenbasis transition amplitudes divided by \(D_r\), is the pushforward of \(\mu_{N,\ell}^{\otimes r}\) by the two signed sum maps. Indeed the transition matrix element on a product basis is the product of its factors, and conjugation does not change the squared moduli. Conditional on all pairs of energies except the first, the event that the two summed energies differ by at most \(J^{-1/2}\) is exactly a first-copy energy-difference stripe with center in a fixed interval depending only on \(r,\sup_N\|A_N\|\). The sign of the first copy merely reverses that center. Consequently \eqref{eq:all-date-energy-stripe} proves the same bound \(CN^{-1/1248}\) for this total-difference event, uniformly in \(\ell\notin L_R\mathbb Z\), all signs, and all conjugate choices. In particular it bounds the probability of exact equality, including arbitrary degeneracies of the signed sums.
+
+Let \(Q_B\) denote the normalized-Hilbert--Schmidt orthogonal projection onto the full commutant of \(B\). Its squared norm on \(Q_b^\ell\) is exactly this equality probability, by taking the matrix entries on all equal signed-energy blocks. Hence, for every \(X\) commuting with \(B\), not necessarily a product test,
+\begin{equation}
+ |\operatorname{tr}_{D_r}(X Q_b^\ell)|
+        \le C_r N^{-1/2496}\|X\|_{2,D_r},
+       \qquad \ell\notin L_R\mathbb Z.                   \label{eq:all-date-tensor-mixed}
+\end{equation}
+At omitted dates the previous contraction estimate applies, and the same reciprocal-date weighted summation to any fixed polynomial cutoff adds only \(O(N^{-5/6}\log(2N))\|X\|_{2,D_r}\).
+
+The bare tensor period \(T=5N/41\) remains a scalar period since every original or conjugate factor has that scalar period. Therefore the exact finite Fourier participation calculation, now with the full signed-generator spectral projections \(P_\alpha^B\) and distinct bare tensor eigenphase projections \(P_\lambda^{Q_b}\), gives
+\[
+ \frac1{D_r}\sum_{\alpha,\lambda}
+    \|P_\alpha^B P_\lambda^{Q_b}\|_{S_4}^4
+ =\frac1T\sum_{\ell=0}^{T-1}\|Q_B Q_b^\ell\|_{2,D_r}^2
+ \le C_r(N^{-1/1248}+N^{-5/6}).
+\]
+The corresponding arbitrary-eigenbasis fourth-power participation bound follows by the same nonnegative diagonal-block inequalities. Further, the kick tensor \(e^{i\tau N B}\) has normalized power traces equal to products of the one-copy kick traces, with signs or complex conjugations as appropriate. Thus its phase marginal and its joint bare phase arc law obey the same polynomial-resolution argument, using \eqref{eq:all-date-tensor-mixed} instead of the one-copy bound. In particular \(r=2\) with opposite signs and one conjugate factor applies exactly to the generator \(A_N\otimes I-I\otimes\overline{A_N}\) and bare doubled unitary \(M_N\otimes\overline{M_N}\). This controls generator/bare mixed spectral tests in every fixed tensor power, not the complete signed spectral statistics of the actual noncommuting Floquet product, and does not give a near-eigenphase count for arbitrary product clusters.
+\noindent\mbox{BGS-TRACE-1460}.
+\BgsSource{mathematics/fixed-map/native_all_date_commutant_mixed_harmonics.md}{Proof and scope}.
+
+
+\paragraph{Finite moving-date quantum generator sums without spectral atoms.}
+\label{par:native-moving-date-quantum-sum}
+Fix an integer \(r\ge1\) and constants \(0<c_*\le c^*<\infty\). For distinct integer bare dates \(d_1,\ldots,d_r\) with
+\(\max_{i,j}|d_i-d_j|\le N^{2/3}\), consider the actual self-adjoint matrix
+\[
+ H_N=\sum_{j=1}^r c_j M_N^{d_j} A_N M_N^{-d_j},
+ \qquad c_j\in\mathbb R,\qquad c_*\le |c_j|\le c^* .
+\]
+The dates and coefficients may depend on \(N\). There are constants \(C_r,C>0\), depending only on the fixed number and bounds of coefficients and the literal generator, such that uniformly for \(E\in\mathbb R\), \(0<\epsilon<1/2\), and all sufficiently large \(N=41^n\),
+\begin{equation}
+ \frac1N\#\{\mu\in\operatorname{spec}H_N:|\mu-E|\le\epsilon\}
+ \le C_r N^{-1/(12r)}+\frac{C}{|\log\epsilon|}.
+ \label{eq:native-moving-date-quantum-sum-sublevel}
+\end{equation}
+Eigenvalues are counted with multiplicity. In particular every such moving-date signed generator sum has uniformly atomless limiting spectral distributions, and its exact eigenvalue multiplicities are \(O(N^{1-1/(12r)})\). This is a finite quantum matrix statement, with the actual noncommuting Weyl product phases retained; it is not a statement about a classical sum of functions on a fixed phase-space torus. It also does not approximate a product of long Hamiltonian exponentials by the exponential of this sum.
+
+\emph{Actual extreme frequencies and their arithmetic distinction.}
+Use the raw Weyl convention and bare label covariance
+\[
+ A_N=\sum_{v\in\mathcal F}a_vW_v,\qquad
+ M_N^dW_vM_N^{-d}=W_{C^dv},
+ \qquad C=\begin{pmatrix}3&2\\4&3\end{pmatrix},
+ \qquad v=(q,p).
+\]
+Equivalent conventions differing by unit Weyl phases do not change the bounds below. The actual finite Fourier support lies in \(|q|\le9,\ |p|\le1\), with \(p\ne0\) terms only for \(|q|\le8\). Its convex hull has the six vertices
+\[
+ \mathcal V=\{(9,0),(-9,0),(8,1),(8,-1),(-8,1),(-8,-1)\},
+\]
+each having a fixed nonzero coefficient, by the nonzero extreme coefficients of the literal degree-nine diagonal and degree-eight off-diagonal symbol. No other support assumption is needed. Commonly translating all the dates simply conjugates \(H_N\) by a bare unitary.
+
+We first show that the difference of any two distinct dated vertices \(C^{d_i}v,C^{d_j}u\), \(v,u\in\mathcal V\), has additive order at least \(cN^{1/3}\) in \((\mathbb Z/N)^2\). Let that order be \(h\), a power of \(41\). If \(h\le cN^{1/3}\) for a sufficiently small fixed \(c\), the relation of the two vertices reduces modulo \(N/h\) to
+\(C^{d_i-d_j}v=u\). The invariant integer quadratic form \(2q^2-p^2\) takes the values \(162\) on the first two vertices and \(127\) on the other four; these are already distinct modulo \(41\). Within either group the distinct vertices lie in distinct \(C\)-orbits modulo \(41\). This is the following finite exact check, listing representatives along each five-cycle in \((\mathbb Z/41)^2\):
+\[
+\begin{array}{c|ccccc}
+ (9,0)&(9,0)&(27,36)&(30,11)&(30,30)&(27,5)\\
+ (-9,0)&(32,0)&(14,5)&(11,30)&(11,11)&(14,36)\\
+ (8,1)&(8,1)&(26,35)&(25,4)&(1,30)&(22,12)\\
+ (8,-1)&(8,40)&(22,29)&(1,11)&(25,37)&(26,6)\\
+ (-8,1)&(33,1)&(19,12)&(40,30)&(16,4)&(15,35)\\
+ (-8,-1)&(33,40)&(15,6)&(16,37)&(40,11)&(19,29).
+\end{array}
+\]
+Thus the two vertices must be equal. Each vertex is primitive modulo \(41\), and its orbit modulo \(41^s\) has the full length \(5\cdot41^{s-1}\): the bare matrix diagonalizes over that ring with eigenvalues \(3\pm2\sqrt2\), both of this exact order by the native \(41\)-adic order calculation, and at least one coordinate in the eigenbasis is a unit. Therefore for equal vertices at distinct dates the reduced period \(5N/(41h)\) must divide \(d_i-d_j\). For \(h\le cN^{1/3}\) this period is larger than \(N^{2/3}\), when \(c<5/41\), a contradiction. This proves the asserted order bound, also covering different vertices within the same date.
+
+\emph{A small linear character direction with a unique minimum.}
+Set \(Q=\lfloor N^{1/(12r)}\rfloor\), increasing the dimension threshold so \(Q>40\). For a dual lattice label \(\xi\in(\mathbb Z/N)^2\), take the \(2r\) fractional coordinates
+\[
+ \frac{\xi\cdot C^{d_j}e_s}{N}\pmod 1,\qquad j=1,\ldots,r,\quad s=1,2.
+\]
+The ordinary integral dot product suffices; we only use its nondegeneracy as the finite character pairing. Partition each coordinate circle into \(Q\) equal half-open bins. A largest simultaneous bin contains at least \(N^2/Q^{2r}\) labels. Fix one label \(\xi_0\) in that bin. For any dated vertex difference \(v'\) of additive order at least \(cN^{1/3}\), the annihilator of its character has size at most \(C N^2/N^{1/3}\). The union of the finitely many vertex-pair annihilator cosets after translation by \(\xi_0\) therefore has size at most \(C_r N^2/N^{1/3}\). Since \(Q^{2r}\ll N^{1/3}\), another label \(\xi\) in the largest bin can be chosen such that \(h=\xi-\xi_0\) annihilates none of the dated vertex differences.
+
+For each fundamental moving vector \(C^{d_j}e_s\), the projection by \(h\) divided by \(N\) now has a specified real lift \(b_{j,s}\) of magnitude at most \(1/Q\), obtained by subtracting the two fractional coordinates in their common bin. The projection of any support frequency \(C^{d_j}(q,p)\) has the consistent lift
+\[
+ b_{j}(q,p)=q b_{j,1}+p b_{j,2},\qquad |b_j(q,p)|\le10/Q .
+\]
+The range of all these lifts is narrower than a half circle. Every dated vertex has a distinct projection, by the choice of \(h\). On each support hull the real linear functional \(b_j\) therefore has a unique minimum vertex. The global minimum among all dates is likewise a unique dated vertex, say \(v_*=C^{d_{j_*}}(q_*,p_*)\); no other support label can attain it, because any nonvertex is a convex combination of vertices of its own support hull. The support is centrally symmetric and opposite vertices have different projections, so the minimum is strictly negative. In particular the scalar term \(-E\) cannot be the minimum. The coefficient of this unique frequency in \(H_N-EI\) has magnitude at least \(c_*\min_{v\in\mathcal V}|a_v|>0\), regardless of possible aliases among the other support labels.
+
+\emph{Exact triangular compression in the left Weyl representation.}
+Multiply \(H_N-EI\) on the left by \(W_{v_*}^*\), and call the resulting matrix \(F_N\). Its singular values are unchanged. Its zero-frequency coefficient is a scalar \(\gamma_N\) with
+\(|\gamma_N|\ge\gamma_*>0\) uniformly, and every other term has a strictly positive lifted character shift at most \(20/Q\). All multiplication cocycles are unit phases and remain in these other coefficients.
+
+Consider the character \(z\mapsto h\cdot z/N\bmod1\) on the Weyl-label group. Its image has some cyclic order \(L\mid N\), not necessarily \(N\). Its fibers have equal size \(N^2/L\). The actual projected shifts of \(F_N\) are integers divided by \(L\), with sole shift zero the coefficient \(\gamma_N I\). Their maximal integer shift \(s\) satisfies \(s/L\le20/Q\). There is at least one positive shift (in particular the opposite vertex), so \(L\ge Q/20\) and \(s<L\).
+
+Use left multiplication \(\mathcal F_N:X\mapsto F_N X\) on the matrix Hilbert space with its ordinary orthonormal Weyl labels (equivalently divide all \(W_z\) by \(\sqrt N\) in the ordinary Hilbert--Schmidt convention). Left multiplication by a Weyl term shifts the label by its frequency and multiplies by an exact unit phase. Grade the basis by the character fibers \(t=0,\ldots,L-1\). Compress to the sum of fibers \(t=s,\ldots,L-1\), with projection \(P_{\ge s}\). For input \(t\ge s\), any positive shift \(s_j\le s\) either increases its grade, or wraps to a grade \(<s\) and is deleted. Thus the compression \(P_{\ge s}\mathcal F_NP_{\ge s}\) is block lower triangular in increasing fiber order with constant diagonal block \(\gamma_N I\) on each retained fiber. Its dimension and determinant modulus are exactly
+\[
+ D'=(L-s)N^2/L,\qquad
+ \big|\det(P_{\ge s}\mathcal F_NP_{\ge s}|_{\operatorname{ran}P_{\ge s}})\big|
+     =|\gamma_N|^{D'} .
+\]
+This triangularity uses the phase graduation of the finite Weyl labels; it does not assume their product cocycles commute.
+
+The operator norms of \(F_N\) and its left multiplication are bounded by a fixed \(C_0\) for bounded \(E\), by the fixed coefficient bounds and unitarity of the finitely many Weyl factors. It suffices to consider such \(E\), since for \(|E|>\sup_N\|H_N\|+1\) the small-singular-value count is zero. Increase \(C_0\ge1\) if necessary to bound both \(\gamma_N\) and the compression norm. If \(k\) singular values of the compression are at most \(\epsilon\), its determinant implies
+\[
+ \gamma_*^{D'}\le \epsilon^k C_0^{D'-k},
+ \qquad
+ \frac{k}{D'}\le
+       \frac{\log(C_0/\gamma_*)}{\log(C_0/\epsilon)}
+       \le \frac{C}{|\log\epsilon|}.
+\]
+To compare with \(\mathcal F_N\), let \(\mathcal L\) be its full right singular subspace for singular values at most \(\epsilon\). The intersection with the retained coordinate space has dimension at least \(\dim\mathcal L-(N^2-D')\), and on this intersection the compressed operator has norm at most \(\epsilon\) on each unit vector. The singular-value min--max principle therefore gives
+\[
+ \dim\mathcal L\le N^2-D'+k,\qquad
+ \frac{\dim\mathcal L}{N^2}
+ \le \frac{s}{L}+\frac{C}{|\log\epsilon|}
+ \le C_rQ^{-1}+\frac{C}{|\log\epsilon|}.
+\]
+Left multiplication by \(F_N\) repeats every one of its physical singular values \(N\) times. Since \(F_N=W_{v_*}^*(H_N-EI)\), these are the absolute spectral gaps of the self-adjoint \(H_N\) from \(E\). Normalizing by \(N^2\) thus gives exactly \eqref{eq:native-moving-date-quantum-sum-sublevel}. Letting \(\epsilon\downarrow0\) at each dimension proves the multiplicity assertion. In particular the result applies to any fixed number of distinct fixed or growing bare dates in the specified subcritical date range (including adjacent dates); possible aliases among interior Fourier modes have no effect on the unique extreme coefficient. It controls the spectrum of the actual finite signed generator sum and does not, without new noncommutative dynamical estimates, control the corresponding product of kick unitaries or the original long Floquet trace.
+
+\emph{Uniformity in the number and location of the dates.}
+The same argument gives a more precise arithmetic and growing-length version.
+For any integer dates and any number \(r\ge1\) with the coefficient bounds above,
+let \(\mathcal V_d\) be the indexed family of the \(6r\) dated extreme frequencies. Define
+\(L_{\min}\) to be the smallest additive order modulo \(N\) of a difference of two distinct indexed members of \(\mathcal V_d\), allowing order \(1\) for a zero difference. Fix a sufficiently large absolute \(C_1\), and put
+\[
+ Q_*=\left\lfloor\left(\frac{L_{\min}}{2C_1r^2}\right)^{1/(2r)}\right\rfloor .
+\]
+When \(Q_*>40\), uniformly in all these dates and coefficients, the proof gives
+\begin{equation}
+ \frac1N\#\{\mu\in\operatorname{spec}H_N:|\mu-E|\le\epsilon\}
+ \le\frac{20}{Q_*}+
+ \frac{\log(C_0r/\gamma_*)}{\log(C_0r/\epsilon)},\qquad
+ 0<\epsilon<\tfrac12,
+ \label{eq:native-moving-date-quantum-sum-growing}
+\end{equation}
+where \(\gamma_*=c_*\min_{v\in\mathcal V}|a_v|>0\) and \(C_0\ge1+\gamma_*\) depends only on the literal symbol and the coefficient bounds. In particular the multiplicity fraction is at most \(20/Q_*\).
+
+Indeed, the union of forbidden annihilator cosets occupies at most \(C_1r^2N^2/L_{\min}\) labels, while the largest simultaneous bin has at least \(N^2/Q_*^{2r}\) labels. The factor \(2\) yields strict room to choose the character direction. All support lifts are bounded by \(10/Q_*\), independently of \(r\), and all dated vertices have distinct lifts. The preceding minimum and triangular-compression argument is unchanged. For \(|E|>\|H_N\|+1\) the count vanishes, and otherwise the norm of the shifted matrix and its compression is at most \(C_0r\). The determinant and min--max bounds therefore give the displayed ratio, with the deletion fraction at most \(20/Q_*\). No fixed-dimensional constant from the triangular part needs to grow with \(r\).
+
+The exact order calculation also identifies the arithmetic exceptional dates.
+For unequal extreme vertices the six disjoint orbits modulo \(41\) imply order \(N\), regardless of their dates. For the same vertex at different dates with difference \(\Delta\), the order is \(N\) if \(5\nmid\Delta\). If \(\Delta=5m\), \(m\ne0\), it is
+\[
+ 41^{\max(0,n-1-v_{41}(m))}.
+\]
+The case \(\Delta=0\) has order \(1\). To check the formula, diagonalize \(C\) over the \(41\)-adic integers: both eigenvalues have reduction of order \(5\), and their fifth powers minus \(1\) have valuation exactly \(1\). The binomial valuation identity then gives \(v_{41}(\lambda_{\pm}^{5m}-1)=1+v_{41}(m)\) for nonzero positive or negative \(m\). At least one eigen-coordinate of each primitive vertex is a unit. The minimum coordinate valuation of its difference is consequently the asserted value, truncated at \(n\).
+
+In particular, when the dates are distinct and have span \(1\le H=o(N)\), the exact order is bounded below by \(cN/H\) for an absolute \(c>0\): in the only nontrivial case \(41^{v_{41}(m)}\le |m|=|\Delta|/5\le H/5\), and the exponent is positive for all sufficiently large \(N\). For fixed \(r\), this yields exact multiplicities \(O_r(N(H/N)^{1/(2r)})\). For distinct dates of span at most \(N^{2/3}\) and \(r=o(\log N)\), one may retain the simpler original choice \(Q=\lfloor N^{1/(12r)}\rfloor\). Its \(2r\)-th power is at most \(N^{1/6}\), whereas the forbidden fraction is at most \(C r^2N^{-1/3}\). Thus \(Q\to\infty\) and the same bound as in \eqref{eq:native-moving-date-quantum-sum-growing}, with \(Q\) in place of \(Q_*\), holds. For every fixed \(b>0\) and \(\epsilon=N^{-b}\), the logarithmic ratio tends to zero since \(\log r=O(\log\log N)\). The exact multiplicity fraction also tends to zero.
+
+Moreover, for any fixed \(B>0\), consider ordered date tuples from the integer interval \([0,\lfloor BN\rfloor]\). Fix \(0<\alpha<1\). Except for a fraction
+\[
+ O_{B,\alpha}(r^2 N^{-\alpha})
+\]
+of all such tuples, all dated extreme differences have order at least
+\(cN^{1-\alpha}\). In fact the excluded tuples are contained in the union over pairs of the congruences \(d_i\equiv d_j\pmod{5\cdot41^{\lfloor\alpha n\rfloor+1}}\), including coincident dates. Each such pair congruence has fraction at most the reciprocal of its modulus plus the reciprocal of the interval size. Outside the union, whenever \(\Delta=5m\) the nonzero \(m\) has valuation at most \(\lfloor\alpha n\rfloor\); the exact order formula proves the claim with \(c=1/41\). This gives the same vanishing multiplicity and polynomial-width concentration fractions for a density-one set of full-scale date tuples, for fixed \(r\) or \(r=o(\log N)\). For the growing case, choose \(\lfloor N^{(1-\alpha)/(4r)}\rfloor\) as the number of bins; the strict bin-room inequality follows since \(r^2=o(N^{(1-\alpha)/2})\). This is a counting assertion over date tuples, not an assertion of cancellation of their coherent amplitudes.
+
+There is a stronger version for dates in a short consecutive interval. Set
+\(\lambda=3+2\sqrt2\). If the date span is \(D\), conjugate all dates by a common midpoint integer, so that their absolute values are at most \(D/2+1\). The dated extreme vertices are distinct as integer vectors: unequal types are distinguished by the modulo-\(41\) orbits, and a nonzero integer power of \(C\) cannot fix a nonzero vector since both real eigenvalues have modulus different from \(1\). Pick an integer \(t\) among \(0,\dots,(6r)^2\) for which the linear functional \(h=(1,t)\) separates all these vectors. Each distinct pair excludes at most one integer \(t\), as the difference has at least one nonzero coordinate. Since \(\|C^j\|\le C\lambda^{|j|}\) and the support is fixed, all the actual real lifts \(h\cdot C^{d_j}v/N\) have magnitude at most \(C_2r^2\lambda^{D/2}/N\). When this quantity is less than \(1/4\), these are consistent lifts with distinct projected vertices modulo \(1\). The original shifted Weyl and triangular argument now gives
+\[
+ \frac1N\#\{\mu:|\mu-E|\le\epsilon\}
+ \le \frac{2C_2r^2\lambda^{D/2}}{N}
+ +\frac{\log(C_0r/\gamma_*)}{\log(C_0r/\epsilon)}.
+\]
+In particular for any fixed \(\delta>0\) and distinct dates of span
+\(D\le (2/\log\lambda-\delta)\log N\), the first term tends to zero since \(r\le D+1=O(\log N)\). Both exact multiplicity fractions and polynomial-width spectral concentration fractions vanish, now allowing \(r\) proportional to \(\log N\) in this local date regime. The bounds concern sums of moving generators, not exponentials or the long Floquet product.
+
+\noindent\mbox{BGS-TRACE-1461}.
+\BgsSource{mathematics/fixed-map/native_quantitative_moving_date_quantum_generator_sum_anticoncentration.md}{Proof and scope}.

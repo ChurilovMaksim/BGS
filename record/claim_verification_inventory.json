@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "82e18b8cd58ba70f0408c3ad6d2ccbea502fda8c",
+  "source_blob_sha": "0616c395a3b9dee6498f6f9e04eb14e3c80ea19a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48296,6 +48296,63 @@
       "boundary": "Exact low-degree joint energy factorization holds on density-one polynomial bare dates. Uniform commutant mixed traces obey O(N^-1/360) outside O(N^1/2) dates up to N^(2/3); weighted mixed harmonics and quantitative kick phase bounds yield relative joint K/M phase independence for logarithmic arc sizes with exponent below 1/540. Near-Floquet subspaces simultaneously concentrated in a kick phase stripe of width w have dimension O(N w^2). No claim about growing powers (KM)^ell, unconditional near-Floquet count, or canonical V_N.",
       "evidence": [
         "evidence/research/native_polynomial_date_arithmetic_energy_mixing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1460",
+      "title": "Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At all bare dates outside the explicit 41-adic lattice of spacing comparable to N^(5/6), uniform mixed commutant traces are O(N^-1/2472), in particular at every nonzero |ell|<=N^(2/3). Full-period exact energy/bare block S4 overlap and arbitrary-eigenbasis fourth-power participation decay polynomially, including degeneracy. Uniform offset energy difference stripes of width N^-1/12 have mass O(N^-1/1248), giving O(N^-1/2496) mixed commutant traces and corresponding full-period participation and polynomial-resolution joint phase law for every fixed signed tensor generator and compatible bare tensor. No assumption of arbitrary physical Floquet phase localization, no growing tensor order or physical (KM)^ell trace bound.",
+      "evidence": [
+        "evidence/research/native_all_date_commutant_mixed_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1461",
+      "title": "Quantitative anti-concentration of actual noncommuting moving-date quantum generator sums",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any fixed number r of distinct actual bare dates of diameter at most N^(2/3) and bounded real signed coefficients separated from zero, the actual self-adjoint sum H_N of conjugated generators has normalized eigenvalue mass in any interval of radius eps bounded by C_r N^(-1/(12r))+C/|log eps|, uniformly in center. Exact multiplicity is O(N^(1-1/(12r))). The proof retains all noncommutative Weyl phases via a finite-character causal triangular compression; it is not a classical symbol law or a replacement of a physical product of exponential kicks by an exponential of the sum. A uniform minimum-order formula replaces the fixed-date cutoff: for Q=floor((L_min/(C r^2))^(1/(2r)))>40 the exact multiplicity fraction is O(1/Q), and polynomial-width mass tends to zero for r=o(log N) with arithmetic separation, including density-one full Heisenberg date tuples. Local logarithmic date spans also permit r=O(log N). This still concerns generator sums, not the physical product.",
+      "evidence": [
+        "evidence/research/native_quantitative_moving_date_quantum_generator_sum_anticoncentration/README.md"
       ],
       "verifiers": [],
       "formalization": [],

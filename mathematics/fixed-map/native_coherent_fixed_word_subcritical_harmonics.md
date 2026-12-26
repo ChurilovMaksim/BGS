@@ -26,7 +26,7 @@ For a single factor $M_N^{\sigma_t}$, multiply its entries by a fixed smooth com
 
 For each such fixed mask its two-variable Fourier transform is integrable. Expressing its entrywise multiplication as an integral of unitary left and right diagonal energy multipliers gives $$\|F_t\|\leq C_t<\infty$$ with $C_t$ independent of $N$ and of the basis. We do not require $C_t$ to stay bounded when the deleted neighborhoods shrink. Fix $\delta>0$. Choose the masks successively from $t=0$ to $r$, with limsup error less than $$\frac{\delta}{(r+1)\prod_{s<t}\max(1,C_s)}.$$ Telescoping the actual product, leaving the right factors unitary and using the fixed bounds on the already masked left factors, gives $$W_F=F_0K_N^{k_1}F_1\cdots K_N^{k_r}F_r,\qquad
  \limsup_{N\to\infty}\|W-W_F\|_{2,N}\leq\delta,
- \tag{1}\label{eq:fixed-word-masked-hs}$$ uniformly in the harmonic vector. This procedure avoids any assumption of a cutoff-independent Schur multiplier norm.
+ \label{eq:fixed-word-masked-hs}$$ uniformly in the harmonic vector. This procedure avoids any assumption of a cutoff-independent Schur multiplier norm.
 
 #### Reduction to regular action lattices.
 
@@ -38,17 +38,17 @@ Use the reciprocal transverse formula for $M_N^{-1}$ and the ordinary one for $M
  \qquad
  \Phi(\mathbf{I};h)=
     \tau\sum_{s=1}^r k_s e_s(I_s;h)+\psi(\mathbf{I};h).
- \tag{2}\label{eq:fixed-word-action-sum}$$ The lattice in each action variable has spacing $h$ and may have a shift. The amplitude $a$ is compactly supported in an enlarged product chart. All fixed derivatives of $a$ and $\psi$ are bounded uniformly in endpoint parameters and $N$; they do not involve any growing harmonic. The fixed word length and arbitrary-order one-step remainders justify the replacements in operator norm.
+ \label{eq:fixed-word-action-sum}$$ The lattice in each action variable has spacing $h$ and may have a shift. The amplitude $a$ is compactly supported in an enlarged product chart. All fixed derivatives of $a$ and $\psi$ are bounded uniformly in endpoint parameters and $N$; they do not involve any growing harmonic. The fixed word length and arbitrary-order one-step remainders justify the replacements in operator norm.
 
 #### Anisotropic Poisson estimate.
 
 Put $d_s=|k_s|$ and $D=\operatorname{diag}(d_1,\ldots,d_r)$. Pass to $\mathbf{y}=D^{1/2}\mathbf{I}$ and write $\phi(\mathbf{y})=\Phi(D^{-1/2}\mathbf{y};h)$. The diagonal entries of its Hessian are $$\tau\operatorname{sgn}(k_s)e_s''(I_s;h)+O(d_s^{-1}),$$ and the off-diagonal entries are $O((d_s d_t)^{-1/2})$. Every fixed derivative of order at least two of the scaled phase is bounded uniformly in the harmonics. This remains true for every fixed derivative of the scaled amplitude. Let $J_0$ be the diagonal matrix of the signs of $k_s e_s''$. Since $\min_s d_s\to\infty$, the symmetric part of $J_0\nabla^2\phi$ is bounded below by $c\tau I$ on the enlarged product rectangle for all sufficiently large $N$, with $c>0$ fixed per chart. Thus $G=\nabla\phi$ is injective there, and $$|G(y)-G(y')|\geq c\tau |y-y'|.
- \tag{3}\label{eq:fixed-word-gradient-bilip}$$ Indeed, integrate the Hessian along the segment between the two points and pair $J_0(G(y)-G(y'))$ with $y-y'$. The upper Lipschitz bound is also uniform.
+ \label{eq:fixed-word-gradient-bilip}$$ Indeed, integrate the Hessian along the segment between the two points and pair $J_0(G(y)-G(y'))$ with $y-y'$. The upper Lipschitz bound is also uniform.
 
 For an ordinary Poisson alias $\ell\in\mathbb Z^r$, put $b=D^{-1/2}\ell$. Set $A(y)=a(D^{-1/2}y;h)$. We claim that for every fixed $L>0$, $$\left|\int a(I;h)e^{2\pi iN(\Phi(I;h)-\ell\cdot I)}\,dI\right|
  \leq C_L(\det D)^{-1/2}N^{-r/2}
  \bigl(1+\sqrt N\,\operatorname{dist}(b,G(\operatorname{supp}A))\bigr)^{-L}.
- \tag{4}\label{eq:fixed-word-alias-bound}$$ If the support is empty the integral is zero. Otherwise use a smooth dyadic partition of the scaled integral according to $|G(y)-b|$, beginning at radius $N^{-1/2}$. By [\[eq:fixed-word-gradient-bilip\]](#eq:fixed-word-gradient-bilip){reference-type="eqref" reference="eq:fixed-word-gradient-bilip"}, each region with $|G(y)-b|\leq R$ has volume at most $C R^r$. The innermost region therefore gives $O(N^{-r/2})$. On an annulus of radius $R\geq N^{-1/2}$ integrate by parts using $$\mathcal L=
+ \label{eq:fixed-word-alias-bound}$$ If the support is empty the integral is zero. Otherwise use a smooth dyadic partition of the scaled integral according to $|G(y)-b|$, beginning at radius $N^{-1/2}$. By [\[eq:fixed-word-gradient-bilip\]](#eq:fixed-word-gradient-bilip){reference-type="eqref" reference="eq:fixed-word-gradient-bilip"}, each region with $|G(y)-b|\leq R$ has volume at most $C R^r$. The innermost region therefore gives $O(N^{-r/2})$. On an annulus of radius $R\geq N^{-1/2}$ integrate by parts using $$\mathcal L=
  \frac{(G-b)\cdot\nabla_y}{2\pi iN|G-b|^2}.$$ For $R\leq1$, derivatives of order $j$ of its coefficients are bounded by $C_jN^{-1}R^{-1-j}$; the dyadic cutoffs cost at most $C_jR^{-j}$. For $R\geq1$, the coefficients and all their fixed derivatives are bounded by $C_j(NR)^{-1}$, and the cutoff derivatives are bounded. Together with the uniform scaled amplitude derivatives, $p$ integrations by parts give an integral bound $C_pR^r(NR^2)^{-p}$ for $R\leq1$, and $C_pR^r(NR)^{-p}$ for $R\geq1$. There are no boundary terms because the amplitude is compactly supported in the enlarged chart. Summing the dyadic estimates, starting at the greater of $N^{-1/2}$ and a fixed constant multiple of the distance in [\[eq:fixed-word-alias-bound\]](#eq:fixed-word-alias-bound){reference-type="eqref" reference="eq:fixed-word-alias-bound"}, gives arbitrary decay in that distance multiplied by $\sqrt N$ on choosing $p$ sufficiently large. The factor $(\det D)^{-1/2}$ is the scale-change Jacobian. This proves [\[eq:fixed-word-alias-bound\]](#eq:fixed-word-alias-bound){reference-type="eqref" reference="eq:fixed-word-alias-bound"} without any presumption that a given alias possesses a stationary point.
 
 On the scaled chart $|G_s(y)|\leq C\sqrt{d_s}$. Hence $$\sqrt N\,\operatorname{dist}(b,G(\operatorname{supp}A))
@@ -58,7 +58,7 @@ On the scaled chart $|G_s(y)|\leq C\sqrt{d_s}$. Hence $$\sqrt N\,\operatorname{d
  \right].$$ The hypotheses imply $1\leq d_s\leq N$ eventually. Choose $L>2r$ in [\[eq:fixed-word-alias-bound\]](#eq:fixed-word-alias-bound){reference-type="eqref" reference="eq:fixed-word-alias-bound"}; the inequality $(1+\max_s u_s)^{-L}\leq\prod_s(1+u_s)^{-L/r}$ for $u_s\geq0$ bounds the sum over all aliases by a constant times $\prod_s(1+d_s)$, apart from the prefactors in [\[eq:fixed-word-alias-bound\]](#eq:fixed-word-alias-bound){reference-type="eqref" reference="eq:fixed-word-alias-bound"}. Ordinary shifted-lattice Poisson summation gives an overall lattice density $N^r$; the shifts add only unit-modulus multipliers to the aliases. Combining these observations with the prefactor in [\[eq:fixed-word-action-sum\]](#eq:fixed-word-action-sum){reference-type="eqref" reference="eq:fixed-word-action-sum"} bounds each branch sum by $$C N^{-(r+1)/2}N^r N^{-r/2}
        (\det D)^{-1/2}\prod_s(1+d_s)
  \leq C'\sqrt{\frac{\prod_s d_s}{N}}\longrightarrow0.
- \tag{5}\label{eq:fixed-word-product-bound}$$ All constants here may depend on the fixed masks, chart rectangles and $r$. The bound is uniform in the permitted harmonics, even with different signs and widely separated sizes.
+ \label{eq:fixed-word-product-bound}$$ All constants here may depend on the fixed masks, chart rectangles and $r$. The bound is uniform in the permitted harmonics, even with different signs and widely separated sizes.
 
 #### Removal of the masks.
 
