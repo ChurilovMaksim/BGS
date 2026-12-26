@@ -49197,3 +49197,1630 @@ The new conclusion is genuinely about the positive ordinary coherent law, for th
 
 \noindent\mbox{BGS-TRACE-1438}.
 \BgsSource{mathematics/fixed-map/native_high_density_line_porosity_and_same_center_short_core_mirror.md}{Proof and scope}.
+
+
+\section{Uniform native short harmonics and all-clock Planck energy occupancy}
+
+\paragraph{Uniform third harmonic in the actual phase family.}
+\label{sec:native-uniform-third-phase-harmonic}
+Let \(A_N\) and \(M_N\) be the original ordinary-symbol
+kick generator and the bare metaplectic cat matrix on the
+zero-boundary fibre, and let \(h=N^{-1}\), \(N=41^n\).
+Then
+\begin{equation}
+ \sup_{\substack{\|D_i\|\leq1,\ [D_i,A_N]=0\\i=1,2,3}}
+ \frac1N\left|\operatorname{Tr}
+ (D_1M_ND_2M_ND_3M_N)\right|\longrightarrow0.
+ \label{eq:native-uniform-third-phase-harmonic}
+\end{equation}
+The three operators may be different and need not be diagonal in
+a prescribed eigenbasis. More generally, the Planck-scale
+commutator and energy-return extensions in
+\eqref{eq:native-third-harmonic-planck-commutator} and
+\eqref{eq:native-third-harmonic-planck-return} also hold.
+In particular the special case gives the third trace
+harmonic of \(\exp(iN\tau A_N)M_N\) at the original fixed
+\(\tau\), uniformly even if the commuting phase is changed.
+It is not an estimate at times growing with \(N\), nor an
+evaluation of the full unmarked Heisenberg-scale statistic.
+
+We use three established classical and analytic ingredients:
+the algebraic separation of the joint-energy fibres
+\((a,a\circ L^{-1})\); the all-branch cyclic contact certificate
+and the absence of integral contact-zero surfaces proved above;
+and the discrete trilinear contact/excision estimate. In its
+form needed here the latter applies to
+\[
+ \Phi(x,y,z)=S_{12}(x,y)+S_{23}(y,z)+S_{31}(z,x)
+\]
+on a fixed compact regular branch patch, in independent action
+coordinates. Assume its mixed derivatives
+\(A=\Phi_{xy},B=\Phi_{yz},C=\Phi_{zx}\) are nonzero, the phase is
+real analytic, and the contact coefficient of
+\(\alpha=dx/B+dy/C+dz/A\) is not identically zero on any open
+patch. Assume also there is no analytic integral surface of
+\(\ker\alpha\) in its contact-zero set. For fixed support and
+smooth amplitudes \(a_h\) with uniformly bounded fixed
+derivatives, and arbitrary one-variable masks of modulus at
+most one, the estimate is
+\begin{equation}
+ \left|h^3\sum_{i,j,k}a_h(x_i,y_j,z_k)
+       e^{i\Phi(x_i,y_j,z_k)/h} f_i g_j b_k\right|
+       =o(h^{1/2}).
+ \label{eq:native-third-harmonic-discrete-input}
+\end{equation}
+Here each lattice has spacing \(h\) with arbitrary shift.
+Uniformity for such amplitude families follows from the
+block Fourier proof of that estimate: the contact bound and
+the ball and surface tube bounds use only finitely many fixed
+seminorms on each fixed patch, and cutoffs in the excision are
+fixed before taking \(h\to0\).
+The argument below supplies the native quantization and the
+exact multiplicity comparison needed for this input.
+
+\paragraph{Exact reduction to a momentum circle.}
+Use \(e(t)=\exp(2\pi it)\) and the actual ordinary midpoint
+convention
+\[
+  W_N(l,k)u(x)= e(k(x+hl/2))u(x+hl),
+  \qquad A_N=\sum_{k,l}c_{kl}W_N(l,k).
+\]
+The coefficient polynomial is the literal classical symbol
+\(a(q,p)=\sum c_{kl}e(kq+lp)\); the ordinary midpoint formula
+includes the sign conversion from the raw modular Weyl
+representative. Thus no principal-symbol replacement is made.
+The exact unitary finite Fourier transform with kernel
+\(N^{-1/2}e(-xp/h)\) sends \(W_N(l,k)\) to
+\[
+       f(p)\longmapsto e(l(p-hk/2))f(p-hk).
+\]
+On the ordinary continuum momentum circle
+\(p\in\mathbb R/\mathbb Z\) the same finite sum defines a
+selfadjoint operator \(P_h\), with cotangent variable
+\(\xi=-q\), quantized using
+\(D_p=(2\pi i)^{-1}\partial_p\).
+It is a semiclassical Weyl operator with symbol
+\(a(-\xi,p)\) on bounded cotangent sets. The normalized sampling
+map \(S_N f=(h^{1/2}f(jh))_{j=0}^{N-1}\) intertwines this
+operator exactly with the Fourier-conjugated \(A_N\) on
+smooth functions, since it intertwines each of the finitely
+many displayed translations separately.
+
+In the literal symbol, \(a(0,p)=9/10\) and
+\(a(1/2,p)=-11/10\) are constant rails. On a compact regular
+energy set separated from these two values, all its preimages
+therefore avoid both rails. In particular the physical
+coordinate \(q\) has a single real lift in a fixed compact
+subinterval of \((0,1)\). The target is consequently an
+ordinary cotangent cylinder with \(\xi\) inside a compact
+interval of length strictly less than one. This permits global
+action-angle quantization in the momentum-circle representation
+without a physical position deck-phase gluing condition.
+
+Here are the precise sampling estimates used in this reduction.
+For the continuum Fourier coefficients \(\widehat f(k)\),
+discrete Parseval gives
+\[
+ \|S_N f\|^2=
+ \sum_{r=0}^{N-1}
+       \left|\sum_{j\in\mathbb Z}\widehat f(r+jN)\right|^2.
+\]
+If the Fourier indices \(k\) are restricted to
+\(hk\in J\), where \(J\) is a fixed interval of length less
+than one, they have distinct residues, so sampling is an
+exact isometry. For arbitrary smooth tails, Cauchy--Schwarz
+and the uniform bound on
+\(\sum_j(1+|hr+j|^2)^{-1}\) give
+\begin{equation}
+  \|S_N f\|^2\leq
+          C\sum_{k\in\mathbb Z}(1+|hk|^2)|\widehat f(k)|^2 .
+ \label{eq:native-third-harmonic-momentum-sampling}
+\end{equation}
+Thus arbitrary-power small semiclassical \(H^1\) remainders
+descend in the actual norm. A fixed compact microlocal
+cutoff supported in the interior of the target interval has
+arbitrary-power small tails outside a slightly larger \(J\)
+in all fixed semiclassical Sobolev norms, by the ordinary
+compact-symbol calculus. We only sample such localized
+remainders, not arbitrary small \(L^2\) errors.
+
+\paragraph{Regular action lattices and the normal form to any order.}
+Delete narrow fixed energy intervals about the finitely many
+critical values of \(a\), including the rails. Additional
+finitely many energy values will be deleted below.
+Each remaining compact regular interval has a preimage
+consisting of finitely many circle annuli, extending over a
+slightly larger regular interval. For example the transverse
+analytic vector field \(\nabla a/|\nabla a|^2\) trivializes
+regular levels across an interval. On each such annulus \(c\)
+use the Hamiltonian flow to choose analytic action-angle
+coordinates \((\theta,I)\), \(\theta\in\mathbb R/\mathbb Z\).
+Choose the oriented action
+\(I=\oint \xi\,dp\); its derivative with respect to energy is
+the nonzero signed Hamiltonian period. In these coordinates
+\(a\circ\kappa_c=e_c(I)\) and \(e_c'(I)\) is bounded away from
+zero on the compact interval. The canonical graph is exact:
+\(\kappa_c^*(\xi\,dp)-I\,d\theta\) is closed and its circular
+period is zero by the definition of \(I\). It therefore
+admits a globally defined primitive on the annulus.
+
+For clarity, a global compact graph FIO \(T_c\) is available
+here by the ordinary exact-graph semiclassical construction.
+We use the class of compact graph FIOs associated with an
+exact canonical transformation and a chosen primitive, as
+in Dyatlov and Zahl, \emph{Spectral gaps, additive energy, and
+a fractal uncertainty principle}, Section 2.2, in particular
+the composition identities (2.12)--(2.13).
+In the present cylinder, choose the above global primitive
+to align the local phase actions on overlaps, avoiding
+different constants of size \(1/h\).
+The graph is an annulus; its complex Maslov symbol line is
+smoothly trivial since its second integral cohomology
+vanishes. This does not assert a trivial flat Maslov
+holonomy. Choose a nonzero smooth section of that line
+(tensored with the positive density factor), represent the
+section by local nondegenerate phase amplitudes, and sum the
+local FIOs with a finite partition on the graph. Their
+principal symbols add to the chosen nonzero section.
+The usual stationary-phase composition of graph FIOs gives
+\(T_c^*T_c\) elliptic and positive on the inner source
+annulus. Its symbolic positive inverse square root, composed
+on the source, normalizes the Gram to the identity
+microlocally to arbitrary order. The inverse graph gives the
+corresponding microlocal inverse on the target. Fixed
+cutoffs away from the chosen compact annulus make the
+construction bounded with arbitrary-order remainders in
+all fixed semiclassical Sobolev norms.
+
+Conjugation of \(P_h\) through this normalized graph FIO
+gives on the inner source a selfadjoint periodic
+pseudodifferential operator with real full Weyl symbol
+\[
+          e_c(I)+h p_1(\theta,I)+h^2 p_2(\theta,I)+\cdots .
+\]
+The leading action change was exact; the smooth choice of
+Maslov section and its transport are accounted for in the
+subprincipal and higher symbols, not ignored.
+At order \(j\geq1\) write
+\(\overline p_j(I)=\int_0^1 p_j(\theta,I)\,d\theta\).
+With the stated \(2\pi\) convention the periodic real equation
+\[
+        e_c'(I)\,\partial_\theta g_j
+                   =-2\pi(p_j-\overline p_j)
+\]
+has a smooth solution with zero angular average.
+Conjugate the current operator by
+\(\exp(i h^{j-1}\operatorname{Op}_h(g_j))\), taking the
+adjoint on the left. Indeed the first commutator with
+\(e_c(hD_\theta)\) contributes
+\(h^j e_c'\partial_\theta g_j/(2\pi)\); all higher
+commutators and commutators with already averaged
+positive-order terms have higher order. This follows from
+the fixed-symbol Weyl expansion or from Duhamel, with
+fixed smooth cutoffs in the source interval. In particular
+the order \(j=1\) gauge is a bounded-symbol unitary, not
+an action-changing canonical transformation.
+Continuing through any prescribed finite order and
+including these unitary factors in \(T_c\) yields
+\[
+ e_c(I;h)=e_c(I)+\sum_{j=1}^{J_0}h^j e_{cj}(I).
+\]
+It has uniformly bounded fixed derivatives and derivative
+in \(I\) bounded away from zero. By choosing \(J_0\) large
+enough the comparison of the conjugated operator with
+\(e_c(hD_\theta;h)\) has error \(O(h^B)\) for any prescribed
+\(B\), including the fixed Sobolev norms used in
+\eqref{eq:native-third-harmonic-momentum-sampling}.
+The microlocal Gram normalization has the same arbitrary
+order.
+
+Apply \(T_c\) to the normalized modes \(e(k\theta)\),
+\(I_k=hk\), in a compact inner action interval and sample
+in momentum. A source Floquet normalization, if used
+instead, merely replaces \(I_k\) by \(h(k+\zeta_c)\).
+We keep the periodic source and incorporate transport in
+\(e_{cj}\). The resulting actual vectors \(v_{c,k}\) have
+\begin{equation}
+ \|(A_N-e_c(I_k;h))v_{c,k}\|=O(h^B),\qquad
+ \langle v_{c,k},v_{d,l}\rangle
+       =\delta_{cd}\delta_{kl}+O(h^B)
+ \label{eq:native-third-harmonic-mode-residual}
+\end{equation}
+uniformly for all labels on the selected compact annuli,
+after transforming back to the actual fibre.
+The action modes within one component are orthonormal
+before insertion; for disjoint regular component annuli
+their compact microlocal images are disjoint, so their
+cross Gram is arbitrary-power small. The estimates above
+and exact sampling on the common proper cotangent
+frequency interval preserve these assertions.
+There are \(O(h^{-1})\) labels, so their combined Gram
+also differs from identity in operator norm by arbitrary
+prescribed power if the local order is chosen sufficiently
+high.
+
+The number \(Q_N\) of constructed modes is \(h^{-1}\)
+times the sum of the phase areas of the compact annuli,
+up to \(O(1)\), because \(\theta\) has period one.
+The small deleted energy bands can be chosen so that
+\(1-Q_N/N\) has arbitrarily small limiting upper bound:
+a nonconstant analytic function has level sets of
+two-dimensional measure zero. The number \(R\) of regular
+annuli is bounded independently of these band widths:
+there are finitely many critical and extra cut values and
+finitely many regular components on each complementary
+interval. No estimate is required up to a critical level.
+
+\paragraph{Exact multiplicity comparison by bounded clusters.}
+Fix an integer \(K\geq5\) and use \(B\) arbitrarily large
+compared with \(K\) in
+\eqref{eq:native-third-harmonic-mode-residual}.
+Take the union of intervals of radius \(h^K\) about the
+quasimode energies \(e_c(I_k;h)\).
+Each connected component of this union contains at
+most \(R\) quasimodes. Otherwise \(R+1\) consecutive
+centres in its interval chain would contain two of the
+same annulus, at distance at most \(2Rh^K\). This
+contradicts the within-annulus spacing at least \(c h\).
+Every cluster thus has diameter \(O(h^K)\) and contains
+at most one action label from each annulus.
+
+Let \(P_{\mathcal C}\) be the exact spectral projection
+of \(A_N\) onto a cluster interval. For each quasimode
+in that cluster the spectral theorem and its residual
+give
+\(\|(1-P_{\mathcal C})v_{c,k}\|=O(h^{B-K})\).
+For the concatenation of such columns the norm error is
+\(O(N^{1/2}h^{B-K})\), by Cauchy--Schwarz. The projected
+Gram is therefore arbitrarily close to the identity.
+Its exact cluster dimension is at least its number of
+approximate modes. Write \(s\) for the total surplus
+dimensions over constructed modes, summed over the
+clusters. Then \(s\leq N-Q_N\).
+Discard every cluster with positive surplus, together
+with the uncovered exact spectrum. If a surplus cluster
+has \(m\leq R\) modes and surplus \(s_{\mathcal C}\geq1\),
+its full dimension is at most
+\((R+1)s_{\mathcal C}\). Consequently the total omitted
+rank is at most \((R+2)(N-Q_N)\).
+This deletion, rather than an invariant-subspace
+assumption on selected quasimodes in a larger exact
+eigenspace, is essential.
+
+On each remaining equal-dimension cluster take the polar
+map of its projected modes onto the whole exact cluster.
+It gives an orthonormal labelled basis of that exact
+subspace, differing in the concatenation norm from the
+original quasimodes by an arbitrarily small power of
+\(h\), by taking \(B\) large. Since \([D_i,A_N]=0\), all
+\(D_i\) preserve these exact spectral clusters. In the
+labelled bases each is an arbitrary contraction block
+of size at most \(R\); no diagonal action-basis assertion
+is made. Compress to the retained spectral projection,
+inserting it at all six factors of the trace.
+The discarded normalized trace cost is bounded by a
+fixed multiple of its omitted rank divided by \(N\),
+by telescoping products of contractions and the trace
+norm bound for a rank-\(r\) error.
+For each desired precision, choose the deleted energy
+bands before taking \(h\to0\) so that this cost is
+arbitrarily small.
+
+\paragraph{Removal of nonregular joint-energy entries.}
+Let \(F(E,E')\) be a fixed nonzero real polynomial
+including the algebraic pair-exception polynomials of
+the joint-energy branch separation theorem. Outside
+its zero locus joint fibres are transverse, their
+Poisson brackets do not vanish, and the selected branch
+charts exist. For this step, enlarge the finite
+energy-cut set to include the constant values of all
+vertical or horizontal components, and the coordinates
+of singular points and projection-critical points of
+all other reduced curve components in the fixed bounded
+energy range. This is a finite set: after removal of
+vertical and horizontal factors, on every irreducible
+component the two coordinate projections are
+nonconstant, with only finitely many critical or
+singular points. Isolated real points are included as
+well. Remove narrow fixed strips about these values
+at the regular-action construction stage above. Their
+rank cost is arbitrarily small by the same area
+count. Over the remaining compact energy rectangles
+the zero curve consists of finitely many smooth graph
+pieces with both directional slopes uniformly bounded.
+The slope bounds and number of pieces depend only on
+the fixed strips, not on the bin width below.
+
+Partition each remaining energy interval into bins of
+width comparable with a small fixed \(\delta>0\).
+Bins touching endpoints may be chosen with comparable
+width by an equal subdivision of each compact interval.
+Delete entire pair rectangles whose rectangles meet an
+\(O(\delta)\) neighborhood of the exceptional curve.
+For each fixed strip selection, the number of deleted
+blocks incident to any one row bin or column bin is
+bounded independently of \(\delta\): over an interval
+of length \(O(\delta)\) each of the finitely many
+graphs traverses a bounded number of bins, in both
+directions by the two slope bounds.
+Use one representative energy for each exact cluster.
+If a cluster straddles a fixed bin boundary, discard
+it wholly; at most \(O(R)\) modes per fixed boundary
+are so lost by the within-component spacing and
+the \(O(h^K)\) cluster diameter. This is an \(o(N)\)
+rank cost for fixed \(\delta\). All bin projections
+are now sums of whole clusters.
+
+Denote the removed block operator by \(M_{\rm bad}\)
+and the remaining compressed matrix by \(M_{\rm good}\).
+Each removed block is a compression of the original
+unitary and has norm at most one. By applying the
+row and column Schur estimate to the array of block
+norms, \(\|M_{\rm bad}\|\leq C\), uniformly in \(N\)
+and \(\delta\) for the fixed strips; hence also
+\(\|M_{\rm good}\|\leq1+C\).
+One must remove whole blocks: an arbitrary entrywise
+restriction with small squared matrix mass would not
+justify this operator-norm bound.
+
+For its normalized squared Hilbert--Schmidt cost
+we use the elementary joint Weyl limit. In any exact
+eigenbasis of \(A_N\), for every continuous
+\(f(E,E')\) on the bounded energy square,
+\[
+ \frac1N\sum_{i,j}|(M_N)_{ij}|^2 f(E_i,E_j)
+       \longrightarrow \int_{\mathbb T^2} f(a,b)\,d\mu,
+       \qquad b=a\circ L^{-1}.
+\]
+For products of polynomials this follows by writing the
+left side as a normalized trace of polynomial factors
+\(A_N\) and \(M_NA_NM_N^*\), using exact bare Egorov
+and the fixed-symbol Weyl product limit. Uniform
+polynomial approximation and the total mass one then
+give the continuous statement. Cluster representative
+energies differ from all exact eigenvalues in the
+cluster by \(O(h^K)\), which is immaterial for fixed
+continuous tests. Moreover the squared
+Hilbert--Schmidt norm of each cluster-bin compression
+is invariant under changing its internal orthonormal
+basis, so this Weyl limit applies to the polar bases
+and to subfamilies of the bins by a nonnegative
+continuous majorant.
+Because the joint map has nonzero Jacobian on a
+nonempty open patch, \(F(a,b)\) is a nonzero real
+analytic function. Its zero set has area zero.
+Thus, for fixed strips, the limsup of
+\(\|M_{\rm bad}\|_{\rm HS}^2/N\), with the
+unnormalized Hilbert--Schmidt norm, tends to zero
+as \(\delta\to0\).
+Telescoping the normalized trace at the three
+cat factors costs at most
+\(C'\|M_{\rm bad}\|_{\rm HS}/\sqrt N\), by
+Cauchy--Schwarz for the Hilbert--Schmidt trace
+pairing and the uniform operator bounds on the
+other factors. The constants are held fixed while
+\(\delta\) decreases.
+The retained rectangles have a fixed positive
+margin from the bad-pair curve for fixed \(\delta\).
+
+\paragraph{The native WKB matrix on retained rectangles.}
+We establish the needed entry asymptotics in the
+component mode bases, before the arbitrarily small
+polar replacement of the preceding cluster argument.
+A fixed finite smooth partition of each momentum
+circle localizes the chart-inserted modes to intervals
+lifted into the plane. Their compact Weyl cutoffs also
+localize the cotangent variable \(-q\) strictly inside
+the chart. Each normalized sampled local mode equals
+the actual plane-to-comb reduction of that lift,
+up to the arbitrary-order weighted remainders.
+The bare metaplectic matrix intertwines the continuous
+plane metaplectic operator under this reduction.
+These are the native fixed-chart comb identities and
+weighted Schwartz remainder estimates established
+for the actual finite space in TRACE-1270 and its
+preceding local Moser chart construction.
+They apply here with fixed compact charts and fixed
+time, not a growing-time propagation estimate.
+In particular remainders are controlled in weighted
+semiclassical Sobolev norms before reduction;
+\eqref{eq:native-third-harmonic-momentum-sampling}
+makes explicit the corresponding norm control in
+the momentum-circle step. Local deck lifts of the
+cat carry only the exact unit fibre character and
+scalar phase-origin factors on connected patches.
+Such factors may depend on \(h\), but are constant
+in the two branch variables and have modulus one,
+so they do not affect amplitude seminorm bounds.
+
+Compose the local graph quantizations of the action
+charts with this actual bare cat graph.
+A compactly supported local phase representation of
+the angle-to-angle kernel has the form, up to fixed
+normalization factors,
+\[
+ h^{-(1+r)/2}\int e^{i\phi(\theta',\theta,\eta)/h}
+          a_0(\theta',\theta,\eta;h)\,d\eta ,
+\]
+where \(r\) is the number of auxiliary phase variables.
+The graph phase is nondegenerate in the usual
+Lagrangian parametrization sense. Pair this kernel
+with two normalized angle Fourier modes; their
+phases add \(-2\pi I'\theta'+2\pi I\theta\)
+to its phase, in the above convention. The critical
+equations in the \(r+2\) integrated variables select
+exactly graph points with the prescribed two actions.
+At a retained joint-energy branch the graph
+projection onto the two actions is invertible,
+because the Poisson bracket of the two corresponding
+Hamiltonians is nonzero and the action-to-energy
+derivatives are nonzero. The Hessian of the full
+stationary phase is nonsingular: its kernel would
+give a tangent vector to the critical graph with
+both actions fixed, which the invertible projection
+excludes. This argument also covers angle projection
+caustics by keeping the auxiliary phase variables.
+
+For each fixed compact retained rectangle use
+finitely many such charts of the regular branch
+graph (or subdivide the rectangle with a finite
+smooth partition). Stationary phase in \(r+2\)
+variables then gives the normalized matrix entry
+\begin{equation}
+  (M_N)_{c,k;d,l}
+    = h^{1/2}\sum_\gamma
+        a_\gamma(I_k,I_l;h)
+        e^{iS_\gamma(I_k,I_l)/h}+O(h^M),
+ \label{eq:native-third-harmonic-wkb-entry}
+\end{equation}
+to any fixed order \(M\), with uniformly bounded
+fixed amplitude derivatives on the compact rectangles.
+Indeed \(h^{(r+2)/2}h^{-(1+r)/2}=h^{1/2}\).
+Choose the expansion and all quasimode/order
+normalizations sufficiently high for the indicated
+error, including the polar basis replacement
+whose concatenated norm is arbitrary-power small.
+The phases \(S_\gamma\) are real analytic locally:
+the principal action-angle charts, the cat graph
+and the integrated principal actions are analytic
+on these regular branches. Smooth symbol gauges
+and scalar deck factors are in the amplitudes, not
+a modification of the leading branch phase.
+
+In energy variables each generating action has
+mixed derivative equal to the same fixed nonzero
+convention scalar times \(1/J(E,E')\) on its
+ordered branch, where \(J=\{a,b\}_{\log}\).
+To verify the cancellation of apparent component
+frequencies, differentiate the generating action
+with respect to one action, giving the corresponding
+angle with its canonical sign and \(2\pi\) factor;
+differentiation with respect to the second energy
+at fixed first energy gives the inverse transverse
+Jacobian. Converting the first action derivative to
+its energy derivative multiplies by the inverse
+of the first action frequency, cancelling that
+frequency in the transverse Jacobian. Equivalently,
+the angle derivative along the first energy flow
+is its action frequency, while the derivative of
+the other energy along that same flow is the
+Poisson bracket. Thus the common energy mixed
+derivative formula is independent of component
+orientation. Only one-variable primitive terms
+can change with phase origins, and these do not
+change mixed derivatives. This is the convention
+used in the preceding classical contact certificate.
+
+\paragraph{Finite-channel expansion of the exact trace.}
+For each of the three cluster blocks of \(D_i\),
+choose its input and output annulus labels
+(\(\leq R^2\) possibilities). At each vertex of
+the cyclic trace use the action label of one
+of these components as the representative lattice
+coordinate. The other component has at most one
+partner in that cluster, because a cluster contains
+at most one mode of a given annulus.
+Once the component pair is specified, its matrix
+entry of \(D_i\) is thus a bounded one-variable
+mask on the representative lattice, zero when
+the partner does not exist. Cluster removals and
+energy-bin indicators are also such one-variable
+masks. Both the number of component triples and
+the number of fixed retained rectangles and
+branch charts are finite, independent of \(N\).
+No independence, smoothness or distribution
+assumption on the masks is used.
+
+The two chosen component labels in a cluster
+have approximate energies differing by \(O(h^K)\).
+If the representative lattice value is \(I\)
+in component \(c\), replace its partner action in
+component \(d\) by
+\(e_d(\,\cdot\,;h)^{-1}(e_c(I;h))\).
+The original discrepancy is \(O(h^K)\) by the
+nonzero derivative of the energy normal form.
+For fixed regular rectangles and uniformly
+smooth amplitudes in
+\eqref{eq:native-third-harmonic-wkb-entry},
+this introduces at most \(O(h^{K-1})\) error
+in each entry (including phase divided by \(h\)).
+The smoothly substituted action differs from
+the principal map \(e_d^{-1}(e_c(I))\) by \(h\)
+times a smooth function with uniformly bounded
+fixed derivatives, by the implicit function
+theorem and the fixed finite normal-form expansion.
+Inserting it into a generating action changes its
+phase by \(h\) times such a function; the
+corresponding exponential is absorbed into the
+uniformly smooth amplitude. Thus the remaining
+leading cyclic phase is precisely the actual
+classical cyclic branch phase, expressed in the
+three independent principal representative
+action coordinates. All such coordinate changes
+are analytic and independent in their respective
+one-variable arguments. The contact condition
+and absence of integral contact-zero surfaces
+are invariant under these changes and therefore
+follow from the preceding classical theorems
+for every branch triple.
+
+Expand the three cat factors by
+\eqref{eq:native-third-harmonic-wkb-entry}.
+The uniform entry remainders and partner-action
+errors give \(o(1)\) in the normalized trace:
+even the crude \(O(N^3)\) channel-summand count,
+\(N^{-1}\) normalization, and bounded remaining
+entries bound the cost by
+\(C N^2(O(h^M)+O(h^{K-1}))\), which tends to
+zero for \(M>2\) and \(K\geq5\).
+Each retained principal term is a normalized
+three-lattice sum with the three one-variable
+masks, one smooth compact branch amplitude
+with uniformly bounded derivatives, and the
+cyclic principal phase \(\Phi\).
+The three entry prefactors \(h^{1/2}\) and trace
+normalization \(h\) yield \(h^{5/2}\) multiplying
+the lattice sum, i.e. \(h^{-1/2}\) times
+the normalized oscillatory sum in
+\eqref{eq:native-third-harmonic-discrete-input}.
+Consequently that retained term is \(o(1)\),
+uniformly for the three arbitrary commuting
+contractions. The finite sum of the terms is
+also \(o(1)\).
+
+Finally choose the finitely many energy strips
+so that the rank deletion errors are arbitrarily
+small, choose \(\delta\) for those strips so that
+the bad-block Hilbert--Schmidt cost is arbitrarily
+small, and then take \(N\to\infty\) for those fixed
+choices. The above uniform estimates hold in this
+order and require no uniform bounds at critical
+energies. Since both deletion costs may be made
+arbitrarily small, this proves
+\eqref{eq:native-uniform-third-phase-harmonic}.
+The conclusion controls the full third harmonic
+at fixed length, including arbitrary exact
+spectral multiplicity blocks and every regular
+branch triple; it makes no claim about all
+higher harmonics, growing times, or the literal
+canonical \(V_N\) limit.
+
+
+\paragraph{Extension to Planck-scale energy motion.}
+\label{sec:native-third-harmonic-planck-energy-extension}
+In fact the exact commutation requirement in
+\eqref{eq:native-uniform-third-phase-harmonic} can be
+replaced by a genuinely larger class. Write
+\(\|X\|_{2,N}=(N^{-1}\operatorname{Tr}X^*X)^{1/2}\).
+For every fixed \(B\geq0\),
+\begin{equation}
+ \sup_{\substack{\|D_i\|\leq1\\
+                  \|[A_N,D_i]\|_{2,N}\leq Bh\\ i=1,2,3}}
+ \left|\operatorname{tr}_N(D_1M_ND_2M_ND_3M_N)\right|
+ \longrightarrow0 .
+ \label{eq:native-third-harmonic-planck-commutator}
+\end{equation}
+Let \(Q_{Ch}\) be the Hilbert--Schmidt orthogonal
+projection onto the spectral band \(|E-E'|\leq Ch\)
+of \(L_{A_N}-R_{A_N}\), where \(L\) and \(R\)
+denote left and right multiplication.
+For any fixed \(B,C\geq0\) the corresponding
+near-energy-stationary return satisfies
+\begin{equation}
+ \sup_{\substack{\|D_j\|\leq1\\
+                  \|[A_N,D_j]\|_{2,N}\leq Bh\\ j=1,2}}
+ \|Q_{Ch}(M_ND_1M_ND_2M_N)\|_{2,N}\longrightarrow0 .
+ \label{eq:native-third-harmonic-planck-return}
+\end{equation}
+Here the energy differences refer to the spectrum of
+the kick generator \(A_N\), not the eigenphases of
+the full Floquet map. In particular these are
+short-return and not Heisenberg-time assertions.
+
+First fix \(C>0\) and consider three contractions
+that are exactly supported in the spectral band
+\(|E-E'|\leq Ch\) in an exact \(A_N\) eigenbasis.
+Repeat the previous proof through the regular
+action construction, cluster polar and bad-pair
+block deletion. Its retained projection \(P\)
+commutes with \(A_N\). Thus \(PD_iP\) is still
+spectrally banded. Inserting \(P\) at all factors
+costs \(O(\operatorname{rank}(1-P)/N)\) in
+normalized trace even for these arbitrary
+contractions: the telescoping rank bound did
+not require \(D_i\) to commute with \(A_N\).
+The bad-pair deletion of the cat factors is
+likewise unchanged, using only the contractive
+\(D_i\), the fixed-strip block norm bound and
+the small normalized Hilbert--Schmidt cost.
+
+In the full retained cluster bases, the polar
+map mixes only vectors in the same exact spectral
+cluster. Every cluster has diameter \(O(h^K)\)
+with \(K\geq5\), at most \(R\) labels and at
+most one quasimode from a given annulus.
+A nonzero entry of a banded \(PD_iP\) between
+two polar labels therefore requires that some
+pair of exact eigenvalues in their respective
+clusters have difference at most \(Ch\).
+Consequently their corrected quasimode energies
+differ by at most \(Ch+O(h^K)\).
+Since corrected energies differ from principal
+energies by uniformly \(O(h)\) on fixed regular
+strips, their principal energies differ by
+\(O(h)\).
+
+Fix a choice of the representative component
+at a vertex, with action \(I=h(k+\zeta_c)\),
+and a partner component \(d\). The partner
+action, if present, lies within \(O(h)\) of
+the analytic principal inverse map
+\[
+                       J_d(I)=e_d^{-1}(e_c(I)).
+\]
+The inverse is taken on the slightly enlarged
+regular action interval; any contributing
+partner lies in this extension for all large
+\(N\). Since partner action labels have exactly
+spacing \(h\), there are only a bounded number
+of possible labels in component \(d\), with a
+bound depending on \(C\) and the fixed energy
+strips but not on \(N\).
+More explicitly, enumerate finitely many integer
+offsets \(m\) from
+\(\lfloor J_d(I)/h-\zeta_d\rfloor\). For each
+fixed offset, the putative partner is uniquely
+determined by the representative:
+\[
+ J=h\big(\lfloor J_d(I)/h-\zeta_d\rfloor
+                   +m+\zeta_d\big).
+\]
+If it does not exist, or the entry is zero,
+or the labels do not survive the deletions,
+set the corresponding one-coordinate mask
+to zero. Otherwise this mask is the entry of
+the contraction and has modulus at most one.
+Define \(t_i(I)=(J-J_d(I))/h\) on valid labels,
+and set it to zero wherever the mask is zero.
+These offset functions are uniformly bounded
+by some fixed \(T\); no smoothness or distribution
+assumption on them is made.
+Energy-bin indicators for either endpoint of
+a cat factor are also one-coordinate masks,
+since both endpoints of each chosen \(D_i\)
+entry are determined by its representative
+label and the chosen offset. This supplies a
+finite-channel expansion for the whole trace,
+including banded entries connecting different
+clusters. The number of component and offset
+choices is finite independent of \(N\) for the
+fixed strips and band width constant \(C\).
+
+Now keep one such channel and one regular
+branch triple in the WKB expansions
+\eqref{eq:native-third-harmonic-wkb-entry}.
+The two action variables at a vertex are
+the representative \(I\) and the partner
+\(J_d(I)+h t_i(I)\). All principal substituted
+variables lie within \(O(h)\) of the actual
+ones and remain in the fixed open regular
+extensions of the chosen rectangles, after
+the positive bad-pair margin has been fixed.
+Expand each two-action generating phase as
+\[
+ \frac{S(s+ht_i,s'+ht_j)}{h}
+ =\frac{S(s,s')}{h}
+       +t_i\,\partial_1 S(s,s')
+       +t_j\,\partial_2 S(s,s')+O(h),
+\]
+where a displacement is zero if that leg
+is the representative. The amplitude changes
+by \(O(h)\) as well, by its uniform derivative
+bounds. These are relative errors to the
+\(h^{1/2}\) entry prefactor. Since on the
+fixed retained rectangles all three WKB
+entries are \(O(h^{1/2})\), there are at
+most \(O(N^3)\) representative triples and
+the trace normalization is \(h\), their
+total absolute contribution to the
+normalized trace is
+\(O(h\cdot h^{3/2}\cdot N^3\cdot h)
+=O(h^{1/2})\).
+The arbitrary-power stationary-phase and polar
+remainders are negligible as before.
+
+The surviving leading phase is the principal
+analytic cyclic phase
+\(\Phi(I_1,I_2,I_3)\) of the previous trace
+argument, and the bounded extra phase is
+\(\sum_i t_i(I_i)B_i(I_1,I_2,I_3)\), for fixed
+smooth \(B_i\) given by the generating-phase
+derivatives. The cyclic principal phase
+still satisfies the all-branch contact and
+no-integral-surface conditions because its
+coordinate substitutions are exactly the
+independent analytic inverse action maps.
+For the bounded extra phase use the signed
+expansion
+\begin{equation}
+ e^{i\sum_i t_i B_i}
+ =\sum_{m_1,m_2,m_3\geq0}
+           \prod_i\frac{(it_i)^{m_i}B_i^{m_i}}{m_i!}.
+ \label{eq:native-third-harmonic-band-taylor}
+\end{equation}
+For a fixed multi-index absorb
+\(t_i^{m_i}/T_0^{m_i}\), \(T_0=\max(1,T)\),
+into the respective one-variable mask.
+The smooth amplitude is multiplied by the
+product of the fixed \(B_i^{m_i}\) and
+the coefficient \(T_0^{\sum_i m_i}/\prod_i m_i!\).
+Each such fixed modified normalized lattice sum
+is \(o(h^{1/2})\) by
+\eqref{eq:native-third-harmonic-discrete-input},
+uniform in the masks.
+
+A fixed Taylor truncation would not suffice:
+the crude absolute trace bound over the
+regular rectangles is only \(O(h^{-1/2})\).
+Instead use absolute summability at the
+\emph{borderline oscillatory} scale.
+The ball estimate in the preceding discrete
+excision proof, on a finite cover of the
+fixed compact regular patch, bounds each
+normalized lattice sum by \(O(h^{1/2})\)
+even without the contact condition: the
+single-projection submersion and two-projection
+immersion counts require only nonzero mixed
+derivatives. Its constant is linear in a
+fixed finite \(C^s\) amplitude seminorm,
+as is explicit in the block Fourier
+summation-by-parts and ball Cauchy estimate.
+For this fixed \(s\), Leibniz' rule gives
+\[
+ \left\|a_h\prod_i B_i^{m_i}\right\|_{C^s}
+ \leq C_s(1+\textstyle\sum_i m_i)^s
+                         B_*^{\sum_i m_i}
+\]
+for a fixed \(B_*\geq1\) chosen from their
+finitely many seminorms and independent of
+the multi-index and \(h\).
+Accordingly after the normalized trace
+factor \(h^{-1/2}\) the terms of
+\eqref{eq:native-third-harmonic-band-taylor}
+are dominated by the summable series with
+terms
+\[
+ C_s(1+\textstyle\sum_i m_i)^s
+        \frac{(B_*T_0)^{\sum_i m_i}}{\prod_i m_i!}.
+\]
+Each fixed term tends uniformly to zero,
+so dominated convergence gives the full
+signed sum tending to zero. The Taylor
+series at each finite \(N\) is the exact
+pointwise exponential and may be interchanged
+with the finite lattice sum.
+This controls arbitrary microscopic offset
+functions and does not assume that they are
+smooth. Summing the fixed finite channels,
+offsets and branch patches and taking the
+ordered deletion precision limits proves
+uniform third-harmonic cancellation for
+all exactly energy-banded contractions of
+width \(Ch\).
+
+\paragraph{Contractive triangular energy averaging.}
+Remove the exact-band assumption by the
+positive-definite triangular function
+\(f(x)=(1-|x|)_+\). It is the characteristic
+function of the probability measure
+\[
+               d\nu(t)=\frac{1-\cos t}{\pi t^2}\,dt
+\]
+(with the value at zero defined by continuity,
+or equivalently the Fourier transform of a
+squared sinc). For \(C>0\) define
+\[
+ D^{(C)}=\int e^{it A_N/(Ch)}D e^{-it A_N/(Ch)}
+                                  \,d\nu(t).
+\]
+The integral is a contraction whenever
+\(D\) is one, as a probability average of
+unitary conjugations.
+In the exact energy eigenbasis its entries
+are \(f((E-E')/(Ch))D_{EE'}\), so it has
+exact spectral width \(Ch\).
+Since \(|1-f(x)|\leq|x|\), entrywise
+Parseval for the commutator gives
+\[
+ \|D-D^{(C)}\|_{2,N}
+ \leq(Ch)^{-1}\|[A_N,D]\|_{2,N}\leq B/C .
+\]
+Telescoping the normalized trace of the
+three contractions and using the
+Hilbert--Schmidt pairing bounds the
+replacement cost by \(3B/C\).
+For each fixed \(C\) the exact-band
+result just proved gives a uniform
+\(o(1)\) limit for the filtered products.
+Then let \(C\to\infty\), proving
+\eqref{eq:native-third-harmonic-planck-commutator}.
+The positivity of this filtering is
+essential: a sharp arbitrary energy
+mask is not an operator-norm contraction
+on the whole spectrum.
+
+\paragraph{Microscopic energy-band return.}
+Put \(X=M_ND_1M_ND_2M_N\), a contraction,
+and choose the same regular retained
+cluster projection \(P\) as before,
+with omitted rank fraction as small
+as desired. Since \(Q_{Ch}\) is an
+orthogonal projection for the normalized
+Hilbert--Schmidt inner product,
+\[
+ \|Q_{Ch}(X)-Q_{Ch}(PXP)\|_{2,N}
+ \leq \|X-PXP\|_{2,N}
+ \leq 2\sqrt{\operatorname{rank}(1-P)/N}.
+\]
+The last inequality follows by decomposing
+\(X-PXP=(1-P)X+P X(1-P)\).
+This estimate does not need an operator
+bound on \(Q_{Ch}\) on the full spectrum.
+
+For fixed strips and \(C\), however,
+\(Q_{Ch}\) is operator-norm bounded on
+the retained \(P\)-block, uniformly in
+\(N\). Decompose into the exact spectral
+cluster blocks. Each cluster has
+dimension at most \(R\), and only a
+bounded number of other clusters have
+energy distance at most \(Ch\): any
+such cluster has a centre within
+\(Ch+O(h^K)\), and each of the \(R\)
+component energy lattices has spacing
+at least \(c h\).
+The same count holds in either
+direction. On any such block, the
+sharp band projection is just an entry
+restriction in the exact eigenbases
+of the two cluster subspaces, so the
+restricted operator norm is at most
+its unrestricted Hilbert--Schmidt norm,
+which is at most \(\sqrt R\) times
+its original operator norm. The block
+Schur estimate therefore gives a finite
+bound \(C_{\rm reg}\geq1\), depending
+only on fixed strips and \(C\), not
+on \(N\). This is a bound on exact
+spectral cluster blocks, not an
+assumption of sharp band support in
+the polar-labelled basis.
+
+Set \(Y=Q_{Ch}(PXP)\).
+Then \(Y=PYP\), \(\|Y\|\leq C_{\rm reg}\).
+Choose \(D_3=Y^*/C_{\rm reg}\), a
+contraction exactly supported in the
+energy band. Its commutator satisfies
+\(\|[A_N,D_3]\|_{2,N}\leq Ch\), by
+the spectral-band restriction.
+Apply
+\eqref{eq:native-third-harmonic-planck-commutator}
+with bound \(\max(B,C)\) to this \(D_3\)
+and the given two contractions.
+The trace identity is exact:
+\[
+ \operatorname{tr}_N(D_3 X)
+ =C_{\rm reg}^{-1}\operatorname{tr}_N(Y^*PXP)
+ =C_{\rm reg}^{-1}\|Y\|_{2,N}^2 .
+\]
+The second equality is orthogonality
+of the Hilbert--Schmidt projection.
+Uniform cancellation hence implies
+\(\|Y\|_{2,N}\to0\) for the fixed
+regular retained set.
+Finally the omitted rank fraction can
+be made arbitrarily small (take the
+strips before the \(N\)-limit), so the
+previous rank-tail estimate proves
+\eqref{eq:native-third-harmonic-planck-return}.
+This strengthens the fixed-length theorem
+to microscopic energy-band returns and
+arbitrary Planck-order commutators, but
+does not address nonstationary total-charge
+clusters of growing tensor histories or
+identify the energy gaps of \(A_N\)
+with the Floquet spectral gaps.
+
+
+\paragraph{One- and two-step banded trace estimates.}
+\label{sec:native-short-phase-band-family}
+The same microscopic energy-band theorem holds also for
+one and two cat factors. More precisely, for
+\(k=1,2,3\) and each fixed \(B\geq0\),
+\begin{equation}
+ \sup_{\substack{\|D_i\|\leq1\\
+             \|[A_N,D_i]\|_{2,N}\leq Bh,\ 1\leq i\leq k}}
+       \left|\operatorname{tr}_N
+             (D_1M_N\cdots D_kM_N)\right|\longrightarrow0 .
+ \label{eq:native-short-phase-band-family}
+\end{equation}
+For \(k=3\) this is
+\eqref{eq:native-third-harmonic-planck-commutator}.
+For \(k=1,2\) first fix \(C\) and take exact spectral-band
+contractions of width \(Ch\). Apply the same regular
+action clusters, polar comparison and bad-pair deletion
+using their rank and normalized Hilbert--Schmidt
+bounds; none requires exact commutation of the
+insertions. For each bounded-band matrix entry
+the finite partner enumeration of the preceding
+argument applies in the retained polar bases.
+
+For \(k=1\) there are only \(O(N)\) contributing
+band pairs, each cat entry on its retained regular
+rectangle being \(O(h^{1/2})\) by the native WKB
+formula. Their normalized trace is \(O(h^{1/2})\)
+for the fixed deleted strips and rectangles.
+Then let the deletion costs decrease to zero.
+
+For \(k=2\) include in the bad-pair polynomial
+the previously certified swapped-energy bracket
+exception, in both energy orders.
+On every retained cyclic branch pair,
+\(\Phi(x,y)=S_{12}(x,y)+S_{21}(y,x)\).
+Its energy mixed derivative is the same common
+nonzero convention scalar times
+\(1/J(E,E')+1/J(E',E)\) on the two ordered branches.
+It is nonzero by the swapped bracket theorem,
+which excludes opposite values of these two
+nonzero brackets. Independent principal action
+coordinate changes preserve the nonzero mixed
+derivative. We give the discrete estimate here
+so that no continuous-to-discrete oscillatory
+bound is tacitly assumed.
+
+Subdivide into finitely many fixed small compact
+rectangles with smooth cutoffs, on slightly larger
+rectangles where \(\Phi_{xy}\) has constant sign
+and \(|\Phi_{xy}|\geq c>0\).
+Choose the \(x\)-width so small that it times
+\(\sup|\Phi_{xy}|\) is less than \(\pi/2\).
+On the shifted action lattices of spacing \(h\),
+put \(K_{ij}=h a_h(x_i,y_j)e^{i\Phi(x_i,y_j)/h}\)
+for a compact smooth amplitude with uniform fixed
+derivative bounds.
+If \(d=x_i-x_l\ne0\), write
+\[
+  \Delta(y)=\Phi(x_i,y)-\Phi(x_l,y),
+   \qquad z_j=e^{i\Delta(y_j)/h},
+   \qquad r_j=z_{j+1}/z_j-1 .
+\]
+The sign and derivative bounds give
+\(c|d|\leq|\Delta'|\leq C|d|\), of fixed sign,
+and \(|\Delta''|\leq C'|d|\) on the fixed
+\(y\)-extension. Hence the exact averaged step
+phase \((\Delta(y_j+h)-\Delta(y_j))/h\) has
+absolute value between \(c|d|\) and
+\(C|d|<\pi/2\). Thus
+\(|r_j|\geq c'|d|\) with no frequency alias,
+and \(|r_{j+1}-r_j|\leq C''h|d|\).
+Set \(w_j=a_h(x_i,y_j)\overline{a_h(x_l,y_j)}\).
+These weights have uniform bound and first
+differences \(O(h)\). Compact support removes the
+endpoints, so discrete summation by parts gives
+\[
+ \left|\sum_j w_j z_j\right|
+ \leq \sum_j\left|
+             \frac{w_{j-1}}{r_{j-1}}-\frac{w_j}{r_j}
+            \right|\leq \frac{C_1}{|d|}.
+\]
+Here the denominators are used only inside the
+fixed support neighborhood and its one-step
+extension, and the bound follows by summing
+\(O(h/|d|)\) differences.
+For \(i=l\) the direct bound is \(O(h^{-1})\).
+Multiplying by the two factors \(h\) in the
+kernel therefore yields
+\[
+        |(KK^*)_{il}|\leq\frac{C_2h}{1+|i-l|}.
+\]
+The row and column sums are \(O(h\log(2/h))\);
+the Schur estimate gives
+\(\|K\|\leq C_3\sqrt{h\log(2/h)}\).
+Consequently the normalized double lattice
+sum \(h^2\sum_{i,j}a_h e^{i\Phi/h}f_i g_j\)
+is \(o(1)\) by the normalized
+\(\ell^2_h\) Cauchy estimate, uniformly for
+bounded one-variable masks.
+
+For the energy-banded insertions, the chosen
+partner action labels again have displacements
+\(h t_i\), with bounded one-coordinate functions
+\(t_i\) under finite offset enumeration.
+First-order generating-phase expansion leaves
+the extra phase \(t_1 B_1+t_2 B_2\) as before,
+and relative \(O(h)\) errors here cost
+\(O(h)\) in the normalized trace: there are
+\(O(N^2)\) pairs and the two entry prefactors
+and trace normalization multiply to \(h^2\).
+Expand the bounded extra exponential in
+its multi-index factorial Taylor series.
+For each fixed term the extra powers of
+\(t_i\) are bounded masks and the extra
+powers of \(B_i\) are a smooth amplitude;
+the preceding double-sum estimate applies.
+The direct normalized double-sum bound
+\(O(1)\) times the amplitude supremum
+gives a summable dominating factorial
+series (the fixed offset and derivative
+suprema are bounded). Dominated convergence
+thus yields uniform \(o(1)\) for the full
+shifted phase. The finitely many component,
+offset and regular branch choices cause no
+\(N\)-dependent cost. Taking the ordered
+strip and block deletion precision limits
+proves the two-step exact-band estimate.
+
+Finally the contractive triangular filter
+used above for \(k=3\) gives spectral-band
+approximants to the \(k=1,2\) contractions
+with Planck-order commutator bound.
+The normalized trace replacement error is
+at most \(kB/C\); send \(N\to\infty\) for
+fixed \(C\) and then \(C\to\infty\).
+This proves \eqref{eq:native-short-phase-band-family}.
+
+\paragraph{An all-clock four-date microscopic energy exclusion.}
+\label{sec:native-four-date-all-clock-band}
+The uniform short banded traces imply a constraint
+at arbitrary clock dates for the actual
+\(U_N=\exp(iN\tau A_N)M_N\).
+For every fixed \(C\geq0\),
+\begin{equation}
+ \sup_{\|V\|\leq1}\left(
+  \sum_{j=0}^3\|Q_{Ch}(U_N^j V)\|_{2,N}^2
+                 -\|V\|_{2,N}^2\right)\leq o(1).
+ \label{eq:native-four-date-all-clock-band}
+\end{equation}
+In particular, uniformly in all nonnegative integers
+\(m\), including \(m\asymp N\),
+\[
+                 \sum_{j=0}^3\|Q_{Ch}U_N^{m+j}\|_{2,N}^2
+                         \leq1+o(1).
+\]
+This excludes simultaneous large microscopic
+kick-energy return mass on four adjacent dates.
+
+For the proof, let \(\mathcal F_R\) be the
+triangular energy filter of width \(Rh\),
+with \(R>C\) fixed.
+It is an operator-norm contraction, and
+as a real Schur multiplier with multipliers
+in \([0,1]\), a positive selfadjoint
+Hilbert--Schmidt contraction.
+For arbitrary contraction \(V\) put
+\(Y_j=\mathcal F_R(U_N^j V)\), \(0\leq j\leq3\).
+The \(Y_j\) are contractions in exact spectral
+bands of width \(Rh\).
+Write \(D=\exp(iN\tau A_N)\) and
+\(Z=\sum_{j=0}^3 U_N^{-j}Y_j\).
+For \(i<j\) the conjugate cross inner product
+is
+\[
+ \operatorname{tr}_N(Y_j^*U_N^{j-i}Y_i)
+  =\operatorname{tr}_N
+       ((Y_iY_j^*D)M_N(DM_N)^{j-i-1}).
+\]
+The product \(Y_iY_j^*D\) is a contraction
+in an exact spectral band of width \(2Rh\),
+since product energy differences add and
+\(D\) commutes with \(A_N\).
+All other kick insertions \(D\) commute exactly.
+The exact-band trace estimates just proved
+for \(k=j-i\in\{1,2,3\}\) give \(o(1)\)
+uniformly in \(V\) for the fixed \(R\).
+Set \(s=\sum_{j=0}^3\|Y_j\|_{2,N}^2\).
+It follows that \(\|Z\|_{2,N}^2=s+o(1)\).
+Moreover the inner product
+\[
+ \langle V,Z\rangle_{2,N}
+   =\sum_{j=0}^3\langle U_N^jV,
+                           \mathcal F_R(U_N^jV)\rangle_{2,N}
+   \geq s
+\]
+is real and nonnegative because the
+triangular multiplier satisfies \(f^2\leq f\).
+Thus Cauchy--Schwarz gives
+\(s^2\leq\|V\|_{2,N}^2(s+o(1))\), and
+since \(\|V\|\leq1\) this implies
+\(s\leq\|V\|_{2,N}^2+o(1)\) uniformly.
+On the sharp energy band of width \(Ch\),
+the filter multiplier is at least \(1-C/R\).
+Therefore
+\[
+ \sum_{j=0}^3\|Q_{Ch}(U_N^jV)\|_{2,N}^2
+            \leq(1-C/R)^{-2}(\|V\|_{2,N}^2+o(1)).
+\]
+Take \(N\to\infty\) for fixed \(R\), and
+then \(R\to\infty\), proving
+\eqref{eq:native-four-date-all-clock-band}.
+Setting \(V=U_N^m\) costs no time-dependent
+constant, because the estimate was uniform
+over all contractions.
+This is an actual all-clock constraint on
+the microscopic kick-generator energy bands,
+not a claim about Floquet spectral gaps.
+It supplies neither a bound for the complete
+positive Abel mass in eigenangle coordinates
+nor the unmarked canonical \(V_N\) limit.
+
+
+For any clock interval of length \(L_N\to\infty\)
+the corresponding mean band occupancy is at most
+\(1/4+o(1)\), uniformly in the starting clock:
+partition into disjoint four-date blocks and at most
+three remainder dates, using the uniform bound
+above and the trivial occupancy bound one.
+In particular, for a fixed nonnegative compactly
+supported Lipschitz function \(w\) on \([0,\infty)\),
+\[
+ \limsup_{N\to\infty}\frac1N\sum_{m\geq0}
+        w(m/N)\|Q_{Ch}U_N^m\|_{2,N}^2
+            \leq \frac14\int_0^\infty w(t)\,dt .
+\]
+Indeed replacing the weights in each consecutive
+four-date block by their first value costs
+\(O(N^{-1})\) after normalization, by Lipschitz
+continuity and bounded occupancy; the uniform block
+estimate and the Riemann sum give the claim.
+The observed quantity is the kick-energy band
+occupancy even if the chosen \(w\) is a weight
+also used in the canonical Floquet statistic.
+
+\noindent\mbox{BGS-TRACE-1439}.
+\BgsSource{mathematics/fixed-map/native_uniform_third_harmonic_planck_energy_band.md}{Proof and scope}.
+
+
+\section{Full canonical energy detects isolated microscopic spectral packets}
+
+We use the unchanged canonical weight
+\[
+ w(t)=16(1-4|t-3/2|)_+^2,\qquad
+ V_N=N^{-2}\sum_{m\ge1}w(m/N)|\operatorname{Tr}U_N^m|^2.
+\]
+The following deterministic theorem applies to every unitary spectrum, in particular the original literal pinned map, without any change of coupling or any average. It controls the complete unmarked energy, rather than a selected signed sector. It does not assert that the actual map has the packet geometry in the hypotheses.
+
+Write \(x_j=N\theta_j\pmod N\), with eigenvalues \(e^{2\pi i\theta_j}\), and let \(d_N\) denote the geodesic distance on \(\mathbb R/N\mathbb Z\). Define
+\[
+ G_N(u)=N^{-1}\sum_{m\ge1} w(m/N)e^{2\pi imu/N},
+ \qquad W_N=G_N(0),\qquad
+ C_N=N^{-1}\sum_{q=0}^{N-1}n_q^2 ,
+\]
+where \(n_q\) counts eigenphases in the half-open unit cell \([q,q+1)\). All multiplicities are retained. The weight gives \(W_N=8/3+O(N^{-1})\).
+
+\begin{theorem}[Isolated-packet lower certificate for the full canonical band]
+There is an absolute constant \(C\) such that the following holds for \(N\) sufficiently large. Take centers \(y_i\) with \(d_N(y_i,y_h)\ge L\) for \(i\ne h\), \(L\ge4\). Let \(k_i\) count all points in \(d_N(x_j,y_i)\le\delta\), where \(0<\delta<1/10\). Assume that no eigenphase outside this packet has distance \(<L/2\) from its center. Put \(S_N=N^{-1}\sum_i k_i^2\). Then
+\[
+ \boxed{\quad
+ V_N\ \ge\
+ \frac{\bigl[W_N(1-C\delta^2)\sqrt{S_N}
+                -C L^{-3/2}\sqrt{C_N}\bigr]_+^2}
+      {W_N+C L^{-2}} .
+ \quad}                                                   \tag{1}
+\]
+Without the exterior-void assumption an exact weaker certificate holds:
+\[
+ V_N\ge \frac{1}{N(W_N+C L^{-2})}
+       \sum_i\left[W_N(1-C\delta^2)k_i
+       - C\sum_{j:d_N(x_j,y_i)>\delta}
+                 (1+d_N(x_j,y_i)^2)^{-1}\right]_+^2 .        \tag{2}
+\]
+If every spectral point lies in one of the disjoint packets, then, without any other hypothesis on their masses,
+\[
+ V_N=\left[W_N+O(\delta^2+L^{-2})\right]S_N.                 \tag{3}
+\]
+Thus, along any subsequence with \(L_N\to\infty\) and \(\delta_N\to0\), if \(S_N\) is at least a fixed positive fraction of divergent \(C_N\), then \(V_N\to\infty\). If instead \(\liminf S_N>1\) and \(C_N=o(L_N^3)\), the full canonical energy has strict lower limit greater than \(8/3\). Full coverage by such separated narrow packets forces divergence, since the center count is at most \(N/L_N\) and consequently \(S_N\ge L_N\) (for at least two centers; a single center gives \(S_N=N\)).
+\end{theorem}
+
+\begin{proof}
+An elementary discrete Fourier estimate is
+\[
+ |G_N(u)|\le C(1+d_N(u,0)^2)^{-1},\qquad
+ \Re G_N(u)\ge W_N(1-Cd_N(u,0)^2).
+                                                               \tag{4}
+\]
+For the first estimate extend \(w\) by zero, set \(a_m=w(m/N)\) for all integers, and use summation by parts twice. The piecewise quadratic compactly supported weight has derivative of bounded variation, hence
+\[
+ \sum_m|a_{m+2}-2a_{m+1}+a_m|
+ \le 2N^{-1}\|D^2w\|_{\rm TV}.
+\]
+Indeed the second difference is convolution of \(D^2w\) with a triangular hat of height \(1/N\) and support length \(2/N\); the sum of translated absolute hats is at most \(2/N\). Multiplying the Fourier sum by \((1-e^{2\pi iu/N})^2\) gives the bound \(CN^{-2}/|1-e^{2\pi iu/N}|^2\le C/d_N(u,0)^2\), while the direct sum gives \(|G_N|\le W_N\). The second estimate follows from \(1-\cos v\le v^2/2\), \(|m/N|\le 7/4\) on the support, and periodicity. This also proves \(W_N=8/3+O(N^{-1})\) by the usual Lipschitz Riemann estimate.
+
+Work in the finite Euclidean complex space indexed by the positive clocks in the support. Put
+\[
+ a(m)=N^{-1}\sqrt{w(m/N)}\operatorname{Tr}U_N^m,\qquad
+ b_i(m)=N^{-1/2}\sqrt{w(m/N)}e^{2\pi imy_i/N}.
+\]
+Then \(\|a\|^2=V_N\). The Gram matrix of the \(b_i\)'s has diagonal \(W_N\) and entries \(G_N(y_h-y_i)\), up to conjugation according to the inner-product convention. Every row's absolute off-diagonal sum is \(O(L^{-2})\), by (4): around any center, annuli of length \(L\) in either circular direction contain at most a fixed number of other centers. Schur's bound now gives
+\[
+ \sum_i|\langle a,b_i\rangle|^2
+ \le (W_N+CL^{-2})V_N .
+\]
+Exactly
+\[
+ \sqrt N\langle a,b_i\rangle=\sum_jG_N(x_j-y_i)
+\]
+using the inner product linear in the first argument. Its real part is at least \(W_N(1-C\delta^2)k_i-C T_i\), where \(T_i\) is the background sum in (2). Taking positive parts and summing proves (2). This is a collective lower bound on the original signed interference: no term of the original pair expansion has been declared nonnegative individually.
+
+Under the exterior-void assumption, unit cells containing background points have \(d_N(y_i,[q,q+1))\ge L/2-1\). Their contribution to \(T_i\) is bounded by \(\sum_q A_{iq}n_q\) with
+\[
+ A_{iq}=\frac{\mathbf1_{\{d_N(y_i,[q,q+1))\ge L/2-1\}}}
+                  {1+d_N(y_i,[q,q+1))^2}.
+\]
+The row sums of \(A\) are \(O(L^{-1})\) by summing the inverse-square tail of unit cells, and column sums are \(O(L^{-2})\) by \(L\)-separation of centers and minimum distance at least \(L/2-1\ge L/4\). The Schur inequality \(\|A\|_{\ell^2\to\ell^2}\le[(\sup_i\sum_q A_{iq})(\sup_q\sum_i A_{iq})]^{1/2}\) gives
+\[
+ \bigl(\sum_i T_i^2\bigr)^{1/2}\le C L^{-3/2}\sqrt{NC_N}.
+\]
+For nonnegative vectors \(u,v\), \(\|(u-v)_+\|_2\ge[\|u\|_2-\|v\|_2]_+\), since pointwise \(u\le(u-v)_++v\). Inserting this into (2) proves (1).
+
+For full coverage use the exact pair expansion
+\[
+ V_N=N^{-1}\sum_{j,h}G_N(x_j-x_h).
+\]
+Pairs within a packet have distance at most \(2\delta\). Their sum differs from \(W_N\sum_i k_i^2\) in real part by \(O(\delta^2\sum_i k_i^2)\), by symmetry of the ordered pairs and (4). For pairs from distinct packets, distance is at least \(d_N(y_i,y_h)-2\delta\), so their total absolute contribution is at most \(C\sum_{i\ne h} k_i k_h/(1+d_N(y_i,y_h)^2)\), bounded by \(CL^{-2}\sum_i k_i^2\) again by Schur. Dividing by \(N\) gives (3). The asymptotic consequences follow directly.
+\end{proof}
+
+\paragraph{Precise scientific scope.}
+This is an explicit spectral witness for complete physical nonuniversality if isolated narrow packets dominate microscopic crowding. It requires an actual lower-bound geometry observable, not just a resolvent or selected finite signed channel. The existing literal map estimates do not yet establish isolated packets along an infinite subsequence, and the theorem does not infer any actual asymptotic sign. In particular large \(C_N\) alone is insufficient. This result sharpens the distinction between isolated crowded packets and broad overlapping coherent mass: the latter is the remaining possible mechanism for cancellation when the canonical band stays bounded and crowding diverges. The prior anchored-variance criterion BGS-TRACE-796 is an upper estimate, and the near-Planck phase stability theorem makes no such lower claim. No novelty priority assertion is made.
+
+\subsection{Bounded-width packets: analytic observation without an internal spacing hypothesis}
+
+The narrowness hypothesis can be removed at the cost of an explicitly positive width-dependent constant. This is relevant to the remaining coherent cancellation: large microscopic crowding in genuinely bounded-width isolated packets cannot be concealed by any arrangement of the internal phases.
+
+\begin{lemma}[Uniform canonical-band energy of a positive compact packet]
+For \(D\ge0\), there is \(c_D\ge e^{-C(1+D)}>0\) such that, whenever \(N\ge e^{C(1+D)}\), every probability measure \(\mu\) supported on \([-D,D]\) satisfies
+\[
+ \frac1N\sum_{m\ge1}w(m/N)
+        \left|\int e^{2\pi i(m/N)x}\,d\mu(x)\right|^2
+       \ge c_D.                                           \tag{5}
+\]
+The bound is uniform in the number, locations and weights of the atoms.
+\end{lemma}
+\begin{proof}
+Put \(F(t)=\int e^{2\pi itx}\,d\mu(x)\), so \(F(0)=1\) and \(\sup_{\mathbb R}|F^{(j)}|\le(2\pi D)^j\). On \(I=[a,b]=[11/8,13/8]\), the actual weight is at least four. Let \(n=\max(2,\lceil4e\,2\pi Db\rceil)\), and use \(n\) equally spaced nodes \(t_j=a+j(b-a)/(n-1)\) for \(0\le j<n\). Lagrange interpolation at zero has error of magnitude at most \((2\pi Db)^n/n!\le4^{-n}\), including for complex \(F\): the divided-difference integral remainder has norm bounded by \(\sup|F^{(n)}|/n!\) on \([0,b]\), times the product of the \(n\) distances from zero. The sum of the absolute Lagrange cardinal coefficients there has bound
+\[
+ \sum_j|\ell_j(0)|
+ \le \left(\frac{b(n-1)}{b-a}\right)^{n-1}
+       \frac{2^{n-1}}{(n-1)!}
+ \le K^{n-1},\quad K=\frac{2e b}{b-a}.
+\]
+Hence at least one node has \(|F(t_j)|\ge A_D=\tfrac12 K^{-(n-1)}\). The derivative bound guarantees \(|F|\ge A_D/2\) on a one-sided interval of length
+\(\ell_D=\min(1/8,A_D/[4\pi(D+1)])\) within \(I\) adjoining that node (choose the side toward the longer remaining segment). If \(N\ell_D\ge2\), at least \(N\ell_D/2\) grid points lie on that interval. Multiplying their squared values by \(w\ge4\) proves (5) with \(c_D=A_D^2\ell_D/2\). Both \(c_D^{-1}\) and \(2/\ell_D\) have at most exponential growth in \(1+D\), giving the claimed forms.
+\end{proof}
+
+\begin{theorem}[Direct exclusion of crowded bounded-width isolated packets]
+Keep the center hypotheses above, now with packet radius \(D\le L/4\), \(N\ge e^{C(1+D)}\). All \(k_i\ge1\) points within each packet are included and all outside points remain at distance at least \(L/2\) from its center. There is no restriction on the internal point configuration. Then
+\[
+ \boxed{\quad V_N\ \ge\
+ \frac{[\sqrt{c_D S_N}
+          - C c_D^{-1/2} L^{-3/2}\sqrt{C_N}]_+^2}
+      {1+C c_D^{-1}L^{-2}} .\quad}                           \tag{6}
+\]
+If every spectral point belongs to one of these packets, then
+\[
+   (c_D-CL^{-2})S_N\le V_N\le(W_N+CL^{-2})S_N.                \tag{7}
+\]
+In particular, for any fixed \(D<\infty\) and \(L_N\to\infty\), if such isolated packets carry a fixed positive fraction of divergent microscopic crowding \(C_N\), the true unmarked canonical energy diverges. Thus crowding divergence with bounded canonical energy cannot be explained by isolated bounded-width clusters, regardless of their internal coherent phase cancellation. The width-dependent statements also apply to growing \(D\) with the displayed conditions, for example whenever \(D=o(\log N)\) and the required relative tail bounds and divergence are met. No existence of such packet collections for the physical map is asserted.
+\end{theorem}
+\begin{proof}
+For each nonempty packet \(P_i\), define its averaged band vector
+\[
+ \widetilde b_i(m)=\frac{\sqrt{w(m/N)}}{\sqrt N\,k_i}
+                   \sum_{j\in P_i}e^{2\pi imx_j/N},
+ \qquad e_i=\widetilde b_i/\|\widetilde b_i\|.
+\]
+Its norm squared is at least \(c_D\) by (5), applied to the packet offsets in the lift around \(y_i\); the common center phase is unimodular. The upper bound is \(W_N\). For distinct centers every cross-packet distance is at least \(d_N(y_i,y_h)-2D\ge d_N(y_i,y_h)/2\). Thus (4) gives
+\[
+ |\langle e_i,e_h\rangle|
+ \le Cc_D^{-1}(1+d_N(y_i,y_h)^2)^{-1}.
+\]
+The normalized \(e_i\)'s have a Gram norm at most \(1+C c_D^{-1}L^{-2}\). For \(a\) in the preceding proof, the contribution of its own packet to \(\sqrt N\langle a,e_i\rangle\) is \(k_i\|\widetilde b_i\|\ge k_i\sqrt{c_D}\), real and positive. Each exterior spectral point \(j\notin P_i\) has center distance at least \(L/2\) and thus distance to every packet point at least half that center distance. The accumulated exterior part has modulus at most \(C c_D^{-1/2} T_i\), where \(T_i\) is the same positive inverse-square exterior envelope. Its aggregate Euclidean norm is at most \(C c_D^{-1/2}L^{-3/2}\sqrt{NC_N}\) by the preceding rectangular Schur estimate. The Gram Bessel bound, positive-part inequality, and division by \(N\) give (6). When packets cover the spectrum, directly decompose the full pair expansion. Each within-packet energy is between \(c_D k_i^2\) and \(W_N k_i^2\); the exterior cross-packet sum is \(O(L^{-2}\sum_i k_i^2)\) by (4) and Schur, proving (7).
+\end{proof}
+
+
+\subsection{A nonnative full-band obstruction to inference from strong first Pell returns and fixed-clock traces}
+
+This appendix is an exact counterexample to a spectral inference only; it is deliberately not a quantization of the fixed Hamiltonian kick. It differs from a comparator preserving the complete folded spectrum: here the low folded returns are very large but the \emph{entire} canonical band has exceptionally small energy. It even permits prescribing all fixed-clock scalar traces by sparse modifications. The registered physical input used for comparison is only the verified TRACE-832 first return \(\Re(\bar\omega\,\operatorname{tr}_N U_N^T)>.96415\) at \(N=41^{33}\), \(T=5N/41\). We do not infer a physical value for any further return.
+
+Put \(R=N/41\) for \(N=41^n\), and \(a=\pi/24\). Form a 41-phase list on the unit circle: for every \(s=0,\ldots,4\), include eight radian phases \((2\pi s+u)/5\), where \(u=a,-a\) each occur three times and \(u=3a,-3a\) each once. Include one extra phase zero. Take all \(R\)-th roots of these 41 eigenvalues, counting multiplicities. This comprises exactly \(N\) points; denote the resulting unitary spectrum by \(U_N^{\mathrm{cmp}}\). The exact geometric sum of the \(R\)-th roots makes every trace vanish unless \(m=lR\), and then
+\[
+ \operatorname{tr}_N (U_N^{\mathrm{cmp}})^{lR}
+   =\begin{cases}
+          1/41,&5\nmid l,\\
+          (1+40h_k)/41,&l=5k,
+     \end{cases}
+ \qquad h_k=(3\cos(ka)+\cos(3ka))/4 .                       \tag{8}
+\]
+The first three folded returns \(m=kT\), \(k=1,2,3\), therefore are respectively in the intervals
+\[
+ .9751<q_T<.9753,\qquad
+ .9035<q_{2T}<.9038,\qquad
+ .7936<q_{3T}<.7939 .                                      \tag{9}
+\]
+For completeness these bounds follow by inserting
+\(\cos(2a)=(\sqrt6+\sqrt2)/4\),
+\(\cos a=\sqrt{(1+\cos(2a))/2}\),
+\(\cos(3a)=\sqrt{(1+1/\sqrt2)/2}\),
+\(\sin(3a)=\sqrt{(1-1/\sqrt2)/2}\), and
+\(\cos(6a)=1/\sqrt2,\ \cos(9a)=\sin(3a)\).
+Bounds \(.99144<\cos a<.99145\),
+\(.92387<\cos(3a)<.92389\),
+\(.38268<\sin(3a)<.38269\),
+\(.96592<\cos(2a)<.96594\), and
+\(.70710<1/\sqrt2<.70712\) are verified by squaring positive rational intervals (for the nested square roots, first bracket \(\sqrt2\) and \(\sqrt6\) within \(10^{-8}\)). Substitution into (8) proves (9).
+
+Despite (9), the canonical band of this comparator has
+\[
+                 V_N^{\rm cmp}<.066
+ \qquad\text{for every }N=41^n.                             \tag{10}
+\]
+Indeed the only contributing clocks are \(m=lR\) for integers \(52\le l\le71\). The exceptional multiples of five therein correspond to \(k=11,12,13,14\); the exact identities are
+\[
+ h_{11}=\sin^3a,\quad h_{12}=0,\quad h_{13}=-\sin^3a,
+ \quad h_{14}=(5\sqrt2-3\sqrt6)/16.
+\]
+The cubic identity is just \(\sin(3a)=3\sin a-4\sin^3a\). Here \(0<h_{11}<.0025\) since \(0<\sin a<a<.132\); and \(-.025<h_{14}<0\) from the displayed square roots. Hence only \(l=55\) has absolute trace exceeding \(1/41\), and that value is \(<1.1/41\). Directly from the weight,
+\[
+ \sum_{l=52}^{71}w(l/41)=
+   \frac{32}{1681}\sum_{j=0}^{9}(3+4j)^2
+   =\frac{183360}{1681},\qquad w(55/41)=\frac{3600}{1681}.
+\]
+Consequently
+\[
+ V_N^{\rm cmp}
+  \le \frac{183360+.21\cdot3600}{41^4}
+  =\frac{184116}{2825761}<.066,
+\]
+with no omitted high clock (in particular \(l=70\) is included). The exact value is independent of \(n\); the diagnostic decimal is \(0.064172382\ldots\). This proves that even a stronger first Pell return than the registered physical lower bound, combined with substantial second and third folded returns, does not imply full canonical high-band excess. It does not disprove BGS for the actual physical map.
+
+The construction can moreover reproduce any bounded list of prescribed fixed-clock \emph{unnormalized} traces exactly by changing only a bounded number of spectral labels, without affecting (10) asymptotically or the limits in (9). Here is an explicit proof, avoiding assumptions on the inverse moment problem. Fix \(K\) and \(B<\infty\), and target arbitrary \(z_1,\ldots,z_K\in\mathbb C\) with \(\|(z_m)_{m=1}^K\|_2\le B\). For large \(N\) the unmodified first \(K\) traces vanish, since \(R>K\). Take \(M=2K+1\), roots \(\omega_s=e^{2\pi is/M}\), and \(M\) disjoint sets of \(r\) distinct spectral labels from the \(R\)-th roots of the extra phase zero, one set within \(o(1)\) of each \(\omega_s\). Such choices exist for every fixed \(r,K\) as \(R\to\infty\). Rotate all labels within set \(s\) by radian increment \(\delta_s\), with \(\delta\) in the real hyperplane \(H=\{\sum_s\delta_s=0\}\). Write \(c_{s,m}\) for the sum of the original \(m\)-th powers in set \(s\). The first-\(K\) trace increments divided by \(r\) are the map
+\[
+ F_N(\delta)_m=\sum_s(c_{s,m}/r)(e^{im\delta_s}-1),
+ \qquad 1\le m\le K.
+\]
+Its derivative tends uniformly on every fixed compact parameter ball to that of the same formula with \(c_{s,m}/r\) replaced by \(\omega_s^m\). At zero the limit derivative is the real-linear map
+\[
+ L:H\to\mathbb C^K,\qquad
+ L(\delta)_m=im\sum_s\omega_s^m\delta_s.
+\]
+It is an isomorphism: zero positive Fourier coefficients \(1,\ldots,K\) of real \(\delta\) imply the corresponding negative coefficients vanish, and the constant coefficient vanishes on \(H\), leaving the full discrete Fourier transform zero. Both real dimensions are \(2K\).
+
+Choose a fixed small ball of radius \(\eta>0\) in \(H\) on which \(\|L^{-1}(DF_N-L)\|\le1/2\) for all sufficiently large \(N\); \(\eta\) depends only on \(K\), from continuity of the limit derivative. The map \(\delta\mapsto\delta+L^{-1}(z/r-F_N(\delta))\) is a contraction mapping this ball into itself if \(\|L^{-1}z/r\|\le\eta/2\), since \(F_N(0)=0\). Choose \(r\ge2\|L^{-1}\|B/\eta\). A solution exists by the contraction theorem and makes every target trace exact. This modifies at most \(Mr=O_{K,B}(1)\) labels; it even preserves the determinant because \(\sum_s r\delta_s=0\).
+
+Changing \(J\) labels modifies each normalized trace by at most \(2J/N\), at every integer clock. Thus the change in the canonical weighted Euclidean trace vector has norm at most \(C J/\sqrt N\). For bounded \(J\) the original bounded \(V_N^{\rm cmp}\) has unchanged limit, and each folded moment in (9) changes by \(O(J/N)\). The same argument works with \(J=o(\sqrt N)\). Since the actual original-map trace at every fixed time has a uniform bound (TRACE-113), a diagonal choice \(K_N\to\infty\) sufficiently slowly with \(M r=o(\sqrt N)\) makes the modified comparator match the exact actual first \(K_N\) traces, while retaining its very small canonical energy and strong folded returns. This does not claim exact simultaneous equality of the full folded spectrum with the native one. Finally, if simple spectra or generic projective phases are desired instead of exact finite trace matching, arbitrarily small individual phase perturbations (at most \(N^{-3}\) radians), with a common rotation if prescribed determinant is needed, change every fixed-clock unnormalized trace by \(o(1)\), all folded normalized traces by \(O(N^{-2})\) for the stated orders, and the canonical energy by \(o(1)\). The exceptional polynomial relations on a prescribed determinant torus are a countable union of zero sets of nonzero Laurent trigonometric polynomials and can also be avoided in this perturbation. Hence simplicity and fixed-clock asymptotics, even jointly with (9), do not remove the demonstrated inference obstruction.
+
+If the determinant is required to coincide with that of the literal map and the first return is to be compared after the physical bare scalar \(\omega\), first rotate the whole comparison list by a common radian angle \(\gamma\) making its determinant equal. The \(N\) choices for \(\gamma\) differ by integer multiples of \(2\pi/N\), and the corresponding \(T\)-th return phases differ by multiples of \(2\pi T/N=2\pi\cdot5/41\). Their 41 distinct values allow a choice within \(\pi/41\) of \(\omega\). Equation (9) then gives \(\Re(\bar\omega q_T)>.9751\cos(\pi/41)>.972>.96415\), while the canonical energy remains identical. All fixed-clock initial traces still vanish and the group-rotation construction above preserves this determinant.
+
+For comparison, choose \(L=41^j\mid R\) with both \(L\to\infty\) and \(R/L\to\infty\). In the unmodified low-energy list, the eight folded offsets \(u\) occur at every center \(2\pi c/T\), \(0\le c<T\); an additional zero offset occurs at \(c=5k\). Replace each \(c\) by \(5L\lfloor c/(5L)\rfloor\), retaining the exact \(u\) in the phase \((2\pi c+u)/T\). This produces another nonnative list with exactly the same complete folded multiset under the \(T\)-th power, since only integer multiples of \(2\pi/T\) were added or subtracted. Both lists have exactly zero unnormalized traces throughout \(1\le m<R/L\), by the repeated uniform coarse centers (the original has zero up to \(R\)). The new packets have \(41L\) labels each, fixed unfolded radius at most \(41/80\), and mutual separation \(41L\). Their \(S_N\) is \(41L\), and (7) forces \(V_N\to\infty\). Thus even exact equality of the whole folded spectrum and a growing range of exact low-clock traces need not determine the full canonical high band for general spectra. This is a comparison-pair refinement only: the earlier actual-folded lift barrier preserves the physical folded spectrum and short trace bounds, whereas the explicit pair here is wholly nonnative.
+
+\noindent\mbox{BGS-TRACE-1440}.
+\BgsSource{mathematics/fixed-map/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction.md}{Proof and scope}.
+
+
+\section{Rank--time lower bounds for hard-compression pseudospectra}
+
+A hard survival aperture can retain many approximate unit-phase states for logarithmic times even when every exact invariant sector has been removed. We give a quantitative rank--time bound for the genuine native operator. The initial localization is an entire high-eigenvalue subspace of a positive coherent-state localization operator, rather than a collection of individual packets. This distinction permits operator-norm control of the propagated Gram matrix without a loss proportional to the dimension of the initial subspace.
+
+\subsection{Setting and the actual apertures}
+
+Write \(D=N^d\) for the dimension of a product of \(d\) one-body spaces. Let \(Q_N\) be the actual product quantum map, with negative copies conjugated, and let \(G\) be its classical product map in the corresponding reflected symplectic coordinates. We use the normalized periodized Gaussian product coherent frame \(\{\psi_u:u\in (N^{-1}\mathbb Z/\mathbb Z)^{2d}\}\) and its positive unital anti-Wick quantization
+\[
+  \operatorname{AW}_N(f)=D^{-1}\sum_u f(u)
+                |\psi_u\rangle\langle\psi_u|,
+  \qquad \sum_u|\psi_u\rangle\langle\psi_u|=DI.
+\]
+Its uniform squared overlap estimate is
+\[
+ |\langle\psi_u,\psi_v\rangle|^2
+       \le C\exp[-cN\,\operatorname{dist}(u,v)^2]+C\exp(-cN).
+ \tag{1}
+\]
+For the actual map the finite torus Weyl--anti-Wick comparison and the short logarithmic operator-norm Egorov estimate have the following form, as used in the native period-four quasimode argument. The derivatives of each fixed order \(k\) of \(G^j\) are bounded by \(C_k\Lambda^{kj}\) for a fixed \(\Lambda>1\) on the logarithmic calendar. For smooth masks with derivative bounds \(C_kN^{k\rho'}\), including the pullback symbols, with fixed \(\rho'<1/2\), the norm error is bounded by
+\[
+       C N^{-(1-2\rho')}+C(\log N)N^{-(2-3\rho')}.
+ \tag{2}
+\]
+The constants are uniform for translations of fixed rescaled smooth bumps satisfying these seminorm bounds. These are finite-dimensional torus estimates for the actual map, not an approximation to its large-time spectral form factor.
+
+Let \(P_N\) be a hard orthogonal survival projection. We suppose a classical periodic product orbit \(Z_*\) of period \(p\) lies strictly inside the aperture in the following precise sense. There is a fixed smooth symbol \(0\le p_0\le1\), equal to one on a neighborhood of this finite orbit, whose exact Weyl multiplier \(M_N\) satisfies
+\[
+        0\le M_N\le P_N,\qquad
+        \|M_N-\operatorname{AW}_N(p_0)\|=O(N^{-\delta_0})
+ \tag{3}
+\]
+for some \(\delta_0>0\). A finite number of additional hard monitors \(H_{i,N}\), when present, are assumed to satisfy the same condition with \(I-H_{i,N}\) in place of \(P_N\). We require the interior lower domination in (3); an upper domination of \(P_N\) alone would be insufficient.
+
+There are two actual applications. In the doubled case \(Q_N=U_N\otimes\overline{U_N}\), take a pair of distinct physical fixed points and a sufficiently small fixed diagonal hole so that their distance is strictly outside it. Here \(P_N\) is the exact physical difference aperture outside that hole. To check (3) in the actual chord convention, identify the doubled space with matrices by vectorization. If \(W_\ell\) is an ordinary Weyl character, then \(W_\ell\otimes\overline{W_\ell}\) acts by conjugation by \(W_\ell\). On the normalized matrix basis vector \(\operatorname{vec}(W_k)/\sqrt N\) its eigenvalue is
+\[
+                 \exp(\pm 2\pi i\Omega(\ell,k)/N).
+ \tag{4}
+\]
+Indeed the two ordinary half-phases in the commutator combine to this full phase; the choice of Weyl multiplication convention fixes the common sign. In physical Fourier coordinates \(\ell\) labels \(e^{2\pi i\ell\cdot x}\). If \(R\) denotes the reflection of the momentum coordinate on the second leg, complex conjugation changes the second character to \(e^{-2\pi i\ell\cdot R y'}\) in the reflected coordinate \(y'\). Thus the product character represents \(e^{2\pi i\ell\cdot(x-y)}\) with \(y=R y'\), the actual physical difference. Equation (4) is its exact eigenvalue at the chord grid point given by the fixed signed symplectic relabeling of \(k/N\). Consequently a fixed smooth cutoff in the difference quantizes to the diagonal multiplier by its values at precisely these chord points. Choosing the cutoff supported in the interior of the hard exterior and equal to one near the fixed-pair difference gives the first inequality in (3); the ordinary fixed-symbol Weyl--anti-Wick comparison gives the second. The signed symplectic relabeling is included in interpreting the physical hole, rather than substituting an unreflected phase-space sum for the difference.
+
+In the fourfold case, take the explicit native period-four nonpair orbit obtained from the bare tuple
+\[
+ ((1/3,0),(0,0),(0,1/3),(1/3,1/3)).
+\]
+The earlier exact period-four calculation gives a physical signed total with distance between \(c_*\tau\) and \(C_*\tau\) from zero at every date, strictly inside the broad Green aperture; both physical pairing differences are bounded below by a fixed positive number. The same verified fixed annular total cutoff is dominated by \(P_N=P_G-P_R\) for all centered microscopic total radii \(R\le N^{a_0}\), where \(a_0<1\) is fixed. The two exterior pairing cutoffs are similarly dominated by \(I-A\) and \(I-B\) for the genuine individual pairing projections at any radius \(r\le N^\alpha\), with fixed \(\alpha<1\). The quantization is the exact commuting total-residue multiplier and the actual endpoint covariance for the individual channels, as in the preceding period-four argument. Thus (3) holds also here. Only a finite logarithmic shadow of this periodic tuple will be needed; the starting localization ball need not consist of exact bare parallelograms.
+
+\subsection{Statement}
+
+There exist fixed constants \(m_0,c_0,c,C,\kappa,\delta>0\), depending on the fixed orbit and aperture but not on the quantum phase, such that for every sufficiently large actual dimension \(N\), every integer
+\[
+                  m_0\le m\le c_0\log N,
+\]
+and every \(|\zeta|=1\), there is a subspace \(E_{N,\zeta,m}\subset\operatorname{ran}P_N\) of dimension at least
+\[
+                   cD e^{-\kappa m},
+ \tag{5}
+\]
+on which, uniformly for unit vectors \(v\),
+\[
+ \|(Q_N-\zeta)v\|\le C/m,\qquad
+ \|H_{i,N}v\|\le C N^{-\delta}.
+ \tag{6}
+\]
+The same residual bound holds for the hard compression \(C_N=P_N Q_N P_N\) acting on \(\operatorname{ran}P_N\). In particular at least \(cD e^{-\kappa m}\) singular values of \(C_N-\zeta I\) on that range are at most \(C/m\). All vectors in the trial subspace have norm at least \(1/2\) after at most \(c_1m\) compressed steps, for a fixed \(c_1>0\).
+
+For every fixed \(\epsilon>0\), choosing \(m\) to be a sufficiently small fixed multiple of \(\log N\) gives a trial subspace of dimension at least \(c_\epsilon N^{d-\epsilon}\), with residual at most \(C_\epsilon/\log N\). Thus the doubled physical exterior has rank \(N^{2-\epsilon}\) and the actual fourfold annular nonpair aperture has rank \(N^{4-\epsilon}\), up to fixed prefactors, at every unit phase. These bounds concern singular pseudospectra and short logarithmic survival, not eigenvalues of nonnormal compressions.
+
+\subsection{A large initial subspace from a positive coherent effect}
+
+Choose fixed constants \(A<S<B\) such that \(A>\log\Lambda\) and \(B-S>\log\Lambda\). Choose \(c_0>0\) small enough that
+\[
+ Bc_0<1/8,\qquad c_0(S+\log\Lambda)<\rho'<1/2
+ \tag{7}
+\]
+for a fixed \(\rho'\). Move one leg of the periodic tuple a distance \(t=e^{-Am}\) along its actual local unstable plaque, leaving all other legs at their reference positions. Denote this new product center by \(Z\). Its successive centers \(Z_j=G^jZ\), \(0\le j\le m\), remain within \(C e^{-(A-\log\Lambda)m}\) of the periodic reference orbit. By increasing the fixed \(m_0\), the entire orbit segment and its small neighborhoods are contained in the region where all the interior symbols in (3) equal one.
+
+The centers at distinct dates are separated by at least \(c e^{-Am}\). To see this, compare dates in the same period residue. The local return map on the unstable plaque through the reference point is uniformly expanding, with derivative in arclength bounded below by a number greater than one. If it preserves orientation, consecutive return images of the initial positive unstable displacement differ by at least a fixed multiple of \(t\), and subsequent returns increase these separations while the short arcs remain local. This applies also to nonconsecutive returns by monotonic expansion. If it reverses orientation, opposite-parity return images lie on opposite sides of the reference point and are separated by at least \(t\), whereas every two returns are orientation-preserving and uniformly expanding. The finite residue step has uniformly bounded inverse derivative. Local arclength and metric distance are comparable by the fixed unstable cone. Dates of different residues for the chosen leg's minimal period are separated by fixed disjoint periodic neighborhoods of that leg. If the product period exceeds that leg's minimal period, the same argument uses the leg's minimal period, so every pair of distinct dates is covered. The short shifted orbit remains local near the periodic reference throughout the calendar by the preceding uniform expansion bound. There is no recurrence of these growing short unstable segments in the local plaque.
+
+Set \(R_0=e^{-Bm}\) and let \(\mathcal I_N\) be the mesh points in the ball of radius \(R_0\) about \(Z\). Write
+\[
+                    B_N=\operatorname{AW}_N(1_{\mathcal I_N}).
+\]
+It is an exact positive contraction with
+\[
+   \operatorname{Tr}B_N=D^{-1}|\mathcal I_N|
+          \asymp D R_0^{2d}=D e^{-2dBm}.
+ \tag{8}
+\]
+The volume estimate follows from comparison with grid cubes of length \(N^{-1}\), since \(R_0\ge N^{-Bc_0}\gg N^{-1}\), uniformly in the calendar.
+
+More importantly, the trace defect of this localization effect is small relative to (8). The exact frame resolution gives
+\[
+ \operatorname{Tr}(B_N-B_N^2)
+  =D^{-2}\!\sum_{\substack{u\in\mathcal I_N\\v\notin\mathcal I_N}}
+                    |\langle\psi_u,\psi_v\rangle|^2.
+ \tag{9}
+\]
+Fix \(Bc_0<\rho<1/2\) and separate the starting-ball boundary shell of thickness \(w=N^{-\rho}\) from its interior. The shell contains \(O(|\mathcal I_N|w/R_0)\) grid points, by the shell volume estimate \(O(R_0^{2d-1}(w+N^{-1}))\). Each row of squared coherent overlaps sums exactly to \(D\). The contribution of the shell to (9) is therefore at most \(C N^{-(\rho-Bc_0)}\operatorname{Tr}B_N\). The interior contribution is superpolynomially small relative to the trace, using (1) for distances at least \(w\) and absorbing the polynomial mesh cardinality in \(\exp(-cN^{1-2\rho})\). We obtain
+\[
+        \operatorname{Tr}(B_N-B_N^2)
+                    \le C N^{-(\rho-Bc_0)}\operatorname{Tr}B_N.
+ \tag{10}
+\]
+
+Choose \(0<\gamma<\rho-Bc_0\) and denote by \(E_N^0\) the spectral subspace of \(B_N\) for eigenvalues at least \(1-N^{-\gamma}\). Its rank is at least
+\[
+             (1-o(1))\operatorname{Tr}B_N
+                       \ge cD e^{-2dBm}.
+ \tag{11}
+\]
+Indeed the sum of eigenvalues below the threshold is at most \(N^\gamma\operatorname{Tr}(B_N-B_N^2)=o(\operatorname{Tr}B_N)\), and every remaining eigenvalue is at most one. For every unit \(v\in E_N^0\),
+\[
+                   \langle v,B_N v\rangle\ge1-N^{-\gamma}.
+ \tag{12}
+\]
+Neither (11) nor (12) uses pairwise near-orthogonality of coherent packets.
+
+\subsection{Disjoint time subspaces in operator norm}
+
+For each \(0\le j\le m\), take a smooth mask \(a_j\), with values in \([0,1]\), equal to one on the ball of radius \(e^{-Sm}/2\) about \(Z_j\) and zero outside the ball of radius \(e^{-Sm}\). Their supports are disjoint for \(m\ge m_0\) after increasing \(m_0\) once, by the center separation just proved. The image under \(G^j\) of the initial ball is inside the smaller probe ball, since
+\[
+               C\Lambda^j R_0\le C e^{-(B-\log\Lambda)m}
+                                  \ll e^{-Sm}
+\]
+uniformly for sufficiently large \(m_0\). Thus \(a_j\circ G^j\ge 1_{\mathcal I_N}\) on the mesh. The derivative bounds of the pulled-back masks are at most \(C_k e^{k(S+\log\Lambda)m}\le C_kN^{k\rho'}\) by (7). Put \(A_j=\operatorname{AW}_N(a_j)\). The exact order comparison, (2) and (12) give, uniformly for every unit \(v\in E_N^0\),
+\[
+       \langle Q_N^jv,A_jQ_N^jv\rangle\ge1-CN^{-\delta_2}
+ \tag{13}
+\]
+for a fixed \(\delta_2>0\). All constants are independent of the rank of \(E_N^0\).
+
+For distinct \(j,k\), \(A_j+A_k\le I\) exactly, since the nonnegative masks have disjoint supports. For unit \(v,w\in E_N^0\), using \(0\le A_j\le I\), (13) gives
+\[
+\begin{split}
+ |\langle Q_N^jv,Q_N^kw\rangle|
+ &\le |\langle Q_N^jv,A_j Q_N^kw\rangle|
+       +|\langle (I-A_j)Q_N^jv,Q_N^kw\rangle|\\
+ &\le C N^{-\delta_2/2}.
+\end{split}
+ \tag{14}
+\]
+For the first term, square the norm of \(A_jQ_N^kw\), use \(A_j^2\le A_j\le I-A_k\), and apply (13). For the second use \((I-A_j)^2\le I-A_j\). Thus (14) is a bound on a whole off-date operator Gram block, not on an entrywise Gram matrix subsequently summed over the initial rank.
+
+Define the synthesis map from an external orthogonal direct sum of \(m+1\) copies of \(E_N^0\) by
+\[
+                   \mathcal S(v_0,\ldots,v_m)=\sum_{j=0}^mQ_N^jv_j.
+\]
+The diagonal blocks of \(\mathcal S^*\mathcal S\) equal the identity, and (14) bounds all off-diagonal blocks in norm. The block Schur bound yields
+\[
+                \|\mathcal S^*\mathcal S-I\|
+                       \le C(m+1)N^{-\delta_2/2}
+                       =O(N^{-\delta_3})
+ \tag{15}
+\]
+for some \(\delta_3>0\), since \(m\le c_0\log N\). Only the number of dates is summed; the initial rank is unrestricted by this argument.
+
+All the evolving probe masks are supported where the interior symbol \(p_0\) equals one. Hence \(a_j\le p_0\) and \(\operatorname{AW}_N(p_0)\ge A_j\). Equations (3) and (13) imply
+\[
+                 \|(I-P_N)Q_N^j|_{E_N^0}\|\le C N^{-\delta_4},
+ \tag{16}
+\]
+reducing the fixed positive exponent as necessary. The same argument for the additional interior symbols gives \(\|H_{i,N}Q_N^j|_{E_N^0}\|\le C N^{-\delta_4}\). All these are genuine hard-output operator estimates.
+
+\subsection{Sine-window subspaces and singular-value counts}
+
+For \(|\zeta|=1\) define a linear map from \(E_N^0\) by
+\[
+ Vv=\sum_{j=0}^{m-1}c_j\zeta^{-j}Q_N^jv,\qquad
+ c_j=\sqrt{\frac{2}{m+1}}\sin\frac{\pi(j+1)}{m+1}.
+\]
+The coefficient sequence has squared norm one; (15) implies \(V^*V=I+O(N^{-\delta_3})\). Extend the sine coefficients by \(c_{-1}=c_m=0\). The coefficient sequence of \((Q_N-\zeta)V\) in the same external time direct sum is, up to unit phases, \(c_{j-1}-c_j\). Its squared norm is \(2-2\cos(\pi/(m+1))\). Hence by (15),
+\[
+                           \|(Q_N-\zeta)V\|\le C/m.
+ \tag{17}
+\]
+By (16), the hard aperture leak and each monitor leak of \(V\) are at most \(C\sqrt m\, N^{-\delta_4}\), using Cauchy--Schwarz over the time coefficients. In particular \(P_NV\) is still near-isometric. Its exact polar normalization
+\[
+ V'=P_NV\big((P_NV)^*(P_NV)\big)^{-1/2}
+\]
+is an isometry from \(E_N^0\) into \(\operatorname{ran}P_N\), and \(\|V'-V\|=O(N^{-\delta_5})\) for some fixed \(\delta_5>0\), by spectral calculus on the norm-small Gram perturbation. Choose \(E_{N,\zeta,m}=\operatorname{ran}V'\). Equations (11), (16) and (17) prove (5)--(6) with \(\kappa=2dB\), after reducing the positive leakage exponent and increasing \(C\). The estimates are uniform over all stated \(m,\zeta,N\).
+
+The compressed residual is \(P_N(Q_N-\zeta)V'\), so has the same bound. Singular-value counting follows from the min-max principle applied to \((C_N-\zeta I)^*(C_N-\zeta I)\) on the trial subspace. For any contraction \(C\) and unit \(v\) with \(\|(C-\zeta)v\|\le C_1/m\), exact telescoping gives \(\|C^jv-\zeta^jv\|\le j C_1/m\), hence the survival lower bound \(1/2\) for \(j\le c_1m\). This also proves the analogous short survival bound under the larger broad compression in the fourfold application, since \(E_{N,\zeta,m}\subset\operatorname{ran}(P_G-P_R)\subset\operatorname{ran}P_G\).
+
+\subsection{Obstruction after subextensive-rank deletions}
+
+Taking a fixed sufficiently large \(m\) shows that for every fixed residual threshold \(\eta>0\) the normalized count (divided by \(D\)) of singular values of \(C_N-\zeta I\) at most \(\eta\) is bounded below by a positive constant independent of \(N\) and \(\zeta\). Indeed choose \(m\ge \max(m_0,C/\eta)\) fixed, and use (5) as \(N\) tends to infinity. This is a singular-value distribution assertion and is not a statement about eigenvalue density.
+
+More strongly let \(W_N\) be any sequence of exceptional subspaces of rank \(r_N=o(D)\), allowing dependence on the phase. For each \(N\), choose
+\[
+ m_N=\left\lfloor \min\left(c_0\log N,\,
+             \frac{1}{2\kappa}\log\frac{D}{r_N+1}\right)\right\rfloor .
+\]
+Then \(m_N\) tends to infinity and \(D e^{-\kappa m_N}\ge \sqrt{D(r_N+1)}\). Thus the trial space has dimension exceeding \(r_N\) for every sufficiently large \(N\). It has a unit vector in \(W_N^\perp\), by the elementary rank bound for the projection of the trial space onto \(W_N\). This vector is also in \(\operatorname{ran}P_N\) and has full residual at most \(C/m_N\) tending to zero. Any further orthogonal compression to \(\operatorname{ran}P_N\cap W_N^\perp\) only decreases this residual. Therefore a uniform positive lower residual bound at a unit phase is impossible even after deleting an arbitrary subextensive rank. If the further compressed operator minus that phase is invertible, the norm of its inverse is at least \(m_N/C\); if singular, no bounded inverse exists. For example \(m_N\) proportional to \(\log\log N\) already yields a rank \(D\) divided by a fixed power of \(\log N\).
+
+In the fourfold application the exact permutation invariants in total zero remain orthogonal to the trial vectors by the hard removal of \(P_R\). The bounds concern arbitrary product Hilbert vectors, however; the initial localized subspace need not consist of vectorized unitary matrices or have uniform one-body marginals. No conclusion about near-vectors restricted to those special classes is made. The logarithmic residual is also much larger than the Planck residual of order \(1/N\). The theorem obstructs an unqualified uniform hard-compression gap or a uniform inverse theorem based on removing only a subextensive exceptional rank; it does not decide the original noiseless positive Planck Abel trace, the eigenvalues of the hard compression, or the canonical BGS limit.
+
+\noindent\mbox{BGS-TRACE-1441}.
+\BgsSource{mathematics/fixed-map/native_rank_time_hard_exterior_pseudospectrum.md}{Proof and scope}.
