@@ -2409,7 +2409,21 @@
       "dependency_role": "Deterministic conditional OPE bulk sine-kernel universality",
       "mapping": "For strictly increasing bi-infinite ordered sequence with unit asymptotic density and balanced reciprocal principal value, the conditional weight and correct count yield local uniform Sine2 kernel. Apply after conditioning on invariant density, rescaling to unit density, using stationarity and PV. No native DLR claimed. The beta-two uniqueness connection is already acknowledged in Assiotis.",
       "project_sources": [
-        "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md"
+        "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+        "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+        "mathematics/fixed-map/native_growing_exterior_sine_resampling.md"
+      ],
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-1584",
+          "source": "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+          "scope": "Proposition 1.5 (printed pp.5–6), compact potential convergence and global upper comparison for the fixed, density-normalized line sequence; Theorem 1.3 conditional bulk limit after excluding tilt. Tilted macroscopic comparison is proved separately."
+        },
+        {
+          "claim": "BGS-TRACE-1586",
+          "source": "mathematics/fixed-map/native_growing_exterior_sine_resampling.md",
+          "scope": "Proposition 3.2 (printed pp.15–16), compact tilt uniformity; §3.3 pp.16–17; Proposition 1.6(b) printed p.6 kernel constants; §4 comparison. Exact triangular finite circular discrepancy and Cayley-weight squeeze are proved separately, not application of Theorem 1.3 to a changing infinite sequence."
+        }
       ]
     },
     {
@@ -2426,7 +2440,15 @@
       "dependency_role": "Verified statement of classical Cotlar ergodic Hilbert transform",
       "mapping": "Apply the two-sided symmetric almost-everywhere convergence for L1 functions on invertible probability-preserving systems to unit-bin counts under a stationary finite-intensity law. This uses the explicitly stated classical result, not a claim that the original 1955 scan was inspected or that the newer admissible-process extension is needed. The circular weak-type argument is proved separately.",
       "project_sources": [
-        "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md"
+        "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+        "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md"
+      ],
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-1584",
+          "source": "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+          "scope": "Same classical two-sided L1 ergodic Hilbert PV, now for the retained-tilt diagonal joint limit. No stronger external theorem imported."
+        }
       ]
     },
     {

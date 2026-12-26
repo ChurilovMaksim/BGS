@@ -581,3 +581,5 @@ import Bgs.RobustAbelDlrPhaseFinite
 
 import Bgs.DlrDensityMixtureFinite
 import Bgs.NativeBridgeAndClockFinite
+import Bgs.CompleteDenseSpinGuard
+import Bgs.CircularDensitySelectionFinite

@@ -79563,3 +79563,2926 @@ inactive endpoints moved exactly zero. This tests the finite balancing
 mechanism including seam cases, not the native asymptotic transfer.
 
 \endgroup
+
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1584}.}
+% Appended proof source SHA256: f250e9b3cfe3c9b1f0c79e91932fae7474c9f14843cc266ad1016746a8cafd71
+\begingroup\setlength{\emergencystretch}{3em}
+\section{Selection by the finite circular Gibbs residual: random
+electric tilt, vacuum, and Jensen
+rigidity}\label{bgs-trace-1584-selection-by-the-finite-circular-gibbs-residual-random-electric-tilt-vacuum-and-jensen-rigidity}
+
+\textbf{Registry:} BGS-TRACE-1584.
+
+\textbf{Status.} Scoped general theorem for deterministic sequences of
+circular spectra, hence a conditional theorem for the literal fixed BGS
+map. The actual unresampled circular resampling residual, vanishing
+long-void fraction, and uniform microscopic second-moment bound are
+\textbf{not proved} here. New relative to TRACE-1576/1577: the bounded
+\textbf{circular} residual alone is sufficient for the
+scaled-sine-mixture classification. It is not necessary to assume
+density one or to assume the far force tends to zero before passing to
+the limit. The possible mixtures are further constrained, and the
+density selection requires only exclusion of a vacuum component, or
+alternatively a bounded unit-window second moment. This is different
+from the general classification of stationary \emph{line} DLR laws:
+circular precursors retain information from a remote electric field. No
+priority claim, complete Lean formalization, or external referee claim.
+Base for statements compared: local \texttt{b2a327b7}, maintained native
+weak-criterion note TRACE-1576/1577. No numerical experiment certifies
+the proof below.
+
+\subsection{1. Statements}\label{bgs-trace-1584-statements}
+
+Let X\_N be N deterministic labels on the circle of unfolded
+circumference N, extended periodically and viewed from a common uniform
+origin, with stationary law P\_N and exact intensity one. For each
+integer A\ensuremath{\ge}1 assume the \textbf{physical circle} canonical \ensuremath{\beta}=2
+count-preserving replacement kernel K\^{}circ\_\{N,A\} on {[}-A,A{]} has
+negligible bounded Laplace residual:
+
+\begingroup\footnotesize
+\begin{verbatim}
+P_N(F_phi - K^circ_{N,A}F_phi) -> 0,       F_phi(xi)=exp(-<phi,xi>),       (C)
+\end{verbatim}
+\endgroup
+
+for all nonnegative continuous compactly supported \ensuremath{\phi}. The fixed A may be
+chosen first, N\ensuremath{\to}\ensuremath{\infty} afterwards. This assumption does not say that the
+actual deterministic conditional distributions converge in total
+variation. It is a subfamily of the previously proposed (C) for all
+rational intervals.
+
+\textbf{Theorem.} Under (C) every weak subsequential limit P is a
+mixture of scaled sine processes Sine\_\{2,m\}, admitting the vacuum at
+m=0. The mixing variable m\ensuremath{\ge}0 is the almost-sure spatial density under P.
+Besides E m\ensuremath{\le}1, each such limiting mixture satisfies
+
+\begingroup\footnotesize
+\begin{verbatim}
+E[1/m ; m>0] <= 1.                                               (1)
+\end{verbatim}
+\endgroup
+
+If P assigns no mass to the vacuum then P=Sine\_\{2,1\}. If P has
+intensity exactly one and E\_P{[}m\ensuremath{{}^2}{]}\textless\ensuremath{\infty} then again
+P=Sine\_\{2,1\}, even if a vacuum component was not a priori excluded.
+Consequently either of the following additional \textbf{separate}
+hypotheses gives full weak native universality and condition (D), though
+not necessarily prelimit pair uniform integrability or convergence of
+V\_N:
+
+\begingroup\footnotesize
+\begin{verbatim}
+lim_{L->infty} limsup_N P_N{xi([-L,L])=0}=0,                         (V)
+or                        sup_N E_{P_N}[xi([0,1])^2]<infty.          (M2)
+\end{verbatim}
+\endgroup
+
+Thus, in the presence of (C), the weak Sine-2 conclusion is equivalent
+to the purely one-sided long-void test (V); no upper-crowding or
+variance information is required under this alternative. The other
+alternative (M2) is only a single fixed-window square bound, not a
+smoothed logarithmic energy cap or uniform integrability of the squares.
+The usual finite-mean line-DLR mixture 1/2 vacuum + 1/2 Sine\_\{2,2\} is
+therefore \textbf{not} a possible limit of (C) with its full unit
+intensity. This conclusion concerns circular residual approximability,
+not the validity of that mixture as a line-DLR law.
+
+The mechanics of the proof are: do not discard the remote force;
+conservation of a true one-sided spatial density rules out that force in
+material of positive density; the complex Herglotz mean then controls
+what can be hidden in vacuum. All order-of-limits statements below go
+through subsequences and use no rate in (C).
+
+\subsection{2. Compactness, balance, and the slowly resolved analytic
+field}\label{bgs-trace-1584-compactness-balance-and-the-slowly-resolved-analytic-field}
+
+Tightness of P\_N on locally finite counting measures follows from exact
+unit expected compact counts. Every weak limit P is stationary, of
+intensity \ensuremath{\le}1 by truncation, so deterministic endpoints have zero mass
+almost surely. Under P let m=E{[}\ensuremath{\xi}({[}0,1)) \textbar{} invariant
+sigma-field for translation by 1{]}. The forward and backward Birkhoff
+theorem and monotonic interpolation give both one-sided spatial
+densities m almost surely, and E m is the intensity. On the invariant
+event m=0 the conditional expected count in the unit bin is zero;
+stationarity and its integer translates imply that the configuration is
+empty there. Conversely the vacuum has m=0.
+
+We use the standard almost-sure symmetric principal value balance for a
+stationary finite-intensity point process:
+
+\begingroup\footnotesize
+\begin{verbatim}
+pv sum_{0<|u|<T, T->infty} 1/u exists,    sum_{|u|>1} u^{-2}<infty.    (2)
+\end{verbatim}
+\endgroup
+
+Here and below cut symmetrically in the physical coordinate and sum with
+multiplicities. For clarity: f=\ensuremath{\xi}({[}-1/2,1/2)) is integrable. Cotlar's
+two-sided ergodic Hilbert theorem for the invertible unit translation
+gives almost-sure convergence of sum\_\{j=1\}\^{}k
+(f(T\^{}j\ensuremath{\xi})-f(T\^{}\{-j\}\ensuremath{\xi}))/j. On bin j the substitution of 1/u for 1/j
+costs at most C \ensuremath{\xi}(bin j)/j\ensuremath{{}^2}, summable a.s. by first moments. The last
+partial bins cost o(1) a.s. by Borel--Cantelli and
+sum\_\{j\ensuremath{\ge}1\}P(f\textgreater \ensuremath{\epsilon} j)\textless\ensuremath{\infty}. The inverse-square estimate
+is immediate from the first moment. Precise external source statement:
+M. Cotlar, \emph{A unified theory of Hilbert transforms and ergodic
+theorems}, Rev.~Mat. Cuyana 1 (1955), 105--167; exact two-sided L\ensuremath{{}^1}
+formulation also given in D. Çömez, \emph{The Ergodic Hilbert Transform
+for Admissible Processes}, Canad. Math. Bull. 49 (2006), p.203
+Introduction, \href{https://doi.org/10.4153/CMB-2006-021-2}{publisher}.
+The absolute summability of 1/u is not assumed.
+
+For phases \ensuremath{\lambda}\_j of X\_N and uniform origin s define the analytic
+positive-real function
+
+\begingroup\footnotesize
+\begin{verbatim}
+H_N(z)=N^{-1}sum_j (lambda_j+z)/(lambda_j-z),     H_N(0)=1.
+\end{verbatim}
+\endgroup
+
+With R\ensuremath{\ge}1, r=exp(-2\ensuremath{\pi}R/N), let Z\_\{N,R\}=H\_N(r exp(2\ensuremath{\pi} i s/N)). In
+representatives u=x\_j-s\ensuremath{\in}{[}-N/2,N/2) put t=2\ensuremath{\pi}u/N and
+
+\begingroup\footnotesize
+\begin{verbatim}
+p_{N,R}(u)=(1/N)(1-r^2)/(1-2r cos t+r^2),
+q_{N,R}(u)=(pi/N) 2r sin t/(1-2r cos t+r^2),
+w_N(u)=(pi/N)cot(piu/N).
+\end{verbatim}
+\endgroup
+
+Then Re Z\_\{N,R\}=sum p\_\{N,R\}(u), h\_\{N,R\}:=sum q\_\{N,R\}(u)=-\ensuremath{\pi}
+Im Z\_\{N,R\}. At the antipode the odd kernels are zero. \textbf{No
+positive moment assumption} is needed for tightness of h: for
+0\textless p\textless1, the analytic principal power H\_N\^{}p has real
+part at least cos(\ensuremath{\pi}p/2)\textbar H\_N\textbar\^{}p, so the circle mean
+identity gives
+
+\begingroup\footnotesize
+\begin{verbatim}
+E_s |Z_{N,R}|^p <= 1/cos(pip/2)                                  (3)
+\end{verbatim}
+\endgroup
+
+for all N and all 0\textless r\textless1. In particular relevant
+positive logarithms are uniformly integrable. The density component
+still has exact mean one at each size but may lose first moments in a
+limit.
+
+Fix any subsequence with P\_N\ensuremath{\Rightarrow}P. There is a further subsequence and a
+\textbf{single} sequence R\_N\ensuremath{\to}\ensuremath{\infty} arbitrarily slowly with R\_N/N\ensuremath{\to}0 on
+which, jointly,
+
+\begingroup\footnotesize
+\begin{verbatim}
+X_N => X~P,     Re Z_{N,R_N} => m(X),     h_{N,R_N} => h,         (4)
+\end{verbatim}
+\endgroup
+
+and, for every fixed integer A\ensuremath{\ge}1, with convergence in C({[}-A,A{]})
+jointly with (4),
+
+\begingroup\footnotesize
+\begin{verbatim}
+W_{N,A}(y)+y h_{N,R_N} => W_A^X(y),                             (5)
+W_{N,A}(y)=sum_{|u|>A} log |sin(pi(y-u)/N)/sin(piu/N)|,
+W_A^X(y)=pv sum_{|u|>A} log|1-y/u|.
+\end{verbatim}
+\endgroup
+
+W\_\{N,A\} uses only the N labels in one period. All assertions concern
+the same joint law \ensuremath{\Pi} of (X,h); \textbf{no conditional independence,
+measurability of h from X, or a marked resampling identity is asserted
+or needed}.
+
+Here are the diagonal details. For each fixed R the scalar p\_\{N,R\}
+tends locally uniformly to p\_R(u)=R/{[}\ensuremath{\pi}(R\ensuremath{{}^2}+u\ensuremath{{}^2}){]}, and q\_\{N,R\} to
+q\_R(u)=u/(R\ensuremath{{}^2}+u\ensuremath{{}^2}). For N sufficiently large at this fixed R,
+p\_\{N,R\}(u)\ensuremath{\le}C R/(R\ensuremath{{}^2}+\textbar u\textbar\ensuremath{{}^2}) on the representative
+half-circle. On \textbar u\textbar\textgreater K\textgreater2A+1,
+
+\begingroup\footnotesize
+\begin{verbatim}
+|w_N(u)-q_{N,R}(u)|<=C R^2/|u|^3,
+|log|sin(pi(y-u)/N)/sin(piu/N)|+y w_N(u)|<=C_A/u^2.
+\end{verbatim}
+\endgroup
+
+For the first identity the difference is exactly w\_N(u)(1-r)\ensuremath{{}^2}/(1-2r cos
+t+r\ensuremath{{}^2}); the second follows by Taylor with
+\textbar sin(\ensuremath{\pi}(u-v)/N)\textbar\ensuremath{\ge}c\textbar u\textbar/N for
+\textbar v\textbar\ensuremath{\le}A, including near the antipode. At fixed R, the joint
+variables (X\_N, sum p\_\{N,R\}, W\_\{N,A\}+y sum q\_\{N,R\}) therefore
+have expected far cutoff errors O(R/K) and O\_A(1/K+R\ensuremath{{}^2}/K\ensuremath{{}^2}), uniformly in
+N large. Compact cutoff functions of the local points converge since the
+limit has no deterministic endpoint atoms; for a realization near the
+exterior endpoints there are only finitely many close exterior labels,
+at strictly positive distance from {[}-A,A{]}, which makes the finite
+log functions continuous there. Thus for each fixed R the joint limits
+are X, sum\_u p\_R(u), and the absolutely tail-convergent sum
+
+\begingroup\footnotesize
+\begin{verbatim}
+sum_u [1_{|u|>A} log|1-y/u| + y q_R(u)].
+\end{verbatim}
+\endgroup
+
+Under P, sum\_u p\_R(u)\ensuremath{\to}m almost surely: integrate the symmetric count
+\ensuremath{\xi}({[}-t,t{]}) against -p\_R'(t), use \ensuremath{\xi}({[}-t,t{]})/(2t)\ensuremath{\to}m, and
+int\_0\^{}\ensuremath{\infty} 2t(-p\_R'(t))dt=1. The preceding log sum tends in
+C({[}-A,A{]}) to W\_A\^{}X as R\ensuremath{\to}\ensuremath{\infty}. In fact (2) makes the log principal
+value uniform by the O\_A(u\^{}\{-2\}) remainder, and pv sum\_u
+q\_R(u)\ensuremath{\to}0: write q\_R(u)=u\^{}\{-1\}{[}1-R\ensuremath{{}^2}/(R\ensuremath{{}^2}+u\ensuremath{{}^2}){]} for u\ensuremath{\ne}0 and use
+summation by parts on the convergent symmetric principal value of 1/u.
+The positive cutoff R\ensuremath{{}^2}/(R\ensuremath{{}^2}+t\ensuremath{{}^2}) has total variation one, tends to 1 at
+each fixed t, and its derivative mass escapes to infinity, giving
+convergence of the cut sum to the same principal value. A point at 0
+makes zero q contribution (and is absent P-a.s.). Now diagonalize the
+\emph{fixed R} convergence, taking R=1,2,\ldots{} through arbitrarily
+long increasing dimension blocks and handling successively all integer
+A's. This yields joint convergence to (X,m,(W\_A\^{}X)\emph{A) of the
+real density and compensated log functions, with R\_N/N\ensuremath{\to}0. By (3) the
+remaining real marks h}\{N,R\_N\} are tight; extract the additional
+joint subsequence. This proves (4),(5) without supposing D or a
+vanishing far field.
+
+\subsection{3. What (C) really supplies: unmarked resampling with a
+random constant
+tilt}\label{bgs-trace-1584-what-c-really-supplies-unmarked-resampling-with-a-random-constant-tilt}
+
+Let K\_\{A,h\} use the line kernel in {[}-A,A{]} with its realized count
+n and exterior labels, but multiply the usual squared-distance/line
+exterior density by exp(-2h sum\_i y\_i). For each finite h the kernel
+is well-defined: (2) gives the finite uniform log potential W\_A\^{}X,
+its exponential is positive and bounded on the compact fibre away from
+the finite endpoint null exceptional set, and the inside Vandermonde is
+nonzero a.e. By (5), the actual finite-circle exterior density divided
+by constants independent of the trial coordinates tends to exp\{2
+sum\_i{[}W\_A\^{}X(y\_i)-h y\_i{]}\}. The internal chord Vandermonde
+after division by its constant (2\ensuremath{\pi}/N) factor per pair converges
+uniformly to the line Vandermonde. The inside count is finite and stable
+along local convergence with no endpoint point. The bounded Laplace test
+of the outside is continuous at the same local configurations, and far
+periodic copies cannot intersect its support for N large. Concretely a
+joint Skorokhod representation of (4),(5) allows bounded convergence of
+normalized finite-dimensional fibre integrals and then of the bounded
+resampling observables. Thus (C) implies for each integer A
+
+\begingroup\footnotesize
+\begin{verbatim}
+P(F)= E_Pi [(K_{A,h}F)(X)]                                       (6)
+\end{verbatim}
+\endgroup
+
+first on local Laplace tests. Since their integrals determine laws, (6)
+holds for every bounded measurable F of X. The right side is averaged
+over \ensuremath{\Pi}: this does \textbf{not} give conditional DLR at fixed h, nor does
+it test any unobserved h-dependent F. The right side mixes absolutely
+continuous finite-count interior densities, so under P there are almost
+surely no multiple points in {[}-A,A{]}; use all A to obtain simplicity.
+
+\textbf{Claim.} m(X) h=0 almost surely in \ensuremath{\Pi}.
+
+For centered {[}-A,A{]} map the actual inside configuration scaled by
+x/A to its empirical \emph{probability} \ensuremath{\nu}\_A. If the count is zero
+define \ensuremath{\nu}\_A=dt/2=:\ensuremath{\nu}\_\emph{. Under P, \ensuremath{\nu}\_A\ensuremath{\to}\ensuremath{\nu}\_} a.s.: for m\textgreater0
+use both one-sided count laws and monotonicity on a finite grid; for m=0
+the configuration is vacuum. Therefore P F\_A\ensuremath{\to}0 for the bounded Borel
+test F\_A=d\_BL(\ensuremath{\nu}\_A,\ensuremath{\nu}\_*), bounded-Lipschitz distance on probabilities
+on {[}-1,1{]}. It is permissible to use this A-dependent test, since (6)
+is an exact equality in the already-taken infinite-size limit for each
+separate A.
+
+Fix a \ensuremath{\Pi}-typical simple realization with m\textgreater0 and finite h.
+Write n=\#{[}-A,A{]}\ensuremath{\sim}2mA. The scaled reference interior law is the
+n-particle squared Vandermonde on {[}-1,1{]} with external weight
+
+\begingroup\footnotesize
+\begin{verbatim}
+w_A^h(t)=exp(2 W_A^X(A t)-2h A t).
+\end{verbatim}
+\endgroup
+
+Use A. B. J. Kuijlaars and E. Miña-Díaz, \emph{Universality for
+conditional measures of the sine point process}, J. Approx. Theory 243
+(2019), \href{https://arxiv.org/pdf/1703.02349}{arXiv:1703.02349v2}, DOI
+\href{https://doi.org/10.1016/j.jat.2019.03.002}{10.1016/j.jat.2019.03.002},
+Proposition 1.5, (1.22)--(1.24). Here this is precisely a \emph{fixed}
+exterior-sequence use: the ordered doubly infinite scaled sequence mX
+has both p\_j/j\ensuremath{\to}1 and principal-value balance by (2), and the source
+half-width is mA. The product at scaled t is exp(2 W\_A\^{}X(A t)). Its
+comparison slope is (2A/n) pv
+sum\_\{\textbar u\textbar\textgreater A\}1/u\ensuremath{\to}0. With
+V(t)=(1+t)log(1+t)+(1-t)log(1-t), \ensuremath{\gamma}=-h/m, their inequalities yield
+
+\begingroup\footnotesize
+\begin{verbatim}
+limsup_A sup_{[-1,1]} (n^{-1}log w_A^h(t)+V(t)-gammat) <=0,
+n^{-1}log w_A^h(t)->-V(t)+gammat uniformly on each compact inside (-1,1).
+\end{verbatim}
+\endgroup
+
+Indeed the pure upper/lower bounds use V(t/\ensuremath{\alpha}) and V(\ensuremath{\alpha}t) on their
+respective global/inner intervals; let \ensuremath{\alpha}\ensuremath{\downarrow}1 using continuity of V, and 2h
+A/n\ensuremath{\to}h/m. No uniformity over realizations is used.
+
+If \ensuremath{\gamma}\ensuremath{\ne}0 the uniform \ensuremath{\nu}\_* cannot maximize
+
+\begingroup\footnotesize
+\begin{verbatim}
+J_gamma(nu)= int int log|x-y|dnu(x)dnu(y) - int Vdnu + gamma int t dnu.
+\end{verbatim}
+\endgroup
+
+Explicitly 2 int log\textbar x-y\textbar d\ensuremath{\nu}\_\emph{(y)=V(x)-2. Vary \ensuremath{\nu}\_}
+by densities (1+b t)dt/2, \textbar b\textbar\textless1. The change in
+J\_0 is O(b\ensuremath{{}^2}) (the first variation vanishes and the signed quadratic
+integral is finite), and the linear tilt gains \ensuremath{\gamma} b/3. Choose b of the
+same sign as \ensuremath{\gamma} and small: there is a strictly better probability.
+Scaling its support slightly to {[}-a,a{]} with a\textless1 preserves a
+positive strict advantage by continuity of V and the log-energy scaling,
+and yields a bounded probability density supported away from endpoints.
+
+For precision, this implies the K\_\{A,h\}-probability of a fixed weak
+neighborhood of \ensuremath{\nu}\_* tends to zero, for this realization. For the lower
+bound on log partition/n\ensuremath{{}^2} integrate against iid trial points of the
+improved compactly supported probability of bounded density \ensuremath{\le}M. Lebesgue
+product integration dominates M\^{}\{-n\} times that reference product
+expectation. Jensen and the compact log-weight limit give liminf at
+least the improved J\_\ensuremath{\gamma}. For an upper bound on the integral restricted
+to a closed neighborhood B of \ensuremath{\nu}\_* replace log\textbar x-y\textbar{} by
+max(log\textbar x-y\textbar,-K). The log-integrand/n\ensuremath{{}^2} is bounded by the
+truncated energy at the empirical probability, plus K/n and the uniform
+global upper errors. The volume is \ensuremath{\le}2\^{}n.~Let K\ensuremath{\to}\ensuremath{\infty}; compactness and
+monotonicity show the resulting limsup bound is sup\_B J\_\ensuremath{\gamma}. By upper
+semicontinuity of J\_\ensuremath{\gamma} the closed neighborhood can be chosen small
+enough that this is strictly less than the improved value. In particular
+liminf\_A (K\_\{A,h\} F\_A)(X)\textgreater0 for each realization with
+m\textgreater0,h\ensuremath{\ne}0. Equation (6), P F\_A\ensuremath{\to}0, nonnegativity and Fatou
+exclude every such realization in \ensuremath{\Pi}. This proves m h=0 without
+disintegrating the resampling identity at fixed h.
+
+On m\textgreater0 we now have h=0; on m=0 the count is zero so every
+tilt gives the same vacuum kernel. Thus (6) is just P=P K\_\{A,0\} for
+each integer A. On m\textgreater0 the scaled fixed sequence mX satisfies
+KMD Assumption 1.2 as above: their Theorem 1.3, after undoing the scale
+m, sends the resampled kernel in any fixed central compact to
+sin(\ensuremath{\pi}m(x-y))/(\ensuremath{\pi}(x-y)). Positive Gram determinants and the locally
+uniform diagonal bound for that fixed realization give convergence of
+local Laplace expectations by the Fredholm expansion, as in TRACE-1576.
+On the vacuum the expectation is identically one. Bounded convergence in
+(6) shows P=E{[}Sine\_\{2,m\}{]}. This proof classifies the limits of
+(C) without first knowing any version of (D).
+
+\subsection{4. Exact shielding law and a no-vacuum
+selection}\label{bgs-trace-1584-exact-shielding-law-and-a-no-vacuum-selection}
+
+Write Y=-h/\ensuremath{\pi} so that Z\_\{N,R\_N\} converges to Z=m+iY. We know mY=0;
+thus Z lies on the nonnegative real ray or on the imaginary axis. For
+every continuous compactly supported real f on the imaginary axis apply
+its bounded harmonic extension F(x+iv)=int\_C P\_x(t-v) f(t)dt to the
+right half-plane, where C=R and P\_x(t)=x/{[}\ensuremath{\pi}(x\ensuremath{{}^2}+t\ensuremath{{}^2}){]} for
+x\textgreater0; at x=0 set F(iv)=f(v). The extension is bounded and
+continuous up to the axis. Applied to H\_N on the disk, it is harmonic
+by holomorphic composition and has circle mean F(1), for each
+r\textless1. Taking the joint weak limit in (4), and separating the real
+and imaginary parts of the support, yields the exact positive-measure
+identity
+
+\begingroup\footnotesize
+\begin{verbatim}
+Pr_Pi{m=0, Y in dy} = [P_1(y) - E_Pi(1_{m>0} P_m(y))]dy.            (7)
+\end{verbatim}
+\endgroup
+
+This describes the \emph{hidden mark} on the vacuum, not necessarily
+measurable from the observed configuration there. For y\ensuremath{\ne}0 the right
+density is continuous by dominated convergence
+(P\_m(y)\ensuremath{\le}1/(2\ensuremath{\pi}\textbar y\textbar)), hence nonnegative pointwise. Let
+y\ensuremath{\downarrow}0; monotone convergence gives E{[}1/m;m\textgreater0{]}\ensuremath{\le}1. We already
+have E m\ensuremath{\le}1. In particular if Pr(m=0)=0, Cauchy--Schwarz gives 1\ensuremath{\le}(E m) (E
+1/m)\ensuremath{\le}1, forcing m constant equal to 1. More generally if v=Pr(m=0), then
+E{[}(m-1)\ensuremath{{}^2}/m;m\textgreater0{]}\ensuremath{\le}2v and E\textbar m-1\textbar\ensuremath{\le}v+sqrt(2v)
+by Cauchy. These bounds concern the limiting mixture.
+
+Condition (V) excludes vacuum in every subsequential limit: for each
+fixed L the empty-window event has null boundary under stationary P, so
+its probabilities pass to limits, then decrease to the vacuum
+probability as L\ensuremath{\to}\ensuremath{\infty}. The previous paragraph proves weak Sine-2.
+Conversely a weak Sine limit satisfies (V) since its asymptotic density
+is one. Weak convergence to unit Sine and exact first moments also imply
+(D) without any prelimit UI assumption on squares: for each fixed L,
+E\_\{P\_N\}\textbar C\_L/L-1\textbar=2E\_\{P\_N\}(1-C\_L/L)\_+; the
+latter bounded test passes to the sine limit, whose large-L value
+vanishes.
+
+\subsection{5. Real-line Jensen rigidity and the finite-second-moment
+alternative}\label{bgs-trace-1584-real-line-jensen-rigidity-and-the-finite-second-moment-alternative}
+
+We record a useful elementary rigidity principle. If a real random
+variable W has E\textbar W\textbar\textless\ensuremath{\infty} and a\ensuremath{\in}R satisfies
+
+\begingroup\footnotesize
+\begin{verbatim}
+E log|W-(x+iy)| >= log|a-(x+iy)|     for all real x and y>0,    (8)
+\end{verbatim}
+\endgroup
+
+then W=a almost surely. Indeed D\_y(x), the nonnegative difference of
+these potentials, is continuous. For b\textgreater0 the Poisson formula
+on the upper half-plane gives P\_b\emph{D\_y(x)=D\_\{y+b\}(x).
+Explicitly
+P\_b}log\textbar\ensuremath{\cdot}+iy-t\textbar(x)=log\textbar x+i(y+b)-t\textbar:
+differentiate in y, use the convolution of the two Cauchy/Poisson
+densities P\_b*P\_y=P\_\{b+y\}, and fix the constant by subtracting log
+y and letting y\ensuremath{\to}\ensuremath{\infty} (dominated convergence using logarithmic tails).
+Fubini against the law of W is justified by E
+log(2+\textbar W\textbar)\textless\ensuremath{\infty} and the integrable logarithmic tails
+of the Poisson kernel. But
+
+\begingroup\footnotesize
+\begin{verbatim}
+b D_{y+b}(x) = (b/2) E log[1+(x-W)^2/(y+b)^2]
+               -(b/2)log[1+(x-a)^2/(y+b)^2] ->0.
+\end{verbatim}
+\endgroup
+
+Use log(1+t\ensuremath{{}^2})\ensuremath{\le}2\textbar t\textbar{} and dominated convergence with the
+finite first moment; no second moment of W is assumed. Since b
+P\_b(t)\ensuremath{\to}1/\ensuremath{\pi}, nonnegativity and Fatou give int D\_y(x)dx=0. Thus the
+potentials are equal throughout the upper half-plane. Differentiating in
+y shows P\_y\emph{law(W)=P\_y}\ensuremath{\delta}\_a for all y; letting y\ensuremath{\downarrow}0 as an
+approximation of the identity gives the claim.
+
+Subharmonicity of log\textbar H\_N\ensuremath{{}^2}-z\textbar{} gives its circle mean at
+radius r at least log\textbar1-z\textbar, for every fixed z in the upper
+half-plane. At z for which the analytic function has boundary zeros the
+same mean inequality holds by the subharmonic inequality (isolated zeros
+give integrable logs); 1-z\ensuremath{\ne}0 here. By (3), the positive parts
+log\ensuremath{{}^+}\textbar Z\_\{N,R\_N\}\ensuremath{{}^2}-z\textbar{} are uniformly integrable (for
+example bound tails using the uniform p moment of \textbar Z\textbar).
+Replace log by its maximum with -K, pass to the weak limit, then let
+K\ensuremath{\to}\ensuremath{\infty}. Since Z\ensuremath{{}^2} is real, \textbar Z\ensuremath{{}^2}-z\textbar\ensuremath{\ge}Im z, so this gives (8) for
+W=Z\ensuremath{{}^2} with a=1. Consequently, if
+
+\begingroup\footnotesize
+\begin{verbatim}
+E_Pi[m^2+Y^2]<infty,                                                   (9)
+\end{verbatim}
+\endgroup
+
+then Z\ensuremath{{}^2}=1 by the rigidity principle, and Z=1 follows from Re Z\ensuremath{\ge}0. No
+convergence or uniform integrability of the prelimit \emph{squares} is
+used in this Jensen step: only finite second moment of the limiting
+complex mark and the uniform positive logarithmic tail from (3).
+
+In fact if E m=1 and E m\ensuremath{{}^2}\textless\ensuremath{\infty} then (9) holds automatically.
+Multiply (7) by y\ensuremath{{}^2} 1\_\{\textbar y\textbar\ensuremath{\le}T\}, integrate, and use
+int\_\{-T\}\^{}T y\ensuremath{{}^2} P\_m(y)dy=(2/\ensuremath{\pi}){[}mT-m\ensuremath{{}^2} arctan(T/m){]}. As Y=0
+whenever m\textgreater0, this gives
+
+\begingroup\footnotesize
+\begin{verbatim}
+E[Y^2; |Y|<=T]=(2/pi)[T(1-E m)+E(m^2 arctan(T/m);m>0)-arctan T].
+\end{verbatim}
+\endgroup
+
+For E m=1 the limit is E Y\ensuremath{{}^2}=E m\ensuremath{{}^2}-1 by monotone convergence, possibly
+infinite if E m\ensuremath{{}^2}=\ensuremath{\infty}. Thus (9) holds in the claimed case and the
+finite-variance full-intensity mixture is trivial.
+
+Finally (M2) gives unit intensity of every weak limit by uniform
+integrability of bounded-interval counts (cover intervals by unit bins
+and apply Cauchy--Schwarz). Also E\_P \ensuremath{\xi}({[}0,1))\ensuremath{{}^2}\ensuremath{\le}liminf\_N E\_\{P\_N\}
+\ensuremath{\xi}({[}0,1))\ensuremath{{}^2} by truncation and the null endpoints; the
+conditional-expectation definition of m then gives E\_P m\ensuremath{{}^2}\ensuremath{\le}E\_P
+\ensuremath{\xi}({[}0,1))\ensuremath{{}^2}. This gives the second sufficient alternative by (9). A
+bound at any one positive microscopic Poisson-square width likewise
+implies (M2), since the Poisson density from particles in a centered
+unit interval is bounded below by a width-dependent positive multiple of
+that count. No logarithmic weight 1/m on trace powers or prelimit
+uniform pair-square integrability is required here.
+
+\subsection{6. Boundaries, checks and native
+status}\label{bgs-trace-1584-boundaries-checks-and-native-status}
+
+\begin{itemize}
+\tightlist
+\item
+  There is no claim of uniqueness from (C) \textbf{without} an
+  additional condition. Clusters at d\_N evenly spaced teeth with
+  d\_N\ensuremath{\to}\ensuremath{\infty}, N/d\_N\ensuremath{\to}\ensuremath{\infty} (divisors on the tower) give vacuum weak limit and
+  satisfy fixed bounded circular residuals trivially, even with
+  vanishing short Fourier traces. The positive density conclusion
+  requires the no-vacuum test, the square bound, or another valid
+  selection input. In the extreme vacuum case (7) requires the hidden
+  imaginary mark to be standard Cauchy. This is checked exactly for the
+  ideal d\_N-tooth config: up to rotation
+  H\_N(z)=(1+z\^{}\{d\_N\})/(1-z\^{}\{d\_N\}), and R\_N growing
+  sufficiently slowly with d\_N R\_N/N\ensuremath{\to}0 sends the positive-real
+  function at a random angle to an imaginary Cauchy variable. Thus
+  discarding h from the outset would give a false unconditional density
+  argument.
+\item
+  Even within P=P K\_\{A,0\} the stationary finite-intensity DLR
+  measures include all scaled-sine mixtures. The additional restrictions
+  (1),(7),(8) arise from the \textbf{original finite circular} kernel
+  and complex analytic radial law; they are not consequences of the
+  limiting line specification. In particular (L) alone must not be used
+  in place of (C) in this theorem.
+\item
+  Under (M2) a rare crowding defect could keep prelimit second moments
+  non-uniformly integrable; no global tent-energy limit or convergence
+  of an unbounded statistic is inferred. Under (V) not even a uniform
+  second moment was assumed.
+\item
+  For the literal U\_N the established short pressure window and marked
+  hard-void identities do not give (V): a maximum unfolded gap of
+  O(N/log N) diverges in the wrong order. The exact geometric reading is
+  P\_N\{\ensuremath{\xi}({[}0,L{]})=0\}=N\^{}\{-1\}sum\_j(g\_j-L)\_+, so (V) is
+  precisely uniform integrability of the forward gaps under the uniform
+  \textbf{label} Palm measure (equivalently, vanishing length fraction
+  occupied by gaps much longer than L). Neither a lower bound on the
+  number of short gaps nor their average, which is exactly one, implies
+  this. This distinction is the remaining actual-density opportunity. In
+  particular under (C), a uniform bound on the empirical mean of
+  g\_j\^{}\{1+\ensuremath{\delta}\} for \emph{any} \ensuremath{\delta}\textgreater0 is sufficient by
+  elementary Markov, without a lower bound on tiny gaps or upper bound
+  on occupancy.
+\end{itemize}
+
+\endgroup
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1585}.}
+% Appended proof source SHA256: 893cf7149861ed7a91500e8bf3af0977432d2e98958aa7e84f014268cad5357b
+\begingroup\setlength{\emergencystretch}{3em}
+\section{Green-potential domination for the circular Gibbs density
+mixture}\label{bgs-trace-1585-green-potential-domination-for-the-circular-gibbs-density-mixture}
+
+\textbf{Registry:} BGS-TRACE-1585.
+
+\textbf{Status.} General conditional consequence of the circular Gibbs
+residual classification and its harmonic shielding law. No native
+residual estimate, native mixing law or universal unbounded statistic is
+inferred. This identifies additional necessary restrictions beyond the
+inverse-density and first moment tests.
+
+Let the exact finite-circle \ensuremath{\beta}=2 bounded resampling residual condition
+(C) hold for N deterministic labels on the unfolded circle of
+circumference N, translated by a Haar origin. Use the already audited
+circular residual selection theorem: along any weak subsequence the
+limit is a mixture of Sine\_\{2,m\}, with joint hidden complex field
+Z=m+iY supported on the positive real ray and imaginary axis (mY=0).
+Denote by \ensuremath{\mu} the subprobability distribution of m restricted to
+m\textgreater0. The remaining vacuum mark obeys the positive shielding
+law
+
+\begingroup\footnotesize
+\begin{verbatim}
+Pr(m=0,Y in dy) = [P_1(y) - int P_x(y) mu(dx)]dy,
+P_x(y)=x/[pi(x^2+y^2)].
+\end{verbatim}
+\endgroup
+
+Its derivation preserves the harmonic mean of H\_N(0)=1 and the
+positive-real analytic fields H\_N(z). In addition, for
+0\textless p\textless1 the circle-mean p moment is at most sec(\ensuremath{\pi}p/2),
+uniformly at all radial widths. We prove that, for every z in the right
+half-plane with z\ensuremath{\ne}1,
+
+\begingroup\footnotesize
+\begin{verbatim}
+int G(z,x) mu(dx) <= G(z,1),                 (1)
+G(z,x)=log |(z+x)/(z-x)|.
+\end{verbatim}
+\endgroup
+
+G is the positive Dirichlet Green kernel of the right half-plane
+evaluated at a positive real source; G(x,x)=+\ensuremath{\infty}. This is exact
+Green-potential domination, not just comparison of two moments.
+
+For any fixed z with Re z\textgreater0, z\ensuremath{\ne}1, subharmonicity of
+log\textbar H\_N-z\textbar{} and H\_N(0)=1 yield mean \ensuremath{\ge}
+log\textbar1-z\textbar. The uniformly bounded positive fractional
+moments give uniform integrability of its positive logarithm. Truncate
+below at -K, pass to weak convergence in the slowly resolved fields,
+then let K\ensuremath{\to}\ensuremath{\infty} using monotone convergence for the negative parts; the
+limiting inequality is E log\textbar Z-z\textbar\ensuremath{\ge}log\textbar1-z\textbar.
+In particular its negative part is integrable. This step remains valid
+for real z\textgreater0, where a possible atom of Z at z would otherwise
+cause a logarithmic divergence.
+
+The elementary Poisson-log identity for y on the imaginary axis is
+
+\begingroup\footnotesize
+\begin{verbatim}
+int P_x(y) log|iy-z| dy = log|x+z|      (x>0, Re z>0).    (2)
+\end{verbatim}
+\endgroup
+
+Indeed log\textbar w+conj(z)\textbar{} is harmonic on the right
+half-plane with boundary values log\textbar iy-z\textbar{} (since
+\textbar iy+conj(z)\textbar=\textbar iy-z\textbar). The Poisson formula
+follows also by differentiating with respect to Re z and using
+convolution of the two Cauchy Poisson densities; the integration
+constant is fixed by Re z\ensuremath{\to}\ensuremath{\infty}. The integrals are finite:
+log\textbar iy-z\textbar\ensuremath{\ge}log(Re z), and log growth is at most a constant
+plus log(2+\textbar y\textbar). The total positive mixture of P\_x is
+pointwise bounded by P\_1 by shielding, so Tonelli applied after
+subtracting the finite lower bound justifies interchanging the \ensuremath{\mu}
+integral. Inserting the shielding formula gives
+
+\begingroup\footnotesize
+\begin{verbatim}
+E log|Z-z| = log|1+z| + int [log|x-z|-log|x+z|] mu(dx).
+\end{verbatim}
+\endgroup
+
+The integrals of positive logarithms are finite by the p moment; the
+negative part at a real positive z is finite by Jensen above.
+Rearrangement gives (1).
+
+\textbf{Consequences.} (a) \ensuremath{\mu} has no atom at any m\ensuremath{\ne}1: evaluate (1) at
+z=m. Thus discrete new-density phases (including a mixture of vacuum
+with a single positive density other than one) cannot arise from the
+true circular residual, even if the limit has lost part of its unit
+intensity. This conclusion requires neither no-vacuum nor M2. A
+nontrivial continuous distribution of positive densities can still occur
+in nonnative examples; (1) alone does not force purity.
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{1}
+\item
+  For an interval {[}a,b{]} compactly contained in (0,\ensuremath{\infty}) and not
+  containing 1, (1) gives a uniform log-concentration cap: for
+  t\ensuremath{\in}{[}a,b{]}, 0\textless \ensuremath{\epsilon}\textless a/2,
+
+  \ensuremath{\mu}({[}t-\ensuremath{\epsilon},t+\ensuremath{\epsilon}{]}) \ensuremath{\le} max\_\{t\ensuremath{\in}{[}a,b{]}\} G(t,1) / log(a/\ensuremath{\epsilon}).
+\end{enumerate}
+
+Indeed t+x\ensuremath{\ge}a for x\ensuremath{\in}{[}t-\ensuremath{\epsilon},t+\ensuremath{\epsilon}{]}, and \textbar t-x\textbar\ensuremath{\le}\ensuremath{\epsilon}. This
+uniform bound excludes atoms even quantitatively at any fixed positive
+density separated from 1. No bound of this type is asserted uniformly at
+1 or 0.
+
+\begin{enumerate}
+\def\labelenumi{(\alph{enumi})}
+\setcounter{enumi}{2}
+\item
+  A discrete ergodic-density spectrum under (C) permits only the mixture
+  v vacuum+(1-v)Sine\ensuremath{{}_2}. Its intensity is 1-v, so exact preservation of
+  intensity already forces v=0, without a second-moment cap. This is a
+  conditional general classification, not a proof of countability for
+  native limiting densities.
+\item
+  The inverse-moment and mean constraints follow directly by taking z
+  real tending to 0 and \ensuremath{\infty} respectively, since G(z,x)\ensuremath{\ge}0 and for fixed x,
+  G(z,x)/2z\ensuremath{\to}1/x as z\ensuremath{\downarrow}0, zG(z,x)/2\ensuremath{\to}x as z\ensuremath{\to}\ensuremath{\infty}. Fatou compares with the
+  source at 1. This also cross-checks the previously proved shielding
+  bounds.
+\end{enumerate}
+
+The restriction to positive real source densities and the exact circular
+analytic mean are essential. Arbitrary stationary line DLR mixtures need
+not satisfy (1). Neither the native residual nor its hidden density law
+has been established. The logarithmic domination norm is a necessary
+consequence; no sufficiency statement for realization of an arbitrary \ensuremath{\mu}
+with this property is claimed.
+
+\endgroup
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1586}.}
+% Appended proof source SHA256: e12979f057a1e89dc49b3c75f3605bcfdd2d3e4444872816fb827fdcd5897424
+\begingroup\setlength{\emergencystretch}{3em}
+\section{Sine bulk law for mesoscopic circular Gibbs resampling against
+the exact exterior of the pinned quantum
+map}\label{bgs-trace-1586-sine-bulk-law-for-mesoscopic-circular-gibbs-resampling-against-the-exact-exterior-of-the-pinned-quantum-map}
+
+\textbf{Registry:} BGS-TRACE-1586.
+
+\textbf{Status.} The reference conditional law below, built from the
+\emph{unchanged} physical eigenphases, has an unconditional Sine-2 bulk
+limit, uniformly over its center. This does \textbf{not} establish that
+the unresampled spectrum has that limit or that it has deterministic
+unit mesoscopic density. The residual that would transfer the result
+concerns a growing, submacroscopic replacement window, not any one fixed
+interval. The analytic input is the published comparison-weight
+universality theorem of Kuijlaars and Miña-Díaz (KMD); we prove the
+finite-circle triangular-array comparison required here. No historical
+priority claim. Local checkout base \texttt{b2a327b7}, using the actual
+short-clock TRACE-651 input on base main
+\texttt{91d25a6b39052fae\allowbreak fd2650cfec09c28cf475b730}. This is a separate
+theorem from TRACE-1576/1577: no stationary limit DLR classification or
+prelimit density condition (D) is used for the reference law.
+
+\subsection{1. Statement; relevance to the true density
+question}\label{bgs-trace-1586-statement-relevance-to-the-true-density-question}
+
+Let a deterministic config of N labels, counted with multiplicity, be
+unfolded onto the circle of circumference N. Write
+
+\begingroup\footnotesize
+\begin{verbatim}
+Delta_N = sup_{circular intervals J} |#J - Leb(J)|.
+\end{verbatim}
+\endgroup
+
+Conventions for endpoints can either be included in the sup, or
+stipulated consistently and adjusted by the maximum endpoint
+multiplicity. On the literal spectrum all eigenvalues are simple. Let
+R=R\_N satisfy
+
+\begingroup\footnotesize
+\begin{verbatim}
+R->infty,    R/N->0,    (1+Delta_N)/R->0.                         (1)
+\end{verbatim}
+\endgroup
+
+For \textbf{each} center s, retain the exact exterior labels of the arc
+s+{[}-R,R{]} and its actual inside count n.~Resample those n labels with
+circular \ensuremath{\beta}=2 joint density relative to uniform Lebesgue measure on the
+arc: squared Vandermonde in inside circle coordinates times the product
+of squared chord distances from every inside to every exterior label.
+Periodically extend if local observations use line coordinates. Call its
+law viewed from center s, Q\_\{N,s\}; an interior/outside endpoint
+assigned consistently does not alter the proof. Its inside correlation
+kernel with respect to unfolded Lebesgue measure can be chosen real in
+the Cayley coordinates below.
+
+\textbf{Theorem A (growing-window conditional comparison).} For every
+fixed compact E\ensuremath{\subset}R, uniformly in s and x,y\ensuremath{\in}E, the interior kernels of
+Q\_\{N,s\} converge to
+
+\begingroup\footnotesize
+\begin{verbatim}
+K_sin(x,y) = sin(pi(x-y))/(pi(x-y)),   K_sin(x,x)=1.           (2)
+\end{verbatim}
+\endgroup
+
+In particular every fixed local Laplace test and every fixed bounded
+local count test with null interval boundaries converges under
+Q\_\{N,s\}, uniformly in s, to its Sine-2 value. Compactly supported
+fixed-order correlations converge locally uniformly. The exterior labels
+may be arbitrarily malformed on scales much smaller than R, with no
+minimum spacing assumption. The assertion is at the observation center;
+no edge universality is claimed.
+
+\textbf{Actual application.} For the zero-character U\_N=exp(iN
+10\^{}\{-80\} A\_N) M\_N on N=41\^{}j, the established estimate
+\textbar tr\_N U\_N\^{}k\textbar\ensuremath{\le}C N\^{}\{-b\}, 1\ensuremath{\le}k\ensuremath{\le}q\_N\ensuremath{\asymp}log N
+(TRACE-651, eq. L1) implies \ensuremath{\Delta}\_N=O(N/log N), as proved in §2. Thus
+e.g.~R\_N=N/sqrt(log N) is admitted. Formula (2) is unconditional for
+that specific true exterior, at \textbf{every} center. Write P\_N for
+the true uniform-origin law, and average the reference Q\_\{N,s\} with
+respect to the same uniform s. On this deterministic choice of radius,
+weak Sine-2 convergence of P\_N follows from the one bounded residual
+family
+
+\begingroup\footnotesize
+\begin{verbatim}
+P_N(F_phi) - E_s Q_{N,s}(F_phi) -> 0                               (3)
+\end{verbatim}
+\endgroup
+
+for each local Laplace test F\_\ensuremath{\phi}, \ensuremath{\phi}\ensuremath{\ge}0 continuous and compactly
+supported. Conversely weak Sine-2 implies (3). No separate hypothesis
+(D), microscopic Abel bound or discriminant input is needed for this
+\textbf{growing-window} criterion. This does not claim (3) follows from
+the older fixed-window Gibbs residuals; (3) is not established by a
+short trace bound. For the weaker density goal it suffices to compare
+only the bounded one-sided deficit functions
+
+\begingroup\footnotesize
+\begin{verbatim}
+B_L(xi)=(1-xi([0,L])/L)_+.
+\end{verbatim}
+\endgroup
+
+Specifically (D) holds iff lim\_\{L\ensuremath{\to}\ensuremath{\infty}\} limsup\_N {[}P\_N(B\_L)-E\_s
+Q\_\{N,s\}(B\_L){]}\emph{+=0. Indeed E}\{P\_N\} \ensuremath{\xi}({[}0,L{]})=L, so that
+its absolute relative deviation equals 2P\_N(B\_L). For each fixed L the
+reference converges to Sine-2 by (2), and Sine-2 has B\_L\ensuremath{\to}0 in
+expectation. For example its projection-kernel count variance is at most
+its count mean L; Cauchy--Schwarz gives E B\_L\ensuremath{\le}1/sqrt(L). The
+conditional theorem resolves the reference term only. In particular (3)
+is equivalent to, not a purported proof of, weak native universality.
+
+\subsection{2. Short true traces imply the required coarse
+discrepancy}\label{bgs-trace-1586-short-true-traces-imply-the-required-coarse-discrepancy}
+
+In this section use the turn circle of length 1 and empirical phase
+probability \ensuremath{\mu}. Set H=floor(q\_N/2). The Fejér kernel
+F\_H=H\^{}\{-1\}\textbar sum\_\{0\ensuremath{\le}k\textless H\} exp(2\ensuremath{\pi}ikx)\textbar\ensuremath{{}^2} has
+mass one; its nonnegative Fourier coefficients have modulus \ensuremath{\le}1. The
+native input gives sup\_s \textbar F\_H*\ensuremath{\mu}(s)-1\textbar\ensuremath{\le}2CH N\^{}\{-b\}.
+On \textbar x\textbar\ensuremath{\le}1/(2H) the kernel is \ensuremath{\ge}4H/\ensuremath{\pi}\ensuremath{{}^2}. Therefore
+\ensuremath{\mu}(J)\ensuremath{\le}C(\textbar J\textbar+1/H) for every arc by covering by length-1/H
+arcs. To get discrepancy, use the probability kernel J\_H=F\_H\ensuremath{{}^2}/int
+F\_H\ensuremath{{}^2}, whose degree is \textless2H. The bounds F\_H(x)\ensuremath{\le}C min(H,1/(H
+dist(x,0)\ensuremath{{}^2})) and int F\_H\ensuremath{{}^2}\ensuremath{\asymp}H (the lower bound follows on
+\textbar x\textbar\ensuremath{\le}1/(2H)) give
+
+\begingroup\footnotesize
+\begin{verbatim}
+int dist(x,0) J_H(x) dx <= C/H.
+\end{verbatim}
+\endgroup
+
+The Fourier coefficients of J\_H have modulus \ensuremath{\le}1, so J\_H\emph{\ensuremath{\mu} has
+density 1+O(H N\^{}\{-b\}) uniformly. Moving an interval J by x changes
+membership only in two boundary arcs of length at most dist(x,0), each
+of \ensuremath{\mu}-mass at most C(dist(x,0)+1/H). Integrating against J\_H gives
+\textbar \ensuremath{\mu}(J)-(J\_H}\ensuremath{\mu})(J)\textbar\ensuremath{\le}C/H. Hence sup\_J
+\textbar \ensuremath{\mu}(J)-\textbar J\textbar\textbar=O(1/H+HN\^{}\{-b\})=O(1/log N),
+as claimed. This is a coarse absolute estimate only.
+
+\subsection{3. Exact Cayley OPE and its limiting
+potential}\label{bgs-trace-1586-exact-cayley-ope-and-its-limiting-potential}
+
+Choose oriented representatives u\ensuremath{\in}{[}-N/2,N/2) relative to s, take
+\ensuremath{\delta}=tan(\ensuremath{\pi}R/N)\textgreater0, and let t=T\_N(x)=tan(\ensuremath{\pi}x/N)/\ensuremath{\delta}. This maps the
+inside arc onto {[}-1,1{]}. For an exterior label set h\_N(u)=\ensuremath{\delta}
+cot(\ensuremath{\pi}u/N), with h=0 at the antipode. Then \textbar h\textbar\ensuremath{\le}1. Direct
+chord algebra gives
+
+\begingroup\footnotesize
+\begin{verbatim}
+|z(x)-z(u)|^2/|1-z(u)|^2 = (1-t h_N(u))^2/(1+delta^2t^2),
+z(x)=exp(2piix/N)=(1+ideltat)/(1-ideltat).
+\end{verbatim}
+\endgroup
+
+An inside chord has squared length 4\ensuremath{\delta}\ensuremath{{}^2}(t-t')\ensuremath{{}^2}/{[}(1+\ensuremath{\delta}\ensuremath{{}^2}t\ensuremath{{}^2})(1+\ensuremath{\delta}\ensuremath{{}^2}t'\ensuremath{{}^2}){]}.
+The Jacobian of dx has factor (1+\ensuremath{\delta}\ensuremath{{}^2}t\ensuremath{{}^2})\^{}\{-1\}. Thus, after dropping
+constants, the \emph{exact} finite inside law is a real-line n-particle
+orthogonal polynomial ensemble on {[}-1,1{]} with squared Vandermonde
+and weight
+
+\begingroup\footnotesize
+\begin{verbatim}
+w_N(t)=(1+delta^2t^2)^{-N} prod_{u exterior}(1-t h_N(u))^2,   w_N(0)=1.  (4)
+\end{verbatim}
+\endgroup
+
+In particular the exponent -N is the sum of n-1, N-n and 1, not -n.~The
+exterior points are not compared, moved or reweighted here. The
+determinant kernel for (4) is the degree \textless n polynomial
+reproducing kernel multiplied by sqrt(w\_N(t)w\_N(v)). We use it only in
+the bulk. We have n=2R+O(1+\ensuremath{\Delta}\_N) uniformly over s.
+
+Let g(v)=log(1-v)+v for -1\ensuremath{\le}v\textless1 (allow -\ensuremath{\infty} at 1), and put
+
+\begingroup\footnotesize
+\begin{verbatim}
+epsilon_N=(2/n) sum_ext h_N(u),    V(t)=(1+t)log(1+t)+(1-t)log(1-t).
+\end{verbatim}
+\endgroup
+
+The number \ensuremath{\epsilon}\_N can depend on s; it tends to zero uniformly. In fact a
+monotone test on either exterior half-arc has
+sum-minus-Lebesgue-integral bounded by C(1+\ensuremath{\Delta}\_N) times its sup norm plus
+total variation, by integration by parts of the bounded interval
+counting error (or level-cake for one-sign monotone tests). The
+integrals of the odd h\_N cancel, and its endpoint magnitude and
+variation on each half are \ensuremath{\le}1. Hence
+\textbar \ensuremath{\epsilon}\_N\textbar\ensuremath{\le}C(1+\ensuremath{\Delta}\_N)/n.~For each fixed \ensuremath{\beta}\textless1,
+
+\begingroup\footnotesize
+\begin{verbatim}
+log w_N(t) + n epsilon_N t = -n V(t) + o(n)t^2,     |t|<=beta,           (5)
+\end{verbatim}
+\endgroup
+
+where the error divided by n t\ensuremath{{}^2} tends to zero uniformly including by
+continuity at t=0, and uniformly in s. Indeed g(th\_N) on each exterior
+half is monotone toward zero when moving away from its near boundary;
+its absolute value and variation are \ensuremath{\le}C\_\ensuremath{\beta} t\ensuremath{{}^2}. Thus replacing the sum of
+g by its Lebesgue integral costs O\_\ensuremath{\beta}((1+\ensuremath{\Delta}\_N)t\ensuremath{{}^2}). Pair the two half
+integrals, using g(v)+g(-v)=log(1-v\ensuremath{{}^2}), to get
+
+\begingroup\footnotesize
+\begin{verbatim}
+int_ext g(th_N(u))du = int_R^{N/2} log(1-t^2 h_N(u)^2) du.
+\end{verbatim}
+\endgroup
+
+For y=u/R\ensuremath{\ge}1, h\_N(Ry)\ensuremath{\to}1/y and 0\ensuremath{\le}h\_N(Ry)\ensuremath{\le}C/y on {[}1,N/(2R){]} (outside
+extend by zero). Dominated convergence, uniformly in
+\textbar t\textbar\ensuremath{\le}\ensuremath{\beta} after dividing by t\ensuremath{{}^2}, gives the integral as -R
+V(t)+o(R)t\ensuremath{{}^2}. Uniformity follows also by
+\textbar log(1-t\ensuremath{{}^2}x\ensuremath{{}^2})-log(1-t\ensuremath{{}^2}z\ensuremath{{}^2})\textbar/t\ensuremath{{}^2}\ensuremath{\le}\textbar x\ensuremath{{}^2}-z\ensuremath{{}^2}\textbar/(1-\ensuremath{\beta}\ensuremath{{}^2})
+for x,z\ensuremath{\in}{[}0,1{]}, and dominated convergence of the squared profiles in
+L\ensuremath{{}^1}. The continuum formula int\_1\^{}\ensuremath{\infty} log(1-t\ensuremath{{}^2}/y\ensuremath{{}^2})dy=-V(t) follows by
+differentiating then evaluating at 0. Finally N
+log(1+\ensuremath{\delta}\ensuremath{{}^2}t\ensuremath{{}^2})\ensuremath{\le}N\ensuremath{\delta}\ensuremath{{}^2}t\ensuremath{{}^2}=O(R\ensuremath{{}^2}/N)t\ensuremath{{}^2}=o(R)t\ensuremath{{}^2}, and V(t)=O\_\ensuremath{\beta}(t\ensuremath{{}^2}). Insert these
+facts into (4) to get (5). In particular the symmetry constraint at the
+center is implemented by the \textbf{actual tilt}, not an assumption
+that the exterior is symmetric.
+
+\subsection{4. Global upper and inner lower weight
+comparisons}\label{bgs-trace-1586-global-upper-and-inner-lower-weight-comparisons}
+
+For every fixed \ensuremath{\alpha}\textgreater1, put \ensuremath{\beta}=\ensuremath{\alpha}\^{}\{-2\}. For all sufficiently
+large N, uniformly in s,
+
+\begingroup\footnotesize
+\begin{verbatim}
+w_N(t) <= exp{-n[V(t/alpha)+epsilon_N t]},                       |t|<=1,
+w_N(t) >= exp{-n[V(alphat)+epsilon_N t]},                        |t|<=beta.   (6)
+\end{verbatim}
+\endgroup
+
+For the upper comparison fix 1\textless \ensuremath{\alpha}\ensuremath{{}_0}\textless \ensuremath{\alpha}. The residual
+logarithm log w\_N(t)+n\ensuremath{\epsilon}\_Nt equals 2 sum\_ext g(th\_N)-N log(1+\ensuremath{\delta}\ensuremath{{}^2}t\ensuremath{{}^2});
+both terms are nonincreasing under radial enlargement of t from zero.
+Even if one of the boundary logarithms is -\ensuremath{\infty}, the comparison holds.
+Replace t by t/\ensuremath{\alpha}\ensuremath{{}_0} in that residual and apply (5) on
+\textbar t\textbar\ensuremath{\le}1/\ensuremath{\alpha}\ensuremath{{}_0}. Since V(t)\ensuremath{\ge}t\ensuremath{{}^2} and its even Taylor coefficients
+are positive (V(t)=sum\_\{k\ensuremath{\ge}1\} t\^{}\{2k\}/{[}k(2k-1){]}),
+V(t/\ensuremath{\alpha}\ensuremath{{}_0})-V(t/\ensuremath{\alpha})\ensuremath{\ge}(\ensuremath{\alpha}\ensuremath{{}_0}\^{}\{-2\}-\ensuremath{\alpha}\^{}\{-2\})t\ensuremath{{}^2}, absorbing the error. For
+the lower comparison use (5) directly on \textbar t\textbar\ensuremath{\le}\ensuremath{\beta};
+V(\ensuremath{\alpha}t)-V(t)\ensuremath{\ge}(\ensuremath{\alpha}\ensuremath{{}^2}-1)t\ensuremath{{}^2}. This gives (6) with no unsupported uniform estimate
+on the actual weight near its endpoints.
+
+Define comparison weights W\_n\^{}+(t)=(1-t\ensuremath{{}^2})\^{}\{-1/2\}
+exp\{-n{[}V(t/\ensuremath{\alpha})+\ensuremath{\epsilon}\_N t{]}\} on {[}-1,1{]} and
+W\_n\^{}-(t)=(1-t\ensuremath{{}^2}/\ensuremath{\beta}\ensuremath{{}^2})\^{}\{1/2\} exp\{-n{[}V(\ensuremath{\alpha}t)+\ensuremath{\epsilon}\_N t{]}\} on (-\ensuremath{\beta},\ensuremath{\beta}),
+zero off it. Then W\_n\^{}-\ensuremath{\le}w\_N\ensuremath{\le}W\_n\^{}+ a.e. All three weights
+evaluated at v/n converge to 1 uniformly for v in compact sets, since
+\ensuremath{\epsilon}\_N\ensuremath{\to}0 and n\ensuremath{\to}\ensuremath{\infty}. This holds for all choices of centers.
+
+\subsection{5. Precise use of KMD and transformation back to physical
+coordinates}\label{bgs-trace-1586-precise-use-of-kmd-and-transformation-back-to-physical-coordinates}
+
+Primary source: A. B. J. Kuijlaars and E. Miña-Díaz, \emph{Universality
+for conditional measures of the sine point process}, J. Approx. Theory
+243 (2019), 1--24,
+\href{https://arxiv.org/pdf/1703.02349}{arXiv:1703.02349v2}, DOI
+\href{https://doi.org/10.1016/j.jat.2019.03.002}{10.1016/j.jat.2019.03.002}.
+We do \textbf{not} apply Theorem 1.3 to a changing infinite point
+configuration. The external inputs are Proposition 3.2 and
+§3.3/Proposition 1.6(b) for the \emph{explicit} weights W\_n\^{}\ensuremath{\pm}, and
+the elementary kernel comparison of their §4. Proposition 3.2 explicitly
+includes uniformity in the linear tilt on compact subsets of its
+admissible range; consequently the calculation of §3.3 applies to any
+\ensuremath{\epsilon}\_N\ensuremath{\to}0, uniformly with this compact margin. At fixed \ensuremath{\alpha} the limits, on
+the 1/n scale, are kernels sin(\ensuremath{\pi} c\_\ensuremath{\alpha}\^{}\ensuremath{\pm}(v-z))/(\ensuremath{\pi}(v-z)), with
+c\_\ensuremath{\alpha}\^{}\ensuremath{\pm}\ensuremath{\to}1/2 as \ensuremath{\alpha}\ensuremath{\downarrow}1. The preprint Proposition 1.6(b), (1.29)--(1.30),
+supplies these formulas. Their Proposition 1.5 for the exterior of a
+\emph{fixed infinite line} configuration is not used; (4)--(6) establish
+its required circular, triangular replacement.
+
+For completeness, write S\_w for the unweighted polynomial reproducing
+kernel on {[}-1,1{]}. For w\ensuremath{\le}W, the extremal formula
+1/S\_w(t,t)=min\_\{P(t)=1, deg P\textless n\} int \textbar P\textbar\ensuremath{{}^2} w
+gives S\_w(t,t)\ensuremath{\ge}S\_W(t,t). Taking the squared w-norm of
+S\_w(t,\ensuremath{\cdot})-S\_W(t,\ensuremath{\cdot}), applying reproduction at t for the mixed term, and
+bounding int S\_W(t,v)\ensuremath{{}^2} w(v)dv\ensuremath{\le}S\_W(t,t), one obtains
+
+\begingroup\footnotesize
+\begin{verbatim}
+|S_w(t,z)-S_W(t,z)|^2 <= S_w(z,z)[S_w(t,t)-S_W(t,t)].          (7)
+\end{verbatim}
+\endgroup
+
+On v/n, z/n compactly scaled, use the diagonal order
+S\_\{W\^{}-\}\ensuremath{\ge}S\_\{w\_N\}\ensuremath{\ge}S\_\{W\^{}+\}, and w\_N,W\^{}\ensuremath{\pm}\ensuremath{\to}1 there. The
+model limits give diagonal squeezing by c\_\ensuremath{\alpha}\^{}\ensuremath{\pm}; (7) relative to
+W\^{}+ controls the off-diagonal difference divided by n by sqrt of the
+diagonal gap times a bounded factor. Let \ensuremath{\alpha}\ensuremath{\downarrow}1. Both model kernels then
+give sin(\ensuremath{\pi}(v-z)/2)/(\ensuremath{\pi}(v-z)) at the 1/n scale, uniformly on compacts.
+This proves the same limit for n\^{}\{-1\}K\_n(v/n,z/n;w\_N). If
+uniformity over centers failed, take any countersequence of centers;
+(1),(5),(6) and \ensuremath{\epsilon}\_N\ensuremath{\to}0 hold along that sequence, giving a contradiction.
+
+The unfolded kernel is sqrt(T\_N'(x)T\_N'(y))
+K\_n(T\_N(x),T\_N(y);w\_N). Uniformly for bounded x, n T\_N(x)\ensuremath{\to}2x and n
+T\_N'(x)\ensuremath{\to}2 by (1). Thus its limit is (2), normalized to unit density. On
+any compact the diagonal is bounded uniformly; the positive Gram
+determinants in the Fredholm expansion are bounded by products of the
+diagonals. Dominated convergence of the exponential series for the
+Laplace tests is therefore uniform in s. The same holds for any fixed
+factorial correlation; probability tests of interval counts follow from
+local weak convergence and zero endpoint intensity of the limiting sine
+law. This finishes the proof.
+
+\subsection{6. Stress tests, scope and
+continuation}\label{bgs-trace-1586-stress-tests-scope-and-continuation}
+
+\begin{itemize}
+\tightlist
+\item
+  On clustered N labels placed in groups of N/d\_N at d\_N evenly spaced
+  teeth (take d\_N\textbar N, d\_N\ensuremath{\to}\ensuremath{\infty}, N/d\_N\ensuremath{\to}\ensuremath{\infty}), \ensuremath{\Delta}\_N\ensuremath{\le}C N/d\_N. For
+  R\_N\ensuremath{\gg}N/d\_N with R\_N\ensuremath{\ll}N the conditional theorem applies, while the
+  actual local law is vacuum: only O(L d\_N/N) origins are within any
+  fixed L of a tooth. For each fixed replacement interval and fixed test
+  support, seeing an actual label in either set has vanishing
+  probability, hence its literal bounded circular Gibbs residual is zero
+  asymptotically. The fixed-window residual therefore need not imply (3)
+  even with the short-q trace bound (take d\_N\ensuremath{\gg}log N so those traces
+  vanish exactly). Actual weights have no minimum-separation
+  requirement; tiny separating perturbations of the teeth leave this
+  distinction intact. This is not a counterexample for U\_N.
+\item
+  The theorem describes the true-exterior reference; the original
+  spectrum is deterministic apart from a common origin, so its
+  conditional law given the whole exterior can be singular. Only
+  averaged residuals such as (3), not a total variation bound on these
+  two full conditionals, are proposed. A local spectral observable can
+  be recovered via the exact finite determinant tests of the existing
+  resampling register; one still needs dynamical cancellation for that
+  \emph{growing}-window comparison.
+\item
+  No numerical experiment stands in for KMD or for a limit of the actual
+  pin. A companion finite replay compares the exact chord and Cayley
+  densities for different numbers of spectators, tests the potential,
+  tilt and eventual comparisons, and includes a synthetic clustered
+  case. It does not estimate microscopic statistics on the native tower.
+\end{itemize}
+
+\subsection{7. Uniform quantitative macroscopic concentration and
+independent separated bulk windows in the same resampled
+arc}\label{bgs-trace-1586-uniform-quantitative-macroscopic-concentration-and-independent-separated-bulk-windows-in-the-same-resampled-arc}
+
+The single-center result extends beyond simply moving the center
+together with the whole arc. \textbf{Fix the same resampling arc}, and
+observe points or multiple windows anywhere a fixed fraction away from
+its boundary.
+
+\textbf{Theorem B.} Under (1), fix c\textgreater0 and k\ensuremath{\in}N. Take any k
+centers s+x\_i inside the same arc, with \textbar x\_i\textbar\ensuremath{\le}(1-c)R
+and \textbar x\_i-x\_j\textbar\ensuremath{\ge}cR for i\ensuremath{\ne}j. Then under Q\_\{N,s\} their
+centered local configurations converge jointly to k \textbf{independent}
+unit Sine-2 processes. The convergence of products of any fixed bounded
+local Laplace tests is uniform over all such s and x\_i (when the
+packing constraints are nonvacuous). In particular all these bulk
+observation loci have the unit sine law, not just the midpoint. This is
+independence within the resampled Gibbs reference, not within the
+original deterministic spectrum. The proof uses the equilibrium of the
+resampling itself and exact nested Gibbs consistency, not a purported
+single-center control of off-diagonal kernels at distance R.
+
+\textbf{Uniform equilibrium concentration.} Write \ensuremath{\nu}\_n=n\^{}\{-1\}sum\_i
+\ensuremath{\delta}\_\{t\_i\} for the internal empirical probability in the Cayley
+coordinate of (4), and \ensuremath{\nu}\_\emph{=dt/2 on {[}-1,1{]}. For any fixed
+weakly closed set A of probabilities on {[}-1,1{]} which does not
+contain \ensuremath{\nu}\_}, there is c\_A\textgreater0 with, uniformly over s for
+large N,
+
+\begingroup\footnotesize
+\begin{verbatim}
+Q_{N,s}{nu_n in A} <= exp(-c_A n^2).                               (8)
+\end{verbatim}
+\endgroup
+
+For clarity the speed n\ensuremath{{}^2} and constant are only for a \emph{fixed} closed
+deviation, not a claimed microscopic rate. Define
+
+\begingroup\footnotesize
+\begin{verbatim}
+J(nu)= int int log|x-y| dnu(x)dnu(y) - int V dnu,
+\end{verbatim}
+\endgroup
+
+allowing J=-\ensuremath{\infty}. The unique maximizer is \ensuremath{\nu}\_\emph{. Indeed 2 int
+log\textbar x-y\textbar{} d\ensuremath{\nu}\_}(y)=V(x)-2 for x\ensuremath{\in}{[}-1,1{]}, by
+elementary integration. For every finite-energy \ensuremath{\nu} put \ensuremath{\sigma}=\ensuremath{\nu}-\ensuremath{\nu}\_\emph{.
+Expanding the quadratic gives J(\ensuremath{\nu})-J(\ensuremath{\nu}\_})=int int
+log\textbar x-y\textbar{} d\ensuremath{\sigma}(x)d\ensuremath{\sigma}(y)\ensuremath{\le}0, strictly unless \ensuremath{\sigma}=0. One
+self-contained check: regularizing -log\textbar u\textbar{} by
+-(1/2)log(r\ensuremath{{}^2}+u\ensuremath{{}^2}), its signed total-zero integral is int\_0\^{}\ensuremath{\infty}
+e\^{}\{-rt\}\textbar int e\^{}\{itx\}d\ensuremath{\sigma}(x)\textbar\ensuremath{{}^2} dt/t. This follows
+by integrating the elementary identity int\_0\^{}\ensuremath{\infty}
+e\^{}\{-rt\}(1-cos(tu))dt/t=(1/2)log(1+u\ensuremath{{}^2}/r\ensuremath{{}^2}) and using total mass zero.
+The interchange is valid using the O(t\ensuremath{{}^2}) cancellation at zero and the
+exponential at infinity. Let r\ensuremath{\downarrow}0 for the two positive self integrals and
+the cross integral separately, after subtracting their common finite
+upper bound; their finite limits exist since \ensuremath{\nu} has finite energy and the
+uniform measure's potential is continuous. The Fourier expression is
+nonnegative, and if it vanishes then the Fourier transform of \ensuremath{\sigma} vanishes
+identically; compactly supported signed measures are determined by these
+integrals (or by polynomial moments). If \ensuremath{\nu} has infinite negative
+logarithmic energy then it cannot be a maximizer.
+
+The upper envelope (6), the contraction t/\ensuremath{\alpha}\ensuremath{\to}t, continuity of V on the
+closed interval, and \ensuremath{\epsilon}\_N\ensuremath{\to}0 give
+
+\begingroup\footnotesize
+\begin{verbatim}
+sup_{|t|<=1} [n^{-1}log w_N(t)+V(t)]_+ -> 0,
+\end{verbatim}
+\endgroup
+
+uniformly in s: fix \ensuremath{\alpha}, take limsup, then \ensuremath{\alpha}\ensuremath{\downarrow}1. On each closed inner
+interval (5) gives uniform convergence of n\^{}\{-1\}log w\_N to -V,
+also from below. Work with the integral normalization Z of the
+\emph{labeled} density prod\_\{i\textless j\}\textbar t\_i-t\_j\textbar\ensuremath{{}^2}
+prod\_i w\_N(t\_i) on {[}-1,1{]}\^{}n; any 1/n! cancels in
+probabilities. A lower bound follows by choosing iid test points with
+\ensuremath{\nu}\_a=dt/(2a) on {[}-a,a{]} for fixed 0\textless a\textless1. Jensen's
+inequality for the log of the integral gives
+
+\begingroup\footnotesize
+\begin{verbatim}
+n^{-2} log Z >= n^{-1}log(2a) + int n^{-1}log w_N dnu_a
+                +(1-1/n) int int log|x-y| dnu_a(x)dnu_a(y).
+\end{verbatim}
+\endgroup
+
+The rhs tends to J(\ensuremath{\nu}\_a), and J(\ensuremath{\nu}\_a)\ensuremath{\to}J(\ensuremath{\nu}\_\emph{) as a\ensuremath{\uparrow}1 (the
+log-energy rescales by log a). For the numerator restricted to A, let
+ell\_M(x,y)=max(log\textbar x-y\textbar,-M), continuous on {[}-1,1{]}\ensuremath{{}^2}
+with its diagonal defined to be -M. The normalized pair log sum is \ensuremath{\le}int
+int ell\_M d\ensuremath{\nu}\_n\ensuremath{{}^2}+M/n.~The volume is at most 2\^{}n, so the normalized
+log numerator has limsup at most sup\_\{\ensuremath{\nu}\ensuremath{\in}A\} {[}int int ell\_M d\ensuremath{\nu}\ensuremath{{}^2}-int
+Vd\ensuremath{\nu}{]}. As M\ensuremath{\to}\ensuremath{\infty} the supremum decreases to sup\_A J by compactness,
+continuity of the truncated functionals and monotone decrease (take a
+convergent subsequence of maximizers). Since J is upper semicontinuous,
+the strict maximizer and compactness give sup\_A J\textless J(\ensuremath{\nu}\_}).
+This proves (8). All bounds are uniform at the stated fixed deviation.
+
+Since \ensuremath{\nu}\_* has a continuous distribution function, weak convergence to
+\ensuremath{\nu}\_* implies uniform convergence of distribution functions; this is
+uniform in probability here by (8), using any fixed finite grid and
+monotonicity. The map x/R\ensuremath{\leftrightarrow}t is uniformly o(1) from the identity on the
+whole closed interval since R/N\ensuremath{\to}0. Also n/(2R)\ensuremath{\to}1 uniformly. It follows
+that if X' is sampled from Q\_\{N,s\}, then
+
+\begingroup\footnotesize
+\begin{verbatim}
+sup_{subintervals J of the replaced arc} |#_{X'}J - |J||/R -> 0
+\end{verbatim}
+\endgroup
+
+in probability uniformly in s. Against a fixed tolerance there is even
+an exp(-c n\ensuremath{{}^2}) tail. For instance choose a finite deterministic grid on
+{[}-1,1{]} of sufficiently fine mesh relative to the tolerance and use
+(8) on its fixed neighborhoods; no exchange with a growing grid is
+needed. Outside the arc the old deterministic labels are unchanged. Any
+circular interval splits into at most three interior/exterior pieces;
+hence the \emph{whole} resulting array has \ensuremath{\Delta}'\_N/R\ensuremath{\to}0 in probability,
+uniformly over s.
+
+\textbf{Nested resampling.} Around bulk point x\_i take a symmetric
+subarc of radius r=cR/4 (decrease the constant if necessary). These arcs
+lie inside the large arc and are pairwise disjoint; r/N\ensuremath{\to}0. Conditional
+on the entire exterior to one such subarc and its inside count under
+Q\_\{N,s\}, the particles in the subarc have exactly the finite circular
+\ensuremath{\beta}=2 reference law with these data. To verify, condition first in labeled
+coordinates on which indices are in the subarc, then on the other
+coordinates. The squared Vandermonde splits into the subarc Vandermonde,
+all subarc-to-exterior factors including the originally frozen exterior
+labels, and an irrelevant exterior-only constant. Removing label
+identities gives the stated canonical fiber law. Endpoints of the
+subarcs are null under the sampled inside density.
+
+For a fixed local test F\_i at x\_i, its conditional expectation
+therefore tends in L\ensuremath{{}^1} to Sine\_2(F\_i), uniformly over the stated
+choices. Indeed the conditional expectation is the deterministic center
+expectation in Theorem A applied to the full random boundary array X'.
+We have \ensuremath{\Delta}'\emph{N/r\ensuremath{\to}0 in probability uniformly. From this one may choose
+a deterministic \ensuremath{\eta}\_N\ensuremath{\downarrow}0 with sup\_s
+Q}\{N,s\}(\ensuremath{\Delta}'\_N/r\textgreater \ensuremath{\eta}\_N)\ensuremath{\to}0. On arrays satisfying \ensuremath{\Delta}'\_N\ensuremath{\le}\ensuremath{\eta}\_N r
+the conclusion of A is uniform by the same countersequence argument as
+in §5; on the complement use boundedness. The event used for the
+estimate need not itself be exterior-measurable: the
+conditional-expectation variable is a measurable function of the
+exterior and count, and its unconditional L\ensuremath{{}^1} error is bounded by the
+displayed good-array estimate plus the bad-array probability.
+
+For all large N, every other fixed local test is measurable outside
+subarc i. Replace F\_i in the expectation of the product by its
+conditional expectation, then by its sine constant with o(1) error.
+Iterate for the fixed k tests. This proves the claimed product limit,
+hence joint local weak convergence by Laplace determination. This second
+theorem also rules out reading long-range correlations of the original
+deterministic map from independence manufactured by its Gibbs reference.
+
+\subsubsection{Finite replay and
+provenance}\label{bgs-trace-1586-finite-replay-and-provenance}
+
+\path{computations/verification/verify_growing_native_exterior_sine.py}
+(companion file) used 4 exact rational ratio checks of original squared
+chords and Jacobian versus (4), including antipodal and endpoint
+exterior labels and repeated exterior nodes. It checked the two
+envelopes (6) on a 263-point grid at \ensuremath{\alpha}=1.5 in 5 finite cases, then
+computed the conditional orthogonal-polynomial kernels by positive
+Stieltjes recurrence at two different overresolved Gauss--Legendre
+orders. Up to the irrelevant global rotation, four fixtures were exact
+\textbf{bare} split-dilation spectra at N=41\ensuremath{{}^2} and 41\ensuremath{{}^3}, obtained from the
+8 cycles of each order 5\ensuremath{\cdot}41\^{}\{b-1\} and the one fixed point (cf.~the
+repo prime-power bare transport theorem); one fixture used synthetic
+clustered equal teeth. On the local sample x=-0.65,0,0.35,0.8 the
+maximum disagreement between the two quadrature orders was 4.0e-13; the
+finite reference-to-sine maximum differences ranged 0.00297--0.04723.
+Neither approximation is a certified enclosure or a numerical test of
+the fixed-strength asymptotic. The possible finite bare-to-native
+perturbative transfer is \textbf{not} used to label these bare kernel
+evaluations native. The exact finite Cayley algebra and positivity order
+can be formalized separately; KMD's uniform analytic theorem and the
+infinite-dimensional asymptotics are not Lean-certified by this note.
+
+\endgroup
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1587}.}
+% Appended proof source SHA256: eaaae055c2520ec7a9bb511a17800921f601b4597c6d35776e9d85576efb776a
+\begingroup\setlength{\emergencystretch}{3em}
+\section{Total variation of the growing Gibbs reference, observable
+resolution for a deterministic spectrum, and sparse
+refresh}\label{bgs-trace-1587-total-variation-of-the-growing-gibbs-reference-observable-resolution-for-a-deterministic-spectrum-and-sparse-refresh}
+
+\textbf{Registry:} BGS-TRACE-1587.
+
+\textbf{Scope.} These are consequences of the growing-arc circular Gibbs
+comparison A--B (source SHA
+2eae0eda66c2bc03\allowbreak 7d46193abce404b3\allowbreak 088640b57b76af90\allowbreak 40965349c2ca9a10).
+Throughout \(X_N\) is the original deterministic simple spectrum of
+\(N\) labels on the unfolded circle of circumference \(N\); \(P_N\)
+denotes its uniform-origin process law. Its interval discrepancy is
+\(\Delta_N=o(R_N)\), where \(R_N\to\infty\), \(R_N/N\to0\). In
+particular the actual literal zero-character fixed-coupling tower
+satisfies these premises for \(R_N=N/\sqrt{\log N}\) by TRACE-651. For
+each center \(s\) write \(Q_{N,s}\) for the circular beta-two
+replacement of exactly the actual count on \([s-R_N,s+R_N]\), keeping
+the actual exterior. We do not prove that the \emph{original} weak Sine
+limit, true density condition or canonical Heisenberg pair statistic
+holds. The lower bound below concerns a stated local metric and a
+supremum over test functions, not a rate for a single fixed Laplace
+test. TRACE-1555 already notes finite conditional singularity upon
+observing exact exterior coordinates. The new estimate uses
+\emph{unconditional}, finite interior observations even without an
+exterior measurement, quantitative resolution, and a one-dimensional
+common-origin geometry.
+
+\subsection{1. Full local total variation of the reference; separated
+blocks}\label{bgs-trace-1587-full-local-total-variation-of-the-reference-separated-blocks}
+
+Fix a nondegenerate bounded compact interval \(K\). At the midpoint the
+kernel limit in Theorem A is uniform on \(K^2\). Hence for each fixed
+\(r\) the factorial densities restricted to \(K^r\) converge uniformly,
+and all their pointwise absolute values are bounded by \(C_K^r\) for all
+sufficiently large \(N\), independently of the center (Hadamard). The
+same holds for the limiting Sine kernel. The local Janossy densities
+(symmetric labeled densities of seeing exactly a specified unordered
+configuration in \(K\), with total mass \(\int j_k/k!\)) satisfy \[
+ j_k(x_1,\dots,x_k)=\sum_{\ell=0}^\infty \frac{(-1)^\ell}{\ell!}
+       \int_{K^\ell}\rho_{k+\ell}(x_1,\dots,x_k,y_1,\dots,y_\ell)\,dy.
+\] To see this without any inverse-kernel assumption, integrate against
+bounded functions of \(k\) distinct marked labels: inclusion--exclusion
+over all remaining distinct labels inserts \((1-1)^{\#K-k}\). Exchange
+of sums is valid because of the exponential bound on the factorial
+integrals. Each fixed \(j_k\) therefore converges uniformly and
+\(|j_k|\le C_K^k e^{C_K|K|}\). Summing the \(L^1\) difference with
+weights \(1/(2k!)\) proves \[
+ \sup_s\|Q_{N,s}|_K-\mathsf S|_K\|_{\rm TV}\longrightarrow0,
+\] in midpoint coordinates, \(\mathsf S\) the unit Sine law. This is
+stronger than convergence against a fixed finite collection of Laplace
+tests.
+
+For the \(p\) well-separated bulk centers of Theorem B the same argument
+applies conditionally to each symmetric subarc of radius \(cR_N/4\). The
+good-array argument of B gives, in expectation under the large-arc law
+and uniformly in admissible centers, \(o(1)\) for the conditional total
+variation to \(\mathsf S|_{K_i}\). To integrate any bounded function of
+all \(p\) restrictions, replace the first conditional law by
+\(\mathsf S|_{K_1}\) at conditional TV cost \(o(1)\): all other
+restrictions are measurable outside its subarc. The integrated function
+of the remaining restrictions has no larger sup norm and no dependence
+on the first. Repetition proves joint total variation convergence to the
+\textbf{independent} product of the fixed Sine restrictions. No claim
+concerns a growing number of windows or the true unresampled point
+process.
+
+\subsection{\texorpdfstring{2. A local quantization bound on the
+\emph{true} residual, even after common-origin
+averaging}{2. A local quantization bound on the true residual, even after common-origin averaging}}\label{bgs-trace-1587-a-local-quantization-bound-on-the-true-residual-even-after-common-origin-averaging}
+
+Let \(K=[a,b]\), \(\ell=b-a>0\). On configurations restricted to \(K\)
+use the following bounded metric: configurations of different total
+counts have distance 1; for the same nonzero count take
+\(d_K=\min(1,\max_i|v_{(i)}-u_{(i)}|)\) in increasing order; both empty
+have distance zero. It metrizes weak convergence of finite counting
+measures on this compact interval and is unambiguous off null endpoint
+events. Denote the 1-Wasserstein metric for this bounded cost by
+\(W_{d_K}\). Write \(\bar Q_N\) for the centered reference averaged over
+\(s\), or take any fixed \(s=s_N\) at the midpoint. For each fixed
+\(k\ge2\) there is \(c_{K,k}>0\) such that, for large \(N\), \[
+ W_{d_K}(P_N|_K,\mathsf S|_K)\ \ge c_{K,k} N^{-1/(k-1)},\qquad
+ W_{d_K}(P_N|_K,\bar Q_N|_K)\ \ge c_{K,k} N^{-1/(k-1)} .
+\] In particular for \textbf{every} \(\gamma>0\),
+\(N^\gamma W_{d_K}\to\infty\) in each inequality, even on one fixed
+nonempty observation interval. This does not exclude weak convergence,
+any specified power rate for a single fixed test, or a power rate for
+orders \(\le k_0\) in other prescribed metrics.
+
+Indeed the differences of \(k\) consecutive true points, from the first
+of them, form at most \(N\) vectors
+\(v^{(j)}=(y_{j+i}-y_j)_{i=1}^{k-1}\), using the periodic increasing
+lifts. For \(N>\ell\), every restriction of the shifted actual array
+with at least \(k\) points contains such a tuple, whatever its origin.
+Call \(E_N\) the support closure of all these restrictions in \(d_K\).
+If a configuration \(w\) has at least \(k\) points and lies at distance
+\(<h<1\) from \(E_N\), it has \(k\) distinct \emph{labels} whose
+relative position vector is in one of the \(N\) boxes of coordinate
+radius \(2h\) around these templates. This uses equal counts and sorted
+comparison; closure preserves membership in closed boxes. For either
+comparison law in the display the probability of \emph{some} such
+approximate tuple, not necessarily consecutive, is at most \[
+ N\, C_K^k\,\ell\, (4h)^{k-1}
+\] by integrating the \(k\)-label factorial density in coordinates
+consisting of the first label and the \(k-1\) differences. The midpoint
+reference bound survives averaging. The Sine law has
+\(p_{K,k}=\Pr(\#K\ge k)>0\) for \textbf{every} \(k\): its Gram
+determinant is strictly positive on all distinct \(k\)-tuples, since
+distinct exponential functions on the frequency interval \([-1/2,1/2]\)
+are linearly independent. Its integrated factorial moment is thus
+positive. For the reference, the probability of at least \(k\) points
+converges to \(p_{K,k}\). Choose \(h=a_{K,k}N^{-1/(k-1)}\) with
+\(a_{K,k}>0\) sufficiently small so the last bound is at most
+\(p_{K,k}/4\). Then under either comparison, distance to \(E_N\) is at
+least \(h\) with probability at least \(p_{K,k}/2\) for large \(N\). The
+distance-to-set test, or any transport coupling with the true law
+supported on \(E_N\), gives the result. Constants can deteriorate
+arbitrarily fast in \(k\); no growing-order rate is claimed. For the
+assertion about each \(\gamma\), first choose a \textbf{fixed} \(k\)
+with \(1/(k-1)<\gamma\).
+
+\textbf{Resolution and jitter.} Fix any \(a>0\). Allow arbitrary,
+possibly dependent and phase-dependent displacements of each actual
+label by at most \(h_N=N^{-a}\) in unfolded units; also allow any
+selected weighting of the common origin. For each fixed inner interval
+\(K\) observe the perturbed array on the slightly larger, fixed interval
+\(K+[-1,1]\). If at least \(k\) perturbed labels lie in \(K\), at least
+\(k\) original labels lie in \(K+[-h_N,h_N]\); choose \(k\) consecutive
+originals there. Their displaced images lie in \(K+[-2h_N,2h_N]\), and
+their relative vector differs by at most \(2h_N\) from some template,
+regardless of crossings. Repetitions are counted by factorial
+\emph{label} tuples. Under the comparison Gibbs/Sine law the probability
+of any such approximate tuple is \(O_{K,k}(N h_N^{k-1})=o(1)\) for fixed
+\(k>1+1/a\). Thus the TV distance is at least \(p_{K,k}-o(1)\) on the
+larger interval, including for the jittered law. Taking \(K=[-L,L]\),
+then \(L\to\infty\), the lower bound tends to 1 (Sine has mean \(2L\),
+variance at most \(2L\)). This distinguishes microscopic observations
+robust to any fixed polynomial resolution from the sought fixed weak
+tests. It says nothing about statistical precision in finitely many
+realizations.
+
+\subsection{3. Exact infinitesimal sparse-refresh identity for the
+native bounded
+residual}\label{bgs-trace-1587-exact-infinitesimal-sparse-refresh-identity-for-the-native-bounded-residual}
+
+Let \(F\) be \emph{any} bounded measurable function of the configuration
+on a fixed \(K=[-D,D]\), with \(\|F\|_\infty\le1\); \(F\) may even
+depend on \(N\) here. Select a uniform center \(s\), sample one block
+from its true-boundary conditional reference above, and let \(X_N^s\) be
+the resulting whole circle. In the actual eigenbasis it can be realized
+by a commuting unitary modification of rank at most
+\(n_s\le 2R_N+O(\Delta_N+1)\), and operator norm difference at most
+\(4\pi R_N/N\), by sorting and matching old and new internal phases; all
+external eigenpairs are literally untouched. Observe the global circle
+from an \textbf{independent} uniform center \(t\), and denote its
+averaged test by \(\widetilde P_N(F)\). Write \(f_N=2R_N/N\). Then \[
+ \sup_{|F|\le1}\left|f_N^{-1}\{\widetilde P_N(F)-P_N(F)\}
+                -\{\mathsf S(F)-P_N(F)\}\right|\ \longrightarrow0
+\] on the fixed space of restrictions to \(K\). In particular simply
+proving \(\widetilde P_N(F)-P_N(F)=o(1)\) (which holds even in
+unrestricted local TV with an \(O(R_N/N)\) bound) has no force: the
+required stability for true weak BGS on each fixed Laplace test is
+little-o of the \emph{refreshed volume fraction}. This is an evaluated
+uniform derivative of the native sparse Gibbs refresh, not an
+independence assertion for its original interior and exterior.
+
+To prove, if \(t\) is outside the block by more than \(D\), the two
+observed configurations are exactly identical. The boundary layer of
+width \(D\) costs \(O(D/N)=o(f_N)\). For \(t=s+r\) with
+\(|r|\le(1-c)R_N\), the post-refresh expectation of every such \(F\)
+differs from its Sine expectation by \(o_c(1)\), uniformly in \(s,r,F\),
+by the nested TV result of §1 at one bulk center. For the original
+exterior-unconditioned configuration the average over \(s\), at any
+fixed offset \(r\), is \emph{exactly} \(P_N(F)\) by translation. The
+omitted shell of relative length \(c\) costs \(O(c f_N)\). First take
+\(N\to\infty\) at fixed \(c\), then \(c\downarrow0\). This proves the
+claimed total-variation statement for the signed measures. The centered
+single-arc statement alone would not have justified integration over
+almost the entire block. A fixed finite disjoint block packing with all
+interval-center shifts distributed by a common uniform rotation and
+independent exact-reference replacements using the \textbf{original}
+exterior similarly interpolates its actually covered volume fraction; it
+is not asserted to be a full interacting Gibbs law.
+
+For any linear statistic \(\xi\mapsto\langle g,\xi\rangle\) with
+integrable compact \(g\), global uniform-origin averaging gives the
+exact identity
+\(\widetilde P_N\langle g,\cdot\rangle=P_N\langle g,\cdot\rangle=\int g\)
+before and after the refresh; no approximation of exterior factors or
+single-point density is needed. The missing true nonlinear weak residual
+is thus isolated to volume-normalized sensitivity under this explicit
+commuting finite-rank surgery. This does not assume or prove any
+supersymmetry or invariance of the actual fixed map under surgery.
+
+\endgroup
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1588}.}
+% Appended proof source SHA256: 00e916917a2df744318e80a1f829372725e1105ecbe488084d9ee86d76a6de51
+\begingroup\setlength{\emergencystretch}{3em}
+\section{Complete equal-clock opposite-charge exclusion: exact positive
+hierarchy, form-factor witness, and dust/spike
+classification}\label{bgs-trace-1588-complete-equal-clock-opposite-charge-exclusion-exact-positive-hierarchy-form-factor-witness-and-dustspike-classification}
+
+\textbf{Registry:} BGS-TRACE-1588.
+
+\textbf{New actual finite-tower result, not a proof of the predicted
+value.} The previous log-track soft-graph deletion empties an extensive
+geometric class of raw relinkings without changing the compensated full
+factorial gas by more than o(1). The completely dense graph (every
+distinct pair at every canonical clock) is not dilute, BUT its full
+unmarked exclusion can be resummed exactly. It is not expected to be
+neutral: at the squared-tent probe the leading log response is 4 minus
+the true physical canonical statistic, so a CUE limit would manifest as
++4/3, NOT zero. More strongly the entire small-fugacity response is a
+positive hierarchy encoding the weighted macroscopic trace spikes
+separately from diffuse energy. This is a new complete
+exclusion/certificate expressed as an orbit partition function, not an
+evaluation of that response or a proof of CUE, Sine\_2 or DLR.
+
+\subsection{1. Canonical probe and uniform bounds that are actually
+available}\label{bgs-trace-1588-canonical-probe-and-uniform-bounds-that-are-actually-available}
+
+I\_N=\{m:5N/4\textless=m\textless=7N/4\},
+w(t)=16(1-4\textbar t-3/2\textbar)\emph{+\ensuremath{{}^2}, u\_m=sqrt(w(m/N))/N. Let O
+range over every geometric primitive orbit of least period m,
+Lambda\_O\textgreater=5\^{}m, and use the exact once-primitive leading
+coefficient b\_O=m Lambda\_O\^{}(-1/2) zeta\_O, with calibrated native
+action and feedback. Define a}\{mO\}=u\_m b\_O, T\_m=sum\_O b\_O,
+t\_m=sum\_O a\_\{mO\}. The native scalar pressure-zero bound and
+same-sign dephasing (TRACE-1134 Eqs.(2),(5),(6)) give, uniformly in the
+canonical corridor, max\_O \textbar a\_\{mO\}\textbar\textless= C
+5\^{}(-m/2), sum\_O \textbar a\_\{mO\}\textbar\ensuremath{{}^2} \textless= C/N, sum\_O
+\textbar b\_O\textbar\ensuremath{{}^2}=m+O(m theta\^{}m), \textbar sum\_O
+b\_O\ensuremath{{}^2}\textbar\textless=poly(N)e\^{}(-cm) . (1) For the last two
+statements pass from the full corrected b\_m(O) to leading primitive
+period m: each such leading coefficient is (1-Lambda\_O\^{}-1) times its
+corrected one, costing O(5\^{}-m m) in the squared sums. Terms with d\_O
+proper divisor of m cost O(m\ensuremath{{}^2}5\^{}(-m/2)) by (2) of that source after
+factoring Lambda\_O\^{}-1. No random phase assumption enters. It follows
+M\_N=sum\_\{m,O\}\textbar a\_\{mO\}\textbar\ensuremath{{}^2} -\textgreater{} integral
+w(t)t dt = 4; the weight is symmetric about 3/2 and integral w(t)dt=8/3.
+
+Native corrected-to-physical scalar bridge gives \textbar T\_m-Tr
+U\_N\^{}m\textbar\textless=C uniformly on I\_N. In fact native
+outer-to-unitary operator-norm telescope costs O(m/N)=O(1) here,
+outer-to-corrected analytic derivative costs O(N beta\^{}m) (TRACE-1128;
+TRACE-765), removing primitive stable denominator costs O(5\^{}-m/2) by
+sum d Lambda\^{}-1\textless=C, k=2 repeats cost O(1) by the same
+inverse-weight bound and k\textgreater=3 are exponentially small. Thus
+\textbar t\_m\textbar\textless=C\_0 since U\_N is unitary. If
+r\_\{m,N\}=u\_m\textbar Tr U\_N\^{}m\textbar{} then
+\textbar\textbar t\_m\textbar-r\_\{m,N\}\textbar\textless=C/N. Moreover
+sum\_m \textbar\textbar t\_m\textbar\ensuremath{{}^2}-r\_\{m,N\}\ensuremath{{}^2}\textbar{} \textless=
+(sum\_m \textbar u\_m(T\_m-Tr U\_N\^{}m)\textbar\ensuremath{{}^2})\^{}(1/2)
+{[}(sum\textbar t\_m\textbar\ensuremath{{}^2})\^{}(1/2)+(sum r\_m\ensuremath{{}^2})\^{}(1/2){]} =O((log
+N)\^{}(-1/2))=o(1), (2) using the actual short-trace integrated cap
+V\_N=sum r\_m\ensuremath{{}^2}=O(N/log N). This is an additive comparison of complete
+scalars, not a termwise W6/corrected pair identification.
+
+\subsection{2. EXACT finite nonlinear product for the complete dense
+exclusion}\label{bgs-trace-1588-exact-finite-nonlinear-product-for-the-complete-dense-exclusion}
+
+At physical origin \(s\) modulo \(N\), \(z\ge0\) real, put \(\omega_m=z e(-ms/N)\) and
+\(H_m(v)=\prod_{O:d_O=m}(1+va_{mO})\). The unrestricted once-primitive factorial gas and the one with every opposite-charge, equal-clock distinct-orbit incidence excluded have per-clock polynomials
+\[
+\begin{aligned}
+ F_m&=\prod_O (1+2\Re(\omega_m a_{mO})),\\
+ P_m&=H_m(\omega_m)+\overline{H_m(\omega_m)}-1.
+\end{aligned}
+\]
+Indeed H\_m consists
+of the empty or all-plus assignments, its conjugate the empty or
+all-minus, and only the empty assignment is counted twice. Conversely a
+signed configuration surviving every opposite-charge pair restriction
+has only one occupied sign at that m. No graph sparsity or marking is
+involved. Tensor product over m gives R\_N=prod\_m P\_m/F\_m: a genuine
+once-counted quotient of the FULL unmarked sums in this canonical probe.
+For a different finite-band numerator, one may leave its unaffected
+clocks unchanged; the pointwise identities below hold for any fixed
+coefficient a\_\{mO\}. The canonical u\_m is the probe defining the
+stated form-factor result, NOT asserted to be an actual inside-trial
+displacement.
+
+Set G\_m(v)=1-H\_m(v)\^{}(-1). At sufficiently small fixed
+z\_0\textgreater0, uniformly for large N,
+\textbar G\_m(v)\textbar\textless1/2 on all
+\textbar v\textbar\textless=z\_0. Indeed log H\_m(v)=v
+t\_m+O(\textbar v\textbar\ensuremath{{}^2} sum\textbar a\textbar\ensuremath{{}^2}) as max\textbar v
+a\textbar{} is small, \textbar t\_m\textbar{} uniformly bounded. Choose
+strict margin for C\_0 z\_0 and 1/N error. For large N all 1+2 Re(omega
+a)\textgreater0. Then all P\_m,F\_m are positive there and one has the
+exact identity P\_m/F\_m =
+prod\_O{[}1+z\ensuremath{{}^2}\textbar a\_\{mO\}\textbar\ensuremath{{}^2}/(1+2 Re(omega\_m
+a\_\{mO\})){]} {[}1-\textbar G\_m(omega\_m)\textbar\ensuremath{{}^2}{]}. (3) This is
+elementary: (H+bar H-1)/\textbar H\textbar\ensuremath{{}^2}=1-\textbar1-1/H\textbar\ensuremath{{}^2},
+while (1+v a)(1+bar(v a))=(1+2 Re(v a))+\textbar v a\textbar\ensuremath{{}^2}. There are
+no positivity guesses about the individual complex orbit coefficients;
+positivity is of the complete small-source factor. R\_N itself can be
+arbitrarily small. The bound concerns logs of a positive finite product,
+not an asymptotic inversion of tiny quantities.
+
+\subsection{3. Exact nonnegative power hierarchy at the original uniform
+origin}\label{bgs-trace-1588-exact-nonnegative-power-hierarchy-at-the-original-uniform-origin}
+
+Let L\_N(z)=N\^{}-1 integral\_0\^{}N log R\_N(s,z) ds. The same uniform
+s drives ALL m, but log R\_N is a SUM of one-frequency functions and
+multiplication by any nonzero integer m preserves the uniform circle
+law. No independence of clocks is required or asserted. Frozen
+deterministic per-clock a\_\{mO\} are essential here: an arbitrary
+origin-dependent candidate tuple cannot be inserted into this angular
+averaging. Define
+
+C\_N(z) = -sum\_\{m,O\} log{[}(1+sqrt(1-4z\ensuremath{{}^2}
+\textbar a\_\{mO\}\textbar\ensuremath{{}^2}))/2{]}, H\_\{j,N\} = sum\_m
+sum\_\{k=1\}\^{}j (1/k) \textbar{[}v\^{}j{]} G\_m(v)\^{}k\textbar\ensuremath{{}^2}.
+
+Then on {[}0,z\_0{]}, exactly L\_N(z)=C\_N(z)-sum\_\{j\textgreater=1\}
+z\^{}\{2j\} H\_\{j,N\}, H\_\{j,N\}\textgreater=0 . (4)
+
+For the first factor of (3), the angular log mean of \textbar1+omega
+a\textbar\ensuremath{{}^2} is zero by its convergent Taylor log. Factor 1+2t
+cos(theta)=c(t)\textbar1+(t/c(t))e\^{}\{i theta\}\textbar\ensuremath{{}^2},
+c=(1+sqrt(1-4t\ensuremath{{}^2}))/2, t=z\textbar a\textbar\textless1/2; its angular log
+mean is log c.~For the last factor expand
+-log(1-\textbar G\textbar\ensuremath{{}^2})=sum\_\{k\textgreater=1\}\textbar G\textbar\^{}\{2k\}/k.
+The integrands are nonnegative, so pass to integrals by monotone
+convergence; Parseval on the circle yields the squares of the Taylor
+coefficients of G\^{}k, which starts at degree k. This proves (4). In
+particular H\_\{1,N\}=sum\_m \textbar t\_m\textbar\ensuremath{{}^2}=V\_N+o(1),
+H\_\{2,N\}=sum\_m {[}(1/4)\textbar t\_m\ensuremath{{}^2}+sum\_O
+a\_\{mO\}\ensuremath{{}^2}\textbar\ensuremath{{}^2}+(1/2)\textbar t\_m\textbar\^{}4{]}
+\textgreater=(1/2)sum\_m \textbar t\_m\textbar\^{}4. Also C\_N(z)=z\ensuremath{{}^2}
+M\_N+O(z\^{}4 sum\textbar a\textbar\ensuremath{{}^4})=z\ensuremath{{}^2} M\_N+O(z\^{}4 e\^{}-cN),
+uniformly in this interval. At the formal quadratic level (4)
+consequently gives L\_N(z)/z\ensuremath{{}^2}=M\_N-H\_\{1,N\}+O\_N(z\ensuremath{{}^2}) as
+z-\textgreater0. This clarifies why erasing all distinct opposite
+charges cannot simply be counted as an o(1) blank mechanism for a
+nonzero CUE correction.
+
+A finite two-fugacity positivity inequality follows, with
+D\_N(z)=(C\_N(z)-L\_N(z))/z\ensuremath{{}^2}, z\textgreater0. For
+0\textless z\_1\textless z\_2\textless=z\_0,
+{[}z\_2\ensuremath{{}^2}D\_N(z\_1)-z\_1\ensuremath{{}^2}D\_N(z\_2){]}/(z\_2\ensuremath{{}^2}-z\_1\ensuremath{{}^2}) \textless=
+H\_\{1,N\} \textless= D\_N(z\_1), (z\_2\ensuremath{{}^2}-z\_1\ensuremath{{}^2})H\_\{2,N\} \textless=
+D\_N(z\_2)-D\_N(z\_1). (5) For each j\textgreater=2 this is just
+z\_1\^{}(2j-2)/(z\_2\^{}(2j-2)-z\_1\^{}(2j-2))\textless=z\_1\ensuremath{{}^2}/(z\_2\ensuremath{{}^2}-z\_1\ensuremath{{}^2}).
+It brackets the full physical V\_N up to the original additive o(1)
+comparison using two complete nonlinear orbit observables, with no
+possible signed high-order compensation in these inequalities.
+
+\subsection{4. Native one-orbit pressure makes the entire curvature a
+universal positive
+transform}\label{bgs-trace-1588-native-one-orbit-pressure-makes-the-entire-curvature-a-universal-positive-transform}
+
+In fact (1) gives at every \textbar v\textbar\textless=z\_0 the sharper
+log H\_m(v)=v t\_m+O(\textbar v\textbar\ensuremath{{}^2} poly(N)e\^{}-cm). Indeed the
+quadratic sum sum a\ensuremath{{}^2} uses the signed actual equal-charge estimate (1);
+all Taylor orders r\textgreater=3 are bounded by C\textbar v\textbar\ensuremath{{}^3}
+max\textbar a\textbar{} sum\textbar a\textbar\ensuremath{{}^2}. Accordingly
+G\_m(v)=1-exp(-v t\_m)+O(\textbar v\textbar\ensuremath{{}^2} poly(N)e\^{}-cm). Both lie
+in a disk of radius \textless1/2 after reducing z\_0. The
+log(1-\textbar.\textbar\ensuremath{{}^2}) difference is O(\textbar v\textbar\ensuremath{{}^2}
+poly(N)e\^{}-cm), also after summing O(N) clocks. Define, for r small
+nonnegative, h(r)= -(1/2pi) integral log(1-\textbar1-exp(-r e\^{}\{i
+theta\})\textbar\ensuremath{{}^2}) dtheta = sum\_\{j\textgreater=1\} c\_j r\^{}\{2j\},
+c\_j= (j!)\^{}-2 sum\_\{k=1\}\^{}j k!(k-1)! \{j brace k\}\ensuremath{{}^2}
+\textgreater0. (6) Here \{j brace k\} is a Stirling number of the second
+kind. Derive the formula by applying the same Parseval positivity, with
+\href{1-e\%5E-v}{v\^{}j}\^{}k=(-1)\^{}\{j+k\} k!\{j brace k\}/j! from
+finite inclusion-exclusion. The first four coefficients are 1, 3/4,
+31/36, 75/64. Thus L\_N(z) = z\ensuremath{{}^2} M\_N - sum\_m h(z
+\textbar t\_m\textbar)+O(z\ensuremath{{}^2} e\^{}-cN). (7) For the first pass, the
+canonical source is zero off I\_N; assertions at other clocks require
+their appropriate native bounds. The power representation is absolutely
+and locally uniformly convergent at a slightly larger r than the maximal
+z\textbar t\_m\textbar{} after choosing z\_0 smaller. For any fixed j,
+the replacement of the exact H\_\{j,N\} with c\_j
+sum\textbar t\_m\textbar\^{}\{2j\} costs exp(-c\_j' N), e.g.~by
+fixed-radius Cauchy applied to G\_m\^{}k-(1-exp(-vt\_m))\^{}k for
+k\textless=j. Eq.(2) also allows replacing \textbar t\_m\textbar{} by
+r\_\{m,N\} throughout (7) with O(z\ensuremath{{}^2}/sqrt(log N)), since
+x-\textgreater h(z sqrt(x))/z\ensuremath{{}^2} has derivative uniformly bounded on the
+relevant compact x interval. For bounded V\_N the error is in fact
+O(z\ensuremath{{}^2}/sqrt N).
+
+Consequently for any fixed 0\textless z\textless=z\_0, liminf\_N
+L\_N(z)\textgreater-infinity iff sup\_N V\_N\textless infinity (finite
+initial N harmless). In fact h(zr) is bounded above and below by
+positive multiples of z\ensuremath{{}^2}r\ensuremath{{}^2} uniformly in 0\textless=r\textless=C\_0. In
+particular a finite lower bound on THIS ONE dense no-opposite
+partition-function response is a sufficient and necessary certificate
+for bounded canonical energy; no such lower bound on the actual map is
+proved here. Eq.(7) does not say R\_N or its expectation is near 1.
+
+\subsection{5. All bounded-energy limit responses; spikes versus diffuse
+canonical
+mass}\label{bgs-trace-1588-all-bounded-energy-limit-responses-spikes-versus-diffuse-canonical-mass}
+
+Work on a subsequence with V\_N uniformly bounded. Let mu\_N = sum\_m
+r\_\{m,N\}\ensuremath{{}^2} delta\_\{r\_\{m,N\}\ensuremath{{}^2}\}. It has mass V\_N and compact support
+{[}0,C\_0\ensuremath{{}^2}{]}, so there are weakly convergent subsubsequences. Each
+limit has the special form mu = d\_0 delta\_0 + sum\_j r\_j\ensuremath{{}^2}
+delta\_\{r\_j\ensuremath{{}^2}\}, d\_0\textgreater=0, sum\_j r\_j\ensuremath{{}^2}\textless infinity,
+(8) where each r\_j\textgreater0, repetition records integer
+multiplicity, and the only possible accumulation of spikes is at zero.
+Proof: order each finite list of r's nonincreasingly, append zeros, and
+extract diagonal pointwise limits r\_j. The squared-sum bound gives
+r\_j\textless=sqrt(C/j), so all large-index r are uniformly small. Every
+test supported away from zero hence sees just finitely many convergent
+r\_j; the remaining limit mass, nonnegative by weak convergence, is at
+0. No randomness or eigenphase point process limit is required.
+
+Put phi(t)=sum\_\{j\textgreater=1\} c\_j t\^{}\{j-1\}, so h(zr)=z\ensuremath{{}^2} r\ensuremath{{}^2}
+phi(z\ensuremath{{}^2}r\ensuremath{{}^2}) and phi(0)=1. Equations (7),(8) give locally uniformly for
+0\textless=z\textless=z\_0 (after a margin at the endpoint) L\_N(z)
+-\textgreater{} z\ensuremath{{}^2}{[}4-d\_0{]} - sum\_j h(z r\_j). (9) The series
+converges uniformly by sum r\_j\ensuremath{{}^2} finite. Uniform convergence also
+follows from uniform equicontinuity of the compact continuously
+parameterized test family phi(z\ensuremath{{}^2} x). The limit curve determines mu
+uniquely, including d\_0 and spike sizes with their multiplicities: its
+Taylor coefficients determine all moments \ensuremath{\int}x\^{}k dmu via every
+c\_\{k+1\}\textgreater0, and polynomials on the compact support
+determine a finite measure. A limit on any real open interval inside
+this common analytic neighborhood suffices by analyticity. More
+explicitly, on a bounded-energy subsequence the response converges on an
+open interval iff mu\_N has one weak limit; apply subsequence
+compactness, (9) and uniqueness. This is a classification of possible
+limiting native witness curves, not a proof that a particular mu occurs.
+
+A particularly cheap two-fugacity consequence, requiring no
+subsequential boundedness assumption in advance: If L\_N(z\_1)/z\_1\ensuremath{{}^2} and
+L\_N(z\_2)/z\_2\ensuremath{{}^2} tend to the SAME finite c at two distinct fixed
+0\textless z\_1\textless z\_2\textless=z\_0, then V\_N-\textgreater4-c
+and max\_m r\_\{m,N\}-\textgreater0. Indeed C\_N(z)/z\ensuremath{{}^2}-\textgreater4 and
+(5) forces H\_1-\textgreater4-c, H\_2-\textgreater0, whence max
+\textbar t\_m\textbar-\textgreater0 using its explicit lower bound.
+Conversely V\_N-\textgreater4-c with no weighted macroscopic spike (max
+r-\textgreater0) implies L\_N(z)/z\ensuremath{{}^2}-\textgreater c for every fixed
+sufficiently small z by (7), since sum r\^{}4\textless=max r\ensuremath{{}^2} V\_N. Thus
+c=4/3 at two fugacities is EXACTLY a two-observable test for the
+predicted 8/3 plus absence of weighted macroscopic clock spikes; the
+latter is stronger than the form-factor assertion alone. With no
+no-spike assumption, the form factor alone is characterized by the
+vanishing-source limit lim\_\{z downarrow0\} limsup\_N
+\textbar L\_N(z)/z\ensuremath{{}^2}-4/3\textbar=0 . Necessity uses V\_N-\textgreater8/3,
+bounded r, and \textbar h(zr)/z\ensuremath{{}^2}-r\ensuremath{{}^2}\textbar\textless=C z\ensuremath{{}^2} r\^{}4.
+Conversely the asserted small-source limit supplies one fixed z with
+L\_N(z) uniformly bounded below in the tail, hence bounded V\_N by (7);
+then the same estimate, (2), and z-\textgreater0 give the result. The
+full fixed-strength canonical value itself remains open.
+
+\subsection{6. Independent finite controls and limits of
+interpretation}\label{bgs-trace-1588-independent-finite-controls-and-limits-of-interpretation}
+
+Synthetic finite algebra only, NumPy with seed 20261227, 24 unequal
+complex orbit activities at three clock labels (5,7,9), common origin
+sampled by 8192 periodic trapezoid points, z=.22, Taylor series through
+j=18. Max pointwise difference between logs from direct enumeration
+product P/F and factored (3): 3.8e-15. Angular log mean
+-.002612659022508625, RHS of (4) -.002612659022508638; H1
+.14945515247543217 versus direct sum .14945515247543223; H2/sum
+\textbar t\textbar\^{}4 = .79521 (exact positivity bound
+\textgreater=.5). Evaluated D(.125),D(.25),D(.375): .1495768, .1499436,
+.1505616. Exact rational Stirling enumeration gives c1\ldots c6 =
+1,3/4,31/36,75/64,25231/14400,480641/172800. These are finite formula
+controls and no evidence for a native asymptotic slope.
+
+The earlier log-track theorem controls a compensated, geometrically
+reconstructable soft part of this space, without evaluating the generic
+complement. There is no reason to infer (9)'s native d\_0 or r\_j from
+dilute geometry alone. The origin logarithm above is an auxiliary actual
+probe, not the physical local DLR residual and not a signed W6 termwise
+decomposition. No assertion is made for independent origins by clock,
+sigma-conditioned environments, negative fugacity excursions through
+zeros, or a full eigenvalue process.
+
+\endgroup
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1589}.}
+% Appended proof source SHA256: 1fb0d74728595392a326723c93295932d2da20c6fde6f4325c8f40799e80ed8c
+\begingroup\setlength{\emergencystretch}{3em}
+\section{Unmarked hard-box free energy, exact native W6 compensation,
+and endpoint collapse of the deleted circular heat
+bath}\label{bgs-trace-1589-unmarked-hard-box-free-energy-exact-native-w6-compensation-and-endpoint-collapse-of-the-deleted-circular-heat-bath}
+
+\textbf{Registry:} BGS-TRACE-1589.
+
+\textbf{Status.} Scoped theorem, with a self-contained complex hard-core
+expansion, source review and finite controls; not a proof of BGS, DLR
+equilibrium or a numerical assertion about its limit. Exact system:
+literal nonlinear map at fixed tau=10\^{}-80, zero characteristic,
+N=41\^{}n.~Use all (not phase-selected) hard-box partners of
+BGS-TRACE-1500, critical area M=1/3, at canonical periods
+5N/4\textless=m\textless=7N/4. The exponent's strictly negative
+continuous per-clock profile survives for the \textbf{literal W6}
+once-primitive coefficients; no assertion of an individual
+W6/first-correction phase identity is used. It governs deletion, in the
+full signed factorial product, of ALL assignments containing at least
+one selected opposite-colour edge. This is a true disjoint, unmarked
+partition of fully distinct assignments, not a sum inserting a pair and
+counting an assignment several times. It forces exponential compensation
+in the complete unmarked product and after integration against the
+actual circular Gibbs reference. The artificially graph-deleted
+reference collapses to two endpoint corners; this is NOT claimed for the
+unmodified reference or actual physical spectrum.
+
+\subsection{1. Baseline, notation, and principal
+statements}\label{bgs-trace-1589-baseline-notation-and-principal-statements}
+
+Base checkout: b2a327b776c86380cdc6340cd5127644b13c821b. Exact locators
+relative to \texttt{mathematics/fixed-map/}:
+
+\begin{itemize}
+\tightlist
+\item
+  \path{native_critical_unmasked_hard_box_negative_all_orders.md}
+  (TRACE-1500), especially §§2--5, accepted geometric recovery,
+  corrected label transfers, colour sums and all-orders tail.
+\item
+  \path{native_balanced_noselftrack_permutations_full_seam_telescope.md}
+  (source-forecast full-period expansivity and unique partner shadow;
+  direction/branch conventions),
+  \path{native_critical_primitive_partner_linear_compensation.md}
+  (one-area-period three-cut comparison).
+\item
+  \path{native_cross_tower_action_charge_resonance_power_coupling.md}
+  (TRACE-1227) §1 (1)--(4), modulus, principal action, actual
+  real-Planck first phase jet;
+  \path{native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md},
+  Part III §1, physical prequantum/principal W6 action, including odd
+  deck factor and common scalar calibration;
+  \path{native_exact_pure_primitive_zero_divisor_sharp_count.md}
+  (TRACE-1237), exact primitive determinant and analytic repeat factor.
+\item
+  \path{native_primitive_orbit_wick_factorial_product.md}
+  (TRACE-1134),
+  \path{native_circular_dlr_residual_transport_and_primitive_purification.md}
+  (TRACE-1571/72), for placement of the primitive factorial product in
+  the actual circular reference. The argument below may use the exact
+  finite same-vertex compensator, so does not presume a corrected Wick
+  evaluation for literal W6.
+\end{itemize}
+
+Let I be a fixed bounded nondegenerate interval, n\textless=J its trial
+count, y=(y\_1,\ldots,y\_n) in its closure, y0 fixed in I, and s the
+common origin on the circle T\_N. Put e(u)=exp(2\ensuremath{\pi}iu), C={[}5/4,7/4{]},
+B\_y(t)=sum\_j{[}e(-t y\_j)-e(-t y0){]},
+
+\begingroup\footnotesize
+\begin{verbatim}
+A_m(y) = g(m/N) B_y(m/N)/m,                         (1)
+\end{verbatim}
+\endgroup
+
+where g real continuous on C; g=1 on C gives the exact physical
+canonical band with no external cutoff. For a primitive O of period m
+let b\_O=m beta\_(O,N) be the actual W6 once-primitive coefficient (the
+number of cyclic roots is included); also consider the corrected leading
+coefficient b\_O=m \ensuremath{\Lambda}\_O\^{}(-1/2) \ensuremath{\zeta}\_O of TRACE-765/1134, modulus
+exactly m \ensuremath{\Lambda}\_O\^{}(-1/2). On the finite band m/N in C set
+
+\begingroup\footnotesize
+\begin{verbatim}
+u_(O,+)= -A_m(y)e(-ms/N)b_O,    u_(O,-)= conjugate(u_(O,+)),
+F(z)= product_O [1+z(u_(O,+)+u_(O,-))].            (2)
+\end{verbatim}
+\endgroup
+
+The vertex set may include additional unmodified bands; since no
+constraint below touches them, isolate the finite canonical product in
+(2) before taking any ratio. The pointwise claim is for canonical F,
+which is nonzero for large N uniformly \textbar z\textbar\textless=Z.
+Define F\_H for the \textbf{same fully distinct assignment expansion} as
+F, retaining just those assignments in which no two distinct primitive
+orbits in the symmetric ordered TRACE-1500 family H carry opposite
+colours. Empty weights remain one, no other change. A selected unordered
+orbit pair forbids exactly two assignments of opposite colour. Each
+admissible full assignment is counted once; F-F\_H contains the other
+assignments exactly once regardless of how many bad pairs they contain.
+
+Let S\_m(H)=sum\_\{(O,R) in H\_m ordered\} b\_O conjugate(b\_R), real by
+transposition. The following limits hold for either of the two
+coefficient choices above, with same h(t):
+
+\begingroup\footnotesize
+\begin{verbatim}
+sup_{m/N in C} |S_m(H)/N^2 - h(m/N)| -> 0,
+h continuous real,    sup_{t in C} h(t)<0.              (3)
+\end{verbatim}
+\endgroup
+
+There is a constant c\textgreater0 independent of s and bounded trial
+tuples such that for every fixed Z:
+
+\begingroup\footnotesize
+\begin{verbatim}
+log(F_H(z)/F(z)) = -z^2 sum_{m/N in C} |A_m(y)|^2 S_m(H) + O_{J,g,Z}(exp(-cN)),    (4)
+\end{verbatim}
+\endgroup
+
+using the analytic log branch zero at z=0. In particular with z=1,
+
+\begingroup\footnotesize
+\begin{verbatim}
+N^{-1} log(F_H/F) -> H_n(y)
+   := int_C [-h(t)] g(t)^2 |B_y(t)|^2 / t^2 dt,            (5)
+\end{verbatim}
+\endgroup
+
+uniformly in all s, y and n\textless=J. With a fixed nonzero interval of
+g, H\_n(y)\textgreater0 unless every y\_j=y0: equality requires the
+finite exponential identity sum\_j e(-t y\_j)=n e(-t y0) on an open
+interval; the second derivative at 0 of the translated identity gives
+sum\_j(y\_j-y0)\^{}2=0. Both F and F\_H are real positive at z=1
+(nonzero analytic continuation along 0\textless=z\textless=1); F-F\_H is
+negative on every compact trial set away from the zero of H\_n for large
+N. There
+
+\begingroup\footnotesize
+\begin{verbatim}
+(F-F_H)/F_H = -1 + exp[-N H_n(y)+o(N)].               (6)
+\end{verbatim}
+\endgroup
+
+This evaluates exponential signed cancellation between two DISJOINT
+sectors of the complete unmarked factorial product, pointwise before any
+local-root mark. The o(N) in (5),(6) is not an o(1) remainder and the
+full F itself is not evaluated to order one. Real z\ensuremath{\ne}0 multiplies H\_n by
+z\ensuremath{{}^2}; for complex z retain the analytic formulation (4).
+
+Literal uncut Gibbs consequence (proved in §6): Take I=(-a,a), y0=0,
+0\textless a\textless2/7 and g=1 (any fixed g nonzero on an interval in
+C gives the same qualitative property). Let K\_\{I,N\}(s) be the actual
+full finite circular beta-two reference at the physical exterior and
+actual same inside count. Delete canonical hard-edges inside its exact
+primitive expansion, retaining all other terms, exact inside
+subtraction, compensation and normalization; equivalently multiply its
+joint trial density by F\_H/F and renormalize. Call this reference
+K\^{}H\_\{I,N\}(s). For \textbf{every} origin with n in \{1,\ldots,J\},
+
+\begingroup\footnotesize
+\begin{verbatim}
+N^{-1} log E_{K_{I,N}(s)}[F_H/F] -> M_n=max_{[-a,a]^n} H_n>0,                 (7)
+\end{verbatim}
+\endgroup
+
+uniformly at that count. The maximizers are precisely (a,\ldots,a) and
+(-a,\ldots,-a). The deleted kernel gives their complement outside any
+fixed neighborhoods probability O(exp(-c\_neighborhood N)), uniformly in
+these origins. Under the unmodified augmented product, the no-occurrence
+and at-least-one-occurrence terms after candidate integration therefore
+cancel to relative exp(-NM\_n+o(N)); see §6. One cannot infer a nonzero
+limiting difference in fixed bounded integrated \emph{physical}
+residuals without appropriate information on occupied fibres and the
+ordinary kernel. No estimate here says the genuine fixed-map residual
+vanishes.
+
+\subsection{2. A signed hard-core lemma with controlled absolute
+remainder}\label{bgs-trace-1589-a-signed-hard-core-lemma-with-controlled-absolute-remainder}
+
+For a finite set V of orbit-colour types i and a symmetric
+incompatibility relation G that includes i\ensuremath{\sim}i, consider Z\_G=\ensuremath{\Sigma}\_\{A
+independent\}\ensuremath{\prod}\_\{i\ensuremath{\in}A\} x\_i with complex activities. The diagonal
+convention permits a standard expansion in ordered tuples with
+replacement. Let q=max\_i \textbar x\_i\textbar, L2=sum\_i
+\textbar x\_i\textbar\ensuremath{{}^2}, \ensuremath{\Delta}=max\_i \#\{j:j\ensuremath{\sim}i\}, including the diagonal. If
+e \ensuremath{\Delta} q\textless=1/2, then the log at activities along the segment from
+zero is well defined and
+
+\begingroup\footnotesize
+\begin{verbatim}
+log Z_G = Sigma_i x_i - (1/2)Sigma_{(i,j):isimj} x_i x_j + E_G,
+|E_G| <= C Delta^2 q L2.                                    (8)
+\end{verbatim}
+\endgroup
+
+Here L2 is the \emph{squared} l\ensuremath{{}^2} norm, not the norm. No lower bound is
+assumed for \textbar Z\_G\textbar; it can be very small.
+
+Proof. Expand product\_\{a\textless b\}(1-1\_\{i\_a\ensuremath{\sim}i\_b\}) in the
+ordered exponential generating series. The 1/k! yields exactly Z\_G,
+including the forced exclusion of repeated i. Grouping by connected
+components yields the formal identity for the coefficient of log at k as
+
+\begingroup\footnotesize
+\begin{verbatim}
+1/k! Sigma_{i_1,...,i_k} (prod x_i) Sigma_{A connected spanning available edges} (-1)^|A|.
+\end{verbatim}
+\endgroup
+
+This follows from the labeled exponential formula: for any fixed tuple,
+partition k labeled sites into components of an arbitrary graph;
+multiplying connected sums over blocks and summing partitions reproduces
+the unrestricted sum. For the connected sign sum its magnitude is
+bounded by the number of spanning trees of the available graph.
+Elementary proof: order all edges strictly; partition connected spanning
+edge sets by the increasing-order Kruskal tree. For a tree T, all
+returned edge sets form precisely the interval from T to T plus all
+nontree edges later than the maximum edge along their T-path. This is
+the cycle test for deterministic greedy tree selection (and conversely
+deleting any such extra edge leaves the greedy tree). The alternating
+sum on an interval is 0 or \ensuremath{\pm}1. The incompatibility graph here is on
+\emph{positions}, so even coincident types cause no issue in this
+argument.
+
+For each tree on k\textgreater=2 positions, choose one of its edges and
+sum the other vertex labels successively from leaves inward while fixing
+the labels at its endpoints. This costs at most (\ensuremath{\Delta}q)\^{}(k-2). The
+absolute sum on the chosen oriented edge is \textless=\ensuremath{\Delta} L2 by
+2\textbar x\_i
+x\_j\textbar\textless=\textbar x\_i\textbar\ensuremath{{}^2}+\textbar x\_j\textbar\ensuremath{{}^2} and
+the degree bound. Cayley's k\^{}(k-2) tree count then bounds absolute
+order k by (k\^{}(k-2)/k!) \ensuremath{\Delta} L2 (\ensuremath{\Delta}q)\^{}(k-2). For k\textgreater=3 their
+sum \textless=C \ensuremath{\Delta}\ensuremath{{}^2} q L2. The same estimate at slightly dilated
+activities, where e\ensuremath{\Delta}q\textless1, gives a convergent log series on a
+complex scaling disk including scale 1. The finite polynomial equals the
+exponential of the sum by the formal identity and analytic continuation,
+and hence is nonzero. k=1,2 give (8) with its stated signs.
+
+Let G0 have only the same-orbit exclusions (self and opposite type on
+the same O), so Z\_G0=F. Add the edges for H to obtain G=GH. The
+length-one terms and baseline two-site terms cancel in log Z\_G-log
+Z\_G0. The remaining second term equals -\ensuremath{\Sigma} x\_i x\_j over UNORDERED
+added coloured edges. With x\_i=z u\_i this is exactly
+
+\begingroup\footnotesize
+\begin{verbatim}
+-z^2 Sigma_m |A_m|^2 Sigma_{(O,R) in H_m ordered} b_O conjugate(b_R).
+\end{verbatim}
+\endgroup
+
+Indeed an unordered native pair \{O,R\} forbids (O+,R-) and (O-,R+);
+their sum equals the two ORDERED O+ R- products. This is HALF the
+H-contribution to F'\,'(0) if both derivative orderings are counted. The
+sign of log(F\_H/F) is minus, not plus. Equal period cancels the origin
+s pointwise. No division by a termwise-small product occurs. Formula (8)
+simultaneously bounds every linked collision of deleted edges or
+repeated sites, without assuming independent orbit phases or a positive
+reference measure on choices of colour.
+
+\subsection{3. Sparse native encounter incidence and why such graphs
+cannot exhaust all
+pairs}\label{bgs-trace-1589-sparse-native-encounter-incidence-and-why-such-graphs-cannot-exhaust-all-pairs}
+
+For a fixed primitive target O of canonical period m, fix a rooted frame
+(an arbitrary reference date modulo m). Given any selected presentation
+with k complete common source blocks, its k outgoing cut dates on O are
+k distinct integers modulo m. Their cyclic gaps specify every duration
+and aligned source block. For a specified target block and gap length d
+there is at most one exact d-period source root furnishing the forecast:
+any two such roots track the same upper block at all d dates within the
+fixed small tolerance, hence are within the expansivity threshold of
+each other at EVERY date on Z by d-periodicity. Expansivity makes them
+identical, including the phase of the root. This is exactly the
+upper-block-alone inference in
+\path{native_balanced_noselftrack_permutations_full_seam_telescope.md},
+paragraph beginning `Choose an upper seam to label source 1'. At the
+shrinking TRACE-1500 scale all one-shore forecast errors are O(\ensuremath{\delta}\_N) at
+every date, stronger than needed (incoming/outgoing isolated brackets
+O(\ensuremath{\delta}\_N) and two-ended finite-shadow errors O(e\^{}\{-cd\_*\})). No
+second target is needed to prove uniqueness conditional on GIVEN cuts;
+the stronger two-target recovery is the source's check that edge weights
+themselves are once-counted. Now a permutation cycle of the k known
+rooted sources determines one actual partner orbit by uniqueness of the
+periodic shadow; different rotations do not add another geometric
+vertex. Thus, ignoring all masks, goodness and colour restrictions for
+the upper bound,
+
+\begingroup\footnotesize
+\begin{verbatim}
+degree(O) <= sum_{k<=K_N} binom(m,k)(k-1)! <= sum_{k<=K_N} m^k,
+K_N=floor(N^(1/3)),   Delta<=exp(O(N^(1/3) log N))=exp(o(N)).            (9)
+\end{verbatim}
+\endgroup
+
+A finite choice of orientation conventions only changes a fixed factor.
+The same proof applies to any union of such complete-source partner
+families with K\_N=o(N/log N), as long as each lower target is a single
+cyclic reordering of the recovered upper complete rooted sources. It
+does NOT prove that merely two-shadowable incomplete blocks, arbitrary
+close actions, or unrestricted generic pairs enjoy this degree bound.
+
+For all m in C, max \textbar b\_O\textbar\textless=C m5\^{}(-m/2) and
+\ensuremath{\Sigma}\_\{O:d=m\}\textbar b\_O\textbar\ensuremath{{}^2}\textless=C m, by the true positive
+inverse-unstable mass. For exact W6 the modulus comparison in §4 adds
+just a bounded relative factor on this band. Hence
+q\textless=C\_\{J,g,Z\}5\^{}(-5N/8),
+L2\textless=C\_\{J,g,Z\}\ensuremath{\Sigma}\_\{m/N\ensuremath{\in}C\}m/N\ensuremath{{}^2}=O(1). Substituting (9) in (8)
+gives O(e\^{}\{-cN\}) for both remainders and hence proves (4). The same
+graph gives an unconditional reduced-to-pairs calculation for arbitrary
+geometric edge masks in it, without evaluating their separate signed
+sums by assumption.
+
+An exhaustive polynomial-degree covering fails even on single
+equal-period opposite colours. There are asymptotic \ensuremath{\lambda}\^{}m/m genuine
+m-primitives, \ensuremath{\lambda}=3+2\ensuremath{\surd}2 by topological conjugacy and removing imprimitive
+roots. More quantitatively \ensuremath{\Sigma}\_O \textbar b\_O\textbar\ensuremath{{}^2} is asymptotic to
+m (at least cm) for leading coefficients and likewise for literal W6 at
+m\ensuremath{\approx}N, while max \textbar b\_O\textbar\textless=Cm 5\^{}(-m/2). Thus \ensuremath{\Sigma}\_O
+\textbar b\_O\textbar\textgreater=c5\^{}(m/2). The full ordered distinct
+absolute mass is (\ensuremath{\Sigma}
+\textbar b\_O\textbar)\^{}2-\ensuremath{\Sigma}\textbar b\_O\textbar\ensuremath{{}^2}\textgreater=c'5\^{}m
+for large m. Any graph of degree D contains ordered mass \textless=D
+\ensuremath{\Sigma}\textbar b\_O\textbar\ensuremath{{}^2}\textless=C D m. Therefore even exp(o(m)) degree
+covers an exponentially vanishing fraction of the full unsigned mass. A
+union of exp(o(m)) such subexponential-degree graphs cannot exhaust the
+complement; exponentially many separately sparse graphs could cover it
+only at a combined degree for which the simple expansion bound no longer
+applies. This is an unsigned coverage limitation, not a lower bound on
+the signed dense complement. Generic unrelated orbits, different source
+multisets, common directed successors/short blocks and other geometries
+remain.
+
+\subsection{4. Per-clock negative profile for the corrected geometry and
+the actual W6
+coefficients}\label{bgs-trace-1589-per-clock-negative-profile-for-the-corrected-geometry-and-the-actual-w6-coefficients}
+
+The factor m\^{}2 from independent rooted rotations is ALREADY in b\_O
+conjugate(b\_R). Use TRACE-1500 notation J\_\{k,\ensuremath{\tau},c\_u,c\_s\}(\ensuremath{\lambda}) for its
+finite box integrals (2), and W\_k(\ensuremath{\lambda})=sum\_\ensuremath{\tau} sum\_proper colours
+J\_\{k,\ensuremath{\tau},c\_u,c\_s\}(\ensuremath{\lambda}), including only full cycles without common
+directed upper successor. Let \ensuremath{\lambda}(c)=M q(c)/q0, M=1/3, and R the fixed
+patch of grid centers with the source's boundary convention. Define
+
+\begingroup\footnotesize
+\begin{verbatim}
+h(t) = (q0/(64M)) int_R Sigma_{k>=3} [t^{k+1}/(k(k-1)!)] W_k(lambda(c)) dc.          (10)
+\end{verbatim}
+\endgroup
+
+We derive (3) per clock; it is stronger than just knowing the
+squared-tent integrated sign. For each fixed k, center asymptotic N\^{}k
+I\ensuremath{\to}J is uniform; duration multiplicity divided by N\^{}\{k-1\} tends
+uniformly to t\^{}\{k-1\}/(k-1)! (since d\_*\ensuremath{\approx}N\^{}\{2/3\}/4); center
+factor N\^{}-1 \ensuremath{\Sigma}\_c evaluates q0/(64M) times the R integral. Multiply by
+m\ensuremath{{}^2}/k and divide by N\ensuremath{{}^2}: powers balance exactly, leaving
+t\^{}\{k+1\}/{[}k(k-1)!{]}. No extra orientation factor, since ordered
+exchange is included in W\_k. The actual
+rooted-periodic/finite-shadow/source-goodness errors per schedule
+O(e\^{}\{-c\ensuremath{\surd}N+Ck\}) remain negligible uniformly per clock after
+e\^{}\{O(N\^{}(1/3)log N)\} schedules and polynomial factors. For all k
+use \textbar I\textbar\textless=N\^{}-k (\ensuremath{\lambda}\_max/2500)\^{}k, cycles
+\textless=(k-1)!, colours \textless=25\^{}k, durations
+\textless=m\^{}\{k-1\}/(k-1)!, centers \textless=CN. The total absolute
+\textbf{continuum} contribution divided by N\ensuremath{{}^2} per clock is
+\textless=Ct/k (t \ensuremath{\lambda}\_max/100)\^{}k, uniformly summable since
+t\textless=7/4 and \ensuremath{\lambda}\_max\textless.334. The same envelope applies to the
+actual sum of MODULI of selected corrected pair terms, up to the summed
+negligible comparison error: in the source's local coefficient transfer,
+remove the unit phase/feedback and use the exact same positive modulus
+amplitudes, stable-unstable telescope, product of positive source
+weights, goodness/collar bounds and weighted-area replacement. This only
+drops Hölder oscillatory marks, so never raises the transfer cost. One
+obtains the same bound on the positive area integral of the product of
+moduli and hence uniformly
+
+\begingroup\footnotesize
+\begin{verbatim}
+N^-^2 Sigma_{(O,R) in H_m} |b_O^corr b_R^corr| <= C.                  (11)
+\end{verbatim}
+\endgroup
+
+The full corrected b includes denominator 1/(1-\ensuremath{\Lambda}\^{}-1); replacing by
+its leading once-primitive without it costs relative O(5\^{}-m)
+termwise. Eq. (11) controls the total and this change is negligible.
+Dominated tails/fixed-k Riemann sums give (3) for the corrected family;
+(10) is continuous and real by ordered transpose symmetry.
+
+For clarity the sign (not just the integrated sign) follows directly
+from TRACE-1500 §§4--5: for every center the k=3 colour real sum is
+\textless=-260(\ensuremath{\lambda}/2500)\^{}3. This uses exactly 1008 of 3600 hard colour
+pairs of center integer phase divisible by three, giving sum -288 at
+centers, with finite box and \ensuremath{\lambda} perturbations bounded respectively by 14
+and 13. At every t in C, t\^{}\{k+1\}\textless=t\^{}4(7/4)\^{}\{k-3\};
+the all-k\textgreater=4 absolute series in (10) divided by the strict
+k=3 lower magnitude at t is bounded by the very same rational number
+
+\begingroup\footnotesize
+\begin{verbatim}
+[(7/16)(6/260)(2500^3/100^4)(167/500)] / [1-7(167/500)/400] < 11/20.
+\end{verbatim}
+\endgroup
+
+This works without any oscillatory sign assumption after order three. \ensuremath{\lambda}
+and t are bounded away from zero and R has positive area. Thus
+h(t)\textless=-c\_H\textless0 uniformly throughout C.
+
+\textbf{Actual W6 bridge for this selected family only.} By TRACE-1227
+§1 (1)--(4) on the compact band, for every geometric primitive root O
+with corresponding bare root z\_O,
+
+\begingroup\footnotesize
+\begin{verbatim}
+b_O^W6 = c_{N,m} m Lambda_O^(-1/2) e(N S_O) (1+O(m/N^2+e^-cm))
+            * exp[i h_N Sigma_{j<m} b(L^j z_O) + i O(m/N^2+e^-cm)],
+h_N=(2piN)^-1,                                                    (12)
+\end{verbatim}
+\endgroup
+
+where c\_\{N,m\} is a common unit scalar and b is the actual real
+continuous (indeed Hölder) first phase jet on the compact bare label
+torus. This uses the real-Planck modulus equality relative to exp(-S\_m
+\ensuremath{\phi}/2), not the much worse absolute half-density estimate. An O(m/N)
+individual phase need NOT be small and is not discarded. The
+winding-refined principal phase in (12) is the same prequantum holonomy
+as in the corrected formula, up to a common calibration factor, or its
+consistent conjugation if using the reverse physical map. This is the
+explicitly stated physical dictionary in
+\path{native_uniform_dual_holonomy_wiener_and_exact_section_intertwining.md},
+Part III §1 and the calibrated physical primitives referenced there. A
+consistent conjugation leaves real ordered pair sums unchanged; the
+comparison below is of the corresponding equally oriented products.
+
+For each selected pair O,R there is a bijection of their m dates,
+obtained by matching each complete common source block and its internal
+offsets, regardless of differing cyclic order on the two shores. The two
+physical positions on matched dates are within
+C\ensuremath{\delta}\_N+Ce\^{}\{-cd\_*\}=o(1): both real shadows are uniformly close to
+their respective common source segment, including seam dates, by the
+small-jump/isolated-bracket proof of TRACE-1500. For the finite source
+lower-bound proof no logarithmic growth of comparison is needed. The
+bare/physical conjugacy is fixed and its inverse uniformly continuous.
+Let \ensuremath{\omega} be a common modulus of continuity of b composed with this inverse
+on the physical compact torus. Therefore
+
+\begingroup\footnotesize
+\begin{verbatim}
+h_N |Sigma_{j<m} b(L^j z_O) - Sigma_{j<m} b(L^j z_R)|
+       <= C (m/N) omega(Cdelta_N+Ce^{-cd_*}) = o(1)                       (13)
+\end{verbatim}
+\endgroup
+
+uniformly in m,k and every selected pair. No base Hölder rate is even
+needed in (13). The corrected feedback difference on these same two
+complete tours is also o(1) in the exponent: source Birkhoff
+contributions cancel; in the exact local connector telescope the
+remaining imaginary feedback is bounded by Ck/N plus an exponentially
+small finite-shadow error; k\textless=N\^{}(1/3). Equivalently use the
+matched-date continuity argument for the corrected Hölder b\_infty.
+Equal m cancels common scalar phases. Together (12),(13) give
+
+\begingroup\footnotesize
+\begin{verbatim}
+|b_O^W6 conjugate(b_R^W6) - b_O^lead conjugate(b_R^lead)|
+      <= epsilon_N |b_O^lead b_R^lead|,   epsilon_N->0                         (14)
+\end{verbatim}
+\endgroup
+
+on this geometric family, with consistent conjugation if conventions
+reversed. This is a relative comparison of \emph{opposite-charge pair
+products of matched common-source tours}, not an identity of individual
+W6 and corrected coefficients (which would not follow). Combining
+(11),(14) proves (3) for W6. The estimate is o(N\ensuremath{{}^2}) per clock; it cannot
+transport a unit-scale cancellation of separately large sectors without
+further information, and is not applied to generic pairs or the full
+trace by absolute summation.
+
+Substituting (3) into (4) and using (1) shows (5) by uniform Riemann
+sums. Indeed after dividing by N the summands are h(m/N)g(m/N)\ensuremath{{}^2}
+\textbar B\_y(m/N)\textbar\ensuremath{{}^2}/(m/N)\ensuremath{{}^2}, uniformly continuous on C for the
+compact trial family. No Gaussian/Wick hypothesis is used.
+
+\subsection{5. Consistency with the corrected exactly balanced
+sign-sector
+result}\label{bgs-trace-1589-consistency-with-the-corrected-exactly-balanced-sign-sector-result}
+
+For the adaptive area-period masks in TRACE-1583,
+\path{native_exact_adaptive_area_mask_cancellation.md}, the
+native corrected ordered sums satisfy \textbar S\_m\^{}+ +
+S\_m\^{}-\textbar\textless=C exp(-c\ensuremath{\surd}N) uniformly m/N\ensuremath{\in}C, while their
+separately weighted masses are opposite \ensuremath{\Theta}(N) for a fixed trial with B\_y
+not identically zero. The same degree lemma now gives polynomial degree
+(k=3) and (4) for each sign graph or their disjoint union. Thus
+forbidding every occurrence of their union changes the complete unmarked
+product by 1+O(exp(-c'\ensuremath{\surd}N)); forbidding just one sign multiplies it by
+exp(\ensuremath{\mp}\ensuremath{\Theta}(N)). This is conditional on the separate construction/audit of
+those adaptive masks, not required for §§1--4,6. The exponent is one
+half of the ordered second-derivative convention. The result is
+pointwise relative before any bounded root-environment mark and gives
+the same o(1) change in TV for the positive normalized corrected
+reference. We do not apply (14) to transport this sharper o(1)
+conclusion to W6: its relative o(1) times absolute selected \ensuremath{\Theta}(N) may
+well exceed one. The native unmasked hard-box leading W6 result §4 has
+no such rate issue.
+
+\subsection{6. Consequence for the full, untruncated literal
+reference}\label{bgs-trace-1589-consequence-for-the-full-untruncated-literal-reference}
+
+Take g=1 on C, z=1. In the exact primitive determinant logarithm of
+TRACE-1237 the canonical once-primitive contribution to the difference
+between log full product at y and at the reference tuple (y0,\ldots,y0)
+is \ensuremath{\Sigma}\_(O,\ensuremath{\pm}) u\_(O,\ensuremath{\pm}), with the rest of the full trace logarithm, the
+analytic repeat factor, and eventual inside-zero subtraction unchanged.
+This canonical sum is finite for fixed N. Replace exp(\ensuremath{\Sigma} u) by its EXACT
+regularized representation
+
+\begingroup\footnotesize
+\begin{verbatim}
+exp(Sigma u) = F * exp[Sigma_O (u_(O,+)+u_(O,-)-log(1+u_(O,+)+u_(O,-)))].
+\end{verbatim}
+\endgroup
+
+Thus deletion of the forbidden assignments in F multiplies the full
+exact physical density by precisely F\_H/F; the compensator is left
+unchanged. This holds before any same-orbit covariance approximation. It
+may be derived first at inward radius r\textless1 with the canonical
+terms multiplied by r\^{}m, separate the finite factor, then let r\ensuremath{\uparrow}1. At
+all non-coincident trial coordinates the polynomial and divided inside
+factors give the usual exact exterior product; their coincident
+removable limit (or its a.e. representative) suffices for the positive
+law. There is no need to evaluate an infinite unordered Euler product on
+the boundary, discard the exact literal inside denominator, impose (D),
+truncate distant clocks, or assume a gap cap. The exact W6 proof of
+TRACE-1237 fixes the physical angular zeros. Nonnegative marks or local
+inside Laplace factors can be put on the resulting positive reference
+unchanged. General band multiplier g\ensuremath{\ne}1 may be introduced by isolating g
+times that canonical log and leaving (1-g) times its log in the fixed
+compensation; g=1 is the literal entire canonical band. This alteration
+is a deliberate graph-deleted reference, not a physical change to U\_N.
+
+We now prove (7) for this literal full reference. Let X\_N be the
+physical unfolded N-root configuration. For every fixed R\textgreater0,
+
+\begingroup\footnotesize
+\begin{verbatim}
+sup_x # {X_N in [x-R,x+R]}/N ->0.                               (15)
+\end{verbatim}
+\endgroup
+
+Indeed the native fixed-clock normalized traces N\^{}-1 Tr U\_N\^{}k\ensuremath{\to}0
+for every k\ensuremath{\ne}0 (e.g.~TRACE-113, or the exact fixed-clock action sum
+bound). Thus the empirical measures of x\_j/N tend weakly to uniform
+Haar on the unit circle by Fourier polynomial approximation. If (15)
+failed, a subsequence of bad centers has a limiting macroscopic center;
+every fixed closed arc about it would then have limiting Haar mass
+bounded below, contradiction as its length shrinks. This is only coarse
+macroscopic nonconcentration, NOT fixed-then-large-window relative
+density or a point-process estimate.
+
+Write f\_N(v)=log\textbar2 sin(\ensuremath{\pi}v/N)\textbar, L\_s(y)=sum\_\{u outside
+I\} f\_N(y-(u-s)), with roots taken in one period. For the exact
+exterior centered at 0, define l\_s(y)=L\_s(y)-L\_s(0). For any fixed
+R\ensuremath{\gg}a, a contributing exterior root at circular distance d from s with
+d\textless=R is distance at least a from s. For y\ensuremath{\in}I, its positive
+log-ratio is bounded by C\_a independent of R: the denominator chord is
+\textgreater=4d/N, the numerator chord at most the denominator plus
+2\ensuremath{\pi}a/N, so ratio \textless=1+C a/d\textless=C. On any compact J0 strictly
+inside I, the reciprocal is likewise bounded depending only on J0 and a,
+by the same reasoning with denominator distance
+d\_N(u-s,y)\textgreater=dist(J0,\ensuremath{\partial}I). For far roots d\textgreater R, the
+absolute variation is \textless=C a/(d-a)\textless=C\_a/R by integrating
+the cot derivative \textbar f'\_N\textbar\textless=C/d\_N to the root.
+Hence (15) then R\ensuremath{\to}\ensuremath{\infty} yield uniformly in all origins
+
+\begingroup\footnotesize
+\begin{verbatim}
+sup_{y in I} l_s(y) <= o(N),       sup_{y in J0} |l_s(y)| = o_{J0}(N).          (16)
+\end{verbatim}
+\endgroup
+
+The first assertion is an upper bound only; near exterior zeros at a
+boundary the log relative may be arbitrarily negative. Product constants
+e\^{}\{2n L\_s(0)\} cancel. Normalize the circular interior Vandermonde
+by replacing each chord in it by N times that chord, another
+trial-independent scalar. For n\textless=J this product squared is
+bounded above by a constant C\_\{I,J\}, and on any fixed interior
+product box of pairwise separated coordinates it is bounded below by a
+positive constant for large N. Define Q\^{}0\_s(dy) as the nonnormalized
+exact circular weight after these harmless constants are removed. A
+nonempty fixed separated product box inside I gives a lower bound
+exp(-o(N)) on its total mass by (16); its upper bound is exp(o(N)). All
+statements uniform in s and fixed bounded n.~For n=1 the Vandermonde is
+one.
+
+Eq. (5) is a uniform large-parameter tilt independent of the exterior
+and origin to leading order. Bounding Q\^{}0\_s from above and
+integrating over separated boxes close to any maximizer from below
+yields
+
+\begingroup\footnotesize
+\begin{verbatim}
+(1/N) log{ int (F_H/F) Q^0_s / int Q^0_s } -> max H_n.                      (17)
+\end{verbatim}
+\endgroup
+
+To justify the lower bound even for a colliding boundary maximizer, fix
+\ensuremath{\epsilon}\textgreater0, take a fixed small interior product box of pairwise
+separated coordinates within its neighbourhood on which
+H\_n\textgreater=max H\_n-\ensuremath{\epsilon}, and use (16); then N\ensuremath{\to}\ensuremath{\infty} and \ensuremath{\epsilon}\ensuremath{\downarrow}0. This proof
+also shows exponentially small probability on any closed subset of the
+compact trial cube separated from the maximizer set, by subtracting its
+strict profile gap before taking large N. Constants can be uniform over
+all n=1,\ldots,J (finite collection) and allowed origins. If B(\ensuremath{\xi}\_out,y)
+is an extra positive mark bounded above and below by fixed constants
+(e.g.~the inside Laplace factor with n\textless=J), the same normalized
+log mass limit holds; an exterior-only scalar mark cancels on each
+fibre. No lower bound is claimed under arbitrary signed, cancelling
+origin marks.
+
+For I=(-a,a), y0=0 and t\ensuremath{\in}C, \ensuremath{\pi}ta\textless \ensuremath{\pi}/2 by a\textless2/7. Thus
+\textbar e(-t y)-1\textbar=2 \textbar sin(\ensuremath{\pi}t y)\textbar{} is strictly
+increasing with \textbar y\textbar\ensuremath{\in}{[}0,a{]}. By the triangle
+inequality, \textbar B\_y(t)\textbar\textless=2n sin(\ensuremath{\pi}t a), attained by
+both all-at-+a and all-at--a. If any coordinate is strictly interior the
+inequality is strict at every t. If both endpoints occur, the two
+nonzero vectors e(\ensuremath{\pm}t a)-1 are nonparallel in the same direction (indeed
+distinct conjugates with nonzero imaginary parts), so strict again.
+Since -h(t)\textgreater0 and g=1 (or is nonzero on an interval), (5)
+gives exactly the two maximizers and M\_n\textgreater0. This proves the
+claimed endpoint collapse. The mass of a fixed compact trial set away
+from the maximizers is \textless=exp(-cN) for all large N. The full
+positive native reference is not claimed to be nonconcentrated on every
+microscopic fibre; nor is any lower probability of occupied bounded
+fibres under the single common origin assumed. If the actual local law
+lost its intensity through rare dense clusters, that must be settled
+separately.
+
+Finally let Z\_total be the positive literal joint unnormalized fibre
+mass and Z\_no its no-hard-edge integral with the same compensation. The
+at-least-one mass Z\_hit is signed defined by the exact unmarked
+assignment complement; Z\_hit=Z\_total-Z\_no. Therefore (17) implies
+
+\begingroup\footnotesize
+\begin{verbatim}
+Z_total/Z_no=exp(-NM_n+o(N)),     Z_hit/Z_no=-1+exp(-NM_n+o(N)),            (18)
+\end{verbatim}
+\endgroup
+
+uniformly for each bounded nonempty fibre. This is strong compulsory
+cancellation at the level of the actual determinant resampler itself,
+not just of marked insertions in a coefficient at z=0. It is not its
+remaining order-one equilibrium identity.
+
+A fully bounded statement does not require any lower bound on the number
+of occupied fibres. For n\textless=N (not necessarily fixed),
+\textbar A\_m\textbar\textless=C n/N and q\textless=C n 5\^{}(-5N/8),
+while L2=O(n\ensuremath{{}^2}) in (8). Thus the positivity/zero-freeness of F\_H/F holds
+even for the rare large-count fibres. If \ensuremath{\phi}\ensuremath{\ge}0 continuous supported
+strictly within I, every bounded-n deleted reference puts probability
+1-O(exp(-cN)) on endpoint neighborhoods where \ensuremath{\phi} vanishes. Count zero
+gives the value one automatically. The exceptional origin probability
+for n\textgreater J is \textless=\textbar I\textbar/J, since the
+\emph{physical count} under one uniform origin has exact mean
+\textbar I\textbar. Consequently, unconditionally for the actual uncut
+W6 reference modification,
+
+\begingroup\footnotesize
+\begin{verbatim}
+E_s K^H_{I,N}(s) exp(-<phi,xi>) -> 1,
+R^H_{I,phi,N} = P_{X_N} exp(-<phi,xi>) - 1 + o(1).                       (19)
+\end{verbatim}
+\endgroup
+
+For \ensuremath{\phi} positive on an interior subinterval, any subsequence whose actual
+stationary local weak limit has positive intensity gives a strictly
+negative limit in (19): by stationarity its finite expected number in
+that subinterval is positive, hence the chance of at least one such
+point is positive and its Laplace transform is \textless1. In particular
+a Sine2 local limit would have minus one plus its Sine2 Laplace
+transform here, not zero. Neither positive intensity for every
+subsequential limit nor invariance of the unmodified physical reference
+is presumed in (19).
+
+\subsection{7. Exhaustive equal-clock dense complement: exact
+resummation, subextensive total free
+energy}\label{bgs-trace-1589-exhaustive-equal-clock-dense-complement-exact-resummation-subextensive-total-free-energy}
+
+The degree obstruction in §3 is not a prohibition on resumming the
+entire dense equal-period graph by another argument. Use literal W6 and
+the \emph{same} finite canonical band. Now forbid ALL opposite-colour
+distinct pairs at every common clock m/N\ensuremath{\in}C, not only the hard-box list.
+Denote the no-occurrence polynomial F\_all and retain F\_H for the
+previous no-hard subset. Only common-clock opposite-colour edges are
+forbidden; cross-clock and same-colour choices are untouched. For real
+bounded z define
+
+\begingroup\footnotesize
+\begin{verbatim}
+x_i=z u_(O,+),  P_m=prod_{O:d=m}(1+x_i),      t_m=Sigma_{O:d=m} x_i.
+\end{verbatim}
+\endgroup
+
+At period m either all occupied vertices are + or all -, and the empty
+assignment was counted twice. Thus F\_all=\ensuremath{\prod}\_m(P\_m+conjugate(P\_m)-1),
+an EXACT exhaustive unmarked reduction, no cluster approximation on a
+dense graph. Moreover
+
+\begingroup\footnotesize
+\begin{verbatim}
+(P_m+conj(P_m)-1) / prod_{O:d=m}(1+x_i+conj(x_i))
+ = [1-|1-P_m^-1|^2] / prod_{O:d=m}[1-|x_i/(1+x_i)|^2].                     (20)
+\end{verbatim}
+\endgroup
+
+The denominator factors are positive: this follows from the individual
+activity bounds on this band. Equation (20) is elementary complex
+arithmetic after division by \textbar P\_m\textbar\ensuremath{{}^2}. The excluded
+second-order dense graph has exponentially large degree; (20) rather
+than the sparse lemma covers it. Real signs/zeros of the numerator
+cannot be ignored.
+
+The exact W6 pure-primitive repeat cap TRACE-1237 gives t\_m=-z A\_m
+e(-ms/N) Tr U\_N\^{}m+O(e\^{}(-cN)) uniformly m in C for bounded trials.
+More, P\_m=exp(t\_m){[}1+O(e\^{}(-cN)){]} on this band. For the
+quadratic in log P\_m, use the actual same-charge bound
+\textbar \ensuremath{\Sigma}\_\{O:d=m\} \ensuremath{\beta}\_O\ensuremath{{}^2}\textbar\textless=C exp(-c m) from TRACE-1215
+\path{native_triangular_macroscopic_primitive_hardcore_deletion.md},
+Eq. (3), and b\_O=m\ensuremath{\beta}\_O. For k\textgreater=3 the per-clock series is
+absolutely exponentially small by max \textbar x\_i\textbar{} times \ensuremath{\Sigma}
+\textbar x\_i\textbar\ensuremath{{}^2}. These bounds hold as well for the analytic
+deformation P\_m(w)=\ensuremath{\prod}\emph{O(1+w x\_i\^{}0) with x\_i\^{}0=x\_i e(ms/N)
+and \textbar w\textbar{} bounded by any fixed constant, uniformly; then
+t\_m=w t\_m\^{}0, t\_m\^{}0=-z A\_m p\_m\^{}circ. In particular
+\textbar t\_m\^{}0\textbar\textless=M=M}\{J,g,Z\}. Finally
+
+\begingroup\footnotesize
+\begin{verbatim}
+-Sigma_{m,O:d=m} log[1-|x_i/(1+x_i)|^2] = Sigma_{m,O}|x_i|^2 + O(e^(-cN))=O(1).
+    (21)
+\end{verbatim}
+\endgroup
+
+On the small-source cone sup\_m
+\textbar t\_m\^{}0\textbar\textless=\ensuremath{\kappa}\textless log 2 (e.g.~2\ensuremath{\pi}
+\textbar z\textbar J a\textbar\textbar g\textbar\textbar\ensuremath{\infty}\textless \ensuremath{\kappa}
+with strict slack, y in (-a,a)), every P\_m gives
+1-\textbar1-P\_m\^{}-1\textbar\ensuremath{{}^2} bounded away from zero: sup
+\textbar1-exp(-t\_m)\textbar\textless=exp(\ensuremath{\kappa})-1\textless1. Hence
+F\_all\textgreater0 there. From (20),(21), log(1-u) between -C\_\ensuremath{\kappa} u and
+0, and \textbar1-e\^{}-v\textbar\textless=C\ensuremath{\kappa}\textbar v\textbar{} for
+\textbar v\textbar\textless=\ensuremath{\kappa},
+
+\begingroup\footnotesize
+\begin{verbatim}
+-C_{kappa,J,g,Z} Sigma_{m/N in C}|A_m Tr U_N^m|^2 -O(1) <=log(F_all/F)<=O(1).
+    (22)
+\end{verbatim}
+\endgroup
+
+The actual all-start positive short-prefix trace-square cap (TRACE-651
+L2, from TRACE-113) over the O(N) clocks in C gives
+\ensuremath{\Sigma}\_\{m/N\ensuremath{\in}C\}\textbar Tr U\_N\^{}m\textbar\ensuremath{{}^2}/N\ensuremath{{}^2}\textless=C N/log N. Since
+\textbar A\_m\textbar\textless=C/N, (22) is o(N) uniformly over all
+origins and all bounded trial tuples in the small-source cone. This is
+NOT a claimed O(1) result on the canonical band.
+
+Consequently the ENTIRE remaining dense complement in this complete
+equal-clock operation has an evaluated extensive free energy after the
+unmasked hard-box deletion:
+
+\begingroup\footnotesize
+\begin{verbatim}
+N^-^1 log(F_all/F_H) -> -z^2 H_n(y),                                         (23)
+\end{verbatim}
+\endgroup
+
+uniformly on the small-source cone. No multiplicity: assignments
+avoiding every equal-clock opposite pair are a subset of the assignments
+avoiding H; F\_H-F\_all is the disjoint set avoiding H but containing at
+least one additional equal-clock opposite pair. For
+H\_n(y)\textgreater0, (23) means this complementary deletion suppresses
+the nonperturbative positive amplification from §1, even though its
+combined degree is exponential. In the exact Gibbs density, where (7)
+holds, multiplying by F\_all/F rather than F\_H/F alone cannot incur a
+speed-N penalty on any fixed interior separated product box: the ratio
+is exp(o(N)) uniformly within the small-source cone and (16) gives box
+probability exp(-o(N)). Thus the extensive endpoint localization caused
+by the isolated H-deletion is not a complete equal-clock effect. These
+statements do not estimate the bounded, order-one dense residual or
+establish a local universality limit.
+
+For general fixed bounded trials with no small-source restriction, the
+complete union need not have pointwise positive F\_all. But its
+exhaustive \textbf{log modulus} is still subextensive in uniform-origin
+L\ensuremath{{}^1}, and this includes the exceptional canonical clocks rather than
+omitting them:
+
+\begingroup\footnotesize
+\begin{verbatim}
+E_s | log |F_all/F| | <= C_{J,g,Z}(1+N/log N).                             (24)
+\end{verbatim}
+\endgroup
+
+For clocks with \textbar t\_m\^{}0\textbar\textless=\ensuremath{\kappa} small fixed the
+proof of (22) applies per clock, the sum of absolute contributions
+bounded by C(1+\ensuremath{\Sigma}\textbar t\_m\^{}0\textbar\ensuremath{{}^2}). There are only
+O\_\{\ensuremath{\kappa},J,g,Z\}(N/log N) remaining clocks by the trace-square cap. Their
+per-clock log moduli have uniformly bounded Haar L\ensuremath{{}^1}. Here are the
+details to exclude zeros or near-zeros dominating a negative logarithm.
+For any subsequence of bad clocks take a further subsequence
+t\_m\^{}0\ensuremath{\to}b, \textbar b\textbar\textless=M. The annular functions
+
+\begingroup\footnotesize
+\begin{verbatim}
+G_m(w)=P_m(w)+overline(P_m(1/conj(w)))-1
+\end{verbatim}
+\endgroup
+
+converge uniformly on compact subannuli (say \(1/2<|w|<2\)) to
+\[G_b(w)=\exp(bw)+\exp(\overline b/w)-1\]
+by the analytic comparison above. \(G_b\)
+is not identically zero, as one can take \textbar w\textbar=1 so
+bw=\textbar b\textbar, giving 2exp(\textbar b\textbar)-1\textgreater=1.
+Choose radii r1\textless1\textless r2 inside that annulus avoiding limit
+zeros; there are finitely many zeros of G\_b between them. By disjoint
+small disks and Rouché, G\_m has just that finite total multiplicity
+between the same radii, all staying in a compact interior subannulus
+away from its boundaries. Factor the corresponding linear polynomial of
+zeros. The nonvanishing quotient, and its inverse, are uniformly bounded
+on both circles r1,r2 and hence throughout the closed subannulus by the
+two-boundary maximum principle. For each zero a in this compact
+subannulus the integral over \textbar w\textbar=1 of
+\textbar log\textbar w-a\textbar\textbar{} is uniformly bounded:
+positive part bounded, and
+\[|e^{i\theta}-a|^2=(1-|a|)^2+4|a|\sin^2((\theta-\arg a)/2)\]
+gives an integrable logarithmic lower bound. This
+proves uniform Haar L\ensuremath{{}^1} of log\textbar G\_m\textbar{} by compact
+subsequence contradiction. Since e(-ms/N) is exactly Haar for uniform s
+for each integer m\textgreater0, no relation or independence across m is
+needed. The companion full / \textbar P\_m\textbar\ensuremath{{}^2} term has the bounded
+contribution (21) and log\textbar P\_m\textbar{} bounded on each clock.
+This proves (24), with log values on its finite zero sets immaterial to
+Haar integration. For arbitrary fixed tuples, (23) consequently holds
+for log modulus in L\ensuremath{{}^1}(s). It does not assert a sign in this regime,
+pointwise lower bounds at roots, or validity after adversarial
+zero-selecting y=y(s).
+
+Bonus: on the small-source cone an exact all-orders Haar averaged log
+expansion eliminates common-origin phases completely while leaving the
+still-unknown native positive trace moments. For fixed real z and fixed
+tuple, set r\_m=\textbar z A\_m Tr U\_N\^{}m\textbar. Eq. (20)--(21) and
+the true same-charge/repeat cap give
+
+\begingroup\footnotesize
+\begin{verbatim}
+E_s log(F_all/F) = Sigma_{m,O}|x_i|^2 - Sigma_{ell>=1} d_ell Sigma_m r_m^{2ell} +
+    O(e^(-cN)),
+d_ell= Sigma_{k=1}^ell (1/k)[k! S(ell,k)/ell!]^2 >0,                                  (25)
+\end{verbatim}
+\endgroup
+
+where S(\ensuremath{\ell},k) are Stirling numbers of the second kind. For
+\textbar v\textbar\textless=\ensuremath{\kappa},
+log(1-\textbar1-e\^{}-v\textbar\ensuremath{{}^2})=-\ensuremath{\Sigma}\_\{k\textgreater=1\}\textbar1-e\^{}-v\textbar\^{}\{2k\}/k
+uniformly absolutely. Average over v=r\_m e\^{}\{i\ensuremath{\theta}\} with Haar \ensuremath{\theta}. The
+Taylor coefficients of (1-e\^{}-v)\^{}k have magnitudes k!S(\ensuremath{\ell},k)/\ensuremath{\ell}! for
+\ensuremath{\ell}\textgreater=k by the ordinary exponential generating identity (or
+expanding (e\^{}v-1)\^{}k). Parseval then gives the nonnegative double
+sum and Tonelli rearranges. The error stays exponentially small after
+summing O(N) clocks by the uniform distance from zeros; the leading
+\ensuremath{\Sigma}\textbar x\_i\textbar\ensuremath{{}^2} may be kept exactly. Formula (25) accounts only
+for the exhaustive \emph{equal-clock opposite colour} deletion in this
+exact scalar product, not for unmarked physical Gibbs equilibrium
+involving the true zero environment.
+
+\subsection{8. Finite controls and
+scope}\label{bgs-trace-1589-finite-controls-and-scope}
+
+\begin{itemize}
+\tightlist
+\item
+  Exact signed-complex polynomial check: 7 colour-pairs, complete
+  enumeration of all 3\^{}7=2187 assignments, 9 selected unoriented
+  partner edges (intersecting triangles), 403 surviving assignments.
+  Choose numerator Gaussian-integer + activities
+  {[}(3,-1),(2,4),(-5,1),(3,2),(-2,-3),(4,1),(1,-4){]}, conjugate minus
+  activities, common denominator d.~Edges 01,02,12,13,25,34,45,56,46.
+  Coefficients of d\^{}-1,d\^{}-2 before deletion: 12,-64; after
+  deletion: 12,12. Sum of unordered opposite colour products has
+  numerator -76, giving exactly the minus sign and factor-of-two in (4).
+  For d=300,600,1200,2400, the log remainder times d\ensuremath{{}^3} was
+  240.527,236.196,234.081,233.037 (floating log only). The independent
+  finite complex edge-recursion control is separate, not an audit of
+  this entire argument.
+\item
+  Reran all 60\ensuremath{\times}60 actual finite colour-center combinations in
+  TRACE-1500, obtaining 1008 zeros mod 3 and cosine sum -288. At \ensuremath{\lambda}=1/3
+  integrated three s-deviations through their exact sinc factors; tensor
+  Gauss--Legendre in the three independent u deviations at orders 2,3,4
+  gave volume/\ensuremath{\lambda}-normalized totals -287.0851297627, -287.0851757013,
+  -287.0851756993, imaginary residual \textless3e-15. Exact rational
+  upper of all-k tail divided by leading lower bound:
+  3653125/6892808\ensuremath{\approx}.529991\textless11/20. These are finite colour tests,
+  not a quantum large-N computation.
+\item
+  Illustration only (nonnative): one interior label x0=.05 of a
+  41-clock, I=(-.23,.23), exact exterior proportional to
+  {[}sinc(y-x0)/sinc((y-x0)/41){]}\ensuremath{{}^2}. For pedagogic profile -h=1 and g=1
+  on C, midpoint/trapezoidal sampling of H\_1 and the tilted kernel gave
+  probability \textbar y\textbar\textgreater.8a of .18354, .97272,
+  .999978 and \textgreater.9999999999999 at speed 0,20,60,180. Not the
+  native profile magnitude or evidence of its limit.
+\item
+  Independent scope checks: common calibration/consistent conjugation
+  cancels only in opposite products; sorted source-date bijection is
+  special to the complete-source tours; (11) is a modulus transfer only
+  for that selected cluster geometry; all second derivatives rather than
+  graph log coefficients have the factor two; all reference
+  normalizations are positive; no sign preservation for unrestricted
+  F\_all. Remaining gaps: evaluate order-one original residual against
+  true root environments, show intrinsic density and/or canonical pair
+  uniform integrability as needed, or find a genuine dense dynamical
+  cancellation beyond the subextensive trace cap. No computation of
+  these missing terms, Lean claim or repo edits.
+\end{itemize}
+
+\endgroup
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1590}.}
+% Appended proof source SHA256: 07fb34e40d22b70ae5fca74167939dc2571e8357f783cc08cd2a3b58c3822c94
+\begingroup\setlength{\emergencystretch}{3em}
+\section{Actual integrated dense deletion: logarithmic free energy,
+Gaussian centre and quartic traceless
+confinement}\label{bgs-trace-1590-actual-integrated-dense-deletion-logarithmic-free-energy-gaussian-centre-and-quartic-traceless-confinement}
+
+\textbf{Registry:} BGS-TRACE-1590.
+
+\textbf{Scope.} This is an evaluated consequence for the COMPLETE
+equal-clock opposite-charge-deleted small-source factorial gas in the
+actual native finite circular beta-two heat bath. It improves its
+generic pointwise O(N/log N) log-loss to an O(log N) integrated log-loss
+unconditionally, with an explicit exponent and tight remainder in
+uniform-origin probability. Along any sequence of genuinely divergent
+native band energy it also gives a universal total-variation scaling
+limit for that \emph{modified} resampler. Neither native divergence nor
+boundedness is asserted. In particular the bounded-energy regime remains
+fully compatible with CUE and with no such contraction. This does not
+claim the modification describes the original local law or prove its DLR
+residual.
+
+\subsection{1. Set-up and statements}\label{bgs-trace-1590-set-up-and-statements}
+
+Use the true W6 primitive scalar, repetitions and actual physical roots
+as in \path{native_unmarked_hard_box_physical_gibbs_endpoints.md} §§1,6,7
+(TRACE-1215,1237), with the exact canonical dense once-counted quotient
+R(s,y,z)=F\_all/F in its Eq.(20). Let C={[}5/4,7/4{]}, g real continuous
+bounded, y0=0, I=(-a,a), 0\textless a\textless2/7. Fix J\textgreater=1
+and any fixed nonzero real source z so small that sup\_\{n\textless=J,y
+in I\^{}n,m/N in C\}\textbar z A\_m(y)
+Tr(U\_N\^{}m)\textbar\textless=kappa\textless log 2 with slack, where
+A\_m=g(t)B\_y(t)/m and B\_y(t)=sum\_j(e(-t y\_j)-1). This holds, e.g.,
+if 2pi \textbar z\textbar J a
+\textbar\textbar g\textbar\textbar\_infty\textless kappa. For
+sufficiently short intervals this explicitly includes unscaled z=1,g=1.
+The source must be small on the ENTIRE bounded-count trial fibre to
+infer positivity without absolute values. Let
+
+S\_N=sum\_\{m/N in C\} g(m/N)\^{}2 \textbar Tr U\_N\^{}m/N\textbar\ensuremath{{}^2},
+D\_N=1+S\_N.
+
+Native TRACE-651 gives S\_N=O\_g(N/log N), although unitarity alone
+gives O\_g(N) and already suffices for the improved integrated bound. If
+S\_N\textgreater0 put mu2\_N=(1/S\_N) sum t\ensuremath{{}^2} g(t)\^{}2\textbar Tr
+U\_N\^{}m/N\textbar\ensuremath{{}^2} in {[}(5/4)\ensuremath{{}^2},(7/4)\ensuremath{{}^2}{]}. Denote the actual count on
+the translated interval by n\_s and the unmodified normalized physical
+circular reference by K\_s. Define Z\_s=E\_\{K\_s\}R(s,y,z) on
+1\textless=n\_s\textless=J; count 0 gives Z\_s=1. Then
+1\_\{1\textless=n\_s\textless=J\} {[}log Z\_s + (n\_s\ensuremath{{}^2}+1)/4 log D\_N{]}
+= O\_\{P\_s,I,J,g,z\}(1), (A) i.e.~tight under uniform origin even for
+N-dependent spectra as here. The assertion is a BAD-ORIGIN probability
+statement, not an unconditional probability claim under conditioning on
+an arbitrarily rare n.~It implies the corresponding conditional version
+whenever the bounded event has probability bounded below. A
+deterministic integral estimate on all bounded nonempty fibres is E\_s
+1\_\{1\textless=n\_s\textless=J\} \textbar log Z\_s\textbar{} \textless=
+C\_\{I,J,g,z\} log(2+N). (B) On S\_N bounded the stronger pointwise
+C\^{}\{-1\}\textless=R\textless=C holds for all bounded-count origins
+and all such y. On S\_N-\textgreater infty a precise scaling law is
+given in §5. The constants can depend on fixed z!=0 (no uniform decay at
+zero source is claimed).
+
+\subsection{2. Two-sided trial-coordinate shape from the actual complete
+dense
+quotient}\label{bgs-trace-1590-two-sided-trial-coordinate-shape-from-the-actual-complete-dense-quotient}
+
+The exact physical W6 dense product and same-sign cap give on the stated
+cone, per clock, log R\_m= sum\_O \textbar x\_\{mO\}\textbar\ensuremath{{}^2} +
+log{[}1-\textbar1-exp(-b\_m)\textbar\ensuremath{{}^2}{]}+O(poly(N)e\^{}\{-cm\}), b\_m=-z
+A\_m(y)e(-ms/N)Tr U\_N\^{}m, where x\_\{mO\}=-z
+A\_m(y)e(-ms/N)b\_O\^{}(W6) is the individual plus activity. More
+precisely this follows from (20),(21): replace H\_m=prod\_O(1+x\_\{mO\})
+by exp(b\_m) by the true same-sign quadratic cap and the exponentially
+small higher one-site terms, and use the exact repeat error. Its
+sign/conjugation convention is immaterial here. The denominator term is
+O\_J(1) after summing and NONNEGATIVE; in fact it is \textless=C
+sup\_\{t in C\}\textbar B\_y(t)\textbar\ensuremath{{}^2} by
+sum\_\{O:d=m\}\textbar b\_O\textbar\ensuremath{{}^2}\textless=C m. Small cone ensures
+all trial R positive and \textbar1-exp(-b)\textbar\^{}2 bounded strictly
+below 1. On \textbar b\textbar\textless=kappa\textless log 2, c\_kappa
+\textbar b\textbar{} \textless= \textbar1-e\^{}\{-b\}\textbar{}
+\textless= C\_kappa \textbar b\textbar. For the lower bound
+(1-e\^{}-b)/b is continuous and never zero on this closed small disk;
+the other zeros are 2pi i times nonzero integers. Use -log(1-u) between
+u and C\_kappa u. Therefore C\^{}-1 exp(-C sum\_m
+\textbar b\_m\textbar\ensuremath{{}^2}) \textless= R(s,y,z) \textless= C exp(-c sum\_m
+\textbar b\_m\textbar\ensuremath{{}^2}) (C) with fixed constants. No per-clock
+independence is needed; tails/zeros outside this cone cannot be
+included.
+
+Let P=sum y\_i, Q=sum y\_i\ensuremath{{}^2}. Uniformly t in C and y in I\^{}n, c (P\ensuremath{{}^2}+Q\ensuremath{{}^2})
+\textless= \textbar B\_y(t)\textbar\ensuremath{{}^2}/t\ensuremath{{}^2} \textless= C(P\ensuremath{{}^2}+Q\ensuremath{{}^2}). (D) In fact
+-Re B\_y=sum\_i(1-cos(2pi t y\_i)) is between positive constant
+multiples of Q, since \textbar2pi t y\_i\textbar\textless pi, t bounded
+away from 0. Im B\_y=-2pi t P+O(Q) by the bounded quadratic Taylor
+remainder on this compact range. Together these imply both directions,
+including cancelling first-order shifts in symmetric candidate tuples;
+merely estimating \textbar P\textbar{} alone would miss the repulsive
+quartic directions. Since sum\_m \textbar b\_m\textbar\ensuremath{{}^2}=z\ensuremath{{}^2} S\_N integral
+\textbar B\_y(t)\textbar\ensuremath{{}^2}/t\ensuremath{{}^2} dnu\_N(t) with the actual positive weights
+defining mu2\_N, (C) bounds R by fixed multiples of exp{[}-c
+S\_N(P\ensuremath{{}^2}+Q\ensuremath{{}^2}){]} above and the analogous lower with a larger constant.
+
+\subsection{3. Actual physical exterior: tight force and curvature under
+one common
+origin}\label{bgs-trace-1590-actual-physical-exterior-tight-force-and-curvature-under-one-common-origin}
+
+Let d\_N denote shortest unfolded circular distance,
+f\_N(v)=log\textbar2 sin(pi v/N)\textbar{} and let l\_s(y)=sum\_\{u
+outside s+I\}{[}f\_N(s+y-u)-f\_N(s-u){]}. Every exterior root has
+d=d\_N(s,u)\textgreater=a. Define H\_s=sum\_\{out\} (pi/N)
+cot(pi(s-u)/N), K\_s=sum\_\{out\} d\_N(s,u)\^{}(-2). At every
+nonendpoint origin, on all of I, l\_s(y)\textless=H\_s y by concavity of
+log\textbar sin\textbar{} on intervals avoiding its zeros. On
+\textbar y\textbar\textless=a/2 the reverse l\_s(y)\textgreater=H\_s y-C
+y\ensuremath{{}^2} K\_s follows by Taylor and f\_N'\,'=-(pi/N)\^{}2 csc\ensuremath{{}^2}(pi v/N),
+bounded in absolute value there by C/d\ensuremath{{}^2}. Haar Fubini with exactly N
+labels gives E\_s K\_s\textless=C/a and E\_s
+\textbar H\_s\textbar\textless=C\_a log(2+N) by the triangle bound
+integral of 1/d from a to N/2 per label.
+
+In fact H\_s is tight in probability on n\_s\textless=J, uniformly in N
+and the deterministic input configuration, with an elementary exact
+full-force argument. For unit labels lambda\_j set H(w)=N\^{}-1 sum\_j
+(lambda\_j+w)/(lambda\_j-w) on the disk: Re H\textgreater0 and H(0)=1.
+B(w)=(H(w)-1)/(H(w)+1) maps disk to disk and B(0)=0. On the boundary
+away from the finite set of labels H is purely imaginary, so
+\textbar B\textbar=1 a.e. Boundary moments of B\^{}k equal B(0)\^{}k=0
+for positive k, by boundedness and the analytic mean-value theorem;
+conjugation handles negative k. Thus B at Haar boundary has exactly
+uniform circle law, hence H has the standard imaginary Cauchy boundary
+law. Direct substitution H(e( s/N))=i N\^{}-1 sum\_j cot(pi(s-u\_j)/N)
+fixes the harmless sign. The full physical cot-force has EXACT real
+Cauchy law of scale pi. On n\_s\textless=J and min\_j
+d\_N(s,u\_j)\textgreater=eta, the inside subtraction has magnitude
+\textless=C J/eta. The excluded collar has probability \textless=2eta by
+union bound and Fubini. Taking eta proportional to J/T and using the
+direct Cauchy tail yields
+P\_s(n\_s\textless=J,\textbar H\_s\textbar\textgreater T)\textless=C(J+1)/T
+for large T. This step uses no native density hypotheses and is stronger
+than the O(log N) expectation obtained from the truncated absolute sum.
+It includes coincident physical labels.
+
+Normalize the exact interior Vandermonde by replacing each physical
+circular pair-chord by (N/pi)\textbar sin(pi(y\_i-y\_j)/N)\textbar. The
+product squared, V\_NdM(y), is within constant factors of
+Delta(y)\^{}2=prod\_\{i\textless j\}(y\_i-y\_j)\^{}2 uniformly on
+I\^{}n, for n\textless=J. The removed scalar and 2n L\_s(0) are trial
+independent. Hence the physical unnormalized reference density may be
+taken as q\_s(y)=V\_NdM(y) exp(2 sum\_i l\_s(y\_i)). Globally
+q\_s(y)\textless=C exp(C\textbar H\_s\textbar) Delta(y)\^{}2, and on the
+central cube \textbar y\_i\textbar\textless=a/2 it is \textgreater=c
+exp{[}-C(\textbar H\_s\textbar+K\_s){]} Delta(y)\^{}2. In particular its
+normalizer (using a fixed central separated box for the lower bound)
+lies between exp{[}-C(1+\textbar H\_s\textbar+K\_s){]} and
+exp{[}C(1+\textbar H\_s\textbar){]}. These do not assert the force is
+pointwise bounded at all origins.
+
+\subsection{4. Correct power, with proof on bounded nonempty
+fibres}\label{bgs-trace-1590-correct-power-with-proof-on-bounded-nonempty-fibres}
+
+For fixed 1\textless=n\textless=J split mean and traceless coordinates
+y=(P/n)1+v, sum v\_i=0. Then Q=P\ensuremath{{}^2}/n+\textbar\textbar v\textbar\textbar\ensuremath{{}^2}
+and Delta(y)=Delta(v). On the bounded cube, P\ensuremath{{}^2}+Q\ensuremath{{}^2} \textgreater=
+P\ensuremath{{}^2}+\textbar\textbar v\textbar\textbar\ensuremath{{}^4}, and at bounded P,v it is at most
+a fixed multiple of this quantity. In orthogonal traceless Lebesgue
+volume dy=dp dvol(v)/sqrt(n) for p=P. In both upper and lower integrals,
+width in P is D\_N\^{}-1/2, in each of (n-1) traceless directions
+D\_N\^{}-1/4. The Vandermonde squared is homogeneous of degree n(n-1) in
+v, yielding scale D\_N\^{}(-n(n-1)/4). Precisely, the integral over
+I\^{}n of Delta\ensuremath{{}^2} exp{[}-cS\_N(P\ensuremath{{}^2}+Q\ensuremath{{}^2}){]} is \textless=C
+D\_N\^{}(-(n\ensuremath{{}^2}+1)/4) by extending the upper scaled domain to all of
+R\^{}n when S\_N\textgreater=1, and by compactness when S\_N\textless=1.
+For the lower bound on the central cube integrate over any small fixed
+scaled P interval and a fixed open patch of traceless vectors with
+distinct coordinates, such that for every D\textgreater=1 the
+corresponding y\_i stay in {[}-a/2,a/2{]}. The Vandermonde is bounded
+below on this patch; the exponent is bounded below by a finite constant.
+For n=1 take no v, Delta=1. Thus the same D power is a lower bound with
+changed constant.
+
+Equations (C),(D) and the true-reference estimates give for every
+bounded nonempty fibre \textbar log Z\_s+(n\_s\ensuremath{{}^2}+1)/4 log D\_N\textbar{}
+\textless= C(1+\textbar H\_s\textbar+K\_s). This proves (A),(B),
+including the exact E\_s\textbar H\_s\textbar{} logarithmic estimate and
+unitarity S\_N\textless=C N. Either the existing native all-start cap or
+the trivial latter bound suffices for O(log N). In contrast (22) of the
+parent hard-box draft bounds pointwise trial log distortion only on
+scale S\_N, which need not be logarithmic from any native known input.
+
+\subsection{5. Conditional-in-energy universal TV profile of the
+modified native candidate
+law}\label{bgs-trace-1590-conditional-in-energy-universal-tv-profile-of-the-modified-native-candidate-law}
+
+If S\_N-\textgreater infty along a subsequence put p=sqrt(S\_N) sum\_i
+y\_i, v=(S\_N mu2\_N)\^{}(1/4)(y-mean(y)1), sum\_i v\_i=0. Let
+K\_s\^{}all have density R q\_s/Z\_s/ integral(q\_s), equivalently
+density R q\_s normalized by its own mass. On every fixed
+n\textgreater=1 bounded-count event, the total-variation distance in
+these coordinates to the probability density C(n,z) exp{[}-4pi\ensuremath{{}^2} z\ensuremath{{}^2}
+p\ensuremath{{}^2}-4pi\^{}4 z\ensuremath{{}^2} \textbar\textbar v\textbar\textbar\ensuremath{{}^4}{]} Delta(v)\ensuremath{{}^2} dp
+dvol(v) (E) tends to zero in uniform-origin probability, in the precise
+sense P\_s(n\_s=n, TV\textgreater epsilon)-\textgreater0. If
+P\_s(n\_s=n) is bounded below, this is also conditional-in-probability
+on that count. For n=1 omit v. The Gaussian mean coordinate and
+traceless quartic Coulomb coordinates are independent in this limiting
+law. The radial variable (4pi\^{}4
+z\ensuremath{{}^2})\textbar\textbar v\textbar\textbar\ensuremath{{}^4} has Gamma shape (n\ensuremath{{}^2}-1)/4 for
+n\textgreater=2, with uniform angular density tilted by Delta\ensuremath{{}^2}. This
+concerns the mathematically explicit graph-deleted reference, not the
+actual unmodified eigenphase law.
+
+\textbf{Local expansion.} On bounded scaled p,v, uniformly t in C,
+Taylor expansion gives sqrt(S\_N) B\_y(t)=-2pi i t p-2pi\ensuremath{{}^2} t\ensuremath{{}^2}
+mu2\_N\^{}(-1/2)\textbar\textbar v\textbar\textbar\ensuremath{{}^2}+o(1). The error on a
+fixed scaled compact is o(1) since sqrt(S)
+sum\textbar y\_i\textbar\ensuremath{{}^3}=O(S\^{}-1/4), and the mean's contribution to
+sum y\_i\ensuremath{{}^2} is O(S\^{}-1). The leading cross term in the modulus
+S\textbar B\_y(t)\textbar\ensuremath{{}^2} vanishes (pure imaginary/real). Integrating
+it against nu\_N(t)/t\ensuremath{{}^2}, the actual t\ensuremath{{}^2} mean is precisely mu2\_N; thus
+sum\_m \textbar b\_m\textbar\ensuremath{{}^2} -\textgreater{} z\ensuremath{{}^2}{[}4pi\ensuremath{{}^2}
+p\ensuremath{{}^2}+4pi\^{}4\textbar\textbar v\textbar\textbar\ensuremath{{}^4}{]}, uniformly on scaled
+compacts. Also max \textbar b\_m\textbar=O(S\^{}-1/2) there by physical
+unitarity (and bounded t,g). Consequently sum\_m
+log{[}1-\textbar1-e\^{}(-b\_m)\textbar\ensuremath{{}^2}{]}= -sum\_m
+\textbar b\_m\textbar\ensuremath{{}^2}+o(1) by cubic Taylor using max
+\textbar b\_m\textbar{} sum\textbar b\_m\textbar\ensuremath{{}^2}=o(1), without any
+origin average. The denominator sum of (21) is O(sup
+\textbar B\_y\textbar\ensuremath{{}^2})=O(1/S) here, and all W6 same-site/trace-repeat
+errors are exponentially small uniformly. It follows R tends uniformly
+on scaled compacts, uniformly even in s there, to the exponential factor
+(E). On events \textbar H\_s\textbar+K\_s\textless=L the exterior
+variation sum is
+O\_\{L,n\}((\textbar p\textbar+\textbar\textbar v\textbar\textbar\ensuremath{{}^2})S\^{}-1/2)
+there, so exp(2 sum l\_s)-\textgreater1 uniformly. The normalized
+circular repulsion scales to Delta(v)\ensuremath{{}^2}; factors from volume, constant
+Vandermonde normalization and mu2\_N cancel in the normalized
+probability.
+
+\textbf{Tails and normalization.} On bounded-force events with
+n\textless=J, (C),(D), linear upper bound sum l\_s\textless=H\_s sum
+y\_i and central lower bounds above give a common integrable scaled
+upper envelope C\_L Delta(v)\ensuremath{{}^2}
+exp{[}-c(p\ensuremath{{}^2}+\textbar\textbar v\textbar\textbar\ensuremath{{}^4}){]} for large N,
+including candidates near boundary; mu2\_N is in a fixed positive
+bounded interval. A small fixed separated central scaled open box
+supplies a positive lower bound after removing the common powers.
+Dominated convergence therefore gives uniform total-variation
+convergence on the bounded-force event, by integrating the uniformly
+convergent compact densities plus the uniform tail. Let
+L-\textgreater infty using the actual tightness from §3 to obtain the
+probability version. No assumption on rare large-count origin fibres (or
+on any limiting physical intensity) has entered.
+
+\subsection{6. Finite independent
+controls}\label{bgs-trace-1590-finite-independent-controls}
+
+For 47 synthetic circle labels including 13 coincident and another 7
+coincident, 100000 equally spaced origins offset from poles gave
+empirical P(\textbar N\^{}-1 sum cot\textbar\textless=t) at t=.25,1,3
+respectively .155950,.499990,.795170 versus the exact Cauchy 2
+atan(t)/pi=.155958,.500000,.795167. Separate n=2 flat-exterior continuum
+probe of the \emph{full trigonometric B\_y} at t=1.5, z=.2, a=.18 and
+270x270 Gaussian quadrature after the scaled rotation: the ratio of
+S\^{}\{5/4\} times the Vandermonde\ensuremath{{}^2} soft Gaussian-deficit integral to
+its predicted Gaussian/quartic integral was
+1.09067,1.00813,1.000254,1.00000254,1.000000025 for
+S=1e3,1e5,1e8,1e12,1e16. This checks anisotropic algebra, not the actual
+native energy or the limiting physical resampler. The exact source and
+signed graph identities are in
+\path{native_unmarked_hard_box_physical_gibbs_endpoints.md},
+independently audited in the accompanying private report.
+
+\subsection{7. Sharpened unconditional integrability (no new native
+assumptions)}\label{bgs-trace-1590-sharpened-unconditional-integrability-no-new-native-assumptions}
+
+The probability residual in (A) is uniformly bounded in every
+L\^{}p(P\_s), 0\textless p\textless1: the pointwise proof bounds it by
+C(1+\textbar H\_s\textbar+K\_s) on the bounded nonempty count event, and
+the proved weak-L\ensuremath{{}^1} force tail together with E K\_s\textless=C gives this
+fractional moment bound. Further, E\_s 1\_\{1\textless=n\_s\textless=J\}
+\textbar log Z\_s\textbar{} \textless= C\_\{I,J,g,z\} log(2+S\_N). (F)
+Indeed in addition to the force/curvature estimate, (C),(D) on the
+compact trial cube give exp{[}-C(1+S\_N){]}\textless=R\textless=C at
+every candidate independently of s, hence \textbar log
+Z\_s\textbar\textless=C(1+S\_N). Intersect with the previous bound: the
+contribution of the force can be truncated at O(1+S\_N) for this
+estimate, whose expectation is O(log(2+S\_N)) by the weak-L\ensuremath{{}^1} bound.
+Curvature has bounded expectation. This refines, and in particular
+implies, (B). No L\ensuremath{{}^1}-uniform bound on the untruncated force or on the
+residual in (A) is assumed.
+
+\endgroup

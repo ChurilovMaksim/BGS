@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1625 registered claims; latest TRACE: BGS-TRACE-1583.**
-Proved at stated scope: 1544; verification pending: 14; conditional: 24; open: 42; refuted: 1.
+**1632 registered claims; latest TRACE: BGS-TRACE-1590.**
+Proved at stated scope: 1551; verification pending: 14; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1590](mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md) | Actual integrated full dense deletion free energy and quartic confinement | proved |
+| [BGS-TRACE-1589](mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md) | Native W6 unmarked hard-box compensation and endpoint collapse | proved |
+| [BGS-TRACE-1588](mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md) | Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification | proved |
+| [BGS-TRACE-1587](mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md) | Growing reference local total variation, quantization barrier and sparse-refresh derivative | proved |
+| [BGS-TRACE-1586](mathematics/fixed-map/native_growing_exterior_sine_resampling.md) | Uniform native growing exterior Gibbs resampling Sine bulk and separated windows | proved |
+| [BGS-TRACE-1585](mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md) | Green-potential domination of the circular Gibbs density mixture | proved |
+| [BGS-TRACE-1584](mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md) | Circular beta-two residual implies a density mixture and vacuum/Jensen selection | proved |
 | [BGS-TRACE-1583](mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | Native exactly balanced adaptive hard area-period masks | proved |
 | [BGS-TRACE-1582](mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md) | Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors | proved |
 | [BGS-TRACE-1581](mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md) | Conditional native compact-clock reduction of circular Gibbs resampling | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1577](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion | proved |
 | [BGS-TRACE-1576](mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion | proved |
 | [BGS-TRACE-1575](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Classically expanding non-sine static random-phase unitary ensemble | proved |
-| [BGS-TRACE-1574](mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | Rank-one phase-loop void obstruction and universal independent-phase factorial bounds | proved |
-| [BGS-TRACE-1573](mathematics/fixed-map/native_unitary_virial_rank_pressure.md) | Native unitary virial and vanishing rank-excess weighted crowding pressure | proved |
-| [BGS-TRACE-1572](mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md) | Actual corrected primitive-orbit Gibbs reference purification and exact distinct-product decomposition | proved |
-| [BGS-TRACE-1571](mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md) | Square-root mean-displacement stability of bounded circular Gibbs resampling residual | proved |
-| [BGS-TRACE-1570](mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | Exact circle-smear cutoff equivalence and robust positive radial Bregman pair uniform integrability | proved |
-| [BGS-TRACE-1569](mathematics/fixed-map/robust_single_width_abel_dlr_universality.md) | Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality | proved |
-| [BGS-TRACE-1568](mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md) | Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
