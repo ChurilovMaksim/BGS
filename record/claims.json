@@ -38074,6 +38074,108 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1435",
+      "title": "Hyperelliptic monodromy and exclusion of integral contact-degeneracy surfaces",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_hyperelliptic_monodromy_contact_surface_exclusion.md",
+      "dependencies": [
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1428",
+        "BGS-TRACE-1432"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of critical/cross arithmetic, hyperelliptic cycle and connected-intersection spanning, finite-index transvection irreducibility, generic simplicity and algebraic complexification/time-form argument. Root replayed default and optimized exact outputs byte-identically, including full expected receipt. Classical result only.",
+      "evidence": [
+        "evidence/research/native_hyperelliptic_monodromy_contact_surface_exclusion/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hyperelliptic_monodromy_contact_surface.py"
+      ],
+      "boundary": "For the literal generator, the geometric generic genus-17 Hamiltonian-level Jacobian is simple: exact mod-1009 critical-value and isolated double B-zero crossing certificates yield a connected symplectic spanning graph of hyperelliptic transvection powers, irreducible under every finite-index subgroup. Equality of the pullback Hamiltonian time forms on an integral contact-zero surface would force identical maps to the generic curve and cyclic L^3 p=p, a contradiction. This closes the classical bad-contact surface excision condition for the portable regular lattice estimate, not actual quantum WKB or trace3.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1436",
+      "title": "Exact fixed-joining reference cancellation coboundary criterion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_reference_product_aspect_cancellation_coboundary_criterion.md",
+      "dependencies": [
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1433",
+        "BGS-TRACE-1434"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of roof overshoot and sampling tightness, continuous integrated cocycle, tight averaged measures and invariant disintegration, median/mean transfer with section Fubini and converse. Scope fixed invariant joining only.",
+      "evidence": [
+        "evidence/research/native_reference_product_aspect_cancellation_coboundary_criterion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "On a fixed invariant product joining, tight complementary reference log-aspect cancellation over the complete tower is equivalent to a measurable relative expansion cocycle coboundary; corresponding uniform square-integrable and bounded versions hold. A bounded roof suspension and invariant skew-product probability produce the median or mean transfer with exact section recovery. This is not a conclusion for N-varying quantum near-vectors or a classification of all coboundary joinings.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1437",
+      "title": "Coherent aspect-bin overlap and multi-reference absolute mirror constraints",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_multi_reference_aspect_overlap_mirror_constraint.md",
+      "dependencies": [
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1433",
+        "BGS-TRACE-1434"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of coherent subframe Bessel and Schur summation, pair-dependent variable-product scales with common maximal stop, common-refinement cross-axis and multi-reference allocation, Gibbs increment budget and absolute near-negation correction. Actual cross-profile scope retained.",
+      "evidence": [
+        "evidence/research/native_multi_reference_aspect_overlap_mirror_constraint/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Collective local FUP eliminates large positive product-aspect coherent cross overlaps with no bin-count loss for one primary axis. Common refinement across both axes and subpower many unequal reference allocations yields an absolute o(sqrt(log N)) continuum mirror constraint on retained unitary increment-good cross profiles, with finite test-stop and mild entropy budgets. Cross profiles can come from distinct source centers in the same coarse cell; no same-center full-critical law or complete gap follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1438",
+      "title": "High-density line porosity and actual shortened-core same-center mirror support",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_high_density_line_porosity_and_same_center_short_core_mirror.md",
+      "dependencies": [
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1433",
+        "BGS-TRACE-1434",
+        "BGS-TRACE-1436",
+        "BGS-TRACE-1437"
+      ],
+      "dependency_scope": "Independent reciprocal PASS of next-digit line holes, orthogonal block counting and explicit entropy cost, selected-date multiplicity, exact local-product geometry and core/terminal split, dyadic maximal Gibbs moments and positive AW localization. The conditional entropy and marginal boundaries are explicit.",
+      "evidence": [
+        "evidence/research/native_high_density_line_porosity_and_same_center_short_core_mirror/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "A portable schedule-and-next-digit refinement yields a conditional high-density porosity FUP when schedule entropy is below the ordinary FUP exponent. Fixed-joining measurable transfer gives a good-scale density estimate with no automatic entropy budget. For actual hard near-vectors satisfying bounded frame marginals and small defects, shorter reference histories have positive ordinary Husimi mass on same-center approximate continuum mirror cells, with controlled terminal-window error. Full critical same-center transfer, changing quantum joining classification and unmarked V_N remain open.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-COHEN-2025-HIGHER-FUP"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

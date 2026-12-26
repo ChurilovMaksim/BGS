@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "dc178d73fc232c80ce2f2e9e411657396430d2b5",
+  "source_blob_sha": "b7ea35e97f5ffa8d554492b9ca94485a3a40bb1b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47602,6 +47602,122 @@
         "analytic_proof",
         "exact_identity",
         "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1435",
+      "title": "Hyperelliptic monodromy and exclusion of integral contact-degeneracy surfaces",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal generator, the geometric generic genus-17 Hamiltonian-level Jacobian is simple: exact mod-1009 critical-value and isolated double B-zero crossing certificates yield a connected symplectic spanning graph of hyperelliptic transvection powers, irreducible under every finite-index subgroup. Equality of the pullback Hamiltonian time forms on an integral contact-zero surface would force identical maps to the generic curve and cyclic L^3 p=p, a contradiction. This closes the classical bad-contact surface excision condition for the portable regular lattice estimate, not actual quantum WKB or trace3.",
+      "evidence": [
+        "evidence/research/native_hyperelliptic_monodromy_contact_surface_exclusion/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_hyperelliptic_monodromy_contact_surface.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1436",
+      "title": "Exact fixed-joining reference cancellation coboundary criterion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "On a fixed invariant product joining, tight complementary reference log-aspect cancellation over the complete tower is equivalent to a measurable relative expansion cocycle coboundary; corresponding uniform square-integrable and bounded versions hold. A bounded roof suspension and invariant skew-product probability produce the median or mean transfer with exact section recovery. This is not a conclusion for N-varying quantum near-vectors or a classification of all coboundary joinings.",
+      "evidence": [
+        "evidence/research/native_reference_product_aspect_cancellation_coboundary_criterion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1437",
+      "title": "Coherent aspect-bin overlap and multi-reference absolute mirror constraints",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Collective local FUP eliminates large positive product-aspect coherent cross overlaps with no bin-count loss for one primary axis. Common refinement across both axes and subpower many unequal reference allocations yields an absolute o(sqrt(log N)) continuum mirror constraint on retained unitary increment-good cross profiles, with finite test-stop and mild entropy budgets. Cross profiles can come from distinct source centers in the same coarse cell; no same-center full-critical law or complete gap follows.",
+      "evidence": [
+        "evidence/research/native_multi_reference_aspect_overlap_mirror_constraint/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1438",
+      "title": "High-density line porosity and actual shortened-core same-center mirror support",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "A portable schedule-and-next-digit refinement yields a conditional high-density porosity FUP when schedule entropy is below the ordinary FUP exponent. Fixed-joining measurable transfer gives a good-scale density estimate with no automatic entropy budget. For actual hard near-vectors satisfying bounded frame marginals and small defects, shorter reference histories have positive ordinary Husimi mass on same-center approximate continuum mirror cells, with controlled terminal-window error. Full critical same-center transfer, changing quantum joining classification and unmarked V_N remain open.",
+      "evidence": [
+        "evidence/research/native_high_density_line_porosity_and_same_center_short_core_mirror/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
