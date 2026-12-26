@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "4d0f9d1a75293d37a658b151f3abe6b10ec26cacd69bfb8af519d17cb4b71f46",
+  "registry_sha256": "08a0b375a6f79380bfad4fa28f85a723b1e8f93cdcc59e639a1c0b4fe226473a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1596,
-    "claim_sources": 1363,
-    "claims_with_prose_locator": 1452,
-    "claims_with_primary_source_breadcrumb": 690,
+    "claims": 1602,
+    "claim_sources": 1369,
+    "claims_with_prose_locator": 1458,
+    "claims_with_primary_source_breadcrumb": 696,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1596,
+    "claims_with_either_locator": 1602,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1867,
+    "maintained_topic_paths": 1873,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -58704,6 +58704,247 @@
       "formalization": [],
       "registered_boundary": "Within the exact zero structural bare-residual class, uniform true terminal homeomorphism and analytic unstable slope finite-type estimates yield a polynomial small-ball bound Cdelta^alpha for the unweighted measure of physical parallelogram defect at tolerance delta in the Haar structural triple law. Exponential dual lattice minimum and polynomial Jackson approximation transfer the estimate to actual finite bare groups and translated rooted continuation for polynomially shrinking tolerances, including near-Planck; the soft near-mask unweighted average obeys the corresponding power bound plus Gaussian tail. This is only an unweighted count/geometry estimate: it cannot pay the exponential absolute halfdensity entropy, does not exclude nonpair exact zeros or bound the signed near residual.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1533",
+      "state": "proved",
+      "title": "Full actual unequal-clock scalar near-Planck physical matching",
+      "source": "mathematics/fixed-map/native_full_scalar_near_planck_physical_matching_contour.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 67846
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 67847
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1520",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1527",
+        "BGS-TRACE-1531"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_scalar_near_planck_physical_matching_contour/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+        "formalization/Bgs/NativeCentralTemporalFinite.lean",
+        "formalization/Bgs/FarContourFinite.lean"
+      ],
+      "registered_boundary": "The literal complete scalar trace on canonical m is recovered up to the existing O(1) sewing error from the full-grid unequal clocks d=m+r and r=floor(N/100). On all ordered physical root pairs, an exact positive smooth Gaussian far mask outside physical matching scale S(log N)^2/sqrt N has signed scalar contribution O(exp(-c S(log N)^4)). The mixed deck group Fourier duality removes class entropy; current residual chart has a nonholomorphic drift A_d^-1−A_r^-1 exponentially small in r, handled by Cauchy-Green and low/high Fourier alias splitting. The smooth near complement retains the canonical scalar energy up to o(1), not its evaluated sign or size. No hard mask, fixed twisted proxy or full BGS result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1534",
+      "state": "proved",
+      "title": "Signed bounded nonzero-time relative cycles and near-physical mask compatibility",
+      "source": "mathematics/fixed-map/native_signed_bounded_time_syndrome_relative_cycles.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68124
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68125
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1523",
+        "BGS-TRACE-1524",
+        "BGS-TRACE-1528",
+        "BGS-TRACE-1531"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_signed_bounded_time_syndrome_relative_cycles/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeCentralTemporalFinite.lean",
+        "formalization/Bgs/NativeTerminalFinite.lean"
+      ],
+      "registered_boundary": "For every fixed finite relative-cycle length bound Q in actual rooted translated bounded-gap skeletons, a genuine nonzero time-syndrome cycle has a signed gain beyond its N^q temporal cost. A fixed vertex uses a true short-orbit rectangle; cumulative signed iterate pullback makes each bounded cycle a set of actual stable rectangles with closing F^D fixed root and exact integer-area cancellation. Across finite duration vectors the invariant pulse with reciprocal vector normalization gives unit buffered raw coverage. Entirely defective fixed bounded-cycle skeletons cancel, and larger cycles combine with heat estimates if a fixed positive fraction of marks has signed gains. Inserting either physical near-Planck mask or its far complement into the previously established selected translated relinking envelopes preserves signed o(1) by exact terminal-local analytic expansion, not global absolute replacement. No growing-Q/all generic residual or scalar limit. Moreover for sufficiently small fixed raw Planck aperture K and bounded gaps, an absolute cycle bound uniform in the signed cutoff combines with fixed-Q signed cancellation and a slowly increasing diagonal cutoff to delete selected arbitrary bounded-gap cycle types and any bad fraction; the minimum track duration is D_N log N with D_N allowed to grow slowly, not uniform fixed C log N. No arbitrary growing-q signed estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1535",
+      "state": "proved",
+      "title": "Uniform all-class physical small-ball, weighted prescribed charge pairs and Weyl lag correlation",
+      "source": "mathematics/fixed-map/native_all_bare_class_near_physical_increment_small_ball.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68339
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68340
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1116",
+        "BGS-TRACE-1506",
+        "BGS-TRACE-1524",
+        "BGS-TRACE-1531",
+        "BGS-TRACE-1532"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_all_bare_class_near_physical_increment_small_ball/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+        "formalization/Bgs/MixedFejerStochasticFinite.lean"
+      ],
+      "registered_boundary": "For every true translated fibre and bare residual class, longitudinal finite-type separation and the uniform terminal graph map provide polynomial unweighted near-physical increment small-ball bounds, transferred to exact finite root labels by their exponentially fine mesh. True periodic positive density and Cauchy yield a weighted absolute pair-amplitude small-ball factor for every prescribed (d,a) with one difference shift not too small, permitting bounded polynomial-size libraries but not the complete exponentially large residual collection. Separately, actual Gaussian Weyl lag power-autocorrelation averaged canonical clocks lies between 1 and 1+CN²/(L² log N); at Planck L=sqrt N the excess is O(N/log N), across broad L=N/log^b N b<1/2 it vanishes. This is a scoped positive observable bound, not signed full physical near residual or pinned scalar.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1536",
+      "state": "proved",
+      "title": "Chronological all-Bloch collective Weyl trace comparison",
+      "source": "mathematics/fixed-map/native_all_bloch_chronological_collective_weyl_comparison.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68497
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68498
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-1496",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1524",
+        "BGS-TRACE-1527"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_all_bloch_chronological_collective_weyl_comparison/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+        "formalization/Bgs/NativeContourDiameterFinite.lean"
+      ],
+      "registered_boundary": "Actual compatible Bloch characteristics can vary at each chronological step; nevertheless exact degree-zero through degree-three scalar-word vacuum cancellations survive arbitrary pure guiding fibre insertions. Connected inner returns are O(N^-2 rho^length); a vacuum renewal and the wrapped seam trace expansion give a uniform O(1) collective l2 Weyl trace error versus the exact chronological quantum product for every invariant characteristic, including the exponentially small vertical determinant correction. Exact finite deck and grid Parseval gives normalized full squared autocorrelation error O(1), contingent sharper o(1) if the complete Weyl fourth mean is o(N²), and each prescribed charge squared error in k-average O(N^-2), transferring o(N²) fixed labels. It does not identify all corrected root coefficients with the old Gaussian sector, or prove a complete central moment.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1537",
+      "state": "proved",
+      "title": "Exact translated winding-blank contraction and central charge-library deletion",
+      "source": "mathematics/fixed-map/native_full_physical_translated_winding_blank_and_central_charge_library.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68580
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68581
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-680",
+        "BGS-TRACE-1421",
+        "BGS-TRACE-1426",
+        "BGS-TRACE-1513",
+        "BGS-TRACE-1527",
+        "BGS-TRACE-1536"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_full_physical_translated_winding_blank_and_central_charge_library/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeUnequalChronologicalFinite.lean"
+      ],
+      "registered_boundary": "For the exact finite physical translated Bloch autocorrelation at every Weyl displacement, the integer winding-blank contraction extends with the terminal guiding Weyl factor diagonal and no cyclic rotation of translated roots. Centered lift c_j may start nonzero but closes l_m=l_0 exactly; blank interiors keep the required N-lattice. Uniform exact exponential deletion of the low-support family follows from the original dyadic clean contraction and entropy. Corrected graph-coefficient central four-distinct unmasked contributions on o(N²)-size suitably long-blank charge libraries are o(1) by chronological per-charge comparison and collision subtraction. The full low-support family at corrected coefficients remains only bounded O(1), contingent o(1) under the separately open sharper fourth mean; physical near mask, high-support classes and full V are not evaluated.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1538",
+      "state": "proved",
+      "title": "Actual physical Planck opposite-pair Gaussian test of the near-quartet residual",
+      "source": "mathematics/fixed-map/native_actual_planck_opposite_pair_mask_near_total_bound.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68696
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 68697
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1506",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1531",
+        "BGS-TRACE-1535",
+        "BGS-TRACE-1536"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_actual_planck_opposite_pair_mask_near_total_bound/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+        "formalization/Bgs/MixedFejerStochasticFinite.lean"
+      ],
+      "registered_boundary": "For the literal translated corrected four-root field, the canonical averaged signed four-distinct subtotal multiplied simultaneously by the exact full physical near-parallelogram mask and a real periodic Gaussian on an opposite pair at lag width L<=C sqrt N lies between -C and C(1+N²/(L² sqrt(logN))). At L proportional sqrt N the upper is o(N). Exact Fourier markers include the transverse displacement, and uniform partial transverse trace derivatives follow from actual two gained endpoints and HS factorization. Discrete Poisson of the varying physical marker, all nonzero spectral row Fejer bound, exact complete collision inclusion-exclusion including level 2N squared-phase suppression, and far-contour compatibility give the genuine weighted near-total estimate. Not an unweighted near or full BGS result.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -61565,6 +61806,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_actual_planck_opposite_pair_mask_near_total_bound.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1538"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_actual_static_polynomial_harmonic_charge_dephasing.md",
       "topics": [
         "fixed-map"
@@ -61625,6 +61875,24 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1056"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_bare_class_near_physical_increment_small_ball.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1535"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_bloch_chronological_collective_weyl_comparison.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1536"
       ]
     },
     {
@@ -63201,6 +63469,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_physical_translated_winding_blank_and_central_charge_library.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1537"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md",
       "topics": [
         "fixed-map"
@@ -63243,6 +63520,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1181"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_full_scalar_near_planck_physical_matching_contour.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1533"
       ]
     },
     {
@@ -65146,6 +65432,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1122"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_signed_bounded_time_syndrome_relative_cycles.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1534"
       ]
     },
     {
