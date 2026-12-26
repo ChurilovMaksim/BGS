@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6be4b5046da47c045de6bca4715fe7203e04623c",
+  "source_blob_sha": "994229f4750adb93a418eb9c0c005f9938f9132d",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -51581,6 +51581,78 @@
       ],
       "formalization": [
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1576",
+      "title": "Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literature-based general consequence: finite-intensity stationary canonical beta=2 DLR laws are mixtures of scaled Sine2 at their invariant densities, using KMD deterministic conditional OPE universality and Cotlar ergodic Hilbert transform. For deterministic periodic spectra, line residual alone yields such mixtures; circular residual plus fixed-then-large-window L1 density one yields pure Sine2 without log-Abel or full discriminant assumptions. No actual native residual/density estimate and no priority over prior beta=2 uniqueness claimed.",
+      "evidence": [
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dlr_density_mixture_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DlrDensityMixtureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1577",
+      "title": "Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Under separate pair UI and recovered intensity one, exact canonical mixture limit integral w(t) E[min(M,t)] dt is at most 8/3, equality iff M≤5/4 almost surely. Nonnative strictness comparators separate density-only from logarithmic Abel and actual native short prefix; no actual native density or pair UI asserted.",
+      "evidence": [
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dlr_density_mixture_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DlrDensityMixtureFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 1,

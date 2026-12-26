@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1881 maintained proof notes; 10 topic views; 1617 core claim IDs.**
+**1882 maintained proof notes; 10 topic views; 1619 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1536 |
+| proved | 1538 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1679 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1680 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -1689,6 +1689,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Split rare clusters force full low-to-Heisenberg and power-wide high-clock trace-energy divergence](../mathematics/fixed-map/split_rare_clusters_power_wide_clock_divergence.md) | `BGS-TRACE-1179` (proved) |
 | [Square-free products of at least three primes](../mathematics/fixed-map/squarefree_product_abel.md) | `BGS-TRACE-123` (proved) |
 | [A static-exterior information obstruction with flat eigenvectors and polynomial-clock mixing](../mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md) | `BGS-TRACE-1557` (proved) |
+| [Canonical beta-two DLR classification by density; a weaker finite determinant-resampling criterion](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | `BGS-TRACE-1576` (proved); `BGS-TRACE-1577` (proved) |
 | [A once-counted stationary-label residual on the pair normalization](../mathematics/fixed-map/stationary_cyclic_residual.md) | Consult proof and full ledger |
 | [Level-rooted crowding from capped window counts and return moments](../mathematics/fixed-map/successor_crowding_20261129.md) | Consult proof and full ledger |
 | [Half-radius obstruction even with reverse-kernel decay](../mathematics/fixed-map/symplectic_half_radius_obstruction.md) | Consult proof and full ledger |

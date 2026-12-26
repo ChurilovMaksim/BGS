@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1617 registered claims: 1536 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1619 registered claims: 1538 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1507 claims)
+### TRACE family (1509 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2743,5 +2743,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1573` | **PROVED** | Native unitary virial and vanishing rank-excess weighted crowding pressure |
 | `BGS-TRACE-1574` | **PROVED** | Rank-one phase-loop void obstruction and universal independent-phase factorial bounds |
 | `BGS-TRACE-1575` | **PROVED** | Classically expanding non-sine static random-phase unitary ensemble |
+| `BGS-TRACE-1576` | **PROVED** | Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion |
+| `BGS-TRACE-1577` | **PROVED** | Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

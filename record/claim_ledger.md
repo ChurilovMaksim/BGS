@@ -1,5 +1,12 @@
 # Claim ledger
 
+## 26 December 2026 — stationary beta-two DLR density classification
+
+- **BGS-TRACE-1576 (proved within the stated scope)**: [Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md). Literature-based general consequence: finite-intensity stationary canonical beta=2 DLR laws are mixtures of scaled Sine2 at their invariant densities, using KMD deterministic conditional OPE universality and Cotlar ergodic Hilbert transform. For deterministic periodic spectra, line residual alone yields such mixtures; circular residual plus fixed-then-large-window L1 density one yields pure Sine2 without log-Abel or full discriminant assumptions. No actual native residual/density estimate and no priority over prior beta=2 uniqueness claimed.
+- **BGS-TRACE-1577 (proved within the stated scope)**: [Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md). Under separate pair UI and recovered intensity one, exact canonical mixture limit integral w(t) E[min(M,t)] dt is at most 8/3, equality iff M≤5/4 almost surely. Nonnative strictness comparators separate density-only from logarithmic Abel and actual native short prefix; no actual native density or pair UI asserted.
+
+Neither BGS-TRACE-005 nor BGS-BGS-001 changes status.
+
 ## 26 December 2026 — single-width Abel/DLR universality and exact phase dynamics
 
 - **BGS-TRACE-1569 (proved within the stated scope)**: [Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality](../mathematics/fixed-map/robust_single_width_abel_dlr_universality.md). General deterministic periodic spectra: a single fixed log-weighted Abel cap plus bounded canonical line or circular resampling invariance forces finite divergence-compatible process energy, stationary Sine-2 and whole canonical V_N→8/3 through local squared-count logarithmic uniform integrability. This is strictly weaker than full discriminant control; neither actual Abel cap nor residual proved. External Assiotis uniqueness as scoped in TRACE1555.
