@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c35f33103a95e8f673aa8586242f60281428402b428da550a97a0bc53106ac13",
+  "registry_sha256": "798ff2fb7cc4a228d53d0e7e3b04b9f5bd706be4e45f2fcd6f36132a4b7c6885",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1512,
-    "claim_sources": 1279,
-    "claims_with_prose_locator": 1367,
-    "claims_with_primary_source_breadcrumb": 606,
+    "claims": 1514,
+    "claim_sources": 1281,
+    "claims_with_prose_locator": 1369,
+    "claims_with_primary_source_breadcrumb": 608,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1512,
+    "claims_with_either_locator": 1514,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1783,
+    "maintained_topic_paths": 1785,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -54635,6 +54635,81 @@
       "formalization": [],
       "registered_boundary": "In the actual centered broad split with T=O(log N), W=(P+wR)Q for any complex |w|≤1 satisfies norm-squared contraction after T+1 steps by at least (1−|w|²)/64. The positive Herglotz trace of arbitrary unitary/contraction rank-d modification differs by at most 4d/(1−r); rank O(N) perturbation at Planck r therefore costs O(N²). Conversely, a rank-d damped hole cannot force uniform operator-norm decay before time at least (N²−1)/d by exact dimension intersection. For the shrinking chord aperture R=N^alpha, including alpha=1/2, a logarithmic no-return horizon and fixed marking disk give exponentially small signed subtotal of histories with at most a fixed positive fraction of exterior visits. At rank-O(N) small hole the ordinary static exterior colligation unitary S_0 is rank-O(N) close to Q after identity extension, so the full positive Planck Abel O(N^2) bound is equivalent to its ordinary local spectral count, without angular-delay correction. The S_0 count itself remains unproved; no marked Poisson upper or complete signed canonical BGS result follows.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1449",
+      "state": "proved",
+      "title": "Heisenberg observation frame criterion and exact bare prime-power realization",
+      "source": "mathematics/fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53916
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 53917
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1157",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1422",
+        "BGS-TRACE-1448"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/heisenberg_observation_frame_microscopic_counting_criterion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "A uniform two-sided observation Gram for a unitary over m comparable to N clocks and rank d=O(N) implies microscopic arc counts O(N) by finite Taylor-rank approximation. The exact bare 41-adic cat admits a rank-(42/5)(N−1) weighted observation frame on its centered adjoint by choosing one chord representative per bare orbit. No such observation Gram or its transfer is proved for the literal fixed nonzero kick.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1450",
+      "state": "proved",
+      "title": "Unconditional native signed and positive static scattering transfer",
+      "source": "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54474
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54475
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1443",
+        "BGS-TRACE-1446",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1448"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_unconditional_static_scattering_signed_positive_transfer/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the actual centered kick-diagonal split, static exterior scattering has the same microscopic counts as Q up to o(N) additive count and o(1/N) endpoint slack; normalized test agreement under the local O(N) cap is explicit. Exact left physical pair-phase factorization removes kick dependence from the bare static scattering. More strongly the rank-N kick-diagonal static exterior preserves the full smooth signed weighted canonical trace with additive o(1) and the Planck positive Abel trace normalized by N^2 with additive o(1), without any local count cap. Independently, strictly subcritical shrinking chord rank o(N) permits an exact signed canonical static unitary comparison by rank/Cayley; stationarity is preserved, and the known pedestal tends to 8/3. These are equivalences to new static problems; no actual nonstationary trace evaluation, O(N) count, or solution of BGS.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -56705,6 +56780,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1449"
+      ]
     },
     {
       "source": "mathematics/fixed-map/heisenberg_pair_heat_formula.md",
@@ -60816,6 +60900,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1026"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1450"
       ]
     },
     {

@@ -38427,6 +38427,57 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1449",
+      "title": "Heisenberg observation frame criterion and exact bare prime-power realization",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md",
+      "dependencies": [
+        "BGS-TRACE-1157",
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1422",
+        "BGS-TRACE-1448"
+      ],
+      "dependency_scope": "Independent audit PASS: early-clock norm bound on H restricted to a microscopic spectral subspace using the Gram upper, uniform factorial Taylor residual and minmax rank; exact 41-adic eigenvalue order and valuation orbit length, weighted orbit frame identity and rank formula. The bare construction is not the original map.",
+      "evidence": [
+        "evidence/research/heisenberg_observation_frame_microscopic_counting_criterion/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "A uniform two-sided observation Gram for a unitary over m comparable to N clocks and rank d=O(N) implies microscopic arc counts O(N) by finite Taylor-rank approximation. The exact bare 41-adic cat admits a rank-(42/5)(N−1) weighted observation frame on its centered adjoint by choosing one chord representative per bare orbit. No such observation Gram or its transfer is proved for the literal fixed nonzero kick.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1450",
+      "title": "Unconditional native signed and positive static scattering transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1443",
+        "BGS-TRACE-1446",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1448"
+      ],
+      "dependency_scope": "Independent audit PASS: forward/reverse microscopic arc minmax with codim-o(N) diagonal spectral diffusion and ordered tail, exact kick-phase colligation factorization; Cayley rank-CDF signed comparison and stationary Riemann pedestal; exact Schur determinant ratio and Woodbury, local trace-norm o(N) logarithm without count cap, global logarithm bound, Fourier coefficient extraction for finite smooth weighted trace, and harmonic interior derivative for positive Poisson trace. Distinct kick-diagonal and chord decompositions, no transfer of bare BGS claim.",
+      "evidence": [
+        "evidence/research/native_unconditional_static_scattering_signed_positive_transfer/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the actual centered kick-diagonal split, static exterior scattering has the same microscopic counts as Q up to o(N) additive count and o(1/N) endpoint slack; normalized test agreement under the local O(N) cap is explicit. Exact left physical pair-phase factorization removes kick dependence from the bare static scattering. More strongly the rank-N kick-diagonal static exterior preserves the full smooth signed weighted canonical trace with additive o(1) and the Planck positive Abel trace normalized by N^2 with additive o(1), without any local count cap. Independently, strictly subcritical shrinking chord rank o(N) permits an exact signed canonical static unitary comparison by rank/Cayley; stationarity is preserved, and the known pedestal tends to 8/3. These are equivalences to new static problems; no actual nonstationary trace evaluation, O(N) count, or solution of BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1783 maintained proof notes; 10 topic views; 1512 core claim IDs.**
+**1785 maintained proof notes; 10 topic views; 1514 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1420 |
+| proved | 1422 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1581 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1583 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -260,6 +260,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |
 | [Signed original window through 3^108 and its infinite shrinking-coupling arithmetic law](../mathematics/fixed-map/heis_physical_fractional_transport_ternary_20261203.md) | Consult proof and full ledger |
 | [Second literal adjacent-dimension sign reversal: a ten-band folded spectral witness](../mathematics/fixed-map/heis_physical_sibling_109_20261203.md) | Consult proof and full ledger |
+| [Heisenberg observation frame criterion and exact bare prime-power realization](../mathematics/fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md) | `BGS-TRACE-1449` (proved) |
 | [Exact heat compensation of a Heisenberg pair test](../mathematics/fixed-map/heisenberg_pair_heat_formula.md) | `BGS-FLOW-021` (proved) |
 | [Fixed nonlinear Anosov families with prescribed finite-order factorial Poisson laws](../mathematics/fixed-map/highdim_fixed_nonlinear_prescribed_factorial_poisson.md) | `BGS-TRACE-1169` (proved) |
 | [Corrected hook-cycle, tree and phase-current reduction](../mathematics/fixed-map/hook_tree_phase_current_reduction.md) | `BGS-TRACE-026` (proved) |
@@ -710,6 +711,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two-way nonnative spectral comparison under vanishing eigenangle perturbations](../mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md) | `BGS-TRACE-1347` (proved) |
 | [Hall–Littlewood projection of the uncharged shell and the grouped CUE reference](../mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | `BGS-TRACE-1048` (proved) |
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
+| [Unconditional native signed and positive static scattering transfer](../mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md) | `BGS-TRACE-1450` (proved) |
 | [Actual uncorrected real and full unit-winding homoclinic phase dephasing](../mathematics/fixed-map/native_uncorrected_homoclinic_real_and_full_phase_dephasing.md) | `BGS-TRACE-1252` (proved) |
 | [Undressed native two-hop bound from the signed echo](../mathematics/fixed-map/native_undressed_twohop_signed_bound.md) | `BGS-TRACE-1090` (proved) |
 | [Uniform Abel determinant comparison for arbitrary vanishing conditional dephasing](../mathematics/fixed-map/native_uniform_Abel_conditional_dephasing_determinant_comparison.md) | `BGS-TRACE-1367` (proved) |
