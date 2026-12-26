@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "4996c6249422d4b64557496095d5bb5db176f359",
+  "source_blob_sha": "8c8bac9696b2cb5b584c45be1cec098ed7ab1449",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48579,21 +48579,25 @@
         "evidence/research/native_flattened_escape_weight_all_fixed_lag_inverse_log/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
-        "scoped_not_full_bgs"
+        "scoped_not_full_bgs",
+        "partial_lean_finite_combinatorics_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     },
@@ -48607,21 +48611,25 @@
         "evidence/research/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
-        "scoped_not_full_bgs"
+        "scoped_not_full_bgs",
+        "partial_lean_finite_combinatorics_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     },
@@ -48663,21 +48671,25 @@
         "evidence/research/native_computable_vertex_recurrence_effective_fixed_lag/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
-        "scoped_not_full_bgs"
+        "scoped_not_full_bgs",
+        "partial_lean_finite_combinatorics_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     },
@@ -48691,21 +48703,58 @@
         "evidence/research/native_explicit_growing_lag_signed_recurrence/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
-        "scoped_not_full_bgs"
+        "scoped_not_full_bgs",
+        "partial_lean_finite_combinatorics_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1474",
+      "title": "Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal zero-boundary 41-power tower at tau=10^-80, exact fractional 41-adic valuations of generator gaps distinguish every level and prevent common wall normals. Common algebraic phase-torus monodromy then proves full joint projective eigenphase multiplicative independence modulo algebraic constants across every finite list of distinct levels, with arbitrary integer exponents. Complete nonzero finite positive-time trace-energy aggregates with algebraic coefficients, one per level, are algebraically independent without lacunarity. Common late-clock finite-dimensional Cesaro laws are product Haar; for the countable product Haar ensemble the sliding canonical energy converges almost surely to 8/3 along every level at rate O(sqrt(log n/n)) by existing exponential concentration (and O(n^{-1/2+delta}) for each delta>0 by a self-contained moment bound). Uniform deterministic short-start stability is O(|h|/log N) for |h|<=N; the auxiliary product phase convergence set is meagre despite full Haar measure. Neither result bounds finite clock averaging onset, fixed-start metric spacing, or the literal unshifted canonical limit.",
+      "evidence": [
+        "evidence/research/native_all_level_projective_independence_late_haar_plateau/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeTowerValuationSeparation.lean",
+        "formalization/Bgs/SlidingWeightStability.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_arithmetic_and_weighted_steps_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
     }

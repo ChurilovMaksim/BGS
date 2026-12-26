@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1537 registered claims; latest TRACE: BGS-TRACE-1473.**
-Proved at stated scope: 1445; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1538 registered claims; latest TRACE: BGS-TRACE-1474.**
+Proved at stated scope: 1446; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1474](mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md) | Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower | proved |
 | [BGS-TRACE-1473](mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md) | Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families | proved |
 | [BGS-TRACE-1472](mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md) | Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification | proved |
 | [BGS-TRACE-1471](mathematics/fixed-map/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence.md) | An open nonlinear Hamiltonian class with uniform adaptive affine mixing and signed inverse-logarithmic recurrence | proved |
@@ -143,7 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1461](mathematics/fixed-map/native_quantitative_moving_date_quantum_generator_sum_anticoncentration.md) | Quantitative anti-concentration of actual noncommuting moving-date quantum generator sums | proved |
 | [BGS-TRACE-1460](mathematics/fixed-map/native_all_date_commutant_mixed_harmonics.md) | Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty | proved |
 | [BGS-TRACE-1459](mathematics/fixed-map/native_polynomial_date_arithmetic_energy_mixing.md) | Polynomial-date arithmetic energy mixing and relative kick-bare phase uncertainty | proved |
-| [BGS-TRACE-1458](mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md) | Joint microscopic phase-stripe uncertainty for the literal static and adjoint dynamics | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

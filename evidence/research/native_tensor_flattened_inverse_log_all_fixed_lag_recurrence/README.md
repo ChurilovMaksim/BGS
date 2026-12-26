@@ -7,3 +7,5 @@ Two independent analytic PASS audits: product flattened weight with exact scalar
 For each fixed k the literal tensor adjoint Q_N^{tensor k}, with exact trace |Tr U_N^m|^{2k}, obeys complete signed recurrence deletion at inverse-logarithmic density (log N)^(-eta_k) for every fixed family of prescribed vector GL_k affine positive-lag graphs and connected patterns, including disjoint moving polylogarithmic bins and all low/high colors. Mixed fixed-density bounded-size vector vertex recurrence events also controlled. The exact product flattened weight retains scalar/traceless sectors, high tuple affine bounds and true vector memory with one polynomial dimension cost. No growing k or lag, shrinking vertex, full even-moment limit, or complete BGS/Sine2 result.
 
 Analytic internal proof checks, not external refereeing, not a proof of BGS.
+
+Formalization supplement: NativeRecurrenceUnionCombinatorics.lean establishes the finite label budgets and signed truncated inclusion–exclusion with explicit hypotheses, not the entire analytical estimate. Exact-head Lean CI must complete before merge.

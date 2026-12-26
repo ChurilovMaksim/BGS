@@ -58962,3 +58962,204 @@ This proves the claimed once-counted signed deletion.
 
 \noindent\mbox{BGS-TRACE-1473}.
 \BgsSource{mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md}{Proof and scope}.
+
+
+\paragraph{Exact all-level separation of individual nonstationary Floquet gaps.}
+\label{par:native-all-level-gap-independence}
+For the literal zero-boundary tower $N=41^n$, choose any finite number of distinct levels $n_1,\ldots,n_s$. At each level choose any distinct pair of actual Floquet eigenvalues $\lambda_{n_j,a_j},\lambda_{n_j,b_j}$ and a nonzero integer $k_j$. Then
+\[
+ \boxed{\quad
+ \prod_{j=1}^s
+   \left(\frac{\lambda_{n_j,a_j}}{\lambda_{n_j,b_j}}\right)^{k_j}
+       \notin\overline{\mathbb Q}^{\times}.\quad}
+\]
+Thus one selected nonstationary gap ratio per distinct level is multiplicatively independent modulo algebraic constants, with no lacunarity or bounded-integer-coefficient requirement. In particular exact gap-ratio sharing, even after an algebraic rephase, is excluded between consecutive levels. This is not a metric near-gap separation estimate.
+
+\begin{proof}
+We use the precise local generator-gap valuation of TRACE-826 (not merely its coarse upper bound). Put $p=41$, $\pi_n=\zeta_{p^n}-1$, $e_n=40p^{n-1}$, and normalize the $p$-adic valuation by $v_p(p)=1$, so $v_{\pi_n}=e_n v_p$. Work at a compatible prime on the finite compositum of the levels, choosing $i\equiv9\pmod{41}$. The local Jacobi normalization in TRACE-826 is
+\[
+ J_n=\frac{L_n-180I}{-49\eta_n^2},\qquad
+ L_n\sim 200 A_{p^n},\qquad
+ \eta_n=\sum_{r=1}^{40}(-1)^{r+1}\pi_n^r/r,
+\]
+where $\eta_n$ has valuation $v_{\pi_n}=1$. Its eigenvalues $\vartheta_{n,a}$ obey the exact valuations in that source, \S3.1--3.2. For two distinct roots at a level $n$, if their base branches differ, their gap valuation is zero across different residue classes and one of $s_d\in\{1,\ldots,7\}$ across the two sibling branches of the same class. For the same base branch and distinct tile indices $b,c$, the exact formula is
+\[
+ v_{\pi_n}(\vartheta_{n,a}-\vartheta_{n,b})
+     =p^{1+v_p(b-c)}+m_\beta-1,
+       \qquad m_\beta\in\{8,\ldots,15\}.
+\]
+All these formulas refer to the actual glued length-$p^n$ matrix, not the disconnected comparison tiles. They give
+\begin{equation}
+ v_p(\tau p^n(a_{n,a}-a_{n,b}))
+   =n+\frac{2+v_{\pi_n}(\vartheta_{n,a}-\vartheta_{n,b})}{40p^{n-1}},
+                                                        \label{eq:all-level-gap-1}
+\end{equation}
+where $a_{n,a}$ are the generator eigenvalues and $\tau=10^{-80}$ is a $p$-adic unit; the factors $49/200$ in the change of scale are units as well. The fractional part in \eqref{eq:all-level-gap-1} is strictly between zero and one and its numerator is prime to $p$: in the different-base cases it is $2$ or $2+s_d$; in the same-base case it is $p^{1+v_p(b-c)}+m_\beta+1$. (The upper bound $p^{n-1}+16<40p^{n-1}$ suffices for the first assertion, including $n=1$.) Thus the reduced denominator of the fractional part has exact $p$-primary part $p^{n-1}$, including the trivial $p$-part at $n=1$.
+
+In particular, for any one selected nonzero scaled generator gap from each distinct level, multiplied by any nonzero rational numbers, their $p$-adic valuations are pairwise distinct: rational multiplication adds an integer valuation and does not change these fractional denominator conductors. The summand of uniquely smallest valuation in their sum cannot cancel. Thus for \emph{every} choice of distinct generator indices $i_j\ne i'_j$,
+\begin{equation}
+             \sum_{j=1}^s k_j\tau p^{n_j}
+                    (a_{n_j,i_j}-a_{n_j,i'_j})\ne0 .
+                                                        \label{eq:all-level-gap-2}
+\end{equation}
+
+To transfer \eqref{eq:all-level-gap-2} to the actual Floquet gap ratios, use a common rational basis $b=(b_1,\ldots,b_d)$ of the real algebraic span of all scaled generator eigenvalues at the finitely many levels. Clear denominators so every scaled generator energy has integral coordinates $\nu_{n,i}$ in this basis. In a fixed algebraic orthonormal generator eigenbasis the toric family is
+\[
+ U_n(X)=\operatorname{diag}(X^{\nu_{n,i}})\widetilde M_n,
+                    \qquad X^*_r=e^{ib_r}.
+\]
+Distinct Laurent monomials evaluate at $X^*$ to exponentials of distinct algebraic exponents. Lindemann--Weierstrass gives their linear independence over $\overline{\mathbb Q}$, so a Laurent polynomial with algebraic coefficients vanishing there must be the zero polynomial.
+
+Suppose the stated gap product equals some $c\in\overline{\mathbb Q}^{\times}$ at $X^*$. Form the finite product over all choices of distinct eigenvalue indices at each level of the expressions
+\begin{equation}
+      \prod_j
+       \left(\frac{\lambda_{n_j,i_j}(X)}
+                   {\lambda_{n_j,i'_j}(X)}\right)^{k_j}-c ,
+                                                        \label{eq:all-level-gap-3}
+\end{equation}
+where the $\lambda$ are the algebraic roots of the indicated toric characteristic polynomials. This product is separately symmetric in all eigenvalues at each level. After clearing powers of their nonzero determinants it is a polynomial in the elementary symmetric functions, hence a Laurent polynomial in $X$ with algebraic coefficients. The determinants themselves are nonzero Laurent monomials (indeed constants by centering). One factor \eqref{eq:all-level-gap-3} vanishes at $X^*$, so the resulting Laurent polynomial is identically zero.
+
+Now choose a single rational weight vector $w$ off the finitely many hyperplanes for all within-level ties and all the nonzero exponent vectors \eqref{eq:all-level-gap-2}. Such $w$ exists by \eqref{eq:all-level-gap-2}. Along the single toric ray $X=t^w$, $t\to+\infty$, at each level the distinct generator weights $s_i=w\cdot\nu_{n,i}$ give separated secular-root growth
+\[
+                 \lambda_{n,i}(t)=c_{n,i}t^{s_i}(1+o\eqref{eq:all-level-gap-1}),
+                      \qquad c_{n,i}\ne0.
+\]
+This is the generic-weight elementary secular separation of FM-008/TRACE-1295: the leading elementary coefficient at each rank is its unique top-weight principal minor, nonzero by FM-008, and the two adjacent coefficients dominate at that root scale. Rouch\'e supplies the roots. Every possible gap product in \eqref{eq:all-level-gap-3} therefore has nonzero growth exponent by the choice of $w$. It tends to zero or diverges in modulus, and cannot equal the fixed nonzero $c$ for sufficiently large $t$. There are only finitely many factors, contradicting the identically zero Laurent polynomial. This proof needs no independent continuation of multilevel branch labels or comparison of 5-adic wall monodromies.
+\end{proof}
+
+\paragraph{Exact common-late-clock centered product cancellation across all levels.}
+For each such level define the true sliding canonical energy
+\[
+ V_n(M)=p^{-2n}\sum_{m\ge1}w_0(m/p^n)
+                       |\operatorname{Tr}U_{p^n}^{M+m}|^2,
+ \qquad \bar V_n=p^{-n}\sum_{m\ge1}w_0(m/p^n).
+\]
+Simplicity gives the exact stationary contribution $\bar V_n$, with $\bar V_n\to8/3$. For any finite nonempty set of distinct levels,
+\[
+ \lim_{L\to\infty}\frac1L\sum_{M=0}^{L-1}
+                     \prod_{j=1}^s(V_{n_j}(M)-\bar V_{n_j})=0.
+\]
+Indeed each centered term is a finite Fourier sum on the nonstationary Floquet gap ratios $g_{ab}=\lambda_a/\lambda_b$, with coefficient $N^{-2}\sum_m w_0(m/N)g_{ab}^{m}$. In the expanded product there is one nontrivial gap ratio from each distinct level. Their product is never one by the preceding theorem, so its integer-clock Cesaro mean is zero, from the finite geometric sum. In particular all pairwise centered covariances over a common late clock vanish exactly, and the averages of products with each distinct level appearing at most once factor into the product of their exact stationary means. This elementary one-gap argument by itself gives no control of repeated factors from a given level or full joint statistical independence; the stronger wall argument below does establish both in the late ensemble. Neither argument gives a Cesaro rate uniform in the levels, or any conclusion at the original distinguished start $M=0$. The exact local valuations have no Archimedean separation bound at the Planck scale.
+
+\paragraph{All-level algebraic independence of the complete canonical energies.}
+For each of any finite list of distinct levels $n$, choose
+\[
+ G_n=c_{n,0}+\sum_{m=1}^{H_n}c_{n,m}|\operatorname{Tr}U_{p^n}^{m}|^2,
+ \qquad c_{n,m}\in\overline{\mathbb Q},\quad
+ H_n\ge1,\quad c_{n,H_n}\ne0.
+\]
+Then the selected $G_n$ are algebraically independent over $\overline{\mathbb Q}$. In particular the literal full unmarked canonical energies at \emph{all} consecutive levels, not just a lacunary subsequence, are algebraically independent.
+
+Indeed, in the common toric variables already used, each $G_n$ is the Laurent polynomial
+\[
+ G_n(X)=c_{n,0}+\sum_{m=1}^{H_n}c_{n,m}
+             \operatorname{Tr}U_n(X)^m\,
+             \operatorname{Tr}U_n(X)^{-m}.
+\]
+The inverse rather than an antiholomorphic extension gives the exact squared intensity at the actual unitary evaluation. For any generic weight $w$, let $s_{n,+}$ and $s_{n,-}$ be the largest and smallest generator weights. The secular-root separation above yields
+\[
+ G_n(t^w)=C_n(w)t^{H_n(s_{n,+}-s_{n,-})}(1+o\eqref{eq:all-level-gap-1}),
+                           \qquad C_n(w)\ne0.
+\]
+The largest positive time is unique in growth order and its coefficient is nonzero, regardless of signs or complex values of other algebraic coefficients. Suppose a nonzero polynomial in the selected $G_n$ vanished at the literal map. After toric substitution it would be an identically zero Laurent polynomial by Lindemann--Weierstrass. For any difference of two distinct exponent tuples in that polynomial, and for every possible choice of distinct extremal generator indices at each appearing level, \eqref{eq:all-level-gap-2} says that the corresponding sum of one scaled generator gap per level, with integer coefficients multiplied by $H_n$, is nonzero. Choose one rational generic $w$ avoiding all these finitely many hyperplanes as well as within-level ties. Consequently the growth exponents of the polynomial's distinct monomials in the $G_n(t^w)$ are all distinct; its highest monomial has a nonzero leading coefficient and cannot cancel. This is the contradiction. The original canonical function uses rational sampled weights and its largest sampled positive time has nonzero coefficient, as in TRACE-1295. This strengthens that theorem's lacunary restriction without any metric consequence.
+
+\paragraph{Full joint projective phase independence on every finite set of tower levels.}
+For a finite list of arbitrary distinct tower levels suppose
+\begin{equation}
+       \prod_n\prod_{a=1}^{p^n}\lambda_{n,a}^{u_{n,a}}
+                     \in\overline{\mathbb Q}^{\times},
+                  \qquad u_{n,a}\in\mathbb Z .
+                                                        \label{eq:all-level-gap-4}
+\end{equation}
+Then, for every level separately, all coefficients $u_{n,a}$ are equal. The converse holds since the determinant at each level is algebraic by centering. Thus projective eigenphase ratios for the complete set of distinct levels are jointly multiplicatively independent, with no limitation on the total support of the exponent vector.
+
+\begin{proof}
+Use the same common toric variables. The evaluation is injective on the rational function field by Lindemann--Weierstrass and extends to algebraic closures; hence \eqref{eq:all-level-gap-4} is a relation of the algebraic secular branches on the common phase torus, with the same algebraic right-hand side. This is the transfer used in TRACE-826 and TRACE-1005, now for finitely many characteristic polynomials simultaneously.
+
+The real weight hyperplanes have normals $\nu_{n,a}-\nu_{n,b}$, $a\ne b$. No pair of such normals from different levels is proportional: the vectors are integral, so proportionality would have a nonzero rational ratio, contradicting the distinct fractional $p$-adic gap valuation conductors in \eqref{eq:all-level-gap-1}. Therefore different levels have no common wall. A generic path from a generic weight to its negative can avoid intersections of distinct weight hyperplanes and crosses each wall at only one level. Simultaneous ties at different heights within that level may still occur; the no-rational-collinear-triples theorem of TRACE-826 ensures their groups are disjoint pairs.
+
+At a wall of one level $n$, take the same integral wall and transverse weight coordinates $X=t^w y^v$ of TRACE-1005. Other levels have only distinct weights at $w$. For them the unique dominant principal subsets and Rouch\'e secular-root separation persist uniformly along the compact wall-loop paths in the nonzero $y$-plane for sufficiently large $t$: after scaling each root by its distinct power of $t$, its leading coefficient is a nonzero algebraic constant times an integral monomial of $y$, as the corresponding leading principal minors are monomials in $y$. Hence one can follow the unique root in its separated scale throughout the loop, and the monodromy on every other level is trivial. The same argument applies after any finite common power-map pullback used for the relative coordinate.
+
+At level $n$, all local wall calculations are exactly those of TRACE-1005. Use the unscaled generator differences to define the common wall parameter $D_0$ in TRACE-826, Sections 5.2--5.3. In particular that original parameter has nonnegative $5$-adic valuation; no such assertion is made for $\tau p^n D_0$. Multiplying all generator differences by the same nonzero rational factor $\tau p^n$ leaves the relative integer exponents and their greatest common divisor unchanged, so the original unscaled discriminant residue calculation applies verbatim. The disjoint tied pairs have the nontrivial, pairwise distinct swap characters of its finite abelian wall monodromy group $G$; this follows from the injectivity of the discriminant residue map on nontrivial $41$-primary roots in that theorem. For a tied pair $e=(a,b)$ let $\chi_e$ be its nontrivial swap character. Continue \eqref{eq:all-level-gap-4} by every group element and multiply the resulting identities with powers $\chi_e(g)\in\{+1,-1\}$. The algebraic right-hand side cancels since $\sum_{g\in G}\chi_e(g)=0$. All other levels are fixed by the loops and their exponents cancel for that same reason. Within level $n$, orthogonality of the distinct swap characters gives exactly the exponent vector
+\[
+       \frac{|G|}{2}(u_{n,a}-u_{n,b})(e_a-e_b),
+\]
+as in TRACE-1005. Unless the two coefficients are equal this would make a nonzero power of a secular branch ratio identically one, which its distinct toric orders in either adjacent generic chamber exclude. Thus every tied pair exchanged at this wall has equal coefficients.
+
+Along the entire generic reversal path the coefficient at each rank position in each level consequently stays unchanged: swaps only exchange equal coefficients. Every adjacent rank cut at a level exchanges at least once, because its initial set of highest-weight labels differs from the final reversed set. All adjacent rank coefficients in that level are equal. Since the levels were arbitrary, this proves \eqref{eq:all-level-gap-4}'s asserted separate constants.
+\end{proof}
+
+For the true common-late-clock law this implies more than centered one-factor orthogonality. At each level fix one eigenvalue label as projective reference. The full finite vector of ratios to that reference, across all selected levels, has no nontrivial integer character equal to one by \eqref{eq:all-level-gap-4}: each level's lifted exponent vector sums to zero, so a constant vector must be zero. The elementary character criterion for closed subgroups of a torus gives full product Haar Cesaro law for all their common integer powers. Therefore \emph{any} continuous projective observables at these fixed levels, including all mixed moments of the sliding canonical energies, are exactly independently distributed under this common-late-clock Haar limit. The number of levels is fixed before taking the late-clock limit. Neither this exact joint Haar statement nor all-level algebraic independence establishes an approach rate, prescribed-start independence, metric spacing, or the literal unmarked limit.
+
+
+\paragraph{Almost-sure consecutive-level plateau in the common late Haar ensemble.}
+The full joint projective Haar law permits a stronger statement than convergence in probability of one level. On the countable product of projective Haar phase spaces of all consecutive levels, let \(V_n^{\mathrm{slide}}\) be the canonical sliding energy, evaluated with the phases at that level. For every \(\delta>0\),
+\[
+ V_n^{\mathrm{slide}}=\frac83+O(n^{-1/2+\delta})
+ \quad\text{almost surely as }n\to\infty.
+\]
+In particular the convergence holds along the whole tower without selecting a lacunary subsequence. Here probability means the product Haar measure determined by the common-clock Cesaro limits on every fixed finite list of levels, not the original distinguished clock.
+
+Indeed lift each projective Haar vector to independent uniform circle variables \(z_a\) at that level, which gives the same phase-invariant observables. Write the centered energy as
+\[
+ Z_n=\sum_{a\ne b}B_{ab}z_a\overline z_b,\qquad
+ B_{ab}=N^{-2}\sum_{m\ge1}w_0(m/N)(\lambda_a/\lambda_b)^m,
+ \qquad B_{aa}=0.
+\]
+Pairwise character orthogonality gives \(\mathbb E|Z_n|^2=\|B\|_{\mathrm{HS}}^2\).
+The actual-map variance estimate in TRACE-826, Section 6.2, together with the exact single-level projective independence, yields
+\(\|B\|_{\mathrm{HS}}^2=O(1/\log N)=O(1/n)\).
+Its proof uses the true short-trace arc estimate and the weight Fourier tail; it does not presume microscopic pair tightness.
+
+For completeness the higher-moment step needs no additional probabilistic theorem. For independent uniform phases \(z_i\) and a positive integer \(k\), multinomial expansion and phase orthogonality give
+\[
+ \mathbb E\left|\sum_i c_i z_i\right|^{2k}
+ =\sum_{|\alpha|=k}\binom{k}{\alpha}^{\!2}\prod_i |c_i|^{2\alpha_i}
+ \le k!\left(\sum_i|c_i|^2\right)^k.
+\]
+Split the labels into a random set \(I\) and its complement by independent fair Bernoulli choices. If
+\(Z_{n,I}=\sum_{a\in I,b\notin I} B_{ab}z_a\overline z_b\),
+then \(Z_n=4\mathbb E_I Z_{n,I}\) pointwise in the phases.
+Apply Minkowski to the split average, and for each split condition on the complement phases. The linear moment estimate followed by the triangle inequality in \(L^k\) for the sum of squared conditional coefficients, and a second application of the linear estimate, gives
+\[
+ \|Z_{n,I}\|_{2k}\le(k!)^{1/k}
+       \left(\sum_{a\in I,b\notin I}|B_{ab}|^2\right)^{1/2}.
+\]
+Consequently \(\|Z_n\|_{2k}\le4(k!)^{1/k}\|B\|_{\mathrm{HS}}\le4k\|B\|_{\mathrm{HS}}\). In particular
+\(\mathbb E|Z_n|^4\le1024\|B\|_{\mathrm{HS}}^4=O(n^{-2})\).
+Markov and the union bound give
+\[
+ \mathbb P\!\left(\sup_{n\ge n_0}|Z_n|>\varepsilon\right)
+ \le C\varepsilon^{-4}\sum_{n\ge n_0} n^{-2}
+ =O(\varepsilon^{-4}/n_0)
+\]
+for \(n_0\ge2\). The same bound holds for every finite upper cutoff under the common-clock limiting law. For the rate, choose \(k=\lfloor c n^{\delta}\rfloor\) with \(c>0\) small enough compared with the fixed variance constant; for large \(n\), Markov's inequality at the threshold \(n^{-1/2+\delta}\) gives a probability bounded by \(2^{-2k}\). These probabilities are summable. Borel--Cantelli gives the claimed almost-sure rate for each \(\delta>0\); a countable sequence of positive \(\delta\) tending to zero gives all positive exponents simultaneously. The exact mean is \(8/3-32/(3N^2)+8/N^3\), by TRACE-826, so its correction is negligible.
+
+The exponential concentration theorem TRACE-1238, applied to the canonical scale \(H=N\) on this same projective Haar law, supplies the sharper tail
+\[
+ \mathbb P(|Z_n|>t)\le 2\exp[-c n t^2/(1+t)].
+\]
+Use \(t=D\sqrt{\log n/n}\) with sufficiently large fixed \(D\); for large \(n\), the probabilities are \(O(n^{-2})\). Thus the almost-sure rate improves to \(O(\sqrt{\log n/n})\). This last implication uses the existing single-level concentration estimate rather than a new exponential-moment proof; the preceding elementary moment bound gives an independent route to the weaker rate.
+
+The countable product measure is mathematically well defined by its finite-dimensional Haar laws. For each fixed finite set of levels the deterministic common-clock empirical laws converge weakly to the corresponding Haar law; this does not justify interchanging the clock limit and the infinite-tower tail event or treating clock zero as typical. In particular neither the almost-sure plateau nor its rate is a result for the original unshifted canonical statistic.
+
+\emph{The topological limitation is sharp.}
+On the countable product projective phase space, the almost-sure convergent set just established is meagre. For each \(n_0\), the union of open sets \(\{V_n^{\mathrm{slide}}>8\}\) over \(n\ge n_0\) is open and dense. Every nonempty cylinder constrains only finitely many levels. At a sufficiently large unconstrained level choose an integer clock \(m_*\) closest to the peak \(3N/2\), and set \(z_a=\lambda_a^{-m_*}\) modulo a common phase. All terms at that one clock are then aligned, so its contribution alone equals \(w_0(m_*/N)\), which tends to \(16\). Other contributions are nonnegative. Continuity gives a nonempty open subset of the cylinder with value above \(8\).
+Baire's theorem, applied to all positive integer \(n_0\), gives a residual set of configurations on which the limsup is at least \(8\). Thus topological density of the common-clock orbit by itself cannot force convergence of the entire tower at the distinguished start. This is a distinction between the topology and Haar measure of the auxiliary phase space, not a result about the actual fixed-start sequence.
+
+\emph{Uniform short-clock stability on the literal map.}
+Let \(A_N\) be the maximum number of eigenangles in an arc of length \(1/N\) in turns. The actual short-trace bound of TRACE-826 gives \(A_N=O(N/\log N)\). For arbitrary unit coefficients \(z_a\) and an interval \(I\) of \(O(N)\) consecutive integer clocks,
+\[
+ \sum_{m\in I}\left|\sum_a z_a\lambda_a^m\right|^2
+       \le C N^2 A_N .
+\]
+Indeed dominate the indicator of \(I\) by twice a nonnegative triangular time window of width \(O(N)\), centered at an integer midpoint, whose Fourier transform is the translated Fejer kernel. Its modulus at a phase difference in turns \(u\) is at most \(CN(1+N\|u\|)^{-2}\), where \(\|\cdot\|\) is distance to the nearest integer. Expansion of the squared sum and the triangle inequality give at most \(CN\) times the kernel shell sum. For each of the \(N\) first labels, every shell of width \(1/N\) contains at most a fixed multiple of \(A_N\) second labels, and \(\sum_{j\ge0}(1+j)^{-2}<\infty\). This proves the claimed bound, independently of the clock center and the coefficients.
+
+Now \(w_0\) is compactly supported and Lipschitz, so translating its sampled clock weights by any integer \(h\) with \(|h|\le N\) changes each weight by at most \(C|h|/N\). The union of supports is contained in an interval of \(O(N)\) clocks. Applying the positive window bound gives
+\[
+ |V_n(M+h)-V_n(M)|\le C|h|A_N/N
+       =O(|h|/\log N)
+\]
+uniformly over all common clocks \(M\), and also over all projective rephasings. Thus all fixed shifts and even \(h=o(\log N)\) have the same asymptotic status as \(M=0\). A bad value separated by a fixed positive number from \(8/3\) forces a block of \(\Omega(\log N)\) bad starts at a smaller fixed separation. The late-clock law provides no uniform local control of that block. This estimate is a deterministic constraint on the actual orbit but does not choose which limiting behavior holds.
+\noindent\mbox{BGS-TRACE-1474}.
+\BgsSource{mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md}{Proof and scope}.
