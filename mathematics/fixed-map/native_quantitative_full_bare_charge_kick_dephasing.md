@@ -92,3 +92,34 @@ Finally the periodic Weyl discrete Fourier identification is an exact isometry f
  \le \max_\zeta\|\Pi_\zeta V_N\|_{2,D_r}^2\,\|Y\|_{2,D_r}^2 .$$ This proves [\[eq:full-two-block-square\]](#eq:full-two-block-square){reference-type="eqref" reference="eq:full-two-block-square"} and the corresponding tensor statement with power $2c_r$, without dimensional trace losses or a further tensor argument. These quantitative full-period dephasing estimates concern actual fixed small-physical-time kicks and arbitrary bare-adjoint characters. They do not bound a general alternating four-block word or the canonical Heisenberg spectrum of the product.
 
 The test matrix in the period estimate may depend on $N$ arbitrarily, subject to the stated normalized HS bound. In particular, in any coherent trace with one independently varied bare-conjugated fixed kick and arbitrary other unitary factors not depending on that date, cyclically combine those factors into the single test matrix. Its normalized HS norm is one, irrespective of the number of the other factors. The full-period mean square of that trace is therefore power-small uniformly in them. Conditioning on the other independent date variables gives the same density-one conclusion for freely varied date tuples. This does not apply when the same varied date occurs in several kick factors, or to the fixed consecutive dates of a physical long Floquet word.
+
+#### Near-Heisenberg transfer to the exact static bare exterior. {#par:static-bare-adjoint-dephasing-transfer}
+
+The actual fixed-tensor character bound has a direct static bare application. Work on the original matrix HS space of dimension $D=N^2$, with $Q_b=\operatorname{Ad}M_N$ as a unitary on that space. As in the kick-diagonal scattering construction, let $D_A$ be the rank-$N$ diagonal projection in the chosen generator eigenbasis, $P=D_A-P_{\rm sc}$, and $R=I-D_A$. On $I^\perp=P\oplus R$ write the bare blocks $A_b,B_b,C_b,D_b$. Its exact static bare unitary is $$S_{0,b}=D_b+C_b(I-A_b)^{-1}B_b ,
+ \qquad \|A_b\|\le\rho<1.$$ Extend it to the full matrix HS space by the identity on $D_A$, and denote this full unitary by $\widetilde S_b=I_{D_A}\oplus S_{0,b}$. Both $\widetilde S_b$ and $Q_b$ fix the scalar line. Their difference on $I^\perp$ has top block row with image in $P$ and bottom block row with image in $\operatorname{ran} C_b$: indeed the bottom difference is $(C_b,-C_b(I-A_b)^{-1}B_b)$, up to an overall sign. Hence $$\operatorname{rank}(\widetilde S_b-Q_b)\le2(N-1),
+        \qquad \|\widetilde S_b-Q_b\|\le2 .$$ The same construction applies to the stated fixed-memory bare polar unitary of the preceding static section. Its difference from $S_{0,b}$ is supported between $\operatorname{ran}B_b^*$ and $\operatorname{ran}C_b$ by the exact polar correction identity proved in the finite-memory unistochastic comparison. Its extension differs from $Q_b$ by rank at most $3(N-1)$, and has norm difference at most two. These rank bounds do not require the finite-memory norm error to tend to zero for fixed memory.
+
+Let $h$ be any fixed nonzero integer with $0<|h\tau|\le t_0$. The full kick multiplier $Z_h=\operatorname{Ad}K_N^h=K_N^h\otimes\overline{K_N^h}$ on the matrix HS space has norm one and equals $I_{D_A}\oplus K_R^h$. Write $\|X\|_{2,D}=D^{-1/2}\|X\|_{\rm HS}$ for normalized HS norm of matrices on this $D$-dimensional space. By the tensor character result just established, for the spectral projections $\Pi_\zeta^{\operatorname{Ad} Q_b}$, $\zeta^T=1$, $T=5N/41$, there is $c_2>0$ with $$\sup_{\zeta^T=1}
+              \|\Pi_\zeta^{\operatorname{Ad} Q_b}Z_h\|_{2,D}
+                     \le C N^{-c_2}.$$ Set $\gamma=\min(c_2,1/4)>0$ and $H=\lfloor N^{1-\gamma}\rfloor$. Eventually $H\le T$. Orthogonality of the bare character projections and discrete Fourier orthogonality give, for every real $\theta$, $$\left\|\frac1H\sum_{\ell=0}^{H-1}e^{-i\ell\theta}
+                    Q_b^\ell Z_h Q_b^{-\ell}\right\|_{2,D}^{\,2}
+ \le C N^{-2\gamma}
+       \sum_{\zeta^T=1}
+       \left|\frac1H\sum_{\ell=0}^{H-1}
+                           (\zeta e^{-i\theta})^\ell\right|^2
+ = C N^{-2\gamma}\frac{T}{H}.$$ For the equality, expand the square and sum over the full $T$-th roots: only equal indices contribute since $H\le T$. Missing actual eigencharacters merely decrease the preceding sum.
+
+For $\ell\ge0$, telescoping the powers gives $\operatorname{rank}(\widetilde S_b^\ell-Q_b^\ell)\le2\ell(N-1)$ and their norm difference is at most two by unitarity. Thus $$\|\widetilde S_b^\ell Z_h\widetilde S_b^{-\ell}
+                     -Q_b^\ell Z_h Q_b^{-\ell}\|_{2,D}
+        \le 2\|\widetilde S_b^\ell-Q_b^\ell\|_{2,D}
+        \le C\sqrt{\ell/N}.$$ Here multiplication on either side by a unitary preserves normalized HS norm. The finite-memory extension has the same estimate with its rank constant three. Averaging this error over the first $H$ powers, the preceding character estimate therefore implies $$\sup_{\theta\in\mathbb R}
+ \left\|\frac1H\sum_{\ell=0}^{H-1}e^{-i\ell\theta}
+      \widetilde S_b^\ell Z_h\widetilde S_b^{-\ell}\right\|_{2,D}
+                  \le C N^{-\gamma/2}.
+ \label{eq:static-bare-weighted-adjoint-dephasing}$$ This bound also holds for the finite-memory bare polar extension. By spectral calculus on the Hilbert--Schmidt space, the averaging multiplier on an $\operatorname{Ad}\widetilde S_b$ eigenangle $\phi$ is $H^{-1}\sum_{\ell=0}^{H-1}e^{i\ell(\phi-\theta)}$. Its modulus is at least $\cos 1>0$ when the circular angular distance of $\phi$ from $\theta$ is at most $1/H$. Thus the normalized HS projection of $Z_h$ onto any such near-Heisenberg arc has norm $O(N^{-\gamma/2})$, uniformly in its center.
+
+The $R$-to-$R$ matrix block is a reducing space for $\operatorname{Ad}\widetilde S_b$ because $\widetilde S_b$ is block diagonal, and the restriction of $Z_h$ there is exactly $K_R^h$. Compression of the preceding spectral projection onto this reducing block, and adjustment of the normalized HS dimension by $(D/\dim R)^{1/2}=1+o(1)$, prove $$\sup_{\theta}
+ \big\|{\bf1}_{\{d_{\mathbb S^1}(\phi,\theta)\le1/H\}}
+                  (\operatorname{Ad} S_{0,b})\,K_R^h
+        \big\|_{2,\dim R}
+               \le C N^{-\gamma/2}.$$ The same assertion applies to the fixed-memory bare polar matrix. In particular all fixed Planck arcs of radius $C/N$ are covered for large $N$. The assertion is uniform over the arc center and concerns the actual bare static exterior with its diagonal-memory resummation, not merely the unreduced cat. It does not concern the adjoint of $S_0=K_R S_{0,b}$ itself: that additional diagonal unitary multiplication is not a low-rank perturbation, and the actual central spectral count remains open.
