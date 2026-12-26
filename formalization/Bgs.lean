@@ -550,3 +550,5 @@ import Bgs.AllCoordinatePeriodFinite
 import Bgs.CriticalHardBoxColor
 
 import Bgs.MaxRadialStationaryFinite
+
+import Bgs.MixedFejerStochasticFinite

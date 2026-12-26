@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1571 registered claims: 1479 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1575 registered claims: 1483 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1461 claims)
+### TRACE family (1465 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2697,5 +2697,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1505` | **PROVED** | Ratio-free unit raw coverage for all long-track relative cycle lengths |
 | `BGS-TRACE-1506` | **PROVED** | Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row |
 | `BGS-TRACE-1507` | **PROVED** | Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking |
+| `BGS-TRACE-1508` | **PROVED** | Signed physical cancellation for logarithmic primitive transposition tracks |
+| `BGS-TRACE-1509` | **PROVED** | Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion |
+| `BGS-TRACE-1510` | **PROVED** | Actual logarithmic primitive track cancellation for all bounded relative cycle types |
+| `BGS-TRACE-1511` | **PROVED** | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

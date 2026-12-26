@@ -678,3 +678,10 @@ Exact corrected-head #498 Lean job 160531027445 (ddf5faecf20745017d583a7a2b9b980
 [MaxRadialStationaryFinite.lean](Bgs/MaxRadialStationaryFinite.lean) checks exact rational radial exponent and entropy margins, the finite squared-sum Cauchy bound and the stationary trace lower bound arithmetic from exact finite cardinalities/intensity masses. It does not formalize the conjugacy geometry, all-label analytic scaled echo, Floquet spectral Gram or physical short-track orbit error. Exact-head compilation pending. Earlier finite product and entropy modules support only their respective finite declarations.
 
 Exact #499 initial-head Lean job 160538311329 completed successfully, including UnitaryNbScalarCoeff and MixedCycleEntropy. Its separate computation test exposed an optimized-Python verifier guard defect in replay_native_unitary_nb_flat.py. The replay now uses explicit unconditional checks and emits output only after all rational comparisons pass; default and -OO exact receipts, the assertion-entry static policy and pinned test all passed locally. The fast-forward repaired #499 ba3e154ec5346b9c098cb8a051080533487a5b30 and #500 78be895e7ae57087bf515d7f4e4ea3d4ae60932c each change precisely that verifier, no mathematical or Lean source alteration. Mandatory exact-head reruns remain required before merging.
+
+
+### Physical logarithmic tracks and mixed spectral overlap (TRACE-1508–1510)
+
+[MixedFejerStochasticFinite.lean](Bgs/MixedFejerStochasticFinite.lean) contains finite positive square-cap inequalities, sparse participation arithmetic, exceptional eigenvalue count from supplied squared mass, and duration budget. Exact-head compilation pending. The finite declarations do not formalize either the physical local analytic Gibbs expansion or the mixed Weyl analytic and operator Fejér bounds.
+
+TRACE-1511 uses the same module only for equal-size pair-bin scalar-floor arithmetic; Haar concentration, second-order freeness and monitored contraction are analytic arguments, not Lean declarations.

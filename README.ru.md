@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1571 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1507.**
-Доказано в заявленном объёме: 1479; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1575 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1511.**
+Доказано в заявленном объёме: 1483; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1511](mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap | proved |
+| [BGS-TRACE-1510](mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | Actual logarithmic primitive track cancellation for all bounded relative cycle types | proved |
+| [BGS-TRACE-1509](mathematics/fixed-map/native_mixed_log_weyl_unmonitored_p0_overlap.md) | Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion | proved |
+| [BGS-TRACE-1508](mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md) | Signed physical cancellation for logarithmic primitive transposition tracks | proved |
 | [BGS-TRACE-1507](mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking | proved |
 | [BGS-TRACE-1506](mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md) | Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row | proved |
 | [BGS-TRACE-1505](mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md) | Ratio-free unit raw coverage for all long-track relative cycle lengths | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1498](mathematics/fixed-map/native_nested_transposition_exponential_signed_compensation.md) | Exponential positive mass and forced negative compensation in the same growing true transposition mask | proved |
 | [BGS-TRACE-1497](mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md) | Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation | proved |
 | [BGS-TRACE-1496](mathematics/fixed-map/native_full_translated_root_weyl_sewing.md) | Full translated-root Weyl sewing, exact fourth-moment collision baseline and quantum excursion equivalence | proved |
-| [BGS-TRACE-1495](mathematics/fixed-map/native_chart_pinched_gram_cycle_laws.md) | Pinched Gram chart-cycle laws and fixed perfect-matching sign dominance for the literal connector | proved |
-| [BGS-TRACE-1494](mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md) | Single-source invariant-area deletion for growing long tracks of every relative cycle type | proved |
-| [BGS-TRACE-1493](mathematics/fixed-map/native_planck_area_root_frame_independent_cycle_sewing.md) | Planck-area marked primitive root frame, nonlinear independent-cycle sewing and coarse spatial correspondence | proved |
-| [BGS-TRACE-1492](mathematics/fixed-map/native_balanced_independent_encounter_centers_long_cycles.md) | Independent mesoscopic encounter centers for long balanced permutation cycles | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
