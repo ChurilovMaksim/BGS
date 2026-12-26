@@ -54776,3 +54776,508 @@ Normalization by \(\operatorname{Tr}\mathcal P_V^m=1+o(1)\) preserves an exponen
 
 \noindent\mbox{BGS-TRACE-1452}.
 \BgsSource{mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md}{Proof and scope}.
+
+
+\section{Polynomial harmonic dispersion of the literal kick phases}
+
+\paragraph{Uniform polynomial harmonics of the literal kick.}
+\label{par:native-literal-kick-polynomial-harmonics}
+Write \(K_N=\exp(i\tau N A_N)\) with the original fixed \(\tau=10^{-80}\).
+For every fixed \(A_*>0\),
+\[
+ \boxed{\qquad
+ \sup_{1\le |k|\le N^{A_*}}
+         |\operatorname{tr}_N K_N^k|\longrightarrow0 .
+ \qquad} \tag{17}
+\]
+The physical coupling is not changed or averaged: \(k\) is a Fourier harmonic of this one literal eigenphase profile. TRACE-106's single-kick trace estimate is uniform on bounded physical-time intervals, not on this growing range. TRACE-625 and TRACE-629 concern the geometric orbit-sector phases, their weighted root laws and conditional information, rather than the eigenphases of \(K_N\). TRACE-993 treats normalized fixed-word free Haar moments, and TRACE-1362 a fixed cross-coupling phase. Neither supplies this growing harmonic estimate. The present proof uses the actual regular action-lattice normal form and the nonpolynomiality of every classical action-energy branch.
+
+\emph{All continued period integrals at large energy.}
+In the actual ordinary-half convention put \(x=e^{2\pi iq}\), \(y=e^{2\pi ip}\), and write
+\[
+ a(x,y)=A(x)+\frac{B(x)}2(y/\zeta+\zeta/y),\qquad
+ \zeta=(-3+4i)/5,\qquad
+ B(x)=-\frac{(x^7+1)^2(x-1)^2}{400x^8}.
+\]
+The Laurent coefficients of \(A\) at exponents \(9,-9\) (denote them \(c_9,c_{-9}\)) and those of \(B\) at \(8,-8\) (denote them \(b_8,b_{-8}\)) are all nonzero. The established coefficient table gives no exponents beyond these extremes. The complex energy curve admits the double-cover representation
+\[
+ w^2=(A(x)-E)^2-B(x)^2,\qquad \omega_E=\frac{dx}{xw}.
+\]
+Indeed \(w=(B/2)(y/\zeta-\zeta/y)\), so \(\partial_p a=2\pi i w\) and \(dq=dx/(2\pi i x)\). The time differential on any regular real level is a fixed nonzero convention multiplier of \(\omega_E\), including continuation through ordinary turning points. We can restrict to subintervals avoiding the finitely many energies of the zeros of \(B\). Setting \(W=x^9 w\) gives a degree-36 polynomial equation \(W^2=x^{18}[(A-E)^2-B^2]\) with nonzero leading and constant coefficients independent of \(E\). The differential \(x^8 dx/W\) is regular at both zero and infinity on its compact double cover.
+
+Let \(E\) tend to positive infinity along a ray and set \(s=E^{-1/9}\). In the chart \(x=u/s\), the functions
+\[
+ F_\pm(u,s)=E^{-1}\big(A(u/s)\pm B(u/s)-E\big)
+\]
+converge analytically on compact \(u\)-annuli to \(c_9u^9-1\), which has nine simple nonzero roots. Near each limiting root \(u_0\), the implicit expansions give one root \(u_+(s)\) and one root \(u_-(s)\), both \(u_0+O(s)\), and
+\[
+ u_+(s)-u_-(s)=-\frac{2b_8 u_0^8}{9c_9u_0^8}s+O(s^2).
+\]
+The shared lower coefficients of \(A\) cancel in this difference. In particular the gap is bounded above and below by fixed positive multiples of \(s\). In the chart \(x=su\) the same calculation has limiting polynomial factor \(c_{-9}u^{-9}-1\), with nine simple roots, and the difference has leading coefficient
+\[
+ -\frac{2 b_{-8}u_0^{-8}}{-9c_{-9}u_0^{-10}}s.
+\]
+These two sets account for all 36 branch points. They are simple and distinct for sufficiently large positive \(E\), so the family has only finitely many complex discriminant energies.
+
+In either scaled chart the differential is
+\[
+ \omega_E=E^{-1}\frac{du}{u\sqrt{F_+(u,s)F_-(u,s)}} .
+\]
+Choose disjoint fixed small disks about the nine limiting roots, away from \(u=0\). Inside each disk factor \(F_\pm=(u-u_\pm)G_\pm\) with both \(G_\pm\) uniformly bounded and bounded away from zero. The absolute integral on the straight segment joining the paired roots is \(O(E^{-1})\), by the integrable bound \(C E^{-1}[t(d-t)]^{-1/2}\), where \(d=|u_+-u_-|\asymp s\). An outward path from one endpoint, in the direction away from its partner, to the disk boundary has absolute integral at most
+\[
+ C E^{-1}\int_0^{C_0}\frac{dt}{\sqrt{t(t+d)}}
+       =O(E^{-1}\log E).
+\]
+Outside these disks, fixed connector paths on compact scaled annuli cost \(O(E^{-1})\). The middle corridor \(C_1 s\le|x|\le c_1/s\), with \(C_1\) large and \(c_1\) small fixed, has \(|A\pm B|\le E/2\) for large \(E\): the leading terms relative to \(E\) are controlled by \(C_1^{-9}\) and \(c_1^9\), and the remaining terms are smaller. Thus its radial connector costs \(O(E^{-1}\log E)\) from \(|\omega_E|\le C E^{-1}|dx|/|x|\), and angular connectors at the endpoints cost \(O(E^{-1})\).
+
+For clarity this bounds every homology period, not only selected real cycles. Take the pair segments and outward exits in the disjoint disks, connect them by embedded trees of fixed routes in the two scaled charts, and join the trees by the middle corridor; routes may use branch-free Steiner vertices. They can be chosen continuously for small positive \(s\), with every edge integral bounded as above. This embedded spanning tree on the sphere avoids zero and infinity. The complement of the tree is simply connected with no branch points, and its preimage consists of two faces; attaching these faces to the connected lifted tree gives the compact double cover. Its first homology is consequently generated by cycles of this lifted graph. Each such generator uses a fixed finite number of the tree-edge integrals (possibly with opposite sheet signs). Along the large positive ray the generators are continuously transported. Every cycle continued to that ray, including one obtained after any fixed monodromy path, has fixed integer homology coordinates in a transported generating set. Hence for every such cycle \(\gamma_E\),
+\[
+             \int_{\gamma_E}\omega_E=O_\gamma(E^{-1}\log E).       \tag{18}
+\]
+The constant is allowed to depend on the continuation path. Analytic continuation itself is legitimate off the finite discriminant set: the branch points and the covering cycles can be locally transported in the smooth family, and integration of the regular differential gives the analytic period germ.
+
+\emph{Nonpolynomial action energies.}
+On a regular real level annulus let \(I(E)\) be its oriented action, with \(I'(E)\) its nonzero period in the fixed convention, and let \(E=e_c(I)\) be the inverse action energy. If \(e_c\) were a polynomial \(P\) of fixed degree \(d\ge1\) on an interval, its inverse germ \(I(E)\) would be an algebraic branch of \(P(I)=E\). The germ \(I'(E)\) agrees with the corresponding period up to the fixed nonzero convention multiplier. Continue them along the same path, avoiding also the finite critical images of \(P\), and then along the large positive ray. At large \(E\) every inverse root has \(|I(E)|\asymp E^{1/d}\), since the leading term of \(P\) dominates. Thus every inverse branch satisfies
+\[
+ |I'(E)|=|P'(I(E))|^{-1}\asymp E^{-(d-1)/d},
+\]
+contradicting (18), because \(E^{1/d}/\log E\to\infty\). Thus no action-energy branch is a finite polynomial on any regular interval. Each fixed derivative \(e_c^{(r)}\) is real analytic and nonidentically zero; it has only finitely many zeros on a compact subinterval extending inside its regular chart.
+
+\emph{Fixed-order lattice derivative estimate.}
+We recall the needed derivative test in a form that makes its uniformity explicit. Suppose \(f_n\) is \(C^r\) on consecutive intervals of length comparable to \(n\), \(r\ge2\) fixed, and
+\[
+  c\lambda_n\le |f_n^{(r)}|\le C\lambda_n,\qquad
+  \lambda_n\longrightarrow0,\qquad n^r\lambda_n\longrightarrow\infty .
+\]
+The derivative has constant sign on the interval. Then \(n^{-1}\sum_j e^{2\pi i f_n(j)}\to0\). For \(r=2\) this is the usual second-derivative estimate \(O(\sqrt{\lambda_n}+(n^2\lambda_n)^{-1/2})\). For \(r\ge3\) put
+\[
+ L_n=\max\{1,(n^{r-1}\lambda_n)^{-1}\},\qquad
+ U_n=\min\{n,\lambda_n^{-1}\}.
+\]
+The assumptions give \(U_n/L_n\to\infty\). Choose integer \(H_n\) with \(H_n/L_n\to\infty\), \(H_n/U_n\to0\), and integer \(h_n\) with \(h_n/L_n\to\infty\), \(h_n/H_n\to0\), for example successive geometric means. Averaging and Cauchy--Schwarz in the usual van der Corput differencing inequality bound the squared normalized sum by \(O(H_n^{-1}+H_n/n)\) plus a constant times \(H_n^{-1}\) times the sum of normalized absolute correlations at shifts \(1\le\ell\le H_n\). Shifts \(\ell<h_n\) cost \(o(1)\) by their number. The differenced phase \(f_n(x+\ell)-f_n(x)\) at the other shifts has \((r-1)\)-st derivative bounded above and below by positive multiples of \(\ell\lambda_n\), since it is the integral of the original constant-sign derivative. Its interval remains of length comparable to \(n\), and
+\[
+ \ell\lambda_n\le H_n\lambda_n\to0,\qquad
+ n^{r-1}\ell\lambda_n\ge n^{r-1}h_n\lambda_n\to\infty.
+\]
+The induction hypothesis bounds these correlations by \(o(n)\), uniformly: any failure of uniformity gives a sequence of shifts obeying exactly the induction hypotheses. This proves the derivative test. The same subsequence argument gives uniformity over any family with the two displayed scale limits uniform.
+
+\emph{Application to the exact generator spectrum.}
+Fix any \(A_*>0\) and an integer \(r>A_*+1\), \(r\ge2\). Use the actual regular action-lattice construction of TRACE-1439's normal form: after excluding fixed narrow bands about the finite critical energy values, take compact regular annuli; the construction supplies arbitrary-order approximate eigenmodes \(v_{c,j}\), with actions \(I_j=(j+\zeta_c)/N\) (a fixed optional source shift \(\zeta_c\)), energies
+\[
+ e_c(I_j;h)=e_c(I_j)+\sum_{\ell=1}^{J} h^\ell e_{c,\ell}(I_j),\qquad h=N^{-1},
+\]
+and arbitrary prescribed \(O(h^B)\) residual and pairwise Gram errors. The correction symbols have uniformly bounded fixed derivatives on the selected compact intervals. For each fixed precision \(\delta>0\), exclude also small neighborhoods of the finitely many remaining zeros of \(e_c^{(r)}\) on these compact intervals. Since the energy law is atomless, the retained annuli can cover area at least \(1-\delta\). Split their action intervals into finitely many components with \(|e_c^{(r)}|\) bounded below by a positive constant. The \(h\)-dependent correction terms converge in this fixed derivative norm, so for large \(N\) the same lower and upper bounds, with fixed adjusted constants, hold for \(\partial_I^r e_c(I;h)\). The normal form and mode count apply on these smaller compact annuli. Their \(Q_N\) modes number \(N\) times their total area up to \(O(1)\).
+
+Let \(V\) be the column matrix of these modes and \(D\) their diagonal approximate energies. The residual and Gram estimates give \(\|A_NV-VD\|=O(N^{1/2-B})\), \(\|V^*V-I\|=O(N^{1-B})\), using at most \(N\) columns. The polar isometry \(J_0=V(V^*V)^{-1/2}\) therefore satisfies \(\|A_NJ_0-J_0D\|=O(N^{-B'})\) at any prescribed order \(B'\), by choosing \(B\) large. The energies are uniformly bounded on the fixed compact intervals. At real \(t\), exact Duhamel gives
+\(\|e^{itA_N}J_0-J_0e^{itD}\|\le |t|O(N^{-B'})\).
+Thus the normalized trace of \(e^{itA_N}\) differs from the retained mode sum \(N^{-1}\sum_{c,j}e^{it e_c(I_j;h)}\) by at most \((N-Q_N)/N+|t|O(N^{-B'})\). This uses no assertion about matching exact individual simple eigenvalues. For \(t=kN\tau\), \(|k|\le N^{A_*}\), choose \(B'>A_*+2\) to make the Duhamel error uniformly \(o(1)\).
+
+The phase as a function of the lattice index \(j\) on each retained action interval is \(f(j)=kN\tau e_c((j+\zeta_c)/N;h)/(2\pi)\). Its \(r\)-th derivative has constant sign and magnitude comparable to \(\lambda=|k|N^{1-r}\), with fixed constants (the literal \(\tau>0\) is included). Uniformly for \(1\le|k|\le N^{A_*}\), \(\lambda\to0\) and \(N^r\lambda\to\infty\). The derivative test therefore gives \(o(N)\) uniformly for each of the finitely many contiguous retained lattice sums. The discarded trace fraction is at most \(\delta+o(1)\), uniformly in \(k\). Take \(N\to\infty\) first for this fixed precision and then \(\delta\to0\), proving (17). No rate on the kick Fourier coefficients themselves is claimed.
+
+\paragraph{Fine angular discrepancy of literal incoherent occupation phases.}
+In the exact static exterior unitary or its fixed-memory polar approximation of TRACE-1450--1452, let \(V\) be the exterior unitary, \(P=(|V_{pq}|^2)_{p,q}\), and \(K_k\) the diagonal phase multiplier with entries \(\exp(ikN\tau(a_i-a_j))\) at ordered-pair labels \(p=(i,j)\), \(i\ne j\). Write \(L=N(N-1)\) and \(e=L^{-1/2}\mathbf1\). By (17),
+\[
+ \sup_{1\le|k|\le N^{A_*}}
+ |\langle e,K_k e\rangle|
+ =\sup_{1\le|k|\le N^{A_*}}
+ \left|\frac{|\operatorname{Tr}K_N^k|^2-N}{N(N-1)}\right|\to0.
+\]
+The two-step contraction from TRACE-1452 uses only this mean being \(\le1/2\) and the uniform centered singular gap of \(P\). Its constant and large-\(N\) threshold are now uniform over the entire prescribed polynomial harmonic range. The same collective compactness proof applies uniformly to \(K_kP\), since left multiplication is unitary and does not change its singular values. Consequently the literal occupation harmonics \(\operatorname{Tr}(K_kP)^m\) tend uniformly to zero for \(m\ge a\log N\), any fixed \(a>0\), over that full harmonic range. On a fixed Heisenberg band they have the exponential bound of TRACE-1452 with a constant independent of \(k\). Marking a sufficiently small fixed positive fraction of original generator labels alters the constant-vector mean by at most four times that fraction; the marked contraction and entropy calculation of TRACE-1452 are therefore uniform as well. In particular the sum over all partial occupation histogram classes of absolute complex phase harmonic coefficients is \(O(e^{-\kappa N})\) for each \(1\le|k|\le N^{A_*}\) on the Heisenberg band.
+
+To express the corresponding angular discrepancy precisely, let \(\mu_c\) be the \emph{nonnegative} measure on the angle circle obtained by placing the squared absolute amplitudes of closed words with partial histogram \(c\) at their literal occupation angles. Normalize all these measures by the same total \(\operatorname{Tr}P^m=1+o(1)\). Put \(m_c=\mu_c(\mathbb S^1)\). We give a short elementary positive smoothing argument to avoid any issue of a discrepancy theorem for complex measures.
+
+Take the normalized Fej\'er kernel \(F_H(\theta)=H^{-1}|\sum_{j=0}^{H-1}e^{ij\theta}|^2\) of Haar mean one and Fourier support \(|k|<H\). With \(\delta=H^{-1/2}\), its mass outside circular distance \(\delta\) from zero is \(\varepsilon_H=O((H\delta)^{-1})=O(\delta)\), using \(F_H(\theta)\le C/(H\theta^2)\) for \(|\theta|\le\pi\), \(\theta\ne0\). For any arc \(I\) let \(I^+\) expand its endpoints by \(\delta\) (or take the full circle when necessary). Then \(F_H*1_{I^+}\ge 1-\varepsilon_H\) on \(I\), and its Haar integral differs from \(\mathrm{Haar}(I)\) by \(O(\delta)\). Positivity gives
+\[
+ \mu_c(I)\le (1-\varepsilon_H)^{-1}
+                \int(F_H*1_{I^+})\,d\mu_c .
+\]
+All nonzero Fourier coefficients of \(F_H*1_{I^+}\) have modulus at most one and vanish for \(|k|\ge H\). Hence the right side differs from \(m_c\mathrm{Haar}(I)\) from above by at most \(C\delta m_c+C\sum_{1\le k<H}|\widehat\mu_c(k)|\). Apply the same upper bound to the complementary arc to get the lower bound; endpoint conventions do not matter because the smoothing bound holds pointwise on the original arc. Summing the resulting classwise suprema, using the nonnegative masses \(\sum_c m_c=1\), yields
+\[
+ \sum_c\sup_{\text{arcs }I}
+  |\mu_c(I)-m_c\,\mathrm{Haar}(I)|
+ \le C H^{-1/2}+C\sum_{k=1}^{H-1}\sum_c|\widehat\mu_c(k)|.
+\]
+For the desired discrepancy exponent \(A_*>0\), choose \(H=\lfloor N^{2A_*+2}\rfloor\) and apply (17) and the uniform marked harmonic bound with the enlarged fixed exponent \(2A_*+2\). The last term is \(O(H e^{-\kappa N})\), giving \(O_{A_*}(N^{-A_*})\) for the displayed discrepancy. The constants are independent of the arc, histogram classes and clock in the fixed Heisenberg band. This is fine angular discrepancy of the actual \emph{positive squared-amplitude exterior word law}, even after retaining all partial-histogram classes in weighted total variation of their arc discrepancies. It proves no estimate for the coherent static trace, microscopic Floquet pair count, or the full unmarked canonical BGS statistic.
+
+\noindent\mbox{BGS-TRACE-1453}.
+\BgsSource{mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md}{Proof and scope}.
+
+
+\section{Uniform cyclic Gaussian amplitude and long-clock winding aliases}
+
+\paragraph{Cyclic Gaussian interpolation and uniform regular winding
+stationary phase.}
+\label{par:native-cyclic-gaussian-regular-winding}
+The exact winding phase of the native real interpolation
+(TRACE-938) admits an alternative amplitude extension with uniformly
+controlled relative derivatives. In the original zero-characteristic
+map at \(N=41^n\), \(\tau=10^{-80}\), use the exact W6 ground scalar
+(\(h=(2\pi N)^{-1}\)).
+On fixed regular winding charts we obtain an all-alias stationary-phase
+expansion to arbitrary prescribed polynomial accuracy at clocks
+\(aN\le m\le bN\), \(0<a<b<\infty\).
+The error summed over a fixed-density chart family is \(O_D(N^{-D})\)
+per displacement for each fixed \(D\), after choosing the expansion
+order sufficiently high. In particular polynomial-size lists of
+displacements can be treated together. The expansion concerns the
+ground channel of the actual map and specified smooth chart marks,
+not arbitrary hard masks or the sum over all exponentially many
+displacements.
+
+\paragraph{Analytic open-path variation in winding variables.}
+Put \(A=L^m-I\), \(X(n)=A^{-1}n\). As in TRACE-938, let
+\[
+ x_t(n)=L^tX(n)+\zeta_t(n),\qquad
+ \zeta_{t+1}-L\zeta_t=g_\tau(L^tX+\zeta_t),\quad \zeta_m=\zeta_0 .
+\]
+These are actual open physical paths with real winding \(n\), periodic
+on the physical torus precisely at integral windings. The cyclic
+linear inverse \(G_m\) is bounded uniformly in \(m\) in both the
+adapted supremum norm and the sum norm
+\(\|b\|_{\ell^1}=\sum_{t<m}|b_t|\).
+Indeed diagonalize \(L\) in its fixed stable and unstable basis and
+solve by the cyclic forward and backward geometric series; the sums
+of absolute convolution coefficients, including
+\((1-\lambda^{-m})^{-1}\), are uniformly bounded in both directions.
+For a winding change \(u\) the bare variation satisfies
+\[
+ \sum_{t<m}|L^tA^{-1}u|\le C|u|,\qquad
+ \sup_{t<m}|L^t A^{-1}u|\le C|u|,
+\]
+because its adapted factors are
+\(\lambda^{-t}/(\lambda^{-m}-1)\) and
+\(\lambda^t/(\lambda^m-1)\).
+These estimates also hold in the scaled seam variables of TRACE-938:
+the linear changes between them and the winding variables have
+uniformly bounded norms and inverses.
+
+The native periodic \(g_\tau\) is analytic on a fixed complex physical
+strip with derivative \(O(\tau)\) on a slightly smaller strip.
+Around every real winding \(n_0\), choose one common small complex
+polydisk in \(n-n_0\). Relative to the real solution at \(n_0\),
+the same cyclic contraction in the complex supremum ball gives the
+analytic solution by uniform iteration. The bare supremum bound and
+the contraction keep all complex physical displacements inside the
+smaller strip. Subtracting the two equations and using the cyclic sum
+norm now gives
+\[
+ \|\zeta(n)-\zeta(n_0)\|_{\ell^1}
+ \le C\tau\bigl(|n-n_0|+\|\zeta(n)-\zeta(n_0)\|_{\ell^1}\bigr).
+\]
+The last coefficient is absorbed at the literal pin. Thus on the
+common complex polydisk,
+\begin{equation}
+ \sum_{t<m}|x_t(n)-x_t(n_0)|\le C|n-n_0|.
+ \label{eq:native-winding-cyclic-l1-variation}
+\end{equation}
+The constants are independent of \(m,n_0\).
+Cauchy's estimates on smaller polydisks give corresponding sum-norm
+bounds for every fixed positive derivative order. Uniqueness and
+periodicity also give
+\(x_t(n+A a)=x_t(n)+L^t a\) for integral \(a\).
+
+\paragraph{An analytic extension of the exact sampled ground scalar.}
+Use the exact GC kernel \(K_h(x)=K_{\sqrt h}(x)\), with the
+notation of TRACE-625, (W3): it is trace-class holomorphic in a common
+fixed physical base strip with uniform bounds for small real \(h\),
+and its exact deck identity gives periodicity in \(x\).
+The Gaussian reference \(K_G\) is \(1\) on its unit ground vector
+\(e_0\), with norm \(\rho=3-2\sqrt2\) on its orthogonal complement.
+The real-base zero-parameter closeness to \(K_G\) in GC is
+less than \(10^{-60}\) in trace norm. Equation (W3) gives uniform
+closeness for small real \(h\). Shrink the fixed complex strip using
+its uniform Cauchy bound, and take \(h\) sufficiently small, so that
+\(\|K_h(x)-K_G\|_1<10^{-4}\) throughout that strip.
+Only real Planck parameters are used.
+
+Form the \emph{cyclic list} of \(m\) kernels
+\(K_t(n)=K_h(x_t(n))\), even when the open path at nonintegral \(n\)
+does not close physically. This is just a periodic list in the
+finite date index, not a claim that fractional deck shifts commute
+with the map. Its exact normalized right projective graph satisfies
+\[
+ v_t=e_0+b_t,\quad e_0^*b_t=0,\quad b_m=b_0,\qquad
+ b_{t+1}=
+ \frac{(I-P_0)K_t(e_0+b_t)}{e_0^*K_t(e_0+b_t)},\qquad
+ \gamma_t=e_0^*K_t(e_0+b_t),
+\]
+where \(P_0=e_0e_0^*\). The GC bounds (5.1)--(5.4) depend only
+on the kernel closeness, not on a physically periodic orbit:
+the cyclic supremum ball \(\|b_t\|\le2.5\cdot10^{-4}\) is invariant,
+the contraction is less than \(.172\), and
+\(|\gamma_t-1|<.0002\).
+Thus the fixed point is unique and is holomorphic in the small
+complex winding polydisk by uniform iteration.
+
+Define the nonzero cyclic multiplier
+\[
+ \Gamma(n)=\prod_{t<m}\gamma_t(n),\qquad
+ \log\Gamma(n)=\sum_{t<m}\log\gamma_t(n).
+\]
+Use the small logarithm branch separately on each factor; the
+possibly exponentially small product itself is not used to define
+a logarithm branch.
+By the same projective contraction and bounded kernel derivative
+of its fractional-linear map,
+\[
+ \|b_{t+1}(n)-b_{t+1}(n_0)\|
+ \le .172\|b_t(n)-b_t(n_0)\|
+       +C\|K_t(n)-K_t(n_0)\|.
+\]
+Sum cyclically and use the uniform holomorphic kernel derivative
+with \eqref{eq:native-winding-cyclic-l1-variation}.
+Both the graph-difference sum and kernel-difference sum are
+\(O(|n-n_0|)\). The denominators and scalar factors stay in their
+fixed disks about \(1\). Consequently
+\begin{equation}
+ |\log\Gamma(n)-\log\Gamma(n_0)|\le C|n-n_0|.
+ \label{eq:native-winding-cyclic-log-variation}
+\end{equation}
+This gives a dimension- and clock-uniform relative bound,
+even where the scalar itself is very small.
+Cauchy applied to \(\Gamma(n)/\Gamma(n_0)\) gives arbitrary fixed
+relative derivative bounds. Periodicity of the kernels and
+uniqueness show that \(\Gamma\) is \(A\mathbb Z^2\)-periodic.
+At integral \(n\) the actual global GC graph restricted to the
+physical periodic orbit solves precisely these cyclic equations.
+Hence its product of ground scalars equals \(\Gamma(n)\) exactly.
+
+Let \(v\in\operatorname{Fix}(L^m)\) have a representative in a fixed
+bounded torus fundamental set, and \(w=Av\in\mathbb Z^2\).
+Use the exact winding phase \(\mathcal D_w(n)\) of TRACE-938,
+but define the alternative amplitude
+\[
+        \widehat a_w(n)=\lambda^{-m}\Gamma(n+w)\overline{\Gamma(n)} .
+\]
+It extends holomorphically locally by replacing the conjugate
+with \(\overline{\Gamma(\bar n)}\). At integer windings it is
+exactly the actual W6 pair of ground amplitudes without their
+action phase: each orbit has the exact
+\(\lambda^{-m/2}\Gamma\) factor, and the common unit phase cancels.
+It is periodic on the winding lattice.
+By \eqref{eq:native-winding-cyclic-log-variation}, for every
+fixed real radius \(R_*\) and fixed derivative order \(\beta\),
+\begin{equation}
+ |\partial_n^\beta\widehat a_w(n)|
+ \le C_{R_*,\beta}|\widehat a_w(n_0)|,\qquad |n-n_0|\le R_*,
+ \label{eq:native-winding-relative-amplitude-derivatives}
+\end{equation}
+uniformly in \(m,N,v\). For a radius larger than the original
+small polydisk, concatenate a bounded number of short real
+segments before applying the uniform local Cauchy estimate.
+The old continuous open-path amplitude need not have these
+derivatives; the new cyclic extension agrees with it at integer
+windings, not throughout the continuum.
+
+The exact gradient relation of TRACE-938,
+\(\nabla_n\mathcal D_w=J(x(n+w)-x(n))\), implies that all positive
+derivative orders of the phase are uniformly bounded:
+the gradient uses the bounded representative \(v\) plus the
+bounded two correction fields, and its higher derivatives follow
+from \eqref{eq:native-winding-cyclic-l1-variation}.
+The absolute phase constant is immaterial.
+At the original integer roots, Cauchy--Schwarz and the exact
+positive inverse-stability root sum of W6 give
+\begin{equation}
+  \sum_{n\in\mathbb Z^2/A\mathbb Z^2}
+      |\widehat a_w(n)|\le\sum_n|\alpha(n)|^2
+              \le C\exp(Cm/N^2),
+ \label{eq:native-winding-relative-amplitude-sum}
+\end{equation}
+where \(\alpha(n)\) is the actual ground amplitude and the shift
+by \(w\) permutes the roots. In particular this bound is uniform
+on every fixed Heisenberg clock band.
+The use of the exact sampled modulus, rather than a bound
+of the form \((1+\epsilon)^m\) on all products, is essential.
+
+\paragraph{Uniform stationary expansion over all aliases of a regular chart.}
+Fix \(aN\le m\le bN\).
+At the chosen local chart centers assume that the smallest
+singular value of the real Hessian of \(\mathcal D_w\) is at least
+a fixed \(c_*>0\). It may depend on literal \(\tau\), but not on
+\(m,N,v\).
+The uniform higher derivative bounds allow fixed convex chart
+radii, with nested support and outer margins, so that the Hessian
+on each outer chart differs from its central value by at most
+\(c_*/4\). Its gradient is uniformly bi-Lipschitz there:
+subtract the central linear map and bound the integral of the
+remaining derivative along segments. Take chart radii less than
+\(1/8\) in ordinary winding coordinates, so that they lift
+injectively to the winding torus since \(A\mathbb Z^2\) is an
+integral sublattice.
+For the actual regular scaled squares of TRACE-938, Section 3,
+the claimed lower bound (a fixed multiple of \(\tau\)) follows
+from its certified diagonal gradient comparison and the uniformly
+bounded seam coordinate change.
+No global Hessian lower bound is asserted.
+
+Take a family of these charts with smooth cutoffs \(\chi_\nu\)
+compactly supported in their inner patches and uniformly bounded
+in every fixed derivative order. Require a fixed density of chart
+centers: a uniformly bounded number of centers is assigned to
+any nearest integer root \(n_\nu\), modulo the winding lattice.
+For example one can use a fixed small mesh, compatible with the
+integral winding sublattice, retaining appropriate regular
+centers. The fixed margins and this density are chosen before
+the limit. By \eqref{eq:native-winding-relative-amplitude-derivatives},
+all fixed seminorms of the amplitude on the chart are bounded
+by constants times \(|\widehat a_w(n_\nu)|\).
+
+On a lifted chart, ordinary Poisson summation gives
+\[
+ \sum_{n\in\mathbb Z^2}\chi_\nu(n)\widehat a_w(n)
+            e^{2\pi iN\mathcal D_w(n)}
+           =\sum_{k\in\mathbb Z^2} I_{\nu,k},
+ \qquad
+ I_{\nu,k}=\int_{\mathbb R^2}\chi_\nu(n)\widehat a_w(n)
+       e^{2\pi iN(\mathcal D_w(n)-(k/N)\cdot n)}\,dn .
+\]
+Periodizing the chart cutoff on the winding torus gives the
+same equality there. Its support is compact and smooth, so
+the Fourier sum is absolutely convergent for every finite \(m,N\);
+no absolute Poisson summability of the old rough extension is
+assumed. The aliases \(k/N\) and the integration density are the
+exact ones in ordinary winding coordinates.
+
+Set \(q=k/N\). The image under the gradient of the inner
+support has a fixed neighborhood inside the gradient image
+of the outer chart, by the uniform bi-Lipschitz bounds and
+margins. For \(q\) in that neighborhood let \(n_q\) be the
+unique stationary point, and put
+\(H_q=D^2\mathcal D_w(n_q)\).
+If it is outside the cutoff support then the stationary
+coefficients are zero. Uniform two-dimensional stationary phase
+on this fixed compact parameter range gives, for every fixed
+positive integer \(J_0\),
+\begin{equation}
+ I_{\nu,k}
+ =\frac{e^{2\pi iN(\mathcal D_w(n_q)-q\cdot n_q)
+                       +i\pi\,\operatorname{sgn}H_q/4}}{N}
+           \sum_{j=0}^{J_0-1}N^{-j}L_{\nu,j}(n_q)
+ +O_{J_0}(N^{-J_0-1}|\widehat a_w(n_\nu)|),
+ \label{eq:native-winding-uniform-alias-expansion}
+\end{equation}
+where
+\[
+      L_{\nu,0}=
+      \frac{\chi_\nu(n_q)\widehat a_w(n_q)}
+                       {\sqrt{|\det H_q|}} .
+\]
+The higher terms are the ordinary stationary-phase differential
+coefficients with this \(2\pi\) convention.
+They are bounded by \(C_j|\widehat a_w(n_\nu)|\)
+by the fixed derivative and Hessian inverse bounds.
+The uniform stationary-phase remainder uses those same fixed
+seminorms and the outer margin, including when the critical point
+leaves the smooth support. In the remaining bounded \(q\) range
+the phase derivative on the support is uniformly separated from
+zero, so integration by parts to arbitrary fixed order gives
+the corresponding estimate with zero stationary coefficients.
+For \(q\) outside a sufficiently large fixed ball it gives
+\[
+ |I_{\nu,k}|\le C_K|\widehat a_w(n_\nu)|N^{-K}
+                          (1+|k|/N)^{-K},
+\]
+since the phase derivative is comparable to \(1+|q|\), while
+its higher derivatives are uniformly bounded.
+These are all fixed-dimensional oscillatory estimates with
+constants independent of the long clock, chart and aliases.
+
+There are \(O(N^2)\) bounded aliases and, for \(K>2\),
+\(\sum_{k\in\mathbb Z^2}(1+|k|/N)^{-K}=O(N^2)\).
+Summing \eqref{eq:native-winding-uniform-alias-expansion}
+and the nonstationary estimates over \emph{all} aliases
+has error at most
+\[
+ C_{J_0}N^{1-J_0}|\widehat a_w(n_\nu)|
+             +C_K N^{2-K}|\widehat a_w(n_\nu)|.
+\]
+Choose \(J_0,K\) arbitrarily large but fixed.
+The sum over the whole stipulated chart family then has error
+\(O_D(N^{-D})\) for every fixed \(D\) by its bounded nearest-root
+density and \eqref{eq:native-winding-relative-amplitude-sum}.
+This is uniform for one displacement and all clocks of the
+fixed Heisenberg band, and for a polynomial-size family of
+displacements by increasing the order for its fixed polynomial
+exponent. It does not control the exponentially large family
+of all displacement labels.
+
+\paragraph{Exact dual echo weight and a local signed alias check.}
+At \(q=k/N\), the stationary point is precisely the physical
+chord echo at shift \(-Jk/N\) in TRACE-938.
+Its action identity modulo \(1/N\) and Hessian identity are
+unchanged by the amplitude extension.
+Writing \(G=\widetilde F^m\),
+\(M_x=(DG(x)-I)^{-1}\), \(M_y=(DG(y)-I)^{-1}\) with
+\(x=x(n_q)\), \(y=x(n_q+w)\), the leading weight is
+\[
+ L_{\nu,0}=
+ \frac{\chi_\nu(n_q)\widehat a_w(n_q)}
+                   {\sqrt{|\det M_x\det M_y|}}\,
+          \frac1{\sqrt{|\det(DG(x)-DG(y))|}} .
+\]
+This is the exact echo geometric half-density multiplied by the
+specified cyclic Gaussian scalar, not the rough open-path scalar
+away from integral windings.
+The multiplier \(|\widehat a_w|/\sqrt{|\det M_x\det M_y|}\)
+is bounded above and below on fixed-radius charts in the stated
+clock band. To verify this, the determinant of the cyclic
+linearized operator \(v_t\mapsto v_{t+1}-DF(x_t)v_t\)
+equals \(\det(I-DG(x))\) up to a fixed sign, by elementary
+block elimination. Its inverse is uniformly bounded in
+the supremum norm by the same cyclic Green Neumann series.
+Differentiating its log modulus along a real winding segment
+uses the trace of this inverse times the block-diagonal
+derivative of \(DF(x_t)\). The diagonal blocks of the inverse
+are uniformly bounded and the derivative sum is bounded by
+\(C\sum_t|\partial x_t|\le C\) from
+\eqref{eq:native-winding-cyclic-l1-variation}.
+Thus \(|\det M_x|\) stays within a fixed multiplicative factor
+of that at its nearest integer root; likewise for \(y\).
+At integer windings the W6 ground modulus relation gives
+\[
+ \frac{|\alpha|}{\sqrt{|\det M_x|}}
+       =(1-\Lambda^{-1})\exp(O(m/N^2)),
+\]
+with \(\Lambda\ge5^m\) the actual periodic multiplier.
+Together with \eqref{eq:native-winding-relative-amplitude-derivatives}
+this yields the scalar modulus bounds.
+
+Finally each small lifted chart contains at most one integer
+winding, so its exact marked Poisson sum is either zero or one
+sampled term of modulus \(O(|\widehat a_w(n_\nu)|)\).
+With \(J_0=1\) the all-alias remainder is
+\(O(|\widehat a_w(n_\nu)|)\). Hence the signed sum of the
+leading dual stationary terms alone is bounded by
+\[
+ \left|\frac1N\sum_k
+ e^{2\pi iN(\mathcal D_w(n_{k/N})-(k/N)\cdot n_{k/N})
+                       +i\pi\,\operatorname{sgn}H_{k/N}/4}
+                    L_{\nu,0}(n_{k/N})\right|
+                   \le C|\widehat a_w(n_\nu)| ,
+\]
+summing only the aliases with a stationary point on the
+extended chart (zero coefficient outside support).
+Its crude absolute bound is \(CN|\widehat a_w(n_\nu)|\),
+so this recovers one full power of \(N\) relative to that
+bound without presuming the absolute alias mass attains it.
+With \(J_0=2\), the leading and first correction terms
+reconstruct the one sampled term or zero with
+\(O(N^{-1}|\widehat a_w(n_\nu)|)\) error.
+In a fixed-density chart family the leading alias subtotal
+per displacement is therefore \(O(1)\) instead of its
+\(O(N)\) crude absolute bound. This local cancellation is
+a check of the discrete-to-continuous reciprocity, not an
+improvement claim for the already bounded complete
+per-displacement subtotal.
+
+The new conclusion is the relative analytic ground amplitude
+and the uniform high-order dual representation at the actual
+long clocks on regular chart marks. It gives no control of
+caustic regions, arbitrary hard masks, or coherent addition
+of the stationary phases across distinct integer roots and
+exponentially many displacement labels. The full unmarked
+canonical statistic remains unevaluated.
+
+\noindent\mbox{BGS-TRACE-1454}.
+\BgsSource{mathematics/fixed-map/native_cyclic_ground_uniform_winding_stationary_alias_expansion.md}{Proof and scope}.

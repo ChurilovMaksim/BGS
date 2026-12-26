@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1787 maintained proof notes; 10 topic views; 1516 core claim IDs.**
+**1789 maintained proof notes; 10 topic views; 1518 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1424 |
+| proved | 1426 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1585 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1587 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -408,6 +408,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exponentially-in-\(p/\log N\) small actual cross-tower matched prefix covariance](../mathematics/fixed-map/native_cross_tower_matched_prefix_macroscopic_decorrelation.md) | `BGS-TRACE-1230` (proved) |
 | [Signed cross-tower mixed primitive amplitude and covariance](../mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md) | `BGS-TRACE-1229` (proved) |
 | [Planck phase stability, microscopic crowding, and spectral perturbation obstructions](../mathematics/fixed-map/native_crowding_weighted_planck_canonical_stability_and_smooth_angle_transport.md) | `BGS-TRACE-1419` (proved) |
+| [Uniform cyclic ground amplitude regularity and long-clock stationary alias expansion](../mathematics/fixed-map/native_cyclic_ground_uniform_winding_stationary_alias_expansion.md) | `BGS-TRACE-1454` (proved) |
 | [Exact dense free consecutive native kicks and order-sensitive spectral statistics](../mathematics/fixed-map/native_dense_free_consecutive_kicks_order_sensitivity.md) | `BGS-TRACE-1162` (proved) |
 | [Dense actual near-zero charge clusters and a microscopic pair-measure dichotomy](../mathematics/fixed-map/native_dense_near_zero_charge_cluster_transversal_and_marginal_obstruction.md) | `BGS-TRACE-1299` (proved) |
 | [Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor](../mathematics/fixed-map/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit.md) | `BGS-TRACE-1373` (proved) |
@@ -599,6 +600,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The nonalternating pure inverse pair at exact depth nine](../mathematics/fixed-map/native_n34_sixth_parallel_pure7_depth9_nonalternating.md) | Consult proof and full ledger |
 | [Near-balanced local Weyl covariance and a polynomial tight holonomy frame](../mathematics/fixed-map/native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md) | `BGS-TRACE-1255` (proved) |
 | [Actual near-critical unstable tilt: signed trace bound and the remaining unitary threshold](../mathematics/fixed-map/native_nearcritical_unstable_tilt_signed_trace.md) | `BGS-TRACE-1135` (proved) |
+| [Native nonpolynomial action branches and uniform polynomial kick-phase harmonics](../mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md) | `BGS-TRACE-1453` (proved) |
 | [Positive trapped-measure free quantum gates and a collective constant-loss logarithmic block](../mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) | `BGS-TRACE-1270` (proved) |
 | [Normalized signed multiset moments and power spreading from translated total bands](../mathematics/fixed-map/native_normalized_multiset_translated_total_band_power_spreading.md) | `BGS-TRACE-1291` (proved) |
 | [An actual distinct-primitive insertion sector with order-one unsigned mass and vanishing signed band](../mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | `BGS-TRACE-1137` (proved) |
