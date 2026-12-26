@@ -1,0 +1,7 @@
+# Finite phase discrepancy: primary source and scope
+
+P. Erdős and P. Turán, *On a problem in the theory of uniform distribution. I*, Proc. Koninklijke Nederlandse Akademie van Wetenschappen 51 (1948), 1146–1154, parallel Indagationes Mathematicae 10, 370–378. [Primary author PDF](https://users.renyi.hu/~p_erdos/1948-02.pdf), Theorem III, printed pp. 1150/374, equations (4.1)–(4.2). Bibliographic record Zbl 031.25402. The theorem statement and normalization were checked visually on 26 December 2026; no PDF byte digest is asserted.
+
+The finite interval-discrepancy bound of Theorem III for a list of real phases is C/(H+1)+C sum_{k=1}^H |mu_hat(k)|/k after probability normalization. For the finite conditional positive periodic-root measure, approximate its atom probabilities by rational numbers, replicate atoms, apply the equal-weight theorem, and pass to the limit at fixed finite support and H; this also applies to the interval endpoint convention. The actual charged Fourier estimates give the additive discrepancy bounds in the stated corrected and principal charge corridors. No relative asymptotic for every microscopic arc or fixed-map eigenvalue pair law follows from this imported theorem.
+
+Independent review checked positive weighted replication and the absolute nature of the discrepancy. No microscopic relative density inference or BGS universality follows from the imported theorem.

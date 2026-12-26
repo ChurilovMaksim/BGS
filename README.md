@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1546 registered claims; latest TRACE: BGS-TRACE-1482.**
-Proved at stated scope: 1454; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1549 registered claims; latest TRACE: BGS-TRACE-1485.**
+Proved at stated scope: 1457; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1485](mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md) | Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths | proved |
+| [BGS-TRACE-1484](mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md) | Local seam factorization and cancellation of growing unbalanced partner families | proved |
+| [BGS-TRACE-1483](mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md) | Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows | proved |
 | [BGS-TRACE-1482](mathematics/fixed-map/native_global_primitive_selftrack_coverage_obstruction.md) | Global unsigned coverage obstruction for macroscopic repeated-source primitive libraries | proved |
 | [BGS-TRACE-1481](mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md) | Smooth coboundary normal forms and enlarged physical spectral matching corridors | proved |
 | [BGS-TRACE-1480](mathematics/fixed-map/native_collective_marked_word_dephasing_local_edit_obstruction.md) | Collective actual marked-word dephasing and local-edit obstruction | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1472](mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md) | Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification | proved |
 | [BGS-TRACE-1471](mathematics/fixed-map/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence.md) | An open nonlinear Hamiltonian class with uniform adaptive affine mixing and signed inverse-logarithmic recurrence | proved |
 | [BGS-TRACE-1470](mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md) | Flattened anisotropic vector memory recurrence at inverse-log density for fixed even trace moments | proved |
-| [BGS-TRACE-1469](mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md) | Flattened anisotropic memory transfer and inverse-logarithmic signed recurrence at all fixed positive lags | proved |
-| [BGS-TRACE-1468](mathematics/fixed-map/native_flattened_escape_weight_all_innovation_loglog_density.md) | Flattened anisotropic escape weights and inverse-logarithmic signed recurrence for all one-step innovation colors | proved |
-| [BGS-TRACE-1467](mathematics/fixed-map/native_adaptive_threshold_quantitative_affine_and_innovation.md) | Adaptive high-chord quantitative affine mixing and signed fixed-lag moving-bin deletion | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

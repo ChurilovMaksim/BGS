@@ -535,3 +535,7 @@ import Bgs.NativeMarkedWordGramGuard
 import Bgs.NativeNormalFormFiniteKernels
 import Bgs.NativeMatchedLoopFactorization
 import Bgs.NativeCatLatticeIndependence
+
+import Bgs.BalancedSeamTelescope
+import Bgs.NativePeriodicConvolutionL1
+import Bgs.NativeConditionalProductSums
