@@ -38658,6 +38658,54 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1458",
+      "title": "Joint microscopic phase-stripe uncertainty for the literal static and adjoint dynamics",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_joint_kick_bare_phase_stripe_uncertainty.md",
+      "dependencies": [
+        "BGS-TRACE-1157",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1448",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1456",
+        "BGS-TRACE-1457"
+      ],
+      "dependency_scope": "Independent analytic audit PASS: fixed bare power reciprocal WKB, actual joint energy homology and regular deletion, exact 41-adic bare cycle periods and multiplicity-square tail, fixed-H mean ergodic HS, exact adjoint Fourier identity, Fejer low/high split, static rank and lift residual. The direct actual adjoint corollary follows by the exact product Q=AdK Q_b and two spectral-projection residual estimates.",
+      "evidence": [
+        "evidence/research/native_joint_kick_bare_phase_stripe_uncertainty/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "At any fixed 0<beta<1/2, the joint kick-adjoint stripe of chord radius O(N^-beta) and an arbitrary bare-adjoint microscopic stripe of radius O(1/N) have ordinary projection overlap o(N). The static bare lift transfers the same bound to the stationary microscopic exterior scattering stripe; matched actual S0 micro subspaces and arbitrary matched actual Q phase stripes have dimension o(N). This excludes simultaneous phase localization, not arbitrary microscopic clusters or the complete canonical statistic.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1459",
+      "title": "Polynomial-date arithmetic energy mixing and relative kick-bare phase uncertainty",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_polynomial_date_arithmetic_energy_mixing.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-1457"
+      ],
+      "dependency_scope": "Independent hostile analytic audit PASS: exact native 41-adic covariance and period lifting, Pell form no-wrap and quadratic UFD divisor/unit bound, contraction telescoping positive energy polynomials and degree-18 sublevel, exact polynomial independence, short-date sparse derivative bounds, dyadic harmonic sum, positive Fejer relative estimates and conditional rank. The arithmetic periods are rederived explicitly.",
+      "evidence": [
+        "evidence/research/native_polynomial_date_arithmetic_energy_mixing/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "Exact low-degree joint energy factorization holds on density-one polynomial bare dates. Uniform commutant mixed traces obey O(N^-1/360) outside O(N^1/2) dates up to N^(2/3); weighted mixed harmonics and quantitative kick phase bounds yield relative joint K/M phase independence for logarithmic arc sizes with exponent below 1/540. Near-Floquet subspaces simultaneously concentrated in a kick phase stripe of width w have dimension O(N w^2). No claim about growing powers (KM)^ell, unconditional near-Floquet count, or canonical V_N.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

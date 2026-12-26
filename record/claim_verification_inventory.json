@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a24302ee01a440a6e2f8aa069f66d6024f1532e1",
+  "source_blob_sha": "82e18b8cd58ba70f0408c3ad6d2ccbea502fda8c",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48252,6 +48252,62 @@
         "exact_identity",
         "independent_review",
         "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1458",
+      "title": "Joint microscopic phase-stripe uncertainty for the literal static and adjoint dynamics",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At any fixed 0<beta<1/2, the joint kick-adjoint stripe of chord radius O(N^-beta) and an arbitrary bare-adjoint microscopic stripe of radius O(1/N) have ordinary projection overlap o(N). The static bare lift transfers the same bound to the stationary microscopic exterior scattering stripe; matched actual S0 micro subspaces and arbitrary matched actual Q phase stripes have dimension o(N). This excludes simultaneous phase localization, not arbitrary microscopic clusters or the complete canonical statistic.",
+      "evidence": [
+        "evidence/research/native_joint_kick_bare_phase_stripe_uncertainty/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1459",
+      "title": "Polynomial-date arithmetic energy mixing and relative kick-bare phase uncertainty",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact low-degree joint energy factorization holds on density-one polynomial bare dates. Uniform commutant mixed traces obey O(N^-1/360) outside O(N^1/2) dates up to N^(2/3); weighted mixed harmonics and quantitative kick phase bounds yield relative joint K/M phase independence for logarithmic arc sizes with exponent below 1/540. Near-Floquet subspaces simultaneously concentrated in a kick phase stripe of width w have dimension O(N w^2). No claim about growing powers (KM)^ell, unconditional near-Floquet count, or canonical V_N.",
+      "evidence": [
+        "evidence/research/native_polynomial_date_arithmetic_energy_mixing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
