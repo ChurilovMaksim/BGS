@@ -764,3 +764,8 @@ remain outside these formal proofs.
 ### Circular Green phase finite algebra (TRACE-1591–1597)
 
 [CircularGreenPhaseFinite.lean](Bgs/CircularGreenPhaseFinite.lean) certifies finite scalar Green-phase mass, variance, and correction algebra only. Analytic-disc approximation, deterministic process extraction and all limit theorems are not fully formalized.
+
+
+### Native Green observability finite algebra and complete Hankel positivity (TRACE-1598–1613)
+
+[GreenHankelCertificate.lean](Bgs/GreenHankelCertificate.lean) formalizes all-degree Hankel positivity for positive defect measures with existing moments plus exact rational witnesses. [NativeGreenSurvivalFinite.lean](Bgs/NativeGreenSurvivalFinite.lean) proves finite Green-cat inverse, norm-loss, and tooth-gap scalar identities. Analytic observability, physical limit estimates, and Hankel completeness are separate.

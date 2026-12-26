@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1639 registered claims; latest TRACE: BGS-TRACE-1597.**
-Proved at stated scope: 1558; verification pending: 14; conditional: 24; open: 42; refuted: 1.
+**1655 registered claims; latest TRACE: BGS-TRACE-1613.**
+Proved at stated scope: 1574; verification pending: 14; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-1597](mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md) | Log-convolution phase criterion, sharp log-density stability and fixed-window TV | proved |
-| [BGS-TRACE-1596](mathematics/fixed-map/circular_beta2_critical_orlicz_selection.md) | Critical logarithmic Orlicz and weak tail selection of unit Sine law | proved |
-| [BGS-TRACE-1595](mathematics/fixed-map/circular_beta2_one_void_neighbor_harnack_selection.md) | Single void, neighbor-gap and positive Harnack defect selection | proved |
-| [BGS-TRACE-1594](mathematics/fixed-map/nonnative_universal_green_phase_exact_native_prefix.md) | Universal nonnative exact native trace-prefix matching for every Green phase | proved |
-| [BGS-TRACE-1593](mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md) | Complete Green characterization and realization of abstract circular Gibbs weak phases | proved |
-| [BGS-TRACE-1592](mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md) | Independent-cell reflectionless arc counterfamily for the circular residual | proved |
-| [BGS-TRACE-1591](mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md) | Nonnative circular Gibbs sharpness under full native scalar prefix and subquadratic moments | proved |
-| [BGS-TRACE-1590](mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md) | Actual integrated full dense deletion free energy and quartic confinement | proved |
-| [BGS-TRACE-1589](mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md) | Native W6 unmarked hard-box compensation and endpoint collapse | proved |
-| [BGS-TRACE-1588](mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md) | Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification | proved |
-| [BGS-TRACE-1587](mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md) | Growing reference local total variation, quantization barrier and sparse-refresh derivative | proved |
-| [BGS-TRACE-1586](mathematics/fixed-map/native_growing_exterior_sine_resampling.md) | Uniform native growing exterior Gibbs resampling Sine bulk and separated windows | proved |
-| [BGS-TRACE-1585](mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md) | Green-potential domination of the circular Gibbs density mixture | proved |
-| [BGS-TRACE-1584](mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md) | Circular beta-two residual implies a density mixture and vacuum/Jensen selection | proved |
-| [BGS-TRACE-1583](mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | Native exactly balanced adaptive hard area-period masks | proved |
-| [BGS-TRACE-1582](mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md) | Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors | proved |
+| [BGS-TRACE-1613](mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md) | Uniform true Heisenberg conditional energy at every individual native deck | proved |
+| [BGS-TRACE-1612](mathematics/fixed-map/native_dark_cluster_escape_short_palm_selection.md) | Positive physical dark-cluster monitored escape and short-Palm selection | proved |
+| [BGS-TRACE-1611](mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md) | Sharp finite native neutral one-step deficit and primary-axis observations | proved |
+| [BGS-TRACE-1610](mathematics/fixed-map/native_magnetic_scalar_strict_mesoscopic_decay.md) | Strict literal scalar magnetic decay and uniform compact mesoscopic escape | proved |
+| [BGS-TRACE-1609](mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md) | Actual coherent magnetic deck factor and finite resonant floor | proved |
+| [BGS-TRACE-1608](mathematics/fixed-map/native_actual_double_ehrenfest_high_singular_rank.md) | Actual near-double-Ehrenfest stretched-exponential high singular rank | proved |
+| [BGS-TRACE-1607](mathematics/fixed-map/native_actual_one_step_lossless_high_multiplicity.md) | Actual exact one-step lossless high multiplicity for broad apertures | proved |
+| [BGS-TRACE-1606](mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md) | Actual logarithmic-clock exclusion of every exact lossless high survivor | proved |
+| [BGS-TRACE-1605](mathematics/fixed-map/native_all_degree_logarithmic_digit_lie_frame.md) | Optimal-cardinality logarithmic digit Lie frame and simultaneous all-degree gap | proved |
+| [BGS-TRACE-1604](mathematics/fixed-map/native_polylog_short_clock_lie_frame.md) | Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity | proved |
+| [BGS-TRACE-1603](mathematics/fixed-map/native_hard_green_word_singular_sandwich.md) | Native hard-Green all-singular-value sandwich for true future words | proved |
+| [BGS-TRACE-1602](mathematics/fixed-map/native_weak_bond_void_resampling_stability.md) | Physical growing weak-bond surgery for circular Gibbs and void stability | proved |
+| [BGS-TRACE-1601](mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md) | Native rank-one phase delay and true time-Krylov vacuum noncollapse | proved |
+| [BGS-TRACE-1600](mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md) | Literal N=41^33 Cartan transport and upper Palm tails | proved |
+| [BGS-TRACE-1599](mathematics/fixed-map/native_flat_clark_first_return_survival.md) | Native flat Clark first-return density equivalence and physical-coordinate monitor transfer | proved |
+| [BGS-TRACE-1598](mathematics/fixed-map/circular_beta2_green_phase_hankel_hierarchy.md) | Complete rational Hankel hierarchy for abstract Green phase admissibility | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
