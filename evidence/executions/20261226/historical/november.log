@@ -1,0 +1,366 @@
+SHA-256: 147 files verified.
+
+[1/35] alignment/check.py --verify
+{
+  "exact_folded_polynomials": [
+    {
+      "m": 4,
+      "r": 2,
+      "alphabet": 3,
+      "comparisons": 2,
+      "regular_slices": 2,
+      "missing_rows": 0,
+      "exact_coefficient_slots": 67
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "alphabet": 3,
+      "comparisons": 2,
+      "regular_slices": 2,
+      "missing_rows": 0,
+      "exact_coefficient_slots": 67
+    },
+    {
+      "m": 6,
+      "r": 2,
+      "alphabet": 2,
+      "comparisons": 4,
+      "regular_slices": 1,
+      "missing_rows": 2,
+      "exact_coefficient_slots": 138
+    },
+    {
+      "m": 8,
+      "r": 2,
+      "alphabet": 2,
+      "comparisons": 4,
+      "regular_slices": 2,
+      "missing_rows": 0,
+      "exact_coefficient_slots": 538
+    },
+    {
+      "m": 5,
+      "r": 1,
+      "alphabet": 3,
+      "comparisons": 2,
+      "regular_slices": 2,
+      "missing_rows": 1,
+      "exact_coefficient_slots": 109
+    },
+    {
+      "m": 6,
+      "r": 1,
+      "alphabet": 2,
+      "comparisons": 2,
+      "regular_slices": 2,
+      "missing_rows": 2,
+      "exact_coefficient_slots": 49
+    },
+    {
+      "m": 6,
+      "r": 1,
+      "alphabet": 2,
+      "comparisons": 2,
+      "regular_slices": 3,
+      "missing_rows": 0,
+      "exact_coefficient_slots": 59
+    }
+  ],
+  "layout_cases": 1010,
+  "mobius_cases": 48,
+  "cycle_rank_cases": 26450,
+  "triple_operator": [
+    {
+      "N": 3,
+      "largest_compression": 0.5773502691896262
+    },
+    {
+      "N": 5,
+      "largest_compression": 0.4472135954999581
+    }
+  ],
+  "two_scheme_boundary": {
+    "N": 3,
+    "m": 4,
+    "real_part": 0.888888888888887,
+    "imaginary_part": 0.0
+  }
+}
+
+[2/35] histories/check.py --verify
+{
+  "certified_upper_bound_for_symbol_l1": "575513/500000",
+  "word_enumeration": {
+    "folded_words": 6561,
+    "folded_identities": 81,
+    "disjoint_identities": 1
+  },
+  "finite_actual_formula_examples": [
+    {
+      "N": 9,
+      "L": 3,
+      "q": 3,
+      "finite_test_strength": 0.008,
+      "max_probability_identity_error": 1.3271600820646732e-12,
+      "max_observed_trace_variance": 47.22807260715239
+    },
+    {
+      "N": 45,
+      "L": 3,
+      "q": 2,
+      "finite_test_strength": 0.008,
+      "max_probability_identity_error": 2.8026042507826827e-12,
+      "max_observed_trace_variance": 0.6126432556739061
+    },
+    {
+      "N": 49,
+      "L": 7,
+      "q": 2,
+      "finite_test_strength": 0.008,
+      "max_probability_identity_error": 5.025085745234594e-12,
+      "max_observed_trace_variance": 45.76820248405281
+    }
+  ],
+  "cyclic_tensor_model": {
+    "N": 6561,
+    "cycle": 4,
+    "sample_exact_traces": [
+      9,
+      81,
+      9,
+      6561,
+      9,
+      81,
+      9,
+      6561
+    ],
+    "exact_scalar_returns_in_Heisenberg_window": 1640
+  },
+  "phased_tensor_model": {
+    "N": 729,
+    "factor_cycle_count": {
+      "1": 9,
+      "3": 240
+    },
+    "clock_points": 81,
+    "multiplicity": 9
+  }
+}
+
+[3/35] torsion_transport/check.py --verify
+{
+  "relative_gain": "303/1600000",
+  "nonzero_fourier_modes": 32,
+  "examples": [
+    {
+      "N": 9,
+      "L": 3,
+      "rank": 1,
+      "exact_zero_edges": 1,
+      "largest_return_probability_at_tau_0_008": 0.9980820037673027,
+      "smallest_return_probability_at_tau_0_008": 0.997661995184453
+    },
+    {
+      "N": 45,
+      "L": 3,
+      "rank": 5,
+      "exact_zero_edges": 1,
+      "largest_return_probability_at_tau_0_008": 0.9533727328408229,
+      "smallest_return_probability_at_tau_0_008": 0.9444761598876156
+    },
+    {
+      "N": 49,
+      "L": 7,
+      "rank": 1,
+      "exact_zero_edges": 7,
+      "largest_return_probability_at_tau_0_008": 0.9999584244844044,
+      "smallest_return_probability_at_tau_0_008": 0.9971909828261337
+    },
+    {
+      "N": 147,
+      "L": 7,
+      "rank": 3,
+      "exact_zero_edges": 7,
+      "largest_return_probability_at_tau_0_008": 0.9894403673825631,
+      "smallest_return_probability_at_tau_0_008": 0.9894047941461132
+    },
+    {
+      "N": 343,
+      "L": 7,
+      "rank": 7,
+      "exact_zero_edges": 7,
+      "largest_return_probability_at_tau_0_008": 0.9443203338813555,
+      "smallest_return_probability_at_tau_0_008": 0.9443203301953602
+    }
+  ]
+}
+
+[4/35] relation_rank/check.py --verify
+Stationary phase table, elimination order and six-lift projections verified.
+
+[5/35] relation_rank/check_rank.py
+k=4: direct rank 180 over F_101.
+k=5: direct rank 1260 over F_101.
+k=6: direct rank 8820 over F_101.
+
+[6/35] resolution_precision/check.py --verify
+Exact BGS weight bounds, grid spectra and short-trace budgets verified.
+
+[7/35] resolution_precision/check_matrix.py
+N=97: 15 fractional coordinates, squared trace error 9.2421.
+Determinant, common eigenbasis, revival and position-chain bound verified.
+
+[8/35] effective_gaps/check_intervals.py --verify
+Original N=49 doublet gap intervals verified.
+
+[9/35] effective_gaps/check_matrix.py
+All six dense-matrix coefficients lie inside the exact intervals, margin 4.34e-10.
+
+[10/35] exact_splitting/check.py --verify
+Stationary witness counts modulo 49: [7, 0, 7, 7, 0, 0]
+k=2: checked every primitive doublet by first or second order.
+k=3: checked every primitive doublet by first or second order.
+Exact characteristic-two certificates verified.
+
+[11/35] exact_splitting/check_matrix.py
+N=49: finite-field square agrees with explicit two-step position sums.
+N=49: exact propagator checked against the quadratic Schur matrix on 2 doublets.
+N=343: exact propagator checked against the quadratic Schur matrix on 4 doublets.
+
+[12/35] critical_oscillation/check.py --verify
+Adjacent-node supports, phase identities, exact orbit weights, and oscillation constant verified.
+
+[13/35] critical_oscillation/check_matrix.py
+N=343: largest cross-entry error 1.38e-15.
+N=2401: largest cross-entry error 1.56e-15, diagonal-entry error 2.72e-15.
+N=343: eight full-layer transfer weights agree with dilation traces.
+
+[14/35] critical_block/check.py --verify
+Exact distinct branch points, common phases, and vanishing of the depth-one cross terms verified.
+
+[15/35] critical_block/check_matrix.py
+Four-site blocks, coherent real gauge, and exact Cayley identity agree with direct matrices.
+
+[16/35] split_law/check.py --verify
+Stationary supports, coefficients, square roots, and phase reductions verified.
+
+[17/35] split_law/check_matrix.py
+Maximum error in scaled true doublet displacement at N=343: 5.23e-06
+Exact stationary-phase formulas match direct compressions at N=343 and N=2401.
+
+[18/35] signed_decay/check.py --verify
+Exact mixed closures and their time progressions verified at 49, 343, and 2401.
+
+[19/35] signed_decay/check_decay.py
+Largest normalized progression mass in the numerical test: 0.249306
+Depth, signed weighted closure, positive weighted closure:
+[(2, 0.41915, 184.84341), (3, 1.13671, 286.84981), (4, 1.55415, 376.13251), (5, 1.65463, 461.39863), (6, 1.68522, 547.77817)]
+
+[20/35] fourth_order/check.py --verify
+Fourth-order conic identities and the mixed quadratic reductions verified.
+
+[21/35] fourth_order/check_matrix.py
+The fourth Schatten moment and signed quadratic identity match direct matrices at N=49.
+
+[22/35] resolvent/check.py --verify
+Exact orbit weights, resolvent constants, and all three fixed-kick certificates agree.
+
+[23/35] resolvent/check_matrix.py
+Independent direct matrix check: all 147 spectral-difference bounds, 147 good contour counts.
+
+[24/35] spectrum/check.py --verify
+Exact phase witnesses, small cyclotomic matrices, curvature, and inert orders verified.
+
+[25/35] symmetries/check.py --verify
+Fixed points, Fourier invariants and affine exclusions verified.
+
+[26/35] second_order/check.py --verify
+Exact orbit-collision counts and fixed-kick bounds verified.
+
+[27/35] zero_mode/weights.py --verify
+Rational bounds, finite fixed kick and weak limit verified.
+
+[28/35] zero_mode/check.py --verify
+Arithmetic classes, exact coefficients and direct matrix trace phases verified.
+
+[29/35] translated/check.py --verify
+Arithmetic phases, sector identities and spectral filters verified.
+
+[30/35] reconnection/check.py --verify
+Exact checks passed.
+
+[31/35] contacts/recheck.py
+OK certificates
+OK gauss
+OK reversal
+OK abel
+OK chords
+OK windows_exact
+OK word_law
+OK weight
+OK paths
+OK opposite
+
+[32/35] spacings/recheck.py
+OK certify.py
+OK harmonic.py
+OK diagnostics.py
+OK harmonic_diagnostic.py
+
+[33/35] weyl/recheck.py
+OK constants
+OK returns
+OK rigidity_checks
+OK orbit_graph
+OK resonance_checks
+OK matrices
+
+[34/35] continuation/recheck.py
+Six continuation checks passed.
+
+[35/35] research/verify.py
+{
+  "triangular_gap_strict_lower": "0.00000874",
+  "signed_interference_normalized_strict_lower": "3.23e-10",
+  "normalized_trace_center": [
+    "0.0000182819390808675215354117682409",
+    "0.00000102319016026357345605646287368"
+  ],
+  "error_bound": "1.88035533958385844163836981438E-7",
+  "trace_abs_lower": "0.000018",
+  "rectangular_gap_strict_lower": "0.0000084",
+  "abel_gap_strict_lower": "3.2e-10",
+  "sectors": [
+    {
+      "sector": "00",
+      "diagonal_sum": [
+        "42155281424489",
+        "2359315878140"
+      ]
+    },
+    {
+      "sector": "01",
+      "diagonal_sum": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "sector": "10",
+      "diagonal_sum": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "sector": "11",
+      "diagonal_sum": [
+        "0",
+        "0"
+      ]
+    }
+  ]
+}
+
+Passed 35 checks in 222.9 s.
