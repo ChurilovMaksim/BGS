@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "b05dfbcb41c8bee2adcd842f6c9cfa40d24f48b3",
+  "source_blob_sha": "b003ada4333a609985222202f661dea6f17f0b45",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47987,6 +47987,62 @@
       "boundary": "In the actual centered broad split with T=O(log N), W=(P+wR)Q for any complex |w|≤1 satisfies norm-squared contraction after T+1 steps by at least (1−|w|²)/64. The positive Herglotz trace of arbitrary unitary/contraction rank-d modification differs by at most 4d/(1−r); rank O(N) perturbation at Planck r therefore costs O(N²). Conversely, a rank-d damped hole cannot force uniform operator-norm decay before time at least (N²−1)/d by exact dimension intersection. For the shrinking chord aperture R=N^alpha, including alpha=1/2, a logarithmic no-return horizon and fixed marking disk give exponentially small signed subtotal of histories with at most a fixed positive fraction of exterior visits. At rank-O(N) small hole the ordinary static exterior colligation unitary S_0 is rank-O(N) close to Q after identity extension, so the full positive Planck Abel O(N^2) bound is equivalent to its ordinary local spectral count, without angular-delay correction. The S_0 count itself remains unproved; no marked Poisson upper or complete signed canonical BGS result follows.",
       "evidence": [
         "evidence/research/native_uniform_weak_exterior_damping_rank_resolvent_stability/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1449",
+      "title": "Heisenberg observation frame criterion and exact bare prime-power realization",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "A uniform two-sided observation Gram for a unitary over m comparable to N clocks and rank d=O(N) implies microscopic arc counts O(N) by finite Taylor-rank approximation. The exact bare 41-adic cat admits a rank-(42/5)(N−1) weighted observation frame on its centered adjoint by choosing one chord representative per bare orbit. No such observation Gram or its transfer is proved for the literal fixed nonzero kick.",
+      "evidence": [
+        "evidence/research/heisenberg_observation_frame_microscopic_counting_criterion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1450",
+      "title": "Unconditional native signed and positive static scattering transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the actual centered kick-diagonal split, static exterior scattering has the same microscopic counts as Q up to o(N) additive count and o(1/N) endpoint slack; normalized test agreement under the local O(N) cap is explicit. Exact left physical pair-phase factorization removes kick dependence from the bare static scattering. More strongly the rank-N kick-diagonal static exterior preserves the full smooth signed weighted canonical trace with additive o(1) and the Planck positive Abel trace normalized by N^2 with additive o(1), without any local count cap. Independently, strictly subcritical shrinking chord rank o(N) permits an exact signed canonical static unitary comparison by rank/Cayley; stationarity is preserved, and the known pedestal tends to 8/3. These are equivalences to new static problems; no actual nonstationary trace evaluation, O(N) count, or solution of BGS.",
+      "evidence": [
+        "evidence/research/native_unconditional_static_scattering_signed_positive_transfer/README.md"
       ],
       "verifiers": [],
       "formalization": [],
