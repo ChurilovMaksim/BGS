@@ -619,3 +619,12 @@ The [complete 9178-job Lean build](https://github.com/ChurilovMaksim/BGS/actions
 ## Finite two-direction snapshot loss budget (24 December)
 
 `Bgs/FiniteTwoDirectionLossBudget.lean` is a new complete **candidate** proof of the finite real loss-budget implication used in TRACE-1270 and TRACE-1274: telescoping squared discarded mass, Cauchy's bound, snapshot squared amplitudes, and the sum of two directional defects. It is an abstract finite theorem on real inputs, not an assertion that the semiclassical hypotheses hold. Its Lean kernel verification is pending the mandatory aggregate build. No Lean receipt has been registered for these analytic results.
+
+
+### Cross-level valuation core (TRACE-1474)
+
+[NativeTowerValuationSeparation.lean](Bgs/NativeTowerValuationSeparation.lean) formalizes finite noncancellation with distinct values under explicit nonarchimedean additive valuation hypotheses, and the rational 41-conductor separation under arbitrary integer shifts. It is an arithmetic sublemma of the all-level theorem. The actual Jacobi valuation computation, simultaneous secular-root monodromy, Lindemann–Weierstrass transfer, and ensemble convergence are analytic arguments outside this Lean module. The mandatory `lake build` check must pass on the exact revision before merge. A linked module is not a full formal proof of its entire associated claim.
+
+[SlidingWeightStability.lean](Bgs/SlidingWeightStability.lean) checks the finite weighted-difference inequality used after the positive window estimate in TRACE-1474, not the actual spectral large-sieve inputs. Both modules must compile in the mandatory CI before merge.
+
+[NativeRecurrenceUnionCombinatorics.lean](Bgs/NativeRecurrenceUnionCombinatorics.lean) supplies the heavy-label fiber counting and exact signed truncated inclusion–exclusion for TRACE-1469, 1470, 1472 and 1473. The affine/FIO estimates, weighted propagation, threshold extraction and full asymptotics are outside this finite Lean module. The exact-head CI must compile all of these modules before the PR is merged.

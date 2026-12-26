@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2e876e0715a0b4ecd4b72a8e4a274c146aaac9471c7b904ab9ff72779184f451",
+  "registry_sha256": "66eafee1f5f10dbe3e961f088f474658e6b2563d1e6c721e38b1d53cf8a00789",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1537,
-    "claim_sources": 1304,
-    "claims_with_prose_locator": 1392,
-    "claims_with_primary_source_breadcrumb": 631,
+    "claims": 1538,
+    "claim_sources": 1305,
+    "claims_with_prose_locator": 1393,
+    "claims_with_primary_source_breadcrumb": 632,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1537,
+    "claims_with_either_locator": 1538,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1808,
+    "maintained_topic_paths": 1809,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -1979,6 +1979,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 52637
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59027
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -31655,6 +31659,34 @@
           "line": 38092
         },
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58979
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59077
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59079
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59083
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59110
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59136
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59151
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 376
         }
@@ -38306,6 +38338,22 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 38064
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59077
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59081
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59083
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59087
         }
       ],
       "primary_source_locators": [
@@ -47018,6 +47066,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 15849
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59138
         }
       ],
       "primary_source_locators": [
@@ -49142,6 +49194,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 23019
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59027
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59064
         }
       ],
       "primary_source_locators": [
@@ -55712,7 +55772,9 @@
         "evidence/research/native_flattened_escape_weight_all_fixed_lag_inverse_log/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "registered_boundary": "For the actual literal doubled map, every fixed finite family of prescribed disjoint positive-lag affine graph/connected-pattern labels, including small polylogarithmic-size moving bins, has its complete once-counted recurrence union at inverse-logarithmic density epsilon_N=(log N)^(-eta) for sufficiently small fixed eta>0 equal to the exact scalar membership plus O(exp(-c m epsilon_N)). The proof works in exact subset-marginal memory with the same flattened weight, arbitrary-length low/high restricted products and exp-small sector crossing. The joint union with prescribed fixed-density bounded-size vertex events obeys the same bound, with every mixed intersection controlled separately. Pure vertex recurrence at shrinking density, unbounded lags, general nonaffine long-lag graphs, and the full unmarked canonical coherent statistic remain open.",
       "closure_condition": null
     },
@@ -55747,7 +55809,9 @@
         "evidence/research/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "registered_boundary": "For each fixed k the literal tensor adjoint Q_N^{tensor k}, with exact trace |Tr U_N^m|^{2k}, obeys complete signed recurrence deletion at inverse-logarithmic density (log N)^(-eta_k) for every fixed family of prescribed vector GL_k affine positive-lag graphs and connected patterns, including disjoint moving polylogarithmic bins and all low/high colors. Mixed fixed-density bounded-size vector vertex recurrence events also controlled. The exact product flattened weight retains scalar/traceless sectors, high tuple affine bounds and true vector memory with one polynomial dimension cost. No growing k or lag, shrinking vertex, full even-moment limit, or complete BGS/Sine2 result.",
       "closure_condition": null
     },
@@ -55830,7 +55894,9 @@
         "evidence/research/native_computable_vertex_recurrence_effective_fixed_lag/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "registered_boundary": "For the literal computable map, fixed-lag affine high-input/output tolerance thresholds are computably obtainable using finite strict rational interval certificates, computable analytic characteristic and stationary phase bounds, without relying on an effective variable-cutoff Noetherian exponent. This constructs a terminating computable sequence j(N) tending to infinity so the complete signed pure vertex recurrence union at density 1/j(N) equals exact scalar membership plus O(exp(-c m/j(N))), also for fixed tensor copies. Mixed fixed-lag inverse-log positive-lag events can retain their rate using a computable vertex stage schedule with fixed prior rate constants hardcoded. No numerical schedule implemented, elementary explicit asymptotic rate, uniform growing-lag FIO, or full canonical BGS result.",
       "closure_condition": null
     },
@@ -55872,8 +55938,51 @@
         "evidence/research/native_explicit_growing_lag_signed_recurrence/README.md"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean"
+      ],
       "registered_boundary": "For the literal map, a deliberately conservative elementary iterated-exponential majorant controls translated affine high blocks uniformly for lags at most H=floor(log iterated 200 times N), with norm O(exp(-H^3)) and weighted high restrictions O(exp(-c H^3)). At fixed budget of mark families and conjunction relations, varying positive lags up to H (bin members must be disjoint Boolean events on full memory), pure vertex and mixed complete signed recurrence unions at density H^{-eta}, 0<eta<1, equal scalar membership plus O(exp(-c m H^{-eta})); fixed tensor degree also holds. This is explicit but extremely slow and supplies neither near-Ehrenfest uniformity nor the full canonical statistic.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1474",
+      "state": "proved",
+      "title": "Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower",
+      "source": "mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59164
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 59165
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-113",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1295",
+        "BGS-TRACE-1238"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_all_level_projective_independence_late_haar_plateau/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeTowerValuationSeparation.lean",
+        "formalization/Bgs/SlidingWeightStability.lean"
+      ],
+      "registered_boundary": "For the literal zero-boundary 41-power tower at tau=10^-80, exact fractional 41-adic valuations of generator gaps distinguish every level and prevent common wall normals. Common algebraic phase-torus monodromy then proves full joint projective eigenphase multiplicative independence modulo algebraic constants across every finite list of distinct levels, with arbitrary integer exponents. Complete nonzero finite positive-time trace-energy aggregates with algebraic coefficients, one per level, are algebraically independent without lacunarity. Common late-clock finite-dimensional Cesaro laws are product Haar; for the countable product Haar ensemble the sliding canonical energy converges almost surely to 8/3 along every level at rate O(sqrt(log n/n)) by existing exponential concentration (and O(n^{-1/2+delta}) for each delta>0 by a self-contained moment bound). Uniform deterministic short-start stability is O(|h|/log N) for |h|<=N; the auxiliary product phase convergence set is meagre despite full Haar measure. Neither result bounds finite clock averaging onset, fixed-start metric spacing, or the literal unshifted canonical limit.",
       "closure_condition": null
     }
   ],
@@ -58859,6 +58968,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1178"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1474"
       ]
     },
     {

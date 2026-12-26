@@ -520,3 +520,7 @@ import Bgs.NativeSevenReflectionReduction
 import Bgs.NativeUniqueDeckRelift
 
 import Bgs.FiniteTwoDirectionLossBudget
+
+import Bgs.NativeTowerValuationSeparation
+import Bgs.SlidingWeightStability
+import Bgs.NativeRecurrenceUnionCombinatorics
